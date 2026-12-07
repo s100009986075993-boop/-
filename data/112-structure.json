@@ -137,7 +137,7 @@
     "id": "112-structure-03",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地震與耐震",
     "question": "下列敘述何者正確?\n①在同一場地震事件下,各地區震度相同,地震規模相異 \n②某次地震 A、B 兩測站加速度分別為 200 gal 與 420 gal,速度分別為 150 cm/sec 與 60 cm/sec,則 A 測站震度較高 \n③建築物耐震設計規範之最大考量地震,其50 年超越機率約為5% \n④新增活動斷層之認定係依據經濟部中央地質調查所之公告",
     "options": [
       "①④",
@@ -156,7 +156,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -167,14 +167,49 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "規模、震度與地震重現期",
+    "explanationSummary": "就題中數值，A站震度高於B站；斷層資料由主管地質機關發布，題目使用舊稱。",
+    "explanationBatch": "2026-12-07-24",
+    "solution": "同一地震的規模描述震源大小，測站震度則可不同。兩站的PGA均進入應按PGV判定的高震度範圍，A的150 cm/s對應7級，B的60 cm/s對應6弱；不能以PGA大小直接排序。最大考量地震50年超越機率約2%；題目的中央地質調查所是舊稱，112年9月26日起相關業務由地質調查及礦業管理中心承接。",
+    "optionExplanations": [
+      "①把規模與震度的變化對象顛倒，即使④依題意成立也不能選。",
+      "③把最大考量地震的約2%誤成5%。",
+      "①及③都不成立。",
+      "正確：②按PGV等級比較；④依題目所指的官方地質調查公告體系理解。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央氣象署：新版震度分級的PGA與PGV判定表",
+        "url": "https://www.cwa.gov.tw/Data/service/Newsbb/CH/1081218earthquakepress.pdf#page=4"
+      },
+      {
+        "title": "國土署：111年版耐震規範，最大考量地震超越機率",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law2/111061502.pdf#page=3"
+      },
+      {
+        "title": "地礦中心：112年組織整併及業務承接",
+        "url": "https://www.gsmma.gov.tw/nss/p/A001"
+      }
+    ]
   },
   {
     "id": "112-structure-04",

@@ -1492,7 +1492,7 @@
       0
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-33.png",
     "sourcePage": 4,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1501,13 +1501,40 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地況與基本設計風速",
+    "explanationSummary": "基本設計風速以固定的參考地況定義；建築物實際地況另透過係數與風速剖面反映。",
+    "explanationBatch": "2026-12-07-24",
+    "solution": "比較同一地點的兩個基地，規範地區的基本設計風速仍是統一的參考值，不必因基地附近的粗糙度分類再另選一個基本值。反之，地面障礙物影響風速沿高度的變化與紊流程度，因此實際地況會進入梯度高度、風速分布與陣風效應的計算。",
+    "optionExplanations": [
+      "正確：基本設計風速在假設的參考地況下取值，與基地實際地況分開。",
+      "陣風反應因子涉及風的紊流特性，會受地況影響。",
+      "梯度高度會隨地況類別而異。",
+      "地況粗糙度會影響風速隨高度的分布。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物耐風設計規範及解說》第2章：地況與基本設計風速",
+        "url": "https://www.nlma.gov.tw/uploads/files/ed1498837647323cbd8cd287ce939972.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "97-structure-34",
@@ -1526,7 +1553,7 @@
       3
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-34.png",
     "sourcePage": 4,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1535,13 +1562,40 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基本設計風速的回歸期",
+    "explanationSummary": "基本設計風速的回歸期是50年；10分鐘是風速的平均時間，不是回歸期。",
+    "explanationBatch": "2026-12-07-24",
+    "solution": "定義中有三個不同的量：10公尺是參考高度，10分鐘是平均風速的時間窗，50年是統計回歸期。規範以假想的C類地況統一比較不同地區的基本設計風速，實際地況與高度另行調整。",
+    "optionExplanations": [
+      "20年不是此基本設計風速的回歸期。",
+      "30年不是此定義的回歸期。",
+      "40年不是此定義的回歸期。",
+      "正確：基本設計風速採50年回歸期。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物耐風設計規範及解說》第2章：地況與基本設計風速",
+        "url": "https://www.nlma.gov.tw/uploads/files/ed1498837647323cbd8cd287ce939972.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "97-structure-35",

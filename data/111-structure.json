@@ -2049,7 +2049,7 @@
     "id": "111-structure-37",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "永續結構",
     "question": "下列何項建築結構規劃較無法達到二氧化碳減量?\n①結構合理化:避免平面不規則與立面不規則 \n②耐久性:建築耐震力符合耐震設計規範要求 \n③構造改變:建築主結構採磚石構造 \n④輕量化:以輕隔間牆做空間規劃",
     "options": [
       "②③",
@@ -2068,7 +2068,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2079,14 +2079,41 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "低碳布局、耐久與輕量化",
+    "explanationSummary": "在本題比較下，僅把主結構改成磚石，並不能直接作為減碳理由。",
+    "explanationBatch": "2026-12-07-24",
+    "solution": "規則且連續的配置可改善傳力路徑，避免因不規則而增加構件需求；耐震性能有助於降低損壞、修復與提前拆換；輕隔間則可減少自重。反之，③只替換構造種類，沒交代用量、運輸、耐久或補強，不能因名為磚石就合理推定減碳。實際須以相同性能和評估邊界比較。",
+    "optionExplanations": [
+      "多選②；符合耐震性能有助於減少使用期間的損壞與修復。",
+      "②不是本題要排除的選項，且少了③。",
+      "①有助於結構合理化，④有助減重，兩項均不該排除。",
+      "正確：單改磚石構造並不保證整體碳排下降。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所：低碳建築評估手冊及生命週期邊界",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=862&s=297383"
+      }
+    ]
   },
   {
     "id": "111-structure-38",

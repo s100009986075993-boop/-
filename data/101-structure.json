@@ -1642,7 +1642,7 @@
     "id": "101-structure-31",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土結構",
     "question": "依據我國結構混凝土設計規範,鋼筋混凝土梁斷面之「平衡應變狀態」係指梁斷面混凝土之最外受壓纖維達到假設極限應變0.003 之同時,梁斷面之受拉鋼筋恰達到何種狀態?",
     "options": [
       "斷裂破壞",
@@ -1661,7 +1661,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1672,13 +1672,40 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁斷面的平衡應變",
+    "explanationSummary": "平衡應變指最外受壓混凝土達0.003時，最外受拉鋼筋恰達拉伸降伏應變。",
+    "explanationBatch": "2026-12-07-24",
+    "solution": "用平面斷面維持平面的假設畫線性應變分布：混凝土最上緣的壓應變到達假定極限時，最外層受拉筋剛到降伏應變 εy＝fy/Es。兩件事同時發生，才稱為平衡；若受拉鋼筋先降伏，通常較有機會在混凝土壓碎前發生可觀變形。",
+    "optionExplanations": [
+      "拉筋恰降伏還沒到拉斷，兩者不能混同。",
+      "正確：剛達受拉降伏應變。",
+      "本題判斷受彎斷面的拉筋拉伸應變，不是剪力降伏。",
+      "壓碎的討論是混凝土受壓極限，不是題問的受拉鋼筋狀態。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《混凝土結構設計規範》第3章：應變分布與平衡應變",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1100801841.pdf#page=25"
+      }
+    ]
   },
   {
     "id": "101-structure-32",
@@ -1880,7 +1907,7 @@
     "id": "101-structure-35",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "依據我國結構混凝土設計規範,進行鋼筋混凝土建築耐震設計時,梁之設計剪力應由構材兩端交接面之可能彎矩強度Mpr計得之剪力,加上該構材由設計重力載重所產生之剪力。惟計算Mpr時,拉力鋼筋之降伏應力應改用多少倍的標稱降伏應力?",
     "options": [
       "0.75",
@@ -1899,7 +1926,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -1910,13 +1937,40 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁端可能彎矩強度與剪力需求",
+    "explanationSummary": "計算耐震梁端可能彎矩強度 Mpr 時，拉筋應力按至少1.25fy，且強度折減係數取1.0。",
+    "explanationBatch": "2026-12-07-24",
+    "solution": "設計意圖是讓梁有機會發展梁端塑性轉動，避免剪力在此之前脆性破壞。先用至少1.25fy的拉筋應力估計梁端可能發展的彎矩，由端彎矩平衡推得剪力，再計入設計重力載重所生剪力；並檢討地震反向作用。",
+    "optionExplanations": [
+      "0.75不是提高拉筋有效應力的倍率，也不可當作Mpr的折減係數。",
+      "正確：本題適用規範取至少1.25倍標稱降伏應力。",
+      "1.5不是條文指定的最低倍率。",
+      "2不是條文指定的最低倍率。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 8,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《結構混凝土設計規範》第15章：受撓構材之剪力強度要求",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000801914-15.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "101-structure-36",

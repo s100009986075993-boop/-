@@ -334,7 +334,7 @@
     "id": "110-structure-06",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "一般在具剪力牆與特殊抗彎矩構架的鋼筋混凝土二元系統中,剪力牆與特殊抗彎矩構架兩者, 通常以何系統之鋼筋會先行降伏?此外,何系統應特別處理韌性設計細節?",
     "options": [
       "剪力牆先行降伏,僅特殊抗彎矩構架須處理韌性設計細節",
@@ -353,7 +353,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -364,13 +364,40 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "RC二元系統的降伏與韌性",
+    "explanationSummary": "依題設典型行為，剪力牆可先降伏，且剪力牆與特殊抗彎矩構架都要做韌性細節。",
+    "explanationBatch": "2026-12-07-24",
+    "solution": "牆和構架共同承受側向力，不是在構架外加一片不必設計的牆。依本題設定，剪力牆先出現撓曲降伏後，側向力可重新分配，兩者都須承受反覆變形並避免脆性破壞；實際先降伏位置仍取決於牆及構架的勁度、強度和配置，不是規範強制排序。",
+    "optionExplanations": [
+      "即使牆先降伏，也不能略去結構牆的韌性設計。",
+      "正確：符合本題預設降伏順序，而且兩個系統都須有韌性細節。",
+      "降伏順序不是題意所選，且不應只處理構架的韌性。",
+      "兩者均須處理韌性正確，但不是本題所採的先降伏順序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築構造編，二元系統與韌性設計",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070116"
+      }
+    ]
   },
   {
     "id": "110-structure-07",
@@ -856,7 +883,7 @@
     "id": "110-structure-15",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "SRC結構",
     "question": "關於鋼骨鋼筋混凝土(SRC)之敘述,下列何者最不適當?",
     "options": [
       "SRC 中鋼筋混凝土結構弱點的剪力破壞以鋼骨來補強,而鋼骨結構弱點的挫屈則以鋼筋混凝土來補強",
@@ -875,7 +902,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -886,13 +913,40 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "圓形鋼管混凝土柱圍束",
+    "explanationSummary": "圓形鋼管會約束核心混凝土的側向膨脹，不能一概忽略圍束。",
+    "explanationBatch": "2026-12-07-24",
+    "solution": "SRC的合成特性來自鋼材和混凝土互相配合：鋼材可參與抗剪，混凝土包覆亦可能限制鋼骨局部挫屈。在圓形鋼管填充混凝土斷面，核心受壓膨脹受圓管約束，鋼管形成環向拉應力。是否能在強度式中計入增益，仍須按構件細長比、規範及受力狀況檢核。",
+    "optionExplanations": [
+      "合成適當時，鋼骨與混凝土可互補抗剪及抗局部挫屈的弱點。",
+      "穿腹板配置是可能做法，實際孔位與補強須按核准細部，不可逕行鑽孔。",
+      "錯誤：圓形鋼管圍束是可影響受壓性能的機制，不能一概說不考慮。",
+      "兩種工項需協調接頭、鋼筋與澆置，通常較繁複，實際工期依施工計畫。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：鋼骨鋼筋混凝土構造設計規範第六章，鋼管混凝土柱",
+        "url": "https://www.nlma.gov.tw/uploads/files/c0ec0fcd843b9fc64ed10865c5f03741.pdf"
+      }
+    ]
   },
   {
     "id": "110-structure-16",
@@ -1030,7 +1084,7 @@
     "id": "110-structure-19",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "永續結構",
     "question": "從永續性綠建築結構的角度,下列敘述何者錯誤?",
     "options": [
       "採用鋼構造建築可達到二氧化碳減量的目的",
@@ -1049,7 +1103,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1060,13 +1114,44 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "材料與構造的減碳潛力",
+    "explanationSummary": "不能將高性能混凝土一概排除在永續結構材料評估之外。",
+    "explanationBatch": "2026-12-07-24",
+    "solution": "比較減碳應把結構所需用量、單位材料排放、耐久與可回收性一起看。選輕量隔間可降低自重，鋼構也可因材料用量、來源或再利用減碳，但不保證一定優於其他構造。高性能混凝土若能減量或延壽，仍屬可評估策略；高性能本身不等於低碳。",
+    "optionExplanations": [
+      "鋼構可能有減碳機會，成效須依材料用量、供應與生命週期條件確認。",
+      "再生綠建材是臺灣綠建材的一類。",
+      "輕量隔間可能減少主結構所承受的重力和地震慣性需求。",
+      "錯誤：高性能混凝土可納入用量、排放及耐久性評估，不能一概排除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所：低蘊含碳建築實務，材料與延壽設計",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=862&s=339805"
+      },
+      {
+        "title": "建研所：綠建材標章分類",
+        "url": "https://www.abri.gov.tw/cp.aspx?Create=1&n=805"
+      }
+    ]
   },
   {
     "id": "110-structure-20",
@@ -2120,7 +2205,7 @@
     "id": "110-structure-38",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "混凝土構架的耐震撓曲構材縱向鋼筋在梁柱交接面(梁端)及其他可能產生塑鉸位置,其壓力鋼筋量不得小於拉力鋼筋量的多少比例?",
     "options": [
       "25%",
@@ -2139,7 +2224,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2150,13 +2235,44 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁端塑鉸的壓拉筋比例",
+    "explanationSummary": "依考題所用規範，指定塑鉸位置的壓力鋼筋量至少為拉力鋼筋量的一半。",
+    "explanationBatch": "2026-12-07-24",
+    "solution": "依當時的《混凝土結構設計規範》15.4.2.2，梁柱交接面及其他可能形成塑鉸的位置，壓力鋼筋量與拉力鋼筋量的比值至少0.50。地震下彎矩會反向，此類細節避免反向受力性能相差過大。113年起新版改用第18章的撓曲強度等細節條文，舊題的筋量比例不要直接套用於現行個案。",
+    "optionExplanations": [
+      "25%低於舊規範對題定位置的最小比例。",
+      "33%也未達所需的一半。",
+      "正確：最小比值0.50，即50%。",
+      "100%並非題述舊條文要求的最小比例。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：舊混凝土結構設計規範第15.4.2.2節",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000801914-15.pdf#page=7"
+      },
+      {
+        "title": "國土署：新版建築物混凝土結構設計規範與施行沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "110-structure-39",
@@ -2210,7 +2326,7 @@
     "id": "110-structure-40",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震規範",
     "question": "對於特殊抗彎矩構架系統建築物採用鋼筋混凝土構造或鋼構造,在一般情況下,下列何者在兩種不同構造時具有相同的值?",
     "options": [
       "主體構造工期",
@@ -2229,7 +2345,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2240,12 +2356,43 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼造與RC特殊抗彎矩構架的R值",
+    "explanationSummary": "相同規範分類的特殊抗彎矩構架，鋼造與RC造的系統韌性容量相同。",
+    "explanationBatch": "2026-12-07-24",
+    "solution": "將規範按系統給定的R值與施工、成本及反應特性分開。題設均屬一般特殊抗彎矩構架，鋼造及RC造採相同的韌性容量；後版表1-3可對照兩者皆為4.8。這不是說兩者實測變形能力或材料韌性完全相同，也不適用於所有其他構架分類。",
+    "optionExplanations": [
+      "工期受施工工序及工地條件影響，不因同屬特殊構架就相同。",
+      "單位面積造價取決於材料、工程數量及施工成本。",
+      "正確：對應表內同類特殊抗彎矩構架的規範R值相同。",
+      "基本週期由質量、勁度和構造配置等決定，不是由R值直接給定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：耐震設計規範表1-3，特殊抗彎矩構架R值",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law2/111061501.pdf#page=12"
+      },
+      {
+        "title": "國土署：113年版耐震規範表1-3的對照",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130301-1.pdf#page=11"
+      }
+    ]
   }
 ]

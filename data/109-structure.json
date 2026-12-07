@@ -1667,7 +1667,7 @@
     "id": "109-structure-30",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "結構的軟、弱層造成勁度及強度的不連續性,為過去造成建築物震損的原因之一,「建築物耐震設計規範及解說」中對其有明確定義,下列敘述何者錯誤?",
     "options": [
       "軟層係指該層之側向勁度低於其上一層者之70%或其上三層平均勁度之80%",
@@ -1686,7 +1686,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1697,13 +1697,40 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "軟層、極軟層與弱層",
+    "explanationSummary": "軟層和極軟層比勁度，弱層比強度與需求的比值；本題的弱層門檻是80%，不是60%。",
+    "explanationBatch": "2026-12-07-24",
+    "solution": "先看指標是什麼。以側向勁度檢核時，軟層比上一層／上三層平均分別為70%／80%，極軟層為60%／70%。弱層則先算各層「層強度÷設計層剪力」，再與上一層的同一比值比較，低於其80%才符合題列定義。",
+    "optionExplanations": [
+      "軟層的兩個勁度門檻是70%與80%。",
+      "極軟層的兩個勁度門檻是60%與70%。",
+      "弱層以強度與設計層剪力的比值相對上一層，門檻80%。",
+      "錯誤：60%是極軟層對上一層的勁度門檻，不是此弱層的強度比門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物耐震設計規範及解說》表1-1：立面不規則性",
+        "url": "https://www.nlma.gov.tw/uploads/files/aecbe2d5916554a9631bacbc69b0f1b7.pdf#page=10"
+      }
+    ]
   },
   {
     "id": "109-structure-31",
