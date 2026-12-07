@@ -132,7 +132,7 @@
     "id": "108-law-04",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "違反建築法第25 條之規定,建築物未經申請建築許可而擅自建造者,處以建築物造價千分之多少以下罰鍰?",
     "options": [
       "50",
@@ -152,7 +152,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 108 年）：《建築法》第86條，考試當年與查核日的本題規定相同；法規整體修訂不等於本條變更。 現行截至 2026-12-08 核對。",
     "image": "assets/108-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -163,13 +163,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "未領執照擅自建造的罰鍰上限",
+    "explanationSummary": "擅自建造的罰鍰上限為建築物造價的50‰，即5%。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "《建築法》第25條要求依法領取執照才能建造，第86條第1款規範擅自建造的後果：按造價處50‰以下罰鍰，並勒令停工補辦；必要時得強制拆除。50‰是上限，不代表每案都一律以5%裁罰。",
+    "optionExplanations": [
+      "正確：50‰等於5%，是本條罰鍰上限。",
+      "60‰為6%，高於法定的5%上限。",
+      "70‰為7%，高於法定上限。",
+      "80‰為8%，高於法定上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第86條：擅自建造罰則",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=86",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "108-law-05",
@@ -261,7 +293,7 @@
     "id": "108-law-07",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依據建築法之規定,起造人自領得建造執照或雜項執造之日起,應於幾個月內開工?",
     "options": [
       "3 個月",
@@ -281,7 +313,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 108 年）：《建築法》第54條，考試當年與查核日的本題規定相同；法規整體修訂不等於本條變更。 現行截至 2026-12-08 核對。",
     "image": "assets/108-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -292,13 +324,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "領得執照後的開工期限",
+    "explanationSummary": "自實際領得建造執照或雜項執照起算，原則應於6個月內開工。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "第54條的起算點是「領得執照」，不同於第41條「接獲領取通知」的期限。若不能如期開工，應敘明原因申請展期，限一次、期限3個月；開工前另須辦理備查。題目只問原開工期限，不能把展期相加後作答。",
+    "optionExplanations": [
+      "3個月是第54條的展期期限，不是原開工期限。",
+      "正確：從領得建造執照或雜項執照起6個月內開工。",
+      "10個月不是本條的原開工期限。",
+      "12個月不是本條的原開工期限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第54條：開工與展期",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=54",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "108-law-08",

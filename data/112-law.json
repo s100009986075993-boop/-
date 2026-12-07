@@ -1782,7 +1782,7 @@
     "id": "112-law-34",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,起造人自接獲通知領取建造執照之日起,至多逾幾個月未領取者,主管建築機關得將該執照予以廢止?",
     "options": [
       "1",
@@ -1802,7 +1802,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）：《建築法》第41條，考試當年與查核日的本題規定相同；法規整體修訂不等於本條變更。 現行截至 2026-12-08 核對。",
     "image": "assets/112-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1813,13 +1813,45 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通知領取後的領照期限",
+    "explanationSummary": "自接獲領照通知起，逾3個月未領取，主管建築機關得廢止執照。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "《建築法》第41條適用於通知領取建造執照或雜項執照之後，並非已領照開始計算的開工期限。條文用語是「得」廢止，並非期間一到執照就當然失效。若已實際領照，何時應開工另看第54條。",
+    "optionExplanations": [
+      "1個月不是第41條所列期限。",
+      "正確：逾3個月未領，主管機關得廢止執照。",
+      "6個月容易和實際領照後的開工期間混淆。",
+      "9個月並非第41條的領照期限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第41條：通知領取執照",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=41",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "112-law-35",
@@ -1911,7 +1943,7 @@
     "id": "112-law-37",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,申請建造執照案件,起造人應於接獲第一次通知改正之日起至多幾個月內,依照通知改正事項改正完竣送請復審?",
     "options": [
       "1",
@@ -1931,7 +1963,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）：《建築法》第36條，考試當年與查核日的本題規定相同；法規整體修訂不等於本條變更。 現行截至 2026-12-08 核對。",
     "image": "assets/112-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1942,13 +1974,45 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建照審查通知改正後送復審期限",
+    "explanationSummary": "接獲第一次改正通知起，須在6個月內改正完竣並送請復審。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "第35條規定對不合規之處一次通知改正；第36條則從起造人接獲第一次通知日起算，要求6個月內完成改正且送請復審。不是只在期限內完成圖說修改即可；逾期未送或復審仍不合規，主管建築機關得駁回。",
+    "optionExplanations": [
+      "1個月不是第36條期限。",
+      "3個月可見於通知領照後得廢止的期限，不是本題的改正復審期限。",
+      "正確：自第一次通知改正起6個月內完成並送復審。",
+      "9個月不是第36條期限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第36條：通知改正與復審",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=36",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "112-law-38",

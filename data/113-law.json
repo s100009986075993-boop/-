@@ -623,7 +623,7 @@
     "id": "113-law-09",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依違章建築處理辦法規定,舊違章建築在未依規定拆除或整理前,下列敘述何者正確?",
     "options": [
       "得准予修繕,但不得新建、增建、改建、修建",
@@ -643,7 +643,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）：《違章建築處理辦法》101年4月2日修正版第12條，考試當年與查核日規定相同。 現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -654,13 +654,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊違章建築的修繕範圍",
+    "explanationSummary": "舊違章未拆除或整理前得准修繕，不得新建、增建、改建或修建。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "按《違章建築處理辦法》第12條，題目中的「修繕」和「修建」並非同一用語。舊違章在未依規定拆除或整理前，主管機關得准修繕，並非所有舊違章都可自行施工；地方政府也可另定修繕辦法。",
+    "optionExplanations": [
+      "完整反映准許修繕與禁止新、增、改、修建的區別。",
+      "修建列在禁止事項，不能把它與修繕一併允許。",
+      "修建及改建都不是此條准許的範圍。",
+      "全數禁止漏掉明定的得准修繕。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 1,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "違章建築處理辦法第12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070124&flno=12",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：違章建築處理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070124"
+      }
+    ]
   },
   {
     "id": "113-law-10",
@@ -1085,7 +1117,7 @@
     "id": "113-law-19",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "有關開業建築師設立事務所執行業務,其開業登記方式及執行業務之區域規定,下列敘述何者正確?",
     "options": [
       "向內政部國土管理署辦理登記開業,且以全國為其執行業務之區域",
@@ -1105,7 +1137,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1116,13 +1148,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "事務所開業登記與執業區域",
+    "explanationSummary": "開業向事務所所在地主管機關登記，執業區域是全國。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "依《建築師法》第6條，建築師須設立事務所，也可由二人以上組織聯合事務所，再向所在的直轄市或縣市辦理開業登記。登記機關是地方政府，不等於只能在該轄區執行業務；本題的兩個判斷要分開。",
+    "optionExplanations": [
+      "全國執業正確，但不是向內政部國土管理署辦開業登記。",
+      "登記管轄看事務所所在地，不是由內政部指定；執業也不以當地為限。",
+      "地方登記及全國執業皆符合第6條。",
+      "登記地點正確，但把業務區域錯限在所在地。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築師法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=6",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "113-law-20",
@@ -1278,7 +1342,7 @@
     "id": "113-law-22",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,建築師之懲戒處分,不包含下列何者?",
     "options": [
       "警告",
@@ -1298,7 +1362,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1309,13 +1373,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "懲戒種類與停業期限",
+    "explanationSummary": "停止執行業務的單次法定期間為二個月至二年，不是三年以上。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "《建築師法》第45條列四種懲戒：警告、申誡、停止執行業務、撤銷或廢止開業證書。應區分單次停止執業的期限，與多次停止累計達五年而應廢止證書的效果；後者並不讓單次停止期間變成三年以上。",
+    "optionExplanations": [
+      "警告是法定懲戒。",
+      "申誡是法定懲戒，與警告有別。",
+      "停止執行業務雖是懲戒，但三年以上不是其法定單次範圍。",
+      "撤銷開業證書是條文明列的懲戒。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築師法第45條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=45",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "113-law-23",

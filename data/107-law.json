@@ -3096,7 +3096,7 @@
     "id": "107-law-69",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,將建築物之一部分拆除,於原建築基地範圍內建造,而不增加或擴大面積者,屬於下列那一種建造行為?",
     "options": [
       "新建",
@@ -3116,7 +3116,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 107 年）：《建築法》第9條，考試當年與查核日的本題規定相同；法規整體修訂不等於本條變更。 現行截至 2026-12-08 核對。",
     "image": "assets/107-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3127,19 +3127,51 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建造行為：改建",
+    "explanationSummary": "拆除建築物的一部分，在原基地範圍內改造，且不增高或擴大面積，屬改建。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "《建築法》第9條按原建築物是否整棟拆除、改動範圍，以及是否增加高度或面積來區分。本題是部分拆除後在原基地改造，並非原建築物全部拆除重建，也沒有增大面積；題意未涉及增高，故應選改建。",
+    "optionExplanations": [
+      "新建包括新造建築物，或將原有建築物全部拆除後重建。",
+      "增建的判別是原建築物增加面積或高度。",
+      "正確：部分拆除、原基地改造且不增高或擴大面積，符合改建。",
+      "修建是條文所列特定構造中任一種過半修理或變更，並非本題所描述的部分拆除後改造。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第9條：新建、增建、改建與修建",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=9",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "107-law-70",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依據建築法之規定,下列何者非屬於建築物之主要構造?",
     "options": [
       "主要樑柱",
@@ -3159,7 +3191,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 107 年）：《建築法》第8條，考試當年與查核日的本題規定相同；法規整體修訂不等於本條變更。 現行截至 2026-12-08 核對。",
     "image": "assets/107-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3170,13 +3202,45 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "主要構造的法定範圍",
+    "explanationSummary": "《建築法》第8條列舉主要構造，分間牆未列入；承重牆壁則在其中。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "主要構造包括基礎、主要樑柱、承重牆壁、樓地板及屋頂。判斷牆面時要辨認其功能：承重牆負責傳遞結構荷重；選項中的分間牆是按空間分隔功能稱呼，未列在第8條中。不屬本條列舉也不代表可任意變更，仍可能受室內裝修或防火避難規定限制。",
+    "optionExplanations": [
+      "主要樑柱屬第8條明列項目。",
+      "承重牆壁屬第8條明列項目。",
+      "屋頂構造屬第8條明列項目。",
+      "正確：分間牆不是第8條列舉的主要構造。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第8條：主要構造",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=8",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "107-law-71",
