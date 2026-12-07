@@ -3408,7 +3408,7 @@
     "id": "112-construction-77",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "下列關於總價承包契約(lump-sum contracts)之特性敘述,何者錯誤?",
     "options": [
       "金額固定,預算單純",
@@ -3428,7 +3428,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3439,19 +3439,46 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "總價承包與變更加減價",
+    "explanationSummary": "總價承包的原定範圍有約定總價；核准變更若增減工作，仍可依契約辦理加減帳。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "「總價」是原契約範圍的計價方式，不等於在任何情況下價金都不能調整。圖說及工作內容明確時，固定總價便於掌握預算；若正式契約變更新增、取消或改變工程項目，則依契約的變更計價規則處理。",
+    "optionExplanations": [
+      "原定範圍有約定總價，較便於掌握預算。",
+      "工作界面及圖說明確時，較易管理固定範圍。",
+      "契約總價本身不是承包商實際成本的逐項揭露。",
+      "錯誤：核准的變更設計仍可依契約辦理加減價。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 10,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公共工程委員會：價金總額結算與契約變更",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5LiJ56ugLeWFrOWFseW3peeoi%2BWxpee0hOeuoeeQhl8xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9kN2U4NDhmZS05Yzg2LTRkZWUtOTIxNC1lOTkxN2Y0MzQ5ZTAucGRm#page=91"
+      }
+    ]
   },
   {
     "id": "112-construction-78",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "我國公共工程三級品管制度中,一級品管負責品質管制,二級品管負責品質保證,三級品管負責施工查核。其中,二級品管由下列那一單位負責?",
     "options": [
       "由承包廠商負責",
@@ -3471,7 +3498,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3482,13 +3509,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公共工程三級品質管理",
+    "explanationSummary": "二級品管是監造單位執行的品質保證，材料抽驗等用來驗證廠商的自主品管。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "區分誰做、誰驗證、誰查核：第一級由施工廠商做自主品質管制；第二級在主辦機關品質保證體系下，由監造單位查證、抽驗或抽查；第三級由主管機關或工程施工查核小組依制度進行查核。題目問二級品管的執行角色，應選監造單位。",
+    "optionExplanations": [
+      "承包廠商執行第一級自主品質管制。",
+      "縣市政府可依身分承擔機關責任，但不是本題要辨認的二級抽查執行角色。",
+      "正確：由監造單位執行品質保證的抽驗與查證。",
+      "工程會推動制度並得辦理查核，不是各案的監造單位。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 10,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公共工程委員會：施工廠商一級品管與監造二級品管",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=B1CFC2196F6263AA"
+      }
+    ]
   },
   {
     "id": "112-construction-79",

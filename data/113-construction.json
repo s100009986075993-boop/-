@@ -781,7 +781,7 @@
     "id": "113-construction-15",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構施工",
     "question": "有關鋼結構之製作、安裝與品管,下列敘述何者錯誤?",
     "options": [
       "鋼結構之製作、安裝及品管應依據鋼結構相關規範之規定辦理",
@@ -801,7 +801,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -812,13 +812,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工廠製造、現場加工與施工詳圖",
+    "explanationSummary": "鋼構件若必須在工地加工，仍須經審查認可。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "把製造場地與審查分開。鋼構一般在工廠依施工詳圖製造，運抵工地組裝。必須現場加工時，工作條件改變不會免除審查；施工詳圖則承接設計圖，至少包含供加工的製造圖與供架設的安裝圖。",
+    "optionExplanations": [
+      "製作、安裝與品管均須依鋼結構相關規範。",
+      "錯誤：即使現場加工，仍須經審查認可。",
+      "製造前應依設計圖繪製施工詳圖，不能先製造再補圖。",
+      "施工詳圖至少應有製造圖及安裝圖。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：鋼結構容許應力設計法第十二章，製作與安裝",
+        "url": "https://www.nlma.gov.tw/uploads/files/4f4299df08f517085200a88b56fac5b2.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "113-construction-16",
@@ -1418,7 +1445,7 @@
     "id": "113-construction-28",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構施工",
     "question": "鋼構造採用填角銲進行搭接時,若較薄之板厚度為d(d>6 mm),則搭接接頭之最小搭接長度至少須大於下列何者?",
     "options": [
       "3 d",
@@ -1438,7 +1465,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1449,13 +1476,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "填角銲搭接長度",
+    "explanationSummary": "本題薄板厚 d＞6 mm，最小搭接長度由 5d 控制。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "鋼結構施工規範的搭接條件有板厚倍數與絕對尺寸下限，兩者取較大者。倍數用接合部較薄板厚乘五，不是用厚板；d＞6 mm 時，5d＞30 mm，已高於該規範的 25 mm 下限。雖然題幹用「大於」，規範是不得小於該最小值。",
+    "optionExplanations": [
+      "3d 小於板厚五倍的要求。",
+      "正確：本題最小搭接長度為較薄板厚的5倍。",
+      "8d 不是規範所定的最小板厚倍數。",
+      "10d 不是搭接一般條件的最小板厚倍數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：鋼結構施工規範第4章，填角銲搭接",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/35001-4.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "113-construction-29",
@@ -2236,7 +2290,7 @@
     "id": "113-construction-46",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構施工",
     "question": "鋼構造之高強度螺栓施工安裝,下列何項描述錯誤?",
     "options": [
       "高強度螺栓之螺牙不得有損傷,已使用過之螺栓不得再使用",
@@ -2256,7 +2310,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2267,19 +2321,50 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高強度螺栓群的鎖緊順序",
+    "explanationSummary": "螺栓群應由中間往兩側交叉鎖緊，不是由兩側往中間。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "先查螺栓是否有損傷，不能以鎚擊強迫穿孔。鎖緊螺栓群的方向由中部向外，使接合面逐步貼合，並檢查鄰近螺栓是否受後續鎖緊影響而鬆動。題目以正常工況的旋緊器施工為背景，不是說場地受限時永無例外。",
+    "optionExplanations": [
+      "損傷的螺牙不能使用；題目以常規用栓要求作答。",
+      "不能為了對孔而鎚擊螺栓入孔。",
+      "通常以旋緊器操作；個別施工規範容許受場地限制時用符合規定的手動方式。",
+      "錯誤：交叉方向由中間往兩側，選項的起點與方向倒置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：鋼結構施工規範第5章，螺栓群鎖緊次序",
+        "url": "https://www.nlma.gov.tw/uploads/files/4b901fd54cf54492f2ba03f38e72c590.pdf#page=3"
+      },
+      {
+        "title": "國土署：公建鋼構造施工，高強度螺栓旋緊及場地限制",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/05122.pdf#page=24"
+      }
+    ]
   },
   {
     "id": "113-construction-47",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "關於混凝土的拌和、輸送、澆置和相關品管等,下列何者錯誤?",
     "options": [
       "混凝土應連續澆置,不可間隔太久,若有必要分層、分段、分區澆置,應詳列於澆置計畫中",
@@ -2299,7 +2384,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2310,19 +2395,50 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "斜面澆置與品管",
+    "explanationSummary": "斜面混凝土須由下往上澆置；不能利用由上往下流動取代澆置順序。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "施工規範第9.3.5節規定斜面由下往上澆置，讓已澆置部分有承托並減少混凝土沿坡滑移及析離。連續澆置、運送時維持均勻及高強度混凝土的產製品管是不同管制工作。90分鐘是題述的一般時間條件，仍須按適用規範與工況檢核。",
+    "optionExplanations": [
+      "為避免冷縫，澆置宜連續；分層、分段或分區須先規劃。",
+      "題述是一般運送與卸料時間管制，不能把90分鐘看成無例外的通行條件。",
+      "錯誤：斜面應由下向上，控制坍度不能把方向倒過來。",
+      "高強度混凝土須在產製前規劃品質保證，核可後執行。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：結構混凝土施工規範第9.3節，斜面澆置",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=84"
+      },
+      {
+        "title": "國土署：高強度混凝土品質保證計畫",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=152"
+      }
+    ]
   },
   {
     "id": "113-construction-48",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "裝修工程",
     "question": "就室內裝修工程之乾式骨架面板牆(俗稱輕隔間牆)組立,排程最適宜的施工序列:",
     "options": [
       "封外面板,機電預留管→上下U 槽,放樣定位→立牆骨架,開口部→填綿,封內面板→填縫批土, 油漆",
@@ -2342,7 +2458,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2353,13 +2469,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "乾式骨架面板牆組裝",
+    "explanationSummary": "先放樣和固定上下槽，再立骨架與協調管線，最後封板、填縫及塗裝。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "先有位置才可固定上下槽，骨架與開口補強完成後才有面板固定面。至少保留一側以便完成管線、填綿及隱蔽查驗；再封上另一面，最後按系統完成接縫、批土和表面塗裝。各工種穿插方式依契約系統，但這幾項先後不得顛倒。",
+    "optionExplanations": [
+      "先封板再放樣，面板無正確的支撐基礎。",
+      "先立骨架後裝上下槽，且開口與管線安排太晚。",
+      "先立骨架再放樣，並在管線與填綿前做飾面，會妨礙隱蔽作業。",
+      "正確：放樣、上下槽、骨架與開口先行；填綿及封閉後再收面。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：石膏板輕隔間施工規範，放樣、上下面槽及立柱",
+        "url": "https://www.nlma.gov.tw/uploads/files/c2fe92a550a75de72770ffd4ab23c66c.pdf"
+      }
+    ]
   },
   {
     "id": "113-construction-49",
@@ -3300,7 +3443,7 @@
     "id": "113-construction-69",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "景觀與鋪面",
     "question": "有關景觀工程中之透水鋪面的描述,下列何者錯誤?",
     "options": [
       "透水鋪面之基底層應以混凝土打底以增加其承載力",
@@ -3320,7 +3463,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3331,13 +3474,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "透水鋪面各層的水路",
+    "explanationSummary": "通常不以不透水混凝土全面打底；面層導水下去後仍須有通路。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "透水鋪面要分清面層進水、基層透水蓄排與地下土壤的入滲。若用一般密實混凝土做全面基底，水能過面層也會被擋住，與題目目標衝突。仍須依載重、土壤及排水條件選擇具承載力的透水基層；本題並非禁止使用所有混凝土材料。",
+    "optionExplanations": [
+      "錯誤：一般不透水混凝土大底會截斷往下的水路，不能當普遍作法。",
+      "乾砌塊材可由接縫讓水進入下層。",
+      "適度孔隙的砂石級配兼顧承載與透水、蓄排。",
+      "透水混凝土可以連通孔隙構成整體透水面層。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 11,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所：透水鋪面表層、級配與土壤",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=27&n=861&s=563"
+      }
+    ]
   },
   {
     "id": "113-construction-70",
@@ -3523,7 +3693,7 @@
     "id": "113-construction-74",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程管理",
     "question": "在公共工程經費估算中,關於造成工程經費估算偏差的原因,下列何者錯誤?",
     "options": [
       "地形圖比例的選擇會影響工程數量估算的精確度",
@@ -3543,7 +3713,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -3554,13 +3724,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "估算偏差的來源",
+    "explanationSummary": "人力供需、工資和生產率都可能改變工程經費。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "成本估算不是只算材料量。圖資精度會傳到工程數量；工期改變影響與期間相關的管理和設備費；特殊工法若超出市場可供應能力，亦可能出現高報價或重新安排施工。人力工資、供應與生產率同樣會改變直接費和工期。",
+    "optionExplanations": [
+      "地形圖比例與資料細緻度會影響數量推估。",
+      "工期伸縮會改變現場管理、租賃等按時程累積的成本。",
+      "市場技術能力不足，可能使規劃單價或資源假設失準。",
+      "錯誤：忽略工資、供需與生產率，會造成經費估算偏差。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 12,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：工程成本估算偏差、人力和材料供需",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2763&type=C"
+      }
+    ]
   },
   {
     "id": "113-construction-75",
@@ -3749,7 +3946,7 @@
     "id": "113-construction-78",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程管理",
     "question": "下列關於工程專案各階段工程經費估算主要用途之敘述,那一項錯誤?",
     "options": [
       "可行性評估階段之工程經費概估,其主要用途係作為比較、評估各方案之開發效益,以供作興建與否的決策依據",
@@ -3769,7 +3966,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -3780,13 +3977,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "經費估算的階段與用途",
+    "explanationSummary": "估算從可行性到細設逐步深化；基本設計必須回對前階段概算。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "可行性先用粗估配合方案取捨；綜合規劃把選定方案做成可供核定的概算；基本設計有較詳細圖資和工程數量，應回到核定概算檢視差額及原因；細部設計再依圖說和單價分析編製工程預算。精度提高不代表與前一階段無關。",
+    "optionExplanations": [
+      "可行性階段概估用於評估方案與是否興建。",
+      "綜合規劃概算經核定後是後續列編與執行的依據。",
+      "錯誤：基本設計估算要承接並驗證綜合規劃概算。",
+      "細設資訊是編工程預算書的依據。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 12,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：公共建設工程經費估算編列手冊總論",
+        "url": "https://www.pcc.gov.tw/DL.aspx?icon=.pdf&n=5YWs5YWx5bu66Kit5bel56iL57aT6LK75Lyw566X57eo5YiX5omL5YaK57i95YmH56%2BHMTA35bm0MuaciOS%2Fruato%2BeJiC5wZGY%3D&nodeid=5202&sitessn=297&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8zOWQzMWQxNS00NTFkLTQ4MDMtYmFkMC1jZmZiMjc2NTZkNmQucGRm#page=7"
+      }
+    ]
   },
   {
     "id": "113-construction-79",
