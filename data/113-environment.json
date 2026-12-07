@@ -133,7 +133,7 @@
     "id": "113-environment-04",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "敷地微氣候",
     "question": "都市中基地在相同法定空地條件下,採用何種設計手法產生之熱島效應相對最為嚴重?",
     "options": [
       "大量草溝",
@@ -153,7 +153,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -164,13 +164,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "都市熱島與地表覆蓋",
+    "explanationSummary": "通常大量以硬鋪面取代綠地時，遮蔭及蒸散減少，受日照的地表也更易蓄熱。",
+    "explanationBatch": "2026-12-07-07",
+    "solution": "從地表能量分配判斷：植栽與含水地表可透過遮蔭或蒸發減少顯熱，常見裸露的硬鋪面則把較多能量轉為表面升溫、蓄熱及向空氣放熱。本題是一般相對比較；淺色、透水、被遮蔭的硬鋪面效果可不同。",
+    "optionExplanations": [
+      "A：草溝保留植被與水分，通常不是升溫最大者。",
+      "B：水池可蒸發散熱；實際效果受規模及通風影響。",
+      "C：綠化有機會利用遮蔭和蒸散降溫。",
+      "D 正確：一般大量裸露硬質鋪面會降低蒸散並增加蓄熱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "EPA：地表覆蓋與熱島",
+        "url": "https://www.epa.gov/green-infrastructure/reduce-heat-islands"
+      }
+    ]
   },
   {
     "id": "113-environment-05",
@@ -546,7 +573,7 @@
     "id": "113-environment-12",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "聲環境",
     "question": "有關音量的計量方式 「分貝」大小及計算,下列敘述何者錯誤?",
     "options": [
       "分貝是由聲音能量與基礎聲音能量(最小可聽值)的比率值取對數得到的",
@@ -566,7 +593,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -577,13 +604,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "功率加倍與聲壓加倍",
+    "explanationSummary": "聲功率加倍是約 +3 dB；+6 dB 對應聲壓振幅加倍，不能混用。",
+    "explanationBatch": "2026-12-07-07",
+    "solution": "以能量或功率比計等級時，10log₁₀(2)≈3 dB；聲壓振幅比則用 20log₁₀，振幅變兩倍才約 +6 dB。等頻譜的兩聲源相差 10 dB，按能量相加只令強者提高約 0.41 dB。聲功率級與聲強級非同一物理量，但二者都以 10log₁₀ 處理對應量的比值。",
+    "optionExplanations": [
+      "A：對應參考量的能量類比值取對數，是分貝級的基本作法。",
+      "B 正確：若聲功率加倍，增加約 3 dB，而非 6 dB。",
+      "C：不相關聲源相差 10 dB 時，弱源對總級影響約 0.4 dB。",
+      "D：空氣特性可影響聲波傳播及聲壓與聲強的關係。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIOSH：等能量與 3 分貝關係",
+        "url": "https://www.cdc.gov/niosh/docs/98-126/pdfs/CriteriaDoc_98-126.pdf#page=44"
+      }
+    ]
   },
   {
     "id": "113-environment-13",
@@ -1463,7 +1517,7 @@
     "id": "113-environment-30",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "氣冷式箱型空調機通常做為於中型空間的空調機,這類箱型空調機不包括下列那一項裝置?",
     "options": [
       "散熱水塔",
@@ -1483,7 +1537,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1494,13 +1548,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "氣冷與水冷的散熱路徑",
+    "explanationSummary": "氣冷式箱型機用空氣帶走冷凝熱，不需要冷卻水塔。",
+    "explanationBatch": "2026-12-07-07",
+    "solution": "先分清室內端和室外散熱端。冷卻盤管與送風機讓室內空氣降溫，冷凍機的冷媒循環搬運熱量；氣冷式冷凝器直接向空氣排熱。冷卻水塔則屬部分水冷系統的散熱路徑，不是本題氣冷設備的一部分。",
+    "optionExplanations": [
+      "A 正確：氣冷冷凝側不靠水塔散熱。",
+      "B：送風機用來送出調節後的空氣。",
+      "C：冷卻盤管可從空氣吸熱。",
+      "D：冷凍機提供製冷循環。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：氣冷和水冷系統的散熱",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-electric-chillers"
+      }
+    ]
   },
   {
     "id": "113-environment-31",

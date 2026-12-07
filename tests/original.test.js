@@ -206,13 +206,17 @@ function expected(c) {
       return (c.wet / c.dry - 1) * 100;
     case "cpm_merge":
       return Math.max(c.setup + c.first + c.finish, c.setup + c.second + c.finish);
+    case "cylinder_strength":
+      return Math.round((c.load * 4000 / (Math.PI * c.diameter ** 2)) * 10) / 10;
+    case "dry_film":
+      return c.solids / (1 / c.wet);
     default:
       throw Error("未驗算公式 " + c.kind);
   }
 }
 test("數值或比例題依力學、熱流、聲能及單位轉換獨立重算，答案選項唯一", () => {
   const numeric = bank.filter((q) => q.calculation);
-  assert.ok(numeric.length >= 113);
+  assert.ok(numeric.length >= 115);
   for (const q of numeric) {
     const value = expected(q.calculation);
     assert.ok(

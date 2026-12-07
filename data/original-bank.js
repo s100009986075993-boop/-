@@ -7730,5 +7730,175 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-033",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 33,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工品質管制",
+    "question": "一根混凝土圓柱試體的實測直徑為 100 mm，試驗最大軸向壓力讀值為 235.62 kN。只求最大荷重除以斷面積，不作其他修正，抗壓強度四捨五入至小數點第一位為多少？",
+    "options": [
+      "30.0 MPa",
+      "7.5 MPa",
+      "15.0 MPa",
+      "300.0 MPa"
+    ],
+    "answer": 0,
+    "solution": "圓面積是 π×50² 約 7,854 mm²；235.62 kN 先換成 235,620 N。兩者相除約 30.0 N/mm²，等同 30.0 MPa。單一試體的抗壓強度與整批是否依工程規定合格是兩件事。",
+    "explanation": "圓面積是 π×50² 約 7,854 mm²；235.62 kN 先換成 235,620 N。兩者相除約 30.0 N/mm²，等同 30.0 MPa。單一試體的抗壓強度與整批是否依工程規定合格是兩件事。",
+    "optionExplanations": [
+      "正確：用最大荷重與圓斷面積相除，並正確換算單位。",
+      "把直徑錯當半徑時，面積成為四倍，結果會剩四分之一。",
+      "將正確計算結果除以二，沒有題設依據。",
+      "多一個十倍量級，不符合荷重與面積的換算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：混凝土圓柱壓縮試驗",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/07052/pro61.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "cylinder_strength",
+      "load": 235.62,
+      "diameter": 100
+    },
+    "choiceValues": [
+      30,
+      7.5,
+      15,
+      300
+    ]
+  },
+  {
+    "id": "original-construction-034",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 34,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "塗裝品質管制",
+    "question": "某塗膜在光滑試板上的濕膜厚度為 250 μm，塗料體積固成分為 64%。假設無稀釋、無吸收、乾燥時只移除揮發成分，預估乾膜厚度為多少？",
+    "options": [
+      "90 μm",
+      "160 μm",
+      "250 μm",
+      "391 μm"
+    ],
+    "answer": 1,
+    "solution": "同一塗覆面積上，乾膜厚度和留下的體積成正比。按題設，乾膜厚度＝250×0.64＝160 μm。這是理想估值，實際驗收使用專案要求的固化後量測，不直接用估值取代。",
+    "explanation": "同一塗覆面積上，乾膜厚度和留下的體積成正比。按題設，乾膜厚度＝250×0.64＝160 μm。這是理想估值，實際驗收使用專案要求的固化後量測，不直接用估值取代。",
+    "optionExplanations": [
+      "把揮發掉的 36% 誤當成留下的塗膜。",
+      "正確：以濕膜厚度乘留下的體積比例。",
+      "把濕膜厚度直接當成乾膜厚度。",
+      "把比例相除成反推濕膜的方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：濕膜及乾膜厚度",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/98084/intro.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "dry_film",
+      "wet": 250,
+      "solids": 0.64
+    },
+    "choiceValues": [
+      90,
+      160,
+      250,
+      391
+    ]
+  },
+  {
+    "id": "original-construction-035",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 35,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "設備試運轉與驗收",
+    "question": "一套送風設備在手動模式可以啟停，但合約要求依壓差感測值自動調速。交付前要證明自動控制符合設計，而非只證明風機有電，最適當的查驗是什麼？",
+    "options": [
+      "拍錄手動按鈕可以開機",
+      "查設備型錄是否寫有變頻功能",
+      "在核准的試驗程序下建立不同壓差條件，記錄感測值、命令與實際反應",
+      "確認設備銘牌電壓後直接驗收"
+    ],
+    "answer": 2,
+    "solution": "風機能手動運轉只證明基本機電功能。要驗證自動控制，應按核准程序改變或模擬代表性的感測條件，同時比對讀值、控制指令和實際轉速反應，確認控制鏈在不同條件的行為符合核准邏輯。",
+    "explanation": "風機能手動運轉只證明基本機電功能。要驗證自動控制，應按核准程序改變或模擬代表性的感測條件，同時比對讀值、控制指令和實際轉速反應，確認控制鏈在不同條件的行為符合核准邏輯。",
+    "optionExplanations": [
+      "手動啟動未驗證任何感測或控制路徑。",
+      "型錄能力不代表現場已正確設定。",
+      "正確：功能性測試能比對自動控制的輸入、指令及實際結果。",
+      "銘牌與迴路基本核對無法證明自動調速。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "EPA：設備功能性試驗",
+        "url": "https://www.wbdg.org/FFC/EPA/FEDGREEN/fgs_019100.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-036",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 36,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "材料送審與查驗",
+    "question": "隔間板材已有核准送審資料，本次進場的板材型號不同但外觀看來相似。依本案品質計畫，型號變更須經書面核准。最適當的處置是什麼？",
+    "options": [
+      "包裝顏色相同即可安裝",
+      "先裝一面，日後若被發現才補辦手續",
+      "請供應商口頭承諾相當即可放行",
+      "先標識隔離、核對性能與適用構造，取得書面核准後再放行"
+    ],
+    "answer": 3,
+    "solution": "核准的是特定型號及其性能、適用條件，不是只認外觀。先把尚未核准的材料隔離以免混用，再比對型號及性能證明，必要時依程序提出替代申請，待有權責的人核准後才放行。若未核准，不應直接安裝。",
+    "explanation": "核准的是特定型號及其性能、適用條件，不是只認外觀。先把尚未核准的材料隔離以免混用，再比對型號及性能證明，必要時依程序提出替代申請，待有權責的人核准後才放行。若未核准，不應直接安裝。",
+    "optionExplanations": [
+      "顏色無法證明產品型號或性能等同。",
+      "安裝後才補辦會失去進場檢驗和替代審查的控制。",
+      "口頭承諾不符合題設的書面核准程序。",
+      "正確：先隔離、比對及取得書面決議，保留材料可追溯性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "WBDG：設備及材料送審核對",
+        "url": "https://legacy.wbdg.org/building-commissioning/commissioning-documents"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];
