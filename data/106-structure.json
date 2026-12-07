@@ -252,7 +252,7 @@
     "id": "106-structure-05",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "下列那兩項完全正確?\n①「建築物耐震設計規範」要求垂直地震力單獨看成一種載重情況 \n②地震震度大小僅與地震規模及震源深度有關 \n③地震規模與地震釋放的能量有關 \n④依「建築物耐震設計規範」設計興建之建築物可承受七級地震而不致損壞",
     "options": [
       "①②",
@@ -271,7 +271,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國106年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/106-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -282,14 +282,45 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "規模、震度與垂直地震力",
+    "explanationSummary": "①與③正確；建立獨立載重工況不代表設計時不再組合。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "地震規模衡量震源的地震大小，與釋放能量有關；震度是某地的搖晃程度，還受距離、傳遞路徑和場址地質影響。規範解說將垂直地震力建立為獨立載重情況，再依需求與其他作用組合。耐震設計的性能要求隨地震等級而不同，不是以任一震度等級保證建築零損壞。",
+    "optionExplanations": [
+      "錯誤：①正確，但②的「僅」排除了距離與場址地質。",
+      "錯誤：③正確，②卻把震度影響因素縮得太少。",
+      "正確：①指分析中的垂直工況，③指地震規模與震源能量的關聯。",
+      "錯誤：①正確，但④把耐震的性能目標當成七級絕不受損的保證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：耐震設計規範及解說2.18垂直地震力",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg028109/ch02/type2/gov10/num4/Eg.pdf#page=28"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範及解說修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "106-structure-06",

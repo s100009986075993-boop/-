@@ -637,7 +637,7 @@
     "id": "100-structure-12",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "結構物耐震設計中,為考慮建築物樓層質量分布的不確定性,各層質心的位置應由計算所得的位置偏移與地震力垂直方向尺度的多少%?",
     "options": [
       "10",
@@ -656,7 +656,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -667,13 +667,40 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "意外扭矩與質心偏移",
+    "explanationSummary": "質心須向兩側各假設偏移垂直於地震力方向的樓層平面尺寸 5%，並分別檢核。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "規範 §2.14 用假設的質心偏移模擬樓層質量分布不確定性。若地震力沿 X 向，採 Y 向的平面尺寸 b，分別將地震力作用點移至計算質心的兩側各 0.05b。例如 b＝20 m，每側偏移 1 m。由此產生的扭矩是意外扭矩，和原本質心、剛心偏離造成的扭轉不是同一項。",
+    "optionExplanations": [
+      "10% 可能是左右兩假設位置間的總距離，並非每側偏移。",
+      "7.5% 不是此項的基本偏移量。",
+      "5.0% 為規範要求的每側偏移量，尺寸要取垂直於地震力方向。",
+      "2.5% 會把規定的基本偏移量減半。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：建築物耐震設計規範及解說§2.14",
+        "url": "https://www.nlma.gov.tw/uploads/files/26e22debb8e2339ac04e410f8fa49b44.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "100-structure-13",
@@ -1921,7 +1948,7 @@
     "id": "100-structure-37",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "在我國結構混凝土設計規範之解說中,提供一簡單而通常略為保守之估算 RC 柱強度的設計公式如 1 1 1 1 下: = + − ,此公式主要適用於何種載重狀況下的RC 柱設計?",
     "options": [
       "RC柱受軸拉力與單向彎矩共同作用之狀況",
@@ -1940,7 +1967,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -1951,13 +1978,40 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "RC柱雙向彎矩與軸壓強度",
+    "explanationSummary": "倒數載重式是以兩個單向偏心受壓強度與純軸壓強度，近似估算柱在雙向偏心受壓下的軸壓強度。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "式中 Pₙₓ、Pₙᵧ 分別代表只考慮一方向偏心時的標稱軸壓強度，P₀ 是無偏心的標稱軸壓強度。將兩個單向強度取倒數加總，再扣純軸壓強度的倒數，得到雙向偏心受壓強度 Pₙᵢ 的倒數。若任一偏心分量為零，該方向的強度即回到 P₀，兩個倒數項互相抵銷，還原成單向偏心受壓。",
+    "optionExplanations": [
+      "這不是軸拉力與單向彎矩的強度式。",
+      "兩個互相垂直的彎矩可由同一軸壓力對兩方向的偏心產生，正是此式的情境。",
+      "公式中的三個輸入是不同偏心載重情況的軸壓強度，不是同時有軸拉與軸壓。",
+      "公式沒有扭矩項；雙向彎矩不等於繞構件長軸的扭力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 8,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "田納西大學：鋼筋混凝土柱雙向彎曲與 Bresler 倒數載重法研究",
+        "url": "https://trace.tennessee.edu/entities/publication/9afed545-89ec-447f-ac75-7d638c1a6fb9"
+      }
+    ]
   },
   {
     "id": "100-structure-38",

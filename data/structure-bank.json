@@ -2404,7 +2404,7 @@
     "id": "98-structure-11",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "下列何者不是建築結構耐震設計的特性?",
     "options": [
       "結構系統可靠恢復力環(Hysteretic Loop)耗能",
@@ -2423,7 +2423,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2434,13 +2434,40 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震基本原理與土壤液化",
+    "explanationSummary": "一般所說的地震液化較容易發生於飽和、疏鬆的砂土或低塑性粉土，典型黏土層不是最容易液化的土層。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "地震反覆剪動飽和疏鬆砂土時，土粒傾向重新排列，但孔隙水來不及排出，孔隙水壓上升，有效應力和剪力強度便會下降。結構本身則可藉由遲滯迴圈耗能，在妥善細部設計下利用韌性承受反覆變形；設計地震需求也與地震危害水準有關。因此把一般液化好發土層說成黏土才是錯項。",
+    "optionExplanations": [
+      "反覆載重的力—位移遲滯迴圈面積代表每一循環耗散的能量。",
+      "細部設計適當時，較大韌性有利於避免突然的脆性破壞；不是單看此比值就能判定整棟安全。",
+      "規範地震水準建立於地震危害評估，並不表示單靠機率即可算出全部設計係數。",
+      "典型液化易發於飽和、疏鬆砂土或低塑性粉土，不是黏土層。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國地質調查局：地震效應與土壤液化",
+        "url": "https://www.usgs.gov/programs/earthquake-hazards/what-are-effects-earthquakes?qt-science_center_objects=0"
+      }
+    ]
   },
   {
     "id": "98-structure-12",
@@ -2624,7 +2651,7 @@
     "id": "98-structure-15",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "下列建築結構系統中,何者「韌性容量R 值」最低?",
     "options": [
       "同心斜撐構架",
@@ -2643,7 +2670,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2654,13 +2681,40 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "抗側力系統韌性容量",
+    "explanationSummary": "四個選項中，一般同心斜撐構架的規範韌性容量 R 最低；不要把它與具耐震細部要求的特殊同心斜撐混為一談。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "先把普通同心斜撐與特殊同心斜撐分開，再對照耐震規範的結構系統表。普通同心斜撐主要以斜撐軸力抵抗側力，反覆受壓時的斜撐挫屈會限制反覆變形能力；特殊同心斜撐有較嚴格耐震細部要求。偏心斜撐以連桿作為預定消能區，特殊抗彎矩構架也以受控塑性變形耗能，兩者的表列韌性容量均非最低。",
+    "optionExplanations": [
+      "一般同心斜撐未配置特殊耐震細節，是題列最低者。",
+      "偏心斜撐利用連桿降伏耗能，表列容量高於一般同心斜撐。",
+      "特殊同心斜撐的細節允許較穩定的反覆變形，不等於一般同心斜撐。",
+      "特殊抗彎矩構架以受控制的塑性彎曲耗能，容量不是四項最低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：建築物耐震設計規範及解說第1章表1-3",
+        "url": "https://www.nlma.gov.tw/uploads/files/aecbe2d5916554a9631bacbc69b0f1b7.pdf#page=11"
+      }
+    ]
   },
   {
     "id": "98-structure-16",
@@ -3213,7 +3267,7 @@
     "id": "98-structure-26",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "依據建築物耐震設計規範之規定,靜力設計用的最小設計水平總橫力(V)要分配於各樓層,其中決定頂樓之外加集中橫力Ft與何者有關?",
     "options": [
       "建物週期",
@@ -3232,7 +3286,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3243,13 +3297,40 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設計地震力豎向分配",
+    "explanationSummary": "頂層額外集中橫力 Ft 由基本振動週期 T 與最小設計水平總橫力 V 決定，選建物週期。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "靜力分析在分配地震力時，先依規範 §2.11 的 Ft＝0.07TV（另有規定的限制）求頂層外加集中力，再將 V－Ft 按各層重量與距基面高度的乘積比例分配。題目已給定分配的總橫力 V，應找 Ft 公式中直接出現的建物參數，而非可能間接影響模型或分析結果的條件。",
+    "optionExplanations": [
+      "基本振動週期 T 直接進入 Ft 的公式。",
+      "外形或配置可影響週期，但不是此公式中獨立的分配參數。",
+      "地下部分另有水平地震力規定，並不直接用地下室層數計 Ft。",
+      "在已求得 V 的豎向分配式中，阻尼沒有獨立出現。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：建築物耐震設計規範及解說§2.11",
+        "url": "https://www.nlma.gov.tw/uploads/files/26e22debb8e2339ac04e410f8fa49b44.pdf#page=15"
+      }
+    ]
   },
   {
     "id": "98-structure-27",
@@ -6852,7 +6933,7 @@
     "id": "100-structure-12",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "結構物耐震設計中,為考慮建築物樓層質量分布的不確定性,各層質心的位置應由計算所得的位置偏移與地震力垂直方向尺度的多少%?",
     "options": [
       "10",
@@ -6871,7 +6952,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -6882,13 +6963,40 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "意外扭矩與質心偏移",
+    "explanationSummary": "質心須向兩側各假設偏移垂直於地震力方向的樓層平面尺寸 5%，並分別檢核。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "規範 §2.14 用假設的質心偏移模擬樓層質量分布不確定性。若地震力沿 X 向，採 Y 向的平面尺寸 b，分別將地震力作用點移至計算質心的兩側各 0.05b。例如 b＝20 m，每側偏移 1 m。由此產生的扭矩是意外扭矩，和原本質心、剛心偏離造成的扭轉不是同一項。",
+    "optionExplanations": [
+      "10% 可能是左右兩假設位置間的總距離，並非每側偏移。",
+      "7.5% 不是此項的基本偏移量。",
+      "5.0% 為規範要求的每側偏移量，尺寸要取垂直於地震力方向。",
+      "2.5% 會把規定的基本偏移量減半。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：建築物耐震設計規範及解說§2.14",
+        "url": "https://www.nlma.gov.tw/uploads/files/26e22debb8e2339ac04e410f8fa49b44.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "100-structure-13",
@@ -8136,7 +8244,7 @@
     "id": "100-structure-37",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "在我國結構混凝土設計規範之解說中,提供一簡單而通常略為保守之估算 RC 柱強度的設計公式如 1 1 1 1 下: = + − ,此公式主要適用於何種載重狀況下的RC 柱設計?",
     "options": [
       "RC柱受軸拉力與單向彎矩共同作用之狀況",
@@ -8155,7 +8263,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -8166,13 +8274,40 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "RC柱雙向彎矩與軸壓強度",
+    "explanationSummary": "倒數載重式是以兩個單向偏心受壓強度與純軸壓強度，近似估算柱在雙向偏心受壓下的軸壓強度。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "式中 Pₙₓ、Pₙᵧ 分別代表只考慮一方向偏心時的標稱軸壓強度，P₀ 是無偏心的標稱軸壓強度。將兩個單向強度取倒數加總，再扣純軸壓強度的倒數，得到雙向偏心受壓強度 Pₙᵢ 的倒數。若任一偏心分量為零，該方向的強度即回到 P₀，兩個倒數項互相抵銷，還原成單向偏心受壓。",
+    "optionExplanations": [
+      "這不是軸拉力與單向彎矩的強度式。",
+      "兩個互相垂直的彎矩可由同一軸壓力對兩方向的偏心產生，正是此式的情境。",
+      "公式中的三個輸入是不同偏心載重情況的軸壓強度，不是同時有軸拉與軸壓。",
+      "公式沒有扭矩項；雙向彎矩不等於繞構件長軸的扭力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 8,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "田納西大學：鋼筋混凝土柱雙向彎曲與 Bresler 倒數載重法研究",
+        "url": "https://trace.tennessee.edu/entities/publication/9afed545-89ec-447f-ac75-7d638c1a6fb9"
+      }
+    ]
   },
   {
     "id": "100-structure-38",
@@ -8795,7 +8930,7 @@
     "id": "101-structure-09",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "V α 矩形斷面之結構梁受載重後,其最大剪應力τ max =α⋅ ,式中之斷面參數值為何?",
     "options": [
       "1",
@@ -8814,7 +8949,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -8825,13 +8960,40 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "矩形梁橫向剪應力",
+    "explanationSummary": "矩形梁剪應力在中立軸最大，等於平均剪應力 V/A 的 1.5 倍。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "原卷公式為 τmax＝αV/A；若網頁轉錄的次序看不清，請核對原卷。設矩形寬 b、高 h。依 τ＝VQ/(Ib)，在中立軸處，取上半部面積 bh/2，其形心離中立軸 h/4，所以 Q＝bh²/8；再代入 I＝bh³/12，得 τmax＝3V/(2bh)＝(3/2)V/A。上下表面的剪應力為零，截面高度方向的分布不是均勻的。",
+    "optionExplanations": [
+      "1 對應平均剪應力 V/A，不是矩形的峰值。",
+      "3/2 為矩形斷面最大及平均剪應力之比。",
+      "4/3 是實心圓截面常見的係數，不能套到矩形。",
+      "5/4 與矩形截面在中立軸的 VQ/(Ib) 結果不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "華盛頓大學機械工程課程：梁斷面的橫向剪應力",
+        "url": "https://courses.washington.edu/me354a/salient.pdf#page=30"
+      }
+    ]
   },
   {
     "id": "101-structure-10",
@@ -11837,7 +11999,7 @@
     "id": "102-structure-22",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "Δ 有一桿件AB,桿件上不承受任何載重,若θa = 1,θb =2, =1,依傾角變位法計算桿端彎矩Mab L EI 為:(假設 =K)。 L",
     "options": [
       "0",
@@ -11856,7 +12018,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -11867,13 +12029,40 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "傾角變位法與弦轉角",
+    "explanationSummary": "桿上無載重只代表固定端彎矩為零，不代表桿端沒有彎矩；帶入端轉角與弦轉角後，Mab＝2K。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "原卷寫的是 Δ/L＝1、EI/L＝K；若網頁分式顯示不完整，請以原卷為準。對 A 端，傾角變位式為 Mab＝Mab（固定端）＋2(EI/L)(2θa＋θb－3Δ/L)。桿上無載重，第一項為零；代入 θa＝1、θb＝2、Δ/L＝1，括號內為 2×1＋2－3×1＝1，故 Mab＝2K。若改算 B 端，兩個端轉角的權重須互換。",
+    "optionExplanations": [
+      "無桿上荷重只令固定端彎矩為零，端轉角與弦轉角的貢獻仍存在。",
+      "A 端括號值為 1，乘以 2EI/L，得到 2K。",
+      "4K 是把 B 端轉角加倍後算出的 Mba，而非 Mab。",
+      "6K 只等於弦轉角項的絕對值，不能忽略兩端轉角。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "科羅拉多大學波德分校：結構分析講義・傾角變位法",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=373"
+      }
+    ]
   },
   {
     "id": "102-structure-23",
@@ -12311,7 +12500,7 @@
     "id": "102-structure-32",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "有關鋼筋混凝土梁剪力設計之敘述,下列何者錯誤?",
     "options": [
       "混凝土的抗剪力與軸壓力大小有關",
@@ -12330,7 +12519,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -12341,13 +12530,40 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "RC梁剪力鋼筋間距",
+    "explanationSummary": "非預力 RC 梁垂直剪力鋼筋的最大間距不是梁全深 h；考題所據規範用有效深度 d 與絕對長度共同限制。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "依出題時的混凝土結構設計規範 §4.6.5，一般非預力構材垂直剪力鋼筋間距不得超過 d/2 且不得超過 60 cm；鋼筋應分擔的剪力超過規定門檻時，最大間距還要減半。軸壓、軸拉會影響混凝土的剪力貢獻；斷面也有強度限制，不能只靠加箍筋無限提升。現行條文可另查第9章及第22章，不宜將歷屆條次直接用於現行設計。",
+    "optionExplanations": [
+      "軸壓會影響斜裂縫的發展及混凝土承擔的剪力。",
+      "間距上限不是梁全深；以規範的有效深度與其他限制決定。",
+      "軸拉使裂縫較易張開，混凝土可提供的剪力強度降低。",
+      "抗剪強度有上限；超過時可能須調整斷面或材料，不是繼續加鋼筋。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 7,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：混凝土結構設計規範舊版第4.6.5節剪力鋼筋間距",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1100801841.pdf#page=61"
+      }
+    ]
   },
   {
     "id": "102-structure-33",
@@ -17631,7 +17847,7 @@
     "id": "105-structure-09",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "下列何者不是構造物基礎不均勻沉陷的可能原因?",
     "options": [
       "土層均勻,但土壤承載強度不足",
@@ -17650,7 +17866,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國105年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/105-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -17661,13 +17877,40 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "差異沉陷與承載力",
+    "explanationSummary": "土層均勻而承載力不足不等於一定發生差異沉陷。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "先分三件事：承載破壞是強度問題，總沉陷是量的問題，差異沉陷是各處下沉量不同。A只交代土質均勻和承載強度普遍不足，未給差異的來源；細長平面、鄰地開挖及局部液化則可能使不同位置的變形不一。實務仍須檢查變化的基礎壓力、載重與承載破壞，不能把A誤讀為均勻土層一定不會不均勻沉陷。",
+    "optionExplanations": [
+      "本題所選：單就這兩項資訊，說明的是整體承載疑慮，並不直接說明哪裡下沉更多。",
+      "細長配置跨越較大範圍，較易遇到不同地層或載重分布，且長向變形須評估。",
+      "鄰房開挖可能使近側土體位移，或降水造成沉陷，遠近支點反應可以不同。",
+      "砂層液化或震後重新密實若不均勻，會使各處基礎沉陷量不一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築物基礎構造設計規範淺基礎設計",
+        "url": "https://www.nlma.gov.tw/uploads/files/53651dae74223e6599e20838bb8c4f2a.pdf#page=48"
+      }
+    ]
   },
   {
     "id": "105-structure-10",
@@ -19680,7 +19923,7 @@
     "id": "106-structure-05",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "下列那兩項完全正確?\n①「建築物耐震設計規範」要求垂直地震力單獨看成一種載重情況 \n②地震震度大小僅與地震規模及震源深度有關 \n③地震規模與地震釋放的能量有關 \n④依「建築物耐震設計規範」設計興建之建築物可承受七級地震而不致損壞",
     "options": [
       "①②",
@@ -19699,7 +19942,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國106年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/106-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -19710,14 +19953,45 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "規模、震度與垂直地震力",
+    "explanationSummary": "①與③正確；建立獨立載重工況不代表設計時不再組合。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "地震規模衡量震源的地震大小，與釋放能量有關；震度是某地的搖晃程度，還受距離、傳遞路徑和場址地質影響。規範解說將垂直地震力建立為獨立載重情況，再依需求與其他作用組合。耐震設計的性能要求隨地震等級而不同，不是以任一震度等級保證建築零損壞。",
+    "optionExplanations": [
+      "錯誤：①正確，但②的「僅」排除了距離與場址地質。",
+      "錯誤：③正確，②卻把震度影響因素縮得太少。",
+      "正確：①指分析中的垂直工況，③指地震規模與震源能量的關聯。",
+      "錯誤：①正確，但④把耐震的性能目標當成七級絕不受損的保證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：耐震設計規範及解說2.18垂直地震力",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg028109/ch02/type2/gov10/num4/Eg.pdf#page=28"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範及解說修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "106-structure-06",
@@ -22955,7 +23229,7 @@
     "id": "107-structure-21",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "臺北101 大樓(臺北國際金融中心)曾為世界最高的建築結構,有關此一地標性建築的結構設計,下列敘述何者錯誤?",
     "options": [
       "以巨型外柱、核心斜撐構架及外伸桁架(outrigger)構成巨型構架(mega frame)系統",
@@ -22974,7 +23248,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -22985,13 +23259,44 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "臺北101抗側力與基礎",
+    "explanationSummary": "主塔以巨型構架、核心及外伸桁架抵抗側力，不是靠商場裙樓補強。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "外伸桁架把核心的轉動連到外側巨柱，使巨柱主要以軸力參與抵抗傾覆。臺北101的低層主塔幾何及外柱系統有助於勁度與抗傾覆；不能把包圍塔底的裙樓當成這套主塔構架。TMD主要降低風致振動；主塔由筏板將荷重分到深入地層的鑽掘基樁。",
+    "optionExplanations": [
+      "正確：核心斜撐構架、外伸桁架及外側巨柱共同工作，另有周邊抗彎構架等系統。",
+      "錯誤：將零售裙樓等同主塔低層抗側力構架；結構團隊分述塔樓及裙樓基礎，主塔低部抗傾覆靠塔本身的幾何與構架。",
+      "正確：調諧質量阻尼器的主要功能是降低風致搖擺、改善舒適性，不取代主結構。",
+      "正確：主塔採筏板與鑽掘基樁傳力，基樁深入岩層，並非無樁筏基。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北101結構團隊：臺北101結構設計（CTBUH論文）",
+        "url": "https://global.ctbuh.org/resources/papers/download/1650-structural-design-of-taipei-101-the-worlds-tallest-building.pdf"
+      },
+      {
+        "title": "臺北101官方：結構設計與深基礎",
+        "url": "https://www.taipei-101.com.tw/tw/concept/structure"
+      }
+    ]
   },
   {
     "id": "107-structure-22",
@@ -23467,7 +23772,7 @@
     "id": "107-structure-30",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構計畫",
     "question": "下列敘述何者正確?",
     "options": [
       "獨立基礎適合設計於軟弱地質",
@@ -23486,7 +23791,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國107年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/107-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -23497,13 +23802,44 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基礎選型與結構安全",
+    "explanationSummary": "安全性不能只從RC或SRC的材料名稱判斷。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "先問力如何從上部結構傳到地盤，再看構件容量、側向系統、韌性、接頭細部、施工與品管。合格的RC可能比配置不良的SRC安全，不能以結構類型直接排序。D屬題目最易誤讀的一項：H型斷面確能在適當條件下承受扭矩，但開口斷面通常扭轉勁度較低，不能把一般H型鋼梁無條件當成良好的抗扭構件。",
+    "optionExplanations": [
+      "錯誤：軟弱地層下獨立基腳可能遇到承載或差異沉陷問題，需依調查與載重選型。",
+      "錯誤：筏基的主要特徵是以大基礎底面分布多柱荷重，不以設有地下室為必要。",
+      "正確：抗力、傳力路徑、韌性及施工共同決定安全，SRC不保證比RC安全。",
+      "依官方判讀不選：開口H形截面抗扭效率通常不佳。其扭矩承載力並非零，應按荷重、拘束及斷面另行檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 6,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築物基礎構造設計規範筏式基礎",
+        "url": "https://www.nlma.gov.tw/uploads/files/eae780dc06eb6f461525004a032b5401.pdf#page=49"
+      },
+      {
+        "title": "內政部國土署：建築構造編基礎及材料構造要求",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "107-structure-31",
@@ -25376,7 +25712,7 @@
     "id": "108-structure-23",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構安全評估",
     "question": "關於都市危險及老舊建築物加速重建條例(危老條例)之敘述內容,下列何者錯誤?",
     "options": [
       "危老條例適用建築物之一為,結構安全性能評估結果超過最低等級者",
@@ -25395,7 +25731,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/108-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -25406,13 +25742,40 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "危老重建條例適用門檻",
+    "explanationSummary": "危老條例第3條寫的是「未達最低等級」，不是「超過」。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "先以都市計畫範圍內、排除指定歷史文化藝術紀念價值建築等判斷範圍，再核對各款條件。第3條第1項第2款的安全評估是未達最低等級；第3款則是屋齡30年以上、耐震能力未達標準，而且改善不具效益或未設昇降設備。第6條及第7條另處理容積獎勵與有條件的建蔽率、高度放寬。",
+    "optionExplanations": [
+      "錯誤：把最低安全等級的方向寫反，正確是不及最低等級。",
+      "正確：30年以上且耐震不足、改善不具效益，是該款所含情形；條文另列未設昇降設備這條支路。",
+      "正確：指定具歷史、文化、藝術或紀念價值者，依第3條的適用範圍排除。",
+      "正確：容積獎勵及建蔽率、高度的有條件放寬皆有條文，並非所有案件當然享有。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市危險及老舊建築物加速重建條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070249"
+      }
+    ]
   },
   {
     "id": "108-structure-24",
@@ -25674,7 +26037,7 @@
     "id": "108-structure-28",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構計畫",
     "question": "有關結構計畫之敘述,下列何者錯誤?",
     "options": [
       "上部樓層為鋼筋混凝土結構,下部樓層為鋼骨鋼筋混凝土結構時,則轉換層下方之柱鋼骨需延伸至轉換層鋼筋混凝土柱之中間高度",
@@ -25693,7 +26056,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/108-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -25704,13 +26067,48 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "轉換層、差異沉陷與扭轉",
+    "explanationSummary": "易壓密基地不宜靠無地梁獨立基礎抑制不均勻沉陷。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "別把「能承受垂直載重」當成「能使各支點均勻沉陷」。沒有連繫的獨立基礎各自與土層互制，不能直接抑制差異沉陷。其他三項分別考轉換傳力要延續、細長建築可能因渦散放大橫風振動，以及剛心與質心偏心會引起扭矩。題述轉換位置是該型式下的考點，實務仍要查適用規範並驗算接合傳力。",
+    "optionExplanations": [
+      "依題意正確：SRC下柱的鋼骨延伸進上段RC柱形成過渡，避免在轉換交界突然截斷傳力；另應按規範檢核細部。",
+      "正確：細長大樓在特定風況中可能因流體分離與渦散，橫風加速度大於順風；不是所有風況皆如此。",
+      "錯誤：沒有地梁的獨立基腳不能靠基礎整體剛性與荷重重分配消除差異沉陷。",
+      "正確：同一橫向慣性力下，實際偏心越小，所引起的扭轉需求通常越低；偶然偏心仍須另查。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 6,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：鋼骨鋼筋混凝土構造設計規範第八章接合設計",
+        "url": "https://www.nlma.gov.tw/uploads/files/81a17efb5ef8039d7c320ff52282ebc0.pdf#page=17"
+      },
+      {
+        "title": "內政部國土署：基礎選型及沉陷檢核",
+        "url": "https://www.nlma.gov.tw/uploads/files/53651dae74223e6599e20838bb8c4f2a.pdf#page=48"
+      },
+      {
+        "title": "內政部國土署：耐風設計規範第5章橫風效應",
+        "url": "https://www.nlma.gov.tw/uploads/files/0b15348f9677372ea9b60a6aa4e78b1c.pdf"
+      }
+    ]
   },
   {
     "id": "108-structure-29",
@@ -26221,7 +26619,7 @@
     "id": "108-structure-37",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐風設計",
     "question": "依據建築物耐風設計規範,有關建築物耐風設計之敘述,下列何者為錯誤?",
     "options": [
       "在回歸期50 年之風力作用下,建築物層間變位角不得超過5/1000",
@@ -26240,7 +26638,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/108-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -26251,13 +26649,48 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工風速與使用性限值",
+    "explanationSummary": "施工期可以用較短的回歸期，但不得短於10年。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "將三種檢核拆開記：50年風力控制層間變位角5/1000；半年風力控制最高居室樓層角隅的尖峰側向加速度0.05 m/s²；施工期臨時支撐及結構可用按規範調整的較短回歸期，至少10年。風洞試驗是另一條判準，超過100公尺或風力效應明顯時建議辦理。",
+    "optionExplanations": [
+      "正確：第4.2節以50年回歸期檢查層間變位角5/1000。",
+      "錯誤：第6.2節允許按施工條件用較短回歸期，並設10年的下限；非一律50年。",
+      "正確：第5.1節對超過100公尺或風力效應明顯者建議進行風洞試驗。",
+      "正確：第4.3節基本門檻用半年回歸期風力和0.05 m/s²尖峰值，判讀位置是最高居室樓層角隅。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築物耐風設計規範及解說6.2施工期間耐風",
+        "url": "https://www.nlma.gov.tw/uploads/files/b7e604770c65995942e0b7014a4deda8.pdf#page=1"
+      },
+      {
+        "title": "內政部國土署：耐風設計規範第4章變位與加速度",
+        "url": "https://www.nlma.gov.tw/uploads/files/3ca198a12069488b8b018b8195d49fda.pdf"
+      },
+      {
+        "title": "內政部國土署：耐風設計規範第5章風洞試驗",
+        "url": "https://www.nlma.gov.tw/uploads/files/0b15348f9677372ea9b60a6aa4e78b1c.pdf"
+      }
+    ]
   },
   {
     "id": "108-structure-38",
@@ -26870,7 +27303,7 @@
     "id": "109-structure-08",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "根據「建築物耐震設計規範」,消能建築須按其消能元件之有效阻尼比,計算出中小度地震之設計地震力,並檢核其在中小度地震作用下,各樓層層間相對側向位移角不得超過下列何者?",
     "options": [
       "1/1000",
@@ -26889,7 +27322,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國109年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/109-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -26900,13 +27333,44 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "被動消能建築中小度地震的層間位移角",
+    "explanationSummary": "中小度地震下，本題使用的層間位移角上限為5/1000。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "辨認「消能建築」「中小度地震」與「相鄰樓層相對位移角」三個關鍵。依有效阻尼估算此地震水準的設計力及位移，將兩相鄰樓層在同一水平向的位移差取大小，除以該樓層層高，並逐層與5/1000比較。例如層高3 m時對應15 mm而不是屋頂總位移15 mm。",
+    "optionExplanations": [
+      "1/1000較小，但不是本題規範門檻。",
+      "3/1000也較嚴，不能因數字較小就置換指定上限。",
+      "正確：5/1000為本題中小度地震條件的層間相對側向位移角上限，也就是0.5%。",
+      "10/1000為1%，超出本題上限一倍，不能套用其他地震水準的容許值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：耐震設計規範及解說第十章含被動消能系統建築物",
+        "url": "https://www.nlma.gov.tw/uploads/files/70ea0b1b6cf35c784f9f965dd45cff3a.pdf#page=13"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範及解說修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "109-structure-09",

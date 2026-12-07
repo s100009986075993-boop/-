@@ -1187,7 +1187,7 @@
     "id": "102-structure-22",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "Δ 有一桿件AB,桿件上不承受任何載重,若θa = 1,θb =2, =1,依傾角變位法計算桿端彎矩Mab L EI 為:(假設 =K)。 L",
     "options": [
       "0",
@@ -1206,7 +1206,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1217,13 +1217,40 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "傾角變位法與弦轉角",
+    "explanationSummary": "桿上無載重只代表固定端彎矩為零，不代表桿端沒有彎矩；帶入端轉角與弦轉角後，Mab＝2K。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "原卷寫的是 Δ/L＝1、EI/L＝K；若網頁分式顯示不完整，請以原卷為準。對 A 端，傾角變位式為 Mab＝Mab（固定端）＋2(EI/L)(2θa＋θb－3Δ/L)。桿上無載重，第一項為零；代入 θa＝1、θb＝2、Δ/L＝1，括號內為 2×1＋2－3×1＝1，故 Mab＝2K。若改算 B 端，兩個端轉角的權重須互換。",
+    "optionExplanations": [
+      "無桿上荷重只令固定端彎矩為零，端轉角與弦轉角的貢獻仍存在。",
+      "A 端括號值為 1，乘以 2EI/L，得到 2K。",
+      "4K 是把 B 端轉角加倍後算出的 Mba，而非 Mab。",
+      "6K 只等於弦轉角項的絕對值，不能忽略兩端轉角。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "科羅拉多大學波德分校：結構分析講義・傾角變位法",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=373"
+      }
+    ]
   },
   {
     "id": "102-structure-23",
@@ -1661,7 +1688,7 @@
     "id": "102-structure-32",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "有關鋼筋混凝土梁剪力設計之敘述,下列何者錯誤?",
     "options": [
       "混凝土的抗剪力與軸壓力大小有關",
@@ -1680,7 +1707,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1691,13 +1718,40 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "RC梁剪力鋼筋間距",
+    "explanationSummary": "非預力 RC 梁垂直剪力鋼筋的最大間距不是梁全深 h；考題所據規範用有效深度 d 與絕對長度共同限制。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "依出題時的混凝土結構設計規範 §4.6.5，一般非預力構材垂直剪力鋼筋間距不得超過 d/2 且不得超過 60 cm；鋼筋應分擔的剪力超過規定門檻時，最大間距還要減半。軸壓、軸拉會影響混凝土的剪力貢獻；斷面也有強度限制，不能只靠加箍筋無限提升。現行條文可另查第9章及第22章，不宜將歷屆條次直接用於現行設計。",
+    "optionExplanations": [
+      "軸壓會影響斜裂縫的發展及混凝土承擔的剪力。",
+      "間距上限不是梁全深；以規範的有效深度與其他限制決定。",
+      "軸拉使裂縫較易張開，混凝土可提供的剪力強度降低。",
+      "抗剪強度有上限；超過時可能須調整斷面或材料，不是繼續加鋼筋。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 7,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：混凝土結構設計規範舊版第4.6.5節剪力鋼筋間距",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1100801841.pdf#page=61"
+      }
+    ]
   },
   {
     "id": "102-structure-33",

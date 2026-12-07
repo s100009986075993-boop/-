@@ -413,7 +413,7 @@
     "id": "109-structure-08",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "根據「建築物耐震設計規範」,消能建築須按其消能元件之有效阻尼比,計算出中小度地震之設計地震力,並檢核其在中小度地震作用下,各樓層層間相對側向位移角不得超過下列何者?",
     "options": [
       "1/1000",
@@ -432,7 +432,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國109年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/109-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -443,13 +443,44 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "被動消能建築中小度地震的層間位移角",
+    "explanationSummary": "中小度地震下，本題使用的層間位移角上限為5/1000。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "辨認「消能建築」「中小度地震」與「相鄰樓層相對位移角」三個關鍵。依有效阻尼估算此地震水準的設計力及位移，將兩相鄰樓層在同一水平向的位移差取大小，除以該樓層層高，並逐層與5/1000比較。例如層高3 m時對應15 mm而不是屋頂總位移15 mm。",
+    "optionExplanations": [
+      "1/1000較小，但不是本題規範門檻。",
+      "3/1000也較嚴，不能因數字較小就置換指定上限。",
+      "正確：5/1000為本題中小度地震條件的層間相對側向位移角上限，也就是0.5%。",
+      "10/1000為1%，超出本題上限一倍，不能套用其他地震水準的容許值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：耐震設計規範及解說第十章含被動消能系統建築物",
+        "url": "https://www.nlma.gov.tw/uploads/files/70ea0b1b6cf35c784f9f965dd45cff3a.pdf#page=13"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範及解說修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "109-structure-09",
