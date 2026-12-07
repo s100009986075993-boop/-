@@ -5411,7 +5411,7 @@
     "id": "99-structure-31",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土構造",
     "question": "下列何種因素所導致之鋼筋混凝土構材裂縫不具方向性?",
     "options": [
       "乾縮",
@@ -5430,7 +5430,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -5440,13 +5440,40 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "乾縮與裂紋辨讀",
+    "explanationSummary": "乾縮受均勻或多方向拘束時，裂縫可呈不規則網狀，沒有剪力或直接拉力裂紋那樣典型的方向。",
+    "explanationBatch": "2026-12-07-05",
+    "solution": "辨識裂紋先比對受力方向，再看外露條件與拘束。混凝土失水收縮而變形被限制，便會有拉應力；若拘束或濕度分布不均，也可能有方向性的乾縮裂縫，題目問的是四類中最不具固定方向者。",
+    "optionExplanations": [
+      "乾縮常呈無單一走向的網狀裂紋，符合題意。",
+      "梁腹剪裂縫常順斜拉破壞路徑呈斜向。",
+      "直接拉裂縫通常與主要拉力方向近垂直。",
+      "單軸受壓可出現沿受壓方向的劈裂或特定斜裂帶。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：混凝土裂紋型態",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif09004/hif09004.pdf#page=74"
+      }
+    ]
   },
   {
     "id": "99-structure-32",
@@ -5764,7 +5791,7 @@
     "id": "99-structure-38",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材",
     "question": "一般鋼構做彎矩設計時,不需考慮下列何者?",
     "options": [
       "結實斷面(compact section)",
@@ -5783,7 +5810,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5793,13 +5820,40 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "側向扭轉挫屈",
+    "explanationSummary": "一般鋼梁抗彎穩定檢核的重點是受壓側的側撐，拉側翼緣並非此題要找的側向穩定控制側。",
+    "explanationBatch": "2026-12-07-05",
+    "solution": "強軸彎曲的鋼梁若受壓翼緣缺乏有效拘束，可能側移，帶動整個斷面扭轉。仍須檢核截面局部挫屈與彎矩作用軸；真正的側撐可由不同構造提供，要查其能否有效限制側移和扭轉，並非一律靠一側接觸就算有側撐。",
+    "optionExplanations": [
+      "斷面是否結實會影響能否發展塑性彎矩。",
+      "拉翼緣受拉不會像受壓翼緣那樣側向挫屈；題目以一般抗彎為前提。",
+      "受壓翼緣是側向扭轉挫屈的主要檢核部位。",
+      "強軸與弱軸的斷面模數及彎曲穩定不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 8,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "SCI：鋼梁的側向扭轉挫屈與受壓翼緣側撐",
+        "url": "https://steelconstruction.info/topics/design/member-design"
+      }
+    ]
   },
   {
     "id": "99-structure-39",
@@ -18564,7 +18618,7 @@
     "id": "105-structure-39",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土構造",
     "question": "鋼筋混凝土結構行為中,下列何種計算強度藉由增加混凝土強度所提升的效果最差?",
     "options": [
       "軸壓強度",
@@ -18583,7 +18637,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -18594,13 +18648,40 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混凝土強度與抗彎",
+    "explanationSummary": "典型拉筋先降伏的梁，抗彎主要靠拉力筋與受壓合力的力臂，單獨提高混凝土強度通常不是最有效的方式。",
+    "explanationBatch": "2026-12-07-05",
+    "solution": "以同配筋的單筋矩形梁示意，Mₙ＝Aₛfᵧ(d−a/2)，a≈Aₛfᵧ/(0.85 f′c b)。提高 f′c 主要使壓力塊變淺、略增力臂，並不直接提高已降伏鋼筋的拉力。題目是定性比較，不可套到所有混凝土壓碎控制斷面。",
+    "optionExplanations": [
+      "混凝土有效斷面的耐壓與 f′c 關係直接。",
+      "主要增加力臂，而非直接乘大鋼筋拉力，故相對有限。",
+      "混凝土的剪力抵抗部分常隨混凝土強度提高而提升。",
+      "混凝土的抗扭相關開裂或截面限制亦與混凝土強度有關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ACI：矩形鋼筋混凝土斷面的彎矩強度",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/sp1711v1.pdf#page=13"
+      }
+    ]
   },
   {
     "id": "105-structure-40",
@@ -21928,7 +22009,7 @@
     "id": "107-structure-20",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土構造",
     "question": "關於鋼筋混凝土結構之敘述,下列何者錯誤?",
     "options": [
       "為了提高柱構材之韌性,通常可增加柱之主筋",
@@ -21947,7 +22028,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -21958,13 +22039,40 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱韌性、潛變與錨定",
+    "explanationSummary": "增加柱主筋不等於提高韌性；圍束箍筋、軸力大小及防止主筋挫屈更直接影響塑性變形能力。",
+    "explanationBatch": "2026-12-07-05",
+    "solution": "強度、勁度與韌性不是同一件事。加主筋可能提高承載力，但也可能增加擁擠，不能用作確保柱韌性的通則。錨定方向則從拉力需求和黏結能力判斷，實際長度仍須按鋼筋、接頭與規範細部。",
+    "optionExplanations": [
+      "主筋增多不保證柱能承受更大的塑性轉角。",
+      "在其餘條件相同下，受壓鋼筋有助分擔長期壓力，能降低潛變造成的變形。",
+      "需發展較大的鋼筋應力時，通常需更充分的錨定。",
+      "其他條件相同時，較高混凝土強度通常有利黏結，但仍受上下限及細部要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST：RC 特殊抗彎矩構架與可能彎矩強度",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-40.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "107-structure-21",
@@ -22186,7 +22294,7 @@
     "id": "107-structure-25",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材",
     "question": "下列敘述何者正確?",
     "options": [
       "鋼骨結構施工不一定比鋼筋混凝土結構施工期間短",
@@ -22205,7 +22313,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -22216,13 +22324,36 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼構工期的限制",
+    "explanationSummary": "鋼構可預製，但實際總工期仍受製作、吊裝、協調、防火及樓板施工等關鍵工作影響，不保證比 RC 快。",
+    "explanationBatch": "2026-12-07-05",
+    "solution": "比較建造工期要看完整工序與關鍵路徑，不能只看骨架吊裝。鋼承板澆置前也要查施工荷載下的容許無支撐跨度，與混凝土硬化後的合成樓板表現不同。",
+    "optionExplanations": [
+      "鋼構可快，但須看場地、供應及後續工序；此項保留正確條件。",
+      "未有承板規格及支承條件，不能把 8 m 以上免支撐當成通則。",
+      "RC 鋼筋接至型鋼柱需有經設計的力傳細部，不是兩根平行鋼筋一般的搭接。",
+      "是否符合綠建材不能只由鋼結構的生產過程判定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 5,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "107-structure-26",
@@ -22390,7 +22521,7 @@
     "id": "107-structure-29",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "力學單位",
     "question": "下列單位中,何者不適合用於混凝土抗壓強度f'c?",
     "options": [
       "MPa",
@@ -22409,7 +22540,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -22420,13 +22551,40 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "應力量綱",
+    "explanationSummary": "抗壓強度屬於力除以面積；kgf/cm 只有力除以長度，不是應力的單位。",
+    "explanationBatch": "2026-12-07-05",
+    "solution": "用量綱先排除不合理的單位。1 Pa＝1 N/m²，1 MPa＝10⁶ Pa＝1 N/mm²；psi 是 lbf/in²。同樣要用公斤力時，平方公分必須寫成 cm²。",
+    "optionExplanations": [
+      "MPa 是壓力與強度常用單位。",
+      "kgf/cm 是每單位長度的力；分母少了一次方。",
+      "psi 分母為平方英寸，是應力單位。",
+      "N/m² 就是 Pa，只是工程上常換成 MPa。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 6,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST：國際單位與導出單位",
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes"
+      }
+    ]
   },
   {
     "id": "107-structure-30",
@@ -27828,7 +27986,7 @@
     "id": "110-structure-08",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地盤與基礎",
     "question": "下列何者與土壤液化潛能之判定並無直接關係?",
     "options": [
       "建築物地上樓層高低",
@@ -27847,7 +28005,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -27858,13 +28016,40 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "液化潛能",
+    "explanationSummary": "樓層高低可能改變建築的受損情形，不是判定土層液化潛能的直接因子。",
+    "explanationBatch": "2026-12-07-05",
+    "solution": "地震反覆剪動使鬆散飽和的砂質土可能增生孔隙水壓，降低有效應力。簡化判定會比較地震作用需求與土層抗液化能力；地上樓層本身不是地震強度、地下水位或土質的替代量。",
+    "optionExplanations": [
+      "樓層數比較接近結構受害與後果問題。",
+      "地震強度影響土層承受的反覆剪動。",
+      "地下水位影響土層是否飽和及其有效應力。",
+      "鬆散細砂層是需特別評估的典型土層之一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USGS：土壤液化",
+        "url": "https://www.usgs.gov/faqs/what-liquefaction"
+      }
+    ]
   },
   {
     "id": "110-structure-09",
@@ -28080,7 +28265,7 @@
     "id": "110-structure-13",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土構造",
     "question": "鋼筋混凝土結構在耐震設計時,係依據鋼筋應力為 1.25 fy 所求得之彎矩強度以計算構材之設計剪力,此係數1.25 所代表的意義為何?",
     "options": [
       "考慮鋼筋應變硬化之可能強度",
@@ -28099,7 +28284,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -28110,13 +28295,40 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "可能彎矩強度與設計剪力",
+    "explanationSummary": "題目的 1.25 fᵧ 是用來估可能達到的彎矩強度，以免箍筋只按低估的彎矩需求設計。",
+    "explanationBatch": "2026-12-07-05",
+    "solution": "梁兩端形成塑性鉸時，端彎矩會由平衡關係帶出梁剪力。鋼筋實際可因材料超強及應變硬化而超過名目降伏應力，故題目採 1.25 fᵧ 估可能彎矩，再設計剪力以避免先發生脆性剪壞。",
+    "optionExplanations": [
+      "應變硬化及可能超強會增大彎矩可發展值，符合容量設計概念。",
+      "不是把靜載或活載乘大的載重係數。",
+      "不是對名目抗力打折的強度折減係數。",
+      "這裡乘的是鋼筋應力，不是直接放大地震作用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST：RC 特殊抗彎矩構架與可能彎矩強度",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-40.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "110-structure-14",

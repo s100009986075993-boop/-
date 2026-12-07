@@ -7383,5 +7383,190 @@
       }
     ],
     "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供一般原理或量測單位參考。"
+  },
+  {
+    "id": "original-construction-025",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 25,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "整地回填",
+    "question": "某回填層現場濕密度 1.98 Mg/m³、以乾土質量為基準的含水率 10%，同土料夯實試驗最大乾密度 1.90 Mg/m³。只問相對夯實度，最接近多少？",
+    "options": [
+      "94.7%",
+      "96.0%",
+      "100.0%",
+      "104.2%"
+    ],
+    "answer": 0,
+    "solution": "相對夯實度必須以乾密度互比。現場乾密度為 1.98÷1.10＝1.80 Mg/m³；用 1.80÷1.90×100 得 94.7%。若合格門檻另有指定，應依該門檻及試驗精度另判。",
+    "explanation": "相對夯實度必須以乾密度互比。現場乾密度為 1.98÷1.10＝1.80 Mg/m³；用 1.80÷1.90×100 得 94.7%。若合格門檻另有指定，應依該門檻及試驗精度另判。",
+    "optionExplanations": [
+      "正確：將現場濕值換成乾值再比較，約為 94.7%。",
+      "數值較大，不能把濕值與乾值的差異用任意近似處理。",
+      "現場乾密度並未達到試驗最大乾密度。",
+      "這是直接拿濕密度除以最大乾密度，基準不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：土壤夯實與乾密度",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/05a.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "relative_compaction",
+      "wet": 1.98,
+      "moisture": 0.1,
+      "maximum": 1.9
+    },
+    "choiceValues": [
+      94.7,
+      96,
+      100,
+      104.2
+    ]
+  },
+  {
+    "id": "original-construction-026",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 26,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工程測量",
+    "question": "工地基準點標高 22.680 m，儀器對它的後視讀數 1.245 m，再向新點讀得前視 1.510 m。假設同一架站，讀數皆為水平視線到點的垂直距離；新點標高為何？",
+    "options": [
+      "21.170 m",
+      "22.415 m",
+      "22.945 m",
+      "23.925 m"
+    ],
+    "answer": 1,
+    "solution": "後視加在已知標高上得到視線高 22.680＋1.245＝23.925 m；再扣前視 1.510 m 得 22.415 m。也可檢查前視比後視大 0.265 m，新點應較原基準點低。",
+    "explanation": "後視加在已知標高上得到視線高 22.680＋1.245＝23.925 m；再扣前視 1.510 m 得 22.415 m。也可檢查前視比後視大 0.265 m，新點應較原基準點低。",
+    "optionExplanations": [
+      "從原標高直接減前視，漏加後視。",
+      "正確：先得視線高再扣前視，結果 22.415 m。",
+      "把前後視的標高差方向反過來了。",
+      "23.925 m 是視線高，尚未扣除前視。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "USGS：水準測量的後視與前視讀值",
+        "url": "https://pubs.usgs.gov/tm/tm3A19/tm3A19.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "leveling",
+      "base": 22.68,
+      "bs": 1.245,
+      "fs": 1.51
+    },
+    "choiceValues": [
+      21.17,
+      22.415,
+      22.945,
+      23.925
+    ]
+  },
+  {
+    "id": "original-construction-027",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 27,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "面磚放樣",
+    "question": "一段直線用 8 片實長皆為 300 mm 的面磚排成一列，片與片之間留 4 mm，兩端另各留 6 mm。先不考慮公差與切割，這一列需要的總長為多少？",
+    "options": [
+      "2428 mm",
+      "2432 mm",
+      "2440 mm",
+      "2444 mm"
+    ],
+    "answer": 2,
+    "solution": "8 片之間只有 7 道內縫，因此面磚合計 2400 mm、內縫 28 mm；再加兩端各 6 mm，得 2440 mm。題目給的是單片實際尺寸，而非已把部分縫算入的名目模矩。",
+    "explanation": "8 片之間只有 7 道內縫，因此面磚合計 2400 mm、內縫 28 mm；再加兩端各 6 mm，得 2440 mm。題目給的是單片實際尺寸，而非已把部分縫算入的名目模矩。",
+    "optionExplanations": [
+      "只有面磚加內縫，漏掉兩端空隙。",
+      "把 8 片當成有 8 內縫，又沒有另計兩端。",
+      "正確：2400＋7×4＋2×6＝2440 mm。",
+      "把 8 片當成 8 道內縫，再加兩端，多算一縫。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST：國際單位與導出單位",
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "tile_run",
+      "tiles": 8,
+      "unit": 300,
+      "inner": 4,
+      "end": 6
+    },
+    "choiceValues": [
+      2428,
+      2432,
+      2440,
+      2444
+    ]
+  },
+  {
+    "id": "original-construction-028",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 28,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木構件施工保護",
+    "question": "木構樓板雨後已無積水，但接縫、端木紋和開口周邊曾浸濕，下一道工序會以低透濕材料覆蓋。假設專案有指定含水率門檻，何者最能降低將水分封入的風險？",
+    "options": [
+      "只要表面摸起來乾就直接覆蓋",
+      "只量樓板最乾的中央一點",
+      "覆蓋前在濕處先刷一層阻水塗料就能替代查驗",
+      "覆蓋前按核准程序抽查易濕點及含水深度，未達門檻則保持排水與乾燥通道"
+    ],
+    "answer": 3,
+    "solution": "端木紋、接縫和穿孔周邊可能吸水較快或較難乾燥，表面乾不能保證內部低於門檻。依專案程序量測曾濕與不易乾的點位，符合判定條件再覆蓋，才不會將水分長時間封在構造內。",
+    "explanation": "端木紋、接縫和穿孔周邊可能吸水較快或較難乾燥，表面乾不能保證內部低於門檻。依專案程序量測曾濕與不易乾的點位，符合判定條件再覆蓋，才不會將水分長時間封在構造內。",
+    "optionExplanations": [
+      "觸感只能粗判表面，不代表內部含水率。",
+      "最乾的測點不能代表曾濕的高風險部位。",
+      "塗層可能限制乾燥，不能取代含水率查驗。",
+      "正確：先確認高風險部位達門檻，兼顧乾燥與查驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：重木構施工期間的含水管理",
+        "url": "https://www.woodworks.org/resources/mass-timber-moisture-management-for-construction/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

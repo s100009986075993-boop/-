@@ -7,14 +7,14 @@ const { isOriginalQuestion, isOriginalAttempt } = require("../original-model");
 const { stats } = require("../study");
 const { buildGptPrompt } = require("../gpt-helper");
 test("原創題為獨立原創草稿，四科分類，附完整解題、四選項理由與參考來源", () => {
-  assert.ok(bank.length >= 164, "已發布題庫不應縮減");
+  assert.ok(bank.length >= 168, "已發布題庫不應縮減");
   assert.equal(new Set(bank.map((q) => q.id)).size, bank.length);
   assert.equal(new Set(bank.map((q) => q.question)).size, bank.length);
   const official = ["structure", "environment", "law", "construction"].flatMap(
     (s) => require("../data/" + s + "-bank.json"),
   );
   const old = new Set(official.map((q) => q.question));
-  for (const [slug, count] of Object.entries({structure:60, environment:60, law:20, construction:24})) {
+  for (const [slug, count] of Object.entries({structure:60, environment:60, law:20, construction:28})) {
     const subset = bank.filter((q) => q.slug === slug);
     assert.ok(subset.length >= count);
     for (let i = 0; i < 4; i++)
@@ -190,6 +190,12 @@ function expected(c) {
       return (c.D1 / c.D2) ** 2;
     case "enthalpy_cooling":
       return c.m * (c.h1 - c.h2);
+    case "relative_compaction":
+      return +(100 * (c.wet / (1 + c.moisture)) / c.maximum).toFixed(1);
+    case "leveling":
+      return c.base + c.bs - c.fs;
+    case "tile_run":
+      return c.tiles * c.unit + (c.tiles - 1) * c.inner + 2 * c.end;
     case "batch_water":
       return c.target - c.surface;
     case "linear_screed":
@@ -204,7 +210,7 @@ function expected(c) {
 }
 test("數值或比例題依力學、熱流、聲能及單位轉換獨立重算，答案選項唯一", () => {
   const numeric = bank.filter((q) => q.calculation);
-  assert.ok(numeric.length >= 109);
+  assert.ok(numeric.length >= 112);
   for (const q of numeric) {
     const value = expected(q.calculation);
     assert.ok(

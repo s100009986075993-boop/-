@@ -2004,7 +2004,7 @@
     "id": "105-structure-39",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土構造",
     "question": "鋼筋混凝土結構行為中,下列何種計算強度藉由增加混凝土強度所提升的效果最差?",
     "options": [
       "軸壓強度",
@@ -2023,7 +2023,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2034,13 +2034,40 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混凝土強度與抗彎",
+    "explanationSummary": "典型拉筋先降伏的梁，抗彎主要靠拉力筋與受壓合力的力臂，單獨提高混凝土強度通常不是最有效的方式。",
+    "explanationBatch": "2026-12-07-05",
+    "solution": "以同配筋的單筋矩形梁示意，Mₙ＝Aₛfᵧ(d−a/2)，a≈Aₛfᵧ/(0.85 f′c b)。提高 f′c 主要使壓力塊變淺、略增力臂，並不直接提高已降伏鋼筋的拉力。題目是定性比較，不可套到所有混凝土壓碎控制斷面。",
+    "optionExplanations": [
+      "混凝土有效斷面的耐壓與 f′c 關係直接。",
+      "主要增加力臂，而非直接乘大鋼筋拉力，故相對有限。",
+      "混凝土的剪力抵抗部分常隨混凝土強度提高而提升。",
+      "混凝土的抗扭相關開裂或截面限制亦與混凝土強度有關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ACI：矩形鋼筋混凝土斷面的彎矩強度",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/sp1711v1.pdf#page=13"
+      }
+    ]
   },
   {
     "id": "105-structure-40",
