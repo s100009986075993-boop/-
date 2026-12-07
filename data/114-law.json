@@ -2199,7 +2199,7 @@
     "id": "114-law-41",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "下列何者非屬都市計畫法所規定的都市計畫變更回饋項目?",
     "options": [
       "公共設施用地",
@@ -2219,7 +2219,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）：《都市計畫法》第27條之1；110年5月26日版與現行於本題相同。 現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2230,19 +2230,51 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "都市計畫變更之回饋項目",
+    "explanationSummary": "都市計畫法第27條之1列用地、土地、樓地板面積或一定金額，未列教育訓練。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "第27條之1規範依第24條自行擬定或變更細部計畫，或依第26、27條辦理都市計畫變更時的回饋。主管機關得要求提供或捐贈變更範圍內的公共設施用地、可建築土地、樓地板面積或一定金額。先辨認法定回饋標的，再區分是不是對社區有益；用途有公益性並不使教育訓練成為本條列舉項目。",
+    "optionExplanations": [
+      "屬於：公共設施用地是本條列舉的回饋標的。",
+      "屬於：可建築土地、樓地板面積都是條文明列的項目。",
+      "不屬於：協助社工教育訓練不是本條列舉的回饋標的。",
+      "屬於：一定金額是明列的回饋方式；比例與作業另依審議規範或處理原則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫法第27條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=27-1",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "114-law-42",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫法規定,土地重劃之範圍選定後,直轄市、縣(市)政府得公告禁止該地區之土地移轉、 分割、設定負擔、新建、增建、改建及採取土石或變更地形。其禁止期間,最長不得超過多久?",
     "options": [
       "6 個月",
@@ -2262,7 +2294,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）：《都市計畫法》第58條第4項；110年5月26日版與現行於本題相同。 現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2273,13 +2305,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "重劃範圍選定後的禁止期間",
+    "explanationSummary": "都市計畫法第58條的公告禁止期間，上限是1年6個月。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "題幹所列禁止移轉、分割、設定負擔及一定開發行為，是在土地重劃範圍選定後，由直轄市或縣市政府依第58條公告的管制。它和同條重劃計畫書核定後公告30日的程序不是同一件事。本題問最長，不是政府可以選擇的任一較短期間。",
+    "optionExplanations": [
+      "6個月小於18個月，不是在此類公告禁止的法定上限。",
+      "1年也小於18個月，並非條文明定的最長期限。",
+      "正確：依第58條第4項，禁止期間不得超過一年六個月。",
+      "2年超過本條的管制期限上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫法第58條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=58",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "114-law-43",
@@ -2328,7 +2392,7 @@
     "id": "114-law-44",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例規定,下列何者非地方政府優先劃定都市更新地區之考量因素?",
     "options": [
       "建築物年代久遠有傾頹或朽壞之虞",
@@ -2348,7 +2412,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）：113年11月13日版《都市更新條例》第6條，考試當年與查核日規定相同。 現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2359,13 +2423,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "優先劃定更新地區",
+    "explanationSummary": "都市更新條例第6條著重安全、機能與環境，基準容積偏低不在列舉事由。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "先對照第6條：建築老朽、排列不良而影響公共交通或安全，與不符合都市機能，都屬地方主管機關得優先劃定或變更更新地區的法定情形。基準容積低可能影響開發量或財務可行性，卻不是該條列舉事由。另應分辨第6條的「得優先」和第7條的「應迅行」情形。",
+    "optionExplanations": [
+      "屬於：年代久遠已出現傾頹或朽壞之虞，是第6條第2款列舉的安全疑慮；並非只要屋齡大。",
+      "屬於：都市機能未達需求為第6條第3款。",
+      "不屬於：基準容積偏低不是第6條列舉的優先劃定條件。",
+      "屬於：建築物排列不良且足以妨害公共安全，屬第6條第2款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=6",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "114-law-45",
@@ -2414,7 +2510,7 @@
     "id": "114-law-46",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例規定,至少逾多少人之土地及合法建築物所有權人自行實施都市更新事業時,應組織都市更新會?",
     "options": [
       "5",
@@ -2434,7 +2530,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）：113年11月13日版《都市更新條例》第27條，考試當年與查核日規定相同。 現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2445,19 +2541,51 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "自行實施與都市更新會門檻",
+    "explanationSummary": "法條的寫法是「逾七人」，所以第一個符合的人數是8人。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "都市更新條例第27條對依第22、23條自行實施的情況，規定土地及合法建築物所有權人逾七人時應組織更新會、訂章程並申請地方主管機關核准。題目問的是「逾多少人」的數字，不是實際最低整數，也不是所有權人同意比例。",
+    "optionExplanations": [
+      "「逾5人」會把6、7人一併算進強制門檻，非條文數字。",
+      "「逾6人」代表至少7人，仍低於本條強制門檻。",
+      "正確：法定文字是逾7人；剛好7人未逾門檻。",
+      "「逾8人」表示至少9人；8人是首次達到逾7人的人數，不能填進題幹「逾」後。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第27條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=27",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "114-law-47",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例規定,為鼓勵民眾參與都市更新,更新後地價稅及房屋稅減半徵收多久?",
     "options": [
       "半年",
@@ -2477,7 +2605,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）：113年11月13日版《都市更新條例》第67條第1項第2款及施行細則第32條，考試當年與查核日的基本減半期間相同。 現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2488,19 +2616,55 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "更新後地價稅與房屋稅",
+    "explanationSummary": "都市更新完成後的基本規則是地價稅與房屋稅均減半2年。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "依都市更新條例第67條第1項第2款，更新後這兩項稅捐的基本減半期間均為2年。不要與施工期間土地不能使用時的地價稅免徵混淆，亦非所有案件房屋稅都能延長。施行細則以更新期間截止日之次年起計地價稅、次月起計房屋稅，兩者起算點不同。",
+    "optionExplanations": [
+      "半年非更新後兩項稅的減半年限。",
+      "1年並非第67條第1項第2款的期間。",
+      "正確：基本減半均2年，兩項稅的起算依細則分開。",
+      "3年不是基本期間；適用延長房屋稅優惠須另看要件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第67條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=67",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例施行細則第32條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070010&flno=32"
+      }
+    ]
   },
   {
     "id": "114-law-48",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例施行細則規定,都市更新事業計畫表明之重建區段之土地使用計畫,含建築物配置及設計圖說,其比例尺最小不得小於多少?",
     "options": [
       "1/100",
@@ -2520,7 +2684,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）：108年5月2日修正發布的《都市更新條例施行細則》第23條及母法第36條，考試當年與查核日的圖說門檻相同。 現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2531,13 +2695,49 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "重建區段計畫圖說比例尺",
+    "explanationSummary": "重建區段相關設計圖說不得小於1/500。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "先以都市更新條例第36條第1項第9款辨認「重建區段之土地使用計畫」含配置與設計圖，再查施行細則第23條，其圖說比例尺不得小於1/500。比例尺是比值：1/100比1/500大，可以較詳繪製；1/1000及1/1200比1/500小，不達最低標準。",
+    "optionExplanations": [
+      "1/100比最低尺度大；雖可採用，但不是本題要找的下限。",
+      "正確：施行細則第23條規定相關圖說比例尺不得小於1/500。",
+      "1/1000比1/500小，同樣實距在圖上較短，未達標準。",
+      "1/1200亦太小；不可拿其他種類的都市計畫圖尺度替代。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例施行細則第23條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070010&flno=23",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例施行細則沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070010"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第36條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=36"
+      }
+    ]
   },
   {
     "id": "114-law-49",
@@ -2629,7 +2829,7 @@
     "id": "114-law-51",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫",
     "question": "依國土計畫法施行細則規定,直轄市、縣(市)國土計畫年期以不超過多少年為原則?",
     "options": [
       "30 年",
@@ -2649,7 +2849,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）：108年2月21日修正發布《國土計畫法施行細則》第6條，考試當年與查核日的計畫年期相同。 現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2660,19 +2860,55 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地方國土計畫年期",
+    "explanationSummary": "直轄市、縣市國土計畫的年期，以不超過20年為原則。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "依施行細則第6條第1款，先確認題目問地方國土計畫的規劃時間範圍，再讀「不超過二十年為原則」，並非固定只能編20年。本法另有定期通盤檢討的實施週期；《區域計畫法施行細則》另有區域計畫時程，切勿混在一起。",
+    "optionExplanations": [
+      "30年不是地方國土計畫的原則年期上限。",
+      "25年是不同制度下的常見干擾值；區域計畫法施行細則的年期不能移用至本題。",
+      "正確：地方國土計畫年期以不超過20年為原則。",
+      "10年可能是其他程序或計畫的時間，不是本題規定的原則上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：國土計畫法施行細則第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070241&flno=6",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：國土計畫法施行細則沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070241"
+      },
+      {
+        "title": "行政院公報：108年2月21日國土計畫法施行細則修正條文",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg025033/ch02/type1/gov10/num2/Eg.htm"
+      }
+    ]
   },
   {
     "id": "114-law-52",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫",
     "question": "依區域計畫法之規定,下列何者不是區域計畫應表明事項?",
     "options": [
       "人口及經濟成長、土地使用、運輸需要、資源開發等預測",
@@ -2692,7 +2928,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）：《區域計畫法》第7條，考試當年與查核日的列舉內容相同；停止適用條件另查《國土計畫法》第45條與主管機關公告。 現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2703,13 +2939,49 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "區域計畫法第7條必載事項",
+    "explanationSummary": "社會經濟及土地等預測、自然資源、分區使用與管制都列在第7條；老樹保存不是獨立列項。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "先辨認題目是區域尺度的計畫法定內容，不是個案樹木管理。第7條的第5、8、9款分別規定人口經濟等發展預測、自然資源的開發保育，以及土地分區使用計畫和分區管制。地方在自然保育等內容納入老樹資訊並非不可，但本條沒有要求另列名為老樹保存計畫的獨立項目。",
+    "optionExplanations": [
+      "屬於：人口、經濟、運輸、土地利用及資源需求的預測是第5款內容。",
+      "屬於：自然資源的開發和保育是第8款內容。",
+      "屬於：土地分區使用計畫及分區管制是第9款內容。",
+      "不屬於：條文並未把老樹保存計畫列成獨立的必載事項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：區域計畫法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070030&flno=7",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：區域計畫法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070030"
+      },
+      {
+        "title": "全國法規資料庫：國土計畫法第45條（舊法停止適用觸發條件）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=45"
+      }
+    ]
   },
   {
     "id": "114-law-53",

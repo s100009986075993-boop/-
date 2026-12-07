@@ -828,7 +828,7 @@
     "id": "106-law-20",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法第7 條之規定,下列何者無須請領雜項執照?",
     "options": [
       "挖填土石方工程",
@@ -848,7 +848,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 106 年）：《建築法》所引條文（見來源連結）經比對條文沿革，考試時與查核日的本題要件相同。 現行截至 2026-12-08 核對。",
     "image": "assets/106-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -859,13 +859,45 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雜項工作物與雜項執照",
+    "explanationSummary": "一般單純的庭園植栽不屬於《建築法》第7條所列雜項工作物。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "先用第7條確認工作物性質，再用第28條判斷執照種類。第7條列有挖填土石方，也將建築物興建完成後增設的污物處理與昇降設備列入。單純植栽沒有列入；如同一庭園另有擋土、挖填等工程，應按實際工項另外判斷。考試時與現行的相關條文一致。",
+    "optionExplanations": [
+      "挖填土石方工程是第7條列舉項目。",
+      "建築物興建完成後增設的污物處理設施列入雜項工作物。",
+      "建築物興建完成後增設的昇降設備同樣列入，勿與在原建造執照中一併核定的設備混淆。",
+      "僅植栽不屬第7條所列雜項工作物，是本題答案。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築法》第7條雜項工作物（另參第28條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=7",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "106-law-21",
@@ -1129,7 +1161,7 @@
     "id": "106-law-26",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法第61 條之規定,建築物在施工中若發生主要構造與核定工程圖樣及說明書不符之情事,監造人應如何處理?",
     "options": [
       "勒令停工,並通知起造人修改",
@@ -1149,7 +1181,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 106 年）：《建築法》所引條文（見來源連結）經比對條文沿革，考試時與查核日的本題要件相同。 現行截至 2026-12-08 核對。",
     "image": "assets/106-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1160,13 +1192,45 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工不符核定圖樣時的監造通知",
+    "explanationSummary": "監造人先通知承造人與起造人修改；未按規定修改，再立即報主管建築機關。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "第58條包含施工中主要構造等與核定圖說不符的情況。第61條要求監造人分別通知承造人與起造人修改，未依規定修正時即申報主管建築機關。要把監造人的通知與申報義務，和主管機關依第58條命停工或修改的權限分開。考試時與現行規定一致。",
+    "optionExplanations": [
+      "只通知起造人，少了承造人；也把主管機關的勒令停工權當成監造人義務。",
+      "通知對象正確，但第61條沒有要求監造人先勒令停工。",
+      "應通知起造人，不能以承造人的專任工程人員代替。",
+      "兩個通知對象皆正確；如仍未依法修改，監造人另有立即申報義務。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築法》第61條監造人通知與申報",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=61",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "106-law-27",
