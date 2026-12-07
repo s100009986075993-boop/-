@@ -8067,5 +8067,175 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。法條來源及版本已列示。"
+  },
+  {
+    "id": "original-construction-037",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 37,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土材料",
+    "question": "某批新拌混凝土材料淨質量為 11,280 kg，代表性新拌混凝土試樣量得密度為 2,350 kg/m³。假設無拌和或搬運損失，此批混凝土產出的體積約為多少？",
+    "options": [
+      "4.80 m³",
+      "5.00 m³",
+      "5.76 m³",
+      "48.00 m³"
+    ],
+    "answer": 0,
+    "solution": "總質量等於密度乘體積，因此體積＝11,280÷2,350＝4.80 m³。要使用該批新拌混凝土的代表性實測密度，不以固化後的密度或標稱訂購量取代。",
+    "explanation": "總質量等於密度乘體積，因此體積＝11,280÷2,350＝4.80 m³。要使用該批新拌混凝土的代表性實測密度，不以固化後的密度或標稱訂購量取代。",
+    "optionExplanations": [
+      "正確：用總質量除以實測密度，單位化為 m³。",
+      "5.00 m³ 並非由題給質量與密度求出。",
+      "5.76 m³ 以同一密度倒算的質量比題設更大。",
+      "把小數點移錯一位，會高估十倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ACI：以質量與密度計算新拌混凝土的產出量",
+        "url": "https://www.concrete.org/frequentlyaskedquestions.aspx?faqid=781"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "concrete_yield",
+      "mass": 11280,
+      "density": 2350
+    },
+    "choiceValues": [
+      4.8,
+      5,
+      5.76,
+      48
+    ]
+  },
+  {
+    "id": "original-construction-038",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 38,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬材料試驗",
+    "question": "某圓形鋼材拉伸試片的原始直徑為 10 mm，拉斷後頸縮最細處的等效直徑為 8 mm。只按斷面積相對原始值的減少比例計算，斷面縮率是多少？",
+    "options": [
+      "20%",
+      "36%",
+      "64%",
+      "56.25%"
+    ],
+    "answer": 1,
+    "solution": "面積與直徑平方成正比。拉斷後頸縮的面積是原面積的 (8/10)²＝0.64；所以面積減少 1－0.64＝0.36，斷面縮率 36%。分母是原始斷面積，不是破斷後面積。",
+    "explanation": "面積與直徑平方成正比。拉斷後頸縮的面積是原面積的 (8/10)²＝0.64；所以面積減少 1－0.64＝0.36，斷面縮率 36%。分母是原始斷面積，不是破斷後面積。",
+    "optionExplanations": [
+      "20% 是直徑的相對減少，不是面積。",
+      "正確：面積剩 64%，因此減少 36%。",
+      "64% 是剩餘面積占原始面積的比例。",
+      "以破斷後的面積作分母，基準錯了。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國國家標準局：拉伸試片斷面縮率的定義",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular447.pdf#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "section_reduction",
+      "original": 10,
+      "failed": 8
+    },
+    "choiceValues": [
+      20,
+      36,
+      64,
+      56.25
+    ]
+  },
+  {
+    "id": "original-construction-039",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 39,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄構件品管",
+    "question": "多塊牆板的單件尺寸都落在製造容許差內，但試排到最後一塊時，剩餘的接縫小於專案要求。構件尚未安裝。先要做哪一項查核？",
+    "options": [
+      "單件皆合格，不必再查整排",
+      "先修改任一塊牆板，再找原因",
+      "用同一基準複測開口、構件實長與實際接縫，核對偏差累積後提報",
+      "只重測最後一塊，前面構件不影響剩餘尺寸"
+    ],
+    "answer": 2,
+    "solution": "單件容許差並不保證整排都能就位。應在共同基準下把實際開口、每件尺寸與接縫連起來量，區分整體定位問題和同方向的累積誤差。確認來源後，依核准程序協調處理，不先自行裁改。",
+    "explanation": "單件容許差並不保證整排都能就位。應在共同基準下把實際開口、每件尺寸與接縫連起來量，區分整體定位問題和同方向的累積誤差。確認來源後，依核准程序協調處理，不先自行裁改。",
+    "optionExplanations": [
+      "單件符合不代表與相鄰構件的介面也符合。",
+      "改錯構件可能造成新缺失，也妨礙追查原始原因。",
+      "正確：共同基準下複測整排可辨別偏差來源並保留記錄。",
+      "單看末件無法分辨前面長度或接縫的累積影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：預鑄構件尺寸與容許差示例",
+        "url": "https://www.fhwa.dot.gov/bridge/prefab/if09010/appc.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-040",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 40,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工儀器查驗",
+    "question": "混凝土試驗機歸零成功，但依實驗室核准的程序用可追溯的力量標準驗證時，工作量程的讀值偏差超出允許範圍。此時如何處理最妥？",
+    "options": [
+      "歸零成功，照常用來作合格判定",
+      "把所有讀值減去同一固定常數即可",
+      "重測三次取平均後正常出報告",
+      "暫停用該機作合格判定，查明並校正，評估受影響的既有結果"
+    ],
+    "answer": 3,
+    "solution": "歸零檢查只涵蓋無載狀態，不能證明力值在工作量程亦正確。既然以標準器查到超差，應先停止使用作合格判定，依程序查明、校正並重新確認，同時評估先前結果是否受影響。",
+    "explanation": "歸零檢查只涵蓋無載狀態，不能證明力值在工作量程亦正確。既然以標準器查到超差，應先停止使用作合格判定，依程序查明、校正並重新確認，同時評估先前結果是否受影響。",
+    "optionExplanations": [
+      "零點正確時仍可能有比例或非線性的誤差。",
+      "尚未辨識誤差型態，不能假設固定常數可修正。",
+      "平均能減少部分隨機誤差，不能消除儀器偏差。",
+      "正確：停用、校正複驗以及回溯受影響結果，才能維持判定可信度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：荷重元歸零及校正檢核",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/02034/chapt4.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]
