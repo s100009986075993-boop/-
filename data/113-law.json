@@ -666,7 +666,7 @@
     "id": "113-law-10",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物室內裝修管理",
     "question": "有關「室內裝修業」之管理規定,下列敘述何者錯誤?",
     "options": [
       "室內裝修業從事室內裝修設計業務者,應置有專業設計技術人員1 人以上",
@@ -686,7 +686,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）：《建築物室內裝修管理辦法》112年12月11日僅增訂第20-1條；本題引用條文與現行相同。 現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -697,13 +697,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內裝修業登記證效期",
+    "explanationSummary": "室內裝修業登記證原則為5年，不是4年；逾期未換發不得執行裝修業務。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "依第11條，現行一般效期為5年，108年6月17日修正施行前已核發的證件依過渡規定適用修正前效期。申請時應先完成公司或商業登記，再向內政部申領業務登記證；從事設計須置專任設計技術人員。停業處分累計滿3年是第36條的廢止事由，與效期是不同數字。",
+    "optionExplanations": [
+      "從事設計的室內裝修業應置至少1名專任設計技術人員。",
+      "取得公司或商業登記後仍須領到室內裝修業登記證，才可執行業務。",
+      "錯誤：一般效期為5年；逾期未換發不得執業的部分正確。",
+      "停業處分累計滿3年，查明後依法報請廢止許可與註銷登記證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 1,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築物室內裝修管理辦法》第11條：室內裝修業登記證效期",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070148&flno=11",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "113-law-11",
@@ -1096,7 +1128,7 @@
     "id": "113-law-20",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,建築師得受委託人委託辦理之業務,下列敘述何者錯誤?",
     "options": [
       "辦理建築物及其實質環境之調查、測量、鑽探、設計、監造",
@@ -1116,7 +1148,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1127,19 +1159,51 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "委託業務與代理工程事項",
+    "explanationSummary": "第16條列調查、測量等事項，但不把鑽探列為該條的受託業務項目。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "第16條前段是受委託專業工作，後段是得代委託人處理的程序或接洽。前段有調查、測量、設計、監造、估價、檢查、鑑定；後段包括申請建築許可、招商投標及擬定施工契約等。選項A加了鑽探；這不否定專案可另由適格專業者辦理鑽探。",
+    "optionExplanations": [
+      "正確（錯誤敘述）：在列舉的調查、測量、設計與監造中自行加上鑽探。",
+      "估價、檢查、鑑定是前段所列業務。",
+      "申請建築許可、招商投標屬後段的代辦事項。",
+      "擬定施工契約及其他工程接洽也列在後段。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築師法》第 16 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=16",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "113-law-21",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,直轄市、縣(市)主管機關對於建築師得予獎勵之事項,不包含下列何者?",
     "options": [
       "對建築法規、區域計畫或都市計畫襄助研究及建議,有重大貢獻者",
@@ -1159,7 +1223,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1170,13 +1234,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地方主管機關得獎勵的情形",
+    "explanationSummary": "第41條不以公共交通研究表現卓越作為獨立列舉的獎勵事由。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "逐項對照第41條的四組事由：法規或計畫的研究建議有重大貢獻，襄助安全、社福或防災成績卓著，建築設計或學術研究表現卓越，以及協助推行建築實務有成績。題目以公共交通研究替換第三組，並不是該款表述。",
+    "optionExplanations": [
+      "建築法規及區域、都市計畫的研究建議有重大貢獻，符合第1款。",
+      "公共安全、社會福利或預防災害之襄助，對應第2款。",
+      "正確（不包含）：第3款講的是建築設計或學術研究，未把公共交通研究獨立列為事由。",
+      "推行建築實務著有成績，符合第4款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築師法》第 41 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=41",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "113-law-22",
@@ -2794,7 +2890,7 @@
     "id": "113-law-58",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈管理",
     "question": "直轄市、縣(市)政府得組設公寓大廈爭議事件調處委員會,下列何者非屬應不予受理調處事項?",
     "options": [
       "當事人無從通知者",
@@ -2814,7 +2910,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）：依民國95年10月31日發布之調處委員會組織準則第8條，與現行內容相同。 現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2825,13 +2921,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "管理爭議的不予調處事由",
+    "explanationSummary": "管委會未執行區分所有權人會議決議，不是法定不予調處的事由。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "《直轄市縣（市）公寓大廈爭議事件調處委員會組織準則》第8條列四類不予調處：不涉及公寓大廈管理條例、受理機關無管轄權、案件已進入或完成條文所定的法院程序、當事人無從通知。管委會未執行區權會議決議是爭議內容，不是排除調處的本身原因；仍須檢查個案有無其他排除事由。",
+    "optionExplanations": [
+      "當事人無從通知，依法不予調處。",
+      "機關沒有管轄權，依法不予調處。",
+      "正確：案件內容本身不在第8條列出的排除事由中。",
+      "已進入法院審理或有條文所列生效的法院處理結果，依法不予調處。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《直轄市縣（市）公寓大廈爭議事件調處委員會組織準則》第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000141&flno=8",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：直轄市縣（市）公寓大廈爭議事件調處委員會組織準則沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0000141"
+      }
+    ]
   },
   {
     "id": "113-law-59",

@@ -806,7 +806,7 @@
     "id": "111-law-19",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "違反建築物室內裝修規定,處建築物所有權人、使用人或室內裝修業者多少罰鍰,並限期改善或補辦, 逾期仍未改善或補辦者得連續處罰?",
     "options": [
       "新臺幣2 萬元以上10 萬元以下",
@@ -826,7 +826,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 111 年）：民國111年5月11日《建築法》修正公布版本適用於本題；第95條之1與現行相同。 現行截至 2026-12-08 核對。",
     "image": "assets/111-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -837,13 +837,45 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "違規室內裝修罰鍰",
+    "explanationSummary": "違反建築法第77條之2第1項或第2項，罰鍰是新臺幣6萬元至30萬元。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "題幹的「限期改善或補辦，逾期得連續處罰」是《建築法》第95條之1第1項的處理方式。主管機關得對所有權人、使用人或室內裝修從業者處6萬至30萬元罰鍰，並定期限改善或補辦；必要時得強制拆除違規部分。勿與從業者違反第77條之2第3項所對應的停業處分混淆。",
+    "optionExplanations": [
+      "2萬至10萬元不是本條的金額區間。",
+      "4萬至15萬元不是本條的金額區間。",
+      "正確：本條罰鍰區間為6萬至30萬元。",
+      "8萬至45萬元不是本條的金額區間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第95條之1：違規室內裝修處分",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=95-1",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "111-law-20",
@@ -2758,7 +2790,7 @@
     "id": "111-law-61",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈管理",
     "question": "依公寓大廈管理條例相關規定,起造人應按工程造價一定比例或金額提列公共基金之計算標準,下列敘述何者錯誤?",
     "options": [
       "新臺幣1,000 萬元以下者為20/1000",
@@ -2778,7 +2810,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 111 年）：依民國94年11月16日修正發布之《公寓大廈管理條例施行細則》第5條，與現行內容相同。 現行截至 2026-12-08 核對。",
     "image": "assets/111-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2789,13 +2821,45 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "起造人提列公共基金",
+    "explanationSummary": "公共基金採分段費率，工程造價超過10億元的部分適用3‰，不是4‰。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "《公寓大廈管理條例施行細則》第5條以建造執照載明的工程造價為基準。分段計算：1,000萬元以下20‰，超過1,000萬元至1億元的差額15‰，超過1億元至10億元的差額5‰，超過10億元的差額3‰。不要用最高一段費率回乘全部工程造價。",
+    "optionExplanations": [
+      "第一段1,000萬元以下適用20‰。",
+      "第二段只把超過1,000萬元且未超過1億元的差額乘15‰。",
+      "第三段只把超過1億元且未超過10億元的差額乘5‰。",
+      "錯誤：超過10億元的部分適用3‰，不是4‰。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《公寓大廈管理條例施行細則》第5條：公共基金分段提列",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070119&flno=5",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：公寓大廈管理條例施行細則沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070119"
+      }
+    ]
   },
   {
     "id": "111-law-62",

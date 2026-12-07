@@ -666,7 +666,7 @@
     "id": "114-law-10",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物室內裝修管理",
     "question": "依建築物室內裝修管理辦法規定,有關室內裝修圖說的署名及簽證,下列敘述何者正確?",
     "options": [
       "室內裝修圖說應一律由開業建築師署名負責",
@@ -686,7 +686,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）：《建築物室內裝修管理辦法》112年12月11日僅增訂第20-1條；本題引用條文與現行相同。 現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -697,13 +697,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般署名與涉及公共安全的簽證",
+    "explanationSummary": "一般裝修圖說可由開業建築師或專業設計技術人員署名；分間牆變更若經審查機構認定涉及公共安全，須由開業建築師簽證。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "第25條要分兩步判斷：先問一般圖說由誰署名，再問是否有分間牆變更、增減且經審查機構認定涉及公共安全。只有符合後一情境，才適用須由開業建築師簽證的要求；不能把例外套用到所有圖說，也不能用一般署名資格替代簽證。",
+    "optionExplanations": [
+      "不是所有裝修圖說都須由開業建築師署名。",
+      "一般圖說也可由開業建築師署名，並不限於專業設計技術人員。",
+      "正確：符合分間牆變更且涉及公共安全的條件時，須經開業建築師簽證。",
+      "非開業建築師的專業設計技術人員不能代替開業建築師負責此項簽證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築物室內裝修管理辦法》第25條：裝修圖說署名及簽證",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070148&flno=25",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "114-law-11",
@@ -1053,7 +1085,7 @@
     "id": "114-law-19",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,下列敘述何者錯誤?",
     "options": [
       "建築師受委託辦理建築物之設計者,應負該工程設計之責任",
@@ -1073,7 +1105,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1084,19 +1116,51 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設計、監造與專業工程的責任",
+    "explanationSummary": "建築師負設計責任或監督施工責任，不是受委託施工的營造業角色。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "第19條將設計與監造責任分開。結構及設備一般由承辦建築師交依法開業的專業技師辦理，建築師仍負連帶責任；五層以下且非供公眾使用，或當地無專業技師，屬本條列示的例外。監造中的品質查核不等於由建築師承攬施工。",
+    "optionExplanations": [
+      "受委託設計者對工程設計負責，符合第19條。",
+      "受委託監造者負監督工程施工責任，符合第19條。",
+      "正確敘明專業工程分工、建築師連帶責任及本條的例外。",
+      "正確（錯誤敘述）：把監造時監督施工的角色寫成受委託施工。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築師法》第 19 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=19",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "114-law-20",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "開業建築師有違反建築師法相關規定時應接受之懲戒處分,不包括下列何者?",
     "options": [
       "警告、申誡",
@@ -1116,7 +1180,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1127,13 +1191,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築師法定懲戒種類",
+    "explanationSummary": "記過不是第45條列舉的懲戒種類；警告、申誡、停業及開業證書處分才是。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "第45條的四級是警告、申誡、停止執行業務二月至二年，以及撤銷或廢止開業證書。考題要認得法律在此使用的名稱；別把其他制度可能使用的「記過」套進來。停業處分的單次法定區間和累計停業後的後續處分要分開。",
+    "optionExplanations": [
+      "警告及申誡分別是第1、2款。",
+      "正確（不包含）：第45條沒有記過。",
+      "停止執行業務的法定區間是二月以上二年以下。",
+      "撤銷或廢止開業證書是第4款，是開業證書而非此條直接處分建築師證書。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築師法》第 45 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=45",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "114-law-21",
