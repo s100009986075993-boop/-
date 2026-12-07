@@ -654,7 +654,7 @@
     "id": "108-construction-16",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "因工期需求,必須提早拆除模板之RC 工程最合理及適當的波特蘭水泥為下列何種?",
     "options": [
       "抗硫",
@@ -674,7 +674,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -685,13 +685,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "早強水泥與拆模",
+    "explanationSummary": "需要較快達到拆模強度時，四項中應選第Ⅲ型早強波特蘭水泥。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "「早強」是早期抗壓強度發展較快，能在適當養護下提早達到所需強度，不代表澆置後可按一個固定天數拆模。現場仍應依構件、跨度、施工載重及強度驗證結果判斷，避免拆模或撤撐時混凝土損傷。",
+    "optionExplanations": [
+      "抗硫水泥主要用於抵抗硫酸鹽侵蝕。",
+      "低熱水泥用於控制水化放熱，不是為了提早獲得拆模強度。",
+      "正確：第Ⅲ型水泥的主要特性是早期強度發展較快。",
+      "改良型不是題列中專為早期強度發展選用的類型。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《結構混凝土施工規範》：早強水泥型別",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=152"
+      }
+    ]
   },
   {
     "id": "108-construction-17",
@@ -3264,7 +3291,7 @@
     "id": "108-construction-74",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆與防水工程",
     "question": "有關帷幕牆填縫材料施工之敘述,下列何者錯誤?",
     "options": [
       "硫化聚合系二液型之填縫劑在使用時須加入定量之硬化劑,其在完成接縫填充後就有充分之耐久性與伸縮性",
@@ -3284,7 +3311,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3295,13 +3322,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "帷幕牆填縫背襯",
+    "explanationSummary": "帷幕牆填縫的墊背材料常採可壓縮泡棉，不是越硬越好。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "在接縫中先放入適當深度的背襯，可控制填縫膠厚度並避免膠黏到縫底，讓膠主要黏在兩側，能隨接縫伸縮。常用的塑膠泡棉也較容易貼合縫寬。填縫劑應依材料系統規定拌合、清潔及使用相容的底膠。",
+    "optionExplanations": [
+      "二液型需依材料指定比例混合硬化劑，養護完成後才能發揮性能。",
+      "錯誤：背襯宜選適當的可壓縮材料，並非硬質為佳。",
+      "常見單液濕氣硬化型矽酮填縫劑可利用空氣中水分硬化。",
+      "砂漿、木材等基材可能需相容底膠，應照材料系統施工要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 9,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市政府《施工規範》第08910章：金屬帷幕牆填縫與襯墊",
+        "url": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/a9469add-4b86-4a88-9852-781e3e055e5f.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "108-construction-75",
@@ -3436,7 +3490,7 @@
     "id": "108-construction-78",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "有關工程進度管理之要徑法(CPM)之敘述,下列何者錯誤?",
     "options": [
       "要徑為一連續不中斷且最長作業途徑",
@@ -3456,7 +3510,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3467,13 +3521,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "要徑可同時有多條",
+    "explanationSummary": "若兩條從開始通往完工的路徑工期同為最長，就可能同時成為要徑。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "在典型無額外日期限制的要徑網圖中，最長連續作業路徑決定完工日期，路徑上的作業總浮時為零。假設兩條並行且都必須完成的路徑各需10天，兩條都控制第10天完工；任何一條延誤而沒有補救，完工就延後。",
+    "optionExplanations": [
+      "要徑是連續且控制完工的最長工期路徑。",
+      "無浮時的要徑作業若拖延且無補救，會拖延完工。",
+      "錯誤：多條路徑並列最長時，可能同時為要徑。",
+      "在本題的典型無額外日期限制模型中，要徑總浮時為零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 9,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國政府問責署《Schedule Assessment Guide》：要徑",
+        "url": "https://www.gao.gov/assets/gao-16-89g.pdf#page=94"
+      }
+    ]
   },
   {
     "id": "108-construction-79",

@@ -11876,5 +11876,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-069",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 69,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土地坪施工",
+    "question": "新澆混凝土地坪表面看似開始變乾，但試作剖面顯示下層仍在泌水。施工班此時用鏝刀反覆硬鏝收光，使表面很早緻密化。哪項最能解釋之後可能出現的淺層剝離？",
+    "options": [
+      "表層過早封閉，使仍往上移動的水與空氣滯留於表層下方而形成薄弱面",
+      "地坪收光後自然把鋼筋拉到表面",
+      "泌水停滯必然造成整片地坪底部土壤流失",
+      "鏝刀令表層水泥完全停止水化，與下層是否仍在泌水無關"
+    ],
+    "answer": 0,
+    "solution": "硬鏝使近表層提早密實時，下層尚在上升的泌水和空氣可能被困於薄表層之下，埋下分離弱面。判斷收光時機不能只看表面因蒸發而暫時顯乾，也要依試作、施工條件和材料狀況確認。",
+    "explanation": "硬鏝使近表層提早密實時，下層尚在上升的泌水和空氣可能被困於薄表層之下，埋下分離弱面。判斷收光時機不能只看表面因蒸發而暫時顯乾，也要依試作、施工條件和材料狀況確認。",
+    "optionExplanations": [
+      "正確：說明表面封閉與下層尚在泌水為何共同增加剝離風險。",
+      "題設是表層下方的泌水問題，沒有鋼筋被鏝刀牽引的機制。",
+      "表層泌水受阻不能推出施工面以下土壤遭沖失。",
+      "問題是水和空氣受困及界面薄弱，不是水化完全停止。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 NRMCA CIP 20｜鏝光混凝土表層剝離",
+        "url": "https://www.nrmca.org/wp-content/uploads/2021/01/20pr.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-070",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 70,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土地坪施工",
+    "question": "室外現澆混凝土鋪面依設計設置鋸切收縮縫。承包商擔心太早鋸切會使切口邊緣崩散，但延後又可能使其他位置先出現裂縫。以下對切縫時機的判斷何者正確？",
+    "options": [
+      "一定等到混凝土達設計齡期才鋸，才能同時避免兩種情況",
+      "應在混凝土已有足夠強度避免過度崩邊、但尚未因拘束形成非計畫裂縫的時段切縫",
+      "越早越好，即使鋸切明顯拉掉骨材也不須調整",
+      "收縮縫只供美觀，只要切口位置準確，早晚不影響控制裂縫"
+    ],
+    "answer": 1,
+    "solution": "鋸切收縮縫藉著預先形成較弱截面，引導收縮裂縫在指定位置發展。太早時混凝土尚不能承受切削，容易沿切口崩散；太晚時板已可能在其他位置先裂。可施工時段須依用料、環境及切割工法判斷。",
+    "explanation": "鋸切收縮縫藉著預先形成較弱截面，引導收縮裂縫在指定位置發展。太早時混凝土尚不能承受切削，容易沿切口崩散；太晚時板已可能在其他位置先裂。可施工時段須依用料、環境及切割工法判斷。",
+    "optionExplanations": [
+      "若一直等到設計齡期，混凝土可能早已在預定縫外開裂。",
+      "正確：兼顧切口品質與引導裂縫的兩個時間界線。",
+      "過度崩邊是應查核切削時機或設備的訊號，不宜忽略。",
+      "切縫時機會影響預設薄弱面能否先於隨機裂縫形成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA｜混凝土鋪面接縫與鋸切時機技術指南",
+        "url": "https://www.fhwa.dot.gov/pavement/ta504030.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-071",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 71,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼柱底板施工",
+    "question": "一根鋼柱按圖以底板下的灌漿層傳遞壓力至混凝土墩。柱位與標高都合格，但灌漿後查見底板中間有明顯未填滿的空腔。就題設的承壓傳力，最合理的判斷是什麼？",
+    "options": [
+      "標高合格即代表底板全幅承壓符合設計",
+      "底板厚度不變，空腔就不影響有效承壓",
+      "空腔可能減少有效承壓面，使壓力集中於有支承處，應按核准程序查明與處置",
+      "直接再緊上部全部螺帽，即能證明底板以下灌漿完整"
+    ],
+    "answer": 2,
+    "solution": "柱底承壓路徑由底板經灌漿層進入混凝土墩。柱位、標高合格與底部承壓接觸完整是不同查驗事項；若中央有明顯空腔，原假設的承壓面可能未形成，應核對缺陷範圍及對設計的影響。",
+    "explanation": "柱底承壓路徑由底板經灌漿層進入混凝土墩。柱位、標高合格與底部承壓接觸完整是不同查驗事項；若中央有明顯空腔，原假設的承壓面可能未形成，應核對缺陷範圍及對設計的影響。",
+    "optionExplanations": [
+      "幾何位置查驗不能證明底板下方已灌實。",
+      "板厚不會消除下方缺少接觸的情形。",
+      "正確：直接對應有效承壓面及局部傳力風險。",
+      "螺帽鎖緊不能驗證灌漿填充，更不能直接代替核准修補。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC｜鋼柱底板、錨桿及灌漿細部技術問答",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/7-anchor-rods-base-plates-and-embedded-plates/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-072",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 72,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後置錨栓施工",
+    "question": "混凝土上的後置黏著式錨栓，其核准安裝方式要求鑽孔後依產品程序清孔。查驗見孔口周圍乾淨，但孔內仍有可見鑽粉，尚未注膠。應如何處理？",
+    "options": [
+      "只擦乾淨孔口，孔內鑽粉可幫助填滿間隙",
+      "增加注膠量就能取代清孔",
+      "改用較短錨栓以避免碰到粉塵，不需重新審查",
+      "暫不注膠，依該產品及核准鑽孔工法的程序清除孔內粉塵並複查"
+    ],
+    "answer": 3,
+    "solution": "黏著錨栓須在符合認可條件的孔壁上建立黏結，孔內粉塵可能介入黏著劑與混凝土的界面。清孔方法須與實際產品及鑽孔工法相符，不能把孔口整潔或增加膠量當成孔內處理完成的證據。",
+    "explanation": "黏著錨栓須在符合認可條件的孔壁上建立黏結，孔內粉塵可能介入黏著劑與混凝土的界面。清孔方法須與實際產品及鑽孔工法相符，不能把孔口整潔或增加膠量當成孔內處理完成的證據。",
+    "optionExplanations": [
+      "孔口外觀無法證明孔壁與孔底沒有殘粉。",
+      "多注膠不等於清除黏結界面的粉塵。",
+      "縮短錨栓變更埋設條件，而且仍未修正孔內清潔。",
+      "正確：在可修正階段按核准方式清孔，才符合題設條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Simpson Strong-Tie｜黏著式錨栓原廠安裝與清孔指引",
+        "url": "https://www.strongtie.com/products/anchoring-systems/technical-notes/anchoring-adhesives/installation-instructions"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-073",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 73,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防火區劃施工",
+    "question": "一支塑膠排水管穿過防火區劃樓板。核准的貫穿防火填塞系統對管材、開孔環形間隙及填塞構成有適用範圍；現場間隙超過該範圍。若不直接推定任何補法等效，最適當的作法是什麼？",
+    "options": [
+      "停止封閉該處，由設計與查驗流程確認有適用的受測系統或經核准處理，再按細部施工",
+      "只把同品牌的密封膠加厚，不必再核對核准範圍",
+      "填入耐燃的任一種棉材後即可視為樓板原耐火性能已恢復",
+      "沿用原系統，只要管徑相同便可忽略開孔間隙"
+    ],
+    "answer": 0,
+    "solution": "防火填塞是貫穿物、基材、環形間隙、填塞材料及施工細部共同作用的受測系統，不是只看表面膠材。實際開孔超出適用範圍，不能自動沿用原性能結論，應先比對有適用的細部或依專案核准處理。",
+    "explanation": "防火填塞是貫穿物、基材、環形間隙、填塞材料及施工細部共同作用的受測系統，不是只看表面膠材。實際開孔超出適用範圍，不能自動沿用原性能結論，應先比對有適用的細部或依專案核准處理。",
+    "optionExplanations": [
+      "正確：先查適用範圍，再按核准方式施工，避免把偏差遮蔽。",
+      "同品牌與更厚用量都不能單獨證明已超出範圍的構造有相同性能。",
+      "材料的耐燃特性不等於整個樓板貫穿構造通過耐火試驗。",
+      "管徑相同只滿足一個條件，並未消除間隙超限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜貫穿防火填塞與系統適用範圍",
+        "url": "https://www.ul.com/thecodeauthority/knowledgecenter/beyond-installation-challenges-passive-fire-protection-compliance"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-074",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 74,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工架查驗",
+    "question": "外牆施工架架腳下方局部填土經雨水軟化，部分底板已有不均勻下陷，作業平台仍未投入使用。只就架腳支承安全，哪一項最適當？",
+    "options": [
+      "先調整上部踏板高低，把沉陷視為行走問題",
+      "維持停用，請合格人員重新查核地基、墊材與架體穩定，處理並查驗合格後再用",
+      "將施工材料集中堆在下陷側，把腳座壓到穩定位置",
+      "只確認架體鋼材有合格證明，就可忽略場地支承"
+    ],
+    "answer": 1,
+    "solution": "支承式施工架須把載重可靠地傳給平整、穩定而不易沉陷的地基。已發生不均勻下陷時，即使架體材料完好，整體也可能傾斜或受力重新分配；應維持停用，按安全程序處理地基及支承並重新查驗。",
+    "explanation": "支承式施工架須把載重可靠地傳給平整、穩定而不易沉陷的地基。已發生不均勻下陷時，即使架體材料完好，整體也可能傾斜或受力重新分配；應維持停用，按安全程序處理地基及支承並重新查驗。",
+    "optionExplanations": [
+      "調踏板只改表面高低，沒有解決架腳的支承異常。",
+      "正確：對準地基、墊材及架體三者，並把查驗放在使用前。",
+      "堆載可能加劇軟地沉陷，不能作為穩定驗證。",
+      "鋼材合格並不能保證下部地基可承載。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 OSHA｜施工架腳座及基礎支承解釋",
+        "url": "https://www.osha.gov/laws-regs/standardinterpretations/2000-08-01-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-075",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 75,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "機電施工查驗",
+    "question": "送風管轉接段將被保溫及天花遮蔽。合約要求複驗風管漏氣，規定試段所有不受測開口須封妥並於指定壓力取值；首次試驗未通過，已查到兩處接縫漏氣。下道工序應如何安排？",
+    "options": [
+      "用較厚保溫棉完整包住，作為接縫密封的替代",
+      "以設備啟動測試取代漏氣複驗，風機能轉即可",
+      "先依核准材料修補可見漏點，再在規定試驗條件下複測，合格才遮蔽",
+      "先完成天花，之後用目視檢查風口外觀代替漏氣數據"
+    ],
+    "answer": 2,
+    "solution": "風管接縫密封與外側保溫功能不同；風機運轉也不能證明試段在指定壓力下的漏氣量。既已定位漏點，應趁接縫可接近時修補，並保持相同試驗邊界及指定壓力確認結果，再做後續遮蔽。",
+    "explanation": "風管接縫密封與外側保溫功能不同；風機運轉也不能證明試段在指定壓力下的漏氣量。既已定位漏點，應趁接縫可接近時修補，並保持相同試驗邊界及指定壓力確認結果，再做後續遮蔽。",
+    "optionExplanations": [
+      "保溫層不是題設已核准的風管接縫密封工法。",
+      "風機可啟動不能提供規定壓力下試段的漏氣量。",
+      "正確：把修補和在可接近狀態下的客觀複驗置於遮蔽前。",
+      "風口外觀不能量測天花內風管接縫漏氣。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 DOE｜Building America 風管密封與粗裝階段測漏",
+        "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/cold_climate_guide_40percent.pdf#page=116"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-076",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 76,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃工程",
+    "question": "一樘固定式玻璃帷幕採機械槽口支承，核准細部指定底邊靠承重墊塊坐落在框上。施工人員打算省去墊塊，讓玻璃底緣直接落在鋁槽。何者最能說明為何不能這樣替代？",
+    "options": [
+      "承重墊塊的唯一用途是遮蔽接縫顏色",
+      "玻璃越貼緊鋁槽就越能包容框體變形",
+      "只要是強化玻璃，玻璃邊緣就不需要避免硬接觸",
+      "墊塊讓玻璃自重由指定位置傳給框體並保留間隙，直接硬接觸會增加邊緣局部受力風險"
+    ],
+    "answer": 3,
+    "solution": "此機械槽口系統的承重墊塊按核准位置支承玻璃自重，並讓玻璃與框體保持必要間隙。玻璃若直接坐在鋁槽，安裝公差或框體變形可造成邊緣局部接觸受力，不能視為等效支承。",
+    "explanation": "此機械槽口系統的承重墊塊按核准位置支承玻璃自重，並讓玻璃與框體保持必要間隙。玻璃若直接坐在鋁槽，安裝公差或框體變形可造成邊緣局部接觸受力，不能視為等效支承。",
+    "optionExplanations": [
+      "墊塊是承重及維持間隙的構件，不是裝飾材料。",
+      "減少間隙可能使框體變形時更易發生邊緣碰觸。",
+      "強化不代表玻璃邊緣可忽略硬接觸與支承規定。",
+      "正確：指出指定的自重路徑與防止局部接觸應力兩項目的。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 NGA｜GANA 玻璃安裝手冊：承重墊塊、邊緣與間隙",
+        "url": "https://www.glass.org/sites/default/files/2023-01/GANA_Glazing_Manual_2022_pw.pdf#page=99"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];
