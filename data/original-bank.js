@@ -8727,5 +8727,185 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-045",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 45,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工計畫與數量",
+    "question": "同規格線板原料每支長 2.40 m。一段整修需 3 支 1.40 m 和 3 支 0.95 m 成品；每件須使用一整段且不可拼接。忽略鋸縫與修邊。最少要買幾支原料？",
+    "options": [
+      "2 支",
+      "3 支",
+      "4 支",
+      "6 支"
+    ],
+    "answer": 1,
+    "solution": "每支 2.40 m 原料放不下兩件 1.40 m，因此三件長料至少需要三支。每支各配一件 0.95 m，合長 2.35 m、不超過 2.40 m，可同時供滿三件短料。三支既是下界，也有可行切法，因此是最少。",
+    "explanation": "每支 2.40 m 原料放不下兩件 1.40 m，因此三件長料至少需要三支。每支各配一件 0.95 m，合長 2.35 m、不超過 2.40 m，可同時供滿三件短料。三支既是下界，也有可行切法，因此是最少。",
+    "optionExplanations": [
+      "兩件長料不能同支容納，兩支最多產出兩件長料。",
+      "正確：三支各配一長一短，長度不超限且能達到下界。",
+      "可以做到，但不是最少，因為短件可從每支長件餘料取得。",
+      "各件各用一支會忽略可以配切的長度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "medium",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國環保署：建築材料減量及再利用",
+        "url": "https://www.epa.gov/smm/best-practices-reducing-reusing-and-recycling-construction-and-demolition-materials"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "cut_stock_one_long",
+      "stock": 240,
+      "longLength": 140,
+      "shortLength": 95,
+      "longCount": 3,
+      "shortCount": 3
+    },
+    "choiceValues": [
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  {
+    "id": "original-construction-046",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 46,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外牆與裝修工程",
+    "question": "一面磚貼面排水牆的防水層與泛水連接正常，但雨後泛水帶後方積水。拆開檢查發現砂漿落屑堵住泛水上方的泄水孔入口。哪個處置直接恢復原本的排水路徑？",
+    "options": [
+      "將所有剩餘泄水孔從外側封死",
+      "只為外牆表面重做塗裝",
+      "核對核准細部，移除可達堵塞物並確認泛水至泄水孔通暢",
+      "在空腔內灌滿砂漿，讓水找不到空間流動"
+    ],
+    "answer": 2,
+    "solution": "排水牆允許少量水進入外皮後方，由泛水承接，再從泄水孔排出。題目已查出阻塞在出口上游，應恢復泛水到泄水孔的連續通路並複驗，不能因外皮會進水就取消排水設計；處理時應避免傷及背後防水。",
+    "explanation": "排水牆允許少量水進入外皮後方，由泛水承接，再從泄水孔排出。題目已查出阻塞在出口上游，應恢復泛水到泄水孔的連續通路並複驗，不能因外皮會進水就取消排水設計；處理時應避免傷及背後防水。",
+    "optionExplanations": [
+      "剩餘孔洞封死會讓排出更困難。",
+      "表面塗裝未移除既有堵塞，也不驗證排水。",
+      "正確：直接復原已知阻塞位置及原排水路徑。",
+      "填滿空腔可能破壞排水與毛細隔斷，並非復原。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "medium",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "BIA：磚貼面泛水、排水空腔和泄水孔",
+        "url": "https://www.gobrick.com/resources/builder-notes"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-047",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 47,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外牆與裝修工程",
+    "question": "帷幕牆密封膠試作已完成養護。現場拉剝時，膠條大致完整，但從粉體塗裝鋁框界面乾淨剝離。題目只診斷這次試作的破壞位置，何者正確？",
+    "options": [
+      "界面黏著破壞，應核查底材清潔、相容性及底油條件並依程序重驗",
+      "膠體內聚破壞，因此不用核查鋁框表面",
+      "鋁材本體拉裂，表示試作黏著足夠",
+      "槽底漏水，已證實與側面黏結無關"
+    ],
+    "answer": 0,
+    "solution": "膠條大致完整且從膠與塗裝鋁框的接觸面分開，破壞面在界面，屬黏著破壞。膠條若在自身厚度內撕裂，才屬內聚破壞。現場應依指定程序查明底材清潔、相容性、底油與養護條件，不可因膠條仍完整就認為已通過。",
+    "explanation": "膠條大致完整且從膠與塗裝鋁框的接觸面分開，破壞面在界面，屬黏著破壞。膠條若在自身厚度內撕裂，才屬內聚破壞。現場應依指定程序查明底材清潔、相容性、底油與養護條件，不可因膠條仍完整就認為已通過。",
+    "optionExplanations": [
+      "正確：界面分離吻合觀察，應按同型底材與施工條件重驗。",
+      "內聚破壞的斷面在膠內，不是乾淨脫離框面。",
+      "題設沒有金屬本體拉裂的跡象。",
+      "試作現象反映黏結界面，不能據此判定槽底漏水。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "medium",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "UFGS 07 92 00：接縫密封與黏著試驗",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/07%2092%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-048",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 48,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土材料與施工",
+    "question": "試驗題指定用溫時因子 M＝Σ(T−T₀)Δt，基準溫度 T₀＝−10°C。某試體前 12 小時平均 15°C，後 12 小時平均 25°C。只求這 24 小時的溫時因子，不推定強度，答案為何？",
+    "options": [
+      "240 °C·h",
+      "480 °C·h",
+      "600 °C·h",
+      "720 °C·h"
+    ],
+    "answer": 3,
+    "solution": "先扣除基準溫度再乘持續時間。第一段為 (15−(−10))×12＝300，第二段為 (25−(−10))×12＝420，相加得 720 °C·h。成熟度只是溫度歷程的量，若要估強度，還需要該配比的校正曲線等條件。",
+    "explanation": "先扣除基準溫度再乘持續時間。第一段為 (15−(−10))×12＝300，第二段為 (25−(−10))×12＝420，相加得 720 °C·h。成熟度只是溫度歷程的量，若要估強度，還需要該配比的校正曲線等條件。",
+    "optionExplanations": [
+      "240 等於第二段與第一段的溫差 10 乘 24，不是基準修正後的積分。",
+      "480 是把原溫度平均 20 直接乘 24，漏了基準修正。",
+      "600 相當於把第一段修正後溫差 25 套到全部時段。",
+      "正確：兩個時段各自扣基準後計入，合得 720 °C·h。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "advanced",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：混凝土成熟度與強度校正",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/05038/008.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "temperature_time_factor",
+      "datum": -10,
+      "temps": [
+        15,
+        25
+      ],
+      "hours": [
+        12,
+        12
+      ]
+    },
+    "choiceValues": [
+      240,
+      480,
+      600,
+      720
+    ]
   }
 ];

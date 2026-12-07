@@ -909,7 +909,7 @@
     "id": "114-construction-18",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎與地下工程",
     "question": "關於擋土措施之一的鋼板樁,下列敘述何者正確?",
     "options": [
       "鋼板強度大又具形抗的優點,建築中常用於30 公尺深的擋土",
@@ -929,7 +929,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -940,13 +940,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼板樁與鎖口",
+    "explanationSummary": "鎖口把單支鋼板樁組成連續壁，有利擋土與截水，但不是完全不滲水。",
+    "explanationBatch": "2026-12-07-13",
+    "solution": "鋼板樁的截面提供抗彎剛度，邊緣鎖口使樁與樁連接，形成連續性較好的擋土／截水面，可用於建築開挖、水岸及堤防。實際滲流仍受鎖口狀況、樁端入土深度、水頭、地層及止水處理影響；能否當永久設施或開挖到特定深度要另核。",
+    "optionExplanations": [
+      "可行深度取決於截面、入土、支撐、變形與地層，不能以 30 m 當作建築常態。",
+      "可用作永久壁，但須另外評估長期防蝕、水密與設計，不能由強度直接推定常用性。",
+      "垂直度影響鎖口是否順利咬合，以及壁體線形與漏水。",
+      "連續鎖口有利截水，這些都是可用場合，不代表絕對水密。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國陸軍工兵團：鋼板樁牆與鎖口",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2504.pdf#page=59"
+      }
+    ]
   },
   {
     "id": "114-construction-19",
@@ -1094,7 +1121,7 @@
     "id": "114-construction-22",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造與複合構造",
     "question": "關於SRC 構造的應用場合中,下列敘述何者最不恰當?",
     "options": [
       "雖然造價較高,但依規範設計之耐震能力較RC 構造及鋼構造為佳,常用於高價值的建築物",
@@ -1114,7 +1141,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1125,19 +1152,46 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SRC 適用場合",
+    "explanationSummary": "構造工法的名稱不能單獨決定耐震優劣。",
+    "explanationBatch": "2026-12-07-13",
+    "solution": "SRC 將鋼骨與鋼筋混凝土整合，常用來解決大軸力柱尺寸、混合構造轉接等問題；耐震能力則由整體抗側力系統、延性細部、接頭、平立面規則性等共同決定。依各自規範設計的 RC、鋼構與 SRC 不能只按材料類型排出優劣，所以 A 最不恰當。",
+    "optionExplanations": [
+      "以為 SRC 耐震必然勝過其他構造是錯誤推論。",
+      "在低層柱高軸力場合，SRC 可在檢核後縮小斷面。",
+      "可用作經設計的混合構造轉接；仍要核對力的連續與剛度變化。",
+      "逆打鋼支柱可在設計與施工階段檢核後整合成永久 SRC 柱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：SRC 構造設計指南",
+        "url": "https://www.abri.gov.tw/en/News_Content.aspx?n=908&s=40379"
+      }
+    ]
   },
   {
     "id": "114-construction-23",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造與複合構造",
     "question": "為獲得較大的使用面積,在結構設計時通常會適度地縮減柱的平面尺寸。下列何種方式對縮減「箱形鋼柱」外徑尺寸的效益最低?",
     "options": [
       "增加鋼板厚度",
@@ -1157,7 +1211,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1168,13 +1222,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "箱形柱承載與加勁",
+    "explanationSummary": "改善局部板件穩定與提高整體柱承載，不是同一件事。",
+    "explanationBatch": "2026-12-07-13",
+    "solution": "當題目問縮小箱形柱外徑的一般效果，提高板厚可在外徑不變時增加有效鋼材面積並改善板件寬厚比；填入混凝土可藉複合作用分擔軸力；縮小跨距通常可減少單柱分攤的重力負載。一般的柱內加勁板多針對局部板件或集中力傳遞，對整支柱的尺寸縮減通常最不直接。",
+    "optionExplanations": [
+      "加厚會增加有效截面並改善局部穩定，可能容許較小外徑。",
+      "填充混凝土增加可參與承載的材料，仍要按複合柱檢核。",
+      "減少柱分擔面積有機會降低需求軸力，但整體地震效應仍須計算。",
+      "加勁板通常改善局部行為；若局部破壞確為控制，才可能有較大影響。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC：填充型鋼—混凝土複合柱",
+        "url": "https://www.aisc.org/news/aisc-releases-updated-design-guide-for-composite-column-design/"
+      }
+    ]
   },
   {
     "id": "114-construction-24",
@@ -1422,7 +1503,7 @@
     "id": "114-construction-29",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆與裝修工程",
     "question": "帷幕牆一般由各種單元或元件組成,因此組構上皆有某種型態之空隙存在,接縫處必須搭配完美的填縫處理。理想的填縫劑應符合下列何種條件為佳?",
     "options": [
       "填縫劑表面粗糙為佳,可防止異物侵入",
@@ -1442,7 +1523,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1453,19 +1534,46 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "帷幕牆填縫",
+    "explanationSummary": "題目問理想特性：相容且好黏結；實務能否免底油仍需試驗。",
+    "explanationBatch": "2026-12-07-13",
+    "solution": "理想填縫劑應能黏附實際底材、承受溫差和樓層位移，並維持耐候性。選項 C 描述免底油仍能黏住所需底材的理想特性，相對其餘最恰當；不是說所有填縫材可無條件免底油。應依產品及專案做相容與黏著確認，必要時用指定底油。",
+    "optionExplanations": [
+      "表面粗糙本身不構成擋水、氣密或防異物的品質證明。",
+      "可更換是維護需求，但不以壽命短作為品質優點。",
+      "黏結可靠且可簡化施工是理想狀態；實際底油需求以試驗和文件為準。",
+      "乾後必須維持接縫需要的變形能力，不能一味追求硬化。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "UFGS 07 92 00：接縫密封與黏著試驗",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/07%2092%2000.pdf"
+      }
+    ]
   },
   {
     "id": "114-construction-30",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆與裝修工程",
     "question": "金屬帷幕外牆採用下列何種表面處理方式會有較佳之耐候性?",
     "options": [
       "陽極處理",
@@ -1485,7 +1593,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1496,13 +1604,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "金屬外牆氟碳塗裝",
+    "explanationSummary": "外牆耐候要看長期抗紫外線、保色及抗粉化，不只看有沒有鍍層。",
+    "explanationBatch": "2026-12-07-13",
+    "solution": "依本題的一般外牆耐候比較，建築級氟碳烤漆如高性能 PVDF 系統，通常著重在長期日照下的保色、保光及抗粉化，可用相應耐候試驗查驗。陽極處理與鍍鋅也各有用途，不同金屬、環境和前處理不可只靠製程名稱排絕對名次。",
+    "optionExplanations": [
+      "陽極氧化是鋁材的重要表面處理，也有耐候等級，但本題優先比較高耐候氟碳塗層。",
+      "鍍鋅主要提供鋼材防蝕保護；不直接等同飾面抗褪色規格。",
+      "高性能氟碳塗裝以長期耐紫外線、保色保光為主要優點。",
+      "電鍍一詞未指定材質或等級，不能據此判斷優於高性能外牆烤漆。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FGIA：PVDF 外牆塗層的曝曬與耐候性能",
+        "url": "https://fgiaonline.org/about/news-and-blogs/sponsored-seminar-at-fgia-annual-conference-covers-pfas-and-paint-the-role-of-pvdf-finishes/"
+      }
+    ]
   },
   {
     "id": "114-construction-31",
@@ -1766,7 +1901,7 @@
     "id": "114-construction-37",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料與施工",
     "question": "有關混凝土養護施工,下列敘述何者最不適當?",
     "options": [
       "一般混凝土適宜養護溫度應在15°C~38°C範圍",
@@ -1786,7 +1921,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1797,13 +1932,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "液膜養護均勻度",
+    "explanationSummary": "養護膜要連續、均勻；斑點不能不查就當正常。",
+    "explanationBatch": "2026-12-07-13",
+    "solution": "液膜養護以連續膜降低表面水分蒸發，應依指定用量覆蓋整個指定面。條紋或斑點可能代表噴布不均、漏塗、局部積聚，應與核准材料和施工要求對照，不能一概視為正常。題列養護天數和溫度是考試情境的描述，不宜代替不同配比、構件及契約的控制要求。",
+    "optionExplanations": [
+      "重點是提供適合水化的溫度；題列範圍不能當所有工地的通用界限。",
+      "寒冷時保溫、高溫或乾風抑制失水，是相應的控制方向。",
+      "外觀不均可能是液膜未達連續覆蓋，不能不核查就判正常。",
+      "滯水養護須持續維持濕潤；實際最低時程應按採用規範及配比查核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：養護膜覆蓋及混凝土表層養護",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif18015.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "114-construction-38",
@@ -2160,7 +2322,7 @@
     "id": "114-construction-44",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料與施工",
     "question": "有關清水混凝土(architecture exposed concrete)之敘述,下列何者錯誤?",
     "options": [
       "清水混凝土澆置後,為保持表面良好質感,不再有任何塗裝,因此不可噴塗潑水劑(water repellent)",
@@ -2180,7 +2342,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2191,13 +2353,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "清水混凝土表面處理",
+    "explanationSummary": "清水混凝土是把混凝土本身當完成面，不代表禁用相容潑水劑。",
+    "explanationBatch": "2026-12-07-13",
+    "solution": "清水混凝土不以覆蓋性的塗層遮住原有質感，但可依設計採非成膜或低色變的相容潑水處理，先以樣板確認外觀及性能。模板、緊結器、圓錐與孔洞修補要一起考慮，因為它們同時影響拆模後的秩序、露鐵腐蝕與水密。",
+    "optionExplanations": [
+      "將「不以面層遮蓋」擴張為禁止一切透明潑水處理，不成立。",
+      "這些是常見的模板定位與緊結配件。",
+      "配件位置與間距會決定拆模後孔洞的視覺節奏。",
+      "孔洞依專案細部封補，可降低水進入及金屬件鏽蝕風險；仍應顧及色差。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "UFGS 07 19 00：混凝土相容潑水處理",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/07%2019%2000.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "114-construction-45",
@@ -2297,7 +2486,7 @@
     "id": "114-construction-47",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造與複合構造",
     "question": "關於鋼構造建築現場施工的品管和作業要求,下列敘述何者正確?",
     "options": [
       "若因溫差大而讓螺栓難以組裝並需要擴孔時,應由領有證照的工地從業人員決定並執行",
@@ -2317,7 +2506,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2328,13 +2517,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "現場銲接與摩阻面",
+    "explanationSummary": "銲接品質要查工法與環境；不能把螺栓鏽蝕當作摩阻面處理。",
+    "explanationBatch": "2026-12-07-13",
+    "solution": "風會干擾需外加保護氣體的銲接，濕氣、溫度及材料狀況也影響銲接品質，因此施工條件須依核准銲接程序及適用規範。摩阻型接合要看接合板摩擦面及螺栓預拉力；不得把螺栓生鏽視為提高滑移抗力的措施。變形控制與擴孔也各須按核准程序。",
+    "optionExplanations": [
+      "具資格不等於有權自行擴孔；孔位異常須依設計與核准程序處理。",
+      "接合板摩擦面與螺栓是不同位置；螺栓鏽蝕不是提高摩阻的方法。",
+      "銲序應按構件拘束、熱輸入與變形控制規劃，不可用一句固定先後泛化。",
+      "環境可直接影響銲接品質，須依程序核對後施工。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AWS：鋼構現場銲接、風及濕氣",
+        "url": "https://www.aws.org/magazines-and-media/welding-digest/2026/november/meeting-the-challenges-of-structural-steel-welding/"
+      }
+    ]
   },
   {
     "id": "114-construction-48",

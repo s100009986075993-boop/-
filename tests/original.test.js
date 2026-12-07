@@ -42,6 +42,25 @@ test("原創題為獨立原創草稿，四科分類，附完整解題、四選�
 });
 function expected(c) {
   switch (c.kind) {
+    case "cut_stock_one_long": {
+      const plans = [];
+      for (let i = 0; i * c.longLength <= c.stock; i++)
+        for (let j = 0; i * c.longLength + j * c.shortLength <= c.stock; j++)
+          if (i || j) plans.push([i, j]);
+      const memo = new Map();
+      const fewest = (a, b) => {
+        if (!a && !b) return 0;
+        const key = a + ":" + b;
+        if (!memo.has(key)) memo.set(key, Math.min(...plans
+          .filter(([i,j]) => i <= a && j <= b)
+          .map(([i,j]) => 1 + fewest(a-i,b-j))));
+        return memo.get(key);
+      };
+      return fewest(c.longCount, c.shortCount);
+    }
+    case "temperature_time_factor":
+      return c.temps.reduce((sum, temp, i) => sum + temp*c.hours[i], 0)
+        - c.datum*c.hours.reduce((sum,h) => sum+h,0);
     case "fan_affinity_power":
       return 100 * c.speedRatio * (c.speedRatio * c.speedRatio);
     case "heating_evaporator_balance":
