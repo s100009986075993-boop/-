@@ -583,7 +583,7 @@
     "id": "110-environment-10",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "電氣設備",
     "question": "依據建築技術規則中,有關避雷設備之導線與安裝規定,下列敘述何者錯誤?",
     "options": [
       "建築物高度在36 公尺以上時,應用100 平方公厘以上之銅導線",
@@ -603,7 +603,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國 110 年歷屆考題。建築設備編第 25 條：區分考試條文的數值項目與實際工程適用版本。 本詳解為學習用途，實務仍須查核個案適用版本。",
     "image": "assets/110-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -614,13 +614,40 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避雷導線固定與彎曲",
+    "explanationSummary": "《建築技術規則》建築設備編規定避雷導線每隔2公尺固定，不是每隔3公尺。",
+    "explanationBatch": "2026-12-07-25",
+    "solution": "這題把四個不同用途的數字放在一起：建築物高度達36公尺時，應用截面至少100 mm²的銅導線；全系統總接地電阻不超過10 Ω；導線轉彎半徑至少20 cm；固定器間隔按2公尺。最後兩個都是長度，但一個量轉彎的半徑，一個量沿線固定。",
+    "optionExplanations": [
+      "36公尺以上採至少100 mm²銅導線，符合避雷導線截面要求。",
+      "10 Ω是總接地電阻上限。",
+      "錯誤：固定間隔為2公尺。",
+      "20公分是導線轉彎時的最小彎曲半徑。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築技術規則》建築設備編第25條：避雷設備安裝",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=25"
+      }
+    ]
   },
   {
     "id": "110-environment-11",
@@ -669,7 +696,7 @@
     "id": "110-environment-12",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與節能",
     "question": "依據建築技術規則建築設計施工編,有關建築物應使用綠建材,並符合建築物室內裝修材料、樓地板面材料及窗之綠建材使用率,應達總面積多少百分比(%)以上?",
     "options": [
       "30",
@@ -689,7 +716,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國 110 年歷屆考題。建築設計施工編第 321 條：考題考查 60% 下限；總面積計算例外應另查適用條文。 本詳解為學習用途，實務仍須查核個案適用版本。",
     "image": "assets/110-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -700,13 +727,40 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內裝修綠建材使用率",
+    "explanationSummary": "《建築技術規則》建築設計施工編第321條的此項使用率下限是60%。",
+    "explanationBatch": "2026-12-07-25",
+    "solution": "本題重點是室內裝修材料、樓地板面材料及窗的面積比例，不是建材件數、採購金額，也不是戶外地面的20%規定。現行條文並允許未使用綠建材的窗不計入總面積檢討；考題所問的60%門檻不因這項計算例外而改變。",
+    "optionExplanations": [
+      "30%不是本題所問的面積下限。",
+      "45%低於60%的要求。",
+      "正確：使用率至少60%。",
+      "80%高於規定下限，並非本題要求的最低比率。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築技術規則》建築設計施工編第321條：綠建材使用率",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=321"
+      }
+    ]
   },
   {
     "id": "110-environment-13",
@@ -950,7 +1004,7 @@
     "id": "110-environment-17",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "通風與室內空氣品質",
     "question": "依據我國室內空氣品質管理法,下列室內空氣品質指標及標準值何者錯誤?",
     "options": [
       "甲醛:0.08 ppm",
@@ -970,7 +1024,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國 110 年歷屆考題。室內空氣品質標準第 2 條所列時間平均值及例外，勿與環境空氣品質標準混用。 本詳解為學習用途，實務仍須查核個案適用版本。",
     "image": "assets/110-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -981,13 +1035,40 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定室內空品污染物項目",
+    "explanationSummary": "二氧化氮不是《室內空氣品質標準》第2條列出的項目，不能配上0.25 ppm當作該標準。",
+    "explanationBatch": "2026-12-07-25",
+    "solution": "先確認法規範圍：這題是我國室內空品標準，不是室外監測，也不是職業暴露。表內甲醛是1小時值0.08 ppm、PM2.5是24小時值35 μg/m³；真菌最高值是1,000 CFU/m³，但室內外真菌濃度比值不超過1.3時有例外。",
+    "optionExplanations": [
+      "甲醛1小時值0.08 ppm，配對正確。",
+      "錯誤：二氧化氮未列在本題所依標準的污染物表。",
+      "真菌最高值1,000 CFU/m³是標準所列數值，另有比值例外。",
+      "PM2.5的24小時值為35 μg/m³，配對正確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "環境部《室內空氣品質標準》第2條：污染物標準",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=FL068252"
+      }
+    ]
   },
   {
     "id": "110-environment-18",
@@ -1589,7 +1670,7 @@
     "id": "110-environment-28",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難與消防",
     "question": "設有滅火器之樓層,自樓面居室任一點至滅火器之步行距離最多應在多少公尺以下?",
     "options": [
       "15",
@@ -1609,7 +1690,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國 110 年歷屆考題。各類場所消防安全設備設置標準第 31 條：考題考查一般步行距離，工程仍須依日期、用途查適用條文。 本詳解為學習用途，實務仍須查核個案適用版本。",
     "image": "assets/110-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1620,13 +1701,40 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "滅火器配置的步行距離",
+    "explanationSummary": "由樓層居室的任一點走到滅火器，步行距離最多20公尺。",
+    "explanationBatch": "2026-12-07-25",
+    "solution": "《各類場所消防安全設備設置標準》第31條以實際可通行路徑檢討，不能在平面圖上畫20公尺直線半徑就算通過。有隔間時，要沿可走的通道及出入口量測；最不利位置的步行距離仍須在20公尺以下。",
+    "optionExplanations": [
+      "15公尺雖短於上限，但不是題問的一般最大距離。",
+      "正確：法定一般步行距離上限為20公尺。",
+      "30公尺超過上限。",
+      "50公尺超過上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《各類場所消防安全設備設置標準》第31條：滅火器配置",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=31"
+      }
+    ]
   },
   {
     "id": "110-environment-29",
@@ -1892,7 +2000,7 @@
     "id": "110-environment-33",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "昇降設備",
     "question": "依據建築技術規則建築設備編,下列關於昇降機房之規定何者錯誤?",
     "options": [
       "機房面積等於昇降機道水平面積",
@@ -1912,7 +2020,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國 110 年歷屆考題。建築設備編第 115 條：比較機房面積通則及其核准例外。 本詳解為學習用途，實務仍須查核個案適用版本。",
     "image": "assets/110-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1923,13 +2031,40 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "昇降機房的面積與尺寸",
+    "explanationSummary": "一般昇降機房面積須大於昇降機道水平面積的兩倍，不能只做成同樣大小。",
+    "explanationBatch": "2026-12-07-25",
+    "solution": "《建築技術規則》建築設備編第115條分別規範機房面積、室內淨高、通風、必要樓梯與機房門。機房面積以大於機道水平面積兩倍為通則；如不妨礙配設及管理且獲主管機關核准，另有例外。淨高最低則為2公尺，不能用其中一項尺寸抵代其他條件。",
+    "optionExplanations": [
+      "錯誤：機房面積通常須大於機道水平面積的兩倍，而非相等。",
+      "機房淨高隨設計速度需要增加，且最小不得低於2公尺。",
+      "有設樓梯必要時，樓梯至少寬70公分、傾斜角不超過60度，並設扶手。",
+      "機房門至少寬70公分、高180公分，並採附鎖鋼製門。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築技術規則》建築設備編第115條：昇降機房",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=115"
+      }
+    ]
   },
   {
     "id": "110-environment-34",

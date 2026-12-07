@@ -682,7 +682,7 @@
     "id": "114-environment-12",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築採光",
     "question": "關於建築採光設計,下列何者符合建築技術規則的規定?",
     "options": [
       "採光用窗或開口的外側若有寬度超過2 公尺以上的陽台,有效採光面積以實際面積的50% 計算",
@@ -702,7 +702,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國 114 年歷屆考題。建築設計施工編第 41、42 條；115 年 2 月修正未修改本題條文。 本詳解為學習用途，實務仍須查核個案適用版本。",
     "image": "assets/114-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -713,13 +713,44 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "窗臺高度與有效採光面積",
+    "explanationSummary": "離地 75 cm 以內的開口部分不列入採光面積。",
+    "explanationBatch": "2026-12-07-25",
+    "solution": "114 年考題適用的建築設計施工編第 41 條先判斷應計入的窗或開口部分，第 42 條再判斷有效採光範圍與倍率。採光指取得光線，與一定得有陽光直射不同；各種開口也不能套用同一折算率。",
+    "optionExplanations": [
+      "第 42 條第 4 款所列陽臺或外廊條件，使用 70% 而非 50%。",
+      "依法採用天窗的計算係數是 3 倍，而非 70%。",
+      "第 41 條第 3 款排除地板面上方 75 cm 範圍內的開口面積。",
+      "居室的採光開口要求不能改寫成每間至少一扇可被太陽直射的窗。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築設計施工編第 41 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=41"
+      },
+      {
+        "title": "全國法規資料庫：建築設計施工編第 42 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=42"
+      }
+    ]
   },
   {
     "id": "114-environment-13",
@@ -1205,7 +1236,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
+    "regulation": "考試適用國土管理署所列 111.12.29 修正、112.1.1 生效《建築物給水排水設備設計技術規範》；目前國土署同一法規頁仍列此版本。",
     "image": "assets/114-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1279,7 +1310,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
+    "regulation": "考試適用國土管理署所列 111.12.29 修正、112.1.1 生效《建築物給水排水設備設計技術規範》；目前國土署同一法規頁仍列此版本。",
     "image": "assets/114-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1443,7 +1474,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
+    "regulation": "114 年考點：《建築技術規則》建築設計施工編第 317 條。法規資料庫目前同條仍限制非人體直接接觸之用水。",
     "image": "assets/114-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1855,7 +1886,7 @@
     "id": "114-environment-31",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "緊急用昇降機",
     "question": "關於緊急用昇降機之設計注意事項,下列敘述何者錯誤?",
     "options": [
       "建築物高度超過十層樓以上部分之最大一層樓地板面積,在 1000 m² 以下者,至少應設置一座緊急昇降機",
@@ -1875,7 +1906,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國 114 年歷屆考題。建築設計施工編第 106、107 條；115 年 2 月修正未修改本題條文。 本詳解為學習用途，實務仍須查核個案適用版本。",
     "image": "assets/114-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1886,13 +1917,44 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "數量與構造條件",
+    "explanationSummary": "法定面積門檻是 1,500 m²，不是 1,000 m²。",
+    "explanationBatch": "2026-12-07-25",
+    "solution": "依 114 年考題適用的建築設計施工編第 106 條，在依第 55 條須設緊急用昇降機且無例外的前提下，看超過十層樓部分單層面積的最大值。法定的首段面積門檻為 1,500 m²；A 的 1,000 m² 雖落在該範圍內，但不是條文的分界。其他三項是第 107 條的構造與性能條件。",
+    "optionExplanations": [
+      "題目要辨識門檻，1,000 m² 不是第 106 條原定的分界。",
+      "第 107 條第 1 款所定每座機間面積至少為 10 m²，並非機廂面積。",
+      "第 107 條第 8 款所定速度下限為 60 m/min。",
+      "機間的牆壁與樓板防火時效，以及天花板與牆裝修的耐燃等級，是兩個獨立檢核項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築設計施工編第 106 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=106"
+      },
+      {
+        "title": "全國法規資料庫：建築設計施工編第 107 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=107"
+      }
+    ]
   },
   {
     "id": "114-environment-32",
@@ -1968,7 +2030,7 @@
     "id": "114-environment-33",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "再生能源設備",
     "question": "某屋主希望在 3 樓住宅屋頂自行裝設太陽能發電系統與太陽能熱水器,在面對相關法規時, 下列何者錯誤?",
     "options": [
       "若本案光電板的高度自屋頂面起算為2.5 m,得免依建築法規定申請雜項執照",
@@ -1988,7 +2050,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國 114 年歷屆考題。114 年 1 月 13 日修正版設置再生能源設施免請領雜項執照標準第 4、5 條。 本詳解為學習用途，實務仍須查核個案適用版本。",
     "image": "assets/114-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1999,13 +2061,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂光電與熱水免照高度",
+    "explanationSummary": "光電與熱水使用不同高度上限；屋頂熱水系統上限是 2 m。",
+    "explanationBatch": "2026-12-07-25",
+    "solution": "依 114 年 1 月 13 日修正版免雜照標準第 4、5 條，先分辨設備是發電或供熱，再從正確的設置面起算高度。屋頂或露臺光電為 4.5 m 以下、屋突面光電為 1.5 m 以下；屋頂太陽能熱水為 2 m 以下。比較高度符合不代表所有設置與申報條件都已審查。",
+    "optionExplanations": [
+      "2.5 m 低於屋頂光電的 4.5 m 上限。",
+      "以屋突面起算 1.0 m，低於該位置的 1.5 m 光電上限。",
+      "對屋頂光電，外牆或代替柱中心線外的最大延伸為 1 m，且仍不得越出基地。",
+      "熱水設備的 2.5 m 已超過第 4 條的 2 m，因此不能用該條免照。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：114 年修正版設置再生能源設施免請領雜項執照標準第 4、5 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130042"
+      }
+    ]
   },
   {
     "id": "114-environment-34",
@@ -2439,7 +2528,7 @@
     "id": "114-environment-40",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙昇降設備",
     "question": "依據建築物無障礙設施設計規範,有關無障礙昇降機之敘述,下列何者錯誤?",
     "options": [
       "梯廳昇降機到達時,門開啟至關閉之時間不應少於10 秒鐘",
@@ -2459,7 +2548,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國 114 年歷屆考題。108 年 7 月 1 日生效的無障礙規範第 402、405.2、406.6、406.7 節。 本詳解為學習用途，實務仍須查核個案適用版本。",
     "image": "assets/114-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2470,12 +2559,39 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "群管理、開門時間與無障礙訊息",
+    "explanationSummary": "普通與無障礙電梯的呼叫鈕分設，但相鄰兩座無障礙電梯可群控。",
+    "explanationBatch": "2026-12-07-25",
+    "solution": "114 年考題適用的無障礙規範 402 同時規定兩件事：無障礙昇降機與群控下的一般昇降機分設呼叫鈕；相鄰兩座無障礙昇降機則可組成群控。不要把不同類別須分設理解成任何兩座都不得群控。",
+    "optionExplanations": [
+      "405.2 的門須持續完全開啟至少 10 秒；這不是門片運行 10 秒。",
+      "402 要求兩類昇降機的呼叫鈕分開。",
+      "402 明文允許相鄰兩座無障礙昇降機群控，選項錯把允許寫成禁止。",
+      "406.6 與 406.7 分別規範按鈕點字與語音播報。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：108 年生效版無障礙設施設計規範 402–406",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1070820550.pdf#page=43"
+      }
+    ]
   }
 ]
