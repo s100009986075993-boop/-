@@ -132,7 +132,7 @@
     "id": "111-construction-04",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "建築構造中所謂的止水帶應用於:",
     "options": [
       "結構體防止水進入建築內部",
@@ -152,7 +152,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -163,13 +163,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混凝土接縫止水",
+    "explanationSummary": "止水帶埋設於混凝土接縫，阻斷水由縫隙滲進結構另一側。",
+    "explanationBatch": "2026-12-07-20",
+    "solution": "施工縫或伸縮縫是結構體容易形成滲水路徑的部位。以埋入式 PVC 止水帶為例，帶體跨過接縫，兩側分別埋進前後澆置的混凝土；止水效果仰賴定位與連續性。這是結構接縫防滲，與管路防倒流或門窗周邊密封不同。",
+    "optionExplanations": [
+      "正確：止水帶用在結構接縫，阻擋水從接縫穿過。",
+      "管內的逆流靠止回等管路裝置處理。",
+      "屋頂面層防水通常仰賴防水層；止水帶不等於屋頂整面防水工法。",
+      "門窗框周邊通常以收邊與填縫處理，不是本題的結構接縫止水帶。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 1,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部水利署施工規範第03150章：混凝土附屬品",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=12006&sms=9191"
+      }
+    ]
   },
   {
     "id": "111-construction-05",
@@ -353,7 +380,7 @@
     "id": "111-construction-09",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構工程",
     "question": "有關鋼構件上使用剪力釘之目的,下列敘述何者正確?",
     "options": [
       "協助將鋼承板固定於H 型鋼梁上",
@@ -373,7 +400,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -384,13 +411,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "合成梁剪力釘",
+    "explanationSummary": "剪力釘傳遞鋼梁與混凝土樓板之間的介面剪力，限制相對滑移。",
+    "explanationBatch": "2026-12-07-20",
+    "solution": "合成梁彎曲時，鋼梁與混凝土板若能沿接觸面自由滑動，便難以共同受力。剪力釘把介面水平剪力從鋼骨傳到混凝土，使兩者產生合成作用。選項所說的「握裹力」在本題指機械連結，並非單純靠表面黏著。",
+    "optionExplanations": [
+      "固定鋼承板不是此處剪力釘的主要設計目的。",
+      "正確：透過機械連結傳遞介面剪力，使鋼材與混凝土共同受力。",
+      "剪力釘不是綁紮鋼筋的專用固定點。",
+      "澆置標高應依放樣與高程控制，不以剪力釘高度作為判準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《鋼結構極限設計法》第九章：合成構材",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/3495-9.pdf#page=18"
+      }
+    ]
   },
   {
     "id": "111-construction-10",
@@ -482,7 +536,7 @@
     "id": "111-construction-12",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "有關使用輸氣劑對混凝土材料性質之影響,下列敘述何者錯誤?",
     "options": [
       "增加混凝土強度",
@@ -502,7 +556,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -513,13 +567,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輸氣劑與凍融耐久",
+    "explanationSummary": "輸氣劑改善工作性及抗凍融能力；其他條件相近時，含氣量增加通常會降低抗壓強度。",
+    "explanationBatch": "2026-12-07-20",
+    "solution": "輸氣劑使混凝土內形成微小且分散的氣泡。新拌混凝土因此較易施工，材料析離與泌水可減少；硬化後的氣泡提供凍融時水結冰膨脹的緩衝空間。耐久性提高不等於強度提高，因此本題選「增加混凝土強度」。",
+    "optionExplanations": [
+      "錯誤：其他配比條件相近時，增加含氣量通常會降低抗壓強度。",
+      "細微氣泡有助改善新拌混凝土的工作性。",
+      "輸氣可減少材料析離與泌水。",
+      "分散氣泡可緩解凍融時的膨脹壓力，改善抗凍融耐久性。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國聯邦公路管理局：混凝土輸氣劑技術說明",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/trailer/resources/hif20085.pdf"
+      }
+    ]
   },
   {
     "id": "111-construction-13",
@@ -2143,7 +2224,7 @@
     "id": "111-construction-50",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "模板工程",
     "question": "RC 柱的模板常在最下端留小活門,其功能為下列何者?",
     "options": [
       "灌漿時排水",
@@ -2163,7 +2244,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2174,13 +2255,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱底清掃孔",
+    "explanationSummary": "RC 柱模板底端的小活門是清掃孔：澆置前清除異物，確認清潔後封閉。",
+    "explanationBatch": "2026-12-07-20",
+    "solution": "柱模較深且底端不容易從上方清理，木屑、粉塵等雜物會落至柱底。預留小活門可在澆置前取出雜物、清理底部；清理確認後應關閉，避免澆置時漏漿。記住時序是「澆置前清理」，不是邊澆置邊排水。",
+    "optionExplanations": [
+      "澆置時活門應關閉，不把它當排水口。",
+      "鋼筋接頭需另行查驗，清掃孔不是專用檢查孔。",
+      "正確：在澆置前由底端清除模板內異物。",
+      "取樣應按混凝土品質管制程序辦理，不由柱底清掃孔取樣。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市政府《工程施工查核常見缺失改善暨預防手冊》：模板清潔孔",
+        "url": "https://www.rdec.taichung.gov.tw/media/352213/%E8%87%BA%E4%B8%AD%E5%B8%82%E6%94%BF%E5%BA%9C%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E6%9F%A5%E6%A0%B8%E5%B8%B8%E8%A6%8B%E7%BC%BA%E5%A4%B1%E6%94%B9%E5%96%84%E6%9A%A8%E9%A0%90%E9%98%B2%E6%89%8B%E5%86%8A-%E7%AC%AC%E4%B8%80%E7%89%88.pdf#page=102"
+      }
+    ]
   },
   {
     "id": "111-construction-51",

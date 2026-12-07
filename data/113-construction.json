@@ -1950,7 +1950,7 @@
     "id": "113-construction-40",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "發生於2024 年4 月3 號的地震,震後可見不少鋼筋混凝土(RC)柱屈曲破壞。下列何種策略是提升 RC 柱屈曲強度的有效作法?",
     "options": [
       "用較小號數的鋼筋作主筋,進而增加主筋的數量",
@@ -1970,7 +1970,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1981,13 +1981,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱箍筋圍束與主筋挫屈",
+    "explanationSummary": "縮小箍筋間距可縮短縱向主筋的無側向支撐長度，減少主筋在受壓時挫屈。",
+    "explanationBatch": "2026-12-07-20",
+    "solution": "這題要分清整支柱的整體挫屈和柱內縱向主筋的局部挫屈。柱的混凝土保護層在強震下若剝落，適當配置的閉合箍筋與繫筋仍能支撐縱筋並圍束核心混凝土；箍筋間距愈密，縱筋側向支撐點愈近，越能抑制挫屈。",
+    "optionExplanations": [
+      "單純改用較細主筋且增加根數，不代表各根主筋獲得更有效的側向支撐。",
+      "一般飾面磁磚不是鋼筋混凝土柱的結構補強。",
+      "提高柱細長比會增加柱整體的穩定問題，不是改善方法。",
+      "正確：在適當箍筋、繫筋配置下，縮短縱筋受壓時的無支撐長度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物混凝土結構設計規範》第十八章：耐震結構物",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120815.pdf#page=285"
+      }
+    ]
   },
   {
     "id": "113-construction-41",
@@ -2338,7 +2365,7 @@
     "id": "113-construction-49",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構工程",
     "question": "下列何項對於鋼構造接合設計之描述正確?",
     "options": [
       "鉚釘接合之使用歷史甚久,是目前常見之接合設計",
@@ -2358,7 +2385,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2369,13 +2396,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "接合構件及力流",
+    "explanationSummary": "鋼接合除了螺栓與銲道，還包含連接板、加勁板、角鋼或托座等傳力構件。",
+    "explanationBatch": "2026-12-07-20",
+    "solution": "辨別「接合器」與「接合構件」：例如螺栓把梁腹板與連接板固定，連接板本身也承受並傳遞力，須納入檢核。設計宜使力流清晰並避免不必要的應力集中；接合強度仍須對應適用載重組合產生的需求。",
+    "optionExplanations": [
+      "鉚接有歷史用途，並非現代新建鋼構的主流接合方式。",
+      "受力宜清楚，但不應刻意造成應力集中。",
+      "正確：連接板、加勁板、角鋼及托座等都是可能的接合構件。",
+      "設計不能忽略適用的載重組合及其作用效應。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《鋼結構極限設計法》第十章：接合設計",
+        "url": "https://www.nlma.gov.tw/uploads/files/6a36dd4ec3c2d38b8cfdddf5baee3d81.pdf#page=26"
+      }
+    ]
   },
   {
     "id": "113-construction-50",
@@ -3512,7 +3566,7 @@
     "id": "113-construction-75",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "下列那一種圖可將工程細分至易於掌握與管理,以作為進度安排、成本會計管理?",
     "options": [
       "分工結構圖",
@@ -3532,7 +3586,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -3543,13 +3597,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分工結構圖 WBS",
+    "explanationSummary": "分工結構圖逐層拆解工程範圍至可管理的工作包，可供排程與成本追蹤使用。",
+    "explanationBatch": "2026-12-07-20",
+    "solution": "先按交付成果分層，例如「建築工程 → 結構工程 → 基礎工程 → 基礎鋼筋」。工作包的範圍清楚後，才能指派責任、估工與編列成本，再另定作業順序及工期。WBS 回答「要做哪些工作」，不直接回答「何時做」。",
+    "optionExplanations": [
+      "正確：用層級結構把整體工程拆為可管理的範圍。",
+      "柏拉圖按影響或次數排序，找出最值得優先改善的項目。",
+      "特性要因圖按類別整理某項結果的可能原因。",
+      "散佈圖用成對數據觀察兩變數之間的關聯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 12,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國政府問責署《Schedule Assessment Guide》：工作分解結構",
+        "url": "https://www.gao.gov/assets/gao-16-89g.pdf#page=33"
+      }
+    ]
   },
   {
     "id": "113-construction-76",
@@ -3598,7 +3679,7 @@
     "id": "113-construction-77",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "關於要徑法(Critical Path Method, CPM)在工程進度排程中的應用,下列敘述何者正確?",
     "options": [
       "要徑法無法明確顯示工程各作業之間的相互關係",
@@ -3618,7 +3699,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -3629,13 +3710,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "要徑法與完工日期",
+    "explanationSummary": "要徑法依作業先後關係與工期找出控制完工日期的路徑。",
+    "explanationBatch": "2026-12-07-20",
+    "solution": "先把各作業的前後依賴關係連成網圖，再用各作業工期判定控制完工日期的連續作業。在一般無額外日期限制的網圖中，要徑是通往完工的最長工期路徑，其作業缺乏總浮時；若延後且未有補救，會推遲完工。要徑可隨施工進度改變，須更新排程。",
+    "optionExplanations": [
+      "網圖正是靠前置與後續關係表達作業之間的相依性。",
+      "可以用要徑與浮時比較趕工或調整作業安排對總工期的影響。",
+      "正確：有助於找出控制完工日期的作業及其路徑。",
+      "要徑法根據輸入工期運算，不保證高估時間，也不是成本估價工具。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 12,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國政府問責署《Schedule Assessment Guide》：要徑",
+        "url": "https://www.gao.gov/assets/gao-16-89g.pdf#page=94"
+      }
+    ]
   },
   {
     "id": "113-construction-78",
