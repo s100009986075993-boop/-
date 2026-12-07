@@ -61005,7 +61005,7 @@
     "id": "114-construction-10",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "在挑選木材作為主要結構材料時,下列敘述何者錯誤?",
     "options": [
       "結構用木材應選用乾燥木材,平均含水率在19%以下",
@@ -61025,7 +61025,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -61036,13 +61036,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "選材、含水率與纖維方向",
+    "explanationSummary": "不能用樹齡低於 20 年推定木材強度更高、更一致。",
+    "explanationBatch": "2026-12-07-17",
+    "solution": "先分三件事：材料等級由樹種、節疤、纖維斜率等分等指標決定；含水率與使用環境影響尺寸穩定及設計；荷重方向則影響抗壓強度。靠近髓心的幼齡材性質可能更不穩定，沒有「20 年以下一定更強」的通則。A 的 19% 是本題所指的乾燥木材條件，不能替代不同產品與使用條件的規定。",
+    "optionExplanations": [
+      "乾燥有助於控制後續乾縮；題述屬本題選材背景。",
+      "耐腐性較佳的木材或適當防腐處理是腐朽風險的對策。",
+      "錯誤：樹齡不是強度分等，年輕也不保證低變異。",
+      "平行纖維受壓沿木纖維傳力，通常比垂直纖維抗壓能力高。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：木構造建築物設計及施工技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/960"
+      }
+    ]
   },
   {
     "id": "114-construction-11",
@@ -61520,7 +61547,7 @@
     "id": "114-construction-19",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "關於地下連續壁的敘述,下列何者正確?",
     "options": [
       "為了提高水密性,應一個接一個地施作每個單元,確保單元間的密合度",
@@ -61540,7 +61567,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -61551,13 +61578,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "連續壁鋼筋籠與特密管",
+    "explanationSummary": "斜向補強用來減少鋼筋籠移運、翻身及吊放過程的扭曲變形。",
+    "explanationBatch": "2026-12-07-17",
+    "solution": "將連續壁分成「單元順序及接頭」「鋼筋籠吊放」「水下混凝土」三個問題。水密性由接頭構造與品質控制，不是相鄰連做就保證；澆置時關鍵是特密管出料口保持在已澆的混凝土內，以免混入穩定液。鋼筋籠斜向補強可阻止矩形框在吊放時剪切變形，但布置和銲接仍須依核定細部。",
+    "optionExplanations": [
+      "不能把逐一相鄰施作當成水密保證；單元施工順序應配合接頭工法。",
+      "控制的是特密管下端埋入新拌混凝土的狀態，不是管身固定在液面上一公尺。",
+      "連續壁可按設計配置地錨孔口及局部補強；不是可任意鑿穿，也非一律不能。",
+      "正確：斜向補強提升鋼筋籠的抗變形能力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市工程施工規範：地下連續壁",
+        "url": "https://www.laws.taipei.gov.tw/Law/File/0000365593#page=78"
+      }
+    ]
   },
   {
     "id": "114-construction-20",
@@ -61958,7 +62012,7 @@
     "id": "114-construction-27",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "關於建築工程擋土支撐拆除的規定,必須在下列何種條件下才能進行壓力構件的拆除?",
     "options": [
       "開挖完成後即可拆除,以確保工程進度",
@@ -61978,7 +62032,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -61989,19 +62043,46 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "擋土支撐拆除與卸載",
+    "explanationSummary": "先依計畫卸載，確認壓力完全解除，才拆護材。",
+    "explanationBatch": "2026-12-07-17",
+    "solution": "依考試時適用的《營造安全衛生設施標準》第 73 條，擋土支撐拆除須先擬訂計畫；拆除受壓構件時還有一道物理條件：待其壓力完全解除，才拆護材。開挖已完成、拆除計畫已寫好，都不代表構件已卸載。",
+    "optionExplanations": [
+      "挖到底時側向土壓仍可能由支撐承受。",
+      "有計畫不等於已安全卸載，也須按計畫執行。",
+      "正確：壓力完全解除才可拆除護材。",
+      "拆除有計畫與卸載等條件，不可任意進行。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部：營造安全衛生設施標準第 73 條",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=73&id=FL015026"
+      }
+    ]
   },
   {
     "id": "114-construction-28",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨鋼筋混凝土",
     "question": "下列關於鋼骨鋼筋混凝土(SRC)構造的敘述,何者錯誤?",
     "options": [
       "混凝土注入口及排氣孔之配置應使混凝土能充分填充於構材內,並避免填充壓力過大而產生爆裂現象",
@@ -62021,7 +62102,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -62032,13 +62113,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "箍筋淨間距與混凝土填充",
+    "explanationSummary": "不是貼著鋼板才有握裹力；配筋須為混凝土流動與包裹保留淨距。",
+    "explanationBatch": "2026-12-07-17",
+    "solution": "SRC 鋼骨、主筋、箍筋會同時占用截面。依 SRC 施工規範，箍筋不得貼緊鋼板，與鋼板間淨距原則上至少 25 mm，才有空間使混凝土填充並包住鋼筋。密集接頭還要考慮骨材尺寸、澆置順序以及空氣如何排出。",
+    "optionExplanations": [
+      "注入口與排氣孔合理配置有助於填充並避免不當增壓。",
+      "分段澆置可改善作業空間，但施工界面及順序須按設計控制。",
+      "錯誤：密貼會犧牲流動與握裹空間，規範反而要求淨距。",
+      "較小粗骨材可改善密集區的通過性，仍須符合規範及配比條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：鋼骨鋼筋混凝土構造施工規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/75c5b25e4b4075d353c5c5f5b59f674a.pdf#page=15"
+      }
+    ]
   },
   {
     "id": "114-construction-29",
@@ -62184,7 +62292,7 @@
     "id": "114-construction-31",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內工程",
     "question": "下列何者不符合建築技術規則關於分戶牆空氣音隔音構造規定?",
     "options": [
       "鋼筋混凝土造或密度在2,300 公斤/立方公尺以上之無筋混凝土造,含粉刷總厚度在15 公分以上",
@@ -62204,7 +62312,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -62215,19 +62323,46 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分戶牆空氣音隔音",
+    "explanationSummary": "第 46 條之 4 的分戶牆性能途徑為 Rw 50 dB 以上，不是 40 dB。",
+    "explanationBatch": "2026-12-07-17",
+    "solution": "先確認題目問「分戶牆」而非其他牆，再分構造列舉及性能認可兩途徑。前三組材料、密度與厚度對應建築設計施工編第 46 條之 4 第 1 至 3 款；第 4 款的認可性能門檻為 Rw 50 dB，另有題述的高性能綠建材途徑。D 將 50 降成 40，因這個門檻錯誤而選 D。",
+    "optionExplanations": [
+      "對應第 1 款；2300 kg/m³ 是此處無筋混凝土的密度條件。",
+      "對應第 2 款；含粉刷厚度與實心磚條件不可互換。",
+      "對應第 3 款；55 kg/m² 是板材總面密度，60 kg/m³ 是填充材密度，另有厚度條件。",
+      "錯誤：受認可的 Rw 門檻是 50 dB，不是 40 dB。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築設計施工編第 46 條之 4",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      }
+    ]
   },
   {
     "id": "114-construction-32",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內工程",
     "question": "有關室內裝修工程的敘述,下列何者錯誤?",
     "options": [
       "地毯及地磚都不屬於建築技術規則第三章「建築物之防火」中第 88 條所稱的「內部裝修材料」限制範圍",
@@ -62247,7 +62382,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -62258,19 +62393,46 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "材料耐燃與牆體防火時效",
+    "explanationSummary": "兩面使用耐燃一級板材，不能據此認定牆體具一小時防火時效。",
+    "explanationBatch": "2026-12-07-17",
+    "solution": "耐燃等級描述材料在規定試驗下的燃燒表現；防火時效描述整套牆構造承受標準火災的時間。骨架、板層配置、固定方式、接縫、穿孔及封堵都可能改變整體結果，應核對適用的認可構造或試驗，不可從面板等級直接推定分鐘數。",
+    "optionExplanations": [
+      "依第 88 條附表所列範圍，題述地坪面材不在該條所稱天花板、內牆或隔屏裝修材料之內；不代表完全無其他規定。",
+      "題述是平鋪型配線槽地板，不能和有可調腳座的高架地板混為一談。",
+      "錯誤：材料耐燃等級與組裝後牆體的防火時效是不同指標。",
+      "接頭抗拉不足可能導致震時接頭脫離，不能只檢查板面。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築設計施工編第 86、88 條與附表",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6175"
+      }
+    ]
   },
   {
     "id": "114-construction-33",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "一個大型鋼筋混凝土建築工程中,需要設置工地上的拉索支持物、工作架或起重支持架,依據規定下列那一項敘述正確?",
     "options": [
       "可以使用現場足夠堅固的鋼筋結構作為拉索支持物",
@@ -62290,7 +62452,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -62301,19 +62463,46 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼筋與臨時支持",
+    "explanationSummary": "鋼筋混凝土作業不得把鋼筋充作拉索支持物、工作架或起重支持架。",
+    "explanationBatch": "2026-12-07-17",
+    "solution": "《營造安全衛生設施標準》第 129 條第 7 款是按用途禁止：題列三種臨時構造不可拿鋼筋代用。這不是比較「綁得牢不牢」或「荷重重不重」的題目；若鋼筋本身有傾倒風險，需要另設合適支撐，而非反過來拿它當其他作業的支撐架。",
+    "optionExplanations": [
+      "目視堅固不能排除拉索支持物用途的禁止規定。",
+      "承載較輕不是起重支持架可採用鋼筋的例外。",
+      "加固不能把鋼筋改作本條禁止的臨時工作架。",
+      "正確：就題列拉索支持物、工作架與起重支持架等用途，禁止以鋼筋替代。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部：營造安全衛生設施標準第 129 條",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=129&id=FL015026"
+      }
+    ]
   },
   {
     "id": "114-construction-34",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "為防止動力基樁等施工設備之倒塌,下列敘述何者錯誤?",
     "options": [
       "設置於鬆軟地磐上者,應襯以墊板、座鈑或敷設混凝土等",
@@ -62333,7 +62522,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -62344,13 +62533,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "動力基樁設備防滑與防倒",
+    "explanationSummary": "腳部或架台可能滑動時，要以樁、鏈等方式固定，不是堆石加重。",
+    "explanationBatch": "2026-12-07-17",
+    "solution": "第 109 條的措施應對準失效方式：軟地可能讓支腿下陷，用墊板、座鈑等分散壓力；基座滑移要約束位移；移動軌道上的設備用軌夾；平衡錘另需固定。石塊增加重量不等於能確實約束腳部位移，B 把兩種措施混為一談。",
+    "optionExplanations": [
+      "墊板、座鈑或混凝土可減輕軟地局部沉陷，符合題述條件。",
+      "錯誤：有滑移疑慮時應用樁、鏈等固定，不能用堆石取代。",
+      "軌夾是軌道或滾木移動設備的防突然移動措施。",
+      "固定平衡錘是防止重力平衡系統因配重移動而失效。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部：營造安全衛生設施標準第 109 條",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=109&id=FL015026"
+      }
+    ]
   },
   {
     "id": "114-construction-35",
