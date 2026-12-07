@@ -454,7 +454,7 @@
     "id": "108-law-10",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,下列有關建築執照之敘述,何者正確?",
     "options": [
       "領得建造執照後其設計面積減少4 分之1,可免辦理變更設計",
@@ -474,7 +474,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 108 年）：《建築法》所引條文（見來源連結）經比對條文沿革，考試時與查核日的本題要件相同。 現行截至 2026-12-08 核對。",
     "image": "assets/108-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -485,13 +485,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "變更設計與竣工後一次報驗",
+    "explanationSummary": "符合第39條所列的三組條件，才可等竣工後附平面、立面圖一次報驗。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "施工應依核定圖說；興工前或施工中若變更設計，原則仍應申請。例外須同時不變更主要構造或位置、不增加高度或面積、不變更建築物設備內容或位置，方可於竣工後一次報驗，不是免辦程序。另第29條的拆除執照免費，第73條的用途類組變更原則走變更使用執照。考試時與現行相關條文一致。",
+    "optionExplanations": [
+      "設計面積減少四分之一不是法定門檻；是否可一次報驗，不能只看面積減少。",
+      "造價千分之一以下的規費適用建造執照及雜項執照；拆除執照依法免費發給。",
+      "核定使用類組的變更原則辦理變更使用執照，不是申請變更建造執照。",
+      "符合第39條但書三組條件，得附竣工平面與立面圖一次報驗。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築法》第39條變更設計及竣工報驗（另參第29、73條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=39",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "108-law-11",
@@ -540,7 +572,7 @@
     "id": "108-law-12",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,有關建築使用管理,下列敘述何者錯誤?",
     "options": [
       "建築物應依核定之使用類組使用,如有變更使用類組應申請變更使用",
@@ -560,7 +592,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 108 年）：《建築法》所引條文（見來源連結）經比對條文沿革，考試時與查核日的本題要件相同。 現行截至 2026-12-08 核對。",
     "image": "assets/108-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -571,13 +603,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "使用管理與法定停車空間變更",
+    "explanationSummary": "與原核定不合的法定停車空間變更，原則須申請變更使用執照，不能一概說免辦。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "把三條分開讀：第70條處理使用執照申請後的查驗，第73條界定哪些變更原則須申請變更使用執照，第76條處理改供公眾使用或改為他種公眾用途的查驗。停車空間是第73條明列項目；一定規模以下的使用變更另依地方主管機關規定判斷。考試時與現行相關條文一致。",
+    "optionExplanations": [
+      "變更使用類組原則須申請；一定規模以下之使用變更另有例外。",
+      "十日內派員查驗完竣為第70條原則；供公眾使用建築物得展延為二十日。",
+      "法定停車空間的變更不是一律免辦，不能把例外當通則。",
+      "第76條要求檢查構造、設備及室內裝修；消防安全設備部分應會同消防主管機關檢查。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築法》第73條變更使用執照（另參第70、76條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=73",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "108-law-13",
@@ -978,7 +1042,7 @@
     "id": "108-law-22",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法之規定,直轄市、縣(市)(局)主管建築機關,應指定已經公告道路之境界線為?",
     "options": [
       "高度限制線",
@@ -998,7 +1062,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 108 年）：《建築法》所引條文（見來源連結）經比對條文沿革，考試時與查核日的本題要件相同。 現行截至 2026-12-08 核對。",
     "image": "assets/108-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1009,13 +1073,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "道路境界線與建築線指定",
+    "explanationSummary": "依第48條，主管建築機關應指定已公告道路的境界線為建築線；都市細部計畫規定退縮時，從其規定。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "這題考的是依法指定的線名，不是地籍線、鄰棟距離或高度管制。另須區分已經公告的道路與現有巷道；道路公告情形符合第48條第1項時，機關應指定道路境界線為建築線。如都市細部計畫規定須退縮建築，從該規定。考試時與現行條文一致。",
+    "optionExplanations": [
+      "高度限制線不是第48條對道路境界線的指定名稱。",
+      "鄰棟界線和此條所定建築線不是同一概念。",
+      "基樁界線並非第48條所指的線。",
+      "建築線是第48條第1項明定的指定名稱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築法》第48條建築線指定",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=48",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "108-law-23",

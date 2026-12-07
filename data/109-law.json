@@ -937,7 +937,7 @@
     "id": "109-law-20",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,建築物之新建、增建、改建及修建,應請領那種執照?",
     "options": [
       "建造執照",
@@ -957,7 +957,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 109 年）：《建築法》所引條文（見來源連結）經比對條文沿革，考試時與查核日的本題要件相同。 現行截至 2026-12-08 核對。",
     "image": "assets/109-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -968,13 +968,45 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "四種建築執照適用行為",
+    "explanationSummary": "新建、增建、改建、修建均屬建造，應請領建造執照。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "《建築法》第9條把新建、增建、改建、修建定義為建造行為；第28條再依行為對應四種執照。題目列出的四項都在建造執照第一款；不要因改建可能包含部分拆除，就把改建整體誤歸為單純拆除。考試時與現行條文一致。",
+    "optionExplanations": [
+      "第28條第1款四項建造行為均須請領建造執照。",
+      "雜項執照是雜項工作物建築所用。",
+      "使用執照適用建造完成後之使用或變更使用。",
+      "拆除執照針對建築物的拆除，不是題列四種建造的共通執照。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築法》第28條執照分類（另參第9條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=28",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "109-law-21",
@@ -1195,7 +1227,7 @@
     "id": "109-law-26",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "依建築法之規定,建築物室內裝修材料應符合下列何項法規之規定?",
     "options": [
       "建築技術規則",
@@ -1215,7 +1247,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 109 年）：《建築法》所引條文（見來源連結）經比對條文沿革，考試時與查核日的本題要件相同。 現行截至 2026-12-08 核對。",
     "image": "assets/109-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1226,13 +1258,45 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "裝修材料之適用規範",
+    "explanationSummary": "《建築法》第77條之2明定，建築物室內裝修材料應符合《建築技術規則》。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "要分清楚兩件事：室內裝修是否應申請審查許可，以及裝修材料應符合哪一套技術規範。前者依第77條之2第1項第1款及相關管理規定；後者由同項第2款直接指向建築技術規則，實際材料等級須依使用條件與對應技術條文判斷。考試時與現行規定一致。",
+    "optionExplanations": [
+      "第77條之2直接指定《建築技術規則》作為材料符合標準。",
+      "營造業管理並不是本款指定的室內裝修材料依據。",
+      "選項所稱建築業管理規則並非本款援引的規範。",
+      "《建築師法》主要規範建築師的執業事項，並非此款所指材料規範。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築法》第77條之2室內裝修材料",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=77-2",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "109-law-27",

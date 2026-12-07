@@ -3246,7 +3246,7 @@
     "id": "107-law-71",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,起造人領得建築執照或雜項執照後,有下列何項情事者,應即申報該管主管建築機關備案?",
     "options": [
       "變更設計人",
@@ -3266,7 +3266,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 107 年）：《建築法》所引條文（見來源連結）經比對條文沿革，考試時與查核日的本題要件相同。 現行截至 2026-12-08 核對。",
     "image": "assets/107-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3277,13 +3277,45 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "領照後變更承造人之備案",
+    "explanationSummary": "領得建造執照或雜項執照後，如變更承造人，起造人應立即申報主管建築機關備案。",
+    "explanationBatch": "2026-12-07-32",
+    "solution": "《建築法》第55條列四類：變更起造人、承造人、監造人，以及工程中止或廢止。條文處理的是領照後的法定施工關係與工程狀態，不是所有人員或使用關係變更。一併留意題幹泛稱建築執照，該條明文是建造執照或雜項執照。考試時與現行規定一致。",
+    "optionExplanations": [
+      "設計人不在第55條四款內；不能因此推論其他程序均免辦。",
+      "變更使用人不在第55條這項領照後備案清單。",
+      "變更承造人是第55條第1項第2款列舉事項。",
+      "變更租賃人是租賃關係的變動，不在第55條清單。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築法》第55條領照後變更備案",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=55",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "107-law-72",
