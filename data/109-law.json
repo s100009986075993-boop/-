@@ -175,7 +175,7 @@
     "id": "109-law-05",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈管理",
     "question": "依法院判決區分所有權人出讓其區分所有權及其基地所有權應有部分確定,經管理委員會聲請法院拍賣之所得除其他法律另有規定外,依公寓大廈管理條例之規定,其所積欠應分擔之費用的受償順序為何?",
     "options": [
       "與普通抵押權同等順位",
@@ -195,7 +195,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 109 年）：《公寓大廈管理條例》第22條的拍賣及順位規定，考試當年與查核日相同。 現行截至 2026-12-08 核對。",
     "image": "assets/109-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -206,13 +206,45 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法拍中積欠分擔費用的順位",
+    "explanationSummary": "依《公寓大廈管理條例》第22條的特定拍賣程序，應分擔費用與第一順位抵押權同順位。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "法院命區分所有權人出讓權利的判決確定後，如其3個月內未自行出讓並完成移轉，管理負責人或管委會得聲請法院拍賣。在此拍賣所得中，依條例積欠的應分擔費用，除其他法律另有規定，按與第一順位抵押權相同的順位受償。此規定不等於所有欠費在任何法拍都一律優先。",
+    "optionExplanations": [
+      "條文比較的是抵押權的第一順位，不是泛稱普通抵押權。",
+      "不是按無擔保的一般債權順位分配。",
+      "最高限額抵押權是抵押權類型，不是本條指定的順位。",
+      "正確：同第一順位抵押權的受償順序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 1,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《公寓大廈管理條例》第22條：法院拍賣及費用受償順位",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=22",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：公寓大廈管理條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070118"
+      }
+    ]
   },
   {
     "id": "109-law-06",
@@ -744,7 +776,7 @@
     "id": "109-law-17",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,下列何者應維護建築物合法使用與其構造及設備安全?",
     "options": [
       "建築物所有權人、使用人",
@@ -764,7 +796,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 109 年）：《建築法》第77條，考試當年與查核日的本題規定相同；法規整體修訂不等於本條變更。 現行截至 2026-12-08 核對。",
     "image": "assets/109-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -775,13 +807,45 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "合法使用與構造設備安全的維護義務",
+    "explanationSummary": "建築物所有權人及使用人是《建築法》第77條所定維護義務人。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "第77條第1項同時處理兩件事：確保建築物合法使用，並維護其構造及設備安全。起造人與監造人另有興建及監造階段的法定職責；不能把這些身分直接拿來替代第77條所明列的所有權人及使用人。",
+    "optionExplanations": [
+      "正確：第77條第1項列建築物所有權人、使用人。",
+      "起造人不是本項列出的維護義務身分；本組缺所有權人。",
+      "起造人與監造人的主要職責在建造或監造階段，不是本項所列兩類人。",
+      "監造人不是第77條第1項所列身分；本組缺使用人。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第77條：合法使用與安全維護",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=77",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "109-law-18",

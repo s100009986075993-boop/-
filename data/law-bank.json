@@ -39096,7 +39096,7 @@
     "id": "107-law-69",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,將建築物之一部分拆除,於原建築基地範圍內建造,而不增加或擴大面積者,屬於下列那一種建造行為?",
     "options": [
       "新建",
@@ -39116,7 +39116,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 107 年）：《建築法》第9條，考試當年與查核日的本題規定相同；法規整體修訂不等於本條變更。 現行截至 2026-12-08 核對。",
     "image": "assets/107-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -39127,19 +39127,51 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建造行為：改建",
+    "explanationSummary": "拆除建築物的一部分，在原基地範圍內改造，且不增高或擴大面積，屬改建。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "《建築法》第9條按原建築物是否整棟拆除、改動範圍，以及是否增加高度或面積來區分。本題是部分拆除後在原基地改造，並非原建築物全部拆除重建，也沒有增大面積；題意未涉及增高，故應選改建。",
+    "optionExplanations": [
+      "新建包括新造建築物，或將原有建築物全部拆除後重建。",
+      "增建的判別是原建築物增加面積或高度。",
+      "正確：部分拆除、原基地改造且不增高或擴大面積，符合改建。",
+      "修建是條文所列特定構造中任一種過半修理或變更，並非本題所描述的部分拆除後改造。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第9條：新建、增建、改建與修建",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=9",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "107-law-70",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依據建築法之規定,下列何者非屬於建築物之主要構造?",
     "options": [
       "主要樑柱",
@@ -39159,7 +39191,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 107 年）：《建築法》第8條，考試當年與查核日的本題規定相同；法規整體修訂不等於本條變更。 現行截至 2026-12-08 核對。",
     "image": "assets/107-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -39170,13 +39202,45 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "主要構造的法定範圍",
+    "explanationSummary": "《建築法》第8條列舉主要構造，分間牆未列入；承重牆壁則在其中。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "主要構造包括基礎、主要樑柱、承重牆壁、樓地板及屋頂。判斷牆面時要辨認其功能：承重牆負責傳遞結構荷重；選項中的分間牆是按空間分隔功能稱呼，未列在第8條中。不屬本條列舉也不代表可任意變更，仍可能受室內裝修或防火避難規定限制。",
+    "optionExplanations": [
+      "主要樑柱屬第8條明列項目。",
+      "承重牆壁屬第8條明列項目。",
+      "屋頂構造屬第8條明列項目。",
+      "正確：分間牆不是第8條列舉的主要構造。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第8條：主要構造",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=8",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "107-law-71",
@@ -39741,7 +39805,7 @@
     "id": "108-law-04",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "違反建築法第25 條之規定,建築物未經申請建築許可而擅自建造者,處以建築物造價千分之多少以下罰鍰?",
     "options": [
       "50",
@@ -39761,7 +39825,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 108 年）：《建築法》第86條，考試當年與查核日的本題規定相同；法規整體修訂不等於本條變更。 現行截至 2026-12-08 核對。",
     "image": "assets/108-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -39772,13 +39836,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "未領執照擅自建造的罰鍰上限",
+    "explanationSummary": "擅自建造的罰鍰上限為建築物造價的50‰，即5%。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "《建築法》第25條要求依法領取執照才能建造，第86條第1款規範擅自建造的後果：按造價處50‰以下罰鍰，並勒令停工補辦；必要時得強制拆除。50‰是上限，不代表每案都一律以5%裁罰。",
+    "optionExplanations": [
+      "正確：50‰等於5%，是本條罰鍰上限。",
+      "60‰為6%，高於法定的5%上限。",
+      "70‰為7%，高於法定上限。",
+      "80‰為8%，高於法定上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第86條：擅自建造罰則",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=86",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "108-law-05",
@@ -39870,7 +39966,7 @@
     "id": "108-law-07",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依據建築法之規定,起造人自領得建造執照或雜項執造之日起,應於幾個月內開工?",
     "options": [
       "3 個月",
@@ -39890,7 +39986,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 108 年）：《建築法》第54條，考試當年與查核日的本題規定相同；法規整體修訂不等於本條變更。 現行截至 2026-12-08 核對。",
     "image": "assets/108-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -39901,13 +39997,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "領得執照後的開工期限",
+    "explanationSummary": "自實際領得建造執照或雜項執照起算，原則應於6個月內開工。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "第54條的起算點是「領得執照」，不同於第41條「接獲領取通知」的期限。若不能如期開工，應敘明原因申請展期，限一次、期限3個月；開工前另須辦理備查。題目只問原開工期限，不能把展期相加後作答。",
+    "optionExplanations": [
+      "3個月是第54條的展期期限，不是原開工期限。",
+      "正確：從領得建造執照或雜項執照起6個月內開工。",
+      "10個月不是本條的原開工期限。",
+      "12個月不是本條的原開工期限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第54條：開工與展期",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=54",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "108-law-08",
@@ -43436,7 +43564,7 @@
     "id": "109-law-05",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈管理",
     "question": "依法院判決區分所有權人出讓其區分所有權及其基地所有權應有部分確定,經管理委員會聲請法院拍賣之所得除其他法律另有規定外,依公寓大廈管理條例之規定,其所積欠應分擔之費用的受償順序為何?",
     "options": [
       "與普通抵押權同等順位",
@@ -43456,7 +43584,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 109 年）：《公寓大廈管理條例》第22條的拍賣及順位規定，考試當年與查核日相同。 現行截至 2026-12-08 核對。",
     "image": "assets/109-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -43467,13 +43595,45 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法拍中積欠分擔費用的順位",
+    "explanationSummary": "依《公寓大廈管理條例》第22條的特定拍賣程序，應分擔費用與第一順位抵押權同順位。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "法院命區分所有權人出讓權利的判決確定後，如其3個月內未自行出讓並完成移轉，管理負責人或管委會得聲請法院拍賣。在此拍賣所得中，依條例積欠的應分擔費用，除其他法律另有規定，按與第一順位抵押權相同的順位受償。此規定不等於所有欠費在任何法拍都一律優先。",
+    "optionExplanations": [
+      "條文比較的是抵押權的第一順位，不是泛稱普通抵押權。",
+      "不是按無擔保的一般債權順位分配。",
+      "最高限額抵押權是抵押權類型，不是本條指定的順位。",
+      "正確：同第一順位抵押權的受償順序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 1,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《公寓大廈管理條例》第22條：法院拍賣及費用受償順位",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=22",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：公寓大廈管理條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070118"
+      }
+    ]
   },
   {
     "id": "109-law-06",
@@ -44005,7 +44165,7 @@
     "id": "109-law-17",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,下列何者應維護建築物合法使用與其構造及設備安全?",
     "options": [
       "建築物所有權人、使用人",
@@ -44025,7 +44185,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 109 年）：《建築法》第77條，考試當年與查核日的本題規定相同；法規整體修訂不等於本條變更。 現行截至 2026-12-08 核對。",
     "image": "assets/109-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -44036,13 +44196,45 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "合法使用與構造設備安全的維護義務",
+    "explanationSummary": "建築物所有權人及使用人是《建築法》第77條所定維護義務人。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "第77條第1項同時處理兩件事：確保建築物合法使用，並維護其構造及設備安全。起造人與監造人另有興建及監造階段的法定職責；不能把這些身分直接拿來替代第77條所明列的所有權人及使用人。",
+    "optionExplanations": [
+      "正確：第77條第1項列建築物所有權人、使用人。",
+      "起造人不是本項列出的維護義務身分；本組缺所有權人。",
+      "起造人與監造人的主要職責在建造或監造階段，不是本項所列兩類人。",
+      "監造人不是第77條第1項所列身分；本組缺使用人。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第77條：合法使用與安全維護",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=77",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "109-law-18",
@@ -55857,7 +56049,7 @@
     "id": "112-law-34",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,起造人自接獲通知領取建造執照之日起,至多逾幾個月未領取者,主管建築機關得將該執照予以廢止?",
     "options": [
       "1",
@@ -55877,7 +56069,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）：《建築法》第41條，考試當年與查核日的本題規定相同；法規整體修訂不等於本條變更。 現行截至 2026-12-08 核對。",
     "image": "assets/112-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -55888,13 +56080,45 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通知領取後的領照期限",
+    "explanationSummary": "自接獲領照通知起，逾3個月未領取，主管建築機關得廢止執照。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "《建築法》第41條適用於通知領取建造執照或雜項執照之後，並非已領照開始計算的開工期限。條文用語是「得」廢止，並非期間一到執照就當然失效。若已實際領照，何時應開工另看第54條。",
+    "optionExplanations": [
+      "1個月不是第41條所列期限。",
+      "正確：逾3個月未領，主管機關得廢止執照。",
+      "6個月容易和實際領照後的開工期間混淆。",
+      "9個月並非第41條的領照期限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第41條：通知領取執照",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=41",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "112-law-35",
@@ -55986,7 +56210,7 @@
     "id": "112-law-37",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,申請建造執照案件,起造人應於接獲第一次通知改正之日起至多幾個月內,依照通知改正事項改正完竣送請復審?",
     "options": [
       "1",
@@ -56006,7 +56230,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）：《建築法》第36條，考試當年與查核日的本題規定相同；法規整體修訂不等於本條變更。 現行截至 2026-12-08 核對。",
     "image": "assets/112-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -56017,13 +56241,45 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建照審查通知改正後送復審期限",
+    "explanationSummary": "接獲第一次改正通知起，須在6個月內改正完竣並送請復審。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "第35條規定對不合規之處一次通知改正；第36條則從起造人接獲第一次通知日起算，要求6個月內完成改正且送請復審。不是只在期限內完成圖說修改即可；逾期未送或復審仍不合規，主管建築機關得駁回。",
+    "optionExplanations": [
+      "1個月不是第36條期限。",
+      "3個月可見於通知領照後得廢止的期限，不是本題的改正復審期限。",
+      "正確：自第一次通知改正起6個月內完成並送復審。",
+      "9個月不是第36條期限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第36條：通知改正與復審",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=36",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "112-law-38",
@@ -58634,7 +58890,7 @@
     "id": "113-law-09",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依違章建築處理辦法規定,舊違章建築在未依規定拆除或整理前,下列敘述何者正確?",
     "options": [
       "得准予修繕,但不得新建、增建、改建、修建",
@@ -58654,7 +58910,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）：《違章建築處理辦法》101年4月2日修正版第12條，考試當年與查核日規定相同。 現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -58665,13 +58921,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊違章建築的修繕範圍",
+    "explanationSummary": "舊違章未拆除或整理前得准修繕，不得新建、增建、改建或修建。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "按《違章建築處理辦法》第12條，題目中的「修繕」和「修建」並非同一用語。舊違章在未依規定拆除或整理前，主管機關得准修繕，並非所有舊違章都可自行施工；地方政府也可另定修繕辦法。",
+    "optionExplanations": [
+      "完整反映准許修繕與禁止新、增、改、修建的區別。",
+      "修建列在禁止事項，不能把它與修繕一併允許。",
+      "修建及改建都不是此條准許的範圍。",
+      "全數禁止漏掉明定的得准修繕。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 1,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "違章建築處理辦法第12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070124&flno=12",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：違章建築處理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070124"
+      }
+    ]
   },
   {
     "id": "113-law-10",
@@ -59096,7 +59384,7 @@
     "id": "113-law-19",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "有關開業建築師設立事務所執行業務,其開業登記方式及執行業務之區域規定,下列敘述何者正確?",
     "options": [
       "向內政部國土管理署辦理登記開業,且以全國為其執行業務之區域",
@@ -59116,7 +59404,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -59127,13 +59415,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "事務所開業登記與執業區域",
+    "explanationSummary": "開業向事務所所在地主管機關登記，執業區域是全國。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "依《建築師法》第6條，建築師須設立事務所，也可由二人以上組織聯合事務所，再向所在的直轄市或縣市辦理開業登記。登記機關是地方政府，不等於只能在該轄區執行業務；本題的兩個判斷要分開。",
+    "optionExplanations": [
+      "全國執業正確，但不是向內政部國土管理署辦開業登記。",
+      "登記管轄看事務所所在地，不是由內政部指定；執業也不以當地為限。",
+      "地方登記及全國執業皆符合第6條。",
+      "登記地點正確，但把業務區域錯限在所在地。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築師法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=6",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "113-law-20",
@@ -59289,7 +59609,7 @@
     "id": "113-law-22",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,建築師之懲戒處分,不包含下列何者?",
     "options": [
       "警告",
@@ -59309,7 +59629,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -59320,13 +59640,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "懲戒種類與停業期限",
+    "explanationSummary": "停止執行業務的單次法定期間為二個月至二年，不是三年以上。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "《建築師法》第45條列四種懲戒：警告、申誡、停止執行業務、撤銷或廢止開業證書。應區分單次停止執業的期限，與多次停止累計達五年而應廢止證書的效果；後者並不讓單次停止期間變成三年以上。",
+    "optionExplanations": [
+      "警告是法定懲戒。",
+      "申誡是法定懲戒，與警告有別。",
+      "停止執行業務雖是懲戒，但三年以上不是其法定單次範圍。",
+      "撤銷開業證書是條文明列的懲戒。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築師法第45條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=45",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "113-law-23",
@@ -62747,7 +63099,7 @@
     "id": "114-law-13",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依建築法規定,建築工程部分完竣後可供獨立使用者,得核發部分使用執照。再依建築物部分使用執照核發辦法規定,所稱建築工程部分完竣及幢棟定義,下列敘述何者錯誤?",
     "options": [
       "基地內有二幢以上建築物,其中任一幢業經全部施工完竣,該幢得經申請後核發部分使用執照",
@@ -62767,7 +63119,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）：91年3月14日修正版《建築物部分使用執照核發辦法》第2、3條，考試當年與查核日規定相同。 現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -62778,13 +63130,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "部分使用執照的幢與棟",
+    "explanationSummary": "判斷幢看地面層以上的結構與機能，不要求整體含地下均分離。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "對照《建築物部分使用執照核發辦法》第2條，任一幢完竣及連棟中任一棟完竣，是兩種部分完竣的類型。幢以地面層以上的結構獨立與機能分開判斷；棟則以出入口及無開口防火構造區隔辨別。符合完竣類型仍須依第3條確認申請部分可供獨立使用。",
+    "optionExplanations": [
+      "同一基地內兩幢以上，其中一幢全部完工，可列為部分完竣類型，仍須申請及審查。",
+      "將法定的地面層以上條件擴大成整體結構體均須分開，因此錯誤。",
+      "連棟式其中一棟施工完竣，是第2條列舉類型。",
+      "棟以單獨或共同出入口，及無開口防火牆、防火樓板區隔判斷。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築物部分使用執照核發辦法第2、3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070146",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物部分使用執照核發辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070146"
+      }
+    ]
   },
   {
     "id": "114-law-14",
@@ -62962,7 +63346,7 @@
     "id": "114-law-18",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,開業建築師得兼任或兼營下列何種職業?",
     "options": [
       "建築材料商",
@@ -62982,7 +63366,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -62993,13 +63377,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築師禁止兼職項目",
+    "explanationSummary": "不動產營業員未列入《建築師法》第25條禁止兼任或兼營的名單。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "這題問建築師法本身的禁兼職項目，不是問是否已取得不動產營業員資格。第25條列舉指定公務人員、營造業相關職務或保證人、建築材料商。若實際兼職，仍須另符合不動產經紀相關法令與其他適用義務。",
+    "optionExplanations": [
+      "建築材料商是第25條明列的禁止兼營職業。",
+      "依公務人員任用法任用的公務人員，明列禁止兼任。",
+      "不動產營業員不在第25條列舉，因此是題目所求。",
+      "營造業主任技師是第25條明列禁止兼任的職務。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築師法第25條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=25",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "114-law-19",
@@ -63851,7 +64267,7 @@
     "id": "114-law-37",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,建築物室內裝修材料、樓地板面材料及窗,其綠建材使用率最少應達總面積百分之多少以上,但窗未使用綠建材者,得不計入總面積檢討?",
     "options": [
       "30",
@@ -63871,7 +64287,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）：依考試當時《建築技術規則》建築設計施工編第321條；115年2月23日修正未改動本題規定。 現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -63882,13 +64298,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內材料綠建材使用率",
+    "explanationSummary": "綠建材使用率至少為檢討總面積的 60%。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "依《建築技術規則》建築設計施工編第321條，此處算的是裝修、樓地板面及窗的面積使用率，不是材料件數或預算比例。窗未使用綠建材時，得不計入總面積檢討；例如其餘應檢討面積為 100 m²，使用綠建材須至少 60 m²。",
+    "optionExplanations": [
+      "30% 低於第321條室內項目的門檻。",
+      "45% 也達不到最低使用率。",
+      "60% 是本題指定應檢討範圍的下限。",
+      "75% 高於最低值，題目問的是法定最低門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第321條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=321",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "114-law-38",
@@ -64853,7 +65301,7 @@
     "id": "114-law-59",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈管理",
     "question": "依公寓大廈管理條例,有關公寓大廈管理維護公司之相關規定,下列敘述何者錯誤?",
     "options": [
       "資本額應在新臺幣1000 萬元以上",
@@ -64873,7 +65321,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）：112年12月11日修正版《公寓大廈管理服務人管理辦法》第8、9、14條，考試當年與查核日規定相同。 現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -64884,13 +65332,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "管理維護公司資格與登記期限",
+    "explanationSummary": "管理維護公司登記證有效三年，不是四年。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "《公寓大廈管理服務人管理辦法》第8、9、14條分別規定公司名稱、最低資本額及人員、登記證效期及換發。應區分公司持有的登記證與個別管理服務人員的認可證，不可把兩種證照的年限互套。",
+    "optionExplanations": [
+      "最低資本額為新臺幣 1,000 萬元。",
+      "事務管理人員與技術服務人員各至少四人，技術人員另有類別限制。",
+      "名稱須標示公寓大廈管理維護字樣。",
+      "向中央主管機關申請換發的方向正確，但登記證效期為三年，故整項錯誤。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "公寓大廈管理服務人管理辦法第8、9、14條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070132",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：公寓大廈管理服務人管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070132"
+      }
+    ]
   },
   {
     "id": "114-law-60",
@@ -65526,7 +66006,7 @@
     "id": "114-law-74",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "法規基礎",
     "question": "下列何項法規之修正,應經立法院通過,總統公布?",
     "options": [
       "公寓大廈管理條例",
@@ -65546,7 +66026,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）：依《中央法規標準法》第2、4、7及20條；第20條使法律修正準用制定的通過及公布程序。 現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -65557,13 +66037,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法律與命令的修正程序",
+    "explanationSummary": "公寓大廈管理條例屬法律，修正須立法院通過、總統公布。",
+    "explanationBatch": "2026-12-07-28",
+    "solution": "按《中央法規標準法》第2、4、7及20條，先看規範層級再看發布機關：法律可名為法、律、條例或通則；主管機關依職權或法律授權訂定的規則、辦法、施行細則則是命令，本題三項命令的修正不走立法公布程序。",
+    "optionExplanations": [
+      "公寓大廈管理條例是法律，修正走立法院通過、總統公布。",
+      "建築技術規則是主管機關依建築法授權訂定的命令。",
+      "農業用地興建農舍辦法是法規命令，不是法律。",
+      "營造業法是法律，但題目所列的營造業法施行細則是命令。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 8,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央法規標準法第2、4、7及20條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030133",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：中央法規標準法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0030133"
+      }
+    ]
   },
   {
     "id": "114-law-75",
