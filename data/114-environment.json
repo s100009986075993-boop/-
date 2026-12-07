@@ -839,7 +839,7 @@
     "id": "114-environment-15",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "有關建築牆構造之隔音性能,下列敘述何者錯誤?",
     "options": [
       "使用雙層構材,於中高頻率的隔音性能會提高",
@@ -859,7 +859,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -870,19 +870,46 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙層隔牆",
+    "explanationSummary": "空腔能解耦兩片板，但不能消除板材彎曲波的吻合效應。",
+    "explanationBatch": "2026-12-07-12",
+    "solution": "雙層牆在機械橋接受控、離開質量—空氣—質量共振區時，阻隔中高頻的能力通常可比簡單的單葉配置好；空腔填多孔吸音材可減弱腔內反射與共振。各面板仍有彎曲波，在空氣聲波沿板方向的波數與板彎曲波匹配時，可能產生透射增加的重合谷，故不能說高頻絕對沒有此效應。",
+    "optionExplanations": [
+      "以有效解耦且離開共振區為前提，中高頻可受益於雙葉構造。",
+      "多孔材料在空腔內耗散聲能，但不能代替氣密或解耦。",
+      "單葉均質板在質量控制區，面密度愈高通常隔音愈大。",
+      "各面板仍有吻合頻帶，空腔不是消除吻合的保證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "加拿大國家研究委員會：雙層牆聲音傳遞",
+        "url": "https://publications-cnrc.canada.ca/fra/voir/td/?id=c4beed86-7a19-4a52-a099-ab84c9e5857c#page=4"
+      }
+    ]
   },
   {
     "id": "114-environment-16",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "有關音樂廳室內音質之設計目標,下列何者錯誤?",
     "options": [
       "音樂廳室內裝修材料設計時,使用的吸音材料愈多,有利於餘響時間之提升",
@@ -902,7 +929,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -913,13 +940,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "音樂廳音質",
+    "explanationSummary": "體積固定時，多加吸音一般是縮短餘響，不是延長。",
+    "explanationBatch": "2026-12-07-12",
+    "solution": "在 Sabine 模型適用時，餘響時間 T60 約為 0.161V/A，容積 V 固定且等效吸音面積 A 增加時，聲能衰減更快，T60 下降。音樂廳同時追求低背景噪音、有利音樂的餘響與受控的離散反射。題給滿席時間與 NC 是此類場館的代表值，不是所有劇種、容積與頻帶通用的法定限值。",
+    "optionExplanations": [
+      "吸音面積增加使 T60 下降，方向說反。",
+      "低背景噪音有利保留音樂弱音與動態範圍。",
+      "題列時間是大型音樂廳滿席情境的代表量級；要看頻帶與節目。",
+      "後牆離舞臺較遠，其遲到反射可用吸音或按設計消散，以避免回聲。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "WBDG：觀眾席與後牆吸音配置",
+        "url": "https://legacy.wbdg.org/space-types/auditorium"
+      }
+    ]
   },
   {
     "id": "114-environment-17",
@@ -1034,7 +1088,7 @@
     "id": "114-environment-19",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與能源",
     "question": "近年來「熱泵熱水器」逐漸應用於飯店、醫院甚至是住宅中,下列那一種不是熱泵熱水器主要產生熱水的熱源型態?",
     "options": [
       "空氣對空氣取熱型:主要從空氣中取熱做為熱源",
@@ -1054,7 +1108,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1065,13 +1119,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱泵熱源",
+    "explanationSummary": "電力驅動壓縮機，環境熱才是熱泵搬運的來源。",
+    "explanationBatch": "2026-12-07-12",
+    "solution": "熱泵能量平衡可寫成供熱量＝蒸發側吸入的熱量＋輸入功。空氣、水體或太陽輔助集熱可供蒸發側取熱；電力是壓縮機等的輸入功，若只把電轉為熱，是電阻式加熱，不是題問的主要環境熱源。A 的名稱寫「空氣對空氣」不精確，本題依敘述判斷取熱側；熱泵熱水器受熱側仍是水。",
+    "optionExplanations": [
+      "關鍵是能從環境空氣取熱；空氣取熱的熱水器較精確稱空氣對水。",
+      "只要溫度、流量及水質等條件合適，水源或回收水可供取熱。",
+      "電力屬輸入功而非蒸發側的熱源，故為答案。",
+      "部分設計可將太陽集熱與空氣源結合，仍是在搬運外部取得的熱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：熱泵熱水器如何搬運熱量",
+        "url": "https://www.energy.gov/cmei/femp/articles/heat-pump-water-heaters"
+      }
+    ]
   },
   {
     "id": "114-environment-20",
@@ -1565,7 +1646,7 @@
     "id": "114-environment-30",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與能源",
     "question": "某辦公建築於冷房期間,採用機械通風設備引入外氣時兼顧節能的控制方式,下列何者錯誤?",
     "options": [
       "外氣之熱焓低於室內回風的熱焓時,啟動全熱交換器",
@@ -1585,7 +1666,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1596,13 +1677,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外氣冷房與全熱交換",
+    "explanationSummary": "外氣比回風低焓時，不要用回風把有利的外氣焓值拉高。",
+    "explanationBatch": "2026-12-07-12",
+    "solution": "冷房時若室外空氣焓低於回風且符合外氣冷房各項限制，應利用外氣低焓，讓全熱回收旁通或停用；若此時主動交換，反而把回風的總熱量傳給新風，減少免費冷卻效益。溫度式控制可作外氣冷房判斷，但濕熱環境仍須檢查濕度、焓值與限制；需求通風也不能取消應維持的最低新風量。",
+    "optionExplanations": [
+      "低焓外氣經回收器被回風拉高焓值，削弱冷房節能，故錯。",
+      "外溫低於控制門檻可作乾球式啟動判斷，也可另設濕度／焓值條件。",
+      "二氧化碳可作需求通風的控制參數，超過設定可增新風。",
+      "人數變化時調整新風能減少不必要的處理負荷，仍須守最低要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：外氣冷房與焓值比較",
+        "url": "https://www.energy.gov/sites/default/files/2025-09/ventilation-assessment-and-action-guide_september-2025.pdf#page=10"
+      }
+    ]
   },
   {
     "id": "114-environment-31",
@@ -1893,7 +2001,7 @@
     "id": "114-environment-37",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與能源",
     "question": "有關建築能源使用與再生能源之敘述,下列何者錯誤?",
     "options": [
       "使用瓦斯熱水器供應熱水的效能高於熱泵熱水器",
@@ -1913,7 +2021,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1924,13 +2032,48 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱泵與再生能源",
+    "explanationSummary": "熱泵搬熱，太陽能板先產直流，兩者都要分清設備能量邊界。",
+    "explanationBatch": "2026-12-07-12",
+    "solution": "比較熱泵和瓦斯熱水器時，先界定用的是設備現場輸入、一次能源、費用或碳排。熱泵的供熱 COP 可高於 1，因為輸出還包含外界取得的熱；瓦斯熱水器主要把燃料的化學能轉成熱，本題不能把瓦斯的供熱效能一概判為較高。風扇改善人體散熱而非把室溫直接降下，光電模組先產直流，風機則受機型的切入風速限制。",
+    "optionExplanations": [
+      "把瓦斯熱水器普遍判為更高效是不成立的；實際比較須先定義邊界。",
+      "人感受風速提高後可接受較高的空調設定溫度，幅度取決於人與環境。",
+      "光電模組產直流，要併交流電網通常由逆變器轉換。",
+      "風機有切入風速，太低時不能提供有效發電。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：熱泵熱水器如何搬運熱量",
+        "url": "https://www.energy.gov/cmei/femp/articles/heat-pump-water-heaters"
+      },
+      {
+        "title": "美國能源部：光電模組及逆變器",
+        "url": "https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics"
+      },
+      {
+        "title": "美國能源部：風機切入風速",
+        "url": "https://www.energy.gov/cmei/systems/windexchange/small-wind-guidebook"
+      }
+    ]
   },
   {
     "id": "114-environment-38",

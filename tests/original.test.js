@@ -42,6 +42,10 @@ test("原創題為獨立原創草稿，四科分類，附完整解題、四選�
 });
 function expected(c) {
   switch (c.kind) {
+    case "fan_affinity_power":
+      return 100 * c.speedRatio * (c.speedRatio * c.speedRatio);
+    case "heating_evaporator_balance":
+      return c.heatOut - c.electricIn;
     case "beam_udl":
       return (c.w * c.L ** 2) / 8;
     case "reaction":
