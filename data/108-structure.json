@@ -1870,7 +1870,7 @@
     "id": "108-structure-34",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "載重",
     "question": "根據建築技術規則,下列何者應計入靜載重?",
     "options": [
       "建築物室內人員",
@@ -1889,7 +1889,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1900,13 +1900,40 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "靜載重與可變載重",
+    "explanationSummary": "固定懸吊的明架式天花板重量屬靜載重。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "先問載重是否屬於建築物固定組成。天花板即使可拆卸維修，固定施作後的面板、骨架和吊掛部件仍長期存在，應列為永久載重並按規定檢核相應重量。人員、車輛與雪都可能隨時間出現或消失，不能歸為固定天花板同一類。",
+    "optionExplanations": [
+      "人員為可變使用載重。",
+      "停車場車輛為設計使用活載重；不能把是否每天停車當成分類依據。",
+      "正確：固定天花板是永久設施，其重量計入靜載重。",
+      "雪屬季節性載重，非建築永久自重。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築構造編靜載重",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070116"
+      }
+    ]
   },
   {
     "id": "108-structure-35",

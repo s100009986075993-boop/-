@@ -1901,7 +1901,7 @@
     "id": "109-structure-35",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "對於混凝土結構撓曲構材的耐震設計,在彎矩降伏會發生的範圍,鋼筋不允許搭接,因此「混凝土結構設計規範」規定撓曲構材距離接頭交接面多少倍構材深度範圍以內不得搭接?",
     "options": [
       "1",
@@ -1920,7 +1920,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -1931,19 +1931,46 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震梁端縱筋搭接禁區",
+    "explanationSummary": "題問接頭交接面起算的鋼筋搭接限制為 2 倍梁總深。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "強震下梁端可能反覆彎矩降伏，裂縫與鋼筋滑移會降低搭接傳力可靠性，因此耐震撓曲構材在距接頭面 2h 內不得採題述搭接，其他預期降伏範圍也須避開。這是從柱面等接頭面量起的禁區，不是要求把搭接「長度」做成 2h。",
+    "optionExplanations": [
+      "1h 太短，不能涵蓋規範題問的禁區。",
+      "正確：從梁柱接頭交接面起算 2h。",
+      "3h 並非題問規定的固定倍數；其他降伏區仍另考量。",
+      "4h 也不是接頭面起算的條文固定倍數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範 15.4.2.3 梁端搭接",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000801914-15.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "109-structure-36",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "矩形鋼筋混凝土梁斷面計算其彎矩強度時,混凝土受壓區之應力常簡化成一等效矩形壓應力區塊。若此斷面中性軸深度為 c,等效矩形壓應力區塊深度為 a;當混凝土抗壓強度為 280 kgf/cm² 時,則a/c 為下列何值?",
     "options": [
       "0.85",
@@ -1962,7 +1989,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -1973,13 +2000,40 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "等效矩形壓應力塊",
+    "explanationSummary": "在題設 f′c＝280 kgf/cm² 下，a/c＝β₁＝0.85。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "先辨識 a＝β₁c：a 是等效矩形應力塊深度，c 是中性軸深度。題設混凝土強度正好在 280 kgf/cm² 等級，採 β₁＝0.85，故深度比為 0.85。不要把這個深度係數和等效壓應力強度前乘的 0.85 混為同一件事。",
+    "optionExplanations": [
+      "正確：本強度下 β₁＝0.85。",
+      "0.80 不適用於題定強度。",
+      "0.70 不是這個強度等級的 β₁。",
+      "0.60 非題設條件的規範值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：混凝土結構設計規範與歷次修正",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "109-structure-37",

@@ -1046,7 +1046,7 @@
     "id": "105-structure-20",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "根據「建築物耐震設計規範」,需以動力分析方法設計之建築物,下列規定何者錯誤?",
     "options": [
       "高度等於或超過50 公尺",
@@ -1065,7 +1065,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1076,13 +1076,40 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "動力分析適用條件",
+    "explanationSummary": "10 層本身不是題列動力分析的門檻；高度達 50 公尺或達 15 層才觸發該款。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "本題要分清高度或樓層的基本門檻，和結構系統沿高度改變的條件。基本門檻為高度至少 50 公尺或樓層至少 15 層；但超過 5 層或 20 公尺，若沿全高並非同一結構系統，則是另一項要求。不能把「符合任一特定條件須動力分析」讀成「所有 10 層樓都須動力分析」。",
+    "optionExplanations": [
+      "達 50 公尺即碰到高度門檻。",
+      "錯誤：單看 10 層未達 15 層門檻；仍應另檢查其餘條件。",
+      "超過 5 層且不同高度採不同結構系統，符合另一款。",
+      "高度超過 20 公尺且不同高度採不同結構系統，同屬另一款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：建築物耐震設計規範第 3 章（歷史）",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg011246/ch02/type2/gov10/num1/Eg.pdf#page=58"
+      }
+    ]
   },
   {
     "id": "105-structure-21",

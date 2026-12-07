@@ -17741,7 +17741,7 @@
     "id": "105-structure-20",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "根據「建築物耐震設計規範」,需以動力分析方法設計之建築物,下列規定何者錯誤?",
     "options": [
       "高度等於或超過50 公尺",
@@ -17760,7 +17760,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -17771,13 +17771,40 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "動力分析適用條件",
+    "explanationSummary": "10 層本身不是題列動力分析的門檻；高度達 50 公尺或達 15 層才觸發該款。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "本題要分清高度或樓層的基本門檻，和結構系統沿高度改變的條件。基本門檻為高度至少 50 公尺或樓層至少 15 層；但超過 5 層或 20 公尺，若沿全高並非同一結構系統，則是另一項要求。不能把「符合任一特定條件須動力分析」讀成「所有 10 層樓都須動力分析」。",
+    "optionExplanations": [
+      "達 50 公尺即碰到高度門檻。",
+      "錯誤：單看 10 層未達 15 層門檻；仍應另檢查其餘條件。",
+      "超過 5 層且不同高度採不同結構系統，符合另一款。",
+      "高度超過 20 公尺且不同高度採不同結構系統，同屬另一款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：建築物耐震設計規範第 3 章（歷史）",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg011246/ch02/type2/gov10/num1/Eg.pdf#page=58"
+      }
+    ]
   },
   {
     "id": "105-structure-21",
@@ -21037,7 +21064,7 @@
     "id": "106-structure-38",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "載重",
     "question": "依據建築技術規則之規定,下列何種用途類別之樓地板活載重最大?",
     "options": [
       "博物館",
@@ -21056,7 +21083,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -21067,13 +21094,40 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓地板使用與活載重",
+    "explanationSummary": "比較第 17 條一般用途表，題列以書庫的設計最低活載重最大。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "分析空間先認用途，再讀對應的活載重列。書庫的書架與密集藏書可形成遠高於一般辦公或教學活動的樓面可變載重，因此題列最高是書庫。若博物館放置特殊重型展品或書庫為密集移動式儲存，實務仍須依實際配置檢核，不可只拿表列值當上限。",
+    "optionExplanations": [
+      "一般博物館的表列基準較低；重型展品另檢核。",
+      "一般辦公空間的活載重基準較書庫低。",
+      "正確：題列用途以書庫較重。",
+      "一般教室使用活載重較書庫低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築構造編第 17 條活載重",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=17"
+      }
+    ]
   },
   {
     "id": "106-structure-39",
@@ -23037,7 +23091,7 @@
     "id": "107-structure-34",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依據混凝土結構設計規範要求,為達到「強柱弱梁」原則,在梁柱接合處上下柱極限彎矩強度總和(∑M C )需要達到鄰接梁極限彎矩強度總和(∑MG )之比值若干倍以上?",
     "options": [
       "1.05",
@@ -23056,7 +23110,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -23067,13 +23121,40 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特殊抗彎矩構架強柱弱梁",
+    "explanationSummary": "柱上下端彎矩強度和至少為相鄰梁端和的 1.2 倍。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "以接頭為準，對地震作用的方向分別取上下柱端及相鄰梁端相應的抗彎強度，檢核 ΣMc≥(6/5)ΣMg。這是接頭兩側的「強度總和」比較，不是規定每根柱一定要比對面一根梁多 20%。目標是使塑性變形較容易分散到梁，降低柱先大量降伏而形成樓層機構的風險。",
+    "optionExplanations": [
+      "1.05 小於題要求的最低比例。",
+      "1.15 仍不足以滿足本題的檢核下限。",
+      "正確：6/5＝1.2；比較的是柱端與梁端強度總和。",
+      "1.25 是較嚴的假設，並非此條所問最低比例。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範 15.5.2.2 柱梁彎矩強度",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000801914-15.pdf#page=10"
+      }
+    ]
   },
   {
     "id": "107-structure-35",
@@ -23310,7 +23391,7 @@
     "id": "107-structure-39",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "有一鋼筋混凝土之筏基梁,其淨跨長度為 L,梁斷面之總深度為 h,在考慮深梁設計時,則筏基梁之跨深比(L/h)不得大於:",
     "options": [
       "5",
@@ -23329,7 +23410,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -23340,13 +23421,40 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "深梁判定與跨深比",
+    "explanationSummary": "題問的淨跨長度與總深度比值上限為 4。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "將跨深比分子用支承面間淨跨 ℓn，分母用構材總深 h，不是有效深度 d。以本題問的淨跨判別式，ℓn≤4h，即 ℓn/h≤4。深梁受力時常呈現壓桿與拉桿傳力；規範另有集中載重靠近支承的適用條件，不能把 4 當成判斷所有深梁情況的唯一依據。",
+    "optionExplanations": [
+      "5 比題問的跨深比上限大。",
+      "正確：將淨跨除以總深度，上限為 4。",
+      "3 更嚴格，並非題問上限。",
+      "2 容易與集中力到支承附近的另一判別條件混淆。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：混凝土結構設計規範與歷次修正",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "107-structure-40",
@@ -25267,7 +25375,7 @@
     "id": "108-structure-34",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "載重",
     "question": "根據建築技術規則,下列何者應計入靜載重?",
     "options": [
       "建築物室內人員",
@@ -25286,7 +25394,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -25297,13 +25405,40 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "靜載重與可變載重",
+    "explanationSummary": "固定懸吊的明架式天花板重量屬靜載重。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "先問載重是否屬於建築物固定組成。天花板即使可拆卸維修，固定施作後的面板、骨架和吊掛部件仍長期存在，應列為永久載重並按規定檢核相應重量。人員、車輛與雪都可能隨時間出現或消失，不能歸為固定天花板同一類。",
+    "optionExplanations": [
+      "人員為可變使用載重。",
+      "停車場車輛為設計使用活載重；不能把是否每天停車當成分類依據。",
+      "正確：固定天花板是永久設施，其重量計入靜載重。",
+      "雪屬季節性載重，非建築永久自重。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築構造編靜載重",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070116"
+      }
+    ]
   },
   {
     "id": "108-structure-35",
@@ -27558,7 +27693,7 @@
     "id": "109-structure-35",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "對於混凝土結構撓曲構材的耐震設計,在彎矩降伏會發生的範圍,鋼筋不允許搭接,因此「混凝土結構設計規範」規定撓曲構材距離接頭交接面多少倍構材深度範圍以內不得搭接?",
     "options": [
       "1",
@@ -27577,7 +27712,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -27588,19 +27723,46 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震梁端縱筋搭接禁區",
+    "explanationSummary": "題問接頭交接面起算的鋼筋搭接限制為 2 倍梁總深。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "強震下梁端可能反覆彎矩降伏，裂縫與鋼筋滑移會降低搭接傳力可靠性，因此耐震撓曲構材在距接頭面 2h 內不得採題述搭接，其他預期降伏範圍也須避開。這是從柱面等接頭面量起的禁區，不是要求把搭接「長度」做成 2h。",
+    "optionExplanations": [
+      "1h 太短，不能涵蓋規範題問的禁區。",
+      "正確：從梁柱接頭交接面起算 2h。",
+      "3h 並非題問規定的固定倍數；其他降伏區仍另考量。",
+      "4h 也不是接頭面起算的條文固定倍數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範 15.4.2.3 梁端搭接",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000801914-15.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "109-structure-36",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "矩形鋼筋混凝土梁斷面計算其彎矩強度時,混凝土受壓區之應力常簡化成一等效矩形壓應力區塊。若此斷面中性軸深度為 c,等效矩形壓應力區塊深度為 a;當混凝土抗壓強度為 280 kgf/cm² 時,則a/c 為下列何值?",
     "options": [
       "0.85",
@@ -27619,7 +27781,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -27630,13 +27792,40 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "等效矩形壓應力塊",
+    "explanationSummary": "在題設 f′c＝280 kgf/cm² 下，a/c＝β₁＝0.85。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "先辨識 a＝β₁c：a 是等效矩形應力塊深度，c 是中性軸深度。題設混凝土強度正好在 280 kgf/cm² 等級，採 β₁＝0.85，故深度比為 0.85。不要把這個深度係數和等效壓應力強度前乘的 0.85 混為同一件事。",
+    "optionExplanations": [
+      "正確：本強度下 β₁＝0.85。",
+      "0.80 不適用於題定強度。",
+      "0.70 不是這個強度等級的 β₁。",
+      "0.60 非題設條件的規範值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：混凝土結構設計規範與歷次修正",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "109-structure-37",
@@ -29211,7 +29400,7 @@
     "id": "110-structure-24",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "載重",
     "question": "建築結構之樓地版設計活載重,依據規範下列何種用途類別的單位面積活載重最高?",
     "options": [
       "辦公室",
@@ -29230,7 +29419,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -29241,13 +29430,40 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "用途別最低活載重",
+    "explanationSummary": "題列一般用途比較，百貨商場的樓面最低活載重最大。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "依第 17 條須先判別各空間的實際使用。百貨商場同時可能有密集人群與展示商品，題列一般用途中設計最低數值最高。這在辦公改零售時很重要：不可只沿用原用途的設計載重，另須查重型展示物、集中荷重及人群聚集區的規定。",
+    "optionExplanations": [
+      "辦公室的一般表列值較百貨商場低。",
+      "一般博物館表列值較低，並不排除個別藏品需更多載重。",
+      "正確：題列四項中以百貨商場為最高。",
+      "一般教室的使用載重基準較百貨商場低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築構造編第 17 條活載重",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=17"
+      }
+    ]
   },
   {
     "id": "110-structure-25",
@@ -33258,7 +33474,7 @@
     "id": "112-structure-15",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震觀念",
     "question": "醫院欲加裝緊急發電機,業主要求該發電機需於強震後正常運作,下列敘述何者正確?\n①設置於屋頂層可降低該發電機地震力需求 \n②設置於較低樓層可降低發電機承受之樓板加速度 \n③發電機可依建築物耐震設計規範以靜力設計錨定強度 \n④在功能相同的條件下,應採較重之發電機避免受震傾覆",
     "options": [
       "①④",
@@ -33277,7 +33493,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -33288,14 +33504,41 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "緊急設備與錨定",
+    "explanationSummary": "較低樓層通常降低設備地震需求；緊急發電機可用規範的等效靜力設計錨定。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "非結構設備承受的是裝置所在樓層的運動。耐震設計規範第4章的設備設計橫力包含設備所在高度與營運重量；在其他條件相同下，高度增加通常使設計需求提高，但仍受規範上下限及實際反應約束。設備震後需維持機能時，除了錨定，還要考慮樓層變形對連接管線等的影響。",
+    "optionExplanations": [
+      "①錯、④錯：屋頂通常不是需求最低處；較重也不能代替錨定。",
+      "②③均符合題意：較低樓層通常可減輕樓板加速度，設備及錨定可由等效靜力檢核。",
+      "③對，但①把樓層高度影響的方向說反。",
+      "②對，但④忽略質量大時慣性力也會提高。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範第 4 章",
+        "url": "https://www.nlma.gov.tw/uploads/files/38755deaa3b5f7ce0ceb3579198361db.pdf"
+      }
+    ]
   },
   {
     "id": "112-structure-16",
@@ -34283,7 +34526,7 @@
     "id": "112-structure-34",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材",
     "question": "下列與鋼結構梁柱接頭相關敘述何者正確?",
     "options": [
       "鋼筋混凝土樓板對於接頭強度沒有影響",
@@ -34302,7 +34545,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -34313,19 +34556,46 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "合成樓板對梁柱接頭的影響",
+    "explanationSummary": "正彎矩時，參與合成的上方混凝土樓板受壓，中性軸上移，下翼板的拉應變與應力需求增大。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "樓板與鋼梁有合成作用時，不能只用裸鋼梁的對稱斷面理解正彎矩。上方樓板參與壓力區，使中性軸朝上移；在相同曲率下，下翼板距中性軸較遠，拉應變因此提高。接頭仍須檢查如銲接開孔、接頭區剪力與局部脆斷等可能破壞機制。",
+    "optionExplanations": [
+      "樓板合成作用會改變中性軸與力傳遞，不能認為完全沒有影響。",
+      "正彎矩下樓板受壓、中性軸上移，下翼板的拉應變需求增加。",
+      "開孔幾何會改變局部應力集中，可能影響反覆載重表現。",
+      "柱梁強度比並不涵蓋接頭區剪力、銲接細節或局部破壞。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "鋼構抗彎接頭與樓版影響：試驗研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S014102960400255X"
+      }
+    ]
   },
   {
     "id": "112-structure-35",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "鋼筋混凝土抗彎矩構架系統有時會因設計或施工因素來加大梁寬尺寸,下列何者不會受梁寬放大而影響?",
     "options": [
       "梁之拉力鋼筋總量限制",
@@ -34344,7 +34614,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -34355,13 +34625,40 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁寬與接頭彎鉤伸展",
+    "explanationSummary": "其他條件不變時，單純加寬梁，不直接改變接頭內標準彎鉤的規定伸展長度。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "截面加寬可能改變梁的可布筋量與施工性，也可能影響梁對柱接頭的圍束判定及有效剪力斷面。彎鉤伸展長度則應依鋼筋直徑與強度、混凝土強度及接頭內的錨定細節計算，不是拿梁寬直接換算；若連帶改了排筋、間距或圍束，仍須另行檢核。",
+    "optionExplanations": [
+      "梁寬是梁斷面幾何量，可能改變鋼筋量限制。",
+      "梁寬可能改變接頭有效寬及圍束條件，進而影響剪力強度。",
+      "僅改梁寬且錨定相關條件均不變，彎鉤規定伸展長度不直接改變。",
+      "梁內可用空間、鋼筋排列與澆置施工性均可能改變。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物混凝土結構設計規範第 25 章",
+        "url": "https://www.nlma.gov.tw/uploads/files/34f8103d5ef2b7f82dde347c52758207.pdf#page=451"
+      }
+    ]
   },
   {
     "id": "112-structure-36",
@@ -35121,7 +35418,7 @@
     "id": "113-structure-08",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "關於設計載重組合,下列敘述何者正確?",
     "options": [
       "載重係數均大於或等於1",
@@ -35140,7 +35437,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -35151,13 +35448,40 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "載重組合與方向符號",
+    "explanationSummary": "載重組合中可出現負號，例如往相反方向施加風力；負號是方向，不是載重不存在。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "先固定分析正方向，再用正、負方向的風力或地震力分別檢核。例如鋼結構載重組合可見 0.9D±1.6W，取負方向時 W 項的係數帶負號。靜載重可能提供抗上拔的穩定力，故也可能用小於1的係數；不是每組均同時加上風與地震。",
+    "optionExplanations": [
+      "0.9D 就是小於1的載重係數。",
+      "風與地震通常是分別檢核的載重情境，不是每一組都要同時納入。",
+      "常見重力組合 1.2D＋1.6L 已構成反例。",
+      "正確：以固定座標表示相反方向的水平作用，可出現負係數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：鋼結構極限設計法第 2 章",
+        "url": "https://www.nlma.gov.tw/uploads/files/c75f99b48037077e10f4bac06e23c8e5.pdf"
+      }
+    ]
   },
   {
     "id": "113-structure-09",
@@ -36283,7 +36607,7 @@
     "id": "113-structure-28",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "於「建築物混凝土結構設計規範」中,有關純混凝土之規定,下列敘述何者錯誤?",
     "options": [
       "於純混凝土結構構材的設計中,可使用混凝土的抗拉強度",
@@ -36302,7 +36626,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -36313,13 +36637,40 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "純混凝土的剪力強度",
+    "explanationSummary": "純混凝土的標稱剪力強度公式含 √f′c，不是與抗壓強度 f′c 成正比。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "依題目當時適用的《建築物混凝土結構設計規範》第14章，純混凝土可在規範限制下使用混凝土抗拉能力，並不把韌性當成該類構材的基本設計前提，也不得用於柱或樁帽。單向與雙向剪力式中的混凝土強度項為抗壓強度的平方根；同條件下 f′c 加倍並不使公式剪力強度加倍。",
+    "optionExplanations": [
+      "純混凝土的撓曲等檢核可依規範考量混凝土抗拉強度。",
+      "純混凝土適用情況受限制，不能把一般韌性抗震構材的設計前提照搬過來。",
+      "第14章明列純混凝土不得用於柱或樁帽。",
+      "錯誤：其剪力公式為平方根關係，並非線性正比。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物混凝土結構設計規範第 14 章",
+        "url": "https://www.nlma.gov.tw/uploads/files/34f8103d5ef2b7f82dde347c52758207.pdf#page=195"
+      }
+    ]
   },
   {
     "id": "113-structure-29",
@@ -36857,7 +37208,7 @@
     "id": "113-structure-38",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構材料",
     "question": "下列關於木材性質之敘述何者錯誤?",
     "options": [
       "木材強度性質與纖維方向關係密切",
@@ -36876,7 +37227,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -36887,19 +37238,46 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木材方向性與平行紋理受拉",
+    "explanationSummary": "平行纖維拉力強度可以很高，但不能因此推論材料有良好延性；此選項錯在後半句。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "木材是方向性顯著的材料，順紋與橫紋強度差異大。平行紋理受拉可能因纖維破斷而突然失效；若有節或斜紋，拉力強度還可能下降。不要把高抗拉強度和破壞前能否持續變形混為一談。",
+    "optionExplanations": [
+      "沿紋與橫紋的材料性質確實不同。",
+      "失水造成收縮，乾燥不均還可能引發裂隙。",
+      "節與纖維傾斜會降低有效強度，起翹則影響構件形狀及使用。",
+      "順紋受拉雖可有高強度，但通常不能把其破壞描述為具良好延性。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA Wood Handbook：木材力學性質",
+        "url": "https://research.fs.usda.gov/treesearch/62244"
+      }
+    ]
   },
   {
     "id": "113-structure-39",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構材料",
     "question": "木結構作為綠色建築,下列關於其材料性質之敘述何者錯誤?",
     "options": [
       "木材有收縮與膨脹現象,主要與含水率有關",
@@ -36918,7 +37296,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -36929,19 +37307,46 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木材乾燥與成品尺寸",
+    "explanationSummary": "為控制尺寸與孔位，通常要先將木材乾燥到適當含水率，再做定尺寸或精加工。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "木材在纖維飽和點以下的含水率變化會引起收縮、膨脹，而且不同方向收縮量不同。若尚未乾燥到使用條件就完成定尺寸或精準孔位，乾後可能改變尺寸、形狀與接合精度；保留加工餘量的粗鋸不等於已完成最終加工。",
+    "optionExplanations": [
+      "含水率的變化是木材乾縮濕脹的重要原因。",
+      "錯誤：先精加工到成品尺寸再乾燥，尺寸及孔位可能因乾縮失準。",
+      "許多木材強度性質會隨含水率而改變。",
+      "同類木材、其他條件相近時，比重常與強度正向相關；不能跨所有材料直接線性套用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA Wood Handbook：乾燥與尺寸變化",
+        "url": "https://research.fs.usda.gov/treesearch/62261"
+      }
+    ]
   },
   {
     "id": "113-structure-40",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "永續材料",
     "question": "臺灣於2025 年正式開始透過對企業徵收碳費來抑制碳排放量,以符合節能減碳的世界趨勢。 下列那個回收營建廢棄物再利用而製成的建材,不符合「再生綠建材」標準?",
     "options": [
       "回收廢棄鋼筋來製作再生鋼材",
@@ -36960,7 +37365,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -36971,13 +37376,40 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "再生綠建材的原料與產品分類",
+    "explanationSummary": "題目問產品與再生原料是否相符；水硬性混合水泥的評定列入爐石粉、飛灰等，不能用普通營建剩餘土石方直接替代。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "依原題時期的再生綠建材評定分類，水硬性混合水泥的合格回收材料包括爐石粉、飛灰等符合該品類的材料。土石方可能用於其他獲准品類，例如高壓混凝土地磚的再生粒料，但不因此成為水硬性混合水泥同類原料；可申請標章仍須符合該項再生比例及性能試驗。",
+    "optionExplanations": [
+      "回收鋼料製作鋼材是題設的再生應用；不能由原料回收就推定某一產品已取得標章。",
+      "使用廢塑膠及廢木材製作木塑複合材料，方向符合該品類再利用概念。",
+      "不符合題設配對：不能將普通營建剩餘土石方直接當成該品類所列的再生膠結材料。",
+      "可將題列回收料用於對應地磚品類；實際仍須通過再生比例及性能檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：綠建材標章評定基準（2020 年版）表 4-3",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=57ag5bu65p2Q5qiZ56ug6KmV5a6a5Z%2B65rqW77yIMjAyMOW5tOabtOaWsOeJiO%2B8iS5wZGY%3D&u=LzAwMS9VcGxvYWQvNDM2L3JlbGZpbGUvMTI0MTIvMjE4NDk0L2MyNjQ0YmQ5LTUzYzktNDEwZi1hNjUxLWEyNjQ1YzEyM2MwNC5wZGY%3D#page=14"
+      }
+    ]
   },
   {
     "id": "114-structure-01",
