@@ -29,11 +29,16 @@ test('範例純文字與圖形選項正確分離，承上題附前提',()=>{
  assert.match(q('97-structure-30').question,/75 t\/m²/);assert.deepEqual(q('97-structure-30').options,['50 cm','60 cm','70 cm','80 cm']);
 });
 test('詳細解析草稿均有解題步驟、四選項理由與來源檔案',()=>{
- const batch=require('../data/explanation-batch-20261207.json');
- const detailed=bank.filter(q=>q.solution);assert.equal(detailed.length,711+batch.count);
+ const curated = require('../data/curated-explanations.json');
+ const detailed=bank.filter(q=>q.solution);
+ assert.ok(detailed.length >= 767, 'Already published explanations must not disappear');
+ assert.deepEqual(detailed.map(q=>q.id).sort(), Object.keys(curated).sort());
  for(const item of detailed){assert.equal(item.explanationStatus,'draft');assert.ok(item.solution.length>70||(item.explanationSummary?.length>=20&&item.solution.length>=55),item.id);assert.equal(item.optionExplanations.length,4);
   item.optionExplanations.forEach(text=>{assert.ok(text.trim(),item.id);assert.doesNotMatch(text,/解析待補充|此選項的觀念解析待補充/);});
-  for(const source of item.explanationSources)assert.ok(fs.existsSync(path.join(__dirname,'..',source.url)));
+  for(const source of item.explanationSources) {
+   if (source.url.startsWith('https://')) assert.ok(source.title?.trim(), item.id);
+   else assert.ok(fs.existsSync(path.join(__dirname,'..',source.url)), item.id);
+  }
  }
  assert.match(q('106-environment-10').solution,/25 m³\/h/);assert.match(q('97-structure-30').solution,/0.8 m/);
  assert.equal(q('114-law-01').explanationStatus,'pending');

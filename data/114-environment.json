@@ -46,7 +46,7 @@
     "id": "114-environment-02",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境",
     "question": "關於空氣線圖(Psychrometric chart)的敘述,下列何者錯誤?",
     "options": [
       "乾球溫度上升、絕對濕度不變時,熱焓上升",
@@ -66,7 +66,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,13 +77,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空氣線圖",
+    "explanationSummary": "只做顯熱升溫時，空氣線圖上的狀態點沿等含濕量線向右，會落到較低相對濕度。",
+    "explanationBatch": "2026-12-07-02",
+    "solution": "固定壓力下，含濕量不變時水蒸氣分壓不變，乾球升高使飽和蒸氣壓增加，RH 下降。濕空氣熱焓則隨乾球溫度升高或含濕量增加而升高。",
+    "optionExplanations": [
+      "固定含濕量加熱，熱焓增加。",
+      "固定乾球加濕，新增的水蒸氣帶入焓。",
+      "只升溫沒有加水時，相對濕度減少。",
+      "固定乾球加濕使水蒸氣分壓上升。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 1,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：Psychrometrics",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/IP/F17_Ch01/f17_ch01_ip.aspx"
+      }
+    ]
   },
   {
     "id": "114-environment-03",
@@ -446,7 +473,7 @@
     "id": "114-environment-11",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築光環境",
     "question": "關於光照指標的單位,下列敘述何者錯誤?",
     "options": [
       "lm/W 是發光效率的單位",
@@ -466,7 +493,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -477,13 +504,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "光度量單位",
+    "explanationSummary": "光通量用 lm，cd 是特定方向的發光強度。",
+    "explanationBatch": "2026-12-07-02",
+    "solution": "分辨四種量：總可見光輸出是光通量 lm；每單位立體角的光通量是光強度 cd；落到表面每單位面積的光通量是照度 lx；從特定方向看到的發光表面用輝度 cd/m²。",
+    "optionExplanations": [
+      "每瓦得到多少流明用 lm/W。",
+      "1 lx＝1 lm/m²，表示受光面。",
+      "輝度以 cd/m² 表示。",
+      "把發光強度的 cd 誤當成光通量的 lm。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "BIPM：國際單位制光度量",
+        "url": "https://www.bipm.org/documents/20126/41489685/SI-App2-candela.pdf"
+      }
+    ]
   },
   {
     "id": "114-environment-12",
@@ -705,7 +759,7 @@
     "id": "114-environment-17",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "某大學500 席演講廳之語音清晰度規劃,室容積為7000 m³,室內裝修吸音材與座椅吸音,在 500 Hz 頻段中,總吸音力為1127 m²,請以沙賓(Sabine)公式計算出預期之500 Hz 餘響時間最接近多少秒?",
     "options": [
       "1.0",
@@ -725,7 +779,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -736,13 +790,36 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "沙賓公式",
+    "explanationSummary": "T₆₀＝0.161V/A＝0.161×7000÷1127＝1.0 秒。",
+    "explanationBatch": "2026-12-07-02",
+    "solution": "在公制沙賓式中，V 是空間容積，A 是該頻帶的等效總吸音面積，不是室內總表面積。題目已給 500 Hz 的 A，直接代入即可。",
+    "optionExplanations": [
+      "1.0 秒吻合計算。",
+      "1.5 秒比計算值長 50%。",
+      "1.8 秒不符合該頻帶的總吸音量。",
+      "2.0 秒約為正解兩倍，不能再乘座位或頻率係數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "114-environment-18",
@@ -1186,7 +1263,7 @@
     "id": "114-environment-28",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與通風",
     "question": "某房間面積50 m²、室內高度3 m,具有2 扇可對流通風之窗戶,假設垂直於窗戶之穩定風速為0.1 m/s,該房間的窗戶有效開口面積為多少m2 時,恰好能達成每小時換氣次數3 次?",
     "options": [
       "0.63",
@@ -1206,7 +1283,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1217,13 +1294,36 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "換氣量與有效開口",
+    "explanationSummary": "150 m³ 每小時換氣 3 次，所需 0.125 m³/s，因此有效開口為 1.25 m²。",
+    "explanationBatch": "2026-12-07-02",
+    "solution": "換氣需求為 50×3×3＝450 m³/h，除以 3600 並以 Q＝vA_eff 除以 0.1 m/s。題目問的是整體氣流路徑的有效開口，不是兩扇窗各自的面積；實際雙開口設計需另檢核風壓及流阻。",
+    "optionExplanations": [
+      "0.63 近似把有效面積誤分成兩扇平均。",
+      "1.25＝450÷3600÷0.1。",
+      "2.50 把所需流量加倍。",
+      "5.00 會得到四倍目標流量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "114-environment-29",
