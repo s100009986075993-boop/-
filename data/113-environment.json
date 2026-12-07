@@ -487,7 +487,7 @@
     "id": "113-environment-10",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "有關聲學的計量方式「響度」(loudness)之相關敘述,下列何者錯誤?",
     "options": [
       "響度的單位有phon 與sone 兩種",
@@ -507,7 +507,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -518,13 +518,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "等響曲線、phon 與 sone",
+    "explanationSummary": "聲壓級相同不等於主觀響度相同，還要看兩種聲音的頻譜。",
+    "explanationBatch": "2026-12-07-18",
+    "solution": "同樣未加權的 dB 值可由不同頻率成分組成，但人耳對頻率的敏感度不同，所以卡車與飛機聲不一定同樣響。phon 較精確地說是響度級，和等響的 1 kHz 純音參照；sone 才是響度量的比例尺度。A 加權和低響度等響曲線的概念有歷史關聯，是近似模型，不是通用的人耳響度換算。",
+    "optionExplanations": [
+      "題目以響度相關量統稱；精確用語是響度級用 phon、響度用 sone。",
+      "即使音壓相同，人耳也不會以相同響度感知所有頻率。",
+      "可用傳統 40 phon 的低響度曲線作理解，但 dB(A) 是固定頻率權重，不等於 phon。",
+      "錯誤：未加權聲壓級相同，不足以斷定主觀感知相同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 NIOSH：等響曲線及頻率加權",
+        "url": "https://stacks.cdc.gov/view/cdc/19325/cdc_19325_DS1.pdf#page=37"
+      }
+    ]
   },
   {
     "id": "113-environment-11",

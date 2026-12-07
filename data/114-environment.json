@@ -725,7 +725,7 @@
     "id": "114-environment-13",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "照明",
     "question": "下列人工光源的平均演色性指數,那些較適合用於一般學校教室?\n①60 \n②70 \n③80 \n④90",
     "options": [
       "①②③④",
@@ -745,7 +745,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -756,14 +756,41 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "教室光源平均演色性",
+    "explanationSummary": "教室常用 Ra 80 或以上，題列以 80、90 較合適。",
+    "explanationBatch": "2026-12-07-18",
+    "solution": "平均演色性指數 Ra 反映物體顏色在試驗光源與參考光源下的平均接近程度，和光照多強的 lx、光色偏暖偏冷的 K 不同。一般教室需要辨認教材、圖色與人臉，常以 Ra 80 為建議水準，90 也滿足；不能把建議指標誤當成對所有教室的單一法定值。",
+    "optionExplanations": [
+      "60、70 都低於題目所採的一般建議。",
+      "70 仍不足，但 80 與 90 較合適。",
+      "正確：③80 和 ④90 都達該參考水準。",
+      "不應納入 70，且漏掉較高的 90。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國立雲林科技大學：學校室內照明指引及 Ra 建議",
+        "url": "https://green.yuntech.edu.tw/myuploads/aboutE_doc/file17060112500606.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "114-environment-14",
