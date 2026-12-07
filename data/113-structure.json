@@ -459,7 +459,7 @@
     "id": "113-structure-08",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "關於設計載重組合,下列敘述何者正確?",
     "options": [
       "載重係數均大於或等於1",
@@ -478,7 +478,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -489,13 +489,40 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "載重組合與方向符號",
+    "explanationSummary": "載重組合中可出現負號，例如往相反方向施加風力；負號是方向，不是載重不存在。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "先固定分析正方向，再用正、負方向的風力或地震力分別檢核。例如鋼結構載重組合可見 0.9D±1.6W，取負方向時 W 項的係數帶負號。靜載重可能提供抗上拔的穩定力，故也可能用小於1的係數；不是每組均同時加上風與地震。",
+    "optionExplanations": [
+      "0.9D 就是小於1的載重係數。",
+      "風與地震通常是分別檢核的載重情境，不是每一組都要同時納入。",
+      "常見重力組合 1.2D＋1.6L 已構成反例。",
+      "正確：以固定座標表示相反方向的水平作用，可出現負係數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：鋼結構極限設計法第 2 章",
+        "url": "https://www.nlma.gov.tw/uploads/files/c75f99b48037077e10f4bac06e23c8e5.pdf"
+      }
+    ]
   },
   {
     "id": "113-structure-09",
@@ -1621,7 +1648,7 @@
     "id": "113-structure-28",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "於「建築物混凝土結構設計規範」中,有關純混凝土之規定,下列敘述何者錯誤?",
     "options": [
       "於純混凝土結構構材的設計中,可使用混凝土的抗拉強度",
@@ -1640,7 +1667,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1651,13 +1678,40 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "純混凝土的剪力強度",
+    "explanationSummary": "純混凝土的標稱剪力強度公式含 √f′c，不是與抗壓強度 f′c 成正比。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "依題目當時適用的《建築物混凝土結構設計規範》第14章，純混凝土可在規範限制下使用混凝土抗拉能力，並不把韌性當成該類構材的基本設計前提，也不得用於柱或樁帽。單向與雙向剪力式中的混凝土強度項為抗壓強度的平方根；同條件下 f′c 加倍並不使公式剪力強度加倍。",
+    "optionExplanations": [
+      "純混凝土的撓曲等檢核可依規範考量混凝土抗拉強度。",
+      "純混凝土適用情況受限制，不能把一般韌性抗震構材的設計前提照搬過來。",
+      "第14章明列純混凝土不得用於柱或樁帽。",
+      "錯誤：其剪力公式為平方根關係，並非線性正比。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物混凝土結構設計規範第 14 章",
+        "url": "https://www.nlma.gov.tw/uploads/files/34f8103d5ef2b7f82dde347c52758207.pdf#page=195"
+      }
+    ]
   },
   {
     "id": "113-structure-29",
@@ -2195,7 +2249,7 @@
     "id": "113-structure-38",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構材料",
     "question": "下列關於木材性質之敘述何者錯誤?",
     "options": [
       "木材強度性質與纖維方向關係密切",
@@ -2214,7 +2268,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2225,19 +2279,46 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木材方向性與平行紋理受拉",
+    "explanationSummary": "平行纖維拉力強度可以很高，但不能因此推論材料有良好延性；此選項錯在後半句。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "木材是方向性顯著的材料，順紋與橫紋強度差異大。平行紋理受拉可能因纖維破斷而突然失效；若有節或斜紋，拉力強度還可能下降。不要把高抗拉強度和破壞前能否持續變形混為一談。",
+    "optionExplanations": [
+      "沿紋與橫紋的材料性質確實不同。",
+      "失水造成收縮，乾燥不均還可能引發裂隙。",
+      "節與纖維傾斜會降低有效強度，起翹則影響構件形狀及使用。",
+      "順紋受拉雖可有高強度，但通常不能把其破壞描述為具良好延性。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA Wood Handbook：木材力學性質",
+        "url": "https://research.fs.usda.gov/treesearch/62244"
+      }
+    ]
   },
   {
     "id": "113-structure-39",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構材料",
     "question": "木結構作為綠色建築,下列關於其材料性質之敘述何者錯誤?",
     "options": [
       "木材有收縮與膨脹現象,主要與含水率有關",
@@ -2256,7 +2337,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2267,19 +2348,46 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木材乾燥與成品尺寸",
+    "explanationSummary": "為控制尺寸與孔位，通常要先將木材乾燥到適當含水率，再做定尺寸或精加工。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "木材在纖維飽和點以下的含水率變化會引起收縮、膨脹，而且不同方向收縮量不同。若尚未乾燥到使用條件就完成定尺寸或精準孔位，乾後可能改變尺寸、形狀與接合精度；保留加工餘量的粗鋸不等於已完成最終加工。",
+    "optionExplanations": [
+      "含水率的變化是木材乾縮濕脹的重要原因。",
+      "錯誤：先精加工到成品尺寸再乾燥，尺寸及孔位可能因乾縮失準。",
+      "許多木材強度性質會隨含水率而改變。",
+      "同類木材、其他條件相近時，比重常與強度正向相關；不能跨所有材料直接線性套用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA Wood Handbook：乾燥與尺寸變化",
+        "url": "https://research.fs.usda.gov/treesearch/62261"
+      }
+    ]
   },
   {
     "id": "113-structure-40",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "永續材料",
     "question": "臺灣於2025 年正式開始透過對企業徵收碳費來抑制碳排放量,以符合節能減碳的世界趨勢。 下列那個回收營建廢棄物再利用而製成的建材,不符合「再生綠建材」標準?",
     "options": [
       "回收廢棄鋼筋來製作再生鋼材",
@@ -2298,7 +2406,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2309,12 +2417,39 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "再生綠建材的原料與產品分類",
+    "explanationSummary": "題目問產品與再生原料是否相符；水硬性混合水泥的評定列入爐石粉、飛灰等，不能用普通營建剩餘土石方直接替代。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "依原題時期的再生綠建材評定分類，水硬性混合水泥的合格回收材料包括爐石粉、飛灰等符合該品類的材料。土石方可能用於其他獲准品類，例如高壓混凝土地磚的再生粒料，但不因此成為水硬性混合水泥同類原料；可申請標章仍須符合該項再生比例及性能試驗。",
+    "optionExplanations": [
+      "回收鋼料製作鋼材是題設的再生應用；不能由原料回收就推定某一產品已取得標章。",
+      "使用廢塑膠及廢木材製作木塑複合材料，方向符合該品類再利用概念。",
+      "不符合題設配對：不能將普通營建剩餘土石方直接當成該品類所列的再生膠結材料。",
+      "可將題列回收料用於對應地磚品類；實際仍須通過再生比例及性能檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：綠建材標章評定基準（2020 年版）表 4-3",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=57ag5bu65p2Q5qiZ56ug6KmV5a6a5Z%2B65rqW77yIMjAyMOW5tOabtOaWsOeJiO%2B8iS5wZGY%3D&u=LzAwMS9VcGxvYWQvNDM2L3JlbGZpbGUvMTI0MTIvMjE4NDk0L2MyNjQ0YmQ5LTUzYzktNDEwZi1hNjUxLWEyNjQ1YzEyM2MwNC5wZGY%3D#page=14"
+      }
+    ]
   }
 ]

@@ -1853,7 +1853,7 @@
     "id": "107-structure-34",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依據混凝土結構設計規範要求,為達到「強柱弱梁」原則,在梁柱接合處上下柱極限彎矩強度總和(∑M C )需要達到鄰接梁極限彎矩強度總和(∑MG )之比值若干倍以上?",
     "options": [
       "1.05",
@@ -1872,7 +1872,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1883,13 +1883,40 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特殊抗彎矩構架強柱弱梁",
+    "explanationSummary": "柱上下端彎矩強度和至少為相鄰梁端和的 1.2 倍。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "以接頭為準，對地震作用的方向分別取上下柱端及相鄰梁端相應的抗彎強度，檢核 ΣMc≥(6/5)ΣMg。這是接頭兩側的「強度總和」比較，不是規定每根柱一定要比對面一根梁多 20%。目標是使塑性變形較容易分散到梁，降低柱先大量降伏而形成樓層機構的風險。",
+    "optionExplanations": [
+      "1.05 小於題要求的最低比例。",
+      "1.15 仍不足以滿足本題的檢核下限。",
+      "正確：6/5＝1.2；比較的是柱端與梁端強度總和。",
+      "1.25 是較嚴的假設，並非此條所問最低比例。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範 15.5.2.2 柱梁彎矩強度",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000801914-15.pdf#page=10"
+      }
+    ]
   },
   {
     "id": "107-structure-35",
@@ -2126,7 +2153,7 @@
     "id": "107-structure-39",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "有一鋼筋混凝土之筏基梁,其淨跨長度為 L,梁斷面之總深度為 h,在考慮深梁設計時,則筏基梁之跨深比(L/h)不得大於:",
     "options": [
       "5",
@@ -2145,7 +2172,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2156,13 +2183,40 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "深梁判定與跨深比",
+    "explanationSummary": "題問的淨跨長度與總深度比值上限為 4。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "將跨深比分子用支承面間淨跨 ℓn，分母用構材總深 h，不是有效深度 d。以本題問的淨跨判別式，ℓn≤4h，即 ℓn/h≤4。深梁受力時常呈現壓桿與拉桿傳力；規範另有集中載重靠近支承的適用條件，不能把 4 當成判斷所有深梁情況的唯一依據。",
+    "optionExplanations": [
+      "5 比題問的跨深比上限大。",
+      "正確：將淨跨除以總深度，上限為 4。",
+      "3 更嚴格，並非題問上限。",
+      "2 容易與集中力到支承附近的另一判別條件混淆。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：混凝土結構設計規範與歷次修正",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "107-structure-40",

@@ -2127,7 +2127,7 @@
     "id": "106-structure-38",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "載重",
     "question": "依據建築技術規則之規定,下列何種用途類別之樓地板活載重最大?",
     "options": [
       "博物館",
@@ -2146,7 +2146,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2157,13 +2157,40 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓地板使用與活載重",
+    "explanationSummary": "比較第 17 條一般用途表，題列以書庫的設計最低活載重最大。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "分析空間先認用途，再讀對應的活載重列。書庫的書架與密集藏書可形成遠高於一般辦公或教學活動的樓面可變載重，因此題列最高是書庫。若博物館放置特殊重型展品或書庫為密集移動式儲存，實務仍須依實際配置檢核，不可只拿表列值當上限。",
+    "optionExplanations": [
+      "一般博物館的表列基準較低；重型展品另檢核。",
+      "一般辦公空間的活載重基準較書庫低。",
+      "正確：題列用途以書庫較重。",
+      "一般教室使用活載重較書庫低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築構造編第 17 條活載重",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=17"
+      }
+    ]
   },
   {
     "id": "106-structure-39",

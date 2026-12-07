@@ -9764,5 +9764,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-069",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 69,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁與支承反力",
+    "question": "平面內的一剛體用三根只能沿自身軸線傳力的理想連桿支承。三條桿軸延長後均交於 O，另有一組外力對 O 的合矩不為零。忽略摩擦及任何未畫出的支承，何者正確？",
+    "options": [
+      "反力未知數與平衡式同為三個，因此必能平衡",
+      "這些連桿反力無法平衡該組外力",
+      "只要三條桿軸不互相平行，就必能平衡",
+      "必可由某根連桿另外提供力偶平衡"
+    ],
+    "answer": 1,
+    "solution": "以 O 為取矩中心，三個連桿反力的作用線都通過 O，對 O 的力臂均為零；沒有反力矩可抵銷非零外力矩。因此反力個數等於平衡式數量仍不夠，還需確認各項拘束能獨立限制剛體運動。",
+    "explanation": "以 O 為取矩中心，三個連桿反力的作用線都通過 O，對 O 的力臂均為零；沒有反力矩可抵銷非零外力矩。因此反力個數等於平衡式數量仍不夠，還需確認各項拘束能獨立限制剛體運動。",
+    "optionExplanations": [
+      "未知數個數只是一道初步檢查，無法排除幾何拘束相依。",
+      "正確：三個反力都不能對 O 產生力矩，故力矩平衡無解。",
+      "三條不平行的反力也可能共點，仍不能平衡繞該點的外力矩。",
+      "理想二力連桿只傳軸力，不另外傳遞力偶。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics 授課講義",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-070",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 70,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁與支承反力",
+    "question": "一根梁由左側 A 鉸支與中間 B 滾支支承，梁向 B 右側外伸。只有外伸端一個向下載重，忽略自重；A 可傳垂直拉力，B 只受壓。靜力平衡時，哪項正確？",
+    "options": [
+      "A 向上，B 向下",
+      "兩端支承都向上",
+      "A 向下，B 向上",
+      "A 沒有反力，B 向上抵銷全部載重"
+    ],
+    "answer": 2,
+    "solution": "以 B 取矩，外伸端的向下載重使梁有順時針轉動趨勢。A 位於 B 左側，必須提供向下反力，才能產生逆時針力矩；垂直力平衡則要求 B 向上且大於外載重。若現實中的 A 支承無法拉住梁，便不能沿用此平衡模型。",
+    "explanation": "以 B 取矩，外伸端的向下載重使梁有順時針轉動趨勢。A 位於 B 左側，必須提供向下反力，才能產生逆時針力矩；垂直力平衡則要求 B 向上且大於外載重。若現實中的 A 支承無法拉住梁，便不能沿用此平衡模型。",
+    "optionExplanations": [
+      "A 向上時與外載重對 B 產生同向力矩。",
+      "A 在 B 左側且向上，無法抵銷右側向下載重對 B 的力矩。",
+      "正確：這兩個反力方向可同時滿足垂直力及力矩平衡。",
+      "B 反力對 B 的力矩為零，仍欠一個反向力矩。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics 授課講義",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-071",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 71,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "剪力與彎矩",
+    "question": "某靜定梁的全段三角形分布載重已知。把它替換為大小及作用位置均正確的等效集中力，僅就這個替換而言，哪項正確？",
+    "options": [
+      "可用於求整梁支承反力，但不能照此直接繪出原受載區的內力圖",
+      "可求支承反力，且原受載區每一點的剪力與彎矩皆不變",
+      "等效集中力只適用於求原受載區的剪力圖，不能求支承反力",
+      "即使只對整梁取矩，等效集中力也必須作用在載重區段的幾何中點"
+    ],
+    "answer": 0,
+    "solution": "等效集中力保留整段載重的合力及對任一點的合矩，適用於整梁自由體。但在載重區內切一個截面時，自由體只包含部分分布載重；各切口的局部合力和作用位置各自改變，不能直接用整段等效集中力取代。",
+    "explanation": "等效集中力保留整段載重的合力及對任一點的合矩，適用於整梁自由體。但在載重區內切一個截面時，自由體只包含部分分布載重；各切口的局部合力和作用位置各自改變，不能直接用整段等效集中力取代。",
+    "optionExplanations": [
+      "正確：整梁平衡等效，但受載區內的各截面不等效。",
+      "分布載重造成連續變化，集中力的剪力圖則有跳躍。",
+      "集中的等效結果恰可用於整梁支承反力；區內截面需另算。",
+      "三角形載重的重心通常不在區段中點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics 授課講義",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-072",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 72,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料與變形",
+    "question": "一根直梁以小變形線彈性理論分析，彎曲勁度 EI 在全跨為有限正值。某連續區間的彎矩由正穿過零變為負，沒有塑性鉸。零彎矩點的敘述何者正確？",
+    "options": [
+      "該點撓度一定是零",
+      "該點切線一定水平",
+      "該點一定是最大撓度處",
+      "該點曲率為零且兩側曲率異號"
+    ],
+    "answer": 3,
+    "solution": "在線彈性梁模型中，曲率與彎矩同號或整體差一個符號，視所採的正負號慣例而定；EI 始終為正，因此彎矩穿零變號時曲率也穿零變號。曲率是撓曲線的二階導數，與撓度、斜率是否為零是不同問題。",
+    "explanation": "在線彈性梁模型中，曲率與彎矩同號或整體差一個符號，視所採的正負號慣例而定；EI 始終為正，因此彎矩穿零變號時曲率也穿零變號。曲率是撓曲線的二階導數，與撓度、斜率是否為零是不同問題。",
+    "optionExplanations": [
+      "撓度是累積的位移，局部零曲率不保證位移為零。",
+      "切線水平要求一階斜率為零，不是曲率為零。",
+      "最大撓度位置應檢查斜率與邊界，無法由局部彎矩單獨判斷。",
+      "正確：由曲率與 M/EI 的關係可判斷，此點為反曲點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics 授課講義",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-073",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 73,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "桁架與內力",
+    "question": "理想正方形面板的四角皆為鉸接，僅有四條邊桿，底部兩個節點位置固定。各桿忽略彎曲剛度但可受拉壓，並忽略任何預力。若上方節點受水平側推，何者可直接抑制面板變為斜四邊形的機構？",
+    "options": [
+      "只把上方水平桿的截面增大",
+      "在相對角之間加入一根能承受拉壓的斜桿，使面板三角化",
+      "保持原外框，只把兩條側桿的材料強度提高",
+      "只把正方形改成較寬的矩形，仍只用四條邊桿"
+    ],
+    "answer": 1,
+    "solution": "由四根二力桿和四個鉸組成的四邊形，即使各邊長度保持，仍可藉由角度改變而側移。加入受拉壓斜桿後把面板分成三角形；在桿長不變的理想幾何下，原先的側移自由度被限制。",
+    "explanation": "由四根二力桿和四個鉸組成的四邊形，即使各邊長度保持，仍可藉由角度改變而側移。加入受拉壓斜桿後把面板分成三角形；在桿長不變的理想幾何下，原先的側移自由度被限制。",
+    "optionExplanations": [
+      "機構可在上桿長度近似不變時發生，所以只加大上桿截面不能從幾何上消除。",
+      "正確：固定斜對角的長度會限制四邊形自由改變角度。",
+      "原模型沒有側桿抗彎作用，材料變強不會自動增加新拘束。",
+      "矩形若無斜撐，仍可改變內角而發生同類機構。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics 授課講義",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-074",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 74,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "位移與相容",
+    "question": "兩根梁都採相同的鉸支加滾支與相同跨距，承受相同方向、大小及位置的集中力。乙梁全跨彎曲勁度 EI 比甲梁高；忽略自重差異與二階效應。哪一項應在兩梁完全相同？",
+    "options": [
+      "載重點的垂直撓度",
+      "同一非零彎矩截面的曲率大小",
+      "兩支承的垂直反力",
+      "兩支承處的轉角"
+    ],
+    "answer": 2,
+    "solution": "這是理想的靜定問題，用整梁垂直力及力矩平衡就能決定反力，不必知道截面彎曲勁度。荷載與幾何相同，反力及彎矩分布相同；但曲率與撓度須用 EI 計算，故不能說變形相同。",
+    "explanation": "這是理想的靜定問題，用整梁垂直力及力矩平衡就能決定反力，不必知道截面彎曲勁度。荷載與幾何相同，反力及彎矩分布相同；但曲率與撓度須用 EI 計算，故不能說變形相同。",
+    "optionExplanations": [
+      "同樣彎矩下，較大 EI 一般使彎曲撓度較小。",
+      "局部曲率的大小與同一截面的 EI 成反比。",
+      "正確：理想靜定支承反力由外力平衡決定。",
+      "兩支承可轉動，其轉角仍與撓曲線和剛度有關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics 授課講義",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-075",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 75,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料與變形",
+    "question": "同一均質、等截面直梁受純彎曲且無軸力。平截面假設適用，材料在線彈性範圍。若截面上某點到中性軸的距離較小，哪項最符合沿梁方向的應變分布？",
+    "options": [
+      "在中性軸上縱向應變最大，因為剪應力也在該處最大",
+      "截面各點縱向應變相同，僅有應力不同",
+      "離中性軸越遠，縱向應變絕對值越小",
+      "中性軸縱向應變為零，絕對值隨距離線性增加"
+    ],
+    "answer": 3,
+    "solution": "平截面假設使截面變形後仍保持平面，於無軸力的純彎曲下，縱向應變由中性軸的零值向兩側線性增減。兩側分別受拉與受壓，距軸越遠，縱向應變的絕對值越大；這不應與剪應力分布混用。",
+    "explanation": "平截面假設使截面變形後仍保持平面，於無軸力的純彎曲下，縱向應變由中性軸的零值向兩側線性增減。兩側分別受拉與受壓，距軸越遠，縱向應變的絕對值越大；這不應與剪應力分布混用。",
+    "optionExplanations": [
+      "純彎曲題目並不以矩形截面的剪應力公式判斷縱向應變。",
+      "各點與中性軸的距離不同，應變一般不同。",
+      "由線性彎曲應變關係得知，絕對值隨距離增加。",
+      "正確：這是平截面且無軸力的純彎曲應變分布。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics 授課講義",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-076",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 76,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構系統",
+    "question": "一單層結構的樓板在平面內視為完全剛性，且只發生沿同一方向的平移，沒有扭轉。兩條平行抗側線連至基礎，均在線彈性範圍。哪一項可用來比較兩抗側線的受力？",
+    "options": [
+      "兩條線的頂部位移相同，側力依各自側向勁度成比例分配",
+      "兩條線的側力必平均分配，與勁度無關",
+      "較軟的抗側線因能變形較多，必分配較大側力",
+      "若兩條線材料相同，側向勁度就必相同"
+    ],
+    "answer": 0,
+    "solution": "剛性樓板且無扭轉時，兩條抗側線的頂端沿載重方向位移相同。以線彈性關係 F＝kδ，承受較大側力的是較硬的抗側線；實際若有偏心而扭轉、或樓板並非剛性，便不能按此簡化比例直接分配。",
+    "explanation": "剛性樓板且無扭轉時，兩條抗側線的頂端沿載重方向位移相同。以線彈性關係 F＝kδ，承受較大側力的是較硬的抗側線；實際若有偏心而扭轉、或樓板並非剛性，便不能按此簡化比例直接分配。",
+    "optionExplanations": [
+      "正確：共同位移是此題的相容條件，代入線彈性關係便得受力比例。",
+      "只有兩抗側線勁度相等時才平均。",
+      "題設位移相同；在相同位移下較軟者出力較小。",
+      "抗側勁度也受構件截面、尺寸、邊界和系統配置影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics 授課講義",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];

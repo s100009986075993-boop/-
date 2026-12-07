@@ -1316,7 +1316,7 @@
     "id": "110-structure-24",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "載重",
     "question": "建築結構之樓地版設計活載重,依據規範下列何種用途類別的單位面積活載重最高?",
     "options": [
       "辦公室",
@@ -1335,7 +1335,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1346,13 +1346,40 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "用途別最低活載重",
+    "explanationSummary": "題列一般用途比較，百貨商場的樓面最低活載重最大。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "依第 17 條須先判別各空間的實際使用。百貨商場同時可能有密集人群與展示商品，題列一般用途中設計最低數值最高。這在辦公改零售時很重要：不可只沿用原用途的設計載重，另須查重型展示物、集中荷重及人群聚集區的規定。",
+    "optionExplanations": [
+      "辦公室的一般表列值較百貨商場低。",
+      "一般博物館表列值較低，並不排除個別藏品需更多載重。",
+      "正確：題列四項中以百貨商場為最高。",
+      "一般教室的使用載重基準較百貨商場低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築構造編第 17 條活載重",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=17"
+      }
+    ]
   },
   {
     "id": "110-structure-25",

@@ -860,7 +860,7 @@
     "id": "112-structure-15",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震觀念",
     "question": "醫院欲加裝緊急發電機,業主要求該發電機需於強震後正常運作,下列敘述何者正確?\n①設置於屋頂層可降低該發電機地震力需求 \n②設置於較低樓層可降低發電機承受之樓板加速度 \n③發電機可依建築物耐震設計規範以靜力設計錨定強度 \n④在功能相同的條件下,應採較重之發電機避免受震傾覆",
     "options": [
       "①④",
@@ -879,7 +879,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -890,14 +890,41 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "緊急設備與錨定",
+    "explanationSummary": "較低樓層通常降低設備地震需求；緊急發電機可用規範的等效靜力設計錨定。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "非結構設備承受的是裝置所在樓層的運動。耐震設計規範第4章的設備設計橫力包含設備所在高度與營運重量；在其他條件相同下，高度增加通常使設計需求提高，但仍受規範上下限及實際反應約束。設備震後需維持機能時，除了錨定，還要考慮樓層變形對連接管線等的影響。",
+    "optionExplanations": [
+      "①錯、④錯：屋頂通常不是需求最低處；較重也不能代替錨定。",
+      "②③均符合題意：較低樓層通常可減輕樓板加速度，設備及錨定可由等效靜力檢核。",
+      "③對，但①把樓層高度影響的方向說反。",
+      "②對，但④忽略質量大時慣性力也會提高。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範第 4 章",
+        "url": "https://www.nlma.gov.tw/uploads/files/38755deaa3b5f7ce0ceb3579198361db.pdf"
+      }
+    ]
   },
   {
     "id": "112-structure-16",
@@ -1885,7 +1912,7 @@
     "id": "112-structure-34",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材",
     "question": "下列與鋼結構梁柱接頭相關敘述何者正確?",
     "options": [
       "鋼筋混凝土樓板對於接頭強度沒有影響",
@@ -1904,7 +1931,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -1915,19 +1942,46 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "合成樓板對梁柱接頭的影響",
+    "explanationSummary": "正彎矩時，參與合成的上方混凝土樓板受壓，中性軸上移，下翼板的拉應變與應力需求增大。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "樓板與鋼梁有合成作用時，不能只用裸鋼梁的對稱斷面理解正彎矩。上方樓板參與壓力區，使中性軸朝上移；在相同曲率下，下翼板距中性軸較遠，拉應變因此提高。接頭仍須檢查如銲接開孔、接頭區剪力與局部脆斷等可能破壞機制。",
+    "optionExplanations": [
+      "樓板合成作用會改變中性軸與力傳遞，不能認為完全沒有影響。",
+      "正彎矩下樓板受壓、中性軸上移，下翼板的拉應變需求增加。",
+      "開孔幾何會改變局部應力集中，可能影響反覆載重表現。",
+      "柱梁強度比並不涵蓋接頭區剪力、銲接細節或局部破壞。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "鋼構抗彎接頭與樓版影響：試驗研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S014102960400255X"
+      }
+    ]
   },
   {
     "id": "112-structure-35",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "鋼筋混凝土抗彎矩構架系統有時會因設計或施工因素來加大梁寬尺寸,下列何者不會受梁寬放大而影響?",
     "options": [
       "梁之拉力鋼筋總量限制",
@@ -1946,7 +2000,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -1957,13 +2011,40 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁寬與接頭彎鉤伸展",
+    "explanationSummary": "其他條件不變時，單純加寬梁，不直接改變接頭內標準彎鉤的規定伸展長度。",
+    "explanationBatch": "2026-12-07-19",
+    "solution": "截面加寬可能改變梁的可布筋量與施工性，也可能影響梁對柱接頭的圍束判定及有效剪力斷面。彎鉤伸展長度則應依鋼筋直徑與強度、混凝土強度及接頭內的錨定細節計算，不是拿梁寬直接換算；若連帶改了排筋、間距或圍束，仍須另行檢核。",
+    "optionExplanations": [
+      "梁寬是梁斷面幾何量，可能改變鋼筋量限制。",
+      "梁寬可能改變接頭有效寬及圍束條件，進而影響剪力強度。",
+      "僅改梁寬且錨定相關條件均不變，彎鉤規定伸展長度不直接改變。",
+      "梁內可用空間、鋼筋排列與澆置施工性均可能改變。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物混凝土結構設計規範第 25 章",
+        "url": "https://www.nlma.gov.tw/uploads/files/34f8103d5ef2b7f82dde347c52758207.pdf#page=451"
+      }
+    ]
   },
   {
     "id": "112-structure-36",
