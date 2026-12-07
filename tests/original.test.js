@@ -42,6 +42,8 @@ test("原創題為獨立原創草稿，四科分類，附完整解題、四選�
 });
 function expected(c) {
   switch (c.kind) {
+    case "layer_mass_per_square_meter":
+      return (c.density / 1000) * c.thicknessMm;
     case "truss_section_signed":
       return c.momentCW / -c.height;
     case "pseudo_spectral_displ":

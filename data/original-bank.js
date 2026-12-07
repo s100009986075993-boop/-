@@ -9428,5 +9428,164 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。法條來源及版本已列示。"
+  },
+  {
+    "id": "original-construction-049",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 49,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木構造",
+    "question": "兩支結構木柱木料的樹種及斷面相同。其中一支在主要受壓段出現局部大節疤及明顯斜紋。只根據這些描述，最適當的判斷是什麼？",
+    "options": [
+      "同樹種同斷面，兩支柱的允許應力一定相同",
+      "節疤越多越能抵抗順紋壓力",
+      "應按結構木材分等判定，不能只看樹種和斷面",
+      "斜紋只影響顏色，與傳力無關"
+    ],
+    "answer": 2,
+    "solution": "樹種與斷面相同只代表名義材料種類和幾何相同。節疤會使局部纖維偏移，斜紋會影響相對於載重方向的力學表現；因此應依適用規範與分等資料檢視，不能從外觀單獨換算強度。",
+    "explanation": "樹種與斷面相同只代表名義材料種類和幾何相同。節疤會使局部纖維偏移，斜紋會影響相對於載重方向的力學表現；因此應依適用規範與分等資料檢視，不能從外觀單獨換算強度。",
+    "optionExplanations": [
+      "未考慮節疤、纖維方向或分等。",
+      "節疤會擾動纖維，不是通用補強方式。",
+      "正確：應綜合分等及載重方向判定，不用名義尺寸代替。",
+      "斜紋會改變纖維相對載重的角度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "內政部國土署：木構造建築物設計及施工技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/960"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-050",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 50,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "基礎工程",
+    "question": "地下連續壁水下澆置時，廠拌混凝土性質及槽底清理均符合題設。作業中發現特密管出料口曾短暫提離已澆混凝土面、進入穩定液。最應懷疑哪一種品質風險？",
+    "options": [
+      "穩定液或浮泥夾入新澆混凝土，形成弱層或不連續",
+      "鋼筋保護層必然增加一倍",
+      "已澆面會自動被管口抽平，不需記錄",
+      "槽溝側壁垂直度已達到零偏差"
+    ],
+    "answer": 0,
+    "solution": "特密管下端持續埋在新拌混凝土內，才能讓後續混凝土從內部置換並推升既有混凝土。提離後再出料時，穩定液或浮泥可能被捲入形成夾層；此資訊應納入品質檢查，並不代表已證實整片破壞。",
+    "explanation": "特密管下端持續埋在新拌混凝土內，才能讓後續混凝土從內部置換並推升既有混凝土。提離後再出料時，穩定液或浮泥可能被捲入形成夾層；此資訊應納入品質檢查，並不代表已證實整片破壞。",
+    "optionExplanations": [
+      "正確：管端脫離提高污染及澆置不連續的風險。",
+      "保護層由鋼筋位置與構造幾何控制，不由這個事件直接決定。",
+      "流動不能保證消除污染，事件不能省略記錄。",
+      "管端事件不能證明垂直精度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "臺北市工程施工規範：地下連續壁",
+        "url": "https://www.laws.taipei.gov.tw/Law/File/0000365593#page=78"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-051",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 51,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內工程",
+    "question": "依建築設計施工編第 46 條之 4 第 3 款，只檢查一面輕型骨架分戶牆的填充層。若厚度 75 mm、材料密度 64 kg/m³ 且均勻填滿，則每平方公尺的填充材料質量為多少？",
+    "options": [
+      "0.48 kg",
+      "4.8 kg",
+      "48 kg",
+      "64 kg"
+    ],
+    "answer": 1,
+    "solution": "每平方公尺取 1 m²，厚度 75 mm 換成 0.075 m，體積是 0.075 m³。用 64 kg/m³ 乘體積得到 4.8 kg。計算值只代表填充層自重用的面質量，不是該條要求的板材總面密度，也不能單獨用來證明整牆合規。",
+    "explanation": "每平方公尺取 1 m²，厚度 75 mm 換成 0.075 m，體積是 0.075 m³。用 64 kg/m³ 乘體積得到 4.8 kg。計算值只代表填充層自重用的面質量，不是該條要求的板材總面密度，也不能單獨用來證明整牆合規。",
+    "optionExplanations": [
+      "厚度換算少了一位。",
+      "正確：正確將毫米換成公尺再乘密度。",
+      "把 75 mm 當成 0.75 m。",
+      "64 的單位是 kg/m³，不是每平方公尺質量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "內政部國土署：建築設計施工編第 46 條之 4",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "layer_mass_per_square_meter",
+      "thicknessMm": 75,
+      "density": 64
+    },
+    "choiceValues": [
+      0.48,
+      4.8,
+      48,
+      64
+    ]
+  },
+  {
+    "id": "original-construction-052",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 52,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內工程",
+    "question": "一面認可具一小時防火時效的乾式牆，施工時想改成不同品牌、同厚度且同為耐燃一級的板材。須先確認什麼？",
+    "options": [
+      "只有兩者的表面顏色是否相同",
+      "是否僅將原來認可編號貼到新材料上",
+      "只要耐燃一級就能從 60 分鐘改標為 90 分鐘",
+      "變更後整體牆組合是否仍在有效認可、試驗或准許替代的範圍內"
+    ],
+    "answer": 3,
+    "solution": "整牆防火性能取決於所認可的完整組合，而不只是板材厚度與耐燃等級。換板後還需核對材料、骨架、固定、接縫及系統認可的適用範圍；若不在範圍內，不能直接沿用原有時效聲明。",
+    "explanation": "整牆防火性能取決於所認可的完整組合，而不只是板材厚度與耐燃等級。換板後還需核對材料、骨架、固定、接縫及系統認可的適用範圍；若不在範圍內，不能直接沿用原有時效聲明。",
+    "optionExplanations": [
+      "表面顏色不能證明組合防火性能。",
+      "沿用編號不能替代確認產品與組合在認可範圍。",
+      "材料耐燃等級不能換算成組件時效。",
+      "正確：應逐項確認變更是否仍適用完整構造的認可或替代條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "內政部國土署：建築設計施工編第 86、88 條與附表",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6175"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];
