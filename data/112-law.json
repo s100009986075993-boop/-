@@ -3,7 +3,7 @@
     "id": "112-law-01",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "下列何者非屬於建築法所稱之建造行為?",
     "options": [
       "新建",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）：依建築法第 9、28、78 條，當時適用民國 111 年 5 月 11 日公布版。截至 2026-12-08 依全國法規資料庫核對，與本題有關之條文仍為同一版本。",
     "image": "assets/112-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,19 +34,61 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建造行為法定分類",
+    "explanationSummary": "建造含新建、增建、改建、修建；拆除不單獨算建造。",
+    "explanationBatch": "2026-12-07-16",
+    "solution": "先依建築法第 9 條分類，再談要請哪一種執照。全部拆除後重行建築，整件事可屬新建，但不代表「拆除」這個獨立行為是建造的第五類；拆除原則另有第 28 條第 4 款的拆除執照和第 78 條的例外。題目只問非屬第 9 條之建造，故選 D。",
+    "optionExplanations": [
+      "新建列在第 9 條，亦包括拆除全部後重建。",
+      "增建是增加既有建築物的面積或高度，過廊連接須留意例外。",
+      "改建是在原建築基地範圍內拆一部分後改造，不增高或擴面積。",
+      "單純拆除不在四種建造行為內，原則另請拆除執照。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法第 9 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=9",
+        "version": "民國111年5月11日修正公布版；2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法第 28 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=28",
+        "version": "民國111年5月11日修正公布版；2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法第 78 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=78",
+        "version": "民國111年5月11日修正公布版；2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "112-law-02",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築師參與建築物統包工程,有關建築法規之設計簽證責任屬於下列何者?",
     "options": [
       "共同投標之代表廠商",
@@ -66,7 +108,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）：依建築法第 13、34 條，當時適用民國 111 年 5 月 11 日公布版。截至 2026-12-08 依全國法規資料庫核對，與本題有關之條文仍為同一版本。",
     "image": "assets/112-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,19 +119,56 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "統包分工與設計簽證",
+    "explanationSummary": "統包代表與投資比例不會改變建築設計的法定簽證主體。",
+    "explanationBatch": "2026-12-07-16",
+    "solution": "建築法第 13 條先區分設計人、監造人及須由專業技師辦理的專業部分；第 34 條再區分主管機關審查與依法由建築師或建築師及專業工業技師簽證負責的事項。就題目所問的建築法規設計簽證，應由承辦建築師負責，不因加入統包團隊而移轉。專業技師依其業務範圍辦理，不因本題答案而免責。",
+    "optionExplanations": [
+      "代表廠商負責投標或履約代表事務，並非設計簽證身分。",
+      "營造廠是施工角色，不因此有建築師的簽證資格。",
+      "承辦建築師負建築設計簽證；專業部分依第 13、34 條分工。",
+      "投資比例是契約或商業安排，不是法定簽證責任的分配標準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法第 13 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=13",
+        "version": "民國111年5月11日修正公布版；2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法第 34 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=34",
+        "version": "民國111年5月11日修正公布版；2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "112-law-03",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,下列何者屬起造人申請建造執照時,應備具之書件?",
     "options": [
       "建築物權利證明文件",
@@ -109,7 +188,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）：依建築法第 30、74 條，當時適用民國 111 年 5 月 11 日公布版。截至 2026-12-08 依全國法規資料庫核對，與本題有關之條文仍為同一版本。",
     "image": "assets/112-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -120,13 +199,50 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建造執照送件",
+    "explanationSummary": "建照申請要土地權利，而不是換成建物權利或施工契約。",
+    "explanationBatch": "2026-12-07-16",
+    "solution": "建築法第 30 條對建造執照和雜項執照列出同一組基本書件：申請書、土地權利證明、工程圖樣及說明書。選項中只有土地權利證明是該條明列之文件。某些案件另有補充查驗或地方要求，不改變本題查的基本清單。",
+    "optionExplanations": [
+      "建物權利證明不同於第 30 條的土地權利證明。",
+      "土地權利證明是本條的明列書件。",
+      "原使用執照或謄本是申請變更使用執照時的相關文件，不是本條基本清單。",
+      "工程合約不是第 30 條對起造人列出的申請書件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法第 30 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=30",
+        "version": "民國111年5月11日修正公布版；2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法第 74 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=74",
+        "version": "民國111年5月11日修正公布版；2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "112-law-04",
