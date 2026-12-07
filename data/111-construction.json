@@ -1228,7 +1228,7 @@
     "id": "111-construction-27",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "鋼筋混凝土構造建物中,那一部位之混凝土保護層最厚?",
     "options": [
       "室內柱梁",
@@ -1248,7 +1248,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1259,13 +1259,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼筋保護層與接地條件",
+    "explanationSummary": "題目比較四種典型部位，通常貼地澆置且永久接觸土壤的基礎版底需要較厚的鋼筋保護層。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "保護層厚度按鋼筋外緣至混凝土表面的距離衡量，除了構件種類，也取決於澆置與暴露條件。直接貼地澆置並永久接觸大地時，施工誤差、環境侵入與耐久性考量使其要求一般大於室內構件及不接地的屋頂版。不能只看「基礎」或「屋頂」名稱套用數值。",
+    "optionExplanations": [
+      "室內柱梁需依構件規定留保護層，但不屬本題通常貼地澆置的部位。",
+      "正確：基礎版底以貼地澆置、永久接觸土壤理解，保護層要求通常較厚。",
+      "屋頂版可能受天候影響，但不以永久接地的條件檢討。",
+      "內部混凝土牆通常處於室內非土壤暴露條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物混凝土結構設計規範》第20章：接地混凝土保護層",
+        "url": "https://www.nlma.gov.tw/uploads/files/34f8103d5ef2b7f82dde347c52758207.pdf#page=361"
+      }
+    ]
   },
   {
     "id": "111-construction-28",
@@ -1314,7 +1341,7 @@
     "id": "111-construction-29",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構工程",
     "question": "有關鋼構造之高強度螺栓之敘述,下列何者正確?",
     "options": [
       "高強度螺栓可重複使用",
@@ -1334,7 +1361,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1345,13 +1372,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高強度螺栓孔位校正",
+    "explanationSummary": "螺栓孔位對不準時得依規定校正，必要時採鉸孔擴孔，不可將螺栓強行錘入。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "高強度螺栓及螺牙應保持完整。孔位不一致時，先用適當工具校正；仍不能穿入時，才依規範以鉸孔處理，並受孔徑允差與檢查要求限制。群栓鎖緊順序依接合配置執行，不是所有群栓都由同一側往另一側鎖緊。",
+    "optionExplanations": [
+      "不得把已使用過的高強度螺栓任意重複使用。",
+      "不得錘擊螺栓使其強行入孔。",
+      "正確：需擴孔時，可依規範容許方式鉸孔後再裝。",
+      "單方向依序鎖緊不是所有高強度螺栓群的通則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《鋼構造建築物鋼結構施工規範》第5章：高強度螺栓接合",
+        "url": "https://www.nlma.gov.tw/uploads/files/4b901fd54cf54492f2ba03f38e72c590.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "111-construction-30",
@@ -1443,7 +1497,7 @@
     "id": "111-construction-32",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋面與防水工程",
     "question": "有關屋頂伸縮縫之設置原因,下列何者正確?",
     "options": [
       "為增加視覺美觀效果",
@@ -1463,7 +1517,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1474,13 +1528,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂伸縮縫的功能",
+    "explanationSummary": "伸縮縫提供變形空間，降低溫度變化或其他相對位移造成的裂縫與破壞。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "屋頂易受日照及溫差影響，連續構造或面層受拘束而不能伸縮時，容易因應力累積而龜裂。預留伸縮縫可容許設計預期的相對位移；接縫仍須另做適當防水收頭。地震位移能否被容納，取決於接縫是否按相關位移需求設計。",
+    "optionExplanations": [
+      "縫的主要目的不是裝飾。",
+      "排水主要靠屋面坡度與排水口配置。",
+      "伸縮縫處本身需要防水處理，但主要目的不是劃分防水區。",
+      "正確：預留變形空間，可降低受拘束或相對位移造成的損壞。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部水利署施工規範第03310章：混凝土伸縮縫",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748&sms=9191"
+      }
+    ]
   },
   {
     "id": "111-construction-33",

@@ -14312,5 +14312,333 @@
       }
     ],
     "regulation": "考試當年（民國 114 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。"
+  },
+  "110-construction-14": {
+    "answerIndex": 3,
+    "chapter": "混凝土工程",
+    "chapterDetail": "混凝土裸露面保濕養護",
+    "explanationSummary": "單獨用覆蓋材料阻擋水分逸散時，應選不透水材料，不是透水材料。",
+    "solution": "裸露混凝土表面沒有模板遮蔽，水分容易逸散，影響水化。依《結構混凝土施工規範》12.2.1，常見作法有持續補水、保持吸水材料濕潤、符合條件的低壓蒸汽，或用不透水覆蓋層阻止水分散失。濕布本身雖可透水，但靠維持濕潤保濕，不同於單以覆蓋層阻止水分逸散。",
+    "optionExplanations": [
+      "灑水、噴霧或滯水都可持續供應水分。",
+      "吸水織物或細砂維持濕潤，可作保濕媒介。",
+      "規範列有不超過65°C的低壓蒸汽養護。",
+      "正確選項：作為阻水覆蓋用的材料應不透水。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "內政部國土署《結構混凝土施工規範》第12章：混凝土養護",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=110"
+      }
+    ]
+  },
+  "110-construction-76": {
+    "answerIndex": 0,
+    "chapter": "施工管理",
+    "chapterDetail": "價值工程的最佳效益",
+    "explanationSummary": "在必要功能與安全獲保證的前提下，成本降低且品質提高，是題列最有利的組合。",
+    "solution": "價值工程先釐清必須完成的功能，再以安全、品質及生命週期成本比較替代方案，而不是單純砍預算。若品質提升且成本同時下降，兩項指標都朝有利方向變動；只改善其一也可能創造價值，但不是本題列出的最佳組合。",
+    "optionExplanations": [
+      "正確：成本下降與品質上升同時達成。",
+      "品質持平而降成本有價值，但少了品質提升。",
+      "成本持平而升品質有價值，但少了成本降低。",
+      "品質與成本都提高，仍須比較增益是否值得付出額外成本。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "美國聯邦公路管理局：價值工程的功能、成本與品質",
+        "url": "https://www.fhwa.dot.gov/ve/veproc.cfm"
+      }
+    ]
+  },
+  "110-construction-80": {
+    "answerIndex": 2,
+    "chapter": "預鑄構造",
+    "chapterDetail": "預鑄構件的製程與品管",
+    "explanationSummary": "工廠可控制製程與養護條件，並在構件出廠前檢查，所以構件品質較容易維持一致。",
+    "solution": "預鑄可集中管理模具、配筋、埋件、混凝土澆置與養護，並在出場前檢查尺寸、外觀及埋件位置。這解釋了題目所說的「構件本身」較可靠；整體工程仍須妥善管理運送、吊裝及接合，不能用出廠品管取代現場檢查。",
+    "optionExplanations": [
+      "成本與環境影響會受模具周轉、運輸和吊裝等條件影響，不必然較低。",
+      "預鑄受構件尺寸、運輸與吊裝條件限制，不能一概說應用範圍更廣。",
+      "正確：可控的生產環境及出廠檢查有利於穩定構件品質。",
+      "預鑄所需設備、產線及品質制度，不表示生產商入行門檻較低。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "內政部國土署《建築物預鑄混凝土結構施工規範》：工廠成品檢查",
+        "url": "https://www.nlma.gov.tw/uploads/files/914c0c67b953aa95317ea2042530053a.pdf#page=104"
+      }
+    ]
+  },
+  "111-construction-27": {
+    "answerIndex": 1,
+    "chapter": "混凝土工程",
+    "chapterDetail": "鋼筋保護層與接地條件",
+    "explanationSummary": "題目比較四種典型部位，通常貼地澆置且永久接觸土壤的基礎版底需要較厚的鋼筋保護層。",
+    "solution": "保護層厚度按鋼筋外緣至混凝土表面的距離衡量，除了構件種類，也取決於澆置與暴露條件。直接貼地澆置並永久接觸大地時，施工誤差、環境侵入與耐久性考量使其要求一般大於室內構件及不接地的屋頂版。不能只看「基礎」或「屋頂」名稱套用數值。",
+    "optionExplanations": [
+      "室內柱梁需依構件規定留保護層，但不屬本題通常貼地澆置的部位。",
+      "正確：基礎版底以貼地澆置、永久接觸土壤理解，保護層要求通常較厚。",
+      "屋頂版可能受天候影響，但不以永久接地的條件檢討。",
+      "內部混凝土牆通常處於室內非土壤暴露條件。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "內政部國土署《建築物混凝土結構設計規範》第20章：接地混凝土保護層",
+        "url": "https://www.nlma.gov.tw/uploads/files/34f8103d5ef2b7f82dde347c52758207.pdf#page=361"
+      }
+    ]
+  },
+  "111-construction-29": {
+    "answerIndex": 2,
+    "chapter": "鋼構工程",
+    "chapterDetail": "高強度螺栓孔位校正",
+    "explanationSummary": "螺栓孔位對不準時得依規定校正，必要時採鉸孔擴孔，不可將螺栓強行錘入。",
+    "solution": "高強度螺栓及螺牙應保持完整。孔位不一致時，先用適當工具校正；仍不能穿入時，才依規範以鉸孔處理，並受孔徑允差與檢查要求限制。群栓鎖緊順序依接合配置執行，不是所有群栓都由同一側往另一側鎖緊。",
+    "optionExplanations": [
+      "不得把已使用過的高強度螺栓任意重複使用。",
+      "不得錘擊螺栓使其強行入孔。",
+      "正確：需擴孔時，可依規範容許方式鉸孔後再裝。",
+      "單方向依序鎖緊不是所有高強度螺栓群的通則。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "內政部國土署《鋼構造建築物鋼結構施工規範》第5章：高強度螺栓接合",
+        "url": "https://www.nlma.gov.tw/uploads/files/4b901fd54cf54492f2ba03f38e72c590.pdf#page=3"
+      }
+    ]
+  },
+  "111-construction-32": {
+    "answerIndex": 3,
+    "chapter": "屋面與防水工程",
+    "chapterDetail": "屋頂伸縮縫的功能",
+    "explanationSummary": "伸縮縫提供變形空間，降低溫度變化或其他相對位移造成的裂縫與破壞。",
+    "solution": "屋頂易受日照及溫差影響，連續構造或面層受拘束而不能伸縮時，容易因應力累積而龜裂。預留伸縮縫可容許設計預期的相對位移；接縫仍須另做適當防水收頭。地震位移能否被容納，取決於接縫是否按相關位移需求設計。",
+    "optionExplanations": [
+      "縫的主要目的不是裝飾。",
+      "排水主要靠屋面坡度與排水口配置。",
+      "伸縮縫處本身需要防水處理，但主要目的不是劃分防水區。",
+      "正確：預留變形空間，可降低受拘束或相對位移造成的損壞。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "經濟部水利署施工規範第03310章：混凝土伸縮縫",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748&sms=9191"
+      }
+    ]
+  },
+  "112-construction-77": {
+    "answerIndex": 3,
+    "chapter": "施工管理",
+    "chapterDetail": "總價承包與變更加減價",
+    "explanationSummary": "總價承包的原定範圍有約定總價；核准變更若增減工作，仍可依契約辦理加減帳。",
+    "solution": "「總價」是原契約範圍的計價方式，不等於在任何情況下價金都不能調整。圖說及工作內容明確時，固定總價便於掌握預算；若正式契約變更新增、取消或改變工程項目，則依契約的變更計價規則處理。",
+    "optionExplanations": [
+      "原定範圍有約定總價，較便於掌握預算。",
+      "工作界面及圖說明確時，較易管理固定範圍。",
+      "契約總價本身不是承包商實際成本的逐項揭露。",
+      "錯誤：核准的變更設計仍可依契約辦理加減價。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "行政院公共工程委員會：價金總額結算與契約變更",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5LiJ56ugLeWFrOWFseW3peeoi%2BWxpee0hOeuoeeQhl8xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9kN2U4NDhmZS05Yzg2LTRkZWUtOTIxNC1lOTkxN2Y0MzQ5ZTAucGRm#page=91"
+      }
+    ]
+  },
+  "112-construction-78": {
+    "answerIndex": 2,
+    "chapter": "施工管理",
+    "chapterDetail": "公共工程三級品質管理",
+    "explanationSummary": "二級品管是監造單位執行的品質保證，材料抽驗等用來驗證廠商的自主品管。",
+    "solution": "區分誰做、誰驗證、誰查核：第一級由施工廠商做自主品質管制；第二級在主辦機關品質保證體系下，由監造單位查證、抽驗或抽查；第三級由主管機關或工程施工查核小組依制度進行查核。題目問二級品管的執行角色，應選監造單位。",
+    "optionExplanations": [
+      "承包廠商執行第一級自主品質管制。",
+      "縣市政府可依身分承擔機關責任，但不是本題要辨認的二級抽查執行角色。",
+      "正確：由監造單位執行品質保證的抽驗與查證。",
+      "工程會推動制度並得辦理查核，不是各案的監造單位。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "行政院公共工程委員會：施工廠商一級品管與監造二級品管",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=B1CFC2196F6263AA"
+      }
+    ]
+  },
+  "113-construction-15": {
+    "answerIndex": 1,
+    "chapter": "鋼結構施工",
+    "chapterDetail": "工廠製造、現場加工與施工詳圖",
+    "explanationSummary": "鋼構件若必須在工地加工，仍須經審查認可。",
+    "solution": "把製造場地與審查分開。鋼構一般在工廠依施工詳圖製造，運抵工地組裝。必須現場加工時，工作條件改變不會免除審查；施工詳圖則承接設計圖，至少包含供加工的製造圖與供架設的安裝圖。",
+    "optionExplanations": [
+      "製作、安裝與品管均須依鋼結構相關規範。",
+      "錯誤：即使現場加工，仍須經審查認可。",
+      "製造前應依設計圖繪製施工詳圖，不能先製造再補圖。",
+      "施工詳圖至少應有製造圖及安裝圖。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "國土署：鋼結構容許應力設計法第十二章，製作與安裝",
+        "url": "https://www.nlma.gov.tw/uploads/files/4f4299df08f517085200a88b56fac5b2.pdf#page=1"
+      }
+    ]
+  },
+  "113-construction-28": {
+    "answerIndex": 1,
+    "chapter": "鋼結構施工",
+    "chapterDetail": "填角銲搭接長度",
+    "explanationSummary": "本題薄板厚 d＞6 mm，最小搭接長度由 5d 控制。",
+    "solution": "鋼結構施工規範的搭接條件有板厚倍數與絕對尺寸下限，兩者取較大者。倍數用接合部較薄板厚乘五，不是用厚板；d＞6 mm 時，5d＞30 mm，已高於該規範的 25 mm 下限。雖然題幹用「大於」，規範是不得小於該最小值。",
+    "optionExplanations": [
+      "3d 小於板厚五倍的要求。",
+      "正確：本題最小搭接長度為較薄板厚的5倍。",
+      "8d 不是規範所定的最小板厚倍數。",
+      "10d 不是搭接一般條件的最小板厚倍數。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "國土署：鋼結構施工規範第4章，填角銲搭接",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/35001-4.pdf#page=3"
+      }
+    ]
+  },
+  "113-construction-46": {
+    "answerIndex": 3,
+    "chapter": "鋼結構施工",
+    "chapterDetail": "高強度螺栓群的鎖緊順序",
+    "explanationSummary": "螺栓群應由中間往兩側交叉鎖緊，不是由兩側往中間。",
+    "solution": "先查螺栓是否有損傷，不能以鎚擊強迫穿孔。鎖緊螺栓群的方向由中部向外，使接合面逐步貼合，並檢查鄰近螺栓是否受後續鎖緊影響而鬆動。題目以正常工況的旋緊器施工為背景，不是說場地受限時永無例外。",
+    "optionExplanations": [
+      "損傷的螺牙不能使用；題目以常規用栓要求作答。",
+      "不能為了對孔而鎚擊螺栓入孔。",
+      "通常以旋緊器操作；個別施工規範容許受場地限制時用符合規定的手動方式。",
+      "錯誤：交叉方向由中間往兩側，選項的起點與方向倒置。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "國土署：鋼結構施工規範第5章，螺栓群鎖緊次序",
+        "url": "https://www.nlma.gov.tw/uploads/files/4b901fd54cf54492f2ba03f38e72c590.pdf#page=3"
+      },
+      {
+        "title": "國土署：公建鋼構造施工，高強度螺栓旋緊及場地限制",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/05122.pdf#page=24"
+      }
+    ]
+  },
+  "113-construction-47": {
+    "answerIndex": 2,
+    "chapter": "混凝土施工",
+    "chapterDetail": "斜面澆置與品管",
+    "explanationSummary": "斜面混凝土須由下往上澆置；不能利用由上往下流動取代澆置順序。",
+    "solution": "施工規範第9.3.5節規定斜面由下往上澆置，讓已澆置部分有承托並減少混凝土沿坡滑移及析離。連續澆置、運送時維持均勻及高強度混凝土的產製品管是不同管制工作。90分鐘是題述的一般時間條件，仍須按適用規範與工況檢核。",
+    "optionExplanations": [
+      "為避免冷縫，澆置宜連續；分層、分段或分區須先規劃。",
+      "題述是一般運送與卸料時間管制，不能把90分鐘看成無例外的通行條件。",
+      "錯誤：斜面應由下向上，控制坍度不能把方向倒過來。",
+      "高強度混凝土須在產製前規劃品質保證，核可後執行。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "國土署：結構混凝土施工規範第9.3節，斜面澆置",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=84"
+      },
+      {
+        "title": "國土署：高強度混凝土品質保證計畫",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=152"
+      }
+    ]
+  },
+  "113-construction-48": {
+    "answerIndex": 3,
+    "chapter": "裝修工程",
+    "chapterDetail": "乾式骨架面板牆組裝",
+    "explanationSummary": "先放樣和固定上下槽，再立骨架與協調管線，最後封板、填縫及塗裝。",
+    "solution": "先有位置才可固定上下槽，骨架與開口補強完成後才有面板固定面。至少保留一側以便完成管線、填綿及隱蔽查驗；再封上另一面，最後按系統完成接縫、批土和表面塗裝。各工種穿插方式依契約系統，但這幾項先後不得顛倒。",
+    "optionExplanations": [
+      "先封板再放樣，面板無正確的支撐基礎。",
+      "先立骨架後裝上下槽，且開口與管線安排太晚。",
+      "先立骨架再放樣，並在管線與填綿前做飾面，會妨礙隱蔽作業。",
+      "正確：放樣、上下槽、骨架與開口先行；填綿及封閉後再收面。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "國土署：石膏板輕隔間施工規範，放樣、上下面槽及立柱",
+        "url": "https://www.nlma.gov.tw/uploads/files/c2fe92a550a75de72770ffd4ab23c66c.pdf"
+      }
+    ]
+  },
+  "113-construction-69": {
+    "answerIndex": 0,
+    "chapter": "景觀與鋪面",
+    "chapterDetail": "透水鋪面各層的水路",
+    "explanationSummary": "通常不以不透水混凝土全面打底；面層導水下去後仍須有通路。",
+    "solution": "透水鋪面要分清面層進水、基層透水蓄排與地下土壤的入滲。若用一般密實混凝土做全面基底，水能過面層也會被擋住，與題目目標衝突。仍須依載重、土壤及排水條件選擇具承載力的透水基層；本題並非禁止使用所有混凝土材料。",
+    "optionExplanations": [
+      "錯誤：一般不透水混凝土大底會截斷往下的水路，不能當普遍作法。",
+      "乾砌塊材可由接縫讓水進入下層。",
+      "適度孔隙的砂石級配兼顧承載與透水、蓄排。",
+      "透水混凝土可以連通孔隙構成整體透水面層。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "建研所：透水鋪面表層、級配與土壤",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=27&n=861&s=563"
+      }
+    ]
+  },
+  "113-construction-74": {
+    "answerIndex": 3,
+    "chapter": "工程管理",
+    "chapterDetail": "估算偏差的來源",
+    "explanationSummary": "人力供需、工資和生產率都可能改變工程經費。",
+    "solution": "成本估算不是只算材料量。圖資精度會傳到工程數量；工期改變影響與期間相關的管理和設備費；特殊工法若超出市場可供應能力，亦可能出現高報價或重新安排施工。人力工資、供應與生產率同樣會改變直接費和工期。",
+    "optionExplanations": [
+      "地形圖比例與資料細緻度會影響數量推估。",
+      "工期伸縮會改變現場管理、租賃等按時程累積的成本。",
+      "市場技術能力不足，可能使規劃單價或資源假設失準。",
+      "錯誤：忽略工資、供需與生產率，會造成經費估算偏差。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "工程會：工程成本估算偏差、人力和材料供需",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2763&type=C"
+      }
+    ]
+  },
+  "113-construction-78": {
+    "answerIndex": 2,
+    "chapter": "工程管理",
+    "chapterDetail": "經費估算的階段與用途",
+    "explanationSummary": "估算從可行性到細設逐步深化；基本設計必須回對前階段概算。",
+    "solution": "可行性先用粗估配合方案取捨；綜合規劃把選定方案做成可供核定的概算；基本設計有較詳細圖資和工程數量，應回到核定概算檢視差額及原因；細部設計再依圖說和單價分析編製工程預算。精度提高不代表與前一階段無關。",
+    "optionExplanations": [
+      "可行性階段概估用於評估方案與是否興建。",
+      "綜合規劃概算經核定後是後續列編與執行的依據。",
+      "錯誤：基本設計估算要承接並驗證綜合規劃概算。",
+      "細設資訊是編工程預算書的依據。"
+    ],
+    "batch": "2026-12-07-23",
+    "extraSources": [
+      {
+        "title": "工程會：公共建設工程經費估算編列手冊總論",
+        "url": "https://www.pcc.gov.tw/DL.aspx?icon=.pdf&n=5YWs5YWx5bu66Kit5bel56iL57aT6LK75Lyw566X57eo5YiX5omL5YaK57i95YmH56%2BHMTA35bm0MuaciOS%2Fruato%2BeJiC5wZGY%3D&nodeid=5202&sitessn=297&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8zOWQzMWQxNS00NTFkLTQ4MDMtYmFkMC1jZmZiMjc2NTZkNmQucGRm#page=7"
+      }
+    ]
   }
 }

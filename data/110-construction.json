@@ -577,7 +577,7 @@
     "id": "110-construction-14",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "下列何者不是混凝土表面(不與模板接觸面)在完成澆置及修飾後可選用之養護方法?",
     "options": [
       "持續灑水、噴霧或滯水",
@@ -597,7 +597,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -608,13 +608,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混凝土裸露面保濕養護",
+    "explanationSummary": "單獨用覆蓋材料阻擋水分逸散時，應選不透水材料，不是透水材料。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "裸露混凝土表面沒有模板遮蔽，水分容易逸散，影響水化。依《結構混凝土施工規範》12.2.1，常見作法有持續補水、保持吸水材料濕潤、符合條件的低壓蒸汽，或用不透水覆蓋層阻止水分散失。濕布本身雖可透水，但靠維持濕潤保濕，不同於單以覆蓋層阻止水分逸散。",
+    "optionExplanations": [
+      "灑水、噴霧或滯水都可持續供應水分。",
+      "吸水織物或細砂維持濕潤，可作保濕媒介。",
+      "規範列有不超過65°C的低壓蒸汽養護。",
+      "正確選項：作為阻水覆蓋用的材料應不透水。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《結構混凝土施工規範》第12章：混凝土養護",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=110"
+      }
+    ]
   },
   {
     "id": "110-construction-15",
@@ -3344,7 +3371,7 @@
     "id": "110-construction-76",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "下列何者為價值工程(VE)最佳使用效益?",
     "options": [
       "成本降低,品質提高",
@@ -3364,7 +3391,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3375,13 +3402,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "價值工程的最佳效益",
+    "explanationSummary": "在必要功能與安全獲保證的前提下，成本降低且品質提高，是題列最有利的組合。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "價值工程先釐清必須完成的功能，再以安全、品質及生命週期成本比較替代方案，而不是單純砍預算。若品質提升且成本同時下降，兩項指標都朝有利方向變動；只改善其一也可能創造價值，但不是本題列出的最佳組合。",
+    "optionExplanations": [
+      "正確：成本下降與品質上升同時達成。",
+      "品質持平而降成本有價值，但少了品質提升。",
+      "成本持平而升品質有價值，但少了成本降低。",
+      "品質與成本都提高，仍須比較增益是否值得付出額外成本。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 10,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國聯邦公路管理局：價值工程的功能、成本與品質",
+        "url": "https://www.fhwa.dot.gov/ve/veproc.cfm"
+      }
+    ]
   },
   {
     "id": "110-construction-77",
@@ -3517,7 +3571,7 @@
     "id": "110-construction-80",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "預鑄構造",
     "question": "預鑄工法相較於一般現場澆灌工法的最大優勢為何?",
     "options": [
       "製造與營建的成本較低,造成的環境污染也較低",
@@ -3537,7 +3591,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3548,12 +3602,39 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預鑄構件的製程與品管",
+    "explanationSummary": "工廠可控制製程與養護條件，並在構件出廠前檢查，所以構件品質較容易維持一致。",
+    "explanationBatch": "2026-12-07-23",
+    "solution": "預鑄可集中管理模具、配筋、埋件、混凝土澆置與養護，並在出場前檢查尺寸、外觀及埋件位置。這解釋了題目所說的「構件本身」較可靠；整體工程仍須妥善管理運送、吊裝及接合，不能用出廠品管取代現場檢查。",
+    "optionExplanations": [
+      "成本與環境影響會受模具周轉、運輸和吊裝等條件影響，不必然較低。",
+      "預鑄受構件尺寸、運輸與吊裝條件限制，不能一概說應用範圍更廣。",
+      "正確：可控的生產環境及出廠檢查有利於穩定構件品質。",
+      "預鑄所需設備、產線及品質制度，不表示生產商入行門檻較低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 10,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物預鑄混凝土結構施工規範》：工廠成品檢查",
+        "url": "https://www.nlma.gov.tw/uploads/files/914c0c67b953aa95317ea2042530053a.pdf#page=104"
+      }
+    ]
   }
 ]
