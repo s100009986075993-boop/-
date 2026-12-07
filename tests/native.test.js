@@ -41,5 +41,5 @@ test('詳細解析草稿均有解題步驟、四選項理由與來源檔案',()=
   }
  }
  assert.match(q('106-environment-10').solution,/25 m³\/h/);assert.match(q('97-structure-30').solution,/0.8 m/);
- assert.equal(q('114-law-01').explanationStatus,'pending');
+ for(const item of bank.filter(q=>!curated[q.id])) assert.equal(item.explanationStatus,'pending',item.id);
 });

@@ -5,6 +5,7 @@ const path=require('node:path');
 const crypto=require('node:crypto');
 const {validateBank,isCorrect,stats}=require('../study');
 const bank=require('../data/law-bank.json');
+const curated=require('../data/curated-explanations.json');
 const q=(year,n)=>bank.find(q=>q.id===`${year}-law-${String(n).padStart(2,'0')}`);
 test('三科2880題ID唯一，法規每年80題，所有題號與來源完整',()=>{
  const all=[...bank,...require('../data/environment-bank.json'),...require('../data/structure-bank.json')];
@@ -14,7 +15,11 @@ test('三科2880題ID唯一，法規每年80題，所有題號與來源完整',(
   assert.equal(bank.filter(q=>q.year===year).length,80);
   assert.equal(manifest.answerRows.length,80);
   for(let n=1;n<=80;n++){
-   const item=q(year,n);assert.equal(item.subject,'營建法規與實務');assert.match(item.regulation,/非現行法規結論/);
+   const item=q(year,n);assert.equal(item.subject,'營建法規與實務');if(curated[item.id]?.regulation) {
+    assert.equal(item.regulation,curated[item.id].regulation);
+    if(/非現行法規結論/.test(item.regulation)) assert.ok(item.explanationSources.length>=2);
+    else assert.ok(item.explanationSources.some(source=>source.url.startsWith('https://law.moj.gov.tw/')));
+   } else assert.match(item.regulation,/非現行法規結論/);
    for(const f of [item.image,item.sourcePdf,item.answerSource])assert.ok(fs.existsSync(path.join(__dirname,'..',f)),f);
    const a=manifest.answerRows[n-1];
    if(a==='#')assert.ok(manifest.corrections.some(c=>c.number===n&&c.rule));

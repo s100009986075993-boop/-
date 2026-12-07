@@ -7900,5 +7900,173 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-law-021",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 21,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "施工管理",
+    "question": "某案施工中改動室內的非主要構造，經確認未改主要構造或位置、未增加高度或面積、且建築設備內容及位置均未改。僅依建築法第39條，哪一種處理是該條允許的選項？",
+    "options": [
+      "竣工後備竣工平面與立面圖，一次報驗",
+      "永遠不必報驗且不必記錄異動",
+      "不論變更內容一律重領建造執照",
+      "由施工廠商自行核發使用執照"
+    ],
+    "answer": 0,
+    "solution": "第39條原則要求依核定圖說施工，改設計依規定申請。題設同時滿足該條列出的幾項例外條件，因此可以把這類變更留到竣工後，備齊規定的竣工圖一次報驗。這是延後報驗，不是免報。",
+    "explanation": "第39條原則要求依核定圖說施工，改設計依規定申請。題設同時滿足該條列出的幾項例外條件，因此可以把這類變更留到竣工後，備齊規定的竣工圖一次報驗。這是延後報驗，不是免報。",
+    "optionExplanations": [
+      "正確：條文允許符合例外者於竣工後一次報驗。",
+      "一次報驗並非免除報驗。",
+      "條文對符合條件的案子允許例外，並非全部重領。",
+      "使用執照由主管機關核發，非施工廠商。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-07",
+    "regulation": "建築法第 39 條；民國 111 年 5 月 11 日公布版，2026-12-07 查核。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第 39 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=39",
+        "version": "民國111年5月11日修正公布版；2026-12-07 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。法條來源及版本已列示。"
+  },
+  {
+    "id": "original-law-022",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 22,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築執照",
+    "question": "某起造人遺失已核發的建築執照，已依建築法第40條刊登新聞電子報作廢並向原機關申請補發。哪一個「補發期限與費用」組合符合該條？",
+    "options": [
+      "收件後十日內，免收工本費",
+      "收件後五日內，另收執照工本費",
+      "刊登當日立即發給，不得收費",
+      "必須重新申請建造執照並按造價收取規費"
+    ],
+    "answer": 1,
+    "solution": "這是原執照遺失後的補發，不是申請新的建造或使用執照。第40條由原發照機關於收到補發申請起五日內補發，並另收工本費。起算點是收到申請，不是刊登作廢當日。",
+    "explanation": "這是原執照遺失後的補發，不是申請新的建造或使用執照。第40條由原發照機關於收到補發申請起五日內補發，並另收工本費。起算點是收到申請，不是刊登作廢當日。",
+    "optionExplanations": [
+      "十日和免費都與該條補發規定不同。",
+      "正確：以收件日起算五日，並收工本費。",
+      "刊登作廢不是機關收件，也不會自動補發。",
+      "走的是補發程序，不是新的建造執照審查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "建築法第 40 條；民國 111 年 5 月 11 日公布版，2026-12-07 查核。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第 40 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=40",
+        "version": "民國111年5月11日修正公布版；2026-12-07 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。法條來源及版本已列示。"
+  },
+  {
+    "id": "original-law-023",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 23,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "施工管理",
+    "question": "施工中某部分與核定圖說的主要構造不符，屬建築法第58條情事。監造人已分別通知起造人與承造人修改，但二者仍未依規定修改。依第61條，監造人下一步為何？",
+    "options": [
+      "等使用執照查驗時再告知",
+      "再通知分包商即可",
+      "立即申報該管主管建築機關處理",
+      "直接以監造人名義核發強制拆除命令"
+    ],
+    "answer": 2,
+    "solution": "第61條分成兩階段：先通知承造人及起造人修改；未依規定修改時，監造人應立即申報主管建築機關。這不同於第56條的事前勘驗申報，也不把主管機關命停工或拆除的權限交給監造人。",
+    "explanation": "第61條分成兩階段：先通知承造人及起造人修改；未依規定修改時，監造人應立即申報主管建築機關。這不同於第56條的事前勘驗申報，也不把主管機關命停工或拆除的權限交給監造人。",
+    "optionExplanations": [
+      "條文明定立即申報，不能延後到完工。",
+      "通知分包商不能代替申報主管機關。",
+      "正確：未改正已觸發第二階段申報義務。",
+      "強制拆除不是監造人可以自行核發的命令。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-07",
+    "regulation": "建築法第 61 條；民國 111 年 5 月 11 日公布版，2026-12-07 查核。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第 61 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=61",
+        "version": "民國111年5月11日修正公布版；2026-12-07 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。法條來源及版本已列示。"
+  },
+  {
+    "id": "original-law-024",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 24,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "使用管理",
+    "question": "竣工的供公眾使用建物申領使用執照，主要構造等與設計圖樣相符，但依建築法第72條須會同檢查的消防設備尚未檢查合格。主管建築機關在這個時點能否就這次申請核發使用執照？",
+    "options": [
+      "能，核定設計相符就足夠",
+      "能，消防設備可事後補查且不影響第72條",
+      "能，起造人自行聲明消防合格即可",
+      "不能，須會同消防主管機關檢查合格後方得核發"
+    ],
+    "answer": 3,
+    "solution": "一般竣工查驗與消防設備檢查不是二選一。對供公眾使用的建物，第72條要求主管建築機關會同消防主管機關檢查其消防設備；即使其他竣工查驗項目合格，也須等消防設備合格後才可發照。",
+    "explanation": "一般竣工查驗與消防設備檢查不是二選一。對供公眾使用的建物，第72條要求主管建築機關會同消防主管機關檢查其消防設備；即使其他竣工查驗項目合格，也須等消防設備合格後才可發照。",
+    "optionExplanations": [
+      "只符合設計圖樣並未滿足第72條。",
+      "先發照再補查，顛倒了檢查合格與發照順序。",
+      "起造人聲明不能替代主管機關會同檢查。",
+      "正確：消防設備查驗合格是此類建物發照前的條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-07",
+    "regulation": "建築法第 72 條；民國 111 年 5 月 11 日公布版，2026-12-07 查核。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第 72 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=72",
+        "version": "民國111年5月11日修正公布版；2026-12-07 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。法條來源及版本已列示。"
   }
 ];
