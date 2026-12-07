@@ -415,7 +415,7 @@
     "id": "110-structure-08",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地盤與基礎",
     "question": "下列何者與土壤液化潛能之判定並無直接關係?",
     "options": [
       "建築物地上樓層高低",
@@ -434,7 +434,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -445,13 +445,40 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "液化潛能",
+    "explanationSummary": "樓層高低可能改變建築的受損情形，不是判定土層液化潛能的直接因子。",
+    "explanationBatch": "2026-12-07-05",
+    "solution": "地震反覆剪動使鬆散飽和的砂質土可能增生孔隙水壓，降低有效應力。簡化判定會比較地震作用需求與土層抗液化能力；地上樓層本身不是地震強度、地下水位或土質的替代量。",
+    "optionExplanations": [
+      "樓層數比較接近結構受害與後果問題。",
+      "地震強度影響土層承受的反覆剪動。",
+      "地下水位影響土層是否飽和及其有效應力。",
+      "鬆散細砂層是需特別評估的典型土層之一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USGS：土壤液化",
+        "url": "https://www.usgs.gov/faqs/what-liquefaction"
+      }
+    ]
   },
   {
     "id": "110-structure-09",
@@ -667,7 +694,7 @@
     "id": "110-structure-13",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土構造",
     "question": "鋼筋混凝土結構在耐震設計時,係依據鋼筋應力為 1.25 fy 所求得之彎矩強度以計算構材之設計剪力,此係數1.25 所代表的意義為何?",
     "options": [
       "考慮鋼筋應變硬化之可能強度",
@@ -686,7 +713,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -697,13 +724,40 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "可能彎矩強度與設計剪力",
+    "explanationSummary": "題目的 1.25 fᵧ 是用來估可能達到的彎矩強度，以免箍筋只按低估的彎矩需求設計。",
+    "explanationBatch": "2026-12-07-05",
+    "solution": "梁兩端形成塑性鉸時，端彎矩會由平衡關係帶出梁剪力。鋼筋實際可因材料超強及應變硬化而超過名目降伏應力，故題目採 1.25 fᵧ 估可能彎矩，再設計剪力以避免先發生脆性剪壞。",
+    "optionExplanations": [
+      "應變硬化及可能超強會增大彎矩可發展值，符合容量設計概念。",
+      "不是把靜載或活載乘大的載重係數。",
+      "不是對名目抗力打折的強度折減係數。",
+      "這裡乘的是鋼筋應力，不是直接放大地震作用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST：RC 特殊抗彎矩構架與可能彎矩強度",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-40.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "110-structure-14",

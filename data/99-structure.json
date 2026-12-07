@@ -1537,7 +1537,7 @@
     "id": "99-structure-31",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土構造",
     "question": "下列何種因素所導致之鋼筋混凝土構材裂縫不具方向性?",
     "options": [
       "乾縮",
@@ -1556,7 +1556,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1566,13 +1566,40 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "乾縮與裂紋辨讀",
+    "explanationSummary": "乾縮受均勻或多方向拘束時，裂縫可呈不規則網狀，沒有剪力或直接拉力裂紋那樣典型的方向。",
+    "explanationBatch": "2026-12-07-05",
+    "solution": "辨識裂紋先比對受力方向，再看外露條件與拘束。混凝土失水收縮而變形被限制，便會有拉應力；若拘束或濕度分布不均，也可能有方向性的乾縮裂縫，題目問的是四類中最不具固定方向者。",
+    "optionExplanations": [
+      "乾縮常呈無單一走向的網狀裂紋，符合題意。",
+      "梁腹剪裂縫常順斜拉破壞路徑呈斜向。",
+      "直接拉裂縫通常與主要拉力方向近垂直。",
+      "單軸受壓可出現沿受壓方向的劈裂或特定斜裂帶。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：混凝土裂紋型態",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif09004/hif09004.pdf#page=74"
+      }
+    ]
   },
   {
     "id": "99-structure-32",
@@ -1890,7 +1917,7 @@
     "id": "99-structure-38",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材",
     "question": "一般鋼構做彎矩設計時,不需考慮下列何者?",
     "options": [
       "結實斷面(compact section)",
@@ -1909,7 +1936,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -1919,13 +1946,40 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "側向扭轉挫屈",
+    "explanationSummary": "一般鋼梁抗彎穩定檢核的重點是受壓側的側撐，拉側翼緣並非此題要找的側向穩定控制側。",
+    "explanationBatch": "2026-12-07-05",
+    "solution": "強軸彎曲的鋼梁若受壓翼緣缺乏有效拘束，可能側移，帶動整個斷面扭轉。仍須檢核截面局部挫屈與彎矩作用軸；真正的側撐可由不同構造提供，要查其能否有效限制側移和扭轉，並非一律靠一側接觸就算有側撐。",
+    "optionExplanations": [
+      "斷面是否結實會影響能否發展塑性彎矩。",
+      "拉翼緣受拉不會像受壓翼緣那樣側向挫屈；題目以一般抗彎為前提。",
+      "受壓翼緣是側向扭轉挫屈的主要檢核部位。",
+      "強軸與弱軸的斷面模數及彎曲穩定不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 8,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "SCI：鋼梁的側向扭轉挫屈與受壓翼緣側撐",
+        "url": "https://steelconstruction.info/topics/design/member-design"
+      }
+    ]
   },
   {
     "id": "99-structure-39",
