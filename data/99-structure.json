@@ -1392,7 +1392,7 @@
     "id": "99-structure-28",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構",
     "question": "依據我國鋼結構施工規範之要求,進行螺栓鎖緊時,會對高強度螺栓產生預拉力,鎖緊之最小預拉力應達到多少倍的螺栓最小抗拉強度F u?",
     "options": [
       "0.3",
@@ -1411,7 +1411,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國99年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/99-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1421,13 +1421,40 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高強度螺栓最小預拉力",
+    "explanationSummary": "考題採相當於螺栓最小抗拉承載力 70% 的預拉力。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "這裡容易把應力和力混用。若 Fu 表示最小抗拉應力，先乘螺栓的有效抗拉面積得到抗拉力，再乘 0.70；若表值直接是抗拉力，便直接乘 0.70。上述是題目考的最小預拉力基準，實際施工須按螺栓規格與適用表值檢驗。",
+    "optionExplanations": [
+      "0.3 低於題問規定的最小比例。",
+      "0.5 不能取代規定的 0.7。",
+      "0.7 是題問最小預拉力對最小抗拉承載力的比例。",
+      "0.9 不是這道題依據的規範比例。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：鋼結構施工規範第 5 章，螺栓預拉力",
+        "url": "https://www.nlma.gov.tw/uploads/files/4b901fd54cf54492f2ba03f38e72c590.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "99-structure-29",

@@ -499,7 +499,7 @@
     "id": "108-structure-10",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構載重",
     "question": "非公眾使用之建築物,若樓地板面積為120 m²,單位面積之靜載重為420 kg/m²、活載重為 460 kg/m²,則設計時依建築技術規則規定,本案設計載重可以如何調整?",
     "options": [
       "不能調整活載重",
@@ -518,7 +518,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/108-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -529,13 +529,40 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "活載重折減的適用條件",
+    "explanationSummary": "題目給定的活載重460 kg/m²未超過500 kg/m²，且按非公眾使用及120 m²受載面積判讀，可折減活載重。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "依考題時的建築構造編第25條，規範指定構件的活載重未超過500 kg/m²、不屬當時條文排除的公眾使用場所，且其承受載重面積超過14 m²時，可按規定折減。本題以120 m²作為受載面積判讀；實際設計要算個別構件分攤的面積，並依適用條文檢查用途及折減上限。",
+    "optionExplanations": [
+      "在本題採用的條件下，可按規定折減活載重。",
+      "正確：可減少的是活載重，而不是靜載重。",
+      "這些條件不是要求提高活載重的觸發條件。",
+      "靜載重應按實際永久重量計入，不能以補加靜載重取代活載重折減檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築技術規則》建築構造編第25條修正對照：活載重折減",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/law/1110907.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "108-structure-11",
@@ -1017,7 +1044,7 @@
     "id": "108-structure-19",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土結構",
     "question": "依據建築技術規則規定,防空避難室構造應一律為下列何種構造?",
     "options": [
       "鋼筋混凝土構造或鋼骨鋼筋混凝土構造",
@@ -1036,7 +1063,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/108-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1047,13 +1074,40 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防空避難設備構造類型",
+    "explanationSummary": "防空避難設備可採鋼筋混凝土（RC）或鋼骨鋼筋混凝土（SRC），不是一般純鋼構。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "依建築設計施工編防空避難設備相關規定，檢討對象是從屬於設計的防空避難設備，其構造另有限定。SRC是有鋼骨的鋼筋混凝土複合構造，不能因名稱含「鋼骨」，就把未包覆成SRC的鋼構造視為同一類。",
+    "optionExplanations": [
+      "正確：鋼筋混凝土或鋼骨鋼筋混凝土。",
+      "SRC在列，但純鋼構不是規定的替代項。",
+      "純鋼構與加強磚造都不在題問的列舉中。",
+      "RC在列，但純鋼構不在。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築技術規則》建築設計施工編第六章：防空避難設備",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "108-structure-20",
@@ -1716,7 +1770,7 @@
     "id": "108-structure-31",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "關於鋼筋混凝土結構之韌性設計,下列敘述何者正確?",
     "options": [
       "構材主筋實測降伏強度不得超出規定降伏強度達1200 kgf/cm² 以上",
@@ -1735,7 +1789,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年歷屆考題，按當年官方答案與題設判讀；所附條文另作查核，版本請以規範沿革及個案適用日期為準。",
     "image": "assets/108-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1746,13 +1800,44 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震主筋材性與強柱弱梁",
+    "explanationSummary": "題目考舊規範指定耐震主筋材性：對條文所列特定替代級別，實測降伏強度不能高於規定值達1,200 kgf/cm²。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "耐震構件若比估計更晚降伏，其他構件與接頭可能先承受更大的剪力或彎矩需求，所以規範連實測降伏強度的超出量也有限制。另要分清梁淨跨距的下限、塑鉸位置壓筋量的下限，以及強柱弱梁比較的是梁柱彎矩強度，而不是彎矩除以剪力。",
+    "optionExplanations": [
+      "正確：這是考題適用版本對所列特定耐震主筋的材性限制。",
+      "當時規定梁淨跨距不得小於有效梁深的4倍，不是不得大於。",
+      "當時在梁端及可能形成塑鉸位置，壓力鋼筋量不得小於拉力鋼筋量的一半。",
+      "6/5用於接頭處柱、梁彎矩強度總和的比較；彎矩與剪力不能用此比例直接比較。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《結構混凝土設計規範》100年版第15章：耐震構材主筋",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000801914-15.pdf#page=5"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "108-structure-32",

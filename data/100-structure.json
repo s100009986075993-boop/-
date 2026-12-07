@@ -1647,7 +1647,7 @@
     "id": "100-structure-33",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依據我國結構混凝土設計規範,鋼筋混凝土梁主筋之90 度標準彎鉤,其自由端的直線延伸長度至少應為主筋直徑的多少倍?",
     "options": [
       "6",
@@ -1666,7 +1666,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國100年歷屆考題，按當年官方答案與題設判讀；所附條文另作查核，版本請以規範沿革及個案適用日期為準。",
     "image": "assets/100-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1677,19 +1677,50 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "主筋標準直角彎鉤",
+    "explanationSummary": "90° 主筋標準彎鉤的自由端直段至少 12db。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "辨認題目問的是梁主筋，而非箍筋的彎鉤；量測的項目是彎完之後的直線尾段，不是內彎直徑，也不是從臨界斷面算到彎鉤末端的伸展長度。以直徑 25 mm 的鋼筋舉例，該直段為至少 300 mm。",
+    "optionExplanations": [
+      "6db 不是本題主筋 90° 彎鉤的尾段要求。",
+      "8db 不足以符合題問的標準直段。",
+      "10db 仍比規定短 2db。",
+      "12db 是主筋 90° 標準彎鉤的直段尺寸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 7,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物混凝土結構設計規範表 25.3.1，標準彎鉤",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120815.pdf#page=444"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "100-structure-34",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依據我國結構混凝土設計規範,鋼筋混凝土樓版中若埋設管道或管線,管之外徑不得大於樓版厚度之多少?",
     "options": [
       "1/5",
@@ -1708,7 +1739,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國100年歷屆考題，按當年官方答案與題設判讀；所附條文另作查核，版本請以規範沿革及個案適用日期為準。",
     "image": "assets/100-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1719,13 +1750,44 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓版內管線直徑",
+    "explanationSummary": "一般埋設規定以管外徑不超過版厚 1/3 為限。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "用管的外徑除以整體版厚，不是以內徑或結構有效深度計算。例如 150 mm 厚的版，在此比例檢核的外徑上限是 50 mm。管線集中、交叉、鋼筋淨距、保護層仍需檢討，不能因直徑合格就直接判定可以施工。",
+    "optionExplanations": [
+      "1/5 是較小的比例，不是本題一般上限。",
+      "1/4 也小於規範的一般外徑上限。",
+      "1/3 為一般規定；管徑用外徑。",
+      "1/2 過大，不能當作一般上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 7,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：110 年結構混凝土施工規範 6.6.2 埋設物",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/1100809581.pdf#page=61"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "100-structure-35",

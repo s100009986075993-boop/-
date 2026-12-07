@@ -1449,7 +1449,7 @@
     "id": "101-structure-27",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "依據建築物耐震設計規範之規定,靜力設計用的最小設計水平總橫力(V)會與下列那一項目無直接關係?",
     "options": [
       "結構面積",
@@ -1468,7 +1468,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國101年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/101-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1479,19 +1479,50 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "最小設計水平總橫力的變數",
+    "explanationSummary": "樓地板面積不是直接代入 V 的變數，重量 W、用途 I 與譜值 SaD 都是。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "依等值靜力法的最小設計水平總橫力架構，地震力以有效重量乘上與地震譜、用途及結構韌性等相關的係數求得。面積可能在估算重量或判定使用類別時間接影響結果，卻不應答成公式直接用面積乘出 V。",
+    "optionExplanations": [
+      "結構面積可間接影響有效地震重量等，但不是此公式的直接變數。",
+      "建物的有效地震重量 W 直接參與計算。",
+      "用途係數 I 直接乘入地震力計算。",
+      "設計水平譜加速度 SaD 直接影響採用的地震力係數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：耐震規範第 2.2 節，最小設計水平總橫力",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130301-2.pdf#page=2"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範及解說修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "101-structure-28",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依據我國結構混凝土設計規範,鋼筋混凝土構材之主筋若須採用束筋之型式設計時,則每一束束筋的主筋數量不得超過多少支?",
     "options": [
       "2",
@@ -1510,7 +1541,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國101年歷屆考題，按當年官方答案與題設判讀；所附條文另作查核，版本請以規範沿革及個案適用日期為準。",
     "image": "assets/101-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1521,13 +1552,44 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非預力成束主筋支數",
+    "explanationSummary": "一束非預力平行主筋至多四根。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "成束是讓多支平行鋼筋併成一束，不是讓每一支完全等同於單獨配置。每束最多四支，且須按規範另外檢查橫向圍束、伸展及搭接。增加配筋量不能靠把第五支也併入同一束來解決。",
+    "optionExplanations": [
+      "兩支可以成束，但不是支數上限。",
+      "三支仍未達規定上限，另需考慮束筋伸展要求。",
+      "四支為一束主筋允許的最大支數。",
+      "五支超過上限，不能視為一組合格束筋。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物混凝土結構設計規範第 25.6 節，束筋",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120815.pdf#page=473"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "101-structure-29",

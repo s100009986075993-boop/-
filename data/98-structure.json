@@ -1027,7 +1027,7 @@
     "id": "98-structure-21",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "建築物極限層剪力強度之檢核條件為:任一樓層強度與其設計剪力強度的比值,不得低於其上層所得比值的多少%?",
     "options": [
       "80",
@@ -1046,7 +1046,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國98年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/98-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1057,13 +1057,44 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "相鄰樓層極限剪力檢核",
+    "explanationSummary": "比較樓層強度／設計剪力的比值，下一層不得低於上層的 80%。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "先各自把本層的極限層剪力強度除以本層設計層剪力，再把這個無因次比值與上層所得比值相比。若上層比值為 1.25，本層最低須達 0.8×1.25＝1.00；絕不能直接比較兩層剪力強度，亦不能拿勁度不規則的數值代用。",
+    "optionExplanations": [
+      "80% 為極限層剪力強度比值的相鄰層檢核門檻。",
+      "70% 是勁度條件常見數字，不是此項強度比門檻。",
+      "60% 會放寬到低於規定的強度比，亦易與極軟層勁度門檻混淆。",
+      "50% 不是規範所定的下限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：耐震規範解說第 2 章，極限層剪力強度",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130301-2.pdf#page=19"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範及解說修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "98-structure-22",
@@ -1319,7 +1350,7 @@
     "id": "98-structure-27",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依據我國結構混凝土設計規範,鋼筋混凝土(RC)柱中若埋設管道或管線,其所占用面積不得大於該RC 柱強度計算斷面積之多少%?",
     "options": [
       "2",
@@ -1338,7 +1369,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國98年歷屆考題，按當年官方答案與題設判讀；所附條文另作查核，版本請以規範沿革及個案適用日期為準。",
     "image": "assets/98-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1349,13 +1380,44 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "埋設物占柱截面",
+    "explanationSummary": "管道、管線及相關埋設物占用面積上限為柱強度計算斷面的 4%。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "以一個垂直柱軸的截面檢核：先總計該截面上管線等實際占去的面積，再和強度計算所用柱截面相比。若柱計算截面為 2,500 cm²，4% 就是 100 cm²。這只是占面積的限值，並不免除檢查管線位置、鋼筋、保護層與承載影響。",
+    "optionExplanations": [
+      "2% 雖低於上限，不是題問最大容許比例。",
+      "4% 為題問的柱截面占用面積限制。",
+      "8% 超過 4% 上限。",
+      "10% 超過上限，且不能用管徑比例取代面積比。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：110 年結構混凝土施工規範 6.6.2 埋設物",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/1100809581.pdf#page=61"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "98-structure-28",
