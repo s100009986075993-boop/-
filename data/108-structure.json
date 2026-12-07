@@ -1577,7 +1577,7 @@
     "id": "108-structure-29",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構耐震接頭",
     "question": "鋼結構之規劃設計與施工時,下列那一項不是為確保鋼結構韌性接頭特質之作法?",
     "options": [
       "規劃結構斷面時,梁與柱接合處之寬度不宜相差太懸殊",
@@ -1596,7 +1596,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1607,13 +1607,40 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "降伏比與塑性鉸位置",
+    "explanationSummary": "不應用「降伏強度高於抗拉強度的 80%」當作保有韌性的通則。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "降伏比是 Fy/Fu。比值越高，從降伏到抗拉極限的強度空間越小；不能以提高降伏比保證延性。接合端適度加強、或以經驗證的削弱梁翼等細部讓塑鉸遠離柱面，都是控制變形位置的概念，不等於允許現場任意切削鑽孔。",
+    "optionExplanations": [
+      "A：避免不合理的寬度突變有助細部傳力。",
+      "B：經設計的梁端加強可調整塑鉸位置。",
+      "C 正確：把高降伏比當成韌性保證，方向不對。",
+      "D：應理解為經設計和驗證的梁段削弱型細部，而非任意開孔。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 6,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC：削弱梁段等經驗證的鋼構接合形式",
+        "url": "https://www.aisc.org/aisc/publications/current-standards/aisc-358"
+      }
+    ]
   },
   {
     "id": "108-structure-30",
@@ -2103,7 +2130,7 @@
     "id": "108-structure-39",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "關於樁基礎結構之敘述,下列何者錯誤?",
     "options": [
       "樁頭固定,樁的種類、樁徑及作用於樁的水平力都相同時,地盤反力係數較大則樁頭之彎矩變小",
@@ -2122,7 +2149,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2133,13 +2160,40 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單樁軸向承載的兩項來源",
+    "explanationSummary": "單樁的地工軸向壓縮承載通常合計樁尖端承與正向樁側摩阻，不是兩者取小。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "作單樁自由體，向下的樁頭軸力由樁尖反力和沿樁身的正向摩阻共同平衡。樁群和結構本體另有相應檢核；土層下沉引起的負摩阻是另一種作用，不可當成正向承載。",
+    "optionExplanations": [
+      "A：在題設的簡化側向反力模型，較強地盤支撐可縮短變形和彎矩傳遞範圍。",
+      "B 正確：一般名義地工承載是端承與樁側摩阻合計。",
+      "C：群樁的應力區可能疊加，單樁同負重比較時群樁可沉陷較大。",
+      "D：是否納入負摩阻須按當時規範與載重組合，不能外推為平常也略去；本題不選 D。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：打入樁的設計與施工",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf"
+      }
+    ]
   },
   {
     "id": "108-structure-40",

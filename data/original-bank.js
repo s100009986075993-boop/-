@@ -8397,5 +8397,166 @@ const originalBank = [
       67.86,
       16.96
     ]
+  },
+  {
+    "id": "original-structure-061",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 61,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "桁架節點平衡",
+    "question": "理想平面鉸節點 J 只接兩根二力桿。桿 A 從 J 指向左上，其單位向量為（−3/5，4/5），桿 B 從 J 水平向右。節點另受向右 30 kN 及向下 24 kN。受拉取正，B 的軸力是多少？",
+    "options": [
+      "−12 kN",
+      "＋12 kN",
+      "−48 kN",
+      "＋18 kN"
+    ],
+    "answer": 0,
+    "solution": "假設兩桿都拉離節點，先用垂直平衡求 A：4/5×A＝24，故 A＝30 kN；它提供向左 18 kN。再以水平平衡：30－18＋B＝0，求得 B＝−12 kN。負號表示 B 作用於節點的方向與拉力假設相反，故受壓。",
+    "explanation": "假設兩桿都拉離節點，先用垂直平衡求 A：4/5×A＝24，故 A＝30 kN；它提供向左 18 kN。再以水平平衡：30－18＋B＝0，求得 B＝−12 kN。負號表示 B 作用於節點的方向與拉力假設相反，故受壓。",
+    "optionExplanations": [
+      "正確：用兩方向平衡求出負值，B 受壓 12 kN。",
+      "大小一致但遺漏了受壓符號。",
+      "若把 A 的水平分量錯當成向右，會誤得 −48 kN。",
+      "18 kN 是 A 的水平分量大小，不是 B 軸力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "UPEI 開放教材：桁架節點法",
+        "url": "https://pressbooks.library.upei.ca/statics/chapter/method-of-joints/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "joint_oblique",
+      "horizontal": 30,
+      "vertical": 24,
+      "dx": 3,
+      "dy": 4
+    },
+    "choiceValues": [
+      -12,
+      12,
+      -48,
+      18
+    ]
+  },
+  {
+    "id": "original-structure-062",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 62,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜撐受力",
+    "question": "矩形框架有兩根不相連的 X 形拉索，只能受拉且初始剛好拉直。兩底端固定，上部保持水平、向右做微小平移。忽略二階變形，下列何者正確？",
+    "options": [
+      "右下到左上的拉索伸長受力",
+      "左下到右上的拉索伸長，另一條卸力",
+      "兩條拉索同時伸長等量",
+      "兩條拉索皆能承受壓力"
+    ],
+    "answer": 1,
+    "solution": "上端向右位移時，左下到右上的斜索水平投影變長，斜索伸長。右下到左上的斜索水平投影的絕對值變小，會鬆弛；它不能以軸向壓力抵抗。側移方向反轉時，兩條索的角色互換。",
+    "explanation": "上端向右位移時，左下到右上的斜索水平投影變長，斜索伸長。右下到左上的斜索水平投影的絕對值變小，會鬆弛；它不能以軸向壓力抵抗。側移方向反轉時，兩條索的角色互換。",
+    "optionExplanations": [
+      "該索長度反而變短。",
+      "正確：向右側移使上行向右的斜索伸長，另一條縮短。",
+      "兩條索的長度變化方向相反。",
+      "不具受壓能力是題目給定條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "SCI：僅受拉的斜撐系統",
+        "url": "https://steelconstruction.info/upload/Wiki-Files/0/01/6d6250ad-374d-4f5f-bbcb-d5a5a50ebf4a.pdf#page=51"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-063",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 63,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板傳力",
+    "question": "一座以剪力牆抵抗側力的建物，改建時在樓板上增設大型挑空，位置剛好切斷原樓板至剪力牆的主要平面傳力路徑。只做概念性審查，第一項應重核什麼？",
+    "options": [
+      "因樓板不是垂直構材，無須重核側力",
+      "只看挑空邊梁的垂直重力，不看平面作用",
+      "確認開口周邊能否重新建立連續的樓板傳力、集力構材與牆體接合",
+      "只增加外牆面材重量，原有路徑即可恢復"
+    ],
+    "answer": 2,
+    "solution": "樓板不只承受重力，也把地震慣性力傳到抗側構架或剪力牆。原路徑被大型開口切斷時，要辨識開口周邊新的面內力流，並檢核集力構材及其和牆的連接能否連續傳力。",
+    "explanation": "樓板不只承受重力，也把地震慣性力傳到抗側構架或剪力牆。原路徑被大型開口切斷時，要辨識開口周邊新的面內力流，並檢核集力構材及其和牆的連接能否連續傳力。",
+    "optionExplanations": [
+      "樓板有平面內的抗側力傳遞功能。",
+      "只看重力無法證明開口周邊的面內傳力連續。",
+      "正確：重建樓板到牆的連續力流直指題設風險。",
+      "增加外牆重量不會補回傳力斷點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST：水平隔膜與集力構材的面內傳力",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-47.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-064",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 64,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎偏心",
+    "question": "一剛性矩形基腳的受壓方向底面長度為 3.0 m，垂直合力僅在此方向偏心 0.50 m。採線性底壓，土壤不承拉且不考慮其他作用。底壓最符合何種狀態？",
+    "options": [
+      "整個底面承受均勻壓力",
+      "一側壓力為負但仍維持接觸",
+      "兩側邊緣壓力相等且皆大於零",
+      "恰在一端壓力為零的全底面受壓臨界"
+    ],
+    "answer": 3,
+    "solution": "矩形截面用線性分布表示時，最小底壓為平均值乘以 1－6e/B。此處 e＝0.50＝3.0/6，偏心落在中三分點，最小底壓等於零，另一端為最大值，底壓呈三角形，尚未形成有限寬度的脫離區。",
+    "explanation": "矩形截面用線性分布表示時，最小底壓為平均值乘以 1－6e/B。此處 e＝0.50＝3.0/6，偏心落在中三分點，最小底壓等於零，另一端為最大值，底壓呈三角形，尚未形成有限寬度的脫離區。",
+    "optionExplanations": [
+      "均布只在無偏心等題設情況出現。",
+      "土壤不承拉且這一組數值恰好未出現負底壓。",
+      "有偏心且已達中三分點，兩端不相等。",
+      "正確：e＝B/6 對應一端底壓剛好降為零。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：偏心、底壓與基腳接觸",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/bridge/14094/004.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];

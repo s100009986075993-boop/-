@@ -529,7 +529,7 @@
     "id": "105-structure-11",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "對矩形斷面梁而言,寬度為b,高度為h,則其斷面模數(section modulus)S 為: bh 2 bh 2 bh 2 bh 2",
     "options": [
       "bh 3",
@@ -548,7 +548,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -559,13 +559,40 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "矩形斷面的彈性斷面模數",
+    "explanationSummary": "彈性斷面模數 S＝I/c；矩形梁繞平行寬邊的形心軸為 bh²/6。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "對平行於寬 b、通過形心的軸，I＝bh³/12；中性軸到最外緣 c＝h/2。因此 S＝(bh³/12)÷(h/2)＝bh²/6，單位為長度三次方。網頁文字若把分數排開，可對照原卷的完整式子。",
+    "optionExplanations": [
+      "A：bh²/3 未正確以 h/2 除 I。",
+      "B：bh²/4 不是此軸的彈性斷面模數，勿混用塑性斷面模數。",
+      "C 正確：bh²/6 是此軸的矩形彈性斷面模數。",
+      "D：bh²/12 等於誤以 h 代替中性軸至外緣的距離。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare：梁的彎曲與截面慣性矩",
+        "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/96d839b02e4a6c63cf8031800e89cccd_MIT3_11F99_bstress.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "105-structure-12",
@@ -1961,7 +1988,7 @@
     "id": "105-structure-38",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震補強",
     "question": "採用「RC 擴柱補強工法」補強建築物時,下列敘述何者正確?\n①應敲除RC 柱表面之粉刷層及破碎之混凝土 \n②柱四角隅之增設主筋僅能錨定於樓版內 \n③擴柱的基礎設計須重新檢核",
     "options": [
       "①②",
@@ -1980,7 +2007,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1991,14 +2018,41 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "RC 擴柱與基礎力流",
+    "explanationSummary": "應處理既有柱的劣化表面並重檢基礎；新增主筋不限錨在樓板內。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "擴柱需要新舊構材能共同傳力，先去除不堅實的粉刷及破損部分有助於建立可處理的界面。增設縱筋須依力流設計錨定或續接，不可假定樓板能承受所有力。柱強度、剛度或需求力改變，也需確認基礎能承受。",
+    "optionExplanations": [
+      "A：①合理，但②的「僅能」不成立。",
+      "B 正確：①處理界面、③重檢基礎，兩者正確。",
+      "C：雖有③，卻仍包含錯誤的②。",
+      "D：三項全選會將②誤列為必要方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：既有 RC 建物擴柱、錨定與基礎",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38803"
+      }
+    ]
   },
   {
     "id": "105-structure-39",

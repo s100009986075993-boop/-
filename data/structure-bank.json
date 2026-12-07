@@ -12933,7 +12933,7 @@
     "id": "103-structure-11",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "依據現行「建築物耐震設計規範」,所考量之三種地震水準中,「設計地震」之回歸期為:",
     "options": [
       "30 年",
@@ -12952,7 +12952,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -12963,19 +12963,46 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三個地震水準與回歸期",
+    "explanationSummary": "民國 103 年原題所稱設計地震，是約 475 年回歸期的中間水準。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "考試當時可查民國 100 年公告的耐震規範：中小度約 30 年，設計地震約 475 年，最大考量地震約 2,500 年。回歸期是統計尺度，不是每隔固定年數才發生；在泊松假設下，475 年約對應 50 年內 10% 超越機率。",
+    "optionExplanations": [
+      "A：30 年屬中小度地震。",
+      "B：225 年不是這三個水準的設計地震值。",
+      "C 正確：設計地震約 475 年。",
+      "D：約 2,500 年屬最大考量地震。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：民國 100 年建築物耐震設計規範",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg017015/ch02/type2/gov10/num1/images/Eg01.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "103-structure-12",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構動力",
     "question": "下列四棟建築物座落於同一工址,若已知工址地盤顯著振動週期約為 0.45 秒,則那一棟建築物所受地震力與其自重之比值最大?",
     "options": [
       "1 層樓加強磚造住宅",
@@ -12994,7 +13021,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -13005,13 +13032,40 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地盤與建物週期接近",
+    "explanationSummary": "題目用典型樓高估算週期；五層 RC 建物最可能接近 0.45 秒。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "地盤在其顯著週期附近的振動成分較突出；結構自振週期若接近，反應可能放大。在相同工址、未給精確動力性質的考題中，以常見高度與剛度作概略比較，五層 RC 最符合。實務不能只看樓層，還要用實際週期、阻尼與反應譜。",
+    "optionExplanations": [
+      "A：低矮加強磚造在這類比較通常週期更短。",
+      "B 正確：依題目的常見建物估計，較接近 0.45 秒。",
+      "C：15 層 SRC 的主要週期通常較長。",
+      "D：45 層鋼構的主要週期通常明顯更長。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範、設計反應譜與歷次版本",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "103-structure-13",
@@ -17143,7 +17197,7 @@
     "id": "105-structure-11",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "對矩形斷面梁而言,寬度為b,高度為h,則其斷面模數(section modulus)S 為: bh 2 bh 2 bh 2 bh 2",
     "options": [
       "bh 3",
@@ -17162,7 +17216,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -17173,13 +17227,40 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "矩形斷面的彈性斷面模數",
+    "explanationSummary": "彈性斷面模數 S＝I/c；矩形梁繞平行寬邊的形心軸為 bh²/6。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "對平行於寬 b、通過形心的軸，I＝bh³/12；中性軸到最外緣 c＝h/2。因此 S＝(bh³/12)÷(h/2)＝bh²/6，單位為長度三次方。網頁文字若把分數排開，可對照原卷的完整式子。",
+    "optionExplanations": [
+      "A：bh²/3 未正確以 h/2 除 I。",
+      "B：bh²/4 不是此軸的彈性斷面模數，勿混用塑性斷面模數。",
+      "C 正確：bh²/6 是此軸的矩形彈性斷面模數。",
+      "D：bh²/12 等於誤以 h 代替中性軸至外緣的距離。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare：梁的彎曲與截面慣性矩",
+        "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/96d839b02e4a6c63cf8031800e89cccd_MIT3_11F99_bstress.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "105-structure-12",
@@ -18575,7 +18656,7 @@
     "id": "105-structure-38",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震補強",
     "question": "採用「RC 擴柱補強工法」補強建築物時,下列敘述何者正確?\n①應敲除RC 柱表面之粉刷層及破碎之混凝土 \n②柱四角隅之增設主筋僅能錨定於樓版內 \n③擴柱的基礎設計須重新檢核",
     "options": [
       "①②",
@@ -18594,7 +18675,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -18605,14 +18686,41 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "RC 擴柱與基礎力流",
+    "explanationSummary": "應處理既有柱的劣化表面並重檢基礎；新增主筋不限錨在樓板內。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "擴柱需要新舊構材能共同傳力，先去除不堅實的粉刷及破損部分有助於建立可處理的界面。增設縱筋須依力流設計錨定或續接，不可假定樓板能承受所有力。柱強度、剛度或需求力改變，也需確認基礎能承受。",
+    "optionExplanations": [
+      "A：①合理，但②的「僅能」不成立。",
+      "B 正確：①處理界面、③重檢基礎，兩者正確。",
+      "C：雖有③，卻仍包含錯誤的②。",
+      "D：三項全選會將②誤列為必要方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：既有 RC 建物擴柱、錨定與基礎",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38803"
+      }
+    ]
   },
   {
     "id": "105-structure-39",
@@ -19359,7 +19467,7 @@
     "id": "106-structure-11",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "依據「建築物耐震設計規範」之耐震設計目標,下列何者錯誤?",
     "options": [
       "受中小度地震作用,少數構件可以損壞,可以修復",
@@ -19378,7 +19486,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -19389,13 +19497,40 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "彈性、塑性與防崩塌",
+    "explanationSummary": "中小度地震的結構目標是保持彈性，不是允許構件受損再修復。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "考試時的三水準原則是：中小度時結構體保持彈性；設計地震可有受控的塑性變形，但韌性需求不超過容許韌性容量；最大考量地震著重防崩塌，不等於完全不損壞。理解容許受損須先辨認題目在問哪一水準。",
+    "optionExplanations": [
+      "A 正確：把可接受受控非彈性行為的概念錯放到中小度地震。",
+      "B：中小度時結構體保持彈性，為原意。",
+      "C：設計地震可容許塑性變形，但有韌性限制。",
+      "D：最大考量地震的重點是防止崩塌。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：民國 100 年建築物耐震設計規範",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg017015/ch02/type2/gov10/num1/images/Eg01.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "106-structure-12",
@@ -24704,7 +24839,7 @@
     "id": "108-structure-29",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構耐震接頭",
     "question": "鋼結構之規劃設計與施工時,下列那一項不是為確保鋼結構韌性接頭特質之作法?",
     "options": [
       "規劃結構斷面時,梁與柱接合處之寬度不宜相差太懸殊",
@@ -24723,7 +24858,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -24734,13 +24869,40 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "降伏比與塑性鉸位置",
+    "explanationSummary": "不應用「降伏強度高於抗拉強度的 80%」當作保有韌性的通則。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "降伏比是 Fy/Fu。比值越高，從降伏到抗拉極限的強度空間越小；不能以提高降伏比保證延性。接合端適度加強、或以經驗證的削弱梁翼等細部讓塑鉸遠離柱面，都是控制變形位置的概念，不等於允許現場任意切削鑽孔。",
+    "optionExplanations": [
+      "A：避免不合理的寬度突變有助細部傳力。",
+      "B：經設計的梁端加強可調整塑鉸位置。",
+      "C 正確：把高降伏比當成韌性保證，方向不對。",
+      "D：應理解為經設計和驗證的梁段削弱型細部，而非任意開孔。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 6,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC：削弱梁段等經驗證的鋼構接合形式",
+        "url": "https://www.aisc.org/aisc/publications/current-standards/aisc-358"
+      }
+    ]
   },
   {
     "id": "108-structure-30",
@@ -25230,7 +25392,7 @@
     "id": "108-structure-39",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "關於樁基礎結構之敘述,下列何者錯誤?",
     "options": [
       "樁頭固定,樁的種類、樁徑及作用於樁的水平力都相同時,地盤反力係數較大則樁頭之彎矩變小",
@@ -25249,7 +25411,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -25260,13 +25422,40 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單樁軸向承載的兩項來源",
+    "explanationSummary": "單樁的地工軸向壓縮承載通常合計樁尖端承與正向樁側摩阻，不是兩者取小。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "作單樁自由體，向下的樁頭軸力由樁尖反力和沿樁身的正向摩阻共同平衡。樁群和結構本體另有相應檢核；土層下沉引起的負摩阻是另一種作用，不可當成正向承載。",
+    "optionExplanations": [
+      "A：在題設的簡化側向反力模型，較強地盤支撐可縮短變形和彎矩傳遞範圍。",
+      "B 正確：一般名義地工承載是端承與樁側摩阻合計。",
+      "C：群樁的應力區可能疊加，單樁同負重比較時群樁可沉陷較大。",
+      "D：是否納入負摩阻須按當時規範與載重組合，不能外推為平常也略去；本題不選 D。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：打入樁的設計與施工",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf"
+      }
+    ]
   },
   {
     "id": "108-structure-40",
@@ -29148,7 +29337,7 @@
     "id": "110-structure-29",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地震工程",
     "question": "我國交通部中央氣象局於 109 年施行新的地震震度分級制度,讓地震震度分布與災害位置的關聯性更為提升,下列何者為新震度分級的認定依據?",
     "options": [
       "僅以地動加速度作為分級認定依據",
@@ -29167,7 +29356,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -29178,13 +29367,40 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "震度分級使用 PGA 與 PGV",
+    "explanationSummary": "109 年新制在較低震度主要用 PGA，達高震度門檻後再用 PGV 判級。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "最大地動加速度是 PGA，最大地動速度是 PGV。新制不是完全改用速度；氣象署先用 PGA 比對，達對應 5 弱的門檻後依規定以 PGV 判定較高級別，5、6 級另分強、弱。題目答的是分級指標，不是震源釋放能量的地震規模。",
+    "optionExplanations": [
+      "A：只用 PGA 不能描述新制高級別的判定。",
+      "B：不是所有震度都用 PGV。",
+      "C 正確：這是四個選項中對新制的正確概括。",
+      "D：把加速度與速度適用的級別對調。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央氣象署：新震度級別與 PGA／PGV",
+        "url": "https://opendata.cwa.gov.tw/opendatadoc/Earthquake/E-A0015-001.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "110-structure-30",

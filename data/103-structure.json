@@ -579,7 +579,7 @@
     "id": "103-structure-11",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "依據現行「建築物耐震設計規範」,所考量之三種地震水準中,「設計地震」之回歸期為:",
     "options": [
       "30 年",
@@ -598,7 +598,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -609,19 +609,46 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三個地震水準與回歸期",
+    "explanationSummary": "民國 103 年原題所稱設計地震，是約 475 年回歸期的中間水準。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "考試當時可查民國 100 年公告的耐震規範：中小度約 30 年，設計地震約 475 年，最大考量地震約 2,500 年。回歸期是統計尺度，不是每隔固定年數才發生；在泊松假設下，475 年約對應 50 年內 10% 超越機率。",
+    "optionExplanations": [
+      "A：30 年屬中小度地震。",
+      "B：225 年不是這三個水準的設計地震值。",
+      "C 正確：設計地震約 475 年。",
+      "D：約 2,500 年屬最大考量地震。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：民國 100 年建築物耐震設計規範",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg017015/ch02/type2/gov10/num1/images/Eg01.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "103-structure-12",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構動力",
     "question": "下列四棟建築物座落於同一工址,若已知工址地盤顯著振動週期約為 0.45 秒,則那一棟建築物所受地震力與其自重之比值最大?",
     "options": [
       "1 層樓加強磚造住宅",
@@ -640,7 +667,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -651,13 +678,40 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地盤與建物週期接近",
+    "explanationSummary": "題目用典型樓高估算週期；五層 RC 建物最可能接近 0.45 秒。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "地盤在其顯著週期附近的振動成分較突出；結構自振週期若接近，反應可能放大。在相同工址、未給精確動力性質的考題中，以常見高度與剛度作概略比較，五層 RC 最符合。實務不能只看樓層，還要用實際週期、阻尼與反應譜。",
+    "optionExplanations": [
+      "A：低矮加強磚造在這類比較通常週期更短。",
+      "B 正確：依題目的常見建物估計，較接近 0.45 秒。",
+      "C：15 層 SRC 的主要週期通常較長。",
+      "D：45 層鋼構的主要週期通常明顯更長。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範、設計反應譜與歷次版本",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "103-structure-13",
