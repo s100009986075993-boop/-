@@ -60420,7 +60420,7 @@
     "id": "114-construction-03",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料性質",
     "question": "有關材料延展性的敘述,下列何者錯誤?",
     "options": [
       "外牆塗料如果未選用延展性高的產品,可能比較容易產生裂縫",
@@ -60440,7 +60440,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -60451,13 +60451,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "材料延展性",
+    "explanationSummary": "延性與展性所強調的是材料破壞前可承受的塑性變形；B 把它寫成彈性變形。",
+    "explanationBatch": "2026-12-07-09",
+    "solution": "彈性變形在卸載後可回復。延性則看材料進入塑性階段後，在斷裂前還能變形多少。拉伸常用破斷伸長率觀察，受壓成形則可用展性來理解。纖維可以跨越裂縫，設計良好的 ECC 可形成多條細裂縫並在首裂後維持拉伸承載。",
+    "optionExplanations": [
+      "A：外牆塗膜若不能跟隨基材微小伸縮，較容易開裂。",
+      "B 正確：將塑性變形能力誤寫成可回復的彈性變形。",
+      "C：一般硬化水泥基材在拉伸下較脆，破壞前可容許的拉伸變形有限。",
+      "D：合適的纖維和基材設計可改善裂縫控制，ECC 是有代表性的例子；防水塗料仍應依個別產品試驗判斷。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 1,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "密西根大學：ECC 細裂縫與延性",
+        "url": "https://acemrl.engin.umich.edu/wp-content/uploads/sites/412/2018/10/09-durable-overlay-systems.pdf"
+      }
+    ]
   },
   {
     "id": "114-construction-04",
@@ -60557,7 +60584,7 @@
     "id": "114-construction-06",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "混凝土或砂漿因為水分乾燥而開始收縮出現乾縮現象,下列何者不是造成嚴重乾縮的原因?",
     "options": [
       "單位水量太多",
@@ -60577,7 +60604,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -60588,13 +60615,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混凝土乾燥收縮",
+    "explanationSummary": "單位用水量是判斷乾縮的重要配比因素；水泥粉末較粗本身不是本題所列的典型嚴重乾縮原因。",
+    "explanationBatch": "2026-12-07-09",
+    "solution": "硬化後水泥漿體失去水分會收縮，骨材對漿體收縮有約束。其他條件相近時，加水提高工作性可能同時增加乾縮風險。應區分用加水提高坍度與使用減水劑達到相同坍度，單靠坍度不能反推用水量。",
+    "optionExplanations": [
+      "A：同類配比下，單位用水量偏高通常使乾縮風險升高。",
+      "B：本題按加水造成坍度偏大的情境理解；摻減水劑而提高坍度要另外判讀。",
+      "C：膠結材料量相同時，提高水灰比相當於增加水量，會提高乾縮風險。",
+      "D 正確：僅憑水泥較粗無法判定會發生嚴重乾縮。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Caltrans：混凝土材料與乾燥收縮",
+        "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/sc-ctm-a11y.pdf#page=44"
+      }
+    ]
   },
   {
     "id": "114-construction-07",
@@ -60778,7 +60832,7 @@
     "id": "114-construction-11",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "下列有關混凝土材料之敘述何項正確?",
     "options": [
       "混凝土材料包括水硬性水泥、輔助膠結材料、粒料,不包含水、輸氣附加劑及化學摻料",
@@ -60798,7 +60852,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -60809,19 +60863,46 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混凝土組成材料",
+    "explanationSummary": "CNS 61 是卜特蘭水泥的標準；水與按配比採用的摻料也是混凝土組成的一部分。",
+    "explanationBatch": "2026-12-07-09",
+    "solution": "混凝土材料須查各自的規格，卜特蘭水泥對應 CNS 61。相同名義配比如果換了水泥、骨材或摻料來源，材料性質會變動，工作度、強度和耐久性仍須評估。第 II 型適用於特定需求，型別應由契約、圖說及適用規範決定。",
+    "optionExplanations": [
+      "A：拌和水是組成材料，輸氣或化學摻料也可按需要納入配比。",
+      "B：吸水率、級配與材料相容性等差異都可能反映在工程性質上。",
+      "C 正確：卜特蘭水泥對應 CNS 61。",
+      "D：圖說未寫不能一律推定使用第 II 型。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部水利署施工規範 03310：結構用混凝土，112 年 7 月 24 日修訂",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ]
   },
   {
     "id": "114-construction-12",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "有關施工所使用之混凝土拌和用水,下列何項敘述錯誤?",
     "options": [
       "混凝土拌和用水須為潔淨,且不得含量達有害程度之油脂、酸、鹼、鹽類、有機物或其他有害於混凝土或鋼筋之物質",
@@ -60841,7 +60922,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -60852,19 +60933,46 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混凝土拌和用水",
+    "explanationSummary": "拌和水中可能有害的鹽分或其他物質須檢核。",
+    "explanationBatch": "2026-12-07-09",
+    "solution": "水質會影響凝結、水泥水化與鋼筋耐久性。應按水源類別與適用規範確認品質，題目所列 CNS 13961 是拌和用水規定，CNS 1237 是試驗方法。即使肉眼看不出異常，也不能忽略可能影響混凝土或鋼筋的成分。",
+    "optionExplanations": [
+      "A：看的是成分有沒有達到有害程度。",
+      "B：非自來水與沖洗水可按適用標準檢驗，符合要求後才採用。",
+      "C：品質要求與試驗方法的分工正確。",
+      "D 正確：測量難易不改變有害物質的品質要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部水利署施工規範 03310：結構用混凝土，112 年 7 月 24 日修訂",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ]
   },
   {
     "id": "114-construction-13",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材性能",
     "question": "所謂具備耐震能力的結構用鋼材通常須具備下列特性,何者錯誤?",
     "options": [
       "降伏強度窄幅上下限",
@@ -60884,7 +60992,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -60895,13 +61003,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震鋼材性能",
+    "explanationSummary": "厚度方向韌性有需求時，通常要求斷面縮率達到最低值。D 把方向寫反。",
+    "explanationBatch": "2026-12-07-09",
+    "solution": "降伏強度範圍較窄使構件降伏行為較可預期，較低的降伏比 Fy/Fu 保有較大的降伏至抗拉強度餘度。高衝擊韌性有利於降低脆斷傾向。厚板若承受板厚方向拉力，又受銲接拘束，應留意層狀撕裂。斷面縮率反映試片拉斷前頸縮，數值較高代表該方向的局部塑性變形能力較好。",
+    "optionExplanations": [
+      "A：降伏強度限在適當範圍有利於預期塑性機制。",
+      "B：衝擊韌性與抵抗脆斷有關。",
+      "C：較低的 Fy/Fu 代表由降伏到抗拉強度有較大餘度。",
+      "D 正確：對有 Z 向需求的鋼板宜依鋼種、板厚及接頭要求檢核最低縮率。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "SCI：厚度方向延性和層狀撕裂",
+        "url": "https://steelconstruction.info/sectors/bridges/material-selection-and-product-specification"
+      }
+    ]
   },
   {
     "id": "114-construction-14",
@@ -61370,7 +61505,7 @@
     "id": "114-construction-24",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "鋼構造建築中,柱梁接合的型態或作法不包含下列何者?",
     "options": [
       "剪力接合(shear connection)",
@@ -61390,7 +61525,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -61401,13 +61536,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱梁接合的轉動拘束",
+    "explanationSummary": "一般鋼構柱梁接合按傳力及轉動拘束可見剪力、彎矩和半剛性接合；扭力接合不是題目所指的常見柱梁分類。",
+    "explanationBatch": "2026-12-07-09",
+    "solution": "先問柱梁相交處是否傳遞顯著彎矩。典型剪力接合傳梁端剪力且容許轉角；彎矩接合按設計傳遞彎矩，半剛性接合有有限的轉動剛度，分析需考慮其轉角。特殊接合可能需要抵抗扭矩，並不構成這題的常見柱梁分類。",
+    "optionExplanations": [
+      "A：剪力接合是常用做法，常近似簡支。",
+      "B 正確：單稱扭力接合不是這組的標準柱梁分類。",
+      "C：彎矩接合用於需要梁柱間傳遞彎矩的設計。",
+      "D：半剛性接合能傳部分彎矩，也會發生相對轉角。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC 360：簡單接合與彎矩接合的轉動拘束",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary_june-2018.pdf#page=71"
+      }
+    ]
   },
   {
     "id": "114-construction-25",
