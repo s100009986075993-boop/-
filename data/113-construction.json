@@ -1832,7 +1832,7 @@
     "id": "113-construction-36",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "模板工程",
     "question": "在鋼筋混凝土構造的場鑄工法中,「鋁合金模板」在近年有逐漸普及的趨勢。相較於傳統模板材料而言,下列何種情況通常最不利於採用鋁合金模板?",
     "options": [
       "高層建築物",
@@ -1852,7 +1852,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1863,13 +1863,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋁模板的樓層重複率",
+    "explanationSummary": "樓層配置變化多，模板難以逐層周轉。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "鋁模板通常先依既定構件尺寸配置面板。若標準層高度、牆柱與開口位置反覆重現，同一套面板可以逐層周轉，前期規劃與製作成本可以攤提。各層差異很大時須換板、加配件或另外備模，會削弱這項優勢。",
+    "optionExplanations": [
+      "高層若有多個重複標準層，通常反而有較高的周轉潛力。",
+      "短工期不是單獨的劣勢；在圖面定案且模板備好時，標準化可縮短反覆作業時間。",
+      "模板熟練工短缺不表示鋁模不能使用；仍需訓練、合適組裝及品質檢查。",
+      "各層差異大使同一套面板較難重複使用，是四項中最直接的不利條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "開羅美國大學：鋁模板與重複樓層施工週期研究",
+        "url": "https://fount.aucegypt.edu/etds/2871/"
+      }
+    ]
   },
   {
     "id": "113-construction-37",
@@ -2247,7 +2274,7 @@
     "id": "113-construction-45",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "石材工程",
     "question": "有關室內花崗石舖面地磚施工的敘述,何者錯誤?",
     "options": [
       "施工圖上應標明切割及舖設尺度大小、規格、斷面及表面修飾,接縫、錨件、扣件、支撐等之配置",
@@ -2267,7 +2294,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國113年考題；桃園市政府第09634章公共工程施工規範為此題材料搬運依據範例，非所有契約通案。",
     "image": "assets/113-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2278,13 +2305,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "花崗石搬運與邊角保護",
+    "explanationSummary": "石材邊角沒有保護時，不得用爪桿或撬桿直接施力。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "花崗石鋪面先以施工圖確認模數、接縫及需要的固定細節，到場後應妥善墊放、覆蓋並保持乾淨，鋪設前也須清除基面雜物及鬆動物。搬運不能用工具在未保護的邊緣集中施力，否則易崩角或造成裂紋。",
+    "optionExplanations": [
+      "鋪設與切割等資料先畫在施工圖上，便於協調尺寸與細部。",
+      "枕木或托板隔離地面，不沾污的防水覆蓋有助保護石材。",
+      "鋪設前清掉灰塵、泥土及鬆脫物，可以避免隔離層或支承不實。",
+      "桃園市公共工程規範 1.7.2 明列無邊角保護時不得使用爪桿或撬桿。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市政府：第 09634 章花崗石鋪面地磚、地坪及階梯",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=56ysMDk2MzTnq6Ag6Iqx5bSX55%2Bz5pKy6Z2i5Zyw56Oa44CB5Zyw5Z2q5Y%2BK6ZqO5qKvICBWMS4wMjAxNzA2MDEucGRm&u=LzAwMS9VcGxvYWQvNjkvcmVsZmlsZS85OTQ2LzEwNTIvYWY5MmUyYjUtMmMxOS00NGI1LTg3MzktN2YwYjMzYTBlYWU2LnBkZg%3D%3D#page=3"
+      }
+    ]
   },
   {
     "id": "113-construction-46",
@@ -3185,7 +3239,7 @@
     "id": "113-construction-63",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "混凝土輸送時應保持品質均勻,避免不當之材料析離或坍度損失,下列何項敘述錯誤?",
     "options": [
       "混凝土自拌和開始後至工地完成卸料之時間宜於 90 分鐘內完成。運抵工地之等待時間不需計入運送時間",
@@ -3205,7 +3259,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國113年考題；參照水利署第03310章，實務應按適用契約確認時間起訖及允許例外。",
     "image": "assets/113-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3216,13 +3270,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預拌混凝土計時與等候",
+    "explanationSummary": "工地等待仍在自拌和至卸料或澆置終點的經過時間內。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "先辨認計時起訖，再核對契約採完成卸料或完成澆置等何種終點。等待並不暫停水泥水化，也不會讓坍度損失重新歸零；題幹把到場等待排除，所以 A 不成立。在工程上，時間例外須依規範及監造核准程序處理。",
+    "optionExplanations": [
+      "到場後到卸料或澆置完成前的等待是連續經過時間，不能扣除。",
+      "控制供料速率與澆置配合，可減少空等和施工中斷。",
+      "日照與雨淋會影響溫度及含水狀況，輸送宜適當保護。",
+      "依指定程序且不損品質時可由監造核准特定措施，並非可自行延時。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 10,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部水利署：第 03310 章結構用混凝土，拌和至完成澆置",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ]
   },
   {
     "id": "113-construction-64",

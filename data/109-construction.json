@@ -95,7 +95,7 @@
     "id": "109-construction-03",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "RC 柱梁結構中,二樓中央的柱子,依力學原理之一般配筋,箍筋量最少的位置在何處?",
     "options": [
       "柱子上方接近樓板處",
@@ -115,7 +115,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -126,13 +126,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "RC柱端與柱中的箍筋配置",
+    "explanationSummary": "一般耐震柱的柱端加密箍筋；在沒有特殊需求的前提下，柱中央通常較疏。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "梁柱接頭附近的柱上端、下端較可能需要承受較大的彎矩變形，柱端密箍可以圍束核心混凝土，並提供縱筋側向支撐。離開端部圍束區後，柱中央仍有箍筋，只是一般間距較大；若遇續接、短柱或特殊剪力需求，仍須按個案調整。",
+    "optionExplanations": [
+      "上端鄰接梁柱接頭，通常屬加密區。",
+      "下端也鄰接梁柱接頭，通常屬加密區。",
+      "正確：一般柱中段的箍筋較疏，單位長度箍筋較少。",
+      "柱端與柱中配置目的不同，不能假定全長同量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 1,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物混凝土結構設計規範》第18章：耐震柱橫向鋼筋",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120815.pdf#page=283"
+      }
+    ]
   },
   {
     "id": "109-construction-04",
@@ -3352,7 +3379,7 @@
     "id": "109-construction-77",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "預鑄構造",
     "question": "有關高層建築採用預鑄板系統有其優點,下列敘述何者錯誤?",
     "options": [
       "單純的施工方式可降低高空作業的危險性",
@@ -3372,7 +3399,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3383,13 +3410,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高層預鑄板減少現場作業",
+    "explanationSummary": "採用預鑄板可把部分工作移到場外；需要吊裝組立，不代表現場人數會比傳統工法多。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "把製作、配筋與混凝土澆置移到受控的工廠或製作場，現場主要做進場檢查、吊運、定位與接合。這通常有助降低現場高處作業及濕作需求，也可能讓製造與現場工序並行；現場吊裝仍受天候、工地條件與安全要求影響。",
+    "optionExplanations": [
+      "可減少部分高處濕作及組模作業，但吊裝仍須有適當防護。",
+      "場外製造較不受工地天候干擾，且可與現場工序並行；不是說吊裝完全不受天候影響。",
+      "與傳統現澆板相比，可減少現場模板、澆置及相關作業。",
+      "錯誤：組裝不是現場勞動人數必然較多的理由；預鑄常用來降低現場人力需求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 10,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公共工程委員會《公共工程採用自動化及預鑄化之規劃設計參考指引》",
+        "url": "https://www.pcc.gov.tw/content/index?eid=8718&lang=1&type=C"
+      }
+    ]
   },
   {
     "id": "109-construction-78",

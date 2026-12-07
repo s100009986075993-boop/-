@@ -426,7 +426,7 @@
     "id": "114-construction-08",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "面磚工程",
     "question": "現行國家標準(CNS)對陶瓷面磚品質分類上有關吸水率的規定中,何者正確?",
     "options": [
       "III 類(陶質)25%以下、II 類(石質)5%以下、Ib 類(瓷質)1.5%以下、Ia 類(瓷質)0.25%以下",
@@ -446,7 +446,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國114年考題；採 CNS 9737:2016 吸水率分類。面磚採購或驗收時仍須查適用版次及契約條件。",
     "image": "assets/114-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -457,13 +457,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "陶瓷面磚吸水率分級",
+    "explanationSummary": "依題出 CNS 9737 分級，Ia、Ib、II、III 的上限依序為 0.5%、3%、10%、50%。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "題目問的是四類吸水率的上限。以低吸水到高吸水來排，Ia 與 Ib 都是瓷質，II 是石質、III 是陶質。對照南科管理局引用的 CNS 9737:2016 資料，不要把單一建材產品的契約上限誤當成國家標準分類。",
+    "optionExplanations": [
+      "0.25%、1.5%、5%、25% 不是這四類對應的標準上限。",
+      "Ia 0.5%、Ib 3%、II 10%、III 50%，四項皆符合。",
+      "僅 Ib 的 3% 吻合，Ia、II、III 的數值都不相符。",
+      "把較高的 3% 寫給 Ia，又把 Ib、II、III 的上限列錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國科會南科管理局：依 CNS 9737:2016 整理陶瓷面磚吸水率",
+        "url": "https://www.stsp.gov.tw/attached/rule/1744004328862.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "114-construction-09",

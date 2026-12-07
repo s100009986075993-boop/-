@@ -3090,7 +3090,7 @@
     "id": "107-construction-71",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "有關土壤液化之要件,下列何者錯誤?",
     "options": [
       "鬆砂土層",
@@ -3110,7 +3110,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3121,13 +3121,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "土壤液化的三項條件",
+    "explanationSummary": "典型砂土液化須有疏鬆砂層、地下水使土層飽和，以及足以引發液化的強烈震動；低地下水位不是要件。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "強震反覆剪動飽和的鬆砂時，孔隙水壓可能上升，土粒間的有效應力降低，地盤抵抗剪力與承載的能力因而下降。判斷重點是可能液化的砂層是否飽和，不能只用整個基地的水位高低代替地層調查。",
+    "optionExplanations": [
+      "鬆砂是典型易液化土層。",
+      "錯誤：低地下水位不是液化要件；關鍵是砂層是否處於地下水位下並飽和。",
+      "足夠強的地震反覆搖晃可使孔隙水壓上升。",
+      "高地下水位較易使淺層疏鬆砂土飽和。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 9,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國家災害防救科技中心：土壤液化與三項條件",
+        "url": "https://dmap.ncdr.nat.gov.tw/1109/disaster-topics/%E6%96%B7%E5%B1%A4-%E5%9C%9F%E5%A3%A4%E6%B6%B2%E5%8C%96/"
+      }
+    ]
   },
   {
     "id": "107-construction-72",
@@ -3440,7 +3467,7 @@
     "id": "107-construction-79",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "某一工地,需要完成之模板面積約 2,400 平方公尺,若模板生產力12 平方公尺/人日,作業時間為5 日,則每日應派多少位模板工?",
     "options": [
       "40人",
@@ -3460,7 +3487,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3471,19 +3498,46 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "模板工數量與人日換算",
+    "explanationSummary": "2,400 m² ÷ 12 m²/人日＝200人日；分在5天完成，每日需40人。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "先把工程量除以每人的每日產量，得到總人日，再除以作業天數得到每日人數。按題目假設每日出工一致且生產力不變，40人 × 5日 × 12 m²/人日＝2,400 m²，可用乘回去的方式驗算。",
+    "optionExplanations": [
+      "正確：40人每天完成480 m²，五天正好2,400 m²。",
+      "60人會在五天完成3,600 m²，超過題目所需。",
+      "80人會在五天完成4,800 m²。",
+      "100人會在五天完成6,000 m²。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 10,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國政府問責署《Schedule Assessment Guide》：作業資源與工期估算",
+        "url": "https://www.gao.gov/assets/gao-16-89g.pdf"
+      }
+    ]
   },
   {
     "id": "107-construction-80",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "為確保公共工程品質,政府有各式各樣的法規來督導及查核,有關採購及品管之敘述,下列何者正確?",
     "options": [
       "三級品管中的第三級工程主管機關,為監督施工廠商,故抽查施工品質也抽驗材料設備品質,以保持良好工程品質",
@@ -3503,7 +3557,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國107年考題；基本招標方式見政府採購法第18條，選擇性招標的合格廠商名單見第21條；與現行相同。",
     "image": "assets/107-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3514,12 +3568,43 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "政府採購三種招標方式",
+    "explanationSummary": "《政府採購法》第18條將招標分成公開、選擇性、限制性三種。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "這題要分開「怎麼招標」、「怎麼計價」和「契約涵蓋哪些服務」。公開、選擇性與限制性是招標程序；總價是計價方式，統包則是一併辦理部分設計、施工等工作。經常性採購如依法採選擇性招標，還須依第21條建立合格廠商名單。",
+    "optionExplanations": [
+      "施工查核是第三級的核心；將例行的材料設備抽驗也視作第三級日常職責，混淆了監造的第二級品管。",
+      "正確：列出的就是第18條三種方式。",
+      "經常性採購採選擇性招標時，第21條要求建立合格廠商名單。",
+      "總價指計價方式；統包指履約工作範圍，兩者不等同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 10,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《政府採購法》第18條：採購招標方式",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=18"
+      },
+      {
+        "title": "全國法規資料庫：政府採購法第21條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=21"
+      }
+    ]
   }
 ]

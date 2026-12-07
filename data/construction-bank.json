@@ -38596,7 +38596,7 @@
     "id": "107-construction-71",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "有關土壤液化之要件,下列何者錯誤?",
     "options": [
       "鬆砂土層",
@@ -38616,7 +38616,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -38627,13 +38627,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "土壤液化的三項條件",
+    "explanationSummary": "典型砂土液化須有疏鬆砂層、地下水使土層飽和，以及足以引發液化的強烈震動；低地下水位不是要件。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "強震反覆剪動飽和的鬆砂時，孔隙水壓可能上升，土粒間的有效應力降低，地盤抵抗剪力與承載的能力因而下降。判斷重點是可能液化的砂層是否飽和，不能只用整個基地的水位高低代替地層調查。",
+    "optionExplanations": [
+      "鬆砂是典型易液化土層。",
+      "錯誤：低地下水位不是液化要件；關鍵是砂層是否處於地下水位下並飽和。",
+      "足夠強的地震反覆搖晃可使孔隙水壓上升。",
+      "高地下水位較易使淺層疏鬆砂土飽和。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 9,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國家災害防救科技中心：土壤液化與三項條件",
+        "url": "https://dmap.ncdr.nat.gov.tw/1109/disaster-topics/%E6%96%B7%E5%B1%A4-%E5%9C%9F%E5%A3%A4%E6%B6%B2%E5%8C%96/"
+      }
+    ]
   },
   {
     "id": "107-construction-72",
@@ -38946,7 +38973,7 @@
     "id": "107-construction-79",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "某一工地,需要完成之模板面積約 2,400 平方公尺,若模板生產力12 平方公尺/人日,作業時間為5 日,則每日應派多少位模板工?",
     "options": [
       "40人",
@@ -38966,7 +38993,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -38977,19 +39004,46 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "模板工數量與人日換算",
+    "explanationSummary": "2,400 m² ÷ 12 m²/人日＝200人日；分在5天完成，每日需40人。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "先把工程量除以每人的每日產量，得到總人日，再除以作業天數得到每日人數。按題目假設每日出工一致且生產力不變，40人 × 5日 × 12 m²/人日＝2,400 m²，可用乘回去的方式驗算。",
+    "optionExplanations": [
+      "正確：40人每天完成480 m²，五天正好2,400 m²。",
+      "60人會在五天完成3,600 m²，超過題目所需。",
+      "80人會在五天完成4,800 m²。",
+      "100人會在五天完成6,000 m²。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 10,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國政府問責署《Schedule Assessment Guide》：作業資源與工期估算",
+        "url": "https://www.gao.gov/assets/gao-16-89g.pdf"
+      }
+    ]
   },
   {
     "id": "107-construction-80",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "為確保公共工程品質,政府有各式各樣的法規來督導及查核,有關採購及品管之敘述,下列何者正確?",
     "options": [
       "三級品管中的第三級工程主管機關,為監督施工廠商,故抽查施工品質也抽驗材料設備品質,以保持良好工程品質",
@@ -39009,7 +39063,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國107年考題；基本招標方式見政府採購法第18條，選擇性招標的合格廠商名單見第21條；與現行相同。",
     "image": "assets/107-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -39020,13 +39074,44 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "政府採購三種招標方式",
+    "explanationSummary": "《政府採購法》第18條將招標分成公開、選擇性、限制性三種。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "這題要分開「怎麼招標」、「怎麼計價」和「契約涵蓋哪些服務」。公開、選擇性與限制性是招標程序；總價是計價方式，統包則是一併辦理部分設計、施工等工作。經常性採購如依法採選擇性招標，還須依第21條建立合格廠商名單。",
+    "optionExplanations": [
+      "施工查核是第三級的核心；將例行的材料設備抽驗也視作第三級日常職責，混淆了監造的第二級品管。",
+      "正確：列出的就是第18條三種方式。",
+      "經常性採購採選擇性招標時，第21條要求建立合格廠商名單。",
+      "總價指計價方式；統包指履約工作範圍，兩者不等同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 10,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《政府採購法》第18條：採購招標方式",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=18"
+      },
+      {
+        "title": "全國法規資料庫：政府採購法第21條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=21"
+      }
+    ]
   },
   {
     "id": "108-construction-01",
@@ -39683,7 +39768,7 @@
     "id": "108-construction-16",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "因工期需求,必須提早拆除模板之RC 工程最合理及適當的波特蘭水泥為下列何種?",
     "options": [
       "抗硫",
@@ -39703,7 +39788,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -39714,13 +39799,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "早強水泥與拆模",
+    "explanationSummary": "需要較快達到拆模強度時，四項中應選第Ⅲ型早強波特蘭水泥。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "「早強」是早期抗壓強度發展較快，能在適當養護下提早達到所需強度，不代表澆置後可按一個固定天數拆模。現場仍應依構件、跨度、施工載重及強度驗證結果判斷，避免拆模或撤撐時混凝土損傷。",
+    "optionExplanations": [
+      "抗硫水泥主要用於抵抗硫酸鹽侵蝕。",
+      "低熱水泥用於控制水化放熱，不是為了提早獲得拆模強度。",
+      "正確：第Ⅲ型水泥的主要特性是早期強度發展較快。",
+      "改良型不是題列中專為早期強度發展選用的類型。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《結構混凝土施工規範》：早強水泥型別",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=152"
+      }
+    ]
   },
   {
     "id": "108-construction-17",
@@ -42293,7 +42405,7 @@
     "id": "108-construction-74",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆與防水工程",
     "question": "有關帷幕牆填縫材料施工之敘述,下列何者錯誤?",
     "options": [
       "硫化聚合系二液型之填縫劑在使用時須加入定量之硬化劑,其在完成接縫填充後就有充分之耐久性與伸縮性",
@@ -42313,7 +42425,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -42324,13 +42436,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "帷幕牆填縫背襯",
+    "explanationSummary": "帷幕牆填縫的墊背材料常採可壓縮泡棉，不是越硬越好。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "在接縫中先放入適當深度的背襯，可控制填縫膠厚度並避免膠黏到縫底，讓膠主要黏在兩側，能隨接縫伸縮。常用的塑膠泡棉也較容易貼合縫寬。填縫劑應依材料系統規定拌合、清潔及使用相容的底膠。",
+    "optionExplanations": [
+      "二液型需依材料指定比例混合硬化劑，養護完成後才能發揮性能。",
+      "錯誤：背襯宜選適當的可壓縮材料，並非硬質為佳。",
+      "常見單液濕氣硬化型矽酮填縫劑可利用空氣中水分硬化。",
+      "砂漿、木材等基材可能需相容底膠，應照材料系統施工要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 9,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市政府《施工規範》第08910章：金屬帷幕牆填縫與襯墊",
+        "url": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/a9469add-4b86-4a88-9852-781e3e055e5f.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "108-construction-75",
@@ -42465,7 +42604,7 @@
     "id": "108-construction-78",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "有關工程進度管理之要徑法(CPM)之敘述,下列何者錯誤?",
     "options": [
       "要徑為一連續不中斷且最長作業途徑",
@@ -42485,7 +42624,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -42496,13 +42635,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "要徑可同時有多條",
+    "explanationSummary": "若兩條從開始通往完工的路徑工期同為最長，就可能同時成為要徑。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "在典型無額外日期限制的要徑網圖中，最長連續作業路徑決定完工日期，路徑上的作業總浮時為零。假設兩條並行且都必須完成的路徑各需10天，兩條都控制第10天完工；任何一條延誤而沒有補救，完工就延後。",
+    "optionExplanations": [
+      "要徑是連續且控制完工的最長工期路徑。",
+      "無浮時的要徑作業若拖延且無補救，會拖延完工。",
+      "錯誤：多條路徑並列最長時，可能同時為要徑。",
+      "在本題的典型無額外日期限制模型中，要徑總浮時為零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 9,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國政府問責署《Schedule Assessment Guide》：要徑",
+        "url": "https://www.gao.gov/assets/gao-16-89g.pdf#page=94"
+      }
+    ]
   },
   {
     "id": "108-construction-79",
@@ -42686,7 +42852,7 @@
     "id": "109-construction-03",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "RC 柱梁結構中,二樓中央的柱子,依力學原理之一般配筋,箍筋量最少的位置在何處?",
     "options": [
       "柱子上方接近樓板處",
@@ -42706,7 +42872,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -42717,13 +42883,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "RC柱端與柱中的箍筋配置",
+    "explanationSummary": "一般耐震柱的柱端加密箍筋；在沒有特殊需求的前提下，柱中央通常較疏。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "梁柱接頭附近的柱上端、下端較可能需要承受較大的彎矩變形，柱端密箍可以圍束核心混凝土，並提供縱筋側向支撐。離開端部圍束區後，柱中央仍有箍筋，只是一般間距較大；若遇續接、短柱或特殊剪力需求，仍須按個案調整。",
+    "optionExplanations": [
+      "上端鄰接梁柱接頭，通常屬加密區。",
+      "下端也鄰接梁柱接頭，通常屬加密區。",
+      "正確：一般柱中段的箍筋較疏，單位長度箍筋較少。",
+      "柱端與柱中配置目的不同，不能假定全長同量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 1,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物混凝土結構設計規範》第18章：耐震柱橫向鋼筋",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120815.pdf#page=283"
+      }
+    ]
   },
   {
     "id": "109-construction-04",
@@ -45943,7 +46136,7 @@
     "id": "109-construction-77",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "預鑄構造",
     "question": "有關高層建築採用預鑄板系統有其優點,下列敘述何者錯誤?",
     "options": [
       "單純的施工方式可降低高空作業的危險性",
@@ -45963,7 +46156,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -45974,13 +46167,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高層預鑄板減少現場作業",
+    "explanationSummary": "採用預鑄板可把部分工作移到場外；需要吊裝組立，不代表現場人數會比傳統工法多。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "把製作、配筋與混凝土澆置移到受控的工廠或製作場，現場主要做進場檢查、吊運、定位與接合。這通常有助降低現場高處作業及濕作需求，也可能讓製造與現場工序並行；現場吊裝仍受天候、工地條件與安全要求影響。",
+    "optionExplanations": [
+      "可減少部分高處濕作及組模作業，但吊裝仍須有適當防護。",
+      "場外製造較不受工地天候干擾，且可與現場工序並行；不是說吊裝完全不受天候影響。",
+      "與傳統現澆板相比，可減少現場模板、澆置及相關作業。",
+      "錯誤：組裝不是現場勞動人數必然較多的理由；預鑄常用來降低現場人力需求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 10,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公共工程委員會《公共工程採用自動化及預鑄化之規劃設計參考指引》",
+        "url": "https://www.pcc.gov.tw/content/index?eid=8718&lang=1&type=C"
+      }
+    ]
   },
   {
     "id": "109-construction-78",
@@ -54379,7 +54599,7 @@
     "id": "112-construction-21",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "以下關於鋼筋混凝土的描述,何者錯誤?",
     "options": [
       "混凝土抗壓強度高,鋼筋抗拉強度大。因此將這兩種材料組合在一起,形成可以承受各種變形的構造",
@@ -54399,7 +54619,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -54410,13 +54630,44 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼筋與混凝土的熱相容性",
+    "explanationSummary": "常溫工作範圍內，兩者熱膨脹係數量級接近；竹節主要提升握裹。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "鋼筋混凝土靠鋼筋與混凝土黏結共同受力。一般混凝土的熱膨脹係數隨骨材與含水狀態而變，通常與鋼材在相近量級，不能概稱兩者差很大。竹節靠凸紋與混凝土機械咬合，並不是用來補償兩種材料的自由熱伸長差。",
+    "optionExplanations": [
+      "混凝土擅長抗壓、鋼筋擅長承受拉力，是組成複合構件的基本概念。",
+      "錯將通常相近的熱膨脹係數說成相差很大，也誤解竹節的功能。",
+      "適當混凝土保護層能延緩火災加熱傳到鋼筋，不代表鋼筋永遠不會升溫。",
+      "鹼性可維持鋼筋鈍化；二氧化碳造成碳化會降低鹼度，使保護可能失效。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：混凝土及鋼熱膨脹係數的比較",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/thermal.cfm"
+      },
+      {
+        "title": "FHWA：鹼性鈍化、碳化與鋼筋腐蝕",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/04093/01.cfm"
+      }
+    ]
   },
   {
     "id": "112-construction-22",
@@ -54477,7 +54728,7 @@
     "id": "112-construction-23",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "混凝土的構成材料包括水、水泥、粗骨材、細骨材、混合劑等。下列何項不屬於混合劑的種類?",
     "options": [
       "AE 劑",
@@ -54497,7 +54748,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -54508,13 +54759,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "拌合水與化學混和劑",
+    "explanationSummary": "拌合水是基礎材料，「加水劑」不是這裡的化學混和劑種類。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "從用途分類：輸氣劑形成穩定微小氣泡，緩凝劑延後凝結，速凝劑加速凝結。「減水劑」可在相同工作性下降低用水量，不能因名稱相似就把拌合水或所謂「加水劑」列為混和劑。",
+    "optionExplanations": [
+      "AE 劑是輸氣用混和劑，不是任意攪入空氣。",
+      "緩凝劑用於延緩凝結，有助安排施工時間。",
+      "題目所稱加水劑並非此分類，勿與減水劑混淆。",
+      "速凝劑是加速凝結的混和劑，與緩凝劑目的相反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "德州交通廳：輸氣、緩凝、促凝與減水用混和劑",
+        "url": "https://www.txdot.gov/content/txdotoms/us/en/manuals/mnt/pdm/materials_investigation_and_selection_information/concrete_mat-i1014264/_chemical_admixtures-i1052813.html"
+      }
+    ]
   },
   {
     "id": "112-construction-24",
@@ -54563,7 +54841,7 @@
     "id": "112-construction-25",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "塗裝工程",
     "question": "有關塗裝工程說明,下列何者錯誤?",
     "options": [
       "塗裝工程目的有美觀和保護,一般塗在混凝土、鐵、木材的表面",
@@ -54583,7 +54861,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -54594,13 +54872,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "現場氣象對塗膜的影響",
+    "explanationSummary": "天候與表面狀態會左右附著、乾燥及塗膜品質。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "現場塗裝前應依塗料系統和契約核對溫度、濕度、結露與降雨等條件。底材如果被雨淋或結露，水膜可能妨礙附著；施工時的風與粉塵也會影響塗膜。所以即使工廠先做過一道塗裝，現場補漆仍須檢查條件。",
+    "optionExplanations": [
+      "改善外觀與保護底材是塗裝常見目的，各底材需選相容系統。",
+      "保護塗層可以隔離水氣等腐蝕條件，合適封閉塗層也可減少表面起塵。",
+      "鋼構可依系統與契約先在工廠塗裝，再處理現場接合及受損處。",
+      "否認天候影響錯誤；溫濕度、表面結露與降雨都需要評估。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：鋼結構建築防鏽蝕工法之研究",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMzQwLzE0NDc5MzAxMzYxLnBkZg%3D%3D#page=111"
+      }
+    ]
   },
   {
     "id": "112-construction-26",
@@ -55400,7 +55705,7 @@
     "id": "112-construction-44",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "預力混凝土",
     "question": "有關預力混凝土構材之澆灌,下列敘述何者錯誤?",
     "options": [
       "工作人員須戴上眼罩設備",
@@ -55420,7 +55725,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -55431,13 +55736,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "後拉管道灌漿安全",
+    "explanationSummary": "不得把眼睛靠近灌漿管口觀察，管線可能有殘壓或噴料。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "本題實質在問後拉預力管道灌漿，不是外部構件的一般混凝土澆置。灌漿前須確認管線及接頭狀態，灌漿時以安全位置觀察設置的出口或排氣口，不能把臉靠向管口。以壓縮空氣檢查管道須依核准程序並受控，不等於可任意加壓或對人吹掃。",
+    "optionExplanations": [
+      "護目具可防噴濺，但不能取代與出料口保持安全位置。",
+      "先檢查管線、接頭和排氣出料路徑，才能避免盲目加壓。",
+      "按核准程序可用合適的乾燥無油壓縮空氣檢查管道；不可任意加壓。",
+      "直視管道內部可能使眼睛處於噴出方向，為錯誤操作。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：後拉預力管道安裝與灌漿手冊第 4 章",
+        "url": "https://www.fhwa.dot.gov/bridge/construction/pubs/hif13026.pdf"
+      }
+    ]
   },
   {
     "id": "112-construction-45",
@@ -58929,7 +59261,7 @@
     "id": "113-construction-36",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "模板工程",
     "question": "在鋼筋混凝土構造的場鑄工法中,「鋁合金模板」在近年有逐漸普及的趨勢。相較於傳統模板材料而言,下列何種情況通常最不利於採用鋁合金模板?",
     "options": [
       "高層建築物",
@@ -58949,7 +59281,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -58960,13 +59292,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋁模板的樓層重複率",
+    "explanationSummary": "樓層配置變化多，模板難以逐層周轉。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "鋁模板通常先依既定構件尺寸配置面板。若標準層高度、牆柱與開口位置反覆重現，同一套面板可以逐層周轉，前期規劃與製作成本可以攤提。各層差異很大時須換板、加配件或另外備模，會削弱這項優勢。",
+    "optionExplanations": [
+      "高層若有多個重複標準層，通常反而有較高的周轉潛力。",
+      "短工期不是單獨的劣勢；在圖面定案且模板備好時，標準化可縮短反覆作業時間。",
+      "模板熟練工短缺不表示鋁模不能使用；仍需訓練、合適組裝及品質檢查。",
+      "各層差異大使同一套面板較難重複使用，是四項中最直接的不利條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "開羅美國大學：鋁模板與重複樓層施工週期研究",
+        "url": "https://fount.aucegypt.edu/etds/2871/"
+      }
+    ]
   },
   {
     "id": "113-construction-37",
@@ -59344,7 +59703,7 @@
     "id": "113-construction-45",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "石材工程",
     "question": "有關室內花崗石舖面地磚施工的敘述,何者錯誤?",
     "options": [
       "施工圖上應標明切割及舖設尺度大小、規格、斷面及表面修飾,接縫、錨件、扣件、支撐等之配置",
@@ -59364,7 +59723,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國113年考題；桃園市政府第09634章公共工程施工規範為此題材料搬運依據範例，非所有契約通案。",
     "image": "assets/113-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -59375,13 +59734,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "花崗石搬運與邊角保護",
+    "explanationSummary": "石材邊角沒有保護時，不得用爪桿或撬桿直接施力。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "花崗石鋪面先以施工圖確認模數、接縫及需要的固定細節，到場後應妥善墊放、覆蓋並保持乾淨，鋪設前也須清除基面雜物及鬆動物。搬運不能用工具在未保護的邊緣集中施力，否則易崩角或造成裂紋。",
+    "optionExplanations": [
+      "鋪設與切割等資料先畫在施工圖上，便於協調尺寸與細部。",
+      "枕木或托板隔離地面，不沾污的防水覆蓋有助保護石材。",
+      "鋪設前清掉灰塵、泥土及鬆脫物，可以避免隔離層或支承不實。",
+      "桃園市公共工程規範 1.7.2 明列無邊角保護時不得使用爪桿或撬桿。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市政府：第 09634 章花崗石鋪面地磚、地坪及階梯",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=56ysMDk2MzTnq6Ag6Iqx5bSX55%2Bz5pKy6Z2i5Zyw56Oa44CB5Zyw5Z2q5Y%2BK6ZqO5qKvICBWMS4wMjAxNzA2MDEucGRm&u=LzAwMS9VcGxvYWQvNjkvcmVsZmlsZS85OTQ2LzEwNTIvYWY5MmUyYjUtMmMxOS00NGI1LTg3MzktN2YwYjMzYTBlYWU2LnBkZg%3D%3D#page=3"
+      }
+    ]
   },
   {
     "id": "113-construction-46",
@@ -60282,7 +60668,7 @@
     "id": "113-construction-63",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "混凝土輸送時應保持品質均勻,避免不當之材料析離或坍度損失,下列何項敘述錯誤?",
     "options": [
       "混凝土自拌和開始後至工地完成卸料之時間宜於 90 分鐘內完成。運抵工地之等待時間不需計入運送時間",
@@ -60302,7 +60688,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國113年考題；參照水利署第03310章，實務應按適用契約確認時間起訖及允許例外。",
     "image": "assets/113-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -60313,13 +60699,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預拌混凝土計時與等候",
+    "explanationSummary": "工地等待仍在自拌和至卸料或澆置終點的經過時間內。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "先辨認計時起訖，再核對契約採完成卸料或完成澆置等何種終點。等待並不暫停水泥水化，也不會讓坍度損失重新歸零；題幹把到場等待排除，所以 A 不成立。在工程上，時間例外須依規範及監造核准程序處理。",
+    "optionExplanations": [
+      "到場後到卸料或澆置完成前的等待是連續經過時間，不能扣除。",
+      "控制供料速率與澆置配合，可減少空等和施工中斷。",
+      "日照與雨淋會影響溫度及含水狀況，輸送宜適當保護。",
+      "依指定程序且不損品質時可由監造核准特定措施，並非可自行延時。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 10,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部水利署：第 03310 章結構用混凝土，拌和至完成澆置",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ]
   },
   {
     "id": "113-construction-64",
@@ -61623,7 +62036,7 @@
     "id": "114-construction-08",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "面磚工程",
     "question": "現行國家標準(CNS)對陶瓷面磚品質分類上有關吸水率的規定中,何者正確?",
     "options": [
       "III 類(陶質)25%以下、II 類(石質)5%以下、Ib 類(瓷質)1.5%以下、Ia 類(瓷質)0.25%以下",
@@ -61643,7 +62056,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國114年考題；採 CNS 9737:2016 吸水率分類。面磚採購或驗收時仍須查適用版次及契約條件。",
     "image": "assets/114-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -61654,13 +62067,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "陶瓷面磚吸水率分級",
+    "explanationSummary": "依題出 CNS 9737 分級，Ia、Ib、II、III 的上限依序為 0.5%、3%、10%、50%。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "題目問的是四類吸水率的上限。以低吸水到高吸水來排，Ia 與 Ib 都是瓷質，II 是石質、III 是陶質。對照南科管理局引用的 CNS 9737:2016 資料，不要把單一建材產品的契約上限誤當成國家標準分類。",
+    "optionExplanations": [
+      "0.25%、1.5%、5%、25% 不是這四類對應的標準上限。",
+      "Ia 0.5%、Ib 3%、II 10%、III 50%，四項皆符合。",
+      "僅 Ib 的 3% 吻合，Ia、II、III 的數值都不相符。",
+      "把較高的 3% 寫給 Ia，又把 Ib、II、III 的上限列錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國科會南科管理局：依 CNS 9737:2016 整理陶瓷面磚吸水率",
+        "url": "https://www.stsp.gov.tw/attached/rule/1744004328862.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "114-construction-09",

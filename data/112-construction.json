@@ -913,7 +913,7 @@
     "id": "112-construction-21",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "以下關於鋼筋混凝土的描述,何者錯誤?",
     "options": [
       "混凝土抗壓強度高,鋼筋抗拉強度大。因此將這兩種材料組合在一起,形成可以承受各種變形的構造",
@@ -933,7 +933,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -944,13 +944,44 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼筋與混凝土的熱相容性",
+    "explanationSummary": "常溫工作範圍內，兩者熱膨脹係數量級接近；竹節主要提升握裹。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "鋼筋混凝土靠鋼筋與混凝土黏結共同受力。一般混凝土的熱膨脹係數隨骨材與含水狀態而變，通常與鋼材在相近量級，不能概稱兩者差很大。竹節靠凸紋與混凝土機械咬合，並不是用來補償兩種材料的自由熱伸長差。",
+    "optionExplanations": [
+      "混凝土擅長抗壓、鋼筋擅長承受拉力，是組成複合構件的基本概念。",
+      "錯將通常相近的熱膨脹係數說成相差很大，也誤解竹節的功能。",
+      "適當混凝土保護層能延緩火災加熱傳到鋼筋，不代表鋼筋永遠不會升溫。",
+      "鹼性可維持鋼筋鈍化；二氧化碳造成碳化會降低鹼度，使保護可能失效。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：混凝土及鋼熱膨脹係數的比較",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/thermal.cfm"
+      },
+      {
+        "title": "FHWA：鹼性鈍化、碳化與鋼筋腐蝕",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/04093/01.cfm"
+      }
+    ]
   },
   {
     "id": "112-construction-22",
@@ -1011,7 +1042,7 @@
     "id": "112-construction-23",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "混凝土的構成材料包括水、水泥、粗骨材、細骨材、混合劑等。下列何項不屬於混合劑的種類?",
     "options": [
       "AE 劑",
@@ -1031,7 +1062,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1042,13 +1073,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "拌合水與化學混和劑",
+    "explanationSummary": "拌合水是基礎材料，「加水劑」不是這裡的化學混和劑種類。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "從用途分類：輸氣劑形成穩定微小氣泡，緩凝劑延後凝結，速凝劑加速凝結。「減水劑」可在相同工作性下降低用水量，不能因名稱相似就把拌合水或所謂「加水劑」列為混和劑。",
+    "optionExplanations": [
+      "AE 劑是輸氣用混和劑，不是任意攪入空氣。",
+      "緩凝劑用於延緩凝結，有助安排施工時間。",
+      "題目所稱加水劑並非此分類，勿與減水劑混淆。",
+      "速凝劑是加速凝結的混和劑，與緩凝劑目的相反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "德州交通廳：輸氣、緩凝、促凝與減水用混和劑",
+        "url": "https://www.txdot.gov/content/txdotoms/us/en/manuals/mnt/pdm/materials_investigation_and_selection_information/concrete_mat-i1014264/_chemical_admixtures-i1052813.html"
+      }
+    ]
   },
   {
     "id": "112-construction-24",
@@ -1097,7 +1155,7 @@
     "id": "112-construction-25",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "塗裝工程",
     "question": "有關塗裝工程說明,下列何者錯誤?",
     "options": [
       "塗裝工程目的有美觀和保護,一般塗在混凝土、鐵、木材的表面",
@@ -1117,7 +1175,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1128,13 +1186,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "現場氣象對塗膜的影響",
+    "explanationSummary": "天候與表面狀態會左右附著、乾燥及塗膜品質。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "現場塗裝前應依塗料系統和契約核對溫度、濕度、結露與降雨等條件。底材如果被雨淋或結露，水膜可能妨礙附著；施工時的風與粉塵也會影響塗膜。所以即使工廠先做過一道塗裝，現場補漆仍須檢查條件。",
+    "optionExplanations": [
+      "改善外觀與保護底材是塗裝常見目的，各底材需選相容系統。",
+      "保護塗層可以隔離水氣等腐蝕條件，合適封閉塗層也可減少表面起塵。",
+      "鋼構可依系統與契約先在工廠塗裝，再處理現場接合及受損處。",
+      "否認天候影響錯誤；溫濕度、表面結露與降雨都需要評估。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：鋼結構建築防鏽蝕工法之研究",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMzQwLzE0NDc5MzAxMzYxLnBkZg%3D%3D#page=111"
+      }
+    ]
   },
   {
     "id": "112-construction-26",
@@ -1934,7 +2019,7 @@
     "id": "112-construction-44",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "預力混凝土",
     "question": "有關預力混凝土構材之澆灌,下列敘述何者錯誤?",
     "options": [
       "工作人員須戴上眼罩設備",
@@ -1954,7 +2039,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1965,13 +2050,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "後拉管道灌漿安全",
+    "explanationSummary": "不得把眼睛靠近灌漿管口觀察，管線可能有殘壓或噴料。",
+    "explanationBatch": "2026-12-07-26",
+    "solution": "本題實質在問後拉預力管道灌漿，不是外部構件的一般混凝土澆置。灌漿前須確認管線及接頭狀態，灌漿時以安全位置觀察設置的出口或排氣口，不能把臉靠向管口。以壓縮空氣檢查管道須依核准程序並受控，不等於可任意加壓或對人吹掃。",
+    "optionExplanations": [
+      "護目具可防噴濺，但不能取代與出料口保持安全位置。",
+      "先檢查管線、接頭和排氣出料路徑，才能避免盲目加壓。",
+      "按核准程序可用合適的乾燥無油壓縮空氣檢查管道；不可任意加壓。",
+      "直視管道內部可能使眼睛處於噴出方向，為錯誤操作。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：後拉預力管道安裝與灌漿手冊第 4 章",
+        "url": "https://www.fhwa.dot.gov/bridge/construction/pubs/hif13026.pdf"
+      }
+    ]
   },
   {
     "id": "112-construction-45",
