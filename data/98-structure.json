@@ -1467,7 +1467,7 @@
     "id": "98-structure-30",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構系統",
     "question": "依據我國鋼結構設計規範之要求,高強度螺栓之相鄰螺栓孔,其中心至中心的距離,不得小於多少倍之螺栓標稱直徑?",
     "options": [
       "1",
@@ -1486,7 +1486,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1497,13 +1497,40 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高強度螺栓孔最小中心距",
+    "explanationSummary": "相鄰高強度螺栓孔的最小中心距是螺栓標稱直徑的3倍。",
+    "explanationBatch": "2026-12-07-24",
+    "solution": "應量兩個螺栓孔中心之間的距離，不是兩個孔邊的淨寬，也不是螺栓孔到鋼板邊緣的距離。以標稱直徑20 mm為例，按3d計的最小中心距是60 mm；孔徑、孔到板邊距及其他強度限制仍須另行檢核。",
+    "optionExplanations": [
+      "1d不符合本題要求。",
+      "2d低於規定的最小中心距。",
+      "正確：最小中心距為3倍螺栓標稱直徑。",
+      "4d雖大於所問的下限，並不是規定的最小值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《鋼結構極限設計法規範及解說》：螺栓中心間距",
+        "url": "https://www.nlma.gov.tw/uploads/files/0a543f70a144365bca45105b11b9dd65.pdf#page=166"
+      }
+    ]
   },
   {
     "id": "98-structure-31",

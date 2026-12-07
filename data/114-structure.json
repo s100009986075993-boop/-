@@ -473,7 +473,7 @@
     "id": "114-structure-08",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "高層結構",
     "question": "有關高層建築結構系統與設計,下列敘述何者錯誤?\n①高層建築於設計風力下之層間位移角, 不得大於2 % \n②高層建築若採用外伸穩定架(outrigger)搭配帶狀桁架系統,應儘量配置於建築底層以抑制垂直變形 \n③某棟建築高度 52 公尺且樓層數 16 層,其平立面規則,故耐震設計可採靜力分析",
     "options": [
       "僅①②",
@@ -492,7 +492,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -503,14 +503,49 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "風位移、外伸桁架與動力分析",
+    "explanationSummary": "三項皆錯：2%太寬、外伸桁架沒有固定設在底層的原則、52m及16層需動力分析。",
+    "explanationBatch": "2026-12-07-24",
+    "solution": "先區分百分率與千分率：第236條現行設計風力限值為2.5‰，即0.25%，不是2%。外伸桁架聯結核心與周邊柱以抵抗傾覆，位置須按核心、柱軸向剛度、外伸桁架剛度與樓層功能比較。題設高度與層數達耐震動力分析門檻，平立面規則不能豁免。",
+    "optionExplanations": [
+      "①②確有問題，但③也錯，不能省略。",
+      "漏掉①；2%是20‰，不是高層設計風力的層間位移限制。",
+      "漏掉②；外伸桁架位置取決於整體反應與空間條件，不固定底層。",
+      "正確：①②③皆錯，風、外伸桁架及耐震分析須分別檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築設計施工編第236條，高層建築風位移",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=236"
+      },
+      {
+        "title": "全國法規資料庫：建築設計施工編第235條，高層動力分析",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=235"
+      },
+      {
+        "title": "CTBUH：外伸桁架配置與分析條件",
+        "url": "https://global.ctbuh.org/resources/papers/download/1977-outrigger-system-design-considerations.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "114-structure-09",

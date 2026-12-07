@@ -14640,5 +14640,353 @@
         "url": "https://www.pcc.gov.tw/DL.aspx?icon=.pdf&n=5YWs5YWx5bu66Kit5bel56iL57aT6LK75Lyw566X57eo5YiX5omL5YaK57i95YmH56%2BHMTA35bm0MuaciOS%2Fruato%2BeJiC5wZGY%3D&nodeid=5202&sitessn=297&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8zOWQzMWQxNS00NTFkLTQ4MDMtYmFkMC1jZmZiMjc2NTZkNmQucGRm#page=7"
       }
     ]
+  },
+  "97-structure-33": {
+    "answerIndex": 0,
+    "chapter": "耐風設計",
+    "chapterDetail": "地況與基本設計風速",
+    "explanationSummary": "基本設計風速以固定的參考地況定義；建築物實際地況另透過係數與風速剖面反映。",
+    "solution": "比較同一地點的兩個基地，規範地區的基本設計風速仍是統一的參考值，不必因基地附近的粗糙度分類再另選一個基本值。反之，地面障礙物影響風速沿高度的變化與紊流程度，因此實際地況會進入梯度高度、風速分布與陣風效應的計算。",
+    "optionExplanations": [
+      "正確：基本設計風速在假設的參考地況下取值，與基地實際地況分開。",
+      "陣風反應因子涉及風的紊流特性，會受地況影響。",
+      "梯度高度會隨地況類別而異。",
+      "地況粗糙度會影響風速隨高度的分布。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "內政部國土署《建築物耐風設計規範及解說》第2章：地況與基本設計風速",
+        "url": "https://www.nlma.gov.tw/uploads/files/ed1498837647323cbd8cd287ce939972.pdf#page=5"
+      }
+    ]
+  },
+  "97-structure-34": {
+    "answerIndex": 3,
+    "chapter": "耐風設計",
+    "chapterDetail": "基本設計風速的回歸期",
+    "explanationSummary": "基本設計風速的回歸期是50年；10分鐘是風速的平均時間，不是回歸期。",
+    "solution": "定義中有三個不同的量：10公尺是參考高度，10分鐘是平均風速的時間窗，50年是統計回歸期。規範以假想的C類地況統一比較不同地區的基本設計風速，實際地況與高度另行調整。",
+    "optionExplanations": [
+      "20年不是此基本設計風速的回歸期。",
+      "30年不是此定義的回歸期。",
+      "40年不是此定義的回歸期。",
+      "正確：基本設計風速採50年回歸期。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "內政部國土署《建築物耐風設計規範及解說》第2章：地況與基本設計風速",
+        "url": "https://www.nlma.gov.tw/uploads/files/ed1498837647323cbd8cd287ce939972.pdf#page=5"
+      }
+    ]
+  },
+  "98-structure-30": {
+    "answerIndex": 2,
+    "chapter": "鋼結構系統",
+    "chapterDetail": "高強度螺栓孔最小中心距",
+    "explanationSummary": "相鄰高強度螺栓孔的最小中心距是螺栓標稱直徑的3倍。",
+    "solution": "應量兩個螺栓孔中心之間的距離，不是兩個孔邊的淨寬，也不是螺栓孔到鋼板邊緣的距離。以標稱直徑20 mm為例，按3d計的最小中心距是60 mm；孔徑、孔到板邊距及其他強度限制仍須另行檢核。",
+    "optionExplanations": [
+      "1d不符合本題要求。",
+      "2d低於規定的最小中心距。",
+      "正確：最小中心距為3倍螺栓標稱直徑。",
+      "4d雖大於所問的下限，並不是規定的最小值。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "內政部國土署《鋼結構極限設計法規範及解說》：螺栓中心間距",
+        "url": "https://www.nlma.gov.tw/uploads/files/0a543f70a144365bca45105b11b9dd65.pdf#page=166"
+      }
+    ]
+  },
+  "99-structure-30": {
+    "answerIndex": 2,
+    "chapter": "耐風設計",
+    "chapterDetail": "風速與風速壓的平方關係",
+    "explanationSummary": "風速壓 q＝ρV²/2；空氣密度固定時，風速加倍，風速壓變為四倍。",
+    "solution": "風速壓是空氣流動的動壓，取固定空氣密度ρ時，風速V以二次方作用。實際設計還會依地況、高度、地形及風壓係數等調整；本題只問 q 與 V 的基本關係。",
+    "optionExplanations": [
+      "原卷A為平方根 √V，若文字版漏根號請對照原卷；此關係不符合動壓公式。",
+      "一次正比將風速加倍時的壓力變化低估為二倍。",
+      "正確：平方正比，風速加倍時壓力為四倍。",
+      "立方正比會得到八倍，不符合風速壓公式。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "內政部國土署《建築物耐風設計規範及解說》第2章：設計風速壓",
+        "url": "https://www.nlma.gov.tw/uploads/files/ed1498837647323cbd8cd287ce939972.pdf#page=12"
+      }
+    ]
+  },
+  "99-structure-32": {
+    "answerIndex": 2,
+    "chapter": "混凝土結構",
+    "chapterDetail": "貼地澆置基礎的保護層",
+    "explanationSummary": "現場直接貼地澆置且永久接觸土壤的基礎，混凝土保護層下限為7.5 cm（75 mm）。",
+    "solution": "先辨認本題是鋼筋混凝土基礎貼地澆置、永久接觸土壤的情形，不是環境較溫和的室內構件，也不能與僅在拆模後接觸土壤的部位混用。保護層由混凝土表面量至最外側鋼筋的外緣，以維持鋼筋耐久性並考量貼地澆置條件。",
+    "optionExplanations": [
+      "2.5 cm低於本題環境所需的下限。",
+      "5 cm低於貼地澆置且永久接觸土壤時的下限。",
+      "正確：至少7.5 cm，即75 mm。",
+      "10 cm雖大於下限，但不是本題所問的最小值。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "內政部國土署《建築物混凝土結構設計規範》第20章：混凝土保護層",
+        "url": "https://www.nlma.gov.tw/uploads/files/34f8103d5ef2b7f82dde347c52758207.pdf#page=361"
+      }
+    ]
+  },
+  "101-structure-31": {
+    "answerIndex": 1,
+    "chapter": "混凝土結構",
+    "chapterDetail": "梁斷面的平衡應變",
+    "explanationSummary": "平衡應變指最外受壓混凝土達0.003時，最外受拉鋼筋恰達拉伸降伏應變。",
+    "solution": "用平面斷面維持平面的假設畫線性應變分布：混凝土最上緣的壓應變到達假定極限時，最外層受拉筋剛到降伏應變 εy＝fy/Es。兩件事同時發生，才稱為平衡；若受拉鋼筋先降伏，通常較有機會在混凝土壓碎前發生可觀變形。",
+    "optionExplanations": [
+      "拉筋恰降伏還沒到拉斷，兩者不能混同。",
+      "正確：剛達受拉降伏應變。",
+      "本題判斷受彎斷面的拉筋拉伸應變，不是剪力降伏。",
+      "壓碎的討論是混凝土受壓極限，不是題問的受拉鋼筋狀態。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "內政部國土署《混凝土結構設計規範》第3章：應變分布與平衡應變",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1100801841.pdf#page=25"
+      }
+    ]
+  },
+  "101-structure-35": {
+    "answerIndex": 1,
+    "chapter": "耐震設計",
+    "chapterDetail": "梁端可能彎矩強度與剪力需求",
+    "explanationSummary": "計算耐震梁端可能彎矩強度 Mpr 時，拉筋應力按至少1.25fy，且強度折減係數取1.0。",
+    "solution": "設計意圖是讓梁有機會發展梁端塑性轉動，避免剪力在此之前脆性破壞。先用至少1.25fy的拉筋應力估計梁端可能發展的彎矩，由端彎矩平衡推得剪力，再計入設計重力載重所生剪力；並檢討地震反向作用。",
+    "optionExplanations": [
+      "0.75不是提高拉筋有效應力的倍率，也不可當作Mpr的折減係數。",
+      "正確：本題適用規範取至少1.25倍標稱降伏應力。",
+      "1.5不是條文指定的最低倍率。",
+      "2不是條文指定的最低倍率。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "內政部國土署《結構混凝土設計規範》第15章：受撓構材之剪力強度要求",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000801914-15.pdf#page=9"
+      }
+    ]
+  },
+  "109-structure-30": {
+    "answerIndex": 3,
+    "chapter": "耐震設計",
+    "chapterDetail": "軟層、極軟層與弱層",
+    "explanationSummary": "軟層和極軟層比勁度，弱層比強度與需求的比值；本題的弱層門檻是80%，不是60%。",
+    "solution": "先看指標是什麼。以側向勁度檢核時，軟層比上一層／上三層平均分別為70%／80%，極軟層為60%／70%。弱層則先算各層「層強度÷設計層剪力」，再與上一層的同一比值比較，低於其80%才符合題列定義。",
+    "optionExplanations": [
+      "軟層的兩個勁度門檻是70%與80%。",
+      "極軟層的兩個勁度門檻是60%與70%。",
+      "弱層以強度與設計層剪力的比值相對上一層，門檻80%。",
+      "錯誤：60%是極軟層對上一層的勁度門檻，不是此弱層的強度比門檻。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "內政部國土署《建築物耐震設計規範及解說》表1-1：立面不規則性",
+        "url": "https://www.nlma.gov.tw/uploads/files/aecbe2d5916554a9631bacbc69b0f1b7.pdf#page=10"
+      }
+    ]
+  },
+  "110-structure-06": {
+    "answerIndex": 1,
+    "chapter": "結構系統",
+    "chapterDetail": "RC二元系統的降伏與韌性",
+    "explanationSummary": "依題設典型行為，剪力牆可先降伏，且剪力牆與特殊抗彎矩構架都要做韌性細節。",
+    "solution": "牆和構架共同承受側向力，不是在構架外加一片不必設計的牆。依本題設定，剪力牆先出現撓曲降伏後，側向力可重新分配，兩者都須承受反覆變形並避免脆性破壞；實際先降伏位置仍取決於牆及構架的勁度、強度和配置，不是規範強制排序。",
+    "optionExplanations": [
+      "即使牆先降伏，也不能略去結構牆的韌性設計。",
+      "正確：符合本題預設降伏順序，而且兩個系統都須有韌性細節。",
+      "降伏順序不是題意所選，且不應只處理構架的韌性。",
+      "兩者均須處理韌性正確，但不是本題所採的先降伏順序。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "全國法規資料庫：建築構造編，二元系統與韌性設計",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070116"
+      }
+    ]
+  },
+  "110-structure-15": {
+    "answerIndex": 2,
+    "chapter": "SRC結構",
+    "chapterDetail": "圓形鋼管混凝土柱圍束",
+    "explanationSummary": "圓形鋼管會約束核心混凝土的側向膨脹，不能一概忽略圍束。",
+    "solution": "SRC的合成特性來自鋼材和混凝土互相配合：鋼材可參與抗剪，混凝土包覆亦可能限制鋼骨局部挫屈。在圓形鋼管填充混凝土斷面，核心受壓膨脹受圓管約束，鋼管形成環向拉應力。是否能在強度式中計入增益，仍須按構件細長比、規範及受力狀況檢核。",
+    "optionExplanations": [
+      "合成適當時，鋼骨與混凝土可互補抗剪及抗局部挫屈的弱點。",
+      "穿腹板配置是可能做法，實際孔位與補強須按核准細部，不可逕行鑽孔。",
+      "錯誤：圓形鋼管圍束是可影響受壓性能的機制，不能一概說不考慮。",
+      "兩種工項需協調接頭、鋼筋與澆置，通常較繁複，實際工期依施工計畫。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "國土署：鋼骨鋼筋混凝土構造設計規範第六章，鋼管混凝土柱",
+        "url": "https://www.nlma.gov.tw/uploads/files/c0ec0fcd843b9fc64ed10865c5f03741.pdf"
+      }
+    ]
+  },
+  "110-structure-19": {
+    "answerIndex": 3,
+    "chapter": "永續結構",
+    "chapterDetail": "材料與構造的減碳潛力",
+    "explanationSummary": "不能將高性能混凝土一概排除在永續結構材料評估之外。",
+    "solution": "比較減碳應把結構所需用量、單位材料排放、耐久與可回收性一起看。選輕量隔間可降低自重，鋼構也可因材料用量、來源或再利用減碳，但不保證一定優於其他構造。高性能混凝土若能減量或延壽，仍屬可評估策略；高性能本身不等於低碳。",
+    "optionExplanations": [
+      "鋼構可能有減碳機會，成效須依材料用量、供應與生命週期條件確認。",
+      "再生綠建材是臺灣綠建材的一類。",
+      "輕量隔間可能減少主結構所承受的重力和地震慣性需求。",
+      "錯誤：高性能混凝土可納入用量、排放及耐久性評估，不能一概排除。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "建研所：低蘊含碳建築實務，材料與延壽設計",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=862&s=339805"
+      },
+      {
+        "title": "建研所：綠建材標章分類",
+        "url": "https://www.abri.gov.tw/cp.aspx?Create=1&n=805"
+      }
+    ]
+  },
+  "110-structure-38": {
+    "answerIndex": 2,
+    "chapter": "鋼筋混凝土",
+    "chapterDetail": "梁端塑鉸的壓拉筋比例",
+    "explanationSummary": "依考題所用規範，指定塑鉸位置的壓力鋼筋量至少為拉力鋼筋量的一半。",
+    "solution": "依當時的《混凝土結構設計規範》15.4.2.2，梁柱交接面及其他可能形成塑鉸的位置，壓力鋼筋量與拉力鋼筋量的比值至少0.50。地震下彎矩會反向，此類細節避免反向受力性能相差過大。113年起新版改用第18章的撓曲強度等細節條文，舊題的筋量比例不要直接套用於現行個案。",
+    "optionExplanations": [
+      "25%低於舊規範對題定位置的最小比例。",
+      "33%也未達所需的一半。",
+      "正確：最小比值0.50，即50%。",
+      "100%並非題述舊條文要求的最小比例。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "國土署：舊混凝土結構設計規範第15.4.2.2節",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000801914-15.pdf#page=7"
+      },
+      {
+        "title": "國土署：新版建築物混凝土結構設計規範與施行沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
+  },
+  "110-structure-40": {
+    "answerIndex": 2,
+    "chapter": "耐震規範",
+    "chapterDetail": "鋼造與RC特殊抗彎矩構架的R值",
+    "explanationSummary": "相同規範分類的特殊抗彎矩構架，鋼造與RC造的系統韌性容量相同。",
+    "solution": "將規範按系統給定的R值與施工、成本及反應特性分開。題設均屬一般特殊抗彎矩構架，鋼造及RC造採相同的韌性容量；後版表1-3可對照兩者皆為4.8。這不是說兩者實測變形能力或材料韌性完全相同，也不適用於所有其他構架分類。",
+    "optionExplanations": [
+      "工期受施工工序及工地條件影響，不因同屬特殊構架就相同。",
+      "單位面積造價取決於材料、工程數量及施工成本。",
+      "正確：對應表內同類特殊抗彎矩構架的規範R值相同。",
+      "基本週期由質量、勁度和構造配置等決定，不是由R值直接給定。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "國土署：耐震設計規範表1-3，特殊抗彎矩構架R值",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law2/111061501.pdf#page=12"
+      },
+      {
+        "title": "國土署：113年版耐震規範表1-3的對照",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130301-1.pdf#page=11"
+      }
+    ]
+  },
+  "111-structure-37": {
+    "answerIndex": 3,
+    "chapter": "永續結構",
+    "chapterDetail": "低碳布局、耐久與輕量化",
+    "explanationSummary": "在本題比較下，僅把主結構改成磚石，並不能直接作為減碳理由。",
+    "solution": "規則且連續的配置可改善傳力路徑，避免因不規則而增加構件需求；耐震性能有助於降低損壞、修復與提前拆換；輕隔間則可減少自重。反之，③只替換構造種類，沒交代用量、運輸、耐久或補強，不能因名為磚石就合理推定減碳。實際須以相同性能和評估邊界比較。",
+    "optionExplanations": [
+      "多選②；符合耐震性能有助於減少使用期間的損壞與修復。",
+      "②不是本題要排除的選項，且少了③。",
+      "①有助於結構合理化，④有助減重，兩項均不該排除。",
+      "正確：單改磚石構造並不保證整體碳排下降。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "建研所：低碳建築評估手冊及生命週期邊界",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=862&s=297383"
+      }
+    ]
+  },
+  "112-structure-03": {
+    "answerIndex": 3,
+    "chapter": "地震與耐震",
+    "chapterDetail": "規模、震度與地震重現期",
+    "explanationSummary": "就題中數值，A站震度高於B站；斷層資料由主管地質機關發布，題目使用舊稱。",
+    "solution": "同一地震的規模描述震源大小，測站震度則可不同。兩站的PGA均進入應按PGV判定的高震度範圍，A的150 cm/s對應7級，B的60 cm/s對應6弱；不能以PGA大小直接排序。最大考量地震50年超越機率約2%；題目的中央地質調查所是舊稱，112年9月26日起相關業務由地質調查及礦業管理中心承接。",
+    "optionExplanations": [
+      "①把規模與震度的變化對象顛倒，即使④依題意成立也不能選。",
+      "③把最大考量地震的約2%誤成5%。",
+      "①及③都不成立。",
+      "正確：②按PGV等級比較；④依題目所指的官方地質調查公告體系理解。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "中央氣象署：新版震度分級的PGA與PGV判定表",
+        "url": "https://www.cwa.gov.tw/Data/service/Newsbb/CH/1081218earthquakepress.pdf#page=4"
+      },
+      {
+        "title": "國土署：111年版耐震規範，最大考量地震超越機率",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law2/111061502.pdf#page=3"
+      },
+      {
+        "title": "地礦中心：112年組織整併及業務承接",
+        "url": "https://www.gsmma.gov.tw/nss/p/A001"
+      }
+    ]
+  },
+  "114-structure-08": {
+    "answerIndex": 3,
+    "chapter": "高層結構",
+    "chapterDetail": "風位移、外伸桁架與動力分析",
+    "explanationSummary": "三項皆錯：2%太寬、外伸桁架沒有固定設在底層的原則、52m及16層需動力分析。",
+    "solution": "先區分百分率與千分率：第236條現行設計風力限值為2.5‰，即0.25%，不是2%。外伸桁架聯結核心與周邊柱以抵抗傾覆，位置須按核心、柱軸向剛度、外伸桁架剛度與樓層功能比較。題設高度與層數達耐震動力分析門檻，平立面規則不能豁免。",
+    "optionExplanations": [
+      "①②確有問題，但③也錯，不能省略。",
+      "漏掉①；2%是20‰，不是高層設計風力的層間位移限制。",
+      "漏掉②；外伸桁架位置取決於整體反應與空間條件，不固定底層。",
+      "正確：①②③皆錯，風、外伸桁架及耐震分析須分別檢核。"
+    ],
+    "batch": "2026-12-07-24",
+    "extraSources": [
+      {
+        "title": "全國法規資料庫：建築設計施工編第236條，高層建築風位移",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=236"
+      },
+      {
+        "title": "全國法規資料庫：建築設計施工編第235條，高層動力分析",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=235"
+      },
+      {
+        "title": "CTBUH：外伸桁架配置與分析條件",
+        "url": "https://global.ctbuh.org/resources/papers/download/1977-outrigger-system-design-considerations.pdf#page=4"
+      }
+    ]
   }
 }
