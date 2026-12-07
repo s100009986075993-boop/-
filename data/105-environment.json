@@ -1346,7 +1346,7 @@
     "id": "105-environment-23",
     "year": 105,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難與消防",
     "question": "下列有關瓦斯漏氣警報設備設置之規定,何者錯誤?",
     "options": [
       "採用液化石油氣作為瓦斯使用時,漏氣探測器應設置於壁面上方",
@@ -1366,7 +1366,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國105年考題；附當時消防標準第141條存檔與條文連結，實際裝設依適用版本及主管機關要求。",
     "image": "assets/105-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1377,13 +1377,44 @@
     "originalQuestionLabel": "105 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "液化石油氣漏氣檢知器",
+    "explanationSummary": "液化石油氣比空氣重，漏氣檢知器應靠近地面，不是裝在壁面上方。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "先辨認選項談的是檢知器、警報裝置還是受信總機，三者各有規定。依本題適用的《各類場所消防安全設備設置標準》第141條，氣體比空氣重時，檢知器上端應位於離樓地板面30公分以內。較輕的氣體才用靠近天花板的配置。",
+    "optionExplanations": [
+      "錯誤：液化石油氣的檢知器應在低處，不是壁面上方。",
+      "4.5公尺是檢知區域警報裝置的設置高度上限，不是液化石油氣檢知器的高度。",
+      "同一建築物裝兩台以上瓦斯漏氣受信總機時，應有相互聯絡通話功能。",
+      "檢知器不得裝在出風口1.5公尺內，以免氣流干擾檢知。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築環境控制原題",
+        "url": "assets/105-environment/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市政府保存《各類場所消防安全設備設置標準》：瓦斯漏氣火警自動警報設備",
+        "url": "https://www.health.taichung.gov.tw/media/198149/1920327_1%E5%90%84%E9%A1%9E%E5%A0%B4%E6%89%80%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E8%A8%AD%E5%82%99%E8%A8%AD%E7%BD%AE%E6%A8%99%E6%BA%96.pdf#page=54"
+      },
+      {
+        "title": "全國法規資料庫：消防安全設備設置標準第141條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=141"
+      }
+    ]
   },
   {
     "id": "105-environment-24",

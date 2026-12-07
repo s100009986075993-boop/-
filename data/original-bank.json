@@ -12803,5 +12803,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-089",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 89,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風與壓差",
+    "question": "冬天一棟有連通豎井的高樓，室內比室外暖。忽略風與機械送排風，假設建物只存在一個中性壓力面，且其上、下的外牆皆有可通氣的小縫。哪一個外牆漏風方向最符合冬季煙囪效應？",
+    "options": [
+      "中性壓力面以下外氣流入，其以上室內空氣流出",
+      "中性壓力面以下室內空氣流出，其以上外氣流入",
+      "所有高度的縫隙都只向室外排氣",
+      "整棟樓室內外都沒有壓差，因為中性壓力面存在"
+    ],
+    "answer": 0,
+    "solution": "室內暖空氣比室外冷空氣密度低，室內與室外壓力隨高度下降的速率不同。在中性壓力面的同一高度，室內外壓力相等；其下通常室內相對負壓、外氣由縫隙進入，其上相反，室內空氣向外逸出。",
+    "explanation": "室內暖空氣比室外冷空氣密度低，室內與室外壓力隨高度下降的速率不同。在中性壓力面的同一高度，室內外壓力相等；其下通常室內相對負壓、外氣由縫隙進入，其上相反，室內空氣向外逸出。",
+    "optionExplanations": [
+      "正確：與題設冬季溫差和中性壓力面上下的壓差符號一致。",
+      "將冬季煙囪效應上下的漏風方向對調。",
+      "只向外排氣忽略了中性壓力面以下的相對負壓。",
+      "沒有壓差的是中性壓力面，不是所有高度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 DOE Building America｜多戶住宅通風與煙囪效應",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/multifamily_vent_retrofit.pdf#page=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-090",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 90,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外殼熱傳",
+    "question": "兩種密閉雙層玻璃的空腔厚度、填充氣體、窗框與氣密條件相同。乙的其中一片玻璃朝空腔的表面加上低放射率鍍膜。只比較夜間無日射時的跨空腔傳熱，鍍膜直接改善哪個機制？",
+    "options": [
+      "增加玻璃之間的空氣漏流，使熱更快散掉",
+      "降低兩片玻璃跨空腔的長波熱輻射交換",
+      "降低室外風速，使外部對流停止",
+      "直接加厚空腔中的填充氣體層"
+    ],
+    "answer": 1,
+    "solution": "玻璃空腔內仍有透過氣體的傳熱，也有相對表面之間的長波熱輻射交換。低放射率鍍膜直接改變表面參與輻射交換的能力，即使夜間沒有太陽入射、空腔厚度與氣體相同，也可降低該輻射熱傳。",
+    "explanation": "玻璃空腔內仍有透過氣體的傳熱，也有相對表面之間的長波熱輻射交換。低放射率鍍膜直接改變表面參與輻射交換的能力，即使夜間沒有太陽入射、空腔厚度與氣體相同，也可降低該輻射熱傳。",
+    "optionExplanations": [
+      "題設密閉且氣密條件相同，改善不靠增加空氣漏流。",
+      "正確：低放射率直接降低玻璃間長波輻射交換。",
+      "鍍膜設在空腔表面，不會停止室外風吹及對流。",
+      "題設固定空腔厚度，鍍膜不是氣體層增厚。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 DOE｜節能窗性能指南：低放射率鍍膜",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_windows.pdf#page=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-091",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 91,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "昇降設備與運輸",
+    "question": "多部電梯服務同一辦公大樓。早上大批乘客由大廳前往不同樓層。若系統在乘客上車前收集目的樓層，並引導乘客搭指定車廂，最直接的調度機制是什麼？",
+    "options": [
+      "單純把所有車廂速度提高，無須分組",
+      "同一尖峰時段讓每部車依序停靠全部樓層",
+      "讓前往相同或相近樓層的乘客同車，減少各車不必要停靠",
+      "捨棄乘客提供的樓層資訊，改依上車先後隨機派車"
+    ],
+    "answer": 2,
+    "solution": "目的樓層調度的差異是上車前就知道乘客要去哪一樓，可依目的地群組分派車廂。將同樓層或相近樓層的乘客合併搭乘，有助減少每部車的停靠次數；實際改善仍取決於運量及調度條件。",
+    "explanation": "目的樓層調度的差異是上車前就知道乘客要去哪一樓，可依目的地群組分派車廂。將同樓層或相近樓層的乘客合併搭乘，有助減少每部車的停靠次數；實際改善仍取決於運量及調度條件。",
+    "optionExplanations": [
+      "提高車速不是收集目的地資料後的主要分派機制。",
+      "每車都停全部樓層，與減少不必要停靠的目的相反。",
+      "正確：依目的地分組，直接利用上車前的樓層資訊。",
+      "隨機派車並未利用輸入的目的地。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "KONE｜電梯目的樓層分組與派車控制",
+        "url": "https://www.kone.com/en-us/advanced-people-flow-solutions/kone-destination.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-092",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 92,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調散熱設備",
+    "question": "濕式冷卻水塔的性能資料同時列出進塔水溫、出塔水溫、進塔空氣乾球及濕球溫度。若審查者要辨認性能表中的逼近溫差（approach），應採哪一組？",
+    "options": [
+      "進塔水溫減出塔水溫",
+      "出塔水溫減進塔空氣乾球溫度",
+      "進塔空氣乾球溫度減濕球溫度",
+      "出塔水溫減進塔空氣濕球溫度"
+    ],
+    "answer": 3,
+    "solution": "濕式水塔利用水蒸發協助散熱，進塔空氣濕球溫度是理解蒸發冷卻能力的基準。逼近溫差表示出塔水溫距離這個濕球基準多少；進出塔水的水溫差則是另一個指標，常稱降溫幅度。",
+    "explanation": "濕式水塔利用水蒸發協助散熱，進塔空氣濕球溫度是理解蒸發冷卻能力的基準。逼近溫差表示出塔水溫距離這個濕球基準多少；進出塔水的水溫差則是另一個指標，常稱降溫幅度。",
+    "optionExplanations": [
+      "這是循環水進出塔的降溫幅度，不是逼近溫差。",
+      "濕式蒸發冷卻所比較的空氣基準是濕球，不是乾球。",
+      "這是空氣乾濕球溫差，沒有用到出塔水溫。",
+      "正確：使用正確的出塔水溫及進塔空氣濕球溫度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 LBNL｜冰水系統設計指南：水塔降溫幅度與逼近溫差",
+        "url": "https://datacenters.lbl.gov/sites/default/files/EDR_DesignGuidelines_CoolToolsChilledWater.pdf#page=46"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-093",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 93,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調氣流分布",
+    "question": "一高挑大廳擬採冷房用熱置換通風，假設散布的設備與人體熱源能形成自然上升氣流。下列何者最能維持這種設計需要的氣流型態？",
+    "options": [
+      "在低處以低速送入較涼空氣，利用熱源浮力將上升氣流帶至高處回排風",
+      "由高處高速向下噴流，刻意讓整個空間快速均勻混合",
+      "在低處高速送風並把所有回排風口緊貼送風口，優先形成短路",
+      "只提高大廳屋頂保溫，不需要考慮送回風口的位置"
+    ],
+    "answer": 0,
+    "solution": "熱置換通風以低速供氣減少一開始的強混合，讓較涼的供氣分布於下方有人區。人體與設備形成的浮力羽流把較暖空氣向上帶，由高處回排，維持上下分層；刻意全室混合反而破壞此機理。",
+    "explanation": "熱置換通風以低速供氣減少一開始的強混合，讓較涼的供氣分布於下方有人區。人體與設備形成的浮力羽流把較暖空氣向上帶，由高處回排，維持上下分層；刻意全室混合反而破壞此機理。",
+    "optionExplanations": [
+      "正確：以低位低速供氣與高位排出配合自然浮力。",
+      "強力混合會削弱原設計所需的溫度分層。",
+      "送回風短路不能確保先服務有人區，也不利維持設計氣流。",
+      "保溫可影響負荷，卻不能取代送回風位置與流速配置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜室內氣流分布及熱置換通風",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch58/a23_ch58_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-094",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 94,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "景觀用水與節水",
+    "question": "景觀灌溉原用定時器，每日同時同量。管理者希望在連續陰雨後減少澆灌，並隨季節蒸散需求恢復，不想逐日手動更改。哪個方案最符合目標？",
+    "options": [
+      "換更大口徑的主管，維持原時段與水量",
+      "用能依當地天氣及景觀需求修正用水排程的控制器，並設定各區植物需求",
+      "全年把原排程改為同一個較短的固定時間",
+      "增加儲水桶，保持每天照原本排程灌溉"
+    ],
+    "answer": 1,
+    "solution": "固定計時器只按給定頻率與時長啟停，不主動估計環境與植栽變化。氣候式灌溉控制利用當地天氣及景觀資料修正供水時程，可對陰雨與季節性需水變化做不同反應。",
+    "explanation": "固定計時器只按給定頻率與時長啟停，不主動估計環境與植栽變化。氣候式灌溉控制利用當地天氣及景觀資料修正供水時程，可對陰雨與季節性需水變化做不同反應。",
+    "optionExplanations": [
+      "管徑不會使控制器知道近期天氣或需水。",
+      "正確：透過天氣資料與各區條件調整排程，正對應目標。",
+      "單一固定時長雖可能節水，卻不能按天氣和季節增加或減少。",
+      "儲水來源改變，未改變何時及灌多少的控制邏輯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense｜氣候式灌溉控制器",
+        "url": "https://www.epa.gov/watersense/weather-based-irrigation-controllers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-095",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 95,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱泵",
+    "question": "一台空氣源熱泵在寒冷潮濕天氣提供暖房。室外盤管結霜後，控制器按設計啟動逆循環除霜。只問熱泵本體在除霜期間的主要行為，何者正確？",
+    "options": [
+      "提高室外風速是逆循環除霜的唯一作用，冷媒方向不改變",
+      "讓室外盤管更冷，使霜自然增加以形成保溫層",
+      "暫時改變冷媒循環，使熱量送往室外盤管融霜，正常室內供暖會短暫中斷或減弱",
+      "持續原暖房循環，只調高房間恆溫器就能直接加熱室外盤管"
+    ],
+    "answer": 2,
+    "solution": "暖房模式的室外盤管從外氣吸熱，表面可能低於冰點而結霜。逆循環除霜暫時切換循環，讓室外盤管取得熱量而融霜；熱泵本體會暫時失去原暖房作用，系統是否有補熱則視機型與設計。",
+    "explanation": "暖房模式的室外盤管從外氣吸熱，表面可能低於冰點而結霜。逆循環除霜暫時切換循環，讓室外盤管取得熱量而融霜；熱泵本體會暫時失去原暖房作用，系統是否有補熱則視機型與設計。",
+    "optionExplanations": [
+      "逆循環的關鍵是切換冷媒流向及循環角色。",
+      "讓盤管更冷不是融霜策略，霜也會妨礙換熱。",
+      "正確：正確區分暖房與逆循環除霜兩階段。",
+      "提高室溫設定不等於啟動逆向循環或把熱送到室外盤管。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "加拿大自然資源部｜熱泵暖房與除霜循環",
+        "url": "https://natural-resources.canada.ca/energy-efficiency/energy-star/heating-cooling-heat-pump"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-096",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 96,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調尖峰負荷管理",
+    "question": "某辦公樓加裝儲冰槽，規劃夜間製冰、午後高用電時段融冰供冷。假設同一天交付的冷量一樣，題目並未提供冰機效率或儲存損失資料。何者是最可靠的判斷？",
+    "options": [
+      "只要有儲冰，每日耗電一定比不儲冰少",
+      "製冰改在夜間後，建築午後的實際冷負荷必然變成零",
+      "儲冰屬於發電系統，因此可把夜間用電量扣除不計",
+      "可把一部分製冷用電移離尖峰，但是否減少總耗電須另比較設備效率與損失"
+    ],
+    "answer": 3,
+    "solution": "儲冰是把製冷與使用冷量的時間分開：離峰製冰，尖峰融冰供冷，減少冰機在尖峰須承擔的製冷量。尖峰需量和全天耗電是不同指標；每日耗電還受製冰條件、設備效率及儲存損失影響。",
+    "explanation": "儲冰是把製冷與使用冷量的時間分開：離峰製冰，尖峰融冰供冷，減少冰機在尖峰須承擔的製冷量。尖峰需量和全天耗電是不同指標；每日耗電還受製冰條件、設備效率及儲存損失影響。",
+    "optionExplanations": [
+      "移峰不等於節電，製冰及存放仍有能耗。",
+      "建築在尖峰仍需要冷量，只是部分來源變成儲冰。",
+      "儲冰貯存的是供冷能力，不會產生可扣掉的電力。",
+      "正確：同時說明可移峰和不能憑題設保證總耗電降低。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 DOE／NREL｜儲冰與冷房尖峰用電轉移",
+        "url": "https://www.energy.gov/sites/prod/files/2020/02/f71/bto-IceStorageWebinar-011620.pdf#page=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

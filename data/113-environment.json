@@ -2134,7 +2134,7 @@
     "id": "113-environment-36",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "排煙與防火",
     "question": "建築物每層樓地板面積每 500 m² 內且其天花板及室內牆面以耐燃一級材料裝修者得免設置防煙壁,下列何類場所仍需設置防煙壁區劃?",
     "options": [
       "天花板高度6 m 的電影院觀眾席",
@@ -2154,7 +2154,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國113年考題，對照113年4月24日修正版消防安全設備設置標準第188條；先查是否屬該條適用的排煙設備。",
     "image": "assets/113-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2165,13 +2165,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高天花觀眾席與工廠的防煙壁例外",
+    "explanationSummary": "四個選項中，4 m 高的咖啡廳不符合第188條所列免區劃例外。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "對照 113 年版《各類場所消防安全設備設置標準》第188條，對依法須有適用排煙設備的場所，一般每 500 m² 內作防煙區劃。題幹前段把尺寸與裝修寫成概括免設，實際例外另須同時符合列舉用途、天花高至少 5 m、及天花板與室內牆耐燃一級。故以用途與高度逐項檢查。",
+    "optionExplanations": [
+      "電影院觀眾席屬列舉用途，6 m 達高度門檻；耐燃條件符合時可免。",
+      "工廠為列舉類型，7 m 達門檻；仍須滿足耐燃條件。",
+      "集會堂觀眾席屬列舉用途，10 m 達門檻；仍須滿足耐燃條件。",
+      "咖啡廳不屬列舉的觀眾席或工廠例外，4 m 亦未達 5 m。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "各類場所消防安全設備設置標準第188條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=188"
+      }
+    ]
   },
   {
     "id": "113-environment-37",

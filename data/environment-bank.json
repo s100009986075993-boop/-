@@ -18753,7 +18753,7 @@
     "id": "105-environment-23",
     "year": 105,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難與消防",
     "question": "下列有關瓦斯漏氣警報設備設置之規定,何者錯誤?",
     "options": [
       "採用液化石油氣作為瓦斯使用時,漏氣探測器應設置於壁面上方",
@@ -18773,7 +18773,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國105年考題；附當時消防標準第141條存檔與條文連結，實際裝設依適用版本及主管機關要求。",
     "image": "assets/105-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -18784,13 +18784,44 @@
     "originalQuestionLabel": "105 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "液化石油氣漏氣檢知器",
+    "explanationSummary": "液化石油氣比空氣重，漏氣檢知器應靠近地面，不是裝在壁面上方。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "先辨認選項談的是檢知器、警報裝置還是受信總機，三者各有規定。依本題適用的《各類場所消防安全設備設置標準》第141條，氣體比空氣重時，檢知器上端應位於離樓地板面30公分以內。較輕的氣體才用靠近天花板的配置。",
+    "optionExplanations": [
+      "錯誤：液化石油氣的檢知器應在低處，不是壁面上方。",
+      "4.5公尺是檢知區域警報裝置的設置高度上限，不是液化石油氣檢知器的高度。",
+      "同一建築物裝兩台以上瓦斯漏氣受信總機時，應有相互聯絡通話功能。",
+      "檢知器不得裝在出風口1.5公尺內，以免氣流干擾檢知。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築環境控制原題",
+        "url": "assets/105-environment/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市政府保存《各類場所消防安全設備設置標準》：瓦斯漏氣火警自動警報設備",
+        "url": "https://www.health.taichung.gov.tw/media/198149/1920327_1%E5%90%84%E9%A1%9E%E5%A0%B4%E6%89%80%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E8%A8%AD%E5%82%99%E8%A8%AD%E7%BD%AE%E6%A8%99%E6%BA%96.pdf#page=54"
+      },
+      {
+        "title": "全國法規資料庫：消防安全設備設置標準第141條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=141"
+      }
+    ]
   },
   {
     "id": "105-environment-24",
@@ -20505,7 +20536,7 @@
     "id": "106-environment-13",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "通風與室內空氣品質",
     "question": "下列何種組合是我國室內空氣品質管理法的管制項目?\n①CO2 \n②NH3 \n③細菌 \n④TVOC \n⑤SO2 \n⑥PM2.5",
     "options": [
       "②③④⑤",
@@ -20525,7 +20556,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "依考題當時《室內空氣品質管理法》第3條列舉。題問清單，不等同所有室內污染物。",
     "image": "assets/106-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -20536,14 +20567,41 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "室內空氣污染物的法定清單",
+    "explanationSummary": "題列屬於法定項目的是①二氧化碳、③細菌、④TVOC、⑥PM2.5。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "《室內空氣品質管理法》第3條列出的污染物不只氣體，也包括生物性污染物及懸浮微粒。題列的氨（NH₃）和二氧化硫（SO₂）不在該條的明文列舉，不能把室外空污或其他制度的管制項目直接算進來。",
+    "optionExplanations": [
+      "含未列舉的氨與二氧化硫。",
+      "正確：①③④⑥均屬明列項目。",
+      "含未列舉的二氧化硫，也漏了細菌。",
+      "含未列舉的氨與二氧化硫，也漏了細菌、TVOC。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《室內空氣品質管理法》第3條：室內空氣污染物",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0130001&flno=3"
+      }
+    ]
   },
   {
     "id": "106-environment-14",
@@ -21929,7 +21987,7 @@
     "id": "106-environment-40",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙環境",
     "question": "建築物依規定設置無障礙客房,其設計之敘述下列何者正確?",
     "options": [
       "衛浴設備空間應設置迴轉空間,其直徑不得小於120 公分",
@@ -21949,7 +22007,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國106年考題，用考試時無障礙規範；後續條文修正自108年7月1日生效，所問至少兩處並未更動。",
     "image": "assets/106-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -21960,13 +22018,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙客房求助鈴與尺寸",
+    "explanationSummary": "無障礙客房內至少設兩處求助鈴：一處供平時操作，另一處讓跌倒後仍能求救。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "按《建築物無障礙設施設計規範》第10章，要分清客房內、衛浴及床間的不同尺寸與設備。客房衛浴之迴轉直徑要求135公分以上，客房內通路至少120公分，床間淨寬至少90公分。107年前後修規改動低位求助鈴高度，自108年7月1日生效，但本題問的「至少兩處」沒有改變。",
+    "optionExplanations": [
+      "無障礙客房衛浴之迴轉直徑至少135公分，不是120公分。",
+      "本章無「必須採用省水標章」這項無障礙客房規定。",
+      "正確：客房內至少設兩處求助鈴。",
+      "床間淨寬90公分正確，房內通路則至少120公分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物無障礙設施設計規範》修正對照：客房求助鈴",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/10708205503-2.pdf#page=67"
+      }
+    ]
   },
   {
     "id": "107-environment-01",
@@ -22037,7 +22122,7 @@
     "id": "107-environment-02",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境與隔熱",
     "question": "下列相同厚度材料的隔熱性能,由隔熱佳至隔熱差之順序為何?\n①保麗龍 \n②乾燥木板 \n③混凝土",
     "options": [
       "①②③",
@@ -22057,7 +22142,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -22068,14 +22153,41 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "同厚建材的熱阻排序",
+    "explanationSummary": "相同厚度下，通常是保麗龍最隔熱，其次乾燥木板，混凝土最差。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "材料熱阻為厚度除以熱傳導係數：R＝d/k。同厚度時，只比較k就可排序，k越小熱阻越大。發泡聚苯乙烯的k通常小於乾燥木板，而一般密實混凝土更容易導熱；不能把混凝土的熱容量大當成熱阻大。",
+    "optionExplanations": [
+      "正確：保麗龍＞乾燥木板＞一般混凝土。",
+      "一般混凝土的熱阻不會排在同厚度乾燥木板之前。",
+      "保麗龍導熱係數通常較低，同厚度下比乾燥木板隔熱。",
+      "把熱阻最高的保麗龍排到最後，方向相反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築外殼建材熱傳導係數表",
+        "url": "https://www.nlma.gov.tw/uploads/files/2fe1cd9acd2c9cbc3c2fdf5367f498a4.pdf#page=26"
+      }
+    ]
   },
   {
     "id": "107-environment-03",
@@ -22325,7 +22437,7 @@
     "id": "107-environment-07",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "通風與室內空氣品質",
     "question": "二氧化碳是室內空氣的指標污染物,我國室內空氣品質管理法中對於二氧化碳的8 小時平均值上限規定為多少ppm?",
     "options": [
       "1200",
@@ -22345,7 +22457,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "依《室內空氣品質標準》第2條的8小時值；不以單次量測代替規定的平均值。",
     "image": "assets/107-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -22356,13 +22468,40 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "二氧化碳八小時值",
+    "explanationSummary": "我國《室內空氣品質標準》第2條的二氧化碳8小時值是1,000 ppm。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "題目問室內空品法制下的法定值，要將污染物名、平均時間及單位一起核對。二氧化碳在此以ppm表體積濃度，1,000 ppm是8小時值，不是單一瞬時讀數的判準，也不是室外空品的標準。",
+    "optionExplanations": [
+      "1,200 ppm高於題列法定值。",
+      "正確：二氧化碳8小時值為1,000 ppm。",
+      "800 ppm不是本標準該項的數值。",
+      "600 ppm不是本標準該項的數值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "環境部《室內空氣品質標準》第2條：污染物標準值",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=FL068252"
+      }
+    ]
   },
   {
     "id": "107-environment-08",
@@ -23321,7 +23460,7 @@
     "id": "107-environment-23",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難與消防",
     "question": "下列何者不屬於長照機構防火安全規劃的三大原則之範疇?",
     "options": [
       "各火災階段應採取垂直避難策略",
@@ -23341,7 +23480,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -23352,13 +23491,40 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "長照機構的水平避難",
+    "explanationSummary": "長照機構不應把「各火災階段都採垂直避難」當成原則；早期重點是延緩煙火並水平避難或就地等待救援。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "住民可能無法自行下樓，因此先靠探測與初期抑制爭取時間，再靠具防火防煙功能的分隔保護尚未受影響者，並提供同樓層的安全區劃或待援空間。需要轉移時優先評估水平移動；垂直疏散仍可能因現場狀況而必要，但不是每個階段一律採用。",
+    "optionExplanations": [
+      "錯誤：以各階段皆垂直移動為原則，不符行動不便住民的避難策略。",
+      "隔間上方與貫穿處若有縫隙，會讓煙繞過分隔，故阻煙及填塞是規劃重點。",
+      "居室的探測及適當撒水能提早發現並抑制火勢，屬規劃手法。",
+      "將樓層依法分成兩個以上的防火區劃，可提供水平避難空間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：長照機構防火、煙控及水平避難研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39145"
+      }
+    ]
   },
   {
     "id": "107-environment-24",
@@ -24237,7 +24403,7 @@
     "id": "107-environment-39",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙環境",
     "question": "依據建築物無障礙設施設計規範,下列那些號碼組合,屬於應設置「兩處」求助鈴之空間?\n①無障礙浴室內 \n②無障礙昇降機內 \n③無障礙客房內 \n④無障礙停車位旁 \n⑤無障礙廁所內 \n⑥輪椅觀眾席位旁",
     "options": [
       "①③⑤",
@@ -24257,7 +24423,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國107年考題，用考試時無障礙規範；108年7月1日生效修正調整相關低位按鈕細節。",
     "image": "assets/107-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -24268,14 +24434,41 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "需設兩處求助鈴的空間",
+    "explanationSummary": "題列三類是①無障礙浴室、③無障礙客房及⑤無障礙廁所。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "按空間的規範分別檢討：浴室與廁所盥洗室各按該空間要求配置兩處；客房內也需至少兩處。昇降機有機廂內的緊急通報裝置，但不能把它當作本題指定的「兩處求助鈴」。在108年7月1日生效的修正中，部分按鈕低位高度改動，題問的三類空間沒有因此變更。",
+    "optionExplanations": [
+      "正確：①③⑤均有兩處或至少兩處的要求。",
+      "誤把昇降機納入，少了客房。",
+      "昇降機與停車位旁不是題列兩處求助鈴的組合。",
+      "誤把輪椅觀眾席位旁納入，少了廁所。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物無障礙設施設計規範》歷次修正及全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "107-environment-40",
@@ -25783,7 +25976,7 @@
     "id": "108-environment-25",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難與消防",
     "question": "有關住宅用火災警報器之設置及維護,下列何者錯誤?",
     "options": [
       "廚房宜使用定溫式火災警報器",
@@ -25803,7 +25996,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年考題；依《住宅用火災警報器設置辦法》第3、4條分類及量測。",
     "image": "assets/108-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -25814,13 +26007,40 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅用火災警報器與牆面距離",
+    "explanationSummary": "裝在天花板或樓板時，距牆面或樑至少60公分；1.5公尺是與出風口的距離要求。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "《住宅用火災警報器設置辦法》第4條要分清天花板安裝與牆面安裝。對天花板或樓板安裝而言，原則上靠居室中心並距牆或樑至少60公分；一般另須離出風口至少1.5公尺。把兩個不同對象的距離混在一起，就會錯選。",
+    "optionExplanations": [
+      "廚房的住宅用火災警報器依種類表採定溫式。",
+      "錯誤：天花板裝設距牆面或樑的下限是60公分，不是1.5公尺。",
+      "非避難層的樓層如有寢室，其樓梯位置是法定設置範圍之一。",
+      "已依規定設置火警自動警報設備的場所，依規定免另設住宅用火災警報器。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《住宅用火災警報器設置辦法》：設置位置與方式",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120046"
+      }
+    ]
   },
   {
     "id": "108-environment-26",
@@ -34424,7 +34644,7 @@
     "id": "112-environment-03",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "有關綠建材標章之防音綠建材評估要項,下列敘述何者正確?",
     "options": [
       "防音綠建材是歸屬於高性能綠建材標章",
@@ -34444,7 +34664,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國112年考題；以當時2020年版綠建材解說與評估手冊為背景，不把考題版本當成現行標章審查準則。",
     "image": "assets/112-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34455,13 +34675,44 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高性能防音綠建材",
+    "explanationSummary": "防音屬於高性能綠建材，隔音、吸音與衝擊音不能混用指標。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "依考試時的防音綠建材評估架構，先以性能分為吸音、空氣音隔音及樓板衝擊音。空氣音隔音看 Rw，吸音看 αw，樓板表面材主要看降低衝擊音的等級。題目的兩個 Rw 數字也把門窗與牆體等構件的基準對調了。",
+    "optionExplanations": [
+      "防音是高性能綠建材類下的一項。",
+      "外牆、屋頂板、分戶牆、分間牆所對照的基本值為 52 dB，不是門窗的 36 dB。另有特殊構件細項。",
+      "門窗所對照的基本值為 36 dB，不是牆體等常見的 52 dB。",
+      "αw 是材料的吸音指標，不是樓板表面材衝擊音評估基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：2020 年版綠建材解說與評估手冊",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=862&s=140251&sms=9511"
+      },
+      {
+        "title": "內政部建研所：高性能防音綠建材各項評估指標",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?key=71&n=861&s=1818"
+      }
+    ]
   },
   {
     "id": "112-environment-04",
@@ -35083,7 +35334,7 @@
     "id": "112-environment-13",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與節能",
     "question": "根據2019 年版綠建築評估手冊之照明節能評估指標,下列何者並非評估項目?",
     "options": [
       "照明功率密度基準",
@@ -35103,7 +35354,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "題目指定2019年版《綠建築評估手冊》基本型（EEWH-BC），並參看111年施行部分修正對照表。新申請應依適用新版。",
     "image": "assets/112-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -35114,13 +35365,44 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "EEWH 照明節能的計算量",
+    "explanationSummary": "2019 版照明節能 EL 以照明功率對照面積基準，不直接代入平均照度。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "公式的主要比較是實際燈具功率總量與基準照明功率。實際值依燈具數量及功率計算；基準值依作業空間功率密度乘面積加總，再依版本計入照明控制等修正。平均照度仍須符合空間照明需求，但不是本題的 EL 公式輸入。",
+    "optionExplanations": [
+      "照明功率密度基準乘空間面積，形成比較用的照明功率。",
+      "各類作業空間面積用於加權基準總功率。",
+      "燈具功率乘對應燈具數量形成實際使用功率。",
+      "平均照度為照明品質量，單位 lux，不是公式的功率項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：2019 年版 EEWH-BC 日常節能修正對照表",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=MjAxOeW5tOeJiOOAjOe2oOW7uuevieipleS8sOaJi%2BWGiu%2B8jeWfuuacrOWei%2BOAjeS5i%2BaXpeW4uOevgOiDveaMh%2BaomeS%2Fruato%2BWwjeeFp%2BihqC5wZGY%3D&u=LzAwMS9VcGxvYWQvNDA0L3JlbGZpbGUvOTUxMi8zOTY4OS81ZjE2ZWEyOC03MGYyLTQ2MGMtODIyYS1iZTBkMmI5ODE3N2MucGRm"
+      },
+      {
+        "title": "內政部建研所：2019 年版綠建築評估手冊基本型",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=862&s=39678&sms=9511"
+      }
+    ]
   },
   {
     "id": "112-environment-14",
@@ -35336,7 +35618,7 @@
     "id": "112-environment-17",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱舒適",
     "question": "關於Predicted Mean Vote(PMV)的敘述,何者錯誤?",
     "options": [
       "PMV 的數值範圍由-3 到+3,-3 為冷、+3 為熱",
@@ -35356,7 +35638,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "對照 ASHRAE 55-2020 及增補；不同版本的較高風速處理門檻不可混用。",
     "image": "assets/112-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -35367,13 +35649,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "PMV 的適用場合與參數",
+    "explanationSummary": "標準室內 PMV 不宜直接拿來評估戶外打籃球。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "PMV 預測一群人在指定環境及活動條件下的平均熱感，需要四個環境參數與兩個人體參數。戶外運動的日射、陣風及代謝量的變化，不宜以一般室內穩態 PMV 直接套用。較高風速時，ASHRAE 有以 SET 修正的程序，不能把 ±0.5 理解成任何風速都直接套同一未修正模型。",
+    "optionExplanations": [
+      "熱感投票慣用 −3 冷至 +3 熱的七級尺度。",
+      "戶外籃球的高活動與非穩態條件超出題目所指一般室內 PMV 用法，故選此項。",
+      "±0.5 是常見可接受 PMV 邊界；高風速要採相應修正法，0.2 m/s 不是所有 ASHRAE 版本共同門檻。",
+      "室溫、濕度、平均輻射溫度、風速、衣著與代謝率是六項主要輸入。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE：Standard 55-2020 Addendum h，PMV 與較高風速修正",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/55_2020_h_20221230.pdf#page=12"
+      }
+    ]
   },
   {
     "id": "112-environment-18",
@@ -35979,7 +36288,7 @@
     "id": "112-environment-29",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與節能",
     "question": "依據2019 年版綠建築標章的日常節能指標,空調系統節能之評估不包括下列何項目?",
     "options": [
       "中央空調系統",
@@ -35999,7 +36308,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "題目指定2019年版《綠建築評估手冊》基本型（EEWH-BC），並參看111年施行部分修正對照表。新申請應依適用新版。",
     "image": "assets/112-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -36010,13 +36319,44 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "EEWH 空調效率與空品設備",
+    "explanationSummary": "獨立空氣清淨機不屬於題指的空調系統節能效率 EAC 項目。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "先區分空調系統供冷與輸送的消耗，和另外為改善室內空氣品質配置的設備。2019 年版手冊對中央空調與個別空調各有評估方式，變風量屬可在空氣輸送端節能的空調設計。空氣清淨機不是這項 EAC 的中央或個別供冷效率，也不是變風量節能措施。",
+    "optionExplanations": [
+      "中央空調的主機及輸送等效率屬評估範圍。",
+      "個別空調在手冊另有計算方式，仍屬空調系統。",
+      "變風量可隨需求調整送風，是空調輸送及控制設計的一部分。",
+      "獨立空氣清淨機主要用於空品控制，不列入本題所問 EAC。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：2019 年版 EEWH-BC 日常節能修正對照表",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=MjAxOeW5tOeJiOOAjOe2oOW7uuevieipleS8sOaJi%2BWGiu%2B8jeWfuuacrOWei%2BOAjeS5i%2BaXpeW4uOevgOiDveaMh%2BaomeS%2Fruato%2BWwjeeFp%2BihqC5wZGY%3D&u=LzAwMS9VcGxvYWQvNDA0L3JlbGZpbGUvOTUxMi8zOTY4OS81ZjE2ZWEyOC03MGYyLTQ2MGMtODIyYS1iZTBkMmI5ODE3N2MucGRm"
+      },
+      {
+        "title": "內政部建研所：2019 年版綠建築評估手冊基本型",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=862&s=39678&sms=9511"
+      }
+    ]
   },
   {
     "id": "112-environment-30",
@@ -36390,7 +36730,7 @@
     "id": "112-environment-36",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與節能",
     "question": "建築物採用自然通風引入外氣時可減少空調的使用量,依據「建築物節約能源設計技術規範」, 下列敘述何者錯誤?",
     "options": [
       "Vac 是對於在涼爽季節中可開窗而自然通風之建築物所執行之節能優惠計算",
@@ -36410,7 +36750,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國112年考題；按當時《建築物節約能源設計技術規範》指標概念，實務以個案適用版本為準。",
     "image": "assets/112-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -36421,13 +36761,44 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "自然通風空調節能率 Vac",
+    "explanationSummary": "Vac 不限住宿，部分具自然通風潛力的辦公空間也可使用。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "依《建築物節約能源設計技術規範》，在有可開窗戶且空間條件適合時，可用自然通風潛力 VP 求得 Vac，並乘入適用的空調耗能估算。例如 Vac＝0.87，代表該估算項比未計優惠時減少 13%，不代表全年實測總電費必定下降 13%。",
+    "optionExplanations": [
+      "在涼爽季節可自然通風，是該係數反映的節能情境。",
+      "VP 代表自然通風潛力，是計算 Vac 的基礎。",
+      "1－0.87＝0.13，是適用估算範圍內的節能比例。",
+      "規範也納入符合條件的辦公、文教等空調型建築部分，不能概稱不適用辦公。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物節約能源設計技術規範第8節及附錄三",
+        "url": "https://www.nlma.gov.tw/uploads/files/ad1d46151d95afce37ddf77954111364.pdf#page=18"
+      },
+      {
+        "title": "國土署：建築物節約能源設計技術規範沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6187"
+      }
+    ]
   },
   {
     "id": "112-environment-37",
@@ -36519,7 +36890,7 @@
     "id": "112-environment-39",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基地環境",
     "question": "根據建築技術規則「綠建築基準」,規範範圍內需檢討評估的建築,下列那一敘述正確?",
     "options": [
       "基地面積100 m² 以下者,方能免檢討基地綠化",
@@ -36539,7 +36910,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國112年考題；建築設計施工編第298條與當時建築基地保水設計技術規範的適用範圍。115年2月修正未更動本題條文。",
     "image": "assets/112-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -36550,19 +36921,50 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築基地保水的適用例外",
+    "explanationSummary": "地下水位小於 1 m 的基地屬建築基地保水適用例外。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "同一題的選項混合了綠化、保水與外殼節能，須分別查《建築技術規則》建築設計施工編第298條的適用範圍。基地保水通常適用新建，地下水位小於 1 m 與第十三章山坡地等列為例外；保水免檢討不等於免做其他水保或排水檢討。",
+    "optionExplanations": [
+      "把基地綠化例外錯限在 100 m²；條文所列面積條件為 300 m² 以下。",
+      "本編第十三章山坡地建築屬保水的例外，不能把水土保持要求當作本項規定。",
+      "地下水位小於 1 m 是規範明列的保水例外。",
+      "學校類有其外殼節能適用條件，不能套用其他類的 1,000 m² 門檻；AWSG 也非通用學校類外殼指標。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第298條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=298"
+      },
+      {
+        "title": "國土署：建築基地保水設計技術規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/0f741327224b557bd4f672ad1d610c46.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "112-environment-40",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "智慧建築",
     "question": "依據2016 年版智慧建築評估手冊,安全防災指標不包括以下那一個項目?",
     "options": [
       "防震系統",
@@ -36582,7 +36984,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "題目指定2016年版；建研所2024年版自113年12月1日起實施，別把舊項目表當成現行版。",
     "image": "assets/112-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -36593,13 +36995,44 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "2016 智慧建築安全防災指標",
+    "explanationSummary": "2016 版安全防災基本項目包含防火、防水及防盜，不列防震系統。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "題目限定 2016 版智慧建築評估手冊。安全防災指標著重智慧化預警、監視及應變，其中包括防火、防水、防盜、門禁和緊急求救等。防震仍屬建築的重要工程議題，但不是這道題問的手冊項目。",
+    "optionExplanations": [
+      "防震並未列於 2016 版安全防災指標所列系統。",
+      "手冊把防火系統列入安全防災。",
+      "防水系統如淹水、漏水偵測及通報，屬安全防災。",
+      "防盜與監視、門禁等相關，是安全防災基本要件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：2016 年版智慧建築評估手冊，安全防災指標",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/news_file/%E6%99%BA%E6%85%A7%E5%BB%BA%E7%AF%89%E8%A9%95%E4%BC%B0%E6%89%8B%E5%86%8A2016%E5%B9%B4%E7%89%88-%E5%88%8A%E7%99%BB%E7%B6%B2%E7%AB%99.pdf#page=81"
+      },
+      {
+        "title": "內政部建研所：2024 版智慧建築評估手冊生效說明",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?key=115&n=861&s=3074"
+      }
+    ]
   },
   {
     "id": "113-environment-01",
@@ -38736,7 +39169,7 @@
     "id": "113-environment-36",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "排煙與防火",
     "question": "建築物每層樓地板面積每 500 m² 內且其天花板及室內牆面以耐燃一級材料裝修者得免設置防煙壁,下列何類場所仍需設置防煙壁區劃?",
     "options": [
       "天花板高度6 m 的電影院觀眾席",
@@ -38756,7 +39189,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國113年考題，對照113年4月24日修正版消防安全設備設置標準第188條；先查是否屬該條適用的排煙設備。",
     "image": "assets/113-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -38767,13 +39200,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高天花觀眾席與工廠的防煙壁例外",
+    "explanationSummary": "四個選項中，4 m 高的咖啡廳不符合第188條所列免區劃例外。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "對照 113 年版《各類場所消防安全設備設置標準》第188條，對依法須有適用排煙設備的場所，一般每 500 m² 內作防煙區劃。題幹前段把尺寸與裝修寫成概括免設，實際例外另須同時符合列舉用途、天花高至少 5 m、及天花板與室內牆耐燃一級。故以用途與高度逐項檢查。",
+    "optionExplanations": [
+      "電影院觀眾席屬列舉用途，6 m 達高度門檻；耐燃條件符合時可免。",
+      "工廠為列舉類型，7 m 達門檻；仍須滿足耐燃條件。",
+      "集會堂觀眾席屬列舉用途，10 m 達門檻；仍須滿足耐燃條件。",
+      "咖啡廳不屬列舉的觀眾席或工廠例外，4 m 亦未達 5 m。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "各類場所消防安全設備設置標準第188條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=188"
+      }
+    ]
   },
   {
     "id": "113-environment-37",
