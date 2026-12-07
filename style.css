@@ -314,3 +314,157 @@ body{padding-top:calc(58px + env(safe-area-inset-top,0px))}.quick-toolbar{positi
  .study-welcome .daily-practice{display:grid;grid-template-columns:1fr}
  #daily-practice-action{width:100%}
 }
+
+/* Editorial study edition. The optional town keeps its own pixel artwork. */
+:root {
+  --ink:#202b25; --muted:#536158; --paper:#faf9f5; --paper-deep:#e9ede5;
+  --wine:#284c3b; --teal:#315e49; --line:#cbd3c9;
+  --sheet:#fffefa; --forest:#214835; --rule:#d4dcd3; --wash:#eef2eb;
+  color:var(--ink); background:var(--paper);
+}
+body {background:var(--paper); color:var(--ink)}
+body::before {display:none}
+body :focus-visible {outline:3px solid #386b85; outline-offset:3px}
+.quick-toolbar {
+  border-bottom:1px solid var(--rule); box-shadow:none; background:var(--sheet);
+  padding-inline:max(18px,calc((100% - 1024px)/2));
+}
+.quick-toolbar button, #quick-menu button {color:var(--forest); background:var(--wash); border:1px solid var(--rule); border-radius:5px; box-shadow:none}
+#quick-current {color:var(--muted)}
+#quick-menu {background:var(--sheet); border:1px solid var(--rule); border-radius:8px; box-shadow:0 12px 36px #20352a22}
+.quick-menu-heading h2 {color:var(--ink)}
+#quick-menu .quick-menu-links button[aria-current="page"] {background:var(--forest); color:white}
+.site-header, .quiz-mode .site-header {
+  max-width:1024px; margin:0 auto; padding:12px 0 9px; border:0; border-bottom:1px solid var(--rule);
+  border-radius:0; box-shadow:none; background:none;
+}
+.site-brand, .header-motto, .site-brand small {color:var(--ink)}
+.site-brand small {color:var(--muted); font-size:9px; letter-spacing:.11em}
+.site-brand .brand-seal, .question-brand .brand-seal {
+  width:30px; height:30px; border:0; border-radius:4px; background:var(--forest); box-shadow:none; color:white;
+}
+main {max-width:1056px}
+.study-welcome {
+  position:relative; padding:24px clamp(18px,4vw,40px) 15px;
+  border:1px solid var(--rule); border-radius:7px; background:var(--wash); margin:0 0 20px;
+  gap:16px 28px;
+}
+.study-welcome h1 {
+  color:var(--ink); line-height:1.22; letter-spacing:.015em; font-size:clamp(31px,4.8vw,53px); text-wrap:balance;
+  font-weight:800; margin:8px 0 8px;
+}
+.study-welcome .eyebrow {color:var(--forest); font-size:11px; letter-spacing:.10em; font-weight:800}
+.study-welcome .welcome-copy>p:last-child {color:var(--muted); font-size:14px}
+.welcome-drawing {color:var(--forest); display:block; width:clamp(92px,18vw,200px); height:auto}
+.drawing-grid,.drawing-lines {fill:none; stroke:currentColor; stroke-width:1}
+.drawing-grid {opacity:.29}
+.drawing-lines {stroke-width:1.7; stroke-linejoin:round}
+.drawing-fill {fill:#dce6db}
+.study-welcome .daily-practice {
+  background:transparent; box-shadow:none; border:0; border-top:1px solid #b9c8bb;
+  border-radius:0; padding:12px 0 0;
+}
+.study-welcome .daily-practice-label {color:var(--forest); font-size:12px; letter-spacing:.055em}
+.study-welcome .daily-practice-context {color:var(--muted)}
+#daily-practice-action, #practice #start, .study-actionbar button, .quiz-mode .submit-answer, .quiz-mode .next-question {
+  background:var(--forest); color:white; border:1px solid var(--forest); border-radius:5px; box-shadow:none;
+}
+#daily-practice-action:enabled:hover, #practice #start:enabled:hover, .study-actionbar button:enabled:hover,
+.quiz-mode .submit-answer:enabled:hover, .quiz-mode .next-question:enabled:hover {background:#173b29}
+main>nav {
+  background:transparent; box-shadow:none; border:0; border-bottom:1px solid var(--rule); border-radius:0;
+  padding:0 0 8px; gap:5px;
+}
+main>nav button, .mobile-tabs button {
+  background:transparent; color:var(--muted); box-shadow:none; border:1px solid transparent; border-radius:5px;
+}
+main>nav button:hover, .mobile-tabs button:hover {background:var(--wash)}
+main>nav button.active, .mobile-tabs button[aria-current="page"] {
+  background:var(--wash); color:var(--forest); border-color:var(--rule); font-weight:800;
+}
+.panel {background:var(--sheet); border:1px solid var(--rule); box-shadow:none; border-radius:7px}
+#practice .heading {border-bottom:1px solid var(--rule); padding-bottom:13px}
+#practice .heading h2, #practice .heading .eyebrow, #practice .heading>span {color:var(--ink)}
+#practice .heading .eyebrow {color:var(--muted); letter-spacing:.08em}
+#practice .quick-study {border:0; border-radius:0; background:transparent; padding:0; box-shadow:none}
+#practice .quick-study-heading {color:var(--muted)}
+#practice .quick-study .quick-study-actions button {
+  background:transparent; border:0; border-top:1px solid var(--rule); border-radius:0; box-shadow:none;
+  padding:9px 6px 9px 0;
+}
+#practice .quick-study .quick-study-actions button:hover:enabled {background:var(--wash)}
+#practice .quick-study .quick-study-actions button strong {color:var(--forest)}
+#practice .quick-study .quick-study-actions button span {color:var(--muted)}
+#practice .question-source-choice {background:transparent; border:0; padding:0; margin:0 0 16px}
+#practice .question-source-choice p, #practice .filter-heading {color:var(--muted)}
+#practice .filters select, #practice .question-source-choice select {
+  border:1px solid #aebcaf; border-radius:5px; background:var(--sheet); color:var(--ink); box-shadow:none;
+}
+#practice .practice-summary, .quiz-mode .answer-rule {background:var(--wash); color:var(--ink); border:1px solid var(--rule); border-radius:4px}
+#practice .practice-advanced>summary, #practice .subject-catalog>summary, .town-overview>summary, .bank-coverage>summary {
+  min-height:44px; align-content:center; color:var(--forest); font-weight:650;
+}
+#practice .subject-catalog, #practice .practice-advanced, .town-overview {padding-block:3px}
+.study-actionbar, .mobile-tabs {background:var(--sheet); border-top:1px solid var(--rule); box-shadow:none}
+.study-actionbar span {color:var(--muted)}
+.adventure-hub {margin:22px 0 12px; border-width:1px; box-shadow:none}
+.quiz-mode .adventure-hub {display:none}
+.town-overview {margin-top:12px}
+.question-card, .completion-card {
+  border:1px solid var(--rule); border-radius:7px; background:var(--sheet); box-shadow:none;
+}
+.question-topline {border-color:var(--rule)}
+.question-brand,.question-count {color:var(--forest)}
+.question-count {font-variant-numeric:tabular-nums}
+.question-subject {color:var(--muted); font-size:13px}
+.question-stem {color:var(--ink); font-size:clamp(18px,2.1vw,21px); line-height:1.68}
+.question-stem:focus {outline:none}
+.question-options {gap:9px}
+.question-options .option {
+  background:var(--sheet); border:1px solid #aebcaf; border-radius:5px; color:var(--ink);
+  box-shadow:none; min-height:50px; line-height:1.55;
+}
+.question-options .option:hover {background:var(--wash)}
+.question-options .option-letter {
+  color:var(--forest); font-weight:800; font-family:inherit; border:0;
+  border-radius:4px; background:var(--wash); padding:3px 7px; line-height:1.35;
+}
+.question-options .option.selected {background:#e7efe8; border-color:#36634a; box-shadow:inset 0 0 0 1px #36634a}
+.question-options .option.correct {background:#e4f0e6; border-color:#528163}
+.question-options .option.incorrect {background:#f7e9e5; border-color:#9d5149}
+.question-options .option.eliminated {background:#eeefec; border-style:dashed}
+.quiz-mode .exclude-option,.quiz-mode .confidence-choice button {
+  box-shadow:none; background:var(--sheet); color:var(--forest); border:1px solid #aebcaf; border-radius:5px;
+}
+.quiz-mode .exclude-option[aria-pressed="true"],.quiz-mode .confidence-choice button.selected {
+  background:var(--wash); border-color:var(--forest); box-shadow:inset 0 0 0 1px var(--forest);
+}
+.quiz-mode .confidence-choice {border-color:var(--rule)}
+.quiz-mode #practice {padding-block:0; border-top:0}
+.quiz-mode .site-header {display:none}
+.quiz-mode .question-card {margin-top:5px}
+.quiz-mode .feedback {color:var(--ink); border-color:var(--rule)}
+.inline-explanation {border:1px solid #becdc1; border-radius:5px; background:var(--wash); color:var(--ink)}
+.inline-explanation>summary {color:var(--forest)}
+@media(max-width:1056px) {
+  .site-header,.quiz-mode .site-header {margin-inline:16px}
+}
+@media(max-width:700px) {
+  .site-header,.quiz-mode .site-header {margin-inline:15px}
+  main {padding-inline:12px}
+  .study-welcome {gap:11px 6px; padding:16px 13px 12px; margin-bottom:14px}
+  .study-welcome h1 {font-size:clamp(25px,7vw,33px)}
+  .study-welcome .eyebrow {font-size:9px; letter-spacing:.05em}
+  .study-welcome .welcome-copy>p:last-child {font-size:12px; line-height:1.6}
+  .study-welcome .daily-practice {padding-top:10px}
+  .mobile-tabs {padding-inline:max(12px,env(safe-area-inset-left,0px)) max(12px,env(safe-area-inset-right,0px))}
+  .panel,.question-card {border-radius:5px}
+  .question-card {padding:0 12px 18px}
+  .question-subject {font-size:12px}
+  .option-text {font-size:16px}
+}
+@media(max-width:360px) {
+  .welcome-drawing {width:71px}
+  .study-welcome .welcome-copy>p:last-child {max-width:17em}
+  .header-motto {display:none}
+}
