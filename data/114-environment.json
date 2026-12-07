@@ -208,7 +208,7 @@
     "id": "114-environment-05",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境",
     "question": "下列那個措施無法防止冬季時壁體表面結露的發生?",
     "options": [
       "增加室內的水蒸氣量",
@@ -228,7 +228,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -239,13 +239,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "結露的兩條改善路徑",
+    "explanationSummary": "增加水蒸氣會抬高露點，不能用來防止冷牆結露。",
+    "explanationBatch": "2026-12-07-04",
+    "solution": "降低結露風險可提高表面溫度或降低室內露點。增加水蒸氣恰好反向；通風換氣是否有幫助，須看引進的外氣含濕量是否比室內低。",
+    "optionExplanations": [
+      "水蒸氣分壓提高，露點上升，結露反而容易。",
+      "適當連續保溫可維持室內側表面溫度。",
+      "除濕會移除水分，使露點降低。",
+      "冬季外氣較乾時，換氣可降低室內含濕量；外氣更潮時不保證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：構造濕熱基礎",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_Ch25/f25_Ch25_si.aspx"
+      }
+    ]
   },
   {
     "id": "114-environment-06",
@@ -630,7 +657,7 @@
     "id": "114-environment-14",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築光環境",
     "question": "下列何者非影響照明率(coefficient of utilization)的主要因素?",
     "options": [
       "燈具效率",
@@ -650,7 +677,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -661,13 +688,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "照明率 CU",
+    "explanationSummary": "照明率是燈具光通量經室內傳遞後到達工作面的比例；採光係數是天然光指標。",
+    "explanationBatch": "2026-12-07-04",
+    "solution": "流明法以燈具或光源光通量乘利用係數與光損失係數，再除面積得平均照度。照明率受燈具配光、室內尺寸及表面反射性影響；採光係數比較室內外天然照度，不是人工照明率的輸入。",
+    "optionExplanations": [
+      "依照明率的光通量基準，燈具效率和配光會影響可用光通量；若基準已是燈具流明，勿把效率再乘一次。",
+      "室指數或室空間比會影響光線抵達工作面。",
+      "天花板與牆的反射率改變經反射抵達工作面的光。",
+      "採光係數衡量天然照度，不是照明率的主要因素。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：FEMP 平均照度流明法",
+        "url": "https://www.energy.gov/sites/default/files/2024-05/femp-energy-efficiency-indoor-environmental-quality-assessment-guide.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "114-environment-15",
@@ -1544,7 +1598,7 @@
     "id": "114-environment-34",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築光環境",
     "question": "下列何者是TAL 照明(Task and Ambient Lighting)的特色?",
     "options": [
       "透過間接照明方式改善空間整體氣氛",
@@ -1564,7 +1618,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1575,13 +1629,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "局部與環境照明 TAL",
+    "explanationSummary": "TAL 把較低的環境照明與局部作業照明分開，讓工作面夠亮，而不必讓全室都達到同一高照度。",
+    "explanationBatch": "2026-12-07-04",
+    "solution": "在需要辨識細節的工作面補足作業光，公共活動區維持適當的背景照明；若照明分區及控制合宜，有機會降低每平方公尺功率，仍須注意眩光、照度反差與基本動線。",
+    "optionExplanations": [
+      "可採間接光，但間接照明不是 TAL 的必要條件。",
+      "高效率光源可配合使用，但單換光源不等於做了 TAL。",
+      "針對需要處補亮，兼顧作業照度及全室功率。",
+      "TAL 可搭配桌燈等局部燈具，不要求全在天花板。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：FEMP 照明、工作照明與能源效率",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-light-fixtures-luminaires"
+      }
+    ]
   },
   {
     "id": "114-environment-35",

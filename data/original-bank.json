@@ -798,7 +798,7 @@
     "calculation": {
       "kind": "thermal_stress",
       "E": 200000,
-      "alpha": 0.000012,
+      "alpha": 1.2e-05,
       "dT": 30
     },
     "choiceValues": [
@@ -3025,7 +3025,7 @@
     "calculation": {
       "kind": "thermal_stress",
       "E": 200000,
-      "alpha": 0.00001,
+      "alpha": 1e-05,
       "dT": 20
     },
     "choiceValues": [
@@ -4868,7 +4868,7 @@
     "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
     "calculation": {
       "kind": "thermal_restraint_released",
-      "alpha": 0.000012,
+      "alpha": 1.2e-05,
       "L": 1000,
       "dT": 50,
       "move": 0.2,
@@ -6846,7 +6846,7 @@
     "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
     "calculation": {
       "kind": "linear_expansion",
-      "alpha": 0.000023,
+      "alpha": 2.3e-05,
       "Lmm": 12000,
       "dT": 40
     },
@@ -7212,5 +7212,176 @@
       }
     ],
     "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-021",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 21,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土配比與量測",
+    "question": "某批混凝土設計每立方公尺有效拌和水為 170 kg。秤砂時，砂超過飽和面乾狀態所帶入的表面自由水為 15 kg。其他材料均以飽和面乾或乾料狀態計，不另帶入水。攪拌機應另加多少水？",
+    "options": [
+      "140 kg",
+      "155 kg",
+      "170 kg",
+      "185 kg"
+    ],
+    "answer": 1,
+    "solution": "設計要的是總有效拌和水 170 kg，濕砂的表面自由水已貢獻 15 kg，故另加 170−15＝155 kg。要扣的是超過飽和面乾的自由水，而不是把骨材已吸收的水當成自由水。",
+    "explanation": "設計要的是總有效拌和水 170 kg，濕砂的表面自由水已貢獻 15 kg，故另加 170−15＝155 kg。要扣的是超過飽和面乾的自由水，而不是把骨材已吸收的水當成自由水。",
+    "optionExplanations": [
+      "把同一筆 15 kg 自由水扣了兩次。",
+      "正確：155＋15＝170 kg，和設計有效水相同。",
+      "忽略濕砂，總有效水會變成 185 kg。",
+      "把加料方向算反，另加 185 kg 時總有效水為 200 kg。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的施工與材料原理；非規範條文或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：骨材表面含水修正（配料原理）",
+        "url": "https://www.fhwa.dot.gov/pavement/pubs/014737.pdf#page=32"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供一般原理或量測單位參考。",
+    "calculation": {
+      "kind": "batch_water",
+      "target": 170,
+      "surface": 15
+    },
+    "choiceValues": [
+      140,
+      155,
+      170,
+      185
+    ]
+  },
+  {
+    "id": "original-construction-022",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 22,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土試驗與品管",
+    "question": "同批混凝土有標準養護試體與隨構件條件養護的試體。兩組同齡期試驗結果有差異，現場這一輪要判斷低溫是否拖慢樓板實際強度發展。哪一項判讀最合理？",
+    "options": [
+      "標準養護組數值可直接當作樓板實際強度",
+      "只要同批試體，兩組強度必相同",
+      "使用隨構件條件養護的結果作為線索，另核對溫度歷程與核准的原位強度判定方法",
+      "取兩組較高結果，便可確定可拆支撐"
+    ],
+    "answer": 2,
+    "solution": "標準養護讓材料強度驗收有一致條件，不必然代表樓板的現場強度；隨構件養護更能反映低溫，仍需確認試體確實代表構件，並按專案程序補原位資料。題目不要求用單一試體直接作拆撐決策。",
+    "explanation": "標準養護讓材料強度驗收有一致條件，不必然代表樓板的現場強度；隨構件養護更能反映低溫，仍需確認試體確實代表構件，並按專案程序補原位資料。題目不要求用單一試體直接作拆撐決策。",
+    "optionExplanations": [
+      "樓板的溫度與濕度歷程可能不同。",
+      "養護條件不同會影響水化及強度發展。",
+      "正確：現場條件的試體搭配溫度與核准方法，才符合問題要判斷的目的。",
+      "較高的結果不能取代代表性與拆撐條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的施工與材料原理；非規範條文或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "ACI：標準與現場養護試體",
+        "url": "https://www.concrete.org/frequentlyaskedquestions/faqid/884.aspx"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供一般原理或量測單位參考。"
+  },
+  {
+    "id": "original-construction-023",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 23,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工數量估算",
+    "question": "一段 12 m² 的矩形地坪由一端到另一端做均勻線性找坡，填充層最薄 30 mm、最厚 70 mm。若只估這層的幾何淨用量，且不計耗損，體積為多少？",
+    "options": [
+      "0.36 m³",
+      "0.48 m³",
+      "0.84 m³",
+      "0.60 m³"
+    ],
+    "answer": 3,
+    "solution": "矩形寬度固定、厚度沿坡長線性變化，所以平均厚度是 (30＋70)÷2＝50 mm＝0.05 m。總體積等於底面積乘平均厚度，12×0.05＝0.60 m³。",
+    "explanation": "矩形寬度固定、厚度沿坡長線性變化，所以平均厚度是 (30＋70)÷2＝50 mm＝0.05 m。總體積等於底面積乘平均厚度，12×0.05＝0.60 m³。",
+    "optionExplanations": [
+      "全區使用最薄的 30 mm，低估。",
+      "相當於假設全區平均厚度 40 mm，與端點資料不符。",
+      "全區使用最厚的 70 mm，高估。",
+      "正確：依線性厚度分布，0.60 m³ 正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的施工與材料原理；非規範條文或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST：建築設計與施工的公制單位",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote938.pdf"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供一般原理或量測單位參考。",
+    "calculation": {
+      "kind": "linear_screed",
+      "area": 12,
+      "thin": 30,
+      "thick": 70
+    },
+    "choiceValues": [
+      0.36,
+      0.48,
+      0.84,
+      0.6
+    ]
+  },
+  {
+    "id": "original-construction-024",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 24,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "保溫與封板查驗",
+    "question": "輕隔牆外殼將封板。管線穿越牆腔使纖維保溫棉分成上下兩塊，棉材邊緣和管後可見空隙。合約要求維持保溫連續，封板前哪個檢查方式最直接？",
+    "options": [
+      "確認管後及邊緣貼合且無明顯空洞，並記錄封板前實況",
+      "只查箱上標示的標稱熱阻就可判定安裝合格",
+      "把棉材壓成很薄的一團以塞住每個缺口",
+      "先封板，日後用塗料修補任何保溫不連續"
+    ],
+    "answer": 0,
+    "solution": "保溫材料的標稱熱阻並不等於組裝後的表現。遮蔽前直接確認實際填充密合、管後連續，能查到箱標與完工面都看不見的問題；若另有氣密層，也須按圖獨立檢查，不把纖維棉當成氣密材料。",
+    "explanation": "保溫材料的標稱熱阻並不等於組裝後的表現。遮蔽前直接確認實際填充密合、管後連續，能查到箱標與完工面都看不見的問題；若另有氣密層，也須按圖獨立檢查，不把纖維棉當成氣密材料。",
+    "optionExplanations": [
+      "正確：能驗到題目指定的缺口並保留查驗證據。",
+      "箱標無法證明材料已填滿空間。",
+      "過度壓縮可能改變厚度和性能，不是密合查驗的替代。",
+      "塗裝無法補牆腔內缺失的保溫。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的施工與材料原理；非規範條文或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：既有建築保溫與氣密施工指南",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/ba_airsealing_report.pdf#page=16"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供一般原理或量測單位參考。"
   }
 ]
