@@ -36052,7 +36052,7 @@
     "id": "113-environment-04",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "敷地微氣候",
     "question": "都市中基地在相同法定空地條件下,採用何種設計手法產生之熱島效應相對最為嚴重?",
     "options": [
       "大量草溝",
@@ -36072,7 +36072,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -36083,13 +36083,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "都市熱島與地表覆蓋",
+    "explanationSummary": "通常大量以硬鋪面取代綠地時，遮蔭及蒸散減少，受日照的地表也更易蓄熱。",
+    "explanationBatch": "2026-12-07-07",
+    "solution": "從地表能量分配判斷：植栽與含水地表可透過遮蔭或蒸發減少顯熱，常見裸露的硬鋪面則把較多能量轉為表面升溫、蓄熱及向空氣放熱。本題是一般相對比較；淺色、透水、被遮蔭的硬鋪面效果可不同。",
+    "optionExplanations": [
+      "A：草溝保留植被與水分，通常不是升溫最大者。",
+      "B：水池可蒸發散熱；實際效果受規模及通風影響。",
+      "C：綠化有機會利用遮蔭和蒸散降溫。",
+      "D 正確：一般大量裸露硬質鋪面會降低蒸散並增加蓄熱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "EPA：地表覆蓋與熱島",
+        "url": "https://www.epa.gov/green-infrastructure/reduce-heat-islands"
+      }
+    ]
   },
   {
     "id": "113-environment-05",
@@ -36465,7 +36492,7 @@
     "id": "113-environment-12",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "聲環境",
     "question": "有關音量的計量方式 「分貝」大小及計算,下列敘述何者錯誤?",
     "options": [
       "分貝是由聲音能量與基礎聲音能量(最小可聽值)的比率值取對數得到的",
@@ -36485,7 +36512,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -36496,13 +36523,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "功率加倍與聲壓加倍",
+    "explanationSummary": "聲功率加倍是約 +3 dB；+6 dB 對應聲壓振幅加倍，不能混用。",
+    "explanationBatch": "2026-12-07-07",
+    "solution": "以能量或功率比計等級時，10log₁₀(2)≈3 dB；聲壓振幅比則用 20log₁₀，振幅變兩倍才約 +6 dB。等頻譜的兩聲源相差 10 dB，按能量相加只令強者提高約 0.41 dB。聲功率級與聲強級非同一物理量，但二者都以 10log₁₀ 處理對應量的比值。",
+    "optionExplanations": [
+      "A：對應參考量的能量類比值取對數，是分貝級的基本作法。",
+      "B 正確：若聲功率加倍，增加約 3 dB，而非 6 dB。",
+      "C：不相關聲源相差 10 dB 時，弱源對總級影響約 0.4 dB。",
+      "D：空氣特性可影響聲波傳播及聲壓與聲強的關係。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIOSH：等能量與 3 分貝關係",
+        "url": "https://www.cdc.gov/niosh/docs/98-126/pdfs/CriteriaDoc_98-126.pdf#page=44"
+      }
+    ]
   },
   {
     "id": "113-environment-13",
@@ -37382,7 +37436,7 @@
     "id": "113-environment-30",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "氣冷式箱型空調機通常做為於中型空間的空調機,這類箱型空調機不包括下列那一項裝置?",
     "options": [
       "散熱水塔",
@@ -37402,7 +37456,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -37413,13 +37467,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "氣冷與水冷的散熱路徑",
+    "explanationSummary": "氣冷式箱型機用空氣帶走冷凝熱，不需要冷卻水塔。",
+    "explanationBatch": "2026-12-07-07",
+    "solution": "先分清室內端和室外散熱端。冷卻盤管與送風機讓室內空氣降溫，冷凍機的冷媒循環搬運熱量；氣冷式冷凝器直接向空氣排熱。冷卻水塔則屬部分水冷系統的散熱路徑，不是本題氣冷設備的一部分。",
+    "optionExplanations": [
+      "A 正確：氣冷冷凝側不靠水塔散熱。",
+      "B：送風機用來送出調節後的空氣。",
+      "C：冷卻盤管可從空氣吸熱。",
+      "D：冷凍機提供製冷循環。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：氣冷和水冷系統的散熱",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-electric-chillers"
+      }
+    ]
   },
   {
     "id": "113-environment-31",
@@ -38003,7 +38084,7 @@
     "id": "114-environment-03",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築氣候",
     "question": "關於氣候積分指標的敘述,下列何者錯誤?",
     "options": [
       "氣候積分指標可以用來評估植物的成長量",
@@ -38023,7 +38104,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -38034,13 +38115,44 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "度日、度時與時間解析度",
+    "explanationSummary": "度時保留逐時資料，通常比度日更能反映一天中的溫差變化。",
+    "explanationBatch": "2026-12-07-07",
+    "solution": "先選一個基準溫度，再累加需求方向的正溫差。冷房度時可對逐時外氣溫計算 max(外氣溫－基準溫,0)；冷房度日的常見計法先取每日代表溫度再算溫差。若一日白天超標、夜間低於基準，日平均可能掩蓋白天冷房時間。",
+    "optionExplanations": [
+      "A：以適當基準溫度累積的生長度日可用於植物物候評估。",
+      "B：暖房度日可比較氣候的暖房需求。",
+      "C：兩者都是溫差對時間的累積，但資料間隔不同。",
+      "D 正確：更細的時間變化應由度時掌握，不是度日。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 1,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "EIA：暖房及冷房度日",
+        "url": "https://www.eia.gov/energyexplained/units-and-calculators/degree-days.php"
+      },
+      {
+        "title": "USDA：生長度日與作物生長",
+        "url": "https://www.nrcs.usda.gov/resources/education-and-teaching-materials/climate-glossary"
+      }
+    ]
   },
   {
     "id": "114-environment-04",
@@ -38165,7 +38277,7 @@
     "id": "114-environment-06",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "下列空間何者較適合安裝分離式冷氣機空調系統?",
     "options": [
       "個人書房",
@@ -38185,7 +38297,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -38196,19 +38308,46 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "按空間規模與操作時段分區",
+    "explanationSummary": "單一、小面積且能獨立控制的個人書房，最符合典型分離式冷氣應用。",
+    "explanationBatch": "2026-12-07-07",
+    "solution": "分離式設備能對小區域獨立控制，不必因一間房使用就開啟整棟空調。比較其餘選項時，要同時考量人數、外氣量、聲學、溫濕度及分區管理。分離式冷氣的室內機通常循環室內空氣，不能自動取代新風設備。",
+    "optionExplanations": [
+      "A 正確：書房較小而且常需要獨立運轉。",
+      "B：教室可用分離式，但多人的通風需求也要另行處理，不如書房單純。",
+      "C：音樂廳需整合大空間氣流與背景噪音控制。",
+      "D：大型圖書館通常有多區及較全面的溫濕度、換氣管理。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：無風管分離式冷暖設備",
+        "url": "https://www.energy.gov/articles/pump-your-savings-heat-pumps"
+      }
+    ]
   },
   {
     "id": "114-environment-07",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "關於住宅室內空氣污染源的敘述,下列何者錯誤?",
     "options": [
       "依污染物排放型態來看,可分成氣狀污染物質及浮游粒狀污染物質",
@@ -38228,7 +38367,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -38239,13 +38378,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辨識懸浮粒子與氣體",
+    "explanationSummary": "真菌孢子是空氣中的生物粒子，不會因為是有機物就變成有機性氣體。",
+    "explanationBatch": "2026-12-07-07",
+    "solution": "依物理狀態先分氣體和懸浮粒子，再辨識成分。臭氧是氣態的 O₃，屬無機氣體；真菌釋出的孢子仍有粒徑，可暫時懸浮、沉降或被適當的粒子過濾裝置攔截。不能用「有機」一詞跳過物理狀態分類。",
+    "optionExplanations": [
+      "A：依物理狀態區分氣體與懸浮粒子是合理分類。",
+      "B：氣態污染物可按成分分為有機與無機。",
+      "C：臭氧為氧的同素異形體，屬無機性氣體。",
+      "D 正確：真菌孢子是粒狀生物氣膠，不是有機氣體。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "EPA：室內空氣的生物性污染物",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality"
+      }
+    ]
   },
   {
     "id": "114-environment-08",
@@ -38343,7 +38509,7 @@
     "id": "114-environment-10",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "改善室內空氣品質的策略包括:\n①污染物源頭管理 \n②通風換氣設計 \n③空氣淨化設備使用 \n④日常清潔維護。以校園室內空氣品質之維護管理為例,若將策略的重要性由大至小排序, 下列何者正確?",
     "options": [
       "①②③④",
@@ -38363,7 +38529,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -38374,14 +38540,41 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "源頭、換氣、淨化、維護",
+    "explanationSummary": "題目依主動控制順序，先抑制污染源，再以換氣和淨化降低殘餘污染。",
+    "explanationBatch": "2026-12-07-07",
+    "solution": "先阻止污染物產生，例如減少高逸散來源或控制潮濕；其次以適當外氣稀釋排除，再按污染物性質選淨化設備。清潔與維護支援每個階段，不代表日常管理不重要。這是考題的比較情境，不是所有污染事件共用的僵化優先表。",
+    "optionExplanations": [
+      "A 正確：順序是源頭管理、通風、淨化、日常維護。",
+      "B：在能有效減少污染源時，不應先以通風替代。",
+      "C：一開始只強化淨化，污染仍會持續產生。",
+      "D：日常清潔不能一概取代源頭或通風控制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "EPA：改善室內空氣品質的策略",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/improving-indoor-air-quality"
+      }
+    ]
   },
   {
     "id": "114-environment-11",
@@ -39118,7 +39311,7 @@
     "id": "114-environment-26",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "一部冷氣機每小時可吸收60,000 kcal 的熱量,大約相當於多少美國冷凍噸(USRT)?",
     "options": [
       "15",
@@ -39138,7 +39331,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -39149,13 +39342,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冷凍噸為熱移除率",
+    "explanationSummary": "1 USRT 約為 3,024 kcal/h，因此 60,000 kcal/h 約 19.8 USRT。",
+    "explanationBatch": "2026-12-07-07",
+    "solution": "以兩者同為熱量率來換算。1 USRT＝12,000 Btu/h，約 3.517 kW 或 3,024 kcal/h；60,000÷3,024≈19.8，選最接近的 20。這不是機器電功率，也不是重量。",
+    "optionExplanations": [
+      "A：15 USRT 約 45,360 kcal/h，偏低。",
+      "B 正確：20 USRT 約 60,480 kcal/h，最接近。",
+      "C：25 USRT 約 75,600 kcal/h，偏高。",
+      "D：30 USRT 約 90,720 kcal/h，偏高。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST：冷凍噸與功率單位換算",
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9"
+      }
+    ]
   },
   {
     "id": "114-environment-27",
@@ -39727,7 +39947,7 @@
     "id": "114-environment-39",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "在臺灣進行建築節能減碳策略擬定時,下列那一個作法正確?",
     "options": [
       "建築節能設計需兼顧遮陽與構造隔熱的設計",
@@ -39747,7 +39967,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -39758,13 +39978,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "遮陽、隔熱與採光取捨",
+    "explanationSummary": "遮陽減少日射得熱，隔熱控制溫差傳熱，兩種做法不能互相取代。",
+    "explanationBatch": "2026-12-07-07",
+    "solution": "先拆分熱量進入的路徑：陽光可透過玻璃造成日射得熱，外牆和窗也會因室內外溫差傳熱。外遮陽及合適玻璃可控制日射，牆體保溫及低 U 值窗可抑制傳熱；自然採光則須一起考慮眩光及夏季得熱。",
+    "optionExplanations": [
+      "A 正確：遮陽與構造隔熱分別抑制不同路徑的熱得。",
+      "B：在其他條件可比時，室外先阻擋日射通常比室內窗簾更直接。",
+      "C：低放射率與可見光穿透率是不同性質，不能由 Low-E 一詞推斷大量阻擋可見光。",
+      "D：水平天窗也可能增加日射負荷和眩光，大面積不是保證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：節能窗、遮陽及天窗",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "114-environment-40",
