@@ -8557,5 +8557,174 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-061",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 61,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與能源",
+    "question": "同一風機、相同空氣密度與系統阻力特性，忽略固定靜壓以及效率變化，依相似律將轉速降到原本的 70%。新軸功率約為原來多少？",
+    "options": [
+      "24.0%",
+      "34.3%",
+      "49.0%",
+      "70.0%"
+    ],
+    "answer": 1,
+    "solution": "同一幾何風機在題設的相似運轉條件下，流量正比於轉速、壓升正比於轉速平方；軸功率在效率不變時正比於兩者乘積，所以比例為 0.70×0.49＝0.343，即 34.3%。實機有固定靜壓或效率改變時不宜直接套用。",
+    "explanation": "同一幾何風機在題設的相似運轉條件下，流量正比於轉速、壓升正比於轉速平方；軸功率在效率不變時正比於兩者乘積，所以比例為 0.70×0.49＝0.343，即 34.3%。實機有固定靜壓或效率改變時不宜直接套用。",
+    "optionExplanations": [
+      "相當於把速度近似取到四次方，多乘了一次。",
+      "正確：流量一次方乘壓升二次方，功率為轉速三次方。",
+      "這是壓升比例，尚未乘上流量比。",
+      "這是理想流量比例，並非軸功率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "advanced",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：風機相似律",
+        "url": "https://www.energy.gov/sites/prod/files/2014/04/f15/amo_motors_guidebook_web.pdf#page=107"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "fan_affinity_power",
+      "speedRatio": 0.7
+    },
+    "choiceValues": [
+      24,
+      34.3,
+      49,
+      70
+    ]
+  },
+  {
+    "id": "original-environment-062",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 62,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與能源",
+    "question": "某小型熱泵一天向水箱供應 30 kWh 熱量，同一邊界內耗電 10 kWh。忽略機殼散熱與儲能變化，其一天蒸發側向環境吸收多少熱量？",
+    "options": [
+      "3 kWh",
+      "10 kWh",
+      "20 kWh",
+      "40 kWh"
+    ],
+    "answer": 2,
+    "solution": "以整台熱泵為控制體，題設下無額外漏熱或儲能，供給水箱的 30 kWh 由用電輸入和環境取熱共同構成。因此取熱為 30−10＝20 kWh；30÷10＝3 則是無單位的供熱性能係數。",
+    "explanation": "以整台熱泵為控制體，題設下無額外漏熱或儲能，供給水箱的 30 kWh 由用電輸入和環境取熱共同構成。因此取熱為 30−10＝20 kWh；30÷10＝3 則是無單位的供熱性能係數。",
+    "optionExplanations": [
+      "數值 3 是供熱性能係數，不能當成 kWh。",
+      "這是電力輸入，非蒸發側取熱。",
+      "正確：輸出扣除電力輸入，其餘由外界供應。",
+      "把電力加到供熱端，違反控制體能量平衡。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "advanced",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：熱泵熱水器如何搬運熱量",
+        "url": "https://www.energy.gov/cmei/femp/articles/heat-pump-water-heaters"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "heating_evaporator_balance",
+      "heatOut": 30,
+      "electricIn": 10
+    },
+    "choiceValues": [
+      3,
+      10,
+      20,
+      40
+    ]
+  },
+  {
+    "id": "original-environment-063",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 63,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光環境與照明",
+    "question": "同面積、同朝向四種玻璃，U 值相同。為降低夏季日射得熱且保留基本採光，設計明定可見光透射比 VT 至少 0.55，符合者再比 SHGC，選最低。應選何者？",
+    "options": [
+      "VT 0.58、SHGC 0.32",
+      "VT 0.51、SHGC 0.22",
+      "VT 0.65、SHGC 0.44",
+      "VT 0.55、SHGC 0.38"
+    ],
+    "answer": 0,
+    "solution": "先用採光門檻篩掉 VT 小於 0.55 的組合。剩下 A、C、D 都達標；同面積、同日射條件下，日射得熱與 SHGC 成正比，0.32 是三者最低。VT 與 SHGC 是不同物理量，不能用高亮度或低 U 值代替此比較。",
+    "explanation": "先用採光門檻篩掉 VT 小於 0.55 的組合。剩下 A、C、D 都達標；同面積、同日射條件下，日射得熱與 SHGC 成正比，0.32 是三者最低。VT 與 SHGC 是不同物理量，不能用高亮度或低 U 值代替此比較。",
+    "optionExplanations": [
+      "正確：先達到 VT 門檻，且在達標方案中 SHGC 最低。",
+      "SHGC 雖最低，但可見光透射比不達標。",
+      "VT 最高不代表得熱最低；0.44 高於 A。",
+      "0.55 恰好達標，但 0.38 高於 A。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "medium",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：窗戶熱傳、得熱與可見光透射",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-064",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 64,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學",
+    "question": "一個小講堂的牆與門隔音符合需求，空調關閉時，在後排仍聽到距直達聲約 85 ms 的清楚單次回聲。測試證實回聲主要來自平整後牆。以下何者最直接處理這個問題？",
+    "options": [
+      "加厚門扇，維持後牆不變",
+      "把講者麥克風與喇叭音量一起調高",
+      "只加厚前牆的隔音板，不調整後牆表面",
+      "針對後牆反射區加吸音處理，並複測該回聲"
+    ],
+    "answer": 3,
+    "solution": "題目已把聲路定位在室內的後牆單次反射，不是門縫漏聲或空調背景噪音。直接於反射區用能吸收語音相關頻帶的材料降低回聲能量，之後在同一位置重測脈衝反應，確認那次遲到反射確實減弱。",
+    "explanation": "題目已把聲路定位在室內的後牆單次反射，不是門縫漏聲或空調背景噪音。直接於反射區用能吸收語音相關頻帶的材料降低回聲能量，之後在同一位置重測脈衝反應，確認那次遲到反射確實減弱。",
+    "optionExplanations": [
+      "加重門主要改善跨空間透射，不針對已定位的後牆反射。",
+      "提高音量同時可能提高直達與反射聲，未消除反射路徑。",
+      "加厚前牆以增加隔音量，不直接降低後牆的反射。",
+      "正確：控制聲音實際反射處，並用相同測點驗證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "medium",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "WBDG：觀眾席與後牆吸音配置",
+        "url": "https://legacy.wbdg.org/space-types/auditorium"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

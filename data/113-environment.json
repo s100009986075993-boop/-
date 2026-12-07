@@ -1474,7 +1474,7 @@
     "id": "113-environment-29",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與衛生設備",
     "question": "某棟3 層樓透天住宅規劃熱水設備時,基於節能減碳下列那一項不是優先考量的重點?",
     "options": [
       "採用瓦斯即熱式熱水器,可產出較多的熱值以縮短加熱時間",
@@ -1494,7 +1494,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1505,13 +1505,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱水供應",
+    "explanationSummary": "能隨時拿到熱水是便利性，不代表儲熱桶少耗能。",
+    "explanationBatch": "2026-12-07-12",
+    "solution": "熱水設備應一併看加熱效率、儲存待機損失及管路輸送損失。儲備型設備保溫再好，桶內熱水長時間維持高於室溫仍會散熱，需要補熱；B 的「隨時供應」是服務特性，不是節能理由。即熱式在用水時才加熱，避免儲桶待機損失；並非高額定輸出就保證較省，仍要比較用量、效率和能源。",
+    "optionExplanations": [
+      "即熱供應可免儲桶待機散熱；高輸出本身不等於低耗能。",
+      "儲水的便利性不消除待機散熱，故非題問的優先考量。",
+      "縮短熱水管路可減少管壁散熱及等待時排掉的冷水。",
+      "增加管路熱阻可降低輸送時散熱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：即熱式熱水器與儲桶待機熱損",
+        "url": "https://bsesc.energy.gov/energy-basics/tankless-whs-gas-fired"
+      }
+    ]
   },
   {
     "id": "113-environment-30",
@@ -1587,7 +1614,7 @@
     "id": "113-environment-31",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與能源",
     "question": "下列各類建築的空調系統設計,那一種節能敘述錯誤?",
     "options": [
       "大型博物館建築搭配儲冰系統,主要可利用夜間離峰電價,達到大幅降低耗能之目的",
@@ -1607,7 +1634,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1618,13 +1645,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "儲冰移峰",
+    "explanationSummary": "移到夜間用電不等於減少總用電，電費與耗能要分開。",
+    "explanationBatch": "2026-12-07-12",
+    "solution": "儲冰把一部分白天的製冷工作移到離峰，主要收益可來自電價及契約需量。若要判斷總用電，應比較夜間散熱條件、製冰時較低蒸發溫度、循環設備及儲槽損失；不能直接從離峰電價推得耗能大幅降低。其他選項是按使用時程及負載情形挑系統的方向，不是無條件保證。",
+    "optionExplanations": [
+      "離峰費率較低可以降低電費，不能當作總 kWh 下降的證明。",
+      "分散使用的宿舍適合獨立開關及分區控制。",
+      "負荷大且集中時可評估高效率中央系統與統一調度。",
+      "相同評等條件下，較高 CSPF 代表整個冷房季的供冷量與用電比值較高。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：儲冰、水端節能及熱儲存負載移轉",
+        "url": "https://www.energy.gov/cmei/femp/cooling-water-efficiency-opportunities-federal-data-centers"
+      }
+    ]
   },
   {
     "id": "113-environment-32",
@@ -1966,7 +2020,7 @@
     "id": "113-environment-39",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "人因與通用設計",
     "question": "下列敘述何者不屬於通用設計(universal design)原則之設計?",
     "options": [
       "室內外空間確保充足照明",
@@ -1986,7 +2040,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1997,13 +2051,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通行與資訊",
+    "explanationSummary": "通用設計的重點是降低不同能力使用者的使用障礙，不是單純節省資源。",
+    "explanationBatch": "2026-12-07-12",
+    "solution": "充足且適切的照明讓空間及方向資訊更容易辨認；防滑降低行走失誤的後果；適當的插座及開關高度兼顧不同身高、姿態與可及範圍。節水器具也能做成通用設計，但只有「節水」這項性能並不直接表示易觸及、易操作或易辨認，因此選 D。",
+    "optionExplanations": [
+      "適切照明可提高資訊與障礙物的可辨識性。",
+      "防滑降低通行風險，符合容錯與安全精神。",
+      "控制件高度關乎不同使用者的可及範圍。",
+      "節水屬資源效率；是否可用仍需另查操作力、位置及辨識。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "北卡州立大學：通用設計七原則",
+        "url": "https://design.ncsu.edu/research/center-for-universal-design/"
+      }
+    ]
   },
   {
     "id": "113-environment-40",
