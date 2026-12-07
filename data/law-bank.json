@@ -51190,7 +51190,7 @@
     "id": "111-law-19",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "違反建築物室內裝修規定,處建築物所有權人、使用人或室內裝修業者多少罰鍰,並限期改善或補辦, 逾期仍未改善或補辦者得連續處罰?",
     "options": [
       "新臺幣2 萬元以上10 萬元以下",
@@ -51210,7 +51210,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 111 年）：民國111年5月11日《建築法》修正公布版本適用於本題；第95條之1與現行相同。 現行截至 2026-12-08 核對。",
     "image": "assets/111-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -51221,13 +51221,45 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "違規室內裝修罰鍰",
+    "explanationSummary": "違反建築法第77條之2第1項或第2項，罰鍰是新臺幣6萬元至30萬元。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "題幹的「限期改善或補辦，逾期得連續處罰」是《建築法》第95條之1第1項的處理方式。主管機關得對所有權人、使用人或室內裝修從業者處6萬至30萬元罰鍰，並定期限改善或補辦；必要時得強制拆除違規部分。勿與從業者違反第77條之2第3項所對應的停業處分混淆。",
+    "optionExplanations": [
+      "2萬至10萬元不是本條的金額區間。",
+      "4萬至15萬元不是本條的金額區間。",
+      "正確：本條罰鍰區間為6萬至30萬元。",
+      "8萬至45萬元不是本條的金額區間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築法》第95條之1：違規室內裝修處分",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=95-1",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "111-law-20",
@@ -53142,7 +53174,7 @@
     "id": "111-law-61",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈管理",
     "question": "依公寓大廈管理條例相關規定,起造人應按工程造價一定比例或金額提列公共基金之計算標準,下列敘述何者錯誤?",
     "options": [
       "新臺幣1,000 萬元以下者為20/1000",
@@ -53162,7 +53194,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 111 年）：依民國94年11月16日修正發布之《公寓大廈管理條例施行細則》第5條，與現行內容相同。 現行截至 2026-12-08 核對。",
     "image": "assets/111-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -53173,13 +53205,45 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "起造人提列公共基金",
+    "explanationSummary": "公共基金採分段費率，工程造價超過10億元的部分適用3‰，不是4‰。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "《公寓大廈管理條例施行細則》第5條以建造執照載明的工程造價為基準。分段計算：1,000萬元以下20‰，超過1,000萬元至1億元的差額15‰，超過1億元至10億元的差額5‰，超過10億元的差額3‰。不要用最高一段費率回乘全部工程造價。",
+    "optionExplanations": [
+      "第一段1,000萬元以下適用20‰。",
+      "第二段只把超過1,000萬元且未超過1億元的差額乘15‰。",
+      "第三段只把超過1億元且未超過10億元的差額乘5‰。",
+      "錯誤：超過10億元的部分適用3‰，不是4‰。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《公寓大廈管理條例施行細則》第5條：公共基金分段提列",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070119&flno=5",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：公寓大廈管理條例施行細則沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070119"
+      }
+    ]
   },
   {
     "id": "111-law-62",
@@ -54259,7 +54323,7 @@
     "id": "112-law-04",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物室內裝修管理",
     "question": "依建築物室內裝修管理辦法規定,除住宅外建築物 11 層以上樓層,室內裝修之樓地板面積在多少平方公尺以下,且在室內裝修範圍內以1 小時以上防火時效之防火牆、防火門窗區劃分隔,其未變更防火避難設施、消防安全設備、防火區劃及主要構造者,得請建築師或室內裝修業申報施工,經主管建築機關核給期限後,准予進行施工?",
     "options": [
       "100 平方公尺",
@@ -54279,7 +54343,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）：《建築物室內裝修管理辦法》112年12月11日僅增訂第20-1條；本題引用條文與現行相同。 現行截至 2026-12-08 核對。",
     "image": "assets/112-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -54290,13 +54354,45 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "簡易申報面積門檻",
+    "explanationSummary": "非住宅的第11層及以上，裝修面積上限為100 m²；還須符合防火分隔及未變更指定設施等條件。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "《建築物室內裝修管理辦法》第33條以申請樓層判斷非住宅案件的面積門檻：第10層以下及地下各層為300 m²，第11層以上為100 m²。面積符合不代表可直接開工；仍須有至少1小時防火時效的分隔，且未變更防火避難、消防安全設備、防火區劃及主要構造，經申報核給期限後才可施工。",
+    "optionExplanations": [
+      "正確：第11層及以上非住宅裝修為100 m²以下。",
+      "200 m²不是此條文對該樓層的上限。",
+      "300 m²是第10層以下及地下室各層所用的門檻。",
+      "400 m²不是第33條所列的單一樓層面積門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築物室內裝修管理辦法》第33條：室內裝修申報施工",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070148&flno=33",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "112-law-05",
@@ -54732,7 +54828,7 @@
     "id": "112-law-15",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物室內裝修管理",
     "question": "室內裝修專業技術人員有下列何種情事,當地主管建築機關應查明屬實後,報請內政部廢止登記許可並註銷登記證?",
     "options": [
       "受委託設計之圖樣、說明書、竣工查驗合格簽章之檢查表或其他書件經抽查結果與相關法令規定不符",
@@ -54752,7 +54848,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）：《建築物室內裝修管理辦法》112年12月11日僅增訂第20-1條；本題引用條文與現行相同。 現行截至 2026-12-08 核對。",
     "image": "assets/112-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -54763,13 +54859,45 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "技術人員登記證的廢止事由",
+    "explanationSummary": "專業技術人員將登記證供受僱室內裝修業以外使用，屬廢止登記許可並註銷登記證的事由。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "先分辨「室內裝修從業者」與「專業技術人員」的處分條文，再比對處分層級。依第39條，技術人員將證件供所受聘公司以外使用，主管建築機關查明後應報請內政部廢止許可並註銷登記證。被抽查出書件不符或未按圖施工，則屬第38條依情節裁處的類型。",
+    "optionExplanations": [
+      "依第38條按情節處分，不直接廢止。",
+      "依第38條按情節處分，不直接廢止。",
+      "規避督導是第35條對從業者的處分事由，非第39條的廢止要件。",
+      "正確：借供受聘室內裝修業以外使用，符合第39條第1款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築物室內裝修管理辦法》第39條：專業技術人員廢止登記事由",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070148&flno=39",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "112-law-16",
@@ -54818,7 +54946,7 @@
     "id": "112-law-17",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物室內裝修管理",
     "question": "有關建築物室內裝修從業者之規定,下列敘述何者錯誤?",
     "options": [
       "依法登記開業之綜合營造業得從事室內裝修施工業務",
@@ -54838,7 +54966,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）：《建築物室內裝修管理辦法》112年12月11日僅增訂第20-1條；本題引用條文與現行相同。 現行截至 2026-12-08 核對。",
     "image": "assets/112-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -54849,13 +54977,45 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內裝修設計與施工資格",
+    "explanationSummary": "依法登記開業的建築師可從事室內裝修設計，不必以專業設計技術人員身分另領證。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "第5條依從業者身分分工：開業建築師可設計、依法登記開業的營造業可施工；室內裝修業則依第9條置相應的專任技術人員與辦理登記後從事設計、施工或兩者。領有建築師證書可作為申請專業設計技術人員的資格，與開業建築師依法直接從事設計是兩件事。",
+    "optionExplanations": [
+      "依法登記開業的綜合營造業可從事室內裝修施工。",
+      "錯誤：開業建築師已有第5條的設計資格，不必再領專業設計技術人員登記證。",
+      "室內裝修業取得業務登記並置專任設計技術人員，得從事設計。",
+      "從事室內裝修施工的室內裝修業須置專任施工技術人員至少一人。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築物室內裝修管理辦法》第5條：從業者業務範圍",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070148&flno=5",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "112-law-18",
@@ -55260,7 +55420,7 @@
     "id": "112-law-27",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,建築師未經領有開業證書、已撤銷或廢止開業證書、未加入建築師公會或受停止執行業務處分而擅自執業者,除勒令停業外,並處新臺幣多少元之罰鍰;其不遵從而繼續執業者,得按次連續處罰?",
     "options": [
       "6000 元以上20000 元以下",
@@ -55280,7 +55440,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/112-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -55291,19 +55451,55 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "未具執業資格而擅自執業",
+    "explanationSummary": "第43條是勒令停業並罰1萬至3萬元；繼續執業可按次連續處罰。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "題幹列出未領開業證書、證書遭撤銷或廢止、未入公會、受停止執行業務處分四類，均按第43條。先辨識是在問擅自執業，不是已開業而證書逾期未換發；後者繼續執業按第43條之1，罰鍰為6千至1萬5千元並命限期補辦。",
+    "optionExplanations": [
+      "6千至2萬元不是第43條金額，也不同於第43條之1的6千至1萬5千元。",
+      "正確：第43條為1萬至3萬元，另勒令停業。",
+      "2萬至6萬元不是第43條所定區間。",
+      "3萬在本題是上限，不是3萬至10萬元區間的下限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築師法》第 43 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=43",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第43-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=43-1"
+      }
+    ]
   },
   {
     "id": "112-law-28",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法,領有建築師證書,具有至少幾年以上建築工程經驗者,得申請發給開業證書?",
     "options": [
       "1",
@@ -55323,7 +55519,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/112-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -55334,19 +55530,55 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築師證書與開業證書",
+    "explanationSummary": "有建築師證書，並具2年以上建築工程經驗，才得申請開業證書。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "分清兩張證書：本題已具建築師證書，問的是後續申請開業證書的門檻。第7條要求兩年以上建築工程經驗；第9條另規定未領得開業證書前，不得執行業務。所以符合申請資格不等於已可執業。",
+    "optionExplanations": [
+      "1年低於第7條要求。",
+      "正確：2年以上為第7條門檻。",
+      "3年已超過最低門檻，但不是本題所求數字。",
+      "4年亦非第7條最低門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築師法》第 7 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=7",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=9"
+      }
+    ]
   },
   {
     "id": "112-law-29",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,領有開業證書之建築師,應於開業證書有效期間屆滿日之3 個月前,檢具原領開業證書及內政部認可機構、團體出具之研習證明文件,向所在直轄市、縣(市)主管機關申請換發開業證書。請問,建築師開業證書有效期間為幾年?",
     "options": [
       "5",
@@ -55366,7 +55598,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/112-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -55377,13 +55609,45 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開業證書效期與換發",
+    "explanationSummary": "證書效期為6年；屆滿前3個月是申請換發的時間要求。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "第9條之1同時出現兩個期限：有效期間為6年，換發程序則在有效期間屆滿日的3個月前辦理，向所屬地方主管機關檢具原開業證書及認可研習證明。本題問的是證書有效期間，不是申請期。",
+    "optionExplanations": [
+      "5年並非開業證書法定效期。",
+      "正確：證書有效6年。",
+      "7年不是效期，換發也不是從第7年起申請。",
+      "8年不是第9條之1所定效期。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築師法》第9條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=9-1",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "112-law-30",
@@ -55475,7 +55739,7 @@
     "id": "112-law-32",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,建築師經主管機關之指定,應襄助辦理之事項,不包含下列何者?",
     "options": [
       "公共安全",
@@ -55495,7 +55759,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/112-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -55506,13 +55770,45 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "經指定應襄助辦理的事項",
+    "explanationSummary": "第24條的三類是公共安全、社會福利與預防災害；不包括公共交通。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "題目限定主管機關指定建築師襄助的法定事項，回到《建築師法》第24條列舉。公共交通雖出現在《建築法》第1條的立法目的，不能把另一部法律的目的直接加進第24條。",
+    "optionExplanations": [
+      "公共安全屬第24條列舉範圍。",
+      "正確（不包含）：公共交通不是本條明列的指定協助類別。",
+      "社會福利是本條列出的類別。",
+      "預防災害是本條列出的類別。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築師法》第 24 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=24",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "112-law-33",
@@ -58381,7 +58677,7 @@
     "id": "113-law-10",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物室內裝修管理",
     "question": "有關「室內裝修業」之管理規定,下列敘述何者錯誤?",
     "options": [
       "室內裝修業從事室內裝修設計業務者,應置有專業設計技術人員1 人以上",
@@ -58401,7 +58697,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）：《建築物室內裝修管理辦法》112年12月11日僅增訂第20-1條；本題引用條文與現行相同。 現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -58412,13 +58708,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內裝修業登記證效期",
+    "explanationSummary": "室內裝修業登記證原則為5年，不是4年；逾期未換發不得執行裝修業務。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "依第11條，現行一般效期為5年，108年6月17日修正施行前已核發的證件依過渡規定適用修正前效期。申請時應先完成公司或商業登記，再向內政部申領業務登記證；從事設計須置專任設計技術人員。停業處分累計滿3年是第36條的廢止事由，與效期是不同數字。",
+    "optionExplanations": [
+      "從事設計的室內裝修業應置至少1名專任設計技術人員。",
+      "取得公司或商業登記後仍須領到室內裝修業登記證，才可執行業務。",
+      "錯誤：一般效期為5年；逾期未換發不得執業的部分正確。",
+      "停業處分累計滿3年，查明後依法報請廢止許可與註銷登記證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 1,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築物室內裝修管理辦法》第11條：室內裝修業登記證效期",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070148&flno=11",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "113-law-11",
@@ -58811,7 +59139,7 @@
     "id": "113-law-20",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,建築師得受委託人委託辦理之業務,下列敘述何者錯誤?",
     "options": [
       "辦理建築物及其實質環境之調查、測量、鑽探、設計、監造",
@@ -58831,7 +59159,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -58842,19 +59170,51 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "委託業務與代理工程事項",
+    "explanationSummary": "第16條列調查、測量等事項，但不把鑽探列為該條的受託業務項目。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "第16條前段是受委託專業工作，後段是得代委託人處理的程序或接洽。前段有調查、測量、設計、監造、估價、檢查、鑑定；後段包括申請建築許可、招商投標及擬定施工契約等。選項A加了鑽探；這不否定專案可另由適格專業者辦理鑽探。",
+    "optionExplanations": [
+      "正確（錯誤敘述）：在列舉的調查、測量、設計與監造中自行加上鑽探。",
+      "估價、檢查、鑑定是前段所列業務。",
+      "申請建築許可、招商投標屬後段的代辦事項。",
+      "擬定施工契約及其他工程接洽也列在後段。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築師法》第 16 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=16",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "113-law-21",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,直轄市、縣(市)主管機關對於建築師得予獎勵之事項,不包含下列何者?",
     "options": [
       "對建築法規、區域計畫或都市計畫襄助研究及建議,有重大貢獻者",
@@ -58874,7 +59234,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -58885,13 +59245,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地方主管機關得獎勵的情形",
+    "explanationSummary": "第41條不以公共交通研究表現卓越作為獨立列舉的獎勵事由。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "逐項對照第41條的四組事由：法規或計畫的研究建議有重大貢獻，襄助安全、社福或防災成績卓著，建築設計或學術研究表現卓越，以及協助推行建築實務有成績。題目以公共交通研究替換第三組，並不是該款表述。",
+    "optionExplanations": [
+      "建築法規及區域、都市計畫的研究建議有重大貢獻，符合第1款。",
+      "公共安全、社會福利或預防災害之襄助，對應第2款。",
+      "正確（不包含）：第3款講的是建築設計或學術研究，未把公共交通研究獨立列為事由。",
+      "推行建築實務著有成績，符合第4款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築師法》第 41 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=41",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "113-law-22",
@@ -60509,7 +60901,7 @@
     "id": "113-law-58",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈管理",
     "question": "直轄市、縣(市)政府得組設公寓大廈爭議事件調處委員會,下列何者非屬應不予受理調處事項?",
     "options": [
       "當事人無從通知者",
@@ -60529,7 +60921,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）：依民國95年10月31日發布之調處委員會組織準則第8條，與現行內容相同。 現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -60540,13 +60932,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "管理爭議的不予調處事由",
+    "explanationSummary": "管委會未執行區分所有權人會議決議，不是法定不予調處的事由。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "《直轄市縣（市）公寓大廈爭議事件調處委員會組織準則》第8條列四類不予調處：不涉及公寓大廈管理條例、受理機關無管轄權、案件已進入或完成條文所定的法院程序、當事人無從通知。管委會未執行區權會議決議是爭議內容，不是排除調處的本身原因；仍須檢查個案有無其他排除事由。",
+    "optionExplanations": [
+      "當事人無從通知，依法不予調處。",
+      "機關沒有管轄權，依法不予調處。",
+      "正確：案件內容本身不在第8條列出的排除事由中。",
+      "已進入法院審理或有條文所列生效的法院處理結果，依法不予調處。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《直轄市縣（市）公寓大廈爭議事件調處委員會組織準則》第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000141&flno=8",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：直轄市縣（市）公寓大廈爭議事件調處委員會組織準則沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0000141"
+      }
+    ]
   },
   {
     "id": "113-law-59",
@@ -62162,7 +62586,7 @@
     "id": "114-law-10",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物室內裝修管理",
     "question": "依建築物室內裝修管理辦法規定,有關室內裝修圖說的署名及簽證,下列敘述何者正確?",
     "options": [
       "室內裝修圖說應一律由開業建築師署名負責",
@@ -62182,7 +62606,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）：《建築物室內裝修管理辦法》112年12月11日僅增訂第20-1條；本題引用條文與現行相同。 現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -62193,13 +62617,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般署名與涉及公共安全的簽證",
+    "explanationSummary": "一般裝修圖說可由開業建築師或專業設計技術人員署名；分間牆變更若經審查機構認定涉及公共安全，須由開業建築師簽證。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "第25條要分兩步判斷：先問一般圖說由誰署名，再問是否有分間牆變更、增減且經審查機構認定涉及公共安全。只有符合後一情境，才適用須由開業建築師簽證的要求；不能把例外套用到所有圖說，也不能用一般署名資格替代簽證。",
+    "optionExplanations": [
+      "不是所有裝修圖說都須由開業建築師署名。",
+      "一般圖說也可由開業建築師署名，並不限於專業設計技術人員。",
+      "正確：符合分間牆變更且涉及公共安全的條件時，須經開業建築師簽證。",
+      "非開業建築師的專業設計技術人員不能代替開業建築師負責此項簽證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築物室內裝修管理辦法》第25條：裝修圖說署名及簽證",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070148&flno=25",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "114-law-11",
@@ -62549,7 +63005,7 @@
     "id": "114-law-19",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,下列敘述何者錯誤?",
     "options": [
       "建築師受委託辦理建築物之設計者,應負該工程設計之責任",
@@ -62569,7 +63025,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -62580,19 +63036,51 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設計、監造與專業工程的責任",
+    "explanationSummary": "建築師負設計責任或監督施工責任，不是受委託施工的營造業角色。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "第19條將設計與監造責任分開。結構及設備一般由承辦建築師交依法開業的專業技師辦理，建築師仍負連帶責任；五層以下且非供公眾使用，或當地無專業技師，屬本條列示的例外。監造中的品質查核不等於由建築師承攬施工。",
+    "optionExplanations": [
+      "受委託設計者對工程設計負責，符合第19條。",
+      "受委託監造者負監督工程施工責任，符合第19條。",
+      "正確敘明專業工程分工、建築師連帶責任及本條的例外。",
+      "正確（錯誤敘述）：把監造時監督施工的角色寫成受委託施工。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築師法》第 19 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=19",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "114-law-20",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "開業建築師有違反建築師法相關規定時應接受之懲戒處分,不包括下列何者?",
     "options": [
       "警告、申誡",
@@ -62612,7 +63100,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -62623,13 +63111,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築師法定懲戒種類",
+    "explanationSummary": "記過不是第45條列舉的懲戒種類；警告、申誡、停業及開業證書處分才是。",
+    "explanationBatch": "2026-12-07-22",
+    "solution": "第45條的四級是警告、申誡、停止執行業務二月至二年，以及撤銷或廢止開業證書。考題要認得法律在此使用的名稱；別把其他制度可能使用的「記過」套進來。停業處分的單次法定區間和累計停業後的後續處分要分開。",
+    "optionExplanations": [
+      "警告及申誡分別是第1、2款。",
+      "正確（不包含）：第45條沒有記過。",
+      "停止執行業務的法定區間是二月以上二年以下。",
+      "撤銷或廢止開業證書是第4款，是開業證書而非此條直接處分建築師證書。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：《建築師法》第 45 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=45",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "114-law-21",
