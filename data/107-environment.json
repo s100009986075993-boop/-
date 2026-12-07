@@ -68,7 +68,7 @@
     "id": "107-environment-02",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境與隔熱",
     "question": "下列相同厚度材料的隔熱性能,由隔熱佳至隔熱差之順序為何?\n①保麗龍 \n②乾燥木板 \n③混凝土",
     "options": [
       "①②③",
@@ -88,7 +88,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -99,14 +99,41 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "同厚建材的熱阻排序",
+    "explanationSummary": "相同厚度下，通常是保麗龍最隔熱，其次乾燥木板，混凝土最差。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "材料熱阻為厚度除以熱傳導係數：R＝d/k。同厚度時，只比較k就可排序，k越小熱阻越大。發泡聚苯乙烯的k通常小於乾燥木板，而一般密實混凝土更容易導熱；不能把混凝土的熱容量大當成熱阻大。",
+    "optionExplanations": [
+      "正確：保麗龍＞乾燥木板＞一般混凝土。",
+      "一般混凝土的熱阻不會排在同厚度乾燥木板之前。",
+      "保麗龍導熱係數通常較低，同厚度下比乾燥木板隔熱。",
+      "把熱阻最高的保麗龍排到最後，方向相反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築外殼建材熱傳導係數表",
+        "url": "https://www.nlma.gov.tw/uploads/files/2fe1cd9acd2c9cbc3c2fdf5367f498a4.pdf#page=26"
+      }
+    ]
   },
   {
     "id": "107-environment-03",
@@ -356,7 +383,7 @@
     "id": "107-environment-07",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "通風與室內空氣品質",
     "question": "二氧化碳是室內空氣的指標污染物,我國室內空氣品質管理法中對於二氧化碳的8 小時平均值上限規定為多少ppm?",
     "options": [
       "1200",
@@ -376,7 +403,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "依《室內空氣品質標準》第2條的8小時值；不以單次量測代替規定的平均值。",
     "image": "assets/107-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -387,13 +414,40 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "二氧化碳八小時值",
+    "explanationSummary": "我國《室內空氣品質標準》第2條的二氧化碳8小時值是1,000 ppm。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "題目問室內空品法制下的法定值，要將污染物名、平均時間及單位一起核對。二氧化碳在此以ppm表體積濃度，1,000 ppm是8小時值，不是單一瞬時讀數的判準，也不是室外空品的標準。",
+    "optionExplanations": [
+      "1,200 ppm高於題列法定值。",
+      "正確：二氧化碳8小時值為1,000 ppm。",
+      "800 ppm不是本標準該項的數值。",
+      "600 ppm不是本標準該項的數值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "環境部《室內空氣品質標準》第2條：污染物標準值",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=FL068252"
+      }
+    ]
   },
   {
     "id": "107-environment-08",
@@ -1352,7 +1406,7 @@
     "id": "107-environment-23",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難與消防",
     "question": "下列何者不屬於長照機構防火安全規劃的三大原則之範疇?",
     "options": [
       "各火災階段應採取垂直避難策略",
@@ -1372,7 +1426,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1383,13 +1437,40 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "長照機構的水平避難",
+    "explanationSummary": "長照機構不應把「各火災階段都採垂直避難」當成原則；早期重點是延緩煙火並水平避難或就地等待救援。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "住民可能無法自行下樓，因此先靠探測與初期抑制爭取時間，再靠具防火防煙功能的分隔保護尚未受影響者，並提供同樓層的安全區劃或待援空間。需要轉移時優先評估水平移動；垂直疏散仍可能因現場狀況而必要，但不是每個階段一律採用。",
+    "optionExplanations": [
+      "錯誤：以各階段皆垂直移動為原則，不符行動不便住民的避難策略。",
+      "隔間上方與貫穿處若有縫隙，會讓煙繞過分隔，故阻煙及填塞是規劃重點。",
+      "居室的探測及適當撒水能提早發現並抑制火勢，屬規劃手法。",
+      "將樓層依法分成兩個以上的防火區劃，可提供水平避難空間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：長照機構防火、煙控及水平避難研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39145"
+      }
+    ]
   },
   {
     "id": "107-environment-24",
@@ -2268,7 +2349,7 @@
     "id": "107-environment-39",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙環境",
     "question": "依據建築物無障礙設施設計規範,下列那些號碼組合,屬於應設置「兩處」求助鈴之空間?\n①無障礙浴室內 \n②無障礙昇降機內 \n③無障礙客房內 \n④無障礙停車位旁 \n⑤無障礙廁所內 \n⑥輪椅觀眾席位旁",
     "options": [
       "①③⑤",
@@ -2288,7 +2369,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國107年考題，用考試時無障礙規範；108年7月1日生效修正調整相關低位按鈕細節。",
     "image": "assets/107-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2299,14 +2380,41 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "需設兩處求助鈴的空間",
+    "explanationSummary": "題列三類是①無障礙浴室、③無障礙客房及⑤無障礙廁所。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "按空間的規範分別檢討：浴室與廁所盥洗室各按該空間要求配置兩處；客房內也需至少兩處。昇降機有機廂內的緊急通報裝置，但不能把它當作本題指定的「兩處求助鈴」。在108年7月1日生效的修正中，部分按鈕低位高度改動，題問的三類空間沒有因此變更。",
+    "optionExplanations": [
+      "正確：①③⑤均有兩處或至少兩處的要求。",
+      "誤把昇降機納入，少了客房。",
+      "昇降機與停車位旁不是題列兩處求助鈴的組合。",
+      "誤把輪椅觀眾席位旁納入，少了廁所。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物無障礙設施設計規範》歷次修正及全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "107-environment-40",

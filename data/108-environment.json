@@ -1440,7 +1440,7 @@
     "id": "108-environment-25",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難與消防",
     "question": "有關住宅用火災警報器之設置及維護,下列何者錯誤?",
     "options": [
       "廚房宜使用定溫式火災警報器",
@@ -1460,7 +1460,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年考題；依《住宅用火災警報器設置辦法》第3、4條分類及量測。",
     "image": "assets/108-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1471,13 +1471,40 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅用火災警報器與牆面距離",
+    "explanationSummary": "裝在天花板或樓板時，距牆面或樑至少60公分；1.5公尺是與出風口的距離要求。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "《住宅用火災警報器設置辦法》第4條要分清天花板安裝與牆面安裝。對天花板或樓板安裝而言，原則上靠居室中心並距牆或樑至少60公分；一般另須離出風口至少1.5公尺。把兩個不同對象的距離混在一起，就會錯選。",
+    "optionExplanations": [
+      "廚房的住宅用火災警報器依種類表採定溫式。",
+      "錯誤：天花板裝設距牆面或樑的下限是60公分，不是1.5公尺。",
+      "非避難層的樓層如有寢室，其樓梯位置是法定設置範圍之一。",
+      "已依規定設置火警自動警報設備的場所，依規定免另設住宅用火災警報器。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《住宅用火災警報器設置辦法》：設置位置與方式",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120046"
+      }
+    ]
   },
   {
     "id": "108-environment-26",

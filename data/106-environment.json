@@ -689,7 +689,7 @@
     "id": "106-environment-13",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "通風與室內空氣品質",
     "question": "下列何種組合是我國室內空氣品質管理法的管制項目?\n①CO2 \n②NH3 \n③細菌 \n④TVOC \n⑤SO2 \n⑥PM2.5",
     "options": [
       "②③④⑤",
@@ -709,7 +709,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "依考題當時《室內空氣品質管理法》第3條列舉。題問清單，不等同所有室內污染物。",
     "image": "assets/106-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -720,14 +720,41 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "室內空氣污染物的法定清單",
+    "explanationSummary": "題列屬於法定項目的是①二氧化碳、③細菌、④TVOC、⑥PM2.5。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "《室內空氣品質管理法》第3條列出的污染物不只氣體，也包括生物性污染物及懸浮微粒。題列的氨（NH₃）和二氧化硫（SO₂）不在該條的明文列舉，不能把室外空污或其他制度的管制項目直接算進來。",
+    "optionExplanations": [
+      "含未列舉的氨與二氧化硫。",
+      "正確：①③④⑥均屬明列項目。",
+      "含未列舉的二氧化硫，也漏了細菌。",
+      "含未列舉的氨與二氧化硫，也漏了細菌、TVOC。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《室內空氣品質管理法》第3條：室內空氣污染物",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0130001&flno=3"
+      }
+    ]
   },
   {
     "id": "106-environment-14",
@@ -2113,7 +2140,7 @@
     "id": "106-environment-40",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙環境",
     "question": "建築物依規定設置無障礙客房,其設計之敘述下列何者正確?",
     "options": [
       "衛浴設備空間應設置迴轉空間,其直徑不得小於120 公分",
@@ -2133,7 +2160,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國106年考題，用考試時無障礙規範；後續條文修正自108年7月1日生效，所問至少兩處並未更動。",
     "image": "assets/106-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2144,12 +2171,39 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙客房求助鈴與尺寸",
+    "explanationSummary": "無障礙客房內至少設兩處求助鈴：一處供平時操作，另一處讓跌倒後仍能求救。",
+    "explanationBatch": "2026-12-07-29",
+    "solution": "按《建築物無障礙設施設計規範》第10章，要分清客房內、衛浴及床間的不同尺寸與設備。客房衛浴之迴轉直徑要求135公分以上，客房內通路至少120公分，床間淨寬至少90公分。107年前後修規改動低位求助鈴高度，自108年7月1日生效，但本題問的「至少兩處」沒有改變。",
+    "optionExplanations": [
+      "無障礙客房衛浴之迴轉直徑至少135公分，不是120公分。",
+      "本章無「必須採用省水標章」這項無障礙客房規定。",
+      "正確：客房內至少設兩處求助鈴。",
+      "床間淨寬90公分正確，房內通路則至少120公分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物無障礙設施設計規範》修正對照：客房求助鈴",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/10708205503-2.pdf#page=67"
+      }
+    ]
   }
 ]
