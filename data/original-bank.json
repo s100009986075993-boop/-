@@ -11579,5 +11579,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-081",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 81,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學",
+    "question": "兩間相鄰會議室的隔間已施工到樓板底，門縫也已查無明顯漏聲，說話聲卻仍容易傳到隔壁。測試時暫時隔離兩室共用的回風路徑，隔壁的語音聲明顯下降。哪項措施最對症？",
+    "options": [
+      "檢討兩室間回風路徑，採能維持設計通風量的聲學隔離做法",
+      "只在說話者背後增加牆面吸音材，不處理回風路徑",
+      "只加厚兩室間實牆，保持回風氣路不變",
+      "再量一次兩室的照度，依亮度調高送風量"
+    ],
+    "answer": 0,
+    "solution": "隔牆直接透射只是房間間的一條傳音路徑。題設隔離共用回風後聲音下降，指向回風開口或管路的旁通傳音；應針對這條聲路做隔離設計，同時查核修改後仍能維持所需回風量。",
+    "explanation": "隔牆直接透射只是房間間的一條傳音路徑。題設隔離共用回風後聲音下降，指向回風開口或管路的旁通傳音；應針對這條聲路做隔離設計，同時查核修改後仍能維持所需回風量。",
+    "optionExplanations": [
+      "正確：改善實測顯示的主要聲路，並保留設備必要功能。",
+      "吸音可降低室內反射聲，但未直接切斷已找到的傳聲氣路。",
+      "增加牆厚未必改善聲音繞過隔牆的路徑。",
+      "照度無法鑑別這個聲學問題，增加送風量也不是聲路隔離。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 GSA｜建築健康與房間間風管傳音",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-082",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 82,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學",
+    "question": "樓上住戶步行及拖曳椅子時，樓下清楚聽到撞擊聲；兩戶間的空氣傳聲並非本次重點。若上層地坪正要重做，何者是最直接降低硬面層把撞擊振動傳入樓板的設計？",
+    "options": [
+      "只把上層牆面做成光滑硬面",
+      "使上層面層透過適用彈性墊層與結構樓板分隔，避免邊緣剛性短路",
+      "在上層窗簾加厚，不改地坪系統",
+      "在上層地坪做更多剛性固定點，把面層直接鎖到樓板"
+    ],
+    "answer": 1,
+    "solution": "腳步或拖椅使地坪直接受撞擊，振動可經樓板與相連構件傳播。適當的彈性墊層能減少傳至結構板的撞擊振動；邊緣、固定件等若形成剛性連接，則可能繞過墊層而削弱改善效果。",
+    "explanation": "腳步或拖椅使地坪直接受撞擊，振動可經樓板與相連構件傳播。適當的彈性墊層能減少傳至結構板的撞擊振動；邊緣、固定件等若形成剛性連接，則可能繞過墊層而削弱改善效果。",
+    "optionExplanations": [
+      "牆面表面處理並未減少撞擊進入樓板。",
+      "正確：面層與樓板彈性隔離對準結構振動路徑。",
+      "窗簾可改變室內吸音，不能取代地坪抗衝擊傳聲細部。",
+      "越多剛性貫通連接，越可能形成繞過彈性層的傳振路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "加拿大國家研究委員會 NRC｜樓板衝擊音、彈性表層與浮式地坪",
+        "url": "https://nrc-publications.canada.ca/eng/view/ft/?id=c7cbd4a9-e310-4139-88aa-d2d559eeebf2#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-083",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 83,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明與視環境",
+    "question": "室內選材室試裝兩種 LED，產品的相關色溫相同，工作面照度也相同，但特定紅色樣板在兩種光源下看起來有明顯差異。哪項判讀合理？",
+    "options": [
+      "相關色溫相同，兩種光源的光譜一定完全相同",
+      "只要工作面照度相同，各種表面的顏色就一定一樣",
+      "光源可有近似的白光色調但不同的光譜與顯色表現，應檢查顯色資料並比較實樣",
+      "樣板顏色不同表示其中一種光源一定有較高的耗電量"
+    ],
+    "answer": 2,
+    "solution": "相關色溫描述光源白光的冷暖外觀，照度則表示落到表面的光量；兩者都不能完整描述光譜。不同光譜即使有相同相關色溫，仍可能改變物體各顏色的呈現，所以應補看顯色資料及實物效果。",
+    "explanation": "相關色溫描述光源白光的冷暖外觀，照度則表示落到表面的光量；兩者都不能完整描述光譜。不同光譜即使有相同相關色溫，仍可能改變物體各顏色的呈現，所以應補看顯色資料及實物效果。",
+    "optionExplanations": [
+      "不同光譜有可能產生近似白光色調。",
+      "照度不包含完整光譜，不能保證物體顯色相同。",
+      "正確：用顯色指標和實樣核對，直接對應題設現象。",
+      "僅由樣板的顯色差異不能推出用電量高低。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 DOE｜LED 色溫、光譜及顯色特性",
+        "url": "https://www.energy.gov/sites/prod/files/2016/08/f33/led-color-characteristics-factsheet.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-084",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 84,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明與視環境",
+    "question": "教室的桌面平均照度已符合設計，但坐在後排的人直視前方時，視野內的裸露 LED 發光點仍十分刺眼。題設已排除白板鏡面反射。若需兼顧原工作面照度，最針對此問題的設計動作是什麼？",
+    "options": [
+      "只提高裸露發光點的亮度，讓平均照度更高",
+      "只換成相同亮度但不同色溫的光源，不調整可見發光面",
+      "只在後排增加一盞同型裸露燈具",
+      "改善燈具遮光或配光，減少坐姿視線方向可見的高亮度，再驗證桌面照度"
+    ],
+    "answer": 3,
+    "solution": "桌面平均照度量的是工作面接收到的光，不代表坐姿視野內沒有過亮光源。題設眩光來自直接看見裸露發光點，應控制視線方向的發光面亮度或遮光，調整後再核對桌面照度與分布。",
+    "explanation": "桌面平均照度量的是工作面接收到的光，不代表坐姿視野內沒有過亮光源。題設眩光來自直接看見裸露發光點，應控制視線方向的發光面亮度或遮光，調整後再核對桌面照度與分布。",
+    "optionExplanations": [
+      "提高發光點亮度未對症，還可能加重直接眩光。",
+      "色溫不同不等於降低該觀看方向的亮度。",
+      "增加同型裸露光源可能新增視野中的高亮度來源。",
+      "正確：針對直接眩光的來源改善配光或遮光，並同步保留工作照明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 DOE｜學校照明設計指引：直接眩光及照度",
+        "url": "https://www.energy.gov/sites/default/files/2024-12/lighting-spec-guidance-school_nov24.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-085",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 85,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與衛生設備",
+    "question": "某清洗水槽的給水軟管末端長期泡在污水中。若上游供水突然降壓，且軟管內水路連通，哪種改造在原理上能切斷這條直接的倒虹吸路徑？",
+    "options": [
+      "將給水出口固定在最高可能溢流水位之上，保留符合設計的有效空氣間隙",
+      "把軟管伸到槽底，避免管口碰到空氣",
+      "只增大槽的排水口，但仍讓管口淹沒",
+      "把管子外面包覆保溫材，維持既有管口位置"
+    ],
+    "answer": 0,
+    "solution": "給水管口沒入污水時，形成供水與污染液體直接相通的水路；供水降壓可能把污染液倒吸進去。保持給水口與受水容器溢流水位間的有效空氣間隙，可切斷連續液體路徑；實際尺寸按適用規定設計。",
+    "explanation": "給水管口沒入污水時，形成供水與污染液體直接相通的水路；供水降壓可能把污染液倒吸進去。保持給水口與受水容器溢流水位間的有效空氣間隙，可切斷連續液體路徑；實際尺寸按適用規定設計。",
+    "optionExplanations": [
+      "正確：維持給水口與污染液之間的空氣間隙，直接中斷虹吸水路。",
+      "將管口放更深會保留甚至加重浸沒情況。",
+      "排水能力增加並不保證任何工況都維持供水口不浸沒。",
+      "外包保溫不會消除給水口與污水的直接連通。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA｜給水交叉連接控制手冊：倒流防止與空氣間隙",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/epa816r03002_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-086",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 86,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與衛生設備",
+    "question": "浴室平時沒有臭味，但同支排水系統的大流量器具一排水，地排存水彎便冒出吸氣聲且水封隨即明顯降低。已排除乾涸及管件漏水，實測該處排水管出現短暫負壓。應優先複查哪一系統？",
+    "options": [
+      "衛生器具的給水加壓設備",
+      "排水通氣路徑是否通暢、配置是否能緩和存水彎附近的負壓",
+      "屋頂雨水回收槽的容量",
+      "排水管外包保溫材的導熱係數"
+    ],
+    "answer": 1,
+    "solution": "存水彎靠積留的一段水阻隔管內氣體。當同一排水系統流動造成短暫負壓，水封可能被吸走；通氣路徑能補入空氣並緩和壓力變動，應優先查核通氣管是否受阻與配置是否適當。",
+    "explanation": "存水彎靠積留的一段水阻隔管內氣體。當同一排水系統流動造成短暫負壓，水封可能被吸走；通氣路徑能補入空氣並緩和壓力變動，應優先查核通氣管是否受阻與配置是否適當。",
+    "optionExplanations": [
+      "增減給水壓力並不是修復排水管通氣路徑。",
+      "正確：症狀及負壓量測都指向通氣不足或受阻，應直接核對。",
+      "雨水槽容量不能解釋題設同支衛生排水管的壓力變動。",
+      "管外保溫性能不會填補負壓所需的補氣路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "內政部國土管理署｜建築物給水排水設備設計技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/1487"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-087",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 87,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "換氣與室內空氣",
+    "question": "某有異味的清掃間與走廊有門縫相通。門關閉，其他擾動可忽略；設計希望空氣由走廊進清掃間後，再由清掃間獨立排往室外。以兩空間的靜壓關係判斷，何者符合這個方向？",
+    "options": [
+      "保持清掃間對走廊正壓，使異味更容易被留在房內",
+      "只提高房內循環風扇轉速，不論兩側壓差",
+      "保持清掃間壓力低於走廊，使門縫平均氣流流入清掃間",
+      "不論壓差方向，只要門縫存在就能保證氣流進清掃間"
+    ],
+    "answer": 2,
+    "solution": "在題設其他擾動可忽略時，門縫的氣流受兩側靜壓差驅動，從高壓側流向低壓側。使清掃間對走廊維持負壓，門縫平均氣流會由走廊進房，再由設計的獨立排風路徑帶走。",
+    "explanation": "在題設其他擾動可忽略時，門縫的氣流受兩側靜壓差驅動，從高壓側流向低壓側。使清掃間對走廊維持負壓，門縫平均氣流會由走廊進房，再由設計的獨立排風路徑帶走。",
+    "optionExplanations": [
+      "清掃間對走廊正壓，反而會經縫隙向走廊送氣。",
+      "房內循環並不直接確立相鄰空間的壓差及進氣方向。",
+      "正確：此壓差建立題設所要的門縫流向。",
+      "門縫是流路，壓差的符號才影響平均流向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 CDC｜建築通風：空間壓差與氣流方向",
+        "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/air.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-088",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 88,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與燃燒安全",
+    "question": "氣密住宅內有依靠自然抽力排煙的燃氣設備。廚房強力排油煙機開啟時，量得室內相對室外更負壓，且原本正常的排煙出現倒灌。假設設備本身沒有故障，哪項判斷最符合現象？",
+    "options": [
+      "室內負壓會加強自然抽力，因此不可能造成倒灌",
+      "加大廚房排風量通常能直接消除由負壓引起的倒灌",
+      "這與補風無關，只須改變室內溫控設定",
+      "排風缺乏補風可使室內過度負壓，抵消自然排煙驅動力；應停用有倒灌的設備並由合格人員檢查補風與排煙"
+    ],
+    "answer": 3,
+    "solution": "大流量機械排風若沒有足夠補風，室內可能比室外明顯負壓。對依靠自然抽力的排煙設備，此壓差可削弱預期排煙方向，甚至使煙氣倒流室內；不可把正常運轉的證據只建立在排油煙機關閉時。",
+    "explanation": "大流量機械排風若沒有足夠補風，室內可能比室外明顯負壓。對依靠自然抽力的排煙設備，此壓差可削弱預期排煙方向，甚至使煙氣倒流室內；不可把正常運轉的證據只建立在排油煙機關閉時。",
+    "optionExplanations": [
+      "負壓的作用方向可能和自然排煙所需方向相反。",
+      "補風不變時加大排風，可能使室內負壓更明顯。",
+      "室溫設定不是排風與補風不平衡的直接修正手段。",
+      "正確：機制和處置均吻合，且不能在倒灌未排除時繼續使用不安全設備。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 PNNL Building America｜廚房排風、補風與燃燒煙氣倒灌",
+        "url": "https://basc.pnnl.gov/resource-guides/kitchen-exhaust-retrofit-duct-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

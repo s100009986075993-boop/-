@@ -3,7 +3,7 @@
     "id": "113-environment-01",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙昇降設備",
     "question": "依據建築物無障礙設施設計規範第四章昇降設備之規定,昇降機出入口處之樓地板面,應與機廂地板面保持平整,其與機廂地板面之水平間隙最小不得大於多少公分?",
     "options": [
       "3.2",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國 113 年歷屆考題。108 年 7 月 1 日生效的無障礙規範第 405.3 節，與一般昇降機間隙規定分開檢核。 本詳解為學習用途，實務仍須查核個案適用版本。",
     "image": "assets/113-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,19 +34,46 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "入口水平間隙",
+    "explanationSummary": "無障礙昇降機地板應平整，水平間隙上限 3.2 cm。",
+    "explanationBatch": "2026-12-07-25",
+    "solution": "把垂直高差與水平縫寬分開檢核。依 108 年 7 月 1 日生效、113 年考題適用的規範 405.3，梯廳地板與轎廂地板須平整，兩者之間的水平縫寬不得超過 3.2 cm。題幹說「最小不得大於」，本質仍是問容許上限。",
+    "optionExplanations": [
+      "3.2 cm 正是無障礙入口的縫寬上限。",
+      "4.2 cm 已超限 1.0 cm。",
+      "4.7 cm 已超限 1.5 cm。",
+      "5.2 cm 已超限 2.0 cm。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 1,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：108 年生效版無障礙設施設計規範 404–406",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1070820550.pdf#page=45"
+      }
+    ]
   },
   {
     "id": "113-environment-02",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙廁所",
     "question": "依據建築物無障礙設施設計規範,有關無障礙廁所盥洗室之馬桶與扶手,下列敘述何者錯誤?",
     "options": [
       "馬桶至少有一側邊之淨空間不得小於70 公分",
@@ -66,7 +93,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國 113 年歷屆考題。108 年 7 月 1 日生效的無障礙規範第 505 節。 本詳解為學習用途，實務仍須查核個案適用版本。",
     "image": "assets/113-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,13 +104,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "移位淨空與扶手型式",
+    "explanationSummary": "側牆固定扶手應為 L 型，不是 I 型。",
+    "explanationBatch": "2026-12-07-25",
+    "solution": "依 113 年考題適用的無障礙規範 505.2、505.3、505.5 與 505.6，馬桶側邊要有輪椅移位淨空；側牆若裝固定扶手，設 L 型，另須至少一側設可固定的掀起式扶手。扶手型式與輪椅能否靠近、移位要一起看。",
+    "optionExplanations": [
+      "至少一側 70 cm 淨空，是移位側基本條件。",
+      "設側牆扶手時，馬桶中心線距側牆最多 60 cm，此敘述正確。",
+      "規範要求無馬桶蓋並設背靠，此敘述正確。",
+      "是本題錯誤項；把側牆的 L 型固定扶手誤寫成 I 型。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 1,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：108 年生效版無障礙設施設計規範 505",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1070820550.pdf#page=55"
+      }
+    ]
   },
   {
     "id": "113-environment-03",
@@ -1473,7 +1527,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
+    "regulation": "考試適用國土管理署所列 111.12.29 修正、112.1.1 生效《建築物給水排水設備設計技術規範》；目前國土署同一法規頁仍列此版本。",
     "image": "assets/113-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1566,7 +1620,7 @@
     "id": "113-environment-28",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙昇降設備",
     "question": "有關新建建築物的電梯機廂無障礙設計,下列敘述何者錯誤?",
     "options": [
       "電梯門出入口應無高差,電梯間應留設1.2 m 以上之輪椅迴旋空間",
@@ -1586,7 +1640,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國 113 年歷屆考題。108 年 7 月 1 日生效的無障礙規範第 404–406 節；集合住宅機廂門淨寬另有例外。 本詳解為學習用途，實務仍須查核個案適用版本。",
     "image": "assets/113-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1597,13 +1651,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梯廳輪椅迴轉",
+    "explanationSummary": "梯廳迴轉淨空直徑至少 1.5 m，不是 1.2 m。",
+    "explanationBatch": "2026-12-07-25",
+    "solution": "依 113 年考題適用的無障礙規範，404.1 檢查梯廳端的地坪與迴轉空間，405.2 檢查維持完全開門的時間，406.1、406.7 分別檢查機廂尺寸及語音。門口無高差是對的，但迴轉空間的下限寫錯，故選 A。",
+    "optionExplanations": [
+      "錯在把直徑 1.5 m 的梯廳迴轉要求寫成 1.2 m。",
+      "完全開門狀態至少維持 10 秒，讓乘客有足夠進出時間。",
+      "一般規定是淨寬至少 90 cm、深度至少 135 cm；集合住宅門寬另有 80 cm 例外，不改變本題考的通則。",
+      "報知樓層、行進方向與門的開關狀態，是規定的語音資訊。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：108 年生效版無障礙設施設計規範 404–406",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1070820550.pdf#page=45"
+      }
+    ]
   },
   {
     "id": "113-environment-29",
@@ -1983,7 +2064,7 @@
     "id": "113-environment-35",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防安全設備",
     "question": "依據「各類場所消防安全設備設置標準」,當總樓地板面積未滿 150 m² 時,下列何者應設置滅火器?",
     "options": [
       "地下建築物",
@@ -2003,7 +2084,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國 113 年歷屆考題。113 年 4 月 24 日修正版各類場所消防安全設備設置標準第 12、14 條。 本詳解為學習用途，實務仍須查核個案適用版本。",
     "image": "assets/113-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2014,13 +2095,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "滅火器設置門檻",
+    "explanationSummary": "地下建築物按場所類型直接列管，不以 150 m² 為門檻。",
+    "explanationBatch": "2026-12-07-25",
+    "solution": "對照 113 年 4 月 24 日修正版消防設備設置標準第 12、14 條。先看是否直接列管：甲類、地下建築物、幼兒園不以總面積達到 150 m² 為前提。再看乙、丙、丁類的總面積門檻及地下層、無開口樓層等獨立條件。題目沒有給後者，依所列場所判斷即可。",
+    "optionExplanations": [
+      "第 14 條第 1 款明列地下建築物。",
+      "補習班屬乙類，僅憑題述用途與未滿 150 m²，未達第 2 款門檻。",
+      "診所屬乙類，不因診所用途就直接列入第 1 款。",
+      "史蹟資料館屬乙類，須另看面積或其他獨立條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：113 年修正版消防設備設置標準第 12、14 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      }
+    ]
   },
   {
     "id": "113-environment-36",
