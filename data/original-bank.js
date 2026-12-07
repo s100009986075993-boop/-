@@ -8238,5 +8238,164 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-041",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 41,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃工程",
+    "question": "採購規格要求玻璃破碎後碎片傾向黏附於夾層；不把玻璃完整防墜視為已驗證。下列哪種材料機制直接對應這項要求？",
+    "options": [
+      "膠合玻璃的夾層黏住碎片",
+      "單片全強化玻璃只靠碎片變小",
+      "一般雙層中空玻璃只靠氣體腔",
+      "玻璃表面鍍低放射膜"
+    ],
+    "answer": 0,
+    "solution": "所問的是破裂後如何保留碎片，而非玻璃破裂前的強度。膠合玻璃的夾層可黏住碎片；整片破損後是否仍能留在框中還取決於支承及系統實測，不能只憑材料名稱作結論。",
+    "explanation": "所問的是破裂後如何保留碎片，而非玻璃破裂前的強度。膠合玻璃的夾層可黏住碎片；整片破損後是否仍能留在框中還取決於支承及系統實測，不能只憑材料名稱作結論。",
+    "optionExplanations": [
+      "正確：夾層讓破碎的玻璃片仍附著於其上。",
+      "小碎粒和碎片附著在夾層是不同機制。",
+      "中空腔用於分隔兩片玻璃，不具夾層黏結機制。",
+      "低放射膜主要用於熱輻射特性，不固定破碎片。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NGA：膠合玻璃的碎片保留",
+        "url": "https://members.glass.org/cvweb/cgi-bin/msascartdll.dll/ProductInfo?productcd=LAMINATEDGLASS"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-042",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 42,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "建材碳排比較",
+    "question": "估算兩套具有相同隔音性能與服務年限的隔間系統的材料碳排。一份環境產品宣告以每公斤表示，另一份以每平方公尺表示，且兩者列出的生命週期階段不同。最可比較的做法是什麼？",
+    "options": [
+      "只看印在兩份宣告上的數字大小",
+      "換成相同功能基準並對齊生命週期階段，再比較",
+      "把每公斤欄位的數字直接改標成每平方公尺",
+      "只比較材料的重量，較輕者一定較低碳"
+    ],
+    "answer": 1,
+    "solution": "比較必須先讓產品提供相同功能，例如同等性能與服務年限下的一平方公尺隔間，再按實際材料用量換算。也要把納入的生命週期階段與評估規則對齊，否則數字即使換成同一外觀單位仍不相當。",
+    "explanation": "比較必須先讓產品提供相同功能，例如同等性能與服務年限下的一平方公尺隔間，再按實際材料用量換算。也要把納入的生命週期階段與評估規則對齊，否則數字即使換成同一外觀單位仍不相當。",
+    "optionExplanations": [
+      "直接比較原值混用了單位與範圍。",
+      "正確：在同等功能、用量及邊界下比較才有意義。",
+      "換標籤沒有做正確的數量換算。",
+      "重量與單位碳排強度是不同因素。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "EPA：產品環境宣告、功能單位及類別規則",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P101BDR2.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-043",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 43,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "基礎施工品管",
+    "question": "預鑄打入樁的日報只記載當天完成 12 支，沒有逐樁身分、位置或打設紀錄。若要讓後續異常可對到具體樁位，最直接的補強是什麼？",
+    "options": [
+      "只加照片，不再記打設過程",
+      "將 12 支改列在同一編號下",
+      "按樁號連結位置、現場打設紀錄和驗測資料",
+      "只記打樁機型，其他資料以全日平均代替"
+    ],
+    "answer": 2,
+    "solution": "全日合計只能看進度，不能追溯個別樁。應按樁號建立位置與實測的關聯，把打設進度、實際紀錄和驗收或檢測結果對到同一支樁，異常才有具體位置與資料可查。",
+    "explanation": "全日合計只能看進度，不能追溯個別樁。應按樁號建立位置與實測的關聯，把打設進度、實際紀錄和驗收或檢測結果對到同一支樁，異常才有具體位置與資料可查。",
+    "optionExplanations": [
+      "未標示對應樁位的照片不能取代逐樁紀錄。",
+      "共用編號無法區別異常在哪支。",
+      "正確：以一樁一號連結位置及資料，能追溯個別狀況。",
+      "全日平均會隱藏局部的異常。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：打樁檢查與施工紀錄",
+        "url": "https://www.fhwa.dot.gov/construction/reviews/revpile1.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-044",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 44,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑽掘樁數量檢核",
+    "question": "鑽掘樁的名義直徑為 1.20 m、長 15.0 m。僅以理想圓柱估算名義幾何體積，不含擴孔、超灌或耗損，四捨五入至小數點第二位為多少？",
+    "options": [
+      "11.31 m³",
+      "14.40 m³",
+      "67.86 m³",
+      "16.96 m³"
+    ],
+    "answer": 3,
+    "solution": "先從直徑得到半徑 0.60 m，再以圓面積乘長度：π×0.60²×15.0 約為 16.96 m³。這只是幾何基準量，不能當作實際澆置量或單憑差異判定品質。",
+    "explanation": "先從直徑得到半徑 0.60 m，再以圓面積乘長度：π×0.60²×15.0 約為 16.96 m³。這只是幾何基準量，不能當作實際澆置量或單憑差異判定品質。",
+    "optionExplanations": [
+      "這不是名義圓截面乘完整 15 m 的結果。",
+      "圓截面需乘 π 並以半徑平方計算。",
+      "將直徑當成半徑會把體積算成約四倍。",
+      "正確：使用半徑 0.60 m、長度 15 m 得到 16.96 m³。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：鑽掘樁施工程序及樁體查驗",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/nhi18024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "nominal_shaft",
+      "d": 1.2,
+      "length": 15
+    },
+    "choiceValues": [
+      11.31,
+      14.4,
+      67.86,
+      16.96
+    ]
   }
 ];

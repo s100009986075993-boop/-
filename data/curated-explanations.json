@@ -11353,5 +11353,165 @@
         "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary_june-2018.pdf#page=71"
       }
     ]
+  },
+  "113-construction-05": {
+    "answerIndex": 3,
+    "chapter": "玻璃工程",
+    "chapterDetail": "玻璃強化的製程與殘留應力",
+    "explanationSummary": "物理強化是在玻璃成板後再加熱、急冷的熱處理，不是把原料熔成玻璃的階段。",
+    "solution": "急冷時表層比芯部先冷卻，後續芯部收縮形成表面壓應力及芯部拉應力。這個應力配置使裂紋要先克服表面的壓縮；全強化玻璃破碎時通常裂成較小碎粒。選項 D 代表後段加工；一般退火本身採受控冷卻，不等同強化。",
+    "optionExplanations": [
+      "A：配料決定玻璃組成，不是後段急冷。",
+      "B：熔融是使原料形成玻璃熔體，不是對成板強化。",
+      "C：成型建立板形，題述對板材再加熱急冷是後段加工。",
+      "D 正確：選項中只有 D 包含所述熱處理。"
+    ],
+    "batch": "2026-12-07-10",
+    "extraSources": [
+      {
+        "title": "Vitro：熱處理玻璃的再加熱與急冷",
+        "url": "https://www.vitroglazings.com/products/other-glass-applications/herculite-heat-treated-glass/"
+      }
+    ]
+  },
+  "113-construction-08": {
+    "answerIndex": 3,
+    "chapter": "混凝土材料",
+    "chapterDetail": "高性能混凝土的目標",
+    "explanationSummary": "低水密性不是高性能目標；耐久設計通常希望降低水及有害物質侵入。",
+    "solution": "高性能混凝土應依用途指定性能，例如強度、施工性與耐久性。高流動性與自充填是某些配比可達到的施工性能，不表示每一種高性能混凝土都同時具備。選項 D 說的是水密性低，而非透水性低，兩者意思相反。",
+    "optionExplanations": [
+      "A：高強度可作為某些用途的性能要求。",
+      "B：高流動可改善複雜構件的澆置，但仍須確認抗析離。",
+      "C：自充填是可透過配比達成的性能。",
+      "D 正確：水密性低通常不利於控制外來物質侵入。"
+    ],
+    "batch": "2026-12-07-10",
+    "extraSources": [
+      {
+        "title": "FHWA：高性能混凝土的施工性與耐久性",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/bridge/05056/chapt5.cfm"
+      }
+    ]
+  },
+  "113-construction-09": {
+    "answerIndex": 0,
+    "chapter": "建材隔熱",
+    "chapterDetail": "同厚度比較導熱係數",
+    "explanationSummary": "相同厚度下，普通混凝土通常比題列的紅磚、輕質多孔 ALC 和發泡聚苯乙烯隔熱差。",
+    "solution": "單層均質材料的熱阻可用 R＝厚度÷導熱係數。厚度一樣就比較導熱係數，較高者熱阻較低；氣孔較多的輕質建材或保溫材料通常比普通混凝土導熱慢。實務仍應查產品的密度、含水與宣告熱工值。",
+    "optionExplanations": [
+      "A 正確：四者比較，普通混凝土通常導熱較快。",
+      "B：常見紅磚的導熱係數低於普通混凝土，方向相反。",
+      "C：多孔 ALC 通常比普通紅磚更能減少傳導。",
+      "D：泡沫塑料通常比同厚度 ALC 更能隔熱。"
+    ],
+    "batch": "2026-12-07-10",
+    "extraSources": [
+      {
+        "title": "內政部建研所：材料熱傳導係數表",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218771/933bb386-96ce-47a0-ace8-b697e998d35d.pdf#page=44"
+      }
+    ]
+  },
+  "113-construction-10": {
+    "answerIndex": 1,
+    "chapter": "石材工程",
+    "chapterDetail": "大理石的酸敏感性",
+    "explanationSummary": "大理石主要含碳酸鹽，不宜把它描述為耐酸性佳。",
+    "solution": "判斷耐酸性先看礦物組成，而不是用石面光不光亮來判斷。大理石常以方解石等碳酸鹽為主，酸會使其表面受蝕、失光。能否用於外牆仍須依個別石種、暴露環境與細部評估，並非一概禁止。",
+    "optionExplanations": [
+      "A：緻密花崗石常見於地面和牆面裝修。",
+      "B 正確：大理石表面容易遭酸蝕，不能據此主張耐酸。",
+      "C：此項是考題對安山岩一般用途與特性的描述，實材仍有差異。",
+      "D：用途合適且可薄劈的板岩可作屋面材料。"
+    ],
+    "batch": "2026-12-07-10",
+    "extraSources": [
+      {
+        "title": "美國國家公園管理局：酸敏感石材",
+        "url": "https://www.nps.gov/orgs/1739/upload/book-keeping-it-clean.pdf#page=22"
+      }
+    ]
+  },
+  "113-construction-11": {
+    "answerIndex": 2,
+    "chapter": "砌體工程",
+    "chapterDetail": "燒製黏土磚的製程",
+    "explanationSummary": "一般紅磚經黏土原料處理、成形、乾燥再燒成。",
+    "solution": "抓住乾燥在燒成之前，先排除磚坯的水分，再以窯燒形成產品。磚的孔隙、強度及可用於何種構造須看規格；不能從「空心」二字就推定強度高，承重牆的洞口也受受力與構造條件限制。",
+    "optionExplanations": [
+      "A：不能把砌磚材料的熱阻和耐火普遍定為低。",
+      "B：承重牆開口受承載及構造限制，不是任意配置。",
+      "C 正確：黏土原料處理後成形、乾燥並燒成。",
+      "D：中空通常減輕重量，不能直接保證強度高。"
+    ],
+    "batch": "2026-12-07-10",
+    "extraSources": [
+      {
+        "title": "BIA 第 9 號技術資料：黏土磚製造",
+        "url": "https://www.gobrick.com/media/file/9-manufacturing-of-brick.pdf#page=1"
+      }
+    ]
+  },
+  "113-construction-12": {
+    "answerIndex": 3,
+    "chapter": "混凝土材料",
+    "chapterDetail": "鋼筋保護層與受火升溫",
+    "explanationSummary": "鋼筋外側的混凝土保護層可延緩熱傳到鋼筋。",
+    "solution": "新拌混凝土可流動並依模板成形，硬化後抗壓較強、抗拉相對有限。受火時混凝土保護層能延緩鋼筋升溫，減少高溫下強度過早衰減；實際耐火性能仍需看構件與保護層等條件。",
+    "optionExplanations": [
+      "A：乾縮不只在澆置後的養護階段，硬化後乾燥仍可持續。",
+      "B：把新拌與硬化狀態混在一起；新拌材料有工作性。",
+      "C：即使密度數量級接近，也不能據此說混凝土抗拉強度高。",
+      "D 正確：混凝土包覆使鋼筋較晚直接升溫。"
+    ],
+    "batch": "2026-12-07-10",
+    "extraSources": [
+      {
+        "title": "NIST：混凝土保護層和鋼筋受火升溫",
+        "url": "https://nvlpubs.nist.gov/nistpubs/technicalnotes/nist.tn.1681.pdf#page=106"
+      }
+    ]
+  },
+  "113-construction-20": {
+    "answerIndex": 1,
+    "chapter": "基礎工程",
+    "chapterDetail": "先製成的樁與孔內成樁",
+    "explanationSummary": "反循環是鑽孔、排渣的一種方法，典型用於鑽掘灌注樁，不是將預鑄樁本體植入的方式。",
+    "solution": "先辨識樁體何時做成。預鑄樁在入土前已製成，敲擊、壓入或先鑽孔後植入都可用來放置已有的樁體；反循環鑽掘以流體帶出鑽渣，是成孔流程，典型後續在孔內完成樁。若專案有複合工法，仍不能把成孔與入樁兩個動作混稱。",
+    "optionExplanations": [
+      "A：敲擊打入可使已製成的樁向下貫入。",
+      "B 正確：反循環鑽掘是成孔方式，不直接植入預鑄樁。",
+      "C：可先鑽孔，再將預鑄構件植入。",
+      "D：設備可用靜力將已製成的樁壓入。"
+    ],
+    "batch": "2026-12-07-10",
+    "extraSources": [
+      {
+        "title": "FHWA：反循環鑽掘屬鑽掘樁成孔",
+        "url": "https://highways.fhwa.dot.gov/sites/fhwa.dot.gov/files/FHWA-NHI-10-016_0.pdf#page=126"
+      }
+    ]
+  },
+  "113-construction-22": {
+    "answerIndex": 2,
+    "chapter": "鋼骨鋼筋混凝土",
+    "chapterDetail": "箍筋、繫筋與縱向鋼筋的角色",
+    "explanationSummary": "箍筋與繫筋主要提供抗剪、圍束與主筋側向支承，不是用來直接提高抗彎強度。",
+    "solution": "抗彎主要由截面上的鋼骨、縱向鋼筋及混凝土壓區共同負擔。橫向鋼筋可跨越剪裂縫、圍束核心並減少縱筋挫屈，所以能改善韌性；這不等於它的直接主要作用是取代縱筋提高名義抗彎強度。",
+    "optionExplanations": [
+      "A：箍筋可依細部提供部分剪力強度。",
+      "B：封閉箍筋可圍束核心混凝土。",
+      "C 正確：增加名義抗彎強度不是題問的主要用途。",
+      "D：柱繫筋能側向支承主筋並幫助保持位置。"
+    ],
+    "batch": "2026-12-07-10",
+    "extraSources": [
+      {
+        "title": "NIST：橫向鋼筋的圍束、抗剪與防挫屈功能",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-40.pdf#page=24"
+      }
+    ]
   }
 }
