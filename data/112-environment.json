@@ -3,7 +3,7 @@
     "id": "112-environment-01",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "人體熱舒適",
     "question": "相較於有效溫度(ET),新標準有效溫度(SET*)新增了那些溫熱要素?",
     "options": [
       "周壁輻射、著衣量、人體代謝量",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "ET 與 SET*",
+    "explanationSummary": "相較傳統 ET，SET* 將周壁輻射、著衣量及人體代謝量納入。",
+    "explanationBatch": "2026-12-07-18",
+    "solution": "傳統有效溫度 ET 綜合氣溫、濕度與空氣速度；SET* 也處理平均輻射溫度、服裝熱阻與代謝率的差異。SET* 並非把幾支溫度計讀數相加，而是將實際環境換算成滿足等效皮膚溫度與皮膚濕潤程度的標準參照環境溫度。",
+    "optionExplanations": [
+      "正確：平均輻射溫度表達環境表面的影響，clo 與 met 表達衣著及活動。",
+      "濕度與風速的影響早已考量，未列衣著及代謝。",
+      "風速非相對於傳統 ET 的新增項，且漏表面輻射。",
+      "屬量測相關量，未列衣著與人體產熱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook 2021：熱舒適與標準有效溫度 SET*",
+        "url": "https://handbook.ashrae.org/handbooks/F21/IP/f21_ch09/f21_ch09_ip.aspx"
+      }
+    ]
   },
   {
     "id": "112-environment-02",
@@ -175,7 +202,7 @@
     "id": "112-environment-05",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "單層均質材料的隔音性能與面密度有關,在質量控制頻域下,依質量法則(Mass Law)公式推算,某單層均質材料之面密度為 20 kg/m²,於 500 Hz 中心頻率的聲音透過損失 TL (Transmission Loss),最接近多少dB?",
     "options": [
       "43",
@@ -195,7 +222,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -206,13 +233,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單層板質量法則",
+    "explanationSummary": "代入 20 log₁₀(mf) − 47，得 33 dB。",
+    "explanationBatch": "2026-12-07-18",
+    "solution": "在題設質量控制頻帶、採建築聲學常用近似，令面密度 m＝20 kg/m²、頻率 f＝500 Hz，乘積為 10,000。所以 TL≈20×log₁₀(10,000)−47＝80−47＝33 dB。不可把這個估計外推到共振、臨界頻率、漏縫或側向傳聲占主導的情形。",
+    "optionExplanations": [
+      "比依題設求得值高 10 dB，不能只因材料面密度大就加分貝。",
+      "正確：m 乘 f 後取常用對數，再扣約 47 dB。",
+      "比質量法則代入結果高 5 dB；題中無額外隔音增益。",
+      "比公式結果低 5 dB；題中沒有另外扣除漏縫或傳聲修正。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "American Wood Council：TR15 質量法則與透過損失",
+        "url": "https://web-media.awc.org/wp-content/uploads/2021/12/17210713/AWC-TR15-1901.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "112-environment-06",
@@ -288,7 +342,7 @@
     "id": "112-environment-07",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "有關室內空氣污染物產生之來源,下列敘述何者錯誤?",
     "options": [
       "瓦斯爐等設備燃燒主要產生一氧化碳及二氧化碳",
@@ -308,7 +362,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -319,13 +373,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "污染源辨識",
+    "explanationSummary": "事務機的典型排放包括微粒與部分化學污染物，不以生物氣膠為主。",
+    "explanationBatch": "2026-12-07-18",
+    "solution": "先將來源區分為燃燒、材料逸散、設備運轉與生物滋生。瓦斯或香菸燃燒可形成氣體及微粒；塗料等化學產品可能逸散 VOC。印表機和影印機視設備而可能有細微粒、VOC 或臭氧，不應一般化成主要產生生物氣膠；生物氣膠常與人員、寵物或霉菌等來源相關。",
+    "optionExplanations": [
+      "瓦斯燃燒生成 CO₂，不完全燃燒可產生 CO，另可能有 NO₂，非僅這兩項。",
+      "部分產品會逸散 VOC；甲醛只是可能的成分，不能套用至所有產品。",
+      "菸煙包含 CO、CO₂ 與懸浮粒子，還有其他物質。",
+      "錯誤：設備粒子不等於來自微生物等生物來源的氣膠。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國環保署：室內空氣污染來源",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/office-building-occupants-guide-indoor-air-quality"
+      }
+    ]
   },
   {
     "id": "112-environment-08",
@@ -386,7 +467,7 @@
     "id": "112-environment-09",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "有關音樂廳內的回音產生原因與解決方法的敘述,下列何者錯誤?",
     "options": [
       "回音現象是發生於相同聲源的聲音到達耳朵的能量因傳遞距離不同,有先後時間遲延過多所造成",
@@ -406,7 +487,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -417,13 +498,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "直達聲與早晚期反射",
+    "explanationSummary": "強回音要處理特定晚到反射，不是拉長整體餘響時間。",
+    "explanationBatch": "2026-12-07-18",
+    "solution": "同一聲源的反射路徑若長於直達聲，兩者抵達時間差為路程差除以聲速。隔得較久且仍夠響的反射可能成為可分辨的回音，干擾後續音節。增加適當的早期側向或天花反射與削弱特定晚到反射，是和調整整體餘響長短不同的工作。",
+    "optionExplanations": [
+      "路程差造成時間差，是否聽成回音也取決於反射強度及節目內容。",
+      "較窄的鞋盒平面常可讓側壁早期反射及早到達，不應把這種反射都當成干擾性回音。",
+      "錯誤：提高餘響不會消除造成回音的路徑，且可能讓清晰度更差。",
+      "適當天花反射面可在所需位置補充早期能量，但仍須檢查時間差與強度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Hidaka 與 Beranek：歌劇廳測量、早期反射與初始延遲",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10641646/"
+      }
+    ]
   },
   {
     "id": "112-environment-10",
@@ -1574,7 +1682,7 @@
     "id": "112-environment-31",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調",
     "question": "有關空調系統冰水主機性能係數(COP)是指何者與冷卻消耗電功率的比值?",
     "options": [
       "冷房負荷",
@@ -1594,7 +1702,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1605,13 +1713,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冰水主機冷房 COP",
+    "explanationSummary": "冰水主機冷房 COP＝提供的冷卻能力÷同運轉點輸入電功率。",
+    "explanationBatch": "2026-12-07-18",
+    "solution": "分子是冰水主機實際移除熱量的速率，例如 300 kW 冷卻能力；分母是同一測試點及指定設備邊界內的輸入電功率，例如 100 kW，COP＝3。檢查兩邊是否同用 kW，以及題目說的是主機、還是包含水泵等輔機的全廠。",
+    "optionExplanations": [
+      "建築負荷是需求側，不保證等於該主機在指定時點或條件的供冷能力。",
+      "RT 是能力單位；先將冷凍噸換成相同的功率單位，才可求無因次的 COP。",
+      "冷房度時描述一段期間的溫度差累計，非冷量率。",
+      "正確：以產生的冷卻能力除以同一邊界的輸入電功率。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Lawrence Berkeley National Laboratory：冰水系統效能與 COP",
+        "url": "https://datacenters.lbl.gov/sites/default/files/EDR_DesignGuidelines_CoolToolsChilledWater.pdf#page=40"
+      }
+    ]
   },
   {
     "id": "112-environment-32",
@@ -1660,7 +1795,7 @@
     "id": "112-environment-33",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "照明",
     "question": "有關照明節能計畫,下列敘述何者錯誤?",
     "options": [
       "高效率光源是指l m/W 數值較高的光源",
@@ -1680,7 +1815,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1691,13 +1826,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "均齊度、光效與日光控制",
+    "explanationSummary": "即使燈具光通量不變，燈距與配置仍會改變工作面的照度分布。",
+    "explanationBatch": "2026-12-07-18",
+    "solution": "光效用 lm/W 比較每瓦提供的光通量；照度均齊度則比較各位置的照度，例如用 E_min/E_avg。移動燈具或改變間距，不需要改變總光通量，就能讓某些點變暗、某些點變亮。兩者是效率與分布的不同問題；採用日光還要搭配適當分區控制，才會減少照明用電。",
+    "optionExplanations": [
+      "單位 lm/W 越高，代表每瓦換得更多光通量。",
+      "限在可比較的傳統燈管條件可見此趨勢，不能跨系列只按長度判斷。",
+      "錯誤：燈具位置和配光都會改變測點照度及均齊度。",
+      "日光能替代部分電照明，通常要有區域控制或調光才真的省電。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：教室照度、燈具配置與照明品質調查",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38953"
+      }
+    ]
   },
   {
     "id": "112-environment-34",

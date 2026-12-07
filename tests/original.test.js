@@ -42,6 +42,10 @@ test("原創題為獨立原創草稿，四科分類，附完整解題、四選�
 });
 function expected(c) {
   switch (c.kind) {
+    case "reflected_sound_delay_ms":
+      return Number((1000 * (c.reflectionM / c.soundSpeed - c.directM / c.soundSpeed)).toFixed(1));
+    case "total_cooling_cop":
+      return Number((c.output.reduce((a,b)=>a+b) / c.input.reduce((a,b)=>a+b)).toFixed(2));
     case "layer_mass_per_square_meter":
       return (c.density / 1000) * c.thicknessMm;
     case "truss_section_signed":

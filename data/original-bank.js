@@ -9587,5 +9587,182 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-069",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 69,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學",
+    "question": "某座位量到兩條由同一舞台音源出發的聲音路徑：直達 12.00 m，經一次反射的總路徑 28.15 m。若聲速取 340 m/s，反射聲比直達聲晚到約多少毫秒？",
+    "options": [
+      "35.3 ms",
+      "47.5 ms",
+      "82.8 ms",
+      "118.1 ms"
+    ],
+    "answer": 1,
+    "solution": "兩條路徑共用直達聲的到達時間作比較基準。先求路程差 28.15−12.00＝16.15 m，除以 340 m/s 為 0.0475 s，再乘 1,000 換成 47.5 ms。能否聽成獨立回音還取決於反射相對強度與聲音內容。",
+    "explanation": "兩條路徑共用直達聲的到達時間作比較基準。先求路程差 28.15−12.00＝16.15 m，除以 340 m/s 為 0.0475 s，再乘 1,000 換成 47.5 ms。能否聽成獨立回音還取決於反射相對強度與聲音內容。",
+    "optionExplanations": [
+      "這是直達路徑自己所需的時間。",
+      "正確：路程差除以聲速再轉成毫秒，得到晚到時間。",
+      "這是從發聲到反射聲抵達的總時間。",
+      "把兩條路徑的到達時間相加，而不是取差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Hidaka 與 Beranek：歌劇廳測量、早期反射與初始延遲",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10641646/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "reflected_sound_delay_ms",
+      "directM": 12,
+      "reflectionM": 28.15,
+      "soundSpeed": 340
+    },
+    "choiceValues": [
+      35.3,
+      47.5,
+      82.8,
+      118.1
+    ]
+  },
+  {
+    "id": "original-environment-070",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 70,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調",
+    "question": "冰水主機只運轉兩段：第一段產生 16 kWh 冷量並用電 4 kWh，第二段產生 12 kWh 冷量並用電 2 kWh。若整段的有效 COP 定義為合計冷量除以合計用電，最接近哪一個值？",
+    "options": [
+      "4.00",
+      "5.00",
+      "6.00",
+      "4.67"
+    ],
+    "answer": 3,
+    "solution": "先把相同邊界的供冷量和用電量分別加總，得到 28 kWh 與 6 kWh。整段有效 COP＝28÷6≈4.67。時段各自的 COP 是 4 與 6，整體值按耗電量加權，不是求兩段的算術平均。",
+    "explanation": "先把相同邊界的供冷量和用電量分別加總，得到 28 kWh 與 6 kWh。整段有效 COP＝28÷6≈4.67。時段各自的 COP 是 4 與 6，整體值按耗電量加權，不是求兩段的算術平均。",
+    "optionExplanations": [
+      "這只取第一時段的 COP。",
+      "4 與 6 的算術平均漏掉兩時段耗電量不同。",
+      "這只取第二時段的 COP。",
+      "正確：整段冷量與用電各自加總，再相除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory：冰水系統效能與 COP",
+        "url": "https://datacenters.lbl.gov/sites/default/files/EDR_DesignGuidelines_CoolToolsChilledWater.pdf#page=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "total_cooling_cop",
+      "output": [
+        16,
+        12
+      ],
+      "input": [
+        4,
+        2
+      ]
+    },
+    "choiceValues": [
+      4,
+      5,
+      6,
+      4.67
+    ]
+  },
+  {
+    "id": "original-environment-071",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 71,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明",
+    "question": "一間教室白天只有靠窗兩列座位能獲得足夠日光，室內深處仍偏暗。若不改變窗與室內裝修，哪種電照明控制最能兼顧工作面照度與省電？",
+    "options": [
+      "並列燈具沿窗深度分區，靠窗區按當地日光調光，深處獨立補光",
+      "把靠窗測得的照度作為全室同時關燈的唯一條件",
+      "所有燈都固定在最高輸出，等下課再關掉",
+      "只把燈色改成更暖，維持所有輸出與控制不變"
+    ],
+    "answer": 0,
+    "solution": "靠窗與深處的日光量不一樣。讓各區按本區工作面得到的光調節，靠窗可降功率，深處仍能補足不足；調光感測器還要依代表性的工作面條件校準，而不是用靠窗的亮度代替全室。",
+    "explanation": "靠窗與深處的日光量不一樣。讓各區按本區工作面得到的光調節，靠窗可降功率，深處仍能補足不足；調光感測器還要依代表性的工作面條件校準，而不是用靠窗的亮度代替全室。",
+    "optionExplanations": [
+      "正確：透過分區按需求補光，避免深處不足或靠窗重複照明。",
+      "同時關燈可能讓深處照度低於工作需要。",
+      "沒有利用日光抵銷電照明。",
+      "色溫變化本身不能保證電功率下降或均齊度達標。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "內政部建研所：教室照度、燈具配置與照明品質調查",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38953"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-072",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 72,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "人體熱舒適",
+    "question": "冬季靠窗座位與室內座位測得相同的空氣溫度、濕度及風速；靠窗者面向很冷的大玻璃，兩人衣著及活動大致相同。若要說明靠窗者覺得更冷，下列何者最合理？",
+    "options": [
+      "玻璃使著衣量的 clo 數值自行增加",
+      "氣溫相同就表示人體感受的熱環境相同",
+      "冷玻璃可降低靠窗者的平均輻射溫度，增加其淨輻射散熱",
+      "應只以黑球溫度計直接量出人的代謝率"
+    ],
+    "answer": 2,
+    "solution": "人體會和周圍表面交換長波輻射。大面積冷玻璃可能讓靠窗者承受的平均輻射溫度較低，因而淨輻射散熱較大；只比空氣溫度會漏掉這條傳熱途徑，也不能把這種差異解釋成他的衣著或代謝率改變。",
+    "explanation": "人體會和周圍表面交換長波輻射。大面積冷玻璃可能讓靠窗者承受的平均輻射溫度較低，因而淨輻射散熱較大；只比空氣溫度會漏掉這條傳熱途徑，也不能把這種差異解釋成他的衣著或代謝率改變。",
+    "optionExplanations": [
+      "衣著及其熱阻由衣物決定，不因玻璃變冷而自動提高。",
+      "空氣溫度相同，平均輻射溫度仍可能不同。",
+      "正確：靠近大面積冷玻璃可因輻射散熱增強而較冷。",
+      "黑球測溫和輻射環境有關，不能直接測人體代謝率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2021：熱舒適與標準有效溫度 SET*",
+        "url": "https://handbook.ashrae.org/handbooks/F21/IP/f21_ch09/f21_ch09_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];
