@@ -9078,5 +9078,187 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-065",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 65,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "桁架與平衡",
+    "question": "在理想平面桁架取左半部做截面法。兩根被切桿的作用線延長後交於 O，第三根被切桿水平，位於 O 正上方 2 m；假設該水平桿受拉時在左半部切面向右。所有外力含支承反力對 O 的合矩為順時針 48 kN·m。受拉取正，水平桿軸力是多少？",
+    "options": [
+      "+24 kN",
+      "−24 kN",
+      "−48 kN",
+      "+96 kN"
+    ],
+    "answer": 1,
+    "solution": "選 O 取矩，前兩桿力臂為零。取逆時針為正：外力矩為 −48 kN·m；位於上方且向右的試設拉力 N 也給 −2N。寫 −48−2N＝0，得 N＝−24 kN，方向跟試設相反，因此受壓。",
+    "explanation": "選 O 取矩，前兩桿力臂為零。取逆時針為正：外力矩為 −48 kN·m；位於上方且向右的試設拉力 N 也給 −2N。寫 −48−2N＝0，得 N＝−24 kN，方向跟試設相反，因此受壓。",
+    "optionExplanations": [
+      "大小對但符號錯；向右拉力無法抵銷順時針外力矩。",
+      "正確：負值表示水平切力實際向左，在左截體為受壓。",
+      "把 48 kN·m 直接當 48 kN，漏除 2 m 力臂。",
+      "力須由矩除以垂直力臂，不是用矩乘距離。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "advanced",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "UPEI 開放教材：桁架截面法",
+        "url": "https://pressbooks.library.upei.ca/statics/chapter/method-of-sections/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "truss_section_signed",
+      "momentCW": 48,
+      "height": 2
+    },
+    "choiceValues": [
+      24,
+      -24,
+      -48,
+      96
+    ]
+  },
+  {
+    "id": "original-structure-066",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 66,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震設計與結構系統",
+    "question": "採用某單自由度的偽加速度反應譜。週期 T＝1.00 s 時讀得偽加速度 0.60g，取 g＝9.81 m/s²。依偽加速度＝ω²×最大相對位移，最大相對位移約多少？",
+    "options": [
+      "0.015 m",
+      "0.094 m",
+      "0.149 m",
+      "0.937 m"
+    ],
+    "answer": 2,
+    "solution": "週期一秒對應圓頻率 ω＝2π rad/s，譜值 0.60g＝5.886 m/s²。依定義最大相對位移為 5.886÷(2π)²≈0.149 m。這裡讀的是偽加速度，不是任意地震記錄的真實絕對加速度峰值。",
+    "explanation": "週期一秒對應圓頻率 ω＝2π rad/s，譜值 0.60g＝5.886 m/s²。依定義最大相對位移為 5.886÷(2π)²≈0.149 m。這裡讀的是偽加速度，不是任意地震記錄的真實絕對加速度峰值。",
+    "optionExplanations": [
+      "把 0.60 直接當 m/s²，未將 g 換成加速度單位。",
+      "未按 ω² 做正確換算；需要平方完整的 2π。",
+      "正確：以正確單位及圓頻率平方換算。",
+      "5.886 除 2π 是只除一次圓頻率，所得不是位移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "advanced",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST 收錄：位移及偽加速度反應譜",
+        "url": "https://nehrpsearch.nist.gov/static/files/NSF/PB83204339.pdf#page=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "pseudo_spectral_displ",
+      "T": 1,
+      "ag": 0.6,
+      "g": 9.81
+    },
+    "choiceValues": [
+      0.015,
+      0.094,
+      0.149,
+      0.937
+    ]
+  },
+  {
+    "id": "original-structure-067",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 67,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震設計與結構系統",
+    "question": "假設超過某地震動門檻的事件是固定年發生率的卜瓦松過程，平均回歸期 100 年。問任一連續 50 年內至少超過該門檻一次的機率約為何？",
+    "options": [
+      "39.3%",
+      "50.0%",
+      "60.7%",
+      "100.0%"
+    ],
+    "answer": 0,
+    "solution": "年發生率 λ＝1/100；50 年的期望發生次數為 0.5。零次機率等於 e^(−0.5) 約 0.607；至少一次是其補事件，1−e^(−0.5) 約 0.393。回歸期是平均間隔，不是每 100 年一定剛好一次。",
+    "explanation": "年發生率 λ＝1/100；50 年的期望發生次數為 0.5。零次機率等於 e^(−0.5) 約 0.607；至少一次是其補事件，1−e^(−0.5) 約 0.393。回歸期是平均間隔，不是每 100 年一定剛好一次。",
+    "optionExplanations": [
+      "正確：至少一次等於 1 減零次機率，約 39.3%。",
+      "把期望次數 0.5 誤作至少一次的機率。",
+      "這是一次也不超過門檻的機率。",
+      "固定回歸期不是保證時程，50 年內可能一次也沒有。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "medium",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "USGS：地震危害超越機率與卜瓦松模型",
+        "url": "https://pubs.usgs.gov/of/2007/1137/downloads/pdf/OF07-1137_508.pdf#page=27"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "poisson_exceedance",
+      "years": 50,
+      "returnYears": 100
+    },
+    "choiceValues": [
+      39.3,
+      50,
+      60.7,
+      100
+    ]
+  },
+  {
+    "id": "original-structure-068",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 68,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構力學與支承",
+    "question": "一理想平面梁在跨中設內鉸。鉸接處無外加集中力或力偶，也沒有滑槽；兩側構件仍連在一起。哪項敘述正確？",
+    "options": [
+      "內鉸可傳彎矩，但不能傳剪力",
+      "內鉸兩側的轉角必然相同",
+      "內鉸一旦設置，兩側梁就必然無法傳任何力",
+      "鉸接不傳彎矩；仍能傳水平及豎向力，兩側轉角可不同"
+    ],
+    "answer": 3,
+    "solution": "理想內鉸限制兩側在鉸點的相對平移，但釋放相對轉動；所以鉸點彎矩為零，平面內兩個方向的內力仍可傳遞，兩側自由體上的反力互為作用與反作用。個別荷載情況的力分量可以恰好為零，那並非鉸接構造的限制。",
+    "explanation": "理想內鉸限制兩側在鉸點的相對平移，但釋放相對轉動；所以鉸點彎矩為零，平面內兩個方向的內力仍可傳遞，兩側自由體上的反力互為作用與反作用。個別荷載情況的力分量可以恰好為零，那並非鉸接構造的限制。",
+    "optionExplanations": [
+      "把受限制與釋放的自由度顛倒，鉸不傳彎矩。",
+      "轉角相容是剛接的條件，內鉸不約束相對轉角。",
+      "相對平移受約束，兩端可以互傳力。",
+      "正確：符合內鉸只放開旋轉、不放開平移的模型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "medium",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "結構分析開放教材：內鉸、構架支承與平衡",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%253A_Chapters/1.03%253A_Equilibrium_Structures_Support_Reactions_Determinacy_and_Stability_of_Beams_and_Frames"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];

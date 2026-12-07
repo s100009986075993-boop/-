@@ -1284,7 +1284,7 @@
     "id": "104-structure-25",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計與結構系統",
     "question": "根據「建築物耐震設計規範及解說」,「二元系統」若以剪力牆、斜撐構架及特殊抗彎矩構架或混凝土部分韌性抗彎矩構架抵禦地震力,其中有關抗彎矩構架應設計能單獨抵禦多少以上的設計地震力?",
     "options": [
       "15%",
@@ -1303,7 +1303,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1314,13 +1314,40 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "二元系統抗彎矩構架",
+    "explanationSummary": "25% 是抗彎矩構架獨立檢核的最低能力，不是它必須正好分攤的力。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "二元系統讓剪力牆或斜撐與抗彎矩構架一起抵抗側力，整個系統依變形相容和勁度分配求需求；另須確認抗彎矩構架可以單獨抵抗至少 25% 的設計總橫力。不能從這一門檻反推牆或斜撐永遠承受 75%。考試時的規範及現行建築構造編仍具此下限。",
+    "optionExplanations": [
+      "15% 不足題設的獨立能力下限。",
+      "25% 是要求的最低能力。",
+      "35% 可以高過下限，但不是題問的門檻值。",
+      "50% 高過規定的門檻，不是最低要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築構造編的抗彎矩構架與二元系統",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "104-structure-26",

@@ -15875,7 +15875,7 @@
     "id": "104-structure-25",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計與結構系統",
     "question": "根據「建築物耐震設計規範及解說」,「二元系統」若以剪力牆、斜撐構架及特殊抗彎矩構架或混凝土部分韌性抗彎矩構架抵禦地震力,其中有關抗彎矩構架應設計能單獨抵禦多少以上的設計地震力?",
     "options": [
       "15%",
@@ -15894,7 +15894,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -15905,13 +15905,40 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "二元系統抗彎矩構架",
+    "explanationSummary": "25% 是抗彎矩構架獨立檢核的最低能力，不是它必須正好分攤的力。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "二元系統讓剪力牆或斜撐與抗彎矩構架一起抵抗側力，整個系統依變形相容和勁度分配求需求；另須確認抗彎矩構架可以單獨抵抗至少 25% 的設計總橫力。不能從這一門檻反推牆或斜撐永遠承受 75%。考試時的規範及現行建築構造編仍具此下限。",
+    "optionExplanations": [
+      "15% 不足題設的獨立能力下限。",
+      "25% 是要求的最低能力。",
+      "35% 可以高過下限，但不是題問的門檻值。",
+      "50% 高過規定的門檻，不是最低要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築構造編的抗彎矩構架與二元系統",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "104-structure-26",
@@ -18550,7 +18577,7 @@
     "id": "105-structure-36",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計與結構系統",
     "question": "關於建築結構耐震設計,下列敘述何者錯誤?",
     "options": [
       "為使剪力牆、斜撐有效發揮耐震元素的效用,樓版必須確保足夠面內勁度和強度",
@@ -18569,7 +18596,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -18580,13 +18607,40 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "降伏與設計地震",
+    "explanationSummary": "設計地震允許受控的非彈性反應；「保持彈性」不是所有結構的一般要求。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "耐震設計允許將韌性納入，藉適當的細部與預期塑鉸控制非彈性變形。樓板須能把面內地震力傳到較強的牆與斜撐；若某層相較鄰層強度不足，降伏或變形可能集中。傾覆作用下，周邊柱通常較可能承受較大的軸力變動，但仍須由構架幾何與受力分析判定。",
+    "optionExplanations": [
+      "樓板等隔板以面內作用建立完整側力傳遞路徑。",
+      "弱層的強度不連續，可能先降伏並集中損傷。",
+      "設計地震不一律要求整體在彈性限度內，故此句錯。",
+      "傾覆通常由外圍柱形成拉壓力偶，中柱軸力變動常較小。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範與解說",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "105-structure-37",
@@ -20002,7 +20056,7 @@
     "id": "106-structure-20",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "風力與使用性",
     "question": "建築結構除了耐風的強度設計外,規範仍要求檢討風力作用下建築物的容許層間變位角,其中耐風設計規範要求風力作用下建築物的層間變位角不得超過5/1000,此一風力作用所考慮之回歸期為何?",
     "options": [
       "半年回歸期的風力",
@@ -20021,7 +20075,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -20032,13 +20086,40 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "風致層間變位",
+    "explanationSummary": "5/1000 是 50 年回歸期風力下的層間變位角限制。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "耐風規範第 4.2 節是為避免風作用下非結構體損傷，控制相鄰樓層相對水平位移除以層高的值，依 50 年回歸期的風力檢核。不要混進第 4.3 節的最高居室振動舒適度，或把 475、2500 年的常用地震水準套進此風力檢核。",
+    "optionExplanations": [
+      "半年在同章用於居室角隅的加速度檢核，不是本題位移。",
+      "50 年風力對應第 4.2 節及 5/1000。",
+      "475 年不是本題風致位移，常見於設計地震。",
+      "2500 年不是本題風致位移，常見於最大考量地震。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：耐風規範第 4 章，位移與加速度",
+        "url": "https://www.nlma.gov.tw/uploads/files/3ca198a12069488b8b018b8195d49fda.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "106-structure-21",
@@ -21442,7 +21523,7 @@
     "id": "107-structure-07",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計與結構系統",
     "question": "依建築物耐震設計規範進行設計地震力之靜力分析時,有意外扭矩之規定,此規定主要係考慮下列那一因素?",
     "options": [
       "設計地震力之豎向分配的不確定性",
@@ -21461,7 +21542,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -21472,13 +21553,40 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "質心不確定性與意外扭矩",
+    "explanationSummary": "靜力規範以質心的假想偏移加意外扭矩，不是把傾倒力矩改名。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "平面側力作用線未必精確通過模型所定的質心，規範以質心在垂直於作用方向的平面尺寸一定比例向兩側假想偏移，據樓層水平力計算附加扭矩。名義質心與剛心偏心本身已有扭轉；實務也要留意剛度與反應的不確定，但本題問的是條文採用的直接方式，所以選質心位置不確定性。",
+    "optionExplanations": [
+      "這是各樓層橫力的垂直分配，不是質心平面偏移。",
+      "傾倒多繞水平軸，意外扭矩繞垂直軸，兩者不同。",
+      "剛度不確定也可影響實際反應，但規範的意外偏心取法是移動質心。",
+      "用假想質心偏移來檢核名義模型以外的扭轉需求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範與解說（歷次版本）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "107-structure-08",
@@ -22971,7 +23079,7 @@
     "id": "107-structure-35",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計與結構系統",
     "question": "關於抗彎矩構架系統與二元系統之比較,下列敘述何者正確?",
     "options": [
       "二元系統之韌性容量一定較高",
@@ -22990,7 +23098,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -23001,13 +23109,40 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "完整立體抗重力構架",
+    "explanationSummary": "兩種系統都有完整的重力構架，差別是側力系統如何分工。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "抗彎矩構架系統利用具抗彎能力的構架抵抗側力；二元系統則使抗彎矩構架與剪力牆／斜撐一起抗側力。兩者定義皆有完整立體構架承受垂直載重；不能因多加了一種側力系統就認為韌性容量必然高，也不表示可豁免規範要求的動力分析。",
+    "optionExplanations": [
+      "韌性容量應依材料、系統及細部查表，非一定較高。",
+      "完整立體構架承受垂直載重，是二者共同特徵。",
+      "二元系統構架要求能獨立抵抗至少 25%，不是至多 25%。",
+      "動力分析適用須依高度與規則性等條件，不因二元系統就免除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築構造編的抗彎矩構架與二元系統",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "107-structure-36",
@@ -27961,7 +28096,7 @@
     "id": "110-structure-04",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "風力與使用性",
     "question": "建築物設計風力之計算與所在地點之基本設計風速有關,依地況分成: 地況A:大城市市中心區,至少有50%之建築物高度大於20 公尺者。 地況B:大城市市郊、小市鎮或有許多像民舍高度(10~20 公尺),或較民舍為高之障礙物分布其間之地區者。 地況C:平坦開闊之地面或草原或海岸或湖岸地區,其零星座落之障礙物高度小於10 公尺者。 則下列有關基本設計風速之敘述,何者錯誤?",
     "options": [
       "基本設計風速係假設該地點為地況 C",
@@ -27980,7 +28115,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -27991,13 +28126,40 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基本設計風速",
+    "explanationSummary": "基本風速是地況 C、離地 10 m、50 年再現、10 分鐘平均。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "基本設計風速是一套共同基準，定義於地況 C 離地 10 m，採 50 年回歸期的 10 分鐘平均風速，以 m/s 表示。建築物實際地況及計算高度會調整風速壓等設計量，但不改變基準定義。475 年是常見設計地震的回歸期，不是基本風速的。",
+    "optionExplanations": [
+      "採地況 C 為共同基準。",
+      "基準高度 10 m，非實際屋頂高度。",
+      "應是 50 年，不是 475 年。",
+      "10 分鐘是平均區間，m/s 是風速單位。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：耐風規範基本設計風速用詞",
+        "url": "https://www.nlma.gov.tw/uploads/files/d0e4058d0c66c73fee5218203baf92cf.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "110-structure-05",
@@ -31184,7 +31346,7 @@
     "id": "111-structure-22",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "風力與使用性",
     "question": "有關建築物耐風設計規範的要求,下列敘述何者錯誤?",
     "options": [
       "基本設計風速是以地況C 之地況上,離地面達梯度高度處,相對於50 年回歸期之10 分鐘平均風速",
@@ -31203,7 +31365,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -31214,13 +31376,40 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基本風速與角隅加速度",
+    "explanationSummary": "基本風速的量測高度是 10 m，不是梯度高度；位移和舒適度的檢核也不同。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "基本風速量在地況 C 離地 10 m，採 50 年回歸期及 10 分鐘平均；梯度高度用於描述風速隨高度與地況變化，不能取代 10 m 基準。依規範第 4 章區分：50 年風力檢核層間變位角 5/1000；半年風力檢核最高居室角隅側向振動尖峰加速度 0.05 m/s²。",
+    "optionExplanations": [
+      "把 10 m 代換成梯度高度，因此錯。",
+      "順風、橫風及扭矩都影響反應，須依規範考慮與組合。",
+      "50 年回歸期的風力對應第 4.2 節層間變位角。",
+      "半年回歸期風力對應第 4.3 節最高居室角隅加速度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：耐風規範第 4 章，位移與加速度",
+        "url": "https://www.nlma.gov.tw/uploads/files/3ca198a12069488b8b018b8195d49fda.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "111-structure-23",
@@ -34974,7 +35163,7 @@
     "id": "113-structure-09",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計與結構系統",
     "question": "依「建築物耐震設計規範」,下列有關地震加速度反應譜之敘述何者正確?",
     "options": [
       "耐震設計規範中的加速度反應譜目的是用來規範建築物的形狀",
@@ -34993,7 +35182,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -35004,13 +35193,40 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設計加速度反應譜",
+    "explanationSummary": "反應譜表示不同週期的最大反應需求；設計地震對應約 475 年。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "給定阻尼比，反應譜用週期描述一組單自由度系統在地震下的峰值反應，規範的設計譜用來取得該地震水準的需求。台灣本題查的是設計地震，約 475 年回歸期；最大考量地震則為約 2500 年的另一水準。實際譜形依區域、近斷層、工址條件與週期等規定，不是建築外形限制。",
+    "optionExplanations": [
+      "反應譜用以估計地震反應需求，不是直接規定外形。",
+      "設計地震的地震危害水準約為 475 年。",
+      "工址及地盤分類不能概括為強、中、弱三個地震分區。",
+      "構造編提供設計架構，詳細譜值與取法在耐震設計規範。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：耐震規範第 9 章所列回歸期",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law2/111061509.pdf#page=15"
+      }
+    ]
   },
   {
     "id": "113-structure-10",

@@ -1882,7 +1882,7 @@
     "id": "105-structure-36",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計與結構系統",
     "question": "關於建築結構耐震設計,下列敘述何者錯誤?",
     "options": [
       "為使剪力牆、斜撐有效發揮耐震元素的效用,樓版必須確保足夠面內勁度和強度",
@@ -1901,7 +1901,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1912,13 +1912,40 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "降伏與設計地震",
+    "explanationSummary": "設計地震允許受控的非彈性反應；「保持彈性」不是所有結構的一般要求。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "耐震設計允許將韌性納入，藉適當的細部與預期塑鉸控制非彈性變形。樓板須能把面內地震力傳到較強的牆與斜撐；若某層相較鄰層強度不足，降伏或變形可能集中。傾覆作用下，周邊柱通常較可能承受較大的軸力變動，但仍須由構架幾何與受力分析判定。",
+    "optionExplanations": [
+      "樓板等隔板以面內作用建立完整側力傳遞路徑。",
+      "弱層的強度不連續，可能先降伏並集中損傷。",
+      "設計地震不一律要求整體在彈性限度內，故此句錯。",
+      "傾覆通常由外圍柱形成拉壓力偶，中柱軸力變動常較小。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範與解說",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "105-structure-37",

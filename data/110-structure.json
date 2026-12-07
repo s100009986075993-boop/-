@@ -201,7 +201,7 @@
     "id": "110-structure-04",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "風力與使用性",
     "question": "建築物設計風力之計算與所在地點之基本設計風速有關,依地況分成: 地況A:大城市市中心區,至少有50%之建築物高度大於20 公尺者。 地況B:大城市市郊、小市鎮或有許多像民舍高度(10~20 公尺),或較民舍為高之障礙物分布其間之地區者。 地況C:平坦開闊之地面或草原或海岸或湖岸地區,其零星座落之障礙物高度小於10 公尺者。 則下列有關基本設計風速之敘述,何者錯誤?",
     "options": [
       "基本設計風速係假設該地點為地況 C",
@@ -220,7 +220,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -231,13 +231,40 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基本設計風速",
+    "explanationSummary": "基本風速是地況 C、離地 10 m、50 年再現、10 分鐘平均。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "基本設計風速是一套共同基準，定義於地況 C 離地 10 m，採 50 年回歸期的 10 分鐘平均風速，以 m/s 表示。建築物實際地況及計算高度會調整風速壓等設計量，但不改變基準定義。475 年是常見設計地震的回歸期，不是基本風速的。",
+    "optionExplanations": [
+      "採地況 C 為共同基準。",
+      "基準高度 10 m，非實際屋頂高度。",
+      "應是 50 年，不是 475 年。",
+      "10 分鐘是平均區間，m/s 是風速單位。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：耐風規範基本設計風速用詞",
+        "url": "https://www.nlma.gov.tw/uploads/files/d0e4058d0c66c73fee5218203baf92cf.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "110-structure-05",

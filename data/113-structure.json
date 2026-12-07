@@ -501,7 +501,7 @@
     "id": "113-structure-09",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計與結構系統",
     "question": "依「建築物耐震設計規範」,下列有關地震加速度反應譜之敘述何者正確?",
     "options": [
       "耐震設計規範中的加速度反應譜目的是用來規範建築物的形狀",
@@ -520,7 +520,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -531,13 +531,40 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設計加速度反應譜",
+    "explanationSummary": "反應譜表示不同週期的最大反應需求；設計地震對應約 475 年。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "給定阻尼比，反應譜用週期描述一組單自由度系統在地震下的峰值反應，規範的設計譜用來取得該地震水準的需求。台灣本題查的是設計地震，約 475 年回歸期；最大考量地震則為約 2500 年的另一水準。實際譜形依區域、近斷層、工址條件與週期等規定，不是建築外形限制。",
+    "optionExplanations": [
+      "反應譜用以估計地震反應需求，不是直接規定外形。",
+      "設計地震的地震危害水準約為 475 年。",
+      "工址及地盤分類不能概括為強、中、弱三個地震分區。",
+      "構造編提供設計架構，詳細譜值與取法在耐震設計規範。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：耐震規範第 9 章所列回歸期",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law2/111061509.pdf#page=15"
+      }
+    ]
   },
   {
     "id": "113-structure-10",

@@ -42,6 +42,12 @@ test("原創題為獨立原創草稿，四科分類，附完整解題、四選�
 });
 function expected(c) {
   switch (c.kind) {
+    case "truss_section_signed":
+      return c.momentCW / -c.height;
+    case "pseudo_spectral_displ":
+      return Math.round(1e3*c.ag*c.g * (c.T / (2*Math.PI)) ** 2)/1e3;
+    case "poisson_exceedance":
+      return Math.round(-1000*Math.expm1(-c.years/c.returnYears))/10;
     case "roof_connected_rain":
       return c.area*c.depthmm/1000;
     case "cistern_event_gain":

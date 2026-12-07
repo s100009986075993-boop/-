@@ -339,7 +339,7 @@
     "id": "107-structure-07",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計與結構系統",
     "question": "依建築物耐震設計規範進行設計地震力之靜力分析時,有意外扭矩之規定,此規定主要係考慮下列那一因素?",
     "options": [
       "設計地震力之豎向分配的不確定性",
@@ -358,7 +358,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -369,13 +369,40 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "質心不確定性與意外扭矩",
+    "explanationSummary": "靜力規範以質心的假想偏移加意外扭矩，不是把傾倒力矩改名。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "平面側力作用線未必精確通過模型所定的質心，規範以質心在垂直於作用方向的平面尺寸一定比例向兩側假想偏移，據樓層水平力計算附加扭矩。名義質心與剛心偏心本身已有扭轉；實務也要留意剛度與反應的不確定，但本題問的是條文採用的直接方式，所以選質心位置不確定性。",
+    "optionExplanations": [
+      "這是各樓層橫力的垂直分配，不是質心平面偏移。",
+      "傾倒多繞水平軸，意外扭矩繞垂直軸，兩者不同。",
+      "剛度不確定也可影響實際反應，但規範的意外偏心取法是移動質心。",
+      "用假想質心偏移來檢核名義模型以外的扭轉需求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範與解說（歷次版本）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "107-structure-08",
@@ -1868,7 +1895,7 @@
     "id": "107-structure-35",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計與結構系統",
     "question": "關於抗彎矩構架系統與二元系統之比較,下列敘述何者正確?",
     "options": [
       "二元系統之韌性容量一定較高",
@@ -1887,7 +1914,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1898,13 +1925,40 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "完整立體抗重力構架",
+    "explanationSummary": "兩種系統都有完整的重力構架，差別是側力系統如何分工。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "抗彎矩構架系統利用具抗彎能力的構架抵抗側力；二元系統則使抗彎矩構架與剪力牆／斜撐一起抗側力。兩者定義皆有完整立體構架承受垂直載重；不能因多加了一種側力系統就認為韌性容量必然高，也不表示可豁免規範要求的動力分析。",
+    "optionExplanations": [
+      "韌性容量應依材料、系統及細部查表，非一定較高。",
+      "完整立體構架承受垂直載重，是二者共同特徵。",
+      "二元系統構架要求能獨立抵抗至少 25%，不是至多 25%。",
+      "動力分析適用須依高度與規則性等條件，不因二元系統就免除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築構造編的抗彎矩構架與二元系統",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "107-structure-36",
