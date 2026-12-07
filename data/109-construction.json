@@ -484,7 +484,7 @@
     "id": "109-construction-11",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "有關混凝土摻料之規定,下列敘述何者錯誤?",
     "options": [
       "混凝土摻料之使用應能使混凝土達到其要求之特性,且對混凝土其他性質無不良影響",
@@ -504,7 +504,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -515,13 +515,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "強塑劑對流動性與用水量",
+    "explanationSummary": "強塑劑可提高混凝土流動性，或在維持工作性的條件下減少用水；選項把流動性寫反。",
+    "explanationBatch": "2026-12-07-30",
+    "solution": "要區分兩種比較基準：在相同用水量下，適當使用強塑劑能讓拌合物較易流動；若目標流動性相同，則可降低用水而維持較低的水膠比。摻料效益仍須按材料、配比與施工條件檢驗，不可把適用某配比的效果推成所有工程都一樣。",
+    "optionExplanations": [
+      "摻料需改善指定性能，並確認不致損害其他性能。",
+      "巨積混凝土注重控制水化放熱，合宜的爐石摻料有助達成此目的。",
+      "錯誤：改善工作性時可提高流動性，不是降低流動性。",
+      "飛灰或爐石粉等礦物摻料在適當配比中，可改善指定的施工與耐久性能，並有助控制放熱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《結構混凝土施工規範》：化學摻料與坍度調整",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1100809581.pdf#page=30"
+      }
+    ]
   },
   {
     "id": "109-construction-12",
