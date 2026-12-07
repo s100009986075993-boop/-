@@ -1319,7 +1319,7 @@
     "id": "101-structure-25",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "矩形斷面之結構桿件,其斷面「強軸之慣性矩」與該斷面之「深度」成多少次方之正比關係?",
     "options": [
       "1",
@@ -1338,7 +1338,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1349,13 +1349,37 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "深度加倍，強軸 I 變成八倍。",
+    "chapterDetail": "斷面性質",
+    "explanationSummary": "矩形強軸慣性矩 I＝bh³/12，寬度 b 固定時與深度 h 的三次方成正比。",
+    "explanationBatch": "2026-12-07",
+    "solution": "從中立軸量 y，I＝∫y²dA＝b∫[-h/2,h/2]y²dy＝bh³/12。重點是相對彎曲軸選哪一個尺寸為垂直距離。",
+    "optionExplanations": [
+      "一次方對應 b 固定時的面積，不是 I。",
+      "二次方是同條件下斷面模數 S 的尺度。",
+      "三次方由 y² 積分得出。",
+      "若 b 與 h 同比放大才是四次方；本題比較 h。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 6,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "101-structure-26",
@@ -1552,7 +1576,7 @@
     "id": "101-structure-30",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材",
     "question": "有關結構鋼材特性之敘述,下列何者錯誤?",
     "options": [
       "結構鋼材之含碳量愈高,其強度愈高",
@@ -1571,7 +1595,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1582,13 +1606,37 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "含碳量提高，不代表更容易銲接。",
+    "chapterDetail": "力學與銲接性",
+    "explanationSummary": "一般碳鋼含碳量增加時，強度與硬度常上升，延展性和銲接性則往往下降。",
+    "explanationBatch": "2026-12-07",
+    "solution": "碳增加通常會強化或提高硬化傾向，但銲接熱循環中的熱影響區可形成硬脆組織，裂縫風險反而增大。實務仍需依碳當量、板厚與程序判斷。",
+    "optionExplanations": [
+      "一般碳鋼的強度常隨碳增加而提高。",
+      "延展性通常隨碳增加而降低。",
+      "硬化與冷裂風險增加，不能說銲接性更佳。",
+      "硬度一般有隨碳增加而提高的趨勢。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "101-structure-31",
@@ -1636,7 +1684,7 @@
     "id": "101-structure-32",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材",
     "question": "鋼結構之銲接程序中,「ESW」是指下列何種銲接方法?",
     "options": [
       "填角銲接",
@@ -1655,7 +1703,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1666,19 +1714,43 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "Electro＋slag 就是電＋渣。",
+    "chapterDetail": "銲接方式",
+    "explanationSummary": "ESW 是 Electroslag Welding，中文為電渣銲接。",
+    "explanationBatch": "2026-12-07",
+    "solution": "電渣銲接先起弧形成熔渣，之後主要利用電流流經熔渣的電阻熱熔接金屬；常見應用為厚板直立接合。此縮寫問的是製程，不是接頭形狀。",
+    "optionExplanations": [
+      "填角描述銲道形狀，不是 ESW 的全名。",
+      "以二氧化碳為保護氣體不是靠熔渣電阻發熱。",
+      "ESW 即 Electroslag Welding。",
+      "掩護金屬電弧銲接常縮寫 SMAW。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "101-structure-33",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材",
     "question": "依據我國鋼結構設計規範,鋼梁結實斷面(Compact Section)係指鋼骨斷面可發揮至何種強度而仍然不會發生局部挫屈(Local Buckling)者?",
     "options": [
       "降伏彎矩強度",
@@ -1697,7 +1769,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1708,13 +1780,37 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "最外纖維開始降伏，不等於全斷面塑化。",
+    "chapterDetail": "斷面局部挫屈",
+    "explanationSummary": "結實斷面寬厚比受限，能在局部挫屈前發展全斷面塑性彎矩。",
+    "explanationBatch": "2026-12-07",
+    "solution": "最外纖維先達降伏只是開始，接著降伏區擴及斷面。若受壓板肢過早局部挫屈，便未必達到塑性彎矩；結實斷面的分類正是在處理這項限制。",
+    "optionExplanations": [
+      "初降伏彎矩低於塑性彎矩，不是結實分類的關鍵。",
+      "可在局部挫屈前達到塑性彎矩，符合結實定義。",
+      "斷裂並非結實斷面的判準。",
+      "臨界挫屈不等同全斷面塑化。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "101-structure-34",
@@ -1933,7 +2029,7 @@
     "id": "101-structure-38",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "大跨度室內集會場,最不可能採用下列何種系統?",
     "options": [
       "桁架系統",
@@ -1952,7 +2048,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -1963,13 +2059,37 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "先問大跨空間能不能容許中間落柱。",
+    "chapterDetail": "大跨距選型",
+    "explanationSummary": "大跨集會空間通常希望少柱；一般梁柱系統需要很深的梁或增加柱，較不利於大跨。",
+    "explanationBatch": "2026-12-07",
+    "solution": "跨度加大時，普通梁的彎矩、撓度與自重代價上升。桁架以桿件軸力、吊索以張力、薄殼以曲面膜力為主要途徑，通常比一般梁柱方案適合大跨度。",
+    "optionExplanations": [
+      "桁架可藉上下弦與腹桿分工減少純彎曲負擔。",
+      "一般梁柱系統在大跨要求下較不具效率。",
+      "吊索在錨定及穩定系統配合下可跨大跨度。",
+      "薄殼能藉曲面傳力形成少柱的大跨空間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 8,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "101-structure-39",
@@ -2023,7 +2143,7 @@
     "id": "101-structure-40",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "傳統石拱橋施作時,橋墩石材尺寸普遍會比石拱單元來得大,其原因為何?",
     "options": [
       "增加石拱橋之剛性",
@@ -2042,7 +2162,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2053,12 +2173,36 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "拱腳的外推，才是要看墩台的理由。",
+    "chapterDetail": "拱與水平推力",
+    "explanationSummary": "石拱主要靠壓力傳力，拱腳除豎直反力外，還會把水平力往外推；強健的橋墩用來抵抗外推力。",
+    "explanationBatch": "2026-12-07",
+    "solution": "畫拱的整體與半拱自由體圖，可看見拱腳須提供朝內的水平反力，拱對橋墩則有反向的外推作用。中間橋墩在兩側拱同時、等量受力時可能部分抵銷，仍要考慮不平衡。",
+    "optionExplanations": [
+      "墩材加大可增剛，但題目主要原因是抵抗水平推力。",
+      "直覺重心降低不能直接解釋拱腳的水平平衡。",
+      "增強墩台抵抗外推及其可能的不平衡作用。",
+      "沉陷需從地層與基礎處理；不是此處主要機理。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 8,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   }
 ]

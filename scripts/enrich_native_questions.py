@@ -33,7 +33,12 @@ for slug,var in [('structure','officialBank'),('environment','environmentBank'),
    q['options']=[re.sub(r'[\ue000-\uf8ff]', '〔原字見附圖〕', text) for text in q['options']]
    if q['id'] in curated:
     item=curated[q['id']];
+    if 'answerIndex' in item and item['answerIndex']!=q['answer']:
+     raise ValueError(f'Official answer changed, recheck draft: {q["id"]}')
     if item.get('memoryTip'):q['memoryTip']=item['memoryTip']
+    # Chapter tags and concise summaries are editorial overlays, never alter scoring.
+    for field in ['chapter','chapterDetail','explanationSummary']:
+     if item.get(field):q[field]=item[field]
     if item.get('batch'):q['explanationBatch']=item['batch']
     if item.get('regulation'):q['regulation']=item['regulation']
     q['solution']=item['solution'];q['optionExplanations']=item['optionExplanations'];q['explanationStatus']='draft'

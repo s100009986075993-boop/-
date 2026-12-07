@@ -6,19 +6,19 @@ const bank = require("../data/original-bank.json");
 const { isOriginalQuestion, isOriginalAttempt } = require("../original-model");
 const { stats } = require("../study");
 const { buildGptPrompt } = require("../gpt-helper");
-test("100題為獨立原創草稿，三科分類，附完整解題、四選項理由與參考來源", () => {
-  assert.equal(bank.length, 100);
-  assert.equal(new Set(bank.map((q) => q.id)).size, 100);
-  assert.equal(new Set(bank.map((q) => q.question)).size, 100);
+test("160題為獨立原創草稿，四科分類，附完整解題、四選項理由與參考來源", () => {
+  assert.equal(bank.length, 160);
+  assert.equal(new Set(bank.map((q) => q.id)).size, 160);
+  assert.equal(new Set(bank.map((q) => q.question)).size, 160);
   const official = ["structure", "environment", "law", "construction"].flatMap(
     (s) => require("../data/" + s + "-bank.json"),
   );
   const old = new Set(official.map((q) => q.question));
-  for (const slug of ["structure", "environment", "law"]) {
+  for (const [slug, count] of Object.entries({structure:60, environment:60, law:20, construction:20})) {
     const subset = bank.filter((q) => q.slug === slug);
-    assert.equal(subset.length, slug === "law" ? 20 : 40);
+    assert.equal(subset.length, count);
     for (let i = 0; i < 4; i++)
-      assert.equal(subset.filter((q) => q.answer === i).length, slug === "law" ? 5 : 10);
+      assert.equal(subset.filter((q) => q.answer === i).length, count / 4);
   }
   for (const q of bank) {
     assert.ok(isOriginalQuestion(q));
@@ -118,13 +118,89 @@ function expected(c) {
       return c.sensible / (c.sensible + c.latent);
     case "runoff":
       return Math.round(((c.C * c.i * c.A) / 3600) * 100) / 100;
+    case "partial_udl":
+      return c.w * c.a ** 2 / (2 * c.L);
+    case "couple_reaction":
+      return -c.M / c.L;
+    case "cantilever_cut":
+      return c.w * (c.L - c.x) ** 2 / 2;
+    case "triangular_truss":
+      return c.P * c.b / (4 * c.h);
+    case "stepped_bar":
+      return c.N / c.E * (c.L1 / c.A1 + c.L2 / c.A2);
+    case "thermal_restraint_released":
+      return c.E * c.A * (c.move / c.L - c.alpha * c.dT) / 1000;
+    case "parallel_axis":
+      return 2 * c.I + 2 * c.A * c.d ** 2;
+    case "combined_stress":
+      return c.N * 1000 / c.A - c.M * 1e6 / c.S;
+    case "buckling_axes":
+      return c.Iratio / c.Lratio ** 2;
+    case "bearing_eccentric":
+      return c.N / (c.b * c.L) + (c.N * c.e) / (c.b * c.L ** 2 / 6);
+    case "series_springs":
+      return c.P / ((c.k1 * c.k2) / (c.k1 + c.k2));
+    case "beam_deflection_ratio":
+      return (5 / 384) / (1 / 48);
+    case "initial_velocity_amplitude":
+      return Math.sqrt(c.m * c.v ** 2 / c.k);
+    case "overturning":
+      return c.forces.reduce((sum, F, i) => sum + F * c.heights[i], 0);
+    case "rigidity_center":
+      return c.x.reduce((sum, x, i) => sum + x * c.k[i], 0) / c.k.reduce((a, b) => a + b);
+    case "rectangle_shear":
+      return c.V * (c.b * c.h ** 2 / 8) / ((c.b * c.h ** 3 / 12) * c.b);
+    case "surface_temp":
+      return c.Ti - c.Rsi / c.R * (c.Ti - c.To);
+    case "thermal_bridge":
+      return c.U * c.A * c.dT + c.psi * c.L * c.dT;
+    case "condensate":
+      return 3600 * c.m * (c.w1 - c.w2);
+    case "mix_humidity":
+      return (c.m1 * c.w1 + c.m2 * c.w2) / (c.m1 + c.m2);
+    case "decay_ventilation":
+      return +(-Math.log((c.C - c.Co) / (c.C0 - c.Co)) / c.N).toFixed(2);
+    case "outdoor_air":
+      return c.supply - c.recirc;
+    case "clean_air":
+      return c.Q * c.eff;
+    case "fan_power":
+      return c.Q * c.p / c.eff / 1000;
+    case "sum_energy":
+      return c.P1 * c.t1 + c.P2 * c.t2;
+    case "cos_illuminance":
+      return +(c.I * Math.cos(c.theta * Math.PI / 180) / c.r ** 2).toFixed(2);
+    case "daylight_factor":
+      return c.inside / c.outside * 100;
+    case "off_axis_light": {
+      const r = Math.hypot(c.h, c.x);
+      return +(c.E * Math.pow(c.h / r, 3)).toFixed(2);
+    }
+    case "levels_sum":
+      return +(10 * Math.log10(10 ** (c.L1 / 10) + 10 ** (c.L2 / 10))).toFixed(1);
+    case "composite_sound":
+      return Math.round(-10 * Math.log10((c.open + (c.total - c.open) * 10 ** (-c.R / 10)) / c.total));
+    case "sabine_retrofit":
+      return +(c.A / (c.A + c.S * (c.a2 - c.a1))).toFixed(2);
+    case "overhang_shade":
+      return c.d * Math.tan(c.alpha * Math.PI / 180) / c.H * 100;
+    case "hydrostatic":
+      return c.rho * c.g * c.h / 1000;
+    case "continuity_diameter":
+      return (c.D1 / c.D2) ** 2;
+    case "enthalpy_cooling":
+      return c.m * (c.h1 - c.h2);
+    case "linear_expansion":
+      return c.alpha * c.Lmm * c.dT;
+    case "wood_moisture":
+      return (c.wet / c.dry - 1) * 100;
     default:
       throw Error("未驗算公式 " + c.kind);
   }
 }
-test("70題數值或比例題依力學、熱流、聲能及單位轉換獨立重算，答案選項唯一", () => {
+test("107題數值或比例題依力學、熱流、聲能及單位轉換獨立重算，答案選項唯一", () => {
   const numeric = bank.filter((q) => q.calculation);
-  assert.equal(numeric.length, 70);
+  assert.equal(numeric.length, 107);
   for (const q of numeric) {
     const value = expected(q.calculation);
     assert.ok(

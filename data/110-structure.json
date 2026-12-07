@@ -349,7 +349,7 @@
     "id": "110-structure-07",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震觀念",
     "question": "關於「非結構牆」之敘述,下列何者錯誤?",
     "options": [
       "非結構牆不需協助主結構構架分擔水平載重",
@@ -368,7 +368,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -379,13 +379,37 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "非結構不等於對主結構零影響。",
+    "chapterDetail": "非結構牆與短柱",
+    "explanationSummary": "非結構牆不一定被列為抗側力構件，但它的剛度和與主體的接觸仍會改變耐震行為。",
+    "explanationBatch": "2026-12-07",
+    "solution": "例如半高窗台牆可能縮短柱有效變形長度；某一層牆特別少也可能使該層側向勁度偏低。不能不檢討就說打除或新增任何非結構牆均無影響。",
+    "optionExplanations": [
+      "名稱表示不把它當作預定的抗側力構件。",
+      "窗台牆接觸柱可能造成短柱效應。",
+      "改動剛度和配置可能影響耐震，故「皆不影響」錯。",
+      "樓層間非結構牆分布不連續，可能影響勁度分布。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "110-structure-08",
@@ -481,7 +505,7 @@
     "id": "110-structure-10",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下列有關桁架之敘述,何者錯誤?",
     "options": [
       "簡單桁架為三角形的基本組成形態,每增加一個節點,即增加兩根桿件",
@@ -500,7 +524,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -511,13 +535,37 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "有熱應變不一定有力，關鍵在拘束。",
+    "chapterDetail": "理想桁架",
+    "explanationSummary": "若可自由伸縮，均勻溫變未必產生內力；若受支承或多餘桿件拘束，熱變形可能引發內力。",
+    "explanationBatch": "2026-12-07",
+    "solution": "靜定性讓一般力荷載可由平衡求桿力，不代表任何支承條件的溫度效應都相同。靜不定桁架須同時滿足位移相容，對溫度拘束不能忽略。",
+    "optionExplanations": [
+      "簡單平面桁架由三角形起始，每增節點加兩根適當配置的桿。",
+      "「全部不受溫度影響」不成立，拘束可使內力生成。",
+      "兩穩定簡單桁架可由適當配置的一鉸一桿聯結。",
+      "節點法與截面法適合求解靜定桁架桿力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "110-structure-11",
@@ -661,7 +709,7 @@
     "id": "110-structure-14",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "下列有關鋼柱挫屈強度Pcr 之敘述,何者錯誤?",
     "options": [
       "長細比(L/r)越大,挫屈強度Pcr 越小",
@@ -680,7 +728,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -691,13 +739,37 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "長細柱先彈性挫屈，不是先降伏。",
+    "chapterDetail": "柱挫屈",
+    "explanationSummary": "長細比較大時，柱通常在材料仍近似彈性就挫屈；非彈性挫屈對應較短或較不細長的柱。",
+    "explanationBatch": "2026-12-07",
+    "solution": "Euler 彈性挫屈 Pcr＝π²EI/(KL)²，亦可寫成臨界應力 π²E/(KL/r)²，其中 r＝√(I/A)。長細比高時臨界應力下降，通常早於材料降伏。",
+    "optionExplanations": [
+      "其餘條件相同，長細比提高使臨界應力或挫屈荷載降低。",
+      "在固定 A、L、E 的比較下，r 減少使 I 及 Pcr 降低。",
+      "r＝√(I/A)，由斷面幾何決定。",
+      "長細比高通常屬彈性挫屈，而非非彈性。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "110-structure-15",
@@ -919,7 +991,7 @@
     "id": "110-structure-20",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材",
     "question": "若降伏比定義為材料之降伏強度與抗拉強度之比值,其對於鋼結構耐震之影響,下列敘述何者正確?",
     "options": [
       "高降伏比可使結構發揮較高強度,增進韌性及耐震能力",
@@ -938,7 +1010,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -949,19 +1021,43 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "低降伏比是降伏後有較多強度空間，不是低韌性。",
+    "chapterDetail": "降伏比與塑性區",
+    "explanationSummary": "同一題設條件下，較低的 Fy/Fu 表示降伏後至抗拉強度間的強度餘裕較大，有利形成塑性區與重分配。",
+    "explanationBatch": "2026-12-07",
+    "solution": "降伏比是相對比值，不是絕對強度。良好細部、足夠變形能力及穩定性仍是耗能前提，不能只靠一個材料比值推論整棟耐震性能。",
+    "optionExplanations": [
+      "比值偏高不保證較高強度或較佳韌性。",
+      "較多降伏後餘裕，有利塑性發展與內力重分配。",
+      "較高 Fy/Fu 反而縮小降伏至抗拉強度間的相對餘裕。",
+      "低比值通常有利塑性分布，不是必然導致斷裂。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "110-structure-21",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "一受均布載重的簡支矩形梁,若承載能力由梁斷面的開裂應力所控制,當梁寬不變而梁深加倍,且不計梁自重時,則梁深增加後均布載重的承載能力為原梁的幾倍?",
     "options": [
       "1",
@@ -980,7 +1076,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -991,13 +1087,37 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "此題看彎曲應力，用 S，不是直接比 I。",
+    "chapterDetail": "彎曲與斷面模數",
+    "explanationSummary": "開裂由 σ＝M/S 控制；矩形 S＝bh²/6。寬度、跨度不變時深度加倍，開裂時能承受的均布載重變成 4 倍。",
+    "explanationBatch": "2026-12-07",
+    "solution": "對同跨簡支梁，Mmax＝wL²/8，故固定開裂應力時 w 與 S 成正比。深度 h 加倍使 h² 變為 4h²；題目已排除梁自重造成的影響。",
+    "optionExplanations": [
+      "截面深度改變後，開裂彎矩不會相同。",
+      "2 倍只是深度的一次方。",
+      "S 與 h²成正比，深度兩倍得四倍。",
+      "8 倍是 I 的比值，不是開裂載重的比值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "110-structure-22",
@@ -1157,7 +1277,7 @@
     "id": "110-structure-25",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震觀念",
     "question": "建築物在抵抗側向地震力作用時,容許結構桿件產生破壞以損耗地震能量。依目前耐震設計原則,最應避免下列何種破壞情形的發生?",
     "options": [
       "隔間磚牆斜向剪力破壞",
@@ -1176,7 +1296,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1187,19 +1307,43 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "先保住承重柱，避免剪壞先於韌性變形。",
+    "chapterDetail": "韌性與破壞順序",
+    "explanationSummary": "應優先避免 RC 柱的脆性剪力破壞：柱負責維持垂直承載，剪壞後可能迅速喪失承載能力。",
+    "explanationBatch": "2026-12-07",
+    "solution": "耐震常把非彈性變形導向可控制、可耗能的位置；RC 柱的斜剪破壞延展性差，而且可能造成樓層級破壞。梁端塑鉸或特定斜撐拉降伏可在適當細部下作為預期的耗能機制。",
+    "optionExplanations": [
+      "隔間剪裂仍會造成損害，但本題的首要危險是柱脆性破壞。",
+      "RC 柱若發生脆性剪壞，可能立即危及樓層承重。",
+      "多數韌性構架可經適當細部讓梁端形成塑鉸耗能。",
+      "斜撐拉降伏可發展塑性變形，與突然脆壞不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "110-structure-26",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "一簡支梁跨距為5 m,分別受到以下兩種載重形式:(A)跨距中央受到集中載重10 kN(B) 全梁受到均布載重 2 kN/m。試問 A 載重形式下所產生的最大變形為 B 所產生的最大變形的幾倍?",
     "options": [
       "8/5 倍",
@@ -1218,7 +1362,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1229,19 +1373,43 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "同總力不等於同撓度，要分別用兩種載重的公式。",
+    "chapterDetail": "簡支梁撓度",
+    "explanationSummary": "跨中點載 P 與滿跨均布 w 造成的最大撓度分別為 PL³/(48EI) 與 5wL⁴/(384EI)；P＝wL，因此比值 8/5。",
+    "explanationBatch": "2026-12-07",
+    "solution": "兩載重的合力均為 10 kN，但集中作用在跨中與分布於整跨的彎矩分布不同。將兩式相除先化簡為 8P/(5wL)，再以 P＝10 kN、wL＝2×5＝10 kN 代入。",
+    "optionExplanations": [
+      "代入 P＝wL 後，公式相除得 8/5。",
+      "4/3 不是這兩個跨中撓度係數之比。",
+      "1.5 不等於計算所得的 1.6。",
+      "集中載重跨中撓度較大，比值不會小於 1。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "110-structure-27",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "【前題條件】一簡支梁跨距為5 m,分別受到以下兩種載重形式:(A)跨距中央受到集中載重10 kN(B) 全梁受到均布載重 2 kN/m。試問 A 載重形式下所產生的最大變形為 B 所產生的最大變形的幾倍?\n【本題】承上題,若材料的降伏強度為50 MPa,梁斷面寬度與深度分別為6 cm 及12 cm,則上述兩種載重造成下列何種結果?",
     "options": [
       "僅A 載重造成彎矩降伏",
@@ -1260,7 +1428,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1271,13 +1439,37 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "先算共同的 My，再把兩個最大彎矩各自比一次。",
+    "chapterDetail": "彎曲初降伏",
+    "explanationSummary": "斷面模數 S＝144 cm³，初降伏彎矩 My＝7.2 kN·m。跨中集中載重產生 12.5 kN·m，均布載重只產生 6.25 kN·m。",
+    "explanationBatch": "2026-12-07",
+    "solution": "b＝60 mm、h＝120 mm，S＝bh²/6＝144,000 mm³。用 50 N/mm²×S 得 7.2×10⁶ N·mm＝7.2 kN·m。比較 M_A＝PL/4 及 M_B＝wL²/8，只有 A 觸及初降伏。",
+    "optionExplanations": [
+      "A 的 12.5 大於 My，B 的 6.25 小於 My。",
+      "B 的彎矩較小，且尚未超過 My。",
+      "B 沒有到達降伏，不能說兩者都降伏。",
+      "A 已越過 My，不能說兩者均仍彈性。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "110-structure-28",
@@ -1373,7 +1565,7 @@
     "id": "110-structure-30",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "無梁版系統在我國較少應用於上部結構,大多僅應用在地下室結構,下列敘述何者錯誤?",
     "options": [
       "無梁版系統的抗側力勁度較低",
@@ -1392,7 +1584,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1403,13 +1595,37 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "穿孔剪力是柱周局部問題，可針對剪裂面補強。",
+    "chapterDetail": "無梁版穿孔剪力",
+    "explanationSummary": "無梁版柱周的兩向剪力可在適當設計下利用剪力箍筋或剪力栓補強，不是無法配筋。",
+    "explanationBatch": "2026-12-07",
+    "solution": "柱附近的反力集中於版，可能沿柱周形成沖切破壞面；經細部與強度檢核可設置穿孔剪力筋，但這不代表可將版柱系統當作主要抗震系統。",
+    "optionExplanations": [
+      "少了具深度的梁，版柱系統抗側勁度通常偏低。",
+      "穿孔剪力可突然破壞，屬脆性風險。",
+      "版柱系統在強震條件下不適合作為唯一的主要抗側系統。",
+      "可設適當剪力鋼筋或剪力栓，不是無法增加強度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "110-structure-31",
@@ -1703,7 +1919,7 @@
     "id": "110-structure-37",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "根據鋼筋混凝土「單筋矩形梁」之斷面極限彎矩強度分析,若鋼筋混凝土梁斷面在「平衡應變狀態」之鋼筋量A = 20.28 cm² 時,則當拉力鋼筋量As 為下列何者時,在極限狀態下拉力 sb 鋼筋已降伏?",
     "options": [
       "4 根D22 鋼筋",
@@ -1722,7 +1938,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -1733,13 +1949,37 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "小於平衡鋼筋量，拉筋能先達降伏。",
+    "chapterDetail": "平衡鋼筋比",
+    "explanationSummary": "拉筋總面積小於平衡面積 20.28 cm² 者，於混凝土達極限應變時拉筋先降伏。四支 D22 約 15.5 cm²，符合。",
+    "explanationBatch": "2026-12-07",
+    "solution": "此題比較欠筋與超筋：在其他斷面條件固定下，As＜Asb 表示壓區較淺，極限狀態拉筋應變較大。約略以 A_s＝nπd²/4 或名目斷面積計算即可分辨四選項。",
+    "optionExplanations": [
+      "4D22 約 15.5 cm²，小於 20.28。",
+      "4D29 約 26 cm²，大於 20.28。",
+      "5D25 約 25 cm²，大於 20.28。",
+      "8D19 約 23 cm²，大於 20.28。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "110-structure-38",

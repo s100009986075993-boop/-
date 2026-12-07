@@ -1436,7 +1436,7 @@
     "id": "103-structure-27",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "有一桁架桿件,長度為L = 800 cm,斷面積為A = 2 cm²,彈性係數為E = 2 × 106 kgf/cm²,熱膨脹係數為α = 10-7 / °C。今將該桁架桿件兩端先行固定,並使其溫度上升500°C,則該桁架桿件受力大小應為多少kgf?",
     "options": [
       "400 kgf",
@@ -1455,7 +1455,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1466,13 +1466,37 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "完全拘束：熱應變被機械應變抵銷。",
+    "chapterDetail": "溫度應變",
+    "explanationSummary": "兩端固定使熱膨脹不能發生：壓力 P＝EAαΔT＝200 kgf。",
+    "explanationBatch": "2026-12-07",
+    "solution": "自由熱應變 αΔT＝10⁻⁷×500＝5×10⁻⁵。兩端完全固定時，機械壓縮應變剛好抵銷熱應變，故應力大小為 EαΔT＝100 kgf/cm²；乘 A＝2 cm² 得 200 kgf，長度在相容式中約去。",
+    "optionExplanations": [
+      "正確熱應變、彈性係數與面積的乘積不是 400 kgf。",
+      "代入固定端相容條件，結果不是 300 kgf。",
+      "100 kgf/cm²×2 cm²＝200 kgf，方向為軸壓。",
+      "數值 100 是應力，尚未乘斷面積。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 6,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "103-structure-28",
@@ -2096,7 +2120,7 @@
     "id": "103-structure-40",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "一般而言,下列何種構造形式的現場施工期間最長?",
     "options": [
       "預鑄混凝土構造",
@@ -2115,7 +2139,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2126,12 +2150,36 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "看「現場」有幾套構造工序要銜接。",
+    "chapterDetail": "工序比較",
+    "explanationSummary": "在題目的通常情況下，現場施作 SRC 同時要做鋼骨、鋼筋及混凝土工序，現場工期最長。",
+    "explanationBatch": "2026-12-07",
+    "solution": "SRC 先處理鋼骨安裝與接合，還要協調鋼筋穿插、模板、澆置與養護。這是典型工序比較，真實工期仍取決於工法、場地、物流與分區並行。",
+    "optionExplanations": [
+      "預鑄主要將製作移至工廠，現場多為吊裝與接合。",
+      "現場 RC 有支模與養護，但無同等的鋼骨組裝流程。",
+      "SRC 現場含兩套主體構造工序，通常最長。",
+      "鋼構可工廠預製，現場多為組裝，不需全面現場澆置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   }
 ]

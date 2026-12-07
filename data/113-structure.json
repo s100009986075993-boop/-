@@ -73,7 +73,7 @@
     "id": "113-structure-02",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "一簡支梁斷面寬100 mm,深度150 mm,所在某一位置斷面的彎矩100 kN-m,關於此斷面的敘述,下列何者正確?",
     "options": [
       "斷面模數S = 325 cm³",
@@ -92,7 +92,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -103,13 +103,37 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "kN·m 轉成 N·mm 要乘 10⁶。",
+    "chapterDetail": "彎曲應力",
+    "explanationSummary": "S＝bh²/6＝375,000 mm³；M＝100×10⁶ N·mm，最大彎曲應力大小約 266.7 MPa。",
+    "explanationBatch": "2026-12-07",
+    "solution": "矩形 I＝100×150³/12＝28,125,000 mm⁴；距中立軸最遠點 c＝75 mm，故 S＝I/c。上下極纖維離中立軸等距，在單純彎矩下應力大小相同、符號相反。",
+    "optionExplanations": [
+      "S＝375 cm³，不是 325 cm³。",
+      "I＝2,812.5 cm⁴，不是 2,100 cm⁴。",
+      "M/S＝266.7 N/mm²，也就是 266.7 MPa。",
+      "上下極纖維應力大小相同，不會另得 310.5 MPa。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "113-structure-03",
@@ -1109,7 +1133,7 @@
     "id": "113-structure-20",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "根據尤拉挫屈公式(Euler equation),下列何種作法可降低柱子的有效長度,以提高柱子的挫屈載重?\n①桿件中間增加側向支撐 \n②增加柱端點束制 \n③增加柱斷面 \n④增加材料彈性係數",
     "options": [
       "僅①②",
@@ -1128,7 +1152,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1139,14 +1163,38 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "memoryTip": "題目問 KL，不是所有提高 Pcr 的方式。",
+    "chapterDetail": "有效長度",
+    "explanationSummary": "柱中加側撐可縮短無支撐長度；增加端部束制可降低有效長度係數 K。只有這兩項改變 KL。",
+    "explanationBatch": "2026-12-07",
+    "solution": "Euler 式 Pcr＝π²EI/(KL)² 也會受 E、I 影響，但本題不是問所有提高挫屈載重的方法，而是專問哪幾項藉降低有效長度來提高挫屈載重。",
+    "optionExplanations": [
+      "①減少無側撐長度，②減小端部條件造成的 K。",
+      "③影響 I，不是改變有效長度。",
+      "把增加斷面也列入，混淆了分子與分母。",
+      "③與④都改變分子 EI，不是 KL。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "113-structure-21",
@@ -1988,7 +2036,7 @@
     "id": "113-structure-36",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下列關於結構系統與構件行為之敘述,何者正確?",
     "options": [
       "以隔震或消能系統用在建築結構體上,主因是一般的結構系統不耐震",
@@ -2007,7 +2055,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2018,19 +2066,43 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "均布強度固定時才是 L 的四次方。",
+    "chapterDetail": "簡支梁撓度",
+    "explanationSummary": "等斷面簡支梁承受強度固定的全長均布載重時，δmax＝5wL⁴/(384EI)，與跨度四次方成正比。",
+    "explanationBatch": "2026-12-07",
+    "solution": "線彈性模型中固定 E、I、每長度載重 w，跨度加倍則撓度變 16 倍。若題意改成總載重固定，因 w＝W/L，比例便不同。",
+    "optionExplanations": [
+      "隔震或消能的使用不代表一般結構系統不能耐震。",
+      "紀錄為均布強度固定時的簡支梁跨中撓度關係。",
+      "一般 H 型鋼梁主要是翼板抵抗彎矩，腹板抵抗剪力。",
+      "調諧質量阻尼器可減振；臺北 101 的主要目標之一是改善風致振動，不是僅為耐震。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "113-structure-37",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "於體育館大跨度空間的結構設計中,下列何種結構系統最不符合結構效益?",
     "options": [
       "桁架結構系統",
@@ -2049,7 +2121,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2060,13 +2132,37 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "大跨優先找軸力、膜力或索力的傳力方式。",
+    "chapterDetail": "大跨距選型",
+    "explanationSummary": "相較桁架、薄殼或纜索，一般梁柱配置在體育館大跨無柱空間最不具結構效率。",
+    "explanationBatch": "2026-12-07",
+    "solution": "大跨選型先看主要內力傳遞方式及容許梁深。桁架利用有效結構深度及桿件軸力，薄殼利用曲面膜力，纜索利用張力；普通深梁的自重、彎曲與變形則較容易成為控制因素。",
+    "optionExplanations": [
+      "桁架在有適當構架深度時適合大跨。",
+      "薄殼以曲面傳力，可形成少柱或無柱空間。",
+      "纜索有效利用拉力，在適當錨定下可跨大跨。",
+      "普通梁柱系統較不適合此種大跨且少落柱的空間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "113-structure-38",

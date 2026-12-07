@@ -115,7 +115,7 @@
     "id": "104-structure-03",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "關於拱結構之敘述,下列何者正確?",
     "options": [
       "拱之基礎設置地梁連接兩端部時,地梁承受拉力",
@@ -134,7 +134,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -145,13 +145,37 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "把拱腳往兩邊推，用一根拉桿拉住。",
+    "chapterDetail": "合理拱形",
+    "explanationSummary": "拱的兩端有向外推力；以地梁把拱腳拉住時，地梁承拉。",
+    "explanationBatch": "2026-12-07",
+    "solution": "相同總垂直載重並不足以比較不同拱的水平推力，還要看跨度、拱高、荷載分布與支承方式。均布於水平投影時的合理拱形是拋物線，不是任何自重分布都如此。",
+    "optionExplanations": [
+      "兩端被往外推時，連接它們的地梁要承拉。",
+      "僅總載重相同，無法由拱形名稱判定推力大小。",
+      "純自重沿拱形分布，不能直接等同水平投影均布。",
+      "把一端改成輥支承通常無法提供拱所需水平反力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "104-structure-04",

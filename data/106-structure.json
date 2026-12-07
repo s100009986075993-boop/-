@@ -185,7 +185,7 @@
     "id": "106-structure-04",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "三鉸拱受垂直均勻載重作用,下列敘述何者正確?\n①增加水平跨度,增加支承水平推力\n②增加拱的高度,增加支承水平推力\n③同比例增加水平跨度及拱的高度,支承水平推力會增加\n④同比例增加水平跨度及拱的高度,支承水平推力會減少",
     "options": [
       "①②",
@@ -204,7 +204,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -215,14 +215,38 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "memoryTip": "均布載重強度固定，水平力跟 L²／f 走。",
+    "chapterDetail": "三鉸拱反力",
+    "explanationSummary": "對稱跨中三鉸拱在均布載重強度 w 不變時，水平推力 H＝wL²/(8f)；加大跨度使 H 增大，等比放大跨度與拱高仍使 H 增大。",
+    "explanationBatch": "2026-12-07",
+    "solution": "取拱頂鉸點的力矩，利用該處彎矩為零，水平力對鉸點的力臂為拱高 f。以相同荷載作用於簡支梁時的跨中彎矩 wL²/8 除以 f，即為 H。L、f 同乘 k 時，H 亦乘 k。",
+    "optionExplanations": [
+      "①對，但增加 f 會減少 H，②錯。",
+      "①及③均正確，與推力公式相符。",
+      "②錯，雖③對也不是正確組合。",
+      "增加 f 降低 H；等比放大使 H 增大，兩句皆錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "106-structure-05",
@@ -2133,7 +2157,7 @@
     "id": "106-structure-40",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "下列何者為懸吊式核心系統之優點?",
     "options": [
       "柱量較少、平面空間較大",
@@ -2152,7 +2176,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2163,12 +2187,36 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "懸吊核心先認樓板往上拉、核心往下傳。",
+    "chapterDetail": "懸吊核心",
+    "explanationSummary": "懸吊式核心以核心上方承載構造搭配吊桿將樓層重力送回核心，因此可減少一般樓層柱、放大可用平面。",
+    "explanationBatch": "2026-12-07",
+    "solution": "樓板重力路徑可概括為樓面→吊桿→上部主承載構造→核心→基礎。重力集中與側力傳遞的條件須獨立分析，少柱不等於系統更耐震或更多餘裕。",
+    "optionExplanations": [
+      "減少落地柱、讓平面較開放是直接優點。",
+      "耐震好壞不能只憑懸吊形式下結論。",
+      "水平慣性力仍要經樓板及連接傳回核心，不是此系統必然優點。",
+      "載重集中通過少數核心路徑，不能直接說贅餘度高。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   }
 ]

@@ -6,7 +6,8 @@ const {structureCategory,matchesStructure,structureGuides}=require('../structure
 test('結構分流互斥且涵蓋全部720題，待分類不冒充力學',()=>{
  const lanes=['systems','mechanics','pending'];
  const counts=lanes.map(lane=>bank.filter(q=>matchesStructure(q,topics,lane)).length);
- assert.deepEqual(counts,[109,22,589]);
+ const {newStructureTags}=require('../data/explanation-batch-20261207.json');
+ assert.deepEqual(counts,[109+newStructureTags.systems,22+newStructureTags.mechanics,589-newStructureTags.systems-newStructureTags.mechanics]);
  for(const q of bank)assert.equal(lanes.filter(lane=>matchesStructure(q,topics,lane)).length,1,q.id);
  const ids=new Set(bank.map(q=>q.id));for(const id of Object.keys(topics))assert.ok(ids.has(id),id);
  const pending=bank.find(q=>!topics[q.id]);assert.equal(structureCategory(pending,topics).lane,'pending');assert.equal(matchesStructure(pending,topics,'mechanics'),false);

@@ -1,2 +1,7217 @@
 // AI original practice drafts. Not official examination questions.
-const originalBank = [{"id":"original-structure-001","slug":"structure","source":"original","questionNo":1,"year":0,"subject":"建築結構","chapter":"梁與支承反力","question":"一根跨距 6 m 的簡支梁，全跨承受 8 kN/m 均布載重。忽略梁自重且不考慮其他載重，梁的最大彎矩大小為何？","options":["24 kN·m","48 kN·m","36 kN·m","72 kN·m"],"answer":2,"solution":"兩端反力各為 wL/2＝24 kN。彎矩在剪力為零的跨中最大：Mmax＝wL²/8＝8×6²/8＝36 kN·m。此式適用全跨均布載重的簡支梁，不能直接用於懸臂梁。","explanation":"兩端反力各為 wL/2＝24 kN。彎矩在剪力為零的跨中最大：Mmax＝wL²/8＝8×6²/8＝36 kN·m。此式適用全跨均布載重的簡支梁，不能直接用於懸臂梁。","optionExplanations":["24 kN 是支承反力的數值，不能當成彎矩。","48 是總載重的數值；總力的單位是 kN。","正確：全跨均布載重簡支梁使用 wL²/8。","72 kN·m 是把全部均布載重錯當成跨中集中力所求的 WL/4；其內力分布不同。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"beam_udl","w":8,"L":6},"choiceValues":[24,48,36,72]},{"id":"original-structure-002","slug":"structure","source":"original","questionNo":2,"year":0,"subject":"建築結構","chapter":"梁與支承反力","question":"一根跨距 5 m 的簡支梁，距左支承 2 m 處有向下集中力 30 kN。忽略自重，左支承的向上反力為何？","options":["18 kN","15 kN","12 kN","30 kN"],"answer":0,"solution":"對右支承取力矩：RA×5＝30×3，故 RA＝18 kN；再由垂直力平衡得 RB＝12 kN。集中力偏左，左反力應大於右反力，可作為檢核。","explanation":"對右支承取力矩：RA×5＝30×3，故 RA＝18 kN；再由垂直力平衡得 RB＝12 kN。集中力偏左，左反力應大於右反力，可作為檢核。","optionExplanations":["正確：左反力為 30×(5－2)/5。","只有集中力位於跨中時，反力才各為 15 kN。","12 kN 是右支承反力，左右距離不可對調。","兩支承合計才承擔 30 kN，不能全配給左端。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"reaction","P":30,"L":5,"a":2},"choiceValues":[18,15,12,30]},{"id":"original-structure-003","slug":"structure","source":"original","questionNo":3,"year":0,"subject":"建築結構","chapter":"梁與支承反力","question":"長度 3 m 的懸臂梁，在自由端承受向下 4 kN 集中力。忽略自重，固定端反力矩的大小為何？","options":["4 kN·m","6 kN·m","36 kN·m","12 kN·m"],"answer":3,"solution":"以固定端取力矩，外力矩大小為 PL＝4×3＝12 kN·m，固定端須提供反方向的反力矩維持平衡。本題問大小，不使用不同教材的正負號慣例。","explanation":"以固定端取力矩，外力矩大小為 PL＝4×3＝12 kN·m，固定端須提供反方向的反力矩維持平衡。本題問大小，不使用不同教材的正負號慣例。","optionExplanations":["4 kN 是集中力大小，缺少力臂。","6 kN·m 是把總力 4 kN 改成沿全長均布後的力矩，不符合自由端集中力。","36 是重複乘上長度，量綱也不再是力矩。","正確：反力矩大小為集中力乘上全長力臂。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"cantilever","P":4,"L":3},"choiceValues":[4,6,36,12]},{"id":"original-structure-004","slug":"structure","source":"original","questionNo":4,"year":0,"subject":"建築結構","chapter":"軸力與變形","question":"一均質直桿承受通過截面形心的軸向拉力 120 kN，截面積 600 mm²。於遠離載入端的區域，平均軸向正應力為何？","options":["20 MPa","200 MPa","72 MPa","720 MPa"],"answer":1,"solution":"平均正應力 σ＝N/A。先換成 N：120 kN＝120000 N；σ＝120000/600＝200 N/mm²＝200 MPa。假設為形心軸力，不含偏心彎曲與端部應力集中。","explanation":"平均正應力 σ＝N/A。先換成 N：120 kN＝120000 N；σ＝120000/600＝200 N/mm²＝200 MPa。假設為形心軸力，不含偏心彎曲與端部應力集中。","optionExplanations":["20 MPa 少了一個十倍因子，須檢查單位換算。","正確：N 除以 mm² 得 N/mm²，即 MPa。","不能把載重與面積相乘來求應力。","此值不符合 120000/600 的商。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"axial_stress","N":120,"A":600},"choiceValues":[20,200,72,720]},{"id":"original-structure-005","slug":"structure","source":"original","questionNo":5,"year":0,"subject":"建築結構","chapter":"軸力與變形","question":"一線彈性等截面桿長 2500 mm，截面積 1000 mm²，E＝200000 N/mm²，承受形心拉力 80 kN。忽略溫度效應，其伸長量為何？","options":["1 mm","0.1 mm","10 mm","100 mm"],"answer":0,"solution":"等截面軸向伸長 δ＝NL/(EA)。N＝80000 N，故 δ＝80000×2500/(200000×1000)＝1 mm。所用 E、長度與面積均採 N、mm 制，且應維持線彈性。","explanation":"等截面軸向伸長 δ＝NL/(EA)。N＝80000 N，故 δ＝80000×2500/(200000×1000)＝1 mm。所用 E、長度與面積均採 N、mm 制，且應維持線彈性。","optionExplanations":["正確：δ＝NL/(EA)＝1 mm。","0.1 mm 與代入公式的商相差十倍。","10 mm 通常來自漏掉面積或剛性的十倍因子。","100 mm 不符合給定軸向剛性，不能只按長度比例猜測。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"axial_delta","N":80,"L":2500,"E":200000,"A":1000},"choiceValues":[1,0.1,10,100]},{"id":"original-structure-006","slug":"structure","source":"original","questionNo":6,"year":0,"subject":"建築結構","chapter":"截面與彎曲","question":"矩形截面以寬 b、高 h 表示，繞通過形心且平行於寬邊的軸彎曲。若寬度不變、高度改成原來 2 倍，該軸截面慣性矩變成幾倍？","options":["2 倍","4 倍","8 倍","16 倍"],"answer":2,"solution":"此彎曲軸的矩形慣性矩 I＝bh³/12，因此 I新/I舊＝2³＝8。高度是到彎曲軸垂直方向的尺寸，不能誤用面積隨高度線性增加的比例。","explanation":"此彎曲軸的矩形慣性矩 I＝bh³/12，因此 I新/I舊＝2³＝8。高度是到彎曲軸垂直方向的尺寸，不能誤用面積隨高度線性增加的比例。","optionExplanations":["2 倍是面積的變化比例，不是此軸慣性矩。","4 倍較接近截面模數隨高度平方的變化。","正確：對應的高度出現在三次方。","16 倍並非 b 不變、h 加倍時的結果。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"inertia_ratio","factor":2},"choiceValues":[2,4,8,16]},{"id":"original-structure-007","slug":"structure","source":"original","questionNo":7,"year":0,"subject":"建築結構","chapter":"截面與彎曲","question":"矩形梁截面寬 150 mm、高 300 mm，繞平行寬邊的形心軸承受彎矩 45 kN·m。在線彈性純彎曲假設下，最外緣正應力大小為何？","options":["10 MPa","20 MPa","30 MPa","60 MPa"],"answer":1,"solution":"矩形截面模數 Z＝bh²/6＝150×300²/6＝2250000 mm³。M＝45000000 N·mm，因此 σmax＝M/Z＝20 N/mm²＝20 MPa。假設平截面、線彈性，且不另疊加軸力。","explanation":"矩形截面模數 Z＝bh²/6＝150×300²/6＝2250000 mm³。M＝45000000 N·mm，因此 σmax＝M/Z＝20 N/mm²＝20 MPa。假設平截面、線彈性，且不另疊加軸力。","optionExplanations":["10 MPa 不是此截面模數對應的應力。","正確：45×10⁶/2.25×10⁶＝20 MPa。","不能將截面高度直接當作截面模數。","此值未使用 Z＝bh²/6 的正確數值。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"bending_stress","M":45,"b":150,"h":300},"choiceValues":[10,20,30,60]},{"id":"original-structure-008","slug":"structure","source":"original","questionNo":8,"year":0,"subject":"建築結構","chapter":"柱與穩定","question":"兩根理想歐拉柱的 E、I 與有效長度係數 K 相同。第二根柱的實際長度是第一根的 2 倍，且兩者均符合細長線彈性挫屈假設。第二根臨界載重為第一根的幾倍？","options":["1/8 倍","2 倍","1/2 倍","1/4 倍"],"answer":3,"solution":"歐拉載重 Pcr＝π²EI/(KL)²。其他量固定時，長度加倍使分母成為 4 倍，因此臨界載重為原來 1/4。此模型不適用材料先降伏的短柱。","explanation":"歐拉載重 Pcr＝π²EI/(KL)²。其他量固定時，長度加倍使分母成為 4 倍，因此臨界載重為原來 1/4。此模型不適用材料先降伏的短柱。","optionExplanations":["長度的影響是平方，而非三次方。","柱更長並不會因此提高理想挫屈載重。","1/2 忽略了長度在公式中的平方。","正確：Pcr 與長度平方成反比。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"euler_length","factor":2},"choiceValues":[0.125,2,0.5,0.25]},{"id":"original-structure-009","slug":"structure","source":"original","questionNo":9,"year":0,"subject":"建築結構","chapter":"柱與穩定","question":"相同 E、I、實際長度的兩根理想歐拉柱，一根兩端鉸支（K＝1），另一根一端固定一端自由（K＝2）。鉸支柱的臨界載重是固定自由柱的幾倍？","options":["1/4 倍","1/2 倍","2 倍","4 倍"],"answer":3,"solution":"Pcr 與 K² 成反比。鉸支柱／固定自由柱＝(2/1)²＝4。這是題目給定的理想端部條件；真實構架柱的有效長度須另判斷，不能任意套用。","explanation":"Pcr 與 K² 成反比。鉸支柱／固定自由柱＝(2/1)²＝4。這是題目給定的理想端部條件；真實構架柱的有效長度須另判斷，不能任意套用。","optionExplanations":["此為比值方向顛倒的結果。","忽略平方且將比值方向顛倒。","有注意到 K 的差異，但漏了平方。","正確：固定自由柱的有效長度是兩倍。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"euler_K","K1":1,"K2":2},"choiceValues":[0.25,0.5,2,4]},{"id":"original-structure-010","slug":"structure","source":"original","questionNo":10,"year":0,"subject":"建築結構","chapter":"梁的變形","question":"兩根全跨均布載重簡支梁，w、E、I 相同，均採小變形 Euler–Bernoulli 梁模型。第二根跨距為第一根的 0.8 倍，其跨中最大撓度為原來的幾倍？","options":["0.64 倍","0.4096 倍","0.8 倍","1.25 倍"],"answer":1,"solution":"均布載重簡支梁 δmax＝5wL⁴/(384EI)。故撓度比＝0.8⁴＝0.4096。此處保持的是每單位長度載重 w，不是總載重；兩種條件不可混用。","explanation":"均布載重簡支梁 δmax＝5wL⁴/(384EI)。故撓度比＝0.8⁴＝0.4096。此處保持的是每單位長度載重 w，不是總載重；兩種條件不可混用。","optionExplanations":["0.64 是平方比例，不是本題的四次方。","正確：在 w 固定時，撓度隨 L 四次方變化。","0.8 是線性比例，未反映梁變形公式。","跨距縮短而剛性、w 不變，不應增加撓度。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"deflection_span","factor":0.8},"choiceValues":[0.64,0.4096,0.8,1.25]},{"id":"original-structure-011","slug":"structure","source":"original","questionNo":11,"year":0,"subject":"建築結構","chapter":"受力分配","question":"一剛性頂板由兩根並聯、等長且同材質的直柱支承，兩柱均僅作軸向變形，頂板保持水平。柱一面積為柱二的 2 倍，頂板總承受 90 kN。柱一分擔多少？","options":["60 kN","45 kN","30 kN","90 kN"],"answer":0,"solution":"兩柱頂端位移相同，軸力依軸向勁度 EA/L 分配。柱一勁度是柱二的 2 倍，因此分擔總力的 2/3：90×2/3＝60 kN。題設頂板無轉角，才能使用共同位移假設。","explanation":"兩柱頂端位移相同，軸力依軸向勁度 EA/L 分配。柱一勁度是柱二的 2 倍，因此分擔總力的 2/3：90×2/3＝60 kN。題設頂板無轉角，才能使用共同位移假設。","optionExplanations":["正確：共同位移下，軸力與軸向勁度成正比。","平均分配只適用兩柱勁度相同。","30 kN 是面積較小的柱二分擔值。","兩柱都有勁度，不能讓柱一承受全部載重。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"parallel_columns","total":90,"ratio":2},"choiceValues":[60,45,30,90]},{"id":"original-structure-012","slug":"structure","source":"original","questionNo":12,"year":0,"subject":"建築結構","chapter":"桁架與穩定","question":"一平面鉸接桁架有 6 個節點、9 根桿件、3 個支承反力分量。只依 m＋r＝2j 的數量檢查，哪一個結論最適當？","options":["已保證結構穩定且為靜定","必定是超靜定結構","滿足靜定穩定的必要數量條件，仍須檢查幾何與支承配置","必定是可動機構"],"answer":2,"solution":"本題 9＋3＝2×6，符合平面桁架常用的數量必要條件，但數量相等不能排除局部機構、共線桿件或不當支承。仍須檢查桿件配置、約束獨立性與外部穩定。","explanation":"本題 9＋3＝2×6，符合平面桁架常用的數量必要條件，但數量相等不能排除局部機構、共線桿件或不當支承。仍須檢查桿件配置、約束獨立性與外部穩定。","optionExplanations":["數量相等不足以保證各約束獨立或幾何穩定。","只憑此數量關係不能判成必定超靜定。","正確：必要條件不能誤認為充分條件。","同樣不能只靠此等式判定必定可動。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。"},{"id":"original-structure-013","slug":"structure","source":"original","questionNo":13,"year":0,"subject":"建築結構","chapter":"振動基本觀念","question":"一理想無阻尼單自由度質量彈簧系統，質量 400 kg、彈簧勁度 10000 N/m。其自然頻率 f 約為何？","options":["0.08 Hz","0.80 Hz","5.00 Hz","31.4 Hz"],"answer":1,"solution":"角頻率 ωn＝√(k/m)＝√25＝5 rad/s；頻率 fn＝ωn/(2π)＝0.7958 Hz，約 0.80 Hz。rad/s 與每秒循環數 Hz 不能直接視為同一數值。","explanation":"角頻率 ωn＝√(k/m)＝√25＝5 rad/s；頻率 fn＝ωn/(2π)＝0.7958 Hz，約 0.80 Hz。rad/s 與每秒循環數 Hz 不能直接視為同一數值。","optionExplanations":["0.08 Hz 比正確頻率約小十倍。","正確：先求角頻率，再除以 2π。","5 是角頻率的數值，單位為 rad/s。","31.4 是誤將角頻率乘以 2π。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"frequency","k":10000,"m":400},"choiceValues":[0.08,0.8,5,31.4]},{"id":"original-structure-014","slug":"structure","source":"original","questionNo":14,"year":0,"subject":"建築結構","chapter":"振動基本觀念","question":"理想單自由度系統的質量不變，側向勁度變為原來 4 倍。其無阻尼自然週期變成原來的幾倍？","options":["1/4 倍","4 倍","2 倍","1/2 倍"],"answer":3,"solution":"T＝2π√(m/k)。勁度為 4 倍而質量不變，T新/T舊＝1/√4＝1/2。此題只比較理想系統自然週期，不表示地震反應一定按同樣比例改變。","explanation":"T＝2π√(m/k)。勁度為 4 倍而質量不變，T新/T舊＝1/√4＝1/2。此題只比較理想系統自然週期，不表示地震反應一定按同樣比例改變。","optionExplanations":["週期與勁度平方根成反比，而非直接反比。","4 倍同時忽略平方根與反比關係。","2 倍是比值方向相反。","正確：勁度提高使自然週期縮短為一半。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"period_stiffness","factor":4},"choiceValues":[0.25,4,2,0.5]},{"id":"original-structure-015","slug":"structure","source":"original","questionNo":15,"year":0,"subject":"建築結構","chapter":"二階效應","question":"某層柱承受軸向壓力合計 600 kN，層間側移為 0.02 m。以簡化 P－Δ 模型估計，額外二階力矩的大小為何？","options":["0.012 kN·m","30 kN·m","12 kN·m","1200 kN·m"],"answer":2,"solution":"簡化額外力矩為 PΔ＝600×0.02＝12 kN·m。這是重力沿變形後力臂產生的二階效應估計，不能單靠此一數值完成構架穩定或規範檢核。","explanation":"簡化額外力矩為 PΔ＝600×0.02＝12 kN·m。這是重力沿變形後力臂產生的二階效應估計，不能單靠此一數值完成構架穩定或規範檢核。","optionExplanations":["0.012 通常是將 m 與 mm 的換算方向用錯。","此值不是給定軸力與側移的乘積。","正確：以 kN 乘 m，得到 kN·m。","1200 未使用 0.02 m 的實際力臂。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"pdelta","P":600,"delta":0.02},"choiceValues":[0.012,30,12,1200]},{"id":"original-structure-016","slug":"structure","source":"original","questionNo":16,"year":0,"subject":"建築結構","chapter":"樓層剪力與傳力","question":"一三層簡化建築模型，各樓層受同方向水平外力，由下至上為 10、20、30 kN。忽略其他水平外力，第一層柱群須傳遞的層剪力大小為何？","options":["60 kN","30 kN","50 kN","10 kN"],"answer":0,"solution":"切開第一層柱群並取上方整體為自由體，須平衡上方所有樓層水平力：V1＝10＋20＋30＝60 kN。樓層外力不是該層柱群剪力，越下層通常須累積更多上方外力。","explanation":"切開第一層柱群並取上方整體為自由體，須平衡上方所有樓層水平力：V1＝10＋20＋30＝60 kN。樓層外力不是該層柱群剪力，越下層通常須累積更多上方外力。","optionExplanations":["正確：第一層柱群承擔三個樓層外力總和。","30 kN 只計頂樓外力。","50 kN 漏掉第一樓層的 10 kN。","10 kN 只計第一樓層施加的外力。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"story_shear","loads":[10,20,30]},"choiceValues":[60,30,50,10]},{"id":"original-structure-017","slug":"structure","source":"original","questionNo":17,"year":0,"subject":"建築結構","chapter":"溫度變形與約束","question":"一鋼桿初始無應力，兩端完全限制軸向變形。E＝200000 MPa，線膨脹係數 12×10⁻⁶/K，均勻升溫 30 K。假設不挫屈、不降伏且約束無位移，產生何種應力？","options":["7.2 MPa 拉應力","72 MPa 拉應力","72 MPa 壓應力","720 MPa 壓應力"],"answer":2,"solution":"自由熱應變為 αΔT＝0.00036。完全約束使機械應變須為其負值，σ＝－EαΔT＝－72 MPa，以拉為正則為壓應力。此為理想完全約束模型，實際約束柔度與挫屈會改變情況。","explanation":"自由熱應變為 αΔT＝0.00036。完全約束使機械應變須為其負值，σ＝－EαΔT＝－72 MPa，以拉為正則為壓應力。此為理想完全約束模型，實際約束柔度與挫屈會改變情況。","optionExplanations":["升溫受阻應為壓應力，且數值少十倍。","72 MPa 大小正確，但應力方向錯誤。","正確：欲伸長卻受阻，形成 72 MPa 壓應力。","數值大十倍，不符合 α 的微量級。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"thermal_stress","E":200000,"alpha":0.000012,"dT":30},"choiceValues":[7.2,72,-72,-720]},{"id":"original-structure-018","slug":"structure","source":"original","questionNo":18,"year":0,"subject":"建築結構","chapter":"梁的變形","question":"兩根梁的載重、跨距、支承條件與 E 相同，均以線彈性小變形梁理論比較。若第二根的 I 為第一根的 1/2，其撓度大小為原來的幾倍？","options":["2 倍","1 倍","1/2 倍","4 倍"],"answer":0,"solution":"在題設其他條件完全相同時，彎曲撓度與 EI 成反比。I 減半使 EI 減半，因此撓度增為 2 倍。此比較不含剪切變形、開裂或材料非線性造成的改變。","explanation":"在題設其他條件完全相同時，彎曲撓度與 EI 成反比。I 減半使 EI 減半，因此撓度增為 2 倍。此比較不含剪切變形、開裂或材料非線性造成的改變。","optionExplanations":["正確：彎曲剛度減半，撓度加倍。","彎曲剛度改變，撓度通常也會改變。","把撓度與 I 的關係誤認為正比。","4 倍不是單純 I 減半所造成的比例。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"deflection_I","factor":0.5},"choiceValues":[2,1,0.5,4]},{"id":"original-structure-019","slug":"structure","source":"original","questionNo":19,"year":0,"subject":"建築結構","chapter":"基礎平均壓力","question":"一剛性基腳的底面為 2 m×2 m，承受通過底面形心的垂直合力 400 kN。合力已包含應計重量，忽略偏心及土壤非線性，平均接觸壓力為何？","options":["50 kPa","100 kPa","200 kPa","400 kPa"],"answer":1,"solution":"底面積 A＝2×2＝4 m²，平均壓力 q＝N/A＝400/4＝100 kN/m²＝100 kPa。這是平均壓力，不等於已完成承載力、沉陷或偏心接觸檢核。","explanation":"底面積 A＝2×2＝4 m²，平均壓力 q＝N/A＝400/4＝100 kN/m²＝100 kPa。這是平均壓力，不等於已完成承載力、沉陷或偏心接觸檢核。","optionExplanations":["50 kPa 相當於誤用 8 m² 面積。","正確：400 kN 除以 4 m²。","200 kPa 只除以一個邊長，未使用面積。","400 kPa 相當於未除以實際底面積。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"bearing","N":400,"b":2,"L":2},"choiceValues":[50,100,200,400]},{"id":"original-structure-020","slug":"structure","source":"original","questionNo":20,"year":0,"subject":"建築結構","chapter":"平面扭轉","question":"某樓層的水平合力為 100 kN，其作用線至該層剛心的平面垂直距離為 4 m。只計此靜力偏心效應，繞剛心的扭矩大小為何？","options":["25 kN·m","100 kN·m","1600 kN·m","400 kN·m"],"answer":3,"solution":"靜力扭矩 T＝Fe＝100×4＝400 kN·m。這裡的 e 是作用線到剛心的垂直距離；尚未計入規範要求的偶然偏心、動力耦合或扭轉放大。","explanation":"靜力扭矩 T＝Fe＝100×4＝400 kN·m。這裡的 e 是作用線到剛心的垂直距離；尚未計入規範要求的偶然偏心、動力耦合或扭轉放大。","optionExplanations":["25 是將力除以偏心距，並非力矩。","100 是力的數值，尚未乘上力臂。","1600 重複乘上偏心距，不符合本題模型。","正確：水平合力乘上平面偏心距。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）","url":"https://ocw.mit.edu/search/?q=solid%20mechanics"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"torsion","F":100,"e":4},"choiceValues":[25,100,1600,400]},{"id":"original-environment-001","slug":"environment","source":"original","questionNo":1,"year":0,"subject":"建築環境控制","chapter":"外殼熱傳","question":"某外牆總熱傳透率 U＝0.5 W/(m²·K)，面積 20 m²，兩側空氣溫差 12 K。假設穩態、U 已含表面熱阻且無其他熱源，傳導熱率為何？","options":["30 W","240 W","120 W","480 W"],"answer":2,"solution":"穩態外殼熱率 Q̇＝UAΔT＝0.5×20×12＝120 W。U 已包含題設所有熱阻，不可再重複加入表面熱阻；本題不計太陽輻射與蓄熱。","explanation":"穩態外殼熱率 Q̇＝UAΔT＝0.5×20×12＝120 W。U 已包含題設所有熱阻，不可再重複加入表面熱阻；本題不計太陽輻射與蓄熱。","optionExplanations":["30 W 不是三項給定量的乘積。","240 W 相當於漏乘 U＝0.5。","正確：W/(m²·K)×m²×K＝W。","480 W 不符合此面積、溫差與 U 值。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"heat_flow","U":0.5,"A":20,"dT":12},"choiceValues":[30,240,120,480]},{"id":"original-environment-002","slug":"environment","source":"original","questionNo":2,"year":0,"subject":"建築環境控制","chapter":"外殼熱傳","question":"一均質保溫層厚 0.10 m，導熱係數 k＝0.04 W/(m·K)。只計此材料層的一維熱阻，其單位面積熱阻為何？","options":["2.5 m²·K/W","0.25 m²·K/W","0.004 m²·K/W","25 m²·K/W"],"answer":0,"solution":"單位面積材料熱阻 R＝d/k＝0.10/0.04＝2.5 m²·K/W。不含內外表面熱阻，亦不將面積乘入；整塊構件的 K/W 熱阻則另須除以面積。","explanation":"單位面積材料熱阻 R＝d/k＝0.10/0.04＝2.5 m²·K/W。不含內外表面熱阻，亦不將面積乘入；整塊構件的 K/W 熱阻則另須除以面積。","optionExplanations":["正確：厚度除以導熱係數。","0.25 與正確 d/k 相差十倍。","0.004 是將 d 與 k 相乘，公式錯誤。","25 是厚度或小數點換算錯誤。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"thermal_R","d":0.1,"k":0.04},"choiceValues":[2.5,0.25,0.004,25]},{"id":"original-environment-003","slug":"environment","source":"original","questionNo":3,"year":0,"subject":"建築環境控制","chapter":"外殼熱傳","question":"一平面外牆各串聯熱阻（已包含表面熱阻）分別為 0.2、0.8、1.0 m²·K/W。忽略熱橋，其總熱傳透率 U 為何？","options":["0.2 W/(m²·K)","2 W/(m²·K)","1 W/(m²·K)","0.5 W/(m²·K)"],"answer":3,"solution":"串聯熱阻相加得 R總＝0.2＋0.8＋1.0＝2.0 m²·K/W。U＝1/R總＝0.5 W/(m²·K)。不要把熱阻總和直接當成熱傳透率；兩者的單位也不同。","explanation":"串聯熱阻相加得 R總＝0.2＋0.8＋1.0＝2.0 m²·K/W。U＝1/R總＝0.5 W/(m²·K)。不要把熱阻總和直接當成熱傳透率；兩者的單位也不同。","optionExplanations":["0.2 只是其中一項熱阻的數值，不能作為總 U。","2 是 R總的數值，不是 U。","1 並非總熱阻 2 的倒數。","正確：先加總熱阻，再取倒數。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"series_U","R":[0.2,0.8,1]},"choiceValues":[0.2,2,1,0.5]},{"id":"original-environment-004","slug":"environment","source":"original","questionNo":4,"year":0,"subject":"建築環境控制","chapter":"外殼熱橋","question":"某牆面 20% 面積的 U 為 2.0 W/(m²·K)，其餘 80% 的 U 為 0.25 W/(m²·K)。各區兩側溫差相同，忽略側向熱流，其面積加權平均 U 為何？","options":["0.25 W/(m²·K)","0.6 W/(m²·K)","0.4 W/(m²·K)","2 W/(m²·K)"],"answer":1,"solution":"平行熱流路徑按面積加權 U：U平均＝0.2×2.0＋0.8×0.25＝0.6 W/(m²·K)。這是題設忽略側向熱流的簡化模型，不是直接將各路徑的 R 串聯相加。","explanation":"平行熱流路徑按面積加權 U：U平均＝0.2×2.0＋0.8×0.25＝0.6 W/(m²·K)。這是題設忽略側向熱流的簡化模型，不是直接將各路徑的 R 串聯相加。","optionExplanations":["只採保溫較好區域，漏掉熱橋區。","正確：兩個路徑的面積加權貢獻相加。","0.4 只計了 20% 高 U 區的貢獻。","只採高 U 區，未按面積分配。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"parallel_U","f":0.2,"U1":2,"U2":0.25},"choiceValues":[0.25,0.6,0.4,2]},{"id":"original-environment-005","slug":"environment","source":"original","questionNo":5,"year":0,"subject":"建築環境控制","chapter":"日射與遮陽","question":"玻璃面積 5 m²，入射到玻璃面的太陽輻射強度為 600 W/m²，該條件下 SHGC＝0.4。忽略其他遮蔽與溫差傳熱，玻璃造成的太陽得熱率為何？","options":["1200 W","600 W","120 W","3000 W"],"answer":0,"solution":"太陽得熱率 Q̇solar＝A×G×SHGC＝5×600×0.4＝1200 W。SHGC 是太陽得熱係數，不能以可見光透射率替代；本題不另計由溫差引起的傳導熱。","explanation":"太陽得熱率 Q̇solar＝A×G×SHGC＝5×600×0.4＝1200 W。SHGC 是太陽得熱係數，不能以可見光透射率替代；本題不另計由溫差引起的傳導熱。","optionExplanations":["正確：面積、入射強度與 SHGC 相乘。","600 是入射強度的數值，尚未乘面積與 SHGC。","120 W 少了一個十倍因子。","3000 W 是未經 SHGC 折算的入射功率。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"solar","A":5,"G":600,"shgc":0.4},"choiceValues":[1200,600,120,3000]},{"id":"original-environment-006","slug":"environment","source":"original","questionNo":6,"year":0,"subject":"建築環境控制","chapter":"通風與空氣品質","question":"某房間體積為 90 m³，室外新鮮空氣供給量為 180 m³/h。以新鮮空氣量計算，其換氣次數為何？","options":["0.5 次/h","3 次/h","2 次/h","180 次/h"],"answer":2,"solution":"換氣次數 ACH＝新鮮空氣體積流量／房間體積＝180/90＝2 h⁻¹。此數值是等效換氣次數，不表示每個位置的空氣都在半小時內完全替換，分布仍受混合與短路影響。","explanation":"換氣次數 ACH＝新鮮空氣體積流量／房間體積＝180/90＝2 h⁻¹。此數值是等效換氣次數，不表示每個位置的空氣都在半小時內完全替換，分布仍受混合與短路影響。","optionExplanations":["0.5 h 是體積／流量的時間，不是換氣次數。","3 並非 180/90 的商。","正確：流量除以房間體積。","180 的單位是 m³/h，尚未除以房間體積。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"ach","Q":180,"V":90},"choiceValues":[0.5,3,2,180]},{"id":"original-environment-007","slug":"environment","source":"original","questionNo":7,"year":0,"subject":"建築環境控制","chapter":"通風與空氣品質","question":"一完全混合房間達穩態，CO₂ 產生量為 0.012 m³/h，室外濃度 400 ppm，欲使室內不超過 900 ppm。假設各體積量在相同溫壓基準且無其他來源或移除，所需最小理論新鮮空氣量為何？","options":["0.024 m³/h","24 m³/h","6 m³/h","30 m³/h"],"answer":1,"solution":"穩態質量平衡為 G＝Q(Ci－Co)。濃度差 500 ppm＝500×10⁻⁶，故 Q＝0.012/0.0005＝24 m³/h。這是題設模型的計算量，不是宣稱符合任何現行通風法規。","explanation":"穩態質量平衡為 G＝Q(Ci－Co)。濃度差 500 ppm＝500×10⁻⁶，故 Q＝0.012/0.0005＝24 m³/h。這是題設模型的計算量，不是宣稱符合任何現行通風法規。","optionExplanations":["忘記 ppm 必須換成百萬分率。","正確：以產生量除以室內外濃度差。","6 m³/h 對應的穩態濃度差為 2000 ppm，會使室內濃度超過目標。","30 m³/h 可使穩態濃度降至 800 ppm，但不是維持不超過 900 ppm 的最小理論流量。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"co2","G":0.012,"Ci":900,"Co":400},"choiceValues":[0.024,24,6,30]},{"id":"original-environment-008","slug":"environment","source":"original","questionNo":8,"year":0,"subject":"建築環境控制","chapter":"空調顯熱","question":"室外空氣以 0.2 m³/s 流入室內，須降低 10 K。取空氣密度 1.2 kg/m³、比熱 1000 J/(kg·K)，忽略潛熱及設備熱，其顯熱移除率為何？","options":["240 W","1200 W","24000 W","2400 W"],"answer":3,"solution":"顯熱率 Q̇s＝ρcpV̇ΔT＝1.2×1000×0.2×10＝2400 W。先由體積流量乘密度得質量流量 0.24 kg/s；此式未處理除濕產生的潛熱。","explanation":"顯熱率 Q̇s＝ρcpV̇ΔT＝1.2×1000×0.2×10＝2400 W。先由體積流量乘密度得質量流量 0.24 kg/s；此式未處理除濕產生的潛熱。","optionExplanations":["240 W 漏掉 10 K 溫差。","1200 W 並非完整公式的乘積。","24000 W 大十倍，應檢查流量或溫差。","正確：質量流量×比熱×溫差＝2400 W。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"sensible","rho":1.2,"cp":1000,"Q":0.2,"dT":10},"choiceValues":[240,1200,24000,2400]},{"id":"original-environment-009","slug":"environment","source":"original","questionNo":9,"year":0,"subject":"建築環境控制","chapter":"通風熱回收","question":"一平衡流量的顯熱回收器，室外空氣 10°C、排出室內空氣 25°C。若顯熱有效度為 0.7，忽略漏風、風機熱與結霜，外氣通過回收器後的供氣溫度為何？","options":["10.5°C","17.5°C","25°C","20.5°C"],"answer":3,"solution":"ε＝(T供－T外)/(T排－T外)。因此 T供＝10＋0.7×(25－10)＝20.5°C。供氣溫度在兩入口溫度之間，且未完全到達 25°C，可用來檢查結果。","explanation":"ε＝(T供－T外)/(T排－T外)。因此 T供＝10＋0.7×(25－10)＝20.5°C。供氣溫度在兩入口溫度之間，且未完全到達 25°C，可用來檢查結果。","optionExplanations":["不是以 10°C 直接乘上有效度。","17.5°C 是入口溫度的簡單平均，不適用 ε＝0.7。","25°C 代表此理想比較下有效度為 1。","正確：回收 15 K 可用溫差的 70%。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"recovery","outdoor":10,"exhaust":25,"eff":0.7},"choiceValues":[10.5,17.5,25,20.5]},{"id":"original-environment-010","slug":"environment","source":"original","questionNo":10,"year":0,"subject":"建築環境控制","chapter":"給水與泵浦","question":"水泵流量 0.005 m³/s、總揚程 12 m，泵浦及馬達合併總效率 0.6。取水密度 1000 kg/m³、g＝10 m/s²，所需電輸入功率為何？","options":["300 W","1000 W","600 W","1667 W"],"answer":1,"solution":"水力功率 Ph＝ρgQH＝1000×10×0.005×12＝600 W。電輸入 P電＝Ph/η總＝600/0.6＝1000 W。題設已給合併總效率，不再重複除以另一個馬達效率。","explanation":"水力功率 Ph＝ρgQH＝1000×10×0.005×12＝600 W。電輸入 P電＝Ph/η總＝600/0.6＝1000 W。題設已給合併總效率，不再重複除以另一個馬達效率。","optionExplanations":["輸入功率不能小於水力輸出功率。","正確：輸入功率為水力功率除以總效率。","600 W 是水力功率，尚未計效率損失。","1667 W 是把總效率重複除以兩次。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"pump","rho":1000,"g":10,"Q":0.005,"H":12,"eta":0.6},"choiceValues":[300,1000,600,1667]},{"id":"original-environment-011","slug":"environment","source":"original","questionNo":11,"year":0,"subject":"建築環境控制","chapter":"照明基本量","question":"一可視為點光源的燈具，朝向受照點的光強度為 200 cd，距離受照點 2 m，光線垂直入射受照面。忽略其他光源與反射，其照度為何？","options":["50 lx","25 lx","100 lx","400 lx"],"answer":0,"solution":"點光源照度 E＝I cosθ/r²；本題垂直入射，θ＝0，cosθ＝1，故 E＝200/2²＝50 lx。此式使用該方向光強度 cd，不是直接代入光通量 lm。","explanation":"點光源照度 E＝I cosθ/r²；本題垂直入射，θ＝0，cosθ＝1，故 E＝200/2²＝50 lx。此式使用該方向光強度 cd，不是直接代入光通量 lm。","optionExplanations":["正確：200 cd 除以 4 m²。","25 lx 不符合給定距離的平方。","100 lx 是只除以距離、漏掉平方。","400 lx 是將光強度乘距離，物理關係錯誤。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"illuminance","I":200,"r":2},"choiceValues":[50,25,100,400]},{"id":"original-environment-012","slug":"environment","source":"original","questionNo":12,"year":0,"subject":"建築環境控制","chapter":"照明設計估算","question":"一空間面積 40 m²，目標平均照度 300 lx。每組燈具光通量 3000 lm，利用係數 0.5、維護係數 0.8。用流明法且僅採同款燈具，至少需幾組？","options":["5 組","8 組","10 組","16 組"],"answer":2,"solution":"流明法 N＝EA/(ΦUF×MF)＝300×40/(3000×0.5×0.8)＝10 組；若結果非整數需向上取整。此估算法不能取代均勻度、眩光與實際配光檢核。","explanation":"流明法 N＝EA/(ΦUF×MF)＝300×40/(3000×0.5×0.8)＝10 組；若結果非整數需向上取整。此估算法不能取代均勻度、眩光與實際配光檢核。","optionExplanations":["5 組提供的平均照度僅 150 lx，低於 300 lx。","8 組提供的平均照度為 240 lx，仍低於目標。","正確：每組有效貢獻為 1200 lm，需 10 組。","16 組雖可達到目標，但不是流明法所求的最少數量；10 組已足夠。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"lumen","E":300,"A":40,"flux":3000,"UF":0.5,"MF":0.8},"choiceValues":[5,8,10,16]},{"id":"original-environment-013","slug":"environment","source":"original","questionNo":13,"year":0,"subject":"建築環境控制","chapter":"室內聲學","question":"在可使用 Sabine 公式的近似擴散聲場中，房間體積 300 m³，總等效吸音面積 120 m²。採 T60＝0.161V/A，殘響時間約為何？","options":["0.20 s","0.40 s","1.20 s","2.48 s"],"answer":1,"solution":"代入 Sabine 公式：T60＝0.161×300/120＝0.4025 s，約 0.40 s。A 是等效吸音面積，不是單純地板面積；此簡式的聲場與吸音條件須符合適用假設。","explanation":"代入 Sabine 公式：T60＝0.161×300/120＝0.4025 s，約 0.40 s。A 是等效吸音面積，不是單純地板面積；此簡式的聲場與吸音條件須符合適用假設。","optionExplanations":["0.20 s 並非給定 V/A 對應的結果。","正確：0.4025 s 取兩位小數約 0.40 s。","1.20 s 不是 0.161×300/120。","2.48 約為正確殘響時間的倒數，單位成為 1/s，不能當成時間。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"sabine","V":300,"A":120},"choiceValues":[0.2,0.4,1.2,2.48]},{"id":"original-environment-014","slug":"environment","source":"original","questionNo":14,"year":0,"subject":"建築環境控制","chapter":"噪音量與疊加","question":"兩個互不相關、可按聲能相加的噪音源，在同一受測點各自單獨運作時均為 60 dB。兩者同時運作時的總音壓級約為何？","options":["60 dB","120 dB","66 dB","63 dB"],"answer":3,"solution":"互不相關聲源按能量相加：L總＝10log₁₀(10^(60/10)＋10^(60/10))＝60＋10log₁₀2＝63.01 dB。不能將分貝直接算術相加；相干同相聲源不適用本題假設。","explanation":"互不相關聲源按能量相加：L總＝10log₁₀(10^(60/10)＋10^(60/10))＝60＋10log₁₀2＝63.01 dB。不能將分貝直接算術相加；相干同相聲源不適用本題假設。","optionExplanations":["兩個等級相同的非相干聲源一起運作仍會增加聲能。","120 dB 是直接相加分貝的錯誤。","6 dB 常見於振幅加倍，不是本題聲能加倍。","正確：等強度互不相關聲源加倍，約增加 3 dB。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"sound_sum","level":60,"count":2},"choiceValues":[60,120,66,63]},{"id":"original-environment-015","slug":"environment","source":"original","questionNo":15,"year":0,"subject":"建築環境控制","chapter":"聲音傳播","question":"在理想自由場中，固定點音源功率不變，忽略反射及空氣吸收。測點距音源由 2 m 增為 4 m，音壓級約降低多少？","options":["3 dB","12 dB","6 dB","20 dB"],"answer":2,"solution":"球面擴散使強度與距離平方成反比，距離加倍後強度為 1/4。音壓級差的大小＝20log₁₀(4/2)＝6.02 dB，因此約降低 6 dB。此規則不能直接套用理想線音源。","explanation":"球面擴散使強度與距離平方成反比，距離加倍後強度為 1/4。音壓級差的大小＝20log₁₀(4/2)＝6.02 dB，因此約降低 6 dB。此規則不能直接套用理想線音源。","optionExplanations":["3 dB 常用於能量減半，不是本題強度變為 1/4。","12 dB 對應更大的距離倍率。","正確：點音源自由場距離加倍約減少 6 dB。","20 dB 不是距離加倍的結果。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"sound_distance","r1":2,"r2":4},"choiceValues":[3,12,6,20]},{"id":"original-environment-016","slug":"environment","source":"original","questionNo":16,"year":0,"subject":"建築環境控制","chapter":"隔音基本觀念","question":"在單層隔板的質量控制頻域，遠離共振與吻合效應，且無漏縫或側向傳音。依簡化質量定律，頻率不變而面密度加倍，隔音量約增加多少？","options":["6 dB","3 dB","12 dB","20 dB"],"answer":0,"solution":"質量定律比較式為 ΔTL＝20log₁₀(m新/m舊)。面密度加倍時增加 20log₁₀2＝6.02 dB。此為題設理想頻域的趨勢，不表示實際構件各頻率均增加相同隔音量。","explanation":"質量定律比較式為 ΔTL＝20log₁₀(m新/m舊)。面密度加倍時增加 20log₁₀2＝6.02 dB。此為題設理想頻域的趨勢，不表示實際構件各頻率均增加相同隔音量。","optionExplanations":["正確：在適用頻域，面密度加倍約增加 6 dB。","3 dB 不是此質量定律的 20log 比較結果。","12 dB 約對應面密度增加至 4 倍。","20 dB 約對應面密度增加至 10 倍。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"mass_law","factor":2},"choiceValues":[6,3,12,20]},{"id":"original-environment-017","slug":"environment","source":"original","questionNo":17,"year":0,"subject":"建築環境控制","chapter":"空調效率","question":"一冷凍設備在指定運轉點提供冷房能力 9000 W，設備電輸入功率 3000 W。以此邊界計算，其冷房 COP 為何？","options":["0.33","2","3","4"],"answer":2,"solution":"冷房 COP＝移除的熱率／電輸入功率＝9000/3000＝3。COP 為無因次的性能係數，不是把冷量與電力相加；也不等同熱機效率，數值可大於 1。","explanation":"冷房 COP＝移除的熱率／電輸入功率＝9000/3000＝3。COP 為無因次的性能係數，不是把冷量與電力相加；也不等同熱機效率，數值可大於 1。","optionExplanations":["0.33 是把分子與分母顛倒。","2 是先扣掉電力再除以電力，非本題冷房 COP。","正確：冷房能力除以電輸入功率。","4 較像把冷房量加上輸入功率後的供熱性能係數。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"cop","cooling":9000,"power":3000},"choiceValues":[0.33,2,3,4]},{"id":"original-environment-018","slug":"environment","source":"original","questionNo":18,"year":0,"subject":"建築環境控制","chapter":"空調顯潛熱","question":"某空調負荷顯熱 6 kW、潛熱 2 kW，且兩者構成此題的全部冷房負荷。其顯熱因數 SHF 為何？","options":["0.75","0.33","0.25","3"],"answer":0,"solution":"顯熱因數 SHF＝顯熱／(顯熱＋潛熱)＝6/(6＋2)＝0.75。分母是總熱負荷；顯熱與潛熱的比值 6/2 並不是 SHF。","explanation":"顯熱因數 SHF＝顯熱／(顯熱＋潛熱)＝6/(6＋2)＝0.75。分母是總熱負荷；顯熱與潛熱的比值 6/2 並不是 SHF。","optionExplanations":["正確：6 kW 除以總負荷 8 kW。","0.33 約為潛熱／顯熱，不是 SHF。","0.25 是潛熱占總熱的比例。","3 是顯熱／潛熱，定義不同。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"shf","sensible":6,"latent":2},"choiceValues":[0.75,0.33,0.25,3]},{"id":"original-environment-019","slug":"environment","source":"original","questionNo":19,"year":0,"subject":"建築環境控制","chapter":"基地逕流估算","question":"以簡化合理化法估算一均勻集水區，逕流係數 0.8、降雨強度 50 mm/h、面積 100 m²。假設已符合所採方法的降雨歷時條件，逕流量約為何？","options":["0.11 L/s","1.11 L/s","4 L/s","40 L/s"],"answer":1,"solution":"1 mm 降雨落在 1 m² 上等於 1 L。因此 Q＝0.8×50×100＝4000 L/h，再除以 3600 得 1.111 L/s。這是簡化流量估算，不代表已完成排水設計暴雨、滯蓄或管徑檢核。","explanation":"1 mm 降雨落在 1 m² 上等於 1 L。因此 Q＝0.8×50×100＝4000 L/h，再除以 3600 得 1.111 L/s。這是簡化流量估算，不代表已完成排水設計暴雨、滯蓄或管徑檢核。","optionExplanations":["0.11 L/s 少十倍。","正確：4000 L/h＝1.111 L/s，約 1.11 L/s。","4000 L/h 可換成 4 m³/h，但不能把這個數值直接標成 L/s。","40 L/s 未正確將小時換算為秒。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。","calculation":{"kind":"runoff","C":0.8,"i":50,"A":100},"choiceValues":[0.11,1.11,4,40]},{"id":"original-environment-020","slug":"environment","source":"original","questionNo":20,"year":0,"subject":"建築環境控制","chapter":"濕空氣與結露","question":"某室內空氣乾球溫度 25°C、露點 15°C，一表面溫度為 12°C 且與該空氣接觸。忽略其他特殊表面效應，下列判斷何者最適當？","options":["室溫高於 20°C，所以表面一定不結露","露點是固定常數，不隨空氣含濕量改變","室內相對濕度未達 100%，任何表面都不會結露","表面低於露點，具備表面結露的條件"],"answer":3,"solution":"判斷表面結露應比較表面溫度與接觸空氣的露點。12°C 小於 15°C，空氣在表面附近冷卻可達飽和並凝結；不能只看室內乾球溫度。這不表示整個房間的空氣都已飽和。","explanation":"判斷表面結露應比較表面溫度與接觸空氣的露點。12°C 小於 15°C，空氣在表面附近冷卻可達飽和並凝結；不能只看室內乾球溫度。這不表示整個房間的空氣都已飽和。","optionExplanations":["乾球溫度本身不能排除冷表面結露。","在一定壓力下，露點會隨水蒸氣含量改變。","整室未飽和，表面附近仍可能因降溫達到飽和。","正確：表面溫度低於露點。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎物理／工程簡化模型，未引用法規或設計規範條文。","explanationSources":[{"title":"OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）","url":"https://openstax.org/details/books/college-physics-2e"}],"sourceNote":"參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。"},{"id":"original-structure-021","slug":"structure","source":"original","questionNo":21,"year":0,"subject":"建築結構","chapter":"支承與平衡","question":"理想平面鉸支承可提供哪些反力？","options":["水平力與垂直力，不提供反力矩","僅反力矩","水平力、垂直力及反力矩","不提供任何反力"],"answer":0,"solution":"鉸支承限制平面內兩個平移自由度，但允許轉動，因此有兩個力分量而無反力矩。分析時應先畫自由體圖，再用平衡方程求未知反力；固定支承才同時限制轉動。","explanation":"鉸支承限制平面內兩個平移自由度，但允許轉動，因此有兩個力分量而無反力矩。分析時應先畫自由體圖，再用平衡方程求未知反力；固定支承才同時限制轉動。","optionExplanations":["正確：鉸支承限制兩向平移。","鉸支承允許轉動，無反力矩。","這是平面固定支承的理想模型。","沒有反力就無法限制平移。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎工程簡化模型。","explanationSources":[{"title":"延伸教材：MIT OpenCourseWare","url":"https://ocw.mit.edu/"}],"sourceNote":"原創練習草稿；來源不是逐題專家審核證明。"},{"id":"original-structure-022","slug":"structure","source":"original","questionNo":22,"year":0,"subject":"建築結構","chapter":"材料與變形","question":"同一線彈性軸向桿，長度與截面不變，拉力固定，楊氏模數增加一倍後，伸長量如何變化？","options":["不變","減為一半","增加一倍","增加四倍"],"answer":1,"solution":"均勻桿在小變形及線彈性範圍內，伸長量為 NL/(EA)。力、長度與截面積均固定，伸長量與楊氏模數成反比，所以模數成為兩倍時，伸長量為原來的一半。","explanation":"均勻桿在小變形及線彈性範圍內，伸長量為 NL/(EA)。力、長度與截面積均固定，伸長量與楊氏模數成反比，所以模數成為兩倍時，伸長量為原來的一半。","optionExplanations":["材料剛性改變會影響伸長。","正確：伸長量與 E 成反比。","較高剛性不會增加伸長。","此處沒有平方倍率。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎工程簡化模型。","explanationSources":[{"title":"延伸教材：MIT OpenCourseWare","url":"https://ocw.mit.edu/"}],"sourceNote":"原創練習草稿；來源不是逐題專家審核證明。"},{"id":"original-structure-023","slug":"structure","source":"original","questionNo":23,"year":0,"subject":"建築結構","chapter":"結構系統","question":"理想鉸接桁架的荷載僅作用在節點，忽略桿自重，直桿兩端無其他外力時，桿件主要承受何種內力？","options":["純扭矩","固定端彎矩","軸向拉力或壓力","必定只有拉力"],"answer":2,"solution":"桿件僅在兩端受力，且端部為理想鉸接。為滿足力與力矩平衡，兩端力須共線、等大且反向，形成二力構件。依幾何與荷載方向，桿件可以受拉，也可以受壓。","explanation":"桿件僅在兩端受力，且端部為理想鉸接。為滿足力與力矩平衡，兩端力須共線、等大且反向，形成二力構件。依幾何與荷載方向，桿件可以受拉，也可以受壓。","optionExplanations":["二力構件無外加扭矩。","理想鉸接不傳遞固定端彎矩。","正確：二力構件承受軸力。","不同桿件可以受壓，不能一概視為受拉。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎工程簡化模型。","explanationSources":[{"title":"延伸教材：MIT OpenCourseWare","url":"https://ocw.mit.edu/"}],"sourceNote":"原創練習草稿；來源不是逐題專家審核證明。"},{"id":"original-structure-024","slug":"structure","source":"original","questionNo":24,"year":0,"subject":"建築結構","chapter":"耐震與動力","question":"在線彈性單自由度模型中，質量不變、側向勁度降低時，自然週期如何變化？","options":["變為零","縮短","必定不變","變長"],"answer":3,"solution":"自然週期 T＝2π√(m/k)。質量固定時，勁度降低使 m/k 增大，週期隨之變長。這是單自由度線彈性模型的關係，不可直接將週期變長解讀為所有地震下的反應都會降低。","explanation":"自然週期 T＝2π√(m/k)。質量固定時，勁度降低使 m/k 增大，週期隨之變長。這是單自由度線彈性模型的關係，不可直接將週期變長解讀為所有地震下的反應都會降低。","optionExplanations":["正勁度與正質量的週期不為零。","勁度降低不會使此模型週期縮短。","週期受勁度影響。","正確：週期與勁度平方根成反比。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎工程簡化模型。","explanationSources":[{"title":"延伸教材：MIT OpenCourseWare","url":"https://ocw.mit.edu/"}],"sourceNote":"原創練習草稿；來源不是逐題專家審核證明。"},{"id":"original-environment-021","slug":"environment","source":"original","questionNo":21,"year":0,"subject":"建築環境控制","chapter":"熱環境與外殼","question":"相同厚度與面積的均質牆層，在穩態一維導熱且兩面溫差相同時，哪種改變會減少傳熱量？","options":["降低材料導熱係數","提高材料導熱係數","減小牆層厚度","增加兩面溫差"],"answer":0,"solution":"傅立葉定律下，傳熱量 Q＝kAΔT/d。此題固定厚度、面積與溫差，因此降低導熱係數 k 可降低傳熱量。此結論只討論該均質牆層的導熱，不包含熱橋、空氣滲漏或日射。","explanation":"傅立葉定律下，傳熱量 Q＝kAΔT/d。此題固定厚度、面積與溫差，因此降低導熱係數 k 可降低傳熱量。此結論只討論該均質牆層的導熱，不包含熱橋、空氣滲漏或日射。","optionExplanations":["正確：Q 與 k 成正比。","提高 k 會增加導熱。","厚度減少會增加導熱。","溫差增加會增加導熱。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎工程簡化模型。","explanationSources":[{"title":"延伸教材：MIT OpenCourseWare","url":"https://ocw.mit.edu/"}],"sourceNote":"原創練習草稿；來源不是逐題專家審核證明。"},{"id":"original-environment-022","slug":"environment","source":"original","questionNo":22,"year":0,"subject":"建築環境控制","chapter":"通風與空氣品質","question":"室內容積 150 m³，室外新鮮空氣供應量為 450 m³/h，忽略滲漏時，新鮮空氣換氣次數是多少？","options":["0.33 次/h","3 次/h","30 次/h","67500 次/h"],"answer":1,"solution":"新鮮空氣換氣次數為室外新鮮空氣流量除以室內容積，即 450/150＝3 次/h。分子必須採新鮮空氣量，不能把室內循環風量全數算入；此數值本身並非任何用途的法定最低標準。","explanation":"新鮮空氣換氣次數為室外新鮮空氣流量除以室內容積，即 450/150＝3 次/h。分子必須採新鮮空氣量，不能把室內循環風量全數算入；此數值本身並非任何用途的法定最低標準。","optionExplanations":["這是將容積除以流量的倒數。","正確：450÷150＝3。","計算多了一個十倍。","應相除，不能相乘。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎工程簡化模型。","explanationSources":[{"title":"延伸教材：MIT OpenCourseWare","url":"https://ocw.mit.edu/"}],"sourceNote":"原創練習草稿；來源不是逐題專家審核證明。"},{"id":"original-environment-023","slug":"environment","source":"original","questionNo":23,"year":0,"subject":"建築環境控制","chapter":"照明與視環境","question":"同一理想點光源，受光面垂直光線且無反射光，距離由 2 m 增為 4 m，照度變為原來多少？","options":["兩倍","一半","四分之一","四倍"],"answer":2,"solution":"在光強固定、受光面垂直於入射光且點光源近似成立時，照度 E＝I/r²。距離加倍，照度成為原來的四分之一。大面積光源近距離或有顯著反射光時，不能直接套用此簡化結果。","explanation":"在光強固定、受光面垂直於入射光且點光源近似成立時，照度 E＝I/r²。距離加倍，照度成為原來的四分之一。大面積光源近距離或有顯著反射光時，不能直接套用此簡化結果。","optionExplanations":["距離增加不會提高此模型照度。","忽略了距離平方。","正確：比例為 (2/4)²。","比值方向顛倒。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎工程簡化模型。","explanationSources":[{"title":"延伸教材：MIT OpenCourseWare","url":"https://ocw.mit.edu/"}],"sourceNote":"原創練習草稿；來源不是逐題專家審核證明。"},{"id":"original-environment-024","slug":"environment","source":"original","questionNo":24,"year":0,"subject":"建築環境控制","chapter":"聲環境","question":"同一空間在擴散音場與 Sabine 模型適用時，增加等效吸音面積而容積不變，殘響時間如何變化？","options":["必定增加","完全不變","變成負數","縮短"],"answer":3,"solution":"Sabine 模型的殘響時間 T＝0.161V/A，其中 V 為空間容積，A 為等效吸音面積。容積固定時增加吸音量，聲能衰減加快而殘響縮短。吸音與隔音不同，不能據此保證鄰室噪音同樣降低。","explanation":"Sabine 模型的殘響時間 T＝0.161V/A，其中 V 為空間容積，A 為等效吸音面積。容積固定時增加吸音量，聲能衰減加快而殘響縮短。吸音與隔音不同，不能據此保證鄰室噪音同樣降低。","optionExplanations":["吸音增加使衰減加快。","模型中 A 直接影響 T。","正容積與正吸音量給出正時間。","正確：T 與 A 成反比。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"基礎工程簡化模型。","explanationSources":[{"title":"延伸教材：MIT OpenCourseWare","url":"https://ocw.mit.edu/"}],"sourceNote":"原創練習草稿；來源不是逐題專家審核證明。"},{"id":"original-law-001","slug":"law","source":"original","questionNo":1,"year":0,"subject":"營建法規與實務","chapter":"建築許可","question":"依建築法第28條，辦理一般建築物新建，應申領哪一種執照？","options":["建造執照","拆除執照","僅使用執照","以營業登記代替"],"answer":0,"solution":"第28條將新建列入建造執照的範圍。取得施工許可不等於完成後即可使用；使用階段另有使用執照制度。題目詢問一般新建的執照種類，並非免申請執照的特殊情形。","explanation":"第28條將新建列入建造執照的範圍。取得施工許可不等於完成後即可使用；使用階段另有使用執照制度。題目詢問一般新建的執照種類，並非免申請執照的特殊情形。","optionExplanations":["正確：新建屬建造執照範圍。","拆除執照處理拆除。","使用執照不能取代新建施工許可。","營業登記不能取代建築執照。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第28條；官方資料庫修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第28條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=28"}],"sourceNote":"原創練習草稿；來源不是逐題專家審核證明。"},{"id":"original-law-002","slug":"law","source":"original","questionNo":2,"year":0,"subject":"營建法規與實務","chapter":"權責與管理","question":"依建築法第26條，工程已取得建築執照，但施工侵害鄰人財產，何者正確？","options":["有執照即一律免責","相關人員仍應依法負責","責任必定全由發照機關承擔","鄰人不得主張權利"],"answer":1,"solution":"第26條區別行政許可與侵害責任。取得建築執照不代表對鄰產造成損害即可免責；起造、設計、監造或承造等人員，仍須依實際情形負各自法律責任，不能只憑發照便判定責任歸屬。","explanation":"第26條區別行政許可與侵害責任。取得建築執照不代表對鄰產造成損害即可免責；起造、設計、監造或承造等人員，仍須依實際情形負各自法律責任，不能只憑發照便判定責任歸屬。","optionExplanations":["行政許可並非免責證明。","正確：仍須依情形依法負責。","發照不使全部責任移轉。","執照不剝奪鄰人依法主張權利。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第26條；官方資料庫修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第26條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=26"}],"sourceNote":"原創練習草稿；來源不是逐題專家審核證明。"},{"id":"original-law-003","slug":"law","source":"original","questionNo":3,"year":0,"subject":"營建法規與實務","chapter":"建造行為分類","question":"依建築法第9條，原建築物全部拆除後重新建築，屬何種建造行為？","options":["修建","改建","新建","僅屬設備更新"],"answer":2,"solution":"第9條的新建定義包含全部拆除原建築物後重行建築。因此即使基地原本已有建物，也不能只因在原址施工就歸為改建。判斷重點是拆除與重建範圍，而非基地是否曾經使用。","explanation":"第9條的新建定義包含全部拆除原建築物後重行建築。因此即使基地原本已有建物，也不能只因在原址施工就歸為改建。判斷重點是拆除與重建範圍，而非基地是否曾經使用。","optionExplanations":["修建並非全部拆除重建。","改建涉及部分拆除及其他條件。","正確：全部拆除再建屬新建。","全部重建不是單純設備更新。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第9條；官方資料庫修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第9條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=9"}],"sourceNote":"原創練習草稿；來源不是逐題專家審核證明。"},{"id":"original-law-004","slug":"law","source":"original","questionNo":4,"year":0,"subject":"營建法規與實務","chapter":"申請文件","question":"依建築法第30條，申請建造執照應準備的文件，何者正確？","options":["只有估價單即可","僅需房屋照片","不必提出土地權利文件","申請書、土地權利證明文件、工程圖樣及說明書"],"answer":3,"solution":"第30條列出建造執照申請的基本文件，包括申請書、土地權利證明文件及工程圖樣與說明書。不能用估價單或照片替代這些文件；其他法令或個案需要的資料，仍須依適用規定辦理。","explanation":"第30條列出建造執照申請的基本文件，包括申請書、土地權利證明文件及工程圖樣與說明書。不能用估價單或照片替代這些文件；其他法令或個案需要的資料，仍須依適用規定辦理。","optionExplanations":["估價單不能取代法定申請文件。","照片不足以替代必要文件。","土地權利證明是條文列明項目。","正確：符合第30條列明的基本文件。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第30條；官方資料庫修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第30條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=30"}],"sourceNote":"原創練習草稿；來源不是逐題專家審核證明。"},{"id":"original-structure-025","slug":"structure","source":"original","questionNo":25,"year":0,"subject":"建築結構","chapter":"支承反力","question":"6 m 簡支梁在距左端 2 m 處承受向下 18 kN 集中力，忽略自重，左端反力為多少 kN？","options":["12","6","18","36"],"answer":0,"solution":"對右端取矩：左反力×6＝18×4，故左反力為12 kN；右反力為6 kN。兩端反力和必須等於18 kN，不能把集中力平均分配，因為荷載不在跨中。","explanation":"對右端取矩：左反力×6＝18×4，故左反力為12 kN；右反力為6 kN。兩端反力和必須等於18 kN，不能把集中力平均分配，因為荷載不在跨中。","optionExplanations":["正確：對右端取矩：左反力×6＝18×4，故左反力為12 kN；右反力為6 kN。兩端反力和必須等於18 kN，不能把集中力平均分配，因為荷載不在跨中。","6 並非題設條件下的計算結果。對右端取矩：左反力×6＝18×4，故左反力為12 kN；右反力為6 kN。兩端反力和必須等於18 kN，不能把集中力平均分配，因為荷載不在跨中。","18 並非題設條件下的計算結果。對右端取矩：左反力×6＝18×4，故左反力為12 kN；右反力為6 kN。兩端反力和必須等於18 kN，不能把集中力平均分配，因為荷載不在跨中。","36 並非題設條件下的計算結果。對右端取矩：左反力×6＝18×4，故左反力為12 kN；右反力為6 kN。兩端反力和必須等於18 kN，不能把集中力平均分配，因為荷載不在跨中。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"reaction","P":18,"L":6,"a":2},"choiceValues":[12,6,18,36],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-structure-026","slug":"structure","source":"original","questionNo":26,"year":0,"subject":"建築結構","chapter":"梁彎矩","question":"4 m 簡支梁全跨承受 6 kN/m 均布載重，忽略自重，最大彎矩為多少 kN·m？","options":["48","12","24","6"],"answer":1,"solution":"全跨均布載重之簡支梁跨中彎矩最大，M＝wL²/8＝6×16/8＝12 kN·m。先確認支承形式；若改為懸臂梁，公式與最大值位置均不同。","explanation":"全跨均布載重之簡支梁跨中彎矩最大，M＝wL²/8＝6×16/8＝12 kN·m。先確認支承形式；若改為懸臂梁，公式與最大值位置均不同。","optionExplanations":["48 並非題設條件下的計算結果。全跨均布載重之簡支梁跨中彎矩最大，M＝wL²/8＝6×16/8＝12 kN·m。先確認支承形式；若改為懸臂梁，公式與最大值位置均不同。","正確：全跨均布載重之簡支梁跨中彎矩最大，M＝wL²/8＝6×16/8＝12 kN·m。先確認支承形式；若改為懸臂梁，公式與最大值位置均不同。","24 並非題設條件下的計算結果。全跨均布載重之簡支梁跨中彎矩最大，M＝wL²/8＝6×16/8＝12 kN·m。先確認支承形式；若改為懸臂梁，公式與最大值位置均不同。","6 並非題設條件下的計算結果。全跨均布載重之簡支梁跨中彎矩最大，M＝wL²/8＝6×16/8＝12 kN·m。先確認支承形式；若改為懸臂梁，公式與最大值位置均不同。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"beam_udl","w":6,"L":4},"choiceValues":[48,12,24,6],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-structure-027","slug":"structure","source":"original","questionNo":27,"year":0,"subject":"建築結構","chapter":"梁彎矩","question":"長 3 m 的理想懸臂梁，自由端承受 8 kN 向下力，固定端彎矩絕對值為多少 kN·m？","options":["12","72","24","8"],"answer":2,"solution":"對固定端取矩，外力矩為8×3＝24 kN·m，固定端提供反向力矩維持平衡。此題求絕對值，不涉及正負號慣例；集中力作用在自由端，力臂就是全長。","explanation":"對固定端取矩，外力矩為8×3＝24 kN·m，固定端提供反向力矩維持平衡。此題求絕對值，不涉及正負號慣例；集中力作用在自由端，力臂就是全長。","optionExplanations":["12 並非題設條件下的計算結果。對固定端取矩，外力矩為8×3＝24 kN·m，固定端提供反向力矩維持平衡。此題求絕對值，不涉及正負號慣例；集中力作用在自由端，力臂就是全長。","72 並非題設條件下的計算結果。對固定端取矩，外力矩為8×3＝24 kN·m，固定端提供反向力矩維持平衡。此題求絕對值，不涉及正負號慣例；集中力作用在自由端，力臂就是全長。","正確：對固定端取矩，外力矩為8×3＝24 kN·m，固定端提供反向力矩維持平衡。此題求絕對值，不涉及正負號慣例；集中力作用在自由端，力臂就是全長。","8 並非題設條件下的計算結果。對固定端取矩，外力矩為8×3＝24 kN·m，固定端提供反向力矩維持平衡。此題求絕對值，不涉及正負號慣例；集中力作用在自由端，力臂就是全長。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"cantilever","P":8,"L":3},"choiceValues":[12,72,24,8],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-structure-028","slug":"structure","source":"original","questionNo":28,"year":0,"subject":"建築結構","chapter":"材料與變形","question":"均勻桿受 90 kN 軸向拉力，截面積 3000 mm²，平均正應力為多少 MPa？","options":["3","300","270","30"],"answer":3,"solution":"先把90 kN轉成90000 N，再除以3000 mm²，得到30 N/mm²，即30 MPa。這是軸力通過截面形心時的平均正應力，不含局部應力集中或偏心彎曲。","explanation":"先把90 kN轉成90000 N，再除以3000 mm²，得到30 N/mm²，即30 MPa。這是軸力通過截面形心時的平均正應力，不含局部應力集中或偏心彎曲。","optionExplanations":["3 並非題設條件下的計算結果。先把90 kN轉成90000 N，再除以3000 mm²，得到30 N/mm²，即30 MPa。這是軸力通過截面形心時的平均正應力，不含局部應力集中或偏心彎曲。","300 並非題設條件下的計算結果。先把90 kN轉成90000 N，再除以3000 mm²，得到30 N/mm²，即30 MPa。這是軸力通過截面形心時的平均正應力，不含局部應力集中或偏心彎曲。","270 並非題設條件下的計算結果。先把90 kN轉成90000 N，再除以3000 mm²，得到30 N/mm²，即30 MPa。這是軸力通過截面形心時的平均正應力，不含局部應力集中或偏心彎曲。","正確：先把90 kN轉成90000 N，再除以3000 mm²，得到30 N/mm²，即30 MPa。這是軸力通過截面形心時的平均正應力，不含局部應力集中或偏心彎曲。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"axial_stress","N":90,"A":3000},"choiceValues":[3,300,270,30],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-structure-029","slug":"structure","source":"original","questionNo":29,"year":0,"subject":"建築結構","chapter":"材料與變形","question":"線彈性等截面桿 N＝60 kN、L＝2000 mm、E＝200000 N/mm²、A＝1000 mm²，伸長量為多少 mm？","options":["0.6","6","0.06","1.2"],"answer":0,"solution":"使用δ＝NL/(EA)，並先將60 kN轉成60000 N。代入60000×2000/(200000×1000)＝0.6 mm。公式假設等截面、均勻材料與軸向載重，且仍在線彈性範圍。","explanation":"使用δ＝NL/(EA)，並先將60 kN轉成60000 N。代入60000×2000/(200000×1000)＝0.6 mm。公式假設等截面、均勻材料與軸向載重，且仍在線彈性範圍。","optionExplanations":["正確：使用δ＝NL/(EA)，並先將60 kN轉成60000 N。代入60000×2000/(200000×1000)＝0.6 mm。公式假設等截面、均勻材料與軸向載重，且仍在線彈性範圍。","6 並非題設條件下的計算結果。使用δ＝NL/(EA)，並先將60 kN轉成60000 N。代入60000×2000/(200000×1000)＝0.6 mm。公式假設等截面、均勻材料與軸向載重，且仍在線彈性範圍。","0.06 並非題設條件下的計算結果。使用δ＝NL/(EA)，並先將60 kN轉成60000 N。代入60000×2000/(200000×1000)＝0.6 mm。公式假設等截面、均勻材料與軸向載重，且仍在線彈性範圍。","1.2 並非題設條件下的計算結果。使用δ＝NL/(EA)，並先將60 kN轉成60000 N。代入60000×2000/(200000×1000)＝0.6 mm。公式假設等截面、均勻材料與軸向載重，且仍在線彈性範圍。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"axial_delta","N":60,"L":2000,"E":200000,"A":1000},"choiceValues":[0.6,6,0.06,1.2],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-structure-030","slug":"structure","source":"original","questionNo":30,"year":0,"subject":"建築結構","chapter":"截面性質","question":"矩形截面寬度不變，沿彎曲方向高度增為原來的3倍，形心軸慣性矩變為幾倍？","options":["81","27","3","9"],"answer":1,"solution":"矩形截面的形心軸慣性矩為bh³/12。保持寬度b不變時，高度乘以3，慣性矩乘以3³＝27；應區分慣性矩與截面面積及截面模數，三者的高度次方不同。","explanation":"矩形截面的形心軸慣性矩為bh³/12。保持寬度b不變時，高度乘以3，慣性矩乘以3³＝27；應區分慣性矩與截面面積及截面模數，三者的高度次方不同。","optionExplanations":["81 並非題設條件下的計算結果。矩形截面的形心軸慣性矩為bh³/12。保持寬度b不變時，高度乘以3，慣性矩乘以3³＝27；應區分慣性矩與截面面積及截面模數，三者的高度次方不同。","正確：矩形截面的形心軸慣性矩為bh³/12。保持寬度b不變時，高度乘以3，慣性矩乘以3³＝27；應區分慣性矩與截面面積及截面模數，三者的高度次方不同。","3 並非題設條件下的計算結果。矩形截面的形心軸慣性矩為bh³/12。保持寬度b不變時，高度乘以3，慣性矩乘以3³＝27；應區分慣性矩與截面面積及截面模數，三者的高度次方不同。","9 並非題設條件下的計算結果。矩形截面的形心軸慣性矩為bh³/12。保持寬度b不變時，高度乘以3，慣性矩乘以3³＝27；應區分慣性矩與截面面積及截面模數，三者的高度次方不同。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"inertia_ratio","factor":3},"choiceValues":[81,27,3,9],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-structure-031","slug":"structure","source":"original","questionNo":31,"year":0,"subject":"建築結構","chapter":"柱與穩定","question":"理想歐拉柱 E、I、K 不變，實際長度縮成原來一半，臨界挫屈載重為原來幾倍？","options":["0.5","0.25","4","2"],"answer":2,"solution":"歐拉公式Pcr＝π²EI/(KL)²。長度變成0.5倍，臨界載重比例為1/0.5²＝4。題目假設仍符合細長柱線彈性挫屈條件，不能套用至材料先降伏的短柱。","explanation":"歐拉公式Pcr＝π²EI/(KL)²。長度變成0.5倍，臨界載重比例為1/0.5²＝4。題目假設仍符合細長柱線彈性挫屈條件，不能套用至材料先降伏的短柱。","optionExplanations":["0.5 並非題設條件下的計算結果。歐拉公式Pcr＝π²EI/(KL)²。長度變成0.5倍，臨界載重比例為1/0.5²＝4。題目假設仍符合細長柱線彈性挫屈條件，不能套用至材料先降伏的短柱。","0.25 並非題設條件下的計算結果。歐拉公式Pcr＝π²EI/(KL)²。長度變成0.5倍，臨界載重比例為1/0.5²＝4。題目假設仍符合細長柱線彈性挫屈條件，不能套用至材料先降伏的短柱。","正確：歐拉公式Pcr＝π²EI/(KL)²。長度變成0.5倍，臨界載重比例為1/0.5²＝4。題目假設仍符合細長柱線彈性挫屈條件，不能套用至材料先降伏的短柱。","2 並非題設條件下的計算結果。歐拉公式Pcr＝π²EI/(KL)²。長度變成0.5倍，臨界載重比例為1/0.5²＝4。題目假設仍符合細長柱線彈性挫屈條件，不能套用至材料先降伏的短柱。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"euler_length","factor":0.5},"choiceValues":[0.5,0.25,4,2],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-structure-032","slug":"structure","source":"original","questionNo":32,"year":0,"subject":"建築結構","chapter":"柱與穩定","question":"兩根理想歐拉柱 E、I、L 相同，甲 K＝0.5、乙 K＝1，甲的臨界載重為乙的幾倍？","options":["2","0.5","1","4"],"answer":3,"solution":"固定E、I、L時，臨界載重與有效長度係數K的平方成反比。甲對乙的比值為(1/0.5)²＝4。K值由題目直接給定，不應自行以未說明的真實接頭條件替代。","explanation":"固定E、I、L時，臨界載重與有效長度係數K的平方成反比。甲對乙的比值為(1/0.5)²＝4。K值由題目直接給定，不應自行以未說明的真實接頭條件替代。","optionExplanations":["2 並非題設條件下的計算結果。固定E、I、L時，臨界載重與有效長度係數K的平方成反比。甲對乙的比值為(1/0.5)²＝4。K值由題目直接給定，不應自行以未說明的真實接頭條件替代。","0.5 並非題設條件下的計算結果。固定E、I、L時，臨界載重與有效長度係數K的平方成反比。甲對乙的比值為(1/0.5)²＝4。K值由題目直接給定，不應自行以未說明的真實接頭條件替代。","1 並非題設條件下的計算結果。固定E、I、L時，臨界載重與有效長度係數K的平方成反比。甲對乙的比值為(1/0.5)²＝4。K值由題目直接給定，不應自行以未說明的真實接頭條件替代。","正確：固定E、I、L時，臨界載重與有效長度係數K的平方成反比。甲對乙的比值為(1/0.5)²＝4。K值由題目直接給定，不應自行以未說明的真實接頭條件替代。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"euler_K","K1":0.5,"K2":1},"choiceValues":[2,0.5,1,4],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-structure-033","slug":"structure","source":"original","questionNo":33,"year":0,"subject":"建築結構","chapter":"梁的變形","question":"均布載重簡支梁 w、E、I 不變，跨距增加為1.5倍，最大撓度為原來幾倍？","options":["5.0625","1.5","2.25","3.375"],"answer":0,"solution":"均布載重簡支梁最大撓度為5wL⁴/(384EI)。題設固定單位長度載重w，所以比例為1.5⁴＝5.0625。若固定的是總載重，不能沿用相同的四次方倍率。","explanation":"均布載重簡支梁最大撓度為5wL⁴/(384EI)。題設固定單位長度載重w，所以比例為1.5⁴＝5.0625。若固定的是總載重，不能沿用相同的四次方倍率。","optionExplanations":["正確：均布載重簡支梁最大撓度為5wL⁴/(384EI)。題設固定單位長度載重w，所以比例為1.5⁴＝5.0625。若固定的是總載重，不能沿用相同的四次方倍率。","1.5 並非題設條件下的計算結果。均布載重簡支梁最大撓度為5wL⁴/(384EI)。題設固定單位長度載重w，所以比例為1.5⁴＝5.0625。若固定的是總載重，不能沿用相同的四次方倍率。","2.25 並非題設條件下的計算結果。均布載重簡支梁最大撓度為5wL⁴/(384EI)。題設固定單位長度載重w，所以比例為1.5⁴＝5.0625。若固定的是總載重，不能沿用相同的四次方倍率。","3.375 並非題設條件下的計算結果。均布載重簡支梁最大撓度為5wL⁴/(384EI)。題設固定單位長度載重w，所以比例為1.5⁴＝5.0625。若固定的是總載重，不能沿用相同的四次方倍率。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"deflection_span","factor":1.5},"choiceValues":[5.0625,1.5,2.25,3.375],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-structure-034","slug":"structure","source":"original","questionNo":34,"year":0,"subject":"建築結構","chapter":"受力分配","question":"剛性頂板保持水平，兩根等長同材質柱只作軸向變形，甲面積為乙的3倍，總力120 kN，甲分擔多少 kN？","options":["120","90","60","30"],"answer":1,"solution":"兩柱位移相同，軸向勁度EA/L之比為3：1，所以甲承擔總力的3/4，即90 kN。題目已限制頂板保持水平，若容許轉動或存在偏心，不能只用這個比例分配。","explanation":"兩柱位移相同，軸向勁度EA/L之比為3：1，所以甲承擔總力的3/4，即90 kN。題目已限制頂板保持水平，若容許轉動或存在偏心，不能只用這個比例分配。","optionExplanations":["120 並非題設條件下的計算結果。兩柱位移相同，軸向勁度EA/L之比為3：1，所以甲承擔總力的3/4，即90 kN。題目已限制頂板保持水平，若容許轉動或存在偏心，不能只用這個比例分配。","正確：兩柱位移相同，軸向勁度EA/L之比為3：1，所以甲承擔總力的3/4，即90 kN。題目已限制頂板保持水平，若容許轉動或存在偏心，不能只用這個比例分配。","60 並非題設條件下的計算結果。兩柱位移相同，軸向勁度EA/L之比為3：1，所以甲承擔總力的3/4，即90 kN。題目已限制頂板保持水平，若容許轉動或存在偏心，不能只用這個比例分配。","30 並非題設條件下的計算結果。兩柱位移相同，軸向勁度EA/L之比為3：1，所以甲承擔總力的3/4，即90 kN。題目已限制頂板保持水平，若容許轉動或存在偏心，不能只用這個比例分配。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"parallel_columns","total":120,"ratio":3},"choiceValues":[120,90,60,30],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-structure-035","slug":"structure","source":"original","questionNo":35,"year":0,"subject":"建築結構","chapter":"耐震與動力","question":"單自由度線彈性系統質量不變，勁度成為9倍，自然週期變為原來多少倍？","options":["0.1111111111111111","9","0.3333333333333333","3"],"answer":2,"solution":"自然週期T＝2π√(m/k)。勁度乘以9而質量不變，週期比例為1/√9＝1/3。週期變短只反映此理想模型，並不能直接推論任意地震下的位移或加速度大小。","explanation":"自然週期T＝2π√(m/k)。勁度乘以9而質量不變，週期比例為1/√9＝1/3。週期變短只反映此理想模型，並不能直接推論任意地震下的位移或加速度大小。","optionExplanations":["0.1111111111111111 並非題設條件下的計算結果。自然週期T＝2π√(m/k)。勁度乘以9而質量不變，週期比例為1/√9＝1/3。週期變短只反映此理想模型，並不能直接推論任意地震下的位移或加速度大小。","9 並非題設條件下的計算結果。自然週期T＝2π√(m/k)。勁度乘以9而質量不變，週期比例為1/√9＝1/3。週期變短只反映此理想模型，並不能直接推論任意地震下的位移或加速度大小。","正確：自然週期T＝2π√(m/k)。勁度乘以9而質量不變，週期比例為1/√9＝1/3。週期變短只反映此理想模型，並不能直接推論任意地震下的位移或加速度大小。","3 並非題設條件下的計算結果。自然週期T＝2π√(m/k)。勁度乘以9而質量不變，週期比例為1/√9＝1/3。週期變短只反映此理想模型，並不能直接推論任意地震下的位移或加速度大小。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"period_stiffness","factor":9},"choiceValues":[0.1111111111111111,9,0.3333333333333333,3],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-structure-036","slug":"structure","source":"original","questionNo":36,"year":0,"subject":"建築結構","chapter":"耐震與動力","question":"柱承受固定軸向力500 kN，頂端相對側移0.03 m，簡化P–Δ附加彎矩為多少 kN·m？","options":["150","0.06","500","15"],"answer":3,"solution":"簡化二階效應以軸力乘側移估計附加彎矩，即500×0.03＝15 kN·m。側移要用公尺才能得到kN·m；這只是題設的附加量，仍須與一階效應分開理解。","explanation":"簡化二階效應以軸力乘側移估計附加彎矩，即500×0.03＝15 kN·m。側移要用公尺才能得到kN·m；這只是題設的附加量，仍須與一階效應分開理解。","optionExplanations":["150 並非題設條件下的計算結果。簡化二階效應以軸力乘側移估計附加彎矩，即500×0.03＝15 kN·m。側移要用公尺才能得到kN·m；這只是題設的附加量，仍須與一階效應分開理解。","0.06 並非題設條件下的計算結果。簡化二階效應以軸力乘側移估計附加彎矩，即500×0.03＝15 kN·m。側移要用公尺才能得到kN·m；這只是題設的附加量，仍須與一階效應分開理解。","500 並非題設條件下的計算結果。簡化二階效應以軸力乘側移估計附加彎矩，即500×0.03＝15 kN·m。側移要用公尺才能得到kN·m；這只是題設的附加量，仍須與一階效應分開理解。","正確：簡化二階效應以軸力乘側移估計附加彎矩，即500×0.03＝15 kN·m。側移要用公尺才能得到kN·m；這只是題設的附加量，仍須與一階效應分開理解。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"pdelta","P":500,"delta":0.03},"choiceValues":[150,0.06,500,15],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-structure-037","slug":"structure","source":"original","questionNo":37,"year":0,"subject":"建築結構","chapter":"樓層剪力","question":"三層建築各層水平力由下至上為10、20、30 kN且同向，第一層底部剪力為多少 kN？","options":["60","30","20","10"],"answer":0,"solution":"在第一層底部切開自由體，其上全部樓層水平力均須經切面傳遞，因此剪力為10＋20＋30＝60 kN。樓層剪力是上方荷載累加，不等於該樓層單獨施加的水平力。","explanation":"在第一層底部切開自由體，其上全部樓層水平力均須經切面傳遞，因此剪力為10＋20＋30＝60 kN。樓層剪力是上方荷載累加，不等於該樓層單獨施加的水平力。","optionExplanations":["正確：在第一層底部切開自由體，其上全部樓層水平力均須經切面傳遞，因此剪力為10＋20＋30＝60 kN。樓層剪力是上方荷載累加，不等於該樓層單獨施加的水平力。","30 並非題設條件下的計算結果。在第一層底部切開自由體，其上全部樓層水平力均須經切面傳遞，因此剪力為10＋20＋30＝60 kN。樓層剪力是上方荷載累加，不等於該樓層單獨施加的水平力。","20 並非題設條件下的計算結果。在第一層底部切開自由體，其上全部樓層水平力均須經切面傳遞，因此剪力為10＋20＋30＝60 kN。樓層剪力是上方荷載累加，不等於該樓層單獨施加的水平力。","10 並非題設條件下的計算結果。在第一層底部切開自由體，其上全部樓層水平力均須經切面傳遞，因此剪力為10＋20＋30＝60 kN。樓層剪力是上方荷載累加，不等於該樓層單獨施加的水平力。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"story_shear","loads":[10,20,30]},"choiceValues":[60,30,20,10],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-structure-038","slug":"structure","source":"original","questionNo":38,"year":0,"subject":"建築結構","chapter":"材料與變形","question":"兩端完全限制伸縮的線彈性桿，E＝200000 MPa、α＝0.00001/°C，升溫20°C，拉應力取正時熱應力為多少 MPa？","options":["4","-40","40","-4"],"answer":1,"solution":"自由熱膨脹被完全拘束，須由壓縮機械應變抵銷，所以σ＝−EαΔT＝−200000×0.00001×20＝−40 MPa。若支承可以移動或材料產生塑性，不能直接套用完全拘束模型。","explanation":"自由熱膨脹被完全拘束，須由壓縮機械應變抵銷，所以σ＝−EαΔT＝−200000×0.00001×20＝−40 MPa。若支承可以移動或材料產生塑性，不能直接套用完全拘束模型。","optionExplanations":["4 並非題設條件下的計算結果。自由熱膨脹被完全拘束，須由壓縮機械應變抵銷，所以σ＝−EαΔT＝−200000×0.00001×20＝−40 MPa。若支承可以移動或材料產生塑性，不能直接套用完全拘束模型。","正確：自由熱膨脹被完全拘束，須由壓縮機械應變抵銷，所以σ＝−EαΔT＝−200000×0.00001×20＝−40 MPa。若支承可以移動或材料產生塑性，不能直接套用完全拘束模型。","40 並非題設條件下的計算結果。自由熱膨脹被完全拘束，須由壓縮機械應變抵銷，所以σ＝−EαΔT＝−200000×0.00001×20＝−40 MPa。若支承可以移動或材料產生塑性，不能直接套用完全拘束模型。","-4 並非題設條件下的計算結果。自由熱膨脹被完全拘束，須由壓縮機械應變抵銷，所以σ＝−EαΔT＝−200000×0.00001×20＝−40 MPa。若支承可以移動或材料產生塑性，不能直接套用完全拘束模型。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"thermal_stress","E":200000,"alpha":0.00001,"dT":20},"choiceValues":[4,-40,40,-4],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-structure-039","slug":"structure","source":"original","questionNo":39,"year":0,"subject":"建築結構","chapter":"基礎與土壓","question":"基礎承受通過底面形心的垂直力600 kN，底面2 m×3 m，假設均勻接觸壓力，平均壓力為多少 kPa？","options":["300","3600","100","600"],"answer":2,"solution":"底面積為2×3＝6 m²，平均接觸壓力為600/6＝100 kN/m²，即100 kPa。這是中心受壓與均勻壓力假設下的平均值，不代表已完成承載力、沉陷或偏心檢核。","explanation":"底面積為2×3＝6 m²，平均接觸壓力為600/6＝100 kN/m²，即100 kPa。這是中心受壓與均勻壓力假設下的平均值，不代表已完成承載力、沉陷或偏心檢核。","optionExplanations":["300 並非題設條件下的計算結果。底面積為2×3＝6 m²，平均接觸壓力為600/6＝100 kN/m²，即100 kPa。這是中心受壓與均勻壓力假設下的平均值，不代表已完成承載力、沉陷或偏心檢核。","3600 並非題設條件下的計算結果。底面積為2×3＝6 m²，平均接觸壓力為600/6＝100 kN/m²，即100 kPa。這是中心受壓與均勻壓力假設下的平均值，不代表已完成承載力、沉陷或偏心檢核。","正確：底面積為2×3＝6 m²，平均接觸壓力為600/6＝100 kN/m²，即100 kPa。這是中心受壓與均勻壓力假設下的平均值，不代表已完成承載力、沉陷或偏心檢核。","600 並非題設條件下的計算結果。底面積為2×3＝6 m²，平均接觸壓力為600/6＝100 kN/m²，即100 kPa。這是中心受壓與均勻壓力假設下的平均值，不代表已完成承載力、沉陷或偏心檢核。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"bearing","N":600,"b":2,"L":3},"choiceValues":[300,3600,100,600],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-structure-040","slug":"structure","source":"original","questionNo":40,"year":0,"subject":"建築結構","chapter":"結構系統","question":"水平力40 kN的作用線距參考中心0.75 m，其靜力偏心扭矩絕對值為多少 kN·m？","options":["40","53.33","0.01875","30"],"answer":3,"solution":"力矩為力乘垂直力臂，故40×0.75＝30 kN·m。須使用作用線到參考中心的垂直距離，不是沿任意方向量測的距離；此處僅求靜力偏心效應，未包含動力放大。","explanation":"力矩為力乘垂直力臂，故40×0.75＝30 kN·m。須使用作用線到參考中心的垂直距離，不是沿任意方向量測的距離；此處僅求靜力偏心效應，未包含動力放大。","optionExplanations":["40 並非題設條件下的計算結果。力矩為力乘垂直力臂，故40×0.75＝30 kN·m。須使用作用線到參考中心的垂直距離，不是沿任意方向量測的距離；此處僅求靜力偏心效應，未包含動力放大。","53.33 並非題設條件下的計算結果。力矩為力乘垂直力臂，故40×0.75＝30 kN·m。須使用作用線到參考中心的垂直距離，不是沿任意方向量測的距離；此處僅求靜力偏心效應，未包含動力放大。","0.01875 並非題設條件下的計算結果。力矩為力乘垂直力臂，故40×0.75＝30 kN·m。須使用作用線到參考中心的垂直距離，不是沿任意方向量測的距離；此處僅求靜力偏心效應，未包含動力放大。","正確：力矩為力乘垂直力臂，故40×0.75＝30 kN·m。須使用作用線到參考中心的垂直距離，不是沿任意方向量測的距離；此處僅求靜力偏心效應，未包含動力放大。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"torsion","F":40,"e":0.75},"choiceValues":[40,53.33,0.01875,30],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-025","slug":"environment","source":"original","questionNo":25,"year":0,"subject":"建築環境控制","chapter":"熱環境與外殼","question":"牆體U＝0.8 W/(m²·K)、面積25 m²、溫差15 K，穩態傳熱量為多少 W？","options":["300","30","468.75","750"],"answer":0,"solution":"以Q＝UAΔT計算，0.8×25×15＝300 W。U為整體熱傳透率，不是單一材料導熱係數；題目為穩態簡化計算，未計入日射、熱容量、空氣滲漏等額外影響。","explanation":"以Q＝UAΔT計算，0.8×25×15＝300 W。U為整體熱傳透率，不是單一材料導熱係數；題目為穩態簡化計算，未計入日射、熱容量、空氣滲漏等額外影響。","optionExplanations":["正確：以Q＝UAΔT計算，0.8×25×15＝300 W。U為整體熱傳透率，不是單一材料導熱係數；題目為穩態簡化計算，未計入日射、熱容量、空氣滲漏等額外影響。","30 並非題設條件下的計算結果。以Q＝UAΔT計算，0.8×25×15＝300 W。U為整體熱傳透率，不是單一材料導熱係數；題目為穩態簡化計算，未計入日射、熱容量、空氣滲漏等額外影響。","468.75 並非題設條件下的計算結果。以Q＝UAΔT計算，0.8×25×15＝300 W。U為整體熱傳透率，不是單一材料導熱係數；題目為穩態簡化計算，未計入日射、熱容量、空氣滲漏等額外影響。","750 並非題設條件下的計算結果。以Q＝UAΔT計算，0.8×25×15＝300 W。U為整體熱傳透率，不是單一材料導熱係數；題目為穩態簡化計算，未計入日射、熱容量、空氣滲漏等額外影響。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"heat_flow","U":0.8,"A":25,"dT":15},"choiceValues":[300,30,468.75,750],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-026","slug":"environment","source":"original","questionNo":26,"year":0,"subject":"建築環境控制","chapter":"熱環境與外殼","question":"均質保溫層厚0.08 m、導熱係數0.04 W/(m·K)，單位面積熱阻為多少 m²·K/W？","options":["20","2","0.5","0.0032"],"answer":1,"solution":"材料層單位面積熱阻R＝d/k＝0.08/0.04＝2 m²·K/W。不能把厚度與導熱係數相乘；這只是該材料層熱阻，若求整體牆體U值還須加其他層與表面熱阻。","explanation":"材料層單位面積熱阻R＝d/k＝0.08/0.04＝2 m²·K/W。不能把厚度與導熱係數相乘；這只是該材料層熱阻，若求整體牆體U值還須加其他層與表面熱阻。","optionExplanations":["20 並非題設條件下的計算結果。材料層單位面積熱阻R＝d/k＝0.08/0.04＝2 m²·K/W。不能把厚度與導熱係數相乘；這只是該材料層熱阻，若求整體牆體U值還須加其他層與表面熱阻。","正確：材料層單位面積熱阻R＝d/k＝0.08/0.04＝2 m²·K/W。不能把厚度與導熱係數相乘；這只是該材料層熱阻，若求整體牆體U值還須加其他層與表面熱阻。","0.5 並非題設條件下的計算結果。材料層單位面積熱阻R＝d/k＝0.08/0.04＝2 m²·K/W。不能把厚度與導熱係數相乘；這只是該材料層熱阻，若求整體牆體U值還須加其他層與表面熱阻。","0.0032 並非題設條件下的計算結果。材料層單位面積熱阻R＝d/k＝0.08/0.04＝2 m²·K/W。不能把厚度與導熱係數相乘；這只是該材料層熱阻，若求整體牆體U值還須加其他層與表面熱阻。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"thermal_R","d":0.08,"k":0.04},"choiceValues":[20,2,0.5,0.0032],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-027","slug":"environment","source":"original","questionNo":27,"year":0,"subject":"建築環境控制","chapter":"熱環境與外殼","question":"牆體各串聯層及內外表面熱阻合計為2.5 m²·K/W，整體U值為多少 W/(m²·K)？","options":["5","0.2","0.4","2.5"],"answer":2,"solution":"一維串聯熱流下，總熱阻是各層及表面熱阻相加，整體熱傳透率為其倒數，所以U＝1/2.5＝0.4。題目已提供全部熱阻，不應再次加入表面熱阻而重複計算。","explanation":"一維串聯熱流下，總熱阻是各層及表面熱阻相加，整體熱傳透率為其倒數，所以U＝1/2.5＝0.4。題目已提供全部熱阻，不應再次加入表面熱阻而重複計算。","optionExplanations":["5 並非題設條件下的計算結果。一維串聯熱流下，總熱阻是各層及表面熱阻相加，整體熱傳透率為其倒數，所以U＝1/2.5＝0.4。題目已提供全部熱阻，不應再次加入表面熱阻而重複計算。","0.2 並非題設條件下的計算結果。一維串聯熱流下，總熱阻是各層及表面熱阻相加，整體熱傳透率為其倒數，所以U＝1/2.5＝0.4。題目已提供全部熱阻，不應再次加入表面熱阻而重複計算。","正確：一維串聯熱流下，總熱阻是各層及表面熱阻相加，整體熱傳透率為其倒數，所以U＝1/2.5＝0.4。題目已提供全部熱阻，不應再次加入表面熱阻而重複計算。","2.5 並非題設條件下的計算結果。一維串聯熱流下，總熱阻是各層及表面熱阻相加，整體熱傳透率為其倒數，所以U＝1/2.5＝0.4。題目已提供全部熱阻，不應再次加入表面熱阻而重複計算。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"series_U","R":[0.1,2,0.4]},"choiceValues":[5,0.2,0.4,2.5],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-028","slug":"environment","source":"original","questionNo":28,"year":0,"subject":"建築環境控制","chapter":"熱環境與外殼","question":"外牆80%面積的U值為0.5、20%為2，假設兩路平行熱流且溫差相同，平均U值為多少？","options":["1.25","2.5","0.4","0.8"],"answer":3,"solution":"平行路徑在相同溫差下，各部分熱流按面積加總，故平均U＝0.8×0.5＋0.2×2＝0.8。應按面積加權U值，不是直接平均兩個數，也不是把兩條路徑當串聯熱阻。","explanation":"平行路徑在相同溫差下，各部分熱流按面積加總，故平均U＝0.8×0.5＋0.2×2＝0.8。應按面積加權U值，不是直接平均兩個數，也不是把兩條路徑當串聯熱阻。","optionExplanations":["1.25 並非題設條件下的計算結果。平行路徑在相同溫差下，各部分熱流按面積加總，故平均U＝0.8×0.5＋0.2×2＝0.8。應按面積加權U值，不是直接平均兩個數，也不是把兩條路徑當串聯熱阻。","2.5 並非題設條件下的計算結果。平行路徑在相同溫差下，各部分熱流按面積加總，故平均U＝0.8×0.5＋0.2×2＝0.8。應按面積加權U值，不是直接平均兩個數，也不是把兩條路徑當串聯熱阻。","0.4 並非題設條件下的計算結果。平行路徑在相同溫差下，各部分熱流按面積加總，故平均U＝0.8×0.5＋0.2×2＝0.8。應按面積加權U值，不是直接平均兩個數，也不是把兩條路徑當串聯熱阻。","正確：平行路徑在相同溫差下，各部分熱流按面積加總，故平均U＝0.8×0.5＋0.2×2＝0.8。應按面積加權U值，不是直接平均兩個數，也不是把兩條路徑當串聯熱阻。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"parallel_U","f":0.8,"U1":0.5,"U2":2},"choiceValues":[1.25,2.5,0.4,0.8],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-029","slug":"environment","source":"original","questionNo":29,"year":0,"subject":"建築環境控制","chapter":"日射與遮陽","question":"玻璃面積8 m²、入射日射500 W/m²、SHGC＝0.3，簡化日射得熱為多少 W？","options":["1200","4000","150","13333"],"answer":0,"solution":"日射得熱為面積乘日射強度再乘SHGC，8×500×0.3＝1200 W。SHGC為日射熱取得係數，不能當作可見光透射率；這裡未計入室內外溫差造成的另外導熱負荷。","explanation":"日射得熱為面積乘日射強度再乘SHGC，8×500×0.3＝1200 W。SHGC為日射熱取得係數，不能當作可見光透射率；這裡未計入室內外溫差造成的另外導熱負荷。","optionExplanations":["正確：日射得熱為面積乘日射強度再乘SHGC，8×500×0.3＝1200 W。SHGC為日射熱取得係數，不能當作可見光透射率；這裡未計入室內外溫差造成的另外導熱負荷。","4000 並非題設條件下的計算結果。日射得熱為面積乘日射強度再乘SHGC，8×500×0.3＝1200 W。SHGC為日射熱取得係數，不能當作可見光透射率；這裡未計入室內外溫差造成的另外導熱負荷。","150 並非題設條件下的計算結果。日射得熱為面積乘日射強度再乘SHGC，8×500×0.3＝1200 W。SHGC為日射熱取得係數，不能當作可見光透射率；這裡未計入室內外溫差造成的另外導熱負荷。","13333 並非題設條件下的計算結果。日射得熱為面積乘日射強度再乘SHGC，8×500×0.3＝1200 W。SHGC為日射熱取得係數，不能當作可見光透射率；這裡未計入室內外溫差造成的另外導熱負荷。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"solar","A":8,"G":500,"shgc":0.3},"choiceValues":[1200,4000,150,13333],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-030","slug":"environment","source":"original","questionNo":30,"year":0,"subject":"建築環境控制","chapter":"通風與空氣品質","question":"密閉均勻混合空間容積200 m³，室外新風600 m³/h，忽略其他進排氣，新風換氣次數為多少次/h？","options":["30","3","0.333","1200"],"answer":1,"solution":"換氣次數等於室外新風量除以空間容積，即600/200＝3次/h。室內循環風量不應混入新風量；此題只算體積換氣率，並未據此宣稱符合特定用途的法定通風標準。","explanation":"換氣次數等於室外新風量除以空間容積，即600/200＝3次/h。室內循環風量不應混入新風量；此題只算體積換氣率，並未據此宣稱符合特定用途的法定通風標準。","optionExplanations":["30 並非題設條件下的計算結果。換氣次數等於室外新風量除以空間容積，即600/200＝3次/h。室內循環風量不應混入新風量；此題只算體積換氣率，並未據此宣稱符合特定用途的法定通風標準。","正確：換氣次數等於室外新風量除以空間容積，即600/200＝3次/h。室內循環風量不應混入新風量；此題只算體積換氣率，並未據此宣稱符合特定用途的法定通風標準。","0.333 並非題設條件下的計算結果。換氣次數等於室外新風量除以空間容積，即600/200＝3次/h。室內循環風量不應混入新風量；此題只算體積換氣率，並未據此宣稱符合特定用途的法定通風標準。","1200 並非題設條件下的計算結果。換氣次數等於室外新風量除以空間容積，即600/200＝3次/h。室內循環風量不應混入新風量；此題只算體積換氣率，並未據此宣稱符合特定用途的法定通風標準。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"ach","Q":600,"V":200},"choiceValues":[30,3,0.333,1200],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-031","slug":"environment","source":"original","questionNo":31,"year":0,"subject":"建築環境控制","chapter":"通風與空氣品質","question":"穩態完全混合房間CO₂產生量0.018 m³/h，室外400 ppm、室內1000 ppm，所需新風為多少 m³/h？","options":["10.8","300","30","3"],"answer":2,"solution":"穩態質量平衡Q＝G/(Ci−Co)，濃度差600 ppm須轉為0.0006。故Q＝0.018/0.0006＝30 m³/h；假設CO₂只由室內源產生，且新風濃度固定，無其他去除機制。","explanation":"穩態質量平衡Q＝G/(Ci−Co)，濃度差600 ppm須轉為0.0006。故Q＝0.018/0.0006＝30 m³/h；假設CO₂只由室內源產生，且新風濃度固定，無其他去除機制。","optionExplanations":["10.8 並非題設條件下的計算結果。穩態質量平衡Q＝G/(Ci−Co)，濃度差600 ppm須轉為0.0006。故Q＝0.018/0.0006＝30 m³/h；假設CO₂只由室內源產生，且新風濃度固定，無其他去除機制。","300 並非題設條件下的計算結果。穩態質量平衡Q＝G/(Ci−Co)，濃度差600 ppm須轉為0.0006。故Q＝0.018/0.0006＝30 m³/h；假設CO₂只由室內源產生，且新風濃度固定，無其他去除機制。","正確：穩態質量平衡Q＝G/(Ci−Co)，濃度差600 ppm須轉為0.0006。故Q＝0.018/0.0006＝30 m³/h；假設CO₂只由室內源產生，且新風濃度固定，無其他去除機制。","3 並非題設條件下的計算結果。穩態質量平衡Q＝G/(Ci−Co)，濃度差600 ppm須轉為0.0006。故Q＝0.018/0.0006＝30 m³/h；假設CO₂只由室內源產生，且新風濃度固定，無其他去除機制。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"co2","G":0.018,"Ci":1000,"Co":400},"choiceValues":[10.8,300,30,3],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-032","slug":"environment","source":"original","questionNo":32,"year":0,"subject":"建築環境控制","chapter":"空調與節能","question":"空氣ρ＝1.2 kg/m³、cp＝1 kJ/(kg·K)、流量0.5 m³/s、溫差10 K，顯熱負荷為多少 kW？","options":["60","0.6","12","6"],"answer":3,"solution":"顯熱負荷為ρcpQΔT＝1.2×1×0.5×10＝6 kJ/s，即6 kW。比熱使用kJ單位，因此結果直接為kW；此題沒有計入濕度改變的潛熱，不是空調總冷負荷。","explanation":"顯熱負荷為ρcpQΔT＝1.2×1×0.5×10＝6 kJ/s，即6 kW。比熱使用kJ單位，因此結果直接為kW；此題沒有計入濕度改變的潛熱，不是空調總冷負荷。","optionExplanations":["60 並非題設條件下的計算結果。顯熱負荷為ρcpQΔT＝1.2×1×0.5×10＝6 kJ/s，即6 kW。比熱使用kJ單位，因此結果直接為kW；此題沒有計入濕度改變的潛熱，不是空調總冷負荷。","0.6 並非題設條件下的計算結果。顯熱負荷為ρcpQΔT＝1.2×1×0.5×10＝6 kJ/s，即6 kW。比熱使用kJ單位，因此結果直接為kW；此題沒有計入濕度改變的潛熱，不是空調總冷負荷。","12 並非題設條件下的計算結果。顯熱負荷為ρcpQΔT＝1.2×1×0.5×10＝6 kJ/s，即6 kW。比熱使用kJ單位，因此結果直接為kW；此題沒有計入濕度改變的潛熱，不是空調總冷負荷。","正確：顯熱負荷為ρcpQΔT＝1.2×1×0.5×10＝6 kJ/s，即6 kW。比熱使用kJ單位，因此結果直接為kW；此題沒有計入濕度改變的潛熱，不是空調總冷負荷。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"sensible","rho":1.2,"cp":1,"Q":0.5,"dT":10},"choiceValues":[60,0.6,12,6],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-033","slug":"environment","source":"original","questionNo":33,"year":0,"subject":"建築環境控制","chapter":"空調與節能","question":"冬季室外5°C、排風25°C，等熱容量流率顯熱回收效率0.5，簡化送風出口溫度為多少°C？","options":["15","10","20","30"],"answer":0,"solution":"送風出口溫度為室外溫度加上回收效率乘排風與室外溫差，即5＋0.5×(25−5)＝15°C。此題假設等熱容量流率、顯熱交換且無其他熱源，不處理水分轉移。","explanation":"送風出口溫度為室外溫度加上回收效率乘排風與室外溫差，即5＋0.5×(25−5)＝15°C。此題假設等熱容量流率、顯熱交換且無其他熱源，不處理水分轉移。","optionExplanations":["正確：送風出口溫度為室外溫度加上回收效率乘排風與室外溫差，即5＋0.5×(25−5)＝15°C。此題假設等熱容量流率、顯熱交換且無其他熱源，不處理水分轉移。","10 並非題設條件下的計算結果。送風出口溫度為室外溫度加上回收效率乘排風與室外溫差，即5＋0.5×(25−5)＝15°C。此題假設等熱容量流率、顯熱交換且無其他熱源，不處理水分轉移。","20 並非題設條件下的計算結果。送風出口溫度為室外溫度加上回收效率乘排風與室外溫差，即5＋0.5×(25−5)＝15°C。此題假設等熱容量流率、顯熱交換且無其他熱源，不處理水分轉移。","30 並非題設條件下的計算結果。送風出口溫度為室外溫度加上回收效率乘排風與室外溫差，即5＋0.5×(25−5)＝15°C。此題假設等熱容量流率、顯熱交換且無其他熱源，不處理水分轉移。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"recovery","outdoor":5,"exhaust":25,"eff":0.5},"choiceValues":[15,10,20,30],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-034","slug":"environment","source":"original","questionNo":34,"year":0,"subject":"建築環境控制","chapter":"給排水與設備","question":"水泵流量0.01 m³/s、揚程10 m、效率0.5，ρ＝1000 kg/m³、g＝10 m/s²，輸入功率為多少 W？","options":["200","2000","1000","500"],"answer":1,"solution":"水力輸出功率ρgQH＝1000×10×0.01×10＝1000 W。輸入功率須除以效率0.5，得到2000 W；不能把效率相乘，否則輸入反而小於輸出，違反能量關係。","explanation":"水力輸出功率ρgQH＝1000×10×0.01×10＝1000 W。輸入功率須除以效率0.5，得到2000 W；不能把效率相乘，否則輸入反而小於輸出，違反能量關係。","optionExplanations":["200 並非題設條件下的計算結果。水力輸出功率ρgQH＝1000×10×0.01×10＝1000 W。輸入功率須除以效率0.5，得到2000 W；不能把效率相乘，否則輸入反而小於輸出，違反能量關係。","正確：水力輸出功率ρgQH＝1000×10×0.01×10＝1000 W。輸入功率須除以效率0.5，得到2000 W；不能把效率相乘，否則輸入反而小於輸出，違反能量關係。","1000 並非題設條件下的計算結果。水力輸出功率ρgQH＝1000×10×0.01×10＝1000 W。輸入功率須除以效率0.5，得到2000 W；不能把效率相乘，否則輸入反而小於輸出，違反能量關係。","500 並非題設條件下的計算結果。水力輸出功率ρgQH＝1000×10×0.01×10＝1000 W。輸入功率須除以效率0.5，得到2000 W；不能把效率相乘，否則輸入反而小於輸出，違反能量關係。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"pump","rho":1000,"g":10,"Q":0.01,"H":10,"eta":0.5},"choiceValues":[200,2000,1000,500],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-035","slug":"environment","source":"original","questionNo":35,"year":0,"subject":"建築環境控制","chapter":"照明與視環境","question":"理想點光源沿受光方向光強800 cd，垂直照射距離4 m之受光面，忽略反射，照度為多少 lx？","options":["3200","100","50","200"],"answer":2,"solution":"垂直入射點光源照度E＝I/r²＝800/16＝50 lx。若斜向入射還須考慮入射角餘弦；本題已排除反射光與大面積光源效應，因此可使用距離平方反比關係。","explanation":"垂直入射點光源照度E＝I/r²＝800/16＝50 lx。若斜向入射還須考慮入射角餘弦；本題已排除反射光與大面積光源效應，因此可使用距離平方反比關係。","optionExplanations":["3200 並非題設條件下的計算結果。垂直入射點光源照度E＝I/r²＝800/16＝50 lx。若斜向入射還須考慮入射角餘弦；本題已排除反射光與大面積光源效應，因此可使用距離平方反比關係。","100 並非題設條件下的計算結果。垂直入射點光源照度E＝I/r²＝800/16＝50 lx。若斜向入射還須考慮入射角餘弦；本題已排除反射光與大面積光源效應，因此可使用距離平方反比關係。","正確：垂直入射點光源照度E＝I/r²＝800/16＝50 lx。若斜向入射還須考慮入射角餘弦；本題已排除反射光與大面積光源效應，因此可使用距離平方反比關係。","200 並非題設條件下的計算結果。垂直入射點光源照度E＝I/r²＝800/16＝50 lx。若斜向入射還須考慮入射角餘弦；本題已排除反射光與大面積光源效應，因此可使用距離平方反比關係。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"illuminance","I":800,"r":4},"choiceValues":[3200,100,50,200],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-036","slug":"environment","source":"original","questionNo":36,"year":0,"subject":"建築環境控制","chapter":"照明與視環境","question":"面積60 m²要求平均300 lx，每盞3000 lm、利用率0.6、維護率0.8，流明法至少需要幾盞？","options":["12","10","6","13"],"answer":3,"solution":"所需盞數為EA/(ΦUF MF)＝300×60/(3000×0.6×0.8)＝12.5，必須向上取整為13盞。這是平均照度估算，尚未驗證均勻度、眩光或實際燈具配光條件。","explanation":"所需盞數為EA/(ΦUF MF)＝300×60/(3000×0.6×0.8)＝12.5，必須向上取整為13盞。這是平均照度估算，尚未驗證均勻度、眩光或實際燈具配光條件。","optionExplanations":["12 並非題設條件下的計算結果。所需盞數為EA/(ΦUF MF)＝300×60/(3000×0.6×0.8)＝12.5，必須向上取整為13盞。這是平均照度估算，尚未驗證均勻度、眩光或實際燈具配光條件。","10 並非題設條件下的計算結果。所需盞數為EA/(ΦUF MF)＝300×60/(3000×0.6×0.8)＝12.5，必須向上取整為13盞。這是平均照度估算，尚未驗證均勻度、眩光或實際燈具配光條件。","6 並非題設條件下的計算結果。所需盞數為EA/(ΦUF MF)＝300×60/(3000×0.6×0.8)＝12.5，必須向上取整為13盞。這是平均照度估算，尚未驗證均勻度、眩光或實際燈具配光條件。","正確：所需盞數為EA/(ΦUF MF)＝300×60/(3000×0.6×0.8)＝12.5，必須向上取整為13盞。這是平均照度估算，尚未驗證均勻度、眩光或實際燈具配光條件。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"lumen","E":300,"A":60,"flux":3000,"UF":0.6,"MF":0.8},"choiceValues":[12,10,6,13],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-037","slug":"environment","source":"original","questionNo":37,"year":0,"subject":"建築環境控制","chapter":"聲環境","question":"擴散音場符合Sabine模型，容積300 m³、等效吸音面積60 m²，殘響時間取兩位小數為多少秒？","options":["0.81","0.16","5","1.61"],"answer":0,"solution":"使用T＝0.161V/A＝0.161×300/60＝0.805秒，依題目要求取兩位小數為0.81秒。等效吸音面積已含材料面積與吸音係數，不能再以房間表面總面積直接代入。","explanation":"使用T＝0.161V/A＝0.161×300/60＝0.805秒，依題目要求取兩位小數為0.81秒。等效吸音面積已含材料面積與吸音係數，不能再以房間表面總面積直接代入。","optionExplanations":["正確：使用T＝0.161V/A＝0.161×300/60＝0.805秒，依題目要求取兩位小數為0.81秒。等效吸音面積已含材料面積與吸音係數，不能再以房間表面總面積直接代入。","0.16 並非題設條件下的計算結果。使用T＝0.161V/A＝0.161×300/60＝0.805秒，依題目要求取兩位小數為0.81秒。等效吸音面積已含材料面積與吸音係數，不能再以房間表面總面積直接代入。","5 並非題設條件下的計算結果。使用T＝0.161V/A＝0.161×300/60＝0.805秒，依題目要求取兩位小數為0.81秒。等效吸音面積已含材料面積與吸音係數，不能再以房間表面總面積直接代入。","1.61 並非題設條件下的計算結果。使用T＝0.161V/A＝0.161×300/60＝0.805秒，依題目要求取兩位小數為0.81秒。等效吸音面積已含材料面積與吸音係數，不能再以房間表面總面積直接代入。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"sabine","V":300,"A":60},"choiceValues":[0.81,0.16,5,1.61],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-038","slug":"environment","source":"original","questionNo":38,"year":0,"subject":"建築環境控制","chapter":"聲環境","question":"兩個互不相干、各自於測點造成60 dB的音源同時作用，總聲級約為多少 dB？","options":["66","63","120","60"],"answer":1,"solution":"分貝為對數量，應先加聲能再取對數。兩個等強且不相干音源相加，增加10log10(2)約3 dB，因此總聲級約63 dB；不能直接將60與60相加為120。","explanation":"分貝為對數量，應先加聲能再取對數。兩個等強且不相干音源相加，增加10log10(2)約3 dB，因此總聲級約63 dB；不能直接將60與60相加為120。","optionExplanations":["66 並非題設條件下的計算結果。分貝為對數量，應先加聲能再取對數。兩個等強且不相干音源相加，增加10log10(2)約3 dB，因此總聲級約63 dB；不能直接將60與60相加為120。","正確：分貝為對數量，應先加聲能再取對數。兩個等強且不相干音源相加，增加10log10(2)約3 dB，因此總聲級約63 dB；不能直接將60與60相加為120。","120 並非題設條件下的計算結果。分貝為對數量，應先加聲能再取對數。兩個等強且不相干音源相加，增加10log10(2)約3 dB，因此總聲級約63 dB；不能直接將60與60相加為120。","60 並非題設條件下的計算結果。分貝為對數量，應先加聲能再取對數。兩個等強且不相干音源相加，增加10log10(2)約3 dB，因此總聲級約63 dB；不能直接將60與60相加為120。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"sound_sum","level":60,"count":2},"choiceValues":[66,63,120,60],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-039","slug":"environment","source":"original","questionNo":39,"year":0,"subject":"建築環境控制","chapter":"空調與節能","question":"冷凍機提供12 kW冷房能力、消耗3 kW電功率，冷房COP為多少？","options":["9","15","4","0.25"],"answer":2,"solution":"冷房COP定義為移除的熱量率除以輸入電功率，因此12/3＝4。COP不是熱機效率，可以大於1，因為設備搬運熱量；它不表示設備從無到有產生四倍電能。","explanation":"冷房COP定義為移除的熱量率除以輸入電功率，因此12/3＝4。COP不是熱機效率，可以大於1，因為設備搬運熱量；它不表示設備從無到有產生四倍電能。","optionExplanations":["9 並非題設條件下的計算結果。冷房COP定義為移除的熱量率除以輸入電功率，因此12/3＝4。COP不是熱機效率，可以大於1，因為設備搬運熱量；它不表示設備從無到有產生四倍電能。","15 並非題設條件下的計算結果。冷房COP定義為移除的熱量率除以輸入電功率，因此12/3＝4。COP不是熱機效率，可以大於1，因為設備搬運熱量；它不表示設備從無到有產生四倍電能。","正確：冷房COP定義為移除的熱量率除以輸入電功率，因此12/3＝4。COP不是熱機效率，可以大於1，因為設備搬運熱量；它不表示設備從無到有產生四倍電能。","0.25 並非題設條件下的計算結果。冷房COP定義為移除的熱量率除以輸入電功率，因此12/3＝4。COP不是熱機效率，可以大於1，因為設備搬運熱量；它不表示設備從無到有產生四倍電能。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"cop","cooling":12,"power":3},"choiceValues":[9,15,4,0.25],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-environment-040","slug":"environment","source":"original","questionNo":40,"year":0,"subject":"建築環境控制","chapter":"空調與節能","question":"室內冷負荷顯熱8 kW、潛熱2 kW，顯熱比SHF為多少？","options":["4","0.2","1.25","0.8"],"answer":3,"solution":"顯熱比SHF＝顯熱/(顯熱＋潛熱)，因此8/(8＋2)＝0.8。分母應為總負荷而非僅潛熱；此數值表示負荷組成，並不等於設備效率或空氣的相對濕度。","explanation":"顯熱比SHF＝顯熱/(顯熱＋潛熱)，因此8/(8＋2)＝0.8。分母應為總負荷而非僅潛熱；此數值表示負荷組成，並不等於設備效率或空氣的相對濕度。","optionExplanations":["4 並非題設條件下的計算結果。顯熱比SHF＝顯熱/(顯熱＋潛熱)，因此8/(8＋2)＝0.8。分母應為總負荷而非僅潛熱；此數值表示負荷組成，並不等於設備效率或空氣的相對濕度。","0.2 並非題設條件下的計算結果。顯熱比SHF＝顯熱/(顯熱＋潛熱)，因此8/(8＋2)＝0.8。分母應為總負荷而非僅潛熱；此數值表示負荷組成，並不等於設備效率或空氣的相對濕度。","1.25 並非題設條件下的計算結果。顯熱比SHF＝顯熱/(顯熱＋潛熱)，因此8/(8＋2)＝0.8。分母應為總負荷而非僅潛熱；此數值表示負荷組成，並不等於設備效率或空氣的相對濕度。","正確：顯熱比SHF＝顯熱/(顯熱＋潛熱)，因此8/(8＋2)＝0.8。分母應為總負荷而非僅潛熱；此數值表示負荷組成，並不等於設備效率或空氣的相對濕度。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"中等","createdAt":"2026-11-03","regulation":"基礎物理及工程簡化模型。","explanationSources":[{"title":"MIT OpenCourseWare 延伸教材","url":"https://ocw.mit.edu/"}],"calculation":{"kind":"shf","sensible":8,"latent":2},"choiceValues":[4,0.2,1.25,0.8],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-005","slug":"law","source":"original","questionNo":5,"year":0,"subject":"營建法規與實務","chapter":"權責與管理","question":"依建築法，中央主管建築機關為何？","options":["內政部","教育部","財政部","法務部"],"answer":0,"solution":"第2條指定中央為內政部；地方主管機關則依行政區分為直轄市或縣市政府。判題時應先辨識中央與地方層級，不能把其他部會業務或地方政府承辦單位混作中央主管機關。","explanation":"第2條指定中央為內政部；地方主管機關則依行政區分為直轄市或縣市政府。判題時應先辨識中央與地方層級，不能把其他部會業務或地方政府承辦單位混作中央主管機關。","optionExplanations":["正確：第2條指定中央為內政部；地方主管機關則依行政區分為直轄市或縣市政府。判題時應先辨識中央與地方層級，不能把其他部會業務或地方政府承辦單位混作中央主管機關。","「教育部」與本題指定條文不符。第2條指定中央為內政部；地方主管機關則依行政區分為直轄市或縣市政府。判題時應先辨識中央與地方層級，不能把其他部會業務或地方政府承辦單位混作中央主管機關。","「財政部」與本題指定條文不符。第2條指定中央為內政部；地方主管機關則依行政區分為直轄市或縣市政府。判題時應先辨識中央與地方層級，不能把其他部會業務或地方政府承辦單位混作中央主管機關。","「法務部」與本題指定條文不符。第2條指定中央為內政部；地方主管機關則依行政區分為直轄市或縣市政府。判題時應先辨識中央與地方層級，不能把其他部會業務或地方政府承辦單位混作中央主管機關。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第2條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第2條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=2"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-006","slug":"law","source":"original","questionNo":6,"year":0,"subject":"營建法規與實務","chapter":"建造行為分類","question":"在原建築物增加面積或高度，且不屬過廊連接例外，依建築法屬何者？","options":["純設備保養","增建","拆除","修建"],"answer":1,"solution":"第9條將增加原建物面積或高度歸為增建，並另規定以過廊連接者視為新建。題目已排除該例外；重點為面積或高度增加，不是單看工程金額、施工天數或使用材料。","explanation":"第9條將增加原建物面積或高度歸為增建，並另規定以過廊連接者視為新建。題目已排除該例外；重點為面積或高度增加，不是單看工程金額、施工天數或使用材料。","optionExplanations":["「純設備保養」與本題指定條文不符。第9條將增加原建物面積或高度歸為增建，並另規定以過廊連接者視為新建。題目已排除該例外；重點為面積或高度增加，不是單看工程金額、施工天數或使用材料。","正確：第9條將增加原建物面積或高度歸為增建，並另規定以過廊連接者視為新建。題目已排除該例外；重點為面積或高度增加，不是單看工程金額、施工天數或使用材料。","「拆除」與本題指定條文不符。第9條將增加原建物面積或高度歸為增建，並另規定以過廊連接者視為新建。題目已排除該例外；重點為面積或高度增加，不是單看工程金額、施工天數或使用材料。","「修建」與本題指定條文不符。第9條將增加原建物面積或高度歸為增建，並另規定以過廊連接者視為新建。題目已排除該例外；重點為面積或高度增加，不是單看工程金額、施工天數或使用材料。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第9條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第9條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=9"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-007","slug":"law","source":"original","questionNo":7,"year":0,"subject":"營建法規與實務","chapter":"建造行為分類","question":"將建物一部分拆除，在原基地改造且不增高、不擴大面積，依建築法屬何者？","options":["全部拆除重建","例行清潔","改建","增建"],"answer":2,"solution":"第9條改建的判別需同時看部分拆除、在原基地改造及不增高不擴大面積。不能只看使用「改造」二字就判斷；若全部拆除重建，或增加高度與面積，分類條件便不同。","explanation":"第9條改建的判別需同時看部分拆除、在原基地改造及不增高不擴大面積。不能只看使用「改造」二字就判斷；若全部拆除重建，或增加高度與面積，分類條件便不同。","optionExplanations":["「全部拆除重建」與本題指定條文不符。第9條改建的判別需同時看部分拆除、在原基地改造及不增高不擴大面積。不能只看使用「改造」二字就判斷；若全部拆除重建，或增加高度與面積，分類條件便不同。","「例行清潔」與本題指定條文不符。第9條改建的判別需同時看部分拆除、在原基地改造及不增高不擴大面積。不能只看使用「改造」二字就判斷；若全部拆除重建，或增加高度與面積，分類條件便不同。","正確：第9條改建的判別需同時看部分拆除、在原基地改造及不增高不擴大面積。不能只看使用「改造」二字就判斷；若全部拆除重建，或增加高度與面積，分類條件便不同。","「增建」與本題指定條文不符。第9條改建的判別需同時看部分拆除、在原基地改造及不增高不擴大面積。不能只看使用「改造」二字就判斷；若全部拆除重建，或增加高度與面積，分類條件便不同。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第9條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第9條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=9"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-008","slug":"law","source":"original","questionNo":8,"year":0,"subject":"營建法規與實務","chapter":"建築基地","question":"依建築法，建築基地除建物本身占地外，尚包括何者？","options":["附近所有道路","鄰地所有庭院","整個行政區","應留設的法定空地"],"answer":3,"solution":"第11條所稱基地涵蓋建物占地及應留法定空地。不可僅把建物外牆內的投影範圍視為全部基地；附近道路或鄰地不因鄰近就自動納入。應以合法基地範圍與相關規定判斷。","explanation":"第11條所稱基地涵蓋建物占地及應留法定空地。不可僅把建物外牆內的投影範圍視為全部基地；附近道路或鄰地不因鄰近就自動納入。應以合法基地範圍與相關規定判斷。","optionExplanations":["「附近所有道路」與本題指定條文不符。第11條所稱基地涵蓋建物占地及應留法定空地。不可僅把建物外牆內的投影範圍視為全部基地；附近道路或鄰地不因鄰近就自動納入。應以合法基地範圍與相關規定判斷。","「鄰地所有庭院」與本題指定條文不符。第11條所稱基地涵蓋建物占地及應留法定空地。不可僅把建物外牆內的投影範圍視為全部基地；附近道路或鄰地不因鄰近就自動納入。應以合法基地範圍與相關規定判斷。","「整個行政區」與本題指定條文不符。第11條所稱基地涵蓋建物占地及應留法定空地。不可僅把建物外牆內的投影範圍視為全部基地；附近道路或鄰地不因鄰近就自動納入。應以合法基地範圍與相關規定判斷。","正確：第11條所稱基地涵蓋建物占地及應留法定空地。不可僅把建物外牆內的投影範圍視為全部基地；附近道路或鄰地不因鄰近就自動納入。應以合法基地範圍與相關規定判斷。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第11條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第11條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=11"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-009","slug":"law","source":"original","questionNo":9,"year":0,"subject":"營建法規與實務","chapter":"權責與管理","question":"依建築法，起造人係指何人？","options":["申請建造該建築物者","所有工地工人","附近里長","材料送貨人"],"answer":0,"solution":"第12條以建造該建物的申請人界定起造人，並另定特定身分的代理與責任。起造人不是監造人或承造人的通稱，不能把所有參與工程的人都視為起造人。判斷應回到申請關係。","explanation":"第12條以建造該建物的申請人界定起造人，並另定特定身分的代理與責任。起造人不是監造人或承造人的通稱，不能把所有參與工程的人都視為起造人。判斷應回到申請關係。","optionExplanations":["正確：第12條以建造該建物的申請人界定起造人，並另定特定身分的代理與責任。起造人不是監造人或承造人的通稱，不能把所有參與工程的人都視為起造人。判斷應回到申請關係。","「所有工地工人」與本題指定條文不符。第12條以建造該建物的申請人界定起造人，並另定特定身分的代理與責任。起造人不是監造人或承造人的通稱，不能把所有參與工程的人都視為起造人。判斷應回到申請關係。","「附近里長」與本題指定條文不符。第12條以建造該建物的申請人界定起造人，並另定特定身分的代理與責任。起造人不是監造人或承造人的通稱，不能把所有參與工程的人都視為起造人。判斷應回到申請關係。","「材料送貨人」與本題指定條文不符。第12條以建造該建物的申請人界定起造人，並另定特定身分的代理與責任。起造人不是監造人或承造人的通稱，不能把所有參與工程的人都視為起造人。判斷應回到申請關係。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第12條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第12條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=12"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-010","slug":"law","source":"original","questionNo":10,"year":0,"subject":"營建法規與實務","chapter":"權責與管理","question":"依建築法第14條，承造人的一般資格為何？","options":["任何土地鄰居","依法登記開業的營造廠商","任一房客","未登記的材料商"],"answer":1,"solution":"第14條以依法登記開業的營造業界定承造人。承造與起造、設計、監造分屬不同角色，不能僅因持有土地或提供材料就取得承造資格；其他法定例外須另依其規定審視。","explanation":"第14條以依法登記開業的營造業界定承造人。承造與起造、設計、監造分屬不同角色，不能僅因持有土地或提供材料就取得承造資格；其他法定例外須另依其規定審視。","optionExplanations":["「任何土地鄰居」與本題指定條文不符。第14條以依法登記開業的營造業界定承造人。承造與起造、設計、監造分屬不同角色，不能僅因持有土地或提供材料就取得承造資格；其他法定例外須另依其規定審視。","正確：第14條以依法登記開業的營造業界定承造人。承造與起造、設計、監造分屬不同角色，不能僅因持有土地或提供材料就取得承造資格；其他法定例外須另依其規定審視。","「任一房客」與本題指定條文不符。第14條以依法登記開業的營造業界定承造人。承造與起造、設計、監造分屬不同角色，不能僅因持有土地或提供材料就取得承造資格；其他法定例外須另依其規定審視。","「未登記的材料商」與本題指定條文不符。第14條以依法登記開業的營造業界定承造人。承造與起造、設計、監造分屬不同角色，不能僅因持有土地或提供材料就取得承造資格；其他法定例外須另依其規定審視。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第14條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第14條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=14"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-011","slug":"law","source":"original","questionNo":11,"year":0,"subject":"營建法規與實務","chapter":"建築許可","question":"公有建築依建築法應如何辦理建築執照？","options":["以內部會議取代","由鄰居代為口頭核准","由起造機關向主管機關請領","一律免領"],"answer":2,"solution":"第24條仍要求公有建築由起造機關提出核定或決定的計畫、圖樣與說明書，向主管機關請領執照。公有身分不代表所有工程自動免除建築管理，也不能以內部核定完全取代請領程序。","explanation":"第24條仍要求公有建築由起造機關提出核定或決定的計畫、圖樣與說明書，向主管機關請領執照。公有身分不代表所有工程自動免除建築管理，也不能以內部核定完全取代請領程序。","optionExplanations":["「以內部會議取代」與本題指定條文不符。第24條仍要求公有建築由起造機關提出核定或決定的計畫、圖樣與說明書，向主管機關請領執照。公有身分不代表所有工程自動免除建築管理，也不能以內部核定完全取代請領程序。","「由鄰居代為口頭核准」與本題指定條文不符。第24條仍要求公有建築由起造機關提出核定或決定的計畫、圖樣與說明書，向主管機關請領執照。公有身分不代表所有工程自動免除建築管理，也不能以內部核定完全取代請領程序。","正確：第24條仍要求公有建築由起造機關提出核定或決定的計畫、圖樣與說明書，向主管機關請領執照。公有身分不代表所有工程自動免除建築管理，也不能以內部核定完全取代請領程序。","「一律免領」與本題指定條文不符。第24條仍要求公有建築由起造機關提出核定或決定的計畫、圖樣與說明書，向主管機關請領執照。公有身分不代表所有工程自動免除建築管理，也不能以內部核定完全取代請領程序。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第24條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第24條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=24"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-012","slug":"law","source":"original","questionNo":12,"year":0,"subject":"營建法規與實務","chapter":"建築許可","question":"營建雜項工作物，依建築法第28條應請領何種執照？","options":["只有使用執照","營業登記證","護照","雜項執照"],"answer":3,"solution":"第28條區分建造、雜項、使用與拆除四類許可，其中雜項工作物的建築對應雜項執照。應先辨識工程對象，再判斷許可種類；不得以其他行政登記代替建築法規定的執照。","explanation":"第28條區分建造、雜項、使用與拆除四類許可，其中雜項工作物的建築對應雜項執照。應先辨識工程對象，再判斷許可種類；不得以其他行政登記代替建築法規定的執照。","optionExplanations":["「只有使用執照」與本題指定條文不符。第28條區分建造、雜項、使用與拆除四類許可，其中雜項工作物的建築對應雜項執照。應先辨識工程對象，再判斷許可種類；不得以其他行政登記代替建築法規定的執照。","「營業登記證」與本題指定條文不符。第28條區分建造、雜項、使用與拆除四類許可，其中雜項工作物的建築對應雜項執照。應先辨識工程對象，再判斷許可種類；不得以其他行政登記代替建築法規定的執照。","「護照」與本題指定條文不符。第28條區分建造、雜項、使用與拆除四類許可，其中雜項工作物的建築對應雜項執照。應先辨識工程對象，再判斷許可種類；不得以其他行政登記代替建築法規定的執照。","正確：第28條區分建造、雜項、使用與拆除四類許可，其中雜項工作物的建築對應雜項執照。應先辨識工程對象，再判斷許可種類；不得以其他行政登記代替建築法規定的執照。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第28條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第28條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=28"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-013","slug":"law","source":"original","questionNo":13,"year":0,"subject":"營建法規與實務","chapter":"建築許可","question":"依建築法第29條，哪種執照免費發給？","options":["拆除執照","所有建造執照","所有雜項執照","所有使用執照"],"answer":0,"solution":"第29條對各類執照採不同規費方式，拆除執照列為免費發給。免費係指此處發照費用，不表示拆除施工、清運或其他必要程序完全沒有成本，也不代表拆除一律免申請。","explanation":"第29條對各類執照採不同規費方式，拆除執照列為免費發給。免費係指此處發照費用，不表示拆除施工、清運或其他必要程序完全沒有成本，也不代表拆除一律免申請。","optionExplanations":["正確：第29條對各類執照採不同規費方式，拆除執照列為免費發給。免費係指此處發照費用，不表示拆除施工、清運或其他必要程序完全沒有成本，也不代表拆除一律免申請。","「所有建造執照」與本題指定條文不符。第29條對各類執照採不同規費方式，拆除執照列為免費發給。免費係指此處發照費用，不表示拆除施工、清運或其他必要程序完全沒有成本，也不代表拆除一律免申請。","「所有雜項執照」與本題指定條文不符。第29條對各類執照採不同規費方式，拆除執照列為免費發給。免費係指此處發照費用，不表示拆除施工、清運或其他必要程序完全沒有成本，也不代表拆除一律免申請。","「所有使用執照」與本題指定條文不符。第29條對各類執照採不同規費方式，拆除執照列為免費發給。免費係指此處發照費用，不表示拆除施工、清運或其他必要程序完全沒有成本，也不代表拆除一律免申請。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第29條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第29條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=29"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-014","slug":"law","source":"original","questionNo":14,"year":0,"subject":"營建法規與實務","chapter":"申請與審查","question":"一般建造執照申請不屬供公眾使用或構造複雜案件，主管機關收到書件後原則應在幾日內審查完竣？","options":["180日","10日","1日","90日"],"answer":1,"solution":"第33條的一般審查期限為10日，供公眾使用或構造複雜另有延長規定。題目已排除特殊案件；審查期限不等於任何案件一定核准，合格與否仍須依照審查結果判定。","explanation":"第33條的一般審查期限為10日，供公眾使用或構造複雜另有延長規定。題目已排除特殊案件；審查期限不等於任何案件一定核准，合格與否仍須依照審查結果判定。","optionExplanations":["「180日」與本題指定條文不符。第33條的一般審查期限為10日，供公眾使用或構造複雜另有延長規定。題目已排除特殊案件；審查期限不等於任何案件一定核准，合格與否仍須依照審查結果判定。","正確：第33條的一般審查期限為10日，供公眾使用或構造複雜另有延長規定。題目已排除特殊案件；審查期限不等於任何案件一定核准，合格與否仍須依照審查結果判定。","「1日」與本題指定條文不符。第33條的一般審查期限為10日，供公眾使用或構造複雜另有延長規定。題目已排除特殊案件；審查期限不等於任何案件一定核准，合格與否仍須依照審查結果判定。","「90日」與本題指定條文不符。第33條的一般審查期限為10日，供公眾使用或構造複雜另有延長規定。題目已排除特殊案件；審查期限不等於任何案件一定核准，合格與否仍須依照審查結果判定。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第33條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第33條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=33"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-015","slug":"law","source":"original","questionNo":15,"year":0,"subject":"營建法規與實務","chapter":"申請與審查","question":"申請建造執照不合法令時，第35條要求主管機關如何通知？","options":["完全不說理由","直接保證自動通過","詳列不合條款並一次通知改正","只口頭說不合格"],"answer":2,"solution":"第35條要求詳列不合條款，依規定期限一次通知起造人改正。此規定強調可辨識的改正事項及通知方式，並非允許申請人自行忽略法令，也不等於改正後不必經過後續審查。","explanation":"第35條要求詳列不合條款，依規定期限一次通知起造人改正。此規定強調可辨識的改正事項及通知方式，並非允許申請人自行忽略法令，也不等於改正後不必經過後續審查。","optionExplanations":["「完全不說理由」與本題指定條文不符。第35條要求詳列不合條款，依規定期限一次通知起造人改正。此規定強調可辨識的改正事項及通知方式，並非允許申請人自行忽略法令，也不等於改正後不必經過後續審查。","「直接保證自動通過」與本題指定條文不符。第35條要求詳列不合條款，依規定期限一次通知起造人改正。此規定強調可辨識的改正事項及通知方式，並非允許申請人自行忽略法令，也不等於改正後不必經過後續審查。","正確：第35條要求詳列不合條款，依規定期限一次通知起造人改正。此規定強調可辨識的改正事項及通知方式，並非允許申請人自行忽略法令，也不等於改正後不必經過後續審查。","「只口頭說不合格」與本題指定條文不符。第35條要求詳列不合條款，依規定期限一次通知起造人改正。此規定強調可辨識的改正事項及通知方式，並非允許申請人自行忽略法令，也不等於改正後不必經過後續審查。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第35條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第35條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=35"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-016","slug":"law","source":"original","questionNo":16,"year":0,"subject":"營建法規與實務","chapter":"申請與審查","question":"接獲第一次改正通知後，依建築法第36條，應在多久內改正完竣送復審？","options":["6日","2年","無期限","6個月"],"answer":3,"solution":"第36條設定自第一次通知改正之日起6個月內改正送復審。逾期或復審仍不合規定，主管機關得駁回；不能把申請保留期間理解為無限延長，也不要與領照或開工期限混淆。","explanation":"第36條設定自第一次通知改正之日起6個月內改正送復審。逾期或復審仍不合規定，主管機關得駁回；不能把申請保留期間理解為無限延長，也不要與領照或開工期限混淆。","optionExplanations":["「6日」與本題指定條文不符。第36條設定自第一次通知改正之日起6個月內改正送復審。逾期或復審仍不合規定，主管機關得駁回；不能把申請保留期間理解為無限延長，也不要與領照或開工期限混淆。","「2年」與本題指定條文不符。第36條設定自第一次通知改正之日起6個月內改正送復審。逾期或復審仍不合規定，主管機關得駁回；不能把申請保留期間理解為無限延長，也不要與領照或開工期限混淆。","「無期限」與本題指定條文不符。第36條設定自第一次通知改正之日起6個月內改正送復審。逾期或復審仍不合規定，主管機關得駁回；不能把申請保留期間理解為無限延長，也不要與領照或開工期限混淆。","正確：第36條設定自第一次通知改正之日起6個月內改正送復審。逾期或復審仍不合規定，主管機關得駁回；不能把申請保留期間理解為無限延長，也不要與領照或開工期限混淆。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第36條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第36條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=36"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-017","slug":"law","source":"original","questionNo":17,"year":0,"subject":"營建法規與實務","chapter":"建築基地","question":"基地接連建築線部分的最小寬度，原則由誰統一規定？","options":["直轄市、縣市主管建築機關","申請人任意決定","鄰居投票決定","材料商決定"],"answer":0,"solution":"第42條把接連部分最小寬度交由地方主管建築機關統一規定，並設特定情況例外。不能憑這條自行宣稱全國一律為某個數值，實際個案須再核對地方規定及例外要件。","explanation":"第42條把接連部分最小寬度交由地方主管建築機關統一規定，並設特定情況例外。不能憑這條自行宣稱全國一律為某個數值，實際個案須再核對地方規定及例外要件。","optionExplanations":["正確：第42條把接連部分最小寬度交由地方主管建築機關統一規定，並設特定情況例外。不能憑這條自行宣稱全國一律為某個數值，實際個案須再核對地方規定及例外要件。","「申請人任意決定」與本題指定條文不符。第42條把接連部分最小寬度交由地方主管建築機關統一規定，並設特定情況例外。不能憑這條自行宣稱全國一律為某個數值，實際個案須再核對地方規定及例外要件。","「鄰居投票決定」與本題指定條文不符。第42條把接連部分最小寬度交由地方主管建築機關統一規定，並設特定情況例外。不能憑這條自行宣稱全國一律為某個數值，實際個案須再核對地方規定及例外要件。","「材料商決定」與本題指定條文不符。第42條把接連部分最小寬度交由地方主管建築機關統一規定，並設特定情況例外。不能憑這條自行宣稱全國一律為某個數值，實際個案須再核對地方規定及例外要件。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第42條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第42條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=42"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-018","slug":"law","source":"original","questionNo":18,"year":0,"subject":"營建法規與實務","chapter":"建築界限","question":"已公告道路的境界線原則指定為建築線，但細部計畫要求退縮時如何處理？","options":["依隔壁外牆決定","依細部計畫退縮規定","一律不退縮","由施工人自行選擇"],"answer":1,"solution":"第48條以已公告道路境界線為原則，並明定細部計畫要求退縮時從其規定。因此不能只憑現況道路邊緣或隔壁建物判斷可建界限；應確認公告及都市計畫內容後再配置。","explanation":"第48條以已公告道路境界線為原則，並明定細部計畫要求退縮時從其規定。因此不能只憑現況道路邊緣或隔壁建物判斷可建界限；應確認公告及都市計畫內容後再配置。","optionExplanations":["「依隔壁外牆決定」與本題指定條文不符。第48條以已公告道路境界線為原則，並明定細部計畫要求退縮時從其規定。因此不能只憑現況道路邊緣或隔壁建物判斷可建界限；應確認公告及都市計畫內容後再配置。","正確：第48條以已公告道路境界線為原則，並明定細部計畫要求退縮時從其規定。因此不能只憑現況道路邊緣或隔壁建物判斷可建界限；應確認公告及都市計畫內容後再配置。","「一律不退縮」與本題指定條文不符。第48條以已公告道路境界線為原則，並明定細部計畫要求退縮時從其規定。因此不能只憑現況道路邊緣或隔壁建物判斷可建界限；應確認公告及都市計畫內容後再配置。","「由施工人自行選擇」與本題指定條文不符。第48條以已公告道路境界線為原則，並明定細部計畫要求退縮時從其規定。因此不能只憑現況道路邊緣或隔壁建物判斷可建界限；應確認公告及都市計畫內容後再配置。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第48條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第48條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=48"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-019","slug":"law","source":"original","questionNo":19,"year":0,"subject":"營建法規與實務","chapter":"施工管理","question":"領得建造或雜項執照後，依建築法第54條原則應在多久內開工？","options":["1日","無限期","6個月","6年"],"answer":2,"solution":"第54條規定自領照日起6個月內開工，不能開工的展期另有程序與期限。此期限與主管機關核定的完工期限不同，計算起點也不同；領照後仍須完成開工前應辦備查事項。","explanation":"第54條規定自領照日起6個月內開工，不能開工的展期另有程序與期限。此期限與主管機關核定的完工期限不同，計算起點也不同；領照後仍須完成開工前應辦備查事項。","optionExplanations":["「1日」與本題指定條文不符。第54條規定自領照日起6個月內開工，不能開工的展期另有程序與期限。此期限與主管機關核定的完工期限不同，計算起點也不同；領照後仍須完成開工前應辦備查事項。","「無限期」與本題指定條文不符。第54條規定自領照日起6個月內開工，不能開工的展期另有程序與期限。此期限與主管機關核定的完工期限不同，計算起點也不同；領照後仍須完成開工前應辦備查事項。","正確：第54條規定自領照日起6個月內開工，不能開工的展期另有程序與期限。此期限與主管機關核定的完工期限不同，計算起點也不同；領照後仍須完成開工前應辦備查事項。","「6年」與本題指定條文不符。第54條規定自領照日起6個月內開工，不能開工的展期另有程序與期限。此期限與主管機關核定的完工期限不同，計算起點也不同；領照後仍須完成開工前應辦備查事項。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第54條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第54條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=54"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"},{"id":"original-law-020","slug":"law","source":"original","questionNo":20,"year":0,"subject":"營建法規與實務","chapter":"施工管理","question":"核定計畫指定必須勘驗的部分，承造人會同監造人應如何處理後才可繼續施工？","options":["自行跳過","等全部完工才申報","只向材料商報備","按時申報"],"answer":3,"solution":"第56條要求指定勘驗部分由承造人會同監造人按時申報後，方得繼續施工，主管機關並得隨時勘驗。實際項目與方式還須依相關管理規定，不能把此規定解讀為完全免除現場勘驗。","explanation":"第56條要求指定勘驗部分由承造人會同監造人按時申報後，方得繼續施工，主管機關並得隨時勘驗。實際項目與方式還須依相關管理規定，不能把此規定解讀為完全免除現場勘驗。","optionExplanations":["「自行跳過」與本題指定條文不符。第56條要求指定勘驗部分由承造人會同監造人按時申報後，方得繼續施工，主管機關並得隨時勘驗。實際項目與方式還須依相關管理規定，不能把此規定解讀為完全免除現場勘驗。","「等全部完工才申報」與本題指定條文不符。第56條要求指定勘驗部分由承造人會同監造人按時申報後，方得繼續施工，主管機關並得隨時勘驗。實際項目與方式還須依相關管理規定，不能把此規定解讀為完全免除現場勘驗。","「只向材料商報備」與本題指定條文不符。第56條要求指定勘驗部分由承造人會同監造人按時申報後，方得繼續施工，主管機關並得隨時勘驗。實際項目與方式還須依相關管理規定，不能把此規定解讀為完全免除現場勘驗。","正確：第56條要求指定勘驗部分由承造人會同監造人按時申報後，方得繼續施工，主管機關並得隨時勘驗。實際項目與方式還須依相關管理規定，不能把此規定解讀為完全免除現場勘驗。"],"explanationStatus":"draft","reviewStatus":"unreviewed","difficulty":"基礎","createdAt":"2026-11-03","regulation":"建築法第56條；修正日期111年5月11日，查核2026-11-03。","explanationSources":[{"title":"全國法規資料庫：建築法第56條","url":"https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=56"}],"sourceNote":"原創草稿，尚待專家覆核；來源非逐題認證。"}];
+const originalBank = [
+  {
+    "id": "original-structure-001",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁與支承反力",
+    "question": "一根跨距 6 m 的簡支梁，全跨承受 8 kN/m 均布載重。忽略梁自重且不考慮其他載重，梁的最大彎矩大小為何？",
+    "options": [
+      "24 kN·m",
+      "48 kN·m",
+      "36 kN·m",
+      "72 kN·m"
+    ],
+    "answer": 2,
+    "solution": "兩端反力各為 wL/2＝24 kN。彎矩在剪力為零的跨中最大：Mmax＝wL²/8＝8×6²/8＝36 kN·m。此式適用全跨均布載重的簡支梁，不能直接用於懸臂梁。",
+    "explanation": "兩端反力各為 wL/2＝24 kN。彎矩在剪力為零的跨中最大：Mmax＝wL²/8＝8×6²/8＝36 kN·m。此式適用全跨均布載重的簡支梁，不能直接用於懸臂梁。",
+    "optionExplanations": [
+      "24 kN 是支承反力的數值，不能當成彎矩。",
+      "48 是總載重的數值；總力的單位是 kN。",
+      "正確：全跨均布載重簡支梁使用 wL²/8。",
+      "72 kN·m 是把全部均布載重錯當成跨中集中力所求的 WL/4；其內力分布不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "beam_udl",
+      "w": 8,
+      "L": 6
+    },
+    "choiceValues": [
+      24,
+      48,
+      36,
+      72
+    ]
+  },
+  {
+    "id": "original-structure-002",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 2,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁與支承反力",
+    "question": "一根跨距 5 m 的簡支梁，距左支承 2 m 處有向下集中力 30 kN。忽略自重，左支承的向上反力為何？",
+    "options": [
+      "18 kN",
+      "15 kN",
+      "12 kN",
+      "30 kN"
+    ],
+    "answer": 0,
+    "solution": "對右支承取力矩：RA×5＝30×3，故 RA＝18 kN；再由垂直力平衡得 RB＝12 kN。集中力偏左，左反力應大於右反力，可作為檢核。",
+    "explanation": "對右支承取力矩：RA×5＝30×3，故 RA＝18 kN；再由垂直力平衡得 RB＝12 kN。集中力偏左，左反力應大於右反力，可作為檢核。",
+    "optionExplanations": [
+      "正確：左反力為 30×(5－2)/5。",
+      "只有集中力位於跨中時，反力才各為 15 kN。",
+      "12 kN 是右支承反力，左右距離不可對調。",
+      "兩支承合計才承擔 30 kN，不能全配給左端。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "reaction",
+      "P": 30,
+      "L": 5,
+      "a": 2
+    },
+    "choiceValues": [
+      18,
+      15,
+      12,
+      30
+    ]
+  },
+  {
+    "id": "original-structure-003",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁與支承反力",
+    "question": "長度 3 m 的懸臂梁，在自由端承受向下 4 kN 集中力。忽略自重，固定端反力矩的大小為何？",
+    "options": [
+      "4 kN·m",
+      "6 kN·m",
+      "36 kN·m",
+      "12 kN·m"
+    ],
+    "answer": 3,
+    "solution": "以固定端取力矩，外力矩大小為 PL＝4×3＝12 kN·m，固定端須提供反方向的反力矩維持平衡。本題問大小，不使用不同教材的正負號慣例。",
+    "explanation": "以固定端取力矩，外力矩大小為 PL＝4×3＝12 kN·m，固定端須提供反方向的反力矩維持平衡。本題問大小，不使用不同教材的正負號慣例。",
+    "optionExplanations": [
+      "4 kN 是集中力大小，缺少力臂。",
+      "6 kN·m 是把總力 4 kN 改成沿全長均布後的力矩，不符合自由端集中力。",
+      "36 是重複乘上長度，量綱也不再是力矩。",
+      "正確：反力矩大小為集中力乘上全長力臂。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "cantilever",
+      "P": 4,
+      "L": 3
+    },
+    "choiceValues": [
+      4,
+      6,
+      36,
+      12
+    ]
+  },
+  {
+    "id": "original-structure-004",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "軸力與變形",
+    "question": "一均質直桿承受通過截面形心的軸向拉力 120 kN，截面積 600 mm²。於遠離載入端的區域，平均軸向正應力為何？",
+    "options": [
+      "20 MPa",
+      "200 MPa",
+      "72 MPa",
+      "720 MPa"
+    ],
+    "answer": 1,
+    "solution": "平均正應力 σ＝N/A。先換成 N：120 kN＝120000 N；σ＝120000/600＝200 N/mm²＝200 MPa。假設為形心軸力，不含偏心彎曲與端部應力集中。",
+    "explanation": "平均正應力 σ＝N/A。先換成 N：120 kN＝120000 N；σ＝120000/600＝200 N/mm²＝200 MPa。假設為形心軸力，不含偏心彎曲與端部應力集中。",
+    "optionExplanations": [
+      "20 MPa 少了一個十倍因子，須檢查單位換算。",
+      "正確：N 除以 mm² 得 N/mm²，即 MPa。",
+      "不能把載重與面積相乘來求應力。",
+      "此值不符合 120000/600 的商。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "axial_stress",
+      "N": 120,
+      "A": 600
+    },
+    "choiceValues": [
+      20,
+      200,
+      72,
+      720
+    ]
+  },
+  {
+    "id": "original-structure-005",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "軸力與變形",
+    "question": "一線彈性等截面桿長 2500 mm，截面積 1000 mm²，E＝200000 N/mm²，承受形心拉力 80 kN。忽略溫度效應，其伸長量為何？",
+    "options": [
+      "1 mm",
+      "0.1 mm",
+      "10 mm",
+      "100 mm"
+    ],
+    "answer": 0,
+    "solution": "等截面軸向伸長 δ＝NL/(EA)。N＝80000 N，故 δ＝80000×2500/(200000×1000)＝1 mm。所用 E、長度與面積均採 N、mm 制，且應維持線彈性。",
+    "explanation": "等截面軸向伸長 δ＝NL/(EA)。N＝80000 N，故 δ＝80000×2500/(200000×1000)＝1 mm。所用 E、長度與面積均採 N、mm 制，且應維持線彈性。",
+    "optionExplanations": [
+      "正確：δ＝NL/(EA)＝1 mm。",
+      "0.1 mm 與代入公式的商相差十倍。",
+      "10 mm 通常來自漏掉面積或剛性的十倍因子。",
+      "100 mm 不符合給定軸向剛性，不能只按長度比例猜測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "axial_delta",
+      "N": 80,
+      "L": 2500,
+      "E": 200000,
+      "A": 1000
+    },
+    "choiceValues": [
+      1,
+      0.1,
+      10,
+      100
+    ]
+  },
+  {
+    "id": "original-structure-006",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 6,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "截面與彎曲",
+    "question": "矩形截面以寬 b、高 h 表示，繞通過形心且平行於寬邊的軸彎曲。若寬度不變、高度改成原來 2 倍，該軸截面慣性矩變成幾倍？",
+    "options": [
+      "2 倍",
+      "4 倍",
+      "8 倍",
+      "16 倍"
+    ],
+    "answer": 2,
+    "solution": "此彎曲軸的矩形慣性矩 I＝bh³/12，因此 I新/I舊＝2³＝8。高度是到彎曲軸垂直方向的尺寸，不能誤用面積隨高度線性增加的比例。",
+    "explanation": "此彎曲軸的矩形慣性矩 I＝bh³/12，因此 I新/I舊＝2³＝8。高度是到彎曲軸垂直方向的尺寸，不能誤用面積隨高度線性增加的比例。",
+    "optionExplanations": [
+      "2 倍是面積的變化比例，不是此軸慣性矩。",
+      "4 倍較接近截面模數隨高度平方的變化。",
+      "正確：對應的高度出現在三次方。",
+      "16 倍並非 b 不變、h 加倍時的結果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "inertia_ratio",
+      "factor": 2
+    },
+    "choiceValues": [
+      2,
+      4,
+      8,
+      16
+    ]
+  },
+  {
+    "id": "original-structure-007",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 7,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "截面與彎曲",
+    "question": "矩形梁截面寬 150 mm、高 300 mm，繞平行寬邊的形心軸承受彎矩 45 kN·m。在線彈性純彎曲假設下，最外緣正應力大小為何？",
+    "options": [
+      "10 MPa",
+      "20 MPa",
+      "30 MPa",
+      "60 MPa"
+    ],
+    "answer": 1,
+    "solution": "矩形截面模數 Z＝bh²/6＝150×300²/6＝2250000 mm³。M＝45000000 N·mm，因此 σmax＝M/Z＝20 N/mm²＝20 MPa。假設平截面、線彈性，且不另疊加軸力。",
+    "explanation": "矩形截面模數 Z＝bh²/6＝150×300²/6＝2250000 mm³。M＝45000000 N·mm，因此 σmax＝M/Z＝20 N/mm²＝20 MPa。假設平截面、線彈性，且不另疊加軸力。",
+    "optionExplanations": [
+      "10 MPa 不是此截面模數對應的應力。",
+      "正確：45×10⁶/2.25×10⁶＝20 MPa。",
+      "不能將截面高度直接當作截面模數。",
+      "此值未使用 Z＝bh²/6 的正確數值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "bending_stress",
+      "M": 45,
+      "b": 150,
+      "h": 300
+    },
+    "choiceValues": [
+      10,
+      20,
+      30,
+      60
+    ]
+  },
+  {
+    "id": "original-structure-008",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 8,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "柱與穩定",
+    "question": "兩根理想歐拉柱的 E、I 與有效長度係數 K 相同。第二根柱的實際長度是第一根的 2 倍，且兩者均符合細長線彈性挫屈假設。第二根臨界載重為第一根的幾倍？",
+    "options": [
+      "1/8 倍",
+      "2 倍",
+      "1/2 倍",
+      "1/4 倍"
+    ],
+    "answer": 3,
+    "solution": "歐拉載重 Pcr＝π²EI/(KL)²。其他量固定時，長度加倍使分母成為 4 倍，因此臨界載重為原來 1/4。此模型不適用材料先降伏的短柱。",
+    "explanation": "歐拉載重 Pcr＝π²EI/(KL)²。其他量固定時，長度加倍使分母成為 4 倍，因此臨界載重為原來 1/4。此模型不適用材料先降伏的短柱。",
+    "optionExplanations": [
+      "長度的影響是平方，而非三次方。",
+      "柱更長並不會因此提高理想挫屈載重。",
+      "1/2 忽略了長度在公式中的平方。",
+      "正確：Pcr 與長度平方成反比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "euler_length",
+      "factor": 2
+    },
+    "choiceValues": [
+      0.125,
+      2,
+      0.5,
+      0.25
+    ]
+  },
+  {
+    "id": "original-structure-009",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 9,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "柱與穩定",
+    "question": "相同 E、I、實際長度的兩根理想歐拉柱，一根兩端鉸支（K＝1），另一根一端固定一端自由（K＝2）。鉸支柱的臨界載重是固定自由柱的幾倍？",
+    "options": [
+      "1/4 倍",
+      "1/2 倍",
+      "2 倍",
+      "4 倍"
+    ],
+    "answer": 3,
+    "solution": "Pcr 與 K² 成反比。鉸支柱／固定自由柱＝(2/1)²＝4。這是題目給定的理想端部條件；真實構架柱的有效長度須另判斷，不能任意套用。",
+    "explanation": "Pcr 與 K² 成反比。鉸支柱／固定自由柱＝(2/1)²＝4。這是題目給定的理想端部條件；真實構架柱的有效長度須另判斷，不能任意套用。",
+    "optionExplanations": [
+      "此為比值方向顛倒的結果。",
+      "忽略平方且將比值方向顛倒。",
+      "有注意到 K 的差異，但漏了平方。",
+      "正確：固定自由柱的有效長度是兩倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "euler_K",
+      "K1": 1,
+      "K2": 2
+    },
+    "choiceValues": [
+      0.25,
+      0.5,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "original-structure-010",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 10,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁的變形",
+    "question": "兩根全跨均布載重簡支梁，w、E、I 相同，均採小變形 Euler–Bernoulli 梁模型。第二根跨距為第一根的 0.8 倍，其跨中最大撓度為原來的幾倍？",
+    "options": [
+      "0.64 倍",
+      "0.4096 倍",
+      "0.8 倍",
+      "1.25 倍"
+    ],
+    "answer": 1,
+    "solution": "均布載重簡支梁 δmax＝5wL⁴/(384EI)。故撓度比＝0.8⁴＝0.4096。此處保持的是每單位長度載重 w，不是總載重；兩種條件不可混用。",
+    "explanation": "均布載重簡支梁 δmax＝5wL⁴/(384EI)。故撓度比＝0.8⁴＝0.4096。此處保持的是每單位長度載重 w，不是總載重；兩種條件不可混用。",
+    "optionExplanations": [
+      "0.64 是平方比例，不是本題的四次方。",
+      "正確：在 w 固定時，撓度隨 L 四次方變化。",
+      "0.8 是線性比例，未反映梁變形公式。",
+      "跨距縮短而剛性、w 不變，不應增加撓度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "deflection_span",
+      "factor": 0.8
+    },
+    "choiceValues": [
+      0.64,
+      0.4096,
+      0.8,
+      1.25
+    ]
+  },
+  {
+    "id": "original-structure-011",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 11,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "受力分配",
+    "question": "一剛性頂板由兩根並聯、等長且同材質的直柱支承，兩柱均僅作軸向變形，頂板保持水平。柱一面積為柱二的 2 倍，頂板總承受 90 kN。柱一分擔多少？",
+    "options": [
+      "60 kN",
+      "45 kN",
+      "30 kN",
+      "90 kN"
+    ],
+    "answer": 0,
+    "solution": "兩柱頂端位移相同，軸力依軸向勁度 EA/L 分配。柱一勁度是柱二的 2 倍，因此分擔總力的 2/3：90×2/3＝60 kN。題設頂板無轉角，才能使用共同位移假設。",
+    "explanation": "兩柱頂端位移相同，軸力依軸向勁度 EA/L 分配。柱一勁度是柱二的 2 倍，因此分擔總力的 2/3：90×2/3＝60 kN。題設頂板無轉角，才能使用共同位移假設。",
+    "optionExplanations": [
+      "正確：共同位移下，軸力與軸向勁度成正比。",
+      "平均分配只適用兩柱勁度相同。",
+      "30 kN 是面積較小的柱二分擔值。",
+      "兩柱都有勁度，不能讓柱一承受全部載重。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "parallel_columns",
+      "total": 90,
+      "ratio": 2
+    },
+    "choiceValues": [
+      60,
+      45,
+      30,
+      90
+    ]
+  },
+  {
+    "id": "original-structure-012",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 12,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "桁架與穩定",
+    "question": "一平面鉸接桁架有 6 個節點、9 根桿件、3 個支承反力分量。只依 m＋r＝2j 的數量檢查，哪一個結論最適當？",
+    "options": [
+      "已保證結構穩定且為靜定",
+      "必定是超靜定結構",
+      "滿足靜定穩定的必要數量條件，仍須檢查幾何與支承配置",
+      "必定是可動機構"
+    ],
+    "answer": 2,
+    "solution": "本題 9＋3＝2×6，符合平面桁架常用的數量必要條件，但數量相等不能排除局部機構、共線桿件或不當支承。仍須檢查桿件配置、約束獨立性與外部穩定。",
+    "explanation": "本題 9＋3＝2×6，符合平面桁架常用的數量必要條件，但數量相等不能排除局部機構、共線桿件或不當支承。仍須檢查桿件配置、約束獨立性與外部穩定。",
+    "optionExplanations": [
+      "數量相等不足以保證各約束獨立或幾何穩定。",
+      "只憑此數量關係不能判成必定超靜定。",
+      "正確：必要條件不能誤認為充分條件。",
+      "同樣不能只靠此等式判定必定可動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。"
+  },
+  {
+    "id": "original-structure-013",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 13,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "振動基本觀念",
+    "question": "一理想無阻尼單自由度質量彈簧系統，質量 400 kg、彈簧勁度 10000 N/m。其自然頻率 f 約為何？",
+    "options": [
+      "0.08 Hz",
+      "0.80 Hz",
+      "5.00 Hz",
+      "31.4 Hz"
+    ],
+    "answer": 1,
+    "solution": "角頻率 ωn＝√(k/m)＝√25＝5 rad/s；頻率 fn＝ωn/(2π)＝0.7958 Hz，約 0.80 Hz。rad/s 與每秒循環數 Hz 不能直接視為同一數值。",
+    "explanation": "角頻率 ωn＝√(k/m)＝√25＝5 rad/s；頻率 fn＝ωn/(2π)＝0.7958 Hz，約 0.80 Hz。rad/s 與每秒循環數 Hz 不能直接視為同一數值。",
+    "optionExplanations": [
+      "0.08 Hz 比正確頻率約小十倍。",
+      "正確：先求角頻率，再除以 2π。",
+      "5 是角頻率的數值，單位為 rad/s。",
+      "31.4 是誤將角頻率乘以 2π。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "frequency",
+      "k": 10000,
+      "m": 400
+    },
+    "choiceValues": [
+      0.08,
+      0.8,
+      5,
+      31.4
+    ]
+  },
+  {
+    "id": "original-structure-014",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 14,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "振動基本觀念",
+    "question": "理想單自由度系統的質量不變，側向勁度變為原來 4 倍。其無阻尼自然週期變成原來的幾倍？",
+    "options": [
+      "1/4 倍",
+      "4 倍",
+      "2 倍",
+      "1/2 倍"
+    ],
+    "answer": 3,
+    "solution": "T＝2π√(m/k)。勁度為 4 倍而質量不變，T新/T舊＝1/√4＝1/2。此題只比較理想系統自然週期，不表示地震反應一定按同樣比例改變。",
+    "explanation": "T＝2π√(m/k)。勁度為 4 倍而質量不變，T新/T舊＝1/√4＝1/2。此題只比較理想系統自然週期，不表示地震反應一定按同樣比例改變。",
+    "optionExplanations": [
+      "週期與勁度平方根成反比，而非直接反比。",
+      "4 倍同時忽略平方根與反比關係。",
+      "2 倍是比值方向相反。",
+      "正確：勁度提高使自然週期縮短為一半。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "period_stiffness",
+      "factor": 4
+    },
+    "choiceValues": [
+      0.25,
+      4,
+      2,
+      0.5
+    ]
+  },
+  {
+    "id": "original-structure-015",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 15,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "二階效應",
+    "question": "某層柱承受軸向壓力合計 600 kN，層間側移為 0.02 m。以簡化 P－Δ 模型估計，額外二階力矩的大小為何？",
+    "options": [
+      "0.012 kN·m",
+      "30 kN·m",
+      "12 kN·m",
+      "1200 kN·m"
+    ],
+    "answer": 2,
+    "solution": "簡化額外力矩為 PΔ＝600×0.02＝12 kN·m。這是重力沿變形後力臂產生的二階效應估計，不能單靠此一數值完成構架穩定或規範檢核。",
+    "explanation": "簡化額外力矩為 PΔ＝600×0.02＝12 kN·m。這是重力沿變形後力臂產生的二階效應估計，不能單靠此一數值完成構架穩定或規範檢核。",
+    "optionExplanations": [
+      "0.012 通常是將 m 與 mm 的換算方向用錯。",
+      "此值不是給定軸力與側移的乘積。",
+      "正確：以 kN 乘 m，得到 kN·m。",
+      "1200 未使用 0.02 m 的實際力臂。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "pdelta",
+      "P": 600,
+      "delta": 0.02
+    },
+    "choiceValues": [
+      0.012,
+      30,
+      12,
+      1200
+    ]
+  },
+  {
+    "id": "original-structure-016",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 16,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層剪力與傳力",
+    "question": "一三層簡化建築模型，各樓層受同方向水平外力，由下至上為 10、20、30 kN。忽略其他水平外力，第一層柱群須傳遞的層剪力大小為何？",
+    "options": [
+      "60 kN",
+      "30 kN",
+      "50 kN",
+      "10 kN"
+    ],
+    "answer": 0,
+    "solution": "切開第一層柱群並取上方整體為自由體，須平衡上方所有樓層水平力：V1＝10＋20＋30＝60 kN。樓層外力不是該層柱群剪力，越下層通常須累積更多上方外力。",
+    "explanation": "切開第一層柱群並取上方整體為自由體，須平衡上方所有樓層水平力：V1＝10＋20＋30＝60 kN。樓層外力不是該層柱群剪力，越下層通常須累積更多上方外力。",
+    "optionExplanations": [
+      "正確：第一層柱群承擔三個樓層外力總和。",
+      "30 kN 只計頂樓外力。",
+      "50 kN 漏掉第一樓層的 10 kN。",
+      "10 kN 只計第一樓層施加的外力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "story_shear",
+      "loads": [
+        10,
+        20,
+        30
+      ]
+    },
+    "choiceValues": [
+      60,
+      30,
+      50,
+      10
+    ]
+  },
+  {
+    "id": "original-structure-017",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 17,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "溫度變形與約束",
+    "question": "一鋼桿初始無應力，兩端完全限制軸向變形。E＝200000 MPa，線膨脹係數 12×10⁻⁶/K，均勻升溫 30 K。假設不挫屈、不降伏且約束無位移，產生何種應力？",
+    "options": [
+      "7.2 MPa 拉應力",
+      "72 MPa 拉應力",
+      "72 MPa 壓應力",
+      "720 MPa 壓應力"
+    ],
+    "answer": 2,
+    "solution": "自由熱應變為 αΔT＝0.00036。完全約束使機械應變須為其負值，σ＝－EαΔT＝－72 MPa，以拉為正則為壓應力。此為理想完全約束模型，實際約束柔度與挫屈會改變情況。",
+    "explanation": "自由熱應變為 αΔT＝0.00036。完全約束使機械應變須為其負值，σ＝－EαΔT＝－72 MPa，以拉為正則為壓應力。此為理想完全約束模型，實際約束柔度與挫屈會改變情況。",
+    "optionExplanations": [
+      "升溫受阻應為壓應力，且數值少十倍。",
+      "72 MPa 大小正確，但應力方向錯誤。",
+      "正確：欲伸長卻受阻，形成 72 MPa 壓應力。",
+      "數值大十倍，不符合 α 的微量級。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "thermal_stress",
+      "E": 200000,
+      "alpha": 0.000012,
+      "dT": 30
+    },
+    "choiceValues": [
+      7.2,
+      72,
+      -72,
+      -720
+    ]
+  },
+  {
+    "id": "original-structure-018",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 18,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁的變形",
+    "question": "兩根梁的載重、跨距、支承條件與 E 相同，均以線彈性小變形梁理論比較。若第二根的 I 為第一根的 1/2，其撓度大小為原來的幾倍？",
+    "options": [
+      "2 倍",
+      "1 倍",
+      "1/2 倍",
+      "4 倍"
+    ],
+    "answer": 0,
+    "solution": "在題設其他條件完全相同時，彎曲撓度與 EI 成反比。I 減半使 EI 減半，因此撓度增為 2 倍。此比較不含剪切變形、開裂或材料非線性造成的改變。",
+    "explanation": "在題設其他條件完全相同時，彎曲撓度與 EI 成反比。I 減半使 EI 減半，因此撓度增為 2 倍。此比較不含剪切變形、開裂或材料非線性造成的改變。",
+    "optionExplanations": [
+      "正確：彎曲剛度減半，撓度加倍。",
+      "彎曲剛度改變，撓度通常也會改變。",
+      "把撓度與 I 的關係誤認為正比。",
+      "4 倍不是單純 I 減半所造成的比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "deflection_I",
+      "factor": 0.5
+    },
+    "choiceValues": [
+      2,
+      1,
+      0.5,
+      4
+    ]
+  },
+  {
+    "id": "original-structure-019",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 19,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎平均壓力",
+    "question": "一剛性基腳的底面為 2 m×2 m，承受通過底面形心的垂直合力 400 kN。合力已包含應計重量，忽略偏心及土壤非線性，平均接觸壓力為何？",
+    "options": [
+      "50 kPa",
+      "100 kPa",
+      "200 kPa",
+      "400 kPa"
+    ],
+    "answer": 1,
+    "solution": "底面積 A＝2×2＝4 m²，平均壓力 q＝N/A＝400/4＝100 kN/m²＝100 kPa。這是平均壓力，不等於已完成承載力、沉陷或偏心接觸檢核。",
+    "explanation": "底面積 A＝2×2＝4 m²，平均壓力 q＝N/A＝400/4＝100 kN/m²＝100 kPa。這是平均壓力，不等於已完成承載力、沉陷或偏心接觸檢核。",
+    "optionExplanations": [
+      "50 kPa 相當於誤用 8 m² 面積。",
+      "正確：400 kN 除以 4 m²。",
+      "200 kPa 只除以一個邊長，未使用面積。",
+      "400 kPa 相當於未除以實際底面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "bearing",
+      "N": 400,
+      "b": 2,
+      "L": 2
+    },
+    "choiceValues": [
+      50,
+      100,
+      200,
+      400
+    ]
+  },
+  {
+    "id": "original-structure-020",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 20,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "平面扭轉",
+    "question": "某樓層的水平合力為 100 kN，其作用線至該層剛心的平面垂直距離為 4 m。只計此靜力偏心效應，繞剛心的扭矩大小為何？",
+    "options": [
+      "25 kN·m",
+      "100 kN·m",
+      "1600 kN·m",
+      "400 kN·m"
+    ],
+    "answer": 3,
+    "solution": "靜力扭矩 T＝Fe＝100×4＝400 kN·m。這裡的 e 是作用線到剛心的垂直距離；尚未計入規範要求的偶然偏心、動力耦合或扭轉放大。",
+    "explanation": "靜力扭矩 T＝Fe＝100×4＝400 kN·m。這裡的 e 是作用線到剛心的垂直距離；尚未計入規範要求的偶然偏心、動力耦合或扭轉放大。",
+    "optionExplanations": [
+      "25 是將力除以偏心距，並非力矩。",
+      "100 是力的數值，尚未乘上力臂。",
+      "1600 重複乘上偏心距，不符合本題模型。",
+      "正確：水平合力乘上平面偏心距。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：固體力學教材搜尋（延伸閱讀）",
+        "url": "https://ocw.mit.edu/search/?q=solid%20mechanics"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "torsion",
+      "F": 100,
+      "e": 4
+    },
+    "choiceValues": [
+      25,
+      100,
+      1600,
+      400
+    ]
+  },
+  {
+    "id": "original-environment-001",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外殼熱傳",
+    "question": "某外牆總熱傳透率 U＝0.5 W/(m²·K)，面積 20 m²，兩側空氣溫差 12 K。假設穩態、U 已含表面熱阻且無其他熱源，傳導熱率為何？",
+    "options": [
+      "30 W",
+      "240 W",
+      "120 W",
+      "480 W"
+    ],
+    "answer": 2,
+    "solution": "穩態外殼熱率 Q̇＝UAΔT＝0.5×20×12＝120 W。U 已包含題設所有熱阻，不可再重複加入表面熱阻；本題不計太陽輻射與蓄熱。",
+    "explanation": "穩態外殼熱率 Q̇＝UAΔT＝0.5×20×12＝120 W。U 已包含題設所有熱阻，不可再重複加入表面熱阻；本題不計太陽輻射與蓄熱。",
+    "optionExplanations": [
+      "30 W 不是三項給定量的乘積。",
+      "240 W 相當於漏乘 U＝0.5。",
+      "正確：W/(m²·K)×m²×K＝W。",
+      "480 W 不符合此面積、溫差與 U 值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "heat_flow",
+      "U": 0.5,
+      "A": 20,
+      "dT": 12
+    },
+    "choiceValues": [
+      30,
+      240,
+      120,
+      480
+    ]
+  },
+  {
+    "id": "original-environment-002",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 2,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外殼熱傳",
+    "question": "一均質保溫層厚 0.10 m，導熱係數 k＝0.04 W/(m·K)。只計此材料層的一維熱阻，其單位面積熱阻為何？",
+    "options": [
+      "2.5 m²·K/W",
+      "0.25 m²·K/W",
+      "0.004 m²·K/W",
+      "25 m²·K/W"
+    ],
+    "answer": 0,
+    "solution": "單位面積材料熱阻 R＝d/k＝0.10/0.04＝2.5 m²·K/W。不含內外表面熱阻，亦不將面積乘入；整塊構件的 K/W 熱阻則另須除以面積。",
+    "explanation": "單位面積材料熱阻 R＝d/k＝0.10/0.04＝2.5 m²·K/W。不含內外表面熱阻，亦不將面積乘入；整塊構件的 K/W 熱阻則另須除以面積。",
+    "optionExplanations": [
+      "正確：厚度除以導熱係數。",
+      "0.25 與正確 d/k 相差十倍。",
+      "0.004 是將 d 與 k 相乘，公式錯誤。",
+      "25 是厚度或小數點換算錯誤。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "thermal_R",
+      "d": 0.1,
+      "k": 0.04
+    },
+    "choiceValues": [
+      2.5,
+      0.25,
+      0.004,
+      25
+    ]
+  },
+  {
+    "id": "original-environment-003",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外殼熱傳",
+    "question": "一平面外牆各串聯熱阻（已包含表面熱阻）分別為 0.2、0.8、1.0 m²·K/W。忽略熱橋，其總熱傳透率 U 為何？",
+    "options": [
+      "0.2 W/(m²·K)",
+      "2 W/(m²·K)",
+      "1 W/(m²·K)",
+      "0.5 W/(m²·K)"
+    ],
+    "answer": 3,
+    "solution": "串聯熱阻相加得 R總＝0.2＋0.8＋1.0＝2.0 m²·K/W。U＝1/R總＝0.5 W/(m²·K)。不要把熱阻總和直接當成熱傳透率；兩者的單位也不同。",
+    "explanation": "串聯熱阻相加得 R總＝0.2＋0.8＋1.0＝2.0 m²·K/W。U＝1/R總＝0.5 W/(m²·K)。不要把熱阻總和直接當成熱傳透率；兩者的單位也不同。",
+    "optionExplanations": [
+      "0.2 只是其中一項熱阻的數值，不能作為總 U。",
+      "2 是 R總的數值，不是 U。",
+      "1 並非總熱阻 2 的倒數。",
+      "正確：先加總熱阻，再取倒數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "series_U",
+      "R": [
+        0.2,
+        0.8,
+        1
+      ]
+    },
+    "choiceValues": [
+      0.2,
+      2,
+      1,
+      0.5
+    ]
+  },
+  {
+    "id": "original-environment-004",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外殼熱橋",
+    "question": "某牆面 20% 面積的 U 為 2.0 W/(m²·K)，其餘 80% 的 U 為 0.25 W/(m²·K)。各區兩側溫差相同，忽略側向熱流，其面積加權平均 U 為何？",
+    "options": [
+      "0.25 W/(m²·K)",
+      "0.6 W/(m²·K)",
+      "0.4 W/(m²·K)",
+      "2 W/(m²·K)"
+    ],
+    "answer": 1,
+    "solution": "平行熱流路徑按面積加權 U：U平均＝0.2×2.0＋0.8×0.25＝0.6 W/(m²·K)。這是題設忽略側向熱流的簡化模型，不是直接將各路徑的 R 串聯相加。",
+    "explanation": "平行熱流路徑按面積加權 U：U平均＝0.2×2.0＋0.8×0.25＝0.6 W/(m²·K)。這是題設忽略側向熱流的簡化模型，不是直接將各路徑的 R 串聯相加。",
+    "optionExplanations": [
+      "只採保溫較好區域，漏掉熱橋區。",
+      "正確：兩個路徑的面積加權貢獻相加。",
+      "0.4 只計了 20% 高 U 區的貢獻。",
+      "只採高 U 區，未按面積分配。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "parallel_U",
+      "f": 0.2,
+      "U1": 2,
+      "U2": 0.25
+    },
+    "choiceValues": [
+      0.25,
+      0.6,
+      0.4,
+      2
+    ]
+  },
+  {
+    "id": "original-environment-005",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 5,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射與遮陽",
+    "question": "玻璃面積 5 m²，入射到玻璃面的太陽輻射強度為 600 W/m²，該條件下 SHGC＝0.4。忽略其他遮蔽與溫差傳熱，玻璃造成的太陽得熱率為何？",
+    "options": [
+      "1200 W",
+      "600 W",
+      "120 W",
+      "3000 W"
+    ],
+    "answer": 0,
+    "solution": "太陽得熱率 Q̇solar＝A×G×SHGC＝5×600×0.4＝1200 W。SHGC 是太陽得熱係數，不能以可見光透射率替代；本題不另計由溫差引起的傳導熱。",
+    "explanation": "太陽得熱率 Q̇solar＝A×G×SHGC＝5×600×0.4＝1200 W。SHGC 是太陽得熱係數，不能以可見光透射率替代；本題不另計由溫差引起的傳導熱。",
+    "optionExplanations": [
+      "正確：面積、入射強度與 SHGC 相乘。",
+      "600 是入射強度的數值，尚未乘面積與 SHGC。",
+      "120 W 少了一個十倍因子。",
+      "3000 W 是未經 SHGC 折算的入射功率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "solar",
+      "A": 5,
+      "G": 600,
+      "shgc": 0.4
+    },
+    "choiceValues": [
+      1200,
+      600,
+      120,
+      3000
+    ]
+  },
+  {
+    "id": "original-environment-006",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 6,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空氣品質",
+    "question": "某房間體積為 90 m³，室外新鮮空氣供給量為 180 m³/h。以新鮮空氣量計算，其換氣次數為何？",
+    "options": [
+      "0.5 次/h",
+      "3 次/h",
+      "2 次/h",
+      "180 次/h"
+    ],
+    "answer": 2,
+    "solution": "換氣次數 ACH＝新鮮空氣體積流量／房間體積＝180/90＝2 h⁻¹。此數值是等效換氣次數，不表示每個位置的空氣都在半小時內完全替換，分布仍受混合與短路影響。",
+    "explanation": "換氣次數 ACH＝新鮮空氣體積流量／房間體積＝180/90＝2 h⁻¹。此數值是等效換氣次數，不表示每個位置的空氣都在半小時內完全替換，分布仍受混合與短路影響。",
+    "optionExplanations": [
+      "0.5 h 是體積／流量的時間，不是換氣次數。",
+      "3 並非 180/90 的商。",
+      "正確：流量除以房間體積。",
+      "180 的單位是 m³/h，尚未除以房間體積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "ach",
+      "Q": 180,
+      "V": 90
+    },
+    "choiceValues": [
+      0.5,
+      3,
+      2,
+      180
+    ]
+  },
+  {
+    "id": "original-environment-007",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 7,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空氣品質",
+    "question": "一完全混合房間達穩態，CO₂ 產生量為 0.012 m³/h，室外濃度 400 ppm，欲使室內不超過 900 ppm。假設各體積量在相同溫壓基準且無其他來源或移除，所需最小理論新鮮空氣量為何？",
+    "options": [
+      "0.024 m³/h",
+      "24 m³/h",
+      "6 m³/h",
+      "30 m³/h"
+    ],
+    "answer": 1,
+    "solution": "穩態質量平衡為 G＝Q(Ci－Co)。濃度差 500 ppm＝500×10⁻⁶，故 Q＝0.012/0.0005＝24 m³/h。這是題設模型的計算量，不是宣稱符合任何現行通風法規。",
+    "explanation": "穩態質量平衡為 G＝Q(Ci－Co)。濃度差 500 ppm＝500×10⁻⁶，故 Q＝0.012/0.0005＝24 m³/h。這是題設模型的計算量，不是宣稱符合任何現行通風法規。",
+    "optionExplanations": [
+      "忘記 ppm 必須換成百萬分率。",
+      "正確：以產生量除以室內外濃度差。",
+      "6 m³/h 對應的穩態濃度差為 2000 ppm，會使室內濃度超過目標。",
+      "30 m³/h 可使穩態濃度降至 800 ppm，但不是維持不超過 900 ppm 的最小理論流量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "co2",
+      "G": 0.012,
+      "Ci": 900,
+      "Co": 400
+    },
+    "choiceValues": [
+      0.024,
+      24,
+      6,
+      30
+    ]
+  },
+  {
+    "id": "original-environment-008",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 8,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調顯熱",
+    "question": "室外空氣以 0.2 m³/s 流入室內，須降低 10 K。取空氣密度 1.2 kg/m³、比熱 1000 J/(kg·K)，忽略潛熱及設備熱，其顯熱移除率為何？",
+    "options": [
+      "240 W",
+      "1200 W",
+      "24000 W",
+      "2400 W"
+    ],
+    "answer": 3,
+    "solution": "顯熱率 Q̇s＝ρcpV̇ΔT＝1.2×1000×0.2×10＝2400 W。先由體積流量乘密度得質量流量 0.24 kg/s；此式未處理除濕產生的潛熱。",
+    "explanation": "顯熱率 Q̇s＝ρcpV̇ΔT＝1.2×1000×0.2×10＝2400 W。先由體積流量乘密度得質量流量 0.24 kg/s；此式未處理除濕產生的潛熱。",
+    "optionExplanations": [
+      "240 W 漏掉 10 K 溫差。",
+      "1200 W 並非完整公式的乘積。",
+      "24000 W 大十倍，應檢查流量或溫差。",
+      "正確：質量流量×比熱×溫差＝2400 W。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "sensible",
+      "rho": 1.2,
+      "cp": 1000,
+      "Q": 0.2,
+      "dT": 10
+    },
+    "choiceValues": [
+      240,
+      1200,
+      24000,
+      2400
+    ]
+  },
+  {
+    "id": "original-environment-009",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 9,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風熱回收",
+    "question": "一平衡流量的顯熱回收器，室外空氣 10°C、排出室內空氣 25°C。若顯熱有效度為 0.7，忽略漏風、風機熱與結霜，外氣通過回收器後的供氣溫度為何？",
+    "options": [
+      "10.5°C",
+      "17.5°C",
+      "25°C",
+      "20.5°C"
+    ],
+    "answer": 3,
+    "solution": "ε＝(T供－T外)/(T排－T外)。因此 T供＝10＋0.7×(25－10)＝20.5°C。供氣溫度在兩入口溫度之間，且未完全到達 25°C，可用來檢查結果。",
+    "explanation": "ε＝(T供－T外)/(T排－T外)。因此 T供＝10＋0.7×(25－10)＝20.5°C。供氣溫度在兩入口溫度之間，且未完全到達 25°C，可用來檢查結果。",
+    "optionExplanations": [
+      "不是以 10°C 直接乘上有效度。",
+      "17.5°C 是入口溫度的簡單平均，不適用 ε＝0.7。",
+      "25°C 代表此理想比較下有效度為 1。",
+      "正確：回收 15 K 可用溫差的 70%。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "recovery",
+      "outdoor": 10,
+      "exhaust": 25,
+      "eff": 0.7
+    },
+    "choiceValues": [
+      10.5,
+      17.5,
+      25,
+      20.5
+    ]
+  },
+  {
+    "id": "original-environment-010",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 10,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水與泵浦",
+    "question": "水泵流量 0.005 m³/s、總揚程 12 m，泵浦及馬達合併總效率 0.6。取水密度 1000 kg/m³、g＝10 m/s²，所需電輸入功率為何？",
+    "options": [
+      "300 W",
+      "1000 W",
+      "600 W",
+      "1667 W"
+    ],
+    "answer": 1,
+    "solution": "水力功率 Ph＝ρgQH＝1000×10×0.005×12＝600 W。電輸入 P電＝Ph/η總＝600/0.6＝1000 W。題設已給合併總效率，不再重複除以另一個馬達效率。",
+    "explanation": "水力功率 Ph＝ρgQH＝1000×10×0.005×12＝600 W。電輸入 P電＝Ph/η總＝600/0.6＝1000 W。題設已給合併總效率，不再重複除以另一個馬達效率。",
+    "optionExplanations": [
+      "輸入功率不能小於水力輸出功率。",
+      "正確：輸入功率為水力功率除以總效率。",
+      "600 W 是水力功率，尚未計效率損失。",
+      "1667 W 是把總效率重複除以兩次。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "pump",
+      "rho": 1000,
+      "g": 10,
+      "Q": 0.005,
+      "H": 12,
+      "eta": 0.6
+    },
+    "choiceValues": [
+      300,
+      1000,
+      600,
+      1667
+    ]
+  },
+  {
+    "id": "original-environment-011",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 11,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明基本量",
+    "question": "一可視為點光源的燈具，朝向受照點的光強度為 200 cd，距離受照點 2 m，光線垂直入射受照面。忽略其他光源與反射，其照度為何？",
+    "options": [
+      "50 lx",
+      "25 lx",
+      "100 lx",
+      "400 lx"
+    ],
+    "answer": 0,
+    "solution": "點光源照度 E＝I cosθ/r²；本題垂直入射，θ＝0，cosθ＝1，故 E＝200/2²＝50 lx。此式使用該方向光強度 cd，不是直接代入光通量 lm。",
+    "explanation": "點光源照度 E＝I cosθ/r²；本題垂直入射，θ＝0，cosθ＝1，故 E＝200/2²＝50 lx。此式使用該方向光強度 cd，不是直接代入光通量 lm。",
+    "optionExplanations": [
+      "正確：200 cd 除以 4 m²。",
+      "25 lx 不符合給定距離的平方。",
+      "100 lx 是只除以距離、漏掉平方。",
+      "400 lx 是將光強度乘距離，物理關係錯誤。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "illuminance",
+      "I": 200,
+      "r": 2
+    },
+    "choiceValues": [
+      50,
+      25,
+      100,
+      400
+    ]
+  },
+  {
+    "id": "original-environment-012",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 12,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明設計估算",
+    "question": "一空間面積 40 m²，目標平均照度 300 lx。每組燈具光通量 3000 lm，利用係數 0.5、維護係數 0.8。用流明法且僅採同款燈具，至少需幾組？",
+    "options": [
+      "5 組",
+      "8 組",
+      "10 組",
+      "16 組"
+    ],
+    "answer": 2,
+    "solution": "流明法 N＝EA/(ΦUF×MF)＝300×40/(3000×0.5×0.8)＝10 組；若結果非整數需向上取整。此估算法不能取代均勻度、眩光與實際配光檢核。",
+    "explanation": "流明法 N＝EA/(ΦUF×MF)＝300×40/(3000×0.5×0.8)＝10 組；若結果非整數需向上取整。此估算法不能取代均勻度、眩光與實際配光檢核。",
+    "optionExplanations": [
+      "5 組提供的平均照度僅 150 lx，低於 300 lx。",
+      "8 組提供的平均照度為 240 lx，仍低於目標。",
+      "正確：每組有效貢獻為 1200 lm，需 10 組。",
+      "16 組雖可達到目標，但不是流明法所求的最少數量；10 組已足夠。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "lumen",
+      "E": 300,
+      "A": 40,
+      "flux": 3000,
+      "UF": 0.5,
+      "MF": 0.8
+    },
+    "choiceValues": [
+      5,
+      8,
+      10,
+      16
+    ]
+  },
+  {
+    "id": "original-environment-013",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 13,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學",
+    "question": "在可使用 Sabine 公式的近似擴散聲場中，房間體積 300 m³，總等效吸音面積 120 m²。採 T60＝0.161V/A，殘響時間約為何？",
+    "options": [
+      "0.20 s",
+      "0.40 s",
+      "1.20 s",
+      "2.48 s"
+    ],
+    "answer": 1,
+    "solution": "代入 Sabine 公式：T60＝0.161×300/120＝0.4025 s，約 0.40 s。A 是等效吸音面積，不是單純地板面積；此簡式的聲場與吸音條件須符合適用假設。",
+    "explanation": "代入 Sabine 公式：T60＝0.161×300/120＝0.4025 s，約 0.40 s。A 是等效吸音面積，不是單純地板面積；此簡式的聲場與吸音條件須符合適用假設。",
+    "optionExplanations": [
+      "0.20 s 並非給定 V/A 對應的結果。",
+      "正確：0.4025 s 取兩位小數約 0.40 s。",
+      "1.20 s 不是 0.161×300/120。",
+      "2.48 約為正確殘響時間的倒數，單位成為 1/s，不能當成時間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "sabine",
+      "V": 300,
+      "A": 120
+    },
+    "choiceValues": [
+      0.2,
+      0.4,
+      1.2,
+      2.48
+    ]
+  },
+  {
+    "id": "original-environment-014",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 14,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "噪音量與疊加",
+    "question": "兩個互不相關、可按聲能相加的噪音源，在同一受測點各自單獨運作時均為 60 dB。兩者同時運作時的總音壓級約為何？",
+    "options": [
+      "60 dB",
+      "120 dB",
+      "66 dB",
+      "63 dB"
+    ],
+    "answer": 3,
+    "solution": "互不相關聲源按能量相加：L總＝10log₁₀(10^(60/10)＋10^(60/10))＝60＋10log₁₀2＝63.01 dB。不能將分貝直接算術相加；相干同相聲源不適用本題假設。",
+    "explanation": "互不相關聲源按能量相加：L總＝10log₁₀(10^(60/10)＋10^(60/10))＝60＋10log₁₀2＝63.01 dB。不能將分貝直接算術相加；相干同相聲源不適用本題假設。",
+    "optionExplanations": [
+      "兩個等級相同的非相干聲源一起運作仍會增加聲能。",
+      "120 dB 是直接相加分貝的錯誤。",
+      "6 dB 常見於振幅加倍，不是本題聲能加倍。",
+      "正確：等強度互不相關聲源加倍，約增加 3 dB。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "sound_sum",
+      "level": 60,
+      "count": 2
+    },
+    "choiceValues": [
+      60,
+      120,
+      66,
+      63
+    ]
+  },
+  {
+    "id": "original-environment-015",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 15,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲音傳播",
+    "question": "在理想自由場中，固定點音源功率不變，忽略反射及空氣吸收。測點距音源由 2 m 增為 4 m，音壓級約降低多少？",
+    "options": [
+      "3 dB",
+      "12 dB",
+      "6 dB",
+      "20 dB"
+    ],
+    "answer": 2,
+    "solution": "球面擴散使強度與距離平方成反比，距離加倍後強度為 1/4。音壓級差的大小＝20log₁₀(4/2)＝6.02 dB，因此約降低 6 dB。此規則不能直接套用理想線音源。",
+    "explanation": "球面擴散使強度與距離平方成反比，距離加倍後強度為 1/4。音壓級差的大小＝20log₁₀(4/2)＝6.02 dB，因此約降低 6 dB。此規則不能直接套用理想線音源。",
+    "optionExplanations": [
+      "3 dB 常用於能量減半，不是本題強度變為 1/4。",
+      "12 dB 對應更大的距離倍率。",
+      "正確：點音源自由場距離加倍約減少 6 dB。",
+      "20 dB 不是距離加倍的結果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "sound_distance",
+      "r1": 2,
+      "r2": 4
+    },
+    "choiceValues": [
+      3,
+      12,
+      6,
+      20
+    ]
+  },
+  {
+    "id": "original-environment-016",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 16,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "隔音基本觀念",
+    "question": "在單層隔板的質量控制頻域，遠離共振與吻合效應，且無漏縫或側向傳音。依簡化質量定律，頻率不變而面密度加倍，隔音量約增加多少？",
+    "options": [
+      "6 dB",
+      "3 dB",
+      "12 dB",
+      "20 dB"
+    ],
+    "answer": 0,
+    "solution": "質量定律比較式為 ΔTL＝20log₁₀(m新/m舊)。面密度加倍時增加 20log₁₀2＝6.02 dB。此為題設理想頻域的趨勢，不表示實際構件各頻率均增加相同隔音量。",
+    "explanation": "質量定律比較式為 ΔTL＝20log₁₀(m新/m舊)。面密度加倍時增加 20log₁₀2＝6.02 dB。此為題設理想頻域的趨勢，不表示實際構件各頻率均增加相同隔音量。",
+    "optionExplanations": [
+      "正確：在適用頻域，面密度加倍約增加 6 dB。",
+      "3 dB 不是此質量定律的 20log 比較結果。",
+      "12 dB 約對應面密度增加至 4 倍。",
+      "20 dB 約對應面密度增加至 10 倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "mass_law",
+      "factor": 2
+    },
+    "choiceValues": [
+      6,
+      3,
+      12,
+      20
+    ]
+  },
+  {
+    "id": "original-environment-017",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 17,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調效率",
+    "question": "一冷凍設備在指定運轉點提供冷房能力 9000 W，設備電輸入功率 3000 W。以此邊界計算，其冷房 COP 為何？",
+    "options": [
+      "0.33",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "solution": "冷房 COP＝移除的熱率／電輸入功率＝9000/3000＝3。COP 為無因次的性能係數，不是把冷量與電力相加；也不等同熱機效率，數值可大於 1。",
+    "explanation": "冷房 COP＝移除的熱率／電輸入功率＝9000/3000＝3。COP 為無因次的性能係數，不是把冷量與電力相加；也不等同熱機效率，數值可大於 1。",
+    "optionExplanations": [
+      "0.33 是把分子與分母顛倒。",
+      "2 是先扣掉電力再除以電力，非本題冷房 COP。",
+      "正確：冷房能力除以電輸入功率。",
+      "4 較像把冷房量加上輸入功率後的供熱性能係數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "cop",
+      "cooling": 9000,
+      "power": 3000
+    },
+    "choiceValues": [
+      0.33,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "original-environment-018",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 18,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調顯潛熱",
+    "question": "某空調負荷顯熱 6 kW、潛熱 2 kW，且兩者構成此題的全部冷房負荷。其顯熱因數 SHF 為何？",
+    "options": [
+      "0.75",
+      "0.33",
+      "0.25",
+      "3"
+    ],
+    "answer": 0,
+    "solution": "顯熱因數 SHF＝顯熱／(顯熱＋潛熱)＝6/(6＋2)＝0.75。分母是總熱負荷；顯熱與潛熱的比值 6/2 並不是 SHF。",
+    "explanation": "顯熱因數 SHF＝顯熱／(顯熱＋潛熱)＝6/(6＋2)＝0.75。分母是總熱負荷；顯熱與潛熱的比值 6/2 並不是 SHF。",
+    "optionExplanations": [
+      "正確：6 kW 除以總負荷 8 kW。",
+      "0.33 約為潛熱／顯熱，不是 SHF。",
+      "0.25 是潛熱占總熱的比例。",
+      "3 是顯熱／潛熱，定義不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "shf",
+      "sensible": 6,
+      "latent": 2
+    },
+    "choiceValues": [
+      0.75,
+      0.33,
+      0.25,
+      3
+    ]
+  },
+  {
+    "id": "original-environment-019",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 19,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地逕流估算",
+    "question": "以簡化合理化法估算一均勻集水區，逕流係數 0.8、降雨強度 50 mm/h、面積 100 m²。假設已符合所採方法的降雨歷時條件，逕流量約為何？",
+    "options": [
+      "0.11 L/s",
+      "1.11 L/s",
+      "4 L/s",
+      "40 L/s"
+    ],
+    "answer": 1,
+    "solution": "1 mm 降雨落在 1 m² 上等於 1 L。因此 Q＝0.8×50×100＝4000 L/h，再除以 3600 得 1.111 L/s。這是簡化流量估算，不代表已完成排水設計暴雨、滯蓄或管徑檢核。",
+    "explanation": "1 mm 降雨落在 1 m² 上等於 1 L。因此 Q＝0.8×50×100＝4000 L/h，再除以 3600 得 1.111 L/s。這是簡化流量估算，不代表已完成排水設計暴雨、滯蓄或管徑檢核。",
+    "optionExplanations": [
+      "0.11 L/s 少十倍。",
+      "正確：4000 L/h＝1.111 L/s，約 1.11 L/s。",
+      "4000 L/h 可換成 4 m³/h，但不能把這個數值直接標成 L/s。",
+      "40 L/s 未正確將小時換算為秒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。",
+    "calculation": {
+      "kind": "runoff",
+      "C": 0.8,
+      "i": 50,
+      "A": 100
+    },
+    "choiceValues": [
+      0.11,
+      1.11,
+      4,
+      40
+    ]
+  },
+  {
+    "id": "original-environment-020",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 20,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "濕空氣與結露",
+    "question": "某室內空氣乾球溫度 25°C、露點 15°C，一表面溫度為 12°C 且與該空氣接觸。忽略其他特殊表面效應，下列判斷何者最適當？",
+    "options": [
+      "室溫高於 20°C，所以表面一定不結露",
+      "露點是固定常數，不隨空氣含濕量改變",
+      "室內相對濕度未達 100%，任何表面都不會結露",
+      "表面低於露點，具備表面結露的條件"
+    ],
+    "answer": 3,
+    "solution": "判斷表面結露應比較表面溫度與接觸空氣的露點。12°C 小於 15°C，空氣在表面附近冷卻可達飽和並凝結；不能只看室內乾球溫度。這不表示整個房間的空氣都已飽和。",
+    "explanation": "判斷表面結露應比較表面溫度與接觸空氣的露點。12°C 小於 15°C，空氣在表面附近冷卻可達飽和並凝結；不能只看室內乾球溫度。這不表示整個房間的空氣都已飽和。",
+    "optionExplanations": [
+      "乾球溫度本身不能排除冷表面結露。",
+      "在一定壓力下，露點會隨水蒸氣含量改變。",
+      "整室未飽和，表面附近仍可能因降溫達到飽和。",
+      "正確：表面溫度低於露點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理／工程簡化模型，未引用法規或設計規範條文。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：College Physics 2e（熱、流體、光與聲學參考教材）",
+        "url": "https://openstax.org/details/books/college-physics-2e"
+      }
+    ],
+    "sourceNote": "參考連結用於延伸閱讀，並非本題的官方答案或逐題審核證明。"
+  },
+  {
+    "id": "original-structure-021",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 21,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "支承與平衡",
+    "question": "理想平面鉸支承可提供哪些反力？",
+    "options": [
+      "水平力與垂直力，不提供反力矩",
+      "僅反力矩",
+      "水平力、垂直力及反力矩",
+      "不提供任何反力"
+    ],
+    "answer": 0,
+    "solution": "鉸支承限制平面內兩個平移自由度，但允許轉動，因此有兩個力分量而無反力矩。分析時應先畫自由體圖，再用平衡方程求未知反力；固定支承才同時限制轉動。",
+    "explanation": "鉸支承限制平面內兩個平移自由度，但允許轉動，因此有兩個力分量而無反力矩。分析時應先畫自由體圖，再用平衡方程求未知反力；固定支承才同時限制轉動。",
+    "optionExplanations": [
+      "正確：鉸支承限制兩向平移。",
+      "鉸支承允許轉動，無反力矩。",
+      "這是平面固定支承的理想模型。",
+      "沒有反力就無法限制平移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "延伸教材：MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "sourceNote": "原創練習草稿；來源不是逐題專家審核證明。"
+  },
+  {
+    "id": "original-structure-022",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 22,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料與變形",
+    "question": "同一線彈性軸向桿，長度與截面不變，拉力固定，楊氏模數增加一倍後，伸長量如何變化？",
+    "options": [
+      "不變",
+      "減為一半",
+      "增加一倍",
+      "增加四倍"
+    ],
+    "answer": 1,
+    "solution": "均勻桿在小變形及線彈性範圍內，伸長量為 NL/(EA)。力、長度與截面積均固定，伸長量與楊氏模數成反比，所以模數成為兩倍時，伸長量為原來的一半。",
+    "explanation": "均勻桿在小變形及線彈性範圍內，伸長量為 NL/(EA)。力、長度與截面積均固定，伸長量與楊氏模數成反比，所以模數成為兩倍時，伸長量為原來的一半。",
+    "optionExplanations": [
+      "材料剛性改變會影響伸長。",
+      "正確：伸長量與 E 成反比。",
+      "較高剛性不會增加伸長。",
+      "此處沒有平方倍率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "延伸教材：MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "sourceNote": "原創練習草稿；來源不是逐題專家審核證明。"
+  },
+  {
+    "id": "original-structure-023",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 23,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構系統",
+    "question": "理想鉸接桁架的荷載僅作用在節點，忽略桿自重，直桿兩端無其他外力時，桿件主要承受何種內力？",
+    "options": [
+      "純扭矩",
+      "固定端彎矩",
+      "軸向拉力或壓力",
+      "必定只有拉力"
+    ],
+    "answer": 2,
+    "solution": "桿件僅在兩端受力，且端部為理想鉸接。為滿足力與力矩平衡，兩端力須共線、等大且反向，形成二力構件。依幾何與荷載方向，桿件可以受拉，也可以受壓。",
+    "explanation": "桿件僅在兩端受力，且端部為理想鉸接。為滿足力與力矩平衡，兩端力須共線、等大且反向，形成二力構件。依幾何與荷載方向，桿件可以受拉，也可以受壓。",
+    "optionExplanations": [
+      "二力構件無外加扭矩。",
+      "理想鉸接不傳遞固定端彎矩。",
+      "正確：二力構件承受軸力。",
+      "不同桿件可以受壓，不能一概視為受拉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "延伸教材：MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "sourceNote": "原創練習草稿；來源不是逐題專家審核證明。"
+  },
+  {
+    "id": "original-structure-024",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 24,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震與動力",
+    "question": "在線彈性單自由度模型中，質量不變、側向勁度降低時，自然週期如何變化？",
+    "options": [
+      "變為零",
+      "縮短",
+      "必定不變",
+      "變長"
+    ],
+    "answer": 3,
+    "solution": "自然週期 T＝2π√(m/k)。質量固定時，勁度降低使 m/k 增大，週期隨之變長。這是單自由度線彈性模型的關係，不可直接將週期變長解讀為所有地震下的反應都會降低。",
+    "explanation": "自然週期 T＝2π√(m/k)。質量固定時，勁度降低使 m/k 增大，週期隨之變長。這是單自由度線彈性模型的關係，不可直接將週期變長解讀為所有地震下的反應都會降低。",
+    "optionExplanations": [
+      "正勁度與正質量的週期不為零。",
+      "勁度降低不會使此模型週期縮短。",
+      "週期受勁度影響。",
+      "正確：週期與勁度平方根成反比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "延伸教材：MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "sourceNote": "原創練習草稿；來源不是逐題專家審核證明。"
+  },
+  {
+    "id": "original-environment-021",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 21,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱環境與外殼",
+    "question": "相同厚度與面積的均質牆層，在穩態一維導熱且兩面溫差相同時，哪種改變會減少傳熱量？",
+    "options": [
+      "降低材料導熱係數",
+      "提高材料導熱係數",
+      "減小牆層厚度",
+      "增加兩面溫差"
+    ],
+    "answer": 0,
+    "solution": "傅立葉定律下，傳熱量 Q＝kAΔT/d。此題固定厚度、面積與溫差，因此降低導熱係數 k 可降低傳熱量。此結論只討論該均質牆層的導熱，不包含熱橋、空氣滲漏或日射。",
+    "explanation": "傅立葉定律下，傳熱量 Q＝kAΔT/d。此題固定厚度、面積與溫差，因此降低導熱係數 k 可降低傳熱量。此結論只討論該均質牆層的導熱，不包含熱橋、空氣滲漏或日射。",
+    "optionExplanations": [
+      "正確：Q 與 k 成正比。",
+      "提高 k 會增加導熱。",
+      "厚度減少會增加導熱。",
+      "溫差增加會增加導熱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "延伸教材：MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "sourceNote": "原創練習草稿；來源不是逐題專家審核證明。"
+  },
+  {
+    "id": "original-environment-022",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 22,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空氣品質",
+    "question": "室內容積 150 m³，室外新鮮空氣供應量為 450 m³/h，忽略滲漏時，新鮮空氣換氣次數是多少？",
+    "options": [
+      "0.33 次/h",
+      "3 次/h",
+      "30 次/h",
+      "67500 次/h"
+    ],
+    "answer": 1,
+    "solution": "新鮮空氣換氣次數為室外新鮮空氣流量除以室內容積，即 450/150＝3 次/h。分子必須採新鮮空氣量，不能把室內循環風量全數算入；此數值本身並非任何用途的法定最低標準。",
+    "explanation": "新鮮空氣換氣次數為室外新鮮空氣流量除以室內容積，即 450/150＝3 次/h。分子必須採新鮮空氣量，不能把室內循環風量全數算入；此數值本身並非任何用途的法定最低標準。",
+    "optionExplanations": [
+      "這是將容積除以流量的倒數。",
+      "正確：450÷150＝3。",
+      "計算多了一個十倍。",
+      "應相除，不能相乘。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "延伸教材：MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "sourceNote": "原創練習草稿；來源不是逐題專家審核證明。"
+  },
+  {
+    "id": "original-environment-023",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 23,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明與視環境",
+    "question": "同一理想點光源，受光面垂直光線且無反射光，距離由 2 m 增為 4 m，照度變為原來多少？",
+    "options": [
+      "兩倍",
+      "一半",
+      "四分之一",
+      "四倍"
+    ],
+    "answer": 2,
+    "solution": "在光強固定、受光面垂直於入射光且點光源近似成立時，照度 E＝I/r²。距離加倍，照度成為原來的四分之一。大面積光源近距離或有顯著反射光時，不能直接套用此簡化結果。",
+    "explanation": "在光強固定、受光面垂直於入射光且點光源近似成立時，照度 E＝I/r²。距離加倍，照度成為原來的四分之一。大面積光源近距離或有顯著反射光時，不能直接套用此簡化結果。",
+    "optionExplanations": [
+      "距離增加不會提高此模型照度。",
+      "忽略了距離平方。",
+      "正確：比例為 (2/4)²。",
+      "比值方向顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "延伸教材：MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "sourceNote": "原創練習草稿；來源不是逐題專家審核證明。"
+  },
+  {
+    "id": "original-environment-024",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 24,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲環境",
+    "question": "同一空間在擴散音場與 Sabine 模型適用時，增加等效吸音面積而容積不變，殘響時間如何變化？",
+    "options": [
+      "必定增加",
+      "完全不變",
+      "變成負數",
+      "縮短"
+    ],
+    "answer": 3,
+    "solution": "Sabine 模型的殘響時間 T＝0.161V/A，其中 V 為空間容積，A 為等效吸音面積。容積固定時增加吸音量，聲能衰減加快而殘響縮短。吸音與隔音不同，不能據此保證鄰室噪音同樣降低。",
+    "explanation": "Sabine 模型的殘響時間 T＝0.161V/A，其中 V 為空間容積，A 為等效吸音面積。容積固定時增加吸音量，聲能衰減加快而殘響縮短。吸音與隔音不同，不能據此保證鄰室噪音同樣降低。",
+    "optionExplanations": [
+      "吸音增加使衰減加快。",
+      "模型中 A 直接影響 T。",
+      "正容積與正吸音量給出正時間。",
+      "正確：T 與 A 成反比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "延伸教材：MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "sourceNote": "原創練習草稿；來源不是逐題專家審核證明。"
+  },
+  {
+    "id": "original-law-001",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築許可",
+    "question": "依建築法第28條，辦理一般建築物新建，應申領哪一種執照？",
+    "options": [
+      "建造執照",
+      "拆除執照",
+      "僅使用執照",
+      "以營業登記代替"
+    ],
+    "answer": 0,
+    "solution": "第28條將新建列入建造執照的範圍。取得施工許可不等於完成後即可使用；使用階段另有使用執照制度。題目詢問一般新建的執照種類，並非免申請執照的特殊情形。",
+    "explanation": "第28條將新建列入建造執照的範圍。取得施工許可不等於完成後即可使用；使用階段另有使用執照制度。題目詢問一般新建的執照種類，並非免申請執照的特殊情形。",
+    "optionExplanations": [
+      "正確：新建屬建造執照範圍。",
+      "拆除執照處理拆除。",
+      "使用執照不能取代新建施工許可。",
+      "營業登記不能取代建築執照。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第28條；官方資料庫修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第28條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=28"
+      }
+    ],
+    "sourceNote": "原創練習草稿；來源不是逐題專家審核證明。"
+  },
+  {
+    "id": "original-law-002",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 2,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "權責與管理",
+    "question": "依建築法第26條，工程已取得建築執照，但施工侵害鄰人財產，何者正確？",
+    "options": [
+      "有執照即一律免責",
+      "相關人員仍應依法負責",
+      "責任必定全由發照機關承擔",
+      "鄰人不得主張權利"
+    ],
+    "answer": 1,
+    "solution": "第26條區別行政許可與侵害責任。取得建築執照不代表對鄰產造成損害即可免責；起造、設計、監造或承造等人員，仍須依實際情形負各自法律責任，不能只憑發照便判定責任歸屬。",
+    "explanation": "第26條區別行政許可與侵害責任。取得建築執照不代表對鄰產造成損害即可免責；起造、設計、監造或承造等人員，仍須依實際情形負各自法律責任，不能只憑發照便判定責任歸屬。",
+    "optionExplanations": [
+      "行政許可並非免責證明。",
+      "正確：仍須依情形依法負責。",
+      "發照不使全部責任移轉。",
+      "執照不剝奪鄰人依法主張權利。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第26條；官方資料庫修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第26條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=26"
+      }
+    ],
+    "sourceNote": "原創練習草稿；來源不是逐題專家審核證明。"
+  },
+  {
+    "id": "original-law-003",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 3,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建造行為分類",
+    "question": "依建築法第9條，原建築物全部拆除後重新建築，屬何種建造行為？",
+    "options": [
+      "修建",
+      "改建",
+      "新建",
+      "僅屬設備更新"
+    ],
+    "answer": 2,
+    "solution": "第9條的新建定義包含全部拆除原建築物後重行建築。因此即使基地原本已有建物，也不能只因在原址施工就歸為改建。判斷重點是拆除與重建範圍，而非基地是否曾經使用。",
+    "explanation": "第9條的新建定義包含全部拆除原建築物後重行建築。因此即使基地原本已有建物，也不能只因在原址施工就歸為改建。判斷重點是拆除與重建範圍，而非基地是否曾經使用。",
+    "optionExplanations": [
+      "修建並非全部拆除重建。",
+      "改建涉及部分拆除及其他條件。",
+      "正確：全部拆除再建屬新建。",
+      "全部重建不是單純設備更新。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第9條；官方資料庫修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=9"
+      }
+    ],
+    "sourceNote": "原創練習草稿；來源不是逐題專家審核證明。"
+  },
+  {
+    "id": "original-law-004",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "申請文件",
+    "question": "依建築法第30條，申請建造執照應準備的文件，何者正確？",
+    "options": [
+      "只有估價單即可",
+      "僅需房屋照片",
+      "不必提出土地權利文件",
+      "申請書、土地權利證明文件、工程圖樣及說明書"
+    ],
+    "answer": 3,
+    "solution": "第30條列出建造執照申請的基本文件，包括申請書、土地權利證明文件及工程圖樣與說明書。不能用估價單或照片替代這些文件；其他法令或個案需要的資料，仍須依適用規定辦理。",
+    "explanation": "第30條列出建造執照申請的基本文件，包括申請書、土地權利證明文件及工程圖樣與說明書。不能用估價單或照片替代這些文件；其他法令或個案需要的資料，仍須依適用規定辦理。",
+    "optionExplanations": [
+      "估價單不能取代法定申請文件。",
+      "照片不足以替代必要文件。",
+      "土地權利證明是條文列明項目。",
+      "正確：符合第30條列明的基本文件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第30條；官方資料庫修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第30條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=30"
+      }
+    ],
+    "sourceNote": "原創練習草稿；來源不是逐題專家審核證明。"
+  },
+  {
+    "id": "original-structure-025",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 25,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "支承反力",
+    "question": "6 m 簡支梁在距左端 2 m 處承受向下 18 kN 集中力，忽略自重，左端反力為多少 kN？",
+    "options": [
+      "12",
+      "6",
+      "18",
+      "36"
+    ],
+    "answer": 0,
+    "solution": "對右端取矩：左反力×6＝18×4，故左反力為12 kN；右反力為6 kN。兩端反力和必須等於18 kN，不能把集中力平均分配，因為荷載不在跨中。",
+    "explanation": "對右端取矩：左反力×6＝18×4，故左反力為12 kN；右反力為6 kN。兩端反力和必須等於18 kN，不能把集中力平均分配，因為荷載不在跨中。",
+    "optionExplanations": [
+      "正確：對右端取矩：左反力×6＝18×4，故左反力為12 kN；右反力為6 kN。兩端反力和必須等於18 kN，不能把集中力平均分配，因為荷載不在跨中。",
+      "6 並非題設條件下的計算結果。對右端取矩：左反力×6＝18×4，故左反力為12 kN；右反力為6 kN。兩端反力和必須等於18 kN，不能把集中力平均分配，因為荷載不在跨中。",
+      "18 並非題設條件下的計算結果。對右端取矩：左反力×6＝18×4，故左反力為12 kN；右反力為6 kN。兩端反力和必須等於18 kN，不能把集中力平均分配，因為荷載不在跨中。",
+      "36 並非題設條件下的計算結果。對右端取矩：左反力×6＝18×4，故左反力為12 kN；右反力為6 kN。兩端反力和必須等於18 kN，不能把集中力平均分配，因為荷載不在跨中。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "reaction",
+      "P": 18,
+      "L": 6,
+      "a": 2
+    },
+    "choiceValues": [
+      12,
+      6,
+      18,
+      36
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-026",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 26,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁彎矩",
+    "question": "4 m 簡支梁全跨承受 6 kN/m 均布載重，忽略自重，最大彎矩為多少 kN·m？",
+    "options": [
+      "48",
+      "12",
+      "24",
+      "6"
+    ],
+    "answer": 1,
+    "solution": "全跨均布載重之簡支梁跨中彎矩最大，M＝wL²/8＝6×16/8＝12 kN·m。先確認支承形式；若改為懸臂梁，公式與最大值位置均不同。",
+    "explanation": "全跨均布載重之簡支梁跨中彎矩最大，M＝wL²/8＝6×16/8＝12 kN·m。先確認支承形式；若改為懸臂梁，公式與最大值位置均不同。",
+    "optionExplanations": [
+      "48 並非題設條件下的計算結果。全跨均布載重之簡支梁跨中彎矩最大，M＝wL²/8＝6×16/8＝12 kN·m。先確認支承形式；若改為懸臂梁，公式與最大值位置均不同。",
+      "正確：全跨均布載重之簡支梁跨中彎矩最大，M＝wL²/8＝6×16/8＝12 kN·m。先確認支承形式；若改為懸臂梁，公式與最大值位置均不同。",
+      "24 並非題設條件下的計算結果。全跨均布載重之簡支梁跨中彎矩最大，M＝wL²/8＝6×16/8＝12 kN·m。先確認支承形式；若改為懸臂梁，公式與最大值位置均不同。",
+      "6 並非題設條件下的計算結果。全跨均布載重之簡支梁跨中彎矩最大，M＝wL²/8＝6×16/8＝12 kN·m。先確認支承形式；若改為懸臂梁，公式與最大值位置均不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "beam_udl",
+      "w": 6,
+      "L": 4
+    },
+    "choiceValues": [
+      48,
+      12,
+      24,
+      6
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-027",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 27,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁彎矩",
+    "question": "長 3 m 的理想懸臂梁，自由端承受 8 kN 向下力，固定端彎矩絕對值為多少 kN·m？",
+    "options": [
+      "12",
+      "72",
+      "24",
+      "8"
+    ],
+    "answer": 2,
+    "solution": "對固定端取矩，外力矩為8×3＝24 kN·m，固定端提供反向力矩維持平衡。此題求絕對值，不涉及正負號慣例；集中力作用在自由端，力臂就是全長。",
+    "explanation": "對固定端取矩，外力矩為8×3＝24 kN·m，固定端提供反向力矩維持平衡。此題求絕對值，不涉及正負號慣例；集中力作用在自由端，力臂就是全長。",
+    "optionExplanations": [
+      "12 並非題設條件下的計算結果。對固定端取矩，外力矩為8×3＝24 kN·m，固定端提供反向力矩維持平衡。此題求絕對值，不涉及正負號慣例；集中力作用在自由端，力臂就是全長。",
+      "72 並非題設條件下的計算結果。對固定端取矩，外力矩為8×3＝24 kN·m，固定端提供反向力矩維持平衡。此題求絕對值，不涉及正負號慣例；集中力作用在自由端，力臂就是全長。",
+      "正確：對固定端取矩，外力矩為8×3＝24 kN·m，固定端提供反向力矩維持平衡。此題求絕對值，不涉及正負號慣例；集中力作用在自由端，力臂就是全長。",
+      "8 並非題設條件下的計算結果。對固定端取矩，外力矩為8×3＝24 kN·m，固定端提供反向力矩維持平衡。此題求絕對值，不涉及正負號慣例；集中力作用在自由端，力臂就是全長。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "cantilever",
+      "P": 8,
+      "L": 3
+    },
+    "choiceValues": [
+      12,
+      72,
+      24,
+      8
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-028",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 28,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料與變形",
+    "question": "均勻桿受 90 kN 軸向拉力，截面積 3000 mm²，平均正應力為多少 MPa？",
+    "options": [
+      "3",
+      "300",
+      "270",
+      "30"
+    ],
+    "answer": 3,
+    "solution": "先把90 kN轉成90000 N，再除以3000 mm²，得到30 N/mm²，即30 MPa。這是軸力通過截面形心時的平均正應力，不含局部應力集中或偏心彎曲。",
+    "explanation": "先把90 kN轉成90000 N，再除以3000 mm²，得到30 N/mm²，即30 MPa。這是軸力通過截面形心時的平均正應力，不含局部應力集中或偏心彎曲。",
+    "optionExplanations": [
+      "3 並非題設條件下的計算結果。先把90 kN轉成90000 N，再除以3000 mm²，得到30 N/mm²，即30 MPa。這是軸力通過截面形心時的平均正應力，不含局部應力集中或偏心彎曲。",
+      "300 並非題設條件下的計算結果。先把90 kN轉成90000 N，再除以3000 mm²，得到30 N/mm²，即30 MPa。這是軸力通過截面形心時的平均正應力，不含局部應力集中或偏心彎曲。",
+      "270 並非題設條件下的計算結果。先把90 kN轉成90000 N，再除以3000 mm²，得到30 N/mm²，即30 MPa。這是軸力通過截面形心時的平均正應力，不含局部應力集中或偏心彎曲。",
+      "正確：先把90 kN轉成90000 N，再除以3000 mm²，得到30 N/mm²，即30 MPa。這是軸力通過截面形心時的平均正應力，不含局部應力集中或偏心彎曲。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "axial_stress",
+      "N": 90,
+      "A": 3000
+    },
+    "choiceValues": [
+      3,
+      300,
+      270,
+      30
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-029",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 29,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料與變形",
+    "question": "線彈性等截面桿 N＝60 kN、L＝2000 mm、E＝200000 N/mm²、A＝1000 mm²，伸長量為多少 mm？",
+    "options": [
+      "0.6",
+      "6",
+      "0.06",
+      "1.2"
+    ],
+    "answer": 0,
+    "solution": "使用δ＝NL/(EA)，並先將60 kN轉成60000 N。代入60000×2000/(200000×1000)＝0.6 mm。公式假設等截面、均勻材料與軸向載重，且仍在線彈性範圍。",
+    "explanation": "使用δ＝NL/(EA)，並先將60 kN轉成60000 N。代入60000×2000/(200000×1000)＝0.6 mm。公式假設等截面、均勻材料與軸向載重，且仍在線彈性範圍。",
+    "optionExplanations": [
+      "正確：使用δ＝NL/(EA)，並先將60 kN轉成60000 N。代入60000×2000/(200000×1000)＝0.6 mm。公式假設等截面、均勻材料與軸向載重，且仍在線彈性範圍。",
+      "6 並非題設條件下的計算結果。使用δ＝NL/(EA)，並先將60 kN轉成60000 N。代入60000×2000/(200000×1000)＝0.6 mm。公式假設等截面、均勻材料與軸向載重，且仍在線彈性範圍。",
+      "0.06 並非題設條件下的計算結果。使用δ＝NL/(EA)，並先將60 kN轉成60000 N。代入60000×2000/(200000×1000)＝0.6 mm。公式假設等截面、均勻材料與軸向載重，且仍在線彈性範圍。",
+      "1.2 並非題設條件下的計算結果。使用δ＝NL/(EA)，並先將60 kN轉成60000 N。代入60000×2000/(200000×1000)＝0.6 mm。公式假設等截面、均勻材料與軸向載重，且仍在線彈性範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "axial_delta",
+      "N": 60,
+      "L": 2000,
+      "E": 200000,
+      "A": 1000
+    },
+    "choiceValues": [
+      0.6,
+      6,
+      0.06,
+      1.2
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-030",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 30,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "截面性質",
+    "question": "矩形截面寬度不變，沿彎曲方向高度增為原來的3倍，形心軸慣性矩變為幾倍？",
+    "options": [
+      "81",
+      "27",
+      "3",
+      "9"
+    ],
+    "answer": 1,
+    "solution": "矩形截面的形心軸慣性矩為bh³/12。保持寬度b不變時，高度乘以3，慣性矩乘以3³＝27；應區分慣性矩與截面面積及截面模數，三者的高度次方不同。",
+    "explanation": "矩形截面的形心軸慣性矩為bh³/12。保持寬度b不變時，高度乘以3，慣性矩乘以3³＝27；應區分慣性矩與截面面積及截面模數，三者的高度次方不同。",
+    "optionExplanations": [
+      "81 並非題設條件下的計算結果。矩形截面的形心軸慣性矩為bh³/12。保持寬度b不變時，高度乘以3，慣性矩乘以3³＝27；應區分慣性矩與截面面積及截面模數，三者的高度次方不同。",
+      "正確：矩形截面的形心軸慣性矩為bh³/12。保持寬度b不變時，高度乘以3，慣性矩乘以3³＝27；應區分慣性矩與截面面積及截面模數，三者的高度次方不同。",
+      "3 並非題設條件下的計算結果。矩形截面的形心軸慣性矩為bh³/12。保持寬度b不變時，高度乘以3，慣性矩乘以3³＝27；應區分慣性矩與截面面積及截面模數，三者的高度次方不同。",
+      "9 並非題設條件下的計算結果。矩形截面的形心軸慣性矩為bh³/12。保持寬度b不變時，高度乘以3，慣性矩乘以3³＝27；應區分慣性矩與截面面積及截面模數，三者的高度次方不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "inertia_ratio",
+      "factor": 3
+    },
+    "choiceValues": [
+      81,
+      27,
+      3,
+      9
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-031",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 31,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "柱與穩定",
+    "question": "理想歐拉柱 E、I、K 不變，實際長度縮成原來一半，臨界挫屈載重為原來幾倍？",
+    "options": [
+      "0.5",
+      "0.25",
+      "4",
+      "2"
+    ],
+    "answer": 2,
+    "solution": "歐拉公式Pcr＝π²EI/(KL)²。長度變成0.5倍，臨界載重比例為1/0.5²＝4。題目假設仍符合細長柱線彈性挫屈條件，不能套用至材料先降伏的短柱。",
+    "explanation": "歐拉公式Pcr＝π²EI/(KL)²。長度變成0.5倍，臨界載重比例為1/0.5²＝4。題目假設仍符合細長柱線彈性挫屈條件，不能套用至材料先降伏的短柱。",
+    "optionExplanations": [
+      "0.5 並非題設條件下的計算結果。歐拉公式Pcr＝π²EI/(KL)²。長度變成0.5倍，臨界載重比例為1/0.5²＝4。題目假設仍符合細長柱線彈性挫屈條件，不能套用至材料先降伏的短柱。",
+      "0.25 並非題設條件下的計算結果。歐拉公式Pcr＝π²EI/(KL)²。長度變成0.5倍，臨界載重比例為1/0.5²＝4。題目假設仍符合細長柱線彈性挫屈條件，不能套用至材料先降伏的短柱。",
+      "正確：歐拉公式Pcr＝π²EI/(KL)²。長度變成0.5倍，臨界載重比例為1/0.5²＝4。題目假設仍符合細長柱線彈性挫屈條件，不能套用至材料先降伏的短柱。",
+      "2 並非題設條件下的計算結果。歐拉公式Pcr＝π²EI/(KL)²。長度變成0.5倍，臨界載重比例為1/0.5²＝4。題目假設仍符合細長柱線彈性挫屈條件，不能套用至材料先降伏的短柱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "euler_length",
+      "factor": 0.5
+    },
+    "choiceValues": [
+      0.5,
+      0.25,
+      4,
+      2
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-032",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 32,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "柱與穩定",
+    "question": "兩根理想歐拉柱 E、I、L 相同，甲 K＝0.5、乙 K＝1，甲的臨界載重為乙的幾倍？",
+    "options": [
+      "2",
+      "0.5",
+      "1",
+      "4"
+    ],
+    "answer": 3,
+    "solution": "固定E、I、L時，臨界載重與有效長度係數K的平方成反比。甲對乙的比值為(1/0.5)²＝4。K值由題目直接給定，不應自行以未說明的真實接頭條件替代。",
+    "explanation": "固定E、I、L時，臨界載重與有效長度係數K的平方成反比。甲對乙的比值為(1/0.5)²＝4。K值由題目直接給定，不應自行以未說明的真實接頭條件替代。",
+    "optionExplanations": [
+      "2 並非題設條件下的計算結果。固定E、I、L時，臨界載重與有效長度係數K的平方成反比。甲對乙的比值為(1/0.5)²＝4。K值由題目直接給定，不應自行以未說明的真實接頭條件替代。",
+      "0.5 並非題設條件下的計算結果。固定E、I、L時，臨界載重與有效長度係數K的平方成反比。甲對乙的比值為(1/0.5)²＝4。K值由題目直接給定，不應自行以未說明的真實接頭條件替代。",
+      "1 並非題設條件下的計算結果。固定E、I、L時，臨界載重與有效長度係數K的平方成反比。甲對乙的比值為(1/0.5)²＝4。K值由題目直接給定，不應自行以未說明的真實接頭條件替代。",
+      "正確：固定E、I、L時，臨界載重與有效長度係數K的平方成反比。甲對乙的比值為(1/0.5)²＝4。K值由題目直接給定，不應自行以未說明的真實接頭條件替代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "euler_K",
+      "K1": 0.5,
+      "K2": 1
+    },
+    "choiceValues": [
+      2,
+      0.5,
+      1,
+      4
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-033",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 33,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁的變形",
+    "question": "均布載重簡支梁 w、E、I 不變，跨距增加為1.5倍，最大撓度為原來幾倍？",
+    "options": [
+      "5.0625",
+      "1.5",
+      "2.25",
+      "3.375"
+    ],
+    "answer": 0,
+    "solution": "均布載重簡支梁最大撓度為5wL⁴/(384EI)。題設固定單位長度載重w，所以比例為1.5⁴＝5.0625。若固定的是總載重，不能沿用相同的四次方倍率。",
+    "explanation": "均布載重簡支梁最大撓度為5wL⁴/(384EI)。題設固定單位長度載重w，所以比例為1.5⁴＝5.0625。若固定的是總載重，不能沿用相同的四次方倍率。",
+    "optionExplanations": [
+      "正確：均布載重簡支梁最大撓度為5wL⁴/(384EI)。題設固定單位長度載重w，所以比例為1.5⁴＝5.0625。若固定的是總載重，不能沿用相同的四次方倍率。",
+      "1.5 並非題設條件下的計算結果。均布載重簡支梁最大撓度為5wL⁴/(384EI)。題設固定單位長度載重w，所以比例為1.5⁴＝5.0625。若固定的是總載重，不能沿用相同的四次方倍率。",
+      "2.25 並非題設條件下的計算結果。均布載重簡支梁最大撓度為5wL⁴/(384EI)。題設固定單位長度載重w，所以比例為1.5⁴＝5.0625。若固定的是總載重，不能沿用相同的四次方倍率。",
+      "3.375 並非題設條件下的計算結果。均布載重簡支梁最大撓度為5wL⁴/(384EI)。題設固定單位長度載重w，所以比例為1.5⁴＝5.0625。若固定的是總載重，不能沿用相同的四次方倍率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "deflection_span",
+      "factor": 1.5
+    },
+    "choiceValues": [
+      5.0625,
+      1.5,
+      2.25,
+      3.375
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-034",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 34,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "受力分配",
+    "question": "剛性頂板保持水平，兩根等長同材質柱只作軸向變形，甲面積為乙的3倍，總力120 kN，甲分擔多少 kN？",
+    "options": [
+      "120",
+      "90",
+      "60",
+      "30"
+    ],
+    "answer": 1,
+    "solution": "兩柱位移相同，軸向勁度EA/L之比為3：1，所以甲承擔總力的3/4，即90 kN。題目已限制頂板保持水平，若容許轉動或存在偏心，不能只用這個比例分配。",
+    "explanation": "兩柱位移相同，軸向勁度EA/L之比為3：1，所以甲承擔總力的3/4，即90 kN。題目已限制頂板保持水平，若容許轉動或存在偏心，不能只用這個比例分配。",
+    "optionExplanations": [
+      "120 並非題設條件下的計算結果。兩柱位移相同，軸向勁度EA/L之比為3：1，所以甲承擔總力的3/4，即90 kN。題目已限制頂板保持水平，若容許轉動或存在偏心，不能只用這個比例分配。",
+      "正確：兩柱位移相同，軸向勁度EA/L之比為3：1，所以甲承擔總力的3/4，即90 kN。題目已限制頂板保持水平，若容許轉動或存在偏心，不能只用這個比例分配。",
+      "60 並非題設條件下的計算結果。兩柱位移相同，軸向勁度EA/L之比為3：1，所以甲承擔總力的3/4，即90 kN。題目已限制頂板保持水平，若容許轉動或存在偏心，不能只用這個比例分配。",
+      "30 並非題設條件下的計算結果。兩柱位移相同，軸向勁度EA/L之比為3：1，所以甲承擔總力的3/4，即90 kN。題目已限制頂板保持水平，若容許轉動或存在偏心，不能只用這個比例分配。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "parallel_columns",
+      "total": 120,
+      "ratio": 3
+    },
+    "choiceValues": [
+      120,
+      90,
+      60,
+      30
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-035",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 35,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震與動力",
+    "question": "單自由度線彈性系統質量不變，勁度成為9倍，自然週期變為原來多少倍？",
+    "options": [
+      "0.1111111111111111",
+      "9",
+      "0.3333333333333333",
+      "3"
+    ],
+    "answer": 2,
+    "solution": "自然週期T＝2π√(m/k)。勁度乘以9而質量不變，週期比例為1/√9＝1/3。週期變短只反映此理想模型，並不能直接推論任意地震下的位移或加速度大小。",
+    "explanation": "自然週期T＝2π√(m/k)。勁度乘以9而質量不變，週期比例為1/√9＝1/3。週期變短只反映此理想模型，並不能直接推論任意地震下的位移或加速度大小。",
+    "optionExplanations": [
+      "0.1111111111111111 並非題設條件下的計算結果。自然週期T＝2π√(m/k)。勁度乘以9而質量不變，週期比例為1/√9＝1/3。週期變短只反映此理想模型，並不能直接推論任意地震下的位移或加速度大小。",
+      "9 並非題設條件下的計算結果。自然週期T＝2π√(m/k)。勁度乘以9而質量不變，週期比例為1/√9＝1/3。週期變短只反映此理想模型，並不能直接推論任意地震下的位移或加速度大小。",
+      "正確：自然週期T＝2π√(m/k)。勁度乘以9而質量不變，週期比例為1/√9＝1/3。週期變短只反映此理想模型，並不能直接推論任意地震下的位移或加速度大小。",
+      "3 並非題設條件下的計算結果。自然週期T＝2π√(m/k)。勁度乘以9而質量不變，週期比例為1/√9＝1/3。週期變短只反映此理想模型，並不能直接推論任意地震下的位移或加速度大小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "period_stiffness",
+      "factor": 9
+    },
+    "choiceValues": [
+      0.1111111111111111,
+      9,
+      0.3333333333333333,
+      3
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-036",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 36,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震與動力",
+    "question": "柱承受固定軸向力500 kN，頂端相對側移0.03 m，簡化P–Δ附加彎矩為多少 kN·m？",
+    "options": [
+      "150",
+      "0.06",
+      "500",
+      "15"
+    ],
+    "answer": 3,
+    "solution": "簡化二階效應以軸力乘側移估計附加彎矩，即500×0.03＝15 kN·m。側移要用公尺才能得到kN·m；這只是題設的附加量，仍須與一階效應分開理解。",
+    "explanation": "簡化二階效應以軸力乘側移估計附加彎矩，即500×0.03＝15 kN·m。側移要用公尺才能得到kN·m；這只是題設的附加量，仍須與一階效應分開理解。",
+    "optionExplanations": [
+      "150 並非題設條件下的計算結果。簡化二階效應以軸力乘側移估計附加彎矩，即500×0.03＝15 kN·m。側移要用公尺才能得到kN·m；這只是題設的附加量，仍須與一階效應分開理解。",
+      "0.06 並非題設條件下的計算結果。簡化二階效應以軸力乘側移估計附加彎矩，即500×0.03＝15 kN·m。側移要用公尺才能得到kN·m；這只是題設的附加量，仍須與一階效應分開理解。",
+      "500 並非題設條件下的計算結果。簡化二階效應以軸力乘側移估計附加彎矩，即500×0.03＝15 kN·m。側移要用公尺才能得到kN·m；這只是題設的附加量，仍須與一階效應分開理解。",
+      "正確：簡化二階效應以軸力乘側移估計附加彎矩，即500×0.03＝15 kN·m。側移要用公尺才能得到kN·m；這只是題設的附加量，仍須與一階效應分開理解。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "pdelta",
+      "P": 500,
+      "delta": 0.03
+    },
+    "choiceValues": [
+      150,
+      0.06,
+      500,
+      15
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-037",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 37,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層剪力",
+    "question": "三層建築各層水平力由下至上為10、20、30 kN且同向，第一層底部剪力為多少 kN？",
+    "options": [
+      "60",
+      "30",
+      "20",
+      "10"
+    ],
+    "answer": 0,
+    "solution": "在第一層底部切開自由體，其上全部樓層水平力均須經切面傳遞，因此剪力為10＋20＋30＝60 kN。樓層剪力是上方荷載累加，不等於該樓層單獨施加的水平力。",
+    "explanation": "在第一層底部切開自由體，其上全部樓層水平力均須經切面傳遞，因此剪力為10＋20＋30＝60 kN。樓層剪力是上方荷載累加，不等於該樓層單獨施加的水平力。",
+    "optionExplanations": [
+      "正確：在第一層底部切開自由體，其上全部樓層水平力均須經切面傳遞，因此剪力為10＋20＋30＝60 kN。樓層剪力是上方荷載累加，不等於該樓層單獨施加的水平力。",
+      "30 並非題設條件下的計算結果。在第一層底部切開自由體，其上全部樓層水平力均須經切面傳遞，因此剪力為10＋20＋30＝60 kN。樓層剪力是上方荷載累加，不等於該樓層單獨施加的水平力。",
+      "20 並非題設條件下的計算結果。在第一層底部切開自由體，其上全部樓層水平力均須經切面傳遞，因此剪力為10＋20＋30＝60 kN。樓層剪力是上方荷載累加，不等於該樓層單獨施加的水平力。",
+      "10 並非題設條件下的計算結果。在第一層底部切開自由體，其上全部樓層水平力均須經切面傳遞，因此剪力為10＋20＋30＝60 kN。樓層剪力是上方荷載累加，不等於該樓層單獨施加的水平力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "story_shear",
+      "loads": [
+        10,
+        20,
+        30
+      ]
+    },
+    "choiceValues": [
+      60,
+      30,
+      20,
+      10
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-038",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 38,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料與變形",
+    "question": "兩端完全限制伸縮的線彈性桿，E＝200000 MPa、α＝0.00001/°C，升溫20°C，拉應力取正時熱應力為多少 MPa？",
+    "options": [
+      "4",
+      "-40",
+      "40",
+      "-4"
+    ],
+    "answer": 1,
+    "solution": "自由熱膨脹被完全拘束，須由壓縮機械應變抵銷，所以σ＝−EαΔT＝−200000×0.00001×20＝−40 MPa。若支承可以移動或材料產生塑性，不能直接套用完全拘束模型。",
+    "explanation": "自由熱膨脹被完全拘束，須由壓縮機械應變抵銷，所以σ＝−EαΔT＝−200000×0.00001×20＝−40 MPa。若支承可以移動或材料產生塑性，不能直接套用完全拘束模型。",
+    "optionExplanations": [
+      "4 並非題設條件下的計算結果。自由熱膨脹被完全拘束，須由壓縮機械應變抵銷，所以σ＝−EαΔT＝−200000×0.00001×20＝−40 MPa。若支承可以移動或材料產生塑性，不能直接套用完全拘束模型。",
+      "正確：自由熱膨脹被完全拘束，須由壓縮機械應變抵銷，所以σ＝−EαΔT＝−200000×0.00001×20＝−40 MPa。若支承可以移動或材料產生塑性，不能直接套用完全拘束模型。",
+      "40 並非題設條件下的計算結果。自由熱膨脹被完全拘束，須由壓縮機械應變抵銷，所以σ＝−EαΔT＝−200000×0.00001×20＝−40 MPa。若支承可以移動或材料產生塑性，不能直接套用完全拘束模型。",
+      "-4 並非題設條件下的計算結果。自由熱膨脹被完全拘束，須由壓縮機械應變抵銷，所以σ＝−EαΔT＝−200000×0.00001×20＝−40 MPa。若支承可以移動或材料產生塑性，不能直接套用完全拘束模型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "thermal_stress",
+      "E": 200000,
+      "alpha": 0.00001,
+      "dT": 20
+    },
+    "choiceValues": [
+      4,
+      -40,
+      40,
+      -4
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-039",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 39,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎與土壓",
+    "question": "基礎承受通過底面形心的垂直力600 kN，底面2 m×3 m，假設均勻接觸壓力，平均壓力為多少 kPa？",
+    "options": [
+      "300",
+      "3600",
+      "100",
+      "600"
+    ],
+    "answer": 2,
+    "solution": "底面積為2×3＝6 m²，平均接觸壓力為600/6＝100 kN/m²，即100 kPa。這是中心受壓與均勻壓力假設下的平均值，不代表已完成承載力、沉陷或偏心檢核。",
+    "explanation": "底面積為2×3＝6 m²，平均接觸壓力為600/6＝100 kN/m²，即100 kPa。這是中心受壓與均勻壓力假設下的平均值，不代表已完成承載力、沉陷或偏心檢核。",
+    "optionExplanations": [
+      "300 並非題設條件下的計算結果。底面積為2×3＝6 m²，平均接觸壓力為600/6＝100 kN/m²，即100 kPa。這是中心受壓與均勻壓力假設下的平均值，不代表已完成承載力、沉陷或偏心檢核。",
+      "3600 並非題設條件下的計算結果。底面積為2×3＝6 m²，平均接觸壓力為600/6＝100 kN/m²，即100 kPa。這是中心受壓與均勻壓力假設下的平均值，不代表已完成承載力、沉陷或偏心檢核。",
+      "正確：底面積為2×3＝6 m²，平均接觸壓力為600/6＝100 kN/m²，即100 kPa。這是中心受壓與均勻壓力假設下的平均值，不代表已完成承載力、沉陷或偏心檢核。",
+      "600 並非題設條件下的計算結果。底面積為2×3＝6 m²，平均接觸壓力為600/6＝100 kN/m²，即100 kPa。這是中心受壓與均勻壓力假設下的平均值，不代表已完成承載力、沉陷或偏心檢核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "bearing",
+      "N": 600,
+      "b": 2,
+      "L": 3
+    },
+    "choiceValues": [
+      300,
+      3600,
+      100,
+      600
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-040",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 40,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構系統",
+    "question": "水平力40 kN的作用線距參考中心0.75 m，其靜力偏心扭矩絕對值為多少 kN·m？",
+    "options": [
+      "40",
+      "53.33",
+      "0.01875",
+      "30"
+    ],
+    "answer": 3,
+    "solution": "力矩為力乘垂直力臂，故40×0.75＝30 kN·m。須使用作用線到參考中心的垂直距離，不是沿任意方向量測的距離；此處僅求靜力偏心效應，未包含動力放大。",
+    "explanation": "力矩為力乘垂直力臂，故40×0.75＝30 kN·m。須使用作用線到參考中心的垂直距離，不是沿任意方向量測的距離；此處僅求靜力偏心效應，未包含動力放大。",
+    "optionExplanations": [
+      "40 並非題設條件下的計算結果。力矩為力乘垂直力臂，故40×0.75＝30 kN·m。須使用作用線到參考中心的垂直距離，不是沿任意方向量測的距離；此處僅求靜力偏心效應，未包含動力放大。",
+      "53.33 並非題設條件下的計算結果。力矩為力乘垂直力臂，故40×0.75＝30 kN·m。須使用作用線到參考中心的垂直距離，不是沿任意方向量測的距離；此處僅求靜力偏心效應，未包含動力放大。",
+      "0.01875 並非題設條件下的計算結果。力矩為力乘垂直力臂，故40×0.75＝30 kN·m。須使用作用線到參考中心的垂直距離，不是沿任意方向量測的距離；此處僅求靜力偏心效應，未包含動力放大。",
+      "正確：力矩為力乘垂直力臂，故40×0.75＝30 kN·m。須使用作用線到參考中心的垂直距離，不是沿任意方向量測的距離；此處僅求靜力偏心效應，未包含動力放大。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "torsion",
+      "F": 40,
+      "e": 0.75
+    },
+    "choiceValues": [
+      40,
+      53.33,
+      0.01875,
+      30
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-025",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 25,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱環境與外殼",
+    "question": "牆體U＝0.8 W/(m²·K)、面積25 m²、溫差15 K，穩態傳熱量為多少 W？",
+    "options": [
+      "300",
+      "30",
+      "468.75",
+      "750"
+    ],
+    "answer": 0,
+    "solution": "以Q＝UAΔT計算，0.8×25×15＝300 W。U為整體熱傳透率，不是單一材料導熱係數；題目為穩態簡化計算，未計入日射、熱容量、空氣滲漏等額外影響。",
+    "explanation": "以Q＝UAΔT計算，0.8×25×15＝300 W。U為整體熱傳透率，不是單一材料導熱係數；題目為穩態簡化計算，未計入日射、熱容量、空氣滲漏等額外影響。",
+    "optionExplanations": [
+      "正確：以Q＝UAΔT計算，0.8×25×15＝300 W。U為整體熱傳透率，不是單一材料導熱係數；題目為穩態簡化計算，未計入日射、熱容量、空氣滲漏等額外影響。",
+      "30 並非題設條件下的計算結果。以Q＝UAΔT計算，0.8×25×15＝300 W。U為整體熱傳透率，不是單一材料導熱係數；題目為穩態簡化計算，未計入日射、熱容量、空氣滲漏等額外影響。",
+      "468.75 並非題設條件下的計算結果。以Q＝UAΔT計算，0.8×25×15＝300 W。U為整體熱傳透率，不是單一材料導熱係數；題目為穩態簡化計算，未計入日射、熱容量、空氣滲漏等額外影響。",
+      "750 並非題設條件下的計算結果。以Q＝UAΔT計算，0.8×25×15＝300 W。U為整體熱傳透率，不是單一材料導熱係數；題目為穩態簡化計算，未計入日射、熱容量、空氣滲漏等額外影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "heat_flow",
+      "U": 0.8,
+      "A": 25,
+      "dT": 15
+    },
+    "choiceValues": [
+      300,
+      30,
+      468.75,
+      750
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-026",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 26,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱環境與外殼",
+    "question": "均質保溫層厚0.08 m、導熱係數0.04 W/(m·K)，單位面積熱阻為多少 m²·K/W？",
+    "options": [
+      "20",
+      "2",
+      "0.5",
+      "0.0032"
+    ],
+    "answer": 1,
+    "solution": "材料層單位面積熱阻R＝d/k＝0.08/0.04＝2 m²·K/W。不能把厚度與導熱係數相乘；這只是該材料層熱阻，若求整體牆體U值還須加其他層與表面熱阻。",
+    "explanation": "材料層單位面積熱阻R＝d/k＝0.08/0.04＝2 m²·K/W。不能把厚度與導熱係數相乘；這只是該材料層熱阻，若求整體牆體U值還須加其他層與表面熱阻。",
+    "optionExplanations": [
+      "20 並非題設條件下的計算結果。材料層單位面積熱阻R＝d/k＝0.08/0.04＝2 m²·K/W。不能把厚度與導熱係數相乘；這只是該材料層熱阻，若求整體牆體U值還須加其他層與表面熱阻。",
+      "正確：材料層單位面積熱阻R＝d/k＝0.08/0.04＝2 m²·K/W。不能把厚度與導熱係數相乘；這只是該材料層熱阻，若求整體牆體U值還須加其他層與表面熱阻。",
+      "0.5 並非題設條件下的計算結果。材料層單位面積熱阻R＝d/k＝0.08/0.04＝2 m²·K/W。不能把厚度與導熱係數相乘；這只是該材料層熱阻，若求整體牆體U值還須加其他層與表面熱阻。",
+      "0.0032 並非題設條件下的計算結果。材料層單位面積熱阻R＝d/k＝0.08/0.04＝2 m²·K/W。不能把厚度與導熱係數相乘；這只是該材料層熱阻，若求整體牆體U值還須加其他層與表面熱阻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "thermal_R",
+      "d": 0.08,
+      "k": 0.04
+    },
+    "choiceValues": [
+      20,
+      2,
+      0.5,
+      0.0032
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-027",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 27,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱環境與外殼",
+    "question": "牆體各串聯層及內外表面熱阻合計為2.5 m²·K/W，整體U值為多少 W/(m²·K)？",
+    "options": [
+      "5",
+      "0.2",
+      "0.4",
+      "2.5"
+    ],
+    "answer": 2,
+    "solution": "一維串聯熱流下，總熱阻是各層及表面熱阻相加，整體熱傳透率為其倒數，所以U＝1/2.5＝0.4。題目已提供全部熱阻，不應再次加入表面熱阻而重複計算。",
+    "explanation": "一維串聯熱流下，總熱阻是各層及表面熱阻相加，整體熱傳透率為其倒數，所以U＝1/2.5＝0.4。題目已提供全部熱阻，不應再次加入表面熱阻而重複計算。",
+    "optionExplanations": [
+      "5 並非題設條件下的計算結果。一維串聯熱流下，總熱阻是各層及表面熱阻相加，整體熱傳透率為其倒數，所以U＝1/2.5＝0.4。題目已提供全部熱阻，不應再次加入表面熱阻而重複計算。",
+      "0.2 並非題設條件下的計算結果。一維串聯熱流下，總熱阻是各層及表面熱阻相加，整體熱傳透率為其倒數，所以U＝1/2.5＝0.4。題目已提供全部熱阻，不應再次加入表面熱阻而重複計算。",
+      "正確：一維串聯熱流下，總熱阻是各層及表面熱阻相加，整體熱傳透率為其倒數，所以U＝1/2.5＝0.4。題目已提供全部熱阻，不應再次加入表面熱阻而重複計算。",
+      "2.5 並非題設條件下的計算結果。一維串聯熱流下，總熱阻是各層及表面熱阻相加，整體熱傳透率為其倒數，所以U＝1/2.5＝0.4。題目已提供全部熱阻，不應再次加入表面熱阻而重複計算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "series_U",
+      "R": [
+        0.1,
+        2,
+        0.4
+      ]
+    },
+    "choiceValues": [
+      5,
+      0.2,
+      0.4,
+      2.5
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-028",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 28,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱環境與外殼",
+    "question": "外牆80%面積的U值為0.5、20%為2，假設兩路平行熱流且溫差相同，平均U值為多少？",
+    "options": [
+      "1.25",
+      "2.5",
+      "0.4",
+      "0.8"
+    ],
+    "answer": 3,
+    "solution": "平行路徑在相同溫差下，各部分熱流按面積加總，故平均U＝0.8×0.5＋0.2×2＝0.8。應按面積加權U值，不是直接平均兩個數，也不是把兩條路徑當串聯熱阻。",
+    "explanation": "平行路徑在相同溫差下，各部分熱流按面積加總，故平均U＝0.8×0.5＋0.2×2＝0.8。應按面積加權U值，不是直接平均兩個數，也不是把兩條路徑當串聯熱阻。",
+    "optionExplanations": [
+      "1.25 並非題設條件下的計算結果。平行路徑在相同溫差下，各部分熱流按面積加總，故平均U＝0.8×0.5＋0.2×2＝0.8。應按面積加權U值，不是直接平均兩個數，也不是把兩條路徑當串聯熱阻。",
+      "2.5 並非題設條件下的計算結果。平行路徑在相同溫差下，各部分熱流按面積加總，故平均U＝0.8×0.5＋0.2×2＝0.8。應按面積加權U值，不是直接平均兩個數，也不是把兩條路徑當串聯熱阻。",
+      "0.4 並非題設條件下的計算結果。平行路徑在相同溫差下，各部分熱流按面積加總，故平均U＝0.8×0.5＋0.2×2＝0.8。應按面積加權U值，不是直接平均兩個數，也不是把兩條路徑當串聯熱阻。",
+      "正確：平行路徑在相同溫差下，各部分熱流按面積加總，故平均U＝0.8×0.5＋0.2×2＝0.8。應按面積加權U值，不是直接平均兩個數，也不是把兩條路徑當串聯熱阻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "parallel_U",
+      "f": 0.8,
+      "U1": 0.5,
+      "U2": 2
+    },
+    "choiceValues": [
+      1.25,
+      2.5,
+      0.4,
+      0.8
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-029",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 29,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射與遮陽",
+    "question": "玻璃面積8 m²、入射日射500 W/m²、SHGC＝0.3，簡化日射得熱為多少 W？",
+    "options": [
+      "1200",
+      "4000",
+      "150",
+      "13333"
+    ],
+    "answer": 0,
+    "solution": "日射得熱為面積乘日射強度再乘SHGC，8×500×0.3＝1200 W。SHGC為日射熱取得係數，不能當作可見光透射率；這裡未計入室內外溫差造成的另外導熱負荷。",
+    "explanation": "日射得熱為面積乘日射強度再乘SHGC，8×500×0.3＝1200 W。SHGC為日射熱取得係數，不能當作可見光透射率；這裡未計入室內外溫差造成的另外導熱負荷。",
+    "optionExplanations": [
+      "正確：日射得熱為面積乘日射強度再乘SHGC，8×500×0.3＝1200 W。SHGC為日射熱取得係數，不能當作可見光透射率；這裡未計入室內外溫差造成的另外導熱負荷。",
+      "4000 並非題設條件下的計算結果。日射得熱為面積乘日射強度再乘SHGC，8×500×0.3＝1200 W。SHGC為日射熱取得係數，不能當作可見光透射率；這裡未計入室內外溫差造成的另外導熱負荷。",
+      "150 並非題設條件下的計算結果。日射得熱為面積乘日射強度再乘SHGC，8×500×0.3＝1200 W。SHGC為日射熱取得係數，不能當作可見光透射率；這裡未計入室內外溫差造成的另外導熱負荷。",
+      "13333 並非題設條件下的計算結果。日射得熱為面積乘日射強度再乘SHGC，8×500×0.3＝1200 W。SHGC為日射熱取得係數，不能當作可見光透射率；這裡未計入室內外溫差造成的另外導熱負荷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "solar",
+      "A": 8,
+      "G": 500,
+      "shgc": 0.3
+    },
+    "choiceValues": [
+      1200,
+      4000,
+      150,
+      13333
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-030",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 30,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空氣品質",
+    "question": "密閉均勻混合空間容積200 m³，室外新風600 m³/h，忽略其他進排氣，新風換氣次數為多少次/h？",
+    "options": [
+      "30",
+      "3",
+      "0.333",
+      "1200"
+    ],
+    "answer": 1,
+    "solution": "換氣次數等於室外新風量除以空間容積，即600/200＝3次/h。室內循環風量不應混入新風量；此題只算體積換氣率，並未據此宣稱符合特定用途的法定通風標準。",
+    "explanation": "換氣次數等於室外新風量除以空間容積，即600/200＝3次/h。室內循環風量不應混入新風量；此題只算體積換氣率，並未據此宣稱符合特定用途的法定通風標準。",
+    "optionExplanations": [
+      "30 並非題設條件下的計算結果。換氣次數等於室外新風量除以空間容積，即600/200＝3次/h。室內循環風量不應混入新風量；此題只算體積換氣率，並未據此宣稱符合特定用途的法定通風標準。",
+      "正確：換氣次數等於室外新風量除以空間容積，即600/200＝3次/h。室內循環風量不應混入新風量；此題只算體積換氣率，並未據此宣稱符合特定用途的法定通風標準。",
+      "0.333 並非題設條件下的計算結果。換氣次數等於室外新風量除以空間容積，即600/200＝3次/h。室內循環風量不應混入新風量；此題只算體積換氣率，並未據此宣稱符合特定用途的法定通風標準。",
+      "1200 並非題設條件下的計算結果。換氣次數等於室外新風量除以空間容積，即600/200＝3次/h。室內循環風量不應混入新風量；此題只算體積換氣率，並未據此宣稱符合特定用途的法定通風標準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "ach",
+      "Q": 600,
+      "V": 200
+    },
+    "choiceValues": [
+      30,
+      3,
+      0.333,
+      1200
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-031",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 31,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空氣品質",
+    "question": "穩態完全混合房間CO₂產生量0.018 m³/h，室外400 ppm、室內1000 ppm，所需新風為多少 m³/h？",
+    "options": [
+      "10.8",
+      "300",
+      "30",
+      "3"
+    ],
+    "answer": 2,
+    "solution": "穩態質量平衡Q＝G/(Ci−Co)，濃度差600 ppm須轉為0.0006。故Q＝0.018/0.0006＝30 m³/h；假設CO₂只由室內源產生，且新風濃度固定，無其他去除機制。",
+    "explanation": "穩態質量平衡Q＝G/(Ci−Co)，濃度差600 ppm須轉為0.0006。故Q＝0.018/0.0006＝30 m³/h；假設CO₂只由室內源產生，且新風濃度固定，無其他去除機制。",
+    "optionExplanations": [
+      "10.8 並非題設條件下的計算結果。穩態質量平衡Q＝G/(Ci−Co)，濃度差600 ppm須轉為0.0006。故Q＝0.018/0.0006＝30 m³/h；假設CO₂只由室內源產生，且新風濃度固定，無其他去除機制。",
+      "300 並非題設條件下的計算結果。穩態質量平衡Q＝G/(Ci−Co)，濃度差600 ppm須轉為0.0006。故Q＝0.018/0.0006＝30 m³/h；假設CO₂只由室內源產生，且新風濃度固定，無其他去除機制。",
+      "正確：穩態質量平衡Q＝G/(Ci−Co)，濃度差600 ppm須轉為0.0006。故Q＝0.018/0.0006＝30 m³/h；假設CO₂只由室內源產生，且新風濃度固定，無其他去除機制。",
+      "3 並非題設條件下的計算結果。穩態質量平衡Q＝G/(Ci−Co)，濃度差600 ppm須轉為0.0006。故Q＝0.018/0.0006＝30 m³/h；假設CO₂只由室內源產生，且新風濃度固定，無其他去除機制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "co2",
+      "G": 0.018,
+      "Ci": 1000,
+      "Co": 400
+    },
+    "choiceValues": [
+      10.8,
+      300,
+      30,
+      3
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-032",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 32,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與節能",
+    "question": "空氣ρ＝1.2 kg/m³、cp＝1 kJ/(kg·K)、流量0.5 m³/s、溫差10 K，顯熱負荷為多少 kW？",
+    "options": [
+      "60",
+      "0.6",
+      "12",
+      "6"
+    ],
+    "answer": 3,
+    "solution": "顯熱負荷為ρcpQΔT＝1.2×1×0.5×10＝6 kJ/s，即6 kW。比熱使用kJ單位，因此結果直接為kW；此題沒有計入濕度改變的潛熱，不是空調總冷負荷。",
+    "explanation": "顯熱負荷為ρcpQΔT＝1.2×1×0.5×10＝6 kJ/s，即6 kW。比熱使用kJ單位，因此結果直接為kW；此題沒有計入濕度改變的潛熱，不是空調總冷負荷。",
+    "optionExplanations": [
+      "60 並非題設條件下的計算結果。顯熱負荷為ρcpQΔT＝1.2×1×0.5×10＝6 kJ/s，即6 kW。比熱使用kJ單位，因此結果直接為kW；此題沒有計入濕度改變的潛熱，不是空調總冷負荷。",
+      "0.6 並非題設條件下的計算結果。顯熱負荷為ρcpQΔT＝1.2×1×0.5×10＝6 kJ/s，即6 kW。比熱使用kJ單位，因此結果直接為kW；此題沒有計入濕度改變的潛熱，不是空調總冷負荷。",
+      "12 並非題設條件下的計算結果。顯熱負荷為ρcpQΔT＝1.2×1×0.5×10＝6 kJ/s，即6 kW。比熱使用kJ單位，因此結果直接為kW；此題沒有計入濕度改變的潛熱，不是空調總冷負荷。",
+      "正確：顯熱負荷為ρcpQΔT＝1.2×1×0.5×10＝6 kJ/s，即6 kW。比熱使用kJ單位，因此結果直接為kW；此題沒有計入濕度改變的潛熱，不是空調總冷負荷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "sensible",
+      "rho": 1.2,
+      "cp": 1,
+      "Q": 0.5,
+      "dT": 10
+    },
+    "choiceValues": [
+      60,
+      0.6,
+      12,
+      6
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-033",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 33,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與節能",
+    "question": "冬季室外5°C、排風25°C，等熱容量流率顯熱回收效率0.5，簡化送風出口溫度為多少°C？",
+    "options": [
+      "15",
+      "10",
+      "20",
+      "30"
+    ],
+    "answer": 0,
+    "solution": "送風出口溫度為室外溫度加上回收效率乘排風與室外溫差，即5＋0.5×(25−5)＝15°C。此題假設等熱容量流率、顯熱交換且無其他熱源，不處理水分轉移。",
+    "explanation": "送風出口溫度為室外溫度加上回收效率乘排風與室外溫差，即5＋0.5×(25−5)＝15°C。此題假設等熱容量流率、顯熱交換且無其他熱源，不處理水分轉移。",
+    "optionExplanations": [
+      "正確：送風出口溫度為室外溫度加上回收效率乘排風與室外溫差，即5＋0.5×(25−5)＝15°C。此題假設等熱容量流率、顯熱交換且無其他熱源，不處理水分轉移。",
+      "10 並非題設條件下的計算結果。送風出口溫度為室外溫度加上回收效率乘排風與室外溫差，即5＋0.5×(25−5)＝15°C。此題假設等熱容量流率、顯熱交換且無其他熱源，不處理水分轉移。",
+      "20 並非題設條件下的計算結果。送風出口溫度為室外溫度加上回收效率乘排風與室外溫差，即5＋0.5×(25−5)＝15°C。此題假設等熱容量流率、顯熱交換且無其他熱源，不處理水分轉移。",
+      "30 並非題設條件下的計算結果。送風出口溫度為室外溫度加上回收效率乘排風與室外溫差，即5＋0.5×(25−5)＝15°C。此題假設等熱容量流率、顯熱交換且無其他熱源，不處理水分轉移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "recovery",
+      "outdoor": 5,
+      "exhaust": 25,
+      "eff": 0.5
+    },
+    "choiceValues": [
+      15,
+      10,
+      20,
+      30
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-034",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 34,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與設備",
+    "question": "水泵流量0.01 m³/s、揚程10 m、效率0.5，ρ＝1000 kg/m³、g＝10 m/s²，輸入功率為多少 W？",
+    "options": [
+      "200",
+      "2000",
+      "1000",
+      "500"
+    ],
+    "answer": 1,
+    "solution": "水力輸出功率ρgQH＝1000×10×0.01×10＝1000 W。輸入功率須除以效率0.5，得到2000 W；不能把效率相乘，否則輸入反而小於輸出，違反能量關係。",
+    "explanation": "水力輸出功率ρgQH＝1000×10×0.01×10＝1000 W。輸入功率須除以效率0.5，得到2000 W；不能把效率相乘，否則輸入反而小於輸出，違反能量關係。",
+    "optionExplanations": [
+      "200 並非題設條件下的計算結果。水力輸出功率ρgQH＝1000×10×0.01×10＝1000 W。輸入功率須除以效率0.5，得到2000 W；不能把效率相乘，否則輸入反而小於輸出，違反能量關係。",
+      "正確：水力輸出功率ρgQH＝1000×10×0.01×10＝1000 W。輸入功率須除以效率0.5，得到2000 W；不能把效率相乘，否則輸入反而小於輸出，違反能量關係。",
+      "1000 並非題設條件下的計算結果。水力輸出功率ρgQH＝1000×10×0.01×10＝1000 W。輸入功率須除以效率0.5，得到2000 W；不能把效率相乘，否則輸入反而小於輸出，違反能量關係。",
+      "500 並非題設條件下的計算結果。水力輸出功率ρgQH＝1000×10×0.01×10＝1000 W。輸入功率須除以效率0.5，得到2000 W；不能把效率相乘，否則輸入反而小於輸出，違反能量關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "pump",
+      "rho": 1000,
+      "g": 10,
+      "Q": 0.01,
+      "H": 10,
+      "eta": 0.5
+    },
+    "choiceValues": [
+      200,
+      2000,
+      1000,
+      500
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-035",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 35,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明與視環境",
+    "question": "理想點光源沿受光方向光強800 cd，垂直照射距離4 m之受光面，忽略反射，照度為多少 lx？",
+    "options": [
+      "3200",
+      "100",
+      "50",
+      "200"
+    ],
+    "answer": 2,
+    "solution": "垂直入射點光源照度E＝I/r²＝800/16＝50 lx。若斜向入射還須考慮入射角餘弦；本題已排除反射光與大面積光源效應，因此可使用距離平方反比關係。",
+    "explanation": "垂直入射點光源照度E＝I/r²＝800/16＝50 lx。若斜向入射還須考慮入射角餘弦；本題已排除反射光與大面積光源效應，因此可使用距離平方反比關係。",
+    "optionExplanations": [
+      "3200 並非題設條件下的計算結果。垂直入射點光源照度E＝I/r²＝800/16＝50 lx。若斜向入射還須考慮入射角餘弦；本題已排除反射光與大面積光源效應，因此可使用距離平方反比關係。",
+      "100 並非題設條件下的計算結果。垂直入射點光源照度E＝I/r²＝800/16＝50 lx。若斜向入射還須考慮入射角餘弦；本題已排除反射光與大面積光源效應，因此可使用距離平方反比關係。",
+      "正確：垂直入射點光源照度E＝I/r²＝800/16＝50 lx。若斜向入射還須考慮入射角餘弦；本題已排除反射光與大面積光源效應，因此可使用距離平方反比關係。",
+      "200 並非題設條件下的計算結果。垂直入射點光源照度E＝I/r²＝800/16＝50 lx。若斜向入射還須考慮入射角餘弦；本題已排除反射光與大面積光源效應，因此可使用距離平方反比關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "illuminance",
+      "I": 800,
+      "r": 4
+    },
+    "choiceValues": [
+      3200,
+      100,
+      50,
+      200
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-036",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 36,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明與視環境",
+    "question": "面積60 m²要求平均300 lx，每盞3000 lm、利用率0.6、維護率0.8，流明法至少需要幾盞？",
+    "options": [
+      "12",
+      "10",
+      "6",
+      "13"
+    ],
+    "answer": 3,
+    "solution": "所需盞數為EA/(ΦUF MF)＝300×60/(3000×0.6×0.8)＝12.5，必須向上取整為13盞。這是平均照度估算，尚未驗證均勻度、眩光或實際燈具配光條件。",
+    "explanation": "所需盞數為EA/(ΦUF MF)＝300×60/(3000×0.6×0.8)＝12.5，必須向上取整為13盞。這是平均照度估算，尚未驗證均勻度、眩光或實際燈具配光條件。",
+    "optionExplanations": [
+      "12 並非題設條件下的計算結果。所需盞數為EA/(ΦUF MF)＝300×60/(3000×0.6×0.8)＝12.5，必須向上取整為13盞。這是平均照度估算，尚未驗證均勻度、眩光或實際燈具配光條件。",
+      "10 並非題設條件下的計算結果。所需盞數為EA/(ΦUF MF)＝300×60/(3000×0.6×0.8)＝12.5，必須向上取整為13盞。這是平均照度估算，尚未驗證均勻度、眩光或實際燈具配光條件。",
+      "6 並非題設條件下的計算結果。所需盞數為EA/(ΦUF MF)＝300×60/(3000×0.6×0.8)＝12.5，必須向上取整為13盞。這是平均照度估算，尚未驗證均勻度、眩光或實際燈具配光條件。",
+      "正確：所需盞數為EA/(ΦUF MF)＝300×60/(3000×0.6×0.8)＝12.5，必須向上取整為13盞。這是平均照度估算，尚未驗證均勻度、眩光或實際燈具配光條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "lumen",
+      "E": 300,
+      "A": 60,
+      "flux": 3000,
+      "UF": 0.6,
+      "MF": 0.8
+    },
+    "choiceValues": [
+      12,
+      10,
+      6,
+      13
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-037",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 37,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲環境",
+    "question": "擴散音場符合Sabine模型，容積300 m³、等效吸音面積60 m²，殘響時間取兩位小數為多少秒？",
+    "options": [
+      "0.81",
+      "0.16",
+      "5",
+      "1.61"
+    ],
+    "answer": 0,
+    "solution": "使用T＝0.161V/A＝0.161×300/60＝0.805秒，依題目要求取兩位小數為0.81秒。等效吸音面積已含材料面積與吸音係數，不能再以房間表面總面積直接代入。",
+    "explanation": "使用T＝0.161V/A＝0.161×300/60＝0.805秒，依題目要求取兩位小數為0.81秒。等效吸音面積已含材料面積與吸音係數，不能再以房間表面總面積直接代入。",
+    "optionExplanations": [
+      "正確：使用T＝0.161V/A＝0.161×300/60＝0.805秒，依題目要求取兩位小數為0.81秒。等效吸音面積已含材料面積與吸音係數，不能再以房間表面總面積直接代入。",
+      "0.16 並非題設條件下的計算結果。使用T＝0.161V/A＝0.161×300/60＝0.805秒，依題目要求取兩位小數為0.81秒。等效吸音面積已含材料面積與吸音係數，不能再以房間表面總面積直接代入。",
+      "5 並非題設條件下的計算結果。使用T＝0.161V/A＝0.161×300/60＝0.805秒，依題目要求取兩位小數為0.81秒。等效吸音面積已含材料面積與吸音係數，不能再以房間表面總面積直接代入。",
+      "1.61 並非題設條件下的計算結果。使用T＝0.161V/A＝0.161×300/60＝0.805秒，依題目要求取兩位小數為0.81秒。等效吸音面積已含材料面積與吸音係數，不能再以房間表面總面積直接代入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "sabine",
+      "V": 300,
+      "A": 60
+    },
+    "choiceValues": [
+      0.81,
+      0.16,
+      5,
+      1.61
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-038",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 38,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲環境",
+    "question": "兩個互不相干、各自於測點造成60 dB的音源同時作用，總聲級約為多少 dB？",
+    "options": [
+      "66",
+      "63",
+      "120",
+      "60"
+    ],
+    "answer": 1,
+    "solution": "分貝為對數量，應先加聲能再取對數。兩個等強且不相干音源相加，增加10log10(2)約3 dB，因此總聲級約63 dB；不能直接將60與60相加為120。",
+    "explanation": "分貝為對數量，應先加聲能再取對數。兩個等強且不相干音源相加，增加10log10(2)約3 dB，因此總聲級約63 dB；不能直接將60與60相加為120。",
+    "optionExplanations": [
+      "66 並非題設條件下的計算結果。分貝為對數量，應先加聲能再取對數。兩個等強且不相干音源相加，增加10log10(2)約3 dB，因此總聲級約63 dB；不能直接將60與60相加為120。",
+      "正確：分貝為對數量，應先加聲能再取對數。兩個等強且不相干音源相加，增加10log10(2)約3 dB，因此總聲級約63 dB；不能直接將60與60相加為120。",
+      "120 並非題設條件下的計算結果。分貝為對數量，應先加聲能再取對數。兩個等強且不相干音源相加，增加10log10(2)約3 dB，因此總聲級約63 dB；不能直接將60與60相加為120。",
+      "60 並非題設條件下的計算結果。分貝為對數量，應先加聲能再取對數。兩個等強且不相干音源相加，增加10log10(2)約3 dB，因此總聲級約63 dB；不能直接將60與60相加為120。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "sound_sum",
+      "level": 60,
+      "count": 2
+    },
+    "choiceValues": [
+      66,
+      63,
+      120,
+      60
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-039",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 39,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與節能",
+    "question": "冷凍機提供12 kW冷房能力、消耗3 kW電功率，冷房COP為多少？",
+    "options": [
+      "9",
+      "15",
+      "4",
+      "0.25"
+    ],
+    "answer": 2,
+    "solution": "冷房COP定義為移除的熱量率除以輸入電功率，因此12/3＝4。COP不是熱機效率，可以大於1，因為設備搬運熱量；它不表示設備從無到有產生四倍電能。",
+    "explanation": "冷房COP定義為移除的熱量率除以輸入電功率，因此12/3＝4。COP不是熱機效率，可以大於1，因為設備搬運熱量；它不表示設備從無到有產生四倍電能。",
+    "optionExplanations": [
+      "9 並非題設條件下的計算結果。冷房COP定義為移除的熱量率除以輸入電功率，因此12/3＝4。COP不是熱機效率，可以大於1，因為設備搬運熱量；它不表示設備從無到有產生四倍電能。",
+      "15 並非題設條件下的計算結果。冷房COP定義為移除的熱量率除以輸入電功率，因此12/3＝4。COP不是熱機效率，可以大於1，因為設備搬運熱量；它不表示設備從無到有產生四倍電能。",
+      "正確：冷房COP定義為移除的熱量率除以輸入電功率，因此12/3＝4。COP不是熱機效率，可以大於1，因為設備搬運熱量；它不表示設備從無到有產生四倍電能。",
+      "0.25 並非題設條件下的計算結果。冷房COP定義為移除的熱量率除以輸入電功率，因此12/3＝4。COP不是熱機效率，可以大於1，因為設備搬運熱量；它不表示設備從無到有產生四倍電能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "cop",
+      "cooling": 12,
+      "power": 3
+    },
+    "choiceValues": [
+      9,
+      15,
+      4,
+      0.25
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-environment-040",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 40,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與節能",
+    "question": "室內冷負荷顯熱8 kW、潛熱2 kW，顯熱比SHF為多少？",
+    "options": [
+      "4",
+      "0.2",
+      "1.25",
+      "0.8"
+    ],
+    "answer": 3,
+    "solution": "顯熱比SHF＝顯熱/(顯熱＋潛熱)，因此8/(8＋2)＝0.8。分母應為總負荷而非僅潛熱；此數值表示負荷組成，並不等於設備效率或空氣的相對濕度。",
+    "explanation": "顯熱比SHF＝顯熱/(顯熱＋潛熱)，因此8/(8＋2)＝0.8。分母應為總負荷而非僅潛熱；此數值表示負荷組成，並不等於設備效率或空氣的相對濕度。",
+    "optionExplanations": [
+      "4 並非題設條件下的計算結果。顯熱比SHF＝顯熱/(顯熱＋潛熱)，因此8/(8＋2)＝0.8。分母應為總負荷而非僅潛熱；此數值表示負荷組成，並不等於設備效率或空氣的相對濕度。",
+      "0.2 並非題設條件下的計算結果。顯熱比SHF＝顯熱/(顯熱＋潛熱)，因此8/(8＋2)＝0.8。分母應為總負荷而非僅潛熱；此數值表示負荷組成，並不等於設備效率或空氣的相對濕度。",
+      "1.25 並非題設條件下的計算結果。顯熱比SHF＝顯熱/(顯熱＋潛熱)，因此8/(8＋2)＝0.8。分母應為總負荷而非僅潛熱；此數值表示負荷組成，並不等於設備效率或空氣的相對濕度。",
+      "正確：顯熱比SHF＝顯熱/(顯熱＋潛熱)，因此8/(8＋2)＝0.8。分母應為總負荷而非僅潛熱；此數值表示負荷組成，並不等於設備效率或空氣的相對濕度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-11-03",
+    "regulation": "基礎物理及工程簡化模型。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare 延伸教材",
+        "url": "https://ocw.mit.edu/"
+      }
+    ],
+    "calculation": {
+      "kind": "shf",
+      "sensible": 8,
+      "latent": 2
+    },
+    "choiceValues": [
+      4,
+      0.2,
+      1.25,
+      0.8
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-005",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "權責與管理",
+    "question": "依建築法，中央主管建築機關為何？",
+    "options": [
+      "內政部",
+      "教育部",
+      "財政部",
+      "法務部"
+    ],
+    "answer": 0,
+    "solution": "第2條指定中央為內政部；地方主管機關則依行政區分為直轄市或縣市政府。判題時應先辨識中央與地方層級，不能把其他部會業務或地方政府承辦單位混作中央主管機關。",
+    "explanation": "第2條指定中央為內政部；地方主管機關則依行政區分為直轄市或縣市政府。判題時應先辨識中央與地方層級，不能把其他部會業務或地方政府承辦單位混作中央主管機關。",
+    "optionExplanations": [
+      "正確：第2條指定中央為內政部；地方主管機關則依行政區分為直轄市或縣市政府。判題時應先辨識中央與地方層級，不能把其他部會業務或地方政府承辦單位混作中央主管機關。",
+      "「教育部」與本題指定條文不符。第2條指定中央為內政部；地方主管機關則依行政區分為直轄市或縣市政府。判題時應先辨識中央與地方層級，不能把其他部會業務或地方政府承辦單位混作中央主管機關。",
+      "「財政部」與本題指定條文不符。第2條指定中央為內政部；地方主管機關則依行政區分為直轄市或縣市政府。判題時應先辨識中央與地方層級，不能把其他部會業務或地方政府承辦單位混作中央主管機關。",
+      "「法務部」與本題指定條文不符。第2條指定中央為內政部；地方主管機關則依行政區分為直轄市或縣市政府。判題時應先辨識中央與地方層級，不能把其他部會業務或地方政府承辦單位混作中央主管機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第2條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=2"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-006",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 6,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建造行為分類",
+    "question": "在原建築物增加面積或高度，且不屬過廊連接例外，依建築法屬何者？",
+    "options": [
+      "純設備保養",
+      "增建",
+      "拆除",
+      "修建"
+    ],
+    "answer": 1,
+    "solution": "第9條將增加原建物面積或高度歸為增建，並另規定以過廊連接者視為新建。題目已排除該例外；重點為面積或高度增加，不是單看工程金額、施工天數或使用材料。",
+    "explanation": "第9條將增加原建物面積或高度歸為增建，並另規定以過廊連接者視為新建。題目已排除該例外；重點為面積或高度增加，不是單看工程金額、施工天數或使用材料。",
+    "optionExplanations": [
+      "「純設備保養」與本題指定條文不符。第9條將增加原建物面積或高度歸為增建，並另規定以過廊連接者視為新建。題目已排除該例外；重點為面積或高度增加，不是單看工程金額、施工天數或使用材料。",
+      "正確：第9條將增加原建物面積或高度歸為增建，並另規定以過廊連接者視為新建。題目已排除該例外；重點為面積或高度增加，不是單看工程金額、施工天數或使用材料。",
+      "「拆除」與本題指定條文不符。第9條將增加原建物面積或高度歸為增建，並另規定以過廊連接者視為新建。題目已排除該例外；重點為面積或高度增加，不是單看工程金額、施工天數或使用材料。",
+      "「修建」與本題指定條文不符。第9條將增加原建物面積或高度歸為增建，並另規定以過廊連接者視為新建。題目已排除該例外；重點為面積或高度增加，不是單看工程金額、施工天數或使用材料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第9條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=9"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-007",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 7,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建造行為分類",
+    "question": "將建物一部分拆除，在原基地改造且不增高、不擴大面積，依建築法屬何者？",
+    "options": [
+      "全部拆除重建",
+      "例行清潔",
+      "改建",
+      "增建"
+    ],
+    "answer": 2,
+    "solution": "第9條改建的判別需同時看部分拆除、在原基地改造及不增高不擴大面積。不能只看使用「改造」二字就判斷；若全部拆除重建，或增加高度與面積，分類條件便不同。",
+    "explanation": "第9條改建的判別需同時看部分拆除、在原基地改造及不增高不擴大面積。不能只看使用「改造」二字就判斷；若全部拆除重建，或增加高度與面積，分類條件便不同。",
+    "optionExplanations": [
+      "「全部拆除重建」與本題指定條文不符。第9條改建的判別需同時看部分拆除、在原基地改造及不增高不擴大面積。不能只看使用「改造」二字就判斷；若全部拆除重建，或增加高度與面積，分類條件便不同。",
+      "「例行清潔」與本題指定條文不符。第9條改建的判別需同時看部分拆除、在原基地改造及不增高不擴大面積。不能只看使用「改造」二字就判斷；若全部拆除重建，或增加高度與面積，分類條件便不同。",
+      "正確：第9條改建的判別需同時看部分拆除、在原基地改造及不增高不擴大面積。不能只看使用「改造」二字就判斷；若全部拆除重建，或增加高度與面積，分類條件便不同。",
+      "「增建」與本題指定條文不符。第9條改建的判別需同時看部分拆除、在原基地改造及不增高不擴大面積。不能只看使用「改造」二字就判斷；若全部拆除重建，或增加高度與面積，分類條件便不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第9條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=9"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-008",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 8,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地",
+    "question": "依建築法，建築基地除建物本身占地外，尚包括何者？",
+    "options": [
+      "附近所有道路",
+      "鄰地所有庭院",
+      "整個行政區",
+      "應留設的法定空地"
+    ],
+    "answer": 3,
+    "solution": "第11條所稱基地涵蓋建物占地及應留法定空地。不可僅把建物外牆內的投影範圍視為全部基地；附近道路或鄰地不因鄰近就自動納入。應以合法基地範圍與相關規定判斷。",
+    "explanation": "第11條所稱基地涵蓋建物占地及應留法定空地。不可僅把建物外牆內的投影範圍視為全部基地；附近道路或鄰地不因鄰近就自動納入。應以合法基地範圍與相關規定判斷。",
+    "optionExplanations": [
+      "「附近所有道路」與本題指定條文不符。第11條所稱基地涵蓋建物占地及應留法定空地。不可僅把建物外牆內的投影範圍視為全部基地；附近道路或鄰地不因鄰近就自動納入。應以合法基地範圍與相關規定判斷。",
+      "「鄰地所有庭院」與本題指定條文不符。第11條所稱基地涵蓋建物占地及應留法定空地。不可僅把建物外牆內的投影範圍視為全部基地；附近道路或鄰地不因鄰近就自動納入。應以合法基地範圍與相關規定判斷。",
+      "「整個行政區」與本題指定條文不符。第11條所稱基地涵蓋建物占地及應留法定空地。不可僅把建物外牆內的投影範圍視為全部基地；附近道路或鄰地不因鄰近就自動納入。應以合法基地範圍與相關規定判斷。",
+      "正確：第11條所稱基地涵蓋建物占地及應留法定空地。不可僅把建物外牆內的投影範圍視為全部基地；附近道路或鄰地不因鄰近就自動納入。應以合法基地範圍與相關規定判斷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第11條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=11"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-009",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 9,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "權責與管理",
+    "question": "依建築法，起造人係指何人？",
+    "options": [
+      "申請建造該建築物者",
+      "所有工地工人",
+      "附近里長",
+      "材料送貨人"
+    ],
+    "answer": 0,
+    "solution": "第12條以建造該建物的申請人界定起造人，並另定特定身分的代理與責任。起造人不是監造人或承造人的通稱，不能把所有參與工程的人都視為起造人。判斷應回到申請關係。",
+    "explanation": "第12條以建造該建物的申請人界定起造人，並另定特定身分的代理與責任。起造人不是監造人或承造人的通稱，不能把所有參與工程的人都視為起造人。判斷應回到申請關係。",
+    "optionExplanations": [
+      "正確：第12條以建造該建物的申請人界定起造人，並另定特定身分的代理與責任。起造人不是監造人或承造人的通稱，不能把所有參與工程的人都視為起造人。判斷應回到申請關係。",
+      "「所有工地工人」與本題指定條文不符。第12條以建造該建物的申請人界定起造人，並另定特定身分的代理與責任。起造人不是監造人或承造人的通稱，不能把所有參與工程的人都視為起造人。判斷應回到申請關係。",
+      "「附近里長」與本題指定條文不符。第12條以建造該建物的申請人界定起造人，並另定特定身分的代理與責任。起造人不是監造人或承造人的通稱，不能把所有參與工程的人都視為起造人。判斷應回到申請關係。",
+      "「材料送貨人」與本題指定條文不符。第12條以建造該建物的申請人界定起造人，並另定特定身分的代理與責任。起造人不是監造人或承造人的通稱，不能把所有參與工程的人都視為起造人。判斷應回到申請關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第12條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=12"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-010",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 10,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "權責與管理",
+    "question": "依建築法第14條，承造人的一般資格為何？",
+    "options": [
+      "任何土地鄰居",
+      "依法登記開業的營造廠商",
+      "任一房客",
+      "未登記的材料商"
+    ],
+    "answer": 1,
+    "solution": "第14條以依法登記開業的營造業界定承造人。承造與起造、設計、監造分屬不同角色，不能僅因持有土地或提供材料就取得承造資格；其他法定例外須另依其規定審視。",
+    "explanation": "第14條以依法登記開業的營造業界定承造人。承造與起造、設計、監造分屬不同角色，不能僅因持有土地或提供材料就取得承造資格；其他法定例外須另依其規定審視。",
+    "optionExplanations": [
+      "「任何土地鄰居」與本題指定條文不符。第14條以依法登記開業的營造業界定承造人。承造與起造、設計、監造分屬不同角色，不能僅因持有土地或提供材料就取得承造資格；其他法定例外須另依其規定審視。",
+      "正確：第14條以依法登記開業的營造業界定承造人。承造與起造、設計、監造分屬不同角色，不能僅因持有土地或提供材料就取得承造資格；其他法定例外須另依其規定審視。",
+      "「任一房客」與本題指定條文不符。第14條以依法登記開業的營造業界定承造人。承造與起造、設計、監造分屬不同角色，不能僅因持有土地或提供材料就取得承造資格；其他法定例外須另依其規定審視。",
+      "「未登記的材料商」與本題指定條文不符。第14條以依法登記開業的營造業界定承造人。承造與起造、設計、監造分屬不同角色，不能僅因持有土地或提供材料就取得承造資格；其他法定例外須另依其規定審視。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第14條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第14條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=14"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-011",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 11,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築許可",
+    "question": "公有建築依建築法應如何辦理建築執照？",
+    "options": [
+      "以內部會議取代",
+      "由鄰居代為口頭核准",
+      "由起造機關向主管機關請領",
+      "一律免領"
+    ],
+    "answer": 2,
+    "solution": "第24條仍要求公有建築由起造機關提出核定或決定的計畫、圖樣與說明書，向主管機關請領執照。公有身分不代表所有工程自動免除建築管理，也不能以內部核定完全取代請領程序。",
+    "explanation": "第24條仍要求公有建築由起造機關提出核定或決定的計畫、圖樣與說明書，向主管機關請領執照。公有身分不代表所有工程自動免除建築管理，也不能以內部核定完全取代請領程序。",
+    "optionExplanations": [
+      "「以內部會議取代」與本題指定條文不符。第24條仍要求公有建築由起造機關提出核定或決定的計畫、圖樣與說明書，向主管機關請領執照。公有身分不代表所有工程自動免除建築管理，也不能以內部核定完全取代請領程序。",
+      "「由鄰居代為口頭核准」與本題指定條文不符。第24條仍要求公有建築由起造機關提出核定或決定的計畫、圖樣與說明書，向主管機關請領執照。公有身分不代表所有工程自動免除建築管理，也不能以內部核定完全取代請領程序。",
+      "正確：第24條仍要求公有建築由起造機關提出核定或決定的計畫、圖樣與說明書，向主管機關請領執照。公有身分不代表所有工程自動免除建築管理，也不能以內部核定完全取代請領程序。",
+      "「一律免領」與本題指定條文不符。第24條仍要求公有建築由起造機關提出核定或決定的計畫、圖樣與說明書，向主管機關請領執照。公有身分不代表所有工程自動免除建築管理，也不能以內部核定完全取代請領程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第24條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第24條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=24"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-012",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 12,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築許可",
+    "question": "營建雜項工作物，依建築法第28條應請領何種執照？",
+    "options": [
+      "只有使用執照",
+      "營業登記證",
+      "護照",
+      "雜項執照"
+    ],
+    "answer": 3,
+    "solution": "第28條區分建造、雜項、使用與拆除四類許可，其中雜項工作物的建築對應雜項執照。應先辨識工程對象，再判斷許可種類；不得以其他行政登記代替建築法規定的執照。",
+    "explanation": "第28條區分建造、雜項、使用與拆除四類許可，其中雜項工作物的建築對應雜項執照。應先辨識工程對象，再判斷許可種類；不得以其他行政登記代替建築法規定的執照。",
+    "optionExplanations": [
+      "「只有使用執照」與本題指定條文不符。第28條區分建造、雜項、使用與拆除四類許可，其中雜項工作物的建築對應雜項執照。應先辨識工程對象，再判斷許可種類；不得以其他行政登記代替建築法規定的執照。",
+      "「營業登記證」與本題指定條文不符。第28條區分建造、雜項、使用與拆除四類許可，其中雜項工作物的建築對應雜項執照。應先辨識工程對象，再判斷許可種類；不得以其他行政登記代替建築法規定的執照。",
+      "「護照」與本題指定條文不符。第28條區分建造、雜項、使用與拆除四類許可，其中雜項工作物的建築對應雜項執照。應先辨識工程對象，再判斷許可種類；不得以其他行政登記代替建築法規定的執照。",
+      "正確：第28條區分建造、雜項、使用與拆除四類許可，其中雜項工作物的建築對應雜項執照。應先辨識工程對象，再判斷許可種類；不得以其他行政登記代替建築法規定的執照。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第28條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第28條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=28"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-013",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 13,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築許可",
+    "question": "依建築法第29條，哪種執照免費發給？",
+    "options": [
+      "拆除執照",
+      "所有建造執照",
+      "所有雜項執照",
+      "所有使用執照"
+    ],
+    "answer": 0,
+    "solution": "第29條對各類執照採不同規費方式，拆除執照列為免費發給。免費係指此處發照費用，不表示拆除施工、清運或其他必要程序完全沒有成本，也不代表拆除一律免申請。",
+    "explanation": "第29條對各類執照採不同規費方式，拆除執照列為免費發給。免費係指此處發照費用，不表示拆除施工、清運或其他必要程序完全沒有成本，也不代表拆除一律免申請。",
+    "optionExplanations": [
+      "正確：第29條對各類執照採不同規費方式，拆除執照列為免費發給。免費係指此處發照費用，不表示拆除施工、清運或其他必要程序完全沒有成本，也不代表拆除一律免申請。",
+      "「所有建造執照」與本題指定條文不符。第29條對各類執照採不同規費方式，拆除執照列為免費發給。免費係指此處發照費用，不表示拆除施工、清運或其他必要程序完全沒有成本，也不代表拆除一律免申請。",
+      "「所有雜項執照」與本題指定條文不符。第29條對各類執照採不同規費方式，拆除執照列為免費發給。免費係指此處發照費用，不表示拆除施工、清運或其他必要程序完全沒有成本，也不代表拆除一律免申請。",
+      "「所有使用執照」與本題指定條文不符。第29條對各類執照採不同規費方式，拆除執照列為免費發給。免費係指此處發照費用，不表示拆除施工、清運或其他必要程序完全沒有成本，也不代表拆除一律免申請。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第29條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第29條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=29"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-014",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 14,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "申請與審查",
+    "question": "一般建造執照申請不屬供公眾使用或構造複雜案件，主管機關收到書件後原則應在幾日內審查完竣？",
+    "options": [
+      "180日",
+      "10日",
+      "1日",
+      "90日"
+    ],
+    "answer": 1,
+    "solution": "第33條的一般審查期限為10日，供公眾使用或構造複雜另有延長規定。題目已排除特殊案件；審查期限不等於任何案件一定核准，合格與否仍須依照審查結果判定。",
+    "explanation": "第33條的一般審查期限為10日，供公眾使用或構造複雜另有延長規定。題目已排除特殊案件；審查期限不等於任何案件一定核准，合格與否仍須依照審查結果判定。",
+    "optionExplanations": [
+      "「180日」與本題指定條文不符。第33條的一般審查期限為10日，供公眾使用或構造複雜另有延長規定。題目已排除特殊案件；審查期限不等於任何案件一定核准，合格與否仍須依照審查結果判定。",
+      "正確：第33條的一般審查期限為10日，供公眾使用或構造複雜另有延長規定。題目已排除特殊案件；審查期限不等於任何案件一定核准，合格與否仍須依照審查結果判定。",
+      "「1日」與本題指定條文不符。第33條的一般審查期限為10日，供公眾使用或構造複雜另有延長規定。題目已排除特殊案件；審查期限不等於任何案件一定核准，合格與否仍須依照審查結果判定。",
+      "「90日」與本題指定條文不符。第33條的一般審查期限為10日，供公眾使用或構造複雜另有延長規定。題目已排除特殊案件；審查期限不等於任何案件一定核准，合格與否仍須依照審查結果判定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第33條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第33條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=33"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-015",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 15,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "申請與審查",
+    "question": "申請建造執照不合法令時，第35條要求主管機關如何通知？",
+    "options": [
+      "完全不說理由",
+      "直接保證自動通過",
+      "詳列不合條款並一次通知改正",
+      "只口頭說不合格"
+    ],
+    "answer": 2,
+    "solution": "第35條要求詳列不合條款，依規定期限一次通知起造人改正。此規定強調可辨識的改正事項及通知方式，並非允許申請人自行忽略法令，也不等於改正後不必經過後續審查。",
+    "explanation": "第35條要求詳列不合條款，依規定期限一次通知起造人改正。此規定強調可辨識的改正事項及通知方式，並非允許申請人自行忽略法令，也不等於改正後不必經過後續審查。",
+    "optionExplanations": [
+      "「完全不說理由」與本題指定條文不符。第35條要求詳列不合條款，依規定期限一次通知起造人改正。此規定強調可辨識的改正事項及通知方式，並非允許申請人自行忽略法令，也不等於改正後不必經過後續審查。",
+      "「直接保證自動通過」與本題指定條文不符。第35條要求詳列不合條款，依規定期限一次通知起造人改正。此規定強調可辨識的改正事項及通知方式，並非允許申請人自行忽略法令，也不等於改正後不必經過後續審查。",
+      "正確：第35條要求詳列不合條款，依規定期限一次通知起造人改正。此規定強調可辨識的改正事項及通知方式，並非允許申請人自行忽略法令，也不等於改正後不必經過後續審查。",
+      "「只口頭說不合格」與本題指定條文不符。第35條要求詳列不合條款，依規定期限一次通知起造人改正。此規定強調可辨識的改正事項及通知方式，並非允許申請人自行忽略法令，也不等於改正後不必經過後續審查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第35條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第35條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=35"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-016",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 16,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "申請與審查",
+    "question": "接獲第一次改正通知後，依建築法第36條，應在多久內改正完竣送復審？",
+    "options": [
+      "6日",
+      "2年",
+      "無期限",
+      "6個月"
+    ],
+    "answer": 3,
+    "solution": "第36條設定自第一次通知改正之日起6個月內改正送復審。逾期或復審仍不合規定，主管機關得駁回；不能把申請保留期間理解為無限延長，也不要與領照或開工期限混淆。",
+    "explanation": "第36條設定自第一次通知改正之日起6個月內改正送復審。逾期或復審仍不合規定，主管機關得駁回；不能把申請保留期間理解為無限延長，也不要與領照或開工期限混淆。",
+    "optionExplanations": [
+      "「6日」與本題指定條文不符。第36條設定自第一次通知改正之日起6個月內改正送復審。逾期或復審仍不合規定，主管機關得駁回；不能把申請保留期間理解為無限延長，也不要與領照或開工期限混淆。",
+      "「2年」與本題指定條文不符。第36條設定自第一次通知改正之日起6個月內改正送復審。逾期或復審仍不合規定，主管機關得駁回；不能把申請保留期間理解為無限延長，也不要與領照或開工期限混淆。",
+      "「無期限」與本題指定條文不符。第36條設定自第一次通知改正之日起6個月內改正送復審。逾期或復審仍不合規定，主管機關得駁回；不能把申請保留期間理解為無限延長，也不要與領照或開工期限混淆。",
+      "正確：第36條設定自第一次通知改正之日起6個月內改正送復審。逾期或復審仍不合規定，主管機關得駁回；不能把申請保留期間理解為無限延長，也不要與領照或開工期限混淆。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第36條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第36條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=36"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-017",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 17,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地",
+    "question": "基地接連建築線部分的最小寬度，原則由誰統一規定？",
+    "options": [
+      "直轄市、縣市主管建築機關",
+      "申請人任意決定",
+      "鄰居投票決定",
+      "材料商決定"
+    ],
+    "answer": 0,
+    "solution": "第42條把接連部分最小寬度交由地方主管建築機關統一規定，並設特定情況例外。不能憑這條自行宣稱全國一律為某個數值，實際個案須再核對地方規定及例外要件。",
+    "explanation": "第42條把接連部分最小寬度交由地方主管建築機關統一規定，並設特定情況例外。不能憑這條自行宣稱全國一律為某個數值，實際個案須再核對地方規定及例外要件。",
+    "optionExplanations": [
+      "正確：第42條把接連部分最小寬度交由地方主管建築機關統一規定，並設特定情況例外。不能憑這條自行宣稱全國一律為某個數值，實際個案須再核對地方規定及例外要件。",
+      "「申請人任意決定」與本題指定條文不符。第42條把接連部分最小寬度交由地方主管建築機關統一規定，並設特定情況例外。不能憑這條自行宣稱全國一律為某個數值，實際個案須再核對地方規定及例外要件。",
+      "「鄰居投票決定」與本題指定條文不符。第42條把接連部分最小寬度交由地方主管建築機關統一規定，並設特定情況例外。不能憑這條自行宣稱全國一律為某個數值，實際個案須再核對地方規定及例外要件。",
+      "「材料商決定」與本題指定條文不符。第42條把接連部分最小寬度交由地方主管建築機關統一規定，並設特定情況例外。不能憑這條自行宣稱全國一律為某個數值，實際個案須再核對地方規定及例外要件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第42條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第42條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=42"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-018",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 18,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築界限",
+    "question": "已公告道路的境界線原則指定為建築線，但細部計畫要求退縮時如何處理？",
+    "options": [
+      "依隔壁外牆決定",
+      "依細部計畫退縮規定",
+      "一律不退縮",
+      "由施工人自行選擇"
+    ],
+    "answer": 1,
+    "solution": "第48條以已公告道路境界線為原則，並明定細部計畫要求退縮時從其規定。因此不能只憑現況道路邊緣或隔壁建物判斷可建界限；應確認公告及都市計畫內容後再配置。",
+    "explanation": "第48條以已公告道路境界線為原則，並明定細部計畫要求退縮時從其規定。因此不能只憑現況道路邊緣或隔壁建物判斷可建界限；應確認公告及都市計畫內容後再配置。",
+    "optionExplanations": [
+      "「依隔壁外牆決定」與本題指定條文不符。第48條以已公告道路境界線為原則，並明定細部計畫要求退縮時從其規定。因此不能只憑現況道路邊緣或隔壁建物判斷可建界限；應確認公告及都市計畫內容後再配置。",
+      "正確：第48條以已公告道路境界線為原則，並明定細部計畫要求退縮時從其規定。因此不能只憑現況道路邊緣或隔壁建物判斷可建界限；應確認公告及都市計畫內容後再配置。",
+      "「一律不退縮」與本題指定條文不符。第48條以已公告道路境界線為原則，並明定細部計畫要求退縮時從其規定。因此不能只憑現況道路邊緣或隔壁建物判斷可建界限；應確認公告及都市計畫內容後再配置。",
+      "「由施工人自行選擇」與本題指定條文不符。第48條以已公告道路境界線為原則，並明定細部計畫要求退縮時從其規定。因此不能只憑現況道路邊緣或隔壁建物判斷可建界限；應確認公告及都市計畫內容後再配置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第48條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第48條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=48"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-019",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 19,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "施工管理",
+    "question": "領得建造或雜項執照後，依建築法第54條原則應在多久內開工？",
+    "options": [
+      "1日",
+      "無限期",
+      "6個月",
+      "6年"
+    ],
+    "answer": 2,
+    "solution": "第54條規定自領照日起6個月內開工，不能開工的展期另有程序與期限。此期限與主管機關核定的完工期限不同，計算起點也不同；領照後仍須完成開工前應辦備查事項。",
+    "explanation": "第54條規定自領照日起6個月內開工，不能開工的展期另有程序與期限。此期限與主管機關核定的完工期限不同，計算起點也不同；領照後仍須完成開工前應辦備查事項。",
+    "optionExplanations": [
+      "「1日」與本題指定條文不符。第54條規定自領照日起6個月內開工，不能開工的展期另有程序與期限。此期限與主管機關核定的完工期限不同，計算起點也不同；領照後仍須完成開工前應辦備查事項。",
+      "「無限期」與本題指定條文不符。第54條規定自領照日起6個月內開工，不能開工的展期另有程序與期限。此期限與主管機關核定的完工期限不同，計算起點也不同；領照後仍須完成開工前應辦備查事項。",
+      "正確：第54條規定自領照日起6個月內開工，不能開工的展期另有程序與期限。此期限與主管機關核定的完工期限不同，計算起點也不同；領照後仍須完成開工前應辦備查事項。",
+      "「6年」與本題指定條文不符。第54條規定自領照日起6個月內開工，不能開工的展期另有程序與期限。此期限與主管機關核定的完工期限不同，計算起點也不同；領照後仍須完成開工前應辦備查事項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第54條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第54條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=54"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-law-020",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 20,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "施工管理",
+    "question": "核定計畫指定必須勘驗的部分，承造人會同監造人應如何處理後才可繼續施工？",
+    "options": [
+      "自行跳過",
+      "等全部完工才申報",
+      "只向材料商報備",
+      "按時申報"
+    ],
+    "answer": 3,
+    "solution": "第56條要求指定勘驗部分由承造人會同監造人按時申報後，方得繼續施工，主管機關並得隨時勘驗。實際項目與方式還須依相關管理規定，不能把此規定解讀為完全免除現場勘驗。",
+    "explanation": "第56條要求指定勘驗部分由承造人會同監造人按時申報後，方得繼續施工，主管機關並得隨時勘驗。實際項目與方式還須依相關管理規定，不能把此規定解讀為完全免除現場勘驗。",
+    "optionExplanations": [
+      "「自行跳過」與本題指定條文不符。第56條要求指定勘驗部分由承造人會同監造人按時申報後，方得繼續施工，主管機關並得隨時勘驗。實際項目與方式還須依相關管理規定，不能把此規定解讀為完全免除現場勘驗。",
+      "「等全部完工才申報」與本題指定條文不符。第56條要求指定勘驗部分由承造人會同監造人按時申報後，方得繼續施工，主管機關並得隨時勘驗。實際項目與方式還須依相關管理規定，不能把此規定解讀為完全免除現場勘驗。",
+      "「只向材料商報備」與本題指定條文不符。第56條要求指定勘驗部分由承造人會同監造人按時申報後，方得繼續施工，主管機關並得隨時勘驗。實際項目與方式還須依相關管理規定，不能把此規定解讀為完全免除現場勘驗。",
+      "正確：第56條要求指定勘驗部分由承造人會同監造人按時申報後，方得繼續施工，主管機關並得隨時勘驗。實際項目與方式還須依相關管理規定，不能把此規定解讀為完全免除現場勘驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-11-03",
+    "regulation": "建築法第56條；修正日期111年5月11日，查核2026-11-03。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫：建築法第56條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=56"
+      }
+    ],
+    "sourceNote": "原創草稿，尚待專家覆核；來源非逐題認證。"
+  },
+  {
+    "id": "original-structure-041",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 41,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁與支承反力",
+    "question": "6 m 簡支梁的左半跨（距左支承 0～3 m）承受 8 kN/m 均布載重，忽略梁自重。右支承的向上反力為多少？",
+    "options": [
+      "6 kN",
+      "12 kN",
+      "18 kN",
+      "24 kN"
+    ],
+    "answer": 0,
+    "solution": "以左支承取矩。左半跨合力 8×3＝24 kN，作用點距左支承 1.5 m，因此右反力是 24×1.5/6＝6 kN。再查左反力為 18 kN，兩者合計 24 kN。",
+    "explanation": "以左支承取矩。左半跨合力 8×3＝24 kN，作用點距左支承 1.5 m，因此右反力是 24×1.5/6＝6 kN。再查左反力為 18 kN，兩者合計 24 kN。",
+    "optionExplanations": [
+      "正確：以左支承取矩。左半跨合力 8×3＝24 kN，作用點距左支承 1.5 m，因此右反力是 24×1.5/6＝6 kN。再查左反力為 18 kN，兩者合計 24 kN。",
+      "假設合力在全梁跨中而平均分配，忽略載重偏左。",
+      "18 kN 是左支承反力。",
+      "24 kN 是左半跨均布載重總量，不是單一支承反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "partial_udl",
+      "w": 8,
+      "a": 3,
+      "L": 6
+    },
+    "choiceValues": [
+      6,
+      12,
+      18,
+      24
+    ]
+  },
+  {
+    "id": "original-structure-042",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 42,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁與支承反力",
+    "question": "跨距 4 m 的簡支梁在兩支承之間承受一個順時針 12 kN·m 的純力偶，沒有其他外力。向上為正，左支承的垂直反力為何？",
+    "options": [
+      "-12 kN",
+      "-3 kN",
+      "3 kN",
+      "0 kN"
+    ],
+    "answer": 1,
+    "solution": "以左支承取矩，右反力的逆時針力矩應抵銷 12 kN·m，故 RB＝12/4＝3 kN。純力偶沒有垂直合力，所以 RA＝−RB＝−3 kN。假設支承可承受正反向反力。",
+    "explanation": "以左支承取矩，右反力的逆時針力矩應抵銷 12 kN·m，故 RB＝12/4＝3 kN。純力偶沒有垂直合力，所以 RA＝−RB＝−3 kN。假設支承可承受正反向反力。",
+    "optionExplanations": [
+      "−12 kN·m 是外力偶，尚未除以支承間距。",
+      "正確：以左支承取矩，右反力的逆時針力矩應抵銷 12 kN·m，故 RB＝12/4＝3 kN。純力偶沒有垂直合力，所以 RA＝−RB＝−3 kN。假設支承可承受正反向反力。",
+      "3 kN 是右支承向上反力。",
+      "純力偶合力為零不表示兩端各自沒有反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "couple_reaction",
+      "M": 12,
+      "L": 4
+    },
+    "choiceValues": [
+      -12,
+      -3,
+      3,
+      0
+    ]
+  },
+  {
+    "id": "original-structure-043",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 43,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "剪力與彎矩",
+    "question": "一根 6 m 簡支梁在距左端 2 m 承受 20 kN、距左端 4 m 承受 10 kN 的向下集中力。忽略自重，本梁最大正彎矩出現在何處？",
+    "options": [
+      "距左端 4 m",
+      "右支承 6 m",
+      "距左端 2 m",
+      "跨中 3 m"
+    ],
+    "answer": 2,
+    "solution": "以左端取矩求得 RB＝(20×2＋10×4)/6＝13.33 kN，RA＝16.67 kN。剪力在 x＝2 m 從 +16.67 kN 跳到 −3.33 kN，所以彎矩在這個荷載點先增後減，達到最大。",
+    "explanation": "以左端取矩求得 RB＝(20×2＋10×4)/6＝13.33 kN，RA＝16.67 kN。剪力在 x＝2 m 從 +16.67 kN 跳到 −3.33 kN，所以彎矩在這個荷載點先增後減，達到最大。",
+    "optionExplanations": [
+      "x＝4 m 前後剪力均為負，彎矩仍在下降。",
+      "簡支梁無端力偶時，支承處彎矩為零。",
+      "正確：以左端取矩求得 RB＝(20×2＋10×4)/6＝13.33 kN，RA＝16.67 kN。剪力在 x＝2 m 從 +16.67 kN 跳到 −3.33 kN，所以彎矩在這個荷載點先增後減，達到最大。",
+      "兩個荷載作用點的中點不是剪力變號點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-structure-044",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 44,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "剪力與彎矩",
+    "question": "4 m 懸臂梁固定端在左，全長承受向下均布載重 3 kN/m。距固定端 1 m 的截面彎矩絕對值為何？",
+    "options": [
+      "1.5 kN·m",
+      "9 kN·m",
+      "24 kN·m",
+      "13.5 kN·m"
+    ],
+    "answer": 3,
+    "solution": "取截面右側自由體，右側尚有 3 m 均布載重，合力 9 kN 作用在距切口 1.5 m 處。截面彎矩絕對值為 9×1.5＝13.5 kN·m；題目不是求固定端彎矩。",
+    "explanation": "取截面右側自由體，右側尚有 3 m 均布載重，合力 9 kN 作用在距切口 1.5 m 處。截面彎矩絕對值為 9×1.5＝13.5 kN·m；題目不是求固定端彎矩。",
+    "optionExplanations": [
+      "1.5 是誤把右側受載長度當 1 m 的結果。",
+      "9 kN 是切面右側的總力，尚未乘力臂。",
+      "24 kN·m 是固定端彎矩絕對值。",
+      "正確：取截面右側自由體，右側尚有 3 m 均布載重，合力 9 kN 作用在距切口 1.5 m 處。截面彎矩絕對值為 9×1.5＝13.5 kN·m；題目不是求固定端彎矩。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "cantilever_cut",
+      "w": 3,
+      "L": 4,
+      "x": 1
+    },
+    "choiceValues": [
+      1.5,
+      9,
+      24,
+      13.5
+    ]
+  },
+  {
+    "id": "original-structure-045",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 45,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "桁架與內力",
+    "question": "理想鉸接桁架的節點 J 連接三根桿：A、B 共線且分居 J 的兩側，C 與 A、B 不共線。J 無外載或支承反力，哪一項必然成立？",
+    "options": [
+      "C 為零力桿，A 與 B 不一定為零",
+      "A、B 都是零力桿",
+      "C 一定是受拉桿",
+      "A 和 B 的軸力大小必不相等"
+    ],
+    "answer": 0,
+    "solution": "沿垂直 A、B 共線方向做節點力平衡，只有 C 有該方向分量，故 C 的軸力必為零。沿共線方向則由 A、B 互相平衡，兩者可以同為零，也可承受等大的非零軸力。",
+    "explanation": "沿垂直 A、B 共線方向做節點力平衡，只有 C 有該方向分量，故 C 的軸力必為零。沿共線方向則由 A、B 互相平衡，兩者可以同為零，也可承受等大的非零軸力。",
+    "optionExplanations": [
+      "正確：沿垂直 A、B 共線方向做節點力平衡，只有 C 有該方向分量，故 C 的軸力必為零。沿共線方向則由 A、B 互相平衡，兩者可以同為零，也可承受等大的非零軸力。",
+      "共線桿可以傳力，不能由節點無外力推得都為零。",
+      "該方向沒有其他力可以平衡非零的 C 桿拉力。",
+      "剩下兩桿位在相反方向而且沒有外載，大小必相等。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-structure-046",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 46,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "桁架與內力",
+    "question": "一三角形理想鉸接桁架，A(0,0)、B(6,0)、C(3,4)，單位 m。A 鉸支、B 為水平面滾支，C 受垂直向下 24 kN。以受拉為正，水平底桿 AB 的軸力為何？",
+    "options": [
+      "12 kN",
+      "9 kN",
+      "-9 kN",
+      "15 kN"
+    ],
+    "answer": 1,
+    "solution": "荷載與幾何對稱，A、B 各承擔 12 kN。節點 A 垂直平衡給 AC＝−12÷(4/5)＝−15 kN；AC 的水平分量向左且為 9 kN，AB 須提供向右的 9 kN 拉力。",
+    "explanation": "荷載與幾何對稱，A、B 各承擔 12 kN。節點 A 垂直平衡給 AC＝−12÷(4/5)＝−15 kN；AC 的水平分量向左且為 9 kN，AB 須提供向右的 9 kN 拉力。",
+    "optionExplanations": [
+      "12 kN 是支承垂直反力，不能直接當作水平桿力。",
+      "正確：荷載與幾何對稱，A、B 各承擔 12 kN。節點 A 垂直平衡給 AC＝−12÷(4/5)＝−15 kN；AC 的水平分量向左且為 9 kN，AB 須提供向右的 9 kN 拉力。",
+      "負號把底桿誤判為受壓。",
+      "15 kN 是斜桿 AC 的軸力絕對值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "triangular_truss",
+      "P": 24,
+      "b": 6,
+      "h": 4
+    },
+    "choiceValues": [
+      12,
+      9,
+      -9,
+      15
+    ]
+  },
+  {
+    "id": "original-structure-047",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 47,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料與變形",
+    "question": "同材質兩段線彈性直桿串聯，E＝200000 MPa，各長 1000 mm，截面積分別為 1000 與 500 mm²。兩端受等大反向拉力 40 kN，接點無外力，總伸長為何？",
+    "options": [
+      "0.4 mm",
+      "0.3 mm",
+      "0.6 mm",
+      "0.2 mm"
+    ],
+    "answer": 2,
+    "solution": "兩段串聯且接點無外力，兩段軸力同為 40000 N。δ₁＝40000×1000/(200000×1000)＝0.2 mm，δ₂＝0.4 mm；同方向伸長相加得 0.6 mm。",
+    "explanation": "兩段串聯且接點無外力，兩段軸力同為 40000 N。δ₁＝40000×1000/(200000×1000)＝0.2 mm，δ₂＝0.4 mm；同方向伸長相加得 0.6 mm。",
+    "optionExplanations": [
+      "0.4 mm 只計小截面段。",
+      "0.3 mm 是兩段伸長的平均，非串聯總位移。",
+      "正確：兩段串聯且接點無外力，兩段軸力同為 40000 N。δ₁＝40000×1000/(200000×1000)＝0.2 mm，δ₂＝0.4 mm；同方向伸長相加得 0.6 mm。",
+      "0.2 mm 只計大截面段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "stepped_bar",
+      "N": 40000,
+      "E": 200000,
+      "L1": 1000,
+      "L2": 1000,
+      "A1": 1000,
+      "A2": 500
+    },
+    "choiceValues": [
+      0.4,
+      0.3,
+      0.6,
+      0.2
+    ]
+  },
+  {
+    "id": "original-structure-048",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 48,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料與變形",
+    "question": "兩端固定的線彈性鋼桿具有 500 mm² 截面積，E＝200000 MPa，長 1000 mm。原本無應力，均勻升溫 50 K、α＝12×10⁻⁶/K；固定支承之一同時沿桿軸向外移 0.20 mm，另一端不動。拉應力為正，最後的軸力為何？",
+    "options": [
+      "40 kN",
+      "-60 kN",
+      "-20 kN",
+      "-40 kN"
+    ],
+    "answer": 3,
+    "solution": "自由熱伸長 αLΔT＝0.60 mm，但支承只容許實際伸長 0.20 mm；機械伸長為 −0.40 mm。N＝EA(−0.40/1000)＝−40000 N＝−40 kN，故為壓力。",
+    "explanation": "自由熱伸長 αLΔT＝0.60 mm，但支承只容許實際伸長 0.20 mm；機械伸長為 −0.40 mm。N＝EA(−0.40/1000)＝−40000 N＝−40 kN，故為壓力。",
+    "optionExplanations": [
+      "方向判反；實際伸長小於自由熱伸長。",
+      "−60 kN 忽略了支承容許的 0.20 mm 位移。",
+      "−20 kN 把實際位移直接當作機械變形。",
+      "正確：自由熱伸長 αLΔT＝0.60 mm，但支承只容許實際伸長 0.20 mm；機械伸長為 −0.40 mm。N＝EA(−0.40/1000)＝−40000 N＝−40 kN，故為壓力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "thermal_restraint_released",
+      "alpha": 0.000012,
+      "L": 1000,
+      "dT": 50,
+      "move": 0.2,
+      "E": 200000,
+      "A": 500
+    },
+    "choiceValues": [
+      40,
+      -60,
+      -20,
+      -40
+    ]
+  },
+  {
+    "id": "original-structure-049",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 49,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "截面性質",
+    "question": "一組合截面關於水平軸對稱，由兩個各 100 mm² 的小面積組成；每個自身形心軸慣性矩均為 500 mm⁴，兩形心距組合形心軸均為 30 mm。組合慣性矩為多少？",
+    "options": [
+      "181000 mm⁴",
+      "180000 mm⁴",
+      "91000 mm⁴",
+      "1000 mm⁴"
+    ],
+    "answer": 0,
+    "solution": "平行軸定理 I＝Σ(Ic＋Ad²)。每塊貢獻 500＋100×30²＝90500 mm⁴，兩塊相加為 181000 mm⁴。30 mm 是到共同形心軸的距離，不能用兩塊之間的全距。",
+    "explanation": "平行軸定理 I＝Σ(Ic＋Ad²)。每塊貢獻 500＋100×30²＝90500 mm⁴，兩塊相加為 181000 mm⁴。30 mm 是到共同形心軸的距離，不能用兩塊之間的全距。",
+    "optionExplanations": [
+      "正確：平行軸定理 I＝Σ(Ic＋Ad²)。每塊貢獻 500＋100×30²＝90500 mm⁴，兩塊相加為 181000 mm⁴。30 mm 是到共同形心軸的距離，不能用兩塊之間的全距。",
+      "只計平移項，少了兩塊本身的形心慣性矩。",
+      "不是兩塊對共同形心軸的總和。",
+      "只加了各自形心軸慣性矩，忽略位置差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "parallel_axis",
+      "I": 500,
+      "A": 100,
+      "d": 30
+    },
+    "choiceValues": [
+      181000,
+      180000,
+      91000,
+      1000
+    ]
+  },
+  {
+    "id": "original-structure-050",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 50,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料與變形",
+    "question": "截面 A＝1000 mm²、關於彎曲軸的截面模數 S＝20000 mm³。通過形心的軸向拉力 40 kN 使全截面均勻受拉，另有 1 kN·m 彎矩使上緣受壓下緣受拉。上緣合成應力為何？拉正、壓負。",
+    "options": [
+      "-50 MPa",
+      "-10 MPa",
+      "90 MPa",
+      "10 MPa"
+    ],
+    "answer": 1,
+    "solution": "形心拉力造成 +40 MPa；上緣彎曲應力為 −1×10⁶/20000＝−50 MPa。兩種應力依題設線性相加，上緣為 −10 MPa。截面模數須對同一彎曲軸使用。",
+    "explanation": "形心拉力造成 +40 MPa；上緣彎曲應力為 −1×10⁶/20000＝−50 MPa。兩種應力依題設線性相加，上緣為 −10 MPa。截面模數須對同一彎曲軸使用。",
+    "optionExplanations": [
+      "−50 MPa 只算了彎曲項。",
+      "正確：形心拉力造成 +40 MPa；上緣彎曲應力為 −1×10⁶/20000＝−50 MPa。兩種應力依題設線性相加，上緣為 −10 MPa。截面模數須對同一彎曲軸使用。",
+      "90 MPa 是本題下緣的合成拉應力。",
+      "壓應力大於拉應力，符號為負。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "combined_stress",
+      "N": 40,
+      "A": 1000,
+      "M": 1,
+      "S": 20000
+    },
+    "choiceValues": [
+      -50,
+      -10,
+      90,
+      10
+    ]
+  },
+  {
+    "id": "original-structure-051",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 51,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "柱與穩定",
+    "question": "截面兩主軸的慣性矩 Iy＝2Ix；同一均質理想細長柱繞 y 軸挫屈的有效長度是繞 x 軸的兩倍。兩軸歐拉臨界載重 Py/Px 為何？",
+    "options": [
+      "4 倍",
+      "1 倍",
+      "0.5 倍",
+      "2 倍"
+    ],
+    "answer": 2,
+    "solution": "Pcr 與 I 成正比、與有效長度平方成反比，故 Py/Px＝(Iy/Ix)×(Le,x/Le,y)²＝2×(1/2)²＝0.5。有效長度較長可抵銷較大慣性矩；比較的是兩個挫屈方向。",
+    "explanation": "Pcr 與 I 成正比、與有效長度平方成反比，故 Py/Px＝(Iy/Ix)×(Le,x/Le,y)²＝2×(1/2)²＝0.5。有效長度較長可抵銷較大慣性矩；比較的是兩個挫屈方向。",
+    "optionExplanations": [
+      "把有效長度的關係顛倒或混淆平方。",
+      "有效長度的影響是平方，不是與慣性矩的倍數一比一抵銷。",
+      "正確：Pcr 與 I 成正比、與有效長度平方成反比，故 Py/Px＝(Iy/Ix)×(Le,x/Le,y)²＝2×(1/2)²＝0.5。有效長度較長可抵銷較大慣性矩；比較的是兩個挫屈方向。",
+      "只比較慣性矩，忽略有效長度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "buckling_axes",
+      "Iratio": 2,
+      "Lratio": 2
+    },
+    "choiceValues": [
+      4,
+      1,
+      0.5,
+      2
+    ]
+  },
+  {
+    "id": "original-structure-052",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 52,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎與土壓",
+    "question": "一剛性矩形基腳，底面沿偏心方向長 4 m、另一方向寬 2 m，含自重的垂直合力為 800 kN，沿長邊偏心距 0.5 m。假設全底面受壓且接觸壓力線性分布，較大邊緣壓力為何？",
+    "options": [
+      "100 kPa",
+      "125 kPa",
+      "200 kPa",
+      "175 kPa"
+    ],
+    "answer": 3,
+    "solution": "平均壓力為 800/8＝100 kPa，線性分布的邊緣增量為 (N/A)(6e/L)＝75 kPa，所以較大側 175 kPa、另一側 25 kPa。e＝0.5 m 小於 L/6，兩側皆為壓力，與題設相符。",
+    "explanation": "平均壓力為 800/8＝100 kPa，線性分布的邊緣增量為 (N/A)(6e/L)＝75 kPa，所以較大側 175 kPa、另一側 25 kPa。e＝0.5 m 小於 L/6，兩側皆為壓力，與題設相符。",
+    "optionExplanations": [
+      "100 kPa 是平均壓力，不是偏心側的最大值。",
+      "125 kPa 等於把偏心分布因子算為 0.25；此題為 0.75。",
+      "200 kPa 對應較大偏心，不符合題目給定 0.5 m。",
+      "正確：平均壓力為 800/8＝100 kPa，線性分布的邊緣增量為 (N/A)(6e/L)＝75 kPa，所以較大側 175 kPa、另一側 25 kPa。e＝0.5 m 小於 L/6，兩側皆為壓力，與題設相符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "bearing_eccentric",
+      "N": 800,
+      "b": 2,
+      "L": 4,
+      "e": 0.5
+    },
+    "choiceValues": [
+      100,
+      125,
+      200,
+      175
+    ]
+  },
+  {
+    "id": "original-structure-053",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 53,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "位移與相容",
+    "question": "兩支線彈性、同軸直線彈簧串聯，勁度分別為 40 與 60 kN/m。自由端拉力增加 12 kN，兩彈簧另一端固定且中間接點無外力。自由端位移增加量為何？",
+    "options": [
+      "0.5 m",
+      "0.12 m",
+      "0.3 m",
+      "0.2 m"
+    ],
+    "answer": 0,
+    "solution": "串聯彈簧受相同拉力，兩支伸長分別為 12/40＝0.3 m 與 12/60＝0.2 m；總位移 0.5 m。等效勁度為 24 kN/m，小於任一個別勁度。",
+    "explanation": "串聯彈簧受相同拉力，兩支伸長分別為 12/40＝0.3 m 與 12/60＝0.2 m；總位移 0.5 m。等效勁度為 24 kN/m，小於任一個別勁度。",
+    "optionExplanations": [
+      "正確：串聯彈簧受相同拉力，兩支伸長分別為 12/40＝0.3 m 與 12/60＝0.2 m；總位移 0.5 m。等效勁度為 24 kN/m，小於任一個別勁度。",
+      "0.12 m 是錯用並聯勁度 40＋60 的結果。",
+      "0.3 m 只算較軟彈簧。",
+      "0.2 m 只算較硬彈簧。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "series_springs",
+      "P": 12,
+      "k1": 40,
+      "k2": 60
+    },
+    "choiceValues": [
+      0.5,
+      0.12,
+      0.3,
+      0.2
+    ]
+  },
+  {
+    "id": "original-structure-054",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 54,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "位移與相容",
+    "question": "兩根等跨等 EI 的簡支梁分別承受跨中集中力 W，或全跨均布且總力同為 W。均布載重梁的跨中撓度是集中載重梁的幾倍？採小變形線彈性梁模型。",
+    "options": [
+      "1.6 倍",
+      "0.625 倍",
+      "1 倍",
+      "0.5 倍"
+    ],
+    "answer": 1,
+    "solution": "集中力跨中撓度 WL³/(48EI)，均布載重則為 5wL⁴/(384EI)。代入 w＝W/L 及相同 W、L、EI，比值為 5×48/384＝5/8＝0.625。相同總力不代表撓度相同。",
+    "explanation": "集中力跨中撓度 WL³/(48EI)，均布載重則為 5wL⁴/(384EI)。代入 w＝W/L 及相同 W、L、EI，比值為 5×48/384＝5/8＝0.625。相同總力不代表撓度相同。",
+    "optionExplanations": [
+      "1.6 是倒過來求集中載重／均布載重。",
+      "正確：集中力跨中撓度 WL³/(48EI)，均布載重則為 5wL⁴/(384EI)。代入 w＝W/L 及相同 W、L、EI，比值為 5×48/384＝5/8＝0.625。相同總力不代表撓度相同。",
+      "忽略了兩種載重的空間分布不同。",
+      "0.5 是兩種載重最大彎矩之比，不是撓度比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "beam_deflection_ratio"
+    },
+    "choiceValues": [
+      1.6,
+      0.625,
+      1,
+      0.5
+    ]
+  },
+  {
+    "id": "original-structure-055",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 55,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震與動力",
+    "question": "某無阻尼單自由度線彈性系統 m＝400 kg、k＝10000 N/m。在外力去除後，自平衡位置以初速度 0.50 m/s 開始自由振動，初始位移為零。最大位移絕對值為何？",
+    "options": [
+      "0.02 m",
+      "0.25 m",
+      "0.1 m",
+      "0.5 m"
+    ],
+    "answer": 2,
+    "solution": "圓頻率 ω＝√(k/m)＝5 rad/s。初始位移為零時 x(t)＝(v₀/ω)sin(ωt)，故振幅為 0.50/5＝0.10 m。亦可令初始動能等於最大位移時的彈性勢能驗算。",
+    "explanation": "圓頻率 ω＝√(k/m)＝5 rad/s。初始位移為零時 x(t)＝(v₀/ω)sin(ωt)，故振幅為 0.50/5＝0.10 m。亦可令初始動能等於最大位移時的彈性勢能驗算。",
+    "optionExplanations": [
+      "0.02 是誤除勁度／質量比，而非其平方根。",
+      "0.25 做了平方但未按動能與彈性能等值求位移。",
+      "正確：圓頻率 ω＝√(k/m)＝5 rad/s。初始位移為零時 x(t)＝(v₀/ω)sin(ωt)，故振幅為 0.50/5＝0.10 m。亦可令初始動能等於最大位移時的彈性勢能驗算。",
+      "0.50 是初速度數值，量綱不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "initial_velocity_amplitude",
+      "v": 0.5,
+      "k": 10000,
+      "m": 400
+    },
+    "choiceValues": [
+      0.02,
+      0.25,
+      0.1,
+      0.5
+    ]
+  },
+  {
+    "id": "original-structure-056",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 56,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓層剪力",
+    "question": "三層建築同方向水平外力由底至頂為 15、30、45 kN，樓層高度自基底量起為 3、6、9 m。以簡化平面靜力模型計算基底傾覆力矩為何？",
+    "options": [
+      "540 kN·m",
+      "405 kN·m",
+      "90 kN·m",
+      "630 kN·m"
+    ],
+    "answer": 3,
+    "solution": "以基底為取矩點，各樓層力乘其離基底的高度，M＝15×3＋30×6＋45×9＝630 kN·m。相同方向的外力矩才直接相加；不應把每一層的樓高都取成 3 m。",
+    "explanation": "以基底為取矩點，各樓層力乘其離基底的高度，M＝15×3＋30×6＋45×9＝630 kN·m。相同方向的外力矩才直接相加；不應把每一層的樓高都取成 3 m。",
+    "optionExplanations": [
+      "540 kN·m 等於把總力集中在高度 6 m，並非題給作用高度。",
+      "405 kN·m 只計最上層外力。",
+      "90 kN 是基底剪力，不是傾覆力矩。",
+      "正確：以基底為取矩點，各樓層力乘其離基底的高度，M＝15×3＋30×6＋45×9＝630 kN·m。相同方向的外力矩才直接相加；不應把每一層的樓高都取成 3 m。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "overturning",
+      "forces": [
+        15,
+        30,
+        45
+      ],
+      "heights": [
+        3,
+        6,
+        9
+      ]
+    },
+    "choiceValues": [
+      540,
+      405,
+      90,
+      630
+    ]
+  },
+  {
+    "id": "original-structure-057",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 57,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "剪力與彎矩",
+    "question": "理想簡支梁跨距 5 m，支承間距左端 2 m 處施加集中力偶而無集中力；只比較力偶作用點緊鄰兩側，哪一項正確？",
+    "options": [
+      "彎矩圖有跳躍，剪力圖不因該力偶而跳躍",
+      "剪力圖有跳躍，彎矩圖連續",
+      "剪力圖與彎矩圖各跳一次",
+      "剪力圖跟彎矩圖皆無跳躍"
+    ],
+    "answer": 0,
+    "solution": "以力偶兩側很短的一段作自由體：力偶沒有合力，兩側剪力在長度趨近零時相等；力矩平衡則需要兩側截面彎矩的差抵銷外力偶，使彎矩圖跳躍。支承反力仍可能存在。",
+    "explanation": "以力偶兩側很短的一段作自由體：力偶沒有合力，兩側剪力在長度趨近零時相等；力矩平衡則需要兩側截面彎矩的差抵銷外力偶，使彎矩圖跳躍。支承反力仍可能存在。",
+    "optionExplanations": [
+      "正確：以力偶兩側很短的一段作自由體：力偶沒有合力，兩側剪力在長度趨近零時相等；力矩平衡則需要兩側截面彎矩的差抵銷外力偶，使彎矩圖跳躍。支承反力仍可能存在。",
+      "這描述的是集中橫向力的典型情況，不是純力偶。",
+      "純力偶不帶垂直合力，因此不造成局部剪力跳躍。",
+      "忽略了截面兩側力矩差要平衡外力偶。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-structure-058",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 58,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構系統",
+    "question": "一樓層採理想剛性樓板，兩條抗側線位置距所選原點分別為 x＝0 與 6 m，兩線在同一側移方向的勁度為 40 與 80 kN/m。忽略其他抗側構件，若水平合力想不施加繞垂直軸的額外偏心扭矩，其作用線的 x 應為何？",
+    "options": [
+      "6 m",
+      "4 m",
+      "3 m",
+      "2 m"
+    ],
+    "answer": 1,
+    "solution": "在純平移狀態，兩抗側線有相同側移，反力與勁度成比，因此合力位置 x＝(40×0＋80×6)/(40＋80)＝4 m。較硬構件拉近反力合力的位置，非幾何中點。",
+    "explanation": "在純平移狀態，兩抗側線有相同側移，反力與勁度成比，因此合力位置 x＝(40×0＋80×6)/(40＋80)＝4 m。較硬構件拉近反力合力的位置，非幾何中點。",
+    "optionExplanations": [
+      "第二條線雖較硬，但第一條線仍有非零貢獻。",
+      "正確：在純平移狀態，兩抗側線有相同側移，反力與勁度成比，因此合力位置 x＝(40×0＋80×6)/(40＋80)＝4 m。較硬構件拉近反力合力的位置，非幾何中點。",
+      "3 m 是幾何中點，兩條抗側線勁度不同。",
+      "2 m 把兩條線的勁度權重對調。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "rigidity_center",
+      "k": [
+        40,
+        80
+      ],
+      "x": [
+        0,
+        6
+      ]
+    },
+    "choiceValues": [
+      6,
+      4,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "original-structure-059",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 59,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "支承與拘束",
+    "question": "在理想平面靜力模型中，滾支承放在一個與水平面夾角 30° 的光滑斜面上。忽略摩擦與支承自重，反力作用線方向為何？",
+    "options": [
+      "必為鉛直方向",
+      "必為水平方向",
+      "垂直於斜面",
+      "平行於斜面"
+    ],
+    "answer": 2,
+    "solution": "無摩擦接觸只提供法向反力，滾支承允許沿斜面滑動。斜面不是水平或鉛直時，反力分解後一般同時有水平、垂直分量，但只是一個未知反力。",
+    "explanation": "無摩擦接觸只提供法向反力，滾支承允許沿斜面滑動。斜面不是水平或鉛直時，反力分解後一般同時有水平、垂直分量，但只是一個未知反力。",
+    "optionExplanations": [
+      "只有斜面水平時，其法向才鉛直。",
+      "只有斜面鉛直時，其法向才水平。",
+      "正確：無摩擦接觸只提供法向反力，滾支承允許沿斜面滑動。斜面不是水平或鉛直時，反力分解後一般同時有水平、垂直分量，但只是一個未知反力。",
+      "沿面沒有摩擦力，故不提供切向反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-structure-060",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 60,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料與變形",
+    "question": "一矩形等截面梁寬 120 mm、高 240 mm，承受剪力 48 kN。依線彈性梁的小變形矩形剪應力公式，在中性軸的最大剪應力為何？",
+    "options": [
+      "1.6667 MPa",
+      "0 MPa",
+      "5 MPa",
+      "2.5 MPa"
+    ],
+    "answer": 3,
+    "solution": "面積 A＝120×240＝28800 mm²，矩形截面 τmax＝(3/2)V/A＝1.5×48000/28800＝2.5 MPa。梁模型下截面上下表面的剪應力為零，中性軸處最大。",
+    "explanation": "面積 A＝120×240＝28800 mm²，矩形截面 τmax＝(3/2)V/A＝1.5×48000/28800＝2.5 MPa。梁模型下截面上下表面的剪應力為零，中性軸處最大。",
+    "optionExplanations": [
+      "約 1.6667 MPa 是平均剪應力，不是最大值。",
+      "零剪應力在上下自由表面，不是中性軸。",
+      "5 MPa 多乘了一倍，矩形截面倍率為 1.5。",
+      "正確：面積 A＝120×240＝28800 mm²，矩形截面 τmax＝(3/2)V/A＝1.5×48000/28800＝2.5 MPa。梁模型下截面上下表面的剪應力為零，中性軸處最大。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "rectangle_shear",
+      "V": 48000,
+      "b": 120,
+      "h": 240
+    },
+    "choiceValues": [
+      1.6667,
+      0,
+      5,
+      2.5
+    ]
+  },
+  {
+    "id": "original-environment-041",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 41,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱環境與外殼",
+    "question": "一面牆冬季穩態一維熱流，室內空氣 22°C、室外 2°C；牆體含室內外表面總熱阻 2.0 m²·K/W，室內表面熱阻 0.15 m²·K/W。室內側牆面溫度為何？",
+    "options": [
+      "20.5 °C",
+      "21.85 °C",
+      "18 °C",
+      "2 °C"
+    ],
+    "answer": 0,
+    "solution": "熱流密度 q＝(22−2)/2.0＝10 W/m²；室內空氣到牆面下降 qRsi＝10×0.15＝1.5 K，因此牆面 20.5°C。用此表面溫度才可與室內露點比較。",
+    "explanation": "熱流密度 q＝(22−2)/2.0＝10 W/m²；室內空氣到牆面下降 qRsi＝10×0.15＝1.5 K，因此牆面 20.5°C。用此表面溫度才可與室內露點比較。",
+    "optionExplanations": [
+      "正確：熱流密度 q＝(22−2)/2.0＝10 W/m²；室內空氣到牆面下降 qRsi＝10×0.15＝1.5 K，因此牆面 20.5°C。用此表面溫度才可與室內露點比較。",
+      "把熱阻 0.15 直接當溫差，漏乘熱流密度。",
+      "室內空氣到牆面不承擔全部熱降，題設亦無 4 K 表面溫降。",
+      "2°C 是室外空氣溫度，不是內表面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 EnergyPlus：Engineering Reference",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.1.0/EngineeringReference.pdf"
+      },
+      {
+        "title": "NIST：建築外殼熱完整性與氣密指南",
+        "url": "https://www.wbdg.org/FFC/NIST/nist4821.pdf"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "surface_temp",
+      "Ti": 22,
+      "To": 2,
+      "R": 2,
+      "Rsi": 0.15
+    },
+    "choiceValues": [
+      20.5,
+      21.85,
+      18,
+      2
+    ]
+  },
+  {
+    "id": "original-environment-042",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 42,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱環境與外殼",
+    "question": "面積 30 m² 外牆的基準 U＝0.55 W/(m²·K)。另計長 8 m 的線性熱橋 Ψ＝0.25 W/(m·K)，使用 Q＝(UA＋ΨL)ΔT，且基準 U 不含此熱橋，溫差 20 K 時，總傳熱率為何？",
+    "options": [
+      "410 W",
+      "370 W",
+      "330 W",
+      "40 W"
+    ],
+    "answer": 1,
+    "solution": "平面部分 UA＝0.55×30＝16.5 W/K，熱橋 ΨL＝0.25×8＝2 W/K；兩者相加後乘 20 K，共 370 W。自行把 Ψ 當成 U 值乘面積會使單位不一致。",
+    "explanation": "平面部分 UA＝0.55×30＝16.5 W/K，熱橋 ΨL＝0.25×8＝2 W/K；兩者相加後乘 20 K，共 370 W。自行把 Ψ 當成 U 值乘面積會使單位不一致。",
+    "optionExplanations": [
+      "410 W 把熱橋增量重複計入一次。",
+      "正確：平面部分 UA＝0.55×30＝16.5 W/K，熱橋 ΨL＝0.25×8＝2 W/K；兩者相加後乘 20 K，共 370 W。自行把 Ψ 當成 U 值乘面積會使單位不一致。",
+      "330 W 只包含牆面傳熱。",
+      "40 W 只包含線性熱橋增量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 EnergyPlus：Engineering Reference",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.1.0/EngineeringReference.pdf"
+      },
+      {
+        "title": "NIST：建築外殼熱完整性與氣密指南",
+        "url": "https://www.wbdg.org/FFC/NIST/nist4821.pdf"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "thermal_bridge",
+      "U": 0.55,
+      "A": 30,
+      "psi": 0.25,
+      "L": 8,
+      "dT": 20
+    },
+    "choiceValues": [
+      410,
+      370,
+      330,
+      40
+    ]
+  },
+  {
+    "id": "original-environment-043",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 43,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "濕空氣與除濕",
+    "question": "某空調盤管每秒處理 0.50 kg 乾空氣，空氣的含濕比從 0.013 降至 0.009 kg 水/kg 乾空氣。忽略盤管水分累積，其凝結水量為何？",
+    "options": [
+      "23.4 kg/h",
+      "14.4 kg/h",
+      "7.2 kg/h",
+      "0.002 kg/h"
+    ],
+    "answer": 2,
+    "solution": "每公斤乾空氣移除 0.004 kg 水分，乘 0.50 kg/s 得 0.002 kg/s；一小時乘 3600 得 7.2 kg/h。用乾空氣質量流率，並取入口與出口含濕比之差。",
+    "explanation": "每公斤乾空氣移除 0.004 kg 水分，乘 0.50 kg/s 得 0.002 kg/s；一小時乘 3600 得 7.2 kg/h。用乾空氣質量流率，並取入口與出口含濕比之差。",
+    "optionExplanations": [
+      "23.4 kg/h 是入口水分流量，未減去出口水分。",
+      "14.4 kg/h 相當於誤把乾空氣流率取為 1 kg/s。",
+      "正確：每公斤乾空氣移除 0.004 kg 水分，乘 0.50 kg/s 得 0.002 kg/s；一小時乘 3600 得 7.2 kg/h。用乾空氣質量流率，並取入口與出口含濕比之差。",
+      "0.002 是每秒水量，不是每小時。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 EnergyPlus：Engineering Reference",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.1.0/EngineeringReference.pdf"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "condensate",
+      "m": 0.5,
+      "w1": 0.013,
+      "w2": 0.009
+    },
+    "choiceValues": [
+      23.4,
+      14.4,
+      7.2,
+      0.002
+    ]
+  },
+  {
+    "id": "original-environment-044",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 44,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "濕空氣與除濕",
+    "question": "將 2 kg/s 的室內回風（含濕比 0.008）與 1 kg/s 的外氣（含濕比 0.014）絕熱混合。流率皆按乾空氣質量，且不凝結；混合含濕比為多少？單位 kg 水/kg 乾空氣。",
+    "options": [
+      "0.011",
+      "0.012",
+      "0.022",
+      "0.01"
+    ],
+    "answer": 3,
+    "solution": "水分守恆：混合流的含濕比為 (2×0.008＋1×0.014)/3＝0.010。不能直接平均兩個數，因為回風的乾空氣質量流率是外氣的兩倍。",
+    "explanation": "水分守恆：混合流的含濕比為 (2×0.008＋1×0.014)/3＝0.010。不能直接平均兩個數，因為回風的乾空氣質量流率是外氣的兩倍。",
+    "optionExplanations": [
+      "0.011 是未考慮兩股流量的等權平均。",
+      "0.012 把外氣與回風的流率權重對調。",
+      "0.022 把兩股含濕比直接相加，未守恆。",
+      "正確：水分守恆：混合流的含濕比為 (2×0.008＋1×0.014)/3＝0.010。不能直接平均兩個數，因為回風的乾空氣質量流率是外氣的兩倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 EnergyPlus：Engineering Reference",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.1.0/EngineeringReference.pdf"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "mix_humidity",
+      "m1": 2,
+      "m2": 1,
+      "w1": 0.008,
+      "w2": 0.014
+    },
+    "choiceValues": [
+      0.011,
+      0.012,
+      0.022,
+      0.01
+    ]
+  },
+  {
+    "id": "original-environment-045",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 45,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "換氣與室內空氣",
+    "question": "完全混合房間初始 CO₂ 為 1600 ppm，室外 400 ppm。停止室內產生後，連續新風為 2 次/h；採 C(t)−Co＝(C0−Co)e^(−Nt)。經有效經過時間多少後，室內降為 700 ppm？（約至小數第 2 位）",
+    "options": [
+      "0.69 h",
+      "0.35 h",
+      "1.39 h",
+      "0.25 h"
+    ],
+    "answer": 0,
+    "solution": "高於室外背景的濃度從 1200 ppm 降到 300 ppm，剩 1/4。故 e^(−2t)＝1/4，t＝ln4/2≈0.69 h。計算比例前必須扣除室外背景。",
+    "explanation": "高於室外背景的濃度從 1200 ppm 降到 300 ppm，剩 1/4。故 e^(−2t)＝1/4，t＝ln4/2≈0.69 h。計算比例前必須扣除室外背景。",
+    "optionExplanations": [
+      "正確：高於室外背景的濃度從 1200 ppm 降到 300 ppm，剩 1/4。故 e^(−2t)＝1/4，t＝ln4/2≈0.69 h。計算比例前必須扣除室外背景。",
+      "0.35 h 約是濃度差減半的時間，只到 1000 ppm。",
+      "1.39 h 漏除以每小時換氣次數 2。",
+      "時間不是濃度差比例的數值，應使用對數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 EnergyPlus：Engineering Reference",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.1.0/EngineeringReference.pdf"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "decay_ventilation",
+      "C0": 1600,
+      "Co": 400,
+      "C": 700,
+      "N": 2
+    },
+    "choiceValues": [
+      0.69,
+      0.35,
+      1.39,
+      0.25
+    ]
+  },
+  {
+    "id": "original-environment-046",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 46,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "換氣與室內空氣",
+    "question": "某房間供入 500 m³/h 空氣，其中 100 m³/h 是室外新風，400 m³/h 是經濾網處理的回風。若題目比較 CO₂ 的稀釋，且濾網不去除 CO₂，應以多少新風量計算？",
+    "options": [
+      "0 m³/h",
+      "100 m³/h",
+      "500 m³/h",
+      "400 m³/h"
+    ],
+    "answer": 1,
+    "solution": "無法移除 CO₂ 的回風只把室內 CO₂ 送回，不能等同室外新風。對房間整體做 CO₂ 收支時，回風項抵銷，真正與室外交換的是 100 m³/h。",
+    "explanation": "無法移除 CO₂ 的回風只把室內 CO₂ 送回，不能等同室外新風。對房間整體做 CO₂ 收支時，回風項抵銷，真正與室外交換的是 100 m³/h。",
+    "optionExplanations": [
+      "系統明確提供了 100 m³/h 室外新風。",
+      "正確：無法移除 CO₂ 的回風只把室內 CO₂ 送回，不能等同室外新風。對房間整體做 CO₂ 收支時，回風項抵銷，真正與室外交換的是 100 m³/h。",
+      "500 m³/h 是總送風量，不等同新風。",
+      "400 m³/h 是回風量，題設濾網不除 CO₂。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 EnergyPlus：Engineering Reference",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.1.0/EngineeringReference.pdf"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "outdoor_air",
+      "supply": 500,
+      "recirc": 400
+    },
+    "choiceValues": [
+      0,
+      100,
+      500,
+      400
+    ]
+  },
+  {
+    "id": "original-environment-047",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 47,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "換氣與室內空氣",
+    "question": "理想均勻混合室內，一台循環空氣清淨機處理風量 300 m³/h，單次對指定粒子的去除率 0.70。忽略漏風與系統其他損失，對該粒子的等效清淨空氣量為何？",
+    "options": [
+      "90 m³/h",
+      "429 m³/h",
+      "210 m³/h",
+      "300 m³/h"
+    ],
+    "answer": 2,
+    "solution": "等效清淨空氣量依同一污染物的單次去除量計算：300×0.70＝210 m³/h。此值只對題給粒子及效率適用，不等於新風量或 CO₂ 清除量。",
+    "explanation": "等效清淨空氣量依同一污染物的單次去除量計算：300×0.70＝210 m³/h。此值只對題給粒子及效率適用，不等於新風量或 CO₂ 清除量。",
+    "optionExplanations": [
+      "90 m³/h 對應未被去除比例 0.30。",
+      "429 是以流量除以效率，方向顛倒。",
+      "正確：等效清淨空氣量依同一污染物的單次去除量計算：300×0.70＝210 m³/h。此值只對題給粒子及效率適用，不等於新風量或 CO₂ 清除量。",
+      "300 m³/h 是全部處理風量，尚未乘效率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 EnergyPlus：Engineering Reference",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.1.0/EngineeringReference.pdf"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "clean_air",
+      "Q": 300,
+      "eff": 0.7
+    },
+    "choiceValues": [
+      90,
+      429,
+      210,
+      300
+    ]
+  },
+  {
+    "id": "original-environment-048",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 48,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與節能",
+    "question": "風管流量 1.5 m³/s，風機克服全壓增量 400 Pa，風機及驅動的總效率 0.60。假設為單一穩定運轉工況，電輸入功率為何？",
+    "options": [
+      "0.6 kW",
+      "0.36 kW",
+      "1.5 kW",
+      "1 kW"
+    ],
+    "answer": 3,
+    "solution": "空氣獲得的有效功率 QΔp＝1.5×400＝600 W。電輸入功率要除以總效率：600/0.60＝1000 W＝1.0 kW。壓力差乘體積流率可直接得到 W。",
+    "explanation": "空氣獲得的有效功率 QΔp＝1.5×400＝600 W。電輸入功率要除以總效率：600/0.60＝1000 W＝1.0 kW。壓力差乘體積流率可直接得到 W。",
+    "optionExplanations": [
+      "0.6 kW 是空氣有效功率，未算損失。",
+      "0.36 kW 是再乘效率，把輸出與輸入關係用反。",
+      "1.5 是流量的數值，單位不同。",
+      "正確：空氣獲得的有效功率 QΔp＝1.5×400＝600 W。電輸入功率要除以總效率：600/0.60＝1000 W＝1.0 kW。壓力差乘體積流率可直接得到 W。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 EnergyPlus：Engineering Reference",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.1.0/EngineeringReference.pdf"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "fan_power",
+      "Q": 1.5,
+      "p": 400,
+      "eff": 0.6
+    },
+    "choiceValues": [
+      0.6,
+      0.36,
+      1.5,
+      1
+    ]
+  },
+  {
+    "id": "original-environment-049",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 49,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與節能",
+    "question": "兩台空調各自以固定功率運轉：甲 2 kW 運轉 3 小時、乙 1 kW 運轉 5 小時；兩者僅重疊運轉 1 小時。當天這兩台的耗電量為何？",
+    "options": [
+      "11 kWh",
+      "3 kWh",
+      "8 kWh",
+      "10 kWh"
+    ],
+    "answer": 0,
+    "solution": "逐台乘功率與運轉時間：甲 6 kWh、乙 5 kWh，合計 11 kWh。若題目問重疊時的尖峰功率才加 2＋1＝3 kW，電量需把各自的運轉時間計入。",
+    "explanation": "逐台乘功率與運轉時間：甲 6 kWh、乙 5 kWh，合計 11 kWh。若題目問重疊時的尖峰功率才加 2＋1＝3 kW，電量需把各自的運轉時間計入。",
+    "optionExplanations": [
+      "正確：逐台乘功率與運轉時間：甲 6 kWh、乙 5 kWh，合計 11 kWh。若題目問重疊時的尖峰功率才加 2＋1＝3 kW，電量需把各自的運轉時間計入。",
+      "3 是重疊時的總功率，單位 kW。",
+      "8 是將 3 與 5 的小時直接相加，未乘功率。",
+      "10 kWh 誤以為重疊的其中一台不耗電。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 EnergyPlus：Engineering Reference",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.1.0/EngineeringReference.pdf"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "sum_energy",
+      "P1": 2,
+      "P2": 1,
+      "t1": 3,
+      "t2": 5
+    },
+    "choiceValues": [
+      11,
+      3,
+      8,
+      10
+    ]
+  },
+  {
+    "id": "original-environment-050",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 50,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明與採光",
+    "question": "點光源對某受照方向強度 600 cd，受照點距離 3 m。光線與受照面法線夾角 60°，忽略反射。照度約為多少？",
+    "options": [
+      "100 lx",
+      "33.33 lx",
+      "66.67 lx",
+      "57.74 lx"
+    ],
+    "answer": 1,
+    "solution": "照度 E＝I cosθ/r²，θ 是與法線的夾角。代入 600×0.5/9≈33.33 lx；斜入射使相同光束攤到較大面積，受照面照度低於垂直入射。",
+    "explanation": "照度 E＝I cosθ/r²，θ 是與法線的夾角。代入 600×0.5/9≈33.33 lx；斜入射使相同光束攤到較大面積，受照面照度低於垂直入射。",
+    "optionExplanations": [
+      "100 lx 沒有按距離平方衰減。",
+      "正確：照度 E＝I cosθ/r²，θ 是與法線的夾角。代入 600×0.5/9≈33.33 lx；斜入射使相同光束攤到較大面積，受照面照度低於垂直入射。",
+      "66.67 lx 忽略了入射角的餘弦。",
+      "57.74 lx 相當於誤用 30° 或 sin60°。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：Daylighting",
+        "url": "https://www.energy.gov/cmei/articles/energy-101-daylighting"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "cos_illuminance",
+      "I": 600,
+      "r": 3,
+      "theta": 60
+    },
+    "choiceValues": [
+      100,
+      33.33,
+      66.67,
+      57.74
+    ]
+  },
+  {
+    "id": "original-environment-051",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 51,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明與採光",
+    "question": "在同一陰天時刻，某室內水平點照度為 300 lx，室外無遮蔽水平照度 15000 lx。採日光因子 DF＝室內自然照度/同時室外照度×100%，並假設室內無人工照明，DF 為多少？",
+    "options": [
+      "20 %",
+      "50 %",
+      "2 %",
+      "0.02 %"
+    ],
+    "answer": 2,
+    "solution": "DF＝300/15000×100%＝2%。室內外數據需同時取得，且照度都用 lx；兩者相除無量綱，再轉為百分比；若把室內人工照明也算入便不能代表自然採光。",
+    "explanation": "DF＝300/15000×100%＝2%。室內外數據需同時取得，且照度都用 lx；兩者相除無量綱，再轉為百分比；若把室內人工照明也算入便不能代表自然採光。",
+    "optionExplanations": [
+      "20% 大了十倍。",
+      "50 為倒數的數值，不是日光因子百分比。",
+      "正確：DF＝300/15000×100%＝2%。室內外數據需同時取得，且照度都用 lx；兩者相除無量綱，再轉為百分比；若把室內人工照明也算入便不能代表自然採光。",
+      "0.02 是尚未換成百分比的小數比值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：Daylighting",
+        "url": "https://www.energy.gov/cmei/articles/energy-101-daylighting"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "daylight_factor",
+      "inside": 300,
+      "outside": 15000
+    },
+    "choiceValues": [
+      20,
+      50,
+      2,
+      0.02
+    ]
+  },
+  {
+    "id": "original-environment-052",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 52,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明與採光",
+    "question": "點光源正下方的水平桌面照度為 100 lx。光源至桌面的垂直高度 2 m；在桌面水平移開 2 m 另一點。假設光源往兩點的光強相同且無反射，新點照度約為何？",
+    "options": [
+      "50 lx",
+      "70.71 lx",
+      "25 lx",
+      "35.36 lx"
+    ],
+    "answer": 3,
+    "solution": "斜距由 2 m 增為 √8 m，距離平方項減半；入射角為 45°，另乘 cos45°。因此 100×(4/8)×0.7071≈35.36 lx。距離與投影角度都改變。",
+    "explanation": "斜距由 2 m 增為 √8 m，距離平方項減半；入射角為 45°，另乘 cos45°。因此 100×(4/8)×0.7071≈35.36 lx。距離與投影角度都改變。",
+    "optionExplanations": [
+      "50 lx 只算距離平方，忽略斜入射。",
+      "70.71 lx 只算餘弦，忽略距離增長。",
+      "25 lx 相當於假設斜距為 4 m 且垂直入射。",
+      "正確：斜距由 2 m 增為 √8 m，距離平方項減半；入射角為 45°，另乘 cos45°。因此 100×(4/8)×0.7071≈35.36 lx。距離與投影角度都改變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：Daylighting",
+        "url": "https://www.energy.gov/cmei/articles/energy-101-daylighting"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "off_axis_light",
+      "E": 100,
+      "h": 2,
+      "x": 2
+    },
+    "choiceValues": [
+      50,
+      70.71,
+      25,
+      35.36
+    ]
+  },
+  {
+    "id": "original-environment-053",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 53,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "音環境",
+    "question": "兩個互不相關的音源，在同一受測點各自單獨運作時為 60 與 70 dB。兩者同時運作時總音壓級約為何？（小數第 1 位）",
+    "options": [
+      "70.4 dB",
+      "65 dB",
+      "73 dB",
+      "130 dB"
+    ],
+    "answer": 0,
+    "solution": "音級是對數，先換成比例聲能加總：10log₁₀(10⁶＋10⁷)≈70.4 dB。弱源只有強源聲能的十分之一，所以總值只較 70 dB 稍高。",
+    "explanation": "音級是對數，先換成比例聲能加總：10log₁₀(10⁶＋10⁷)≈70.4 dB。弱源只有強源聲能的十分之一，所以總值只較 70 dB 稍高。",
+    "optionExplanations": [
+      "正確：音級是對數，先換成比例聲能加總：10log₁₀(10⁶＋10⁷)≈70.4 dB。弱源只有強源聲能的十分之一，所以總值只較 70 dB 稍高。",
+      "65 dB 直接平均分貝，錯把對數量當線性量。",
+      "約 +3 dB 是兩個等級相同的獨立音源。",
+      "分貝不能直接相加得 130 dB。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 OSHA 技術手冊：Noise",
+        "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "levels_sum",
+      "L1": 60,
+      "L2": 70
+    },
+    "choiceValues": [
+      70.4,
+      65,
+      73,
+      130
+    ]
+  },
+  {
+    "id": "original-environment-054",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 54,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "音環境",
+    "question": "一隔間面積 10 m²，其餘 9.9 m² 的理想隔音量為 40 dB，但 0.1 m² 開口視為完全透射。忽略側向傳音，依面積平均透射係數計算，整體隔音量約為何？",
+    "options": [
+      "10 dB",
+      "20 dB",
+      "39.6 dB",
+      "40 dB"
+    ],
+    "answer": 1,
+    "solution": "牆體透射係數 10⁻⁴，開口為 1。平均係數 τ＝(9.9×10⁻⁴＋0.1)/10＝0.010099；−10log₁₀τ≈20 dB。很小的開口也可能主導整體透射。",
+    "explanation": "牆體透射係數 10⁻⁴，開口為 1。平均係數 τ＝(9.9×10⁻⁴＋0.1)/10＝0.010099；−10log₁₀τ≈20 dB。很小的開口也可能主導整體透射。",
+    "optionExplanations": [
+      "10 dB 約對應 10% 完全開口，不是 1%。",
+      "正確：牆體透射係數 10⁻⁴，開口為 1。平均係數 τ＝(9.9×10⁻⁴＋0.1)/10＝0.010099；−10log₁₀τ≈20 dB。很小的開口也可能主導整體透射。",
+      "39.6 dB 是直接將兩部分隔音分貝按面積平均。",
+      "40 dB 忽略了開口。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 OSHA 技術手冊：Noise",
+        "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "composite_sound",
+      "R": 40,
+      "total": 10,
+      "open": 0.1
+    },
+    "choiceValues": [
+      10,
+      20,
+      39.6,
+      40
+    ]
+  },
+  {
+    "id": "original-environment-055",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 55,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "音環境",
+    "question": "同一房間的容積不變，原總等效吸音面積為 60 m²。若將 20 m² 材料的吸音係數由 0.10 改成 0.60，其餘不變且可用 Sabine 模型，新的殘響時間是原來的幾倍？（約至小數第 2 位）",
+    "options": [
+      "0.75 倍",
+      "0.5 倍",
+      "0.86 倍",
+      "1.17 倍"
+    ],
+    "answer": 2,
+    "solution": "吸音增加量是 20×(0.60−0.10)＝10 m²，總量從 60 增為 70。容積相同時時間與吸音面積成反比，所以新／舊＝60/70≈0.86。",
+    "explanation": "吸音增加量是 20×(0.60−0.10)＝10 m²，總量從 60 增為 70。容積相同時時間與吸音面積成反比，所以新／舊＝60/70≈0.86。",
+    "optionExplanations": [
+      "0.75 不是本題吸音調整造成的比值。",
+      "0.5 表示等效吸音面積加倍，此題沒有。",
+      "正確：吸音增加量是 20×(0.60−0.10)＝10 m²，總量從 60 增為 70。容積相同時時間與吸音面積成反比，所以新／舊＝60/70≈0.86。",
+      "1.17 是比值倒數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 OSHA 技術手冊：Noise",
+        "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "sabine_retrofit",
+      "A": 60,
+      "S": 20,
+      "a1": 0.1,
+      "a2": 0.6
+    },
+    "choiceValues": [
+      0.75,
+      0.5,
+      0.86,
+      1.17
+    ]
+  },
+  {
+    "id": "original-environment-056",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 56,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日射與遮陽",
+    "question": "垂直窗戶高 1.8 m，自窗最上緣向外水平伸出 0.9 m 的遮陽板。此時太陽在垂直窗面法向剖面內，高度角 45°，忽略板厚與窗洞深度。窗戶高度中約有多少比例被板遮住？",
+    "options": [
+      "25 %",
+      "75 %",
+      "100 %",
+      "50 %"
+    ],
+    "answer": 3,
+    "solution": "在該剖面內，遮陽陰影自板下沿窗往下延伸 d tanα＝0.9×1＝0.9 m，占窗高 1.8 m 的一半。題目限制太陽落在指定剖面內，不需另做方位角投影。",
+    "explanation": "在該剖面內，遮陽陰影自板下沿窗往下延伸 d tanα＝0.9×1＝0.9 m，占窗高 1.8 m 的一半。題目限制太陽落在指定剖面內，不需另做方位角投影。",
+    "optionExplanations": [
+      "25% 對應的陰影長 0.45 m，不是本題的 0.9 m。",
+      "75% 對應的陰影長 1.35 m，超過題設角度的結果。",
+      "遮陽板未讓陰影覆蓋整個窗高。",
+      "正確：在該剖面內，遮陽陰影自板下沿窗往下延伸 d tanα＝0.9×1＝0.9 m，占窗高 1.8 m 的一半。題目限制太陽落在指定剖面內，不需另做方位角投影。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：Daylighting",
+        "url": "https://www.energy.gov/cmei/articles/energy-101-daylighting"
+      },
+      {
+        "title": "NIST：建築外殼熱完整性與氣密指南",
+        "url": "https://www.wbdg.org/FFC/NIST/nist4821.pdf"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "overhang_shade",
+      "d": 0.9,
+      "alpha": 45,
+      "H": 1.8
+    },
+    "choiceValues": [
+      25,
+      75,
+      100,
+      50
+    ]
+  },
+  {
+    "id": "original-environment-057",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 57,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與水環境",
+    "question": "水箱液面高出下方封閉取水口 12 m。兩處只有高程差，液面通大氣，取水口無流動；取水密度 1000 kg/m³、g＝9.81 m/s²。取水口表壓約為何？",
+    "options": [
+      "117.72 kPa",
+      "12 kPa",
+      "9.81 kPa",
+      "219.02 kPa"
+    ],
+    "answer": 0,
+    "solution": "無流動時使用靜水表壓 p＝ρgh＝1000×9.81×12＝117720 Pa＝117.72 kPa。液面通大氣，所以表壓計算不加大氣壓。",
+    "explanation": "無流動時使用靜水表壓 p＝ρgh＝1000×9.81×12＝117720 Pa＝117.72 kPa。液面通大氣，所以表壓計算不加大氣壓。",
+    "optionExplanations": [
+      "正確：無流動時使用靜水表壓 p＝ρgh＝1000×9.81×12＝117720 Pa＝117.72 kPa。液面通大氣，所以表壓計算不加大氣壓。",
+      "12 m 是水頭高度，不是 kPa 數值。",
+      "9.81 kPa 約為一公尺水柱的表壓。",
+      "219.02 kPa 約為加上大氣後的絕對壓力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 EnergyPlus：Engineering Reference",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.1.0/EngineeringReference.pdf"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "hydrostatic",
+      "rho": 1000,
+      "g": 9.81,
+      "h": 12
+    },
+    "choiceValues": [
+      117.72,
+      12,
+      9.81,
+      219.02
+    ]
+  },
+  {
+    "id": "original-environment-058",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 58,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與水環境",
+    "question": "圓形管道每秒通過 0.012 m³ 的水。若流量保持不變、內徑由 100 mm 擴為 200 mm，兩截面都充滿，平均流速變為原來的幾倍？",
+    "options": [
+      "4 倍",
+      "0.25 倍",
+      "0.5 倍",
+      "2 倍"
+    ],
+    "answer": 1,
+    "solution": "連續方程 Q＝Av；管徑加倍使圓截面面積成為 4 倍。在流量不變時，平均速度成為原來 1/4，與沿程壓損係數的大小無關；要知道兩處壓力差，還要另作能量收支。",
+    "explanation": "連續方程 Q＝Av；管徑加倍使圓截面面積成為 4 倍。在流量不變時，平均速度成為原來 1/4，與沿程壓損係數的大小無關；要知道兩處壓力差，還要另作能量收支。",
+    "optionExplanations": [
+      "4 是截面面積倍率，不是速度倍率。",
+      "正確：連續方程 Q＝Av；管徑加倍使圓截面面積成為 4 倍。在流量不變時，平均速度成為原來 1/4，與沿程壓損係數的大小無關；要知道兩處壓力差，還要另作能量收支。",
+      "0.5 誤把截面積當成隨直徑一次方增加。",
+      "2 與連續方程的方向相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 EnergyPlus：Engineering Reference",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.1.0/EngineeringReference.pdf"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "continuity_diameter",
+      "D1": 100,
+      "D2": 200
+    },
+    "choiceValues": [
+      4,
+      0.25,
+      0.5,
+      2
+    ]
+  },
+  {
+    "id": "original-environment-059",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 59,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "濕空氣與除濕",
+    "question": "一密閉室內空氣由 18°C 加熱到 24°C，假設壓力近似不變、沒有增減水分、含濕比保持不變。相對濕度與露點各如何變化？",
+    "options": [
+      "相對濕度不變，露點等幅升高",
+      "相對濕度與露點都等幅降低",
+      "相對濕度降低，露點近似不變",
+      "相對濕度提高，露點近似不變"
+    ],
+    "answer": 2,
+    "solution": "在近似固定氣壓、含濕比不變時，水蒸氣分壓近似固定，故露點近似不變。升溫提高同溫度的飽和水蒸氣壓，分壓除以飽和壓的比值下降，也就是相對濕度下降。",
+    "explanation": "在近似固定氣壓、含濕比不變時，水蒸氣分壓近似固定，故露點近似不變。升溫提高同溫度的飽和水蒸氣壓，分壓除以飽和壓的比值下降，也就是相對濕度下降。",
+    "optionExplanations": [
+      "未增減水分時，露點不跟著乾球溫度同幅上升。",
+      "露點主要取決於水蒸氣分壓，此題近似固定。",
+      "正確：在近似固定氣壓、含濕比不變時，水蒸氣分壓近似固定，故露點近似不變。升溫提高同溫度的飽和水蒸氣壓，分壓除以飽和壓的比值下降，也就是相對濕度下降。",
+      "升溫提高飽和壓，使相對濕度下降而非上升。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 EnergyPlus：Engineering Reference",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.1.0/EngineeringReference.pdf"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-environment-060",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 60,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與節能",
+    "question": "空氣處理設備每秒冷卻 1.2 kg 乾空氣。入口與出口濕空氣比焓分別為 62 與 46 kJ/kg 乾空氣。忽略凝結液離開帶走的顯熱等修正，估算盤管的總冷負荷為多少？",
+    "options": [
+      "16 kW",
+      "74.4 kW",
+      "55.2 kW",
+      "19.2 kW"
+    ],
+    "answer": 3,
+    "solution": "比焓差為 16 kJ/kg 乾空氣，乘乾空氣流率 1.2 kg/s，得到 19.2 kJ/s＝19.2 kW。比焓差考慮題設下的顯熱與潛熱，不是只算乾球溫差。",
+    "explanation": "比焓差為 16 kJ/kg 乾空氣，乘乾空氣流率 1.2 kg/s，得到 19.2 kJ/s＝19.2 kW。比焓差考慮題設下的顯熱與潛熱，不是只算乾球溫差。",
+    "optionExplanations": [
+      "16 的單位是 kJ/kg，不是 kW。",
+      "74.4 kW 只把入口比焓乘流率，沒有扣除出口。",
+      "55.2 kW 是出口的比焓流率，不是總移除量。",
+      "正確：比焓差為 16 kJ/kg 乾空氣，乘乾空氣流率 1.2 kg/s，得到 19.2 kJ/s＝19.2 kW。比焓差考慮題設下的顯熱與潛熱，不是只算乾球溫差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 EnergyPlus：Engineering Reference",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.1.0/EngineeringReference.pdf"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "enthalpy_cooling",
+      "m": 1.2,
+      "h1": 62,
+      "h2": 46
+    },
+    "choiceValues": [
+      16,
+      74.4,
+      55.2,
+      19.2
+    ]
+  },
+  {
+    "id": "original-construction-001",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防水與排水",
+    "question": "鋪面型屋頂雨後在入口處長期積水；抽查顯示防水層無破孔，積水點比落水口低 15 mm。若本題只問避免積水的根本處理，哪一項最直接？",
+    "options": [
+      "調整基層坡度與排水口高程，使水有連續下坡路徑",
+      "在低點多塗一層防水材料",
+      "提高屋面收邊高度但不改排水路徑",
+      "將出水管加粗但保留入口處低點"
+    ],
+    "answer": 0,
+    "solution": "防水阻止水穿過，排水則把水帶走。當積水點低於排水口而無其他連通出口，水位必須先抬高才能排出。檢查排水口、門檻與坡面高程連續性，對症是消除低點到出水口的逆坡。",
+    "explanation": "防水阻止水穿過，排水則把水帶走。當積水點低於排水口而無其他連通出口，水位必須先抬高才能排出。檢查排水口、門檻與坡面高程連續性，對症是消除低點到出水口的逆坡。",
+    "optionExplanations": [
+      "正確：防水阻止水穿過，排水則把水帶走。當積水點低於排水口而無其他連通出口，水位必須先抬高才能排出。檢查排水口、門檻與坡面高程連續性，對症是消除低點到出水口的逆坡。",
+      "加厚防水不會改變連通路徑的高低。",
+      "收邊高度不消除低點。",
+      "管徑增大不會讓低於入口的積水流上坡。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "WBDG：Moisture Management",
+        "url": "https://legacy.wbdg.org/resources/moisture-management"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-002",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 2,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防水與排水",
+    "question": "外牆開口採順水搭接的排水層構造。窗上方泛水片應與上游排水層如何搭接，才讓沿排水層下行的水流至外側？",
+    "options": [
+      "上下層均平接，不必考慮搭接方向",
+      "上方排水層覆在泛水片上緣外側",
+      "將泛水片上緣放於上方排水層外側，形成逆搭接",
+      "把泛水片上緣完全封到接縫後面，因此不留向外水路"
+    ],
+    "answer": 1,
+    "solution": "順水搭接像屋瓦：上游層壓在下游構件外側，使沿面下行的液態水留在排水層外側。窗頭泛水還需有向外出水路徑；本題不以接縫密封膠代替幾何搭接。",
+    "explanation": "順水搭接像屋瓦：上游層壓在下游構件外側，使沿面下行的液態水留在排水層外側。窗頭泛水還需有向外出水路徑；本題不以接縫密封膠代替幾何搭接。",
+    "optionExplanations": [
+      "平接不提供可預期的重力排水路徑。",
+      "正確：順水搭接像屋瓦：上游層壓在下游構件外側，使沿面下行的液態水留在排水層外側。窗頭泛水還需有向外出水路徑；本題不以接縫密封膠代替幾何搭接。",
+      "逆搭接可能讓水流向泛水片的背後。",
+      "阻斷向外出水會讓水滯留在構造中。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "WBDG：Moisture Management",
+        "url": "https://legacy.wbdg.org/resources/moisture-management"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-003",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 3,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防水與排水",
+    "question": "一座排水型雙層外牆的外層受到風雨，少量水穿過外層接縫。對後方空腔及內側排水面，何者最符合這種構造的設計目的？",
+    "options": [
+      "以吸水填料填滿排水空腔即可改善排水",
+      "封死底部排水出口可避免腔內積水",
+      "排水面接住越過外層的水，空腔提供向下與向外的排水路徑",
+      "空腔的存在已保證內側防水層不需連續"
+    ],
+    "answer": 2,
+    "solution": "外層先擋大部分雨水；跨過外層的水由空腔旁連續的排水面收集並排出。允許少量進水不等於容許水失控流入室內；底部出水與開口泛水都須配合。",
+    "explanation": "外層先擋大部分雨水；跨過外層的水由空腔旁連續的排水面收集並排出。允許少量進水不等於容許水失控流入室內；底部出水與開口泛水都須配合。",
+    "optionExplanations": [
+      "吸水材料可能阻礙排水或形成毛細通道。",
+      "封死出口會提高滯水風險。",
+      "正確：外層先擋大部分雨水；跨過外層的水由空腔旁連續的排水面收集並排出。允許少量進水不等於容許水失控流入室內；底部出水與開口泛水都須配合。",
+      "排水面仍須連續，否則水可能進入內層。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "WBDG：Moisture Management",
+        "url": "https://legacy.wbdg.org/resources/moisture-management"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-004",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防水與排水",
+    "question": "雨後牆腳近地坪的多孔砌體持續潮濕。假設診斷已排除漏管、雨水直接濺入與室內結露，查到水由濕土經連續多孔材料上升。下列何者直接中斷此機制？",
+    "options": [
+      "增加室內裝飾面厚度",
+      "單純提高空調設定溫度",
+      "在室內隔牆加裝吸音棉",
+      "在吸水路徑設置連續的毛細阻斷層"
+    ],
+    "answer": 3,
+    "solution": "題設已辨識為毛細上升。須在水由濕土進入砌體的路徑切斷相連細孔或設符合構造的連續防潮層；只有改飾面可能遮住症狀，對進水源無作用。",
+    "explanation": "題設已辨識為毛細上升。須在水由濕土進入砌體的路徑切斷相連細孔或設符合構造的連續防潮層；只有改飾面可能遮住症狀，對進水源無作用。",
+    "optionExplanations": [
+      "裝飾面加厚不一定阻斷材料內連續孔隙。",
+      "溫度設定主要影響室內濕熱，不是題設毛細路徑。",
+      "吸音材料不是毛細阻斷構造。",
+      "正確：題設已辨識為毛細上升。須在水由濕土進入砌體的路徑切斷相連細孔或設符合構造的連續防潮層；只有改飾面可能遮住症狀，對進水源無作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "WBDG：Moisture Management",
+        "url": "https://legacy.wbdg.org/resources/moisture-management"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-005",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防水與排水",
+    "question": "地面濕區牆腳與穿管處驗收時，何種檢查安排較容易在面磚施工前找到防水層的不連續？假設試驗方式依專案同意，不以本題代替施工規範。",
+    "options": [
+      "完成轉角、收頭與穿管處後，在覆蓋前檢查並依核准方式試水",
+      "先貼完面磚，僅用目視判斷防水層各接點",
+      "只試水泥砂漿的顏色，確認一致即可",
+      "只檢查膜材型號，跳過每一處搭接或穿管"
+    ],
+    "answer": 0,
+    "solution": "平面中部完整不代表收頭、管根或轉角連續。先查這些細節，再在防水層尚可接近時做約定試驗，才能在飾面遮蔽前定位和修補。試水方式與判定應依現場核准程序。",
+    "explanation": "平面中部完整不代表收頭、管根或轉角連續。先查這些細節，再在防水層尚可接近時做約定試驗，才能在飾面遮蔽前定位和修補。試水方式與判定應依現場核准程序。",
+    "optionExplanations": [
+      "正確：平面中部完整不代表收頭、管根或轉角連續。先查這些細節，再在防水層尚可接近時做約定試驗，才能在飾面遮蔽前定位和修補。試水方式與判定應依現場核准程序。",
+      "貼完後細部被覆蓋，缺陷定位與返工更難。",
+      "砂漿顏色不證明防水層連續。",
+      "即使材料正確，施工接點仍可能漏水。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "WBDG：Moisture Management",
+        "url": "https://legacy.wbdg.org/resources/moisture-management"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-006",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土與施工查驗",
+    "question": "同一配比的剛澆置混凝土，外露表面在乾風下快速失去水分。下列何者最能解釋為何早期養護重要？",
+    "options": [
+      "養護可取代對配比與施工品質的查驗",
+      "控制表面水分與溫度可支持水化，並減少早期失水造成的裂損風險",
+      "養護的目的是把未凝固混凝土盡快吹乾",
+      "只要日後混凝土會淋雨，早期是否大量失水沒有差別"
+    ],
+    "answer": 1,
+    "solution": "混凝土強度發展依賴水泥水化，而新鮮表面失水過快、材料尚未有足夠抗拉力時，可能出現塑性收縮。養護是控制適當濕度與溫度，不是加速乾燥；它也不能修正錯配比。",
+    "explanation": "混凝土強度發展依賴水泥水化，而新鮮表面失水過快、材料尚未有足夠抗拉力時，可能出現塑性收縮。養護是控制適當濕度與溫度，不是加速乾燥；它也不能修正錯配比。",
+    "optionExplanations": [
+      "養護是品質控制的一環而非其他環節的替代。",
+      "正確：混凝土強度發展依賴水泥水化，而新鮮表面失水過快、材料尚未有足夠抗拉力時，可能出現塑性收縮。養護是控制適當濕度與溫度，不是加速乾燥；它也不能修正錯配比。",
+      "加速失水與養護目的相反。",
+      "日後補水無法保證消除早期已形成的裂損。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：水泥混凝土養護指南・引言",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/02099/chapt1.cfm"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-007",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 7,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土與施工查驗",
+    "question": "實驗比較兩組混凝土，某工人為了提高其中一組的流動性，在水泥重量固定的前提下任意添加水，而且不調整其他材料。以題設為準，水膠比及可能影響何者合理？",
+    "options": [
+      "水膠比不變，只有運輸重量改變",
+      "加水越多，泌水和離析風險通常越低",
+      "水膠比上升，硬化後孔隙增多與強度下降的風險增加",
+      "水膠比下降，強度當然上升"
+    ],
+    "answer": 2,
+    "solution": "固定膠結材質量下，加入水會提高水膠比。增加的水不會全用於水化，乾燥後可能留下更多孔隙，並提高泌水或離析風險；實際調整應依核准配比，而非任意加水。",
+    "explanation": "固定膠結材質量下，加入水會提高水膠比。增加的水不會全用於水化，乾燥後可能留下更多孔隙，並提高泌水或離析風險；實際調整應依核准配比，而非任意加水。",
+    "optionExplanations": [
+      "自由用水量改變即會改變比例。",
+      "過量自由水通常不會降低泌水與離析。",
+      "正確：固定膠結材質量下，加入水會提高水膠比。增加的水不會全用於水化，乾燥後可能留下更多孔隙，並提高泌水或離析風險；實際調整應依核准配比，而非任意加水。",
+      "分子增加、分母固定，比例不會下降。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：水泥混凝土養護指南・引言",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/02099/chapt1.cfm"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-008",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 8,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土與施工查驗",
+    "question": "混凝土拆模見疏鬆蜂窩，位置多集中在鋼筋密集區及模板縫周圍。就初步施工診斷，哪一項最應優先核對？",
+    "options": [
+      "把抗壓強度試體的標籤字體改大",
+      "僅核對外觀顏色是否與鄰近樓層一致",
+      "只查拆模後的塗料批號",
+      "混凝土是否能通過密集鋼筋、是否充分填實，以及模板縫是否漏漿"
+    ],
+    "answer": 3,
+    "solution": "蜂窩出現在密集配筋與漏漿敏感處，應核對入模路徑、集料是否架橋、填實情況及模板接縫。蜂窩程度還需另行判定，不能只看外觀就自行決定補抹，或當成必然結構失效。",
+    "explanation": "蜂窩出現在密集配筋與漏漿敏感處，應核對入模路徑、集料是否架橋、填實情況及模板接縫。蜂窩程度還需另行判定，不能只看外觀就自行決定補抹，或當成必然結構失效。",
+    "optionExplanations": [
+      "試體標籤與局部填實機制不直接相關。",
+      "顏色不能證明界面或鋼筋附近是否填實。",
+      "拆模後塗料不是初始蜂窩成因的首要證據。",
+      "正確：蜂窩出現在密集配筋與漏漿敏感處，應核對入模路徑、集料是否架橋、填實情況及模板接縫。蜂窩程度還需另行判定，不能只看外觀就自行決定補抹，或當成必然結構失效。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：水泥混凝土養護指南・引言",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/02099/chapt1.cfm"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-009",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 9,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土與施工查驗",
+    "question": "一處構造確定要分兩次澆置，界面為設計指定的施工縫，不是可自由開合的伸縮縫。第二次澆置前應優先依核准細部檢查什麼？",
+    "options": [
+      "舊面狀況及清理、接合與必要止水細部是否依設計處理",
+      "把施工縫任意改成完全切斷鋼筋的伸縮縫",
+      "舊面有泥砂也可直接澆置，只增加新料厚度即可",
+      "僅確認兩次混凝土的顏色相同"
+    ],
+    "answer": 0,
+    "solution": "施工縫是分次澆置交界，是否需傳力、表面處理或止水依核准設計。舊面污染或浮漿可能妨礙接合；與讓構件相對位移的伸縮縫屬不同構造，不可混用。",
+    "explanation": "施工縫是分次澆置交界，是否需傳力、表面處理或止水依核准設計。舊面污染或浮漿可能妨礙接合；與讓構件相對位移的伸縮縫屬不同構造，不可混用。",
+    "optionExplanations": [
+      "正確：施工縫是分次澆置交界，是否需傳力、表面處理或止水依核准設計。舊面污染或浮漿可能妨礙接合；與讓構件相對位移的伸縮縫屬不同構造，不可混用。",
+      "任意切斷鋼筋會更改核准設計和傳力。",
+      "增加厚度無法補救接合面污染。",
+      "顏色不是接縫傳力、清潔或止水的檢驗方式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：水泥混凝土養護指南・引言",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/02099/chapt1.cfm"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-010",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 10,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬與構造",
+    "question": "外牆金屬兩種部件直接導電接觸並長期受含鹽水膜浸潤，有人擔心電偶腐蝕。針對這個機制，在符合設計前提下哪個措施最能直接打斷電偶條件？",
+    "options": [
+      "只把其中一種金屬顏色改成相同",
+      "隔絕金屬間的導電接觸並降低電解質長期滯留",
+      "加大兩金屬直接接觸的面積",
+      "增加導電水膜的停留時間"
+    ],
+    "answer": 1,
+    "solution": "電偶腐蝕需有電位差、電性連通和電解質；以相容隔離層中斷導電並排除滯水，是針對機制的處理。實際選材還須考量曝露、表面保護及接合細節。",
+    "explanation": "電偶腐蝕需有電位差、電性連通和電解質；以相容隔離層中斷導電並排除滯水，是針對機制的處理。實際選材還須考量曝露、表面保護及接合細節。",
+    "optionExplanations": [
+      "顏色不是電偶腐蝕條件。",
+      "正確：電偶腐蝕需有電位差、電性連通和電解質；以相容隔離層中斷導電並排除滯水，是針對機制的處理。實際選材還須考量曝露、表面保護及接合細節。",
+      "提高直接接觸不會消除電性連通。",
+      "鹽水膜提供電解質，增加停留時間可能惡化。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國鍍鋅協會：異種金屬接觸腐蝕",
+        "url": "https://galvanizeit.org/design-and-fabrication/design-considerations/dissimilar-metals-in-contact"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-011",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 11,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬與構造",
+    "question": "一段長 12 m 的鋁製外牆構件可自由伸縮，線膨脹係數取 23×10⁻⁶/K，溫升 40 K。只計均勻熱膨脹，長度變化量為多少？",
+    "options": [
+      "0.92 mm",
+      "110.4 mm",
+      "11.04 mm",
+      "1.104 mm"
+    ],
+    "answer": 2,
+    "solution": "以 ΔL＝αLΔT，統一 L＝12000 mm，代入 23×10⁻⁶×12000×40＝11.04 mm。此題是自由伸長量；若拘束，仍需另評估力與接頭，不是直接把此數值當成通用預留規定。",
+    "explanation": "以 ΔL＝αLΔT，統一 L＝12000 mm，代入 23×10⁻⁶×12000×40＝11.04 mm。此題是自由伸長量；若拘束，仍需另評估力與接頭，不是直接把此數值當成通用預留規定。",
+    "optionExplanations": [
+      "0.92 mm 是 1 m 長構件在此溫差下的伸長量。",
+      "多乘一個十倍，與公尺及毫米換算不符。",
+      "正確：以 ΔL＝αLΔT，統一 L＝12000 mm，代入 23×10⁻⁶×12000×40＝11.04 mm。此題是自由伸長量；若拘束，仍需另評估力與接頭，不是直接把此數值當成通用預留規定。",
+      "少了一個十倍換算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Solid Mechanics",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "linear_expansion",
+      "alpha": 0.000023,
+      "Lmm": 12000,
+      "dT": 40
+    },
+    "choiceValues": [
+      0.92,
+      110.4,
+      11.04,
+      1.104
+    ]
+  },
+  {
+    "id": "original-construction-012",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 12,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木構造與含水率",
+    "question": "同種類木板乾燥至纖維飽和點以下，且含水率在斷面內分布近似均勻。比較一般正常木材徑向、弦向與順紋方向的乾縮趨勢，哪項最適當？",
+    "options": [
+      "三個方向乾縮必然一樣",
+      "順紋乾縮必然最大",
+      "含水率降低只改變顏色，不改變尺寸",
+      "順紋乾縮通常最小，弦向通常比徑向大"
+    ],
+    "answer": 3,
+    "solution": "木材吸放濕時有異向性。一般正常木材在纖維飽和以下，順紋向變化通常很小，弦向乾縮通常大於徑向；實際數值應依樹種、紋理、材況及含水率變化決定。",
+    "explanation": "木材吸放濕時有異向性。一般正常木材在纖維飽和以下，順紋向變化通常很小，弦向乾縮通常大於徑向；實際數值應依樹種、紋理、材況及含水率變化決定。",
+    "optionExplanations": [
+      "木材不是各向同性材料。",
+      "正常木材順紋變化通常較小；特殊材況另論。",
+      "纖維飽和點以下的含水率變化一般會引起尺寸變化。",
+      "正確：木材吸放濕時有異向性。一般正常木材在纖維飽和以下，順紋向變化通常很小，弦向乾縮通常大於徑向；實際數值應依樹種、紋理、材況及含水率變化決定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國林務署《Wood Handbook》：木材濕度與物理性質",
+        "url": "https://research.fs.usda.gov/treesearch/62243"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-013",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 13,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木構造與含水率",
+    "question": "一塊木料重 5.6 kg，烘乾至恆重後重 5.0 kg。以烘乾木料質量為基準，求含水率。",
+    "options": [
+      "12 %",
+      "10.71 %",
+      "0.6 %",
+      "112 %"
+    ],
+    "answer": 0,
+    "solution": "含水質量為 5.6−5.0＝0.6 kg；以題設烘乾基準，含水率＝0.6/5.0×100%＝12%。與以濕重當分母的比例不同。",
+    "explanation": "含水質量為 5.6−5.0＝0.6 kg；以題設烘乾基準，含水率＝0.6/5.0×100%＝12%。與以濕重當分母的比例不同。",
+    "optionExplanations": [
+      "正確：含水質量為 5.6−5.0＝0.6 kg；以題設烘乾基準，含水率＝0.6/5.0×100%＝12%。與以濕重當分母的比例不同。",
+      "約 10.71% 是將 5.6 kg 濕重當分母。",
+      "0.6 kg 是含水質量，不是含水率。",
+      "112% 為濕重／乾重，不是水重／乾重。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國林務署《Wood Handbook》：木材濕度與物理性質",
+        "url": "https://research.fs.usda.gov/treesearch/62243"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。",
+    "calculation": {
+      "kind": "wood_moisture",
+      "wet": 5.6,
+      "dry": 5
+    },
+    "choiceValues": [
+      12,
+      10.71,
+      0.6,
+      112
+    ]
+  },
+  {
+    "id": "original-construction-014",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 14,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木構造與含水率",
+    "question": "室內木面板運到工地後的含水率明顯高於未來使用環境下的平衡含水率。若過早緊密固定，又無預留濕度變形空間，最可能增加何種風險？",
+    "options": [
+      "面板越濕越不會產生接合問題",
+      "乾縮接縫變寬、翹曲或局部拘束開裂",
+      "含水率降低時板材必保持原尺寸",
+      "只有顏色改變，不影響界面"
+    ],
+    "answer": 1,
+    "solution": "木材趨向與使用環境重新平衡，較濕木板日後失水可造成收縮；若各方向失水或拘束不均，局部變形與開裂風險會增加。應按材料與核准工法控制進場適應及含水率。",
+    "explanation": "木材趨向與使用環境重新平衡，較濕木板日後失水可造成收縮；若各方向失水或拘束不均，局部變形與開裂風險會增加。應按材料與核准工法控制進場適應及含水率。",
+    "optionExplanations": [
+      "濕度與使用環境差距越大，後續尺寸變化風險可能更高。",
+      "正確：木材趨向與使用環境重新平衡，較濕木板日後失水可造成收縮；若各方向失水或拘束不均，局部變形與開裂風險會增加。應按材料與核准工法控制進場適應及含水率。",
+      "纖維飽和點以下通常有乾縮，不可假設尺寸固定。",
+      "濕度變化可直接改變板寬與界面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國林務署《Wood Handbook》：木材濕度與物理性質",
+        "url": "https://research.fs.usda.gov/treesearch/62243"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-015",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 15,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "接縫與飾面",
+    "question": "設計要求密封膠能隨外牆兩側構件相對位移而伸縮。若槽底也與密封膠牢固黏結形成三面黏結，哪個說法合理？",
+    "options": [
+      "三面黏結與兩側黏結的變形完全相同",
+      "只要密封膠顏色一致，三面黏結不影響位移能力",
+      "槽底黏結會限制自由變形，易使局部應力集中",
+      "黏結面越多一定越能吸收位移"
+    ],
+    "answer": 2,
+    "solution": "設計移動接縫時一般讓密封膠與兩側基材黏結，而以相容背襯或防黏措施避免第三面拘束。槽底黏著可能造成應力集中或撕裂；施工深度與幾何須依核准細節及材料相容性。",
+    "explanation": "設計移動接縫時一般讓密封膠與兩側基材黏結，而以相容背襯或防黏措施避免第三面拘束。槽底黏著可能造成應力集中或撕裂；施工深度與幾何須依核准細節及材料相容性。",
+    "optionExplanations": [
+      "拘束邊界不同，局部應力與變形不會完全相同。",
+      "顏色不影響三面黏結造成的拘束。",
+      "正確：設計移動接縫時一般讓密封膠與兩側基材黏結，而以相容背襯或防黏措施避免第三面拘束。槽底黏著可能造成應力集中或撕裂；施工深度與幾何須依核准細節及材料相容性。",
+      "承受位移不只看黏住面積，多出的槽底可能限制變形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "WBDG：Joint Sealants（國外接縫概念延伸）",
+        "url": "https://www.wbdg.org/dod/ufgs/ufgs-07-92-00"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-016",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 16,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "接縫與飾面",
+    "question": "一段室內連續面磚飾面跨過下方結構設計用的移動縫；題設要求該縫能自由相對位移。下列處理原則何者正確？",
+    "options": [
+      "用整片硬質面磚跨縫，將兩側鎖成一體",
+      "用剛性填縫材料把原移動縫整段填實",
+      "只在遠離原縫的位置做裝飾線，原縫照常跨過",
+      "讓面磚系統在對應位置延續可活動的接縫"
+    ],
+    "answer": 3,
+    "solution": "下方移動縫已有相對位移的設計意圖，飾層若剛性跨越就會阻礙或在該處受拉壓、脫離。應依核准細部使移動接縫延續至飾面；不能把移動縫當成純裝飾分格。",
+    "explanation": "下方移動縫已有相對位移的設計意圖，飾層若剛性跨越就會阻礙或在該處受拉壓、脫離。應依核准細部使移動接縫延續至飾面；不能把移動縫當成純裝飾分格。",
+    "optionExplanations": [
+      "硬質板材跨越時可能承受不預期的變形。",
+      "剛性填實使設計預留的位移能力消失。",
+      "兩處位置不對應，原本的位移仍作用於跨縫飾面。",
+      "正確：下方移動縫已有相對位移的設計意圖，飾層若剛性跨越就會阻礙或在該處受拉壓、脫離。應依核准細部使移動接縫延續至飾面；不能把移動縫當成純裝飾分格。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "WBDG：Joint Sealants（國外接縫概念延伸）",
+        "url": "https://www.wbdg.org/dod/ufgs/ufgs-07-92-00"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-017",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 17,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "窗牆與氣密",
+    "question": "某房間外窗完成後出現吹風感。診斷已排除玻璃破損，確認氣流從窗框與牆體間的連續縫進入。若只討論降低該處漏氣，下列何者最對症？",
+    "options": [
+      "使窗周接縫氣密層與相鄰牆面連續，並協調排水細部",
+      "只改較淺色的玻璃，不處理窗周縫",
+      "增加內裝厚度，但讓窗周縫保持連通",
+      "在外窗玻璃貼隔熱膜即可消除接縫漏氣"
+    ],
+    "answer": 0,
+    "solution": "題設找到的是穿透性的漏氣路徑，應在窗框與牆體之間補齊連續氣密層，並區分外圈排水與密封位置。玻璃的導熱或日射性能與窗周縫漏氣不是同一機制。",
+    "explanation": "題設找到的是穿透性的漏氣路徑，應在窗框與牆體之間補齊連續氣密層，並區分外圈排水與密封位置。玻璃的導熱或日射性能與窗周縫漏氣不是同一機制。",
+    "optionExplanations": [
+      "正確：題設找到的是穿透性的漏氣路徑，應在窗框與牆體之間補齊連續氣密層，並區分外圈排水與密封位置。玻璃的導熱或日射性能與窗周縫漏氣不是同一機制。",
+      "改玻璃顏色不能堵住窗周漏氣路徑。",
+      "增加內裝厚度但保留通道，不會直接修正漏氣。",
+      "隔熱膜可能改變日射熱，並不密封框牆縫。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST：建築外殼熱完整性與氣密指南",
+        "url": "https://www.wbdg.org/FFC/NIST/nist4821.pdf"
+      },
+      {
+        "title": "WBDG：Moisture Management",
+        "url": "https://legacy.wbdg.org/resources/moisture-management"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-018",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 18,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "窗牆與氣密",
+    "question": "同一外牆於冬季出現局部偏冷帶，位置與穿過連續保溫層的金屬托件一致，且氣密測試未發現該位置的漏氣。何者最符合題設現象？",
+    "options": [
+      "金屬托件的位置與傳熱不應相關",
+      "高導熱托件連通內外，形成熱橋",
+      "局部結露必證明窗扇氣密失效",
+      "保溫層越不連續，整體熱阻必越高"
+    ],
+    "answer": 1,
+    "solution": "連續保溫層被高導熱材料穿透時，熱可沿該材料旁路傳遞，形成熱橋，內表面局部較冷。此題的現象與位置相符；若要判定是否結露，仍需比較局部表面溫度與室內露點。",
+    "explanation": "連續保溫層被高導熱材料穿透時，熱可沿該材料旁路傳遞，形成熱橋，內表面局部較冷。此題的現象與位置相符；若要判定是否結露，仍需比較局部表面溫度與室內露點。",
+    "optionExplanations": [
+      "托件穿透位置正是需要查熱橋的位置。",
+      "正確：連續保溫層被高導熱材料穿透時，熱可沿該材料旁路傳遞，形成熱橋，內表面局部較冷。此題的現象與位置相符；若要判定是否結露，仍需比較局部表面溫度與室內露點。",
+      "題設未證明結露，也未發現該處漏氣。",
+      "保溫不連續通常提供較容易的傳熱路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST：建築外殼熱完整性與氣密指南",
+        "url": "https://www.wbdg.org/FFC/NIST/nist4821.pdf"
+      },
+      {
+        "title": "WBDG：Moisture Management",
+        "url": "https://legacy.wbdg.org/resources/moisture-management"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-019",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 19,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "窗牆與氣密",
+    "question": "設計圖上有一條連續的外牆保溫層及一條連續的氣密層。核對窗洞、突出板及樓板交界時，下列何者最有效地查出圖說斷點？",
+    "options": [
+      "因保溫層連續便推定氣密也連續",
+      "只看示意立面，避免核對剖面",
+      "沿每一功能層分別追線，查轉折、穿透與交接是否有連續銜接細部",
+      "只檢查每張大樣是否有寫出材料名稱"
+    ],
+    "answer": 2,
+    "solution": "不同控制層的用途不同：連續保溫阻抑傳導，連續氣密阻抑空氣流動。分別沿剖面追線最容易找到界面、開口、材料轉換或穿透的缺口，並可反查局部大樣。",
+    "explanation": "不同控制層的用途不同：連續保溫阻抑傳導，連續氣密阻抑空氣流動。分別沿剖面追線最容易找到界面、開口、材料轉換或穿透的缺口，並可反查局部大樣。",
+    "optionExplanations": [
+      "同一材料不必然同時擔任兩個功能。",
+      "立面較不易看出構造深度與控制層穿越關係。",
+      "正確：不同控制層的用途不同：連續保溫阻抑傳導，連續氣密阻抑空氣流動。分別沿剖面追線最容易找到界面、開口、材料轉換或穿透的缺口，並可反查局部大樣。",
+      "材料名稱無法證明接合處的連續性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST：建築外殼熱完整性與氣密指南",
+        "url": "https://www.wbdg.org/FFC/NIST/nist4821.pdf"
+      },
+      {
+        "title": "WBDG：Moisture Management",
+        "url": "https://legacy.wbdg.org/resources/moisture-management"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  },
+  {
+    "id": "original-construction-020",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 20,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防水與排水",
+    "question": "基地壁面位於地下，暴雨時周圍土壤會暫時積水。若排水管堵塞，與排水暢通的情況相比，最應重新核對哪項構造條件？",
+    "options": [
+      "排水堵塞一般會使地下水壓降低",
+      "只查頂樓遮陽板的色澤",
+      "只把室內塗裝加厚即可證明地下水壓降低",
+      "地下壁防水與結構系統是否面對較高水頭及水壓"
+    ],
+    "answer": 3,
+    "solution": "排水功能失效可能抬高壁外水位，對同一壁面位置增加靜水壓。應核對實際排水條件、出水路徑、地下防水與結構設計假設；不能依靠內部飾面假定外部水壓消失。",
+    "explanation": "排水功能失效可能抬高壁外水位，對同一壁面位置增加靜水壓。應核對實際排水條件、出水路徑、地下防水與結構設計假設；不能依靠內部飾面假定外部水壓消失。",
+    "optionExplanations": [
+      "排水堵塞可能累積水頭，方向不是必然降低。",
+      "屋頂遮陽色澤與地下壁外水頭無直接關係。",
+      "室內塗裝不會降低壁外土體水位。",
+      "正確：排水功能失效可能抬高壁外水位，對同一壁面位置增加靜水壓。應核對實際排水條件、出水路徑、地下防水與結構設計假設；不能依靠內部飾面假定外部水壓消失。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-07",
+    "regulation": "自編條件下的基礎原理與簡化模型；不作為現行法規、工地規範或個案施工指示。",
+    "explanationSources": [
+      {
+        "title": "WBDG：Moisture Management",
+        "url": "https://legacy.wbdg.org/resources/moisture-management"
+      }
+    ],
+    "sourceNote": "本題為獨立自編草稿，非考古題或官方答案，尚待專家覆核。連結供原理延伸閱讀，不是本題原文，也不限於題設條件。"
+  }
+];

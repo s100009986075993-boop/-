@@ -3,6 +3,9 @@ function read(key,fallback){try{return JSON.parse(localStorage.getItem(key))??fa
 const allOfficialBank=[...officialBank,...environmentBank,...lawBank,...constructionBank];
 const latestExplanationBatch=allOfficialBank.map(q=>q.explanationBatch||'').sort().at(-1)||'';
 const builtInBank=[...demo,...allOfficialBank,...originalBank];
+const originalSubjectCounts=originalBank.reduce((counts,q)=>counts.set(q.subject,(counts.get(q.subject)||0)+1),new Map());
+const originalSubjectLabel=subject=>({'建築結構':'結構','建築環境控制':'環控','營建法規與實務':'法規','建築構造與施工':'構造'}[subject]||subject);
+const originalSubjectNames=()=>[...originalSubjectCounts.keys()].map(originalSubjectLabel).join('＋');
 const builtInIds=new Set(builtInBank.map(q=>q.id));
 const mergedBank=new Map(builtInBank.map(q=>[q.id,q]));
 for(const q of read('architect-bank',[]))if(!builtInIds.has(q.id))mergedBank.set(q.id,q);
@@ -24,17 +27,59 @@ document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>setTab(b.datase
 function endPractice(){window.clearPracticeSession?.();playMode='random';roundNotice='';clearInterval(timer);timer=null;queue=[];answers=[];index=0;$('quiz').replaceChildren();document.body.classList.remove('quiz-mode');$('practice').scrollIntoView({behavior:'smooth',block:'start'});}
 function questionEdition(q){return isOriginalQuestion(q)?'原創模擬題':q.year?`${q.year} 年`:'示範題';}
 function questionNumber(q){return q.questionNo??Number(q.id.split('-').pop());}
-function addProvenance(root,q){if(!q.image&&!q.sourcePdf)return;const details=element('details','','provenance');details.append(element('summary',q.textStatus==='needs-review'?'核對原題 · 本題文字待核對':'核對原題與答案來源'));const content=element('div','','provenance-content');content.append(element('p',`文字與圖表依原卷整理。${q.sourcePage?'PDF 第 '+q.sourcePage+' 頁。':''}如發現辨識差異，請以原始試卷核對。`,'muted'));if(q.sourcePdf)content.append(safeLink('開啟原始試卷 PDF',q.sourcePdf+(q.sourcePage?'#page='+q.sourcePage:''),'source-link'));if(q.image){const link=safeLink('',q.image);const img=document.createElement('img');img.src=q.image;img.alt=`${q.year} 年 ${q.subject} 第 ${questionNumber(q)} 題原始頁面`;img.loading='lazy';img.className='source-image';link.append(img);content.append(link);}if(q.answerSource)content.append(safeLink('查看官方答案／更正表',q.answerSource,'source-link'));details.append(content);root.append(details);}
+function addProvenance(root,q,{includeAnswer=true}={}){if(!q.image&&!q.sourcePdf)return;const details=element('details','','provenance');details.append(element('summary',q.textStatus==='needs-review'?'核對原題 · 本題文字待核對':includeAnswer?'核對原題與答案來源':'核對原題'));const content=element('div','','provenance-content');content.append(element('p',`文字與圖表依原卷整理。${q.sourcePage?'PDF 第 '+q.sourcePage+' 頁。':''}如發現辨識差異，請以原始試卷核對。`,'muted'));if(q.sourcePdf)content.append(safeLink('開啟原始試卷 PDF',q.sourcePdf+(q.sourcePage?'#page='+q.sourcePage:''),'source-link'));if(q.image){const link=safeLink('',q.image);const img=document.createElement('img');img.src=q.image;img.alt=`${q.year} 年 ${q.subject} 第 ${questionNumber(q)} 題原始頁面`;img.loading='lazy';img.className='source-image';link.append(img);content.append(link);}if(includeAnswer&&q.answerSource)content.append(safeLink('查看官方答案／更正表',q.answerSource,'source-link'));details.append(content);root.append(details);}
 function addDiagrams(root,q){const diagrams=q.diagrams?.length?q.diagrams:q.diagram?[q.diagram]:[];if(!diagrams.length)return;const region=element('div','','question-diagrams');for(const [i,d]of diagrams.entries()){const src=typeof d==='string'?d:d.src;if(!src)continue;const figure=element('figure','','question-diagram');const link=safeLink('',src);const img=document.createElement('img');img.src=src;img.alt=(typeof d==='object'&&d.alt)||`本題附圖 ${i+1}`;img.className='diagram-image';link.append(img);figure.append(link,element('figcaption','題目附圖 · 點擊放大'));region.append(figure);}root.append(region);}
 function feedback(root,q,answer){
- const section=element('section','','feedback');section.setAttribute('aria-label','作答結果與 GPT 提問');
+ const section=element('section','','feedback');section.setAttribute('aria-label','作答結果與解析');
  const original=isOriginalQuestion(q);
  const heading=q.allAward||q.excludeFromAccuracy?'本題依更正公告給分':answer.correct?'答對了，留住這個觀念。':'把這一題，留給下一次的你。';
- section.append(element('h3',heading),element('p',`你的答案：${selectionText(q,answer.selected)}`,'your-answer'),element('p',`${original?'參考答案（AI 原創草稿，非官方）':'官方答案／給分規則'}：${answerText(q)}`,'answer-rule'));
+ section.append(element('h3',heading),element('p',`你的答案：${selectionText(q,answer.selected)}`,'your-answer'),element('p',`${original?'參考答案（AI 原創草稿，非官方）':q.answerSource?'官方答案／給分規則':'題庫參考答案'}：${answerText(q)}`,'answer-rule'));
+ const inlineDraft=!original&&appendHistoricalExplanation(section,q);
  if(original)appendOriginalSolution(section,q);
- appendGptHelp(section,q,answer.selected);appendQuestionNote(section,q);
+ appendGptHelp(section,q,answer.selected,inlineDraft||original);appendQuestionNote(section,q);
  if(q.answerSource)section.append(safeLink('官方答案來源',q.answerSource,'source-link'));
  root.append(section);
+}
+function appendHistoricalExplanation(root,q){
+ const text=typeof q.solution==='string'?q.solution.trim():'';
+ if(!text||!q.year||!q.sourcePdf)return false;
+ const curated=typeof q.explanationSummary==='string'?q.explanationSummary.trim():'';
+ const tip=typeof q.memoryTip==='string'?q.memoryTip.trim():'';
+ const summary=curated||text,summaryLimit=120;
+ const sentenceEnds=[...summary.matchAll(/[。！？；][」』”）]?/gu)].map(match=>match.index+match[0].length);
+ const boundary=sentenceEnds.filter(end=>end<=summaryLimit).at(-1);
+ // Keep a complete sentence/step, never cut through a long formula.
+ const excerpt=summary.length<=summaryLimit?summary:boundary?summary.slice(0,boundary).trimEnd()+'…'
+  :tip&&tip.length<=summaryLimit?tip:'本題的解題步驟已整理，展開下方可查看完整說明。';
+ const panel=element('details','','inline-explanation');
+ panel.append(element('summary','就地看解析重點（草稿）'),element('p','這是備考解析，尚待覆核，並非官方詳解。答案以原卷更正表為準。','inline-explanation-label'),element('p',excerpt,'inline-explanation-summary'));
+ const options=Array.isArray(q.optionExplanations)?q.optionExplanations:[];
+ const sources=Array.isArray(q.explanationSources)?q.explanationSources:[];
+ const more=element('details','','inline-explanation-more');
+ more.append(element('summary','展開完整解析、選項與來源'));
+ let hasMore=false;
+ if(excerpt!==text){more.append(element('p',text,'inline-explanation-full'));hasMore=true;}
+ if(tip&&!excerpt.includes(tip)){more.append(element('p','複習提示：'+tip,'inline-explanation-tip'));hasMore=true;}
+ const list=element('ul','','inline-explanation-options');
+ options.slice(0,q.options.length).forEach((reason,i)=>{
+  if(typeof reason!=='string'||!reason.trim())return;
+  const item=element('li','','');item.append(element('strong',String.fromCharCode(65+i)+' · '),document.createTextNode(reason.trim()));list.append(item);
+ });
+ if(list.childElementCount){more.append(element('h4','各選項理由'),list);hasMore=true;}
+ const citations=element('ul','','inline-explanation-citations');
+ for(const source of sources){
+  if(typeof source?.title!=='string'||!source.title.trim()||typeof source?.url!=='string'||!source.url.trim())continue;
+  const page=Number.isInteger(source.page)&&source.page>0?source.page:null;
+  const link=safeLink(source.title+(page?` · 第 ${page} 頁`:''),source.url+(page&&!source.url.includes('#')?`#page=${page}`:''),'source-link');
+  if(!link.hasAttribute('href'))continue;
+  const item=element('li','','');item.append(link);
+  if(typeof source.version==='string'&&source.version.trim())item.append(element('span',source.version,'muted'));
+  citations.append(item);
+ }
+ if(citations.childElementCount){more.append(element('h4','可核對的來源'),citations);hasMore=true;}
+ if(hasMore)panel.append(more);
+ root.append(panel);
+ return true;
 }
 function finish(){window.clearPracticeSession?.();if(!roundSaved&&playMode==='adventure'&&answers.length===queue.length&&queue.length){adventureRounds++;roundSaved=true;try{localStorage.setItem('architect-adventure-rounds',JSON.stringify(adventureRounds));}catch{}}clearInterval(timer);timer=null;const root=$('quiz');root.replaceChildren();const card=element('section','','completion-card');card.append(element('p','TODAY’S STAY · 本次練習','eyebrow'),element('h2',exam?'模擬練習完成':'今天又累積了一點。'),element('p',`共 ${queue.length} 題，已答 ${answers.length} 題。`));const metrics=element('div','','completion-metrics');metrics.append(element('strong',`${answers.filter(a=>a.correct).length}`),element('span',answers.some(isOriginalAttempt)?'題答對（原創草稿判定）':'題依官方規則得分'));if(playMode==='duel'){const scores=[0,0];answers.forEach((a,i)=>{if(a.correct&&!a.allAward&&!a.excludeFromAccuracy)scores[i%2]++;});card.append(element('h3',scores[0]===scores[1]?'本回平手！':`玩家 ${scores[0]>scores[1]?'1':'2'} 獲勝！`),element('p',`玩家 1：${scores[0]} 分 · 玩家 2：${scores[1]} 分。同機輪流作答，每人題數相同；題目難度可能不同。`));}if(playMode==='adventure')card.append(element('p',`冒險完成！累計完成 ${adventureRounds} 回。回到選題可查看等級與成就。`));card.append(metrics,element('p',`其中一律給分 ${answers.filter(a=>a.allAward).length} 題。學習正確率排除一律給分及任一單選給分題。`,'muted'));if(exam){const reviews=element('div','','exam-reviews');for(const a of answers){const q=queue.find(q=>q.id===a.id);const review=element('details','','exam-review');review.append(element('summary',`${questionEdition(q)} · ${q.subject} · 第 ${questionNumber(q)} 題`),element('p',q.question,'question-stem'));addDiagrams(review,q);feedback(review,q,a);addProvenance(review,q);reviews.append(review);}card.append(reviews);}if(!exam){
  const completed=[...answers],questions=new Map(queue.map(q=>[q.id,q]));
@@ -55,11 +100,11 @@ function show(){
  if(q.subject==='營建法規與實務'&&q.year>0)shell.append(element('p',`歷年法規題 · 依民國 ${q.year} 年答案表；現行條文與修法差異待核對。`,'historical-note'));
  addDiagrams(shell,q);
  const multi=selectionSets(q).some(set=>set.length>1),concept=structureCategory(q,structureTopics)?.lane==='systems',confirmChoice=multi||$('answerflow').value==='confirm',selected=new Set(),eliminated=new Set();let confidence='unsure';
- if(concept){const category=structureCategory(q,structureTopics);const guide=element('details','','concept-guide');guide.append(element('summary','觀念讀題提示 · '+category.topic));const list=element('ul');for(const text of structureGuides[category.topic]||[])list.append(element('li',text));guide.append(list,element('p','這是學習提示，逐項詳解是否已完成請看作答後標示。','muted'));shell.append(guide);shell.append(element('p','觀念練習：先辨認觀念與傳力，再選擇答案。','selection-hint'));}
+ if(concept&&!exam){const category=structureCategory(q,structureTopics);const guide=element('details','','concept-guide');guide.append(element('summary','觀念讀題提示 · '+category.topic));const list=element('ul');for(const text of structureGuides[category.topic]||[])list.append(element('li',text));guide.append(list,element('p','這是學習提示，逐項詳解是否已完成請看作答後標示。','muted'));shell.append(guide);shell.append(element('p','觀念練習：先辨認觀念與傳力，再選擇答案。','selection-hint'));}
  if(q.options.some(option=>combinationStatements(q,option).length)&&!multi)shell.append(element('p','①②③④為原題敘述編號；請選擇一個符合的 A～D 組合。','selection-hint'));
  if(multi)shell.append(element('p','依本題更正規則，可選一個或多個選項後提交。','selection-hint'));
- if(q.excludeFromAccuracy&&!q.allAward)shell.append(element('p','官方更正：本題所有單選選項均可給分；多選組合依公告，不包含未作答。本題不列入學習正確率。','notice'));
- if(q.allAward)shell.append(element('p','官方更正：本題一律給分，不列入學習正確率。給分不代表各選項觀念皆正確。','notice'));
+ if(!exam&&q.excludeFromAccuracy&&!q.allAward)shell.append(element('p','官方更正：本題所有單選選項均可給分；多選組合依公告，不包含未作答。本題不列入學習正確率。','notice'));
+ if(!exam&&q.allAward)shell.append(element('p','官方更正：本題一律給分，不列入學習正確率。給分不代表各選項觀念皆正確。','notice'));
  const options=element('div','','question-options');options.setAttribute('aria-label','作答選項');
  const submit=element('button',multi?'提交答案':'確認答案','primary submit-answer');submit.disabled=confirmChoice;
  const eliminationTools=element('div','','elimination-tools');
@@ -108,7 +153,7 @@ function show(){
   };
   row.append(button,exclude);options.append(row);
  });
- shell.append(options);const confidenceBox=element('fieldset','','confidence-choice');confidenceBox.append(element('legend','把握程度（可先選；未選按不確定記錄）'));for(const [value,label] of [['sure','有把握'],['guess','猜的'],['unsure','不會／不確定']]){const button=element('button',label);button.type='button';button.dataset.confidence=value;button.setAttribute('aria-pressed',String(value===confidence));button.classList.toggle('selected',value===confidence);button.onclick=()=>{if(options.dataset.answered)return;confidence=value;confidenceBox.querySelectorAll('button').forEach(b=>{const active=b===button;b.classList.toggle('selected',active);b.setAttribute('aria-pressed',String(active));});submit.disabled=!selected.size;};confidenceBox.append(button);}shell.insertBefore(confidenceBox,options);if(confirmChoice){submit.onclick=()=>record(multi?[...selected].sort():[...selected][0]);shell.append(submit);}addProvenance(shell,q);root.append(shell);const leave=element('button','結束這回 · 返回選題','lobby-button');leave.onclick=endPractice;root.append(leave);
+ shell.append(options);const confidenceBox=element('fieldset','','confidence-choice');confidenceBox.append(element('legend','把握程度（可先選；未選按不確定記錄）'));for(const [value,label] of [['sure','有把握'],['guess','猜的'],['unsure','不會／不確定']]){const button=element('button',label);button.type='button';button.dataset.confidence=value;button.setAttribute('aria-pressed',String(value===confidence));button.classList.toggle('selected',value===confidence);button.onclick=()=>{if(options.dataset.answered)return;confidence=value;confidenceBox.querySelectorAll('button').forEach(b=>{const active=b===button;b.classList.toggle('selected',active);b.setAttribute('aria-pressed',String(active));});submit.disabled=!selected.size;};confidenceBox.append(button);}shell.insertBefore(confidenceBox,options);if(confirmChoice){submit.onclick=()=>record(multi?[...selected].sort():[...selected][0]);shell.append(submit);}addProvenance(shell,q,{includeAnswer:!exam});root.append(shell);const leave=element('button','結束這回 · 返回選題','lobby-button');leave.onclick=endPractice;root.append(leave);
 }
 function startPractice({confirmed=false}={}){
  const subject=$('subject').value,year=$('year').value;
@@ -203,9 +248,10 @@ $('structurelane').addEventListener('change',()=>{$('structuretopic').value='';s
 $('structuretopic').addEventListener('change',syncStructureStudy);
 document.querySelectorAll('[data-structure-lane]').forEach(button=>button.onclick=()=>{$('structurelane').value=button.dataset.structureLane;$('structuretopic').value='';syncStructureStudy();});
 
-function appendGptHelp(root,q,selected){
+function appendGptHelp(root,q,selected,optional=false){
  const panel=element('section','','gpt-help');panel.setAttribute('aria-label','詢問 GPT 詳解');
- panel.append(element('h4','詢問 GPT 詳解','solution-title'));
+ panel.append(element('h4',optional?'想再追問？（選用）':'詢問 GPT 詳解','solution-title'));
+ if(optional)panel.classList.add('gpt-help-optional');
  const prompt=buildGptPrompt(q,selected),launch=gptLaunch(prompt);
  const actions=element('div','','gpt-actions');
  const open=safeLink('複製提問並開啟 ChatGPT ↗',launch.url,'gpt-launch');
@@ -228,11 +274,13 @@ function renderReviewDesk(){
  const learning=current.filter(state=>reviewMatch(state,'learning')).length;
  $('review-summary').textContent=`${$('question-source').value==='original'?'原創題':'考古／自訂題'} · 到期複習 ${due} 題 · 錯題或不確定 ${learning} 題。答錯或不確定隔 1 天再練；有把握答對依連續表現間隔 1、3、7、14 天。`;
  $('review-due').disabled=!due;$('review-learning').disabled=!learning;
- $('quick-study-source').textContent=$('question-source').value==='original'?'原創草稿 · 結構＋環控＋法規，不套用下方篩選':'考古／自訂題 · 跨科、跨年度，不套用下方篩選';
+ $('quick-study-source').textContent=$('question-source').value==='original'?`AI 原創（非官方） · ${originalSubjectNames()}，不套用下方篩選`:'考古／自訂題 · 跨科、跨年度，不套用下方篩選';
  $('quick-due-count').textContent=`${due} 題到期 · 每回最多 10 題`;
  $('quick-learning-count').textContent=`${learning} 題待加強 · 每回最多 10 題`;
  $('quick-due').disabled=!due;$('quick-learning').disabled=!learning;
+ $('quick-due').dataset.dueCount=String(due);
  $('quick-study-hint').textContent=due?'先複習到期題，再練新題，較容易看出記住了多少。':learning?'目前沒有到期題；可以先重練錯題與猜對題。':'還沒有待複習題目，先練 5 題暖身吧。';
+ window.refreshDailyPracticeAction?.();
 }
 function startReviewMode(mode){
  setTab('practice');$('subject').value='';$('year').value='';$('chapter').value='';$('contentfilter').value='all';$('structurelane').value='all';$('structuretopic').value='';$('mode').value=mode;syncSubjectShortcuts();$('start').click();
@@ -285,7 +333,7 @@ function updatePracticeCountControls(){
   const paper=allOfficialBank.filter(q=>q.subject===$('subject').value&&String(q.year)===$('year').value);
   if(paper.length)$('questioncount').value=String(paper.length);
   $('practice-count-help').textContent=paper.length?`整份考卷：${$('year').value} 年 ${$('subject').value}，共 ${paper.length} 題，依原題號排列；不套用章節與題目範圍篩選。`:'完整年度考卷：請先選科目與年度。法規／構造每卷 80 題，結構／環控每卷 40 題。';
- }else $('practice-count-help').textContent=originalSource?`原創題本回最多 ${$('questioncount').value} 題，依範圍使用實際題數、不重複補題。每科 20 題、兩科混合 40 題；此為非官方草稿練習。`:`本回最多 ${$('questioncount').value} 題，不足時使用實際題數。要做整卷，請選科目、年度，並將練習方式改為「完整年度考卷」。`;
+ }else $('practice-count-help').textContent=originalSource?`原創題本回最多 ${$('questioncount').value} 題，依範圍使用實際題數、不重複補題。此為非官方草稿練習。`:`本回最多 ${$('questioncount').value} 題，不足時使用實際題數。要做整卷，請選科目、年度，並將練習方式改為「完整年度考卷」。`;
 }
 const savedQuestionCount=read('architect-questioncount',20);
 $('questioncount').value=String([5,10,20,40,80].includes(Number(savedQuestionCount))?Number(savedQuestionCount):20);
@@ -302,12 +350,15 @@ function runPracticeClock(){
 function activePracticeBank(){return bank.filter(q=>($('question-source').value==='original')===isOriginalQuestion(q));}
 function applyPracticeSource(){
  const original=$('question-source').value==='original';
- if(original&&!['建築結構','建築環境控制','營建法規與實務',''].includes($('subject').value))$('subject').value='';
+ if(original&&$('subject').value&&!originalSubjectCounts.has($('subject').value))$('subject').value='';
  $('year').value='';$('chapter').value='';$('contentfilter').value='all';$('structurelane').value='all';$('structuretopic').value='';
  for(const option of $('mode').options)option.disabled=original&&['paper','adventure','duel'].includes(option.value);
  if(original&&['paper','adventure','duel'].includes($('mode').value))$('mode').value='random';
- for(const option of $('subject').options)option.disabled=original&&!['建築結構','建築環境控制','營建法規與實務',''].includes(option.value);
- $('question-source-help').textContent=original?'結構 40 題、環控 40 題、法規 20 題。AI 原創草稿，附解題與選項理由，待專家覆核；成績獨立計算。多人、整卷與冒險仍使用考古題。':'歷屆題、示範及已匯入自訂題；依各自的答案給分。原創模擬題另列，不會混入本題庫。';
+ for(const option of $('subject').options)option.disabled=original&&!!option.value&&!originalSubjectCounts.has(option.value);
+ const sourceOption=[...$('question-source').options].find(option=>option.value==='original');
+ if(sourceOption)sourceOption.textContent=`AI 原創模擬題 · ${originalBank.length} 題（非官方）`;
+ const originalCoverage=[...originalSubjectCounts].map(([subject,count])=>`${originalSubjectLabel(subject)} ${count} 題`).join('、');
+ $('question-source-help').textContent=original?`${originalCoverage}。AI 原創草稿，附解題與選項理由，待專家覆核；成績獨立計算。多人、整卷與冒險仍使用考古題。`:'歷屆題、示範及已匯入自訂題；依各自的答案給分。原創模擬題另列，不會混入本題庫。';
  filters();$('year').options[0].textContent=original?'原創題不分年度':'全部年度';syncSubjectShortcuts();updatePracticeCountControls();renderStats();
  document.dispatchEvent(new CustomEvent('practice-source-change'));
 }
