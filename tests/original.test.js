@@ -216,13 +216,15 @@ function expected(c) {
       return 100 * (c.original ** 2 - c.failed ** 2) / c.original ** 2;
     case "nominal_shaft":
       return Number(((c.d ** 2) * (Math.PI / 4) * c.length).toFixed(2));
+    case "joint_oblique":
+      return c.vertical / c.dy * c.dx - c.horizontal;
     default:
       throw Error("未驗算公式 " + c.kind);
   }
 }
 test("數值或比例題依力學、熱流、聲能及單位轉換獨立重算，答案選項唯一", () => {
   const numeric = bank.filter((q) => q.calculation);
-  assert.ok(numeric.length >= 118);
+  assert.ok(numeric.length >= 119);
   for (const q of numeric) {
     const value = expected(q.calculation);
     assert.ok(

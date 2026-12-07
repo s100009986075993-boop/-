@@ -611,7 +611,7 @@
     "id": "106-structure-11",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "依據「建築物耐震設計規範」之耐震設計目標,下列何者錯誤?",
     "options": [
       "受中小度地震作用,少數構件可以損壞,可以修復",
@@ -630,7 +630,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -641,13 +641,40 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "彈性、塑性與防崩塌",
+    "explanationSummary": "中小度地震的結構目標是保持彈性，不是允許構件受損再修復。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "考試時的三水準原則是：中小度時結構體保持彈性；設計地震可有受控的塑性變形，但韌性需求不超過容許韌性容量；最大考量地震著重防崩塌，不等於完全不損壞。理解容許受損須先辨認題目在問哪一水準。",
+    "optionExplanations": [
+      "A 正確：把可接受受控非彈性行為的概念錯放到中小度地震。",
+      "B：中小度時結構體保持彈性，為原意。",
+      "C：設計地震可容許塑性變形，但有韌性限制。",
+      "D：最大考量地震的重點是防止崩塌。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：民國 100 年建築物耐震設計規範",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg017015/ch02/type2/gov10/num1/images/Eg01.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "106-structure-12",

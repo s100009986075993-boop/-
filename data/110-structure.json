@@ -1577,7 +1577,7 @@
     "id": "110-structure-29",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地震工程",
     "question": "我國交通部中央氣象局於 109 年施行新的地震震度分級制度,讓地震震度分布與災害位置的關聯性更為提升,下列何者為新震度分級的認定依據?",
     "options": [
       "僅以地動加速度作為分級認定依據",
@@ -1596,7 +1596,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1607,13 +1607,40 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "震度分級使用 PGA 與 PGV",
+    "explanationSummary": "109 年新制在較低震度主要用 PGA，達高震度門檻後再用 PGV 判級。",
+    "explanationBatch": "2026-12-07-11",
+    "solution": "最大地動加速度是 PGA，最大地動速度是 PGV。新制不是完全改用速度；氣象署先用 PGA 比對，達對應 5 弱的門檻後依規定以 PGV 判定較高級別，5、6 級另分強、弱。題目答的是分級指標，不是震源釋放能量的地震規模。",
+    "optionExplanations": [
+      "A：只用 PGA 不能描述新制高級別的判定。",
+      "B：不是所有震度都用 PGV。",
+      "C 正確：這是四個選項中對新制的正確概括。",
+      "D：把加速度與速度適用的級別對調。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央氣象署：新震度級別與 PGA／PGV",
+        "url": "https://opendata.cwa.gov.tw/opendatadoc/Earthquake/E-A0015-001.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "110-structure-30",
