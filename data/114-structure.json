@@ -1838,7 +1838,7 @@
     "id": "114-structure-34",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材",
     "question": "下列何者鋼結構構材斷面彎矩強度可達塑性彎矩?\n①塑性設計斷面 \n②細長肢材斷面 \n③結實斷面 \n④半結實斷面",
     "options": [
       "①③",
@@ -1857,7 +1857,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -1868,14 +1868,38 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "memoryTip": "能達塑性彎矩與能穩定作大轉動並不完全相同。",
+    "chapterDetail": "斷面彎矩強度",
+    "explanationSummary": "依題目分類，塑性設計斷面與結實斷面可達塑性彎矩；半結實與細長肢材斷面受局部挫屈限制。",
+    "explanationBatch": "2026-12-07",
+    "solution": "彎矩由初降伏走向全斷面塑化，受壓翼板及腹板需避免過早局部挫屈。塑性設計斷面除了發展塑性彎矩，還要求足夠塑性轉動能力；構材若有側向扭轉挫屈仍需另行檢核。",
+    "optionExplanations": [
+      "①③均符合可達塑性彎矩的截面分類。",
+      "②細長肢材會更早受局部挫屈影響。",
+      "②與④都不能保證發展全斷面塑性彎矩。",
+      "④半結實斷面不滿足題設條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 8,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "114-structure-35",

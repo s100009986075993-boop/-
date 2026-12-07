@@ -1264,7 +1264,7 @@
     "id": "99-structure-26",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "梁一端為固接支承,另一端為鉸支承。其靜不定度為:",
     "options": [
       "0",
@@ -1283,7 +1283,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1293,13 +1293,37 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "平面固定 3、鉸 2、輥 1，再扣平衡式 3。",
+    "chapterDetail": "靜不定度",
+    "explanationSummary": "平面固定端有三個反力分量，鉸支承有兩個，總共五個；扣除三個獨立整體平衡式，外靜不定度為 2。",
+    "explanationBatch": "2026-12-07",
+    "solution": "固定端拘束兩向位移及轉動，鉸支承拘束兩向位移但可轉動。力的平衡不能單獨求出五個反力，還需要兩個位移相容條件；若是滑動支承而不是鉸，計數才不同。",
+    "optionExplanations": [
+      "五個反力多於三個平衡式，不是靜定。",
+      "另一端改為輥支承時才為一次。",
+      "固定 3＋鉸 2−平衡式 3＝2。",
+      "兩端皆固定才會有六個反力、三次外靜不定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "99-structure-27",

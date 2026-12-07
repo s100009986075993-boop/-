@@ -535,7 +535,7 @@
     "id": "102-structure-10",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下列對連續梁的敘述何者有誤?",
     "options": [
       "在同樣均佈載重條件下,較同跨距簡支梁產生之彎矩為小",
@@ -554,7 +554,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -565,13 +565,37 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "跨中通常下緣受拉，連續支承附近則可能上緣受拉。",
+    "chapterDetail": "連續梁彎矩",
+    "explanationSummary": "連續梁通常在支點附近出現負彎矩、跨內出現正彎矩；RC 主筋須配合受拉側設置。",
+    "explanationBatch": "2026-12-07",
+    "solution": "同樣均布載重與合理跨長、支承條件下，連續作用通常可降低跨中的正彎矩與應力。不能因此省掉支承上緣受拉區的配筋；題目所說「雙向」指正負彎矩區的上、下側配筋。",
+    "optionExplanations": [
+      "連續作用可分配彎矩，通常可降低跨中正彎矩。",
+      "不能忽略支承負彎矩下的上側拉筋。",
+      "跨中正彎矩減小時，相應彎曲應力會降低。",
+      "連續梁的重要特徵正是有支承負彎矩。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-structure-11",

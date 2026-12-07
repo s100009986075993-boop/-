@@ -57,7 +57,7 @@
         ? "AI 原創模擬題"
         : "考古／自訂題",
       $("subject").value ||
-        ($("question-source").value === "original" ? "結構＋環控" : "四科混合"),
+        ($("question-source").value === "original" ? "跨科原創題" : "四科混合"),
       $("question-source").value === "original"
         ? "非官方草稿"
         : $("year").value
@@ -165,9 +165,55 @@
     const recorded=new Set(history.map(attemptKey));if(s.answers.some(a=>!recorded.has(attemptKey(a))))return null;
     return s;
   }
+  function dailyPracticeRecommendation(saved) {
+    const original = $("question-source").value === "original";
+    const source = original ? "AI 原創（非官方）" : "考古／自訂題";
+    // A valid unfinished round is more useful than starting a new session.
+    // Expired timed rounds and completed rounds remain in the existing resume box.
+    const remaining = saved ? saved.ids.length - saved.answers.length : 0;
+    if (saved && remaining > 0 && (!saved.exam || saved.deadline > Date.now())) {
+      const firstQuestion = bank.find((q) => q.id === saved.ids[0]);
+      const savedSource = firstQuestion && isOriginalQuestion(firstQuestion) ? "AI 原創（非官方）" : "考古／自訂題";
+      return {
+        action: "resume-button", label: "接續上次練習",
+        context: `${savedSource} · 已答 ${saved.answers.length} / ${saved.ids.length} 題`,
+      };
+    }
+    const due = Number($("quick-due").dataset.dueCount) || 0;
+    if (due > 0) return {
+      action: "quick-due", label: "開始到期複習", context: `${source} · 有 ${due} 題到期`,
+    };
+    return { action: "quick-random", label: "先練 5 題", context: `${source} · 不用選科目，直接暖身` };
+  }
+  function renderDailyPractice(saved = savedSession()) {
+    const next = dailyPracticeRecommendation(saved);
+    const button = $("daily-practice-action");
+    const label = $("daily-practice-action-text");
+    const detail = $("daily-practice-context");
+    button.disabled = false;
+    button.dataset.action = next.action;
+    if (label.textContent !== next.label) label.textContent = next.label;
+    if (detail.textContent !== next.context) detail.textContent = next.context;
+  }
+  window.refreshDailyPracticeAction = renderDailyPractice;
+  $("daily-practice-action").onclick = () => {
+    // Re-evaluate once on activation in case a timed session just expired.
+    renderReviewDesk();
+    const action = $("daily-practice-action").dataset.action;
+    const quiz = $("quiz"), previous = quiz.firstElementChild;
+    if (action) $(action).click();
+    if (quiz.firstElementChild !== previous) {
+      const heading = quiz.querySelector(".question-stem, .completion-card h2");
+      if (heading) {
+        heading.tabIndex = -1;
+        heading.focus({ preventScroll: true });
+      }
+    }
+  };
   function renderResume() {
     const s = savedSession();
     $("resume-practice").hidden = !s;
+    renderDailyPractice(s);
     $("start").textContent = s ? "開始新回合（取代續練進度）" : "開始練習 →";
     if (!s) return;
     const expired = s.exam && s.deadline <= Date.now();
@@ -213,6 +259,7 @@
       localStorage.removeItem(sessionKey);
     } catch {}
     $("resume-practice").hidden = true;
+    renderDailyPractice(null);
     $("start").textContent = "開始練習 →";
   };
   $("resume-button").onclick = () => {
@@ -323,8 +370,11 @@
       top = document
         .querySelector(".quick-toolbar")
         .getBoundingClientRect().bottom;
+    const daily = $("daily-practice-action").getBoundingClientRect();
+    const dailyVisible = !$("practice").hidden && !document.body.classList.contains("quiz-mode") &&
+      daily.height > 0 && daily.top >= top && daily.bottom <= innerHeight - 76;
     dock.hidden =
-      editing || (rect.top >= top && rect.bottom <= innerHeight - 76);
+      editing || dailyVisible || (rect.top >= top && rect.bottom <= innerHeight - 76);
   }
   function scheduleDock() {
     if (!pending) {

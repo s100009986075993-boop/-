@@ -522,6 +522,150 @@ const structureTopics = {
   "114-structure-36": {
     "lane": "systems",
     "topic": "耐震配置與韌性"
+  },
+  "99-structure-26": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "101-structure-25": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "101-structure-30": {
+    "lane": "systems",
+    "topic": "材料與構件觀念"
+  },
+  "101-structure-32": {
+    "lane": "systems",
+    "topic": "材料與構件觀念"
+  },
+  "101-structure-33": {
+    "lane": "systems",
+    "topic": "材料與構件觀念"
+  },
+  "101-structure-38": {
+    "lane": "systems",
+    "topic": "形態、跨距與傳力"
+  },
+  "101-structure-40": {
+    "lane": "systems",
+    "topic": "形態、跨距與傳力"
+  },
+  "102-structure-10": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "103-structure-27": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "103-structure-40": {
+    "lane": "systems",
+    "topic": "系統規劃與構件行為"
+  },
+  "104-structure-03": {
+    "lane": "systems",
+    "topic": "形態、跨距與傳力"
+  },
+  "106-structure-04": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "106-structure-40": {
+    "lane": "systems",
+    "topic": "高層與管式系統"
+  },
+  "107-structure-13": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "107-structure-14": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "107-structure-16": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "107-structure-18": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "107-structure-19": {
+    "lane": "systems",
+    "topic": "形態、跨距與傳力"
+  },
+  "107-structure-22": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "107-structure-24": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "107-structure-28": {
+    "lane": "systems",
+    "topic": "材料與構件觀念"
+  },
+  "107-structure-31": {
+    "lane": "systems",
+    "topic": "材料與構件觀念"
+  },
+  "110-structure-07": {
+    "lane": "systems",
+    "topic": "耐震配置與韌性"
+  },
+  "110-structure-10": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "110-structure-14": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "110-structure-20": {
+    "lane": "systems",
+    "topic": "材料與構件觀念"
+  },
+  "110-structure-21": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "110-structure-25": {
+    "lane": "systems",
+    "topic": "耐震配置與韌性"
+  },
+  "110-structure-26": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "110-structure-27": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "110-structure-30": {
+    "lane": "systems",
+    "topic": "系統規劃與構件行為"
+  },
+  "110-structure-37": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "112-structure-04": {
+    "lane": "systems",
+    "topic": "材料與構件觀念"
+  },
+  "113-structure-02": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "113-structure-20": {
+    "lane": "mechanics",
+    "topic": "受力、變形與計算"
+  },
+  "114-structure-34": {
+    "lane": "systems",
+    "topic": "材料與構件觀念"
   }
 };
 if(typeof module!=="undefined")module.exports=structureTopics;

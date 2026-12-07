@@ -180,7 +180,7 @@
     "id": "112-structure-04",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "有關材料性質,下列敘述何者正確?",
     "options": [
       "若材料加載與變形關係保持線性,其行為必於彈性階段",
@@ -199,7 +199,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -210,13 +210,37 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "初始線彈性、應變硬化、韌性比是三個不同概念。",
+    "chapterDetail": "彈性與韌性",
+    "explanationSummary": "按題目的一般初始材料模型，從原點出發且加載變形保持線性，對應初始線彈性階段。",
+    "explanationBatch": "2026-12-07",
+    "solution": "正式判定彈性要看卸載後能否恢復，不應把任意路徑的線性片段都當成彈性。應變硬化指塑性變形後繼續變形需更大應力；韌性比通常是變形能力比，而不是強度比。",
+    "optionExplanations": [
+      "就題設的一般材料初始加載曲線，線性段是線彈性。",
+      "應變硬化不是對環境溫度效應的定義。",
+      "採用混凝土的結構可藉受力配置與鋼筋細節獲得延性。",
+      "延性比是變形或應變的比值，不能直接以最大／降伏強度取代。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "112-structure-05",

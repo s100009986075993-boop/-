@@ -454,7 +454,7 @@
       1
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-10.png",
     "sourcePage": 2,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -463,13 +463,37 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "memoryTip": "不要只看有沒有造型，要看主要靠什麼傳力。",
+    "chapterDetail": "形抗結構",
+    "explanationSummary": "一般剛構架主要靠梁柱與剛接接頭傳遞彎矩，不屬於以整體形態傳力的形抗結構。",
+    "explanationBatch": "2026-12-07",
+    "solution": "形抗系統讓荷載透過拱的推力、曲面膜力或摺板的折線協同等方式傳遞。常見剛構架雖同樣有幾何形狀，分類上仍以梁柱彎曲和剛接行為為主。",
+    "optionExplanations": [
+      "折板利用折線形成整體剛性與組合作用。",
+      "剛構架主要依桿件與剛接處的彎曲作用。",
+      "氣囊利用壓差與膜面張力維持形狀與承載。",
+      "拱把載重化為沿曲線的壓力並傳至兩腳。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "97-structure-11",
