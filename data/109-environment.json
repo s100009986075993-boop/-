@@ -263,7 +263,7 @@
     "id": "109-environment-05",
     "year": 109,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "通風與室內空氣品質",
     "question": "依據建築技術規則,一般居室之開口或開窗之有效通風面積與室內樓地板面積的百分比,不得小於多少?",
     "options": [
       "3",
@@ -283,7 +283,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -294,13 +294,40 @@
     "originalQuestionLabel": "109 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般居室有效通風面積",
+    "explanationSummary": "一般居室以窗戶或開口通風時，有效通風面積至少是該室樓地板面積的 5%。",
+    "explanationBatch": "2026-12-07-21",
+    "solution": "本題問的是能讓空氣實際通過的有效通風面積，而非整樘窗框面積，也不是有效採光面積。依《建築技術規則》建築設計施工編第43條第一款，以該室樓地板面積乘以 0.05，例如 40 m² 的一般居室，採窗或開口檢討時至少需要 2 m² 的有效通風面積。",
+    "optionExplanations": [
+      "3% 低於一般居室的門檻。",
+      "正確：一般居室以窗戶或開口檢討的下限是 5%。",
+      "7% 雖大於下限，但不是規定的最小值。",
+      "10% 不是本題的一般居室下限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築環境控制原題",
+        "url": "assets/109-environment/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築技術規則》建築設計施工編第43條：居室通風",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=43"
+      }
+    ]
   },
   {
     "id": "109-environment-06",
@@ -696,7 +723,7 @@
     "id": "109-environment-12",
     "year": 109,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "採光與照明",
     "question": "學校教室應設置採光用窗或開口,其採光面積不得小於樓地板面積之比率為何?",
     "options": [
       "1/2",
@@ -716,7 +743,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -727,13 +754,40 @@
     "originalQuestionLabel": "109 年建築環境控制｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "學校教室的採光開口",
+    "explanationSummary": "學校教室設置採光窗或開口時，最低採光面積是樓地板面積的五分之一。",
+    "explanationBatch": "2026-12-07-21",
+    "solution": "依《建築技術規則》建築設計施工編第41條，學校教室與幼兒園採五分之一；不要混用住宅居室等用途的八分之一。題目問「不得小於」的門檻，例如教室樓地板面積 60 m²，按本條計算的最低採光面積為 12 m²。",
+    "optionExplanations": [
+      "二分之一高於規定，並非最低門檻。",
+      "三分之一高於規定，並非最低門檻。",
+      "四分之一可超過下限，但不是條文列定的最小值。",
+      "正確：樓地板面積的五分之一，即 20%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築環境控制原題",
+        "url": "assets/109-environment/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築技術規則》建築設計施工編第41條：採光面積",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=41"
+      }
+    ]
   },
   {
     "id": "109-environment-13",
@@ -1324,7 +1378,7 @@
     "id": "109-environment-22",
     "year": 109,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難與消防",
     "question": "有關建築技術規則中,安全梯與特別安全梯的主要差異為何?",
     "options": [
       "入口處防火門的標示燈",
@@ -1344,7 +1398,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1355,13 +1409,40 @@
     "originalQuestionLabel": "109 年建築環境控制｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特別安全梯的緩衝空間",
+    "explanationSummary": "題列應選排煙室；完整定義是由室內經陽臺或排煙室，才進入特別安全梯。",
+    "explanationBatch": "2026-12-07-21",
+    "solution": "判別時先看動線：特別安全梯在室內空間與樓梯間之間設陽臺或排煙室作為緩衝，降低煙氣直接進入避難樓梯的風險。題目四項中只有排煙室反映這項構造差異；不是每座特別安全梯都必須採排煙室方案。",
+    "optionExplanations": [
+      "標示燈是辨識設備，不是兩種梯的主要構造差異。",
+      "正確：排煙室是條文所列的其中一種前置緩衝，另一種是陽臺。",
+      "緊急照明屬避難照明設施，不是本題辨別兩者的依據。",
+      "緊急廣播負責通知與引導，不是樓梯構造的辨別要件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築環境控制原題",
+        "url": "assets/109-environment/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：特別安全梯的陽臺或排煙室",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12570"
+      }
+    ]
   },
   {
     "id": "109-environment-23",

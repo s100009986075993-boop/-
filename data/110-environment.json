@@ -444,7 +444,7 @@
     "id": "110-environment-08",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給水排水設備",
     "question": "依建築物給水排水設備設計技術規範,某棟12 層集合住宅,共有64 戶,每戶假設以5 人居住, 每人每日用水量為250 公升,設計受水槽之容量(m³)最低不得小於多少?",
     "options": [
       "16",
@@ -464,7 +464,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -475,13 +475,44 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "受水槽最低容量",
+    "explanationSummary": "每日設計用水量為 80 m³；受水槽須達其中 20%，所以最低為 16 m³。",
+    "explanationBatch": "2026-12-07-21",
+    "solution": "先求居住人數：64 戶 × 5 人／戶＝320 人。再乘每人每日 250 L，得到 80,000 L＝80 m³。規範第3.2.3節的受水槽單獨門檻是設計用水量的 2/10，因此 80 × 0.2＝16 m³。題目只問受水槽，不是把屋頂槽合計進來。",
+    "optionExplanations": [
+      "正確：80 m³ 的兩成等於 16 m³。",
+      "40 m³ 是設計用水量的一半，不是受水槽單獨的最低容量。",
+      "80 m³ 是未乘容量比例的全日用水量。",
+      "160 m³ 是設計用水量的兩倍，不是本題的門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：109 年修正發布版給排水規範 3.2.3",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1090811791a.pdf#page=15"
+      },
+      {
+        "title": "國土署：111 年修正發布版給排水規範 3.2.3",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=15"
+      }
+    ]
   },
   {
     "id": "110-environment-09",

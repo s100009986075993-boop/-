@@ -10355,5 +10355,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-073",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 73,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與節能",
+    "question": "一台空調箱有外氣冷房功能。題設的控制策略只有在外氣焓低於回風焓、室內需要冷房且其他條件允許時，才可把外氣開到超過最低通風量。現在外氣乾球溫度較低，但外氣焓較高。依這套策略應如何處理？",
+    "options": [
+      "開大外氣，因乾球較低已足以判定符合條件",
+      "停止全部外氣，直到外氣焓下降",
+      "不因乾球較低而開大外氣，維持所需最低通風量",
+      "開大外氣，並以加熱盤管提高送風溫度來補償"
+    ],
+    "answer": 2,
+    "solution": "這套控制比較的是焓，不是只比較乾球溫度。外氣雖然較涼，但若更潮濕，焓可能較高；依題設門檻不應增加外氣作免費冷房。最低通風量屬於另一項要求，不能因不使用外氣冷房就停止供應。",
+    "explanation": "這套控制比較的是焓，不是只比較乾球溫度。外氣雖然較涼，但若更潮濕，焓可能較高；依題設門檻不應增加外氣作免費冷房。最低通風量屬於另一項要求，不能因不使用外氣冷房就停止供應。",
+    "optionExplanations": [
+      "忽略題設總焓門檻，較涼的外氣也可能挾帶較多水分。",
+      "冷房節能判斷不會取消例行最低通風。",
+      "正確：符合焓比較，以及最低通風仍維持的兩項要求。",
+      "不符題設外氣冷房條件，加熱也不是該門檻的替代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Better Buildings：空調外氣焓值控制案例",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/showcase-projects/general-electric-hvac-enthalpy-controls-upgrade"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-074",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 74,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與節能",
+    "question": "變風量空調系統在連續輕載時，區域溫度及實測送風量皆符合設定，所有末端風門都遠未全開。假設感測器與風門正常，所需通風亦已驗證。為減少多餘的風壓，哪項調整較合理？",
+    "options": [
+      "在各末端仍能達到所需風量的前提下，逐步調低風管靜壓設定值",
+      "提高風管靜壓設定，使所有末端風門繼續關小",
+      "把目前最接近全開的風門固定關閉，再維持原靜壓",
+      "把末端風量讀值停用，並直接將風機永久設到最低速度"
+    ],
+    "answer": 0,
+    "solution": "末端風門大多只需少量開度就能維持所需送風量，代表送風壓力有下調空間。逐步降低靜壓設定並觀察需求最高的區域是否仍有足夠風量，可降低不必要的節流及風機負擔。若末端開始無法達量，就不能繼續降壓。",
+    "explanation": "末端風門大多只需少量開度就能維持所需送風量，代表送風壓力有下調空間。逐步降低靜壓設定並觀察需求最高的區域是否仍有足夠風量，可降低不必要的節流及風機負擔。若末端開始無法達量，就不能繼續降壓。",
+    "optionExplanations": [
+      "正確：在保留風量要求下減少節流損失，且末端達量狀態提供調整回饋。",
+      "增加靜壓會加重末端節流，方向與題意相反。",
+      "固定關閉原本需求最高的區域風門，會破壞其供風控制。",
+      "放棄流量回饋不利於判斷各區是否仍滿足需求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國太平洋西北國家實驗室：變風量系統與空調箱調校",
+        "url": "https://buildingretuning.pnnl.gov/documents/chapters/ch5_air_handling.pdf#page=41"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-075",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 75,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "換氣與室內空氣",
+    "question": "有一中央變風量系統，外氣風門開度固定。總送風隨區域冷負荷下降後，必須確認中央設備仍引入專案要求的室外空氣體積流率。哪一項提供最直接的證據？",
+    "options": [
+      "總送風機仍顯示運轉",
+      "量測並校核外氣入口實際的體積流率",
+      "外氣風門開度百分比與昨天相同",
+      "當下最冷區域的室內乾球溫度仍符合設定"
+    ],
+    "answer": 1,
+    "solution": "固定風門開度只固定通道開啟程度，通過的體積流率仍受氣壓差、風機工況及氣路變化影響。要證明中央外氣達標，需測得並校核入口實際流量。這只確認系統總外氣，並不自動證明每區分配皆合格。",
+    "explanation": "固定風門開度只固定通道開啟程度，通過的體積流率仍受氣壓差、風機工況及氣路變化影響。要證明中央外氣達標，需測得並校核入口實際流量。這只確認系統總外氣，並不自動證明每區分配皆合格。",
+    "optionExplanations": [
+      "風機有在轉不能分辨實際引入外氣多少。",
+      "正確：直接測到所要驗證的物理量，當然仍需正確校核。",
+      "開度不等於流量，壓差改變時兩者的對應也可能改變。",
+      "室溫符合可能只是冷熱調節結果，不能代替外氣量量測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：通風評估與改善指引",
+        "url": "https://www.energy.gov/cmei/femp/articles/ventilation-assessment-and-action-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-076",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 76,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "換氣與室內空氣",
+    "question": "一間辦公室只有少數人到場，量得 CO₂ 濃度偏低；但旁邊新裝家具正在釋出不以人員為主的揮發性有機物。下列對以 CO₂ 訊號操作需求控制通風（DCV）的理解，何者最合理？",
+    "options": [
+      "CO₂ 低就表示所有室內污染物都低",
+      "只要窗戶密閉，CO₂ 訊號便可直接推算家具的排放濃度",
+      "因人少，其他污染源就不必再另外評估",
+      "CO₂ 有助反映人員／外氣稀釋的情況，但無法單獨判斷家具排放，仍要查污染源及基礎通風需求"
+    ],
+    "answer": 3,
+    "solution": "室內 CO₂ 主要隨人員活動及稀釋條件變化，而家具排放的揮發性有機物有自身的源強，不會必然隨 CO₂ 同步。因此 CO₂ 可作為部分通風控制訊號，但不能當成全面空氣品質合格的證明，也不應忽略非人員污染源。",
+    "explanation": "室內 CO₂ 主要隨人員活動及稀釋條件變化，而家具排放的揮發性有機物有自身的源強，不會必然隨 CO₂ 同步。因此 CO₂ 可作為部分通風控制訊號，但不能當成全面空氣品質合格的證明，也不應忽略非人員污染源。",
+    "optionExplanations": [
+      "兩種污染物的來源與去除條件不同，讀值無法互相代替。",
+      "密閉狀態不會建立兩種污染物的固定排放關係。",
+      "即使人少，建材與家具仍可能有獨立排放。",
+      "正確：把人員相關訊號和獨立污染源分開評估。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國環保署：通風控制、能耗與室內空氣品質研究",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100Q3BG.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-077",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 77,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與節能",
+    "question": "某單區有獨立供暖與供冷控制。現場記錄顯示兩套設備在接近同一室溫設定點時頻繁輪流啟停；題設排除除濕再熱、外氣調節及安全聯鎖需求，感測器正常。何者最直接修正設定點太接近造成的互相抵消？",
+    "options": [
+      "設置分離的供暖與供冷設定點，在兩者之間保留不要求供暖或供冷的區間",
+      "把供暖設定點調得高於供冷設定點，增加兩套同時要求的區間",
+      "把兩套設定維持一致，只調大設備容量",
+      "將供暖與供冷設成總是同時全開，以穩定系統"
+    ],
+    "answer": 0,
+    "solution": "先依使用需求保留一段適當的舒適區間：低於較低設定點才要求供暖，高於較高設定點才要求供冷，中間不啟用兩者作溫控。這減少小幅溫度波動引發反覆切換，也降低在此題沒有特殊目的的冷熱互相抵消。",
+    "explanation": "先依使用需求保留一段適當的舒適區間：低於較低設定點才要求供暖，高於較高設定點才要求供冷，中間不啟用兩者作溫控。這減少小幅溫度波動引發反覆切換，也降低在此題沒有特殊目的的冷熱互相抵消。",
+    "optionExplanations": [
+      "正確：分開設定點形成死區，直接針對題設的控制重疊。",
+      "若供暖設定高於供冷設定，反而可能形成兩者都要求運轉的區間。",
+      "提高容量不修正重疊的控制條件，還可能縮短運轉循環。",
+      "同時全開不是互相抵消問題的解法。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：建築調校及同時冷暖診斷",
+        "url": "https://www.energy.gov/cmei/femp/screening-building-re-tuning-potential-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-078",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 78,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與節能",
+    "question": "一組空調濾網兩端裝有壓差計。以相同、已校核的實測風量比較，使用一段時間後的濾網壓差持續比初裝高；感測器與壓力取樣口正常。最合理的判讀是什麼？",
+    "options": [
+      "證明通過濾網的風量一定變大",
+      "這能直接量出室內 CO₂ 是否超標",
+      "濾網本體及其使用狀況可能已增加氣流阻力，應依維護基準查驗，而非只憑壓差判定過濾效率",
+      "風量固定時，濾網阻力不可能影響壓差"
+    ],
+    "answer": 2,
+    "solution": "題目先控制了風量，排除了風量變大本來就可能造成壓差上升的干擾。若量測正確，同風量下壓差較高代表濾網段阻力增加，常見原因包括積塵。壓差是風路阻力的訊號，不直接等於顆粒捕集率或室內污染濃度。",
+    "explanation": "題目先控制了風量，排除了風量變大本來就可能造成壓差上升的干擾。若量測正確，同風量下壓差較高代表濾網段阻力增加，常見原因包括積塵。壓差是風路阻力的訊號，不直接等於顆粒捕集率或室內污染濃度。",
+    "optionExplanations": [
+      "題設指定在相同實測風量下比較，不應將變化歸給風量增大。",
+      "濾網段壓差和室內 CO₂ 濃度是不同物理量。",
+      "正確：符合阻力判讀，並未把壓差曲解成過濾品質的充分證據。",
+      "固定風量時，阻力升高正可反映為壓降增加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：設備操作與維護摘要",
+        "url": "https://www.energy.gov/cmei/femp/equipment-operations-and-maintenance-summaries"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-079",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 79,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明與採光",
+    "question": "一間小會議室白天常有充足自然光。使用者希望進門不會因人體感測而自動開燈，有需要時才能自己開；忘記關燈離開後，仍要在延時結束時自動關燈。以下何種控制符合兩項要求？",
+    "options": [
+      "人體感測自動開燈，離開後由使用者手動關燈",
+      "手動開燈，感測無人一段時間後自動關燈",
+      "僅按固定時間表，不偵測室內有無人",
+      "把感測器改為有人時亮度全開、無人時也維持同一亮度"
+    ],
+    "answer": 1,
+    "solution": "題目選的是「手動開、無人自動關」的空置控制。自然光足夠時，人不必先把被自動點亮的燈再關掉；若需要電照明，仍可手動開啟，離開後由傳感控制按設定延時熄燈。這和自動感測開燈是不同策略。",
+    "explanation": "題目選的是「手動開、無人自動關」的空置控制。自然光足夠時，人不必先把被自動點亮的燈再關掉；若需要電照明，仍可手動開啟，離開後由傳感控制按設定延時熄燈。這和自動感測開燈是不同策略。",
+    "optionExplanations": [
+      "與使用者要求的開啟及離開後行為相反。",
+      "正確：同時符合進門不自動開與無人逾時自動關的兩項條件。",
+      "固定時間表不是依實際無人狀態關燈。",
+      "沒有自動關燈，也會在進門時無條件全亮。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：照明人體感測控制應用指引",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/wireless_occupancy_sensor_guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-080",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 80,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明與採光",
+    "question": "一間辦公室以一支天花光感測器作閉迴路調光，目標是讓一片工作面維持照度。午後一束日光剛好直射感測器，但照不到工作面，燈具卻因感測值突然很高而過度調暗。哪項處理最對症？",
+    "options": [
+      "永久提高光感測器受直射的程度",
+      "直接關閉全部燈具，假設工作面和天花感測點的照度一致",
+      "改用只偵測人員進出的感測器替代工作面校準",
+      "重新選擇或遮蔽感測器的視域，並以代表性工作面實測重新校準"
+    ],
+    "answer": 3,
+    "solution": "閉迴路控制以感測訊號推估需要維持的工作面照度。直接曬到感測器、卻沒有照到目標區域，就會高估區域受光並過度調暗。需讓感測視域有代表性，再拿工作面實測校準，而不是以單點高讀值直接當作區域均已達標。",
+    "explanation": "閉迴路控制以感測訊號推估需要維持的工作面照度。直接曬到感測器、卻沒有照到目標區域，就會高估區域受光並過度調暗。需讓感測視域有代表性，再拿工作面實測校準，而不是以單點高讀值直接當作區域均已達標。",
+    "optionExplanations": [
+      "更多直射會放大讀值偏高的問題。",
+      "題設已明說兩處受光不一致，不能直接視為相同。",
+      "有沒有人和工作面有多亮是不同控制資訊。",
+      "正確：修正不具代表性的讀值，並重新建立工作面與感測值的關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：照明系統最佳化與感測控制",
+        "url": "https://www.energy.gov/cmei/ssl/articles/optimization-lighting-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

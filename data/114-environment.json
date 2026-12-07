@@ -1493,7 +1493,7 @@
     "id": "114-environment-25",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防安全",
     "question": "消防設備提高建築物安全性能的方式,下列敘述何者錯誤?",
     "options": [
       "高性能滅火設備設置於隱蔽處",
@@ -1513,7 +1513,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1524,13 +1524,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "滅火、警報、避難與排煙",
+    "explanationSummary": "設備位置須服務其消防功能，不能把隱蔽當成提升滅火效能的通則。",
+    "explanationBatch": "2026-12-07-21",
+    "solution": "分開看四項功能：抑制初期火勢、儘早警報與指示方向，以及控制煙氣讓避難路徑維持可用。位置須考慮能否操作與覆蓋，例如手提滅火器應設在看得到且取用方便的位置；自動設備即使可整合於構造內，也應按其功能布置，不能把隱蔽視為性能改善。",
+    "optionExplanations": [
+      "正確（錯誤敘述）：隱蔽本身不增加滅火效能，手提滅火器反而須容易看見與取用。",
+      "對應滅火或抑制火勢的功能。",
+      "警報及避難方向標示分別負責告知和引導。",
+      "防煙或排煙可限制煙氣對逃生路徑的影響，爭取避難時間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：各類場所消防安全設備設置標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      }
+    ]
   },
   {
     "id": "114-environment-26",
@@ -1871,7 +1898,7 @@
     "id": "114-environment-32",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "有關電力系統的敘述,下列何者錯誤?",
     "options": [
       "220 V 可使機器的電流損失較110 V 少",
@@ -1891,7 +1918,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1902,13 +1929,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "配電迴路負載與線損",
+    "explanationSummary": "同功率、同功率因數、同配線電阻下，較高電壓可減小電流；大負載不能為方便集中。",
+    "explanationBatch": "2026-12-07-21",
+    "solution": "單相電路可用 P＝VI×功率因數。在輸入功率、功率因數與線阻相同的比較中，電壓由110 V加倍到220 V，電流減半，線路損失 I²R 降至四分之一。這是配線損失的比較，不代表電器本體省四分之三。大功率負載須依容量、保護及迴路需求配置。",
+    "optionExplanations": [
+      "在同功率等條件下為真；這裡的損失指線路上的 I²R，並非電器本身耗電。",
+      "較高的供電電壓可降低同功率負載的電流；但設備仍須符合其額定電壓。",
+      "電話與資料通信通常在建築設備分類中歸為弱電。",
+      "正確（錯誤敘述）：不能把多個大負載集中在同一回路僅為管理方便，須依容量與保護需求分配。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：配線的電阻損失與電流",
+        "url": "https://www.energy.gov/sites/default/files/2024-08/Advanced%20Conductor%20Report%20December%202023.pdf#page=22"
+      }
+    ]
   },
   {
     "id": "114-environment-33",
@@ -2027,7 +2081,7 @@
     "id": "114-environment-35",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "下列何者為我國對永續發展之定義?",
     "options": [
       "對地球環境負荷最小、對人類身體健康無害",
@@ -2047,7 +2101,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2058,13 +2112,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "永續發展的定義",
+    "explanationSummary": "永續發展的判斷重點是現在與未來兩代的需求並顧。",
+    "explanationBatch": "2026-12-07-21",
+    "solution": "先抓住世代間衡平：今天仍可採取發展行動，但不能耗損未來的人滿足其需要的能力。這個概念兼及經濟、社會與環境，並不等同於某一套建築評估分類或僅要求最低資源耗用。",
+    "optionExplanations": [
+      "描述環保、健康導向，未指出世代間需求。",
+      "是臺灣綠建築評估常見四大主軸，不是永續發展的完整定義。",
+      "正確：同時包含滿足當代需求、保全後代滿足需求的能力。",
+      "資源與廢棄物減量是可採策略，但不等於整套定義。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "聯合國：永續發展與布倫特蘭委員會的定義",
+        "url": "https://www.un.org/en/node/82190"
+      }
+    ]
   },
   {
     "id": "114-environment-36",
@@ -2218,7 +2299,7 @@
     "id": "114-environment-38",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "進行綠建築評估時,關於建築材料的使用特性,下列何者正確?",
     "options": [
       "只需達到「生態、健康、再生、高性能」其中一項,即可取得綠建材標章",
@@ -2238,7 +2319,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2249,13 +2330,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "綠建材標章的分類與通則",
+    "explanationSummary": "取得標章走對應分類的評定，不必同時通過四類；仍須符合共同通則。",
+    "explanationBatch": "2026-12-07-21",
+    "solution": "綠建材分為生態、健康、再生及高性能。題意的「其中一項」是選一類評定路徑，並非符合一條個別指標即可。比較RC和鋼構的碳排要釐清計算邊界、用量與材料排放係數，不能用某材料較少斷定；合規的爐石粉亦可作為水泥質材料的一部分。",
+    "optionExplanations": [
+      "正確：符合某一分類之基準及共同通則，才可依該類取得標章。",
+      "鋼量較少不等同整體碳排較低，還需計入混凝土等其他用量與排放。",
+      "鋼構的碳表現取決於材料、設計與生命週期條件，不宜全盤排除。",
+      "爐石粉用於合規水泥質材料不是偷工減料；須依材料標準與品質要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：四類綠建材及通則要求",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=90&n=861&s=2362"
+      }
+    ]
   },
   {
     "id": "114-environment-39",

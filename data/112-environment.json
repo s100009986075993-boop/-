@@ -159,7 +159,7 @@
     "id": "112-environment-04",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙環境",
     "question": "有關無障礙廁所盥洗室之說明,下列何者錯誤?",
     "options": [
       "由無障礙通路進入廁所盥洗室不得有高差,止水宜採用截水溝",
@@ -179,7 +179,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -190,13 +190,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙廁所盥洗室迴轉與門寬",
+    "explanationSummary": "無障礙廁所盥洗室的迴轉直徑至少 150 公分，不是 120 公分；入口淨寬則至少 80 公分。",
+    "explanationBatch": "2026-12-07-21",
+    "solution": "看圖時先分三處：到得了的無障礙通路、可進入的出入口、進入後可轉向的室內淨空。規範第5章要求位置連通、入口無高差，採橫向拉門且淨寬至少 80 公分；室內輪椅迴轉直徑至少 150 公分。這兩個尺寸量的是不同部位。",
+    "optionExplanations": [
+      "入口不得有高差，止水可用截水溝。",
+      "錯誤：室內迴轉直徑須至少 150 公分。",
+      "橫向拉門的出入口淨寬至少 80 公分。",
+      "廁所位置須能由無障礙通路到達。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物無障礙設施設計規範》第5章：廁所盥洗室",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=53"
+      }
+    ]
   },
   {
     "id": "112-environment-05",
@@ -607,7 +634,7 @@
     "id": "112-environment-11",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "採光與照明",
     "question": "下列何者的採光用窗或開口面積,符合建築技術規則的規定?",
     "options": [
       "醫院病房的採光用窗或開口面積等於樓地板面積之1/9",
@@ -627,7 +654,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -638,13 +665,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不同用途的採光面積比",
+    "explanationSummary": "先按用途分組：教室與幼兒園至少五分之一；醫院病房與住宅居室至少八分之一。只有教室的四分之一達標。",
+    "explanationBatch": "2026-12-07-21",
+    "solution": "本題不是求最小值，而是將題列開口比例與用途門檻逐一比較。依第41條，學校教室與幼兒園的下限為 20%，醫院病房與住宅居室為 12.5%。教室的 1/4＝25% 高於下限；其餘選項都比各自用途的下限小。",
+    "optionExplanations": [
+      "病房的 1/9 約 11.1%，不足 12.5%。",
+      "幼兒園的 1/8 是 12.5%，不足 20%。",
+      "住宅居室的 1/10 是 10%，不足 12.5%。",
+      "正確：學校教室的 1/4 是 25%，高於 20% 的下限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築技術規則》建築設計施工編第41條：採光面積",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=41"
+      }
+    ]
   },
   {
     "id": "112-environment-12",
@@ -904,7 +958,7 @@
     "id": "112-environment-16",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "通風與室內空氣品質",
     "question": "依據我國室內空氣品質標準,下列敘述何者錯誤?",
     "options": [
       "二氧化碳的標準為1000 ppm(8 小時平均)",
@@ -924,7 +978,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -935,13 +989,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內 PM2.5 與 PM10 標準",
+    "explanationSummary": "室內 PM2.5 的 24 小時值是 35 μg/m³，75 μg/m³ 對應的是室內 PM10。",
+    "explanationBatch": "2026-12-07-21",
+    "solution": "判斷空品標準時要核對污染物、平均期間、數字與單位。依《室內空氣品質標準》第2條，兩種懸浮微粒都用 24 小時值，但 PM2.5 與 PM10 的數值分別是 35 與 75 μg/m³。二氧化碳、一氧化碳和甲醛則是氣體濃度，以 ppm 表示。",
+    "optionExplanations": [
+      "二氧化碳為 1,000 ppm，採 8 小時值。",
+      "一氧化碳為 9 ppm，採 8 小時值。",
+      "甲醛為 0.08 ppm，採 1 小時值。",
+      "錯誤：PM2.5 的 24 小時值是 35 μg/m³，75 μg/m³ 屬 PM10。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "環境部《室內空氣品質標準》第2條：污染物標準值",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=FL068252"
+      }
+    ]
   },
   {
     "id": "112-environment-17",

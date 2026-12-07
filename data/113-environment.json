@@ -89,7 +89,7 @@
     "id": "113-environment-03",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境",
     "question": "在無建築設備的條件下,下列那些設計策略適合應用於臺灣平地氣候的建築物?\n①氣密性較高 \n②遮陽較深 \n③通風性較佳 \n④隔熱性較佳",
     "options": [
       "僅①②③",
@@ -109,7 +109,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -120,14 +120,41 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "濕熱氣候的被動式設計",
+    "explanationSummary": "無設備的臺灣平地情境，選外遮陽、自然通風與隔熱。",
+    "explanationBatch": "2026-12-07-21",
+    "solution": "先減少太陽輻射進入，再減少圍護傳熱，最後用有利時段的自然通風帶走熱量並提高人體周圍風速。題目限定無設備，單靠提高氣密不能取代可控開口與通風；但這不表示做氣密必然不好，關窗時的漏風控制與開窗時的通風能力可同時具備。",
+    "optionExplanations": [
+      "含①，且漏掉可減少圍護得熱的④。",
+      "含①，且漏掉可直接截阻日射的②。",
+      "正確：②遮陽、③通風、④隔熱分別對應日射、散熱及傳熱。",
+      "多選了①；氣密性本身不是本題所問自然散熱策略。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 1,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：無設備時的自然通風與冷卻",
+        "url": "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling"
+      }
+    ]
   },
   {
     "id": "113-environment-04",
@@ -985,7 +1012,7 @@
     "id": "113-environment-18",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "光環境",
     "question": "關於開窗形式對自然採光的影響,下列敘述何者正確?",
     "options": [
       "水平百葉較垂直百葉更能提升自然採光的均齊度",
@@ -1005,7 +1032,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1016,13 +1043,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "百葉與採光均齊度",
+    "explanationSummary": "適當設計的水平百葉可調節直射光，改善窗邊與室內深處的照度差。",
+    "explanationBatch": "2026-12-07-21",
+    "solution": "判斷均齊度要看室內各點分布，不是只看窗邊或總光量。在題目一般配置下，水平百葉可遮住高仰角直射，並在適當葉片角度和反射率下讓光射向天花再進深；實際仍須核對朝向、太陽高度與構件。",
+    "optionExplanations": [
+      "正確：在題意的一般採光配置下，水平百葉可控制直射並協助光線分布。",
+      "同面積下，高窗比低窗更有利於將日光帶進空間深處。",
+      "雙側引光通常能減少單側採光隨進深衰減造成的照度差。",
+      "集中單一位置易形成高低照度集中區；分散配置較有利於均齊。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：學校高性能設計手冊，窗與日光分布",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=98"
+      }
+    ]
   },
   {
     "id": "113-environment-19",
@@ -1200,7 +1254,7 @@
     "id": "113-environment-22",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境",
     "question": "各國的民居建築,在天花板與屋頂之間常有閣樓空間的存在,就適應風土的建築熱環境策略而言,下列敘述何者錯誤?",
     "options": [
       "晝熱夜寒的乾燥氣候區,閣樓空間盡量不通風",
@@ -1220,7 +1274,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1231,13 +1285,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "風土建築與閣樓",
+    "explanationSummary": "題問傳統風土適應；濕熱氣候的傳統非空調閣樓，封閉不通風不是通用散熱原則。",
+    "explanationBatch": "2026-12-07-21",
+    "solution": "閣樓是屋面與室內之間的緩衝。濕熱氣候的傳統通風屋頂，可經簷口與高處開口排散積熱、並配合隔熱屋材；厚草料也靠低導熱減少屋面得熱。乾燥且晝夜溫差大時，題目把蓄熱緩衝型作法與濕熱型作法對照。非通風的現代空調屋頂可另行設計，要注意隔熱、氣密與防潮，不應套用這題選項。",
+    "optionExplanations": [
+      "在題設的乾燥地區蓄熱型作法中，較封閉的閣樓可作熱緩衝；不是各乾燥地區的硬性原則。",
+      "深色石板可吸收日射，有熱容量的屋面可延後放熱；不可解讀為所有熱區都應用深色屋頂。",
+      "正確（錯誤敘述）：題述濕熱傳統屋頂不宜一概封閉閣樓，通風可排散積熱。",
+      "厚草料層的隔熱性可減少傳入天花板的屋頂熱量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：閣樓通風與濕熱氣候限制",
+        "url": "https://www.energy.gov/sites/default/files/2023-03/insulation_guide_0.pdf#page=40"
+      }
+    ]
   },
   {
     "id": "113-environment-23",
@@ -1789,7 +1870,7 @@
     "id": "113-environment-33",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "選擇分離式冷氣機時,下列注意事項何者正確?",
     "options": [
       "選用冷氣季節性能因數CSPF 高的設備,耗電量會較高",
@@ -1809,7 +1890,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1820,13 +1901,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "CSPF與滿載運轉",
+    "explanationSummary": "高CSPF代表同樣季節製冷需求下較省電，長時間滿載不宜僅憑是否變頻選機。",
+    "explanationBatch": "2026-12-07-21",
+    "solution": "用相同冷房需求比較，CSPF 是季節製冷量與電能消耗量的比值。變頻可因應部分負載，避免長時間用最大能力後反覆停啟；題目限定只有非常熱才開、且在滿載，不能只以變頻判定更節能，仍須看實際型號在該工況的性能。",
+    "optionExplanations": [
+      "在相同季節製冷需求下，CSPF越高，耗電量越低。",
+      "不能把增加1.0固定寫成2～3%；能源署的一般例示是增加0.1，實際比例取決於原值及使用。",
+      "同類型與能力分組下，1級是較高的能效等級。",
+      "正確：主要滿載時，不能單憑變頻功能判定較節能；應比較實際滿載性能。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部能源署：高CSPF冷氣機與節電說明",
+        "url": "https://www.moeaea.gov.tw/ecw/populace/content/Content.aspx?menu_id=86"
+      }
+    ]
   },
   {
     "id": "113-environment-34",
