@@ -1146,7 +1146,7 @@
     "id": "106-structure-20",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "風力與使用性",
     "question": "建築結構除了耐風的強度設計外,規範仍要求檢討風力作用下建築物的容許層間變位角,其中耐風設計規範要求風力作用下建築物的層間變位角不得超過5/1000,此一風力作用所考慮之回歸期為何?",
     "options": [
       "半年回歸期的風力",
@@ -1165,7 +1165,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1176,13 +1176,40 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "風致層間變位",
+    "explanationSummary": "5/1000 是 50 年回歸期風力下的層間變位角限制。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "耐風規範第 4.2 節是為避免風作用下非結構體損傷，控制相鄰樓層相對水平位移除以層高的值，依 50 年回歸期的風力檢核。不要混進第 4.3 節的最高居室振動舒適度，或把 475、2500 年的常用地震水準套進此風力檢核。",
+    "optionExplanations": [
+      "半年在同章用於居室角隅的加速度檢核，不是本題位移。",
+      "50 年風力對應第 4.2 節及 5/1000。",
+      "475 年不是本題風致位移，常見於設計地震。",
+      "2500 年不是本題風致位移，常見於最大考量地震。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：耐風規範第 4 章，位移與加速度",
+        "url": "https://www.nlma.gov.tw/uploads/files/3ca198a12069488b8b018b8195d49fda.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "106-structure-21",

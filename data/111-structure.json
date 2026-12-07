@@ -1229,7 +1229,7 @@
     "id": "111-structure-22",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "風力與使用性",
     "question": "有關建築物耐風設計規範的要求,下列敘述何者錯誤?",
     "options": [
       "基本設計風速是以地況C 之地況上,離地面達梯度高度處,相對於50 年回歸期之10 分鐘平均風速",
@@ -1248,7 +1248,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1259,13 +1259,40 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基本風速與角隅加速度",
+    "explanationSummary": "基本風速的量測高度是 10 m，不是梯度高度；位移和舒適度的檢核也不同。",
+    "explanationBatch": "2026-12-07-15",
+    "solution": "基本風速量在地況 C 離地 10 m，採 50 年回歸期及 10 分鐘平均；梯度高度用於描述風速隨高度與地況變化，不能取代 10 m 基準。依規範第 4 章區分：50 年風力檢核層間變位角 5/1000；半年風力檢核最高居室角隅側向振動尖峰加速度 0.05 m/s²。",
+    "optionExplanations": [
+      "把 10 m 代換成梯度高度，因此錯。",
+      "順風、橫風及扭矩都影響反應，須依規範考慮與組合。",
+      "50 年回歸期的風力對應第 4.2 節層間變位角。",
+      "半年回歸期風力對應第 4.3 節最高居室角隅加速度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：耐風規範第 4 章，位移與加速度",
+        "url": "https://www.nlma.gov.tw/uploads/files/3ca198a12069488b8b018b8195d49fda.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "111-structure-23",
