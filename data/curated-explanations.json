@@ -10255,5 +10255,199 @@
       "5.00 會得到四倍目標流量。"
     ],
     "batch": "2026-12-07-02"
+  },
+  "112-environment-12": {
+    "answerIndex": 0,
+    "chapter": "建築光環境",
+    "chapterDetail": "降低眩光",
+    "explanationSummary": "在不破壞基本照度的前提下，減少視野內的高輝度燈具、調整燈具位置，都可能減少眩光。",
+    "solution": "本題問「較可能」，並非所有燈具都越少越好。視線內燈具的數量、輝度及相對位置會改變不舒適程度；演色性反映物體顏色呈現，並不是眩光改善的直接手段。",
+    "optionExplanations": [
+      "①可少掉刺眼光源，②可移出主要視線，符合。",
+      "包含③；演色性高不代表光源較不刺眼。",
+      "缺少有效的②，卻包含不相關的③。",
+      "①②可能有效，但③不是直接原因。"
+    ],
+    "batch": "2026-12-07-04",
+    "extraSources": [
+      {
+        "title": "美國能源部：FEMP 照明、工作照明與能源效率",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-light-fixtures-luminaires"
+      }
+    ]
+  },
+  "112-environment-27": {
+    "answerIndex": 2,
+    "chapter": "空調與通風",
+    "chapterDetail": "加熱與相對濕度",
+    "explanationSummary": "只用暖房功能提高空氣溫度時，未必有水蒸氣離開室內；相對濕度下降和實際除濕是兩件事。",
+    "solution": "假設室內含濕量不變，加熱會提高飽和水蒸氣壓，所以相對濕度下降。除濕須真正移走水分，例如令空氣冷卻到露點以下排除凝結水，不能從暖房後的相對濕度讀數就判定排出水氣。",
+    "optionExplanations": [
+      "線型風口本身不能保證長射程或避免送回風短路，仍取決於布局與氣流。",
+      "多部氣冷箱型機不必然省電，須比較設備與分區需求。",
+      "暖房能使相對濕度下降，但題設沒有除濕機制。",
+      "低樓高若直接向下吹，可能吹到人體，不能保證減少冷風不適。"
+    ],
+    "batch": "2026-12-07-04",
+    "extraSources": [
+      {
+        "title": "ASHRAE Handbook：Psychrometrics",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/IP/F17_Ch01/f17_ch01_ip.aspx"
+      }
+    ]
+  },
+  "112-environment-34": {
+    "answerIndex": 1,
+    "chapter": "空調與通風",
+    "chapterDetail": "植栽與局部風場",
+    "explanationSummary": "植栽不只會擋風；適當的開口、排列及密度，也可能把氣流導向需要通風的位置。",
+    "solution": "先看主風向，再看冠層密度、下緣高度、建築距離和排列。連續緻密樹籬通常削弱下風風速，適當配置可導風；不能只憑植物名稱斷定任何季節或位置的效果。",
+    "optionExplanations": [
+      "枝葉密集的常春藤覆蓋不能概認易透風。",
+      "可依配置阻風或導風，影響可能為正也可能為負。",
+      "落葉與葉期的透風程度可能不同。",
+      "距離會影響遮蔽範圍及風流回復。"
+    ],
+    "batch": "2026-12-07-04"
+  },
+  "113-environment-16": {
+    "answerIndex": 3,
+    "chapter": "建築光環境",
+    "chapterDetail": "照度與反射輝度",
+    "explanationSummary": "光照條件相同，黑色桌面吸收較多、反射較少，因此所見輝度較低；照度不因只換桌色而改變。",
+    "solution": "照度量的是光線入射到桌面的多寡。輝度則與朝觀察方向的反射光有關，若視為理想漫反射，L≈ρE/π；題目固定照明及環境，因此 E 相同而黑桌的反射率 ρ 較低。",
+    "optionExplanations": [
+      "把接收光量和反射光量混淆。",
+      "照度可相同，但反射輝度不同。",
+      "題設未提高入射光，黑色桌面不會自行提高照度。",
+      "在相同受光下，黑桌反射光較少，因此輝度較低。"
+    ],
+    "batch": "2026-12-07-04",
+    "extraSources": [
+      {
+        "title": "BIPM：光度量的國際單位",
+        "url": "https://www.bipm.org/documents/20126/41489685/SI-App2-candela.pdf"
+      }
+    ]
+  },
+  "113-environment-17": {
+    "answerIndex": 2,
+    "chapter": "建築光環境",
+    "chapterDetail": "自然採光與室內反射",
+    "explanationSummary": "室內表面顏色與反射率會影響日光能傳多深，因此說室內色彩「不影響」是錯的。",
+    "solution": "自然採光不只看窗面面積，還受玻璃可見光穿透、遮蔽角度和室內反射影響；亮色且具合適反射性能的天花與牆面，可把光再分配到室內較深處，結果仍取決於幾何與光線條件。",
+    "optionExplanations": [
+      "常見高反射、低可見光穿透的玻璃會限制可入室光通量，實際看 VT。",
+      "遮陽太深可能也擋掉需要的天空光。",
+      "室內表面反射率會改變室內日光分布。",
+      "合宜的導光板可遮直射光，也可把部分日光反射到天花板。"
+    ],
+    "batch": "2026-12-07-04",
+    "extraSources": [
+      {
+        "title": "美國能源部：窗的可見光穿透率",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
+  },
+  "113-environment-19": {
+    "answerIndex": 1,
+    "chapter": "熱環境",
+    "chapterDetail": "冬季表面結露",
+    "explanationSummary": "直接提高內表面溫度，能讓它離露點更遠，降低冬季壁體表面結露風險。",
+    "solution": "題目考冷牆表面結露，判定看室內空氣露點與內表面溫度。若提高表面溫度至露點以上，表面不易凝水；與水蒸氣進入構造後發生的內部結露要分開。",
+    "optionExplanations": [
+      "熱橋常使冬季內表面更冷。",
+      "加熱牆面可把表面溫度往露點以上移。",
+      "保溫變差時，室內側表面通常較冷。",
+      "僅說加透濕層，沒有保證室內露點下降或冷牆升溫。"
+    ],
+    "batch": "2026-12-07-04",
+    "extraSources": [
+      {
+        "title": "ASHRAE Handbook：構造濕熱基礎",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_Ch25/f25_Ch25_si.aspx"
+      }
+    ]
+  },
+  "113-environment-37": {
+    "answerIndex": 2,
+    "chapter": "空調與通風",
+    "chapterDetail": "傳熱與日射負荷",
+    "explanationSummary": "直射日光穿過玻璃是日射熱得，不是題目所指由室內外溫差形成的傳透熱負荷。",
+    "solution": "把同一扇窗的熱負荷分為兩路：一是溫差使熱透過玻璃傳入，可用 UAΔT 作簡化；另一是太陽輻射經玻璃進入，估算需日射強度及玻璃的太陽熱得特性。兩路可並存，不應重複或混算。",
+    "optionExplanations": [
+      "這一項由玻璃兩側的空氣溫差引起。",
+      "題設是溫差引起經屋頂的傳熱。",
+      "驅動因素是日射，不是室內外氣溫差。",
+      "題設是經實體牆的溫差傳熱。"
+    ],
+    "batch": "2026-12-07-04",
+    "extraSources": [
+      {
+        "title": "ASHRAE Handbook：非住宅冷暖房負荷計算",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ]
+  },
+  "114-environment-05": {
+    "answerIndex": 0,
+    "chapter": "熱環境",
+    "chapterDetail": "結露的兩條改善路徑",
+    "explanationSummary": "增加水蒸氣會抬高露點，不能用來防止冷牆結露。",
+    "solution": "降低結露風險可提高表面溫度或降低室內露點。增加水蒸氣恰好反向；通風換氣是否有幫助，須看引進的外氣含濕量是否比室內低。",
+    "optionExplanations": [
+      "水蒸氣分壓提高，露點上升，結露反而容易。",
+      "適當連續保溫可維持室內側表面溫度。",
+      "除濕會移除水分，使露點降低。",
+      "冬季外氣較乾時，換氣可降低室內含濕量；外氣更潮時不保證。"
+    ],
+    "batch": "2026-12-07-04",
+    "extraSources": [
+      {
+        "title": "ASHRAE Handbook：構造濕熱基礎",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_Ch25/f25_Ch25_si.aspx"
+      }
+    ]
+  },
+  "114-environment-14": {
+    "answerIndex": 3,
+    "chapter": "建築光環境",
+    "chapterDetail": "照明率 CU",
+    "explanationSummary": "照明率是燈具光通量經室內傳遞後到達工作面的比例；採光係數是天然光指標。",
+    "solution": "流明法以燈具或光源光通量乘利用係數與光損失係數，再除面積得平均照度。照明率受燈具配光、室內尺寸及表面反射性影響；採光係數比較室內外天然照度，不是人工照明率的輸入。",
+    "optionExplanations": [
+      "依照明率的光通量基準，燈具效率和配光會影響可用光通量；若基準已是燈具流明，勿把效率再乘一次。",
+      "室指數或室空間比會影響光線抵達工作面。",
+      "天花板與牆的反射率改變經反射抵達工作面的光。",
+      "採光係數衡量天然照度，不是照明率的主要因素。"
+    ],
+    "batch": "2026-12-07-04",
+    "extraSources": [
+      {
+        "title": "美國能源部：FEMP 平均照度流明法",
+        "url": "https://www.energy.gov/sites/default/files/2024-05/femp-energy-efficiency-indoor-environmental-quality-assessment-guide.pdf#page=17"
+      }
+    ]
+  },
+  "114-environment-34": {
+    "answerIndex": 2,
+    "chapter": "建築光環境",
+    "chapterDetail": "局部與環境照明 TAL",
+    "explanationSummary": "TAL 把較低的環境照明與局部作業照明分開，讓工作面夠亮，而不必讓全室都達到同一高照度。",
+    "solution": "在需要辨識細節的工作面補足作業光，公共活動區維持適當的背景照明；若照明分區及控制合宜，有機會降低每平方公尺功率，仍須注意眩光、照度反差與基本動線。",
+    "optionExplanations": [
+      "可採間接光，但間接照明不是 TAL 的必要條件。",
+      "高效率光源可配合使用，但單換光源不等於做了 TAL。",
+      "針對需要處補亮，兼顧作業照度及全室功率。",
+      "TAL 可搭配桌燈等局部燈具，不要求全在天花板。"
+    ],
+    "batch": "2026-12-07-04",
+    "extraSources": [
+      {
+        "title": "美國能源部：FEMP 照明、工作照明與能源效率",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-light-fixtures-luminaires"
+      }
+    ]
   }
 }

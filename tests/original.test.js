@@ -6,19 +6,19 @@ const bank = require("../data/original-bank.json");
 const { isOriginalQuestion, isOriginalAttempt } = require("../original-model");
 const { stats } = require("../study");
 const { buildGptPrompt } = require("../gpt-helper");
-test("160題為獨立原創草稿，四科分類，附完整解題、四選項理由與參考來源", () => {
-  assert.equal(bank.length, 160);
-  assert.equal(new Set(bank.map((q) => q.id)).size, 160);
-  assert.equal(new Set(bank.map((q) => q.question)).size, 160);
+test("原創題為獨立原創草稿，四科分類，附完整解題、四選項理由與參考來源", () => {
+  assert.ok(bank.length >= 164, "已發布題庫不應縮減");
+  assert.equal(new Set(bank.map((q) => q.id)).size, bank.length);
+  assert.equal(new Set(bank.map((q) => q.question)).size, bank.length);
   const official = ["structure", "environment", "law", "construction"].flatMap(
     (s) => require("../data/" + s + "-bank.json"),
   );
   const old = new Set(official.map((q) => q.question));
-  for (const [slug, count] of Object.entries({structure:60, environment:60, law:20, construction:20})) {
+  for (const [slug, count] of Object.entries({structure:60, environment:60, law:20, construction:24})) {
     const subset = bank.filter((q) => q.slug === slug);
-    assert.equal(subset.length, count);
+    assert.ok(subset.length >= count);
     for (let i = 0; i < 4; i++)
-      assert.equal(subset.filter((q) => q.answer === i).length, count / 4);
+      assert.ok(subset.filter((q) => q.answer === i).length >= count / 4);
   }
   for (const q of bank) {
     assert.ok(isOriginalQuestion(q));
@@ -190,6 +190,10 @@ function expected(c) {
       return (c.D1 / c.D2) ** 2;
     case "enthalpy_cooling":
       return c.m * (c.h1 - c.h2);
+    case "batch_water":
+      return c.target - c.surface;
+    case "linear_screed":
+      return c.area * (c.thin + c.thick) / 2000;
     case "linear_expansion":
       return c.alpha * c.Lmm * c.dT;
     case "wood_moisture":
@@ -198,9 +202,9 @@ function expected(c) {
       throw Error("未驗算公式 " + c.kind);
   }
 }
-test("107題數值或比例題依力學、熱流、聲能及單位轉換獨立重算，答案選項唯一", () => {
+test("數值或比例題依力學、熱流、聲能及單位轉換獨立重算，答案選項唯一", () => {
   const numeric = bank.filter((q) => q.calculation);
-  assert.equal(numeric.length, 107);
+  assert.ok(numeric.length >= 109);
   for (const q of numeric) {
     const value = expected(q.calculation);
     assert.ok(

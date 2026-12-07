@@ -764,7 +764,7 @@
     "id": "113-environment-16",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築光環境",
     "question": "甲乙兩張完全相同的白色辦公桌,在照明與環境條件完全相同的情況下,若將甲辦公桌的桌面色彩改為黑色,下列敘述何者正確?",
     "options": [
       "改成黑色之後的甲辦公桌的水平桌面照度會比乙辦公桌低",
@@ -784,7 +784,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -795,19 +795,46 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "照度與反射輝度",
+    "explanationSummary": "光照條件相同，黑色桌面吸收較多、反射較少，因此所見輝度較低；照度不因只換桌色而改變。",
+    "explanationBatch": "2026-12-07-04",
+    "solution": "照度量的是光線入射到桌面的多寡。輝度則與朝觀察方向的反射光有關，若視為理想漫反射，L≈ρE/π；題目固定照明及環境，因此 E 相同而黑桌的反射率 ρ 較低。",
+    "optionExplanations": [
+      "把接收光量和反射光量混淆。",
+      "照度可相同，但反射輝度不同。",
+      "題設未提高入射光，黑色桌面不會自行提高照度。",
+      "在相同受光下，黑桌反射光較少，因此輝度較低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "BIPM：光度量的國際單位",
+        "url": "https://www.bipm.org/documents/20126/41489685/SI-App2-candela.pdf"
+      }
+    ]
   },
   {
     "id": "113-environment-17",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築光環境",
     "question": "影響自然採光的因素,下列敘述何者錯誤?",
     "options": [
       "窗面選擇高反射玻璃不利於室內空間的自然採光",
@@ -827,7 +854,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -838,13 +865,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "自然採光與室內反射",
+    "explanationSummary": "室內表面顏色與反射率會影響日光能傳多深，因此說室內色彩「不影響」是錯的。",
+    "explanationBatch": "2026-12-07-04",
+    "solution": "自然採光不只看窗面面積，還受玻璃可見光穿透、遮蔽角度和室內反射影響；亮色且具合適反射性能的天花與牆面，可把光再分配到室內較深處，結果仍取決於幾何與光線條件。",
+    "optionExplanations": [
+      "常見高反射、低可見光穿透的玻璃會限制可入室光通量，實際看 VT。",
+      "遮陽太深可能也擋掉需要的天空光。",
+      "室內表面反射率會改變室內日光分布。",
+      "合宜的導光板可遮直射光，也可把部分日光反射到天花板。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：窗的可見光穿透率",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "113-environment-18",
@@ -893,7 +947,7 @@
     "id": "113-environment-19",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境",
     "question": "下列那個措施可以減少冬季室內壁體產生結露的風險?",
     "options": [
       "增加壁體內的熱橋",
@@ -913,7 +967,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -924,13 +978,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冬季表面結露",
+    "explanationSummary": "直接提高內表面溫度，能讓它離露點更遠，降低冬季壁體表面結露風險。",
+    "explanationBatch": "2026-12-07-04",
+    "solution": "題目考冷牆表面結露，判定看室內空氣露點與內表面溫度。若提高表面溫度至露點以上，表面不易凝水；與水蒸氣進入構造後發生的內部結露要分開。",
+    "optionExplanations": [
+      "熱橋常使冬季內表面更冷。",
+      "加熱牆面可把表面溫度往露點以上移。",
+      "保溫變差時，室內側表面通常較冷。",
+      "僅說加透濕層，沒有保證室內露點下降或冷牆升溫。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：構造濕熱基礎",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_Ch25/f25_Ch25_si.aspx"
+      }
+    ]
   },
   {
     "id": "113-environment-20",
@@ -1691,7 +1772,7 @@
     "id": "113-environment-37",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與通風",
     "question": "進行建築空調負荷計算時,下列何者不屬於傳透熱負荷(transmission heat load)?",
     "options": [
       "因室內外氣溫差異,透過玻璃窗傳入室內的熱量",
@@ -1711,7 +1792,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1722,13 +1803,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "傳熱與日射負荷",
+    "explanationSummary": "直射日光穿過玻璃是日射熱得，不是題目所指由室內外溫差形成的傳透熱負荷。",
+    "explanationBatch": "2026-12-07-04",
+    "solution": "把同一扇窗的熱負荷分為兩路：一是溫差使熱透過玻璃傳入，可用 UAΔT 作簡化；另一是太陽輻射經玻璃進入，估算需日射強度及玻璃的太陽熱得特性。兩路可並存，不應重複或混算。",
+    "optionExplanations": [
+      "這一項由玻璃兩側的空氣溫差引起。",
+      "題設是溫差引起經屋頂的傳熱。",
+      "驅動因素是日射，不是室內外氣溫差。",
+      "題設是經實體牆的溫差傳熱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：非住宅冷暖房負荷計算",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ]
   },
   {
     "id": "113-environment-38",

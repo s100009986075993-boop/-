@@ -542,7 +542,7 @@
     "id": "112-environment-12",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築光環境",
     "question": "室內空間有眩光問題產生時,下列那些手法較可能減緩眩光的程度?\n①減少燈具的數量 \n②調整燈具的位置 \n③提高燈具光源的演色性",
     "options": [
       "①②",
@@ -562,7 +562,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -573,14 +573,41 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "降低眩光",
+    "explanationSummary": "在不破壞基本照度的前提下，減少視野內的高輝度燈具、調整燈具位置，都可能減少眩光。",
+    "explanationBatch": "2026-12-07-04",
+    "solution": "本題問「較可能」，並非所有燈具都越少越好。視線內燈具的數量、輝度及相對位置會改變不舒適程度；演色性反映物體顏色呈現，並不是眩光改善的直接手段。",
+    "optionExplanations": [
+      "①可少掉刺眼光源，②可移出主要視線，符合。",
+      "包含③；演色性高不代表光源較不刺眼。",
+      "缺少有效的②，卻包含不相關的③。",
+      "①②可能有效，但③不是直接原因。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：FEMP 照明、工作照明與能源效率",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-light-fixtures-luminaires"
+      }
+    ]
   },
   {
     "id": "112-environment-13",
@@ -1265,7 +1292,7 @@
     "id": "112-environment-27",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與通風",
     "question": "關於空調設備系統使用與設計原則,下列敘述何者正確?",
     "options": [
       "大型宴會廳的空調設計應採用線條型出回風口,以達到良好的冷氣射程,可避免產生短循環影響冷氣效果",
@@ -1285,7 +1312,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1296,13 +1323,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "加熱與相對濕度",
+    "explanationSummary": "只用暖房功能提高空氣溫度時，未必有水蒸氣離開室內；相對濕度下降和實際除濕是兩件事。",
+    "explanationBatch": "2026-12-07-04",
+    "solution": "假設室內含濕量不變，加熱會提高飽和水蒸氣壓，所以相對濕度下降。除濕須真正移走水分，例如令空氣冷卻到露點以下排除凝結水，不能從暖房後的相對濕度讀數就判定排出水氣。",
+    "optionExplanations": [
+      "線型風口本身不能保證長射程或避免送回風短路，仍取決於布局與氣流。",
+      "多部氣冷箱型機不必然省電，須比較設備與分區需求。",
+      "暖房能使相對濕度下降，但題設沒有除濕機制。",
+      "低樓高若直接向下吹，可能吹到人體，不能保證減少冷風不適。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：Psychrometrics",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/IP/F17_Ch01/f17_ch01_ip.aspx"
+      }
+    ]
   },
   {
     "id": "112-environment-28",
@@ -1595,7 +1649,7 @@
     "id": "112-environment-34",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與通風",
     "question": "下列有關植栽敘述及對自然通風的影響,何者正確?",
     "options": [
       "常春藤類之灌木叢易於透風",
@@ -1615,7 +1669,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1626,13 +1680,36 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "植栽與局部風場",
+    "explanationSummary": "植栽不只會擋風；適當的開口、排列及密度，也可能把氣流導向需要通風的位置。",
+    "explanationBatch": "2026-12-07-04",
+    "solution": "先看主風向，再看冠層密度、下緣高度、建築距離和排列。連續緻密樹籬通常削弱下風風速，適當配置可導風；不能只憑植物名稱斷定任何季節或位置的效果。",
+    "optionExplanations": [
+      "枝葉密集的常春藤覆蓋不能概認易透風。",
+      "可依配置阻風或導風，影響可能為正也可能為負。",
+      "落葉與葉期的透風程度可能不同。",
+      "距離會影響遮蔽範圍及風流回復。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "112-environment-35",
