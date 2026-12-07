@@ -7568,5 +7568,166 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-029",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 29,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工時程",
+    "question": "某室內更新工程，自第 0 天起，拆除需 2 天；拆除完成後配管需 5 天、補牆需 3 天，兩支線可同時做。兩支線都完成才做需 2 天的聯合查驗。無其他限制，最早第幾天完工？",
+    "options": [
+      "9 天",
+      "7 天",
+      "10 天",
+      "12 天"
+    ],
+    "answer": 0,
+    "solution": "先做共同前置工作 2 天；兩支線同時開工，第 7 天配管完工、第 5 天補牆完工。聯合查驗須等到較晚的第 7 天才可開始，再加 2 天，所以第 9 天完工。",
+    "explanation": "先做共同前置工作 2 天；兩支線同時開工，第 7 天配管完工、第 5 天補牆完工。聯合查驗須等到較晚的第 7 天才可開始，再加 2 天，所以第 9 天完工。",
+    "optionExplanations": [
+      "正確：共同前置加較長的支線，再加聯合查驗。",
+      "只算到較長支線完成，沒加聯合查驗。",
+      "第 10 天不對應任何完整路徑。",
+      "把可並行的 5 天及 3 天都串接了。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "GAO：排程正推法和要徑",
+        "url": "https://www.gao.gov/assets/gao-16-89g.pdf#page=44"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "cpm_merge",
+      "setup": 2,
+      "first": 5,
+      "second": 3,
+      "finish": 2
+    },
+    "choiceValues": [
+      9,
+      7,
+      10,
+      12
+    ]
+  },
+  {
+    "id": "original-construction-030",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 30,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工管理與 BIM",
+    "question": "整合三個專業模型時，只有機電模型整棟平移，所有樓層的管線相對柱網有相同偏差；各專業在自己的原檔中正常。要先排除假碰撞，最適當的作法是什麼？",
+    "options": [
+      "逐根移動風管直到不碰柱",
+      "核對共用座標、基準控制點和連結定位，再重跑檢查",
+      "提高碰撞容許值使報告沒有問題",
+      "把建築柱網隱藏，再判斷管線是否正確"
+    ],
+    "answer": 1,
+    "solution": "偏差一致且影響整個模型，應先查模型的定位轉換。用共用座標及已知控制點驗證平移、旋轉與標高，確認連結位置後重跑碰撞。未找出座標問題之前逐一編修原檔，可能把正確的模型改壞。",
+    "explanation": "偏差一致且影響整個模型，應先查模型的定位轉換。用共用座標及已知控制點驗證平移、旋轉與標高，確認連結位置後重跑碰撞。未找出座標問題之前逐一編修原檔，可能把正確的模型改壞。",
+    "optionExplanations": [
+      "不能先把整體定位問題當成個別路由錯誤。",
+      "正確：先釐清基準，再排除由定位造成的假碰撞。",
+      "放寬容許值會掩蓋錯位和真實衝突。",
+      "隱藏柱網不能修正對位，反而失去判斷基準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Autodesk：建立共用座標",
+        "url": "https://help.autodesk.com/cloudhelp/2026/ENU/Revit-Collaborate/files/GUID-B82147D6-7EAB-48AB-B0C3-3B160E2DCD17.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-031",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 31,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工品質管制",
+    "question": "一項即將被下一道工序永久遮蔽的查驗，核准品質計畫定為檢驗停留點，要求監造書面放行；廠商已自檢並拍照，尚未收到放行。何者正確？",
+    "options": [
+      "照片上傳後即可覆蓋",
+      "工地主任口頭同意就可覆蓋",
+      "保留現況並依計畫通報，收到監造書面放行才覆蓋",
+      "先覆蓋，只有缺失發生才拆開查驗"
+    ],
+    "answer": 2,
+    "solution": "停留點是工序能否往下進行的關卡，不是只留照片。廠商應先提供自檢資料、維持可查驗狀態並按計畫通報，待題設指定的監造書面放行後才施工。這是題設的品質計畫決策，不把書面形式外推至各工地。",
+    "explanation": "停留點是工序能否往下進行的關卡，不是只留照片。廠商應先提供自檢資料、維持可查驗狀態並按計畫通報，待題設指定的監造書面放行後才施工。這是題設的品質計畫決策，不把書面形式外推至各工地。",
+    "optionExplanations": [
+      "照片是佐證，並不是放行。",
+      "工地主任不能取代題設指定的放行權責。",
+      "正確：留下可查驗狀態，確認放行才繼續。",
+      "先覆蓋會使原定的檢驗失效。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府：品質計畫製作綱要的檢驗停留點",
+        "url": "https://www.rdec.taichung.gov.tw/media/794042/%E5%93%81%E8%B3%AA%E8%A8%88%E7%95%AB%E8%A3%BD%E4%BD%9C%E7%B6%B1%E8%A6%811090427.pdf#page=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-032",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 32,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工程估算與 BIM",
+    "question": "估算同一施工範圍的設備數量時，匯出清單發現同一具風機在機電模型為正式設備，在建築模型也以僅供空間協調的外形占位。兩個模型皆納入整合時，最適當的取量原則是什麼？",
+    "options": [
+      "兩筆都計入，因為不同模型各自出表",
+      "只取建築模型的占位，因為其外形可見",
+      "將兩筆平均後分別保留半個設備名額",
+      "按設備識別與工項權責去重，只計正式設備並留下對照記錄"
+    ],
+    "answer": 3,
+    "solution": "模型元素數不一定等於採購件數。先核對兩筆是否確實代表同一實體，確認正式模型來源和工項責任，計入一次並保留對照，讓後續估算能追溯。不能一律排除某專業，也不能單看圖形是否出現。",
+    "explanation": "模型元素數不一定等於採購件數。先核對兩筆是否確實代表同一實體，確認正式模型來源和工項責任，計入一次並保留對照，讓後續估算能追溯。不能一律排除某專業，也不能單看圖形是否出現。",
+    "optionExplanations": [
+      "兩筆都列入會把同一設備算兩次。",
+      "占位不一定含正確設備規格與估算屬性。",
+      "平均不會解決責任來源及資料追溯問題。",
+      "正確：確認實體與資料權責後去重，避免重複計量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIBS：BIM 應用定義與數量估算",
+        "url": "https://nibs.org/nbims/v4/bud/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

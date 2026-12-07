@@ -204,13 +204,15 @@ function expected(c) {
       return c.alpha * c.Lmm * c.dT;
     case "wood_moisture":
       return (c.wet / c.dry - 1) * 100;
+    case "cpm_merge":
+      return Math.max(c.setup + c.first + c.finish, c.setup + c.second + c.finish);
     default:
       throw Error("未驗算公式 " + c.kind);
   }
 }
 test("數值或比例題依力學、熱流、聲能及單位轉換獨立重算，答案選項唯一", () => {
   const numeric = bank.filter((q) => q.calculation);
-  assert.ok(numeric.length >= 112);
+  assert.ok(numeric.length >= 113);
   for (const q of numeric) {
     const value = expected(q.calculation);
     assert.ok(

@@ -10603,5 +10603,165 @@
         "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-40.pdf#page=17"
       }
     ]
+  },
+  "114-construction-42": {
+    "answerIndex": 0,
+    "chapter": "防水與排水",
+    "chapterDetail": "PU、PVC、PE、PP",
+    "explanationSummary": "題目問材料縮寫，不是在問所有防水材料的種類。PU 代表聚氨酯。",
+    "solution": "先按英文字根辨認材料：PU 是 polyurethane；題目中的屋頂 PU 防水通常指聚氨酯系塗膜。PVC、PE、PP 也能用於不同用途，不能因為都與防水材料有關就當作同一聚合物。",
+    "optionExplanations": [
+      "A 正確：Polyurethane（PU）是聚氨酯。",
+      "B：聚氯乙烯縮寫是 PVC。",
+      "C：聚乙烯縮寫是 PE。",
+      "D：聚丙烯縮寫是 PP。"
+    ],
+    "batch": "2026-12-07-06",
+    "extraSources": [
+      {
+        "title": "GS1：塑料材料縮寫",
+        "url": "https://ref.gs1.org/voc/PackagingMaterialTypeCode-POLYMER_CPET"
+      }
+    ]
+  },
+  "114-construction-43": {
+    "answerIndex": 2,
+    "chapter": "工程測量",
+    "chapterDetail": "用共線控制樁恢復軸線",
+    "explanationSummary": "控制樁沿原軸線延長並避開開挖區，兩個保留的共線點即可復原該直線。",
+    "solution": "先找題目指定的「各軸線」本身。兩個穩定控制點若在同一軸的延長線上，架儀器照準就能恢復原線；再與另一條復原軸線交會，可重設交點。實務也能使用已知偏距的偏移樁，但必須有偏距、方向等附加資料。",
+    "optionExplanations": [
+      "A：僅知一條外側平行線，沒有偏距就不能還原原軸。",
+      "B：內側平行線同樣還需偏距，且未必能避開開挖。",
+      "C 正確：控制點沿原軸直線延伸，保有定線所需的共線關係。",
+      "D：垂線不是原軸方向，要靠額外資料才可恢復。"
+    ],
+    "batch": "2026-12-07-06",
+    "extraSources": [
+      {
+        "title": "USACE：工程放樣及現場控制",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerPamphlets/EP_415-1-261_Vol-01.pdf?ver=2013-08-22-090232-877#page=17"
+      }
+    ]
+  },
+  "114-construction-48": {
+    "answerIndex": 3,
+    "chapter": "金屬與構造",
+    "chapterDetail": "按缺陷位置選非破壞檢測",
+    "explanationSummary": "要查銲道內部而非只看表面，四個選項中應選超音波檢驗。",
+    "solution": "超音波入射銲道後，遇到材料不連續處可產生回波，用以檢出適當條件下的內部缺陷。先問缺陷在表面、近表面還是內部，再選方法；射線也能查部分內部缺陷，但不是本題選項。",
+    "optionExplanations": [
+      "A：目視只能查核可見的外觀。",
+      "B：染色探傷須讓液體進入與表面相通的缺陷。",
+      "C：磁粉檢驗用於鐵磁性材料的表面及近表面缺陷，不是查銲道深處的首選。",
+      "D 正確：超音波能利用內部反射訊號檢查銲道。"
+    ],
+    "batch": "2026-12-07-06",
+    "extraSources": [
+      {
+        "title": "FHWA：銲道非破壞檢查方法比較",
+        "url": "https://highways.dot.gov/media/180251#page=158"
+      }
+    ]
+  },
+  "114-construction-57": {
+    "answerIndex": 1,
+    "chapter": "木構造與含水率",
+    "chapterDetail": "木構件避免持續受潮",
+    "explanationSummary": "抹水泥砂漿未處理屋頂漏水或木材乾燥，不能當作有效防腐措施。",
+    "solution": "先處理漏水來源，再讓受濕木材有乾燥途徑，並依需求選適當耐腐性或處理材。持續潮濕使腐朽風險升高，單靠牆板上抹砂漿既非止漏設計，也不能保證木材保持乾燥。題中 15% 是考題比較的條件，不是任何工程通用的法定數值。",
+    "optionExplanations": [
+      "A：某些樹種的心材具有天然耐腐性，但不是所有心材都一樣。",
+      "B 正確：在牆板抹砂漿並未去除木構屋架的水分來源。",
+      "C：維持低含水率不利於腐朽菌生長，仍要預防再次受濕。",
+      "D：適當的通風有助於排出濕氣，不能取代修漏。"
+    ],
+    "batch": "2026-12-07-06",
+    "extraSources": [
+      {
+        "title": "USDA 木材手冊：木材含水率管理",
+        "url": "https://research.fs.usda.gov/treesearch/62261"
+      }
+    ]
+  },
+  "114-construction-58": {
+    "answerIndex": 2,
+    "chapter": "接縫與飾面",
+    "chapterDetail": "帷幕牆變位容納",
+    "explanationSummary": "帷幕牆的位移縫應容納設計變位，不是靠縫邊碰撞損壞消能。",
+    "solution": "把溫差伸縮、結構長期變形和地震層間位移視為帷幕牆須適應的作用。設計靠預留縫隙、適合的接合及密封構造，在指定變位範圍維持安全及功能。若靠相鄰材料碰撞，玻璃、框料或密封處反而可能先失效。",
+    "optionExplanations": [
+      "A：設計目的之一是避免結構或溫度變位造成牆面系統破壞。",
+      "B：接縫須能容納設計預估的相對變位。",
+      "C 正確：容納變位不等於允許接縫邊緣碰撞破壞。",
+      "D：地震側移也是外牆接縫與接合設計須考量的位移。"
+    ],
+    "batch": "2026-12-07-06",
+    "extraSources": [
+      {
+        "title": "NIST：外牆接縫與密封",
+        "url": "https://nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com/FFC/NIST/nist4821.pdf#page=87"
+      }
+    ]
+  },
+  "114-construction-66": {
+    "answerIndex": 1,
+    "chapter": "防水與排水",
+    "chapterDetail": "植生屋頂各層順序",
+    "explanationSummary": "這題的構造由上而下是植栽、介質、過濾、排水、阻根、防水。",
+    "solution": "由水流路徑判斷：水穿過植栽與介質後，先經過濾層留住細料，再進排水層。阻根層置於需受保護的防水層上方。題目假定這六層分設，實務部分系統也可能合併阻根、防水功能。",
+    "optionExplanations": [
+      "A：把防水插在介質和過濾之間，不合本題排水層次。",
+      "B 正確：過濾先於排水，阻根位於防水上方。",
+      "C：列成排水在過濾之上且阻根在防水下，兩組顛倒。",
+      "D：將阻根放在介質與過濾之間，錯置本題的功能順序。"
+    ],
+    "batch": "2026-12-07-06",
+    "extraSources": [
+      {
+        "title": "GSA：植生屋頂的基材、排水及阻根",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/water/planted-roof"
+      }
+    ]
+  },
+  "114-construction-74": {
+    "answerIndex": 3,
+    "chapter": "施工管理與 BIM",
+    "chapterDetail": "模型資訊與數量造價連結",
+    "explanationSummary": "BIM 可由模型構件取量並連結單價或成本編碼；不能加入造價是錯誤說法。",
+    "solution": "模型不只有三維幾何，還可利用材料、型式與數量支持算量和估價。把核對後的工程量對到工項單價，便能比較方案或調整預算；這不代表模型會自動補齊沒建模的工項或保證預算準確。",
+    "optionExplanations": [
+      "A：可把各專業模型疊合，支援工項介面檢討。",
+      "B：及早發現衝突可減少返工，屬效益而非必然保證。",
+      "C：具備正確竣工資料與設備屬性的模型可供維護。",
+      "D 正確：模型可支援取量及成本估算，否定此用途不正確。"
+    ],
+    "batch": "2026-12-07-06",
+    "extraSources": [
+      {
+        "title": "NIBS：BIM 應用定義與數量估算",
+        "url": "https://nibs.org/nbims/v4/bud/"
+      }
+    ]
+  },
+  "114-construction-80": {
+    "answerIndex": 1,
+    "chapter": "施工時程",
+    "chapterDetail": "三時估計的加權期望",
+    "explanationSummary": "傳統 PERT 對最可能工期加四倍權重，結果為 14 日。",
+    "solution": "把樂觀 9 日及悲觀 19 日各乘一，最可能 14 日乘四。期望工期＝（9＋4×14＋19）÷6＝84÷6＝14 日。本組數值恰好很對稱，三個數的簡單平均也得 14，仍須按 PERT 權重。",
+    "optionExplanations": [
+      "A：9 日是樂觀估計，不是三時加權結果。",
+      "B 正確：代入 PERT 公式得 14 日。",
+      "C：16 日不能由題設三時估計公式得到。",
+      "D：19 日是悲觀估計，不是期望值。"
+    ],
+    "batch": "2026-12-07-06",
+    "extraSources": [
+      {
+        "title": "NASA NTRS：PERT 工期估算",
+        "url": "https://ntrs.nasa.gov/api/citations/19950014322/downloads/19950014322.pdf#page=95"
+      }
+    ]
   }
 }

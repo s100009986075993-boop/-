@@ -62183,7 +62183,7 @@
     "id": "114-construction-42",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與排水",
     "question": "屋頂PU 防水為常見的防水工法之一,PU 材料的中文名稱為:",
     "options": [
       "聚氨酯",
@@ -62203,7 +62203,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -62214,19 +62214,46 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "PU、PVC、PE、PP",
+    "explanationSummary": "題目問材料縮寫，不是在問所有防水材料的種類。PU 代表聚氨酯。",
+    "explanationBatch": "2026-12-07-06",
+    "solution": "先按英文字根辨認材料：PU 是 polyurethane；題目中的屋頂 PU 防水通常指聚氨酯系塗膜。PVC、PE、PP 也能用於不同用途，不能因為都與防水材料有關就當作同一聚合物。",
+    "optionExplanations": [
+      "A 正確：Polyurethane（PU）是聚氨酯。",
+      "B：聚氯乙烯縮寫是 PVC。",
+      "C：聚乙烯縮寫是 PE。",
+      "D：聚丙烯縮寫是 PP。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "GS1：塑料材料縮寫",
+        "url": "https://ref.gs1.org/voc/PackagingMaterialTypeCode-POLYMER_CPET"
+      }
+    ]
   },
   {
     "id": "114-construction-43",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程測量",
     "question": "構造物於大地定位時,所放樣的軸線交點樁,於土方整地、開挖基礎或地下室時,導致這些樁體被施工所破壞。為求後續施工時,恢復各定位軸線的位置,通常要在各軸線的何處適當位置設置軸線控制樁?",
     "options": [
       "平行線的外線上",
@@ -62246,7 +62273,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -62257,13 +62284,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "用共線控制樁恢復軸線",
+    "explanationSummary": "控制樁沿原軸線延長並避開開挖區，兩個保留的共線點即可復原該直線。",
+    "explanationBatch": "2026-12-07-06",
+    "solution": "先找題目指定的「各軸線」本身。兩個穩定控制點若在同一軸的延長線上，架儀器照準就能恢復原線；再與另一條復原軸線交會，可重設交點。實務也能使用已知偏距的偏移樁，但必須有偏距、方向等附加資料。",
+    "optionExplanations": [
+      "A：僅知一條外側平行線，沒有偏距就不能還原原軸。",
+      "B：內側平行線同樣還需偏距，且未必能避開開挖。",
+      "C 正確：控制點沿原軸直線延伸，保有定線所需的共線關係。",
+      "D：垂線不是原軸方向，要靠額外資料才可恢復。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USACE：工程放樣及現場控制",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerPamphlets/EP_415-1-261_Vol-01.pdf?ver=2013-08-22-090232-877#page=17"
+      }
+    ]
   },
   {
     "id": "114-construction-44",
@@ -62449,7 +62503,7 @@
     "id": "114-construction-48",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "金屬與構造",
     "question": "檢查銲道內部缺陷時,常用何種非破壞檢測方式?",
     "options": [
       "目視",
@@ -62469,7 +62523,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -62480,13 +62534,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "按缺陷位置選非破壞檢測",
+    "explanationSummary": "要查銲道內部而非只看表面，四個選項中應選超音波檢驗。",
+    "explanationBatch": "2026-12-07-06",
+    "solution": "超音波入射銲道後，遇到材料不連續處可產生回波，用以檢出適當條件下的內部缺陷。先問缺陷在表面、近表面還是內部，再選方法；射線也能查部分內部缺陷，但不是本題選項。",
+    "optionExplanations": [
+      "A：目視只能查核可見的外觀。",
+      "B：染色探傷須讓液體進入與表面相通的缺陷。",
+      "C：磁粉檢驗用於鐵磁性材料的表面及近表面缺陷，不是查銲道深處的首選。",
+      "D 正確：超音波能利用內部反射訊號檢查銲道。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 7,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：銲道非破壞檢查方法比較",
+        "url": "https://highways.dot.gov/media/180251#page=158"
+      }
+    ]
   },
   {
     "id": "114-construction-49",
@@ -62890,7 +62971,7 @@
     "id": "114-construction-57",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造與含水率",
     "question": "木構造建築之屋架組構材常有屋頂漏水導致木材腐朽之情形,下列何種工法無法有效控制木材腐朽的情形發生?",
     "options": [
       "選用心材抵抗腐朽之情形產生",
@@ -62910,7 +62991,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -62921,19 +63002,46 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木構件避免持續受潮",
+    "explanationSummary": "抹水泥砂漿未處理屋頂漏水或木材乾燥，不能當作有效防腐措施。",
+    "explanationBatch": "2026-12-07-06",
+    "solution": "先處理漏水來源，再讓受濕木材有乾燥途徑，並依需求選適當耐腐性或處理材。持續潮濕使腐朽風險升高，單靠牆板上抹砂漿既非止漏設計，也不能保證木材保持乾燥。題中 15% 是考題比較的條件，不是任何工程通用的法定數值。",
+    "optionExplanations": [
+      "A：某些樹種的心材具有天然耐腐性，但不是所有心材都一樣。",
+      "B 正確：在牆板抹砂漿並未去除木構屋架的水分來源。",
+      "C：維持低含水率不利於腐朽菌生長，仍要預防再次受濕。",
+      "D：適當的通風有助於排出濕氣，不能取代修漏。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 9,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA 木材手冊：木材含水率管理",
+        "url": "https://research.fs.usda.gov/treesearch/62261"
+      }
+    ]
   },
   {
     "id": "114-construction-58",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "接縫與飾面",
     "question": "有關框架填縫式帷幕牆施工,下列敘述何者錯誤?",
     "options": [
       "框架填縫式帷幕牆於設計時,須防止建築物因自重、活載重、熱膨脹、建築物之震動及潛變所造成之變位,造成帷幕牆系統構件及填縫劑之破壞",
@@ -62953,7 +63061,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -62964,13 +63072,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "帷幕牆變位容納",
+    "explanationSummary": "帷幕牆的位移縫應容納設計變位，不是靠縫邊碰撞損壞消能。",
+    "explanationBatch": "2026-12-07-06",
+    "solution": "把溫差伸縮、結構長期變形和地震層間位移視為帷幕牆須適應的作用。設計靠預留縫隙、適合的接合及密封構造，在指定變位範圍維持安全及功能。若靠相鄰材料碰撞，玻璃、框料或密封處反而可能先失效。",
+    "optionExplanations": [
+      "A：設計目的之一是避免結構或溫度變位造成牆面系統破壞。",
+      "B：接縫須能容納設計預估的相對變位。",
+      "C 正確：容納變位不等於允許接縫邊緣碰撞破壞。",
+      "D：地震側移也是外牆接縫與接合設計須考量的位移。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 10,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST：外牆接縫與密封",
+        "url": "https://nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com/FFC/NIST/nist4821.pdf#page=87"
+      }
+    ]
   },
   {
     "id": "114-construction-59",
@@ -63277,7 +63412,7 @@
     "id": "114-construction-66",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與排水",
     "question": "屋頂綠化之施作包含下列六項重點:\n①阻根層 \n②介質層 \n③排水 \n④過濾層 \n⑤防水層 \n⑥植栽層,有關屋頂構造由上而下排序,下列何者正確?",
     "options": [
       "⑥②⑤④③①",
@@ -63297,7 +63432,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -63308,14 +63443,41 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "植生屋頂各層順序",
+    "explanationSummary": "這題的構造由上而下是植栽、介質、過濾、排水、阻根、防水。",
+    "explanationBatch": "2026-12-07-06",
+    "solution": "由水流路徑判斷：水穿過植栽與介質後，先經過濾層留住細料，再進排水層。阻根層置於需受保護的防水層上方。題目假定這六層分設，實務部分系統也可能合併阻根、防水功能。",
+    "optionExplanations": [
+      "A：把防水插在介質和過濾之間，不合本題排水層次。",
+      "B 正確：過濾先於排水，阻根位於防水上方。",
+      "C：列成排水在過濾之上且阻根在防水下，兩組顛倒。",
+      "D：將阻根放在介質與過濾之間，錯置本題的功能順序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 11,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "GSA：植生屋頂的基材、排水及阻根",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/water/planted-roof"
+      }
+    ]
   },
   {
     "id": "114-construction-67",
@@ -63644,7 +63806,7 @@
     "id": "114-construction-74",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理與 BIM",
     "question": "有關建築資訊模型(BIM),下列敘述何者錯誤?",
     "options": [
       "可以整合及檢討各工項間的資訊",
@@ -63664,7 +63826,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -63675,13 +63837,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "模型資訊與數量造價連結",
+    "explanationSummary": "BIM 可由模型構件取量並連結單價或成本編碼；不能加入造價是錯誤說法。",
+    "explanationBatch": "2026-12-07-06",
+    "solution": "模型不只有三維幾何，還可利用材料、型式與數量支持算量和估價。把核對後的工程量對到工項單價，便能比較方案或調整預算；這不代表模型會自動補齊沒建模的工項或保證預算準確。",
+    "optionExplanations": [
+      "A：可把各專業模型疊合，支援工項介面檢討。",
+      "B：及早發現衝突可減少返工，屬效益而非必然保證。",
+      "C：具備正確竣工資料與設備屬性的模型可供維護。",
+      "D 正確：模型可支援取量及成本估算，否定此用途不正確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 12,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIBS：BIM 應用定義與數量估算",
+        "url": "https://nibs.org/nbims/v4/bud/"
+      }
+    ]
   },
   {
     "id": "114-construction-75",
@@ -63910,7 +64099,7 @@
     "id": "114-construction-80",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工時程",
     "question": "處理專案時程不確定問題時,常運用計畫評核術(PERT),以三時估計法計算作業活動之期望工期 (te),今假設某一工程開挖作業的最樂觀時間(to)為9 日,最悲觀時間(tp)為19 日,最可能時間 (tm)為14 日,則該工程開挖作業的期望工期(te)為幾日?",
     "options": [
       "9",
@@ -63930,7 +64119,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -63941,12 +64130,39 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三時估計的加權期望",
+    "explanationSummary": "傳統 PERT 對最可能工期加四倍權重，結果為 14 日。",
+    "explanationBatch": "2026-12-07-06",
+    "solution": "把樂觀 9 日及悲觀 19 日各乘一，最可能 14 日乘四。期望工期＝（9＋4×14＋19）÷6＝84÷6＝14 日。本組數值恰好很對稱，三個數的簡單平均也得 14，仍須按 PERT 權重。",
+    "optionExplanations": [
+      "A：9 日是樂觀估計，不是三時加權結果。",
+      "B 正確：代入 PERT 公式得 14 日。",
+      "C：16 日不能由題設三時估計公式得到。",
+      "D：19 日是悲觀估計，不是期望值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 12,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NASA NTRS：PERT 工期估算",
+        "url": "https://ntrs.nasa.gov/api/citations/19950014322/downloads/19950014322.pdf#page=95"
+      }
+    ]
   }
 ]
