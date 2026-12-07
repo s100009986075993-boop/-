@@ -2154,7 +2154,7 @@
     "id": "108-environment-37",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與衛生設備",
     "question": "依據建築物雨水貯留利用設計技術規範,總樓地板面積大於一萬平方公尺以上之新建建築物必須設置雨水貯留設施,又雨水貯留利用率 Rc 必須大於雨水貯留利用率基準值 Rcc,Rcc 之基準值為多少%?",
     "options": [
       "3",
@@ -2174,7 +2174,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2185,13 +2185,44 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雨水貯留利用率基準",
+    "explanationSummary": "考的是 Rcc＝4%，不是水槽容積百分比。",
+    "explanationBatch": "2026-12-07-14",
+    "solution": "依考試當時已施行的《建築物雨水貯留利用設計技術規範》：Rcc 是拿來與設計雨水貯留利用率 Rc 比較的基準值，為 4%；相關條文另有最低儲水槽容積檢核。按現行國土署所列技術規範及設計施工編第 316 條，基準仍為 4%。本題只求 Rcc，不可拿建築面積、水槽容積或自訂評分門檻互換。",
+    "optionExplanations": [
+      "3% 低於本題採用的 4% 基準。",
+      "4% 是考試版本所列 Rcc。",
+      "5% 不是規範所列基準。",
+      "6% 不是規範所列基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：雨水貯留利用設計技術規範 Rcc",
+        "url": "https://www.nlma.gov.tw/uploads/files/f0687f5a9a597f7f033ab1a2b62e7c1b.pdf#page=5"
+      },
+      {
+        "title": "全國法規資料庫：建築設計施工編第 316 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=316"
+      }
+    ]
   },
   {
     "id": "108-environment-38",

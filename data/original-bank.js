@@ -8907,5 +8907,176 @@ const originalBank = [
       600,
       720
     ]
+  },
+  {
+    "id": "original-environment-065",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 65,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與衛生設備",
+    "question": "一個雨水回收系統的兩片相連斜屋面，其水平投影總面積為 180 m²（兩片無重疊），實際斜面積為 216 m²；雨水全接至回收槽。另有露台 40 m² 直接排入市政雨水管。若題設只估垂直降雨 20 mm、忽略損耗，回收槽理論進水量為何？",
+    "options": [
+      "3.6 m³",
+      "4.32 m³",
+      "4.4 m³",
+      "5.12 m³"
+    ],
+    "answer": 0,
+    "solution": "垂直均勻降雨的雨深以水平面為基準，因此使用兩片已接槽屋面的水平投影 180 m²，不用展開的斜面。露台雖然接到雨水管，並不入回收槽，亦不計。進水量是 180×0.020＝3.6 m³；這不是任一綠建築案件的法定認列結論。",
+    "explanation": "垂直均勻降雨的雨深以水平面為基準，因此使用兩片已接槽屋面的水平投影 180 m²，不用展開的斜面。露台雖然接到雨水管，並不入回收槽，亦不計。進水量是 180×0.020＝3.6 m³；這不是任一綠建築案件的法定認列結論。",
+    "optionExplanations": [
+      "正確：只用接到槽的水平面積 180 m² 乘 0.02 m。",
+      "誤以 216 m² 的斜面積乘雨深。",
+      "把未接回收槽的露台也算入。",
+      "既用斜面積，又加了不入槽的露台。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "medium",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "德州水資源發展委員會：屋頂水平投影集雨面積",
+        "url": "https://www.twdb.texas.gov/publications/brochures/conservation/doc/RainwaterHarvestingManual_3rdedition.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "roof_connected_rain",
+      "area": 180,
+      "depthmm": 20
+    },
+    "choiceValues": [
+      3.6,
+      4.32,
+      4.4,
+      5.12
+    ]
+  },
+  {
+    "id": "original-environment-066",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 66,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與衛生設備",
+    "question": "雨水槽有效容量 8 m³，降雨前已存 5 m³。本場雨扣除初期排除後仍有 6 m³ 進槽。降雨期間及結束前無用水，也無蒸發滲漏，超量立即溢流。問本場降雨實際新增多少槽內儲水？",
+    "options": [
+      "0 m³",
+      "3 m³",
+      "6 m³",
+      "8 m³"
+    ],
+    "answer": 1,
+    "solution": "先確定槽的空餘容量是 8−5＝3 m³。進水 6 m³ 大於空餘容量，只能多留 3 m³，其餘 3 m³ 立即溢流。事件後槽有 8 m³，但題目求比事件前的增加量，不是期末總庫存或管線累計進水。",
+    "explanation": "先確定槽的空餘容量是 8−5＝3 m³。進水 6 m³ 大於空餘容量，只能多留 3 m³，其餘 3 m³ 立即溢流。事件後槽有 8 m³，但題目求比事件前的增加量，不是期末總庫存或管線累計進水。",
+    "optionExplanations": [
+      "槽未滿，並非完全不能多存。",
+      "正確：空餘 3 m³ 小於進槽量，因此增加量等於空餘容量。",
+      "6 m³ 是管線流入量，未扣掉滿槽溢流。",
+      "8 m³ 是期末總存量，不是這場雨的增加量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "advanced",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國環保署：回收槽容量與溢流",
+        "url": "https://www.epa.gov/sites/production/files/2015-10/documents/spartanburg_tech_assistance1.pdf#page=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。",
+    "calculation": {
+      "kind": "cistern_event_gain",
+      "capacity": 8,
+      "initial": 5,
+      "inflow": 6
+    },
+    "choiceValues": [
+      0,
+      3,
+      6,
+      8
+    ]
+  },
+  {
+    "id": "original-environment-067",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 67,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與衛生設備",
+    "question": "一段屋頂集雨管有前置攔葉網、初期逕流排除器及回收槽。規劃者想把降雨剛開始、可能挾帶較多屋頂沉積物的一段水先導開，不讓它進槽。哪個零件直接負責此分流？",
+    "options": [
+      "攔葉網，因網孔可判斷雨勢先後",
+      "水槽溢流管，因一開始就排走所有新水",
+      "初期逕流排除器，導開先到的一段逕流",
+      "回用加壓泵，因可控制末端供水壓力"
+    ],
+    "answer": 2,
+    "solution": "攔葉網濾掉較大的落葉，初期逕流排除器則隔離先到的一部分逕流，避免把該段水直接送入槽。溢流是槽滿時的安全排放，幫浦是供水端設備；兩者都不等同初期分流。排除初期逕流也不代表儲水已達飲用水質。",
+    "explanation": "攔葉網濾掉較大的落葉，初期逕流排除器則隔離先到的一部分逕流，避免把該段水直接送入槽。溢流是槽滿時的安全排放，幫浦是供水端設備；兩者都不等同初期分流。排除初期逕流也不代表儲水已達飲用水質。",
+    "optionExplanations": [
+      "攔葉網按尺寸過濾，不能選擇先到的水。",
+      "溢流在儲槽滿時作用，與事件先後不是一回事。",
+      "正確：將事件初期的水導出是其直接功能。",
+      "加壓泵不決定哪一段屋頂逕流進槽。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "medium",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "德州水資源發展委員會：攔葉、初期流分離和水槽",
+        "url": "https://www.twdb.texas.gov/publications/brochures/conservation/doc/RainwaterHarvestingManual_3rdedition.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-068",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 68,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "綠建築與基地",
+    "question": "同一棟假設建築的剖面上，外牆 300 m² 的落水全部接到只限流排放的滯洪池；屋頂及露台另以獨立管線接回收槽。沒有兩槽連通。審圖要避免把外牆面積誤加到回收槽的集雨表，最有用的圖面核對是什麼？",
+    "options": [
+      "量出 300 m² 後直接加到回收槽，因兩者都接了管",
+      "把外牆的實際面積投影到屋頂平面，當成屋頂增加量",
+      "兩槽都含雨水，所以共用一張不標流向的面積表即可",
+      "在分區圖上標每個集水面與末端槽體，逐一追到管線終點"
+    ],
+    "answer": 3,
+    "solution": "同一案可同時有滯洪和回收；指定回收槽能取得的水，必須有實際連通的集排水路徑。題設外牆管通往另一槽，不能用面積大小或同為雨水改變其目的地。分區表應與管線圖逐一對應，再分別核對適用規則，避免重複認列。",
+    "explanation": "同一案可同時有滯洪和回收；指定回收槽能取得的水，必須有實際連通的集排水路徑。題設外牆管通往另一槽，不能用面積大小或同為雨水改變其目的地。分區表應與管線圖逐一對應，再分別核對適用規則，避免重複認列。",
+    "optionExplanations": [
+      "接管不等於接到這個槽；目的地是另一滯洪池。",
+      "投影不能把不連通的面變成回用來源。",
+      "不標流向將無法排除重複或錯列。",
+      "正確：核對集水面、供水路徑和終點，才能確認歸屬。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "medium",
+    "createdAt": "2026-12-07",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "內政部建研所：雨水貯集利用系統模組設計手冊",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=862&s=212593"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];
