@@ -12172,5 +12172,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-085",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 85,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋混凝土剪力",
+    "question": "一根鋼筋混凝土梁已出現典型斜向剪力裂縫。若採簡化桁架模型，並假設垂直箍筋穿過裂縫且兩端有效錨定，哪項最能描述箍筋的角色？",
+    "options": [
+      "以受拉跨接斜裂縫，與混凝土斜向壓力路徑共同傳遞剪力",
+      "作為唯一的斜向受壓構件，以此完全取代混凝土",
+      "只作用於梁跨中的彎曲受拉區，與斜裂縫無關",
+      "箍筋只在澆置前定位主筋，梁硬化後不再受力"
+    ],
+    "answer": 0,
+    "solution": "斜向裂縫出現後，穿越裂縫且錨定有效的箍筋可藉拉力連接裂縫兩側。在簡化桁架模型中，箍筋是受拉腹桿，混凝土提供斜向壓桿，兩者配合其他構件維持剪力的傳遞。",
+    "explanation": "斜向裂縫出現後，穿越裂縫且錨定有效的箍筋可藉拉力連接裂縫兩側。在簡化桁架模型中，箍筋是受拉腹桿，混凝土提供斜向壓桿，兩者配合其他構件維持剪力的傳遞。",
+    "optionExplanations": [
+      "正確：正確對應跨越裂縫的箍筋拉力和混凝土斜壓路徑。",
+      "模型中的斜壓桿由混凝土提供，不能由垂直箍筋完全取代。",
+      "箍筋主要的剪力工作與斜裂縫直接有關，不只視作跨中彎曲筋。",
+      "定位是施工功能之一，不能抹除硬化構件中的受力用途。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "德州大學 Center for Transportation Research｜混凝土剪力與扭力設計模型研究",
+        "url": "https://library.ctr.utexas.edu/digitized/texasarchive/phase1/248-2-ctr.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-086",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 86,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋混凝土錨定",
+    "question": "一根梁的直線受拉鋼筋須在某控制斷面發展設計拉力。假設沒有彎鉤、端頭或其他替代錨定，若鋼筋過了該控制斷面後很快截斷，提供的有效黏結長度不足，最直接的疑慮是什麼？",
+    "options": [
+      "鋼筋截面不變，便必然可在控制斷面發展設計拉力",
+      "鋼筋與混凝土之間可能先滑移或發生黏結破壞，使控制斷面無法發揮所需拉力",
+      "直線筋截短只會讓重量減少，不影響受力",
+      "只要混凝土外觀沒有裂縫，就能證明錨定足夠"
+    ],
+    "answer": 1,
+    "solution": "控制斷面的鋼筋拉力須沿伸入混凝土的有效長度，經黏結逐步傳遞給周圍混凝土。若黏結長度不夠，可能還沒發展所需拉力便先滑移或破壞；這是錨定問題，不能只看鋼筋本身的截面或材料強度。",
+    "explanation": "控制斷面的鋼筋拉力須沿伸入混凝土的有效長度，經黏結逐步傳遞給周圍混凝土。若黏結長度不夠，可能還沒發展所需拉力便先滑移或破壞；這是錨定問題，不能只看鋼筋本身的截面或材料強度。",
+    "optionExplanations": [
+      "鋼筋本身能承擔的拉力，並不等於黏結能傳遞同樣的力。",
+      "正確：指出黏結失效可能先於發展設計拉力。",
+      "截短有效錨定長度直接影響傳力。",
+      "表面外觀不足以證明埋入區的有效錨定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國混凝土學會 ACI CT-25｜混凝土術語：鋼筋伸展長度",
+        "url": "https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf#page=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-087",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 87,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "平板與柱接合",
+    "question": "一座鋼筋混凝土無梁平板由柱直接支承，檢核發現內柱周邊出現可能的局部沖切破壞面。只問破壞機制及其位置，下列哪一種判讀最合理？",
+    "options": [
+      "這是整片樓板只沿跨中單一彎曲截面形成的機制",
+      "這是柱身軸力降伏，與柱周樓板無關",
+      "這是柱反力集中造成柱周板厚範圍內的雙向剪力破壞",
+      "這是張力鋼筋的溫度伸長，均勻發生於全板"
+    ],
+    "answer": 2,
+    "solution": "無梁平板把重力直接送入柱，柱反力集中在柱板接合處，附近樓板須沿包圍柱的周界傳遞剪力。沖切是該處三維的局部剪力破壞，不能用跨中單純彎曲是否合格代替查核。",
+    "explanation": "無梁平板把重力直接送入柱，柱反力集中在柱板接合處，附近樓板須沿包圍柱的周界傳遞剪力。沖切是該處三維的局部剪力破壞，不能用跨中單純彎曲是否合格代替查核。",
+    "optionExplanations": [
+      "跨中彎曲和柱周沖切位置與受力機制不同。",
+      "題設破壞面位於柱周樓板，不應視為柱材軸力降伏。",
+      "正確：指出集中柱反力及包圍柱的局部雙向剪力機制。",
+      "題設與均勻溫度伸長無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國混凝土學會 ACI｜雙向樓板柱板接合剪力補強指南",
+        "url": "https://www.concrete.org/store/productdetail.aspx?Format=DOWNLOAD&ItemID=421120&Language=English&Units=US_Units"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-088",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 88,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋混凝土扭力",
+    "question": "一根鋼筋混凝土邊梁須抵抗由偏置托件引入、不能從整體平衡中省略的扭矩。採開裂後空間桁架類比時，下列哪一組配筋最符合扭力傳遞機理？",
+    "options": [
+      "只加密梁底中央的縱向鋼筋，其他面完全不設傳力鋼筋",
+      "僅配置梁中央的一根縱向鋼筋做為扭轉軸",
+      "只加單側開口橫筋，忽略截面其他面的扭力傳遞",
+      "設置有效錨定的封閉橫向箍筋，並配合沿截面周邊配置的縱向鋼筋"
+    ],
+    "answer": 3,
+    "solution": "扭轉會在截面周邊形成環繞的剪流。開裂後的空間桁架以周邊縱筋與封閉箍筋承擔拉力分量，以混凝土斜壓路徑承擔壓力分量；單靠某一面或截面中心的鋼筋無法形成同樣的閉合路徑。",
+    "explanation": "扭轉會在截面周邊形成環繞的剪流。開裂後的空間桁架以周邊縱筋與封閉箍筋承擔拉力分量，以混凝土斜壓路徑承擔壓力分量；單靠某一面或截面中心的鋼筋無法形成同樣的閉合路徑。",
+    "optionExplanations": [
+      "梁底局部縱筋不足以承接其他面的扭力分量。",
+      "中心縱筋不提供題設模型所需的周邊環繞路徑。",
+      "單側開口橫筋不構成此模型所需的封閉橫向傳力。",
+      "正確：封閉橫筋與周邊縱筋能與混凝土斜壓路徑共同作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "德州大學 Center for Transportation Research｜混凝土剪力與扭力設計模型研究",
+        "url": "https://library.ctr.utexas.edu/digitized/texasarchive/phase1/248-2-ctr.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-089",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 89,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預力混凝土",
+    "question": "比較甲廠製先拉式預力構件，與乙以永久端錨施力的後拉式混凝土構件。只比較初始預力如何傳入已達所需強度的混凝土，不討論後續灌漿。哪項正確？",
+    "options": [
+      "甲放張後以鋼材與混凝土的黏結逐步傳力；乙張拉後主要由永久端錨把預力引入構件",
+      "甲和乙均仰賴永久端錨在放張後把力直接傳給構件",
+      "甲由端錨傳力；乙只有灌漿硬化後才可能受到預力",
+      "甲乙均直到構件發生彎曲裂縫後才開始有預力"
+    ],
+    "answer": 0,
+    "solution": "先拉法先張拉鋼材，再澆置並待混凝土達所需強度；放張後，鋼材沿傳遞長度藉黏結把力送入混凝土。後拉法是在混凝土硬化後張拉鋼材，鎖定時由永久端錨把力導入構件，初始傳力不必等灌漿硬化。",
+    "explanation": "先拉法先張拉鋼材，再澆置並待混凝土達所需強度；放張後，鋼材沿傳遞長度藉黏結把力送入混凝土。後拉法是在混凝土硬化後張拉鋼材，鎖定時由永久端錨把力導入構件，初始傳力不必等灌漿硬化。",
+    "optionExplanations": [
+      "正確：同時正確區分先拉的黏結傳力與後拉的初始端錨傳力。",
+      "題設先拉構件不由永久端錨對成品承擔這項傳力。",
+      "混淆先拉機制；後拉鎖定時端錨已能引入預力。",
+      "預力施加不以外荷載先造成彎曲開裂為前提。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA PDDM 第 10 章｜先拉式與後拉式預力傳遞",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/Chapter_10_2.pdf#page=43"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-090",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 90,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震連梁與剪力牆",
+    "question": "兩片相鄰的鋼筋混凝土剪力牆在各層以連梁連接。側力作用下，若連梁能傳遞兩牆間的垂直剪力，累積至牆腳後，最可能出現何種共同抵抗傾覆的機制？",
+    "options": [
+      "兩片牆完全不交換豎向力，仍與互不連接的牆相同",
+      "連梁剪力令一側牆有附加壓力、另一側有附加拉力分量，牆距使兩者可形成抵抗傾覆的力偶",
+      "兩片牆均因連梁得到同方向等大的附加壓力，形成純力偶",
+      "連梁只限制門洞寬度，並不改變兩牆受力"
+    ],
+    "answer": 1,
+    "solution": "側移使連梁端部出現豎向剪力，連梁施於兩側牆體的力方向相反。沿樓層累積後，一牆的附加軸力偏壓，另一牆偏拉；這對附加力與兩牆間距可共同抵抗一部分整體傾覆矩，並不表示任一牆的總軸力必為負。",
+    "explanation": "側移使連梁端部出現豎向剪力，連梁施於兩側牆體的力方向相反。沿樓層累積後，一牆的附加軸力偏壓，另一牆偏拉；這對附加力與兩牆間距可共同抵抗一部分整體傾覆矩，並不表示任一牆的總軸力必為負。",
+    "optionExplanations": [
+      "忽略了連梁傳遞的相反向豎力。",
+      "正確：正確描述由連梁剪力累積而來的牆肢力偶。",
+      "同方向的兩個壓力有合力，不能構成題設的純力偶。",
+      "可傳剪力的連梁已介入兩牆間的結構傳力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 NIST NEHRP 技術指南｜現澆混凝土特殊結構牆與連梁",
+        "url": "https://www.nist.gov/publications/nehrp-seismic-design-technical-brief-no-6-seismic-design-cast-place-concrete-special"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-091",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 91,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震柱與填充牆",
+    "question": "某鋼筋混凝土框架內的半高砌體填充牆，未留足以避免碰觸的分離空間。地震側移時填充牆限制柱下段的側向變形，只剩窗旁上方短段能明顯變形。哪個判斷最適當？",
+    "options": [
+      "因整根柱的混凝土高度沒變，柱內力完全不受填充牆影響",
+      "填充牆只增加豎向自重，不可能改變柱的側向受力",
+      "柱的有效變形段變短，可能形成短柱效應而增大局部剪力需求",
+      "裸露段越短，所分配的側向剪力就必然越小"
+    ],
+    "answer": 2,
+    "solution": "未分離的填充牆可能在地震側移時限制柱的一部分，使層間相對位移主要集中在較短的裸露段。短段側向剛性較高，可能吸引較多剪力並提高脆性剪壞風險；重點是實際受拘束的長度，不是全柱幾何高度。",
+    "explanation": "未分離的填充牆可能在地震側移時限制柱的一部分，使層間相對位移主要集中在較短的裸露段。短段側向剛性較高，可能吸引較多剪力並提高脆性剪壞風險；重點是實際受拘束的長度，不是全柱幾何高度。",
+    "optionExplanations": [
+      "整體柱高不變，仍可能因局部拘束改變有效變形長度。",
+      "填充牆可接觸柱並改變側向傳力，不只增加重量。",
+      "正確：指出局部變形段縮短與剪力需求上升的可疑機制。",
+      "同樣側移條件下，不能因裸露段較短就判定剪力必較小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 FEMA E-74｜填充牆與短柱效應",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_earthquakes_reducing-the-risks-of-nonstructural-earthquake-damage-a-practical-guide-fema-e-74.pdf#page=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-092",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 92,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震鋼構斜撐",
+    "question": "比較一般細長斜撐和挫屈束制斜撐。針對挫屈束制斜撐設計上預期的往復拉壓行為，哪項敘述最適當？",
+    "options": [
+      "主要由外套承受全部軸力並反覆降伏，鋼芯只用於定位",
+      "束制機構的目的在使鋼芯受壓時比一般細長桿更易整體挫屈",
+      "鋼芯只在拉向受力，受壓時完全依賴另一根斜撐",
+      "鋼芯主要承受往復軸力並可拉壓降伏，束制機構主要限制挫屈以維持穩定耗能"
+    ],
+    "answer": 3,
+    "solution": "挫屈束制斜撐把軸力傳遞與抗挫屈功能分開：鋼芯承受往復軸力並可在拉、壓兩向降伏，束制機構抑制鋼芯的側向挫屈。由此提升往復耗能穩定性，而不是把外套當成主要軸力耗能件。",
+    "explanation": "挫屈束制斜撐把軸力傳遞與抗挫屈功能分開：鋼芯承受往復軸力並可在拉、壓兩向降伏，束制機構抑制鋼芯的側向挫屈。由此提升往復耗能穩定性，而不是把外套當成主要軸力耗能件。",
+    "optionExplanations": [
+      "把外套與核心的主要受力任務顛倒。",
+      "束制機構用以限制挫屈，不是促進挫屈。",
+      "不能把挫屈束制斜撐當成僅能受拉的拉索。",
+      "正確：正確區分核心的軸向耗能及束制機構的穩定功能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC 耐震規範解說｜挫屈束制斜撐軸力、束制及耗能原理",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/aisc-341-16_june-2018.pdf#page=350"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];

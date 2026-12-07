@@ -1658,7 +1658,7 @@
     "id": "97-structure-36",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "結構動力與耐震",
+    "chapter": "耐震設計",
     "question": "「建築物耐震設計規範」針對勁度不規則(極軟層)之規定,係指該層之側向勁度在上一層側向勁度之多少%以下?",
     "options": [
       "60",
@@ -1671,7 +1671,7 @@
       0
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "民國97年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/97-structure/q-36.png",
     "sourcePage": 4,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1680,13 +1680,44 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "極軟層按勁度判別",
+    "explanationSummary": "與上一層相比，側向勁度低於 60% 是極軟層門檻之一。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "先看題目指定的比較對象是「上一層」，不是「上三層平均」。依耐震規範的豎向不規則判別，極軟層的條件為本層側向勁度低於上一層的 60%，或低於上三層平均的 70%。題目問數值，選 60%；規範原文是「低於」，臨界值不要讀成相同。",
+    "optionExplanations": [
+      "60% 是與上一層相比的極軟層門檻。",
+      "70% 是極軟層的上三層平均門檻，也是一般軟層的上一層門檻。",
+      "80% 是一般軟層與上三層平均比較的門檻。",
+      "90% 不是表中任一上述門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：耐震規範表 1-2，勁度不規則",
+        "url": "https://www.nlma.gov.tw/uploads/files/aecbe2d5916554a9631bacbc69b0f1b7.pdf#page=10"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範及解說修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "97-structure-37",

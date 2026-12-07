@@ -355,7 +355,7 @@
     "id": "105-structure-07",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎構造",
     "question": "進行建築物地基調查計畫時,依「建築物基礎構造設計規範」,調查深度至少應達到可據以確認基地之地層狀況、基礎設計與施工安全所需要之深度。對於深開挖工程,調查深度至少應達可確認之承載層,或不透水層深度或幾倍的開挖深度範圍?",
     "options": [
       "0.5~1.0",
@@ -374,7 +374,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國105年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/105-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -385,13 +385,40 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "深開挖地基調查深度",
+    "explanationSummary": "深開挖的調查深度按地層及水文條件擇定，題列倍數為開挖深度的1.5至2.5倍。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "調查不是到預定開挖底就停止。還要有足夠資料判斷開挖底以下的土層、地下水和擋土支撐所需條件。規範對深開挖列出1.5至2.5倍的範圍，或達可確認之承載層或不透水層；不能不看地層就一律採最低倍數。",
+    "optionExplanations": [
+      "0.5至1.0倍不是深開挖的規範範圍。",
+      "1.0至1.2倍不是本題適用範圍。",
+      "正確：深開挖按條件調查至1.5至2.5倍開挖深度，或確認相應地層。",
+      "3.0至4.0倍不是題目所引規範的列定範圍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物基礎構造設計規範》：深開挖調查深度",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120620.pdf#page=44"
+      }
+    ]
   },
   {
     "id": "105-structure-08",

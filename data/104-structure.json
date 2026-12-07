@@ -1699,7 +1699,7 @@
     "id": "104-structure-33",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "下列那一項不是鋼筋混凝土梁韌性設計應考量之項目?",
     "options": [
       "fc+100 拉力鋼筋比ρ 不得大於 ,亦不得大於0.025 4fy",
@@ -1718,7 +1718,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國104年歷屆考題，按當年官方答案與題設判讀；所附條文另作查核，版本請以規範沿革及個案適用日期為準。",
     "image": "assets/104-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1729,13 +1729,44 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "韌性梁主筋的降伏與抗拉強度",
+    "explanationSummary": "題列B把抗拉強度／降伏強度的比值限制方向寫反；不是要求該比值不大於1.25。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "按考題當時的《結構混凝土設計規範》第15章，比較四項的受力目的。梁寬、拉筋量上限及梁端第一道閉合箍筋位置，分別關係施工傳力、撓曲韌性和端部圍束。對規範所列替用品級的耐震主筋，實測抗拉強度與實測降伏強度之比不得小於1.25，讓鋼筋降伏後仍有強度發展空間。",
+    "optionExplanations": [
+      "考題當時對耐震梁拉筋比同時設公式上限及0.025上限。",
+      "錯誤：題列鋼筋條件不符當時的規定，抗拉／降伏強度比值限制應是不小於1.25。",
+      "考題當時梁寬不得小於25 cm，且不得小於梁全深的0.3倍。",
+      "梁端第一個閉合箍筋距支承面不得超過5 cm，屬端部圍束要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 7,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《結構混凝土設計規範》100年版：耐震構材鋼筋與韌性梁",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000801914-15.pdf#page=5"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "104-structure-34",

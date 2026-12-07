@@ -1658,7 +1658,7 @@
     "id": "97-structure-36",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "結構動力與耐震",
+    "chapter": "耐震設計",
     "question": "「建築物耐震設計規範」針對勁度不規則(極軟層)之規定,係指該層之側向勁度在上一層側向勁度之多少%以下?",
     "options": [
       "60",
@@ -1671,7 +1671,7 @@
       0
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "民國97年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/97-structure/q-36.png",
     "sourcePage": 4,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1680,13 +1680,44 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "極軟層按勁度判別",
+    "explanationSummary": "與上一層相比，側向勁度低於 60% 是極軟層門檻之一。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "先看題目指定的比較對象是「上一層」，不是「上三層平均」。依耐震規範的豎向不規則判別，極軟層的條件為本層側向勁度低於上一層的 60%，或低於上三層平均的 70%。題目問數值，選 60%；規範原文是「低於」，臨界值不要讀成相同。",
+    "optionExplanations": [
+      "60% 是與上一層相比的極軟層門檻。",
+      "70% 是極軟層的上三層平均門檻，也是一般軟層的上一層門檻。",
+      "80% 是一般軟層與上三層平均比較的門檻。",
+      "90% 不是表中任一上述門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：耐震規範表 1-2，勁度不規則",
+        "url": "https://www.nlma.gov.tw/uploads/files/aecbe2d5916554a9631bacbc69b0f1b7.pdf#page=10"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範及解說修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "97-structure-37",
@@ -2901,7 +2932,7 @@
     "id": "98-structure-21",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "建築物極限層剪力強度之檢核條件為:任一樓層強度與其設計剪力強度的比值,不得低於其上層所得比值的多少%?",
     "options": [
       "80",
@@ -2920,7 +2951,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國98年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/98-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2931,13 +2962,44 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "相鄰樓層極限剪力檢核",
+    "explanationSummary": "比較樓層強度／設計剪力的比值，下一層不得低於上層的 80%。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "先各自把本層的極限層剪力強度除以本層設計層剪力，再把這個無因次比值與上層所得比值相比。若上層比值為 1.25，本層最低須達 0.8×1.25＝1.00；絕不能直接比較兩層剪力強度，亦不能拿勁度不規則的數值代用。",
+    "optionExplanations": [
+      "80% 為極限層剪力強度比值的相鄰層檢核門檻。",
+      "70% 是勁度條件常見數字，不是此項強度比門檻。",
+      "60% 會放寬到低於規定的強度比，亦易與極軟層勁度門檻混淆。",
+      "50% 不是規範所定的下限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：耐震規範解說第 2 章，極限層剪力強度",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130301-2.pdf#page=19"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範及解說修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "98-structure-22",
@@ -3193,7 +3255,7 @@
     "id": "98-structure-27",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依據我國結構混凝土設計規範,鋼筋混凝土(RC)柱中若埋設管道或管線,其所占用面積不得大於該RC 柱強度計算斷面積之多少%?",
     "options": [
       "2",
@@ -3212,7 +3274,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國98年歷屆考題，按當年官方答案與題設判讀；所附條文另作查核，版本請以規範沿革及個案適用日期為準。",
     "image": "assets/98-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3223,13 +3285,44 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "埋設物占柱截面",
+    "explanationSummary": "管道、管線及相關埋設物占用面積上限為柱強度計算斷面的 4%。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "以一個垂直柱軸的截面檢核：先總計該截面上管線等實際占去的面積，再和強度計算所用柱截面相比。若柱計算截面為 2,500 cm²，4% 就是 100 cm²。這只是占面積的限值，並不免除檢查管線位置、鋼筋、保護層與承載影響。",
+    "optionExplanations": [
+      "2% 雖低於上限，不是題問最大容許比例。",
+      "4% 為題問的柱截面占用面積限制。",
+      "8% 超過 4% 上限。",
+      "10% 超過上限，且不能用管徑比例取代面積比。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：110 年結構混凝土施工規範 6.6.2 埋設物",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/1100809581.pdf#page=61"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "98-structure-28",
@@ -5347,7 +5440,7 @@
     "id": "99-structure-28",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構",
     "question": "依據我國鋼結構施工規範之要求,進行螺栓鎖緊時,會對高強度螺栓產生預拉力,鎖緊之最小預拉力應達到多少倍的螺栓最小抗拉強度F u?",
     "options": [
       "0.3",
@@ -5366,7 +5459,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國99年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/99-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -5376,13 +5469,40 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高強度螺栓最小預拉力",
+    "explanationSummary": "考題採相當於螺栓最小抗拉承載力 70% 的預拉力。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "這裡容易把應力和力混用。若 Fu 表示最小抗拉應力，先乘螺栓的有效抗拉面積得到抗拉力，再乘 0.70；若表值直接是抗拉力，便直接乘 0.70。上述是題目考的最小預拉力基準，實際施工須按螺栓規格與適用表值檢驗。",
+    "optionExplanations": [
+      "0.3 低於題問規定的最小比例。",
+      "0.5 不能取代規定的 0.7。",
+      "0.7 是題問最小預拉力對最小抗拉承載力的比例。",
+      "0.9 不是這道題依據的規範比例。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：鋼結構施工規範第 5 章，螺栓預拉力",
+        "url": "https://www.nlma.gov.tw/uploads/files/4b901fd54cf54492f2ba03f38e72c590.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "99-structure-29",
@@ -7742,7 +7862,7 @@
     "id": "100-structure-33",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依據我國結構混凝土設計規範,鋼筋混凝土梁主筋之90 度標準彎鉤,其自由端的直線延伸長度至少應為主筋直徑的多少倍?",
     "options": [
       "6",
@@ -7761,7 +7881,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國100年歷屆考題，按當年官方答案與題設判讀；所附條文另作查核，版本請以規範沿革及個案適用日期為準。",
     "image": "assets/100-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -7772,19 +7892,50 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "主筋標準直角彎鉤",
+    "explanationSummary": "90° 主筋標準彎鉤的自由端直段至少 12db。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "辨認題目問的是梁主筋，而非箍筋的彎鉤；量測的項目是彎完之後的直線尾段，不是內彎直徑，也不是從臨界斷面算到彎鉤末端的伸展長度。以直徑 25 mm 的鋼筋舉例，該直段為至少 300 mm。",
+    "optionExplanations": [
+      "6db 不是本題主筋 90° 彎鉤的尾段要求。",
+      "8db 不足以符合題問的標準直段。",
+      "10db 仍比規定短 2db。",
+      "12db 是主筋 90° 標準彎鉤的直段尺寸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 7,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物混凝土結構設計規範表 25.3.1，標準彎鉤",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120815.pdf#page=444"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "100-structure-34",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依據我國結構混凝土設計規範,鋼筋混凝土樓版中若埋設管道或管線,管之外徑不得大於樓版厚度之多少?",
     "options": [
       "1/5",
@@ -7803,7 +7954,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國100年歷屆考題，按當年官方答案與題設判讀；所附條文另作查核，版本請以規範沿革及個案適用日期為準。",
     "image": "assets/100-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -7814,13 +7965,44 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓版內管線直徑",
+    "explanationSummary": "一般埋設規定以管外徑不超過版厚 1/3 為限。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "用管的外徑除以整體版厚，不是以內徑或結構有效深度計算。例如 150 mm 厚的版，在此比例檢核的外徑上限是 50 mm。管線集中、交叉、鋼筋淨距、保護層仍需檢討，不能因直徑合格就直接判定可以施工。",
+    "optionExplanations": [
+      "1/5 是較小的比例，不是本題一般上限。",
+      "1/4 也小於規範的一般外徑上限。",
+      "1/3 為一般規定；管徑用外徑。",
+      "1/2 過大，不能當作一般上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 7,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：110 年結構混凝土施工規範 6.6.2 埋設物",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/1100809581.pdf#page=61"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "100-structure-35",
@@ -9595,7 +9777,7 @@
     "id": "101-structure-27",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "依據建築物耐震設計規範之規定,靜力設計用的最小設計水平總橫力(V)會與下列那一項目無直接關係?",
     "options": [
       "結構面積",
@@ -9614,7 +9796,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國101年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/101-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -9625,19 +9807,50 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "最小設計水平總橫力的變數",
+    "explanationSummary": "樓地板面積不是直接代入 V 的變數，重量 W、用途 I 與譜值 SaD 都是。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "依等值靜力法的最小設計水平總橫力架構，地震力以有效重量乘上與地震譜、用途及結構韌性等相關的係數求得。面積可能在估算重量或判定使用類別時間接影響結果，卻不應答成公式直接用面積乘出 V。",
+    "optionExplanations": [
+      "結構面積可間接影響有效地震重量等，但不是此公式的直接變數。",
+      "建物的有效地震重量 W 直接參與計算。",
+      "用途係數 I 直接乘入地震力計算。",
+      "設計水平譜加速度 SaD 直接影響採用的地震力係數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：耐震規範第 2.2 節，最小設計水平總橫力",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130301-2.pdf#page=2"
+      },
+      {
+        "title": "國土署：建築物耐震設計規範及解說修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "101-structure-28",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依據我國結構混凝土設計規範,鋼筋混凝土構材之主筋若須採用束筋之型式設計時,則每一束束筋的主筋數量不得超過多少支?",
     "options": [
       "2",
@@ -9656,7 +9869,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國101年歷屆考題，按當年官方答案與題設判讀；所附條文另作查核，版本請以規範沿革及個案適用日期為準。",
     "image": "assets/101-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -9667,13 +9880,44 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非預力成束主筋支數",
+    "explanationSummary": "一束非預力平行主筋至多四根。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "成束是讓多支平行鋼筋併成一束，不是讓每一支完全等同於單獨配置。每束最多四支，且須按規範另外檢查橫向圍束、伸展及搭接。增加配筋量不能靠把第五支也併入同一束來解決。",
+    "optionExplanations": [
+      "兩支可以成束，但不是支數上限。",
+      "三支仍未達規定上限，另需考慮束筋伸展要求。",
+      "四支為一束主筋允許的最大支數。",
+      "五支超過上限，不能視為一組合格束筋。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築物混凝土結構設計規範第 25.6 節，束筋",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120815.pdf#page=473"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "101-structure-29",
@@ -16479,7 +16723,7 @@
     "id": "104-structure-33",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "下列那一項不是鋼筋混凝土梁韌性設計應考量之項目?",
     "options": [
       "fc+100 拉力鋼筋比ρ 不得大於 ,亦不得大於0.025 4fy",
@@ -16498,7 +16742,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國104年歷屆考題，按當年官方答案與題設判讀；所附條文另作查核，版本請以規範沿革及個案適用日期為準。",
     "image": "assets/104-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -16509,13 +16753,44 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "韌性梁主筋的降伏與抗拉強度",
+    "explanationSummary": "題列B把抗拉強度／降伏強度的比值限制方向寫反；不是要求該比值不大於1.25。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "按考題當時的《結構混凝土設計規範》第15章，比較四項的受力目的。梁寬、拉筋量上限及梁端第一道閉合箍筋位置，分別關係施工傳力、撓曲韌性和端部圍束。對規範所列替用品級的耐震主筋，實測抗拉強度與實測降伏強度之比不得小於1.25，讓鋼筋降伏後仍有強度發展空間。",
+    "optionExplanations": [
+      "考題當時對耐震梁拉筋比同時設公式上限及0.025上限。",
+      "錯誤：題列鋼筋條件不符當時的規定，抗拉／降伏強度比值限制應是不小於1.25。",
+      "考題當時梁寬不得小於25 cm，且不得小於梁全深的0.3倍。",
+      "梁端第一個閉合箍筋距支承面不得超過5 cm，屬端部圍束要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 7,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《結構混凝土設計規範》100年版：耐震構材鋼筋與韌性梁",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000801914-15.pdf#page=5"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "104-structure-34",
@@ -17239,7 +17514,7 @@
     "id": "105-structure-07",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎構造",
     "question": "進行建築物地基調查計畫時,依「建築物基礎構造設計規範」,調查深度至少應達到可據以確認基地之地層狀況、基礎設計與施工安全所需要之深度。對於深開挖工程,調查深度至少應達可確認之承載層,或不透水層深度或幾倍的開挖深度範圍?",
     "options": [
       "0.5~1.0",
@@ -17258,7 +17533,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國105年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/105-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -17269,13 +17544,40 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "深開挖地基調查深度",
+    "explanationSummary": "深開挖的調查深度按地層及水文條件擇定，題列倍數為開挖深度的1.5至2.5倍。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "調查不是到預定開挖底就停止。還要有足夠資料判斷開挖底以下的土層、地下水和擋土支撐所需條件。規範對深開挖列出1.5至2.5倍的範圍，或達可確認之承載層或不透水層；不能不看地層就一律採最低倍數。",
+    "optionExplanations": [
+      "0.5至1.0倍不是深開挖的規範範圍。",
+      "1.0至1.2倍不是本題適用範圍。",
+      "正確：深開挖按條件調查至1.5至2.5倍開挖深度，或確認相應地層。",
+      "3.0至4.0倍不是題目所引規範的列定範圍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物基礎構造設計規範》：深開挖調查深度",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120620.pdf#page=44"
+      }
+    ]
   },
   {
     "id": "105-structure-08",
@@ -19918,7 +20220,7 @@
     "id": "106-structure-14",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "依「混凝土結構設計規範」耐震設計之特別規定,柱縱向鋼筋之鋼筋比不得大於多少%?",
     "options": [
       "4",
@@ -19937,7 +20239,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國106年歷屆考題，按當年官方答案與題設判讀；所附條文另作查核，版本請以規範沿革及個案適用日期為準。",
     "image": "assets/106-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -19948,13 +20250,44 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震柱縱向鋼筋比上限",
+    "explanationSummary": "在本題耐震設計特別規定下，柱縱向鋼筋面積不得大於總斷面積的6%。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "用總柱斷面積 A_g 當分母、縱向鋼筋總面積 A_st 當分子；考題適用的特別規定是 0.01A_g≤A_st≤0.06A_g。上限除了受力考量，也避免主筋過密造成混凝土難以澆置。不要把其他類型柱的一般限制套到本題的耐震柱。",
+    "optionExplanations": [
+      "4%可低於上限，但不是規定的最大值。",
+      "正確：上限是0.06A_g，也就是6%。",
+      "8%不是本題耐震特別規定的上限。",
+      "10%超過本題耐震柱的上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《結構混凝土設計規範》100年版第15.5.3節：柱縱向鋼筋",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000801914-15.pdf#page=10"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "106-structure-15",
@@ -20993,7 +21326,7 @@
     "id": "106-structure-33",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構系統",
     "question": "對鋼構造建築物的設計,根據現行「鋼結構極限設計法規範」,D=靜載重、L=活載重、E=地震力載重,則下列載重組合何者正確?",
     "options": [
       "D+L",
@@ -21012,7 +21345,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國106年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/106-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -21023,19 +21356,46 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "極限設計的地震載重組合",
+    "explanationSummary": "題列正確組合是0.9D±E；正負號表示檢核地震效應的兩個可能方向。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "極限設計採係數化組合檢核強度，不直接用未加係數的靜、活載重相加。當靜載重有穩定效果而地震效應可能不利時，例如有上拔或傾覆疑慮，規範另列減少有利靜載重的0.9D±E。實際仍須逐一檢核適用組合，而非只算這一式。",
+    "optionExplanations": [
+      "未乘適用載重因數，不是題列規範的極限組合。",
+      "本文重力組合是1.2D＋1.6L，不是1.4D＋1.6L。",
+      "不是題列《鋼結構極限設計法》地震組合。",
+      "正確：0.9D±E為規範所列組合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《鋼結構極限設計法》第2章：載重係數與載重組合",
+        "url": "https://www.nlma.gov.tw/uploads/files/c75f99b48037077e10f4bac06e23c8e5.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "106-structure-34",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土結構",
     "question": "設計鋼筋混凝土梁時,在不受風雨侵襲且不與土壤接觸者,其鋼筋之混凝土保護層最少需幾公分?",
     "options": [
       "2.5",
@@ -21054,7 +21414,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國106年歷屆考題，按當年官方答案與題設判讀；所附條文另作查核，版本請以規範沿革及個案適用日期為準。",
     "image": "assets/106-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -21065,13 +21425,44 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內場鑄梁的保護層",
+    "explanationSummary": "不受風雨且不接觸土壤的場鑄非預力RC梁，保護層至少4.0 cm。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "先看構件是梁，再看暴露環境，不能套入樓板、貼地基礎或預力構材的數字。題目給定室內無風雨且不接觸土壤，通常場鑄非預力梁按40 mm；有箍筋時從混凝土外表面量到最外側箍筋外緣。防火或特別暴露仍可能要求更厚。",
+    "optionExplanations": [
+      "2.5 cm低於本題非預力梁的一般下限。",
+      "正確：40 mm，也就是4.0 cm。",
+      "5.5 cm不是本題條件的最低值。",
+      "7.0 cm不是本題條件的最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物混凝土結構設計規範》表20.5.1.3.1：場鑄非預力構件的保護層",
+        "url": "https://www.nlma.gov.tw/uploads/files/011d9249cac7d6c5547786aa348e352a.pdf#page=359"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "106-structure-35",
@@ -24193,7 +24584,7 @@
     "id": "108-structure-10",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構載重",
     "question": "非公眾使用之建築物,若樓地板面積為120 m²,單位面積之靜載重為420 kg/m²、活載重為 460 kg/m²,則設計時依建築技術規則規定,本案設計載重可以如何調整?",
     "options": [
       "不能調整活載重",
@@ -24212,7 +24603,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/108-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -24223,13 +24614,40 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "活載重折減的適用條件",
+    "explanationSummary": "題目給定的活載重460 kg/m²未超過500 kg/m²，且按非公眾使用及120 m²受載面積判讀，可折減活載重。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "依考題時的建築構造編第25條，規範指定構件的活載重未超過500 kg/m²、不屬當時條文排除的公眾使用場所，且其承受載重面積超過14 m²時，可按規定折減。本題以120 m²作為受載面積判讀；實際設計要算個別構件分攤的面積，並依適用條文檢查用途及折減上限。",
+    "optionExplanations": [
+      "在本題採用的條件下，可按規定折減活載重。",
+      "正確：可減少的是活載重，而不是靜載重。",
+      "這些條件不是要求提高活載重的觸發條件。",
+      "靜載重應按實際永久重量計入，不能以補加靜載重取代活載重折減檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築技術規則》建築構造編第25條修正對照：活載重折減",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/law/1110907.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "108-structure-11",
@@ -24711,7 +25129,7 @@
     "id": "108-structure-19",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土結構",
     "question": "依據建築技術規則規定,防空避難室構造應一律為下列何種構造?",
     "options": [
       "鋼筋混凝土構造或鋼骨鋼筋混凝土構造",
@@ -24730,7 +25148,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/108-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -24741,13 +25159,40 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防空避難設備構造類型",
+    "explanationSummary": "防空避難設備可採鋼筋混凝土（RC）或鋼骨鋼筋混凝土（SRC），不是一般純鋼構。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "依建築設計施工編防空避難設備相關規定，檢討對象是從屬於設計的防空避難設備，其構造另有限定。SRC是有鋼骨的鋼筋混凝土複合構造，不能因名稱含「鋼骨」，就把未包覆成SRC的鋼構造視為同一類。",
+    "optionExplanations": [
+      "正確：鋼筋混凝土或鋼骨鋼筋混凝土。",
+      "SRC在列，但純鋼構不是規定的替代項。",
+      "純鋼構與加強磚造都不在題問的列舉中。",
+      "RC在列，但純鋼構不在。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築技術規則》建築設計施工編第六章：防空避難設備",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "108-structure-20",
@@ -25410,7 +25855,7 @@
     "id": "108-structure-31",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "關於鋼筋混凝土結構之韌性設計,下列敘述何者正確?",
     "options": [
       "構材主筋實測降伏強度不得超出規定降伏強度達1200 kgf/cm² 以上",
@@ -25429,7 +25874,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年歷屆考題，按當年官方答案與題設判讀；所附條文另作查核，版本請以規範沿革及個案適用日期為準。",
     "image": "assets/108-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -25440,13 +25885,44 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震主筋材性與強柱弱梁",
+    "explanationSummary": "題目考舊規範指定耐震主筋材性：對條文所列特定替代級別，實測降伏強度不能高於規定值達1,200 kgf/cm²。",
+    "explanationBatch": "2026-12-07-27",
+    "solution": "耐震構件若比估計更晚降伏，其他構件與接頭可能先承受更大的剪力或彎矩需求，所以規範連實測降伏強度的超出量也有限制。另要分清梁淨跨距的下限、塑鉸位置壓筋量的下限，以及強柱弱梁比較的是梁柱彎矩強度，而不是彎矩除以剪力。",
+    "optionExplanations": [
+      "正確：這是考題適用版本對所列特定耐震主筋的材性限制。",
+      "當時規定梁淨跨距不得小於有效梁深的4倍，不是不得大於。",
+      "當時在梁端及可能形成塑鉸位置，壓力鋼筋量不得小於拉力鋼筋量的一半。",
+      "6/5用於接頭處柱、梁彎矩強度總和的比較；彎矩與剪力不能用此比例直接比較。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《結構混凝土設計規範》100年版第15章：耐震構材主筋",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000801914-15.pdf#page=5"
+      },
+      {
+        "title": "國土署：混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "108-structure-32",
