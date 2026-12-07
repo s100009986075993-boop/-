@@ -54,7 +54,7 @@
     "id": "104-construction-02",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "依混凝土之特性,所謂的設計強度是指:",
     "options": [
       "抗拉",
@@ -74,7 +74,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -85,13 +85,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混凝土設計強度的意義",
+    "explanationSummary": "混凝土圖說上的規定強度 f′c 是抗壓強度，不是抗拉或抗彎強度。",
+    "explanationBatch": "2026-12-07-30",
+    "solution": "鋼筋混凝土設計用 f′c 表示混凝土規定抗壓強度，通常用指定齡期的混凝土試體抗壓試驗來驗證。抗拉、抗彎、剪力等是另外的性質或構材強度，不宜直接把圖上所標 f′c 當作它們的數值。",
+    "optionExplanations": [
+      "抗拉強度是不同的材料性質，不是圖上 f′c。",
+      "局部承壓或擠壓須依受力狀況另行檢核。",
+      "正確：本題的設計強度是規定抗壓強度。",
+      "構件的抗彎強度還取決於斷面、鋼筋等條件，不能等同 f′c。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部水利署《施工規範》第03310章：結構混凝土與抗壓試驗",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748&sms=9191"
+      }
+    ]
   },
   {
     "id": "104-construction-03",
@@ -527,7 +554,7 @@
     "id": "104-construction-13",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "下列何者會是混凝土澆置時最易產生蜂窩的原因?",
     "options": [
       "強度太高",
@@ -547,7 +574,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -558,13 +585,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "搗實不足與蜂窩",
+    "explanationSummary": "混凝土沒有充分搗實時，砂漿難以填滿骨材間隙，空氣也未排出，因此最容易形成蜂窩。",
+    "explanationBatch": "2026-12-07-30",
+    "solution": "蜂窩可出現在鋼筋密集處、轉角或模板下緣，特徵是砂漿填充不全而露出部分粗骨材。適當搗實能讓混凝土填滿構材並減少夾氣；過度振動也有材料分離風險，並不是越久越好。",
+    "optionExplanations": [
+      "高強度是配比設計目標，本身不會必然造成蜂窩。",
+      "過度振動可能造成材料分離，但不是本題最直接的成因。",
+      "加水會改變配比並可能造成泌水、材料分離，也非此題最直接的原因。",
+      "正確：搗實不足讓骨材空隙未填密，容易形成蜂窩。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《結構混凝土施工規範》第九章：混凝土搗實",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=85"
+      }
+    ]
   },
   {
     "id": "104-construction-14",

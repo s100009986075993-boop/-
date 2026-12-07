@@ -946,7 +946,7 @@
     "id": "114-construction-16",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "永續建築",
     "question": "關於建築物構造設計使用建材之溫室氣體排放量評估,下列敘述何者錯誤?",
     "options": [
       "碳排放通常表示為CO2e(即CO2 當量),它是基於給定氣體對全球暖化的相對影響(所謂的全球暖化潛勢)的測量單位",
@@ -966,7 +966,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -977,13 +977,44 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "蘊含碳、營運碳與CO₂當量",
+    "explanationSummary": "營運碳與蘊含碳分項評估；做全生命週期盤查再依邊界合計。",
+    "explanationBatch": "2026-12-07-30",
+    "solution": "先分辨排放發生在哪一階段：建材製造、運輸、施工、更換及解構是蘊含碳的典型來源；建築使用時的能源相關排放屬營運碳。全生命週期可彙整兩者，但算營運碳本身不必把建材蘊含碳一併算進該分項。CO₂e＝各氣體排放量乘以同一時間尺度的GWP後加總，基準氣體是CO₂。",
+    "optionExplanations": [
+      "正確：CO₂e是依GWP將不同氣體換算為CO₂的當量。",
+      "正確：製造與生命週期各材料投入的能源及製程排放是蘊含碳來源，需按評估邊界認列。",
+      "錯誤：把全生命週期合計和營運分項混為一談；核算營運能源排放不必同時計入建材蘊含碳。",
+      "按考題本意正確：GWP以相同質量CO₂為1比較；嚴謹名稱是CO₂的GWP＝1，而CO₂e是換算後的量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國環保署：全球暖化潛勢與 CO₂ 當量",
+        "url": "https://www.epa.gov/ghgemissions/understanding-global-warming-potentials"
+      },
+      {
+        "title": "內政部建築研究所：2023年版低蘊含碳評估手冊",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=862&s=297383&sms=9511"
+      }
+    ]
   },
   {
     "id": "114-construction-17",
@@ -3612,7 +3643,7 @@
     "id": "114-construction-60",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火構造",
     "question": "關於防火構造建築物內之挑空部分,下列敘述何者錯誤?",
     "options": [
       "挑空部分因為其開放性質自然具有良好的逃生條件,故其位置或材料均不需考慮防火時效",
@@ -3632,7 +3663,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國114年考題；以設計施工編第79條之2及其函釋說明。現行條文同樣區分挑空內連通與其他區域的必要區劃。",
     "image": "assets/114-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3643,13 +3674,48 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "挑空與垂直區劃",
+    "explanationSummary": "挑空不自然取得防火豁免；例外有樓層、面積或材料條件。",
+    "explanationBatch": "2026-12-07-30",
+    "solution": "防火構造建築物內的挑空原則須設置具一小時以上防火時效的區劃。法定例外分兩路：避難層直通上一層或下一層且室內牆面、天花板採耐燃一級，或連跨三層以下且在1,500 m²以下。例外重點是允許挑空範圍內連通，不等於與範圍外均不必區劃，面積也不是只算挑空洞口。",
+    "optionExplanations": [
+      "錯誤：挑空可能成為火煙垂直蔓延路徑，開放並不免除位置、材料及區劃條件。",
+      "正確：符合避難層直接上下連通及牆、天花耐燃一級時，可按第79條之2的例外處理。",
+      "按題意正確：兩門檻應同時符合；與未鄰接挑空部分仍依函釋形成區劃。",
+      "正確：例外會依位置、材料或連跨樓層數與合計面積來判定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 10,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第79條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=79-2"
+      },
+      {
+        "title": "內政部國土署：一千五百平方公尺挑空範圍與區劃函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/11462"
+      },
+      {
+        "title": "內政部國土署：113年垂直區劃函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/14111"
+      }
+    ]
   },
   {
     "id": "114-construction-61",
@@ -3698,7 +3764,7 @@
     "id": "114-construction-62",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙構造",
     "question": "某一集合住宅於地面層設置無障礙通路,下列設計內容何者不符合規範?",
     "options": [
       "一樓樓地板與基地地面落差3 公分,應作1/2 之斜角處理",
@@ -3718,7 +3784,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國114年考題；建築物無障礙設施設計規範202.2、202.3、203.2.5、203.2.6。現行條文以實際開口方向與通行性能為準。",
     "image": "assets/114-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3729,19 +3795,46 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室外通路鋪面、格柵及高差",
+    "explanationSummary": "室外無障礙通路先保證平整防滑可通行，不能用綠化理由取代。",
+    "explanationBatch": "2026-12-07-30",
+    "solution": "先看無障礙通路地面要平整、防滑且易於通行；有孔洞和高低不平的植草磚不能只為了提高綠化就鋪在必要通路中。再分別核對3公分高差的斜角、頭部淨空與凸出物保護，以及不得不設格柵時的開口尺寸。通路格柵條文是至少一向開口不大於1.3公分，不是限定所有方向皆小於1.3公分。",
+    "optionExplanations": [
+      "正確：3公分屬0.5至3公分的高差範圍，應做1/2斜角；若位於出入口仍要併查相關平台條件。",
+      "正確：室外淨高至少200公分，60至200公分範圍內不可有10公分以上懸空凸出，必要者應設防護。",
+      "錯誤：綠化不能放寬鋪面性能，植草磚有孔洞及不平整等可能妨礙輪椅通行的情況。",
+      "正確：在題設行進方向量到小於1.3公分，已符合至少一向不大於1.3公分；原則仍儘量避開通路。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 10,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築物無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1070820550.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "114-construction-63",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "依據建築基礎構造設計規範,鋼筋混凝土構造物如為筏式基礎,其建築物因基礎載重引致之總沉陷量不得超過下列何者?",
     "options": [
       "10 公分",
@@ -3761,7 +3854,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國114年考題；112年修正的建築物基礎構造設計規範表－解4.5-2。所列30公分為一般最大容許值，非承諾值或專案設計標準。",
     "image": "assets/114-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3772,13 +3865,44 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "筏式基礎總沉陷",
+    "explanationSummary": "RC筏式基礎一般最大容許總沉陷量為30公分；仍須查差異沉陷。",
+    "explanationBatch": "2026-12-07-30",
+    "solution": "判讀表格先鎖定兩個欄位：鋼筋混凝土構造、筏式基礎；再辨識題目要的是總沉陷，不是兩點高差或角變量。表－解4.5-2的一般最大容許值為30公分。這不等於每案可直接採用該值；相鄰構造、管線與防水等使用性能，以及差異沉陷，往往要求更保守的限度。",
+    "optionExplanations": [
+      "10公分不是表中鋼筋混凝土筏式基礎的一般最大總沉陷量。",
+      "15公分不是本題表格對應值；較保守的案別控制值不改變表列答案。",
+      "20公分不是同一構造及基礎型式適用的表列上限。",
+      "正確：30公分對應RC筏式基礎一般最大容許總沉陷量，不等於差異沉陷限值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 10,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築物基礎構造設計規範表－解4.5-2",
+        "url": "https://www.nlma.gov.tw/uploads/files/53651dae74223e6599e20838bb8c4f2a.pdf#page=79"
+      },
+      {
+        "title": "內政部國土署：筏式基礎最大總沉陷量與差異沉陷解說",
+        "url": "https://www.nlma.gov.tw/uploads/files/53651dae74223e6599e20838bb8c4f2a.pdf#page=80"
+      }
+    ]
   },
   {
     "id": "114-construction-64",
@@ -3941,7 +4065,7 @@
     "id": "114-construction-67",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗與玻璃",
     "question": "窗玻璃的種類非常多,有關其隔熱性能的敘述,下列何者錯誤?",
     "options": [
       "雙層玻璃是中間有一層中空層",
@@ -3961,7 +4085,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3972,13 +4096,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "Low-E鍍膜與光譜選擇性",
+    "explanationSummary": "玻璃透進可見光，並不意味不能減少特定波段的透射。",
+    "explanationBatch": "2026-12-07-30",
+    "solution": "雙層玻璃以中空腔減少熱傳，Low-E鍍膜則降低長波輻射交換。不同鍍膜可透較多可見光而抑制較多近紅外；應分看可見光透射率、U值和日射熱取得係數SHGC。由外向內編號時，題述室內片通常指第3面，室外片通常指第2面，兩面皆在中空腔內；玻璃規格不能只靠鍍膜位置判定。",
+    "optionExplanations": [
+      "正確：一般雙層中空玻璃的兩片玻璃間有封閉空腔。",
+      "錯誤：Low-E玻璃仍可有光譜選擇性，透可見光與降低某些波段透射可同時成立。",
+      "符合題意：冬季保溫、保留日射得熱的搭配常在內片朝空腔的第3面鍍膜；仍應看產品數據。",
+      "符合題意：以降低日射得熱為主要目標的搭配常在外片朝空腔的第2面鍍膜；不是鍍在直接曝露的戶外表面。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 11,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：節能窗性能與選用（低放射鍍膜位置及光譜）",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_windows.pdf#page=19"
+      }
+    ]
   },
   {
     "id": "114-construction-68",
@@ -4054,7 +4205,7 @@
     "id": "114-construction-69",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基地工程",
     "question": "有關景觀工程中滲透側溝的設計,下列敘述何者錯誤?",
     "options": [
       "最好不要緊鄰建築牆面、擋土牆、圍牆而設,以免失去滲透效果",
@@ -4074,7 +4225,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國114年考題；以109年起施行的建築基地保水設計技術規範第6.8節判讀。",
     "image": "assets/114-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4085,13 +4236,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "滲透側溝與陰井",
+    "explanationSummary": "滲透側溝要讓水透出側溝進入土壤，不宜一律採密實管涵。",
+    "explanationBatch": "2026-12-07-30",
+    "solution": "滲透側溝先收集逕流，再經可透水管涵或溝壁和周圍礫石層將水分散到土壤。不織布可作過濾、隔離，降低細土混入礫石；陰井在入流處穩流沉砂，在折點或寬度變化處也可提供銜接。管涵需要耐用，但耐用不是把材料做成密實不透水。",
+    "optionExplanations": [
+      "正確：不宜緊貼建築牆、擋土牆或圍牆，這會限制入滲並須額外考慮牆體與積水風險。",
+      "錯誤：透水孔隙是此設施的功能條件；密實不透水的普通管涵會偏向輸水排放。",
+      "正確：乾淨礫石提供孔隙，不織布分隔細土與礫料，保留入滲路徑。",
+      "正確：入流處用陰井穩流沉砂；彎折或寬度變化處依規範設置陰井。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 11,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築基地保水設計技術規範6.8",
+        "url": "https://www.nlma.gov.tw/uploads/files/0f741327224b557bd4f672ad1d610c46.pdf#page=12"
+      }
+    ]
   },
   {
     "id": "114-construction-70",
@@ -4404,7 +4582,7 @@
     "id": "114-construction-76",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "關於公共工程經費估算中的工程預備費和物價調整費,下列何者正確?",
     "options": [
       "工程預備費基於間接成本估算,用於因應資料不完整",
@@ -4424,7 +4602,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4435,19 +4613,50 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預備費、價差及基準年",
+    "explanationSummary": "工程預備費管不確定性，物價調整費管估價基準年後的價格變動。",
+    "explanationBatch": "2026-12-07-30",
+    "solution": "先將成本估到同一價格基準，再依工程內容編列用於未知數量、資料精度等不確定事項的預備費；物價調整費另估從基準年到後續執行期間的物價變動。按考題的計畫估算架構，D是在直接、間接與預備費基礎上討論價差；實際計畫應依主管機關編列規則及年度支出分布，不能把它當施工契約的逐期物調公式。",
+    "optionExplanations": [
+      "錯誤：補資料不足是預備費用途之一，但不是只以間接成本為基礎。",
+      "錯誤：價差受基準年、執行年度及物價預測影響，不是一律套固定比例。",
+      "錯誤：工程規模、特性及估算成熟度會影響預備費，不宜各案固定同一比例。",
+      "正確：就本題的計畫經費估算口徑，先辨識成本基礎，再從估價基準年反映後續物價變化。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 12,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "公共工程委員會：公共建設工程經費估算編列手冊",
+        "url": "https://www.pcc.gov.tw/content/index?eid=1367&lang=1&type=C"
+      },
+      {
+        "title": "公共工程委員會：公共工程估算基準年及完工年的物價變動",
+        "url": "https://www.pcc.gov.tw/content/index?eid=8908&type=C"
+      }
+    ]
   },
   {
     "id": "114-construction-77",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "有關鋼結構製造之品質管制內容,不包括下列何者?",
     "options": [
       "設計圖說之確認",
@@ -4467,7 +4676,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4478,13 +4687,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工廠製造品管與監造分工",
+    "explanationSummary": "製造端負責圖說、製造計畫與不合格處置，監造報表屬另一角色。",
+    "explanationBatch": "2026-12-07-30",
+    "solution": "鋼構製造廠先查核核定設計及施工規範，編製製造計畫及施工製造圖；依核定基準完成自主檢查，發現不合格時記錄並依程序處理。監造會審閱資料或抽查，但由監造單位編列的監造報表與廠商自己的製造品管紀錄不是同一份文件。",
+    "optionExplanations": [
+      "是製造品管：先從核定設計圖說確認材料、斷面與接合要求，疑義依程序釐清。",
+      "不包括：監造報表是監造端的督導紀錄，並非製造端自主品管本身。",
+      "是製造品管：製造時發現偏差必須辨識、記錄與處理，不可只在完工後補記。",
+      "是製造品管：製造計畫說明各工序及檢驗程序，是工廠品管的事前基礎。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 12,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：鋼構造施工規範第十二章品質管制",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/35001-12.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "114-construction-78",

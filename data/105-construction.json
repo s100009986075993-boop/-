@@ -310,7 +310,7 @@
     "id": "105-construction-08",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "關於高強度混凝土的強度與坍度,下列兩者關係何者正確?",
     "options": [
       "兩者無直接關係",
@@ -330,7 +330,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -341,13 +341,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高強度混凝土與坍度",
+    "explanationSummary": "坍度反映新拌混凝土的工作性；抗壓強度是硬化後的性能，兩者沒有固定的直接對應。",
+    "explanationBatch": "2026-12-07-30",
+    "solution": "高強度混凝土常以較低水膠比設計，卻能用經核准的高性能減水劑調整流動性。不應只從坍度判斷抗壓強度，也不能把加水提高坍度的結果，當成所有配比都適用的關係。應分別用坍度或坍流度試驗與硬固試體抗壓試驗檢核。",
+    "optionExplanations": [
+      "正確：兩種指標量的是不同階段的性質，沒有固定直接關係。",
+      "高強度混凝土仍可藉配比與摻料達到所需坍度。",
+      "提高抗壓強度不必然提高坍度。",
+      "不是可用單一比例互相換算的量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《結構混凝土施工規範》第十五章：高強度混凝土工作性",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=151"
+      }
+    ]
   },
   {
     "id": "105-construction-09",
@@ -525,7 +552,7 @@
     "id": "105-construction-13",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造與建材",
     "question": "下列有關木材強度之敘述,何者錯誤?",
     "options": [
       "力之作用方向與纖維方向相同時最強",
@@ -545,7 +572,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -556,13 +583,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木材含水率、紋理與強度",
+    "explanationSummary": "在纖維飽和點以下，含水率增加通常會降低木材許多力學強度，並非越濕越強。",
+    "explanationBatch": "2026-12-07-30",
+    "solution": "木材具有方向性，常見的抗拉及抗壓比較中，順紋一般優於橫紋；在相近材種、含水率及材況下，比重較大通常代表強度較高。含水率的作用不可與比重混為一談；纖維飽和點以下，細胞壁含水變動對多項強度的影響尤其明顯。",
+    "optionExplanations": [
+      "以本題常見受力比較，順紋強度通常較高。",
+      "偏離纖維方向越多，相關荷重方向的強度一般降低。",
+      "比較條件近似時，比重較大的木材通常較強，但不等於不同材種必然如此排序。",
+      "錯誤：含水率增加通常不能令木材變強，尤其不適用於纖維飽和點以下。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林務局《Wood Handbook》第5章：木材力學性質",
+        "url": "https://research.fs.usda.gov/treesearch/62244"
+      }
+    ]
   },
   {
     "id": "105-construction-14",
@@ -2226,7 +2280,7 @@
     "id": "105-construction-51",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "「混凝土坍度」係指下列何者?",
     "options": [
       "澆置當時30 cm 高的錐狀混凝土容器脫離後剩下的高度",
@@ -2246,7 +2300,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2257,13 +2311,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坍度試驗測量落差",
+    "explanationSummary": "提起30公分坍度模後，坍度量的是試體下降了多少，不是剩下多高。",
+    "explanationBatch": "2026-12-07-30",
+    "solution": "試驗用約30公分高的坍度模。模具垂直提離後，比較模具原頂面和坍落後試體規定測點之間的垂直落差；例如規定測點離底板22公分，坍度就是8公分。這是新拌混凝土的工作性指標，不是硬化後的變形率。",
+    "optionExplanations": [
+      "剩餘高度可以用於求差，但它本身不是坍度。",
+      "正確：坍度是提模後的高度落差。",
+      "坍度用長度表示，不是比例。",
+      "不量長寬比，也不是在硬化後才量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：CNS 1176 坍度試驗步驟",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xNDU2LzE0NDc5Mjk5ODYxLnBkZg%3D%3D#page=41"
+      }
+    ]
   },
   {
     "id": "105-construction-52",
@@ -2496,7 +2577,7 @@
     "id": "105-construction-57",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "澆置混凝土工程如鋼筋太密時,下列何種措施不可採行?",
     "options": [
       "採用自充填混凝土",
@@ -2516,7 +2597,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2527,13 +2608,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "密集鋼筋區的混凝土工作性",
+    "explanationSummary": "鋼筋密集不能靠現場任意加水；應透過適合的核准配比與施工方法改善填充。",
+    "explanationBatch": "2026-12-07-30",
+    "solution": "鋼筋過密時，重點是讓混凝土通過鋼筋淨距並填滿模板。可考慮經核准的自充填混凝土、調整骨材粒徑及級配，或在適合振動搗實的配比中依施工條件加強搗實。任意加水會改變水膠比，可能導致析離、泌水或硬固品質下降。",
+    "optionExplanations": [
+      "可採核准的自充填混凝土，利用其流動與通過能力改善密集區填充。",
+      "一般振動混凝土可加強適當搗實，但不能過振或以振動棒推料。",
+      "可依核准配比調整粒料與最大粒徑，不是到現場自行加入細骨材。",
+      "正確選項：現場任意加水不是可採的改善方法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 8,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《結構混凝土施工規範》：坍度及配比調整",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1100809581.pdf#page=30"
+      }
+    ]
   },
   {
     "id": "105-construction-58",
