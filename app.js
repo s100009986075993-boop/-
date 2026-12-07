@@ -42,7 +42,8 @@ function feedback(root,q,answer){
 }
 function appendHistoricalExplanation(root,q){
  const text=typeof q.solution==='string'?q.solution.trim():'';
- if(!text||!q.year||!q.sourcePdf)return false;
+ const isDemo=demo.some(item=>item.id===q.id);
+ if(!text||(!isDemo&&(!q.year||!q.sourcePdf)))return false;
  const curated=typeof q.explanationSummary==='string'?q.explanationSummary.trim():'';
  const tip=typeof q.memoryTip==='string'?q.memoryTip.trim():'';
  const summary=curated||text,summaryLimit=120;
@@ -52,7 +53,7 @@ function appendHistoricalExplanation(root,q){
  const excerpt=summary.length<=summaryLimit?summary:boundary?summary.slice(0,boundary).trimEnd()+'…'
   :tip&&tip.length<=summaryLimit?tip:'本題的解題步驟已整理，展開下方可查看完整說明。';
  const panel=element('details','','inline-explanation');
- panel.append(element('summary','就地看解析重點（草稿）'),element('p','這是備考解析，尚待覆核，並非官方詳解。答案以原卷更正表為準。','inline-explanation-label'),element('p',excerpt,'inline-explanation-summary'));
+ panel.append(element('summary','就地看解析重點（草稿）'),element('p',isDemo?'這是操作示範，並非官方試題。':'這是備考解析，尚待覆核，並非官方詳解。答案以原卷更正表為準。','inline-explanation-label'),element('p',excerpt,'inline-explanation-summary'));
  const options=Array.isArray(q.optionExplanations)?q.optionExplanations:[];
  const sources=Array.isArray(q.explanationSources)?q.explanationSources:[];
  const more=element('details','','inline-explanation-more');
@@ -196,7 +197,7 @@ for(const subject of subjects){const subset=allOfficialBank.filter(q=>q.subject=
 const detailedCount=allOfficialBank.filter(q=>q.solution).length;
 $('quick-detailed-count').textContent=detailedCount;
 const reviewCount=allOfficialBank.filter(q=>q.textStatus==='needs-review').length;
-$('nativecoverage').textContent=`已轉錄 ${allOfficialBank.length} 題；${reviewCount} 題含需對照原圖的特殊字元或數學排版。作答後可直接詢問 GPT，頁面不顯示內建詳解；題庫保留 ${detailedCount} 題草稿資料。`;
+$('nativecoverage').textContent=`已轉錄 ${allOfficialBank.length} 題；${reviewCount} 題含需對照原圖的特殊字元或數學排版。歷屆詳解草稿 ${detailedCount}／${allOfficialBank.length} 題；還有 ${allOfficialBank.length-detailedCount} 題待補。作答後可展開已收錄的詳解。`;
 $('trydetails').onclick=()=>{$('question-source').value='official';applyPracticeSource();$('subject').value='';$('year').value='';$('chapter').value='';$('mode').value='random';$('contentfilter').value='detailed';$('structurelane').value='all';$('structuretopic').value='';$('start').click();};
 
 // Subject shortcuts share the existing filters and practice flow.
