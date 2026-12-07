@@ -1137,7 +1137,7 @@
     "id": "107-structure-21",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "臺北101 大樓(臺北國際金融中心)曾為世界最高的建築結構,有關此一地標性建築的結構設計,下列敘述何者錯誤?",
     "options": [
       "以巨型外柱、核心斜撐構架及外伸桁架(outrigger)構成巨型構架(mega frame)系統",
@@ -1156,7 +1156,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1167,13 +1167,44 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "臺北101抗側力與基礎",
+    "explanationSummary": "主塔以巨型構架、核心及外伸桁架抵抗側力，不是靠商場裙樓補強。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "外伸桁架把核心的轉動連到外側巨柱，使巨柱主要以軸力參與抵抗傾覆。臺北101的低層主塔幾何及外柱系統有助於勁度與抗傾覆；不能把包圍塔底的裙樓當成這套主塔構架。TMD主要降低風致振動；主塔由筏板將荷重分到深入地層的鑽掘基樁。",
+    "optionExplanations": [
+      "正確：核心斜撐構架、外伸桁架及外側巨柱共同工作，另有周邊抗彎構架等系統。",
+      "錯誤：將零售裙樓等同主塔低層抗側力構架；結構團隊分述塔樓及裙樓基礎，主塔低部抗傾覆靠塔本身的幾何與構架。",
+      "正確：調諧質量阻尼器的主要功能是降低風致搖擺、改善舒適性，不取代主結構。",
+      "正確：主塔採筏板與鑽掘基樁傳力，基樁深入岩層，並非無樁筏基。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北101結構團隊：臺北101結構設計（CTBUH論文）",
+        "url": "https://global.ctbuh.org/resources/papers/download/1650-structural-design-of-taipei-101-the-worlds-tallest-building.pdf"
+      },
+      {
+        "title": "臺北101官方：結構設計與深基礎",
+        "url": "https://www.taipei-101.com.tw/tw/concept/structure"
+      }
+    ]
   },
   {
     "id": "107-structure-22",
@@ -1649,7 +1680,7 @@
     "id": "107-structure-30",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構計畫",
     "question": "下列敘述何者正確?",
     "options": [
       "獨立基礎適合設計於軟弱地質",
@@ -1668,7 +1699,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國107年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/107-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1679,13 +1710,44 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基礎選型與結構安全",
+    "explanationSummary": "安全性不能只從RC或SRC的材料名稱判斷。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "先問力如何從上部結構傳到地盤，再看構件容量、側向系統、韌性、接頭細部、施工與品管。合格的RC可能比配置不良的SRC安全，不能以結構類型直接排序。D屬題目最易誤讀的一項：H型斷面確能在適當條件下承受扭矩，但開口斷面通常扭轉勁度較低，不能把一般H型鋼梁無條件當成良好的抗扭構件。",
+    "optionExplanations": [
+      "錯誤：軟弱地層下獨立基腳可能遇到承載或差異沉陷問題，需依調查與載重選型。",
+      "錯誤：筏基的主要特徵是以大基礎底面分布多柱荷重，不以設有地下室為必要。",
+      "正確：抗力、傳力路徑、韌性及施工共同決定安全，SRC不保證比RC安全。",
+      "依官方判讀不選：開口H形截面抗扭效率通常不佳。其扭矩承載力並非零，應按荷重、拘束及斷面另行檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 6,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築物基礎構造設計規範筏式基礎",
+        "url": "https://www.nlma.gov.tw/uploads/files/eae780dc06eb6f461525004a032b5401.pdf#page=49"
+      },
+      {
+        "title": "內政部國土署：建築構造編基礎及材料構造要求",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "107-structure-31",

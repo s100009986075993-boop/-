@@ -1291,7 +1291,7 @@
     "id": "108-structure-23",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構安全評估",
     "question": "關於都市危險及老舊建築物加速重建條例(危老條例)之敘述內容,下列何者錯誤?",
     "options": [
       "危老條例適用建築物之一為,結構安全性能評估結果超過最低等級者",
@@ -1310,7 +1310,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/108-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1321,13 +1321,40 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "危老重建條例適用門檻",
+    "explanationSummary": "危老條例第3條寫的是「未達最低等級」，不是「超過」。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "先以都市計畫範圍內、排除指定歷史文化藝術紀念價值建築等判斷範圍，再核對各款條件。第3條第1項第2款的安全評估是未達最低等級；第3款則是屋齡30年以上、耐震能力未達標準，而且改善不具效益或未設昇降設備。第6條及第7條另處理容積獎勵與有條件的建蔽率、高度放寬。",
+    "optionExplanations": [
+      "錯誤：把最低安全等級的方向寫反，正確是不及最低等級。",
+      "正確：30年以上且耐震不足、改善不具效益，是該款所含情形；條文另列未設昇降設備這條支路。",
+      "正確：指定具歷史、文化、藝術或紀念價值者，依第3條的適用範圍排除。",
+      "正確：容積獎勵及建蔽率、高度的有條件放寬皆有條文，並非所有案件當然享有。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市危險及老舊建築物加速重建條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070249"
+      }
+    ]
   },
   {
     "id": "108-structure-24",
@@ -1589,7 +1616,7 @@
     "id": "108-structure-28",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構計畫",
     "question": "有關結構計畫之敘述,下列何者錯誤?",
     "options": [
       "上部樓層為鋼筋混凝土結構,下部樓層為鋼骨鋼筋混凝土結構時,則轉換層下方之柱鋼骨需延伸至轉換層鋼筋混凝土柱之中間高度",
@@ -1608,7 +1635,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/108-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1619,13 +1646,48 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "轉換層、差異沉陷與扭轉",
+    "explanationSummary": "易壓密基地不宜靠無地梁獨立基礎抑制不均勻沉陷。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "別把「能承受垂直載重」當成「能使各支點均勻沉陷」。沒有連繫的獨立基礎各自與土層互制，不能直接抑制差異沉陷。其他三項分別考轉換傳力要延續、細長建築可能因渦散放大橫風振動，以及剛心與質心偏心會引起扭矩。題述轉換位置是該型式下的考點，實務仍要查適用規範並驗算接合傳力。",
+    "optionExplanations": [
+      "依題意正確：SRC下柱的鋼骨延伸進上段RC柱形成過渡，避免在轉換交界突然截斷傳力；另應按規範檢核細部。",
+      "正確：細長大樓在特定風況中可能因流體分離與渦散，橫風加速度大於順風；不是所有風況皆如此。",
+      "錯誤：沒有地梁的獨立基腳不能靠基礎整體剛性與荷重重分配消除差異沉陷。",
+      "正確：同一橫向慣性力下，實際偏心越小，所引起的扭轉需求通常越低；偶然偏心仍須另查。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 6,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：鋼骨鋼筋混凝土構造設計規範第八章接合設計",
+        "url": "https://www.nlma.gov.tw/uploads/files/81a17efb5ef8039d7c320ff52282ebc0.pdf#page=17"
+      },
+      {
+        "title": "內政部國土署：基礎選型及沉陷檢核",
+        "url": "https://www.nlma.gov.tw/uploads/files/53651dae74223e6599e20838bb8c4f2a.pdf#page=48"
+      },
+      {
+        "title": "內政部國土署：耐風設計規範第5章橫風效應",
+        "url": "https://www.nlma.gov.tw/uploads/files/0b15348f9677372ea9b60a6aa4e78b1c.pdf"
+      }
+    ]
   },
   {
     "id": "108-structure-29",
@@ -2136,7 +2198,7 @@
     "id": "108-structure-37",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐風設計",
     "question": "依據建築物耐風設計規範,有關建築物耐風設計之敘述,下列何者為錯誤?",
     "options": [
       "在回歸期50 年之風力作用下,建築物層間變位角不得超過5/1000",
@@ -2155,7 +2217,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/108-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2166,13 +2228,48 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工風速與使用性限值",
+    "explanationSummary": "施工期可以用較短的回歸期，但不得短於10年。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "將三種檢核拆開記：50年風力控制層間變位角5/1000；半年風力控制最高居室樓層角隅的尖峰側向加速度0.05 m/s²；施工期臨時支撐及結構可用按規範調整的較短回歸期，至少10年。風洞試驗是另一條判準，超過100公尺或風力效應明顯時建議辦理。",
+    "optionExplanations": [
+      "正確：第4.2節以50年回歸期檢查層間變位角5/1000。",
+      "錯誤：第6.2節允許按施工條件用較短回歸期，並設10年的下限；非一律50年。",
+      "正確：第5.1節對超過100公尺或風力效應明顯者建議進行風洞試驗。",
+      "正確：第4.3節基本門檻用半年回歸期風力和0.05 m/s²尖峰值，判讀位置是最高居室樓層角隅。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築物耐風設計規範及解說6.2施工期間耐風",
+        "url": "https://www.nlma.gov.tw/uploads/files/b7e604770c65995942e0b7014a4deda8.pdf#page=1"
+      },
+      {
+        "title": "內政部國土署：耐風設計規範第4章變位與加速度",
+        "url": "https://www.nlma.gov.tw/uploads/files/3ca198a12069488b8b018b8195d49fda.pdf"
+      },
+      {
+        "title": "內政部國土署：耐風設計規範第5章風洞試驗",
+        "url": "https://www.nlma.gov.tw/uploads/files/0b15348f9677372ea9b60a6aa4e78b1c.pdf"
+      }
+    ]
   },
   {
     "id": "108-structure-38",

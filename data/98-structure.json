@@ -499,7 +499,7 @@
     "id": "98-structure-11",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "下列何者不是建築結構耐震設計的特性?",
     "options": [
       "結構系統可靠恢復力環(Hysteretic Loop)耗能",
@@ -518,7 +518,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -529,13 +529,40 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震基本原理與土壤液化",
+    "explanationSummary": "一般所說的地震液化較容易發生於飽和、疏鬆的砂土或低塑性粉土，典型黏土層不是最容易液化的土層。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "地震反覆剪動飽和疏鬆砂土時，土粒傾向重新排列，但孔隙水來不及排出，孔隙水壓上升，有效應力和剪力強度便會下降。結構本身則可藉由遲滯迴圈耗能，在妥善細部設計下利用韌性承受反覆變形；設計地震需求也與地震危害水準有關。因此把一般液化好發土層說成黏土才是錯項。",
+    "optionExplanations": [
+      "反覆載重的力—位移遲滯迴圈面積代表每一循環耗散的能量。",
+      "細部設計適當時，較大韌性有利於避免突然的脆性破壞；不是單看此比值就能判定整棟安全。",
+      "規範地震水準建立於地震危害評估，並不表示單靠機率即可算出全部設計係數。",
+      "典型液化易發於飽和、疏鬆砂土或低塑性粉土，不是黏土層。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國地質調查局：地震效應與土壤液化",
+        "url": "https://www.usgs.gov/programs/earthquake-hazards/what-are-effects-earthquakes?qt-science_center_objects=0"
+      }
+    ]
   },
   {
     "id": "98-structure-12",
@@ -719,7 +746,7 @@
     "id": "98-structure-15",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "下列建築結構系統中,何者「韌性容量R 值」最低?",
     "options": [
       "同心斜撐構架",
@@ -738,7 +765,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -749,13 +776,40 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "抗側力系統韌性容量",
+    "explanationSummary": "四個選項中，一般同心斜撐構架的規範韌性容量 R 最低；不要把它與具耐震細部要求的特殊同心斜撐混為一談。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "先把普通同心斜撐與特殊同心斜撐分開，再對照耐震規範的結構系統表。普通同心斜撐主要以斜撐軸力抵抗側力，反覆受壓時的斜撐挫屈會限制反覆變形能力；特殊同心斜撐有較嚴格耐震細部要求。偏心斜撐以連桿作為預定消能區，特殊抗彎矩構架也以受控塑性變形耗能，兩者的表列韌性容量均非最低。",
+    "optionExplanations": [
+      "一般同心斜撐未配置特殊耐震細節，是題列最低者。",
+      "偏心斜撐利用連桿降伏耗能，表列容量高於一般同心斜撐。",
+      "特殊同心斜撐的細節允許較穩定的反覆變形，不等於一般同心斜撐。",
+      "特殊抗彎矩構架以受控制的塑性彎曲耗能，容量不是四項最低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：建築物耐震設計規範及解說第1章表1-3",
+        "url": "https://www.nlma.gov.tw/uploads/files/aecbe2d5916554a9631bacbc69b0f1b7.pdf#page=11"
+      }
+    ]
   },
   {
     "id": "98-structure-16",
@@ -1308,7 +1362,7 @@
     "id": "98-structure-26",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "依據建築物耐震設計規範之規定,靜力設計用的最小設計水平總橫力(V)要分配於各樓層,其中決定頂樓之外加集中橫力Ft與何者有關?",
     "options": [
       "建物週期",
@@ -1327,7 +1381,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1338,13 +1392,40 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設計地震力豎向分配",
+    "explanationSummary": "頂層額外集中橫力 Ft 由基本振動週期 T 與最小設計水平總橫力 V 決定，選建物週期。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "靜力分析在分配地震力時，先依規範 §2.11 的 Ft＝0.07TV（另有規定的限制）求頂層外加集中力，再將 V－Ft 按各層重量與距基面高度的乘積比例分配。題目已給定分配的總橫力 V，應找 Ft 公式中直接出現的建物參數，而非可能間接影響模型或分析結果的條件。",
+    "optionExplanations": [
+      "基本振動週期 T 直接進入 Ft 的公式。",
+      "外形或配置可影響週期，但不是此公式中獨立的分配參數。",
+      "地下部分另有水平地震力規定，並不直接用地下室層數計 Ft。",
+      "在已求得 V 的豎向分配式中，阻尼沒有獨立出現。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：建築物耐震設計規範及解說§2.11",
+        "url": "https://www.nlma.gov.tw/uploads/files/26e22debb8e2339ac04e410f8fa49b44.pdf#page=15"
+      }
+    ]
   },
   {
     "id": "98-structure-27",

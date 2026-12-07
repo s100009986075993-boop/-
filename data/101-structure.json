@@ -467,7 +467,7 @@
     "id": "101-structure-09",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "V α 矩形斷面之結構梁受載重後,其最大剪應力τ max =α⋅ ,式中之斷面參數值為何?",
     "options": [
       "1",
@@ -486,7 +486,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -497,13 +497,40 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "矩形梁橫向剪應力",
+    "explanationSummary": "矩形梁剪應力在中立軸最大，等於平均剪應力 V/A 的 1.5 倍。",
+    "explanationBatch": "2026-12-07-31",
+    "solution": "原卷公式為 τmax＝αV/A；若網頁轉錄的次序看不清，請核對原卷。設矩形寬 b、高 h。依 τ＝VQ/(Ib)，在中立軸處，取上半部面積 bh/2，其形心離中立軸 h/4，所以 Q＝bh²/8；再代入 I＝bh³/12，得 τmax＝3V/(2bh)＝(3/2)V/A。上下表面的剪應力為零，截面高度方向的分布不是均勻的。",
+    "optionExplanations": [
+      "1 對應平均剪應力 V/A，不是矩形的峰值。",
+      "3/2 為矩形斷面最大及平均剪應力之比。",
+      "4/3 是實心圓截面常見的係數，不能套到矩形。",
+      "5/4 與矩形截面在中立軸的 VQ/(Ib) 結果不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "華盛頓大學機械工程課程：梁斷面的橫向剪應力",
+        "url": "https://courses.washington.edu/me354a/salient.pdf#page=30"
+      }
+    ]
   },
   {
     "id": "101-structure-10",

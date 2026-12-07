@@ -13395,5 +13395,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-093",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 93,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震鋼構斜撐",
+    "question": "某偏心斜撐構架（EBF）的斜撐端部刻意留出一小段梁作連桿，並採容量設計。只問預期在強震下主要先出現的韌性耗能行為，以下何者最適當？",
+    "options": [
+      "由指定連桿發展剪力或彎曲降伏，其餘構件按容量設計避免過早失效",
+      "讓整根柱先挫屈，作為指定的耗能機構",
+      "使斜撐接合先脆斷，藉此讓連桿保持彈性",
+      "把梁、柱和接合都設成在連桿降伏前任意失效"
+    ],
+    "answer": 0,
+    "solution": "偏心斜撐讓指定梁段成為可控制的韌性耗能部位。在強震下，連桿依長度和截面性質主要以剪力或彎曲降伏耗能；容量設計則讓連桿以外的構件與接合不至於先發生非預期的脆性破壞。",
+    "explanation": "偏心斜撐讓指定梁段成為可控制的韌性耗能部位。在強震下，連桿依長度和截面性質主要以剪力或彎曲降伏耗能；容量設計則讓連桿以外的構件與接合不至於先發生非預期的脆性破壞。",
+    "optionExplanations": [
+      "正確：正確辨識連桿及容量設計控制破壞順序的用途。",
+      "柱挫屈可能破壞重力承載路徑，並非題設指定耗能機制。",
+      "接合脆斷會切斷傳力，無助連桿發揮穩定耗能。",
+      "容量設計正是為了避免非指定部位任意先失效。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 NIST｜偏心斜撐構架連桿與韌性耗能",
+        "url": "https://www.nist.gov/programs-projects/improved-assessment-criteria-performance-based-seismic-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-094",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 94,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "抗彎構架耐震",
+    "question": "比較兩個多層鋼筋混凝土抗彎構架的預期降伏次序。甲希望多個樓層的梁端先形成塑鉸；乙卻讓某一層各柱的上、下端都優先形成塑鉸。哪個敘述符合強柱弱梁的設計目的？",
+    "options": [
+      "應偏好乙，因為變形集中在單層一定更穩定",
+      "應偏好甲的降伏分布，以減少單層柱端集中形成側移機構的風險",
+      "應偏好乙，因為柱鉸可保證上部荷載不受影響",
+      "只要總材料量相同，塑鉸分布不影響整體側移機制"
+    ],
+    "answer": 1,
+    "solution": "強柱弱梁旨在促進較分散的梁端降伏，避免中間某層上下柱端先普遍形成塑鉸而使變形集中為樓層機構。這是控制降伏先後與分布的設計原理，不等於任何構架的柱在任何位置都絕不可能形成塑鉸。",
+    "explanation": "強柱弱梁旨在促進較分散的梁端降伏，避免中間某層上下柱端先普遍形成塑鉸而使變形集中為樓層機構。這是控制降伏先後與分布的設計原理，不等於任何構架的柱在任何位置都絕不可能形成塑鉸。",
+    "optionExplanations": [
+      "單層側移集中會增加變形需求與失穩風險。",
+      "正確：梁端降伏較分散，有助避免題設單層柱鉸機制。",
+      "柱鉸可能危及側向穩定及重力系統，不能提供此保證。",
+      "構架機制由降伏位置和次序決定，不能由材料總量推論。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 NIST｜RC 特殊抗彎構架設計指南：強柱弱梁",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-40.pdf#page=27"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-095",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 95,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "隔震與耐震位移",
+    "question": "設計把一棟低週期的固定基底建築改採水平較柔的基礎隔震系統。若只比較典型反應趨勢和設計要點，下列哪一組變化最合理？",
+    "options": [
+      "結構主導週期縮短，因此可取消隔震層位移空間",
+      "隔震只能改變重力，不影響結構水平運動",
+      "隔震通常使主導週期延長，仍須為隔震層相對位移留足空間並檢核跨界設施",
+      "上部變形若減少，即表示隔震層相對位移也必為零"
+    ],
+    "answer": 2,
+    "solution": "隔震層在水平方向較柔，使主導振動週期通常變長，能在適宜的地震頻譜條件下降低上部結構需求；但相對位移可集中在隔震層，因此隔震縫及跨越接口的設施仍須按設計位移查核。",
+    "explanation": "隔震層在水平方向較柔，使主導振動週期通常變長，能在適宜的地震頻譜條件下降低上部結構需求；但相對位移可集中在隔震層，因此隔震縫及跨越接口的設施仍須按設計位移查核。",
+    "optionExplanations": [
+      "加柔的典型趨勢是延長週期，而非縮短並取消位移空間。",
+      "水平運動正是柔性隔震支承的主要作用對象。",
+      "正確：同時說明週期變化和隔震層須容許相對位移。",
+      "上部樓層變形降低不等於基礎隔震接口沒有位移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 FEMA P-749｜耐震設計概念：基礎隔震",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-749-earthquake-resistant-design-concepts_112022.pdf#page=151"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-096",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 96,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "消能構件",
+    "question": "某結構配置流體黏滯阻尼器，兩端透過斜撐與構架相接。設計簡化為純黏滯元件，忽略其彈性剛度。兩端位置維持不變、沒有相對運動時，如何理解其作用？",
+    "options": [
+      "只要兩端原有位移差，就持續提供與位移差成正比的回復力",
+      "不論是否有相對運動，均在該構架內穩定分擔一半重力",
+      "當相對運動較快時阻尼力必為零，只有靜止時才最大",
+      "純黏滯力由相對速度產生，兩端沒有相對運動時不提供持續的彈簧式回復力"
+    ],
+    "answer": 3,
+    "solution": "黏滯阻尼器在活塞相對運動時，藉流體阻力反抗運動並耗能。題設忽略彈性剛度，所以相對速度為零時，不能把既有位移視為持續阻尼力的來源；那種隨位移產生的回復力屬彈性元件的描述。",
+    "explanation": "黏滯阻尼器在活塞相對運動時，藉流體阻力反抗運動並耗能。題設忽略彈性剛度，所以相對速度為零時，不能把既有位移視為持續阻尼力的來源；那種隨位移產生的回復力屬彈性元件的描述。",
+    "optionExplanations": [
+      "將純黏滯元件錯當成彈簧。",
+      "題設未分配任何重力給阻尼器，也不能由阻尼模型推出固定比例。",
+      "黏滯力與相對速度有關，不會僅在靜止時達最大。",
+      "正確：正確區分速度驅動的耗能及位移驅動的彈性力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 FEMA P-749｜耐震設計概念：流體黏滯阻尼器",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-749-earthquake-resistant-design-concepts_112022.pdf#page=149"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-097",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 97,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤液化",
+    "question": "地震快速反覆剪動一層飽和鬆砂，短時間內排水受限。若總應力近似沒有變動，但正的超額孔隙水壓大幅上升，何者是最直接的影響？",
+    "options": [
+      "粒間有效應力降低，可使剪力強度下降，嚴重時可能液化",
+      "有效應力隨孔隙水壓同步增加，砂土必然更加堅硬",
+      "只要砂粒材料沒變，孔隙水壓與土層承載無關",
+      "孔隙水壓上升的主要作用是提高砂粒自身的抗壓強度"
+    ],
+    "answer": 0,
+    "solution": "飽和土中，有效應力為總應力扣除孔隙水壓。短時間排水受限且超額孔隙水壓升高時，砂粒接觸可傳遞的應力下降，使土層抗剪與支承能力降低；當有效應力很低，便可能出現液化行為。",
+    "explanation": "飽和土中，有效應力為總應力扣除孔隙水壓。短時間排水受限且超額孔隙水壓升高時，砂粒接觸可傳遞的應力下降，使土層抗剪與支承能力降低；當有效應力很低，便可能出現液化行為。",
+    "optionExplanations": [
+      "正確：指出土骨架有效應力及剪力強度下降的因果。",
+      "在總應力近似不變時，孔隙水壓與有效應力變化方向相反。",
+      "組成顆粒未改變不代表粒間傳力不變。",
+      "關鍵在土骨架接觸應力，不是砂粒材料本身變強。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 USGS｜地震影響：飽和粒狀土液化與孔隙水壓",
+        "url": "https://www.usgs.gov/programs/earthquake-hazards/what-are-effects-earthquakes"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-098",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 98,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "擋土牆側壓",
+    "question": "同一種乾燥回填砂、相同牆高與上載條件，甲牆由地下樓層固定，側向變形可忽略；乙牆有足夠位移離開回填土，使主動狀態充分動員。只比較位移對土壓模型的選擇，何者正確？",
+    "options": [
+      "兩牆只要高相同，都一定已充分動員主動土壓",
+      "甲較接近靜止土壓，乙才符合題設的主動土壓",
+      "甲沒有側移便完全不承受側向土壓",
+      "乙向離開回填土的方向位移，所以應以充分被動土壓判斷"
+    ],
+    "answer": 1,
+    "solution": "回填土的側壓狀態不只看土質和牆高，還和牆能否移動有關。甲受拘束而近似不側移，較接近靜止土壓；乙向離開回填土的方向移動，且題設已足以動員主動狀態，才適用主動土壓概念。",
+    "explanation": "回填土的側壓狀態不只看土質和牆高，還和牆能否移動有關。甲受拘束而近似不側移，較接近靜止土壓；乙向離開回填土的方向移動，且題設已足以動員主動狀態，才適用主動土壓概念。",
+    "optionExplanations": [
+      "相同高度和土壤仍可能因變形拘束不同而有不同側壓模式。",
+      "正確：分別對應近乎不動及足夠向外移動的條件。",
+      "牆不移動仍會承受回填土側壓，不能取零。",
+      "被動狀態對應牆向土體推擠，與題設方向不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA｜擋土構造位移與靜止、主動及被動土壓",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/10077/002.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-099",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 99,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樁基礎傳力",
+    "question": "一根深樁承受軸向壓力，量測顯示樁身的壓縮軸力由樁頭往樁底逐漸減少，但在樁尖仍有非零壓力。題設忽略樁自重與沿途其他外力。對傳力的最佳解讀是什麼？",
+    "options": [
+      "樁頭荷載全部傳到樁尖，樁側不能提供支承",
+      "樁頭荷載全部被樁側承受，樁尖壓力必為零",
+      "沿樁身逐步由樁側傳給土層，剩餘的軸力則由樁尖端承傳遞",
+      "樁身軸力下降證明樁側只施加向下的負摩擦力"
+    ],
+    "answer": 2,
+    "solution": "取樁身上部的自由體，可把下方截面的軸力減少量解讀為該段已有部分壓力由樁側正摩擦傳給土層。樁尖尚有非零軸力，表示尚未轉出的部分經樁端承載傳入地基。",
+    "explanation": "取樁身上部的自由體，可把下方截面的軸力減少量解讀為該段已有部分壓力由樁側正摩擦傳給土層。樁尖尚有非零軸力，表示尚未轉出的部分經樁端承載傳入地基。",
+    "optionExplanations": [
+      "若全由樁端承擔，忽略自重時不會有題設沿樁的顯著減力。",
+      "取樁尖非零壓力與題設明確矛盾。",
+      "正確：同時解釋樁身壓力衰減及樁尖仍有負擔。",
+      "向下的負摩擦會對樁增添向下作用，不能解釋此區段的壓力衰減。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA｜樁基礎軸向荷載試驗：樁側摩擦與端承",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/geotechnical/05159/chapter4.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-100",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 100,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樁基礎沉陷與拖曳",
+    "question": "新填土下方為會壓密的軟土，樁基礎則由更深的堅硬地層支承。在某一樁身區段，周圍軟土長期向下沉得比同一深度的樁身更多。土層相對樁的這種運動，最可能對該段樁施加何種作用？",
+    "options": [
+      "向上的樁側力，必可抵銷全部樁頭壓力",
+      "相對沉陷只改變地面高程，不可能產生樁側作用",
+      "僅在樁尖形成水平剪力，樁側無作用",
+      "向下的負摩擦力，形成拖曳荷載並增加部分樁身軸向壓力"
+    ],
+    "answer": 3,
+    "solution": "樁側摩擦方向取決於同一深度土與樁的相對位移。若土體向下沉得比樁多，土會沿該段樁側向下拖曳樁身；這是附加作用而非一般向上的正側阻，評估時應查核相關軸力及沉陷需求。",
+    "explanation": "樁側摩擦方向取決於同一深度土與樁的相對位移。若土體向下沉得比樁多，土會沿該段樁側向下拖曳樁身；這是附加作用而非一般向上的正側阻，評估時應查核相關軸力及沉陷需求。",
+    "optionExplanations": [
+      "土相對樁往下移，對樁的拖曳方向也是向下。",
+      "介面有相對位移時，樁側可動員剪力。",
+      "題設是樁側豎向相對運動，不是只作用於樁尖的水平問題。",
+      "正確：正確描述負摩擦力方向與對樁軸力的影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA｜樁周土相對沉陷與負摩擦拖曳",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/17060/index.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]
