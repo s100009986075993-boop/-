@@ -26497,7 +26497,7 @@
     "id": "108-environment-37",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與衛生設備",
     "question": "依據建築物雨水貯留利用設計技術規範,總樓地板面積大於一萬平方公尺以上之新建建築物必須設置雨水貯留設施,又雨水貯留利用率 Rc 必須大於雨水貯留利用率基準值 Rcc,Rcc 之基準值為多少%?",
     "options": [
       "3",
@@ -26517,7 +26517,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -26528,13 +26528,44 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雨水貯留利用率基準",
+    "explanationSummary": "考的是 Rcc＝4%，不是水槽容積百分比。",
+    "explanationBatch": "2026-12-07-14",
+    "solution": "依考試當時已施行的《建築物雨水貯留利用設計技術規範》：Rcc 是拿來與設計雨水貯留利用率 Rc 比較的基準值，為 4%；相關條文另有最低儲水槽容積檢核。按現行國土署所列技術規範及設計施工編第 316 條，基準仍為 4%。本題只求 Rcc，不可拿建築面積、水槽容積或自訂評分門檻互換。",
+    "optionExplanations": [
+      "3% 低於本題採用的 4% 基準。",
+      "4% 是考試版本所列 Rcc。",
+      "5% 不是規範所列基準。",
+      "6% 不是規範所列基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：雨水貯留利用設計技術規範 Rcc",
+        "url": "https://www.nlma.gov.tw/uploads/files/f0687f5a9a597f7f033ab1a2b62e7c1b.pdf#page=5"
+      },
+      {
+        "title": "全國法規資料庫：建築設計施工編第 316 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=316"
+      }
+    ]
   },
   {
     "id": "108-environment-38",
@@ -34933,7 +34964,7 @@
     "id": "112-environment-21",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與衛生設備",
     "question": "根據建築物給水排水設備設計技術規範,有關儲水設備設置之敘述,下列何者錯誤?",
     "options": [
       "直接與公共自來水系統接管之水池容器設備,稱為受水槽",
@@ -34953,7 +34984,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -34964,19 +34995,46 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "受水槽分類與容積",
+    "explanationSummary": "受水槽設計容量的基準是日設計用水量至少 1/5，不是 1/10。",
+    "explanationBatch": "2026-12-07-14",
+    "solution": "依國土署 112 年 1 月 1 日生效的給排水規範，受水槽是直接承接公共自來水系統的儲水容器，中間水槽則設在分區樓層用於減／加壓供水。受水槽應可從外部維護且與其他構造分開；容量基準為設計每日用水量 1/5 以上。題目把分母寫成 10，會把基準容積算少一半。",
+    "optionExplanations": [
+      "描述的是從公用管線受水的水池或容器。",
+      "中間水槽服務於分區減壓或加壓。",
+      "外部 60 cm 維修空間及構造分離，屬受水槽檢核事項。",
+      "對照第 3.2.3 點，受水槽至少 1/5；1/10 是屋頂水槽（塔）的基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：給排水規範第 3.2 節儲水設備（112 年生效）",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=15"
+      }
+    ]
   },
   {
     "id": "112-environment-22",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與衛生設備",
     "question": "有關存水彎設備敘述,下列何者錯誤?",
     "options": [
       "存水彎之水封喪失或減少,使得管內空氣得以流通至室內之情形稱為破封",
@@ -34996,7 +35054,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -35007,13 +35065,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "存水彎封水深度",
+    "explanationSummary": "封水深度看堰口至水封喉部，不是量到 管內水底面的最低處。",
+    "explanationBatch": "2026-12-07-14",
+    "solution": "存水彎以一段水封阻止排水管內空氣進入室內。有效封水深度以堰口至液封喉部的垂直高度判讀，而不是任取存水彎底部量「水深」。若水位降過有效密封處，哪怕低處仍有水，也可能破封。另核對器具落水口至堰口的 60 cm 上限、清潔口或可拆構造。",
+    "optionExplanations": [
+      "破封是封水不足，不能再阻止排水管內的空氣流通。",
+      "把一般水深誤作有效封水深度，忽略封水喉部高程。",
+      "第 4.4.3 點針對壁掛式洗手臺限制落水口至堰口的垂直距離。",
+      "清潔口或可拆構造可供疏通，屬維護條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：給排水規範第 4.4 節存水彎（112 年生效）",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=51"
+      }
+    ]
   },
   {
     "id": "112-environment-23",
@@ -37264,7 +37349,7 @@
     "id": "113-environment-26",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與衛生設備",
     "question": "建築物衛生設備器具採用沖水閥之便器時,應於管線上裝設下列何者裝置避免污水逆流發生?",
     "options": [
       "真空破除器",
@@ -37284,7 +37369,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -37295,13 +37380,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "沖水閥與真空破除",
+    "explanationSummary": "供水管負壓時，真空破除器引入空氣，切斷回虹吸。",
+    "explanationBatch": "2026-12-07-14",
+    "solution": "沖水閥式便器靠管路壓力沖洗，若供水側形成負壓，器具內的污水可能沿連續水柱回虹吸。國土署給排水設計規範第 3.4.1 點指定防止此現象的裝置為真空破除設備／真空破除器，所以選 A。題目不是在問排水管通氣，也不是控制瞬間壓波。",
+    "optionExplanations": [
+      "真空破除器可在供水側形成負壓時破除虹吸，是此處規範指定的裝置。",
+      "吸氣閥屬排水通氣，不可替代沖水閥給水側裝置。",
+      "這是較廣義的防逆流名稱，未指出題目指定的破除負壓器具。",
+      "水錘吸收器針對瞬間壓力波，不負責阻斷污水回虹吸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：給排水規範第 3.4.1 點真空破除器（112 年生效）",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "113-environment-27",
@@ -39207,7 +39319,7 @@
     "id": "114-environment-20",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與衛生設備",
     "question": "根據建築物給水排水設備設計技術規範,有關通氣系統之敘述,下列何者錯誤?",
     "options": [
       "共同通氣管可保護兩個以上之存水彎,且兼具作器具排水管及通氣管之部分",
@@ -39227,7 +39339,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -39238,19 +39350,50 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "共同通氣與濕式通氣",
+    "explanationSummary": "共同通氣看服務器具；兼作排水與通氣的是濕式（兼用）通氣管的特徵。",
+    "explanationBatch": "2026-12-07-14",
+    "solution": "給排水規範用詞將「共同通氣」與「濕通氣」分列。共同通氣管服務成對器具的存水彎，須依相接高度和配置設計；同段兼具器具排水與通氣功能則是濕通氣管的辨識點。A 把兩個概念接在一起。通氣接合點應避開溢流風險，排水通氣立管和雨水排水立管也不得接通。",
+    "optionExplanations": [
+      "把共同通氣與兼具排水的功能混為一談，故錯。",
+      "加入通氣主管位置須高於最高溢水面 15 cm，避免排水流入通氣管。",
+      "個別通氣可補入空氣，降低器具排水時的自發虹吸。",
+      "雨水立管不是排水通氣系統的延伸，兩者不得相連。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：給排水規範通氣管用詞（112 年生效）",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=5"
+      },
+      {
+        "title": "國土署：給排水規範第 4.3 節通氣接點",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=43"
+      }
+    ]
   },
   {
     "id": "114-environment-21",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與衛生設備",
     "question": "根據建築物給水排水設備設計技術規範,有關於截留器及分離器的敘述,下列何者正確?",
     "options": [
       "截留器裝置可省略裝設通氣管,並應裝設在易於保養清理之位置",
@@ -39270,7 +39413,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -39281,13 +39424,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "截留器及油水分離器",
+    "explanationSummary": "美容院要攔截毛髮：可拆過濾罩的孔徑小邊上限是 12 mm。",
+    "explanationBatch": "2026-12-07-14",
+    "solution": "規範第 4.6 節按污染物分設備：餐廚油脂、車場或修理場的油料，以及美容院等場所的毛髮雜物，不能混用同一設備名稱。第 4.6.5 的指定場所含美容院，應裝截留器及可拆洗過濾罩，取開孔的小邊尺寸且不得大於 12 mm。封水與通氣要按器具類別檢查。",
+    "optionExplanations": [
+      "易保養位置是對的，但相關設備不能一概省略通氣；油脂截留器應設通氣。",
+      "有油料污染之虞的車場或修理場按規範用油水分離器，非餐廚油脂截留器。",
+      "美容院適用可拆過濾罩，小邊不得超過 12 mm。",
+      "砂或重固體截留裝置的封水深度至少 15 cm，不是 10 cm。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：給排水規範第 4.6 節截留器（112 年生效）",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=61"
+      }
+    ]
   },
   {
     "id": "114-environment-22",
@@ -39387,7 +39557,7 @@
     "id": "114-environment-24",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與衛生設備",
     "question": "中水系統建置是都市節水手法之一,下列敘述何者錯誤?",
     "options": [
       "在人們日常使用的總水量中,僅廁所沖洗就約占30%左右",
@@ -39407,7 +39577,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -39418,13 +39588,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "生活雜排水再利用",
+    "explanationSummary": "洗車與綠化可屬非飲用用途；不能因此把中水認作可直接接觸人體。",
+    "explanationBatch": "2026-12-07-14",
+    "solution": "建築設計施工編第 317 條將處理後用水限定為沖廁、景觀、澆灌、洗車等所列用途及其他不與人體直接接觸的用水。C 的錯處是把列舉用途理解成「人體可接觸」。中水回用要從收集、分流、處理水質和用途一起檢查；題幹的沖廁用量約三成是概略值，非通用比例。",
+    "optionExplanations": [
+      "沖廁常占一定比例；實際占比依建築用途與設備變動，約三成是題設概略。",
+      "生活用水回收須經處理符合所需水質，而且限非飲用用途及適用情境。",
+      "列舉用途不表示可直接接觸人體，這是本選項的錯語。",
+      "可針對適合的雜排水做分流及就近處理，以支持安全回用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築設計施工編第 317 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=317"
+      }
+    ]
   },
   {
     "id": "114-environment-25",
@@ -40007,7 +40204,7 @@
     "id": "114-environment-36",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與基地",
     "question": "節水用水勢必成為缺水對策重要方法,下列何者不是綠建築水資源指標之規劃策略?",
     "options": [
       "設置節水型澆灌系統",
@@ -40027,7 +40224,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -40038,13 +40235,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "節水與滯洪分流",
+    "explanationSummary": "水資源指標看減少自來水需求；單純滯洪看降尖峰，目的不同。",
+    "explanationBatch": "2026-12-07-14",
+    "solution": "節水型澆灌是降低需求，空調冷凝水回收與雨水再利用是增加替代水源；這些都能服務水資源指標目的。只設雨後暫存再緩慢排放的滯洪池，主要是延時及降低下游洪峰，不等於替代自來水。兩者可做成合併系統，但須各自符合水量、水質、容量及排放等設計目標，不能用設了池子直接認列節水。",
+    "optionExplanations": [
+      "節水型澆灌可降低維護灌溉用水。",
+      "冷凝水若經適當收集處理並有合法用途，可替代部分用水。",
+      "純滯洪只調節排放，不必然發生回用節水，是答案。",
+      "收集並再利用雨水，能替代一部分非飲用水需求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所：2023 年版綠建築評估手冊基本型",
+        "url": "https://www.abri.gov.tw/News_Content.aspx?n=20916&s=322425"
+      }
+    ]
   },
   {
     "id": "114-environment-37",

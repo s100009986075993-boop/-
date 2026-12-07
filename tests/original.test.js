@@ -42,6 +42,10 @@ test("原創題為獨立原創草稿，四科分類，附完整解題、四選�
 });
 function expected(c) {
   switch (c.kind) {
+    case "roof_connected_rain":
+      return c.area*c.depthmm/1000;
+    case "cistern_event_gain":
+      return Math.min(c.capacity, c.initial+c.inflow)-c.initial;
     case "cut_stock_one_long": {
       const plans = [];
       for (let i = 0; i * c.longLength <= c.stock; i++)

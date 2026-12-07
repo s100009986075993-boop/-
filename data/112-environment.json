@@ -1011,7 +1011,7 @@
     "id": "112-environment-21",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與衛生設備",
     "question": "根據建築物給水排水設備設計技術規範,有關儲水設備設置之敘述,下列何者錯誤?",
     "options": [
       "直接與公共自來水系統接管之水池容器設備,稱為受水槽",
@@ -1031,7 +1031,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1042,19 +1042,46 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "受水槽分類與容積",
+    "explanationSummary": "受水槽設計容量的基準是日設計用水量至少 1/5，不是 1/10。",
+    "explanationBatch": "2026-12-07-14",
+    "solution": "依國土署 112 年 1 月 1 日生效的給排水規範，受水槽是直接承接公共自來水系統的儲水容器，中間水槽則設在分區樓層用於減／加壓供水。受水槽應可從外部維護且與其他構造分開；容量基準為設計每日用水量 1/5 以上。題目把分母寫成 10，會把基準容積算少一半。",
+    "optionExplanations": [
+      "描述的是從公用管線受水的水池或容器。",
+      "中間水槽服務於分區減壓或加壓。",
+      "外部 60 cm 維修空間及構造分離，屬受水槽檢核事項。",
+      "對照第 3.2.3 點，受水槽至少 1/5；1/10 是屋頂水槽（塔）的基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：給排水規範第 3.2 節儲水設備（112 年生效）",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=15"
+      }
+    ]
   },
   {
     "id": "112-environment-22",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與衛生設備",
     "question": "有關存水彎設備敘述,下列何者錯誤?",
     "options": [
       "存水彎之水封喪失或減少,使得管內空氣得以流通至室內之情形稱為破封",
@@ -1074,7 +1101,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1085,13 +1112,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "存水彎封水深度",
+    "explanationSummary": "封水深度看堰口至水封喉部，不是量到 管內水底面的最低處。",
+    "explanationBatch": "2026-12-07-14",
+    "solution": "存水彎以一段水封阻止排水管內空氣進入室內。有效封水深度以堰口至液封喉部的垂直高度判讀，而不是任取存水彎底部量「水深」。若水位降過有效密封處，哪怕低處仍有水，也可能破封。另核對器具落水口至堰口的 60 cm 上限、清潔口或可拆構造。",
+    "optionExplanations": [
+      "破封是封水不足，不能再阻止排水管內的空氣流通。",
+      "把一般水深誤作有效封水深度，忽略封水喉部高程。",
+      "第 4.4.3 點針對壁掛式洗手臺限制落水口至堰口的垂直距離。",
+      "清潔口或可拆構造可供疏通，屬維護條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：給排水規範第 4.4 節存水彎（112 年生效）",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=51"
+      }
+    ]
   },
   {
     "id": "112-environment-23",

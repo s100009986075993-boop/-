@@ -1345,7 +1345,7 @@
     "id": "113-environment-26",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與衛生設備",
     "question": "建築物衛生設備器具採用沖水閥之便器時,應於管線上裝設下列何者裝置避免污水逆流發生?",
     "options": [
       "真空破除器",
@@ -1365,7 +1365,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1376,13 +1376,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "沖水閥與真空破除",
+    "explanationSummary": "供水管負壓時，真空破除器引入空氣，切斷回虹吸。",
+    "explanationBatch": "2026-12-07-14",
+    "solution": "沖水閥式便器靠管路壓力沖洗，若供水側形成負壓，器具內的污水可能沿連續水柱回虹吸。國土署給排水設計規範第 3.4.1 點指定防止此現象的裝置為真空破除設備／真空破除器，所以選 A。題目不是在問排水管通氣，也不是控制瞬間壓波。",
+    "optionExplanations": [
+      "真空破除器可在供水側形成負壓時破除虹吸，是此處規範指定的裝置。",
+      "吸氣閥屬排水通氣，不可替代沖水閥給水側裝置。",
+      "這是較廣義的防逆流名稱，未指出題目指定的破除負壓器具。",
+      "水錘吸收器針對瞬間壓力波，不負責阻斷污水回虹吸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：給排水規範第 3.4.1 點真空破除器（112 年生效）",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "113-environment-27",
