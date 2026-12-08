@@ -762,7 +762,7 @@
     "id": "111-law-17",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "依建築法之規定,建築物在施工中,直轄市、縣(市)(局)主管建築機關,發現有下列那一情事者, 應以書面通知承造人或起造人或監造人,勒令停工或修改;必要時,得強制拆除?",
     "options": [
       "維護公共衛生者",
@@ -782,7 +782,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國111年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/111-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -793,13 +793,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工中勘驗的公共安全事由",
+    "explanationSummary": "施工危害公共安全，是第58條明列可勒令停工或修改的事由。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "主管建築機關認有必要可於施工中勘驗。發現建築法第58條所列情事，例如危害公共安全，應書面通知相關責任人，勒令停工或修改；達必要程度才可能強制拆除。選項要對應條文列舉的事由，不能把所有公共利益概念視為同一款。",
+    "optionExplanations": [
+      "條文列的是妨礙公共衛生，而非維護公共衛生。",
+      "妨礙社會秩序不是本條所列的獨立概括用語。",
+      "符合圖樣及說明書，與第6款列出的主要構造、位置、高度或面積不符相反。",
+      "正確，危害公共安全明列於第3款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第58條，施工勘驗",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=58"
+      }
+    ]
   },
   {
     "id": "111-law-18",

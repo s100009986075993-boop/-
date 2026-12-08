@@ -1150,7 +1150,7 @@
     "id": "109-law-22",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築執照",
     "question": "下列那一項文件不屬於起造人申請建造執照或雜項執照時,應具備之文件?",
     "options": [
       "工程圖樣及說明書",
@@ -1170,7 +1170,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國109年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/109-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1181,13 +1181,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建造或雜項執照通用申請文件",
+    "explanationSummary": "建築法第30條的通用書件清單不以建物權利證明為列舉項目。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "按建築法第30條，起造人申請建造執照或雜項執照，須備申請書、土地權利證明文件、工程圖樣及說明書。題目只問這兩類申請的通用清單，不能把其他申請程序或特殊個案可能要求的既有建物資料，當作本條列示的通用文件。",
+    "optionExplanations": [
+      "工程圖樣與說明書列於本條，用於說明施工及設計內容。",
+      "土地權利證明文件是明列書件。",
+      "正確，建物權利證明未列於本條的通用清單。",
+      "本條明定須備具申請書，用以提出執照申請。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第30條，建照與雜項執照文件",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=30"
+      }
+    ]
   },
   {
     "id": "109-law-23",

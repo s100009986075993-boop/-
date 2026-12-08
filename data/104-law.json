@@ -2030,7 +2030,7 @@
     "id": "104-law-40",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "主管機關得於都市更新權利變換計畫書核定後,公告禁止土地及建築物之移轉、分割或設定負擔及建築物之改建、增建或新建及採取土石或變更地形。其禁止期限最長不得超過:",
     "options": [
       "2 年",
@@ -2050,7 +2050,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國104年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/104-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2061,13 +2061,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "權利變換計畫核定後的禁限建處分",
+    "explanationSummary": "核定權利變換計畫後的權利處分及建築限制，公告期間最長二年。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "104年考時依舊《都市更新條例》第33條；現行移列第54條，二年上限相同。主管機關得限制土地、建築物移轉分割或設定負擔，以及改增新建或變更地形等；不影響權利變換實施者另有例外。別與更新地區劃定或變更後的一般建築限制混用。",
+    "optionExplanations": [
+      "二年是這項權利變換限制的法定最長期限。",
+      "一年半不是本條上限，不能混用別項土地程序期限。",
+      "一年未超過上限，但題目問最久可達多久。",
+      "六個月不是本條的最長公告禁止期。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢｜都市更新條例99年5月12日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "104-law-41",
@@ -2258,7 +2289,7 @@
     "id": "104-law-44",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "都市更新事業計畫,下列敘述何者錯誤?",
     "options": [
       "經核定發布實施應即公告30 日及通知更新範圍之相關人等",
@@ -2278,7 +2309,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國104年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/104-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2289,19 +2320,54 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公開展覽、主管機關審議與核定公告",
+    "explanationSummary": "依原題採用的舊法順序，計畫擬訂或變更後、主管機關審議前才辦公開展覽。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "104年原題依舊《都市更新條例》第19條的文字，通常是計畫擬訂或變更後公開展覽30日，再送審議；核定發布後另須公告30日。取得全體私有權利人同意可將展期縮短為15日，整建或維護另有法定免辦條件。這裡是原題的展覽順序，不能忽略釋字709所涉正當程序要求。現行須另看第32、33條的公開展覽及聽證規則。",
+    "optionExplanations": [
+      "核定發布後的公告及通知是另一程序，30日符合考時所採條文。",
+      "把審議前的公開展覽寫成審議後，也寫成擬訂或變更前，故錯。",
+      "在仍須展覽的情形，全體私有權利人同意可將期間縮至15日。",
+      "舊條文對整建或維護且符合全體同意的事業列有免辦公聽會規定，不等同一律免聽證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢｜都市更新條例99年5月12日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      },
+      {
+        "title": "憲法法庭｜司法院釋字第709號",
+        "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=100&id=310890&rn=11376"
+      }
+    ]
   },
   {
     "id": "104-law-45",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例,更新地區內之土地及建築物,依規定得減免稅捐,下列何者非其規定?",
     "options": [
       "更新期間,土地無法使用者,免徵地價稅",
@@ -2321,7 +2387,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國104年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/104-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2332,13 +2398,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "更新期間及更新後的兩類稅捐",
+    "explanationSummary": "更新後房屋稅按規定減半徵收二年，不是完全免徵二年。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "104年考時適用舊《都市更新條例》第46條。更新中土地不能使用原則免徵地價稅，仍能用者減半；更新後地價稅和房屋稅均減半二年。現行第67條保留這項原則，另有符合條件的房屋稅減半延長規定，不能將延長減半誤解為免稅。",
+    "optionExplanations": [
+      "土地於更新期間無法使用時原則免徵地價稅；可歸責於土地所有權人而未依進度辦理者另有規定。",
+      "仍能繼續使用的土地在更新期間原則減半課徵地價稅。",
+      "更新完成後是房屋稅減半而非免徵，故本項錯誤。",
+      "更新後地價稅減半期間為二年，符合規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢｜都市更新條例99年5月12日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "104-law-46",
