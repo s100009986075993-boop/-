@@ -3109,7 +3109,7 @@
     "id": "104-construction-69",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程品質管理",
     "question": "「公共工程施工品質管理制度」界定所謂「三級品管制度」。監造建築師的品管責任為:",
     "options": [
       "獨立於一、二、三級品管之外,負超然的品管責任",
@@ -3129,7 +3129,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3140,13 +3140,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三級品管與監造分工",
+    "explanationSummary": "監造建築師執行主辦機關委託的第二級施工品質保證。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "將責任依角色判別：第一級是承包商的施工品質管制，例如自主檢查、材料試驗與紀錄；第二級由主辦機關的監造體系執行品質保證，監造人依監造計畫審查文件、抽查施工及抽驗材料；第三級是工程施工查核。監造與施工廠商合作改善缺失，不會因此共擔廠商的一級自主品管。",
+    "optionExplanations": [
+      "監造工作列在制度第二級，不在三級制度之外。",
+      "監造是主辦機關品質保證的一環，屬第二級。",
+      "第三級是制度化的施工查核，不由監造專業身分轉換而來。",
+      "施工廠商自己負責第一級；監造查核不是代替自主檢查。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 11,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公共工程委員會｜公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=29FDC9533223C0D6"
+      }
+    ]
   },
   {
     "id": "104-construction-70",

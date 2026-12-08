@@ -3121,7 +3121,7 @@
     "id": "105-construction-67",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "依高架作業勞工保護措施標準之規定,工地現場作業人員於未設置平台、護欄等設備之高架作業時, 多少高度以上,應使用安全帶?",
     "options": [
       "1.5 m",
@@ -3141,7 +3141,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國105年考題；門檻對應題設高架作業，防墜措施另須依適用法令及作業風險。",
     "image": "assets/105-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3152,13 +3152,44 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高處作業的 2 公尺條件",
+    "explanationSummary": "題問未設平台、護欄的高架作業，辨認二公尺這一門檻。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "《高架作業勞工保護措施標準》對未設平台或護欄、已採必要安全措施的分支，自二公尺以上列入。另依營造安全衛生規範，二公尺以上且有墜落危險時應先採工程防護；若防護設備設置有困難或須暫時移除，仍須採取包括適當安全帶在內的防墜措施。題目不是允許只穿安全帶便開工，也不表示低於二公尺沒有風險。",
+    "optionExplanations": [
+      "1.5 m 不是題示分支的法定高度門檻。",
+      "2.0 m 是起算高度且包含等號。",
+      "2.5 m 已高於該門檻，並非最早須查核的高度。",
+      "3.0 m 同樣超過門檻，不能等到三公尺才提供防墜。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 9,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜高架作業勞工保護措施標準第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060029&flno=2"
+      },
+      {
+        "title": "全國法規資料庫｜營造安全衛生設施標準第19條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060014&flno=19"
+      }
+    ]
   },
   {
     "id": "105-construction-68",
@@ -3207,7 +3238,7 @@
     "id": "105-construction-69",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工進度管理",
     "question": "工期計算常排除豪雨天候,所謂豪雨是指下列何者?",
     "options": [
       "24 小時累積雨量達50 mm 以上",
@@ -3227,7 +3258,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國105年考題；氣象分級與個案工期展延是不同判斷。",
     "image": "assets/105-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3238,13 +3269,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "豪雨的累積雨量判準",
+    "explanationSummary": "題問 24 小時分支，豪雨門檻是累積 200 mm 以上。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "氣象署的豪雨分級把時間區間與累積雨量一起判斷：24 小時累積至少 200 mm，或 3 小時內至少 100 mm。後者不是把 24 小時門檻降為 100 mm。本題僅列 24 小時雨量，所以選 D。某一天是否能申報停工或不計工期，另須對照工程契約、有效紀錄及實際施工影響。",
+    "optionExplanations": [
+      "24 小時 50 mm 未達豪雨門檻。",
+      "100 mm 是三小時判準的數字，不是二十四小時判準。",
+      "24 小時 130 mm 仍低於豪雨的該項門檻。",
+      "24 小時 200 mm 達到題問的豪雨分支。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 10,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央氣象署｜雨量分級與歷年修訂",
+        "url": "https://edu.cwa.gov.tw/PopularScience/pr/pr_12.html"
+      }
+    ]
   },
   {
     "id": "105-construction-70",
@@ -3684,7 +3742,7 @@
     "id": "105-construction-80",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程估價",
     "question": "公共工程經費電腦估價系統(PCCES),其主要功能是為了下列何種目的?",
     "options": [
       "便於工程秘密投標",
@@ -3704,7 +3762,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3715,12 +3773,39 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "PCCES 的資料整合用途",
+    "explanationSummary": "PCCES 用共同編碼與價格資料支援公共工程的電腦估價整合。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "工程會建置公共工程技術資料庫，把價格資料、施工綱要規範及工項編碼與經費估價工具互相連結，給預算及估價作業共同基準。PCCES 處理的是估價資料和編列工作流程；設計是否正確、數量是否漏算，以及投標文件如何保密，仍各有相應程序，不能由估價軟體一併保證。",
+    "optionExplanations": [
+      "秘密投標不屬公共工程電腦估價系統的主要目的。",
+      "工項與價格資料整合，符合系統定位。",
+      "結構設計仍要依設計規範和專業計算。",
+      "輸入的數量仍需依圖算量查核；不是自動保證數量正確的工具。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 10,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公共工程委員會｜公共工程技術資料庫整合與 PCCES",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?lang=1&n=3028C6834DB33858"
+      }
+    ]
   }
 ]

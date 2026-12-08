@@ -717,7 +717,7 @@
     "id": "103-construction-17",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土施工",
     "question": "鋼筋混凝土構造中的鋼筋續接方式,下列何者不適用?",
     "options": [
       "倍數搭接",
@@ -737,7 +737,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國103年考題，依考時結構混凝土施工規範第5.4節；請核對現行案件適用版本。",
     "image": "assets/103-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -748,13 +748,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼筋續接的力傳遞",
+    "explanationSummary": "環氧樹脂黏接不是這題規範列舉的鋼筋對鋼筋續接法。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "先判斷題目問的是兩段鋼筋間的受力連續，而非把單根鋼筋植入既有混凝土。考時《結構混凝土施工規範》第5.4節列有搭接、銲接、機械式續接器及瓦斯壓接。搭接依長度及周圍混凝土握裹傳力；機械式續接用合格接頭連結；瓦斯壓接有核可、材質與檢驗限制。不能因環氧材料可用於部分錨固工法，就視為鋼筋續接的通用方法。",
+    "optionExplanations": [
+      "搭接用規定長度與構造細部傳力，屬列舉方法。",
+      "合規的續接器可機械連結兩段鋼筋。",
+      "環氧黏接不是第5.4節列舉的鋼筋續接方式。",
+      "瓦斯壓接受核可及施工品質限制，但屬規範所列。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部｜結構混凝土施工規範第5.4節鋼筋續接",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=47"
+      }
+    ]
   },
   {
     "id": "103-construction-18",
@@ -3294,7 +3321,7 @@
     "id": "103-construction-74",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工進度管理",
     "question": "以CPM 網圖做時程分析,若欲評估一施工作業的進度是否已影響整體工程之進度,應以何種時程與實際進度做比較?",
     "options": [
       "最早開始(ES)",
@@ -3314,7 +3341,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -3325,13 +3352,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "以最遲完成判斷總工期影響",
+    "explanationSummary": "比較實際或預測完成時間與最遲完成 LF，而非只看最早完成 EF。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "在作業邏輯、工期和進度限制不變的基本 CPM 模型，以要徑網圖反推最遲完成 LF。EF 到 LF 的差是總浮時的一種表示；晚於 EF 有可能僅消耗浮時，超過 LF 則在該模型中不能保持原工程完成時點。實務更新進度還要重算邏輯、里程碑與剩餘工期。",
+    "optionExplanations": [
+      "ES 用於正推最早開工，不能直接回答完工是否已逾限。",
+      "晚於 EF 不一定衝擊總工期，可能仍有浮時。",
+      "LS 是活動最遲開始界限，本題對實際作業完成作判斷。",
+      "LF 是不改變既定完工時點所允許的活動最遲完成。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 12,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "U.S. GAO｜Schedule Assessment Guide：最遲完成與總浮時",
+        "url": "https://www.gao.gov/assets/d1689G.pdf#page=192"
+      }
+    ]
   },
   {
     "id": "103-construction-75",

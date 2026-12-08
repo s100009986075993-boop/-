@@ -574,7 +574,7 @@
     "id": "111-construction-11",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚構造施工",
     "question": "某基地欲設計一建築物,下列規模何者不符合建築物磚構造設計及施工規範之規定?",
     "options": [
       "磚造,二層樓,建築物高度9 公尺,簷高7 公尺",
@@ -594,7 +594,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -605,13 +605,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓層、簷高與磚材強度",
+    "explanationSummary": "抗壓強度 80 kgf/cm² 的加強混凝土空心磚造，上限為三層與簷高 11 m。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "依磚構造規範第1.3節，先按普通磚造、加強磚造、加強混凝土空心磚造分支，並區分建物總高、簷高與樓層數。空心磚造另按表1-1查磚材抗壓強度。80 kgf/cm² 只可取表列的三層和 11 m 簷高，不能把強度提高解讀為可無條件增加樓層。",
+    "optionExplanations": [
+      "普通磚造二層、總高 9 m、簷高 7 m 都是題示容許上限之內。",
+      "40 kgf/cm² 對應二層、簷高 7 m。",
+      "加強磚造三層、總高 12 m、簷高 10 m，未超過題示規格。",
+      "80 kgf/cm² 的四層與 12 m 都超出相應上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物磚構造設計及施工規範第1.3節表1-1",
+        "url": "https://www.nlma.gov.tw/uploads/files/594fa89a355ab42226138d38c2c47762.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "111-construction-12",
@@ -1944,7 +1971,7 @@
     "id": "111-construction-38",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工機具與安全",
     "question": "有關移動式起重機作業前之準備,下列敘述何者錯誤?",
     "options": [
       "操作機械前應詳讀操作手冊充分瞭解機械之性能",
@@ -1964,7 +1991,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1975,13 +2002,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "移動式起重機作業前的安全準備",
+    "explanationSummary": "吊桿不是越長越安全，應按實際半徑、地盤、組態及額定荷重判斷。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "吊掛前應依機具資料了解特性、確認現場地盤條件，並向作業人員說明工作內容。起重機額定能力會隨吊桿組態與實際作業半徑改變；加長吊桿不等於增加能力。仍有傾倒或支承不穩之虞時不應作業，不能把某一項器材尺寸當作安全保證。",
+    "optionExplanations": [
+      "操作前先理解設備手冊、額定能力與限制。",
+      "各作業人員了解分工、步驟及風險，有助於事前協調。",
+      "弱地盤須依法採適當防陷及支承，風險未排除就不能作業。",
+      "長度只是選定組態的因素，不能推出較長一定安全或經濟。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部｜起重升降機具安全規則（移動式起重機）",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDAT0202.aspx?id=FL015025"
+      }
+    ]
   },
   {
     "id": "111-construction-39",
@@ -3070,7 +3124,7 @@
     "id": "111-construction-60",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "依據CNS 標準規定,一種磚建築用普通磚之吸水率應不超過:",
     "options": [
       "10%",
@@ -3090,7 +3144,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3101,13 +3155,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "CNS 382 一種磚吸水率",
+    "explanationSummary": "建築用普通磚中的一種磚，吸水率不得超過 10%。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "題目不問所有紅磚的單一吸水率，而指定 CNS 382 的一種磚。桃園市政府施工規範第04211章檢驗表亦以相同分類列出吸水率 10% 以下，因此 10% 是該類的包含邊界值。不能把別種磚、別種用途的常見吸水率拿來替換驗收條件。",
+    "optionExplanations": [
+      "10% 為題示分類的上限。",
+      "13% 已超出一種磚上限。",
+      "15% 不符合一種磚規格。",
+      "20% 是該類上限兩倍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市政府｜施工規範第04211章紅磚砌磚，CNS 382檢驗表",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=56ysMDQyMTHnq6Ag56CM57SF56OaIFYxLjAgMjAxNzA2MDEucGRm&u=LzAwMS9VcGxvYWQvNjkvcmVsZmlsZS85OTQ2LzEwNTIvODY4NWQ4OWUtN2EyYS00Y2YyLWE3N2ItMTU5NzVhNDJiZDdiLnBkZg%3D%3D#page=4"
+      }
+    ]
   },
   {
     "id": "111-construction-61",
@@ -3809,7 +3890,7 @@
     "id": "111-construction-74",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築施工管理",
     "question": "下列何者不是承造人應負責或配合之工作?",
     "options": [
       "建照執照之申請",
@@ -3829,7 +3910,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3840,13 +3921,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "起造人與承造人之法定分工",
+    "explanationSummary": "建造執照由起造人申請，承造人須參與開工及使用執照程序。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "依建築法第30條，建造執照的申請主體是起造人。第54條開工備查須會同承造人與監造人並附承造人施工計畫；第68條處理施工損及公共設施的核准、維護和修復；第70條使用執照由起造人會同承造人及監造人申請。原卷 A 所寫「建照執照」，依本題脈絡指法定名稱「建造執照」。",
+    "optionExplanations": [
+      "建造執照由起造人依法申請，並非題示承造人應負責的程序。",
+      "承造人須製作開工備查所需的施工計畫書。",
+      "因施工所涉道路溝渠損傷須依法處理並修復。",
+      "使用執照雖由起造人申請，但承造人有會同角色。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第30、54、68、70條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "111-construction-75",

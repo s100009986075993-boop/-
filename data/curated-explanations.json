@@ -35130,5 +35130,342 @@
         "url": "https://www.moi.gov.tw/News_Content.aspx?n=145&s=220807"
       }
     ]
+  },
+  "103-construction-17": {
+    "answerIndex": 2,
+    "chapter": "鋼筋混凝土施工",
+    "chapterDetail": "鋼筋續接的力傳遞",
+    "explanationSummary": "環氧樹脂黏接不是這題規範列舉的鋼筋對鋼筋續接法。",
+    "solution": "先判斷題目問的是兩段鋼筋間的受力連續，而非把單根鋼筋植入既有混凝土。考時《結構混凝土施工規範》第5.4節列有搭接、銲接、機械式續接器及瓦斯壓接。搭接依長度及周圍混凝土握裹傳力；機械式續接用合格接頭連結；瓦斯壓接有核可、材質與檢驗限制。不能因環氧材料可用於部分錨固工法，就視為鋼筋續接的通用方法。",
+    "optionExplanations": [
+      "搭接用規定長度與構造細部傳力，屬列舉方法。",
+      "合規的續接器可機械連結兩段鋼筋。",
+      "環氧黏接不是第5.4節列舉的鋼筋續接方式。",
+      "瓦斯壓接受核可及施工品質限制，但屬規範所列。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "內政部｜結構混凝土施工規範第5.4節鋼筋續接",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=47"
+      }
+    ],
+    "regulation": "民國103年考題，依考時結構混凝土施工規範第5.4節；請核對現行案件適用版本。"
+  },
+  "103-construction-74": {
+    "answerIndex": 3,
+    "chapter": "施工進度管理",
+    "chapterDetail": "以最遲完成判斷總工期影響",
+    "explanationSummary": "比較實際或預測完成時間與最遲完成 LF，而非只看最早完成 EF。",
+    "solution": "在作業邏輯、工期和進度限制不變的基本 CPM 模型，以要徑網圖反推最遲完成 LF。EF 到 LF 的差是總浮時的一種表示；晚於 EF 有可能僅消耗浮時，超過 LF 則在該模型中不能保持原工程完成時點。實務更新進度還要重算邏輯、里程碑與剩餘工期。",
+    "optionExplanations": [
+      "ES 用於正推最早開工，不能直接回答完工是否已逾限。",
+      "晚於 EF 不一定衝擊總工期，可能仍有浮時。",
+      "LS 是活動最遲開始界限，本題對實際作業完成作判斷。",
+      "LF 是不改變既定完工時點所允許的活動最遲完成。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "U.S. GAO｜Schedule Assessment Guide：最遲完成與總浮時",
+        "url": "https://www.gao.gov/assets/d1689G.pdf#page=192"
+      }
+    ]
+  },
+  "104-construction-69": {
+    "answerIndex": 1,
+    "chapter": "公共工程品質管理",
+    "chapterDetail": "三級品管與監造分工",
+    "explanationSummary": "監造建築師執行主辦機關委託的第二級施工品質保證。",
+    "solution": "將責任依角色判別：第一級是承包商的施工品質管制，例如自主檢查、材料試驗與紀錄；第二級由主辦機關的監造體系執行品質保證，監造人依監造計畫審查文件、抽查施工及抽驗材料；第三級是工程施工查核。監造與施工廠商合作改善缺失，不會因此共擔廠商的一級自主品管。",
+    "optionExplanations": [
+      "監造工作列在制度第二級，不在三級制度之外。",
+      "監造是主辦機關品質保證的一環，屬第二級。",
+      "第三級是制度化的施工查核，不由監造專業身分轉換而來。",
+      "施工廠商自己負責第一級；監造查核不是代替自主檢查。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "行政院公共工程委員會｜公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=29FDC9533223C0D6"
+      }
+    ]
+  },
+  "105-construction-67": {
+    "answerIndex": 1,
+    "chapter": "施工安全",
+    "chapterDetail": "高處作業的 2 公尺條件",
+    "explanationSummary": "題問未設平台、護欄的高架作業，辨認二公尺這一門檻。",
+    "solution": "《高架作業勞工保護措施標準》對未設平台或護欄、已採必要安全措施的分支，自二公尺以上列入。另依營造安全衛生規範，二公尺以上且有墜落危險時應先採工程防護；若防護設備設置有困難或須暫時移除，仍須採取包括適當安全帶在內的防墜措施。題目不是允許只穿安全帶便開工，也不表示低於二公尺沒有風險。",
+    "optionExplanations": [
+      "1.5 m 不是題示分支的法定高度門檻。",
+      "2.0 m 是起算高度且包含等號。",
+      "2.5 m 已高於該門檻，並非最早須查核的高度。",
+      "3.0 m 同樣超過門檻，不能等到三公尺才提供防墜。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "全國法規資料庫｜高架作業勞工保護措施標準第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060029&flno=2"
+      },
+      {
+        "title": "全國法規資料庫｜營造安全衛生設施標準第19條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060014&flno=19"
+      }
+    ],
+    "regulation": "民國105年考題；門檻對應題設高架作業，防墜措施另須依適用法令及作業風險。"
+  },
+  "105-construction-69": {
+    "answerIndex": 3,
+    "chapter": "施工進度管理",
+    "chapterDetail": "豪雨的累積雨量判準",
+    "explanationSummary": "題問 24 小時分支，豪雨門檻是累積 200 mm 以上。",
+    "solution": "氣象署的豪雨分級把時間區間與累積雨量一起判斷：24 小時累積至少 200 mm，或 3 小時內至少 100 mm。後者不是把 24 小時門檻降為 100 mm。本題僅列 24 小時雨量，所以選 D。某一天是否能申報停工或不計工期，另須對照工程契約、有效紀錄及實際施工影響。",
+    "optionExplanations": [
+      "24 小時 50 mm 未達豪雨門檻。",
+      "100 mm 是三小時判準的數字，不是二十四小時判準。",
+      "24 小時 130 mm 仍低於豪雨的該項門檻。",
+      "24 小時 200 mm 達到題問的豪雨分支。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "中央氣象署｜雨量分級與歷年修訂",
+        "url": "https://edu.cwa.gov.tw/PopularScience/pr/pr_12.html"
+      }
+    ],
+    "regulation": "民國105年考題；氣象分級與個案工期展延是不同判斷。"
+  },
+  "105-construction-80": {
+    "answerIndex": 1,
+    "chapter": "工程估價",
+    "chapterDetail": "PCCES 的資料整合用途",
+    "explanationSummary": "PCCES 用共同編碼與價格資料支援公共工程的電腦估價整合。",
+    "solution": "工程會建置公共工程技術資料庫，把價格資料、施工綱要規範及工項編碼與經費估價工具互相連結，給預算及估價作業共同基準。PCCES 處理的是估價資料和編列工作流程；設計是否正確、數量是否漏算，以及投標文件如何保密，仍各有相應程序，不能由估價軟體一併保證。",
+    "optionExplanations": [
+      "秘密投標不屬公共工程電腦估價系統的主要目的。",
+      "工項與價格資料整合，符合系統定位。",
+      "結構設計仍要依設計規範和專業計算。",
+      "輸入的數量仍需依圖算量查核；不是自動保證數量正確的工具。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "行政院公共工程委員會｜公共工程技術資料庫整合與 PCCES",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?lang=1&n=3028C6834DB33858"
+      }
+    ]
+  },
+  "106-construction-71": {
+    "answerIndex": 1,
+    "chapter": "施工管理與建築法",
+    "chapterDetail": "勘驗後書面勒停或修改的理由",
+    "explanationSummary": "①公共安全、②公共交通、③公共衛生是第58條列舉事項。",
+    "solution": "建築法第58條授權地方主管機關於施工中認有必要時勘驗，發現條文列舉事項之一，應書面通知承造人、起造人或監造人，令停工或修改。條文也列妨礙都市計畫等其他事由，但題目④說的是『妨礙都市景觀』，不是相同的法定事由。應以逐款列舉核對，不用總則政策文字補入一個新條件。",
+    "optionExplanations": [
+      "含非所列的④，漏掉①。",
+      "①②③皆能在第58條找到相應事由。",
+      "含④，漏掉條文明列的③。",
+      "含④，漏掉條文明列的②。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "全國法規資料庫｜建築法第58條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=58"
+      }
+    ],
+    "regulation": "民國106年考題；建築法第58條。"
+  },
+  "106-construction-72": {
+    "answerIndex": 3,
+    "chapter": "公共工程與統包",
+    "chapterDetail": "委外監造須與統包履約分立",
+    "explanationSummary": "主辦機關欠缺監造人力或能力時，應另行委任合格的監造單位。",
+    "solution": "統包把設計與施工整合在同一採購關係，但監造是機關從業主立場所做的施工查核與品質保證，不是統包團隊自己的品管。題設機關無足夠能力自辦，因此應另行委託有能力且符合資格的監造服務，避免同一團隊一方面履約、另一方面自行監督自己的契約成果。",
+    "optionExplanations": [
+      "統包團隊的設計單位仍是設計履約的一方，不應被當作獨立監造。",
+      "主辦機關雖有監督責任，但題設其人力與能力不足，不能據此認定由其自辦。",
+      "施工單位負施工與自主品管，不是獨立監造。",
+      "另行委任可補足專業人力並維持委託監造的角色區分。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "行政院公共工程委員會｜統包招標作業參考手冊（105年）",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=57Wx5YyF5oub5qiZ5YmN572u5L2c5qWt5Y%2BD6ICD5omL5YaKXzEwNTA0MDHmoLjlrprnmbzmlocucGRm&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8wOTM3ODc5Yy1hOGE2LTRkZmEtOTc3MC1mMTk5ZGY2NjRlMDIucGRm#page=2"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第39條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=39"
+      }
+    ],
+    "regulation": "民國106年考題；須依公共工程統包契約及政府採購法之權責分工判定。"
+  },
+  "110-construction-62": {
+    "answerIndex": 2,
+    "chapter": "混凝土施工",
+    "chapterDetail": "粗粒料粒徑與配比品管",
+    "explanationSummary": "粗粒料標稱最大粒徑應受模板、板厚及鋼筋淨間距限制。",
+    "solution": "當模板間距小、樓板厚度有限或鋼筋密集時，大粒徑可能阻礙混凝土順利通過和搗實，增加局部孔洞與蜂窩風險。另一方面，施工規範第3.7、3.8節分別處理配比目標強度、標準差與樣本紀錄，不是固定加一次標準差，也不是所有情況都要求重新送測三十組。",
+    "optionExplanations": [
+      "以三十組以上既有資料是一般條件；符合條件的十五至二十九組紀錄有修正方式。",
+      "配比目標強度須查規範公式或表格，不是一律 f′c＋s。",
+      "模板、板厚、鋼筋間距均會限制粒料通過，確實是控制條件。",
+      "任意增水會提高水膠比，未必能維持強度、穩定性和耐久性。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範：配比及品質管制",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf"
+      }
+    ]
+  },
+  "110-construction-73": {
+    "answerIndex": 1,
+    "chapter": "建築設備施工",
+    "chapterDetail": "住宅維護性能與管道間",
+    "explanationSummary": "維護性能評估看能否檢查及換管，不是檢修口門材。",
+    "solution": "依新建住宅維護性能評估附表一之八，A 到 C 級需檢查管線能否接近、維修或汰換，包括管線位置、排列、分隔與檢修口可用空間。題問的檢修門材質不在此維護性能表的檢討項；在個案中，門仍可能依防火或其他用途規定另行檢核。",
+    "optionExplanations": [
+      "排水管埋在結構體內可能影響維修，屬評估內容。",
+      "本表不按檢修門的材質計入維護性能，故選。",
+      "水、電管道間是否獨立是表列的配置內容。",
+      "電氣幹管排列與檢修口尺寸關係到實際換管，均屬評估。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "內政部不動產資訊平台｜新建住宅維護性能評估附表一之八",
+        "url": "https://pip.moi.gov.tw/Upload/File/Policy/41df1c29-d7ae-4ac4-b509-ea0fe3775871.pdf#page=44"
+      }
+    ]
+  },
+  "110-construction-74": {
+    "answerIndex": 1,
+    "chapter": "室內裝修施工",
+    "chapterDetail": "輕鋼架天花板燈具固定與防落",
+    "explanationSummary": "配電用硬式電線管不是燈具的核可固定件。",
+    "solution": "依題示施工指南第3.3節，要分辨燈具承重固定、備援吊線，以及配電管所各自承擔的功能。較重燈具及自懸式燈具須依規定把力傳到上方結構。重型懸吊系統的小模矩例外僅針對燈具角落所加的指定吊線，不是把燈具的其他固定措施也一併取消。",
+    "optionExplanations": [
+      "逾二十五公斤的燈具須依指南以核可吊具直接連上方結構。",
+      "硬式電線管不能代替獨立的燈具固定，故此項錯。",
+      "指南列出自懸燈具用直徑 3.8 mm（#9）吊線直接結構，也容許核可的等效支承。",
+      "重型系統且在小模矩條件內，可免該款角落附加吊線，但不免其他固定。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "內政部建築研究所｜懸吊式輕鋼架天花板施工指南第3.3節",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMTQ4LzE0NDc5Mjk5MzcxLnBkZg%3D%3D#page=54"
+      }
+    ]
+  },
+  "111-construction-11": {
+    "answerIndex": 3,
+    "chapter": "磚構造施工",
+    "chapterDetail": "樓層、簷高與磚材強度",
+    "explanationSummary": "抗壓強度 80 kgf/cm² 的加強混凝土空心磚造，上限為三層與簷高 11 m。",
+    "solution": "依磚構造規範第1.3節，先按普通磚造、加強磚造、加強混凝土空心磚造分支，並區分建物總高、簷高與樓層數。空心磚造另按表1-1查磚材抗壓強度。80 kgf/cm² 只可取表列的三層和 11 m 簷高，不能把強度提高解讀為可無條件增加樓層。",
+    "optionExplanations": [
+      "普通磚造二層、總高 9 m、簷高 7 m 都是題示容許上限之內。",
+      "40 kgf/cm² 對應二層、簷高 7 m。",
+      "加強磚造三層、總高 12 m、簷高 10 m，未超過題示規格。",
+      "80 kgf/cm² 的四層與 12 m 都超出相應上限。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "國土管理署｜建築物磚構造設計及施工規範第1.3節表1-1",
+        "url": "https://www.nlma.gov.tw/uploads/files/594fa89a355ab42226138d38c2c47762.pdf#page=2"
+      }
+    ]
+  },
+  "111-construction-38": {
+    "answerIndex": 3,
+    "chapter": "施工機具與安全",
+    "chapterDetail": "移動式起重機作業前的安全準備",
+    "explanationSummary": "吊桿不是越長越安全，應按實際半徑、地盤、組態及額定荷重判斷。",
+    "solution": "吊掛前應依機具資料了解特性、確認現場地盤條件，並向作業人員說明工作內容。起重機額定能力會隨吊桿組態與實際作業半徑改變；加長吊桿不等於增加能力。仍有傾倒或支承不穩之虞時不應作業，不能把某一項器材尺寸當作安全保證。",
+    "optionExplanations": [
+      "操作前先理解設備手冊、額定能力與限制。",
+      "各作業人員了解分工、步驟及風險，有助於事前協調。",
+      "弱地盤須依法採適當防陷及支承，風險未排除就不能作業。",
+      "長度只是選定組態的因素，不能推出較長一定安全或經濟。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "勞動部｜起重升降機具安全規則（移動式起重機）",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDAT0202.aspx?id=FL015025"
+      }
+    ]
+  },
+  "111-construction-60": {
+    "answerIndex": 0,
+    "chapter": "建築材料",
+    "chapterDetail": "CNS 382 一種磚吸水率",
+    "explanationSummary": "建築用普通磚中的一種磚，吸水率不得超過 10%。",
+    "solution": "題目不問所有紅磚的單一吸水率，而指定 CNS 382 的一種磚。桃園市政府施工規範第04211章檢驗表亦以相同分類列出吸水率 10% 以下，因此 10% 是該類的包含邊界值。不能把別種磚、別種用途的常見吸水率拿來替換驗收條件。",
+    "optionExplanations": [
+      "10% 為題示分類的上限。",
+      "13% 已超出一種磚上限。",
+      "15% 不符合一種磚規格。",
+      "20% 是該類上限兩倍。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "桃園市政府｜施工規範第04211章紅磚砌磚，CNS 382檢驗表",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=56ysMDQyMTHnq6Ag56CM57SF56OaIFYxLjAgMjAxNzA2MDEucGRm&u=LzAwMS9VcGxvYWQvNjkvcmVsZmlsZS85OTQ2LzEwNTIvODY4NWQ4OWUtN2EyYS00Y2YyLWE3N2ItMTU5NzVhNDJiZDdiLnBkZg%3D%3D#page=4"
+      }
+    ]
+  },
+  "111-construction-74": {
+    "answerIndex": 0,
+    "chapter": "建築施工管理",
+    "chapterDetail": "起造人與承造人之法定分工",
+    "explanationSummary": "建造執照由起造人申請，承造人須參與開工及使用執照程序。",
+    "solution": "依建築法第30條，建造執照的申請主體是起造人。第54條開工備查須會同承造人與監造人並附承造人施工計畫；第68條處理施工損及公共設施的核准、維護和修復；第70條使用執照由起造人會同承造人及監造人申請。原卷 A 所寫「建照執照」，依本題脈絡指法定名稱「建造執照」。",
+    "optionExplanations": [
+      "建造執照由起造人依法申請，並非題示承造人應負責的程序。",
+      "承造人須製作開工備查所需的施工計畫書。",
+      "因施工所涉道路溝渠損傷須依法處理並修復。",
+      "使用執照雖由起造人申請，但承造人有會同角色。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "全國法規資料庫｜建築法第30、54、68、70條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
+  },
+  "112-construction-58": {
+    "answerIndex": 2,
+    "chapter": "建築聲學施工",
+    "chapterDetail": "分戶架高樓板的隔音構造",
+    "explanationSummary": "木質地板至少 2 cm，橡膠緩衝至少 0.5 cm，填料至少 60 kg/m³ 且厚 5 cm。",
+    "solution": "核對原圖 b 木質地板、c 架高空隙填料和 d 角材或基座下的緩衝材料，a 為牆邊緩衝位置。設計施工編第46條之6所列的 15 cm RC 樓板架高做法，木質地板須達 2 cm，樓板與角材或基座間若用橡膠至少 0.5 cm、若用玻璃棉至少 0.8 cm。空隙填充另須同時滿足至少 60 kg/m³ 的密度及 5 cm 的厚度，不得拿一項達標來補另一項不足。",
+    "optionExplanations": [
+      "木面板厚度、橡膠緩衝和填料密度均不足。",
+      "橡膠厚度符合，木地板 1.8 cm 和填料密度 55 kg/m³ 仍不足。",
+      "木面層、橡膠緩衝及填料三項都達最低條件。",
+      "0.6 cm 的玻璃棉緩衝材沒有達到 0.8 cm。"
+    ],
+    "batch": "2026-12-07-82",
+    "extraSources": [
+      {
+        "title": "國土管理署｜建築技術規則設計施工編第46條之6",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6175"
+      },
+      {
+        "title": "內政部｜建築防音法規解說及設計技術手冊，架高樓板詳圖",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=6Ziy6Z%2Bz5rOV6KaP6Kej6Kqq5oyH5byVKOWFqOaWh%2BeJiCktLTEwOTEyMjQtMS5wZGY%3D&u=LzAwMS9VcGxvYWQvNDA0L3JlbGZpbGUvOTUxMi8zMjMwNDQvYjU4N2YzZDItYTdlZi00OWY2LWJlNGUtYjVmNTI1OWE5Njk1LnBkZg%3D%3D#page=49"
+      }
+    ]
   }
 }
