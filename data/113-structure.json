@@ -1627,7 +1627,7 @@
     "id": "113-structure-27",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "下圖所示桁架中,a、c 兩桿互相垂直,在圖示水平力P 作用下,那些桿件可能因受壓而產生挫屈?",
     "options": [
       "僅c",
@@ -1646,7 +1646,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1657,7 +1657,7 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/113-27.webp",
@@ -1669,7 +1669,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "桁架軸力正負與挫屈",
+    "explanationSummary": "只有豎桿c受壓，因此四個被問及的選項桿件中，僅c有受壓挫屈的可能。",
+    "explanationBatch": "2026-12-07-47",
+    "solution": "從右上接頭下手：令斜桿e為拉力，向左分量抵消水平P，向下分量須由c向上的壓縮力平衡。中間接頭無載，d、e共線，故b為零力、d受拉。右下滾支點處，c與支承反力皆垂直，水平平衡令a也是零力。",
+    "optionExplanations": [
+      "c為唯一受壓桿；是否實際挫屈還取決於長細比及壓力。",
+      "a由右下接頭的水平平衡可判零力。",
+      "d與e共線且中間無載，兩者均受拉；a為零力。",
+      "b為三桿共線判別中的非共線零力桿，a亦為零力，d則受拉。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、材料及結構分析",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "113-structure-28",
@@ -2096,7 +2123,7 @@
     "id": "113-structure-35",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構耐震",
     "question": "某鋼造構架內有二力桿斜撐,於震後挫屈變形如圖所示,試問其原設計屬何種結構系統?",
     "options": [
       "抗彎矩構架(MRF)",
@@ -2115,7 +2142,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2126,7 +2153,7 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/113-35.webp",
@@ -2138,7 +2165,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辨別同心斜撐構架",
+    "explanationSummary": "圖中斜撐中心線連到梁柱共同節點，且一般斜撐受壓後可挫屈，符合題設的同心斜撐構架。",
+    "explanationBatch": "2026-12-07-47",
+    "solution": "先從震前幾何找力量交會位置，再看震後變形。見到斜桿直接接在對角節點，且震後有可見整體彎曲，較符合一般同心斜撐；不見偏心斜撐的連桿，也沒有挫屈束制斜撐的套管機制。",
+    "optionExplanations": [
+      "抗彎矩構架以梁柱抗彎接頭抵抗側力，不能用它解釋題圖明示的主要二力斜撐。",
+      "挫屈束制構件旨在抑制整體挫屈，題圖不呈現這種設計機制。",
+      "斜撐匯交於梁柱節點，普通斜撐的受壓挫屈與圖示相符。",
+      "偏心構架於斜撐銜接位置留梁連桿，圖中並未畫出這類偏心段。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC 341-22｜鋼構耐震設計技術參考，F章斜撐構架",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a341-22w.pdf#page=374"
+      }
+    ]
   },
   {
     "id": "113-structure-36",

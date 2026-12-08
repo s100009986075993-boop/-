@@ -355,7 +355,7 @@
     "id": "100-structure-07",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "下列何種結構系統屬於型抗結構(Form Resistant Structures)?",
     "options": [
       "摺版屋頂",
@@ -374,7 +374,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -385,13 +385,40 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "折板屋頂的幾何承載",
+    "explanationSummary": "依本題結構分類，折板屋頂靠板面折線提供力學深度，屬型抗結構。",
+    "explanationBatch": "2026-12-07-47",
+    "solution": "一片薄平板折成連接的斜板面後，沿折線協同作用，提高特定方向的有效深度及剛度。桁架以桿件軸力為主要機制，格子版靠相交肋的彎曲，充氣屋頂靠壓差及膜面張力維持形狀；後者雖也重視幾何，在本題分類另歸氣承膜構造。",
+    "optionExplanations": [
+      "折線本身是承載關鍵，A最符合題意。",
+      "桁架靠三角化桿件的軸拉壓傳力，本題不歸入折板型抗。",
+      "格子版是樓板加雙向肋系，荷載藉肋彎剪傳遞。",
+      "氣膜靠內外氣壓差建立張力及形態，按本題分類為氣承機制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ACI｜Concrete Shell Structures—Guide",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/334.1-22_preview.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "100-structure-08",
