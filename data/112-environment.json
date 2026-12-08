@@ -1472,7 +1472,7 @@
     "id": "112-environment-24",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築防災",
     "question": "火害發生時,煙物質與煙層分布說明,下列敘述何者錯誤?",
     "options": [
       "若無排煙裝置輔助,初期煙層會迅速往上蔓延,並於天花中蓄積",
@@ -1492,7 +1492,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1503,13 +1503,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "煙層與防火防煙分隔",
+    "explanationSummary": "不能把跨樓層開口一律打開當排煙；應維持必要區劃及按設計排煙。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "火羽流受浮力上升並捲吸周圍空氣，到達天花後可能形成上層煙氣；未受有效控制時煙層會隨熱煙累積向下發展。門、管道與竪井在設計中分別有防火或防煙分隔功能，不是通用排煙口。受控排煙須配合補氣、設備連動及分區。",
+    "optionExplanations": [
+      "按題設典型情形正確：羽流到頂後可在上部蓄積，速度則因火勢與環境而異。",
+      "錯誤：全部打開會破壞樓層間隔離，使煙氣可能進入其他區域及避難通道。",
+      "按題意正確：火勢增大、排煙不足時，羽流捲吸、煙層增厚及下沉都可能發生；並非在每種火災過程中溫度必然持續上升。",
+      "正確：換氣、開口、浮力及熱流均會影響煙層及煙氣流動。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國國家標準與技術研究院：煙氣傳輸及上、下層模型",
+        "url": "https://www.nist.gov/publications/cfast-consolidated-model-fire-growth-and-smoke-transport-version-6-technical-reference"
+      }
+    ]
   },
   {
     "id": "112-environment-25",
@@ -1953,7 +1980,7 @@
     "id": "112-environment-32",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "電氣設備",
     "question": "有關電力系統的敘述,下列何者錯誤?",
     "options": [
       "單相三線式會使用兩條中性線與一條電壓線",
@@ -1973,7 +2000,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1984,13 +2011,44 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單相三線的火線與中性線",
+    "explanationSummary": "單相三線是兩條非接地線與一條中性線，並非兩條中性線。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "台灣常見單相三線110/220 V的組成為L1、N、L2：兩條火線各對中性線約110 V，兩火線之間約220 V。三相三線常見於動力負載；高壓受電經變壓器供低壓負載時，精確說法是降低電壓，不是把電流分成高壓與低壓兩類。此處僅用於辨認供電制度。",
+    "optionExplanations": [
+      "錯誤：L1、L2為兩條火線，N才是中性線，不能把線別的數量顛倒。",
+      "就台灣常見住宅系統而言正確；實際供電型式仍依建物與用電設備而定。",
+      "按題義正確：三相三線可供大容量空調或動力設備；也有其他三相供電形式。",
+      "按題意為高壓受電降壓配電：變壓器改變電壓，原文字「高壓電流」及「低壓電流」不夠精確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部標準檢驗局：單相三線供電及電壓",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Data/f1448613455073.pdf#page=18"
+      },
+      {
+        "title": "全國法規資料庫：電業供電電壓及頻率標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030017"
+      }
+    ]
   },
   {
     "id": "112-environment-33",

@@ -15903,7 +15903,7 @@
     "id": "104-environment-08",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "下列何者不是我國室內空氣品質管理法的管制項目?",
     "options": [
       "氡氣",
@@ -15923,7 +15923,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國104年考題；以當時室內空氣品質標準第2條的指標及採樣平均時間判讀，查核日比較應維持同一平均時間。",
     "image": "assets/104-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -15934,13 +15934,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定室內空氣污染物",
+    "explanationSummary": "真菌、總揮發性有機化合物與臭氧都在法定清單內；氡不是本題所問的列管項目。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "《室內空氣品質管理法》第3條明列污染物，並為主管機關指定公告的其他污染物保留空間。比對104年考試適用的清單與現行《室內空氣品質標準》，題列真菌、TVOC、臭氧均有對應項目，未列氡。未列管不等於沒有健康風險，本題只問這套法規的管制項目。",
+    "optionExplanations": [
+      "氡不在本題所據的室內空氣品質法定清單。",
+      "真菌屬法定污染物，有濃度管制。",
+      "TVOC 是總揮發性有機化合物，標準指指定的12種化合物濃度總和。",
+      "臭氧列入標準，所列平均時間為八小時。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：室內空氣品質標準第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0130005&flno=2"
+      }
+    ]
   },
   {
     "id": "104-environment-09",
@@ -16174,7 +16201,7 @@
     "id": "104-environment-13",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "音環境",
     "question": "有關聲音傳播及合成之敘述,下列何者錯誤?",
     "options": [
       "離點音源之距離加倍時,音壓級會減少6 dB",
@@ -16194,7 +16221,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -16205,19 +16232,46 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "距離衰減與等聲級合成",
+    "explanationSummary": "自由聲場中，點音源距離加倍約減 6 dB；理想線音源約減 3 dB，兩個等聲級的獨立音源則合成增加約 3 dB。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "同一點音源的能量向球面展開，聲強與 r² 成反比；距離加倍後剩 1/4，聲級差為 10log₁₀(1/4)≈−6 dB。理想線音源以圓柱面展開，剩 1/2，所以約 −3 dB。兩個獨立等聲級音源須相加能量再取對數，約增加 3 dB；不要把分貝數直接相加。",
+    "optionExplanations": [
+      "點音源在自由聲場下距離加倍約減 6 dB。",
+      "本敘述錯誤，將線音源的衰減量套到點音源。",
+      "理想長線音源距離加倍時聲強約減半，聲級降約 3 dB。",
+      "兩個等聲級、彼此不相干的音源能量加倍，聲級上升約 3 dB。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國聯邦公路管理局：點與線音源衰減、聲級合成",
+        "url": "https://www.fhwa.dot.gov/Environment/noise/regulations_and_guidance/analysis_and_abatement_guidance/polguide01.cfm"
+      }
+    ]
   },
   {
     "id": "104-environment-14",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "音環境",
     "question": "有關室內空間之平均吸音率的敘述,下列何者錯誤?",
     "options": [
       "室內之平均吸音率越高,室內之迴響(餘響)時間越低",
@@ -16237,7 +16291,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -16248,13 +16302,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "平均吸音率與等效吸音面積",
+    "explanationSummary": "平均吸音率是按面積加權的無單位比值，不以 dB 表示。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "若第 i 種表面的面積為 Sᵢ、吸音率為 αᵢ，總等效吸音面積 A＝ΣαᵢSᵢ，平均吸音率＝A/ΣSᵢ。同一房間若容積及表面積維持不變，平均吸音率提高使 A 增加，依 Sabine 式 T₆₀≈0.161V/A，餘響時間縮短。",
+    "optionExplanations": [
+      "同一空間的平均吸音率提高，總吸音量變大，餘響通常縮短。",
+      "分貝用於聲級或聲級差；吸音率是吸收能量比例，沒有單位。",
+      "總等效吸音面積除以總表面積，就是面積加權的平均吸音率。",
+      "各表面面積先乘各自吸音率，再加總得到等效吸音面積。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "蒙大拿州立大學聲學課程：總吸音量及 Sabine 式",
+        "url": "https://wwwazure.montana.edu/rmaher/eele217_fl19/lectures/lecture_12a.html"
+      }
+    ]
   },
   {
     "id": "104-environment-15",
@@ -16303,7 +16384,7 @@
     "id": "104-environment-16",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "音環境",
     "question": "對於多功能用途的表演廳,下列改變廳內迴響(餘響)時間的手法,何者效果最差?",
     "options": [
       "設計可升降之天花板,改變室容積",
@@ -16323,7 +16404,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -16334,19 +16415,46 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "可變聲學與背景噪音",
+    "explanationSummary": "空調出風口消音箱主要控制設備噪音，對調整表演廳本身的餘響時間最不直接。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "依 Sabine 概念，餘響時間受有效容積 V 與等效吸音面積 A 影響。升降天花可改 V，變換壁面或增設吸音體可改 A。出風口的消音箱設在傳音路徑上，降低空調背景噪音；這能讓安靜段落更清楚，但不等於大幅改變廳內聲場的自然衰減。",
+    "optionExplanations": [
+      "改變天花高度會改變廳內有效容積，可用於調整餘響。",
+      "調換吸音率不同的壁面材質可改總吸音量。",
+      "消音箱主要降低空調噪音，對餘響時間的調整最不直接。",
+      "吊掛具吸音性能的構件增加室內等效吸音面積，通常縮短餘響。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "蒙大拿州立大學聲學課程：總吸音量及 Sabine 式",
+        "url": "https://wwwazure.montana.edu/rmaher/eele217_fl19/lectures/lecture_12a.html"
+      }
+    ]
   },
   {
     "id": "104-environment-17",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "音環境",
     "question": "有關建築聲學之敘述,下列何者錯誤?",
     "options": [
       "從點音源放射出之音能密度,隨距離之平方成反比而衰減",
@@ -16366,7 +16474,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -16377,19 +16485,46 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "餘響RT60與聲能衰減比",
+    "explanationSummary": "RT60 是聲源停止後聲級衰減 60 dB 的時間，相當於聲能密度降至百萬分之一。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "用能量比換算聲級差：10log₁₀(E/E₀)＝−60，得到 E/E₀＝10⁻⁶。題目的十萬分之一是 10⁻⁵，只相當於 50 dB 衰減。別把能量比例與聲壓振幅混在一起；若用聲壓振幅則是 20log，−60 dB 對應原壓力的千分之一。",
+    "optionExplanations": [
+      "自由聲場中，點音源有逆平方的幾何擴散。",
+      "十萬分之一只代表 50 dB 衰減，不符合 RT60。",
+      "在質量定律適用頻段，提高單位面積質量通常增加透過損失。",
+      "20 Hz 至 20 kHz 是常用的年輕健康聽者近似範圍，實際會因人與年齡而異。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "斯沃斯莫爾學院課程：餘響時間定義及 Sabine 式",
+        "url": "https://fubini.swarthmore.edu/~everbach/Reverb.html"
+      }
+    ]
   },
   {
     "id": "104-environment-18",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "空調系統採用變流量冰水泵技術之主要目的為何?",
     "options": [
       "降低設備耗能",
@@ -16409,7 +16544,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -16420,13 +16555,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "變流量冰水泵與部分負載節能",
+    "explanationSummary": "變流量冰水泵按需求調整供水量，主要目的是減少水泵耗電，而非降低建築本身的冷房負荷。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "部分負載時，末端所需冰水流量下降，可用變頻降低泵速，而不必一直以全速輸送後再節流。在相似運轉條件下，泵流量約與轉速成正比，功率約與轉速三次方成正比；實際節能還受系統曲線、靜揚程及設備最低流量限制影響。",
+    "optionExplanations": [
+      "按需求降速、減少泵送能耗，是變流量技術的直接目的。",
+      "建築外殼、室外條件、人員與設備等決定冷房負荷；調泵是回應負荷，不是減少這些熱來源。",
+      "新鮮外氣、污染源控制等才直接影響空氣品質，不由冰水泵流量本身決定。",
+      "變流量泵是降低用電的技術，不是產生或利用再生能源。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：冰水主機更新與變流量冰水泵",
+        "url": "https://www.energy.gov/documents/bto-schools-chiller-replacement-083022pdf#page=7"
+      }
+    ]
   },
   {
     "id": "104-environment-19",
@@ -16561,7 +16723,7 @@
     "id": "104-environment-22",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水",
     "question": "排水系統中通氣管之作用為何?",
     "options": [
       "平衡排水管中之空氣壓力,使排水暢通",
@@ -16581,7 +16743,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -16592,13 +16754,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "排水通氣與存水彎水封",
+    "explanationSummary": "排水通氣管用來緩和管內正負壓，讓排水順暢，並保護器具的存水彎水封。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "水在管內流動會推擠或抽吸空氣。通氣管提供空氣進出路徑，減少負壓抽走封水及正壓推擠水封的風險。隔絕污水管臭氣進入室內主要靠存水彎水封，室內臭氣另由室內排風處理。本題考基本功能，給排水規範後續修正未改變這個原理。",
+    "optionExplanations": [
+      "緩和排水管內壓力變動，是維持排水順暢的主要用途。",
+      "通氣可有氣體交換，但隔絕管路臭氣進入室內主要靠水封，並非本題所問主功能。",
+      "清通維護主要靠清潔口，不是設置通氣管的主目的。",
+      "浴廁空間的排異味通常靠室內換氣；排水通氣管不是浴廁排風管。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：建築物給水排水設備設計技術規範・排水通氣",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=41"
+      }
+    ]
   },
   {
     "id": "104-environment-23",
@@ -17011,7 +17200,7 @@
     "id": "104-environment-32",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "光環境",
     "question": "假設某一室內空間:室內尺寸為 7 m×10 m,作業面全面照度為 200 lx,若使用每盞二支(每支光通量為 2000 1m)的燈具,燈具高度為3 m、維護率為70%、照明率為50%,則該室內空間至少需要幾盞燈具?",
     "options": [
       "10",
@@ -17031,7 +17220,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -17042,13 +17231,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "光通量法計算燈具數",
+    "explanationSummary": "每盞有兩支燈管，扣除照明率與維護率後，每盞有效光通量為 1,400 lm，因此至少要 10 盞。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "以光通量法 N＝EA/(F×U×M)。工作面面積 A＝7×10＝70 m²，平均照度 E＝200 lx，因此須 14,000 lm 有效光通量。每盞毛光通量 F＝2×2,000＝4,000 lm，乘照明率 U＝0.50、維護率 M＝0.70，剩 1,400 lm；14,000÷1,400＝10 盞。題目已給照明率，無須再用高度另做扣減。",
+    "optionExplanations": [
+      "10 盞剛好達到 200 lx，是最少盞數。",
+      "12 盞約為 240 lx，並非最少。",
+      "20 是最低需要的燈管數，每盞含兩支，不能答成 20 盞。",
+      "22 盞約為 440 lx，超過題目門檻且非最少。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：Advanced Lighting Guidelines・光通量法",
+        "url": "https://digital.library.unt.edu/ark:/67531/metadc1275327/m2/1/high_res_d/10114968.pdf#page=28"
+      }
+    ]
   },
   {
     "id": "104-environment-33",
@@ -28496,7 +28712,7 @@
     "id": "109-environment-24",
     "year": 109,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築防災",
     "question": "為防止建築物內發生火災時之火勢延燒,下列有關裝修材料敘述何者錯誤?",
     "options": [
       "應優先使裝潢材料、傢俱等物品不燃化",
@@ -28516,7 +28732,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國109年考題；建築設計施工編第1條第28、29款定義，以及第88條附表。",
     "image": "assets/109-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -28527,13 +28743,44 @@
     "originalQuestionLabel": "109 年建築環境控制｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐燃等級與內部裝修",
+    "explanationSummary": "技術規則所稱耐火板對應耐燃二級，不是耐燃一級。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "依建築設計施工編第1條辨明法規名詞：不燃材料列混凝土、磚、瓦等；耐火板則舉木絲水泥板、耐燃石膏板及認定符合耐燃二級的材料。材料的耐燃分級不可與牆、樓板或門窗的防火時效相混。第88條另按用途、樓層、區劃和空間功能規定裝修材等級。",
+    "optionExplanations": [
+      "符合減少火載量的防火原則；並不是說所有家具一律須依此條成為不燃材。",
+      "錯誤：法規定義中的耐火板是耐燃二級類別，不能單憑商品名認定為耐燃一級。",
+      "正確：混凝土、磚、空心磚、瓦都是第1條所列不燃材料。",
+      "符合題設的第88條附表：11層以上部分採500 m²內防火區劃者，該列居室或使用部分須採耐燃一級。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築環境控制原題",
+        "url": "assets/109-environment/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第88條及附表",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=88"
+      }
+    ]
   },
   {
     "id": "109-environment-25",
@@ -29263,7 +29510,7 @@
     "id": "109-environment-37",
     "year": 109,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "依據綠建材設計技術規範,下列那些標章的產品得列入綠建材使用率之計算?\n①綠建材標章 \n②環保標章 \n③節能標章 \n④省水標章",
     "options": [
       "僅①②",
@@ -29283,7 +29530,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國109年考題；依綠建材設計技術規範第9點與其適用材料範圍。不能把環保標章的所有品項全部計入。",
     "image": "assets/109-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -29294,14 +29541,41 @@
     "originalQuestionLabel": "109 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "綠建材使用率與標章",
+    "explanationSummary": "題目所列標章中，符合規範的綠建材標章與第一類環保標章建材可列計。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "判斷先看產品是否在綠建材認可範圍，再核對實際用途、面積及適用材料。綠建材設計技術規範第9點列有綠建材標章建材、符合類別的第一類環保標章建材和主管機關認定同等性能者。節能標章與省水標章各管不同性能，不能僅憑該標章直接充抵使用率。",
+    "optionExplanations": [
+      "正確：①②是本題四項標章中可列計者，②須符合所列第一類環保標章建材類別。",
+      "錯誤：①②可，③節能標章本身不代表屬認可綠建材。",
+      "錯誤：漏掉符合條件的②，並把③④誤當可直接列計。",
+      "錯誤：節能與省水並非本題計算基礎；個別產品若具雙標，仍須憑符合規範的綠建材資格。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築環境控制原題",
+        "url": "assets/109-environment/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：綠建材設計技術規範第9點函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/13059"
+      }
+    ]
   },
   {
     "id": "109-environment-38",
@@ -30152,7 +30426,7 @@
     "id": "110-environment-11",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "綠建築標章之二氧化碳減量指標中,下列何者為形狀係數F 在平面形狀設計時所考量的因子?",
     "options": [
       "樓板挑空率",
@@ -30172,7 +30446,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國110年考題依2019版EEWH；2026版改以低蘊含碳等指標對應，勿把舊形狀係數當作新版審查條文。",
     "image": "assets/110-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -30183,13 +30457,44 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "CO₂減量指標的平面形狀因子",
+    "explanationSummary": "舊版EEWH形狀係數F將樓板挑空率分在平面形狀。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "2019年版附表將形狀係數分成平面與立面。平面組看規則性、平面長寬比和樓板挑空率；挑空率以樓板挑空面積除以該樓層含挑空部的面積。立面組才看退縮、出挑、層高均等性與高寬比。此題是舊指標分類，不能直接套用至改版後的低蘊含碳評估。",
+    "optionExplanations": [
+      "正確：樓板挑空率e在平面形狀組，按樓層平面面積衡量。",
+      "層高均等性i比較最低與最高樓層的樓高，屬立面組。",
+      "高寬比j含整棟高度，屬立面組；不是平面長寬比b。",
+      "立面退縮g看樓層立面幾何的改變，屬立面組。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：EEWH基本型2019年版附表1-6與表2-5.2",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218728/1d98886c-5ba9-43e2-976f-ccc1cd0fa4e2.pdf#page=145"
+      },
+      {
+        "title": "內政部建築研究所：2026年版綠建築評估手冊改版說明",
+        "url": "https://www.abri.gov.tw/cp.aspx?n=23332"
+      }
+    ]
   },
   {
     "id": "110-environment-12",
@@ -30265,7 +30570,7 @@
     "id": "110-environment-13",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境",
     "question": "依據建築物節約能源設計技術規範,下列各種構造的中空層,何者的熱阻Ra 最大?",
     "options": [
       "雙層玻璃之中空層(封膠密閉)",
@@ -30285,7 +30590,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國110年考題，按規範附錄一表1.1比較；目前所附附錄仍同類列值，個案使用適用版本及判定條件。",
     "image": "assets/110-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -30296,13 +30601,40 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "規範中空層熱阻Ra",
+    "explanationSummary": "按附錄一表1.1所列通常對應情況，可通風雙層壁的表列中空層熱阻最大。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "這是按規範表值比較而非宣稱任意氣隙通風都增加熱阻。封膠雙層玻璃Ra為0.155、半密閉雙層窗薄氣層為0.13；屋頂或壁體薄密閉層一般0.086，而較厚無通風雙層空間為0.28。未附鋁箔的通風雙層壁，按表列氣層寬度取0.46或0.78 m²·K/W，高於其他選項通常所指的基準值。",
+    "optionExplanations": [
+      "封膠密閉雙層玻璃的表列Ra為0.155，不是最大值。",
+      "半密閉雙層窗小於10 cm氣層的表列Ra為0.13。",
+      "薄密閉層表列0.086，厚無通風雙層屋頂條件一般0.28；如另有鋁箔應改查其對應列，並非題設。",
+      "正確：通風雙層壁按表列條件為0.46至0.78（未附鋁箔），是題目指定比較中的最大。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築節能技術規範附錄一表1.1",
+        "url": "https://www.nlma.gov.tw/uploads/files/1064df32ca017caff1f8b529c8cd8d57.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "110-environment-14",
@@ -31642,7 +31974,7 @@
     "id": "110-environment-35",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "電氣設備",
     "question": "有關住宅類建築物增設避雷設備,建築物高度及保護角度之規定,下列何者正確?",
     "options": [
       "高度15 m 以上、保護角30°以內",
@@ -31662,7 +31994,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國110年考題；建築設備編第20、21條所問的一般門檻與現行相同。",
     "image": "assets/110-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -31673,13 +32005,44 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避雷設備設置高度與保護角",
+    "explanationSummary": "一般住宅的法定高度門檻為20 m，富蘭克林避雷針保護角不超過60°。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "設備編第20條先看是否需設：一般建築物高度在20 m以上即須設。第21條再看所用受雷部型式：採富蘭克林避雷針時，保護角是保護圓錐頂角的一半；一般建築上限60°，危險物品倉庫上限45°。不要把保護角當完整的圓錐頂角，也不要把住宅規則套到各類特殊設備。",
+    "optionExplanations": [
+      "15 m不是一般住宅的高度門檻，30°也不是一般住宅的上限。",
+      "60°正確，但15 m不符合第20條所列一般門檻。",
+      "20 m正確；30°可能是更保守的選擇，並非法定保護角上限。",
+      "正確：題設的一般住宅搭配富蘭克林避雷針是20 m以上、60°以內。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設備編第20條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=20"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設備編第21條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=21"
+      }
+    ]
   },
   {
     "id": "110-environment-36",
@@ -36000,7 +36363,7 @@
     "id": "112-environment-24",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築防災",
     "question": "火害發生時,煙物質與煙層分布說明,下列敘述何者錯誤?",
     "options": [
       "若無排煙裝置輔助,初期煙層會迅速往上蔓延,並於天花中蓄積",
@@ -36020,7 +36383,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -36031,13 +36394,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "煙層與防火防煙分隔",
+    "explanationSummary": "不能把跨樓層開口一律打開當排煙；應維持必要區劃及按設計排煙。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "火羽流受浮力上升並捲吸周圍空氣，到達天花後可能形成上層煙氣；未受有效控制時煙層會隨熱煙累積向下發展。門、管道與竪井在設計中分別有防火或防煙分隔功能，不是通用排煙口。受控排煙須配合補氣、設備連動及分區。",
+    "optionExplanations": [
+      "按題設典型情形正確：羽流到頂後可在上部蓄積，速度則因火勢與環境而異。",
+      "錯誤：全部打開會破壞樓層間隔離，使煙氣可能進入其他區域及避難通道。",
+      "按題意正確：火勢增大、排煙不足時，羽流捲吸、煙層增厚及下沉都可能發生；並非在每種火災過程中溫度必然持續上升。",
+      "正確：換氣、開口、浮力及熱流均會影響煙層及煙氣流動。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國國家標準與技術研究院：煙氣傳輸及上、下層模型",
+        "url": "https://www.nist.gov/publications/cfast-consolidated-model-fire-growth-and-smoke-transport-version-6-technical-reference"
+      }
+    ]
   },
   {
     "id": "112-environment-25",
@@ -36481,7 +36871,7 @@
     "id": "112-environment-32",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "電氣設備",
     "question": "有關電力系統的敘述,下列何者錯誤?",
     "options": [
       "單相三線式會使用兩條中性線與一條電壓線",
@@ -36501,7 +36891,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -36512,13 +36902,44 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單相三線的火線與中性線",
+    "explanationSummary": "單相三線是兩條非接地線與一條中性線，並非兩條中性線。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "台灣常見單相三線110/220 V的組成為L1、N、L2：兩條火線各對中性線約110 V，兩火線之間約220 V。三相三線常見於動力負載；高壓受電經變壓器供低壓負載時，精確說法是降低電壓，不是把電流分成高壓與低壓兩類。此處僅用於辨認供電制度。",
+    "optionExplanations": [
+      "錯誤：L1、L2為兩條火線，N才是中性線，不能把線別的數量顛倒。",
+      "就台灣常見住宅系統而言正確；實際供電型式仍依建物與用電設備而定。",
+      "按題義正確：三相三線可供大容量空調或動力設備；也有其他三相供電形式。",
+      "按題意為高壓受電降壓配電：變壓器改變電壓，原文字「高壓電流」及「低壓電流」不夠精確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部標準檢驗局：單相三線供電及電壓",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Data/f1448613455073.pdf#page=18"
+      },
+      {
+        "title": "全國法規資料庫：電業供電電壓及頻率標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030017"
+      }
+    ]
   },
   {
     "id": "112-environment-33",
@@ -39056,7 +39477,7 @@
     "id": "113-environment-34",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "再生能源",
     "question": "建築師進行太陽光電設備建置工程時應注意的項目,下列敘述何者錯誤?",
     "options": [
       "太陽能光電發電設備,設置高度超過3 m 時,需附結構計算說明書",
@@ -39076,7 +39497,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國113年考題適用110年版標準第6條。114年1月13日修正後分列第7、8條。",
     "image": "assets/113-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -39087,13 +39508,44 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "太陽光電設置前結構文件與竣工備查",
+    "explanationSummary": "結合新設頂蓋會觸發結構計算說明書，並非免附。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "考試當年適用免請領雜項執照標準第6條。超過3 m、仰角非固定、特定外牆線外伸，或支撐架結合新設頂蓋，符合其一即須另附結構計算說明書。「免雜項執照」不是「免結構文件」，設置前及竣工後各有備查程序。114年修正後相關觸發條件在第7條，竣工在第8條，應另核對新版文件與其他限制。",
+    "optionExplanations": [
+      "正確：設置高度超過3 m是單獨成立的加附條件。",
+      "錯誤：支撐架結合新設頂蓋正是應加附結構計算說明書的列舉條件。",
+      "正確：仰角非固定是加附事由；現行也另限制此類設備的設置位置。",
+      "依當年規定正確：依法登記開業或執業的建築師可出具證明；條文也允許相應的土木或結構技師，並非建築師獨占。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "公共工程委員會：110年版設置再生能源設施免請領雜項執照標準第6條",
+        "url": "https://www.pcc.gov.tw/content/index?eid=1199&type=C"
+      },
+      {
+        "title": "全國法規資料庫：114年修正現行標準第7條及第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130042"
+      }
+    ]
   },
   {
     "id": "113-environment-35",

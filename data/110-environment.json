@@ -653,7 +653,7 @@
     "id": "110-environment-11",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "綠建築標章之二氧化碳減量指標中,下列何者為形狀係數F 在平面形狀設計時所考量的因子?",
     "options": [
       "樓板挑空率",
@@ -673,7 +673,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國110年考題依2019版EEWH；2026版改以低蘊含碳等指標對應，勿把舊形狀係數當作新版審查條文。",
     "image": "assets/110-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -684,13 +684,44 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "CO₂減量指標的平面形狀因子",
+    "explanationSummary": "舊版EEWH形狀係數F將樓板挑空率分在平面形狀。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "2019年版附表將形狀係數分成平面與立面。平面組看規則性、平面長寬比和樓板挑空率；挑空率以樓板挑空面積除以該樓層含挑空部的面積。立面組才看退縮、出挑、層高均等性與高寬比。此題是舊指標分類，不能直接套用至改版後的低蘊含碳評估。",
+    "optionExplanations": [
+      "正確：樓板挑空率e在平面形狀組，按樓層平面面積衡量。",
+      "層高均等性i比較最低與最高樓層的樓高，屬立面組。",
+      "高寬比j含整棟高度，屬立面組；不是平面長寬比b。",
+      "立面退縮g看樓層立面幾何的改變，屬立面組。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：EEWH基本型2019年版附表1-6與表2-5.2",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218728/1d98886c-5ba9-43e2-976f-ccc1cd0fa4e2.pdf#page=145"
+      },
+      {
+        "title": "內政部建築研究所：2026年版綠建築評估手冊改版說明",
+        "url": "https://www.abri.gov.tw/cp.aspx?n=23332"
+      }
+    ]
   },
   {
     "id": "110-environment-12",
@@ -766,7 +797,7 @@
     "id": "110-environment-13",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境",
     "question": "依據建築物節約能源設計技術規範,下列各種構造的中空層,何者的熱阻Ra 最大?",
     "options": [
       "雙層玻璃之中空層(封膠密閉)",
@@ -786,7 +817,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國110年考題，按規範附錄一表1.1比較；目前所附附錄仍同類列值，個案使用適用版本及判定條件。",
     "image": "assets/110-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -797,13 +828,40 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "規範中空層熱阻Ra",
+    "explanationSummary": "按附錄一表1.1所列通常對應情況，可通風雙層壁的表列中空層熱阻最大。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "這是按規範表值比較而非宣稱任意氣隙通風都增加熱阻。封膠雙層玻璃Ra為0.155、半密閉雙層窗薄氣層為0.13；屋頂或壁體薄密閉層一般0.086，而較厚無通風雙層空間為0.28。未附鋁箔的通風雙層壁，按表列氣層寬度取0.46或0.78 m²·K/W，高於其他選項通常所指的基準值。",
+    "optionExplanations": [
+      "封膠密閉雙層玻璃的表列Ra為0.155，不是最大值。",
+      "半密閉雙層窗小於10 cm氣層的表列Ra為0.13。",
+      "薄密閉層表列0.086，厚無通風雙層屋頂條件一般0.28；如另有鋁箔應改查其對應列，並非題設。",
+      "正確：通風雙層壁按表列條件為0.46至0.78（未附鋁箔），是題目指定比較中的最大。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築節能技術規範附錄一表1.1",
+        "url": "https://www.nlma.gov.tw/uploads/files/1064df32ca017caff1f8b529c8cd8d57.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "110-environment-14",
@@ -2143,7 +2201,7 @@
     "id": "110-environment-35",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "電氣設備",
     "question": "有關住宅類建築物增設避雷設備,建築物高度及保護角度之規定,下列何者正確?",
     "options": [
       "高度15 m 以上、保護角30°以內",
@@ -2163,7 +2221,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國110年考題；建築設備編第20、21條所問的一般門檻與現行相同。",
     "image": "assets/110-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2174,13 +2232,44 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避雷設備設置高度與保護角",
+    "explanationSummary": "一般住宅的法定高度門檻為20 m，富蘭克林避雷針保護角不超過60°。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "設備編第20條先看是否需設：一般建築物高度在20 m以上即須設。第21條再看所用受雷部型式：採富蘭克林避雷針時，保護角是保護圓錐頂角的一半；一般建築上限60°，危險物品倉庫上限45°。不要把保護角當完整的圓錐頂角，也不要把住宅規則套到各類特殊設備。",
+    "optionExplanations": [
+      "15 m不是一般住宅的高度門檻，30°也不是一般住宅的上限。",
+      "60°正確，但15 m不符合第20條所列一般門檻。",
+      "20 m正確；30°可能是更保守的選擇，並非法定保護角上限。",
+      "正確：題設的一般住宅搭配富蘭克林避雷針是20 m以上、60°以內。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設備編第20條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=20"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設備編第21條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=21"
+      }
+    ]
   },
   {
     "id": "110-environment-36",

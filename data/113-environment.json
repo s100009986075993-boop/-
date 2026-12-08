@@ -2021,7 +2021,7 @@
     "id": "113-environment-34",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "再生能源",
     "question": "建築師進行太陽光電設備建置工程時應注意的項目,下列敘述何者錯誤?",
     "options": [
       "太陽能光電發電設備,設置高度超過3 m 時,需附結構計算說明書",
@@ -2041,7 +2041,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國113年考題適用110年版標準第6條。114年1月13日修正後分列第7、8條。",
     "image": "assets/113-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2052,13 +2052,44 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "太陽光電設置前結構文件與竣工備查",
+    "explanationSummary": "結合新設頂蓋會觸發結構計算說明書，並非免附。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "考試當年適用免請領雜項執照標準第6條。超過3 m、仰角非固定、特定外牆線外伸，或支撐架結合新設頂蓋，符合其一即須另附結構計算說明書。「免雜項執照」不是「免結構文件」，設置前及竣工後各有備查程序。114年修正後相關觸發條件在第7條，竣工在第8條，應另核對新版文件與其他限制。",
+    "optionExplanations": [
+      "正確：設置高度超過3 m是單獨成立的加附條件。",
+      "錯誤：支撐架結合新設頂蓋正是應加附結構計算說明書的列舉條件。",
+      "正確：仰角非固定是加附事由；現行也另限制此類設備的設置位置。",
+      "依當年規定正確：依法登記開業或執業的建築師可出具證明；條文也允許相應的土木或結構技師，並非建築師獨占。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "公共工程委員會：110年版設置再生能源設施免請領雜項執照標準第6條",
+        "url": "https://www.pcc.gov.tw/content/index?eid=1199&type=C"
+      },
+      {
+        "title": "全國法規資料庫：114年修正現行標準第7條及第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130042"
+      }
+    ]
   },
   {
     "id": "113-environment-35",
