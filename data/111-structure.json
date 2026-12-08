@@ -1262,7 +1262,7 @@
     "id": "111-structure-21",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "下圖之實線為混凝土的應力-應變曲線,圖中 A 線為通過原點的初始切線剛度,B、C、D 分別為原點通過圖示特定點之割線剛度。就混凝土結構設計規範的定義,混凝土之彈性模數是以那一條線為代表?",
     "options": [
       "A 線",
@@ -1281,7 +1281,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1292,7 +1292,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-21.webp",
@@ -1304,7 +1304,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "初始切線與設計割線彈性模數",
+    "explanationSummary": "題年規範以從原點到 0.45f′c 左右的割線斜率代表 Ec，圖上是 B。",
+    "explanationBatch": "2026-12-07-55",
+    "solution": "混凝土受壓的應力—應變曲線並非直線。題年設計規範第 1.9.1 節解說的剛度取法，是從原點到壓應力 0.45f′c 的割線斜率，避免把原點處的瞬間斜率當成整段平均。圖示低於峰值的上升段點與原點連線即 B。這是題年規範的定義背景，勿混同其他試驗方法所採的割線或弦線端點。",
+    "optionExplanations": [
+      "A 是原點的初始切線，不是上述割線斜率。",
+      "B 通過上升段內指定的低於峰值點，符合題年 Ec 的取法。",
+      "C 通過峰值附近，並非規範所用的 0.45f′c 點。",
+      "D 通過峰後下降段，不能用來代表前段的設計剛度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：題年混凝土結構設計規範第1.9.1節解說",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1080802216-1.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "111-structure-22",

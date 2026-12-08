@@ -51,7 +51,7 @@
     "id": "98-structure-02",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構靜力",
     "question": "如圖所示之懸臂梁,其斷面所承受之最大彎矩為何?",
     "options": [
       "WL2/6",
@@ -70,7 +70,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -81,7 +81,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-02.webp",
@@ -93,7 +93,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三角形分布載重：固定端為重端",
+    "explanationSummary": "載重合力 WL/2 作用在距固定端 L/3，最大彎矩量值為 WL²/6。",
+    "explanationBatch": "2026-12-07-55",
+    "solution": "圖中右側固定端的載重強度為 W，左側自由端為零。三角形面積是 WL/2，形心距載重重端為 L/3。固定端要平衡此合力矩，量值為 (WL/2)(L/3)＝WL²/6；任一其他斷面取自由端側載重，其彎矩量值均不超過固定端。",
+    "optionExplanations": [
+      "A 使用正確的三角形面積及重端力臂 L/3。",
+      "B 相當於把三角載重合力錯放在跨中。",
+      "C 是全跨均布強度 W 的固定端彎矩，不是此圖。",
+      "D 沒有反映三角合力與其形心力臂。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Maryland：Statics，平衡、分布載重與截面量",
+        "url": "https://huginn.eng.umd.edu/ebooks/staticsF2016/resources/_pdfs_/StaticsF16S17__.pdf"
+      }
+    ]
   },
   {
     "id": "98-structure-03",

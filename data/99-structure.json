@@ -381,7 +381,7 @@
     "id": "99-structure-09",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構靜力",
     "question": "一斷面不均勻之簡支梁中點承受集中載重P 作用如圖所示,則下列何者為A 點的反力?",
     "options": [
       "P 8 P",
@@ -400,7 +400,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -410,7 +410,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-09.webp",
@@ -422,7 +422,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "靜定梁反力不取決於 EI",
+    "explanationSummary": "簡支梁為靜定；集中力在跨中時，A、B 垂直反力各為 P/2。",
+    "explanationBatch": "2026-12-07-55",
+    "solution": "圖示左段 2EI、右段 EI，各長 L；施力點距兩支承均為 L。取全梁對 B 點力矩得 R_A(2L)＝PL，故 R_A＝P/2，另一端由垂直力平衡亦得 P/2。EI 的差異影響曲率與撓度，但不會重新分配此靜定梁的支承反力。",
+    "optionExplanations": [
+      "P/8 不能平衡載重對 B 的 PL。",
+      "P/3 與兩個力臂之比 1 比 2 不符。",
+      "P/2 同時滿足彎矩與垂直力平衡。",
+      "2P/3 容易來自按 EI 比例分配反力，不適用於此靜定梁。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Maryland：Statics，平衡、分布載重與截面量",
+        "url": "https://huginn.eng.umd.edu/ebooks/staticsF2016/resources/_pdfs_/StaticsF16S17__.pdf"
+      }
+    ]
   },
   {
     "id": "99-structure-10",

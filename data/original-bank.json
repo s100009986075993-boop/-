@@ -20781,5 +20781,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-141",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 141,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄壁閉合截面扭轉",
+    "question": "理想單室薄壁箱形梁承受純扭矩 19.2 kN·m，壁厚中線包圍面積 0.24 m²，壁厚均勻 4 mm。用 Bredt 薄壁閉合截面模型，不計局部應力集中。平均壁內剪應力大小為何？",
+    "options": [
+      "10 MPa",
+      "5 MPa",
+      "20 MPa",
+      "40 MPa"
+    ],
+    "answer": 0,
+    "solution": "薄壁單室閉合截面的總扭矩 T＝2Aₘq，剪流 q＝19.2÷(2×0.24)＝40 kN/m。剪應力為剪流除以壁厚，40 kN/m÷0.004 m＝10,000 kN/m²＝10 MPa。Aₘ 是壁厚中線包圍的面積，不是截面鋼材面積。",
+    "explanation": "薄壁單室閉合截面的總扭矩 T＝2Aₘq，剪流 q＝19.2÷(2×0.24)＝40 kN/m。剪應力為剪流除以壁厚，40 kN/m÷0.004 m＝10,000 kN/m²＝10 MPa。Aₘ 是壁厚中線包圍的面積，不是截面鋼材面積。",
+    "optionExplanations": [
+      "正確：先從扭矩求剪流，再除以壁厚換算剪應力。",
+      "相當於多除了一次 2。",
+      "漏掉 T＝2Aₘq 的 2，剪流與剪應力都會加倍。",
+      "40 是剪流的數值，單位 kN/m，並不是 MPa。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW：Structural Mechanics，薄壁閉合截面與 Bredt 公式",
+        "url": "https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/a58ea050460c29f7389ff55e084521ed_ho3.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-142",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 142,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "靜不定梁與變形相容",
+    "question": "跨度 4 m 的等 EI 梁，左端固定，右端為可自由轉動且無沉陷的滾支。全跨受 10 kN/m 均布重力載重。採線彈性小撓度梁理論，右支的垂直反力為何？",
+    "options": [
+      "10 kN 向上",
+      "15 kN 向上",
+      "20 kN 向上",
+      "25 kN 向上"
+    ],
+    "answer": 1,
+    "solution": "解除右滾支，原系統成為懸臂。均載使自由端下撓 wL⁴/(8EI)，加回未知向上反力 R 使端點上撓 RL³/(3EI)。兩項大小相等，原支承點才沒有淨位移。因此 R＝3wL/8＝3×10×4/8＝15 kN。",
+    "explanation": "解除右滾支，原系統成為懸臂。均載使自由端下撓 wL⁴/(8EI)，加回未知向上反力 R 使端點上撓 RL³/(3EI)。兩項大小相等，原支承點才沒有淨位移。因此 R＝3wL/8＝3×10×4/8＝15 kN。",
+    "optionExplanations": [
+      "總荷載四分之一不滿足端點位移相容。",
+      "正確：先做力法釋放，再令支承點淨位移為零。",
+      "把此梁當成兩端簡支，忽略左端限制轉角。",
+      "25 kN 是左端的垂直反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW：Solid Mechanics，梁的變形相容與支承反力",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/resources/class04_22/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-143",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 143,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構偏心螺栓群",
+    "question": "理想平面鋼板上有兩顆相同螺栓，螺栓中心垂直排列，相距 200 mm。30 kN 向下力的作用線在螺栓群中心右方 200 mm。以彈性螺栓群法，忽略板外變形，單顆螺栓的剪力合成值約為何？",
+    "options": [
+      "15.0 kN",
+      "30.0 kN",
+      "33.5 kN",
+      "45.0 kN"
+    ],
+    "answer": 2,
+    "solution": "直接剪力大小各為 30÷2＝15 kN，方向垂直。偏心矩為 30×0.20＝6 kN·m；兩栓因轉矩產生的水平剪力大小相同、方向相反，形成力偶，每顆大小為 6÷0.20＝30 kN。兩分量垂直，合成值 √(15²＋30²)≈33.5 kN。",
+    "explanation": "直接剪力大小各為 30÷2＝15 kN，方向垂直。偏心矩為 30×0.20＝6 kN·m；兩栓因轉矩產生的水平剪力大小相同、方向相反，形成力偶，每顆大小為 6÷0.20＝30 kN。兩分量垂直，合成值 √(15²＋30²)≈33.5 kN。",
+    "optionExplanations": [
+      "只算平均直接剪力，未考慮偏心矩。",
+      "只計抗偏心矩的水平分量，漏了直接剪力。",
+      "正確：將接頭所受作用分解，再作正交向量合成。",
+      "將彼此垂直的 15、30 當作同向相加，會高估合成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal：偏心螺栓群彈性分析",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/493/492#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-144",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 144,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震斜撐與節點板",
+    "question": "特殊同心斜撐框架的斜撐受壓時預期發生面外挫屈，節點板詳圖保留端部轉動區。施工協調擬在此處加焊一塊厚板，限制面外轉動，尚未重新評估。何者合理？",
+    "options": [
+      "厚板用鋼量較高，故所有耐震性能必然提高。",
+      "斜撐斷面不變，接頭轉動條件不會影響挫屈行為。",
+      "轉動區只為施工淨空，銲接完成後便應封死。",
+      "保留核准的轉動能力，或先重新評估接頭行為再決定能否變更。"
+    ],
+    "answer": 3,
+    "solution": "這類節點詳圖在特定斜撐挫屈模式下，需要局部隨斜撐端部轉動。另行加勁可能改變剛度、轉動位置與受力，讓預期的變形機制不再成立。不能只按用鋼多少決定是否變更，須按結構設計確認替代細節。",
+    "explanation": "這類節點詳圖在特定斜撐挫屈模式下，需要局部隨斜撐端部轉動。另行加勁可能改變剛度、轉動位置與受力，讓預期的變形機制不再成立。不能只按用鋼多少決定是否變更，須按結構設計確認替代細節。",
+    "optionExplanations": [
+      "局部加勁可能犧牲轉動能力，與整體耐震性能不是單調關係。",
+      "構件斷面相同，邊界條件仍會改變挫屈與接頭反應。",
+      "題設預留區是為了受力下的轉動，不只施工淨空。",
+      "正確：保持原設計變形機制，或驗證替代細節能滿足要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 13-917-24：特殊同心斜撐與節點板轉動",
+        "url": "https://nehrp.nist.gov/pdf/nistgcr13-917-24.pdf#page=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-145",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 145,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼柱腳剪力傳遞",
+    "question": "鋼柱腳在某地震組合下向下正向力很小，設計不計底板摩擦或錨桿提供的水平抗力，而在底板下設埋入基礎的剪力鍵。它的主要機制為何？",
+    "options": [
+      "以剪力鍵與周圍灌漿或混凝土承壓，把水平力傳到基礎。",
+      "只增加接觸面的摩擦係數，不需與基礎承壓。",
+      "設於底板下主要抵抗所有上拔，不需另驗傳剪。",
+      "只定位外觀，不需檢核接合或周圍混凝土。"
+    ],
+    "answer": 0,
+    "solution": "題設不計摩擦及錨桿的水平抗力，水平力由底板接合傳入埋置鋼件，再藉有效承壓面傳入灌漿或基礎混凝土。這條力路仍需檢查鋼件、接合、承壓區和周圍混凝土可能的失效。",
+    "explanation": "題設不計摩擦及錨桿的水平抗力，水平力由底板接合傳入埋置鋼件，再藉有效承壓面傳入灌漿或基礎混凝土。這條力路仍需檢查鋼件、接合、承壓區和周圍混凝土可能的失效。",
+    "optionExplanations": [
+      "正確：剪力鍵與周圍的有效承壓面形成題設要求的水平傳力路徑。",
+      "題設不採摩擦；剪力鍵的作用不是提高摩擦係數。",
+      "抗拔和傳剪是不同要求，不可把所有上拔交給剪力鍵。",
+      "傳力元件的接合與混凝土性能須查核，不只是裝飾或定位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering FAQs：柱腳底板、錨桿與埋件",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/7-anchor-rods-base-plates-and-embedded-plates/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-146",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 146,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓梯與樓層位移相容",
+    "question": "鋼樓梯跨兩個樓層。設計上不參與主構架抗側，仍須傳遞樓梯重力，且地震時有顯著層間位移。就連接概念，何者合適？",
+    "options": [
+      "樓梯兩端一律改無滑移剛接，可保證不介入抗側受力。",
+      "核准細部保留垂直支承與所需相對位移，並檢查脫座或碰撞。",
+      "完全取消兩端支承，靠自重維持穩定。",
+      "只驗算踏階靜態撓度，不需考慮相對位移。"
+    ],
+    "answer": 1,
+    "solution": "樓梯需維持日常的重力傳力路徑，也會面臨上下樓板不同的地震位移。若結構分析不把樓梯當成抗側構件，連接應能容許需考慮的相對變位；移動後仍須確認適當的支承長度及碰撞空間。",
+    "explanation": "樓梯需維持日常的重力傳力路徑，也會面臨上下樓板不同的地震位移。若結構分析不把樓梯當成抗側構件，連接應能容許需考慮的相對變位；移動後仍須確認適當的支承長度及碰撞空間。",
+    "optionExplanations": [
+      "兩端剛接可能使樓梯意外成為斜撐。",
+      "正確：同時處理重力傳遞、相對位移和脫座風險。",
+      "無支承不能建立可靠的重力傳力路徑。",
+      "踏階服務性與上下樓層位移相容，是不同查核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NEHRP / NIST：樓梯耐震與層間位移",
+        "url": "https://nehrpsearch.nist.gov/static/files/NSF/PB85197341.pdf#page=168"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-147",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 147,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預力構件與荷載平衡",
+    "question": "簡支預力梁採曲線鋼腱，跨中低於兩端。跨內近似拋物線，預力水平分量近似常值。只問跨內鋼腱施給混凝土的等效橫向荷載方向，何者合理？",
+    "options": [
+      "鋼腱在跨中較低，因此等效荷載向下。",
+      "無論鋼腱直曲都只有軸向力，橫向荷載為零。",
+      "跨內等效荷載朝上，可部分平衡重力效應。",
+      "此曲線只造成繞梁長軸的扭矩。"
+    ],
+    "answer": 2,
+    "solution": "曲線鋼腱受拉會趨向拉直。取鋼腱跨內一小段，兩端張力的垂直合力朝上；混凝土對它提供向下的約束，因此鋼腱反作用於梁的是向上的等效分布力。題目只問跨內，端部錨碇處作用另計。",
+    "explanation": "曲線鋼腱受拉會趨向拉直。取鋼腱跨內一小段，兩端張力的垂直合力朝上；混凝土對它提供向下的約束，因此鋼腱反作用於梁的是向上的等效分布力。題目只問跨內，端部錨碇處作用另計。",
+    "optionExplanations": [
+      "不是看偏心位置單獨決定方向，而要依曲率及鋼腱張力平衡。",
+      "曲線鋼腱沿線的切向張力方向改變，會有橫向交互作用。",
+      "正確：跨內朝上的等效荷載可抵銷部分向下重力。",
+      "題示平面曲率對應垂直作用，不是純軸扭轉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ACI Structural Journal：預力鋼腱與荷載平衡",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=51664085&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-148",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 148,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體牆錨定與面外荷載",
+    "question": "非承重砌體外牆上下連接鋼構框架，擬以錨件把垂直牆面的風壓傳給框架。框架沿牆面方向也可能變位，何者符合設計目的？",
+    "options": [
+      "完全取消牆頂錨定，因為牆不承樓板重力。",
+      "沿牆面塞緊不留位移，再視面外風力為零。",
+      "只用牆面油漆把牆與柱黏住，可免設錨件。",
+      "連接應能傳遞面外風力，又能容許設計要求的面內相對移動。"
+    ],
+    "answer": 3,
+    "solution": "非承重只是沒有承擔樓板等上部重力的任務，不代表沒有自重或不承受面外風力。題示錨定既要將面外荷載傳至框架，也要容許所需的面內動作，避免未經評估的面內拘束；兩個方向不宜用一方的性能替代另一方。",
+    "explanation": "非承重只是沒有承擔樓板等上部重力的任務，不代表沒有自重或不承受面外風力。題示錨定既要將面外荷載傳至框架，也要容許所需的面內動作，避免未經評估的面內拘束；兩個方向不宜用一方的性能替代另一方。",
+    "optionExplanations": [
+      "取消牆頂錨定可能失去面外支承，不能僅從非承重推論。",
+      "面內塞緊可能造成不必要的拘束，不能消除面外風力。",
+      "塗層不是經設計的面外傳力接合。",
+      "正確：兩個方向的要求分別處理傳力與變位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "CMHA：砌體帷幕牆及板牆錨定細節",
+        "url": "https://www.cmha.org/resource/tek-05-06a/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

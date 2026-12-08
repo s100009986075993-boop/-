@@ -667,7 +667,7 @@
     "id": "109-structure-12",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "圖示結構物為幾度靜不定?",
     "options": [
       "1",
@@ -686,7 +686,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -697,7 +697,7 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/109-12.webp",
@@ -709,7 +709,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "內鉸與平面剛架靜不定度",
+    "explanationSummary": "兩端固定提供六個反力未知量，屋脊內鉸再給一個獨立條件，所以二度靜不定。",
+    "explanationBatch": "2026-12-07-55",
+    "solution": "整體自由體有 ΣFx、ΣFy、ΣM 三條平衡式。從屋脊鉸切開，鉸可傳水平力及垂直力，不傳彎矩；再取半側架對該鉸的力矩平衡，即多一條獨立的外反力方程式。六個外反力減四條獨立方程式，剩二個靜不定量。",
+    "optionExplanations": [
+      "內鉸只釋放彎矩；仍能傳遞兩個方向的力，不能當成釋放兩個約束。",
+      "兩固定端六未知，整體三式加內鉸一式，6−4＝2。",
+      "此為只算整體三式、漏用屋脊內鉸的結果。",
+      "分離架體後，鉸力在左右互為作用與反作用，不能重複增加不獨立的未知量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：Frames and Machines，鉸接自由體與平衡",
+        "url": "https://engineeringstatics.org/frames-and-machines.html"
+      }
+    ]
   },
   {
     "id": "109-structure-13",
@@ -1971,7 +1998,7 @@
     "id": "109-structure-33",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力與桁架",
     "question": "桁架結構之受力如下圖,則B 點的反力為何?",
     "options": [
       "(1/3)P",
@@ -1990,7 +2017,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2001,7 +2028,7 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/109-33.webp",
@@ -2013,7 +2040,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高處水平載重對支承反力",
+    "explanationSummary": "對 A 取矩，水平和垂直的 P 都有 5 m 力臂，B 反力為 2P/3。",
+    "explanationBatch": "2026-12-07-55",
+    "solution": "將桁架整體隔離；B 是水平面上的滾支承，只提供垂直反力。A 到 B 水平距離為 15 m。頂點的向下 P 在 A 右方 5 m，向右的 P 在 A 上方 5 m，兩者都造成順時針矩。因此 15Bᵧ−5P−5P＝0，得 Bᵧ＝2P/3，向上。",
+    "optionExplanations": [
+      "只計入向下 P，或只計入右向 P，都會漏掉另一個 5P 的矩。",
+      "兩載重不形成對稱配置，不可把垂直荷重直接平均分配。",
+      "取 A 點力矩消去 A 反力，兩個同向的 5P 由 15Bᵧ 平衡。",
+      "由垂直力平衡只可知 Aᵧ＋Bᵧ＝P，不表示 B 單獨負擔 P。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：Trusses，整體反力和節點力",
+        "url": "https://engineeringstatics.org/Chapter_06-trusses.html"
+      }
+    ]
   },
   {
     "id": "109-structure-34",

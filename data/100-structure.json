@@ -552,7 +552,7 @@
     "id": "100-structure-10",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎結構",
     "question": "下圖所示與土壤接觸之RC 地梁,其上方建築物受到兩個集中載重作用時,假設地梁為剛體,試問地梁下方承受到土壤的均布載重w(tf/m)為何?",
     "options": [
       "5 P=100 tf P=100 tf",
@@ -571,7 +571,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -582,7 +582,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-10.webp",
@@ -594,7 +594,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地梁均布反力總量與長度",
+    "explanationSummary": "兩個 100 tf 載重共 200 tf，均布於 20 m 接觸長度，反力強度為 10 tf/m。",
+    "explanationBatch": "2026-12-07-55",
+    "solution": "題設以剛體簡化且指定土反力為全長均布。梁長為 5＋10＋5＝20 m，兩集中力關於梁中點對稱，上下合力經過同一中線。由垂直平衡寫 20w＝100＋100，得 w＝10 tf/m，不代表實際地梁下方土壓都均布。",
+    "optionExplanations": [
+      "5 tf/m 乘 20 m 只有 100 tf，漏一個集中力。",
+      "10 tf/m 乘 20 m 正好平衡合力 200 tf。",
+      "15 tf/m 產生 300 tf，超過總向下力。",
+      "20 tf/m 相當於把 200 tf 除以兩力之間的 10 m，漏算兩側接觸長度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Maryland：Statics，平衡、分布載重與截面量",
+        "url": "https://huginn.eng.umd.edu/ebooks/staticsF2016/resources/_pdfs_/StaticsF16S17__.pdf"
+      }
+    ]
   },
   {
     "id": "100-structure-11",
@@ -914,7 +941,7 @@
     "id": "100-structure-16",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構靜力",
     "question": "下圖懸臂梁在所示分布載重下,固定端之彎矩值為:",
     "options": [
       "qL2/3 q",
@@ -933,7 +960,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -944,7 +971,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-16.webp",
@@ -956,13 +983,40 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三角形分布載重：固定端為輕端",
+    "explanationSummary": "合力 qL/2 距固定端 2L/3，所以固定端彎矩量值為 qL²/3。",
+    "explanationBatch": "2026-12-07-55",
+    "solution": "圖中左固定端載重強度為零，右自由端為 q。合力即三角形面積 qL/2；形心距自由端 L/3，即距固定端 2L/3。取固定端力矩得到 (qL/2)(2L/3)＝qL²/3。若把下緣受拉定義為正彎矩，固定端截面為負彎矩。",
+    "optionExplanations": [
+      "A 保留了正確的三角合力與固定端力臂 2L/3。",
+      "B 相當於全跨都受強度 q 的均布載重。",
+      "C 的係數 3/4 不是合力與正確力臂的乘積。",
+      "D 把三角形合力放在跨中，忽略形心偏向自由端。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Maryland：Statics，平衡、分布載重與截面量",
+        "url": "https://huginn.eng.umd.edu/ebooks/staticsF2016/resources/_pdfs_/StaticsF16S17__.pdf"
+      }
+    ]
   },
   {
     "id": "100-structure-17",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "下圖所示之斷面,對X-X軸之面積慣性矩Ix為何?",
     "options": [
       "64 a4 6a",
@@ -981,7 +1035,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -992,7 +1046,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-17.webp",
@@ -1004,7 +1058,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "平行軸定理與距外軸的矩形",
+    "explanationSummary": "形心距 X-X 軸 2a，由平行軸定理得 I_X＝52a⁴。",
+    "explanationBatch": "2026-12-07-55",
+    "solution": "矩形寬 6a、高 2a，形心距底邊 a，圖上底邊又在 X-X 軸上方 a，所以 d＝2a。面積 A＝12a²，形心水平軸 I_G＝(6a)(2a)³/12＝4a⁴。I_X＝I_G＋Ad²＝4a⁴＋48a⁴＝52a⁴，量綱為長度四次方。",
+    "optionExplanations": [
+      "64a⁴ 並非本體慣性矩 4a⁴ 與平移項 48a⁴ 的合計。",
+      "52a⁴ 正確計入本體慣性矩及平移項。",
+      "42a⁴ 低於平移項 48a⁴，顯然不符。",
+      "36a⁴ 也低於平移項，代表可能漏算部分軸距或斷面效應。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Maryland：Statics，平衡、分布載重與截面量",
+        "url": "https://huginn.eng.umd.edu/ebooks/staticsF2016/resources/_pdfs_/StaticsF16S17__.pdf"
+      }
+    ]
   },
   {
     "id": "100-structure-18",
@@ -1133,7 +1214,7 @@
     "id": "100-structure-20",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架結構",
     "question": "簡支承桁架結構受力如圖所示,支承B 之垂直反力為多少kN?",
     "options": [
       "3",
@@ -1152,7 +1233,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1163,7 +1244,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-20.webp",
@@ -1175,7 +1256,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "由整體自由體求支承反力",
+    "explanationSummary": "對 A 取矩，R_B×20＝6×5，B 垂直反力為 1.5 kN 向上。",
+    "explanationBatch": "2026-12-07-55",
+    "solution": "先不切桿、不解節點，將整個桁架視為自由體。四個 5 m 節間使跨距為 20 m，6 kN 向下載重距 A 為 5 m。A 的反力不對 A 產生力矩，B 為滾支只提供垂直反力。由垂直力平衡可另外核對 R_A＝4.5 kN。",
+    "optionExplanations": [
+      "3 kN 等分適用於載重在跨中，而此處荷重偏 A。",
+      "4.5 kN 是 A 點反力，不是 B。",
+      "載重不在 A 點且對 A 有力矩，B 反力不能為零。",
+      "1.5 kN 向上以 20 m 力臂平衡載重矩。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Maryland：Statics，平衡、分布載重與截面量",
+        "url": "https://huginn.eng.umd.edu/ebooks/staticsF2016/resources/_pdfs_/StaticsF16S17__.pdf"
+      }
+    ]
   },
   {
     "id": "100-structure-21",

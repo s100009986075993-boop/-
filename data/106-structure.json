@@ -1464,7 +1464,7 @@
     "id": "106-structure-24",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "KPL 下圖桿件之自由端a 點受2P 力作用,a 點垂直向下伸長量為δav = ,則K 值為: AE",
     "options": [
       "4/3 b",
@@ -1483,7 +1483,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1494,7 +1494,7 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/106-24.webp",
@@ -1506,7 +1506,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "軸力桿伸長與剛度量綱",
+    "explanationSummary": "同一段桿長 2L、受拉 2P、軸向剛度 4AE，伸長為 PL/(AE)，故 K＝1。",
+    "explanationBatch": "2026-12-07-55",
+    "solution": "固定端到自由端之間沒有其他軸向力，因此內力 N 為 2P 且全長不變。在線彈性範圍，將實際軸向剛度 EA 代入 δ＝Nℓ/(EA)，得 δ＝(2P)(2L)/(4AE)＝PL/(AE)。題圖 4AE 是分母的軸向剛度，不需在答案再額外乘 4。",
+    "optionExplanations": [
+      "4/3 不符合荷載長度乘積 4PL 與分母 4AE。",
+      "分子與分母的 4 相消，故係數為 1。",
+      "2/3 不能由題圖的全長 2L 與軸向剛度 4AE 得出。",
+      "1/3 與題設單段軸拉伸長相差三倍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare：Mechanics & Materials I，正應力與軸向變形",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "106-structure-25",

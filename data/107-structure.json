@@ -456,7 +456,7 @@
     "id": "107-structure-09",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "如圖所示之AB 及BC 桿件,桿件之彈性係數E 均相同,AB 及BC 之斷面積分別為40 cm² 及 20 cm²,該組合桿件於B 點及C 點分別承受800 N 和400 N 之作用力,下列敘述何者正確?",
     "options": [
       "AB桿件及 BC 桿件所受之應力相等",
@@ -475,7 +475,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -486,7 +486,7 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/107-09.webp",
@@ -498,7 +498,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "變斷面桿內力、應力與伸長",
+    "explanationSummary": "AB 承受 1200 N、BC 承受 400 N；AB 拉應力 30 N/cm² 大於 BC 的 20 N/cm²。",
+    "explanationBatch": "2026-12-07-55",
+    "solution": "對兩段各取截面右側自由體：AB 右方含 B 點 800 N 及 C 點 400 N；BC 只傳 C 點 400 N。分別除以面積 40 及 20 cm²，得 30 與 20 N/cm²。兩段 E 相同，按 δ＝σℓ/E；AB 長 300 cm、BC 長 200 cm，伸長比 (30×300)/(20×200)＝9/4。",
+    "optionExplanations": [
+      "AB、BC 軸力及面積不同，算得的拉應力不相等。",
+      "30 大於 20 N/cm²，符合截面計算。",
+      "AB 的應力和長度都較大，因此伸長不相等。",
+      "AB 伸長為 BC 的 2.25 倍，不會較小。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare：Mechanics & Materials I，正應力與軸向變形",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "107-structure-10",
