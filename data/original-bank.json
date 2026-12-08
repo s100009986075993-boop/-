@@ -15848,5 +15848,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-109",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 109,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁接面剪流",
+    "question": "組合梁某接面處剪力 V＝60 kN，該面一側面積對中性軸的一次矩 Q＝150,000 mm³，整體慣性矩 I＝30,000,000 mm⁴。假設每一連接件分擔 80 mm 長接面且這段剪流均一。按 q＝VQ/I，單一連接件分擔的接面剪力為何？",
+    "options": [
+      "24 kN",
+      "3.75 kN",
+      "30 kN",
+      "300 kN"
+    ],
+    "answer": 0,
+    "solution": "先將60 kN化為60,000 N，得接面剪流 q＝60,000×150,000÷30,000,000＝300 N/mm。剪流是每單位梁長的傳力，乘單一連接件分擔的80 mm得24,000 N，即24 kN。",
+    "explanation": "先將60 kN化為60,000 N，得接面剪流 q＝60,000×150,000÷30,000,000＝300 N/mm。剪流是每單位梁長的傳力，乘單一連接件分擔的80 mm得24,000 N，即24 kN。",
+    "optionExplanations": [
+      "正確：以剪流乘分擔長度，單位化為力。",
+      "以剪流除長度不是求該段總力。",
+      "不能只按總剪力的一半分給一支。",
+      "300是以N/mm表示的剪流，不是kN。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "伊利諾大學：橫剪流",
+        "url": "https://mechref.engr.illinois.edu/sol/transverse.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-110",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 110,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "柱重力分擔面積",
+    "question": "一根內柱左右的相鄰柱距分別為4 m、6 m，前後分別為5 m、7 m。採各方向柱距中點的簡化分擔面積法，當層均佈面載重為7 kN/m²，忽略梁柱自重及其他樓層，該柱分擔的軸力為何？",
+    "options": [
+      "140 kN",
+      "210 kN",
+      "294 kN",
+      "840 kN"
+    ],
+    "answer": 1,
+    "solution": "分擔寬度是4/2＋6/2＝5 m，另一向是5/2＋7/2＝6 m，故面積為30 m²。乘上均佈載重7 kN/m²得210 kN。這個值只估算當層受力，不代表該柱的多層累積軸力。",
+    "explanation": "分擔寬度是4/2＋6/2＝5 m，另一向是5/2＋7/2＝6 m，故面積為30 m²。乘上均佈載重7 kN/m²得210 kN。這個值只估算當層受力，不代表該柱的多層累積軸力。",
+    "optionExplanations": [
+      "只取較短的兩跨，漏掉兩側半跨的貢獻。",
+      "正確：各取一半跨度後相加，面積正確。",
+      "只取較長的兩跨，不是各側半跨。",
+      "使用全柱距合計會重複涵蓋鄰柱區域。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "An-Najah National University：分擔面積法",
+        "url": "https://staff.najah.edu/en/publications/1464/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-111",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 111,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地下構造抗浮",
+    "question": "地下室底板水平，平面受水面積120 m²，板底上方的地下水靜水頭為3 m。水單位重取10 kN/m³，整體自重2,600 kN。只計靜水上浮力及自重，合力大小及方向為何？",
+    "options": [
+      "3,600 kN 向上",
+      "1,000 kN 向下",
+      "1,000 kN 向上",
+      "6,200 kN 向上"
+    ],
+    "answer": 2,
+    "solution": "水頭3 m在底板形成均一表壓30 kPa，即30 kN/m²。乘上受水面積120 m²得總上浮力3,600 kN。自重向下，故淨力3,600－2,600＝1,000 kN向上。",
+    "explanation": "水頭3 m在底板形成均一表壓30 kPa，即30 kN/m²。乘上受水面積120 m²得總上浮力3,600 kN。自重向下，故淨力3,600－2,600＝1,000 kN向上。",
+    "optionExplanations": [
+      "只計水壓的合力，未扣自重。",
+      "淨值大小正確，方向相反。",
+      "正確：按相反方向合成得到正確淨值。",
+      "錯把相反方向的分量加總。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "USACE：水壓上浮力",
+        "url": "https://www.publications.usace.army.mil/portals/76/publications/engineermanuals/em_1110-2-1901.pdf#page=85"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-112",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 112,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構拉桿淨截面",
+    "question": "寬120 mm、厚10 mm的鋼板沿長向受拉。一指定橫斷面通過一個螺栓孔，該孔在橫斷面上的有效扣除寬度為22 mm，不計剪滯。該處的幾何淨斷面積為何？",
+    "options": [
+      "1,200 mm²",
+      "1,178 mm²",
+      "760 mm²",
+      "980 mm²"
+    ],
+    "answer": 3,
+    "solution": "從板寬扣除22 mm後剩98 mm，再乘以板厚10 mm，得幾何淨面積980 mm²。孔在此橫截面上的扣除面積等於有效孔寬乘板厚，而非從鋼板俯視平面扣一個圓。",
+    "explanation": "從板寬扣除22 mm後剩98 mm，再乘以板厚10 mm，得幾何淨面積980 mm²。孔在此橫截面上的扣除面積等於有效孔寬乘板厚，而非從鋼板俯視平面扣一個圓。",
+    "optionExplanations": [
+      "未扣孔的毛斷面。",
+      "直接由面積減寬度，量綱不一致。",
+      "等於扣了兩個孔，與題意不符。",
+      "正確：有效淨寬乘板厚即題求面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC／NSBA：有孔淨截面",
+        "url": "https://www.aisc.org/media/xj2jhret/nsba_routinebridgedesignguide.pdf#page=184"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-113",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 113,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板重力傳遞",
+    "question": "一矩形板只有東、西兩條相對邊受到連續支承，南北兩邊自由。採理想單向板模型且不考慮其他支承。均佈重力主要沿哪一方向傳向支承？",
+    "options": [
+      "沿東西向，垂直於東、西承重邊",
+      "沿南北向，平行於東、西承重邊",
+      "由南北兩條自由邊平均承擔",
+      "只由長寬比決定，不受支承邊改變影響"
+    ],
+    "answer": 0,
+    "solution": "只有兩條相對邊提供豎向支承時，理想的一向板條在這兩條邊之間跨越。東西側有支承，所以直接跨越方向為東西向；自由的南北邊不提供豎向反力。",
+    "explanation": "只有兩條相對邊提供豎向支承時，理想的一向板條在這兩條邊之間跨越。東西側有支承，所以直接跨越方向為東西向；自由的南北邊不提供豎向反力。",
+    "optionExplanations": [
+      "正確：垂直於支承線，板條跨於東西兩邊之間。",
+      "沿支承線並不能跨至另一條支承線。",
+      "自由邊未提供直接反力。",
+      "邊界條件會改變傳力路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "University of Asia Pacific：單向板及雙向板",
+        "url": "https://www.uap-bd.edu/ce/anam/Anam_files/RC%20Design%20II.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-114",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 114,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震柱圍束",
+    "question": "鋼筋混凝土耐震柱的可能塑鉸區設有妥善錨定的密集橫向圍束筋。往復受力使表層保護混凝土局部剝落後，圍束筋仍能發揮什麼功能？",
+    "options": [
+      "只能在混凝土硬化前定位",
+      "限制核心混凝土膨脹、協助抑制縱筋局部挫屈",
+      "完全取代縱筋承受全部軸力",
+      "將已脫落的保護層拉回原狀"
+    ],
+    "answer": 1,
+    "solution": "密集且有效錨定的橫向筋圍束核心混凝土，並對縱筋提供側向支撐。即便保護層局部剝落，這些機制仍可協助維持構件變形能力，但不會使已剝落的保護層復原。",
+    "explanation": "密集且有效錨定的橫向筋圍束核心混凝土，並對縱筋提供側向支撐。即便保護層局部剝落，這些機制仍可協助維持構件變形能力，但不會使已剝落的保護層復原。",
+    "optionExplanations": [
+      "硬化後仍有構造功能。",
+      "正確：同時指出對核心與縱筋的作用。",
+      "橫向筋不能取代縱向主筋。",
+      "核心圍束與修復表層是兩件事。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST：RC特殊抗彎構架設計指南",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-40.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-115",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 115,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "相鄰建物耐震間距",
+    "question": "兩幢相鄰建物結構獨立、樓層高度及側向變形特性不同。若要避免地震時互撞，僅憑兩幢靜止時沒有接觸是否足夠？",
+    "options": [
+      "足夠，地震不會改變兩幢相對位置",
+      "足夠，地基相近，反應必然同相同幅",
+      "不足，接近位置須核對地震相對位移所需分隔空間",
+      "不足，只需縮窄縫隙以增加接觸面即可"
+    ],
+    "answer": 2,
+    "solution": "不相連的結構可以有不同振動反應。靜止時有縫只證明未受地震時沒有接觸；設計應按適用規定核對可能的相對位移與足夠淨距，降低地震中縫隙閉合與碰撞的風險。",
+    "explanation": "不相連的結構可以有不同振動反應。靜止時有縫只證明未受地震時沒有接觸；設計應按適用規定核對可能的相對位移與足夠淨距，降低地震中縫隙閉合與碰撞的風險。",
+    "optionExplanations": [
+      "靜止的縫不等於運動中的最小距離。",
+      "結構特性不同，不能假定反應相同。",
+      "正確：要檢核的正是動態相對靠近。",
+      "縮小可移動空間並不能防止碰撞。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-749：相鄰結構耐震分隔",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-749-earthquake-resistant-design-concepts_112022.pdf#page=67"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-116",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 116,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震垂直不連續",
+    "question": "上部剪力牆在轉換層終止，下層抗側牆位於另一軸線，沒有直通基礎的牆肢。若預定透過轉換層把上部牆所承受的水平剪力送往下層，何者最適當？",
+    "options": [
+      "牆終止時，分擔的水平力會自動消失",
+      "增加上部牆鋼筋，就可直接穿過不存在的下部牆肢",
+      "轉換層只需檢查重力，不必看面內作用",
+      "核對轉換層樓板、集力與接合，確認從上部牆到下層抗側系統的傳力路徑"
+    ],
+    "answer": 3,
+    "solution": "上部牆所承接的水平作用不能在轉換層消失。若由樓板把水平力送至另一軸線，應檢查樓板面內作用、集力構件及接合，再沿下部抗側系統送往基礎；重力則另外檢查其連續性。",
+    "explanation": "上部牆所承接的水平作用不能在轉換層消失。若由樓板把水平力送至另一軸線，應檢查樓板面內作用、集力構件及接合，再沿下部抗側系統送往基礎；重力則另外檢查其連續性。",
+    "optionExplanations": [
+      "外力仍須傳往地基，不會在構件端消失。",
+      "只加強上部牆不能建立缺少的連接。",
+      "樓板可能須承受平面內轉傳力。",
+      "正確：按整條傳力路徑逐段查核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST：牆中斷與樓板轉傳",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-46v1.pdf#page=59"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

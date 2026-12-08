@@ -20123,5 +20123,328 @@
       }
     ],
     "regulation": "民國113年考題；以當時中央政府各機關工程管理費支用要點第3點判讀，機關專案仍應核對適用規定。"
+  },
+  "97-structure-12": {
+    "answerIndex": 3,
+    "chapter": "結構系統",
+    "chapterDetail": "震源、震央與舊版震度分級",
+    "explanationSummary": "97年考試的舊制為震度0至7共八級；109年新制將5、6級各細分強弱。",
+    "solution": "斷層開始錯動的位置叫震源，投影到地表才是震央。同規模且其他條件相近時，淺層震通常在震央附近更容易造成強烈搖晃。臺灣位於歐亞板塊與菲律賓海板塊交界。D 的「現行」是指考試當年，不能用於今天。",
+    "optionExplanations": [
+      "錯動起始點是地下的震源，不是地表震央。",
+      "同規模且條件接近時，震源較深不表示地表搖晃更強。",
+      "臺灣附近的兩板塊應為歐亞板塊與菲律賓海板塊。",
+      "0到7共八級在當年正確，新制細分後為十級。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "中央氣象署：震度分級沿革與臺灣板塊位置",
+        "url": "https://edu.cwa.gov.tw/PopularScience/ec/ec_21.html"
+      }
+    ]
+  },
+  "98-structure-36": {
+    "answerIndex": 1,
+    "chapter": "結構系統",
+    "chapterDetail": "超高層鋼構系統",
+    "explanationSummary": "四項中以鋼結構最符合一般的超高層配置。",
+    "solution": "超高層須同時控制自重、構件尺寸及風震側向變形。鋼構件具較高強度重量比，能配合外伸桁架等抗側力系統，亦適合預製與高空組裝；本題是選項間比較，並不排除超高層採用高強度RC或混合系統。",
+    "optionExplanations": [
+      "RC亦有超高層實例，但不是本題預設的典型選項。",
+      "高強度重量比及預製施工有利超高層。",
+      "加強磚造較常用於低層，不適合作為超高層主要系統。",
+      "單靠磚牆不利滿足超高層的軸力、側力及變形需求。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "AISC：高樓使用高強度鋼材之案例",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?id=1818"
+      }
+    ]
+  },
+  "99-structure-20": {
+    "answerIndex": 0,
+    "chapter": "結構系統",
+    "chapterDetail": "迎風壓與背風吸力",
+    "explanationSummary": "典型方整平屋頂受側風時，迎風牆正壓、背風牆和屋面負壓。",
+    "solution": "來風在迎風牆前減速，造成外正壓，力指向牆內。流線越過屋頂邊緣與背風側時分離，通常形成負外壓，即吸力。較陡斜屋面或其他風向的分布可能不同，實際設計也要另合併內風壓。",
+    "optionExplanations": [
+      "迎風牆正壓、平屋面與背風面負壓。",
+      "把典型平屋面的吸力誤寫成正壓。",
+      "迎風面與屋頂都判反。",
+      "三個主要表面的典型風壓正負號均判反。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "國土管理署：牆與屋頂外風壓係數",
+        "url": "https://www.nlma.gov.tw/uploads/files/31dfde31df0c1be76c1b8d92e4285d76.pdf#page=6"
+      }
+    ],
+    "regulation": "民國99年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。"
+  },
+  "100-structure-32": {
+    "answerIndex": 2,
+    "chapter": "結構系統",
+    "chapterDetail": "鋼材高溫降伏折減",
+    "explanationSummary": "按一般鋼材折減約0.47估計，600°C降伏強度約1.65 tf/cm²。",
+    "solution": "室溫降伏強度是3.5 tf/cm²，高溫有效降伏強度比採約0.47時，乘得1.645 tf/cm²。實際折減隨鋼種與模型而變，本題只求最接近的值；不得用彈性係數的折減比例代替降伏強度的折減。",
+    "optionExplanations": [
+      "0.2只保留約6%，大幅低估。",
+      "0.8只保留約23%，仍低估。",
+      "1.5最接近以常用折減估得的約1.65。",
+      "2.5約保留71%，高估。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "NIST TN 1681：鋼材高溫應力與應變",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1681.pdf#page=149"
+      }
+    ]
+  },
+  "101-structure-29": {
+    "answerIndex": 3,
+    "chapter": "結構系統",
+    "chapterDetail": "靜力分析與樓層橫力",
+    "explanationSummary": "②③④正確；①把應同時符合的高度與層數門檻寫成「或」。",
+    "solution": "按考題年代的一般規則，高度小於50公尺且未達15層，並要另檢核其他適用條件。中小地震要求彈性反應，震後須維持救濟機能的重要建築採其相應用途係數，總橫力則須分配至各層及屋頂，非全部放在屋頂。",
+    "optionExplanations": [
+      "含①；只符合層數或高度一項不保證適用。",
+      "含錯誤的①，也漏掉正確的③。",
+      "含錯誤的①，也漏掉正確的②。",
+      "②③④均符合題意，排除①。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "國土管理署：耐震設計規範第2章",
+        "url": "https://www.nlma.gov.tw/uploads/files/26e22debb8e2339ac04e410f8fa49b44.pdf"
+      }
+    ],
+    "regulation": "民國101年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。"
+  },
+  "103-structure-15": {
+    "answerIndex": 2,
+    "chapter": "結構系統",
+    "chapterDetail": "設計地震的容許韌性容量",
+    "explanationSummary": "設計地震檢核較低的容許韌性容量，不是完整容量。",
+    "solution": "中小度地震以避免結構降伏為目標；設計地震可有受控的塑性反應，但需求不得超出容許韌性容量；最大考量地震才以用足完整容量控制崩塌風險。C 把兩種水準的檢核上限混用。",
+    "optionExplanations": [
+      "依題據系統表，鋼與RC特殊抗彎構架採同一表列韌性容量。",
+      "扭轉不規則時須按當年規定放大意外扭矩。",
+      "把容許韌性容量寫成未折減的完整韌性容量。",
+      "按重量及高度分配的最低層橫力通常較小，不等同逐層累加的層剪力。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "國土管理署：耐震設計規範第1章",
+        "url": "https://www.nlma.gov.tw/uploads/files/aecbe2d5916554a9631bacbc69b0f1b7.pdf"
+      }
+    ],
+    "regulation": "民國103年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。"
+  },
+  "104-structure-34": {
+    "answerIndex": 0,
+    "chapter": "結構系統",
+    "chapterDetail": "混凝土抗壓試驗加載速率",
+    "explanationSummary": "較快的加載通常使量得的峰值偏高，不是偏低。",
+    "solution": "混凝土抗壓試驗要按指定加載速率，否則強度數值不可直接比較。水泥量會影響水化熱；養護與環境相近時，較密實的高強度混凝土通常較不易中性化；28天是常見檢驗齡期，但試體實測峰值與設計規定強度 f′c 是不同概念。",
+    "optionExplanations": [
+      "加載較快通常使實測峰值偏高，與此敘述相反。",
+      "水泥量較低通常可降低水化熱及溫差裂縫風險。",
+      "較密實且低滲透的混凝土通常較不易中性化。",
+      "可按一般28天齡期檢驗，另有規定則從其規定。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "FHWA：加載速率與混凝土抗壓測試",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/hpc/97030/chap4.cfm"
+      }
+    ]
+  },
+  "104-structure-40": {
+    "answerIndex": 2,
+    "chapter": "結構系統",
+    "chapterDetail": "鋼構外殼與層間變位",
+    "explanationSummary": "增加經設計的抗側力能力不是採現澆RC外牆的施工缺點。",
+    "solution": "鋼構外殼須容許風震造成的樓層間相對移動。剛性外牆若將骨架鎖死，可能產生裂縫、飾面剝落或非預期互制；現澆亦增加模板、支撐、養護與工期。想讓RC牆承擔側力須另行設計牆體、連接及傳力路徑。",
+    "optionExplanations": [
+      "現場模板、架體及施工會增加成本。",
+      "與骨架變位不相容確實可能使外牆受損。",
+      "經設計增加側力抵抗不是外殼及現澆工序的缺點。",
+      "組模、澆置、養護與拆模均占工期。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "WBDG：建築外殼受層間變位的影響",
+        "url": "https://legacy.wbdg.org/resources/seismic-safety-building-envelope"
+      }
+    ]
+  },
+  "110-structure-11": {
+    "answerIndex": 3,
+    "chapter": "結構力學",
+    "chapterDetail": "節點法逐步判斷零力桿",
+    "explanationSummary": "逐次移除 bd、df、ad、ef、af，合計 5 支。",
+    "solution": "b 點無外力、bc 與 ba 共線，故 bd＝0；f 點無外力、fa 與 fe 共線，故 df＝0。回到 d 點，cd 與 de 共線，餘下非共線的 ad＝0。e 為靠直牆的滾支，反力水平；de 也水平，因此 e 的鉛直平衡要求斜桿 ef＝0。再回 f 點，df 與 ef 皆已為零，af 隨之為零。剩下的 ab、bc、cd、de 傳遞外載，故答案是 5 支。",
+    "optionExplanations": [
+      "只算 b 與 f 的第一輪，漏掉後續平衡。",
+      "回代 d 後得到第 3 支，但還沒使用 e 的反力方向。",
+      "算入 ef 後還要回到 f，確認 af 也為零。",
+      "bd、df、ad、ef、af 共 5 支。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "Engineering Statics：節點法",
+        "url": "https://engineeringstatics.org/method-of-joints.html"
+      }
+    ]
+  },
+  "110-structure-23": {
+    "answerIndex": 0,
+    "chapter": "結構力學",
+    "chapterDetail": "均布載重下纜索線型",
+    "explanationSummary": "載重按水平投影均布，纜索呈拋物線。",
+    "solution": "圖中等距鉛直箭頭表示每單位水平長度載重 w 固定，且忽略纜索自重。把纜索自最低點切到水平距離 x 處，張力水平分量 H 不變，鉛直分量為 wx，故局部斜率 dy/dx＝wx/H；積分得 y＝wx²/(2H)，是拋物線。若均布量改按纜索實際弧長計算，結論才會改成懸垂線。",
+    "optionExplanations": [
+      "斜率隨水平距離線性變化，積分是二次曲線。",
+      "只受有限個集中力時，各無載區段才呈直線。",
+      "懸垂線對應按弧長均布的自重，不是題圖的水平投影均布。",
+      "圓弧的曲率固定，本題只推出斜率對 x 線性。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "UC Berkeley CE-120：水平投影均布下的纜索",
+        "url": "https://www.ocf.berkeley.edu/~chiep/wp-content/uploads/2024/01/CE-120-Structural-Engineering-Reader.pdf#page=51"
+      }
+    ]
+  },
+  "112-structure-24": {
+    "answerIndex": 3,
+    "chapter": "結構力學",
+    "chapterDetail": "截面法求上弦桿軸力",
+    "explanationSummary": "對 E 取矩消掉兩根切桿，DF 為 P/√3 壓力。",
+    "solution": "荷載在 C、G 支承中點，兩側鉛直反力均為 P/2。切過 DF、EF、EG，取左半自由體，以 E 點取矩；EF、EG 作用線都通過 E，E 點外力亦不生矩。C 點反力力臂為 ℓ，DF 水平作用線距 E 為正三角形高度 √3ℓ/2。令 DF 拉力為正得 −(P/2)ℓ − N_DF(√3ℓ/2)＝0，因此 N_DF＝−P/√3，負號代表受壓。",
+    "optionExplanations": [
+      "對 E 取矩可見 C 的非零反力矩，必須由 DF 平衡。",
+      "此項把上弦列為受拉，方向錯誤。",
+      "P/2 是支承鉛直反力，不是 DF 的軸力。",
+      "按圖中高度取矩，DF 軸力 −P/√3。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "Engineering Statics：截面法",
+        "url": "https://engineeringstatics.org/method-of-sections.html"
+      }
+    ]
+  },
+  "112-structure-25": {
+    "answerIndex": 1,
+    "chapter": "結構力學",
+    "chapterDetail": "三鉸拱支承合反力",
+    "explanationSummary": "先求反力分量，再合成 RA＝25 kN、RB＝100 kN。",
+    "solution": "以 A 取矩（逆時針正）：6By−100×3−45×4＝0，得 By＝80 kN；由鉛直平衡 Ay＝20 kN。左半拱只受 A 和 C 兩端合力，故 A 反力沿斜率 4/3 的 AC，Ax＝20×3/4＝15 kN 向右。全拱水平平衡得 Bx＝−45−15＝−60 kN。合成大小為 √(15²＋20²)＝25 kN 與 √(60²＋80²)＝100 kN。",
+    "optionExplanations": [
+      "RA 不是 20 kN，該值只包含 Ay；RB 也不是 75 kN。",
+      "兩端的分量形成 15–20–25 和 60–80–100。",
+      "15 kN 與 80 kN 分別是 Ax 和 By，不是合力。",
+      "RB 正確，但 RA 應取 15 與 20 的向量合成。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "Engineering Statics：構架自由體與內鉸傳力",
+        "url": "https://engineeringstatics.org/frames-and-machines.html"
+      }
+    ]
+  },
+  "112-structure-31": {
+    "answerIndex": 0,
+    "chapter": "結構力學",
+    "chapterDetail": "三鉸式門架反力",
+    "explanationSummary": "以整體及右半架取矩可得兩端往左、A 往下、E 往上。",
+    "solution": "令右與上為正。整體對 A 取矩，Ex 的力臂為零，而 Ey 力臂 6 m；B 的右向 6 kN 有 3 m 鉛直力臂，故 6Ey−6×3＝0，Ey＝3 kN。鉛直平衡給 Ay＝−3 kN。切開 C 取右半對 C 取矩，E 相對 C 的水平與鉛直距離分別為 3 m 與 −3 m，故 3Ey＋3Ex＝0，Ex＝−3 kN；水平平衡得 Ax＝−3 kN。",
+    "optionExplanations": [
+      "兩個水平反力均向左，鉛直反力大小相同、方向相反。",
+      "A、E 同時向上會失去鉛直力平衡。",
+      "兩水平反力相消，不能抵消 B 的 6 kN；鉛直合力也不為零。",
+      "內鉸不傳彎矩，但仍傳水平力和鉛直力。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "Engineering Statics：構架自由體與內鉸傳力",
+        "url": "https://engineeringstatics.org/frames-and-machines.html"
+      }
+    ]
+  },
+  "113-structure-17": {
+    "answerIndex": 1,
+    "chapter": "結構力學",
+    "chapterDetail": "懸臂梁端撓度比例",
+    "explanationSummary": "加倍長度使撓度乘 8；加倍剛度再除 2，短梁撓度為長梁的 1/4。",
+    "solution": "兩梁同為端點受集中力 P 的等剛度懸臂梁，端部位移量公式為 PL³/(3EI)。短梁代入 L、EI；長梁代入 2L、2EI，得 Δ₂＝P(2L)³/[3(2EI)]＝4Δ₁，故 β＝Δ₁/Δ₂＝1/4。先算長度的三次方，再處理抗彎剛度倍數，不可只看梁長。",
+    "optionExplanations": [
+      "只用長度或剛度單一倍數不能得到正確比值。",
+      "短梁比長梁為 1：4，符合公式。",
+      "長度立方乘 8、剛度乘 2，淨效應為 4，不是 6。",
+      "這相當於假設兩梁剛度相同，忽略圖示 2EI。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "Purdue ME 323：懸臂梁端撓度",
+        "url": "https://web.ics.purdue.edu/~gonza226/ME323/Lecture-26.pdf#page=3"
+      }
+    ]
+  },
+  "114-structure-17": {
+    "answerIndex": 0,
+    "chapter": "結構力學",
+    "chapterDetail": "由無荷載節點逐步消去零桿",
+    "explanationSummary": "頂端 2 支、左側中節點再 2 支、底部水平 1 支，共 5 支。",
+    "solution": "由頂點起算：沒有外力，僅有兩支不共線桿相交，因此兩支皆為零。來到左側中節點，移除通往頂點的桿後，只剩向左下的斜桿與中間水平桿，兩桿不共線且無外力，亦為零。右下滾支的反力和向上直桿同為鉛直，水平平衡令底部水平桿為零。剩餘桿為左下到受力點的斜桿及右下到受力點的直桿。",
+    "optionExplanations": [
+      "依序由頂部、左中、右下判別，共 5 支。",
+      "漏計右下滾支的水平平衡。",
+      "未完整套用左中節點的二力不共線規則。",
+      "只掃描最高點，尚未逐節點回代。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "Engineering Statics：節點法",
+        "url": "https://engineeringstatics.org/method-of-joints.html"
+      }
+    ]
+  },
+  "114-structure-23": {
+    "answerIndex": 2,
+    "chapter": "結構力學",
+    "chapterDetail": "三鉸拱水平推力",
+    "explanationSummary": "先用全體求 Ay＝2P，再用內鉸零彎矩求 Ax＝2P。",
+    "solution": "圖示 A 在 x＝0、右支承在 x＝3L，6P 作用於 x＝2L。全架對右支承取矩得 −3L×Ay＋6P×L＝0，故 Ay＝2P 向上。切開左半架，內鉸相對 A 向右 L、向上 L，且該段無其他外載；對內鉸取矩得到 L×Ax−L×Ay＝0，因此 A 的水平反力為 2P 向右。內鉸能傳力，但不傳彎矩。",
+    "optionExplanations": [
+      "3P 把荷載假設在跨中，忽略圖上的偏心位置。",
+      "以實際力臂代入，全架與左架的力矩平衡不給 3P/2。",
+      "Ay＝2P，且左半內鉸的兩個力臂相等，Ax＝2P。",
+      "L 是幾何長度，不是把 6P 直接除以 6 的理由。"
+    ],
+    "batch": "2026-12-07-39",
+    "extraSources": [
+      {
+        "title": "Engineering Statics：構架自由體與內鉸傳力",
+        "url": "https://engineeringstatics.org/frames-and-machines.html"
+      }
+    ]
   }
 }

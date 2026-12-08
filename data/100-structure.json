@@ -1659,7 +1659,7 @@
     "id": "100-structure-32",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "一般鋼結構建築常使用之鋼材(A572 Gr.50)降伏強度F = 3.5 tf/cm²,若未施作防火被覆,當溫度上 y 升至攝氏600 度時,鋼材之降伏強度大約會下降至多少tf/cm²?",
     "options": [
       "0.2",
@@ -1678,7 +1678,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1689,13 +1689,40 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼材高溫降伏折減",
+    "explanationSummary": "按一般鋼材折減約0.47估計，600°C降伏強度約1.65 tf/cm²。",
+    "explanationBatch": "2026-12-07-39",
+    "solution": "室溫降伏強度是3.5 tf/cm²，高溫有效降伏強度比採約0.47時，乘得1.645 tf/cm²。實際折減隨鋼種與模型而變，本題只求最接近的值；不得用彈性係數的折減比例代替降伏強度的折減。",
+    "optionExplanations": [
+      "0.2只保留約6%，大幅低估。",
+      "0.8只保留約23%，仍低估。",
+      "1.5最接近以常用折減估得的約1.65。",
+      "2.5約保留71%，高估。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 7,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST TN 1681：鋼材高溫應力與應變",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1681.pdf#page=149"
+      }
+    ]
   },
   {
     "id": "100-structure-33",

@@ -652,7 +652,7 @@
     "id": "110-structure-11",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "圖中桁架結構,零桿(zero-force member)之數量為何?",
     "options": [
       "2",
@@ -671,7 +671,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -682,7 +682,7 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/110-11.webp",
@@ -694,7 +694,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "節點法逐步判斷零力桿",
+    "explanationSummary": "逐次移除 bd、df、ad、ef、af，合計 5 支。",
+    "explanationBatch": "2026-12-07-39",
+    "solution": "b 點無外力、bc 與 ba 共線，故 bd＝0；f 點無外力、fa 與 fe 共線，故 df＝0。回到 d 點，cd 與 de 共線，餘下非共線的 ad＝0。e 為靠直牆的滾支，反力水平；de 也水平，因此 e 的鉛直平衡要求斜桿 ef＝0。再回 f 點，df 與 ef 皆已為零，af 隨之為零。剩下的 ab、bc、cd、de 傳遞外載，故答案是 5 支。",
+    "optionExplanations": [
+      "只算 b 與 f 的第一輪，漏掉後續平衡。",
+      "回代 d 後得到第 3 支，但還沒使用 e 的反力方向。",
+      "算入 ef 後還要回到 f，確認 af 也為零。",
+      "bd、df、ad、ef、af 共 5 支。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：節點法",
+        "url": "https://engineeringstatics.org/method-of-joints.html"
+      }
+    ]
   },
   {
     "id": "110-structure-12",
@@ -1384,7 +1411,7 @@
     "id": "110-structure-23",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "一纜索受到以下的均勻分布載重作用下,若不考慮纜索自重,其弧線會呈現何種線型?",
     "options": [
       "拋物線型",
@@ -1403,7 +1430,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1414,7 +1441,7 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/110-23.webp",
@@ -1426,7 +1453,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "均布載重下纜索線型",
+    "explanationSummary": "載重按水平投影均布，纜索呈拋物線。",
+    "explanationBatch": "2026-12-07-39",
+    "solution": "圖中等距鉛直箭頭表示每單位水平長度載重 w 固定，且忽略纜索自重。把纜索自最低點切到水平距離 x 處，張力水平分量 H 不變，鉛直分量為 wx，故局部斜率 dy/dx＝wx/H；積分得 y＝wx²/(2H)，是拋物線。若均布量改按纜索實際弧長計算，結論才會改成懸垂線。",
+    "optionExplanations": [
+      "斜率隨水平距離線性變化，積分是二次曲線。",
+      "只受有限個集中力時，各無載區段才呈直線。",
+      "懸垂線對應按弧長均布的自重，不是題圖的水平投影均布。",
+      "圓弧的曲率固定，本題只推出斜率對 x 線性。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "UC Berkeley CE-120：水平投影均布下的纜索",
+        "url": "https://www.ocf.berkeley.edu/~chiep/wp-content/uploads/2024/01/CE-120-Structural-Engineering-Reader.pdf#page=51"
+      }
+    ]
   },
   {
     "id": "110-structure-24",

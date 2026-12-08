@@ -2015,7 +2015,7 @@
     "id": "98-structure-36",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "超高層建築物最可能採用之系統為:",
     "options": [
       "鋼筋混凝土結構",
@@ -2034,7 +2034,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2045,13 +2045,40 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "超高層鋼構系統",
+    "explanationSummary": "四項中以鋼結構最符合一般的超高層配置。",
+    "explanationBatch": "2026-12-07-39",
+    "solution": "超高層須同時控制自重、構件尺寸及風震側向變形。鋼構件具較高強度重量比，能配合外伸桁架等抗側力系統，亦適合預製與高空組裝；本題是選項間比較，並不排除超高層採用高強度RC或混合系統。",
+    "optionExplanations": [
+      "RC亦有超高層實例，但不是本題預設的典型選項。",
+      "高強度重量比及預製施工有利超高層。",
+      "加強磚造較常用於低層，不適合作為超高層主要系統。",
+      "單靠磚牆不利滿足超高層的軸力、側力及變形需求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC：高樓使用高強度鋼材之案例",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?id=1818"
+      }
+    ]
   },
   {
     "id": "98-structure-37",

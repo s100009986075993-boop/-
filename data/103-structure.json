@@ -845,7 +845,7 @@
     "id": "103-structure-15",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "有關建築物耐震設計之靜力分析方法,下列敘述何者錯誤?",
     "options": [
       "特殊抗彎矩構架中,鋼構造與鋼筋混凝土構造的結構系統韌性容量R 為相同",
@@ -864,7 +864,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國103年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/103-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -875,13 +875,40 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設計地震的容許韌性容量",
+    "explanationSummary": "設計地震檢核較低的容許韌性容量，不是完整容量。",
+    "explanationBatch": "2026-12-07-39",
+    "solution": "中小度地震以避免結構降伏為目標；設計地震可有受控的塑性反應，但需求不得超出容許韌性容量；最大考量地震才以用足完整容量控制崩塌風險。C 把兩種水準的檢核上限混用。",
+    "optionExplanations": [
+      "依題據系統表，鋼與RC特殊抗彎構架採同一表列韌性容量。",
+      "扭轉不規則時須按當年規定放大意外扭矩。",
+      "把容許韌性容量寫成未折減的完整韌性容量。",
+      "按重量及高度分配的最低層橫力通常較小，不等同逐層累加的層剪力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：耐震設計規範第1章",
+        "url": "https://www.nlma.gov.tw/uploads/files/aecbe2d5916554a9631bacbc69b0f1b7.pdf"
+      }
+    ]
   },
   {
     "id": "103-structure-16",
