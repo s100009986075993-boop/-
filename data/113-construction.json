@@ -2312,7 +2312,7 @@
     "id": "113-construction-39",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "混凝土坍度過低不適於澆置時,下列何者錯誤?",
     "options": [
       "在維持原配比設計之水灰比原則下,加適量清水以調整坍度",
@@ -2332,7 +2332,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2343,13 +2343,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坍度不足與再拌和",
+    "explanationSummary": "工地添加塑化劑或高性能減水劑後，不得再額外加水。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "先確認坍度不足是否仍在可處理條件內；規範分別列補足用水與化學摻料的管制方式。前者不可超過原配比許可用水並須維持水膠比，後者在工地投藥後不可再加清水；再拌和須達均勻並補做強度試驗。",
+    "optionExplanations": [
+      "是在管制拌和總用水下補足容許量，不是看到坍度低就任意加水。",
+      "把兩種不同的調整方式串在一起，忽略工地投加塑化劑後不得再調加水的限制。",
+      "規範要求攪拌筒至少再轉30轉，且混凝土必須均勻，不能只計轉數。",
+      "額外抗壓試驗用來驗證調整後的品質；按題意原則以每車一組抽樣。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜結構混凝土施工規範部分修正",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg027129/ch02/type1/gov10/num2/Eg.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "113-construction-40",
@@ -2425,7 +2452,7 @@
     "id": "113-construction-41",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構工程",
     "question": "一般鋼構造房屋工地現場的施工順序,何者正確?\n①樑構件吊裝 \n②銲接鎖固 \n③基礎螺栓埋設 \n④柱構件吊裝 \n⑤高拉力螺栓鎖固",
     "options": [
       "④①②⑤③",
@@ -2445,7 +2472,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2456,14 +2483,41 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "現場吊裝與鎖固順序",
+    "explanationSummary": "題設的一般工序是③埋設基礎螺栓→④吊柱→①吊梁→⑤螺栓鎖固→②銲接。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "沿支承關係解題：柱腳先需要已定位的錨栓；鋼柱立起並暫時穩定後，才有梁端可接合的位置。就本題列出的接合作業，螺栓定位鎖固後再完成銲接；實際吊裝穩定與接合工序仍依核定計畫與圖說，不由選項代替。",
+    "optionExplanations": [
+      "把基礎螺栓排在最後，柱腳在吊裝時沒有先完成的定位條件。",
+      "先從基礎支承建立柱、梁的裝配條件，再按題設完成接合。",
+      "梁柱還沒裝配，高拉力螺栓就無處完成該接合。",
+      "先吊柱與梁，再埋柱腳基礎螺栓，打亂了支承先行的順序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構施工規範，第9至11章",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/157"
+      }
+    ]
   },
   {
     "id": "113-construction-42",
@@ -3601,7 +3655,7 @@
     "id": "113-construction-62",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構工程",
     "question": "有關鋼結構之表面處理與塗裝的描述,下列何者錯誤?",
     "options": [
       "塗料應存放於低於40°C之陰涼處",
@@ -3621,7 +3675,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3632,13 +3686,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "噴砂粗糙度與塗裝",
+    "explanationSummary": "常見的噴砂表面粗糙度平均值為25至75 μm，不是平均值一律低於25 μm。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "噴砂既清除附著物，也建立塗層所需的表面輪廓。過平會減弱附著，過粗又可能使凸峰處漆膜變薄；應依適用塗層與規範選擇輪廓，不把除鏽等級、粗糙度與漆膜厚度當成同一件事。",
+    "optionExplanations": [
+      "陰涼儲放是對塗料的要求，題列低於40°C與本規範的儲存原則一致。",
+      "動力工具除鏽與噴砂都是常見方法，使用等級須符合設計要求。",
+      "相對濕度影響裸露鋼面再氧化，85%以下是本條解說的建議。",
+      "把粗糙度參考範圍的低端誤作上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 10,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼結構施工規範第7章 表面處理與塗裝",
+        "url": "https://www.nlma.gov.tw/uploads/files/043a934b67b4c20c466ce040c8f70c5a.pdf"
+      }
+    ]
   },
   {
     "id": "113-construction-63",
@@ -4244,7 +4325,7 @@
     "id": "113-construction-73",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "關於水中混凝土使用特密管澆置,下列何者為錯誤?",
     "options": [
       "特密管下流出之混凝土,若在水中橫向流動距離太長,會導致品質下降,因此一般每支特密管澆置面積以30 m² 為上限",
@@ -4264,7 +4345,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4275,13 +4356,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特密管埋置與水中澆置",
+    "explanationSummary": "核心是維持出口埋入已澆混凝土形成隔水，不能把200 cm當成所有情況的最低值。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "直接讓新拌混凝土穿越水層會洗失水泥漿並離析。特密管用封口或初始塞減少首批混凝土接觸水，之後保持連續供料與出料口埋入；國土署第03310章一版採至少1.5 m，顯示深度須照工程規範，不能一概改寫為2 m。",
+    "optionExplanations": [
+      "單管服務範圍需受控以限制水下橫向流動；30 m²是原題敘述中的一般參考值，不是任何工程的統一上限。",
+      "開澆時用底蓋或隔離塞，是為了避免混凝土直接落入水中。",
+      "在出料受阻時可依規範小幅垂直調整；不能把管口提出混凝土面或任意橫移。",
+      "把必須維持埋管的原則，誤說成任何情況都必須至少埋2 m。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 12,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜第03310章結構用混凝土 §3.2.3",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw/03310.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "113-construction-74",

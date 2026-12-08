@@ -1567,7 +1567,7 @@
     "id": "114-construction-26",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構工程",
     "question": "依建築物耐震設計規範所要求,非破壞性檢驗之對象並不包括下列何者?",
     "options": [
       "厚度40 毫米的金屬基板之全厚度銲接",
@@ -1587,7 +1587,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1598,13 +1598,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震銲道非破壞檢驗",
+    "explanationSummary": "組合型鋼梁翼板與腹板間的製作銲道，不屬題引耐震第7.3節明列的接頭檢驗項。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "讀條文先辨認適用範圍：抗彎矩及特殊抗彎構架的完全束制接頭。清單列接頭與搭接的全滲透銲、柱搭接半滲透銲及厚基板的全厚度銲接。構件自身組立銲道不在該清單，仍可能依其他品質標準或契約受檢。",
+    "optionExplanations": [
+      "40 mm超過規定的38 mm門檻，應於接合完成後檢查銲道後方的不連續情形。",
+      "此類全滲透銲是主要檢驗項目，規範要求100%超音波或X光等試驗。",
+      "這是梁構件本身翼板與腹板間的組立銲道，並非本節特列的接頭檢驗項。",
+      "柱搭接半滲透銲列入；有效銲喉小於19 mm者得免做非破壞檢驗，但仍需連續監工。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物耐震設計規範及解說 §7.3",
+        "url": "https://www.nlma.gov.tw/uploads/files/c329c39e9a3caf4f826049373be38fa5.pdf"
+      }
+    ]
   },
   {
     "id": "114-construction-27",
@@ -3721,7 +3748,7 @@
     "id": "114-construction-61",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆工程",
     "question": "依據公共工程施工綱要規範針對鋁帷幕牆之防火時效及截火填塞(俗稱層間塞)之規定,下列敘述何者錯誤?",
     "options": [
       "針對截火填塞之產品或現場整體單元,業主得要求承包商製作實品大樣,經核可後方得大批製作",
@@ -3741,7 +3768,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3752,13 +3779,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓層邊緣防火區劃",
+    "explanationSummary": "在帷幕牆與樓板間，EPS板加發泡劑不能僅憑材料組合認定為符合規範的層間塞。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "層間縫會繞過樓板防火區劃。第08911章要求封閉縫隙並達樓板的防火時效，選用的層間塞與工法另須符合防火阻絕章。該章許可岩棉配合適用的面層密封材料，並不是題述EPS加泡劑即可成立。",
+    "optionExplanations": [
+      "實品大樣可在大量安裝前讓業主確認材料與接縫構造；大樣核可不等於耐火試驗。",
+      "目的是恢復樓板邊緣的防火連續性，因此時效須與樓板相同。",
+      "EPS加發泡劑並非該條認可的通用作法，不能代替符合規範的防火阻絕系統。",
+      "使用防火岩棉時仍要處理面層密封，防火補土泥只是依系統選用的面材之一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 10,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜第08911章鋁製帷幕牆 §2.1.6",
+        "url": "https://www.nlma.gov.tw/uploads/files/81470c782ec694f5aea8b79fc9764f36.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "114-construction-62",
@@ -3951,7 +4005,7 @@
     "id": "114-construction-65",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構工程",
     "question": "有關剪力釘之敘述,下列何者錯誤?",
     "options": [
       "剪力釘之長度應大於4 倍剪力釘之直徑",
@@ -3971,7 +4025,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3982,13 +4036,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "合成梁剪力釘配置",
+    "explanationSummary": "一般剪力釘的側向混凝土保護層至少2.5 cm，鋼浪板肋梁上的剪力釘另有例外。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "剪力釘讓鋼梁與混凝土板能傳遞界面水平剪力。把側向保護層與剪力釘間距分開記：一般側向2.5 cm；軸向最小6d、橫向4d。鋼浪板肋梁上的釘另行規定，不能把一個厚度與間距套入所有板型。",
+    "optionExplanations": [
+      "釘長受釘徑限制；本題的4d是釘身長度要求，不是兩釘的中心間距。",
+      "包覆型以外的合成梁，界面水平剪力依剪力釘傳遞來設計。",
+      "數值及對象均有誤：一般為2.5 cm，鋼浪板肋梁上的剪力釘明列例外。",
+      "一般縱向6d、橫向4d；鋼浪板肋梁上的剪力釘可按該小節的兩向4d規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 11,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼結構極限設計法 §9.6 剪力釘",
+        "url": "https://www.nlma.gov.tw/uploads/files/bd9481c537d581fb3b85430f2f6ddafa.pdf#page=19"
+      }
+    ]
   },
   {
     "id": "114-construction-66",
@@ -4597,7 +4678,7 @@
     "id": "114-construction-75",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程管理",
     "question": "分工結構圖係指依作業性質之不同,將工程細分至一易於掌握、管理的單位,以作為時程管理、成本會計及其各項管理、組織協調的基本結構圖。有關其功能的敘述,下列何者錯誤?",
     "options": [
       "查核各項作業有無遺漏",
@@ -4617,7 +4698,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4628,13 +4709,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工作分解結構與資訊系統",
+    "explanationSummary": "分工結構圖（WBS）提供管理資料的骨架，不會自行產生工程報表與完整資訊。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "由總成果往下分解到可指派、估算及追蹤的工作包，再將其連到預算、採購、排程或責任表。編碼可供資訊系統共用，但報表要有資料來源、更新責任與彙整規則；不能把分類骨架等同整套報表系統。",
+    "optionExplanations": [
+      "逐層檢查下層工作包是否涵蓋上層成果，有助找出遺漏或重複。",
+      "工作包可依介面與專業組合，作為評估分標範圍的一項依據。",
+      "工作包可接責任分派矩陣，明確區分誰執行與誰負責。",
+      "WBS僅提供報表歸類骨架，實際數據與完整資訊仍須其他流程建立。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 12,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NASA｜Work Breakdown Structure Handbook",
+        "url": "https://ntrs.nasa.gov/citations/20210023927"
+      }
+    ]
   },
   {
     "id": "114-construction-76",

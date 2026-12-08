@@ -420,7 +420,7 @@
     "id": "106-construction-09",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "關於建築木構造性質及工程規劃、設計,下列何者錯誤?",
     "options": [
       "未設置防火被覆之木構造,其柱、梁構材可以預估防火時效內之燃燒炭化深度",
@@ -440,7 +440,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -451,13 +451,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "炭化設計與防火構造",
+    "explanationSummary": "木構造並非一律非防火構造；符合適用的防火時效與法定構造要求者可按相應等級設計。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "木構件受火外層炭化，耐火設計可按規範估算一定時間的炭化深度及有效殘餘斷面，再查核承載能力、接合部和防火構造。金屬接件的升溫及性能下降另需考量，適當被覆可保護，不能只查木材本體。",
+    "optionExplanations": [
+      "規範允許依受火時間估算未被覆木構件的炭化深度。",
+      "木構造仍可採耐火設計並滿足規範，並非一律不屬防火構造。",
+      "適當被覆可延緩接件升溫，仍需檢核接合細部。",
+      "經中央主管機關認可的材種集成材炭化值可依認可條件使用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜木構造建築物設計及施工技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/960"
+      }
+    ]
   },
   {
     "id": "106-construction-10",
@@ -592,7 +619,7 @@
     "id": "106-construction-13",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "下列有關鋼筋混凝土構造之敘述,何者正確?",
     "options": [
       "採用早強混凝土可以避免裂縫的發生",
@@ -612,7 +639,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -623,13 +650,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水灰比與中性化",
+    "explanationSummary": "水灰比影響孔隙與二氧化碳的傳輸，進而影響中性化速率。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "二氧化碳進入混凝土，與水化產物反應使鹼性降低，鋼筋鈍化膜可能因而失效。其他條件相近時，較高水灰比通常形成較連通的孔隙，較易使中性化深入；仍受養護、濕度、膠結料、環境及保護層影響。",
+    "optionExplanations": [
+      "早強意味強度發展較快，不能排除收縮、溫度或荷載裂縫。",
+      "現澆／預鑄是生產與組裝方式，預力是施力方式，可與前兩者交叉。",
+      "未中性化的混凝土原為高鹼性，不是靠酸性防鏽。",
+      "水灰比透過孔隙結構影響二氧化碳傳輸及中性化。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜鋼筋腐蝕對建築構件耐震與生命週期之研究",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMjgxLzE0NDc5Mjk5NjIxLnBkZg%3D%3D#page=29"
+      }
+    ]
   },
   {
     "id": "106-construction-14",
@@ -721,7 +775,7 @@
     "id": "106-construction-16",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土構法",
     "question": "有關混凝土材料在構法上的應用,下列敘述何者正確?\n①原本是澆鑄性的材料 \n②當製成預製混凝土構件使用時,即成為組裝性的材料 \n③當製作混凝土磚使用時,即成為砌築性的材料",
     "options": [
       "①②③",
@@ -741,7 +795,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -752,14 +806,41 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "澆置、預鑄組裝與砌築",
+    "explanationSummary": "現澆以模板成形，預鑄以成品組裝，混凝土磚以塊材砌築；三項皆成立。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "不要依材料名稱推定工法。拌合料可在工地澆入模板成形；若先於場外成形為梁、柱、牆板，再於工地安裝連接，施工階段屬組裝；製成混凝土磚的塊材可按圖砌築。三種形式可並存，但接合與品管要求各異。",
+    "optionExplanations": [
+      "①現澆、②預鑄組裝、③混凝土磚砌築皆成立。",
+      "只列②③漏掉混凝土拌合料的澆置。",
+      "只列①②漏掉混凝土磚砌築。",
+      "只列①③漏掉預製構件在現場的組裝。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築技術規則建築構造編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "106-construction-17",
