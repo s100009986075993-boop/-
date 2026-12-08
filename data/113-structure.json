@@ -981,7 +981,7 @@
     "id": "113-structure-16",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "塑性分析",
     "question": "一剛架結構受外力作用如圖所示,下列何種梁上塑性鉸產生時,不會形成不穩定結構?",
     "options": [
       "cf 兩點產生塑鉸",
@@ -1000,7 +1000,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1011,7 +1011,7 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/113-16.webp",
@@ -1023,7 +1023,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "由塑鉸位置辨別局部機構",
+    "explanationSummary": "只在c、f形成塑鉸時，左側梁段仍缺少跨內塑鉸，不能形成圖B、C所示的局部機構。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "塑鉸能轉動但仍限制節點平移；不能只看到梁兩端可轉就認為有可持續的位移機構。在c、f已轉動自由時，若跨內d或e再形成塑鉸，左梁可分成兩段發展局部折轉。右側折梁則可由i、j、k三處的塑鉸形成其子機構。比較時還要考慮與其他仍剛接的構件相容。",
+    "optionExplanations": [
+      "c、f只有兩端釋放，梁段自身沒有跨內折轉自由度，本題選A。",
+      "加入跨內e，和原兩端c、f合成梁機構。",
+      "加入跨內d，也是兩端加一個跨內塑鉸。",
+      "在右側折梁上，i、j、k使該部分可形成局部機構，不是題問的穩定情況。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Maryland｜塑性分析機構法",
+        "url": "https://user.eng.umd.edu/~ccfu/ref/PlasticDesign.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "113-structure-17",
@@ -1509,7 +1536,7 @@
     "id": "113-structure-25",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "塑性分析",
     "question": "下圖剛架受地震力,最少出現幾個塑鉸時會發生崩塌?",
     "options": [
       "3 個",
@@ -1528,7 +1555,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1539,7 +1566,7 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/113-25.webp",
@@ -1551,7 +1578,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "門形剛架的四鉸層間側移機構",
+    "explanationSummary": "在同一樓層兩根柱的上下端各形成塑鉸，可用最少四個塑鉸形成側移機構。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "把底層兩根柱看成具有上下端的桿件。若其四端形成塑鉸，柱可轉動而樓層產生相對橫移，上方構架可隨之移動；不必讓所有梁柱接頭都形成塑鉸。此處按圖示兩柱、固定基腳、平面側推與塑性彎曲機構作判讀，並非所有多層框架的通用鉸數。",
+    "optionExplanations": [
+      "三鉸在圖示平面側移模式下仍少一個端部轉動釋放。",
+      "四鉸足以讓該層兩柱形成側移機構。",
+      "六鉸可能出現在較複雜的合成機構，但不是最少數。",
+      "七鉸不是本題的最低需求，不能只算整個架構的全域釋放。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Maryland｜塑性分析機構法",
+        "url": "https://user.eng.umd.edu/~ccfu/ref/PlasticDesign.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "113-structure-26",

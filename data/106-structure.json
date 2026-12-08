@@ -1887,7 +1887,7 @@
     "id": "106-structure-31",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架分析",
     "question": "下圖桁架受外力作用之情形如圖所示,則下列有關此桁架的敘述,何者正確?",
     "options": [
       "該桁架為1 次靜不定桁架 30kN",
@@ -1906,7 +1906,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1917,7 +1917,7 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/106-31.webp",
@@ -1929,7 +1929,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "已知荷載方向與零力桿",
+    "explanationSummary": "A接點的AB、AC為零；B點外力合向量沿BC，故BD也為零，共三根。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "A沒有外力或支承且僅有兩根非共線桿，AB與AC為零。B點左40 kN及下30 kN的合力沿BC，故BC受50 kN壓力，給B向右40 kN、向上30 kN，BD為零。C滾支承只有鉛直反力，因此CD仍須受40 kN拉力平衡BC在C的水平分力。",
+    "optionExplanations": [
+      "5桿、4接點、3外反力，穩定構形的數量符合m+r＝2j，不是一次靜不定。",
+      "CD仍有拉力，不能只留BC一桿受力。",
+      "AB、AC、BD三根均為零力桿。",
+      "BC受壓、CD受拉，其餘三根為零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 7,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜平面桁架與接點平衡",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec3/"
+      }
+    ]
   },
   {
     "id": "106-structure-32",

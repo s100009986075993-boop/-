@@ -190,7 +190,7 @@
     "id": "98-structure-04",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架分析",
     "question": "如圖之桁架,受一水平力P,則下列何桿件應力為0?",
     "options": [
       "a b P",
@@ -209,7 +209,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -220,7 +220,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-04.webp",
@@ -232,7 +232,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "零力桿判讀",
+    "explanationSummary": "左上接點的外力與b桿均水平，只有a桿能提供鉛直分力，因此a為零力桿。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "先隔離左上接點：水平平衡給b桿承受P的壓力，鉛直平衡給a桿軸力為零。整體對左下支承取矩，右下滾支承反力須抵抗P對底部的力矩，因此右下接點的c桿受壓。右上接點須平衡b的水平分力與c的鉛直分力，d桿必須受力。",
+    "optionExplanations": [
+      "a的鉛直分量無其他鉛直力可平衡，故軸力為零。",
+      "b平衡水平外力P，為壓桿。",
+      "右下支承有向上反力，c須提供向下分力，並非零力桿。",
+      "d要使右上接點的水平、鉛直方向同時平衡，並非零力桿。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜平面桁架與接點平衡",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec3/"
+      }
+    ]
   },
   {
     "id": "98-structure-05",
@@ -1304,7 +1331,7 @@
     "id": "98-structure-24",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "梁與內力",
     "question": "下圖簡支梁之最大彎矩為何?",
     "options": [
       "Pab P L Pa",
@@ -1323,7 +1350,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1334,7 +1361,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-24.webp",
@@ -1346,7 +1373,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "偏心集中載重下的最大彎矩",
+    "explanationSummary": "剪力在集中載重處由正轉負，所以最大彎矩在載重下方，為Pab/L。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "取支承力矩得到左反力Pb/L、右反力Pa/L，兩者合計P。載重左側剪力是正的左反力，右側是負的右反力，所以彎矩先增後減；以左側力臂a計算得到Pab/L，用右反力乘b也會得到相同結果。",
+    "optionExplanations": [
+      "Pab/L的單位是力乘長度，左右自由體算出的彎矩一致。",
+      "Pa/L是右支承反力，尚未乘右側力臂b。",
+      "Pb/L是左支承反力，尚未乘左側力臂a。",
+      "P(a+b)/L=P，是力而不是彎矩。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜剪力及彎矩圖",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/"
+      }
+    ]
   },
   {
     "id": "98-structure-25",

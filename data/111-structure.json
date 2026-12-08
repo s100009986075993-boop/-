@@ -1124,7 +1124,7 @@
     "id": "111-structure-18",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "平面靜力",
     "question": "下圖為一遮陽棚的結構示意圖。該遮陽棚的水平遮陽板與垂直結構柱之間並未進行任何固定,且兩者接觸面間的摩擦力可忽略。水平遮陽板為均質材料所製,其質心可假設位於斷面的正中央處;纜索的重量則可忽略不計。關於此遮陽棚結構,下列敘述何者正確?",
     "options": [
       "此結構為靜不定結構",
@@ -1143,7 +1143,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1154,7 +1154,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-18.webp",
@@ -1166,7 +1166,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無摩擦接觸與零張力纜索",
+    "explanationSummary": "只受水平板自重時，長纜(i)沒有張力。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "把水平板取為自由體：柱板貼合面的接觸反力只有水平分量，自重W垂直作用在板中央，短纜(ii)的作用線也通過板中央。依題圖板軸理想化，前述三力對中央的力矩均為零；長纜(i)對中央的力臂不為零，故中心取矩得到其張力為零。若加額外偏心外力則須重算，並確認纜索不受壓、接觸未脫開。",
+    "optionExplanations": [
+      "兩索力和接觸反力可就這個自由體用三個獨立平衡式求解，不必先判成靜不定。",
+      "長索在此荷載為零，不等於本題的受力配置必然內部失穩；其他方向荷載要另查接觸與索力。",
+      "中央取矩可單獨解出長索力為零。",
+      "纜長比不決定張力比；自重工況長索已是零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics｜框架與二力構件的自由體",
+        "url": "https://engineeringstatics.org/Chapter_06-interactions-between-members.html"
+      }
+    ]
   },
   {
     "id": "111-structure-19",
@@ -1214,7 +1241,7 @@
     "id": "111-structure-20",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "連續梁",
     "question": "等跨長之連續梁受圖示向下等值均佈載重,下列那一種載重分布的第三跨梁中央C 點之正彎矩值最大?",
     "options": [
       "圖示 A",
@@ -1233,7 +1260,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1244,7 +1271,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-20.webp",
@@ -1256,7 +1283,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "交錯載重使第三跨跨中正彎矩最大",
+    "explanationSummary": "要使第三跨中點C的正彎矩最大，載重應落在第1、3、5跨，故選圖C。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "連續梁跨中正彎矩的影響線在目標跨為正，相鄰跨為負，再外一跨恢復為正。把可變均佈載重布在正區，不布在負區。用等EI等跨三彎矩式複算，四個載重圖依序得到−3/76、5/152、13/152、7/152倍的wL²，圖C最大。",
+    "optionExplanations": [
+      "A只載第2、4跨，均落在減少跨中正矩的鄰跨。",
+      "B雖載第3跨，也同時載第2、4跨，兩側負影響抵銷一部分。",
+      "C只載跨中C的正影響區，第1、3、5跨都是正貢獻。",
+      "D同時包含全部正區及負區，結果低於C。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Georgia Tech｜連續梁的影響線與載重排列",
+        "url": "https://rec.ce.gatech.edu/resources/Saxena.pdf#page=25"
+      }
+    ]
   },
   {
     "id": "111-structure-21",
@@ -1617,7 +1671,7 @@
     "id": "111-structure-26",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架",
     "question": "試分析下圖桁架結構,下列選項何者正確(T 為張力,C 為壓力)?",
     "options": [
       "FBG = 2 N(T)",
@@ -1636,7 +1690,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1647,7 +1701,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-26.webp",
@@ -1659,7 +1713,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "支承反力、零力桿與端部節點",
+    "explanationSummary": "DC桿拉力為666.7 N；支承反力需先依全桁架力矩平衡計算。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "以A取矩，D垂直反力×30＝1000×20，得666.7 N；A垂直反力為333.3 N。B節點無外力，AB、BC共線，故直桿BG為零。D端斜桿DE為45°，其壓力的垂直分量抵銷D反力，水平分量由DC向左的拉力平衡，所以DC拉力為666.7 N。",
+    "optionExplanations": [
+      "B無外力且AB與BC共線，BG＝0，不是2 N拉力。",
+      "A的垂直反力是333.3 N向上。",
+      "DE在D節點提供向下分量，所以受壓約942.8 N，不是643 N拉力。",
+      "DC為水平拉桿，抵銷DE的向右分量，拉力666.7 N。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 6,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics｜桁架接點法與零力桿",
+        "url": "https://engineeringstatics.org/method-of-joints.html"
+      }
+    ]
   },
   {
     "id": "111-structure-27",
@@ -2244,7 +2325,7 @@
     "id": "111-structure-36",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "下列圖示之 A、B、C、D 為四種不同配筋量(超量、平衡、稍微低量、不足量配筋)的 RC 梁,承受垂直載重P 與變形Δ 之關係圖,下列敘述何者錯誤?",
     "options": [
       "A 為超量配筋,其抵抗外力之能力最佳",
@@ -2263,7 +2344,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2274,7 +2355,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-36.webp",
@@ -2286,7 +2367,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "配筋率、強度、韌性與吸能",
+    "explanationSummary": "圖中的平衡配筋B不是韌性最佳，稍微低量配筋C可在鋼筋降伏後發展更大變形。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "強度看載重峰值，韌性看降伏後還能發展多少變形，吸能則比較載重與變形曲線下方的面積。平衡配筋約為拉筋達降伏與混凝土達壓碎極限同時；適度低量配筋可讓拉筋先降伏。也不能一路減少配筋：不足最低配筋時可能在開裂後無法維持荷載。",
+    "optionExplanations": [
+      "題圖A峰值最高，並不代表它最能變形或是耐震設計首選。",
+      "B的降伏後變形不及C，將平衡配筋稱為最有韌性是錯誤。",
+      "C在題圖兼顧承載與較長變形，曲線面積最大。",
+      "D指低於適當最低配筋的情況，可能在開裂後突然失去承載。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜建築物混凝土結構設計規範，撓曲與最小配筋",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "111-structure-37",

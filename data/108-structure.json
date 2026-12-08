@@ -1996,7 +1996,7 @@
     "id": "108-structure-33",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "如圖所示之C 型斷面,對通過其形心之X 軸轉動時,斷面慣性矩(Moment of inertia)I 之大小為下列何者?",
     "options": [
       "圖示 A",
@@ -2015,7 +2015,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2026,7 +2026,7 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/108-33.webp",
@@ -2038,7 +2038,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "C型斷面的形心慣性矩",
+    "explanationSummary": "對同一水平形心軸，用100×200外矩形減80×160缺口，得3.936×10⁷ mm⁴。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "外矩形與缺口的形心皆落在水平X軸。缺口橫向偏移而非垂直偏移，對X軸不需平行軸修正。用I_x＝bh³/12相減：100×200³/12−80×160³/12＝39,360,000 mm⁴；不要把寬與高的指數弄反。",
+    "optionExplanations": [
+      "6.667×10⁷ mm⁴是未扣除缺口的外矩形。",
+      "外矩形扣除缺口，得到正確的3.936×10⁷ mm⁴。",
+      "2.731×10⁷ mm⁴是應扣除的缺口，不是剩餘斷面。",
+      "同一X軸算外形減缺口不會得此值；上下翼緣也須計入。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜純彎曲與截面二次矩",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/"
+      }
+    ]
   },
   {
     "id": "108-structure-34",

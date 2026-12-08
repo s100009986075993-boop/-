@@ -1837,7 +1837,7 @@
     "id": "112-structure-29",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "梁內力",
     "question": "試分析下圖結構,下列剪力圖與彎矩圖何者正確?",
     "options": [
       "V-dia.",
@@ -1856,7 +1856,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1867,7 +1867,7 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/112-29.webp",
@@ -1879,7 +1879,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外伸梁的剪力斜率、彎矩與端偶矩",
+    "explanationSummary": "圖C符合外伸段不為零的支承彎矩、三角荷載下彎矩曲率及右端彎矩跳躍。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "左段均佈力1200 N，A至B三角形荷載合力600 N，距A約1.333 m。取A力矩得B反力1350 N，垂直力平衡得A反力1250 N。以正彎矩為下緣拉力，A為−2400 N·m，B為−3800 N·m；B到右端無分布載重，M以斜直線上回至−600 N·m。右端順時針偶矩使彎矩圖由該端內值跳至外側零；800 N端力造成剪力跳躍而非彎矩跳躍。",
+    "optionExplanations": [
+      "A右外伸段剪力可為常數，但A至B的向下荷載逐步變小，剪力下降斜率應由陡變平，而非由平變陡；A右側亦是+50 N。",
+      "B把無分布荷載的右外伸段畫在負側；該段剪力應是+800 N。",
+      "C以正矩朝上的畫法，反映兩支承負矩、無載段直線與端偶矩跳躍。",
+      "D的右端內側彎矩畫成跨過零線為正，和順時針600 N·m的負值不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 7,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics｜荷載、剪力與彎矩的關係",
+        "url": "https://engineeringstatics.org/VM_relations.html"
+      }
+    ]
   },
   {
     "id": "112-structure-30",

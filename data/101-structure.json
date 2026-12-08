@@ -760,7 +760,7 @@
     "id": "101-structure-14",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力平衡",
     "question": "如圖所示構架,B 點水平反力Bx 及垂直反力By 各為何?",
     "options": [
       "圖示 A",
@@ -779,7 +779,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -790,7 +790,7 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/101-14.webp",
@@ -802,7 +802,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三鉸構架的水平與垂直反力",
+    "explanationSummary": "整體先求B垂直反力向上2 t，再由右半對C鉸取矩，求B水平反力向左1.5 t。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "向右、向上為正。由整體對A取矩，12B_y−8×3＝0，得B_y＝2 t。B在C右6 m及下8 m；隔離右半，C鉸不傳彎矩且右半無外載，對C取矩得6B_y＋8B_x＝0，因此B_x＝−1.5 t。t沿用題圖的力單位。",
+    "optionExplanations": [
+      "垂直反力正確，但B_x若向右，兩力對C的矩方向相同。",
+      "B_x向左、B_y向上，力矩可平衡。",
+      "把兩反力大小對調，水平力方向也錯。",
+      "水平力方向對，但兩個反力大小互換了。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜力、力矩及靜力平衡",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "101-structure-15",

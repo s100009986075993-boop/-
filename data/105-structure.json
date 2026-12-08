@@ -424,7 +424,7 @@
     "id": "105-structure-08",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "下圖受軸力之桿件,ab 段的斷面積為2A,bc 段的斷面積為A,則ab 段所受應力為何?",
     "options": [
       "(3P)/(2A)的張應力",
@@ -443,7 +443,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -454,7 +454,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-08.webp",
@@ -466,7 +466,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "階梯軸力桿的平均正應力",
+    "explanationSummary": "ab段右側合力為2P向右，除以ab截面面積2A，得P/A拉應力。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "在ab段切開看右段，b受3P向右、c受P向左，故切面須對右段施以向左的2P。力向外拉住右自由體，故是拉力。平均正應力σ＝N/A截面＝2P/(2A)＝P/A。題目問平均應力，不是截面突變處的局部峰值。",
+    "optionExplanations": [
+      "只取3P漏了反向的P。",
+      "2P拉力除以2A是P/A拉應力。",
+      "只取c端P而漏了同在右段的b端3P。",
+      "bc段可有P/A壓應力，但題目問ab段。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜單軸載重與材料性質",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec8/"
+      }
+    ]
   },
   {
     "id": "105-structure-09",
