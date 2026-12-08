@@ -26190,5 +26190,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。附官方條文供核對。"
+  },
+  {
+    "id": "original-environment-177",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 177,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冰水系統與配管",
+    "question": "某冰水末端質量流率12 kg/s、供回水溫差5 K。若冷量相同、水比熱不變，但實際溫差只有3 K，需要多少流率？只考慮能量平衡。",
+    "options": [
+      "20 kg/s",
+      "7.2 kg/s",
+      "12 kg/s",
+      "60 kg/s"
+    ],
+    "answer": 0,
+    "solution": "水側熱傳率等於質量流率乘比熱及溫差。冷量和比熱不變時，流率和溫差成反比。新流率×3＝12×5＝60，得20 kg/s。若既有泵與配管無法提供此流率，就不能在該工況維持同樣冷量。",
+    "explanation": "水側熱傳率等於質量流率乘比熱及溫差。冷量和比熱不變時，流率和溫差成反比。新流率×3＝12×5＝60，得20 kg/s。若既有泵與配管無法提供此流率，就不能在該工況維持同樣冷量。",
+    "optionExplanations": [
+      "正確：20×3和12×5相同，維持原冷量。",
+      "將比例方向顛倒，反而再降低冷量。",
+      "維持原流率、溫差卻變小，冷量會降低。",
+      "60是流率與溫差的乘積，並非流率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的環境控制原理與計算，非通用工程設計數值。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024：Hydronic Heating and Cooling",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/s24_ch13/s24_ch13_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-178",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 178,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蓄能",
+    "question": "冰蓄冷槽有1,800 kg的0°C冰，完全融成0°C的水。熔化潛熱334 kJ/kg，忽略各項損失，理論可吸收多少kWh熱量？",
+    "options": [
+      "16.7 kWh",
+      "167 kWh",
+      "334 kWh",
+      "601,200 kWh"
+    ],
+    "answer": 1,
+    "solution": "冰的溫度在融化時不變，但固態轉成液態仍吸收潛熱。總能量1,800×334＝601,200 kJ；1 kWh＝3,600 kJ，所以是167 kWh熱量。這不是製冰用電，算耗電需另知機組與系統效率。",
+    "explanation": "冰的溫度在融化時不變，但固態轉成液態仍吸收潛熱。總能量1,800×334＝601,200 kJ；1 kWh＝3,600 kJ，所以是167 kWh熱量。這不是製冰用電，算耗電需另知機組與系統效率。",
+    "optionExplanations": [
+      "16.7 kWh少了一個10倍。",
+      "正確：167×3,600與原總熱量一致。",
+      "把單位質量潛熱當成全槽的kWh。",
+      "601,200是kJ數值，不是kWh。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的環境控制原理與計算，非通用工程設計數值。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：冰蓄冷與熱能儲存",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/Thermal_Energy_Storage_Fact_Sheet_0.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-179",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 179,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與除濕",
+    "question": "除濕箱的同一股空氣依次通過熱管上游段、會凝水的冷卻盤管、熱管下游段。熱管兩段都只移轉顯熱且不凝水。哪項最符合此配置的作用？",
+    "options": [
+      "把熱從後段的冷空氣移到前段，先預熱後除濕",
+      "將排風水氣移入送風",
+      "把盤管前部分熱量送到盤管後，先預冷、後再熱，冷凝除水仍在盤管",
+      "把凝水在送風段蒸發以降低露點"
+    ],
+    "answer": 2,
+    "solution": "盤管前較暖的空氣讓出部分顯熱，這部分熱量被盤管後較冷的氣流吸收。熱管兩端無凝結時，各段不改變含濕比；真正排走水的是濕盤管。再熱提高冷卻後的乾球溫度，並不把已排出的水送回。",
+    "explanation": "盤管前較暖的空氣讓出部分顯熱，這部分熱量被盤管後較冷的氣流吸收。熱管兩端無凝結時，各段不改變含濕比；真正排走水的是濕盤管。再熱提高冷卻後的乾球溫度，並不把已排出的水送回。",
+    "optionExplanations": [
+      "正常被動傳熱方向並非由低溫流向高溫。",
+      "題中是同一風路，沒有獨立排風和透濕轉移。",
+      "正確：兼顧前預冷、後再熱與盤管除水三件事。",
+      "凝水蒸發會增加含濕比，不會降低露點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的環境控制原理與計算，非通用工程設計數值。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Mechanical Dehumidifiers，Wraparound Heat Exchangers",
+        "url": "https://handbook.ashrae.org/Handbooks/S20/SI/s20_ch25/s20_ch25_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-180",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 180,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築音環境",
+    "question": "距講堂點音源2 m處，直達聲比漫射殘響高8 dB。移至同方向4 m處，直達聲壓按距離反比，殘響不變。此時兩分量相差多少？",
+    "options": [
+      "直達聲低4 dB",
+      "直達聲高8 dB",
+      "直達聲低2 dB",
+      "直達聲高2 dB"
+    ],
+    "answer": 3,
+    "solution": "距離加倍，直達聲壓降為一半，20log₁₀(1/2)≈−6.02 dB。殘響保持不變，原本正8 dB的差變成約正1.98 dB，直達聲仍稍大。本題求兩分量的音級差，並非將聲能合成。",
+    "explanation": "距離加倍，直達聲壓降為一半，20log₁₀(1/2)≈−6.02 dB。殘響保持不變，原本正8 dB的差變成約正1.98 dB，直達聲仍稍大。本題求兩分量的音級差，並非將聲能合成。",
+    "optionExplanations": [
+      "把衰減多計或把差值方向弄反。",
+      "兩分量並未同量改變，所以差不維持8 dB。",
+      "約6 dB的衰減未抵銷原先8 dB優勢。",
+      "正確：差值為正且接近2 dB。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的環境控制原理與計算，非通用工程設計數值。",
+    "explanationSources": [
+      {
+        "title": "Purdue ECE：Sound Reinforcement，直達與殘響",
+        "url": "https://engineering.purdue.edu/ece40020/References/ssnotes.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-181",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 181,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築音環境",
+    "question": "測試雙葉輕隔間時已排除側傳、漏孔與剛性連接，低頻某窄帶的隔音量仍顯著下降，頻率接近兩板質量與空腔彈性形成的固有頻率。可能成因？",
+    "options": [
+      "質量－空氣－質量共振",
+      "兩板不相連就完全不會耦合",
+      "單層質量定律代表各頻率的隔音一樣",
+      "只能由孔洞漏聲造成"
+    ],
+    "answer": 0,
+    "solution": "兩葉板可視為兩個質量，空腔的空氣在壓縮與膨脹時像彈簧，能在共振附近讓板間耦合增強，使傳聲損失出現低谷。機械解耦可減少聲橋，未消除空氣彈簧，仍應查看整牆實測頻帶。",
+    "explanation": "兩葉板可視為兩個質量，空腔的空氣在壓縮與膨脹時像彈簧，能在共振附近讓板間耦合增強，使傳聲損失出現低谷。機械解耦可減少聲橋，未消除空氣彈簧，仍應查看整牆實測頻帶。",
+    "optionExplanations": [
+      "正確：符合題給共振頻率及隔音低谷。",
+      "剛性連接排除後，仍存在空腔耦合。",
+      "質量定律也隨頻率改變。",
+      "題設已排除孔洞，空腔共振則仍可能發生。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的環境控制原理與計算，非通用工程設計數值。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：雙葉隔間聲學",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/f17_ch08/f17_ch08_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-182",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 182,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "窗面與日光控制",
+    "question": "西向辦公室有多段電致變色窗，染深可降低透光及太陽得熱，陰雨天又希望引入日光，人工照明可調光。該怎麼運用？",
+    "options": [
+      "無論天氣均固定最深色",
+      "依眩光、日射及日光條件調整窗色並協調照明",
+      "晴天固定最透明，只關室內燈降低窗外眩光",
+      "只依換氣量調窗色，不用檢查透光"
+    ],
+    "answer": 1,
+    "solution": "電致變色窗會改變整窗光熱性質。加深染色可減少日射與直射眩光，但通常也少了日光；低日照時可不用一路加深。把窗色和人工照明一起控制，才能依不同時間的需求維持工作面照明與視覺舒適。",
+    "explanation": "電致變色窗會改變整窗光熱性質。加深染色可減少日射與直射眩光，但通常也少了日光；低日照時可不用一路加深。把窗色和人工照明一起控制，才能依不同時間的需求維持工作面照明與視覺舒適。",
+    "optionExplanations": [
+      "始終最深色會犧牲低日照時仍可用的日光。",
+      "正確：兼顧窗面眩光、熱工、日光以及電照明。",
+      "關室內燈不會直接減少由窗入眼的亮光。",
+      "窗色不是外氣交換量，評估仍需透光資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的環境控制原理與計算，非通用工程設計數值。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：電致變色窗",
+        "url": "https://www.energy.gov/sites/default/files/2023-12/bto-electrochromic-window-report-121123.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-183",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 183,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光環境與照明",
+    "question": "兩間無窗辦公室桌面照度、色溫及背景亮度相近。甲的高亮小燈具位於主要視線正前，乙將光源遮在離開主要視線的位置。怎麼比較燈具造成的不舒適眩光？",
+    "options": [
+      "桌面照度相同就無差別",
+      "只比較燈具功率密度",
+      "在適用條件下，依代表性視線與觀察位置評估UGR",
+      "用色彩保真度Rf判定"
+    ],
+    "answer": 2,
+    "solution": "照度衡量工作面收到的光，不描述眼睛所見的亮度分布。不舒適眩光要考慮光源亮度、立體角、相對視線位置及背景亮度。在適用條件下可用代表性觀察點的UGR比較；超出其適用範圍則要換其他方法。",
+    "explanation": "照度衡量工作面收到的光，不描述眼睛所見的亮度分布。不舒適眩光要考慮光源亮度、立體角、相對視線位置及背景亮度。在適用條件下可用代表性觀察點的UGR比較；超出其適用範圍則要換其他方法。",
+    "optionExplanations": [
+      "桌面照亮不表示眼前沒有高亮區。",
+      "耗電密度不會決定光源亮度及相對位置。",
+      "正確：把視野中構成眩光的因素配合代表性視點納入。",
+      "Rf是色彩保真指標，不能替代眩光評估。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的環境控制原理與計算，非通用工程設計數值。",
+    "explanationSources": [
+      {
+        "title": "Illuminating Engineering Society：Unified Glare Rating",
+        "url": "https://ies.org/definitions/unified-glare-rating-ugr/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-184",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 184,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冰水系統與配管",
+    "question": "閉式冰水系統新充水後，一條繞梁的倒U形支路流量偏低。泵、閥與測點已確認正常，其他支路正常，最高彎管已確認困住一大團空氣。優先處理什麼？",
+    "options": [
+      "只降低冰水溫",
+      "長期關閉其他支路",
+      "只在最低點排水",
+      "按核准程序排除局部氣囊，再量測支路流量"
+    ],
+    "answer": 3,
+    "solution": "倒U形頂端是局部高點，不必是整棟樓最高處才會困氣。氣囊會占用流通截面，嚴重時形成氣塞。應依既有核准程序排氣，檢查高點能否維護式排氣，再驗證流量是否恢復，而不是先更動原本正常的支路。",
+    "explanation": "倒U形頂端是局部高點，不必是整棟樓最高處才會困氣。氣囊會占用流通截面，嚴重時形成氣塞。應依既有核准程序排氣，檢查高點能否維護式排氣，再驗證流量是否恢復，而不是先更動原本正常的支路。",
+    "optionExplanations": [
+      "降溫不能直接排掉卡在高點的氣體。",
+      "改變正常支路不會持久移除氣囊。",
+      "低處排水無法確保高點困氣離開，反可能影響充水。",
+      "正確：直接針對已定位的困氣，且複查流量以確認。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的環境控制原理與計算，非通用工程設計數值。",
+    "explanationSources": [
+      {
+        "title": "Caleffi idronics：水系統排氣與局部高點",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_2_NA_Air%20%26%20dirt%20elimination%20in%20hydronic%20systems.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];

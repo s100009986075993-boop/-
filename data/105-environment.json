@@ -1329,7 +1329,7 @@
     "id": "105-environment-22",
     "year": 105,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "在自動滅火設備中,電氣機房消防安全適合採用下列何種設備?\n①自動撒水 \n②泡沫 \n③CO2 \n④乾粉",
     "options": [
       "①④",
@@ -1349,7 +1349,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1360,14 +1360,41 @@
     "originalQuestionLabel": "105 年建築環境控制｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "帶電設備的滅火媒介",
+    "explanationSummary": "依原題選項，二氧化碳與適用於電氣火災的乾粉是所選組合。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "題目比較帶電設備附近的四種一般媒介，不是替個案指定消防系統。相對於普通水型撒水和泡沫，本題選適用於電氣火災的乾粉及二氧化碳。現行《各類場所消防安全設備設置標準》第18條另按場所類型規定選項；二氧化碳有人員窒息風險，不能由本題直接決定所有機房的做法。",
+    "optionExplanations": [
+      "④可用，①不是題設所選普通媒介。",
+      "③可用，②普通泡沫不是本題所選。",
+      "①②都不是原題預期選項。",
+      "③及適用於電氣火災的④是題示答案。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築環境控制原題",
+        "url": "assets/105-environment/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "各類場所消防安全設備設置標準第18條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=18"
+      }
+    ]
   },
   {
     "id": "105-environment-23",
@@ -2306,7 +2333,7 @@
     "id": "105-environment-37",
     "year": 105,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能設計",
     "question": "學校類建築5 樓某樘窗如下圖,a=1.6 m²,A = 3.2 m²,該樘窗的通風修正係數fvi'為何?",
     "options": [
       "1.25",
@@ -2326,7 +2353,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2337,7 +2364,7 @@
     "originalQuestionLabel": "105 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/105-37.webp",
@@ -2349,7 +2376,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "組合窗面積加權",
+    "explanationSummary": "兩側橫拉窗與中央固定窗面積合計相同，各占一半，得1.75。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "民國105年題目使用舊版學校類表9通風修正。五樓例的橫拉窗取1.0，固定窗取2.5；兩片橫拉窗合計2×1.6＝3.2 m²，與固定窗相同，因此 (1.0×3.2＋2.5×3.2)÷6.4＝1.75。公報圖B的符號式出現3.0，但表列值及同圖數字算例均用2.5，且與官方答案相符。",
+    "optionExplanations": [
+      "低於兩組等面積的加權結果。",
+      "把固定窗或兩側面積的權重算錯。",
+      "兩組各半，得(1.0＋2.5)÷2＝1.75。",
+      "不符合表列值及本題面積加權結果。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築環境控制原題",
+        "url": "assets/105-environment/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：學校類節約能源設計表9及五樓例",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015124/ch02/type2/gov10/num5/images/Eg01.pdf#page=44"
+      }
+    ]
   },
   {
     "id": "105-environment-38",

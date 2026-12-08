@@ -32158,5 +32158,344 @@
       }
     ],
     "regulation": "民國111年題；依原卷及最終答案，並比對所附法規資料。"
+  },
+  "98-environment-03": {
+    "answerIndex": 2,
+    "chapter": "熱環境",
+    "chapterDetail": "熱輻射的波譜",
+    "explanationSummary": "常見建築溫度下，熱輻射能量主要在紅外線，不在紫外線。",
+    "solution": "熱輻射是物體因溫度而發出電磁波，光譜會隨絕對溫度改變。以室溫約293 K為例，維恩位移律給出的峰值約9.9 μm，位在紅外域；高溫物體也能發出可見光。原卷D是工程教材的取用波段，不是熱輻射存在與否的硬邊界。",
+    "optionExplanations": [
+      "高於絕對零度的表面可發射，也可吸收來自周圍的輻射。",
+      "溫度夠高時，有顯著的可見光成分。",
+      "錯，為本題答案。建築常遇溫度下以紅外線為主。",
+      "視為本題工程近似；物理光譜不是到兩端就突然歸零。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "NASA：黑體輻射光譜",
+        "url": "https://acd-ext.gsfc.nasa.gov/anonftp/acd/daac_ozone/Lecture4/Text/Semifinal/blackbodyintro.html"
+      }
+    ]
+  },
+  "98-environment-29": {
+    "answerIndex": 3,
+    "chapter": "建築電氣",
+    "chapterDetail": "配電場所的樓層",
+    "explanationSummary": "台電用戶配電場所不得靠增設防火通道來改設到地下二樓以下。",
+    "solution": "這題所稱設施是台電供電設備所在的用戶配電場所，不是任一自備受電室。原卷考點先選面臨道路的地面一樓或地面空地；若非得設地下層，最新台電營業規章仍以地下第一層為限。地面空地則以建照範圍的法定空地為原則，還要檢核設備進出與維護。",
+    "optionExplanations": [
+      "符合台電用戶配電場所的優先設置位置。",
+      "現行設置規範對地面空地亦以建照範圍合法定空地為原則。",
+      "地下設置的層位限制和本選項一致。",
+      "錯，為本題答案。防火通道不是讓它設在地下二樓以下的例外。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "台灣電力公司營業規章第六章：配電場所",
+        "url": "https://hc1.taipower.com.tw/media/slmh1n33/%E7%AC%AC%E5%85%AD%E7%AB%A0%20%E4%BE%9B%E9%9B%BB%E6%96%B9%E5%BC%8F%E5%8F%8A%E5%B7%A5%E7%A8%8B.pdf?mediaDL=true#page=11"
+      }
+    ],
+    "regulation": "民國98年考題，以原卷年代與題設解讀；現行案件應查適用規範。"
+  },
+  "100-environment-15": {
+    "answerIndex": 1,
+    "chapter": "建築音環境",
+    "chapterDetail": "餘響與音樂廳",
+    "explanationSummary": "沒有一個固定2秒的餘響時間同時最適合所有語音與歌唱。",
+    "solution": "餘響時間會受空間容積、頻帶、吸音及使用人數影響，也需配合用途。語音重視字句清楚；某些合唱或管風琴表演，則希望聲音保有較長延續與融合。側向反射可提高空間感，低背景噪音可保留獨奏的細節。本題在辨識用途差異，不是把NC-15當作所有廳堂的強制值。",
+    "optionExplanations": [
+      "原卷用NC-15代表要求很低的背景噪音，不是各案一律採用的門檻；ASHRAE 的表列廳堂參考值亦非一律NC-15。",
+      "錯，為本題答案。應依用途與房間條件選擇，而非固定2秒。",
+      "側向反射與擴散有助於空間感和包圍感。",
+      "管風琴場域常採較長的餘響設計，仍需按樂曲、廳容和清晰度衡量。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "雙用途廳堂的語音與音樂音響設計研究",
+        "url": "https://www.nature.com/articles/s41598-025-96139-8"
+      },
+      {
+        "title": "音樂廳側向反射實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/0022460X71904068"
+      },
+      {
+        "title": "ASHRAE Handbook：廳堂背景噪音指引",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch49/a23_ch49_ip.aspx"
+      }
+    ]
+  },
+  "100-environment-25": {
+    "answerIndex": 3,
+    "chapter": "建築空調",
+    "chapterDetail": "冷凍機部分負荷",
+    "explanationSummary": "不能只憑離心式或往復式，就判定哪台在低負載時一定較耗電。",
+    "solution": "部分負荷性能還取決於調容量方式、冷卻水溫、揚程需求及負載點。離心式配合變速控制，在適用工況能有良好的部分負載效率；選機應用同工況的效率或負載曲線比較。大型系統亦常藉多台機組排序運轉來配合負載。",
+    "optionExplanations": [
+      "往復式是傳統較小冷量的常見選擇，但並不排除其他型式。",
+      "帶供熱功能的吸收式配置可供冷及供熱，須確認機型能否同時提供，不是每台都可以。",
+      "多台分級可在需求改變時調整運轉組合。",
+      "錯，為本題答案。機型名稱不足以推出低負載效率必然較差。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "ASHRAE Handbook：液體冷卻系統",
+        "url": "https://handbook.ashrae.org/Handbooks/S16/SI/S16_Ch43/s16_ch43_si.aspx"
+      },
+      {
+        "title": "ASHRAE Handbook：可同時供冷熱的吸收式設備",
+        "url": "https://handbook.ashrae.org/handbooks/R18/SI/r18_ch18/r18_ch18_si.aspx"
+      }
+    ]
+  },
+  "101-environment-19": {
+    "answerIndex": 2,
+    "chapter": "建築節能",
+    "chapterDetail": "外周區面積與屋突",
+    "explanationSummary": "樓梯間屋突占用的非空調部位，不能只因位於屋頂就當作外周區計入。",
+    "solution": "外周區以受外殼熱流影響為原理。民國101年相關節能計算規範以外牆中心線內5 m的空調範圍為基本劃分；臨外氣屋頂層另依屋頂規則判定，樓梯間等非空調屋突所占屋頂部位不一律計入。緊接鄰棟或共用牆的部位，也不視為接觸外氣的外周區。",
+    "optionExplanations": [
+      "重點是外界透過建築外殼影響空調熱負荷。",
+      "原卷以外牆中心線起算5 m，是正常外牆區的基本規則。",
+      "錯，為本題答案。非空調樓梯屋突部位有排除條件。",
+      "共用牆或緊接鄰棟的部位不是臨外氣外牆，該側不因此計外周區。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "國土署：民國100年旅館餐飲類節約能源設計技術規範第9.1節",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000810233-3.pdf#page=12"
+      }
+    ],
+    "regulation": "民國101年考題，以原卷年代與題設解讀；現行案件應查適用規範。"
+  },
+  "109-environment-36": {
+    "answerIndex": 1,
+    "chapter": "建築空調",
+    "chapterDetail": "EEWH熱源與送風系統",
+    "explanationSummary": "依2019年版基本型手冊表2-4.10，變風量屬送風系統，不是熱源項目。",
+    "solution": "先按民國109年原卷對應的手冊分類，不以設備名字自行分類。冰水主機台數控制依負荷安排主機；全熱交換及外氣冷房在該表納入熱源系統的節能評估。VAV則調節各區送風量，列於送風系統。之後的評估應用當期手冊，不宜套用當年係數。",
+    "optionExplanations": [
+      "評估表把主機台數控制列入熱源系統節能。",
+      "正確選項。VAV在該評估表列於送風系統。",
+      "雖然處理新風，該版評估表仍把它列於熱源類。",
+      "適當外氣可減少機械製冷，該版評估表列於熱源類。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "內政部建研所：2019綠建築評估手冊基本型，空調節能技術分類",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218728/1d98886c-5ba9-43e2-976f-ccc1cd0fa4e2.pdf#page=76"
+      }
+    ],
+    "regulation": "民國109年考題，以原卷年代與題設解讀；現行案件應查適用規範。"
+  },
+  "113-environment-11": {
+    "answerIndex": 2,
+    "chapter": "建築音環境",
+    "chapterDetail": "倍頻帶頻寬",
+    "explanationSummary": "1／1倍頻帶頻寬約為中心頻率的0.707倍，不是0.5倍。",
+    "solution": "設下、上界為f₁、f₂。f₂約等於2f₁，幾何中心f꜀＝√(f₁f₂)＝√2 f₁，因此頻寬f₂−f₁＝f₁≈0.707f꜀。125到4000 Hz的頻率比為32＝2⁵，兩端之間跨五個倍頻間距；若在列舉包含兩端的標稱中心頻帶，會有六個，不應將兩種計數混用。",
+    "optionExplanations": [
+      "幾何平均是中心頻率的計算方法。",
+      "全倍頻的上、下界之比約為2。",
+      "錯，為本題答案。0.5是以頻寬除以上界的結果，不是除以中心頻率。",
+      "原卷按兩端之間的五個倍頻間距理解。若數含兩端的中心，應是六個。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "OSHA Technical Manual：倍頻帶界線及中心頻率",
+        "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
+      }
+    ]
+  },
+  "114-environment-18": {
+    "answerIndex": 3,
+    "chapter": "建築音環境",
+    "chapterDetail": "雙層板空腔與低頻",
+    "explanationSummary": "官方選D；它著眼板材質量與空腔彈性對低頻響應的影響。",
+    "solution": "原卷比較低頻相對於中高頻的表現，不等於宣告某配方在每個頻帶的絕對隔音量最高。雙層板較重，背後有空腔可形成與直接貼牆不同的聲學耦合；但特定頻率的質量－空氣－質量共振也可能使隔音量下降。實際工程應比較同一配件、固定方式、封縫與頻帶下的整體試驗數據，不能只以是否填棉判斷。",
+    "optionExplanations": [
+      "貼合是另一種構造，沒有此題D所比對的獨立空腔；原混凝土牆的效果不能由面板厚度推出。",
+      "多孔材料可耗散部分空腔內聲能，單層板的面密度與振動特性仍不同。",
+      "多孔填材常可阻尼共振，不宜說它必然比空腔差；此題官方按構造類型相對比較。",
+      "官方答案。雙層重板加空腔代表題目要比較的低頻響應構造，實務仍需看各頻帶試驗。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "Acoustics 2019：雙層牆的質量－空氣－質量共振測試",
+        "url": "https://www.acoustics.asn.au/conference_proceedings/AAS2019/papers/p16.pdf"
+      },
+      {
+        "title": "內政部建築研究所：輕質隔間牆隔音性能試驗",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38614"
+      }
+    ]
+  },
+  "104-environment-37": {
+    "answerIndex": 2,
+    "chapter": "綠建築指標",
+    "chapterDetail": "生物多樣性BD",
+    "explanationSummary": "此指標評估棲地設計，不直接用增加多少小生物物種計分。",
+    "solution": "2015年基本型手冊的生物多樣性評估，先確認基地適用規模，再按生態網絡、棲地、植物多樣性、土壤生態、照明等設計條件評量。生物通行障礙屬負面因子；是否增加小生物可以是希望達成的成果，並非當時的直接計分方法。",
+    "optionExplanations": [
+      "該版規模是1公頃以上。",
+      "生物移動障礙是扣分設計項目。",
+      "不要求把小生物物種的增加數直接填入此公式。",
+      "BDc分基地類型與條件設定。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "建研所：2015綠建築評估手冊基本型",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218738/7124d5a4-c97b-488d-9e6c-82f0b98fa014.pdf"
+      }
+    ]
+  },
+  "104-environment-40": {
+    "answerIndex": 3,
+    "chapter": "綠建築節能",
+    "chapterDetail": "舊版照明再生能源優惠",
+    "explanationSummary": "2015年手冊的優惠算法是20倍，不等於電量實際乘以20。",
+    "solution": "2015年基本型手冊在公式(2-4.9)及表2-4.10，用20.0×Rr表示相關優惠，其中Rr為版內定義的再生能源節能比例。它是該評估的計分優惠，不能用來宣稱設備多發了20倍電量，也不能直接套到新版手冊。",
+    "optionExplanations": [
+      "5倍不是該版倍率。",
+      "10倍不是該版倍率。",
+      "15倍不是該版倍率。",
+      "20倍與歷史手冊公式相符。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "建研所：2015綠建築評估手冊基本型",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218738/7124d5a4-c97b-488d-9e6c-82f0b98fa014.pdf"
+      }
+    ]
+  },
+  "105-environment-22": {
+    "answerIndex": 3,
+    "chapter": "消防設備",
+    "chapterDetail": "帶電設備的滅火媒介",
+    "explanationSummary": "依原題選項，二氧化碳與適用於電氣火災的乾粉是所選組合。",
+    "solution": "題目比較帶電設備附近的四種一般媒介，不是替個案指定消防系統。相對於普通水型撒水和泡沫，本題選適用於電氣火災的乾粉及二氧化碳。現行《各類場所消防安全設備設置標準》第18條另按場所類型規定選項；二氧化碳有人員窒息風險，不能由本題直接決定所有機房的做法。",
+    "optionExplanations": [
+      "④可用，①不是題設所選普通媒介。",
+      "③可用，②普通泡沫不是本題所選。",
+      "①②都不是原題預期選項。",
+      "③及適用於電氣火災的④是題示答案。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "各類場所消防安全設備設置標準第18條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=18"
+      }
+    ]
+  },
+  "105-environment-37": {
+    "answerIndex": 2,
+    "chapter": "建築節能設計",
+    "chapterDetail": "組合窗面積加權",
+    "explanationSummary": "兩側橫拉窗與中央固定窗面積合計相同，各占一半，得1.75。",
+    "solution": "民國105年題目使用舊版學校類表9通風修正。五樓例的橫拉窗取1.0，固定窗取2.5；兩片橫拉窗合計2×1.6＝3.2 m²，與固定窗相同，因此 (1.0×3.2＋2.5×3.2)÷6.4＝1.75。公報圖B的符號式出現3.0，但表列值及同圖數字算例均用2.5，且與官方答案相符。",
+    "optionExplanations": [
+      "低於兩組等面積的加權結果。",
+      "把固定窗或兩側面積的權重算錯。",
+      "兩組各半，得(1.0＋2.5)÷2＝1.75。",
+      "不符合表列值及本題面積加權結果。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "行政院公報：學校類節約能源設計表9及五樓例",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015124/ch02/type2/gov10/num5/images/Eg01.pdf#page=44"
+      }
+    ]
+  },
+  "106-environment-35": {
+    "answerIndex": 2,
+    "chapter": "綠建築節能",
+    "chapterDetail": "住宿類固定耗能設備",
+    "explanationSummary": "冷藏及空調設備不在舊版住宿類此固定耗能子項。",
+    "solution": "按2015年住宿類評估，固定耗能子項列熱水設備、保溫、烹飪、沐浴等。冰箱等家用設備不在該指定項目，空調則另有分項。這題考評估表把設備歸到哪裡，而非設備是否真的用電；實務應另查採用版本。",
+    "optionExplanations": [
+      "熱水與熱水管保溫都在此子項。",
+      "烹飪設備和熱水管保溫都在此子項。",
+      "冷藏不在該清單，空調另有分項。",
+      "熱水及沐浴是該版有列的項目。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "建研所造價分析研究：住宅固定耗能設備",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=57ag5bu656%2BJ5LmL6YCg5YO55oiQ5pys5YiG5p6Q5q%2BU6LyD56CU56m2KOe1kOahiCnlrozmiJAtMeeJiCAtIOWKoOWFp%2BmggeeJiOacrOWPiuWwgemdoi5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yNzk3LzE1NTYzNTA4NzZ4Nzg0MjIucGRm#page=55"
+      }
+    ]
+  },
+  "106-environment-36": {
+    "answerIndex": 3,
+    "chapter": "綠建築與都市微氣候",
+    "chapterDetail": "社區類蒸發冷卻",
+    "explanationSummary": "2015社區類表把水面與喬木綠化列在蒸發冷卻因子。",
+    "solution": "這題比的是舊版手冊分類，不是一般物理上哪些手法能降溫。水面蒸發與喬木蒸散列在當時評估表的蒸發冷卻項。透水鋪面能幫助入滲、也可能促進水分蒸發，但不等於是該欄指定項；低U值屋面調整的則是熱傳。",
+    "optionExplanations": [
+      "①在列，但②不是本表所問的蒸發項。",
+      "③在列，但④是屋面熱傳而非此項。",
+      "②④都不是本題指定類別。",
+      "①水面及③喬木均屬該版蒸發冷卻因子。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "建研所：2015社區類熱島評估蒸發冷卻表",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=XyDos4fmlpnokpDpm4bliIbmnpDloLHlkYpf57ag5bu656%2BJ5bCN6YO95biC54ax5bO257ep5ZKM5Y%2BK6IiS6YGp5bqm5o%2BQ5Y2H5LmL6YeP5YyW5pWI55uK6KmV5Lyw56CU56m2LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yODk3LzE1ODEzMjg5NDF4ZGNjNDMucGRm#page=28"
+      }
+    ]
+  },
+  "106-environment-37": {
+    "answerIndex": 2,
+    "chapter": "綠建築與減碳",
+    "chapterDetail": "耐久與輕量化",
+    "explanationSummary": "隔間輕量化是用材與自重議題，非此舊版耐久子項。",
+    "solution": "2015基本型手冊的耐久性著眼於抵抗結構受損、延後構材劣化、讓管線便於汰換且不破壞構造。提高耐震力、適切保護層與明管維修性各對應上述目的。隔間做輕有材料與減重用途，不能等同於這一欄的延壽措施。",
+    "optionExplanations": [
+      "提高耐震性能可降低重大受損風險。",
+      "適切的保護層可延緩鋼筋腐蝕。",
+      "對應輕量化而不是此項耐久設計。",
+      "明管便於檢修更換，不必破壞主結構。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "建研所：2015綠建築評估手冊基本型",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218738/7124d5a4-c97b-488d-9e6c-82f0b98fa014.pdf"
+      }
+    ]
+  },
+  "109-environment-30": {
+    "answerIndex": 1,
+    "chapter": "照明節能",
+    "chapterDetail": "燈具效率與發光效率",
+    "explanationSummary": "當年型錄所列為發光效率，並非題示稱法的燈具效率。",
+    "solution": "以民國109年9月1日生效的節能標章公告作答。發光效率是總光通量相對於耗用功率，常用lm/W；燈具效率另可指出光通量相對於光源總通量的無量綱比值，兩者不可直接混稱。這份歷史公告自113年9月4日起停止適用，當期標示應另查公告。",
+    "optionExplanations": [
+      "色溫是當年型錄標示之一。",
+      "公告用的是發光效率，不是這個選項的燈具效率用語。",
+      "演色性指數在公告列舉項目中。",
+      "功率因數在公告列舉項目中。"
+    ],
+    "batch": "2026-12-07-73",
+    "extraSources": [
+      {
+        "title": "經濟部能源署：節能標章效率歷史公告",
+        "url": "https://ea03.moeaea.gov.tw/e0410/01/applying/efficiency/upt.aspx?Con=1&cid=0&day=&key=&month=&subID=109&uid=0&year="
+      }
+    ]
   }
 }

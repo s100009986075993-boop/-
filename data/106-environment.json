@@ -2149,7 +2149,7 @@
     "id": "106-environment-35",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築節能",
     "question": "綠建築評估手冊-住宿類中,在日常節能指標中納入具有節能潛力的「固定耗能設備」進行評估,下列選項何者非手冊內固定耗能設備?\n①熱水設備 \n②烹飪設備 \n③冷藏設備 \n④沐浴設備 \n⑤熱水管保溫 \n⑥空調設備",
     "options": [
       "①⑤",
@@ -2169,7 +2169,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2180,20 +2180,47 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "住宿類固定耗能設備",
+    "explanationSummary": "冷藏及空調設備不在舊版住宿類此固定耗能子項。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "按2015年住宿類評估，固定耗能子項列熱水設備、保溫、烹飪、沐浴等。冰箱等家用設備不在該指定項目，空調則另有分項。這題考評估表把設備歸到哪裡，而非設備是否真的用電；實務應另查採用版本。",
+    "optionExplanations": [
+      "熱水與熱水管保溫都在此子項。",
+      "烹飪設備和熱水管保溫都在此子項。",
+      "冷藏不在該清單，空調另有分項。",
+      "熱水及沐浴是該版有列的項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所造價分析研究：住宅固定耗能設備",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=57ag5bu656%2BJ5LmL6YCg5YO55oiQ5pys5YiG5p6Q5q%2BU6LyD56CU56m2KOe1kOahiCnlrozmiJAtMeeJiCAtIOWKoOWFp%2BmggeeJiOacrOWPiuWwgemdoi5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yNzk3LzE1NTYzNTA4NzZ4Nzg0MjIucGRm#page=55"
+      }
+    ]
   },
   {
     "id": "106-environment-36",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與都市微氣候",
     "question": "在綠建築評估手冊-社區類中,為了減緩熱島效應採用之技術手法,下列何者屬於「地面蒸發冷卻設計」 之項目?\n①湖泊、溪流、水池 \n②透水鋪面 \n③喬木綠化之屋頂、地面 \n④U值 < 3 W/m2K 之屋頂",
     "options": [
       "①②",
@@ -2213,7 +2240,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2224,20 +2251,47 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "社區類蒸發冷卻",
+    "explanationSummary": "2015社區類表把水面與喬木綠化列在蒸發冷卻因子。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "這題比的是舊版手冊分類，不是一般物理上哪些手法能降溫。水面蒸發與喬木蒸散列在當時評估表的蒸發冷卻項。透水鋪面能幫助入滲、也可能促進水分蒸發，但不等於是該欄指定項；低U值屋面調整的則是熱傳。",
+    "optionExplanations": [
+      "①在列，但②不是本表所問的蒸發項。",
+      "③在列，但④是屋面熱傳而非此項。",
+      "②④都不是本題指定類別。",
+      "①水面及③喬木均屬該版蒸發冷卻因子。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所：2015社區類熱島評估蒸發冷卻表",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=XyDos4fmlpnokpDpm4bliIbmnpDloLHlkYpf57ag5bu656%2BJ5bCN6YO95biC54ax5bO257ep5ZKM5Y%2BK6IiS6YGp5bqm5o%2BQ5Y2H5LmL6YeP5YyW5pWI55uK6KmV5Lyw56CU56m2LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yODk3LzE1ODEzMjg5NDF4ZGNjNDMucGRm#page=28"
+      }
+    ]
   },
   {
     "id": "106-environment-37",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與減碳",
     "question": "綠建築標章的二氧化碳減量指標中,耐久性的設計有助於延長建築的壽命,下列何者非提升耐久性之設計因子?",
     "options": [
       "提升建築耐震力設計",
@@ -2257,7 +2311,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2268,13 +2322,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐久與輕量化",
+    "explanationSummary": "隔間輕量化是用材與自重議題，非此舊版耐久子項。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "2015基本型手冊的耐久性著眼於抵抗結構受損、延後構材劣化、讓管線便於汰換且不破壞構造。提高耐震力、適切保護層與明管維修性各對應上述目的。隔間做輕有材料與減重用途，不能等同於這一欄的延壽措施。",
+    "optionExplanations": [
+      "提高耐震性能可降低重大受損風險。",
+      "適切的保護層可延緩鋼筋腐蝕。",
+      "對應輕量化而不是此項耐久設計。",
+      "明管便於檢修更換，不必破壞主結構。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所：2015綠建築評估手冊基本型",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218738/7124d5a4-c97b-488d-9e6c-82f0b98fa014.pdf"
+      }
+    ]
   },
   {
     "id": "106-environment-38",

@@ -1922,7 +1922,7 @@
     "id": "109-environment-30",
     "year": 109,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "照明節能",
     "question": "具有經濟部節能標章認證的室內照明燈具,下列何者不是產品型錄上應標示的項目?",
     "options": [
       "色溫",
@@ -1942,7 +1942,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1953,13 +1953,40 @@
     "originalQuestionLabel": "109 年建築環境控制｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "燈具效率與發光效率",
+    "explanationSummary": "當年型錄所列為發光效率，並非題示稱法的燈具效率。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "以民國109年9月1日生效的節能標章公告作答。發光效率是總光通量相對於耗用功率，常用lm/W；燈具效率另可指出光通量相對於光源總通量的無量綱比值，兩者不可直接混稱。這份歷史公告自113年9月4日起停止適用，當期標示應另查公告。",
+    "optionExplanations": [
+      "色溫是當年型錄標示之一。",
+      "公告用的是發光效率，不是這個選項的燈具效率用語。",
+      "演色性指數在公告列舉項目中。",
+      "功率因數在公告列舉項目中。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築環境控制原題",
+        "url": "assets/109-environment/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部能源署：節能標章效率歷史公告",
+        "url": "https://ea03.moeaea.gov.tw/e0410/01/applying/efficiency/upt.aspx?Con=1&cid=0&day=&key=&month=&subID=109&uid=0&year="
+      }
+    ]
   },
   {
     "id": "109-environment-31",
@@ -2295,7 +2322,7 @@
     "id": "109-environment-36",
     "year": 109,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築空調",
     "question": "依據綠建築評估手冊,有關空調節能技術評估,下列何者不屬於熱源系統節能技術?",
     "options": [
       "冰水主機台數控制系統",
@@ -2315,7 +2342,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國109年考題，以原卷年代與題設解讀；現行案件應查適用規範。",
     "image": "assets/109-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2326,13 +2353,40 @@
     "originalQuestionLabel": "109 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "EEWH熱源與送風系統",
+    "explanationSummary": "依2019年版基本型手冊表2-4.10，變風量屬送風系統，不是熱源項目。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "先按民國109年原卷對應的手冊分類，不以設備名字自行分類。冰水主機台數控制依負荷安排主機；全熱交換及外氣冷房在該表納入熱源系統的節能評估。VAV則調節各區送風量，列於送風系統。之後的評估應用當期手冊，不宜套用當年係數。",
+    "optionExplanations": [
+      "評估表把主機台數控制列入熱源系統節能。",
+      "正確選項。VAV在該評估表列於送風系統。",
+      "雖然處理新風，該版評估表仍把它列於熱源類。",
+      "適當外氣可減少機械製冷，該版評估表列於熱源類。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築環境控制原題",
+        "url": "assets/109-environment/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：2019綠建築評估手冊基本型，空調節能技術分類",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218728/1d98886c-5ba9-43e2-976f-ccc1cd0fa4e2.pdf#page=76"
+      }
+    ]
   },
   {
     "id": "109-environment-37",
