@@ -1749,7 +1749,7 @@
     "id": "114-environment-27",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調能效",
     "question": "有關空調系統冰水主機能源效率分級標示圖,下列敘述何者錯誤?",
     "options": [
       "能源效率分級標示圖分為5 級",
@@ -1769,7 +1769,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1780,13 +1780,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "蒸氣壓縮冰水機的能效分級",
+    "explanationSummary": "COP才是臺灣冰水機組分級標示的性能係數欄位，並非EER。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "讀能源署的附圖一時，區別分級色帶和機器性能欄。色帶為第1至第5級；機型、額定製冷能力及以同單位製冷能力除以輸入功率的COP分開列示。只有容量、機型分類與比較條件可比時才能用等級討論相對效率，不能直接推斷不同機型的總耗電。",
+    "optionExplanations": [
+      "標示圖使用1至5級的色帶。",
+      "在標示的同類比較口徑下，第3級效率低於第2級；不能把此話當成跨容量總用電比較。",
+      "官方欄位寫的是性能係數COP，不是EER。",
+      "額定製冷能力以kW標示，屬明列欄位。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部能源署｜114年冰水機組能源效率分級標示，含公告附圖",
+        "url": "https://ea03.moeaea.gov.tw/e0417/gen/law/upt.aspx?cid=0&con=1&day=&key=&month=&p0=17&uid=0&year="
+      }
+    ]
   },
   {
     "id": "114-environment-28",

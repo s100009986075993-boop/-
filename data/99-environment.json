@@ -922,7 +922,7 @@
     "id": "99-environment-18",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市氣候",
     "question": "有關都市熱島效應的敘述,下列何者錯誤?",
     "options": [
       "都市熱島強度指在夜間市中心最高溫與市郊最低溫之差",
@@ -942,7 +942,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -953,13 +953,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "都市熱島強度與遙測",
+    "explanationSummary": "熱島強度是相對於郊區的溫差，不是城市平均氣溫；氣候較熱不必然推得熱島更強。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "先分清都市與郊區的相對差值和絕對氣溫。大氣熱島常可在晴朗弱風夜間清晰觀測；植栽遮陽、蒸散及可維持水分的地面有助降溫；衛星熱紅外線主要反演地表溫度，近地空氣溫度需測站或移動量測等資料。",
+    "optionExplanations": [
+      "傳統夜間大氣熱島用相對溫差，但並非只有夜間能量測。",
+      "把臺灣的平均氣溫和市郊差值混淆，不能據此比較臺灣及歐美。",
+      "公園綠地與適當透水鋪面可提供遮陽、蒸散等降溫效益。",
+      "熱紅外線衛星主要量測地表，不直接量到行人高度的空氣溫度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "U.S. EPA｜Measuring Heat Islands",
+        "url": "https://www.epa.gov/heatislands/measuring-heat-islands"
+      }
+    ]
   },
   {
     "id": "99-environment-19",
@@ -1030,7 +1057,7 @@
     "id": "99-environment-20",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "採光與照明",
     "question": "有關採光照明之名詞定義或說明之敘述,下列何者正確?",
     "options": [
       "晝光率,是指某點之日射量除以該時之全天空照度之百分比值",
@@ -1050,7 +1077,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1061,13 +1088,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "晝光率、均齊度與色彩",
+    "explanationSummary": "本題採最低照度除以最高照度表示均齊度，其他標準也常用最低除以平均照度，讀規範先確認分母。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "晝光率分子是室內某點照度，分母是同時在無遮擋的室外水平面由天空提供的照度；不是將日射能量除以照度。照度均勻程度可用最低對最高或最低對平均之比表示；本題為前者。高色溫通常較偏冷白或藍，對物體顯色真實性的概念是演色性。",
+    "optionExplanations": [
+      "晝光率分子應為照度，不是日射量。",
+      "最低／最高是可用的均齊度表示法，符合本題。",
+      "偏紅黃通常對應較低的色溫。",
+      "色調與彩度描述顏色屬性，非光源的演色能力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "IES｜照度均齊度的最低／平均與最低／最高表示法",
+        "url": "https://ies.org/fires/lighting-uniformity-in-horticulture/"
+      }
+    ]
   },
   {
     "id": "99-environment-21",
@@ -1311,7 +1365,7 @@
     "id": "99-environment-25",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "空間中裝設分離式冷氣以及密閉型門窗時,下列何者應被優先考慮?",
     "options": [
       "冷氣效果高,可節約電費",
@@ -1331,7 +1385,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1342,13 +1396,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分離式冷氣不等於外氣換氣",
+    "explanationSummary": "密閉門窗搭配一般分離式冷氣，應優先檢查換氣及污染物累積，不只看冷房省電。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "一般分離式冷氣室內機循環處理原有室內空氣，和室外機交換的是熱，不是等量換新鮮空氣。若門窗密閉且無其他外氣補給，人員產生的二氧化碳及污染物可能累積。題中「缺氧」較宜理解為通風不足與空氣品質風險，並非一般密閉冷房必然出現低氧。",
+    "optionExplanations": [
+      "冷房成效與耗電有關，但不是這個情境的優先健康問題。",
+      "改善氣密性有利冷房負荷，不能因此省略外氣換氣。",
+      "抓到密閉加回風循環的換氣風險；不宜把低氧當成必然。",
+      "設備省空間或噪音較低，仍不能補足換氣。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "U.S. EPA｜室外空氣如何進入建築物",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/how-does-outdoor-air-enter-building"
+      }
+    ]
   },
   {
     "id": "99-environment-26",

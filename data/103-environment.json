@@ -620,7 +620,7 @@
     "id": "103-environment-11",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "昇降設備",
     "question": "有關升降機房設計的敘述,下列何者錯誤?",
     "options": [
       "機房門為附鎖之鋼板門,且至少70 cm 寬,180 cm 高",
@@ -640,7 +640,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -651,13 +651,44 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "機房門、通風與機房梯",
+    "explanationSummary": "不是一律設90公分寬的RC樓梯；適用機房規則及需設樓梯時，樓梯寬度至少70公分並應設扶手。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "建築技術規則設備編第115條對機房有門、通風、面積與樓梯規定。103年版原則要求機房面積大於昇降機道水平面積兩倍，但有符合條件並經核准的例外；現行第115條保留兩倍門檻，未保留該但書。需設梯時，現行規定寬至少70公分、傾角不大於60度、設扶手，不限RC。",
+    "optionExplanations": [
+      "鋼索式機房門有門寬、門高及鎖等要求。",
+      "機房須具有效通風口或通風設備。",
+      "題年原則須大於兩倍，並容許符合條件而經核准的例外。",
+      "錯在一律設梯、90公分及限RC。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜考試年建築技術規則設備編第115條沿革對照",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/09908073052.pdf#page=37"
+      },
+      {
+        "title": "全國法規資料庫｜現行建築設備編第115條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=115"
+      }
+    ]
   },
   {
     "id": "103-environment-12",

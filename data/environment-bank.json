@@ -4193,7 +4193,7 @@
     "id": "98-environment-38",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調效率",
     "question": "有關EER 及COP 之敘述,下列何者錯誤?",
     "options": [
       "EER 是指能源效率比,COP 是指性能係數",
@@ -4213,7 +4213,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -4224,13 +4224,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "EER、COP與冷房能力單位",
+    "explanationSummary": "本題以舊臺灣EER的kcal/(h·W)作答；同一機組的數值約為COP（W/W）的0.86倍。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "在同一測試條件下，COP以冷量W除以輸入W，舊制EER以kcal/h除以同一輸入W。由於1 W約等於0.86 kcal/h，COP為3.0時，舊式EER約為2.58。美制Btu/(h·W)、今日W/W標示及季節效率並非題年的換算前提。",
+    "optionExplanations": [
+      "EER為能源效率比，COP為性能係數。",
+      "就本題歷史慣例，兩者在這裡差在冷房能力的單位。",
+      "在相同表示法及測試條件下，比值越高表示單位輸入供給更多冷量。",
+      "本題EER不是更高，而是COP的約0.86倍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "公平交易委員會｜舊臺灣EER與COP單位換算",
+        "url": "https://www.ftc.gov.tw/uploadDecision/ad9b684e-2e9f-4f34-88c9-bb504ef27de9.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "98-environment-39",
@@ -5285,7 +5312,7 @@
     "id": "99-environment-18",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市氣候",
     "question": "有關都市熱島效應的敘述,下列何者錯誤?",
     "options": [
       "都市熱島強度指在夜間市中心最高溫與市郊最低溫之差",
@@ -5305,7 +5332,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -5316,13 +5343,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "都市熱島強度與遙測",
+    "explanationSummary": "熱島強度是相對於郊區的溫差，不是城市平均氣溫；氣候較熱不必然推得熱島更強。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "先分清都市與郊區的相對差值和絕對氣溫。大氣熱島常可在晴朗弱風夜間清晰觀測；植栽遮陽、蒸散及可維持水分的地面有助降溫；衛星熱紅外線主要反演地表溫度，近地空氣溫度需測站或移動量測等資料。",
+    "optionExplanations": [
+      "傳統夜間大氣熱島用相對溫差，但並非只有夜間能量測。",
+      "把臺灣的平均氣溫和市郊差值混淆，不能據此比較臺灣及歐美。",
+      "公園綠地與適當透水鋪面可提供遮陽、蒸散等降溫效益。",
+      "熱紅外線衛星主要量測地表，不直接量到行人高度的空氣溫度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "U.S. EPA｜Measuring Heat Islands",
+        "url": "https://www.epa.gov/heatislands/measuring-heat-islands"
+      }
+    ]
   },
   {
     "id": "99-environment-19",
@@ -5393,7 +5447,7 @@
     "id": "99-environment-20",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "採光與照明",
     "question": "有關採光照明之名詞定義或說明之敘述,下列何者正確?",
     "options": [
       "晝光率,是指某點之日射量除以該時之全天空照度之百分比值",
@@ -5413,7 +5467,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -5424,13 +5478,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "晝光率、均齊度與色彩",
+    "explanationSummary": "本題採最低照度除以最高照度表示均齊度，其他標準也常用最低除以平均照度，讀規範先確認分母。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "晝光率分子是室內某點照度，分母是同時在無遮擋的室外水平面由天空提供的照度；不是將日射能量除以照度。照度均勻程度可用最低對最高或最低對平均之比表示；本題為前者。高色溫通常較偏冷白或藍，對物體顯色真實性的概念是演色性。",
+    "optionExplanations": [
+      "晝光率分子應為照度，不是日射量。",
+      "最低／最高是可用的均齊度表示法，符合本題。",
+      "偏紅黃通常對應較低的色溫。",
+      "色調與彩度描述顏色屬性，非光源的演色能力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "IES｜照度均齊度的最低／平均與最低／最高表示法",
+        "url": "https://ies.org/fires/lighting-uniformity-in-horticulture/"
+      }
+    ]
   },
   {
     "id": "99-environment-21",
@@ -5674,7 +5755,7 @@
     "id": "99-environment-25",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "空間中裝設分離式冷氣以及密閉型門窗時,下列何者應被優先考慮?",
     "options": [
       "冷氣效果高,可節約電費",
@@ -5694,7 +5775,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -5705,13 +5786,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分離式冷氣不等於外氣換氣",
+    "explanationSummary": "密閉門窗搭配一般分離式冷氣，應優先檢查換氣及污染物累積，不只看冷房省電。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "一般分離式冷氣室內機循環處理原有室內空氣，和室外機交換的是熱，不是等量換新鮮空氣。若門窗密閉且無其他外氣補給，人員產生的二氧化碳及污染物可能累積。題中「缺氧」較宜理解為通風不足與空氣品質風險，並非一般密閉冷房必然出現低氧。",
+    "optionExplanations": [
+      "冷房成效與耗電有關，但不是這個情境的優先健康問題。",
+      "改善氣密性有利冷房負荷，不能因此省略外氣換氣。",
+      "抓到密閉加回風循環的換氣風險；不宜把低氧當成必然。",
+      "設備省空間或噪音較低，仍不能補足換氣。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "U.S. EPA｜室外空氣如何進入建築物",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/how-does-outdoor-air-enter-building"
+      }
+    ]
   },
   {
     "id": "99-environment-26",
@@ -7355,7 +7463,7 @@
     "id": "100-environment-16",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "下列那二種之組合最能兼顧隔音與吸音性能?\n①12 公分鋼筋混凝土牆 \n②12 公分石膏板牆 \n③表面金屬板 \n④表面穿孔之木質板",
     "options": [
       "①③",
@@ -7375,7 +7483,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -7386,14 +7494,41 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "隔音牆與室內吸音面",
+    "explanationSummary": "本題以12公分RC牆阻隔傳聲，搭配適當構造的穿孔木板吸收室內聲音，故為①④。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "隔音要減少穿越構件的聲能，連續且封邊妥當的重質RC牆可作隔音基層。吸音則降低同一空間的反射；穿孔木板需搭配合適背腔或吸音層，孔徑、穿孔率與背腔深度決定效果。實務應以完整組件的測試資料與側向傳聲評估，不憑厚度或材名保證。",
+    "optionExplanations": [
+      "①有利阻隔傳聲，未處理的③金屬面多反射，欠缺吸音組合。",
+      "①負責隔音、④搭配背腔可吸音，最合題意。",
+      "②可用於隔間，但③未提供適當的吸音處理。",
+      "④可吸音；在題列未交代特殊複層構造的比較下，①較符合重質隔音基層。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所｜建築防音法規解說指引",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=862&s=212028"
+      }
+    ]
   },
   {
     "id": "100-environment-17",
@@ -8195,7 +8330,7 @@
     "id": "100-environment-32",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "採光與照明",
     "question": "以光通量法(光束法)求作業面之平均照度,所需之因子與下列何者無關?",
     "options": [
       "燈具位置",
@@ -8215,7 +8350,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -8226,13 +8361,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "光通量法的平均照度",
+    "explanationSummary": "光通量法估算整體平均照度，不逐一算各燈具的平面座標；位置配置須另校核均齊度。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "典型式為E平均≈N×F×CU×LLF/A，N是燈具數，F是每具對應光通量，CU是利用係數，LLF是光損失係數，A是作業面面積。燈具至作業面高度可經空間指數或室腔比影響CU；各盞座標通常用逐點照度計算或模擬檢查。",
+    "optionExplanations": [
+      "平面位置不是標準光通量平均值公式的直接輸入。",
+      "光源光通量是總輸出光量的基礎。",
+      "燈具到作業面的高度會透過空間指數或室腔比影響CU。",
+      "燈具數量乘入總光通量，影響平均照度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "IES｜光通量法定義",
+        "url": "https://ies.org/definitions/lumen-or-flux-method/"
+      }
+    ]
   },
   {
     "id": "100-environment-33",
@@ -13174,7 +13336,7 @@
     "id": "102-environment-38",
     "year": 102,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給水衛生",
     "question": "有關給水設備受水槽之設置要點敘述,下列何者正確?",
     "options": [
       "受水槽應設置於地面下或地板下或筏基內,其四周構造應與構造物分開",
@@ -13194,7 +13356,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -13205,13 +13367,40 @@
     "originalQuestionLabel": "102 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "受水槽的清洗、洩水與維修設施",
+    "explanationSummary": "受水槽應可清洗且可排空，槽底坡向洩水點，並安排適當排水設施。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "槽底集中導水後以底部排水路徑排空，清洗水應能安全排除。設置位置不以地下或筏基為原則；人孔供進入維護，45公分並非通用法定上限；受水槽容量也不一定小於重力水槽。102年考設置基本原理，給排水設計技術規範後續有包括人孔、溢排水及槽底洩水坡的個別規定。",
+    "optionExplanations": [
+      "誤把地下、地板下或筏基當成必設位置，應看設置與維修條件。",
+      "人孔目的是進入清洗，不能取45公分為一般上限。",
+      "容量依供水與用水需求設計，不一定小於重力水槽。",
+      "符合可排空與清洗的設計目的；不同給、排、溢流管的閥件仍須分別查規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築環境控制原題",
+        "url": "assets/102-environment/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物給水排水設備設計技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/1487"
+      }
+    ]
   },
   {
     "id": "102-environment-39",
@@ -13969,7 +14158,7 @@
     "id": "103-environment-11",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "昇降設備",
     "question": "有關升降機房設計的敘述,下列何者錯誤?",
     "options": [
       "機房門為附鎖之鋼板門,且至少70 cm 寬,180 cm 高",
@@ -13989,7 +14178,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -14000,13 +14189,44 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "機房門、通風與機房梯",
+    "explanationSummary": "不是一律設90公分寬的RC樓梯；適用機房規則及需設樓梯時，樓梯寬度至少70公分並應設扶手。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "建築技術規則設備編第115條對機房有門、通風、面積與樓梯規定。103年版原則要求機房面積大於昇降機道水平面積兩倍，但有符合條件並經核准的例外；現行第115條保留兩倍門檻，未保留該但書。需設梯時，現行規定寬至少70公分、傾角不大於60度、設扶手，不限RC。",
+    "optionExplanations": [
+      "鋼索式機房門有門寬、門高及鎖等要求。",
+      "機房須具有效通風口或通風設備。",
+      "題年原則須大於兩倍，並容許符合條件而經核准的例外。",
+      "錯在一律設梯、90公分及限RC。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜考試年建築技術規則設備編第115條沿革對照",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/09908073052.pdf#page=37"
+      },
+      {
+        "title": "全國法規資料庫｜現行建築設備編第115條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=115"
+      }
+    ]
   },
   {
     "id": "103-environment-12",
@@ -35561,7 +35781,7 @@
     "id": "111-environment-36",
     "year": 111,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築評估",
     "question": "依據綠建築評估手冊-廠房類,下列何者不是綠色交通之評估要項?",
     "options": [
       "大眾交通工具,如捷運、公車",
@@ -35581,7 +35801,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -35592,13 +35812,40 @@
     "originalQuestionLabel": "111 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "廠房類的綠色交通",
+    "explanationSummary": "人行專用步道在永續設計上有價值，但不是111年本題所引用廠房類綠色交通的列舉得分項目。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "本題考的是特定版本的評估清單，不是問哪種交通方式最環保。廠房通勤的評估涵蓋大眾運輸、非石化運具與自行車使用配套；不能從有助步行就推論人行專用步道是該版此指標的獨立計分項。新案應另查適用的手冊版次。",
+    "optionExplanations": [
+      "捷運、公車屬替代私人汽車通勤的大眾運輸方案。",
+      "電動汽機車是題設所稱非石化運具相關作法。",
+      "自行車租賃與停車設施可提供自行車通勤配套。",
+      "專用步道有助行人安全，但不是本題所問手冊列舉的獨立評估項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築環境控制原題",
+        "url": "assets/111-environment/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所｜2019綠建築評估手冊廠房類（GF）",
+        "url": "https://www.abri.gov.tw/News_Content.aspx?n=20916&s=323055"
+      }
+    ]
   },
   {
     "id": "111-environment-37",
@@ -35678,7 +35925,7 @@
     "id": "111-environment-38",
     "year": 111,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基地保水",
     "question": "有關綠建築評估之景觀貯集滲透水池設計,下列敘述何者錯誤?",
     "options": [
       "具備讓雨水暫時貯存於水池,然後再慢慢以自然滲透方式滲入大地土壤",
@@ -35698,7 +35945,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -35709,13 +35956,40 @@
     "originalQuestionLabel": "111 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "景觀滲透池高低水位",
+    "explanationSummary": "低水位區底部用不透水層保留常態景觀水面，額外雨水由高低水位之間的透水邊坡逐步入滲。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "先分清楚常態水量與暴雨調節量。低水位以下要能留水；下雨使水面擴大，把額外水量蓄在兩水位之間。雨停後可利用自然緩坡的入滲區慢慢回補土壤，實際仍須評估土壤、排空時間及溢流。",
+    "optionExplanations": [
+      "暫貯再逐步滲透，是其基地保水機制。",
+      "手冊允許用於滲透較不良土壤，但不等於不用檢核實際場址的入滲能力。",
+      "低水位底部需要不透水，否則難維持平時景觀水面。",
+      "降雨後水位與水面升高，兩水位間的容積就是暫時貯留部分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築環境控制原題",
+        "url": "assets/111-environment/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜建築基地保水設計技術規範，景觀貯集滲透水池",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg025119/ch02/type3/gov10/num3/Eg.pdf#page=49"
+      }
+    ]
   },
   {
     "id": "111-environment-39",
@@ -35937,7 +36211,7 @@
     "id": "112-environment-02",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "醫療環境控制",
     "question": "下列何種換氣方式適合新冠肺炎(COVID-19)病人的隔離病房?",
     "options": [
       "自然排氣,機械給氣",
@@ -35957,7 +36231,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -35968,13 +36242,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空氣隔離與換氣方向",
+    "explanationSummary": "題列中機械排氣、自然補氣能使病室維持相對負壓；關鍵是避免室內空氣漏向公共區域。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "先問空氣應流向哪裡：保護外側人員時，病室相對鄰接區維持負壓，使補氣流入而不外漏。在題目列出的概念選項中，機械排氣、自然補氣最符合方向。實務可用不等量機械送排氣，並須由合格單位依感染控制標準設計與驗證。",
+    "optionExplanations": [
+      "僅機械送氣易使室內偏正壓，不符病室隔離方向。",
+      "送排風量相同不能憑這項條件保證負壓。",
+      "自然送排受外部風與溫差影響，無法單憑方式確保壓差。",
+      "機械排氣配合受控補氣路徑，符合題意的負壓方向。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "CDC｜Environmental Infection Control: Airborne Infection Isolation",
+        "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/air.html"
+      }
+    ]
   },
   {
     "id": "112-environment-03",
@@ -37347,7 +37648,7 @@
     "id": "112-environment-23",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "環控監控",
     "question": "下列何種系統最早使用於工廠生產線上,作為遠距離監控的工具,後來廣泛應用於建築物的防災及防罪?",
     "options": [
       "CATV",
@@ -37367,7 +37668,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -37378,13 +37679,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工業電視與閉路電視的術語",
+    "explanationSummary": "原題按歷史應用名稱選ITV（工業電視）；CCTV是其中可使用的閉路傳輸架構。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "先抓題幹的工廠生產線和早期用途。工業電視是為工業流程遠距觀察而發展的技術應用；相關影像常以閉路方式傳輸，後來與建築防災、保全監控有交集。題目指定歷史用途而不是目前設備的通用名稱，不能把兩個縮寫解讀為互不相干。",
+    "optionExplanations": [
+      "CATV通常指有線或共用天線電視分配，不是題指的生產監控稱呼。",
+      "CCTV是閉路監控架構的廣義名詞，也可用在工業；本題官方按歷史應用名稱取ITV。",
+      "CTV通常指彩色電視，不表示工業流程監控。",
+      "ITV在本題語境是Industrial Television，對應早期工業影像監控。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Oxford University Press｜Industrial Television in the Post-War Era",
+        "url": "https://academic.oup.com/book/36460/chapter-abstract/321034374"
+      }
+    ]
   },
   {
     "id": "112-environment-24",
@@ -38376,7 +38704,7 @@
     "id": "112-environment-38",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市環境",
     "question": "何者不是臺灣都市低層建築常面臨的環境議題?",
     "options": [
       "噪音",
@@ -38396,7 +38724,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -38407,13 +38735,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "低樓層日照與街谷遮蔽",
+    "explanationSummary": "題目問都市低樓層的典型問題。臨街低樓層往往受相鄰建物遮蔽，日照過多不是題列的一般特徵。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "先區分城市尺度的環境負荷與該樓層可接收的直射日照。低層容易接近交通噪音和排放，也在都市熱環境中；然而鄰棟遮擋天空與日軌，可能降低室內自然採光與直射日照。低樓層若臨開闊西曬面仍可能有過多日射，不能把答案當成普遍定律。",
+    "optionExplanations": [
+      "臨路低樓層離車行與街道活動噪音較近，是常見檢討項。",
+      "交通排放及街谷換氣受限，都可能使污染成為低層問題。",
+      "都市熱島是整體城市尺度現象，低層仍可能受熱累積和排熱影響。",
+      "街谷遮蔽常減少低層日照，所以「過多」並非本題指的一般問題。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "DTU／Energy and Buildings｜街谷幾何與建築低樓層的日光及日照研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378778811001605"
+      }
+    ]
   },
   {
     "id": "112-environment-39",
@@ -39373,7 +39728,7 @@
     "id": "113-environment-13",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "有關沙賓(Sabine)與依林(Erying)的餘響預測式的敘述,下列何者錯誤?",
     "options": [
       "沙賓的餘響式發表目的,著重於吸音材的配置與空間量大小",
@@ -39393,7 +39748,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -39404,13 +39759,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "餘響時間與環繞音效",
+    "explanationSummary": "沙賓式預測整體衰減時間，不能單憑此式設計聲像方向或環繞音效。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "沙賓式以容積及等效吸音面積估算RT60，依林式以−S ln(1−平均吸音率)描述反射能量衰減。工程式可再補入空氣吸收4mV；此一修正不專屬依林式。環繞聆聽另需規劃聲道、聲源方向及反射，和單一餘響時間指標不同。",
+    "optionExplanations": [
+      "沙賓式可看見容積及材料的等效吸音量對餘響的影響，但不單獨預測材料位置的空間差異。",
+      "RT60不足以描述方向性聲場，不能將此式當成環繞音效的設計法。",
+      "依林式以逐次反射的能量保留比例描述衰減，在平均吸音量較高時與沙賓近似不同。",
+      "依林式的工程版本可納入空氣吸收；這一項並非只對依林才適用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Modena and Reggio Emilia｜Architectural Acoustics",
+        "url": "https://fisicaondemusica.unimore.it/Acustica_architettonica_en.html"
+      }
+    ]
   },
   {
     "id": "113-environment-14",
@@ -40989,7 +41371,7 @@
     "id": "113-environment-38",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "醫療環境控制",
     "question": "關於各種空間因防疫需求採用機械通風系統時,下列何者錯誤?",
     "options": [
       "新冠肺炎的社區採檢站內部應採用正壓",
@@ -41009,7 +41391,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -41020,13 +41402,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "隔離前室的相對壓差",
+    "explanationSummary": "不能不指明對照空間就一律稱隔離病房前室應為正壓。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "壓差一定要說明比較兩區。臺灣早期傳染病房設置原則示例，從走廊、前室到病室依序降低，因此前室對走廊較低、對病室較高。採檢場域也要區別醫護端與受檢端，不能把題目的簡稱當成所有採檢站整體的設計值。",
+    "optionExplanations": [
+      "依題意指保護採檢人員的清潔側，正壓概念有其用途；不可延伸成所有受檢側都應正壓。",
+      "隔離病室相對公共區域應為負壓，以維持預期的隔離方向。",
+      "前室是過渡空間，必須說明相對哪一側，不能一律指定為正壓。",
+      "病室內專用浴廁在隔離壓差配置中，依設計作為較低壓的排氣區域。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "衛福部疾管署｜傳染病房設置原則，歷史版附表二",
+        "url": "https://www.cdc.gov.tw/uploads/files/268c2cd5-604d-49ea-8825-4095ea1b9c2e.pdf#page=31"
+      }
+    ]
   },
   {
     "id": "113-environment-39",
@@ -42926,7 +43335,7 @@
     "id": "114-environment-27",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調能效",
     "question": "有關空調系統冰水主機能源效率分級標示圖,下列敘述何者錯誤?",
     "options": [
       "能源效率分級標示圖分為5 級",
@@ -42946,7 +43355,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -42957,13 +43366,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "蒸氣壓縮冰水機的能效分級",
+    "explanationSummary": "COP才是臺灣冰水機組分級標示的性能係數欄位，並非EER。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "讀能源署的附圖一時，區別分級色帶和機器性能欄。色帶為第1至第5級；機型、額定製冷能力及以同單位製冷能力除以輸入功率的COP分開列示。只有容量、機型分類與比較條件可比時才能用等級討論相對效率，不能直接推斷不同機型的總耗電。",
+    "optionExplanations": [
+      "標示圖使用1至5級的色帶。",
+      "在標示的同類比較口徑下，第3級效率低於第2級；不能把此話當成跨容量總用電比較。",
+      "官方欄位寫的是性能係數COP，不是EER。",
+      "額定製冷能力以kW標示，屬明列欄位。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部能源署｜114年冰水機組能源效率分級標示，含公告附圖",
+        "url": "https://ea03.moeaea.gov.tw/e0417/gen/law/upt.aspx?cid=0&con=1&day=&key=&month=&p0=17&uid=0&year="
+      }
+    ]
   },
   {
     "id": "114-environment-28",

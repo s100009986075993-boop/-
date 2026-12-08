@@ -809,7 +809,7 @@
     "id": "113-environment-13",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "有關沙賓(Sabine)與依林(Erying)的餘響預測式的敘述,下列何者錯誤?",
     "options": [
       "沙賓的餘響式發表目的,著重於吸音材的配置與空間量大小",
@@ -829,7 +829,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -840,13 +840,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "餘響時間與環繞音效",
+    "explanationSummary": "沙賓式預測整體衰減時間，不能單憑此式設計聲像方向或環繞音效。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "沙賓式以容積及等效吸音面積估算RT60，依林式以−S ln(1−平均吸音率)描述反射能量衰減。工程式可再補入空氣吸收4mV；此一修正不專屬依林式。環繞聆聽另需規劃聲道、聲源方向及反射，和單一餘響時間指標不同。",
+    "optionExplanations": [
+      "沙賓式可看見容積及材料的等效吸音量對餘響的影響，但不單獨預測材料位置的空間差異。",
+      "RT60不足以描述方向性聲場，不能將此式當成環繞音效的設計法。",
+      "依林式以逐次反射的能量保留比例描述衰減，在平均吸音量較高時與沙賓近似不同。",
+      "依林式的工程版本可納入空氣吸收；這一項並非只對依林才適用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Modena and Reggio Emilia｜Architectural Acoustics",
+        "url": "https://fisicaondemusica.unimore.it/Acustica_architettonica_en.html"
+      }
+    ]
   },
   {
     "id": "113-environment-14",
@@ -2425,7 +2452,7 @@
     "id": "113-environment-38",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "醫療環境控制",
     "question": "關於各種空間因防疫需求採用機械通風系統時,下列何者錯誤?",
     "options": [
       "新冠肺炎的社區採檢站內部應採用正壓",
@@ -2445,7 +2472,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2456,13 +2483,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "隔離前室的相對壓差",
+    "explanationSummary": "不能不指明對照空間就一律稱隔離病房前室應為正壓。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "壓差一定要說明比較兩區。臺灣早期傳染病房設置原則示例，從走廊、前室到病室依序降低，因此前室對走廊較低、對病室較高。採檢場域也要區別醫護端與受檢端，不能把題目的簡稱當成所有採檢站整體的設計值。",
+    "optionExplanations": [
+      "依題意指保護採檢人員的清潔側，正壓概念有其用途；不可延伸成所有受檢側都應正壓。",
+      "隔離病室相對公共區域應為負壓，以維持預期的隔離方向。",
+      "前室是過渡空間，必須說明相對哪一側，不能一律指定為正壓。",
+      "病室內專用浴廁在隔離壓差配置中，依設計作為較低壓的排氣區域。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "衛福部疾管署｜傳染病房設置原則，歷史版附表二",
+        "url": "https://www.cdc.gov.tw/uploads/files/268c2cd5-604d-49ea-8825-4095ea1b9c2e.pdf#page=31"
+      }
+    ]
   },
   {
     "id": "113-environment-39",

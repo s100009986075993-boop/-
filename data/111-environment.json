@@ -2307,7 +2307,7 @@
     "id": "111-environment-36",
     "year": 111,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築評估",
     "question": "依據綠建築評估手冊-廠房類,下列何者不是綠色交通之評估要項?",
     "options": [
       "大眾交通工具,如捷運、公車",
@@ -2327,7 +2327,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2338,13 +2338,40 @@
     "originalQuestionLabel": "111 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "廠房類的綠色交通",
+    "explanationSummary": "人行專用步道在永續設計上有價值，但不是111年本題所引用廠房類綠色交通的列舉得分項目。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "本題考的是特定版本的評估清單，不是問哪種交通方式最環保。廠房通勤的評估涵蓋大眾運輸、非石化運具與自行車使用配套；不能從有助步行就推論人行專用步道是該版此指標的獨立計分項。新案應另查適用的手冊版次。",
+    "optionExplanations": [
+      "捷運、公車屬替代私人汽車通勤的大眾運輸方案。",
+      "電動汽機車是題設所稱非石化運具相關作法。",
+      "自行車租賃與停車設施可提供自行車通勤配套。",
+      "專用步道有助行人安全，但不是本題所問手冊列舉的獨立評估項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築環境控制原題",
+        "url": "assets/111-environment/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所｜2019綠建築評估手冊廠房類（GF）",
+        "url": "https://www.abri.gov.tw/News_Content.aspx?n=20916&s=323055"
+      }
+    ]
   },
   {
     "id": "111-environment-37",
@@ -2424,7 +2451,7 @@
     "id": "111-environment-38",
     "year": 111,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基地保水",
     "question": "有關綠建築評估之景觀貯集滲透水池設計,下列敘述何者錯誤?",
     "options": [
       "具備讓雨水暫時貯存於水池,然後再慢慢以自然滲透方式滲入大地土壤",
@@ -2444,7 +2471,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2455,13 +2482,40 @@
     "originalQuestionLabel": "111 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "景觀滲透池高低水位",
+    "explanationSummary": "低水位區底部用不透水層保留常態景觀水面，額外雨水由高低水位之間的透水邊坡逐步入滲。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "先分清楚常態水量與暴雨調節量。低水位以下要能留水；下雨使水面擴大，把額外水量蓄在兩水位之間。雨停後可利用自然緩坡的入滲區慢慢回補土壤，實際仍須評估土壤、排空時間及溢流。",
+    "optionExplanations": [
+      "暫貯再逐步滲透，是其基地保水機制。",
+      "手冊允許用於滲透較不良土壤，但不等於不用檢核實際場址的入滲能力。",
+      "低水位底部需要不透水，否則難維持平時景觀水面。",
+      "降雨後水位與水面升高，兩水位間的容積就是暫時貯留部分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築環境控制原題",
+        "url": "assets/111-environment/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜建築基地保水設計技術規範，景觀貯集滲透水池",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg025119/ch02/type3/gov10/num3/Eg.pdf#page=49"
+      }
+    ]
   },
   {
     "id": "111-environment-39",
