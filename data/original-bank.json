@@ -17104,5 +17104,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-117",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 117,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "多跨梁與內鉸",
+    "question": "一理想梁左端 A 固定，距 A 4 m 的 C 為內鉸，距 C 6 m 的右端 D 為滾支。只有 C 右方 2 m 處有 30 kN 向下力，忽略自重，支承面水平。A 端反力矩量值為何？",
+    "options": [
+      "80 kN·m",
+      "40 kN·m",
+      "120 kN·m",
+      "180 kN·m"
+    ],
+    "answer": 0,
+    "solution": "取 C 右段對 C 取矩，D 反力為 30×2÷6＝10 kN，故 C 對右段向上 20 kN。內鉸力在左段方向相反，於 C 向下作用 20 kN。由 A 到 C 為 4 m，固定端反力矩量值為 20×4＝80 kN·m。",
+    "explanation": "取 C 右段對 C 取矩，D 反力為 30×2÷6＝10 kN，故 C 對右段向上 20 kN。內鉸力在左段方向相反，於 C 向下作用 20 kN。由 A 到 C 為 4 m，固定端反力矩量值為 20×4＝80 kN·m。",
+    "optionExplanations": [
+      "正確：先解右段再將內鉸力反向施於左段。",
+      "把 D 的 10 kN 誤當左段內鉸力。",
+      "誤將 30 kN 全傳給左段。",
+      "漏扣 D 反力對 A 的矩。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW：切割自由體、支承與平衡",
+        "url": "https://live.ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec05.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-118",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 118,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料力學與主應力",
+    "question": "某鋼板測點處於平面應力狀態，拉應力為正，σx＝40 MPa、σy＝0、τxy＝15 MPa。兩個平面內主應力的較大值為何？",
+    "options": [
+      "25 MPa",
+      "45 MPa",
+      "55 MPa",
+      "5 MPa"
+    ],
+    "answer": 1,
+    "solution": "莫耳圓圓心為兩正應力平均值 20 MPa，半徑為 √(20²＋15²)＝25 MPa。平面內主應力是剪應力為零的兩個橫軸交點，為 20±25，即 45 與 −5 MPa，故較大值為 45 MPa。",
+    "explanation": "莫耳圓圓心為兩正應力平均值 20 MPa，半徑為 √(20²＋15²)＝25 MPa。平面內主應力是剪應力為零的兩個橫軸交點，為 20±25，即 45 與 −5 MPa，故較大值為 45 MPa。",
+    "optionExplanations": [
+      "25 MPa 是半徑。",
+      "正確：圓心加半徑得較大主應力。",
+      "不可直接加正應力與剪應力。",
+      "5 MPa 是較小主應力的絕對值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW：平面應力轉換與主應力",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/ba4437f95df6b0f9b9476ec8b73ff27f_lec16.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-119",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 119,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "柔索與水平張力",
+    "question": "一條兩端支點同高的理想柔索，水平跨度 12 m，跨中垂度 2 m。忽略自重，垂直荷載沿水平投影均布為 2 kN/m。索張力的水平分量大小為何？",
+    "options": [
+      "12 kN",
+      "36 kN",
+      "18 kN",
+      "24 kN"
+    ],
+    "answer": 2,
+    "solution": "對稱給出左豎向反力 2×12÷2＝12 kN。取左半索對跨中取矩，半跨荷載合力為 12 kN，離跨中 3 m。設水平張力為 H，力矩平衡 2H＝12×6−12×3＝36 kN·m，所以 H＝18 kN。",
+    "explanation": "對稱給出左豎向反力 2×12÷2＝12 kN。取左半索對跨中取矩，半跨荷載合力為 12 kN，離跨中 3 m。設水平張力為 H，力矩平衡 2H＝12×6−12×3＝36 kN·m，所以 H＝18 kN。",
+    "optionExplanations": [
+      "這是單側豎向反力。",
+      "36 是須由 H×垂度平衡的矩，量綱為 kN·m。",
+      "正確：以垂度作力臂，得 18 kN。",
+      "24 kN 是全跨垂直荷載。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado：均載柔索與拋物線",
+        "url": "https://ceae.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=193"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-120",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 120,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震反應譜與振態組合",
+    "question": "一線性反應譜分析只保留兩個振態，基底剪力峰值幅度為 60 kN、80 kN。題設可用 SRSS，且不用另調整設計最小值。組合的基底剪力幅度為何？",
+    "options": [
+      "140 kN",
+      "20 kN",
+      "70 kN",
+      "100 kN"
+    ],
+    "answer": 3,
+    "solution": "SRSS 將各振態反應幅度平方，相加後開平方。代入 √(60²＋80²)＝√10,000＝100 kN。此組合法沒有假定兩峰值在同一時刻，也不是直接以兩個振態的代數符號相減。",
+    "explanation": "SRSS 將各振態反應幅度平方，相加後開平方。代入 √(60²＋80²)＝√10,000＝100 kN。此組合法沒有假定兩峰值在同一時刻，也不是直接以兩個振態的代數符號相減。",
+    "optionExplanations": [
+      "直接相加不是 SRSS。",
+      "相減不是指定方法。",
+      "算術平均不等於平方和開根。",
+      "正確：平方和開根得 100 kN。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FEMA NEHRP：振態基底剪力 SRSS 組合",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_earthquakes_2015-nehrp-provisions-volume-i-part-1-provisions-part-2-commentary-p-1050-1_20150824.pdf#page=133"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-121",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 121,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "移動載重與影響線",
+    "question": "小車可在簡支梁上移動。工程師要用影響線研究左支承反力，另一人卻拿全跨固定均載的彎矩圖代替。哪項正確？",
+    "options": [
+      "固定要觀察的左支承反力，改變單位載重位置以取得反力影響線",
+      "固定一組均載，查看各截面彎矩就是左反力影響線",
+      "影響線的橫座標須是時間而非荷載位置",
+      "同一梁上的反力、剪力及彎矩影響線一定相同"
+    ],
+    "answer": 0,
+    "solution": "影響線固定想觀察的反應量，移動單位荷載，記錄該反應隨荷載位置的變化。一般彎矩圖則固定一組荷載，觀察不同截面的彎矩。題目要的是固定位置、移動載重時的左反力反應。",
+    "explanation": "影響線固定想觀察的反應量，移動單位荷載，記錄該反應隨荷載位置的變化。一般彎矩圖則固定一組荷載，觀察不同截面的彎矩。題目要的是固定位置、移動載重時的左反力反應。",
+    "optionExplanations": [
+      "正確：固定反應量、移動單位荷載是正確方法。",
+      "這是固定荷載下的彎矩圖。",
+      "橫座標可直接用荷載位置。",
+      "不同反應量有不同的影響線。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "University of Asia Pacific：梁的影響線",
+        "url": "https://ce.uap-bd.edu/anam/assets/resources/structural-engineering-ii.pdf#page=44"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-122",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 122,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "倒 V 型斜撐構架",
+    "question": "兩支倒 V 型鋼斜撐與水平面的夾角相同，在梁中部同點相接。地震時受拉斜撐仍具相當軸力，受壓斜撐挫屈後的殘餘軸力較小。兩斜撐施於交會梁的豎向作用，何者正確？",
+    "options": [
+      "角度相同即可保證豎向分量永遠抵消",
+      "拉壓軸力大小不等，反向豎向分量不能完全抵消",
+      "受拉斜撐必然也失效，梁不受豎向作用",
+      "斜撐軸力只能有水平分量"
+    ],
+    "answer": 1,
+    "solution": "兩根斜撐在梁上施加反向的豎向分量；夾角相同時，兩個分量仍須有相同大小的桿軸力才可相消。受壓撐挫屈後承載下降，受拉撐尚有較大軸力，所以交會梁會受到淨豎向力。",
+    "explanation": "兩根斜撐在梁上施加反向的豎向分量；夾角相同時，兩個分量仍須有相同大小的桿軸力才可相消。受壓撐挫屈後承載下降，受拉撐尚有較大軸力，所以交會梁會受到淨豎向力。",
+    "optionExplanations": [
+      "同斜率不保證軸力相同。",
+      "正確：壓撐力下降後形成豎向不平衡力。",
+      "題設受拉桿仍有軸力。",
+      "斜向軸力也有豎向分量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST：V 型與倒 V 型斜撐梁不平衡力",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2021/NIST.GCR.21-917-48v3B.pdf#page=287"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-123",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 123,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構梁柱接頭面板區",
+    "question": "鋼抗彎構架的梁端以翼板拉壓力偶傳遞彎矩。上下梁翼板標高間的柱腹板出現顯著剪切變形。何者最能解釋？",
+    "options": [
+      "此區只有柱自重形成的均勻軸壓",
+      "只有梁跨中有剪力，接頭不會剪切",
+      "梁翼板力與柱端內力在接頭平衡，可在柱腹板面板區產生剪力及剪切變形",
+      "此變形一定是整支柱歐拉挫屈"
+    ],
+    "answer": 2,
+    "solution": "梁端彎矩經上下翼板的拉壓力偶傳入柱。取梁柱接頭面板區自由體，翼板力及柱端內力必須互相平衡，可使兩翼板標高間的柱腹板承受剪力。面板區的局部剪切變形與整根柱的整體挫屈是不同的現象。",
+    "explanation": "梁端彎矩經上下翼板的拉壓力偶傳入柱。取梁柱接頭面板區自由體，翼板力及柱端內力必須互相平衡，可使兩翼板標高間的柱腹板承受剪力。面板區的局部剪切變形與整根柱的整體挫屈是不同的現象。",
+    "optionExplanations": [
+      "忽略接頭的梁端力。",
+      "接頭也必須傳遞剪力。",
+      "正確：符合接頭自由體的剪力平衡。",
+      "不能把局部面板剪切等同整柱失穩。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST：鋼抗彎構架接頭面板區的剪力",
+        "url": "https://www.nist.gov/programs-projects/seismic-assessment-and-retrofit-pre-northridge-earthquake-panel-zones-steel-moment"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-124",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 124,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構合成梁施工階段",
+    "question": "樓層最終採鋼梁與混凝土板合成。澆置時無臨時支撐，剪力釘已裝，但混凝土未硬化、尚未形成合成作用。如何檢核新拌混凝土自重？",
+    "options": [
+      "完工合成斷面承受全部載重，無須分時段",
+      "剪力釘已裝，新拌混凝土即可作合成受壓翼板",
+      "硬化後可忽略先前載重已造成的鋼梁應力",
+      "先按未合成鋼梁檢核澆置，之後依合成條件及載重加入時序檢核"
+    ],
+    "answer": 3,
+    "solution": "硬化前尚未形成合成作用，無臨時支撐的鋼梁須承擔澆置荷載。混凝土達設計條件後，才把後續適用的載重按合成階段處理。完工斷面的剛度不能回頭取代施工當下的剛度與受載歷程。",
+    "explanation": "硬化前尚未形成合成作用，無臨時支撐的鋼梁須承擔澆置荷載。混凝土達設計條件後，才把後續適用的載重按合成階段處理。完工斷面的剛度不能回頭取代施工當下的剛度與受載歷程。",
+    "optionExplanations": [
+      "完工性能不能取代澆置檢核。",
+      "有剪力釘不等於未硬化材料已參與合成。",
+      "先前已有的應力和變形要依時序評估。",
+      "正確：須把荷載與當時有效斷面配對。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：無支撐合成梁的施工階段",
+        "url": "https://www.fhwa.dot.gov/bridge/lrfd/us_ds3.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

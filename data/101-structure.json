@@ -968,7 +968,7 @@
     "id": "101-structure-18",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "有關鋼材受火害作用升溫至600°C後的敘述,下列何者錯誤?",
     "options": [
       "升溫時會使彈性係數(Modulus of Elasticity)降低",
@@ -987,7 +987,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -998,13 +998,40 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼材升溫與冷卻後性質",
+    "explanationSummary": "約 600°C 時，不能說鋼材的極限強度不受影響。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "鋼材在高溫當下的應力–應變曲線和室溫不同，彈性係數及強度下降。冷卻後的剩餘性質是另一問題，部分普通結構鋼的彈性係數可趨近原值，不代表所有材料、接頭或變形都恢復。應另外考慮鋼種、歷經最高溫度及冷卻條件。",
+    "optionExplanations": [
+      "升溫時材料曲線初始斜率可降低。",
+      "降伏強度需依溫度折減。",
+      "高溫同樣會影響峰值拉應力，因此這項敘述錯誤。",
+      "題目說可恢復，不是所有火損鋼材都可恢復。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST：高溫下結構鋼應力應變實驗與折減",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1681.pdf#page=149"
+      }
+    ]
   },
   {
     "id": "101-structure-19",

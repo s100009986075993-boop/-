@@ -2008,7 +2008,7 @@
     "id": "102-structure-37",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "建築物相同容積以及高度設計下,採用圓錐形設計以及立方體設計結構體之高樓結構系統,下列敘述何者錯誤?",
     "options": [
       "相對於立方體造型,圓錐造型可以減少風壓",
@@ -2027,7 +2027,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2038,13 +2038,40 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高樓收尖外形與風致傾倒",
+    "explanationSummary": "上段較輕不是判斷收尖外形較不抗風傾倒的充分條件。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "基底風致傾倒矩由各高度水平風力乘其力臂加總。上部縮小迎風面積，能減少高處的風致貢獻，也可能降低渦流沿高度的相關性。自重和基礎抗傾覆的穩定檢核另行考慮；斜外柱配置合宜可利用軸力分量參與抗側。",
+    "optionExplanations": [
+      "收尖外形可改善某些風力反應，不是對所有風向的保證。",
+      "高處迎風面積變小，有利減少長力臂處的風效應。",
+      "只從自重較輕判定較不利，漏掉風力及結構系統的影響。",
+      "斜柱存在軸力的水平分量，可協助抗側。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "收尖高樓橫風振動風洞實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S016761050800086X"
+      }
+    ]
   },
   {
     "id": "102-structure-38",

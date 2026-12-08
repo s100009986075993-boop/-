@@ -1984,7 +1984,7 @@
     "id": "110-structure-32",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "圖示桁架結構在F、E 點受力分別為P1 = 10 kN 及P2 = 15 kN,下列關於桿件受力大小的敘述何者錯誤?",
     "options": [
       "FBC = 15 kN",
@@ -2003,7 +2003,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2014,7 +2014,7 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/110-32.webp",
@@ -2026,7 +2026,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "桁架節點法：由自由端回推",
+    "explanationSummary": "BF 為 25 kN 拉力，不是 20 kN。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "由自由端 D 開始，兩非共線桿 CD、ED 遇到無外力節點，故兩桿皆為零。E 點豎向平衡得 EC 拉力 15 kN。C 點因 EC 向下拉，45° 斜桿 FC 必受壓以提供向上 15 kN，其水平分量為向右 15 kN，由 BC 拉力 15 kN 抵消。FC 在 F 點的豎向分量改為向下 15 kN，再加 F 外載 10 kN，BF 須提供向上 25 kN。",
+    "optionExplanations": [
+      "C 點水平平衡得 BC 受拉 15 kN，敘述正確。",
+      "D 為無載重雙非共線桿節點，CD 為零力桿。",
+      "E 點垂直載重 15 kN 由 EC 全數承擔。",
+      "BF 必承擔 10 及 15 kN 的兩個向下分量，因此是 25 kN。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Baker、Haynes：二力構件與桁架節點平衡",
+        "url": "https://engineeringstatics.org/Chapter_06-structures.html"
+      }
+    ]
   },
   {
     "id": "110-structure-33",
@@ -2176,7 +2203,7 @@
     "id": "110-structure-36",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "圖示結構A、C 為鉸端,B 為鉸接,則A 點處水平反力為何?",
     "options": [
       "10 kN",
@@ -2195,7 +2222,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2206,7 +2233,7 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/110-36.webp",
@@ -2218,7 +2245,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三鉸架的水平推力",
+    "explanationSummary": "全架兩端豎向反力均為 30 kN，A 的水平反力為 10 kN 向右。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "全架對 A 取矩得 6Cᵧ=60×3，所以 Cᵧ=30 kN，Aᵧ 同為 30 kN。取 AB 自由體對 B 鉸取矩；B 處力無力臂，A 反力的力臂為豎向 9 m（Aₓ）及水平 3 m（Aᵧ），故 9Aₓ−3×30=0。Aₓ=10 kN 向右，Cₓ 則同大向左。",
+    "optionExplanations": [
+      "30×3/9=10 kN，是 A 水平反力的量值。",
+      "等於用整個 60 kN 計算左側推力，忽略了垂直反力分配。",
+      "30 kN 是 A 的垂直反力，不是水平反力。",
+      "不滿足 9Aₓ=3×30 的內鉸矩平衡。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Temple University Press：構架、支承反力與靜定性",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%253A_Chapters/1.03%253A_Equilibrium_Structures_Support_Reactions_Determinacy_and_Stability_of_Beams_and_Frames"
+      }
+    ]
   },
   {
     "id": "110-structure-37",

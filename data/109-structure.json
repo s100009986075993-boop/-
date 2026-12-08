@@ -800,7 +800,7 @@
     "id": "109-structure-15",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "如圖所示構架,A 點水平反力Ax 及垂直反力Ay 各為何?",
     "options": [
       "Ax = 15 kN(→)、Ay = 20 kN(↑)",
@@ -819,7 +819,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -830,7 +830,7 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/109-15.webp",
@@ -842,7 +842,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "內鉸門架的支座反力",
+    "explanationSummary": "A 水平反力 15 kN 向左，垂直反力 20 kN 向下。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "令向右、向上為正。對全架以 A 取矩，6Eᵧ−30×4=0，故 Eᵧ=20 kN。由 ΣFᵧ=0 得 Aᵧ=−20 kN。取 ABC 左半架對內鉸 C 取矩，A 相對 C 的座標是 (−3,−4) m，故 4Aₓ−3Aᵧ=0，得到 Aₓ=−15 kN。A、E 的水平反力合計 −30 kN，與 D 點外力平衡。",
+    "optionExplanations": [
+      "全架豎向平衡及內鉸矩平衡都不支持這兩個方向。",
+      "垂直向下正確，但左半架對 C 取矩得到水平向左。",
+      "水平向左正確，但 E 反力向上，A 必向下。",
+      "兩個未知量均為負值，分別為向左 15 kN 及向下 20 kN。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Temple University Press：構架、支承反力與靜定性",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%253A_Chapters/1.03%253A_Equilibrium_Structures_Support_Reactions_Determinacy_and_Stability_of_Beams_and_Frames"
+      }
+    ]
   },
   {
     "id": "109-structure-16",
@@ -1324,7 +1351,7 @@
     "id": "109-structure-24",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "如圖示,AC 及 BC 均為曲梁,A、B 為鉸支承,C 為鉸接,下列有關支承反力敘述,何者正確?",
     "options": [
       "A 及B 支承無水平反力分量出現",
@@ -1343,7 +1370,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1354,7 +1381,7 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/109-24.webp",
@@ -1366,7 +1393,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "曲梁二力體與鉸接",
+    "explanationSummary": "AC 僅在兩端受力，故 A 支承反力的作用線通過 C。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "單獨取 AC，C 為不傳力矩的鉸接且 AC 無其他載重。對 C 取矩可消掉所有 C 處作用力，為使矩平衡，A 的合反力必沿 AC 兩端的直線，而不是沿曲線切線。同理 B 的合反力沿 BC 兩端連線。整體取矩得兩端豎向反力均為 P/2；因兩線水平與豎向投影相等，兩端水平分量各 P/2，方向相反。",
+    "optionExplanations": [
+      "鉸支承可有水平反力，本題兩端水平分量均非零。",
+      "反力大小相同，但兩端水平分量反向，故反力方向不同。",
+      "對左段以 C 取矩，可知 A 反力的作用線必經 C。",
+      "對右段同樣以 C 取矩，B 反力也必經 C。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Baker、Haynes：二力構件與桁架節點平衡",
+        "url": "https://engineeringstatics.org/Chapter_06-structures.html"
+      }
+    ]
   },
   {
     "id": "109-structure-25",
@@ -1767,7 +1821,7 @@
     "id": "109-structure-31",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "如下圖之梁結構,兩側懸臂端在集中力P 作用下,下列敘述何者正確?",
     "options": [
       "AB、CD 段之內力只有剪力",
@@ -1786,7 +1840,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1797,7 +1851,7 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/109-31.webp",
@@ -1809,7 +1863,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙懸臂梁的剪力及彎矩",
+    "explanationSummary": "BC 段剪力為 0，但有固定負彎矩 −Pa。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "由對稱及豎向平衡得 B、C 的豎向反力各為 P，無水平載重使軸力為 0。在 BC 任一內部截面取左段，端點 A 向下 P 與 B 向上 P 抵消，故 V=0；兩力卻相距 a，仍構成力偶，依正彎矩為下緣受拉的慣例得 M=−Pa。兩側懸臂 V 的量值均為 P，彎矩自自由端的 0 線性變至支承處的 −Pa。",
+    "optionExplanations": [
+      "AB、CD 除剪力外也有彎矩，只有端點彎矩為零。",
+      "BC 的垂直外力總和為零但有力偶，所以只有彎矩。",
+      "BC 的剪力為 0，不能將兩側懸臂的 P 帶入。",
+      "最大彎矩量值是 Pa 而非 PL，剪力量值 P 出現在兩側懸臂。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Baker、Haynes：切面法判讀梁的內力",
+        "url": "https://engineeringstatics.org/internal_force_at_point.html"
+      }
+    ]
   },
   {
     "id": "109-structure-32",

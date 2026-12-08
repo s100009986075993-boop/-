@@ -1584,7 +1584,7 @@
     "id": "111-structure-27",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "一桁架之載重如下圖所示,下列敘述何者錯誤?",
     "options": [
       "此桁架為靜定桁架",
@@ -1603,7 +1603,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1614,7 +1614,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-27.webp",
@@ -1626,13 +1626,40 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "桁架零力桿與斜桿分力",
+    "explanationSummary": "AD 的水平分量為 40 kN，但桿力為 50 kN（壓）。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "由兩個相鄰的三角化區域及一鉸一滾支承判定架構穩定，桿數 9 加反力數 3 等於 2×6，故靜定。B 無載且只有 AB、BD，兩桿不共線所以皆為零；F 處只有 EF 具水平分力，故 EF 亦為零。A 點 40 kN 向右須由 AD 的水平分量抵銷。AD 的幾何為 3–4–5，故 AD 壓力為 40÷(4/5)=50 kN，其向上分量為 50×3/5=30 kN，由 AC 的 30 kN 拉力向下平衡。",
+    "optionExplanations": [
+      "穩定的三角化幾何加上 m+r=2j，符合靜定。",
+      "B 節點可判 AB、BD 為零，F 節點的水平平衡可判 EF 為零。",
+      "AD 壓力的豎向分量 30 kN 由 AC 張力平衡。",
+      "40 kN 是 AD 的水平分量；桿軸力的量值是 50 kN。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 6,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Baker、Haynes：二力構件與桁架節點平衡",
+        "url": "https://engineeringstatics.org/Chapter_06-structures.html"
+      }
+    ]
   },
   {
     "id": "111-structure-28",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "一桁架之載重及桿件尺寸如圖所示,每根桿件之軸向剛度(AE)值均相同,此桁架於A 點之水平變位△為何?",
     "options": [
       "19 PL/AE",
@@ -1651,7 +1678,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1662,7 +1689,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-28.webp",
@@ -1674,7 +1701,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "桁架水平變位與單位力法",
+    "explanationSummary": "AB 和 AC 有虛功貢獻，A 向右位移 38PL/AE。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "實際力 4P 向右作用於 A，AB 長 5L、AC 長 3L。A 節點平衡得 N_AB=5P（拉）、N_AC=−3P（壓）；C 點水平平衡得 N_BC=0。再把 4P 改成向右單位力，比例得 n_AB=5/4、n_AC=−3/4，n_BC=0。用 Δ=ΣNnℓ/AE，AB 貢獻 125PL/(4AE)，AC 貢獻 27PL/(4AE)；合計 152PL/(4AE)=38PL/AE，正號表示向右。",
+    "optionExplanations": [
+      "19PL/AE 只得正確總和一半，與兩桿虛功加總不符。",
+      "兩桿的實力與虛力同號，虛功均為正，合計 38PL/AE。",
+      "57PL/AE 多算 19PL/AE；BC 的虛功為零。",
+      "76PL/AE 將正確加總翻倍，虛力應為 1 而不是 2。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 6,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Temple University Press：桁架單位虛載重法",
+        "url": "https://temple.manifoldapp.org/read/structural-analysis/section/936c1221-e29a-431c-99ec-a4c25dc7b700"
+      }
+    ]
   },
   {
     "id": "111-structure-29",
