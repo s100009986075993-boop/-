@@ -625,7 +625,7 @@
     "id": "108-law-11",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依建築基地法定空地分割辦法規定,下列敘述何者正確?",
     "options": [
       "分割後之各建築基地建蔽率得合併檢討",
@@ -645,7 +645,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年考題；依考試所指條文解題，個案應另確認適用的法規版本、範圍與地方規定。",
     "image": "assets/108-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -656,13 +656,40 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定空地併同建物分割",
+    "explanationSummary": "各基地必須能各自接建築線並單獨申請建築，每一建築物也要有自己的出入口。",
+    "explanationBatch": "2026-12-07-64",
+    "solution": "依《建築基地法定空地分割辦法》第3條，分割後應逐筆檢核，包括空地與建物占地的連接、各自建蔽率（另有舊案但書）、接建築線且可單獨申請建築，以及獨立出入口。第3條之1另處理符合時點的既有公眾通行私設通路；第6條則區分地政依確定判決辦理分割與分割後單獨申請建築的條件。",
+    "optionExplanations": [
+      "建蔽率原則逐基地合規；舊案有適用例外，不等於可合併檢討。",
+      "正確，分別對應第3條第3款及第4款。",
+      "檢附法院確定判決時，地政應依法院判決辦理；個別申建仍另看是否符合規定。",
+      "符合發布前申請或領照、依法留設且供公眾通行等要件時，得准單獨申請分割。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築基地法定空地分割辦法第3、3-1及6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070113"
+      }
+    ]
   },
   {
     "id": "108-law-12",
@@ -1778,7 +1805,7 @@
     "id": "108-law-31",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計施工",
     "question": "依據建築技術規則之規定,基地應與建築線相連接,其連接部份之最小長度應在 2 公尺以上。有關基地內私設通路之寬度,下列敘述何者錯誤?",
     "options": [
       "長度未滿10 公尺者為2 公尺",
@@ -1798,7 +1825,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年考題；依考試所指條文解題，個案應另確認適用的法規版本、範圍與地方規定。",
     "image": "assets/108-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1809,13 +1836,44 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "私設通路的長度及寬度",
+    "explanationSummary": "依考題引用的第2條，長度在 10 m 以上、未滿 20 m，寬度下限是 3 m。",
+    "explanationBatch": "2026-12-07-64",
+    "solution": "題幹的 2 m 是基地與建築線接連長度下限，不能拿來一律當通路寬度。通路長度從建築線量到最遠的出入口或共同入口；依第2條，未滿 10 m 的寬度下限 2 m、10 m 以上未滿 20 m 為 3 m、大於 20 m 為 5 m。以該私設通路進出的建物總樓地板面積合計達 1,000 m² 時改看 6 m 條件。實施容積管制地區另依第166條及第163條判斷適用規定。",
+    "optionExplanations": [
+      "未滿 10 m 的一般分級是 2 m。",
+      "本項錯誤，10 m 以上未滿 20 m 的最低值為 3 m，不是 4 m。",
+      "大於 20 m 的一般分級是 5 m。",
+      "達 1,000 m² 時有 6 m 的特別寬度條件，對應的是以該通路進出的建築物合計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署｜建築設計施工編第2條，私設通路寬度",
+        "url": "https://www.nlma.gov.tw/uploads/files/3ff6b74a98f6df6d0256c368e75d09f4.pdf#page=13"
+      },
+      {
+        "title": "全國法規資料庫｜建築設計施工編第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=2"
+      }
+    ]
   },
   {
     "id": "108-law-32",

@@ -490,7 +490,7 @@
     "id": "104-law-10",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "按都市計畫容積移轉實施辦法,可建築土地提供作為公共開放空間使用之送出基地,除了因法令變更或經政府機關勘定無法建築使用者外,其坵形應完整,面積最少不得小於多少m2?",
     "options": [
       "300",
@@ -510,7 +510,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國104年考題；依考試所指條文解題，個案應另確認適用的法規版本、範圍與地方規定。",
     "image": "assets/104-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -521,13 +521,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公共開放空間送出基地面積",
+    "explanationSummary": "可建築土地作公共開放空間的容積送出基地，原則坵形完整且面積至少500 m²。",
+    "explanationBatch": "2026-12-07-64",
+    "solution": "104年考時及現行《都市計畫容積移轉實施辦法》第6條第2項均採500 m²。這只針對第1項第2款的可建築土地作公共開放空間，不能套給所有送出類型。條文例外是因法令變更不能建築，或經地方政府勘定無法合併建築的小建築基地；後者不是任何小基地都自動適用。",
+    "optionExplanations": [
+      "300 m²低於一般門檻。",
+      "400 m²仍未達500 m²，無例外則不符。",
+      "500 m²正好是一般最低面積，尚需看坵形等條件。",
+      "800 m²可超過面積下限，但不是最低門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫容積移轉實施辦法（103年8月4日修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070028"
+      }
+    ]
   },
   {
     "id": "104-law-11",
@@ -2090,7 +2117,7 @@
     "id": "104-law-42",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫法,都市計畫分為那三種?\n①市(鎮)計畫 \n②都市更新計畫 \n③特定區計畫 \n④鄉街計畫 \n⑤特定專用區計畫",
     "options": [
       "①②③",
@@ -2110,7 +2137,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國104年考題；依考試所指條文解題，個案應另確認適用的法規版本、範圍與地方規定。",
     "image": "assets/104-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2121,20 +2148,47 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "都市計畫法定分類",
+    "explanationSummary": "都市計畫法第9條列市（鎮）計畫、鄉街計畫、特定區計畫三種，即①③④。",
+    "explanationBatch": "2026-12-07-64",
+    "solution": "考試當年及現行分類一致。題目問計畫本身的法定類型，不是依都市更新制度作成的計畫，也不是都市計畫內的土地使用分區。特定區計畫與特定專用區計畫的名稱相近，作答時保留法條用語。",
+    "optionExplanations": [
+      "含未列入第9條的都市更新計畫，並漏掉鄉街計畫。",
+      "含都市更新計畫且漏掉市（鎮）計畫。",
+      "將特定專用區計畫列入並漏掉市（鎮）計畫。",
+      "①市（鎮）、③特定區、④鄉街都屬第9條的三種類型。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=9"
+      }
+    ]
   },
   {
     "id": "104-law-43",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫容積移轉實施辦法之規定,下列何者為不適用容積移轉之地區?",
     "options": [
       "實施容積率管制之都市計畫地區",
@@ -2154,7 +2208,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國104年考題；依考試所指條文解題，個案應另確認適用的法規版本、範圍與地方規定。",
     "image": "assets/104-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2165,13 +2219,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "容積移轉實施辦法的適用地區",
+    "explanationSummary": "本辦法只適用實施容積率管制的都市計畫地區；非都市土地即使有容積率管制，仍不在此範圍內。",
+    "explanationBatch": "2026-12-07-64",
+    "solution": "104年考時及現行《都市計畫容積移轉實施辦法》第3條均以都市計畫地區加上實施容積率管制為適用條件。第6條則另外規定哪些基地可送出容積；符合條件的私有公共設施保留地及保存建物所在土地屬這一層的判斷。不能將適用地區與具體案件的送出資格混為一談。",
+    "optionExplanations": [
+      "符合第3條的適用地區定義。",
+      "非都市土地未滿足第3條的都市計畫地區條件，故本項為答案。",
+      "符合第6條條件的私有都市計畫公共設施保留地可能作送出基地，並非整類排除。",
+      "都市計畫表明應保存或主管機關認定具保存價值的建築所在土地，可能符合第6條送出類型。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫容積移轉實施辦法（103年8月4日修正版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070028"
+      }
+    ]
   },
   {
     "id": "104-law-44",

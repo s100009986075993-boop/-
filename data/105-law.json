@@ -1685,7 +1685,7 @@
     "id": "105-law-35",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "都市計畫地區範圍內,應視實際情況設置公共設施用地。下列何者不屬於用地項目?",
     "options": [
       "廣場",
@@ -1705,7 +1705,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年考題；依考試所指條文解題，個案應另確認適用的法規版本、範圍與地方規定。",
     "image": "assets/105-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1716,13 +1716,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公共設施用地的法定列舉",
+    "explanationSummary": "第42條明列廣場、綠地和兒童遊樂場，但沒有把古蹟直接列為該條的公共設施用地項目。",
+    "explanationBatch": "2026-12-07-64",
+    "solution": "本題按105年適用的《都市計畫法》第42條列舉判斷。廣場、綠地、兒童遊樂場屬同一款所列開放與遊憩設施；古蹟可在第15條的主要計畫書等制度納入保存，但不能因此視為第42條明列項目。此部分在現行條文仍相同，不代表保護古蹟不能使用其他法定工具。",
+    "optionExplanations": [
+      "廣場明列於第42條第1項第1款。",
+      "古蹟屬應另作保存考量的對象，但不是題目所問的第42條列舉項目。",
+      "綠地為第42條第1項第1款明列用地。",
+      "兒童遊樂場亦在同款列舉之中。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢系統｜都市計畫法104年12月30日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003591?date=20151230"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "105-law-36",

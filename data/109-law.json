@@ -46,7 +46,7 @@
     "id": "109-law-02",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計施工",
     "question": "依據建築技術規則之規定,有關「道路」、「私設通路」及「類似通路」之敘述,下列何者錯誤?",
     "options": [
       "面前道路寬度得包含人行道及沿道路邊綠帶",
@@ -66,7 +66,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國109年考題；依考試所指條文解題，個案應另確認適用的法規版本、範圍與地方規定。",
     "image": "assets/109-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,13 +77,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "道路、私設通路與類似通路",
+    "explanationSummary": "除另有規定外，道路的定義不包含私設通路和類似通路。",
+    "explanationBatch": "2026-12-07-64",
+    "solution": "《建築技術規則》建築設計施工編第1條以公布道路及經指定建築線的現有巷道為道路的主要範圍，與基地內私設通路、類似通路分列。私設通路接道路的交叉口有免截角規定；第2條之1的一般規定容許自建築線起未逾 35 m 的路段計入法定空地。實施容積管制地區依第166條不適用第2條之1，須另按該區適用的基地內通路規定看待。",
+    "optionExplanations": [
+      "道路範圍得含人行道與道路邊綠帶。",
+      "第1條第38款明定私設通路與道路交叉口免截角。",
+      "本項錯誤，依第1條第36款，沒有另外規定時道路不含這兩類通路。",
+      "依第2條之1的一般規定，得計入的是自建築線起未逾35 m 的部分，另須注意容積管制區適用例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 1,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署｜建築設計施工編第1、2-1、163及166條",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      },
+      {
+        "title": "全國法規資料庫｜建築設計施工編第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "109-law-03",
@@ -2180,7 +2211,7 @@
     "id": "109-law-45",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計施工",
     "question": "高層建築物應自建築線及地界線依落物曲線距離退縮建築。但建築物高度在 50 公尺以下部分得免退縮。落物曲線距離為建築物各該部分至基地地面高度平方根之多少?",
     "options": [
       "1/2",
@@ -2200,7 +2231,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國109年考題；依考試所指條文解題，個案應另確認適用的法規版本、範圍與地方規定。",
     "image": "assets/109-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2211,13 +2242,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高層建築落物曲線退縮",
+    "explanationSummary": "適用部分的最低退縮距離以該部分離基地地面高度的平方根乘 1/2。",
+    "explanationBatch": "2026-12-07-64",
+    "solution": "建築設計施工編第229條對建築線、地界線都要檢核退縮；50 m 以下部分得免，不代表計算時先把高度扣掉 50 m。以題設中的 H 表示各該部分到基地地面的高度，公式取 √H÷2。例如需檢核高度 64 m 的部位，依式為 4 m。",
+    "optionExplanations": [
+      "正確，法定係數為 1/2。",
+      "1/3 會把相同高度的距離縮小，與第229條不合。",
+      "1/4 不是本條係數；以 64 m 為例會錯算成 2 m。",
+      "1/5 會把距離縮成 1.6 m（H=64 m），與本條所用 4 m 不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署｜建築設計施工編第229條，高層建築落物曲線",
+        "url": "https://www.nlma.gov.tw/uploads/files/b900e8541e7bf949c03f44d1fa2add27.pdf#page=183"
+      },
+      {
+        "title": "全國法規資料庫｜建築設計施工編第229條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=229"
+      }
+    ]
   },
   {
     "id": "109-law-46",
