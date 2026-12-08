@@ -380,7 +380,7 @@
     "id": "105-construction-09",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "光面鋼筋與混凝土之裹握應力,主要靠下列何者產生?",
     "options": [
       "化學黏性與摩擦力",
@@ -400,7 +400,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -411,13 +411,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "光面鋼筋之握裹",
+    "explanationSummary": "光面鋼筋無竹節，主要靠界面化學黏著及摩擦傳力。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "握裹讓鋼筋與混凝土在界面傳遞應力、減少相對滑移。光面鋼筋在初始滑移前有界面黏著；黏著逐漸破壞後，仍有摩擦阻力。竹節鋼筋另有肋紋擠壓周邊混凝土所形成的機械咬合，不能套用於光面鋼筋的主要機制。",
+    "optionExplanations": [
+      "同時列出界面黏著和摩擦，正確。",
+      "摩擦有貢獻，但肋紋咬合不是光面主機制。",
+      "材料膨脹並非一般光面鋼筋界面握裹的主要來源。",
+      "有黏著，但誤把機械連鎖列為光面鋼筋的主機制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "光面鋼筋與混凝土握裹試驗研究",
+        "url": "https://doi.org/10.1155/2015/604280"
+      }
+    ]
   },
   {
     "id": "105-construction-10",
@@ -509,7 +536,7 @@
     "id": "105-construction-12",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築外殼",
     "question": "下列何者與建築物外牆之熱傳導值(U 值)無關?",
     "options": [
       "空氣層",
@@ -529,7 +556,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -540,13 +567,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "穩態熱傳透率與方位",
+    "explanationSummary": "同一外牆構造按規範取定氣膜時，方位不直接入U值；空氣層及兩側氣膜都入總熱阻。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "題稱熱傳導值實際以U指整面牆的熱傳透率，不是單一材料的熱傳導率k。U=1/(Ri+ΣR材料+R空氣層+Ro)，材料層R=d/k。換方位會改變日射、表面熱作用與實際負荷，但同構造、同標準氣膜的U不因方位另乘係數。",
+    "optionExplanations": [
+      "空氣層有規定熱阻，加入外牆總熱阻。",
+      "方位影響日射等邊界作用，不直接改變此計算式，故選。",
+      "外表面與外氣之間的熱阻為Ro。",
+      "室內側膜熱阻Ri也應計入，不能只計材料。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築節約能源設計技術規範附錄一",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6187"
+      }
+    ]
   },
   {
     "id": "105-construction-13",

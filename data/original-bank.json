@@ -18032,5 +18032,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-109",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 109,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬屋面與熱位移",
+    "question": "長尺立縫金屬屋面按核准詳圖分為固定點與可滑動扣件。施工班擬在每一個滑動扣件處加一顆穿板螺絲鎖入檁條，理由是屋面會更穩。哪一項判斷最適當？",
+    "options": [
+      "不能自行把滑動點鎖死，應保留詳圖指定的縱向位移機制。",
+      "螺絲只要鎖緊，板材就不再熱脹冷縮。",
+      "立縫咬合完成後能吸收所有縱向位移，因此可固定每個扣件。",
+      "只要更換較厚屋面板，所有扣件就可以改成固定點。"
+    ],
+    "answer": 0,
+    "solution": "受日照的長尺金屬板會沿長度方向伸縮，固定點負責定位，其餘設計可滑動的位置則釋放相對位移。穿板螺絲若鎖入檁條會將原滑動點變成額外固定點，造成拘束、板面鼓曲或接合損傷。附加固定不得取代依核准系統檢查固定點及滑移構造。",
+    "explanation": "受日照的長尺金屬板會沿長度方向伸縮，固定點負責定位，其餘設計可滑動的位置則釋放相對位移。穿板螺絲若鎖入檁條會將原滑動點變成額外固定點，造成拘束、板面鼓曲或接合損傷。附加固定不得取代依核准系統檢查固定點及滑移構造。",
+    "optionExplanations": [
+      "正確：指定固定點與滑動點的功能不同，不能現場逕改。",
+      "螺絲能限制位移，但不會消除材料的自由熱應變。",
+      "立縫不是允許任意鎖死扣件的替代滑移機制。",
+      "加厚改變剛度，不會取消膨脹需求，也不等同核准接合變更。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. DoD UFGS 07 61 14｜Standing Seam Roofing",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2007%2061%2014.pdf#page=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-110",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 110,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工安全與吊裝",
+    "question": "移動式起重機準備將外牆板吊上樓，預定支腿位置表面為外觀完好的瀝青。竣工圖卻顯示正下方有舊地下水槽，槽頂承載現況未明。吊裝前如何判斷最合適？",
+    "options": [
+      "直接架設，無裂紋的鋪面已證明下方實心。",
+      "暫停該架設位置，查明地下構造及支承能力，依核准吊裝計畫改位或處理。",
+      "只要支腿放在寬大的墊板上，可不確認下方槽頂。",
+      "將吊物先抬高一點試做，即可取代地面與地下構造檢查。"
+    ],
+    "answer": 1,
+    "solution": "支腿將起重機及吊重的反力傳向下方支承，平整鋪面不能證明埋藏水槽上蓋可承受反力。須在架設前評估支承條件及地下設施，依設備資料與吊裝計畫決定改位或經核准的支承設計。墊板可分散接觸壓力，但不能自動使未知的槽頂安全。",
+    "explanation": "支腿將起重機及吊重的反力傳向下方支承，平整鋪面不能證明埋藏水槽上蓋可承受反力。須在架設前評估支承條件及地下設施，依設備資料與吊裝計畫決定改位或經核准的支承設計。墊板可分散接觸壓力，但不能自動使未知的槽頂安全。",
+    "optionExplanations": [
+      "表面完好與下方空洞或槽蓋承載足夠沒有必然關係。",
+      "正確：先確認完整傳力路徑，避免試吊本身觸發失穩。",
+      "墊板不能自行補足構造承載不足，也不能證明反力避開空洞。",
+      "試吊已對支腿施力，不能作為未確認支承條件的前提。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. OSHA 1926.1402｜Ground conditions（技術參考）",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1402"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-111",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 111,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木構造與施工",
+    "question": "木構住宅採工廠製造I型木擱柵。機電班表示根據廠商圖表，某些腹板區可依尺寸開孔，因此想在同支構件下翼緣切缺口讓排水管通過。何者適當？",
+    "options": [
+      "腹板開孔圖表可直接用於下翼緣，只要缺口面積更小。",
+      "缺口位於跨中即可，不必確認產品或受力。",
+      "按翼緣與腹板分別查核；腹板合規開孔不等於可切翼緣，應改線或提送專案評估。",
+      "在缺口周圍補幾根釘即可沿用原設計載重。"
+    ],
+    "answer": 2,
+    "solution": "I型擱柵的翼緣位在截面遠離中性軸處，對抗彎影響大；腹板則有不同的受力角色，僅可在產品圖表所容許的區域、尺寸與間距開孔。腹板的條件不能移用至翼緣，若機電繞行不可行，須由設計方依實際構件與受力處理。",
+    "explanation": "I型擱柵的翼緣位在截面遠離中性軸處，對抗彎影響大；腹板則有不同的受力角色，僅可在產品圖表所容許的區域、尺寸與間距開孔。腹板的條件不能移用至翼緣，若機電繞行不可行，須由設計方依實際構件與受力處理。",
+    "optionExplanations": [
+      "圖表限制不只開口面積，亦包含材料部位、位置及作用。",
+      "跨中常有重要彎矩，翼緣切割並非因遠離支承就安全。",
+      "正確：區分兩部位的功能與開孔條件，不能現場自行替代。",
+      "沒有經過設計或查核的補釘不能證明原有抗彎能力恢復。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "American Wood Council｜I-Joists",
+        "url": "https://awc.org/resources/wood-products/i-joists/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-112",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 112,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土鋪面與接縫",
+    "question": "某室外混凝土鋪面的橫向伸縮縫須同時容許縫張合並傳遞車輪荷載。詳圖指定平行對準的光圓傳力桿，並設端部滑動構造。工班提議改成兩端都與混凝土牢固握裹的竹節鋼筋。何者正確？",
+    "options": [
+      "竹節鋼筋可讓縫張合更容易，因為表面摩擦較高。",
+      "只要橫縫仍可見，兩端握裹就不會影響張合。",
+      "只需把鋼筋直徑減半，就能直接替代滑動構造。",
+      "改法會拘束原設計要釋放的縫張合，不能視為同等。"
+    ],
+    "answer": 3,
+    "solution": "傳力桿需跨縫傳遞車輪荷載所生的剪力，並以詳圖指定的對準與端部滑動構造，保留板塊伸縮所需的軸向位移。兩端牢固握裹的竹節筋更接近將兩側拉結，雖仍跨縫，卻不保留相同的位移性能。",
+    "explanation": "傳力桿需跨縫傳遞車輪荷載所生的剪力，並以詳圖指定的對準與端部滑動構造，保留板塊伸縮所需的軸向位移。兩端牢固握裹的竹節筋更接近將兩側拉結，雖仍跨縫，卻不保留相同的位移性能。",
+    "optionExplanations": [
+      "較高握裹會阻礙相對滑動，方向與主張相反。",
+      "外觀有縫只表示表面分界，不證明埋置鋼筋可相對滑動。",
+      "任意降徑同時影響傳力性能，也不能等同指定的釋放軸向位移。",
+      "正確：保留垂直荷載傳遞與釋放橫縫張合是兩項不同要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Load Transfer Systems for Jointed Precast Concrete Pavement",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif16008.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-113",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 113,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外殼氣密與查驗",
+    "question": "小型建物外殼風門測試未達指定氣密值，結果只給出受控壓差下的全棟漏氣量。多處牆與天花交界仍可接近，查驗人員下一步要定位漏點。下列方法何者最直接？",
+    "options": [
+      "維持受控壓差，在可疑交界以適當的示蹤煙觀察氣流。",
+      "關掉測試風機後，只看原先的全棟流量數字便可定位。",
+      "測量房間相對濕度並把最高的房間當成唯一漏點。",
+      "把交界處螺絲全部重鎖，無須觀察漏氣路徑。"
+    ],
+    "answer": 0,
+    "solution": "風門測試提供外殼整體漏氣量，但數字沒有對應至特定牆角的位置。維持受控壓差後沿可疑縫隙移動適用的示蹤煙，氣流會使煙跡在實際漏流路徑附近轉向或逸散；定位及修補後，再按原程序重測，才能確認整體改善。",
+    "explanation": "風門測試提供外殼整體漏氣量，但數字沒有對應至特定牆角的位置。維持受控壓差後沿可疑縫隙移動適用的示蹤煙，氣流會使煙跡在實際漏流路徑附近轉向或逸散；定位及修補後，再按原程序重測，才能確認整體改善。",
+    "optionExplanations": [
+      "正確：利用壓差驅動可觀察的氣流，將總量查驗與漏點定位分開。",
+      "單一總量只能說明整體表現，不能反算各處漏點。",
+      "濕度還受水氣來源、通風和溫度影響，不能直接代表漏氣位置。",
+      "重鎖可能不能修補不連續的氣密膜或填縫，且無法證明原有路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "PNNL｜Enclosure Leakage Test",
+        "url": "https://basc.pnnl.gov/resource-guides/enclosure-leakage-test"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-114",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 114,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內裝修與天花",
+    "question": "長廊採整面吊掛石膏板天花，核准詳圖指定中段一道天花控制縫，並指定對應的收邊零件。油漆前發現施工方想用玻纖帶與硬化型接縫材，把這道指定的開口當作一般板縫封平。哪個判斷最適當？",
+    "options": [
+      "表面看不到縫代表控制縫功能更好。",
+      "應保留核准的控制縫細部，不得以剛性補縫將活動區橋接。",
+      "只要將填縫材批得較厚，照樣會有原設計的位移能力。",
+      "控制縫只在板材上，不需依細部查核背後支承或固定方式。"
+    ],
+    "answer": 1,
+    "solution": "一般板縫處理重在將相鄰板邊接合成連續外觀，而指定的控制縫要給天花面層在接點有預留變形能力。用接縫帶和硬化材料跨越控制縫會將兩側橋接，易使局部變形改由不可控的裂縫釋放；應核對板、吊掛系統配合方式及指定收邊。",
+    "explanation": "一般板縫處理重在將相鄰板邊接合成連續外觀，而指定的控制縫要給天花面層在接點有預留變形能力。用接縫帶和硬化材料跨越控制縫會將兩側橋接，易使局部變形改由不可控的裂縫釋放；應核對板、吊掛系統配合方式及指定收邊。",
+    "optionExplanations": [
+      "外觀可藏縫，但消掉開口會破壞題設的位移機制。",
+      "正確：控制縫須按核准細部保持其設計的活動功能。",
+      "多加剛性材不會讓指定活動區自由變形。",
+      "縫後的支承和固定也可能拘束活動，不能只看表面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "USG｜Suspended Drywall Ceiling Construction Technical Guide",
+        "url": "https://www.usg.com/api/download-center/v1/assets/711070a5-1a06-5ecb-8efa-21dfbb0badb7?country=us&download=true#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-115",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 115,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪構造與防潮",
+    "question": "地坪下核准詳圖同時設置不含細料的大孔隙碎石層與連續低透濕膜。施工者認為只要碎石層乾燥、厚度合格，即可取消低透濕膜。若只比較兩層的水分傳輸功能，何者適當？",
+    "options": [
+      "碎石有大孔隙，故一定能隔絕水蒸氣擴散。",
+      "低透濕膜只用來分散結構荷載，和地坪防潮無關。",
+      "碎石可阻斷液態水毛細路徑，但不能因此視為具備低透濕膜的蒸氣控制。",
+      "在碎石中增加細砂可讓碎石同時成為最有效的毛細阻斷與蒸氣阻隔。"
+    ],
+    "answer": 2,
+    "solution": "粗碎石的大孔隙不利於液態水形成連續毛細上升通道，但其中的空氣間隙並未隔斷水蒸氣擴散。連續低透濕膜則限制蒸氣由地盤進入板體；兩道構造分開處理不同傳輸機制，碎石當下外觀乾燥也不能證明未來不會有蒸氣通過。",
+    "explanation": "粗碎石的大孔隙不利於液態水形成連續毛細上升通道，但其中的空氣間隙並未隔斷水蒸氣擴散。連續低透濕膜則限制蒸氣由地盤進入板體；兩道構造分開處理不同傳輸機制，碎石當下外觀乾燥也不能證明未來不會有蒸氣通過。",
+    "optionExplanations": [
+      "液態的毛細阻斷不等於蒸氣擴散阻隔。",
+      "題設低透濕膜的作用在蒸氣控制，不是承重板。",
+      "正確：同時分辨液水毛細傳輸與水蒸氣擴散。",
+      "細砂可填入粗料孔隙並使毛細路徑更容易形成，仍非設計指定的低透濕層。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Building Science Corporation｜BSI-003 Concrete Floor Problems",
+        "url": "https://buildingscience.com/documents/insights/bsi-003-concrete-floor-problems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-116",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 116,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構防蝕塗裝",
+    "question": "海邊鋼構噴砂後，表面粗糙度符合規格，且肉眼看不到油污或浮鏽，但可溶鹽抽測超過本案塗裝前限值。若要避免塗膜早期劣化，最適當的下一步為何？",
+    "options": [
+      "用較厚底漆蓋住污染即可，不再做鹽分檢測。",
+      "粗糙度達標已代表可溶鹽必然合格，可立即塗裝。",
+      "延後到鋼表面肉眼完全乾燥即可接受，鹽分會自行消失。",
+      "依核准程序去除污染，複驗可溶鹽及其餘表面條件後再塗裝。"
+    ],
+    "answer": 3,
+    "solution": "噴砂後的粗糙度描述表面機械形貌，並不等於檢驗化學污染。過量可溶鹽可能留在看似清潔的鋼表面，與水分進入後的起泡及膜下腐蝕相關。既然檢測已超過本案指定限值，就須按相容且核准的表面處理程序去除污染並複驗。",
+    "explanation": "噴砂後的粗糙度描述表面機械形貌，並不等於檢驗化學污染。過量可溶鹽可能留在看似清潔的鋼表面，與水分進入後的起泡及膜下腐蝕相關。既然檢測已超過本案指定限值，就須按相容且核准的表面處理程序去除污染並複驗。",
+    "optionExplanations": [
+      "加厚不是除鹽，也不能證明超標污染的界面可以接受。",
+      "粗糙度是物理尺度，不能替代可溶鹽濃度量測。",
+      "乾燥可移除水分，但不會使殘留鹽分揮發。",
+      "正確：依實測發現矯正污染，且塗前重新確認其餘條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "WBDG｜Waterfront and Coastal Structures Corrosion Issues",
+        "url": "https://www.wbdg.org/ffc/dod/cpc-source/waterfront-coastal-structures-knowledge-area"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

@@ -28948,7 +28948,7 @@
     "id": "105-construction-09",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "光面鋼筋與混凝土之裹握應力,主要靠下列何者產生?",
     "options": [
       "化學黏性與摩擦力",
@@ -28968,7 +28968,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -28979,13 +28979,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "光面鋼筋之握裹",
+    "explanationSummary": "光面鋼筋無竹節，主要靠界面化學黏著及摩擦傳力。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "握裹讓鋼筋與混凝土在界面傳遞應力、減少相對滑移。光面鋼筋在初始滑移前有界面黏著；黏著逐漸破壞後，仍有摩擦阻力。竹節鋼筋另有肋紋擠壓周邊混凝土所形成的機械咬合，不能套用於光面鋼筋的主要機制。",
+    "optionExplanations": [
+      "同時列出界面黏著和摩擦，正確。",
+      "摩擦有貢獻，但肋紋咬合不是光面主機制。",
+      "材料膨脹並非一般光面鋼筋界面握裹的主要來源。",
+      "有黏著，但誤把機械連鎖列為光面鋼筋的主機制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "光面鋼筋與混凝土握裹試驗研究",
+        "url": "https://doi.org/10.1155/2015/604280"
+      }
+    ]
   },
   {
     "id": "105-construction-10",
@@ -29077,7 +29104,7 @@
     "id": "105-construction-12",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築外殼",
     "question": "下列何者與建築物外牆之熱傳導值(U 值)無關?",
     "options": [
       "空氣層",
@@ -29097,7 +29124,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -29108,13 +29135,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "穩態熱傳透率與方位",
+    "explanationSummary": "同一外牆構造按規範取定氣膜時，方位不直接入U值；空氣層及兩側氣膜都入總熱阻。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "題稱熱傳導值實際以U指整面牆的熱傳透率，不是單一材料的熱傳導率k。U=1/(Ri+ΣR材料+R空氣層+Ro)，材料層R=d/k。換方位會改變日射、表面熱作用與實際負荷，但同構造、同標準氣膜的U不因方位另乘係數。",
+    "optionExplanations": [
+      "空氣層有規定熱阻，加入外牆總熱阻。",
+      "方位影響日射等邊界作用，不直接改變此計算式，故選。",
+      "外表面與外氣之間的熱阻為Ro。",
+      "室內側膜熱阻Ri也應計入，不能只計材料。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築節約能源設計技術規範附錄一",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6187"
+      }
+    ]
   },
   {
     "id": "105-construction-13",
@@ -32658,7 +32712,7 @@
     "id": "106-construction-09",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "關於建築木構造性質及工程規劃、設計,下列何者錯誤?",
     "options": [
       "未設置防火被覆之木構造,其柱、梁構材可以預估防火時效內之燃燒炭化深度",
@@ -32678,7 +32732,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -32689,13 +32743,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "炭化設計與防火構造",
+    "explanationSummary": "木構造並非一律非防火構造；符合適用的防火時效與法定構造要求者可按相應等級設計。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "木構件受火外層炭化，耐火設計可按規範估算一定時間的炭化深度及有效殘餘斷面，再查核承載能力、接合部和防火構造。金屬接件的升溫及性能下降另需考量，適當被覆可保護，不能只查木材本體。",
+    "optionExplanations": [
+      "規範允許依受火時間估算未被覆木構件的炭化深度。",
+      "木構造仍可採耐火設計並滿足規範，並非一律不屬防火構造。",
+      "適當被覆可延緩接件升溫，仍需檢核接合細部。",
+      "經中央主管機關認可的材種集成材炭化值可依認可條件使用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜木構造建築物設計及施工技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/960"
+      }
+    ]
   },
   {
     "id": "106-construction-10",
@@ -32830,7 +32911,7 @@
     "id": "106-construction-13",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "下列有關鋼筋混凝土構造之敘述,何者正確?",
     "options": [
       "採用早強混凝土可以避免裂縫的發生",
@@ -32850,7 +32931,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -32861,13 +32942,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水灰比與中性化",
+    "explanationSummary": "水灰比影響孔隙與二氧化碳的傳輸，進而影響中性化速率。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "二氧化碳進入混凝土，與水化產物反應使鹼性降低，鋼筋鈍化膜可能因而失效。其他條件相近時，較高水灰比通常形成較連通的孔隙，較易使中性化深入；仍受養護、濕度、膠結料、環境及保護層影響。",
+    "optionExplanations": [
+      "早強意味強度發展較快，不能排除收縮、溫度或荷載裂縫。",
+      "現澆／預鑄是生產與組裝方式，預力是施力方式，可與前兩者交叉。",
+      "未中性化的混凝土原為高鹼性，不是靠酸性防鏽。",
+      "水灰比透過孔隙結構影響二氧化碳傳輸及中性化。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜鋼筋腐蝕對建築構件耐震與生命週期之研究",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMjgxLzE0NDc5Mjk5NjIxLnBkZg%3D%3D#page=29"
+      }
+    ]
   },
   {
     "id": "106-construction-14",
@@ -32959,7 +33067,7 @@
     "id": "106-construction-16",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土構法",
     "question": "有關混凝土材料在構法上的應用,下列敘述何者正確?\n①原本是澆鑄性的材料 \n②當製成預製混凝土構件使用時,即成為組裝性的材料 \n③當製作混凝土磚使用時,即成為砌築性的材料",
     "options": [
       "①②③",
@@ -32979,7 +33087,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -32990,14 +33098,41 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "澆置、預鑄組裝與砌築",
+    "explanationSummary": "現澆以模板成形，預鑄以成品組裝，混凝土磚以塊材砌築；三項皆成立。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "不要依材料名稱推定工法。拌合料可在工地澆入模板成形；若先於場外成形為梁、柱、牆板，再於工地安裝連接，施工階段屬組裝；製成混凝土磚的塊材可按圖砌築。三種形式可並存，但接合與品管要求各異。",
+    "optionExplanations": [
+      "①現澆、②預鑄組裝、③混凝土磚砌築皆成立。",
+      "只列②③漏掉混凝土拌合料的澆置。",
+      "只列①②漏掉混凝土磚砌築。",
+      "只列①③漏掉預製構件在現場的組裝。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築技術規則建築構造編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "106-construction-17",
@@ -43981,7 +44116,7 @@
     "id": "109-construction-10",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構施工",
     "question": "若必須在鋼骨上開孔時,為確保施工品質,除必須繪製施工詳圖外,下列敘述何者最為適當?",
     "options": [
       "先補強後開孔者,在任何時間地點均可以進行",
@@ -44001,7 +44136,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -44012,13 +44147,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱梁開孔與工廠補強",
+    "explanationSummary": "需開孔時，由設計確認孔位和補強，配合核可詳圖於工廠完成開孔與補強較適當。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "開孔可能減少淨斷面、改變應力分布並影響局部穩定。應先核對設計和施工詳圖，再安排受控的加工、補強及品質檢查。工廠設備、定位與量測較易控制；現場臨時發現衝突，不能以進度為理由自行加工。",
+    "optionExplanations": [
+      "先補強也不代表任何時間與位置可以開孔，仍須核可。",
+      "只將開孔放在工廠、現地才補強，增加施作及檢查不確定性。",
+      "工地進度不是未經核定即現場開孔與補強的依據。",
+      "同在工廠照核可細部完成，較利於尺寸、施工及品質管理。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/157"
+      }
+    ]
   },
   {
     "id": "109-construction-11",
@@ -44223,7 +44385,7 @@
     "id": "109-construction-15",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "結構用木材之分級(grading)是依據其:",
     "options": [
       "防火等級",
@@ -44243,7 +44405,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -44254,13 +44416,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "結構材強度分等",
+    "explanationSummary": "結構材分等用於區分可賦予的結構性能，並非依耐火、防腐或預估年限分級。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "木材在節疤、斜紋、裂隙及材種之間有自然變異。目視分等依影響承載的材質特徵；機械分等利用量測與強度相關的性能，最後用級別對應適用的設計強度與剛度，並非每一支材都做破壞試驗。",
+    "optionExplanations": [
+      "耐火時效是構材或組件的防火設計問題，不是此處分等依據。",
+      "防腐處理按暴露條件和耐久需求另行指定。",
+      "結構用材分等目的是予以適用的結構強度級別。",
+      "服役年限受含水率、環境和維護影響，不是強度分等。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜木構造建築物設計及施工技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/960"
+      }
+    ]
   },
   {
     "id": "109-construction-16",
@@ -44723,7 +44912,7 @@
     "id": "109-construction-26",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構施工",
     "question": "下列何者屬於鋼結構銲道「非破壞檢測法」?\n①鋼結構銲道磁粒檢測法 \n②鋼結構銲道超音波檢測法 \n③鋼結構銲道液滲檢測法 \n④鋼結構銲道目視檢測法",
     "options": [
       "僅①④",
@@ -44743,7 +44932,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -44754,14 +44943,41 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "銲道非破壞檢測原理",
+    "explanationSummary": "磁粒、超音波、液滲和目視，都可在不切取或破壞銲件的前提下檢查銲道。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "目視找外觀不良和幾何偏差；磁粒找鐵磁性材的表面或近表面不連續；液滲找乾淨、無孔隙表面的開口缺陷；超音波藉反射訊號探查內部。方法的適用性與驗收要求由材質、幾何、可能缺陷及適用規範決定，不代表四種方法每道銲縫都必做。",
+    "optionExplanations": [
+      "漏列超音波與液滲。",
+      "漏列可找表面開口缺陷的液滲。",
+      "目視固然屬非破壞檢測，但另外三種也是。",
+      "四種均不藉破壞銲件取樣進行檢查，故選。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/157"
+      }
+    ]
   },
   {
     "id": "109-construction-27",
@@ -60605,7 +60821,7 @@
     "id": "113-construction-39",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "混凝土坍度過低不適於澆置時,下列何者錯誤?",
     "options": [
       "在維持原配比設計之水灰比原則下,加適量清水以調整坍度",
@@ -60625,7 +60841,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -60636,13 +60852,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坍度不足與再拌和",
+    "explanationSummary": "工地添加塑化劑或高性能減水劑後，不得再額外加水。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "先確認坍度不足是否仍在可處理條件內；規範分別列補足用水與化學摻料的管制方式。前者不可超過原配比許可用水並須維持水膠比，後者在工地投藥後不可再加清水；再拌和須達均勻並補做強度試驗。",
+    "optionExplanations": [
+      "是在管制拌和總用水下補足容許量，不是看到坍度低就任意加水。",
+      "把兩種不同的調整方式串在一起，忽略工地投加塑化劑後不得再調加水的限制。",
+      "規範要求攪拌筒至少再轉30轉，且混凝土必須均勻，不能只計轉數。",
+      "額外抗壓試驗用來驗證調整後的品質；按題意原則以每車一組抽樣。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜結構混凝土施工規範部分修正",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg027129/ch02/type1/gov10/num2/Eg.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "113-construction-40",
@@ -60718,7 +60961,7 @@
     "id": "113-construction-41",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構工程",
     "question": "一般鋼構造房屋工地現場的施工順序,何者正確?\n①樑構件吊裝 \n②銲接鎖固 \n③基礎螺栓埋設 \n④柱構件吊裝 \n⑤高拉力螺栓鎖固",
     "options": [
       "④①②⑤③",
@@ -60738,7 +60981,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -60749,14 +60992,41 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "現場吊裝與鎖固順序",
+    "explanationSummary": "題設的一般工序是③埋設基礎螺栓→④吊柱→①吊梁→⑤螺栓鎖固→②銲接。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "沿支承關係解題：柱腳先需要已定位的錨栓；鋼柱立起並暫時穩定後，才有梁端可接合的位置。就本題列出的接合作業，螺栓定位鎖固後再完成銲接；實際吊裝穩定與接合工序仍依核定計畫與圖說，不由選項代替。",
+    "optionExplanations": [
+      "把基礎螺栓排在最後，柱腳在吊裝時沒有先完成的定位條件。",
+      "先從基礎支承建立柱、梁的裝配條件，再按題設完成接合。",
+      "梁柱還沒裝配，高拉力螺栓就無處完成該接合。",
+      "先吊柱與梁，再埋柱腳基礎螺栓，打亂了支承先行的順序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構施工規範，第9至11章",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/157"
+      }
+    ]
   },
   {
     "id": "113-construction-42",
@@ -61894,7 +62164,7 @@
     "id": "113-construction-62",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構工程",
     "question": "有關鋼結構之表面處理與塗裝的描述,下列何者錯誤?",
     "options": [
       "塗料應存放於低於40°C之陰涼處",
@@ -61914,7 +62184,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -61925,13 +62195,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "噴砂粗糙度與塗裝",
+    "explanationSummary": "常見的噴砂表面粗糙度平均值為25至75 μm，不是平均值一律低於25 μm。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "噴砂既清除附著物，也建立塗層所需的表面輪廓。過平會減弱附著，過粗又可能使凸峰處漆膜變薄；應依適用塗層與規範選擇輪廓，不把除鏽等級、粗糙度與漆膜厚度當成同一件事。",
+    "optionExplanations": [
+      "陰涼儲放是對塗料的要求，題列低於40°C與本規範的儲存原則一致。",
+      "動力工具除鏽與噴砂都是常見方法，使用等級須符合設計要求。",
+      "相對濕度影響裸露鋼面再氧化，85%以下是本條解說的建議。",
+      "把粗糙度參考範圍的低端誤作上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 10,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼結構施工規範第7章 表面處理與塗裝",
+        "url": "https://www.nlma.gov.tw/uploads/files/043a934b67b4c20c466ce040c8f70c5a.pdf"
+      }
+    ]
   },
   {
     "id": "113-construction-63",
@@ -62537,7 +62834,7 @@
     "id": "113-construction-73",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "關於水中混凝土使用特密管澆置,下列何者為錯誤?",
     "options": [
       "特密管下流出之混凝土,若在水中橫向流動距離太長,會導致品質下降,因此一般每支特密管澆置面積以30 m² 為上限",
@@ -62557,7 +62854,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -62568,13 +62865,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特密管埋置與水中澆置",
+    "explanationSummary": "核心是維持出口埋入已澆混凝土形成隔水，不能把200 cm當成所有情況的最低值。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "直接讓新拌混凝土穿越水層會洗失水泥漿並離析。特密管用封口或初始塞減少首批混凝土接觸水，之後保持連續供料與出料口埋入；國土署第03310章一版採至少1.5 m，顯示深度須照工程規範，不能一概改寫為2 m。",
+    "optionExplanations": [
+      "單管服務範圍需受控以限制水下橫向流動；30 m²是原題敘述中的一般參考值，不是任何工程的統一上限。",
+      "開澆時用底蓋或隔離塞，是為了避免混凝土直接落入水中。",
+      "在出料受阻時可依規範小幅垂直調整；不能把管口提出混凝土面或任意橫移。",
+      "把必須維持埋管的原則，誤說成任何情況都必須至少埋2 m。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 12,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜第03310章結構用混凝土 §3.2.3",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw/03310.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "113-construction-74",
@@ -64635,7 +64959,7 @@
     "id": "114-construction-26",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構工程",
     "question": "依建築物耐震設計規範所要求,非破壞性檢驗之對象並不包括下列何者?",
     "options": [
       "厚度40 毫米的金屬基板之全厚度銲接",
@@ -64655,7 +64979,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -64666,13 +64990,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震銲道非破壞檢驗",
+    "explanationSummary": "組合型鋼梁翼板與腹板間的製作銲道，不屬題引耐震第7.3節明列的接頭檢驗項。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "讀條文先辨認適用範圍：抗彎矩及特殊抗彎構架的完全束制接頭。清單列接頭與搭接的全滲透銲、柱搭接半滲透銲及厚基板的全厚度銲接。構件自身組立銲道不在該清單，仍可能依其他品質標準或契約受檢。",
+    "optionExplanations": [
+      "40 mm超過規定的38 mm門檻，應於接合完成後檢查銲道後方的不連續情形。",
+      "此類全滲透銲是主要檢驗項目，規範要求100%超音波或X光等試驗。",
+      "這是梁構件本身翼板與腹板間的組立銲道，並非本節特列的接頭檢驗項。",
+      "柱搭接半滲透銲列入；有效銲喉小於19 mm者得免做非破壞檢驗，但仍需連續監工。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物耐震設計規範及解說 §7.3",
+        "url": "https://www.nlma.gov.tw/uploads/files/c329c39e9a3caf4f826049373be38fa5.pdf"
+      }
+    ]
   },
   {
     "id": "114-construction-27",
@@ -66789,7 +67140,7 @@
     "id": "114-construction-61",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆工程",
     "question": "依據公共工程施工綱要規範針對鋁帷幕牆之防火時效及截火填塞(俗稱層間塞)之規定,下列敘述何者錯誤?",
     "options": [
       "針對截火填塞之產品或現場整體單元,業主得要求承包商製作實品大樣,經核可後方得大批製作",
@@ -66809,7 +67160,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -66820,13 +67171,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓層邊緣防火區劃",
+    "explanationSummary": "在帷幕牆與樓板間，EPS板加發泡劑不能僅憑材料組合認定為符合規範的層間塞。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "層間縫會繞過樓板防火區劃。第08911章要求封閉縫隙並達樓板的防火時效，選用的層間塞與工法另須符合防火阻絕章。該章許可岩棉配合適用的面層密封材料，並不是題述EPS加泡劑即可成立。",
+    "optionExplanations": [
+      "實品大樣可在大量安裝前讓業主確認材料與接縫構造；大樣核可不等於耐火試驗。",
+      "目的是恢復樓板邊緣的防火連續性，因此時效須與樓板相同。",
+      "EPS加發泡劑並非該條認可的通用作法，不能代替符合規範的防火阻絕系統。",
+      "使用防火岩棉時仍要處理面層密封，防火補土泥只是依系統選用的面材之一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 10,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜第08911章鋁製帷幕牆 §2.1.6",
+        "url": "https://www.nlma.gov.tw/uploads/files/81470c782ec694f5aea8b79fc9764f36.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "114-construction-62",
@@ -67019,7 +67397,7 @@
     "id": "114-construction-65",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構工程",
     "question": "有關剪力釘之敘述,下列何者錯誤?",
     "options": [
       "剪力釘之長度應大於4 倍剪力釘之直徑",
@@ -67039,7 +67417,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -67050,13 +67428,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "合成梁剪力釘配置",
+    "explanationSummary": "一般剪力釘的側向混凝土保護層至少2.5 cm，鋼浪板肋梁上的剪力釘另有例外。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "剪力釘讓鋼梁與混凝土板能傳遞界面水平剪力。把側向保護層與剪力釘間距分開記：一般側向2.5 cm；軸向最小6d、橫向4d。鋼浪板肋梁上的釘另行規定，不能把一個厚度與間距套入所有板型。",
+    "optionExplanations": [
+      "釘長受釘徑限制；本題的4d是釘身長度要求，不是兩釘的中心間距。",
+      "包覆型以外的合成梁，界面水平剪力依剪力釘傳遞來設計。",
+      "數值及對象均有誤：一般為2.5 cm，鋼浪板肋梁上的剪力釘明列例外。",
+      "一般縱向6d、橫向4d；鋼浪板肋梁上的剪力釘可按該小節的兩向4d規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 11,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼結構極限設計法 §9.6 剪力釘",
+        "url": "https://www.nlma.gov.tw/uploads/files/bd9481c537d581fb3b85430f2f6ddafa.pdf#page=19"
+      }
+    ]
   },
   {
     "id": "114-construction-66",
@@ -67665,7 +68070,7 @@
     "id": "114-construction-75",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程管理",
     "question": "分工結構圖係指依作業性質之不同,將工程細分至一易於掌握、管理的單位,以作為時程管理、成本會計及其各項管理、組織協調的基本結構圖。有關其功能的敘述,下列何者錯誤?",
     "options": [
       "查核各項作業有無遺漏",
@@ -67685,7 +68090,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -67696,13 +68101,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工作分解結構與資訊系統",
+    "explanationSummary": "分工結構圖（WBS）提供管理資料的骨架，不會自行產生工程報表與完整資訊。",
+    "explanationBatch": "2026-12-07-46",
+    "solution": "由總成果往下分解到可指派、估算及追蹤的工作包，再將其連到預算、採購、排程或責任表。編碼可供資訊系統共用，但報表要有資料來源、更新責任與彙整規則；不能把分類骨架等同整套報表系統。",
+    "optionExplanations": [
+      "逐層檢查下層工作包是否涵蓋上層成果，有助找出遺漏或重複。",
+      "工作包可依介面與專業組合，作為評估分標範圍的一項依據。",
+      "工作包可接責任分派矩陣，明確區分誰執行與誰負責。",
+      "WBS僅提供報表歸類骨架，實際數據與完整資訊仍須其他流程建立。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 12,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NASA｜Work Breakdown Structure Handbook",
+        "url": "https://ntrs.nasa.gov/citations/20210023927"
+      }
+    ]
   },
   {
     "id": "114-construction-76",
