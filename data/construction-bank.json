@@ -40514,7 +40514,7 @@
     "id": "108-construction-09",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚石構造",
     "question": "有關紅磚牆體砌築施工之規定,下列敘述何者錯誤?",
     "options": [
       "砌磚時應四周同時並進,每日所砌高度不得超過1 公尺,收工時須砌成階梯形接頭,其露出於接縫之水泥砂漿應在未凝固前刮去,並用草蓆或監造人核可之覆蓋物遮蓋妥善養護",
@@ -40534,7 +40534,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國108年考題，依紅磚規範第7.5節；不可把紅磚的預濕和砌築限制套用到不同砌體。",
     "image": "assets/108-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -40545,13 +40545,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "紅磚砌築含水狀態",
+    "explanationSummary": "紅磚進場儲存保持乾燥，不等於乾磚直接砌築。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "依磚構造規範 §7.5，砌築前預濕到飽和面乾：磚孔隙先吸水，表面不留游離水，才不會從新拌灰縫抽走太多水分。乾燥紅磚反而容易吸水，妨礙砂漿水化和界面黏結。把第 (1) 款儲放條件與第 (2) 款砌築前處理分開，便能看出 C 顛倒了兩個階段。",
+    "optionExplanations": [
+      "第 (8) 款確有紅磚每日砌高 1 公尺上限、停工接頭形狀和覆蓋養護要求。",
+      "第 (7) 款要求接觸面灰漿飽滿、灰縫 8–10 mm，並列出頂層填縫與補強作法。",
+      "完全乾燥的紅磚容易吸走砂漿的水，正確狀態是飽和面乾。",
+      "第 (10) 款規定預設鐵件、楔形木磚時須在砌築過程妥善安置，並處理防腐。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部《建築物磚構造設計及施工規範》第 7.5 節",
+        "url": "https://www.nlma.gov.tw/uploads/files/21f35e1b0052a5fa64a7d0d7fd09a73f.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "108-construction-10",
@@ -41257,7 +41284,7 @@
     "id": "108-construction-24",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚石構造",
     "question": "8 層樓高的大學宿舍主結構之外的紅磚隔間牆,若全部改採RC 構造,將會有何改變?",
     "options": [
       "增加整體建築物重量",
@@ -41277,7 +41304,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -41288,13 +41315,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "隔間牆自重比較",
+    "explanationSummary": "在隔間尺寸相近的題設下，普通鋼筋混凝土隔間自重較大。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "隔間雖不是主結構，牆重仍是永久載重並傳到樓板及梁。先用相近的牆面積與厚度比較，則體積大致相同，重量依材料單位重而定；通常同體積的普通 RC 較重，故題意選 A。若實案改用明顯較薄的牆或特殊輕質材料，則必須依構造圖重算每平方米重量，不能只看材料名稱。",
+    "optionExplanations": [
+      "同量體下普通 RC 的單位重通常較大，非承重隔間自重同樣計入永久載重。",
+      "裂縫也與收縮、養護、配筋、拘束與施工接縫有關，不能由材質替換必然推出。",
+      "隔音取決於整體牆面質量、縫隙和側向傳音，不能直接說隔壁一定更容易聽見。",
+      "地震倒塌風險須檢核固定、支承、層間變形及面外行為，增加重量不等於必然更易倒塌。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築技術規則建築構造編第15條（牆壁量重）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "108-construction-25",
@@ -42636,7 +42690,7 @@
     "id": "108-construction-52",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚石構造",
     "question": "依據磚構造設計及施工規範,下列敘述何者錯誤?",
     "options": [
       "磚造建築物,建築物高度不得超過9 公尺,簷高不得超過7 公尺",
@@ -42656,7 +42710,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國108年考題，依磚構造規範第1–3章一般規定。特殊設計仍須按適用條件判斷。",
     "image": "assets/108-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -42667,13 +42721,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "磚造高度、灰漿與埋管",
+    "explanationSummary": "埋管並非一律禁止，關鍵是不得削弱結構或破壞防火。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "第 1 章限制普通磚造建築物的總高與簷高；第 2 章分別規定磚與砌築用砂漿的強度，不能混用；第 3 章則針對屋頂和陽臺等自由端牆體規定補強。§3.5 對埋管採安全及防火的性能限制，而非一律不得埋管。這不是任意開深槽的許可，實務仍應檢查牆體、管位與防火需求。",
+    "optionExplanations": [
+      "普通磚造建築物在 §1.3.2 的建築物高與簷高分別受 9 m 與 7 m 限制。",
+      "第 2 章紅磚牆用水泥砂漿設計抗壓強度下限為 100 kgf/cm²，這不是紅磚本身的強度。",
+      "§3.4 要求以 RC 梁柱補強這些面外較易傾倒的牆體，不可只用磚砌。",
+      "§3.5 要求不影響結構安全與防火，不是全面禁止，故此敘述錯誤。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部《建築物磚構造設計及施工規範》第 1 至 3 章",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/246"
+      }
+    ]
   },
   {
     "id": "108-construction-53",
@@ -46766,7 +46847,7 @@
     "id": "109-construction-53",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚石構造",
     "question": "紅磚牆體砌築每日收工時所留接頭型式應為下列何者?",
     "options": [
       "順丁型",
@@ -46786,7 +46867,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -46797,19 +46878,46 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "停工處的砌築接合",
+    "explanationSummary": "每日收工留階梯形接頭，和整面牆的順丁排列不是同一概念。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "參考 §7.5(8) 及圖 R7.1。這題問尚未完成的牆端：各皮磚逐級退縮形成踏步，讓翌日的新砌磚能沿著前一天的砌層繼續錯縫，不在同一垂直面留下貫通接縫。順磚、丁磚說的是磚長邊或短邊如何排列，不能拿來回答停工端部的形狀。",
+    "optionExplanations": [
+      "順丁描述磚面方向或砌法，並非此題的停工接頭輪廓。",
+      "階梯型能在逐皮接續時維持錯縫，與條文及示意圖一致。",
+      "鋸齒伸出不等於圖 R7.1 的逐皮退縮，不是本款指定的收頭。",
+      "交丁也屬砌法分類，不能取代階梯接頭的規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部《建築物磚構造設計及施工規範》圖 R7.1",
+        "url": "https://www.nlma.gov.tw/uploads/files/21f35e1b0052a5fa64a7d0d7fd09a73f.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "109-construction-54",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "依據木構造建築物設計及施工技術規範規定,下列何者為木構件之接合扣件?\n①釘 \n②鳳尾釘 \n③木螺絲釘 \n④螺栓 \n⑤膨脹螺栓 \n⑥突端螺栓 \n⑦穿孔釘",
     "options": [
       "①②④⑤⑥",
@@ -46829,7 +46937,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國109年考題；原卷⑥用語與規範「突端螺釘」不同，保留原卷及官方答案。",
     "image": "assets/109-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -46840,14 +46948,41 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "規範列舉的木構件扣件",
+    "explanationSummary": "依第六章對照釘、木螺絲釘、螺栓、突端螺釘和穿孔釘。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "將七項逐一對照規範 §6.2–6.6：釘、木螺絲釘與突端螺釘、螺栓、穿孔釘屬該章所列接合方式。原卷⑥作「突端螺栓」，規範的名稱是「突端螺釘」（lag screw），此處依正式答案按命題所指的項目判讀。②不在這組規範名稱，⑤擴張錨定用件也不能直接當成本題列舉的木構件接合扣件，因此組合為①③④⑥⑦。",
+    "optionExplanations": [
+      "含未列入本組的②和⑤，又未列木螺絲釘與穿孔釘。",
+      "①③④⑥⑦符合命題對照；注意⑥在規範稱突端螺釘。",
+      "誤列②，且漏掉 §6.4 的螺栓④。",
+      "把基材錨固用⑤當成本題木接合類型，又漏掉④。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部《木構造建築物設計及施工技術規範》第六章",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/rule6-2.pdf"
+      }
+    ]
   },
   {
     "id": "109-construction-55",
@@ -47068,7 +47203,7 @@
     "id": "109-construction-60",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工與設計",
     "question": "依據建築物無障礙設施設計規範,獨棟或連棟建築物之室外通路其地面坡度不得大於多少?",
     "options": [
       "1/6",
@@ -47088,7 +47223,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -47099,19 +47234,46 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "獨棟及連棟住宅室外通路",
+    "explanationSummary": "符合規範 §202.4 適用條件時，室外通路地面坡度上限為 1/10。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "先區別 §203.2 的一般室外通路與 §202.4 的獨棟或連棟住宅特例。一般室外通路原則上限 1/15；符合 §202.4 的適用條件時採 1/10。若超過適用上限，則應依第 206 節的坡道規定設置，不能把坡道條件當成一般地面通路的上限。",
+    "optionExplanations": [
+      "1/6 比 1/10 更陡，不是本條上限。",
+      "1/10 符合題示獨棟或連棟特例。",
+      "1/12 常見於坡道規定，不是這個特例的上限。",
+      "1/15 屬一般室外通路，不是題示特例。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範（108年施行版及勘誤）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      }
+    ]
   },
   {
     "id": "109-construction-61",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工與設計",
     "question": "依據建築物無障礙設施設計規範,扶手端部應作防勾撞處理。下列何者為錯誤的作法?",
     "options": [
       "扶手端部向下彎延伸30 公分",
@@ -47131,7 +47293,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -47142,19 +47304,46 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "扶手端部回收及延伸方向",
+    "explanationSummary": "樓梯的 30 公分是水平延伸長度，不是向下彎的長度。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "依圖 207.3.4 與樓梯扶手 §304.2，回收端部是避免自由端勾掛衣物或碰撞；梯段端部另有水平延伸至少 30 公分的要求，延伸不得突出走道。固定回牆、回接欄杆或地面都是圖示作法，不得用向下彎 30 公分取代水平延伸。",
+    "optionExplanations": [
+      "把水平延伸誤當向下彎伸，且沒有示出端部回收固定。",
+      "向下接回欄杆，不留下突出的自由端。",
+      "回接固定在地面是圖示作法之一。",
+      "端部回彎貼牆固定能減少勾撞。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範（108年施行版及勘誤）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      }
+    ]
   },
   {
     "id": "109-construction-62",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工與設計",
     "question": "依據建築物無障礙設施設計規範,樓梯上所有梯級之級高及級深應統一,級高為(R),級深為(T), 2 R+T 應介於多少公分之間?",
     "options": [
       "45~55",
@@ -47174,7 +47363,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -47185,13 +47374,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙樓梯級高級深的組合",
+    "explanationSummary": "無障礙梯級的組合條件為 55≤2R＋T≤65 公分。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "除級高 R 與級深 T 應分別一致，規範第 3 章還須同時核對級高 ≤16 公分、級深 ≥26 公分及 2R＋T 的範圍。例如 R＝15、T＝30 時得 60 公分，三項皆符合；單獨符合其中一項並不夠。這是無障礙樓梯考點，不宜推成所有用途的一般樓梯唯一條件。",
+    "optionExplanations": [
+      "45 至 55 包含低於下限的情況。",
+      "55 與 65 兩端都含在允許範圍。",
+      "超過 65 即不符 2R＋T 的上限。",
+      "75 至 85 不屬題問梯級組合，不要與扶手高度混淆。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範（108年施行版及勘誤）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      }
+    ]
   },
   {
     "id": "109-construction-63",
@@ -48307,7 +48523,7 @@
     "id": "110-construction-07",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造與防火",
     "question": "下列何者不是木構造防火設計?",
     "options": [
       "木構造梁柱構架構材之最小斷面應依防火時效設計,於時效內燃燒之殘餘斷面須符合結構設計承載能力所需之最小斷面尺寸規定",
@@ -48327,7 +48543,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -48338,13 +48554,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "火災後殘餘承載及接合保護",
+    "explanationSummary": "表面預先碳化不能代替防火時效證明。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "木構造規範第 9 章區分受火後有效殘餘斷面、接合部的高溫保護，以及框組空腔的阻火。炭層會改變熱傳，卻不能由表面已有炭層推定整個構造達標。須依構法走適用計算、列舉或認可試驗等方式，並核對接頭是否也能維持承載。",
+    "optionExplanations": [
+      "受火一段時間後仍須確認殘餘梁柱承載。",
+      "金屬接合件可藉適用被覆或配置在受保護的位置降低受火影響。",
+      "空腔阻火可減少火煙沿相通空間蔓延。",
+      "表面碳化本身無法證明耐火及殘餘承載，所以選它。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜木構造建築物設計及施工技術規範第9章",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg027017/ch02/type1/gov10/num1/Eg.pdf"
+      }
+    ]
   },
   {
     "id": "110-construction-08",
@@ -49018,7 +49261,7 @@
     "id": "110-construction-20",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨鋼筋混凝土",
     "question": "下列關於鋼骨鋼筋混凝土(SRC)構造的敘述,何者錯誤?",
     "options": [
       "矩形斷面之SRC 構材至少應於斷面四個角落各配置一根主筋",
@@ -49038,7 +49281,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國110年考題。B 的原卷與施工規範解說措辭不同，以官方答案 C 作答。",
     "image": "assets/110-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -49049,13 +49292,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "主筋與鋼骨淨距",
+    "explanationSummary": "平行主筋到板面的淨距須同時檢查 25 mm 和 1.25 倍粗骨材最大粒徑。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "先分辨量測對象。當主筋與鋼板面平行時，最小淨距取 25 mm 與粗骨材最大粒徑 1.25 倍兩者較大，留出混凝土通過並包覆鋼筋的空間。15 mm 是腹板貫穿孔邊至銲道邊的要求，不是主筋至板面的淨距。官方選 C；B 是題目對接頭避讓布置的寫法，規範解說實際說梁主筋不宜布在翼板正上方或正下方，勿把它當作所有構造的無條件禁令。",
+    "optionExplanations": [
+      "矩形 SRC 構件的四角是基本主筋配置位置。",
+      "指梁柱交會處避免主筋與柱內鋼骨衝突；原規範在這個細節寫「不宜」，比原題措辭精確。",
+      "把貫穿孔到銲道的距離誤套到平行主筋；兩個淨距的量測對象和目的都不同。",
+      "確需開孔且經核可時，孔緣至銲道邊須留至少 15 mm，另須避開銲接扇形孔。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部《鋼骨鋼筋混凝土構造施工規範》第 4.3 節與解說",
+        "url": "https://www.nlma.gov.tw/uploads/files/75c5b25e4b4075d353c5c5f5b59f674a.pdf#page=11"
+      }
+    ]
   },
   {
     "id": "110-construction-21",
@@ -49131,7 +49401,7 @@
     "id": "110-construction-22",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "使用結構用木材來進行木造建築施工時,在木材之選擇上,下列何者錯誤?",
     "options": [
       "結構用木材應採用乾燥木材,其平均含水率在19%(含)以下",
@@ -49151,7 +49421,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -49162,13 +49432,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "結構用木材選材與配材",
+    "explanationSummary": "選材應避免未成熟材比例過高，而非刻意提高其比例。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "木構造規範 §4.2.3 與 §4.2.4 把乾燥條件、構件的局部缺陷及材料分等分開。未成熟材在規範解說中的一般特性是密度及強度較低且變異較大，尤其不應為結構用途刻意提高其佔比。配材仍要看力的傳遞：受彎材跨中附近避免缺陷，鐵件接合部位避免角隅缺損。",
+    "optionExplanations": [
+      "§4.2.3 的結構木材平均含水率上限為 19%，含等號。",
+      "常見受彎構材的跨中是彎矩較大的區段，應依規範避免缺點。",
+      "未成熟材比例過高不是優點，與 §4.2.4 選材規定相反。",
+      "角隅缺損會改變扣件周圍有效木材，接合部位宜避用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部《木構造建築物設計及施工技術規範》第 4.2.3–4.2.4 節",
+        "url": "https://www.nlma.gov.tw/uploads/files/c3069fb4ce95f330816455e1f10e5b11.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "110-construction-23",
@@ -50840,7 +51137,7 @@
     "id": "110-construction-55",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工與設計",
     "question": "關於無障礙昇降機入口處引導標誌相關尺寸(公分)規定,何者正確?",
     "options": [
       "A:180~190",
@@ -50860,7 +51157,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -50871,7 +51168,7 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/110-55.webp",
@@ -50883,7 +51180,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "昇降機入口標示的高度基準",
+    "explanationSummary": "圖 B 浮凸字版中心距樓地板 135 公分。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "依 §§403.2、403.3.2、404.2 與 404.3，先區分平行牆面標誌「下緣」、浮凸樓層標誌「中心」及下組呼叫鈕「中心」。浮凸字版中心高 135 公分；主要入口標誌下緣為 180–200 公分，下組呼叫鈕中心為 85–90 公分，前方不同材質警示地板為 30×60 公分。",
+    "optionExplanations": [
+      "平行牆面標誌下緣為 180–200 公分，非 180–190。",
+      "樓層浮凸標誌中心高 135 公分。",
+      "圖 C 下組呼叫鈕中心高 85–90 公分，非 75–85。",
+      "不同材質地板為 30×60 公分，50 公分不是規定尺寸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範（108年施行版及勘誤）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      }
+    ]
   },
   {
     "id": "110-construction-56",
@@ -51162,7 +51486,7 @@
     "id": "110-construction-61",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土施工",
     "question": "依「結構混凝土施工規範」,下列對於鋼筋的敘述何者正確?",
     "options": [
       "大於D36 之鋼筋,除另按混凝土結構設計規範規定者外,不得搭接",
@@ -51182,7 +51506,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國110年考題；按題目引用的施工規範說明。現行工程請核對最新設計及施工規範。",
     "image": "assets/110-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -51193,13 +51517,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼筋搭接、加工與排置",
+    "explanationSummary": "大於 D36 的鋼筋不得任意搭接，設計規範明列的例外除外。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "本題依當時施工規範 §§5.4–5.6。搭接靠周圍混凝土傳遞鋼筋應力，不是單純把兩根鋼筋重疊；§5.4.1 解說引用設計規範，針對大於 D36 的鋼筋設搭接限制並保留列明的例外。彎曲尺寸要看鋼筋、位置及用途，彎曲加工也有核准加熱的例外。排置允差則依量測項目分別判定，不能以一組對稱正負值概括。",
+    "optionExplanations": [
+      "門檻是大於 D36，且選項保留依設計規範認定的例外，並非把所有續接方式都禁掉。",
+      "最小彎曲內徑並非一律 5db，例如表 5.6.8(1) 部分埋置的 D10–D25 為 6db。",
+      "常溫彎曲可有核准例外，解說亦區分高溫裁剪與預熱彎曲；「均」太絕對。",
+      "表 5.6.11 有單向或不對稱條件，例如部分頂層鋼筋為 −5／+10 mm，不全是 ±。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部《結構混凝土施工規範》第五章（考題引用版）",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=47"
+      }
+    ]
   },
   {
     "id": "110-construction-62",
@@ -52275,7 +52626,7 @@
     "id": "111-construction-02",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火構造",
     "question": "關於具有1 小時以上防火時效之牆壁,下列敘述何者錯誤?",
     "options": [
       "鋼筋混凝土造、鋼骨鋼筋混凝土造或鋼骨混凝土造厚度在6 公分以上者",
@@ -52295,7 +52646,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -52306,13 +52657,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第 73 條一小時牆壁防火時效",
+    "explanationSummary": "列舉的 RC、SRC 及鋼骨混凝土牆至少厚 7 公分。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "建築設計施工編第 73 條按材料列出具一小時以上防火時效的牆構造。RC、SRC 或鋼骨混凝土須達 7 公分。鋼骨覆面應核對雙面的各別厚度，不能把兩面加總來抵充一面不足；不採列舉做法時，仍可能採符合中央主管建築機關認可的同等以上防火性能構造。",
+    "optionExplanations": [
+      "列舉厚度至少 7 公分，6 公分不足。",
+      "鋼骨雙面覆鐵絲網水泥粉刷各至少 3 公分，列舉砌材則各至少 4 公分。",
+      "磚石、無筋混凝土或水泥空心磚達 7 公分屬列舉路徑。",
+      "經中央建築主管機關認可的同等以上構造也是條文路徑。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 1,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第73條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=73"
+      }
+    ]
   },
   {
     "id": "111-construction-03",
@@ -54997,7 +55375,7 @@
     "id": "111-construction-55",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工與設計",
     "question": "依據「建築物無障礙設施設計規範」設置無障礙樓梯雙層扶手時,下圖中扶手A 及B 的高度為何?",
     "options": [
       "A = 65 cm 及B = 75 cm",
@@ -55017,7 +55395,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -55028,7 +55406,7 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/111-55.webp",
@@ -55040,7 +55418,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙層扶手高度",
+    "explanationSummary": "圖 A 下層扶手 65 公分，圖 B 上層扶手 85 公分。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "規範 §304.1 對無障礙樓梯的雙道扶手，指定低道 65、高道 85 公分。讀圖先辨認兩條可抓握的扶手，別把圖中外側欄杆高度或單道扶手的 75–85 公分範圍移用到雙道。雙道的目的，是讓不同可及高度的人有可用的握持位置。",
+    "optionExplanations": [
+      "A 的 65 正確，B 應為 85 而非 75。",
+      "70 和 80 都不是圖示雙道樓梯扶手的指定高度。",
+      "A 65 與 B 85 均相符。",
+      "B 的 85 正確，A 應為 65 而非 60。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 6,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範（108年施行版及勘誤）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      }
+    ]
   },
   {
     "id": "111-construction-56",
@@ -55331,7 +55736,7 @@
     "id": "111-construction-62",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工圖",
     "question": "依「公共建築物建造執照無障礙設施工程圖樣種類及說明書應標示事項表」規定,應標示之構造詳圖比例尺為何?",
     "options": [
       "無規定",
@@ -55351,7 +55756,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -55362,13 +55767,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建照構造詳圖最小比例尺",
+    "explanationSummary": "無障礙設施構造詳圖的比例尺不得小於 1:50。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "先看題問的圖種是構造詳圖，不是位置圖或全棟平面圖。考時舊表定 1:50 為最小比例，使設施尺寸和作法可供清楚審查。同一物件畫成 1:20 比 1:50 大，可更詳細；1:100 及 1:200 則更小。112 年新版表名刪除「公共建築物」，實務請比對新版表與適用範圍。",
+    "optionExplanations": [
+      "舊表設有構造詳圖比例尺下限。",
+      "1:50 就是題示詳圖的最小比例。",
+      "1:100 使物件紙面投影更小，未達最小比例。",
+      "1:200 更小，也不符合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "澎湖縣政府轉載內政部｜考時公共建築物建照無障礙設施工圖表",
+        "url": "https://www.penghu.gov.tw/uploaddowndoc?file=unit02%2F201207161617320.pdf&filedisplay=%E6%96%B0%E5%BB%BA%E5%85%AC%E5%85%B1%E5%BB%BA%E7%AF%89%E7%89%A9+%E2%94%80+%E7%9B%B8%E9%97%9C%E6%B3%95%E4%BB%A4+%E2%94%80+%E6%A8%99%E7%A4%BA.pdf&flag=doc#page=1"
+      }
+    ]
   },
   {
     "id": "111-construction-63",

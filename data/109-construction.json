@@ -2713,7 +2713,7 @@
     "id": "109-construction-53",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚石構造",
     "question": "紅磚牆體砌築每日收工時所留接頭型式應為下列何者?",
     "options": [
       "順丁型",
@@ -2733,7 +2733,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2744,19 +2744,46 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "停工處的砌築接合",
+    "explanationSummary": "每日收工留階梯形接頭，和整面牆的順丁排列不是同一概念。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "參考 §7.5(8) 及圖 R7.1。這題問尚未完成的牆端：各皮磚逐級退縮形成踏步，讓翌日的新砌磚能沿著前一天的砌層繼續錯縫，不在同一垂直面留下貫通接縫。順磚、丁磚說的是磚長邊或短邊如何排列，不能拿來回答停工端部的形狀。",
+    "optionExplanations": [
+      "順丁描述磚面方向或砌法，並非此題的停工接頭輪廓。",
+      "階梯型能在逐皮接續時維持錯縫，與條文及示意圖一致。",
+      "鋸齒伸出不等於圖 R7.1 的逐皮退縮，不是本款指定的收頭。",
+      "交丁也屬砌法分類，不能取代階梯接頭的規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部《建築物磚構造設計及施工規範》圖 R7.1",
+        "url": "https://www.nlma.gov.tw/uploads/files/21f35e1b0052a5fa64a7d0d7fd09a73f.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "109-construction-54",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "依據木構造建築物設計及施工技術規範規定,下列何者為木構件之接合扣件?\n①釘 \n②鳳尾釘 \n③木螺絲釘 \n④螺栓 \n⑤膨脹螺栓 \n⑥突端螺栓 \n⑦穿孔釘",
     "options": [
       "①②④⑤⑥",
@@ -2776,7 +2803,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國109年考題；原卷⑥用語與規範「突端螺釘」不同，保留原卷及官方答案。",
     "image": "assets/109-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2787,14 +2814,41 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "規範列舉的木構件扣件",
+    "explanationSummary": "依第六章對照釘、木螺絲釘、螺栓、突端螺釘和穿孔釘。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "將七項逐一對照規範 §6.2–6.6：釘、木螺絲釘與突端螺釘、螺栓、穿孔釘屬該章所列接合方式。原卷⑥作「突端螺栓」，規範的名稱是「突端螺釘」（lag screw），此處依正式答案按命題所指的項目判讀。②不在這組規範名稱，⑤擴張錨定用件也不能直接當成本題列舉的木構件接合扣件，因此組合為①③④⑥⑦。",
+    "optionExplanations": [
+      "含未列入本組的②和⑤，又未列木螺絲釘與穿孔釘。",
+      "①③④⑥⑦符合命題對照；注意⑥在規範稱突端螺釘。",
+      "誤列②，且漏掉 §6.4 的螺栓④。",
+      "把基材錨固用⑤當成本題木接合類型，又漏掉④。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部《木構造建築物設計及施工技術規範》第六章",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/rule6-2.pdf"
+      }
+    ]
   },
   {
     "id": "109-construction-55",
@@ -3015,7 +3069,7 @@
     "id": "109-construction-60",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工與設計",
     "question": "依據建築物無障礙設施設計規範,獨棟或連棟建築物之室外通路其地面坡度不得大於多少?",
     "options": [
       "1/6",
@@ -3035,7 +3089,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3046,19 +3100,46 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "獨棟及連棟住宅室外通路",
+    "explanationSummary": "符合規範 §202.4 適用條件時，室外通路地面坡度上限為 1/10。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "先區別 §203.2 的一般室外通路與 §202.4 的獨棟或連棟住宅特例。一般室外通路原則上限 1/15；符合 §202.4 的適用條件時採 1/10。若超過適用上限，則應依第 206 節的坡道規定設置，不能把坡道條件當成一般地面通路的上限。",
+    "optionExplanations": [
+      "1/6 比 1/10 更陡，不是本條上限。",
+      "1/10 符合題示獨棟或連棟特例。",
+      "1/12 常見於坡道規定，不是這個特例的上限。",
+      "1/15 屬一般室外通路，不是題示特例。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範（108年施行版及勘誤）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      }
+    ]
   },
   {
     "id": "109-construction-61",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工與設計",
     "question": "依據建築物無障礙設施設計規範,扶手端部應作防勾撞處理。下列何者為錯誤的作法?",
     "options": [
       "扶手端部向下彎延伸30 公分",
@@ -3078,7 +3159,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3089,19 +3170,46 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "扶手端部回收及延伸方向",
+    "explanationSummary": "樓梯的 30 公分是水平延伸長度，不是向下彎的長度。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "依圖 207.3.4 與樓梯扶手 §304.2，回收端部是避免自由端勾掛衣物或碰撞；梯段端部另有水平延伸至少 30 公分的要求，延伸不得突出走道。固定回牆、回接欄杆或地面都是圖示作法，不得用向下彎 30 公分取代水平延伸。",
+    "optionExplanations": [
+      "把水平延伸誤當向下彎伸，且沒有示出端部回收固定。",
+      "向下接回欄杆，不留下突出的自由端。",
+      "回接固定在地面是圖示作法之一。",
+      "端部回彎貼牆固定能減少勾撞。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範（108年施行版及勘誤）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      }
+    ]
   },
   {
     "id": "109-construction-62",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工與設計",
     "question": "依據建築物無障礙設施設計規範,樓梯上所有梯級之級高及級深應統一,級高為(R),級深為(T), 2 R+T 應介於多少公分之間?",
     "options": [
       "45~55",
@@ -3121,7 +3229,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3132,13 +3240,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙樓梯級高級深的組合",
+    "explanationSummary": "無障礙梯級的組合條件為 55≤2R＋T≤65 公分。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "除級高 R 與級深 T 應分別一致，規範第 3 章還須同時核對級高 ≤16 公分、級深 ≥26 公分及 2R＋T 的範圍。例如 R＝15、T＝30 時得 60 公分，三項皆符合；單獨符合其中一項並不夠。這是無障礙樓梯考點，不宜推成所有用途的一般樓梯唯一條件。",
+    "optionExplanations": [
+      "45 至 55 包含低於下限的情況。",
+      "55 與 65 兩端都含在允許範圍。",
+      "超過 65 即不符 2R＋T 的上限。",
+      "75 至 85 不屬題問梯級組合，不要與扶手高度混淆。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範（108年施行版及勘誤）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      }
+    ]
   },
   {
     "id": "109-construction-63",

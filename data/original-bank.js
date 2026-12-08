@@ -27670,5 +27670,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-173",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 173,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開挖與施工安全",
+    "question": "道路旁將開挖狹長管溝，核准計畫要求控制溝壁側移，以保護緊鄰的既有管線。工班擬改用只保護盒內作業者的溝槽護箱，不另外支撐溝壁。就已指定的位移控制目標，何者正確？",
+    "options": [
+      "一般護箱不能替代控制溝壁與鄰管位移的支撐，變更須另經工程評估及核准",
+      "護箱只要比溝窄，就能保證溝壁不動",
+      "作業者不在盒內，護箱即可保證溝邊管線零沉陷",
+      "只要鋼板夠厚，就不必核對系統功能與受力"
+    ],
+    "answer": 0,
+    "solution": "護箱的主要任務是在發生崩土時保護箱內作業者；擋土支撐則約束開挖壁，限制周圍土體及鄰管位移。題設要求後一種功能，不能因為兩者都與開挖安全有關便視為等同。變更須由計畫權責者核定。",
+    "explanation": "護箱的主要任務是在發生崩土時保護箱內作業者；擋土支撐則約束開挖壁，限制周圍土體及鄰管位移。題設要求後一種功能，不能因為兩者都與開挖安全有關便視為等同。變更須由計畫權責者核定。",
+    "optionExplanations": [
+      "正確：把人員防護與土體位移控制分開，且維持核准程序。",
+      "箱體比溝窄不會自動形成溝壁支承。",
+      "作業者位置不改變土壓與管線位移條件。",
+      "鋼板厚度只是一項參數，不能代替功能及受力證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. OSHA：Technical Manual – Excavations and Trenching",
+        "url": "https://www.osha.gov/otm/section-5-construction-operations/chapter-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-174",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 174,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃加工與安裝",
+    "question": "玻璃門片已完成全強化熱處理，五金定位複核才發現少了一個螺栓孔。圖面要求保留同種安全玻璃及核准五金。何者適當？",
+    "options": [
+      "現場用水冷鑽孔即可恢復熱處理前的可加工性",
+      "暫停安裝、複核孔位，重新製作並在熱處理前完成孔及必要邊部加工",
+      "局部退火即可保證原安全玻璃性能不變",
+      "把玻璃邊緣深磨成缺口代替圓孔"
+    ],
+    "answer": 1,
+    "solution": "全強化玻璃靠熱處理形成表面與內部的應力分布。完成後再鑽孔或深磨，可能破壞應力平衡使玻璃破裂，也不能證明原性能。應先複核玻璃及五金加工圖，改由重製流程在強化前完成必要加工。",
+    "explanation": "全強化玻璃靠熱處理形成表面與內部的應力分布。完成後再鑽孔或深磨，可能破壞應力平衡使玻璃破裂，也不能證明原性能。應先複核玻璃及五金加工圖，改由重製流程在強化前完成必要加工。",
+    "optionExplanations": [
+      "冷卻鑽頭不能消除玻璃本身的強化應力。",
+      "正確：按正確次序重製，仍符合原核准玻璃及五金細部。",
+      "局部受熱會牽涉應力及性能變化，不能保證不變。",
+      "切缺口仍是強化後加工，也擅改五金固定形狀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "National Glass Association：Fabrication Prior to Heat-Treatment",
+        "url": "https://members.glass.org/cvweb/cgi-bin/msascartdll.dll/ProductInfo?productcd=IMPORTANCEFABRICATIO"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-175",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 175,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土材料與試驗",
+    "question": "一車新拌混凝土採多孔輕質粒料，合約要求用核准標準驗證含氣量。有人想套用一般密實粒料的壓力法。何者最合理？",
+    "options": [
+      "直接把坍度當含氣量",
+      "由日後的抗壓試體破壞荷重反推",
+      "採用適用輕質粒料的容積法，避免一般壓力法受到粒料孔隙干擾",
+      "把壓力法的加壓值翻倍，即可扣除粒料含氣"
+    ],
+    "answer": 2,
+    "solution": "壓力法利用空氣受壓時的反應估計含氣量；多孔輕質粒料的孔隙也可能參與這個反應，所以不能直接當成密實粒料混凝土判讀。容積法適用於題設材料，仍須取代表性試樣並遵循核准程序。",
+    "explanation": "壓力法利用空氣受壓時的反應估計含氣量；多孔輕質粒料的孔隙也可能參與這個反應，所以不能直接當成密實粒料混凝土判讀。容積法適用於題設材料，仍須取代表性試樣並遵循核准程序。",
+    "optionExplanations": [
+      "坍度是工作性指標，不會唯一對應某一含氣量。",
+      "強度還受配比、養護等多項因素影響，不能直接反推。",
+      "正確：所選方法符合多孔輕質粒料的試驗適用性。",
+      "任意調高試驗壓力不能分離粒料孔隙影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ACI：Air Content Methods for Lightweight Aggregates",
+        "url": "https://www.concrete.org/frequentlyaskedquestions.aspx?faqid=823"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-176",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 176,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工交通與臨時通路",
+    "question": "一段原有路緣坡道的人行道施工暫封，核准交維計畫要求有等效無障礙通路。臨時繞道圖只有告示，接回原人行道處另有高差。何者最適當？",
+    "options": [
+      "只用警示燈提醒行人自行越過高差",
+      "用警示帶分隔，請輪椅使用者遇高差時改走車道",
+      "只驗證通路中間最寬處，無須檢查接回原路的位置",
+      "封閉前驗證整條替代動線，處理接回處高差並用清楚的連續界線隔開工區"
+    ],
+    "answer": 3,
+    "solution": "無障礙通路須從起點到接回路網全程可用。任何最窄點、接續高差或不能辨識的工區邊界，都可能使整段動線失效。告示有導引作用但不能移除實體障礙；本題依核准計畫的功能判斷，不將國外範例當成本地尺寸規定。",
+    "explanation": "無障礙通路須從起點到接回路網全程可用。任何最窄點、接續高差或不能辨識的工區邊界，都可能使整段動線失效。告示有導引作用但不能移除實體障礙；本題依核准計畫的功能判斷，不將國外範例當成本地尺寸規定。",
+    "optionExplanations": [
+      "提示高差不等於解決輪椅通過需求。",
+      "鬆散警示帶不能替代連續分隔，也不能以進入車道解決。",
+      "中段夠寬不代表入口與出口連通。",
+      "正確：同時驗證全程可達、高差接續及工區分隔。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA MUTCD Part 6：Temporary Pedestrian Facilities",
+        "url": "https://mutcd.fhwa.dot.gov/pdfs/11th_edition/part6.pdf#page=150"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-177",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 177,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "基礎工程與品質查驗",
+    "question": "某螺旋樁核准條件是同時達到最小樁尖埋置深度及最小有效安裝扭矩，且不超過允許扭矩。還差 1.0 m 即已達到最小扭矩，可能遇到局部硬夾層。何者合理？",
+    "options": [
+      "記錄深度、扭矩與異常，遵循限值並依核准程序評估，不單憑扭矩結案",
+      "達到最小扭矩後，最小深度自動失效",
+      "無須核對設備限值，直接將扭矩加倍鑽進",
+      "在紀錄上將實測樁尖深度改為設計深度"
+    ],
+    "answer": 0,
+    "solution": "安裝扭矩是施工證據之一，但題設明訂兩項驗收條件要同時滿足。提前取得高扭矩可能與土層變化有關，也須核查樁材與設備限制。保留可追溯實測並由權責者依核准流程判讀，比將單項證據當作整體驗收更可靠。",
+    "explanation": "安裝扭矩是施工證據之一，但題設明訂兩項驗收條件要同時滿足。提前取得高扭矩可能與土層變化有關，也須核查樁材與設備限制。保留可追溯實測並由權責者依核准流程判讀，比將單項證據當作整體驗收更可靠。",
+    "optionExplanations": [
+      "正確：維持兩項門檻及最大操作限制，並記實交由權責者評估。",
+      "題設沒有以扭矩替代深度的條件。",
+      "無視限值可能造成設備或樁損傷，也不等於辨識地層。",
+      "改寫實測會破壞驗收可追溯性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Hubbell CHANCE：Helical Pile Inspection",
+        "url": "https://blog.hubbell.com/en/chancefoundationsolutions/helical-pile-inspection-supervisor-responsibilities-on-the-construction-site"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-178",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 178,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構銲接與品質查驗",
+    "question": "同批已清潔鋼板採外加保護氣體的銲接程序試作，移到屋頂後，陣風時的銲道氣孔增加。已確認供氣通暢且未改銲材。何者合理？",
+    "options": [
+      "風只會改變作業舒適度",
+      "陣風可能吹散熔池周圍的保護氣體，應按核准程序驗證遮風及重試結果",
+      "是風吹走已冷卻的固體銲道，磨平表面即可",
+      "自行把流量開到最大，就不必遵循核准程序"
+    ],
+    "answer": 1,
+    "solution": "保護氣體的作用是隔離熔池與周圍空氣。氣管暢通不表示熔池附近的氣罩在陣風下仍完整。可按核准程序確認遮風、作業環境及重試結果，將風列為可能成因；不能只憑現象認定所有氣孔都由風造成。",
+    "explanation": "保護氣體的作用是隔離熔池與周圍空氣。氣管暢通不表示熔池附近的氣罩在陣風下仍完整。可按核准程序確認遮風、作業環境及重試結果，將風列為可能成因；不能只憑現象認定所有氣孔都由風造成。",
+    "optionExplanations": [
+      "氣罩本身能受外界氣流干擾。",
+      "正確：兼顧可能成因及按核准條件驗證的流程。",
+      "氣孔可在凝固過程形成，磨平表面不能確認內部品質。",
+      "任意增流量不能保證氣罩有效，也可能偏離核准程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Lincoln Electric：GMAW vs. FCAW-S – External Shielding and Wind",
+        "url": "https://qacd10.lincolnelectric.com/en/Welding-and-Cutting-Resource-Center/Process-and-Theory/GMAW-vs-FCAWS-Process"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-179",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 179,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "設備基座與二次灌漿",
+    "question": "設備底板下使用核准的流動型水泥質材料灌漿，施工說明要求從單側連續進漿、對側排氣。工班擬從四周同時灌入並封透氣口。哪項最符合原做法的目的？",
+    "options": [
+      "四周同時進漿必不會困住中央空氣",
+      "先封透氣口能加速排氣",
+      "讓單一漿面前進，把空氣推往對側出口以降低空洞風險",
+      "只要材料具流動性，排氣通道就無關"
+    ],
+    "answer": 2,
+    "solution": "底板下方是非敞開空間。單側灌入讓漿體前緣連續推進，被置換的空氣則經對側出口離開；多股漿面相遇時反而可能把空氣包住，封口更會截斷排氣路。材料流動性合格不能取代適當進漿及排氣路徑。",
+    "explanation": "底板下方是非敞開空間。單側灌入讓漿體前緣連續推進，被置換的空氣則經對側出口離開；多股漿面相遇時反而可能把空氣包住，封口更會截斷排氣路。材料流動性合格不能取代適當進漿及排氣路徑。",
+    "optionExplanations": [
+      "四面漿體會合可能封住中央氣體。",
+      "封口減少排氣機會，而非加速。",
+      "正確：正確說明進漿方向和排氣路徑的共同目的。",
+      "流動性和排氣是不同控制項，不能互相取代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Sika：Guide to Cementitious Grouting",
+        "url": "https://usa.sika.com/dam/dms/us01/v/guide-to-cementitious-grouting-tech-bulletin.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-180",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 180,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "排水管線與竣工查驗",
+    "question": "增建案圖說顯示洗手槽接入污水，雨水另管。驗收懷疑有隱蔽錯接。兩個核准觀察點均可安全查驗，測試用水及無毒示蹤劑已獲准。哪項可直接追查實際排往何處？",
+    "options": [
+      "僅核對洗手槽面板型號",
+      "分別作水密試驗，未漏水便證明沒有錯接",
+      "只量兩個觀察點的標高",
+      "按核准方案從洗手槽單點加入示蹤介質，分別在污水及雨水觀察點核對出現的位置和時點"
+    ],
+    "answer": 3,
+    "solution": "水密試驗回答的是水是否漏出管路，示蹤則追查水沿著實際接管排向何處；接錯的管子也可能完全水密。從已知上游單點開始，比對兩個候選下游位置，能檢查實際路徑。若沒有可靠觀察到介質，不應直接認定接法正確。",
+    "explanation": "水密試驗回答的是水是否漏出管路，示蹤則追查水沿著實際接管排向何處；接錯的管子也可能完全水密。從已知上游單點開始，比對兩個候選下游位置，能檢查實際路徑。若沒有可靠觀察到介質，不應直接認定接法正確。",
+    "optionExplanations": [
+      "器具型號不能證明管路接點。",
+      "不漏水和接對系統是兩件事。",
+      "高程可協助推測流向，不能確認隱藏接點。",
+      "正確：示蹤可直接檢查兩個候選系統中的實際排水路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. EPA：Illicit Discharge Detection and Elimination Guidance Manual",
+        "url": "https://www.epa.gov/sites/default/files/2015-11/documents/idde_manualwithappendices.pdf#page=174"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];
