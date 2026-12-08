@@ -17,7 +17,7 @@ test('本批十六題的歷屆原卷答案、詳解與各種題庫版本一致',
      assert.equal(q.explanationSources[0].url,q.sourcePdf); assert.equal(q.explanationSources[1].url,q.answerSource);
    }
  });
- const o=require('../data/original-bank.json').filter(q=>q.slug==='construction').slice(-8);
+ const o=require('../data/original-bank.json').filter(q=>q.slug==='construction'&&q.questionNo>=117&&q.questionNo<=124);
  assert.deepEqual(o.map(q=>q.answer),[0,1,2,3,0,1,2,3]);
  const f=360*.25; assert.equal(o[0].options[0],`水泥${360-f} kg、飛灰${f} kg，水膠比${162/360}`);
  assert.equal(o[1].options[1],`中心溫度合格，但中心與表面溫差超限${66-41-20}°C。`);

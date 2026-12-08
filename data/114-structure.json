@@ -551,7 +551,7 @@
     "id": "114-structure-09",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "某等跨距構架活載重w 全部負載、間隔負載如圖(a)、圖(b)所示,若活載重大於靜載重,下列敘述何者正確?",
     "options": [
       "(a)、(b)對應之彎矩圖分別為(d)、(c),中間跨梁中央上、下部均需留設拉力鋼筋",
@@ -570,7 +570,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -581,7 +581,7 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-09.webp",
@@ -593,7 +593,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "交錯活載與跨中正負彎矩",
+    "explanationSummary": "全跨受載對應(d)，只載兩外跨對應(c)，中間跨跨中上、下都要考慮拉力筋。",
+    "explanationBatch": "2026-12-07-51",
+    "solution": "兩圖彎矩畫在受拉側。滿佈載重使中間受載跨跨中出現下側受拉的正彎矩，如(d)。當只加載兩外跨，中間跨主要受兩端連續性傳來的負彎矩，頂面受拉，如(c)。題設活載大於靜載，須查兩種載況的包絡，不可只按滿佈載重配筋。",
+    "optionExplanations": [
+      "圖序(d)、(c)與受拉側的判型相符，跨中因此考慮上、下拉力筋。",
+      "圖序對調，且漏掉跨中可能的負彎矩上部拉力。",
+      "圖序正確，但漏掉全跨受載的跨中下部拉力。",
+      "雖提到雙側配筋，但把兩種載況的圖序配反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物混凝土結構設計規範，第6章荷重配置與彎矩包絡",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130219-1.pdf#page=81"
+      }
+    ]
   },
   {
     "id": "114-structure-10",
@@ -866,7 +893,7 @@
     "id": "114-structure-14",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "圖示之梁構造中 C 為鉸接,不考慮自重影響,在 B 出現微小垂直沉陷時,下列敘述何者正確?",
     "options": [
       "本結構為二次靜不定",
@@ -885,7 +912,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -896,7 +923,7 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-14.webp",
@@ -908,7 +935,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "連續梁支承沉陷與鉸接釋放",
+    "explanationSummary": "沉陷發生在受拘束的左段，AB有內力；無載的CD可依邊界相對轉動，沒有內力。",
+    "explanationBatch": "2026-12-07-51",
+    "solution": "先隔離右跨CD：C為內鉸、D為滾支，且忽略自重和其他載重，對C取矩可知D不產生反力，因此CD不承擔來自沉陷的彎矩或剪力。左段固定在A，B的豎向位移又被沉陷指定，兩處的變位相容使AB彎曲；以內鉸提供額外平衡條件，可知不是二次靜不定。",
+    "optionExplanations": [
+      "全體外反力有五個，另有內鉸的平衡條件，並非二次靜不定。",
+      "無外載的CD只需適應鉸接位置，不會為了沉陷產生內力。",
+      "AB有固定端與沉陷支承的相容拘束，並非都無內力。",
+      "左側有沉陷拘束內力，右側可轉動而不必產生內力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "114-structure-15",
@@ -1737,7 +1791,7 @@
     "id": "114-structure-28",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "如圖所示之剛構架,各桿件之 EI 值皆相同,於 B 點承受一集中載重 P 作用,下列敘述何者錯誤?",
     "options": [
       "AB 段承受較大剪力",
@@ -1756,7 +1810,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1767,7 +1821,7 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-28.webp",
@@ -1779,7 +1833,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鉸支和滾支的反力方向",
+    "explanationSummary": "D是水平支承面上的滾支，只提供垂直反力，不能與A各分擔P/2的水平力。",
+    "explanationBatch": "2026-12-07-51",
+    "solution": "由全體取矩得4Dy=2P，故Dy=P/2且向上。水平平衡時D沒有水平反力，所以Ax大小P、方向向左。以局部截面看，AB段承受水平剪力P；BC段彎矩大小2P·m，CD段無軸力，彎矩從C的2P·m降至D的零。",
+    "optionExplanations": [
+      "AB要把P傳向A，BC和CD的橫剪相對較小。",
+      "BC靠近框架彎矩大的區段，依圖上尺寸其彎矩大小為2P·m。",
+      "CD沿水平方向，沒有對應的端部水平反力，故無軸力。",
+      "P/2是D的垂直反力，A才承擔全部水平外力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 7,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "114-structure-29",

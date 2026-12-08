@@ -600,7 +600,7 @@
     "id": "107-structure-12",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "圖示桿件在中央 b 點及自由端 a 點分別承受 2P 及 P 之軸力作用,若 a 點垂直向下之伸長量為δ=KPL/(EA),試問K 值為何?",
     "options": [
       "3/5",
@@ -619,7 +619,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -630,7 +630,7 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/107-12.webp",
@@ -642,7 +642,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "階梯桿之分段軸向伸長",
+    "explanationSummary": "下段承受P且剛度EA，上段承受3P且剛度2EA，總伸長為2.5PL/(EA)。",
+    "explanationBatch": "2026-12-07-51",
+    "solution": "從自由端往固定端逐段截切。a到b段只傳P，延伸PL/EA；越過b點後，b到c段受P+2P=3P，但剛度為2EA，延伸3PL/(2EA)。兩段同為受拉且長度各L，將延伸相加，K=1+1.5=2.5。",
+    "optionExplanations": [
+      "3/5比下段單獨的係數1還小，不能是兩段延伸的和。",
+      "1只計入下段，漏掉上段。",
+      "2未正確計入上段3P與2EA的組合。",
+      "分段係數1和1.5相加是2.5。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Mechanics & Materials I：梁與扭轉",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "107-structure-13",
@@ -1476,7 +1503,7 @@
     "id": "107-structure-26",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "如圖所示之懸臂柱構件頂端承受軸壓力N 與側力V,構件斷面寬與深分別為B 與D。若忽略自重,當軸壓應力可剛好抵銷柱底最大撓曲拉應力,使斷面完全受壓時,N 與V 之比值為何?",
     "options": [
       "2D/3L",
@@ -1495,7 +1522,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1506,7 +1533,7 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/107-26.webp",
@@ -1518,7 +1545,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱底軸壓與彎曲應力疊加",
+    "explanationSummary": "柱底最小壓應力等於零時，N/A=VL/S，矩形截面得N/V=6L/D。",
+    "explanationBatch": "2026-12-07-51",
+    "solution": "忽略自重和二階效應，柱底彎矩M=VL。圖示沿深度D彎曲，A=BD、I=BD³/12、最外緣c=D/2，截面模數S=BD²/6。以均勻軸壓N/(BD)抵銷最大彎拉VL/(BD²/6)，得到N/V=6L/D；等價於偏心距M/N=D/6。",
+    "optionExplanations": [
+      "2D/(3L)把幾何比例反轉，柱高增加時需要的N應增加。",
+      "3L/(2D)所給的軸壓不足。",
+      "3D/L與柱高增加會提高柱底彎矩的趨勢相反。",
+      "6L/D恰使一側邊緣應力為零，其餘受壓。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 5,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Mechanics & Materials I：梁與扭轉",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "107-structure-27",
@@ -1894,7 +1948,7 @@
     "id": "107-structure-33",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構耐震",
     "question": "國內鋼骨結構在抗彎矩構架的梁柱接頭處之梁端常有類似下圖的減弱式接頭處理,其主要目的為何?",
     "options": [
       "降低鋼骨用量",
@@ -1913,7 +1967,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1924,7 +1978,7 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/107-33.webp",
@@ -1936,7 +1990,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "減弱梁截面RBS與塑性轉角",
+    "explanationSummary": "削減一段梁翼板，使塑性鉸在離開柱面的預定位置形成，改善地震循環下的轉動能力。",
+    "explanationBatch": "2026-12-07-51",
+    "solution": "圖示為減弱梁截面。藉局部降低彎曲強度引導降伏位置，降低柱面銲道或接頭區承受的高塑性需求，使經設計與驗證的接頭能承受較大的循環塑性轉角。仍需檢核梁剪力、穩定及接頭等極限狀態。",
+    "optionExplanations": [
+      "少量削材是實施方式，不是節省材料的設計目的。",
+      "RBS主要調控彎曲降伏位置，不能用它免驗梁剪力。",
+      "藉預定塑性鉸位置提高循環轉動能力，符合耐震目的。",
+      "施工便利不是主要目的，切削形狀與加工品質反而必須管制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC 358｜耐震鋼構預認證接頭與 Reduced Beam Section",
+        "url": "https://www.aisc.org/aisc/publications/current-standards/aisc-358"
+      }
+    ]
   },
   {
     "id": "107-structure-34",

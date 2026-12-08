@@ -17,7 +17,7 @@ test('本批十六題的歷屆原卷答案、詳解與各種題庫版本一致',
      assert.equal(q.explanationSources[0].url,q.sourcePdf); assert.equal(q.explanationSources[1].url,q.answerSource);
    }
  });
- const orig=require('../data/original-bank.json').filter(q=>q.slug==='structure').slice(-8);
+ const orig=require('../data/original-bank.json').filter(q=>q.slug==='structure'&&q.questionNo>=125&&q.questionNo<=132);
  assert.deepEqual(orig.map(q=>q.answer),[0,1,2,3,0,1,2,3]);
  assert.ok(orig.every(q=>q.explanationStatus==='draft'&&q.reviewStatus==='unreviewed'&&q.optionExplanations.length===4));
  const values=[2*600/(2*3*(1.5-1)), +(Math.log(10/5)/2).toFixed(3), -(200/200000)*.3*40];

@@ -24465,5 +24465,325 @@
         "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09220.pdf"
       }
     ]
+  },
+  "100-structure-19": {
+    "answerIndex": 2,
+    "chapter": "材料力學",
+    "chapterDetail": "懸臂末端集中力之撓度",
+    "explanationSummary": "等EI懸臂梁的自由端受集中力P，末端撓度大小為PL³/(3EI)。",
+    "solution": "由固定端x=0計，曲率大小為P(L−x)/(EI)。積分得轉角θ(x)=P(Lx−x²/2)/(EI)，再積分得v(x)=P(Lx²/2−x³/6)/(EI)。固定端位移與轉角皆為零，代x=L得v(L)=PL³/(3EI)，方向與P相同。",
+    "optionExplanations": [
+      "1/4非本荷載與邊界條件的積分係數。",
+      "2/3將自由端撓度放大兩倍。",
+      "積分並代入固定端的兩項邊界條件，得到1/3。",
+      "1/2是把固定端最大曲率錯套到整段所得，並非本題撓度。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜Mechanics & Materials I：梁與扭轉",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
+  },
+  "100-structure-25": {
+    "answerIndex": 3,
+    "chapter": "結構靜力",
+    "chapterDetail": "三鉸拱之水平推力",
+    "explanationSummary": "對稱下每端垂直反力500 kgf；以頂鉸取矩，水平反力為500×6/4=750 kgf。",
+    "solution": "整體對稱且兩腳等高，垂直反力各負擔1000 kgf的一半。將拱沿頂鉸分開，取左半拱對頂鉸之力矩；鉸不傳彎矩，其鉸力與作用在鉸處的載重對此點均無力臂。左腳垂直力力臂為半跨6 m、水平力力臂為拱高4 m，兩矩相抵。",
+    "optionExplanations": [
+      "600 kgf乘4 m無法平衡3000 kgf·m。",
+      "640 kgf也不符合頂鉸零彎矩條件。",
+      "720 kgf仍不足以平衡500×6。",
+      "750 kgf乘4 m恰為3000 kgf·m。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
+  },
+  "101-structure-16": {
+    "answerIndex": 3,
+    "chapter": "材料力學",
+    "chapterDetail": "圓軸扭轉與直徑四次方",
+    "explanationSummary": "實心圓棒直徑加倍，扭轉慣性矩增為16倍，轉角變為原來的1/16。",
+    "solution": "小變形線彈性實心圓棒扭轉角φ=TL/(GJ)，J=πD⁴/32。直徑變2D使J′/J=2⁴=16，因此在扭矩、長度和材料不變時，φ′=φ/16。求的是扭轉角，不與面積比例或最大剪應力的D³比例混用。",
+    "optionExplanations": [
+      "φ/2誤用直徑一次方。",
+      "φ/4使用面積平方比例，沒用極慣性矩。",
+      "φ/8對應三次方比例，不是轉角。",
+      "φ/16符合J和D⁴的關係。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜Mechanics & Materials I：梁與扭轉",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
+  },
+  "102-structure-04": {
+    "answerIndex": 1,
+    "chapter": "結構靜力",
+    "chapterDetail": "集中載重下對稱懸索",
+    "explanationSummary": "每側索與水平成45°時，張力T=P/(2sin45°)≈0.707P，故L/H=2。",
+    "solution": "以載重節點畫自由體圖。左右索的水平分力相抵，向上分力之和等於P，因此2Tsinθ=P。代入T=0.707P得sinθ≈0.707，即θ≈45°。此時高差H等於半跨L/2，所以全跨與高差比為2。",
+    "optionExplanations": [
+      "L/H=1時，斜索較陡，所需張力約0.559P。",
+      "L/H=2時，水平半跨等於高差，T≈0.707P。",
+      "L/H=4時，斜角較小，張力約1.118P。",
+      "L/H=8時，斜索更平，張力約2.062P。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
+  },
+  "106-structure-13": {
+    "answerIndex": 1,
+    "chapter": "結構靜力",
+    "chapterDetail": "三角形分布載重的支承反力",
+    "explanationSummary": "三角形載重合力為q₀L/2，作用於距A有2L/3，故B反力為q₀L/3。",
+    "solution": "把三角形面積等效成集中力。圖上A端為零、B端為q₀，合力靠近B，距A為2L/3而不是L/3。對A取矩：RB×L=(q₀L/2)(2L/3)，所以RB=q₀L/3；再由豎向平衡得RA=q₀L/6，總反力等於合力。",
+    "optionExplanations": [
+      "q₀L/6是A端反力。",
+      "q₀L/3符合圖示載重較集中在B端。",
+      "q₀L/2是全部載重合力，不是單一端反力。",
+      "2q₀L/3甚至超過整體載重，常見於把三角形合力當成q₀L的誤算。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
+  },
+  "107-structure-12": {
+    "answerIndex": 3,
+    "chapter": "材料力學",
+    "chapterDetail": "階梯桿之分段軸向伸長",
+    "explanationSummary": "下段承受P且剛度EA，上段承受3P且剛度2EA，總伸長為2.5PL/(EA)。",
+    "solution": "從自由端往固定端逐段截切。a到b段只傳P，延伸PL/EA；越過b點後，b到c段受P+2P=3P，但剛度為2EA，延伸3PL/(2EA)。兩段同為受拉且長度各L，將延伸相加，K=1+1.5=2.5。",
+    "optionExplanations": [
+      "3/5比下段單獨的係數1還小，不能是兩段延伸的和。",
+      "1只計入下段，漏掉上段。",
+      "2未正確計入上段3P與2EA的組合。",
+      "分段係數1和1.5相加是2.5。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜Mechanics & Materials I：梁與扭轉",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
+  },
+  "107-structure-26": {
+    "answerIndex": 3,
+    "chapter": "材料力學",
+    "chapterDetail": "柱底軸壓與彎曲應力疊加",
+    "explanationSummary": "柱底最小壓應力等於零時，N/A=VL/S，矩形截面得N/V=6L/D。",
+    "solution": "忽略自重和二階效應，柱底彎矩M=VL。圖示沿深度D彎曲，A=BD、I=BD³/12、最外緣c=D/2，截面模數S=BD²/6。以均勻軸壓N/(BD)抵銷最大彎拉VL/(BD²/6)，得到N/V=6L/D；等價於偏心距M/N=D/6。",
+    "optionExplanations": [
+      "2D/(3L)把幾何比例反轉，柱高增加時需要的N應增加。",
+      "3L/(2D)所給的軸壓不足。",
+      "3D/L與柱高增加會提高柱底彎矩的趨勢相反。",
+      "6L/D恰使一側邊緣應力為零，其餘受壓。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜Mechanics & Materials I：梁與扭轉",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
+  },
+  "107-structure-33": {
+    "answerIndex": 2,
+    "chapter": "鋼構耐震",
+    "chapterDetail": "減弱梁截面RBS與塑性轉角",
+    "explanationSummary": "削減一段梁翼板，使塑性鉸在離開柱面的預定位置形成，改善地震循環下的轉動能力。",
+    "solution": "圖示為減弱梁截面。藉局部降低彎曲強度引導降伏位置，降低柱面銲道或接頭區承受的高塑性需求，使經設計與驗證的接頭能承受較大的循環塑性轉角。仍需檢核梁剪力、穩定及接頭等極限狀態。",
+    "optionExplanations": [
+      "少量削材是實施方式，不是節省材料的設計目的。",
+      "RBS主要調控彎曲降伏位置，不能用它免驗梁剪力。",
+      "藉預定塑性鉸位置提高循環轉動能力，符合耐震目的。",
+      "施工便利不是主要目的，切削形狀與加工品質反而必須管制。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "AISC 358｜耐震鋼構預認證接頭與 Reduced Beam Section",
+        "url": "https://www.aisc.org/aisc/publications/current-standards/aisc-358"
+      }
+    ]
+  },
+  "110-structure-09": {
+    "answerIndex": 0,
+    "chapter": "結構穩定",
+    "chapterDetail": "三鉸共線與瞬間機構",
+    "explanationSummary": "兩支承鉸與內鉸共線，雖然反力數量看似足夠，仍會形成瞬間機構。",
+    "solution": "把中央內鉸兩側各視為剛體。圖中三鉸位於同一條斜線，兩側剛體繞各自支承鉸微轉時，內鉸速度都垂直這條線，可選擇相容轉動而不需構材先變形。故不是有足夠反力未知數就一定穩定。",
+    "optionExplanations": [
+      "三鉸共線允許相容微轉，存在瞬間機構，應判不穩定。",
+      "只有在幾何約束獨立且穩定時，未知數與平衡式數目相當才可稱靜定。",
+      "沒有先滿足穩定性，就不能依反力個數認定一次靜不定。",
+      "支承數增加不代表有效約束方向獨立；本圖也非二次靜不定。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
+  },
+  "110-structure-31": {
+    "answerIndex": 1,
+    "chapter": "結構分析",
+    "chapterDetail": "固定支臂與內鉸的冗餘反力",
+    "explanationSummary": "每側新增兩個獨立冗餘，共增加四次靜不定。",
+    "solution": "看新加的一側桿件：底部固接可提供兩力及一彎矩，與原構架相接的內鉸可傳水平及垂直力，不傳彎矩。隔離該側有五個未知量，扣除平面剛體三個平衡式，剩兩個；兩側合計4。",
+    "optionExplanations": [
+      "2只算了其中一邊。",
+      "兩側各增加兩次，共增加四次。",
+      "6是把兩個固端反力的總數直接相加，忽略各側的內鉸和平衡關係。",
+      "在兩側各多算未知量，圖示鉸接點不能提供彎矩。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
+  },
+  "111-structure-23": {
+    "answerIndex": 3,
+    "chapter": "結構分析",
+    "chapterDetail": "外伸梁均布載重與反力",
+    "explanationSummary": "外伸段載重使A反力向下、B反力向上，且B的反力絕對值較大。",
+    "solution": "外伸段長L/2，合力wL/2作用於B右方L/4。對A取矩有RB×L=(wL/2)×(5L/4)，得RB=5wL/8；再由豎向平衡求RA=−wL/8。A鉸支承、B滾支承都不限制梁端截面轉角。",
+    "optionExplanations": [
+      "結構以平衡式可求反力，B亦不限制轉角。",
+      "A允許轉動，且算得反力向下。",
+      "B允許轉角，但反力計算結果向上。",
+      "5wL/8大於wL/8，符合絕對值的比較。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
+  },
+  "111-structure-29": {
+    "answerIndex": 2,
+    "chapter": "結構分析",
+    "chapterDetail": "辨認內鉸彎矩邊界",
+    "explanationSummary": "圖(c)把內鉸直接放在C點，該處彎矩為零。",
+    "solution": "先檢查被點名位置是否釋放彎矩，不必依外力P、2P、3P、4P直接排大小。圖(c)的C為內鉸，兩構件可相對轉動且鉸不傳力偶，該處沒有另外施加的集中偶矩，因此兩側端彎矩均為零。其他三圖的C為剛接角點，水平側移可以引起端彎矩。",
+    "optionExplanations": [
+      "C不是鉸；A的鉸支承不會把另一個角點的彎矩都消除。",
+      "B為內鉸，不代表剛接的C也釋放彎矩。",
+      "C正好標出內鉸，彎矩為零，為題求最小。",
+      "D底部是鉸，但上方C仍為剛接。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
+  },
+  "112-structure-23": {
+    "answerIndex": 2,
+    "chapter": "結構分析",
+    "chapterDetail": "桁架熱變形與水平拘束",
+    "explanationSummary": "圖(C)兩端皆為鉸支承，底桿BC的兩端距離不能自由隨溫度改變。",
+    "solution": "桁架受熱可有自由熱應變αΔT，是否另生軸力取決於位移相容。圖(C)給B、C兩個不水平滑動的支點，底桿若升溫要伸長卻受拘束，因此會有附加熱應力。A、B、D支承有一端可水平滑動，題圖沒有另外顯示對同一熱變形的相同拘束；不能只看桿的剛度。",
+    "optionExplanations": [
+      "右端滾支可提供水平自由度，不是圖示拘束最明確者。",
+      "交叉線無節點標誌不作節點；右支承允許水平位移。",
+      "兩鉸均固定底部端點位置，直接限制底桿自由伸縮。",
+      "右側滾輪支承不是額外的一個水平拘束。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "Aerospace Structures｜Direct Stiffness Method: Truss Temperature Strain",
+        "url": "https://eng.libretexts.org/Under_Construction/Aerospace_Structures_%28Johnson%29/16%3A_Applications_of_the_direct_stiffness_method"
+      }
+    ]
+  },
+  "114-structure-09": {
+    "answerIndex": 0,
+    "chapter": "鋼筋混凝土",
+    "chapterDetail": "交錯活載與跨中正負彎矩",
+    "explanationSummary": "全跨受載對應(d)，只載兩外跨對應(c)，中間跨跨中上、下都要考慮拉力筋。",
+    "solution": "兩圖彎矩畫在受拉側。滿佈載重使中間受載跨跨中出現下側受拉的正彎矩，如(d)。當只加載兩外跨，中間跨主要受兩端連續性傳來的負彎矩，頂面受拉，如(c)。題設活載大於靜載，須查兩種載況的包絡，不可只按滿佈載重配筋。",
+    "optionExplanations": [
+      "圖序(d)、(c)與受拉側的判型相符，跨中因此考慮上、下拉力筋。",
+      "圖序對調，且漏掉跨中可能的負彎矩上部拉力。",
+      "圖序正確，但漏掉全跨受載的跨中下部拉力。",
+      "雖提到雙側配筋，但把兩種載況的圖序配反。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "國土管理署｜建築物混凝土結構設計規範，第6章荷重配置與彎矩包絡",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130219-1.pdf#page=81"
+      }
+    ]
+  },
+  "114-structure-14": {
+    "answerIndex": 3,
+    "chapter": "結構分析",
+    "chapterDetail": "連續梁支承沉陷與鉸接釋放",
+    "explanationSummary": "沉陷發生在受拘束的左段，AB有內力；無載的CD可依邊界相對轉動，沒有內力。",
+    "solution": "先隔離右跨CD：C為內鉸、D為滾支，且忽略自重和其他載重，對C取矩可知D不產生反力，因此CD不承擔來自沉陷的彎矩或剪力。左段固定在A，B的豎向位移又被沉陷指定，兩處的變位相容使AB彎曲；以內鉸提供額外平衡條件，可知不是二次靜不定。",
+    "optionExplanations": [
+      "全體外反力有五個，另有內鉸的平衡條件，並非二次靜不定。",
+      "無外載的CD只需適應鉸接位置，不會為了沉陷產生內力。",
+      "AB有固定端與沉陷支承的相容拘束，並非都無內力。",
+      "左側有沉陷拘束內力，右側可轉動而不必產生內力。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
+  },
+  "114-structure-28": {
+    "answerIndex": 3,
+    "chapter": "結構分析",
+    "chapterDetail": "鉸支和滾支的反力方向",
+    "explanationSummary": "D是水平支承面上的滾支，只提供垂直反力，不能與A各分擔P/2的水平力。",
+    "solution": "由全體取矩得4Dy=2P，故Dy=P/2且向上。水平平衡時D沒有水平反力，所以Ax大小P、方向向左。以局部截面看，AB段承受水平剪力P；BC段彎矩大小2P·m，CD段無軸力，彎矩從C的2P·m降至D的零。",
+    "optionExplanations": [
+      "AB要把P傳向A，BC和CD的橫剪相對較小。",
+      "BC靠近框架彎矩大的區段，依圖上尺寸其彎矩大小為2P·m。",
+      "CD沿水平方向，沒有對應的端部水平反力，故無軸力。",
+      "P/2是D的垂直反力，A才承擔全部水平外力。"
+    ],
+    "batch": "2026-12-07-51",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   }
 }

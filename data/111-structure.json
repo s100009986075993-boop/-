@@ -1379,7 +1379,7 @@
     "id": "111-structure-23",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "受均佈載重w 之梁結構如下圖所示,A 為鉸支承(hinge),B 為滾動支承(roller),下列敘述何者正確?",
     "options": [
       "靜不定結構,AB 梁段出現向上位移變形且B 支承無轉角變形",
@@ -1398,7 +1398,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1409,7 +1409,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-23.webp",
@@ -1421,7 +1421,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外伸梁均布載重與反力",
+    "explanationSummary": "外伸段載重使A反力向下、B反力向上，且B的反力絕對值較大。",
+    "explanationBatch": "2026-12-07-51",
+    "solution": "外伸段長L/2，合力wL/2作用於B右方L/4。對A取矩有RB×L=(wL/2)×(5L/4)，得RB=5wL/8；再由豎向平衡求RA=−wL/8。A鉸支承、B滾支承都不限制梁端截面轉角。",
+    "optionExplanations": [
+      "結構以平衡式可求反力，B亦不限制轉角。",
+      "A允許轉動，且算得反力向下。",
+      "B允許轉角，但反力計算結果向上。",
+      "5wL/8大於wL/8，符合絕對值的比較。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "111-structure-24",
@@ -1761,7 +1788,7 @@
     "id": "111-structure-29",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "如下圖所示之 4 個靜不定剛構架(rigid frame),撓曲剛度(EI)為定值,跨度為 L,高度為 L,各剛構架於不同位置設有鉸支承或鉸接點,且於 B 點承受不同大小之外力。下列那個剛構架於C 點處承受最小的彎矩?",
     "options": [
       "結構(a)",
@@ -1780,7 +1807,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1791,7 +1818,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-29.webp",
@@ -1803,7 +1830,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辨認內鉸彎矩邊界",
+    "explanationSummary": "圖(c)把內鉸直接放在C點，該處彎矩為零。",
+    "explanationBatch": "2026-12-07-51",
+    "solution": "先檢查被點名位置是否釋放彎矩，不必依外力P、2P、3P、4P直接排大小。圖(c)的C為內鉸，兩構件可相對轉動且鉸不傳力偶，該處沒有另外施加的集中偶矩，因此兩側端彎矩均為零。其他三圖的C為剛接角點，水平側移可以引起端彎矩。",
+    "optionExplanations": [
+      "C不是鉸；A的鉸支承不會把另一個角點的彎矩都消除。",
+      "B為內鉸，不代表剛接的C也釋放彎矩。",
+      "C正好標出內鉸，彎矩為零，為題求最小。",
+      "D底部是鉸，但上方C仍為剛接。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "111-structure-30",

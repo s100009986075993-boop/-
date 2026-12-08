@@ -1398,7 +1398,7 @@
     "id": "112-structure-23",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "如下圖所示之四種桁架結構,各桿件之軸向剛度(AE)值皆相等。若溫度改變時,何者最有可能產生桿件內部應力?",
     "options": [
       "圖示 A",
@@ -1417,7 +1417,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1428,7 +1428,7 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/112-23.webp",
@@ -1440,7 +1440,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "桁架熱變形與水平拘束",
+    "explanationSummary": "圖(C)兩端皆為鉸支承，底桿BC的兩端距離不能自由隨溫度改變。",
+    "explanationBatch": "2026-12-07-51",
+    "solution": "桁架受熱可有自由熱應變αΔT，是否另生軸力取決於位移相容。圖(C)給B、C兩個不水平滑動的支點，底桿若升溫要伸長卻受拘束，因此會有附加熱應力。A、B、D支承有一端可水平滑動，題圖沒有另外顯示對同一熱變形的相同拘束；不能只看桿的剛度。",
+    "optionExplanations": [
+      "右端滾支可提供水平自由度，不是圖示拘束最明確者。",
+      "交叉線無節點標誌不作節點；右支承允許水平位移。",
+      "兩鉸均固定底部端點位置，直接限制底桿自由伸縮。",
+      "右側滾輪支承不是額外的一個水平拘束。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Aerospace Structures｜Direct Stiffness Method: Truss Temperature Strain",
+        "url": "https://eng.libretexts.org/Under_Construction/Aerospace_Structures_%28Johnson%29/16%3A_Applications_of_the_direct_stiffness_method"
+      }
+    ]
   },
   {
     "id": "112-structure-24",

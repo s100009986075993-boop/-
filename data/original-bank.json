@@ -19557,5 +19557,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-133",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 133,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構銲接與有效喉部",
+    "question": "一接頭有兩道等腳90°填角銲，每道銲腳尺寸6 mm、有效銲長120 mm。題設以直斜面計算理論有效喉厚，不加計熔深或銲冠。兩道銲的有效喉面積合計約多少？",
+    "options": [
+      "1,018 mm²",
+      "509 mm²",
+      "1,440 mm²",
+      "720 mm²"
+    ],
+    "answer": 0,
+    "solution": "等腳90°填角銲的理論喉厚是直角根部到斜面的垂距，為6/√2＝4.243 mm，不等於銲腳尺寸。每道有效喉面積等於喉厚與有效長度的乘積，兩道合計2×4.243×120約1,018 mm²。這只是面積，尚未檢查強度。",
+    "explanation": "等腳90°填角銲的理論喉厚是直角根部到斜面的垂距，為6/√2＝4.243 mm，不等於銲腳尺寸。每道有效喉面積等於喉厚與有效長度的乘積，兩道合計2×4.243×120約1,018 mm²。這只是面積，尚未檢查強度。",
+    "optionExplanations": [
+      "正確：按最短喉厚乘兩道有效長度。",
+      "只計了一道銲的有效喉面積。",
+      "把6 mm銲腳尺寸當喉厚再乘兩道長度。",
+      "只計一道，並把銲腳當成喉厚。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜LRFD Steel Superstructures, Fillet Weld Effective Throat",
+        "url": "https://www.aisc.org/media/lc4hc5xt/nhi15047.pdf#page=1350"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-134",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 134,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性變形與能量",
+    "question": "一支理想線彈性彈簧起初無變形，勁度為600 kN/m。以緩慢單調加載把它拉長30 mm，不考慮其他儲能或耗能。彈簧最後儲存多少彈性應變能？",
+    "options": [
+      "540 J",
+      "270 J",
+      "18 J",
+      "9 J"
+    ],
+    "answer": 1,
+    "solution": "彈簧拉力從零線性增到600×0.030＝18 kN。外力緩慢施作的功等於力—位移圖下三角形面積，為(1/2)×18×0.030＝0.27 kN·m＝270 J，也等於(1/2)kδ²。",
+    "explanation": "彈簧拉力從零線性增到600×0.030＝18 kN。外力緩慢施作的功等於力—位移圖下三角形面積，為(1/2)×18×0.030＝0.27 kN·m＝270 J，也等於(1/2)kδ²。",
+    "optionExplanations": [
+      "把終點最大力當成全過程固定作用，少了三角形的二分之一。",
+      "正確：計入線性加載歷程及正確的能量單位。",
+      "18是終點拉力的kN數值，不是功。",
+      "9是平均拉力的kN數值，還要乘位移才得到功。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "OpenStax｜University Physics, Work by a Variable Spring Force",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-135",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 135,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "接合銷與雙剪",
+    "question": "一直徑20 mm的實心圓銷連接對稱夾板與一片中板，中板承受80 kN。理想化為兩道相同的剪切面均分總力，每處均用圓銷完整斷面；忽略彎曲與承壓。單一剪切面的平均剪應力約為何？",
+    "options": [
+      "63.7 MPa",
+      "254.6 MPa",
+      "127.3 MPa",
+      "40.0 MPa"
+    ],
+    "answer": 2,
+    "solution": "先對中板及兩外側支承作平衡。對稱且題設均分，使每道剪面承受80/2＝40 kN。圓銷每一截面面積為π×20²/4，約314.16 mm²，故40,000÷314.16約127.3 N/mm²，即127.3 MPa。也可用總力除以兩截面總面積。",
+    "explanation": "先對中板及兩外側支承作平衡。對稱且題設均分，使每道剪面承受80/2＝40 kN。圓銷每一截面面積為π×20²/4，約314.16 mm²，故40,000÷314.16約127.3 N/mm²，即127.3 MPa。也可用總力除以兩截面總面積。",
+    "optionExplanations": [
+      "取得40 kN後又把兩剪面面積相加，重複除二。",
+      "把80 kN放在一道剪面，忽略對稱雙剪。",
+      "正確：以每面的40 kN除以單一圓銷截面積。",
+      "40是單面剪力的kN數值，還不是剪應力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC Research Library｜All-Bolted Connections and Shear Planes",
+        "url": "https://www.aisc.org/globalassets/aisc/research-library/design-of-all-bolted-extended-double-angle-single-angle-and-tee-shear-connections.pdf#page=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-136",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 136,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼接頭螺栓撬力",
+    "question": "一受拉鋼構T形接頭的翼板相當柔，翼板外緣仍與支承板接觸。若翼板受拉彎曲，外緣因接觸形成撬力，螺栓拉力可能與忽略撬力的直接分配有何差異？",
+    "options": [
+      "外緣只提高螺栓剪力，螺栓軸向拉力必不受影響。",
+      "外緣接觸分擔所有外拉力，所以螺栓軸向拉力必為零。",
+      "翼板可以彎曲，因此所有外拉力都轉為翼板壓力，不必查螺栓。",
+      "外緣的接觸反力可能增加螺栓軸向拉力，須檢查板件變形與撬力。"
+    ],
+    "answer": 3,
+    "solution": "薄翼板彎曲時，螺栓線以外的接觸區可能形成額外反力。對翼板作平衡可見，螺栓須同時平衡外拉力及接觸作用，拉力可能比沒有撬力時更高。須依實際幾何、接觸及板件勁度判斷，並非所有接頭皆有相同增量。",
+    "explanation": "薄翼板彎曲時，螺栓線以外的接觸區可能形成額外反力。對翼板作平衡可見，螺栓須同時平衡外拉力及接觸作用，拉力可能比沒有撬力時更高。須依實際幾何、接觸及板件勁度判斷，並非所有接頭皆有相同增量。",
+    "optionExplanations": [
+      "此處的撬力主要影響螺栓拉力，不能假定只影響剪力。",
+      "接觸反力的方向與平衡條件不支持把螺栓拉力設為零。",
+      "翼板彎曲反而可能增加螺栓需求，不能省略檢核。",
+      "正確：外緣接觸與翼板彎曲可能放大螺栓軸向力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal｜Prying Action, a General Treatment",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/442/441#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-137",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 137,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震剪力牆牆端構件",
+    "question": "一座細長鋼筋混凝土剪力牆在牆腳附近由側力產生明顯彎曲。分析顯示反覆載重使牆端交替出現較大的壓縮應變。局部牆端配置有效圍束的主要理由為何？",
+    "options": [
+      "改善牆端核心混凝土在高壓應變下的能力，並抑制縱筋挫屈。",
+      "主要作用是阻止任何一段牆腹分擔剪力。",
+      "只要牆端有圍束，牆腳就不會發生任何轉角。",
+      "主要用來把裂縫處的側力完全轉為樓板重力。"
+    ],
+    "answer": 0,
+    "solution": "細長牆在面內彎曲時，端區遠離中性軸，受壓端容易達高應變，反向地震載重則使另一端受壓。妥善錨定的橫向圍束可改善受壓核心的變形能力，並為縱筋提供側向支承。牆腹仍需檢核剪力與分布筋。",
+    "explanation": "細長牆在面內彎曲時，端區遠離中性軸，受壓端容易達高應變，反向地震載重則使另一端受壓。妥善錨定的橫向圍束可改善受壓核心的變形能力，並為縱筋提供側向支承。牆腹仍需檢核剪力與分布筋。",
+    "optionExplanations": [
+      "正確：重點是牆端受壓區的穩定及變形能力。",
+      "牆腹仍是傳遞剪力的重要部分。",
+      "圍束提高可承受的變形，不是把轉角鎖為零。",
+      "端部圍束不會把水平與垂直荷載的傳力路徑互換。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Compressive Behavior of Structural Wall Boundary Elements",
+        "url": "https://www.nist.gov/publications/autoregularized-model-compressive-behavior-structural-wall-boundary-elements"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-138",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 138,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈性支承與熱位移",
+    "question": "一處長跨連通橋使用經設計的積層橡膠支承，允許上部結構在正常溫差下有小量縱向位移。沒有另設滑板，且支承與上下接觸面不滑動。何種變形機制可容許此縱移？",
+    "options": [
+      "鋼夾層逐片滑出而不再承受壓力。",
+      "橡膠層在承壓的同時可產生水平剪切變形。",
+      "只有把所有橡膠層壓縮成零厚度才可縱移。",
+      "支承對縱移完全剛固，縱移只能靠橋梁產生永久拉裂。"
+    ],
+    "answer": 1,
+    "solution": "積層支承的橡膠層可在傳遞豎向重力時產生剪切變形，使上下表面在無界面滑動時仍能相對移動。鋼夾層限制橡膠受壓時側向鼓出，有助提高承壓勁度；容許的水平變位仍須依設計的剪切能力檢核。",
+    "explanation": "積層支承的橡膠層可在傳遞豎向重力時產生剪切變形，使上下表面在無界面滑動時仍能相對移動。鋼夾層限制橡膠受壓時側向鼓出，有助提高承壓勁度；容許的水平變位仍須依設計的剪切能力檢核。",
+    "optionExplanations": [
+      "正常運作不靠鋼夾層脫離來提供位移。",
+      "正確：水平位移來自橡膠剪切，可同時傳遞豎向壓力。",
+      "不須把橡膠層厚度壓到零才可產生剪切變形。",
+      "題設支承非縱向完全剛固，也不應靠上部結構破壞取得位移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Elastomeric Bearing Design and Movement",
+        "url": "https://www.fhwa.dot.gov/Bridge/lrfd/pscus06.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-139",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 139,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構接合的孔壁承壓",
+    "question": "一個承壓型螺栓鋼板接頭已滑移至螺栓桿與孔壁接觸。荷載繼續增加時，孔沿荷載方向拉長，但螺栓桿本身沒有剪斷，板邊也未撕開。描述中最直接反映哪個局部現象？",
+    "options": [
+      "螺栓純拉頸縮。",
+      "鋼板淨斷面已整體斷裂。",
+      "孔壁受螺栓桿擠壓產生局部承壓變形。",
+      "梁翼板側向扭轉挫屈。"
+    ],
+    "answer": 2,
+    "solution": "承壓型接頭在孔壁和螺栓桿接觸後，以接觸壓力在板與螺栓間傳力。沿受力方向的孔形伸長直接反映局部承壓變形。孔壁承壓、板端剪出與螺栓剪斷是不同現象，設計仍須各按適用條件檢查。",
+    "explanation": "承壓型接頭在孔壁和螺栓桿接觸後，以接觸壓力在板與螺栓間傳力。沿受力方向的孔形伸長直接反映局部承壓變形。孔壁承壓、板端剪出與螺栓剪斷是不同現象，設計仍須各按適用條件檢查。",
+    "optionExplanations": [
+      "題設變形在鋼板孔壁，並非螺栓在拉力下的截面頸縮。",
+      "淨截面斷裂會有穿過淨斷面的裂縫，不能由局部孔伸長判定。",
+      "正確：螺栓對孔壁的局部推擠造成承壓變形。",
+      "接合孔變形不等於整支梁側移和扭轉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC｜Fundamentals of Connection Design: Bolt Limit States",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?productid=2007"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-140",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 140,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁柱接合連續板",
+    "question": "一鋼抗彎構架的梁翼板力直接傳進H型柱的柱翼板。分析顯示柱翼板在梁翼板標高的局部彎曲能力不足，但已確認面板區整體剪力容量足夠。哪種細部改善的力學對應最直接？",
+    "options": [
+      "只加厚遠離接頭處的梁腹板。",
+      "只加厚柱面板區，而不查柱翼板與梁翼板力的局部傳遞。",
+      "取消梁翼板接合，把原抗彎接頭改成僅靠未重新設計的梁腹板傳力。",
+      "依接頭設計在梁翼板標高配置及連接必要的柱連續板，以分配集中翼板力並限制柱翼板局部變形。"
+    ],
+    "answer": 3,
+    "solution": "梁端彎矩透過上下翼板拉壓力進入柱，柱翼板在集中荷載作用處可能局部彎曲。與梁翼板標高相應的柱連續板可配合適當銲接和尺寸分散力並加勁。這是柱翼板局部傳力問題，不宜和柱腹板面板區整體剪力容量混為一談。",
+    "explanation": "梁端彎矩透過上下翼板拉壓力進入柱，柱翼板在集中荷載作用處可能局部彎曲。與梁翼板標高相應的柱連續板可配合適當銲接和尺寸分散力並加勁。這是柱翼板局部傳力問題，不宜和柱腹板面板區整體剪力容量混為一談。",
+    "optionExplanations": [
+      "遠處梁腹板加厚無法補足接頭處的柱翼板局部受力。",
+      "不能拿面板區的措施取代柱翼板局部檢核。",
+      "移除翼板傳力路徑會改變接頭機制，未解決原設計需求。",
+      "正確：在集中力進入處設計加勁與適當連接，對應題示局部失效模式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC 341-22｜Continuity Plates and Local Column Limit States",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a341-22w.pdf#page=332"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]
