@@ -2246,7 +2246,7 @@
     "id": "102-environment-38",
     "year": 102,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給水衛生",
     "question": "有關給水設備受水槽之設置要點敘述,下列何者正確?",
     "options": [
       "受水槽應設置於地面下或地板下或筏基內,其四周構造應與構造物分開",
@@ -2266,7 +2266,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2277,13 +2277,40 @@
     "originalQuestionLabel": "102 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "受水槽的清洗、洩水與維修設施",
+    "explanationSummary": "受水槽應可清洗且可排空，槽底坡向洩水點，並安排適當排水設施。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "槽底集中導水後以底部排水路徑排空，清洗水應能安全排除。設置位置不以地下或筏基為原則；人孔供進入維護，45公分並非通用法定上限；受水槽容量也不一定小於重力水槽。102年考設置基本原理，給排水設計技術規範後續有包括人孔、溢排水及槽底洩水坡的個別規定。",
+    "optionExplanations": [
+      "誤把地下、地板下或筏基當成必設位置，應看設置與維修條件。",
+      "人孔目的是進入清洗，不能取45公分為一般上限。",
+      "容量依供水與用水需求設計，不一定小於重力水槽。",
+      "符合可排空與清洗的設計目的；不同給、排、溢流管的閥件仍須分別查規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築環境控制原題",
+        "url": "assets/102-environment/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物給水排水設備設計技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/1487"
+      }
+    ]
   },
   {
     "id": "102-environment-39",

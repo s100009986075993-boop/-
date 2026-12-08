@@ -846,7 +846,7 @@
     "id": "100-environment-16",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "下列那二種之組合最能兼顧隔音與吸音性能?\n①12 公分鋼筋混凝土牆 \n②12 公分石膏板牆 \n③表面金屬板 \n④表面穿孔之木質板",
     "options": [
       "①③",
@@ -866,7 +866,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -877,14 +877,41 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "隔音牆與室內吸音面",
+    "explanationSummary": "本題以12公分RC牆阻隔傳聲，搭配適當構造的穿孔木板吸收室內聲音，故為①④。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "隔音要減少穿越構件的聲能，連續且封邊妥當的重質RC牆可作隔音基層。吸音則降低同一空間的反射；穿孔木板需搭配合適背腔或吸音層，孔徑、穿孔率與背腔深度決定效果。實務應以完整組件的測試資料與側向傳聲評估，不憑厚度或材名保證。",
+    "optionExplanations": [
+      "①有利阻隔傳聲，未處理的③金屬面多反射，欠缺吸音組合。",
+      "①負責隔音、④搭配背腔可吸音，最合題意。",
+      "②可用於隔間，但③未提供適當的吸音處理。",
+      "④可吸音；在題列未交代特殊複層構造的比較下，①較符合重質隔音基層。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所｜建築防音法規解說指引",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=862&s=212028"
+      }
+    ]
   },
   {
     "id": "100-environment-17",
@@ -1686,7 +1713,7 @@
     "id": "100-environment-32",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "採光與照明",
     "question": "以光通量法(光束法)求作業面之平均照度,所需之因子與下列何者無關?",
     "options": [
       "燈具位置",
@@ -1706,7 +1733,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1717,13 +1744,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "光通量法的平均照度",
+    "explanationSummary": "光通量法估算整體平均照度，不逐一算各燈具的平面座標；位置配置須另校核均齊度。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "典型式為E平均≈N×F×CU×LLF/A，N是燈具數，F是每具對應光通量，CU是利用係數，LLF是光損失係數，A是作業面面積。燈具至作業面高度可經空間指數或室腔比影響CU；各盞座標通常用逐點照度計算或模擬檢查。",
+    "optionExplanations": [
+      "平面位置不是標準光通量平均值公式的直接輸入。",
+      "光源光通量是總輸出光量的基礎。",
+      "燈具到作業面的高度會透過空間指數或室腔比影響CU。",
+      "燈具數量乘入總光通量，影響平均照度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "IES｜光通量法定義",
+        "url": "https://ies.org/definitions/lumen-or-flux-method/"
+      }
+    ]
   },
   {
     "id": "100-environment-33",

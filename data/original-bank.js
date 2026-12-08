@@ -18966,5 +18966,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-129",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 129,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "環境聲學與量測",
+    "question": "同一測點連續監測八分鐘：前六分鐘穩定為60 dBA，後兩分鐘穩定為80 dBA。假設兩段內變動可忽略，這八分鐘的等效連續音級LAeq約為何？",
+    "options": [
+      "74.1 dBA",
+      "65.0 dBA",
+      "70.0 dBA",
+      "80.0 dBA"
+    ],
+    "answer": 0,
+    "solution": "等效音級先將各段還原為相對均方聲壓，再以持續時間加權。以60 dBA為基準，80 dBA是其能量率100倍，八分鐘平均比例為6/8＋(2/8)×100＝25.75，轉回分貝為60＋10log₁₀(25.75)＝74.1 dBA。",
+    "explanation": "等效音級先將各段還原為相對均方聲壓，再以持續時間加權。以60 dBA為基準，80 dBA是其能量率100倍，八分鐘平均比例為6/8＋(2/8)×100＝25.75，轉回分貝為60＋10log₁₀(25.75)＝74.1 dBA。",
+    "optionExplanations": [
+      "正確：總聲能指標除以整段時長後再轉回分貝。",
+      "這是對60和80 dBA做時長加權算術平均，不能代表能量平均。",
+      "這是兩個分貝讀值的等權平均，也忽略兩段時長不同。",
+      "這是較高一段的音級，不等於整段八分鐘的等效音級。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Noise Measurement Handbook: Equivalent Continuous Sound Level",
+        "url": "https://www.fhwa.dot.gov/ENVIRonment/noise/measurement/handbook.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-130",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 130,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "全年自然採光評估",
+    "question": "以sDA300/50%檢查一間200 m²的教室。模擬結果顯示，在年度評估時段內，有130 m²的受評面積達到每個位置至少一半時段的日光照度不低於300 lx；其餘70 m²不符合。此空間的sDA300/50%是多少？",
+    "options": [
+      "35%",
+      "65%",
+      "50%",
+      "130%"
+    ],
+    "answer": 1,
+    "solution": "300 lx是單點照度門檻，50%是該點年度評估時段的達標比例門檻。通過兩個門檻的面積是130 m²，因此最後報告的空間比例是130÷200＝65%，而不是每年某一時刻的照度或全部點的平均照度。",
+    "explanation": "300 lx是單點照度門檻，50%是該點年度評估時段的達標比例門檻。通過兩個門檻的面積是130 m²，因此最後報告的空間比例是130÷200＝65%，而不是每年某一時刻的照度或全部點的平均照度。",
+    "optionExplanations": [
+      "35%是未達題設門檻的空間比例。",
+      "正確：分母是受評區面積，分子是通過時間與照度門檻的面積。",
+      "50%是判別單點達標的時間門檻，不是全室空間結果。",
+      "130是面積數字，尚需除以200 m²才可換算百分比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "IES｜ANSI/IES LM-83-23, sDA and ASE",
+        "url": "https://www.ies.org/wp-content/uploads/2023/04/LM-83-23.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-131",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 131,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "屋頂熱環境",
+    "question": "兩款不透光的平屋頂面層，隔熱構造與太陽反射率相同。甲面層的長波熱放射率高於乙，且比較時兩面層表面溫度相同。只論相同條件下的表面放射量，哪項正確？",
+    "options": [
+      "甲吸收的短波太陽能一定比乙多。",
+      "甲、乙放射率不同，所以日射反射率必不同。",
+      "甲同溫下發出的長波熱輻射較多，且題示兩者的太陽反射比例相同。",
+      "乙放射率較低，因此同溫下長波熱輻射較多。"
+    ],
+    "answer": 2,
+    "solution": "太陽反射率描述入射短波日射中被反射的比例；長波熱放射率描述同溫表面相對黑體的長波發射能力。題設面層不透光且太陽反射率一致，不能以長波參數推論短波吸收不同；在指定同溫時，放射率較大的甲發出較多長波輻射。",
+    "explanation": "太陽反射率描述入射短波日射中被反射的比例；長波熱放射率描述同溫表面相對黑體的長波發射能力。題設面層不透光且太陽反射率一致，不能以長波參數推論短波吸收不同；在指定同溫時，放射率較大的甲發出較多長波輻射。",
+    "optionExplanations": [
+      "兩者不透光且短波反射率同，不能依放射率推論甲多吸收短波。",
+      "短波反射和長波發射屬不同波段的性能，可各自不同。",
+      "正確：以同溫條件比較放射率，同時不混同太陽反射率。",
+      "低放射率在同溫下代表較低的長波發射能力，方向相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE｜Guidelines for Selecting Cool Roofs",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/coolroofguide.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-132",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 132,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱回收控制",
+    "question": "空調箱已有板式顯熱回收及旁通風門。過渡季某時段外氣比排風冷且濕度適合，室內需要冷房，系統可用外氣直接供冷至目標，且不需熱回收防凍或限制外氣。此時若外氣仍通過回收器，不利於外氣冷房的主要理由為何？",
+    "options": [
+      "顯熱回收器一定會把排風直接混入外氣。",
+      "顯熱回收器只改變濕度，不可能影響室外冷空氣溫度。",
+      "必須關閉室外進氣才能啟用旁通。",
+      "較暖排風可能把新風加熱；符合控制條件時可旁通回收段以保留冷量。"
+    ],
+    "answer": 3,
+    "solution": "此工況下排風比新風暖，顯熱交換把原本有利供冷的外氣加熱，削弱可用的免費冷卻。既然濕度與必要通風條件均已符合，可按控制策略讓送入的外氣繞過熱回收段，避免兩個節能功能在此時互相抵銷。",
+    "explanation": "此工況下排風比新風暖，顯熱交換把原本有利供冷的外氣加熱，削弱可用的免費冷卻。既然濕度與必要通風條件均已符合，可按控制策略讓送入的外氣繞過熱回收段，避免兩個節能功能在此時互相抵銷。",
+    "optionExplanations": [
+      "板式回收主要隔板換熱，功能不等同兩股空氣直接混合。",
+      "顯熱交換調整的是溫度，而非交換水氣。",
+      "旁通是繞過交換段，並不表示停止供給必要外氣。",
+      "正確：辨認兩股空氣的換熱方向，避免先加熱可直接供冷的外氣。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference｜Heat Recovery Bypass",
+        "url": "https://bigladdersoftware.com/epx/docs/26-1/engineering-reference/hvac-controllers.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-133",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 133,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調除濕與再生",
+    "question": "固態吸附式除濕轉輪連續運轉，轉輪的一部分通過待處理的潮濕外氣，另一部分通過獨立的加熱再生氣流。為何需要再生氣流？",
+    "options": [
+      "使轉輪已吸附的水分脫附並由再生氣流帶走，使乾燥能力可延續。",
+      "讓轉輪永久儲存水分而不排到任何氣流。",
+      "只用來降低處理風機的基頻噪音，與除濕無關。",
+      "再生氣流取代處理氣流，必須混回室內才能完成除濕。"
+    ],
+    "answer": 0,
+    "solution": "固態乾燥劑在處理區吸附空氣中的水蒸氣，吸附能力有限。轉輪轉進再生區時，適當的加熱氣流讓材料釋放已吸附的水分，並把水氣帶離，材料才可再回處理區工作。這是再生與捕水交替，而非把水永久積在輪內。",
+    "explanation": "固態乾燥劑在處理區吸附空氣中的水蒸氣，吸附能力有限。轉輪轉進再生區時，適當的加熱氣流讓材料釋放已吸附的水分，並把水氣帶離，材料才可再回處理區工作。這是再生與捕水交替，而非把水永久積在輪內。",
+    "optionExplanations": [
+      "正確：再生恢復吸附能力，讓下一循環仍可除濕。",
+      "不移除吸附的水分會使材料漸趨飽和、減弱除濕。",
+      "再生目的在移除材料內的水分，不是風機降噪。",
+      "排出再生氣流的水氣有助連續除濕，混回處理區會帶回水分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE｜Thermally Activated Desiccant Technology Characterization",
+        "url": "https://www.energy.gov/sites/prod/files/2013/11/f4/thermally_activated_dessicantstatus.pdf#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-134",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 134,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "衛生給水與分區壓力",
+    "question": "一棟公寓的高區最不利出水點在設計尖峰流量下已接近最低服務壓力。低區卻在夜間無用水時測得超過該區器具允許的靜壓。若要保留高區供水能力並針對低區過壓，何者最合適？",
+    "options": [
+      "全棟調降泵浦壓力，不需再確認高區壓力。",
+      "採低區分區減壓，依器具要求設定並查核尖峰出水及無流量的下游壓力。",
+      "只在低區加全開閘閥，利用全開時的沿程損失消除無流量過壓。",
+      "只把低區管徑加大，靜壓便必然降低至器具容許值。"
+    ],
+    "answer": 1,
+    "solution": "高低區因高程與運轉條件不同，對供水壓力有不同需求。低區用適用的減壓控制，可讓高區保留所需供水壓力；應驗證無流量的下游靜壓與有流量時的可用壓力，不應把沿程摩擦損失當作穩定的靜壓控制。",
+    "explanation": "高低區因高程與運轉條件不同，對供水壓力有不同需求。低區用適用的減壓控制，可讓高區保留所需供水壓力；應驗證無流量的下游靜壓與有流量時的可用壓力，不應把沿程摩擦損失當作穩定的靜壓控制。",
+    "optionExplanations": [
+      "全面降壓可能使已接近下限的高區出水不足。",
+      "正確：分開控制高低區壓力，再檢測靜態和動態工況。",
+      "沒有流量時不能靠管件的摩擦壓降控制靜壓。",
+      "管徑影響流速和摩擦損失，不會自動對無流量的靜壓減壓。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. EPA WaterSense｜Service Water Pressure",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P10180TH.txt"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-135",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 135,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "被動降溫與熱容量",
+    "question": "辦公樓內有較多裸露混凝土。某季節夜間室外比室內及蓄熱體冷，且濕度與空氣品質允許引入外氣。若白天要減少室溫尖峰，夜間通風利用的是哪一機制？",
+    "options": [
+      "夜間通風永久提高混凝土的材料熱阻。",
+      "混凝土在夜間吸飽外氣濕氣，隔日以提高室內濕度維持舒適。",
+      "使熱容量大的構材在夜間向較冷的空氣放熱，隔天再吸收部分室內得熱。",
+      "夜間先讓混凝土升到室外白天峰溫，隔天便可抑制傳熱。"
+    ],
+    "answer": 2,
+    "solution": "在符合氣候條件時，夜間通風利用較冷室外空氣把建物內部與裸露蓄熱體的熱帶走。蓄熱體溫度下降後，隔天受熱時可以吸收一部分熱量，延緩室溫上升；重點是熱容量與換熱條件，而非改變材料導熱係數。",
+    "explanation": "在符合氣候條件時，夜間通風利用較冷室外空氣把建物內部與裸露蓄熱體的熱帶走。蓄熱體溫度下降後，隔天受熱時可以吸收一部分熱量，延緩室溫上升；重點是熱容量與換熱條件，而非改變材料導熱係數。",
+    "optionExplanations": [
+      "夜間通風可改變構材溫度，不能永久提高材料熱阻。",
+      "目的是移除熱，濕度是必須審查的限制，不是此題的蓄熱機制。",
+      "正確：夜間放熱使質量體在白天有較多可用的蓄熱能力。",
+      "預先加熱會降低質量體白天的吸熱能力，與題示策略方向相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE Building Science Education｜Natural Ventilation and Cooling",
+        "url": "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-136",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 136,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調設備容量調節",
+    "question": "一台可變速熱泵在溫和午後頻繁停、開。記錄顯示負荷短時間內平穩，感測與控制正常，但機組降到最低轉速時的輸出仍高於建物需求。下列對頻繁啟停的解釋何者合理？",
+    "options": [
+      "既然能變速，最低輸出一定可降為零，所以不可能由容量過剩造成。",
+      "最低容量愈高，反而愈能在小負荷下連續運轉。",
+      "只看機組額定最大容量，必能唯一判斷所有部分負荷運轉表現。",
+      "最低可調容量仍太大，機組只能以開停降低一段時間內的平均輸出。"
+    ],
+    "answer": 3,
+    "solution": "變速設備的容量可調範圍有上下限。當穩定需求低於可連續運轉最低輸出時，即使降到最低轉速，運轉期間仍輸出過多，達到控制界線就會停機，之後又重新啟動。選型應兼顧設計尖峰和低負載可調範圍，而非只看銘牌最大值。",
+    "explanation": "變速設備的容量可調範圍有上下限。當穩定需求低於可連續運轉最低輸出時，即使降到最低轉速，運轉期間仍輸出過多，達到控制界線就會停機，之後又重新啟動。選型應兼顧設計尖峰和低負載可調範圍，而非只看銘牌最大值。",
+    "optionExplanations": [
+      "變速不等於可從額定值連續調到零，仍存在機組實際下限。",
+      "提高最低輸出會擴大它與小負載的差距，反而更難連續配合。",
+      "實際最小容量與現場負荷是判斷此工況的必要資訊。",
+      "正確：以時間上的開停配合小於可連續輸出下限的負荷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "DOE/NREL｜Decarbonizing Building Thermal Systems: Heat Pump Systems",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/87812.pdf#page=59"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];

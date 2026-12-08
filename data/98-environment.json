@@ -2007,7 +2007,7 @@
     "id": "98-environment-38",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調效率",
     "question": "有關EER 及COP 之敘述,下列何者錯誤?",
     "options": [
       "EER 是指能源效率比,COP 是指性能係數",
@@ -2027,7 +2027,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2038,13 +2038,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "EER、COP與冷房能力單位",
+    "explanationSummary": "本題以舊臺灣EER的kcal/(h·W)作答；同一機組的數值約為COP（W/W）的0.86倍。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "在同一測試條件下，COP以冷量W除以輸入W，舊制EER以kcal/h除以同一輸入W。由於1 W約等於0.86 kcal/h，COP為3.0時，舊式EER約為2.58。美制Btu/(h·W)、今日W/W標示及季節效率並非題年的換算前提。",
+    "optionExplanations": [
+      "EER為能源效率比，COP為性能係數。",
+      "就本題歷史慣例，兩者在這裡差在冷房能力的單位。",
+      "在相同表示法及測試條件下，比值越高表示單位輸入供給更多冷量。",
+      "本題EER不是更高，而是COP的約0.86倍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "公平交易委員會｜舊臺灣EER與COP單位換算",
+        "url": "https://www.ftc.gov.tw/uploadDecision/ad9b684e-2e9f-4f34-88c9-bb504ef27de9.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "98-environment-39",

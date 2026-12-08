@@ -73,7 +73,7 @@
     "id": "112-environment-02",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "醫療環境控制",
     "question": "下列何種換氣方式適合新冠肺炎(COVID-19)病人的隔離病房?",
     "options": [
       "自然排氣,機械給氣",
@@ -93,7 +93,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -104,13 +104,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空氣隔離與換氣方向",
+    "explanationSummary": "題列中機械排氣、自然補氣能使病室維持相對負壓；關鍵是避免室內空氣漏向公共區域。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "先問空氣應流向哪裡：保護外側人員時，病室相對鄰接區維持負壓，使補氣流入而不外漏。在題目列出的概念選項中，機械排氣、自然補氣最符合方向。實務可用不等量機械送排氣，並須由合格單位依感染控制標準設計與驗證。",
+    "optionExplanations": [
+      "僅機械送氣易使室內偏正壓，不符病室隔離方向。",
+      "送排風量相同不能憑這項條件保證負壓。",
+      "自然送排受外部風與溫差影響，無法單憑方式確保壓差。",
+      "機械排氣配合受控補氣路徑，符合題意的負壓方向。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "CDC｜Environmental Infection Control: Airborne Infection Isolation",
+        "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/air.html"
+      }
+    ]
   },
   {
     "id": "112-environment-03",
@@ -1483,7 +1510,7 @@
     "id": "112-environment-23",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "環控監控",
     "question": "下列何種系統最早使用於工廠生產線上,作為遠距離監控的工具,後來廣泛應用於建築物的防災及防罪?",
     "options": [
       "CATV",
@@ -1503,7 +1530,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1514,13 +1541,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工業電視與閉路電視的術語",
+    "explanationSummary": "原題按歷史應用名稱選ITV（工業電視）；CCTV是其中可使用的閉路傳輸架構。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "先抓題幹的工廠生產線和早期用途。工業電視是為工業流程遠距觀察而發展的技術應用；相關影像常以閉路方式傳輸，後來與建築防災、保全監控有交集。題目指定歷史用途而不是目前設備的通用名稱，不能把兩個縮寫解讀為互不相干。",
+    "optionExplanations": [
+      "CATV通常指有線或共用天線電視分配，不是題指的生產監控稱呼。",
+      "CCTV是閉路監控架構的廣義名詞，也可用在工業；本題官方按歷史應用名稱取ITV。",
+      "CTV通常指彩色電視，不表示工業流程監控。",
+      "ITV在本題語境是Industrial Television，對應早期工業影像監控。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Oxford University Press｜Industrial Television in the Post-War Era",
+        "url": "https://academic.oup.com/book/36460/chapter-abstract/321034374"
+      }
+    ]
   },
   {
     "id": "112-environment-24",
@@ -2512,7 +2566,7 @@
     "id": "112-environment-38",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市環境",
     "question": "何者不是臺灣都市低層建築常面臨的環境議題?",
     "options": [
       "噪音",
@@ -2532,7 +2586,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2543,13 +2597,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "低樓層日照與街谷遮蔽",
+    "explanationSummary": "題目問都市低樓層的典型問題。臨街低樓層往往受相鄰建物遮蔽，日照過多不是題列的一般特徵。",
+    "explanationBatch": "2026-12-07-49",
+    "solution": "先區分城市尺度的環境負荷與該樓層可接收的直射日照。低層容易接近交通噪音和排放，也在都市熱環境中；然而鄰棟遮擋天空與日軌，可能降低室內自然採光與直射日照。低樓層若臨開闊西曬面仍可能有過多日射，不能把答案當成普遍定律。",
+    "optionExplanations": [
+      "臨路低樓層離車行與街道活動噪音較近，是常見檢討項。",
+      "交通排放及街谷換氣受限，都可能使污染成為低層問題。",
+      "都市熱島是整體城市尺度現象，低層仍可能受熱累積和排熱影響。",
+      "街谷遮蔽常減少低層日照，所以「過多」並非本題指的一般問題。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "DTU／Energy and Buildings｜街谷幾何與建築低樓層的日光及日照研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378778811001605"
+      }
+    ]
   },
   {
     "id": "112-environment-39",
