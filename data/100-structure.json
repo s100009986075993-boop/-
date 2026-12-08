@@ -1289,7 +1289,7 @@
     "id": "100-structure-21",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "梁與內力",
     "question": "下圖所示為一梁結構,其跨度為L。該梁左端為固定支承,而右端為滾支承。今於梁跨度中央處施加一個集中載重P,則該梁左端之固定端彎矩應為:",
     "options": [
       "PL/16 P",
@@ -1308,7 +1308,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1319,7 +1319,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-21.webp",
@@ -1331,7 +1331,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "撐桿懸臂與位移相容",
+    "explanationSummary": "等EI的撐桿懸臂右端反力為5P/16，左固端彎矩量值3PL/16。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "移除右滾支承後，左端仍固定。跨中載重距固端a＝L/2，造成懸臂自由端向下位移Pa²(3L−a)/(6EI)＝5PL³/(48EI)。右反力造成向上位移RL³/(3EI)，兩者相等得R＝5P/16。再由力矩平衡求左端彎矩量值PL/2−RL＝3PL/16，依通常正彎矩慣例該梁端內力為負。",
+    "optionExplanations": [
+      "相當於取右反力7P/16，未滿足端部零位移。",
+      "PL/8對應相同載重下兩端固定，而非此題的滾支承。",
+      "位移相容與取矩結果一致。",
+      "若端矩量值PL/4，相當於右反力P/4，與位移相容矛盾。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜疊加法及靜不定梁",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec21/"
+      }
+    ]
   },
   {
     "id": "100-structure-22",

@@ -2230,7 +2230,7 @@
     "id": "98-structure-04",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架分析",
     "question": "如圖之桁架,受一水平力P,則下列何桿件應力為0?",
     "options": [
       "a b P",
@@ -2249,7 +2249,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -2260,7 +2260,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-04.webp",
@@ -2272,7 +2272,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "零力桿判讀",
+    "explanationSummary": "左上接點的外力與b桿均水平，只有a桿能提供鉛直分力，因此a為零力桿。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "先隔離左上接點：水平平衡給b桿承受P的壓力，鉛直平衡給a桿軸力為零。整體對左下支承取矩，右下滾支承反力須抵抗P對底部的力矩，因此右下接點的c桿受壓。右上接點須平衡b的水平分力與c的鉛直分力，d桿必須受力。",
+    "optionExplanations": [
+      "a的鉛直分量無其他鉛直力可平衡，故軸力為零。",
+      "b平衡水平外力P，為壓桿。",
+      "右下支承有向上反力，c須提供向下分力，並非零力桿。",
+      "d要使右上接點的水平、鉛直方向同時平衡，並非零力桿。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜平面桁架與接點平衡",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec3/"
+      }
+    ]
   },
   {
     "id": "98-structure-05",
@@ -3344,7 +3371,7 @@
     "id": "98-structure-24",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "梁與內力",
     "question": "下圖簡支梁之最大彎矩為何?",
     "options": [
       "Pab P L Pa",
@@ -3363,7 +3390,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3374,7 +3401,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-24.webp",
@@ -3386,7 +3413,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "偏心集中載重下的最大彎矩",
+    "explanationSummary": "剪力在集中載重處由正轉負，所以最大彎矩在載重下方，為Pab/L。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "取支承力矩得到左反力Pb/L、右反力Pa/L，兩者合計P。載重左側剪力是正的左反力，右側是負的右反力，所以彎矩先增後減；以左側力臂a計算得到Pab/L，用右反力乘b也會得到相同結果。",
+    "optionExplanations": [
+      "Pab/L的單位是力乘長度，左右自由體算出的彎矩一致。",
+      "Pa/L是右支承反力，尚未乘右側力臂b。",
+      "Pb/L是左支承反力，尚未乘左側力臂a。",
+      "P(a+b)/L=P，是力而不是彎矩。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜剪力及彎矩圖",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/"
+      }
+    ]
   },
   {
     "id": "98-structure-25",
@@ -4968,7 +5022,7 @@
     "id": "99-structure-13",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架分析",
     "question": "圖示桁架AB 桿之內力為何?",
     "options": [
       "3 kN 張力 9 kN",
@@ -4987,7 +5041,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -4997,7 +5051,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-13.webp",
@@ -5009,7 +5063,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "整體反力與端節點法",
+    "explanationSummary": "先得A端向上3 kN，再看A接點可知AB的壓力為3 kN。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "整體對A取矩，R_F×3L＝9×2L，得R_F＝6 kN與R_A＝3 kN。A水平反力為零。A接點的AC為45°，受拉後提供向下3 kN與向右3 kN；水平平衡要求AB把A向左推3 kN，故AB受壓，不必先求中央交叉斜桿力。",
+    "optionExplanations": [
+      "大小對，但若受拉，AB對A的力會向右，不能平衡AC。",
+      "6 kN是F反力，且AB應受壓。",
+      "AB對A向左提供3 kN，是壓力。",
+      "受壓判斷正確，數值應由A端反力而非F端決定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜平面桁架與接點平衡",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec3/"
+      }
+    ]
   },
   {
     "id": "99-structure-14",
@@ -7994,7 +8075,7 @@
     "id": "100-structure-21",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "梁與內力",
     "question": "下圖所示為一梁結構,其跨度為L。該梁左端為固定支承,而右端為滾支承。今於梁跨度中央處施加一個集中載重P,則該梁左端之固定端彎矩應為:",
     "options": [
       "PL/16 P",
@@ -8013,7 +8094,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -8024,7 +8105,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-21.webp",
@@ -8036,7 +8117,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "撐桿懸臂與位移相容",
+    "explanationSummary": "等EI的撐桿懸臂右端反力為5P/16，左固端彎矩量值3PL/16。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "移除右滾支承後，左端仍固定。跨中載重距固端a＝L/2，造成懸臂自由端向下位移Pa²(3L−a)/(6EI)＝5PL³/(48EI)。右反力造成向上位移RL³/(3EI)，兩者相等得R＝5P/16。再由力矩平衡求左端彎矩量值PL/2−RL＝3PL/16，依通常正彎矩慣例該梁端內力為負。",
+    "optionExplanations": [
+      "相當於取右反力7P/16，未滿足端部零位移。",
+      "PL/8對應相同載重下兩端固定，而非此題的滾支承。",
+      "位移相容與取矩結果一致。",
+      "若端矩量值PL/4，相當於右反力P/4，與位移相容矛盾。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜疊加法及靜不定梁",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec21/"
+      }
+    ]
   },
   {
     "id": "100-structure-22",
@@ -9875,7 +9983,7 @@
     "id": "101-structure-14",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力平衡",
     "question": "如圖所示構架,B 點水平反力Bx 及垂直反力By 各為何?",
     "options": [
       "圖示 A",
@@ -9894,7 +10002,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -9905,7 +10013,7 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/101-14.webp",
@@ -9917,7 +10025,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三鉸構架的水平與垂直反力",
+    "explanationSummary": "整體先求B垂直反力向上2 t，再由右半對C鉸取矩，求B水平反力向左1.5 t。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "向右、向上為正。由整體對A取矩，12B_y−8×3＝0，得B_y＝2 t。B在C右6 m及下8 m；隔離右半，C鉸不傳彎矩且右半無外載，對C取矩得6B_y＋8B_x＝0，因此B_x＝−1.5 t。t沿用題圖的力單位。",
+    "optionExplanations": [
+      "垂直反力正確，但B_x若向右，兩力對C的矩方向相同。",
+      "B_x向左、B_y向上，力矩可平衡。",
+      "把兩反力大小對調，水平力方向也錯。",
+      "水平力方向對，但兩個反力大小互換了。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜力、力矩及靜力平衡",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "101-structure-15",
@@ -18829,7 +18964,7 @@
     "id": "105-structure-08",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "下圖受軸力之桿件,ab 段的斷面積為2A,bc 段的斷面積為A,則ab 段所受應力為何?",
     "options": [
       "(3P)/(2A)的張應力",
@@ -18848,7 +18983,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -18859,7 +18994,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-08.webp",
@@ -18871,7 +19006,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "階梯軸力桿的平均正應力",
+    "explanationSummary": "ab段右側合力為2P向右，除以ab截面面積2A，得P/A拉應力。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "在ab段切開看右段，b受3P向右、c受P向左，故切面須對右段施以向左的2P。力向外拉住右自由體，故是拉力。平均正應力σ＝N/A截面＝2P/(2A)＝P/A。題目問平均應力，不是截面突變處的局部峰值。",
+    "optionExplanations": [
+      "只取3P漏了反向的P。",
+      "2P拉力除以2A是P/A拉應力。",
+      "只取c端P而漏了同在右段的b端3P。",
+      "bc段可有P/A壓應力，但題目問ab段。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜單軸載重與材料性質",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec8/"
+      }
+    ]
   },
   {
     "id": "105-structure-09",
@@ -22588,7 +22750,7 @@
     "id": "106-structure-31",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架分析",
     "question": "下圖桁架受外力作用之情形如圖所示,則下列有關此桁架的敘述,何者正確?",
     "options": [
       "該桁架為1 次靜不定桁架 30kN",
@@ -22607,7 +22769,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -22618,7 +22780,7 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/106-31.webp",
@@ -22630,7 +22792,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "已知荷載方向與零力桿",
+    "explanationSummary": "A接點的AB、AC為零；B點外力合向量沿BC，故BD也為零，共三根。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "A沒有外力或支承且僅有兩根非共線桿，AB與AC為零。B點左40 kN及下30 kN的合力沿BC，故BC受50 kN壓力，給B向右40 kN、向上30 kN，BD為零。C滾支承只有鉛直反力，因此CD仍須受40 kN拉力平衡BC在C的水平分力。",
+    "optionExplanations": [
+      "5桿、4接點、3外反力，穩定構形的數量符合m+r＝2j，不是一次靜不定。",
+      "CD仍有拉力，不能只留BC一桿受力。",
+      "AB、AC、BD三根均為零力桿。",
+      "BC受壓、CD受拉，其餘三根為零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 7,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜平面桁架與接點平衡",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec3/"
+      }
+    ]
   },
   {
     "id": "106-structure-32",
@@ -27671,7 +27860,7 @@
     "id": "108-structure-33",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "如圖所示之C 型斷面,對通過其形心之X 軸轉動時,斷面慣性矩(Moment of inertia)I 之大小為下列何者?",
     "options": [
       "圖示 A",
@@ -27690,7 +27879,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -27701,7 +27890,7 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/108-33.webp",
@@ -27713,7 +27902,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "C型斷面的形心慣性矩",
+    "explanationSummary": "對同一水平形心軸，用100×200外矩形減80×160缺口，得3.936×10⁷ mm⁴。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "外矩形與缺口的形心皆落在水平X軸。缺口橫向偏移而非垂直偏移，對X軸不需平行軸修正。用I_x＝bh³/12相減：100×200³/12−80×160³/12＝39,360,000 mm⁴；不要把寬與高的指數弄反。",
+    "optionExplanations": [
+      "6.667×10⁷ mm⁴是未扣除缺口的外矩形。",
+      "外矩形扣除缺口，得到正確的3.936×10⁷ mm⁴。",
+      "2.731×10⁷ mm⁴是應扣除的缺口，不是剩餘斷面。",
+      "同一X軸算外形減缺口不會得此值；上下翼緣也須計入。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜純彎曲與截面二次矩",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/"
+      }
+    ]
   },
   {
     "id": "108-structure-34",
@@ -32490,7 +32706,7 @@
     "id": "110-structure-28",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震構架",
     "question": "下列圖示的梁柱構架系統,在地震橫力作用下,地面層何處梁段較容易因地震而造成剪力破壞?",
     "options": [
       "A 梁",
@@ -32509,7 +32725,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -32520,7 +32736,7 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/110-28.webp",
@@ -32532,7 +32748,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "短梁的地震剪力需求",
+    "explanationSummary": "比較地面層圖示四段梁，D的淨跨約0.4L，最容易集中剪力需求。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "地震使構架側移並在梁兩端形成彎矩。若兩端形成反向彎曲、將端彎矩量值相加，在不計重力的簡化平衡下，剪力需求約為兩端彎矩量值之和除以淨跨。相同量級的端彎矩放在更短梁跨，剪力需求較集中。實際破壞仍須比較配筋、接頭和剪力容量；圖題並未給全部設計參數。",
+    "optionExplanations": [
+      "A跨約2L，不是幾何上易集中剪力的極短段。",
+      "B跨約L，相比0.4L的D較長。",
+      "C也約L，不能僅因接近邊部便判為最可能。",
+      "D約0.4L，若端部轉動受約束，短跨使剪力需求偏高。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜SRC耐震梁端彎矩與剪力平衡公式",
+        "url": "https://www.nlma.gov.tw/uploads/files/ac7c3ad5045bd3c895bc12839750325d.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "110-structure-29",
@@ -34508,7 +34751,7 @@
     "id": "111-structure-18",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "平面靜力",
     "question": "下圖為一遮陽棚的結構示意圖。該遮陽棚的水平遮陽板與垂直結構柱之間並未進行任何固定,且兩者接觸面間的摩擦力可忽略。水平遮陽板為均質材料所製,其質心可假設位於斷面的正中央處;纜索的重量則可忽略不計。關於此遮陽棚結構,下列敘述何者正確?",
     "options": [
       "此結構為靜不定結構",
@@ -34527,7 +34770,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -34538,7 +34781,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-18.webp",
@@ -34550,7 +34793,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無摩擦接觸與零張力纜索",
+    "explanationSummary": "只受水平板自重時，長纜(i)沒有張力。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "把水平板取為自由體：柱板貼合面的接觸反力只有水平分量，自重W垂直作用在板中央，短纜(ii)的作用線也通過板中央。依題圖板軸理想化，前述三力對中央的力矩均為零；長纜(i)對中央的力臂不為零，故中心取矩得到其張力為零。若加額外偏心外力則須重算，並確認纜索不受壓、接觸未脫開。",
+    "optionExplanations": [
+      "兩索力和接觸反力可就這個自由體用三個獨立平衡式求解，不必先判成靜不定。",
+      "長索在此荷載為零，不等於本題的受力配置必然內部失穩；其他方向荷載要另查接觸與索力。",
+      "中央取矩可單獨解出長索力為零。",
+      "纜長比不決定張力比；自重工況長索已是零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics｜框架與二力構件的自由體",
+        "url": "https://engineeringstatics.org/Chapter_06-interactions-between-members.html"
+      }
+    ]
   },
   {
     "id": "111-structure-19",
@@ -34598,7 +34868,7 @@
     "id": "111-structure-20",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "連續梁",
     "question": "等跨長之連續梁受圖示向下等值均佈載重,下列那一種載重分布的第三跨梁中央C 點之正彎矩值最大?",
     "options": [
       "圖示 A",
@@ -34617,7 +34887,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -34628,7 +34898,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-20.webp",
@@ -34640,7 +34910,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "交錯載重使第三跨跨中正彎矩最大",
+    "explanationSummary": "要使第三跨中點C的正彎矩最大，載重應落在第1、3、5跨，故選圖C。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "連續梁跨中正彎矩的影響線在目標跨為正，相鄰跨為負，再外一跨恢復為正。把可變均佈載重布在正區，不布在負區。用等EI等跨三彎矩式複算，四個載重圖依序得到−3/76、5/152、13/152、7/152倍的wL²，圖C最大。",
+    "optionExplanations": [
+      "A只載第2、4跨，均落在減少跨中正矩的鄰跨。",
+      "B雖載第3跨，也同時載第2、4跨，兩側負影響抵銷一部分。",
+      "C只載跨中C的正影響區，第1、3、5跨都是正貢獻。",
+      "D同時包含全部正區及負區，結果低於C。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Georgia Tech｜連續梁的影響線與載重排列",
+        "url": "https://rec.ce.gatech.edu/resources/Saxena.pdf#page=25"
+      }
+    ]
   },
   {
     "id": "111-structure-21",
@@ -35001,7 +35298,7 @@
     "id": "111-structure-26",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架",
     "question": "試分析下圖桁架結構,下列選項何者正確(T 為張力,C 為壓力)?",
     "options": [
       "FBG = 2 N(T)",
@@ -35020,7 +35317,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -35031,7 +35328,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-26.webp",
@@ -35043,7 +35340,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "支承反力、零力桿與端部節點",
+    "explanationSummary": "DC桿拉力為666.7 N；支承反力需先依全桁架力矩平衡計算。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "以A取矩，D垂直反力×30＝1000×20，得666.7 N；A垂直反力為333.3 N。B節點無外力，AB、BC共線，故直桿BG為零。D端斜桿DE為45°，其壓力的垂直分量抵銷D反力，水平分量由DC向左的拉力平衡，所以DC拉力為666.7 N。",
+    "optionExplanations": [
+      "B無外力且AB與BC共線，BG＝0，不是2 N拉力。",
+      "A的垂直反力是333.3 N向上。",
+      "DE在D節點提供向下分量，所以受壓約942.8 N，不是643 N拉力。",
+      "DC為水平拉桿，抵銷DE的向右分量，拉力666.7 N。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 6,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics｜桁架接點法與零力桿",
+        "url": "https://engineeringstatics.org/method-of-joints.html"
+      }
+    ]
   },
   {
     "id": "111-structure-27",
@@ -35628,7 +35952,7 @@
     "id": "111-structure-36",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "下列圖示之 A、B、C、D 為四種不同配筋量(超量、平衡、稍微低量、不足量配筋)的 RC 梁,承受垂直載重P 與變形Δ 之關係圖,下列敘述何者錯誤?",
     "options": [
       "A 為超量配筋,其抵抗外力之能力最佳",
@@ -35647,7 +35971,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -35658,7 +35982,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-36.webp",
@@ -35670,7 +35994,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "配筋率、強度、韌性與吸能",
+    "explanationSummary": "圖中的平衡配筋B不是韌性最佳，稍微低量配筋C可在鋼筋降伏後發展更大變形。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "強度看載重峰值，韌性看降伏後還能發展多少變形，吸能則比較載重與變形曲線下方的面積。平衡配筋約為拉筋達降伏與混凝土達壓碎極限同時；適度低量配筋可讓拉筋先降伏。也不能一路減少配筋：不足最低配筋時可能在開裂後無法維持荷載。",
+    "optionExplanations": [
+      "題圖A峰值最高，並不代表它最能變形或是耐震設計首選。",
+      "B的降伏後變形不及C，將平衡配筋稱為最有韌性是錯誤。",
+      "C在題圖兼顧承載與較長變形，曲線面積最大。",
+      "D指低於適當最低配筋的情況，可能在開裂後突然失去承載。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜建築物混凝土結構設計規範，撓曲與最小配筋",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "111-structure-37",
@@ -37772,7 +38123,7 @@
     "id": "112-structure-29",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "梁內力",
     "question": "試分析下圖結構,下列剪力圖與彎矩圖何者正確?",
     "options": [
       "V-dia.",
@@ -37791,7 +38142,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -37802,7 +38153,7 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/112-29.webp",
@@ -37814,7 +38165,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外伸梁的剪力斜率、彎矩與端偶矩",
+    "explanationSummary": "圖C符合外伸段不為零的支承彎矩、三角荷載下彎矩曲率及右端彎矩跳躍。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "左段均佈力1200 N，A至B三角形荷載合力600 N，距A約1.333 m。取A力矩得B反力1350 N，垂直力平衡得A反力1250 N。以正彎矩為下緣拉力，A為−2400 N·m，B為−3800 N·m；B到右端無分布載重，M以斜直線上回至−600 N·m。右端順時針偶矩使彎矩圖由該端內值跳至外側零；800 N端力造成剪力跳躍而非彎矩跳躍。",
+    "optionExplanations": [
+      "A右外伸段剪力可為常數，但A至B的向下荷載逐步變小，剪力下降斜率應由陡變平，而非由平變陡；A右側亦是+50 N。",
+      "B把無分布荷載的右外伸段畫在負側；該段剪力應是+800 N。",
+      "C以正矩朝上的畫法，反映兩支承負矩、無載段直線與端偶矩跳躍。",
+      "D的右端內側彎矩畫成跨過零線為正，和順時針600 N·m的負值不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 7,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics｜荷載、剪力與彎矩的關係",
+        "url": "https://engineeringstatics.org/VM_relations.html"
+      }
+    ]
   },
   {
     "id": "112-structure-30",
@@ -39485,7 +39863,7 @@
     "id": "113-structure-16",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "塑性分析",
     "question": "一剛架結構受外力作用如圖所示,下列何種梁上塑性鉸產生時,不會形成不穩定結構?",
     "options": [
       "cf 兩點產生塑鉸",
@@ -39504,7 +39882,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -39515,7 +39893,7 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/113-16.webp",
@@ -39527,7 +39905,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "由塑鉸位置辨別局部機構",
+    "explanationSummary": "只在c、f形成塑鉸時，左側梁段仍缺少跨內塑鉸，不能形成圖B、C所示的局部機構。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "塑鉸能轉動但仍限制節點平移；不能只看到梁兩端可轉就認為有可持續的位移機構。在c、f已轉動自由時，若跨內d或e再形成塑鉸，左梁可分成兩段發展局部折轉。右側折梁則可由i、j、k三處的塑鉸形成其子機構。比較時還要考慮與其他仍剛接的構件相容。",
+    "optionExplanations": [
+      "c、f只有兩端釋放，梁段自身沒有跨內折轉自由度，本題選A。",
+      "加入跨內e，和原兩端c、f合成梁機構。",
+      "加入跨內d，也是兩端加一個跨內塑鉸。",
+      "在右側折梁上，i、j、k使該部分可形成局部機構，不是題問的穩定情況。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Maryland｜塑性分析機構法",
+        "url": "https://user.eng.umd.edu/~ccfu/ref/PlasticDesign.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "113-structure-17",
@@ -40013,7 +40418,7 @@
     "id": "113-structure-25",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "塑性分析",
     "question": "下圖剛架受地震力,最少出現幾個塑鉸時會發生崩塌?",
     "options": [
       "3 個",
@@ -40032,7 +40437,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -40043,7 +40448,7 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/113-25.webp",
@@ -40055,7 +40460,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "門形剛架的四鉸層間側移機構",
+    "explanationSummary": "在同一樓層兩根柱的上下端各形成塑鉸，可用最少四個塑鉸形成側移機構。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "把底層兩根柱看成具有上下端的桿件。若其四端形成塑鉸，柱可轉動而樓層產生相對橫移，上方構架可隨之移動；不必讓所有梁柱接頭都形成塑鉸。此處按圖示兩柱、固定基腳、平面側推與塑性彎曲機構作判讀，並非所有多層框架的通用鉸數。",
+    "optionExplanations": [
+      "三鉸在圖示平面側移模式下仍少一個端部轉動釋放。",
+      "四鉸足以讓該層兩柱形成側移機構。",
+      "六鉸可能出現在較複雜的合成機構，但不是最少數。",
+      "七鉸不是本題的最低需求，不能只算整個架構的全域釋放。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Maryland｜塑性分析機構法",
+        "url": "https://user.eng.umd.edu/~ccfu/ref/PlasticDesign.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "113-structure-26",

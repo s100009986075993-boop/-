@@ -22005,5 +22005,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-149",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 149,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "組合梁與彈性中性軸",
+    "question": "一根兩材料梁完全黏結，採線彈性平截面假設，僅受純彎曲、軸力為零。上下兩部分面積同為A，底部材料形心高度y＝0 mm、彈性模數E；頂部材料形心y＝100 mm、彈性模數4E。此彎曲的彈性中性軸高度為何？",
+    "options": [
+      "80 mm",
+      "20 mm",
+      "50 mm",
+      "100 mm"
+    ],
+    "answer": 0,
+    "solution": "兩部分共同彎曲；為使軸力合計為零，各材料彈性模數乘以對中性軸的截面一次矩再求和，結果也要為零。所以中性軸是按EA加權的形心：［EA×0＋4EA×100］÷（EA＋4EA）＝80 mm，朝較勁的上層移動，不等於幾何形心。",
+    "explanation": "兩部分共同彎曲；為使軸力合計為零，各材料彈性模數乘以對中性軸的截面一次矩再求和，結果也要為零。所以中性軸是按EA加權的形心：［EA×0＋4EA×100］÷（EA＋4EA）＝80 mm，朝較勁的上層移動，不等於幾何形心。",
+    "optionExplanations": [
+      "正確：面積相同但模數不同，須以EA加權。",
+      "相當於把較大的模數分配到下層，偏錯方向。",
+      "僅等面積平均，忽略材料模數。",
+      "下層仍有非零面積與模數，中性軸不等於上層形心。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Missouri S&T｜Composite Beam of Two Materials",
+        "url": "https://web.mst.edu/jthomas/classes/2211/lessons/composite/beam_of_two_materials/index.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-150",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 150,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "移動載重與影響線",
+    "question": "跨度8 m簡支梁上有一台兩軸車，由右往左移動，前軸30 kN、後軸20 kN，軸距2 m。忽略自重、衝擊及其他載重，只求固定跨中斷面的最大正彎矩。車輪可部分在梁外。最大值為何？",
+    "options": [
+      "60 kN·m",
+      "80 kN·m",
+      "70 kN·m",
+      "100 kN·m"
+    ],
+    "answer": 1,
+    "solution": "跨中彎矩的單位荷載影響線在兩支承為零，跨中縱距L/4＝2 m，離跨中2 m時縱距1 m。各段線性，候選峰值可在車輪經過跨中或支承時比較。重軸在跨中時為30×2＋20×1＝80 kN·m，輕軸在跨中為70 kN·m；支承進出時另一軸的縱距至多1 m，均較小。",
+    "explanation": "跨中彎矩的單位荷載影響線在兩支承為零，跨中縱距L/4＝2 m，離跨中2 m時縱距1 m。各段線性，候選峰值可在車輪經過跨中或支承時比較。重軸在跨中時為30×2＋20×1＝80 kN·m，輕軸在跨中為70 kN·m；支承進出時另一軸的縱距至多1 m，均較小。",
+    "optionExplanations": [
+      "只計跨中的重軸，漏了梁上的後軸。",
+      "正確：重軸位於影響線最高點時，兩軸加總最大。",
+      "這是較輕軸在跨中時的候選，並非全程最大。",
+      "把兩軸同時放在跨中，違反2 m軸距。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Purdue Engineering｜Influence Lines",
+        "url": "https://engineering.purdue.edu/~aprakas/CE474/CE474-Ch3-ForceMethod.pdf#page=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-151",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 151,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓管截面與抗彎性質",
+    "question": "一均質等厚圓管外徑100 mm、內徑80 mm。同心圓截面，求繞通過圓心的一條平面內直徑軸的截面二次矩（用於彎曲，不是極慣性矩），約為何？",
+    "options": [
+      "5.80×10⁶ mm⁴",
+      "4.91×10⁶ mm⁴",
+      "2.90×10⁶ mm⁴",
+      "2.01×10⁶ mm⁴"
+    ],
+    "answer": 2,
+    "solution": "圓管視為外實心圓扣掉內孔。兩圓同心，不用平行軸修正，平面直徑軸的二次矩I＝π(100⁴−80⁴)/64，約2.90×10⁶ mm⁴。因同心圓對兩個正交直徑軸的I相等，法向的極慣性矩J是這個I的兩倍，不可混用。",
+    "explanation": "圓管視為外實心圓扣掉內孔。兩圓同心，不用平行軸修正，平面直徑軸的二次矩I＝π(100⁴−80⁴)/64，約2.90×10⁶ mm⁴。因同心圓對兩個正交直徑軸的I相等，法向的極慣性矩J是這個I的兩倍，不可混用。",
+    "optionExplanations": [
+      "這約是極慣性矩J，不是指定的單一平面內彎曲軸。",
+      "未扣除內孔，算成100 mm實心圓。",
+      "正確：同心外圓減內孔所得，對應一條直徑軸。",
+      "這只有內孔I，是要扣掉的量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW｜Mechanical Principles: Hollow Circular Section Bending",
+        "url": "https://ocw.mit.edu/courses/ec-721-wheelchair-design-in-developing-countries-spring-2009/e2b7b868b2f7a30cdf36747c3edeea0a_MITEC_721S09_read04_mechprinc.pdf#page=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-152",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 152,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "深梁與壓拉桿模型",
+    "question": "一根短跨深梁承受靠近支座的上緣集中重力。理想化以荷載節點至支座的斜向混凝土桿及下緣鋼筋水平拉桿追蹤力流。何者符合此模型？",
+    "options": [
+      "斜向混凝土桿主要受拉，水平鋼筋只受壓。",
+      "下緣鋼筋只用來控制外觀裂縫，與水平力平衡無關。",
+      "集中重力只要正對平面圖支承範圍，就不用查壓拉桿節點與錨定。",
+      "斜向混凝土壓桿送力至支承，下緣已錨定鋼筋拉桿平衡相應的水平分力。"
+    ],
+    "answer": 3,
+    "solution": "深梁集中外力和支座附近的應力分布，不符細長梁的一般平截面簡化。壓拉桿模型用混凝土斜向壓縮場把力傳至支座，再以底部拉筋平衡節點的水平力。拉桿必須有適當錨定，節點局部承載也要合格，傳力路徑才能成立。",
+    "explanation": "深梁集中外力和支座附近的應力分布，不符細長梁的一般平截面簡化。壓拉桿模型用混凝土斜向壓縮場把力傳至支座，再以底部拉筋平衡節點的水平力。拉桿必須有適當錨定，節點局部承載也要合格，傳力路徑才能成立。",
+    "optionExplanations": [
+      "把模型中的壓桿與拉桿對調了。",
+      "下緣拉筋須承擔力流所需的拉力，不只控制外觀裂縫。",
+      "節點與錨定關係到荷載能否傳遞，不可省略。",
+      "正確：斜壓桿與底部拉桿分別完成所需的傳力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Strut-and-Tie Modeling for Concrete Structures",
+        "url": "https://www.fhwa.dot.gov/bridge/concrete/nhi17071.pdf#page=27"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-153",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 153,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "群樁側向互制",
+    "question": "一組群樁受樁帽傳來的水平力而一起側移。已知孤立單樁的p–y資料，但群樁的前後列距離很近。哪項對群樁側向效應的判讀最適當？",
+    "options": [
+      "鄰樁會改變土體側向反應，應檢討間距及排位，不能直接將相同單樁反應乘樁數。",
+      "每根樁材質相同時，土體側向反力曲線必與孤立單樁完全一樣。",
+      "群樁修正必然使各樁的側向土反力加倍，與排位無關。",
+      "樁帽連成一體代表樁與土沒有相對移動，無須評估土反力。"
+    ],
+    "answer": 0,
+    "solution": "相鄰樁側移會使對周圍土體的影響範圍重疊，不同排位的有效側向反應不一定等於孤立單樁。簡化分析可採適用的p乘數，也可採其他互制模型，應依間距、受力方向和地層選擇，不能只把單樁結果乘樁數。",
+    "explanation": "相鄰樁側移會使對周圍土體的影響範圍重疊，不同排位的有效側向反應不一定等於孤立單樁。簡化分析可採適用的p乘數，也可採其他互制模型，應依間距、受力方向和地層選擇，不能只把單樁結果乘樁數。",
+    "optionExplanations": [
+      "正確：須考慮土體反應重疊及樁列配置。",
+      "樁材相同不代表各排周遭土體反應相同。",
+      "沒有無條件加倍規則，常須辨認不同排位的反應減弱。",
+      "樁帽連接不會消除樁土相對側移及反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Design and Construction of Driven Pile Foundations",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf#page=412"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-154",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 154,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋混凝土裂縫與分析勁度",
+    "question": "某鋼筋混凝土抗彎構架在使用荷載下已有彎曲裂縫。用相同側向靜力做兩個線彈性簡化分析，其餘條件相同，忽略二階效應。甲全用未裂毛截面勁度；乙採反映開裂的較低有效勁度。哪項合理？",
+    "options": [
+      "甲側移較大，因為較勁的截面在同樣力下變形較多。",
+      "甲可能低估開裂構架的側移；採適當有效勁度可改善變形估計。",
+      "側向外力相同，故不論勁度差異，總側移必完全相同。",
+      "裂縫只影響構件重量，不會改變彎曲變形的分析。"
+    ],
+    "answer": 1,
+    "solution": "在其他條件相同且指定同一側向外力時，彎曲裂縫使構件有效勁度低於未裂截面。用毛截面勁度可能把構架算得過硬，低估位移。但有效勁度仍須對應構件、受力歷程與分析目的，不應把一種折減值視為通用設定。",
+    "explanation": "在其他條件相同且指定同一側向外力時，彎曲裂縫使構件有效勁度低於未裂截面。用毛截面勁度可能把構架算得過硬，低估位移。但有效勁度仍須對應構件、受力歷程與分析目的，不應把一種折減值視為通用設定。",
+    "optionExplanations": [
+      "同一側向力一般使較勁的構架位移較小。",
+      "正確：反映開裂，避免高估構架勁度。",
+      "外力相同不保證位移相同，還與勁度有關。",
+      "即使重量近似不變，裂縫仍會改變抵抗彎曲變形的能力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Nonlinear Structural Analysis, RC Moment Frames",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-46v3.pdf#page=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-155",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 155,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木構接頭與紋理",
+    "question": "膠合木梁端因接頭開槽及銷件布置，局部木纖維承受垂直於木紋的拉力。銷件本身的剪力強度尚足。哪個檢討仍有必要？",
+    "options": [
+      "銷件剪力足夠，木材裂開的可能性就已排除。",
+      "垂紋拉力使木材密合，只有垂紋受壓時才會劈裂。",
+      "另檢查垂直木紋拉力引起的沿紋劈裂，必要時採經設計的細部調整或補強。",
+      "沿紋與垂紋的木材抗拉性質必然相同，無須區分受力方向。"
+    ],
+    "answer": 2,
+    "solution": "木材力學性質具方向性，垂直木紋受拉會使相鄰纖維分開。開槽、接頭或局部載重處存在應力集中，容易沿木紋劈裂；即便鋼銷驗算合格，也不能略過木材本體局部受力和脆性破壞的查核。",
+    "explanation": "木材力學性質具方向性，垂直木紋受拉會使相鄰纖維分開。開槽、接頭或局部載重處存在應力集中，容易沿木紋劈裂；即便鋼銷驗算合格，也不能略過木材本體局部受力和脆性破壞的查核。",
+    "optionExplanations": [
+      "銷件與木件有不同破壞機制。",
+      "垂紋拉力不是壓合纖維。",
+      "正確：須補查木件的垂紋受拉和沿紋劈裂，不能只看金屬件。",
+      "木材非各向同性，沿紋和垂紋的性質不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks｜Beam Supported by Knife Plate",
+        "url": "https://www.woodworks.org/cad-revit/mass-timber/beam-supported-by-knife-plate/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-156",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 156,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非結構設備耐震與限位",
+    "question": "一台基座已錨固的重型空調設備，以彈簧隔振器隔絕正常運轉振動，並接有水管。地震下須防設備有過大相對行程，又不希望用剛性管路當主要限位。最適當的概念何者？",
+    "options": [
+      "直接用剛性配管作限位，使管線承接所有設備慣性力。",
+      "只加軟管就足以代替設備本體的耐震限位與錨固。",
+      "把一般隔振彈簧當成已驗證的地震限位，不用查行程和承載。",
+      "配置經設計的耐震限位及錨固，配管接頭則提供適當的變位容量。"
+    ],
+    "answer": 3,
+    "solution": "日常隔振允許設備小幅運動，地震限位及錨固則須提供可靠的傳力與位移控制。水管應依預期相對運動使用適當接法；不能以未設計承受設備慣性力的管線當限位器，也不能把柔性配管當設備錨固。",
+    "explanation": "日常隔振允許設備小幅運動，地震限位及錨固則須提供可靠的傳力與位移控制。水管應依預期相對運動使用適當接法；不能以未設計承受設備慣性力的管線當限位器，也不能把柔性配管當設備錨固。",
+    "optionExplanations": [
+      "會讓管材、接頭或設備接口承受未預期的力。",
+      "管路能配合移動，不代表設備已可靠固定或限位。",
+      "正常運轉隔振能力不能證明能承受地震位移。",
+      "正確：分別處理設備耐震傳力及配管變位相容。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FEMA｜Anchor Equipment Properly",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/how2023_anchor_equip.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

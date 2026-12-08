@@ -596,7 +596,7 @@
     "id": "99-structure-13",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架分析",
     "question": "圖示桁架AB 桿之內力為何?",
     "options": [
       "3 kN 張力 9 kN",
@@ -615,7 +615,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -625,7 +625,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-13.webp",
@@ -637,7 +637,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "整體反力與端節點法",
+    "explanationSummary": "先得A端向上3 kN，再看A接點可知AB的壓力為3 kN。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "整體對A取矩，R_F×3L＝9×2L，得R_F＝6 kN與R_A＝3 kN。A水平反力為零。A接點的AC為45°，受拉後提供向下3 kN與向右3 kN；水平平衡要求AB把A向左推3 kN，故AB受壓，不必先求中央交叉斜桿力。",
+    "optionExplanations": [
+      "大小對，但若受拉，AB對A的力會向右，不能平衡AC。",
+      "6 kN是F反力，且AB應受壓。",
+      "AB對A向左提供3 kN，是壓力。",
+      "受壓判斷正確，數值應由A端反力而非F端決定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜平面桁架與接點平衡",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec3/"
+      }
+    ]
   },
   {
     "id": "99-structure-14",

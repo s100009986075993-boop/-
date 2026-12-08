@@ -1807,7 +1807,7 @@
     "id": "110-structure-28",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震構架",
     "question": "下列圖示的梁柱構架系統,在地震橫力作用下,地面層何處梁段較容易因地震而造成剪力破壞?",
     "options": [
       "A 梁",
@@ -1826,7 +1826,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1837,7 +1837,7 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/110-28.webp",
@@ -1849,7 +1849,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "短梁的地震剪力需求",
+    "explanationSummary": "比較地面層圖示四段梁，D的淨跨約0.4L，最容易集中剪力需求。",
+    "explanationBatch": "2026-12-07-59",
+    "solution": "地震使構架側移並在梁兩端形成彎矩。若兩端形成反向彎曲、將端彎矩量值相加，在不計重力的簡化平衡下，剪力需求約為兩端彎矩量值之和除以淨跨。相同量級的端彎矩放在更短梁跨，剪力需求較集中。實際破壞仍須比較配筋、接頭和剪力容量；圖題並未給全部設計參數。",
+    "optionExplanations": [
+      "A跨約2L，不是幾何上易集中剪力的極短段。",
+      "B跨約L，相比0.4L的D較長。",
+      "C也約L，不能僅因接近邊部便判為最可能。",
+      "D約0.4L，若端部轉動受約束，短跨使剪力需求偏高。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜SRC耐震梁端彎矩與剪力平衡公式",
+        "url": "https://www.nlma.gov.tw/uploads/files/ac7c3ad5045bd3c895bc12839750325d.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "110-structure-29",
