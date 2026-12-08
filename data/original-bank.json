@@ -20485,5 +20485,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-125",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 125,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工程數量與土方運輸",
+    "question": "基坑開挖量為 384 m³ 原狀土方。鬆方係數定義為鬆方體積÷原狀體積，本案為 1.20。每趟最多載 10 m³ 鬆方，末趟可未滿。假設全數外運且無重量等其他限制，最少幾趟？",
+    "options": [
+      "47 趟",
+      "46 趟",
+      "39 趟",
+      "32 趟"
+    ],
+    "answer": 0,
+    "solution": "開挖量按原狀土計，但運輸容量按鬆方計，須先換算 384×1.20＝460.8 m³。四十六趟最多運走 460 m³，剩下的 0.8 m³ 要再運一趟，所以至少 47 趟。裝載重量限制已在題設中排除。",
+    "explanation": "開挖量按原狀土計，但運輸容量按鬆方計，須先換算 384×1.20＝460.8 m³。四十六趟最多運走 460 m³，剩下的 0.8 m³ 要再運一趟，所以至少 47 趟。裝載重量限制已在題設中排除。",
+    "optionExplanations": [
+      "正確：先統一為鬆方，再將趟數無條件進位。",
+      "46 趟全滿也只運走 460 m³。",
+      "用原狀方直接除以卡車鬆方容量，漏算體積增加。",
+      "以 384÷1.20 把換算方向顛倒，鬆方應較大。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Earthwork Design，原狀與鬆方",
+        "url": "https://highways.fhwa.dot.gov/federal-lands/pddm/dpg/earthwork-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-126",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 126,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "進度網圖與浮時",
+    "question": "第 0 天起做甲，需 4 天，完成後才可做乙，需 3 天。另一平行工項丙從第 0 天起需 11 天。乙和丙都完成才能完工，接續零時距，無其他限制。以最早完工第 11 天為基準，甲的總浮時、自由浮時各為多少？",
+    "options": [
+      "總 0 天、自由 4 天",
+      "總 4 天、自由 0 天",
+      "總 4 天、自由 4 天",
+      "總 7 天、自由 0 天"
+    ],
+    "answer": 1,
+    "solution": "甲最早第 4 天完成，乙最早也在第 4 天開始。因此甲再晚完成就會影響乙的最早開工，自由浮時為 0。丙控制全案第 11 天完工；倒推乙最遲第 8 天開始，甲最遲第 8 天完成，總浮時為 8−4＝4 天。",
+    "explanation": "甲最早第 4 天完成，乙最早也在第 4 天開始。因此甲再晚完成就會影響乙的最早開工，自由浮時為 0。丙控制全案第 11 天完工；倒推乙最遲第 8 天開始，甲最遲第 8 天完成，總浮時為 8−4＝4 天。",
+    "optionExplanations": [
+      "將後續工項最早開工與專案完工兩種基準對調。",
+      "正確：甲會立即影響乙，但整個甲乙支線仍比控制線少四天。",
+      "四天可在不延誤全案下使用，卻不能維持乙的最早開工。",
+      "七天是甲乙合計施工時間，不是甲可延遲的餘裕。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 GAO：Schedule Assessment Guide，總浮時和自由浮時",
+        "url": "https://www.gao.gov/assets/d1689G.pdf#page=110"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-127",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 127,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工成本與實獲值",
+    "question": "同一進度截點，工程累計計畫值 PV 為 80 萬元、實獲值 EV 為 72 萬元、實際成本 AC 為 90 萬元。用 CPI＝EV/AC、SPI＝EV/PV 衡量，何者正確？",
+    "options": [
+      "CPI 1.25、SPI 1.11，成本與進度均優。",
+      "CPI 0.90、SPI 0.80，已完成工作比預期價值高。",
+      "CPI 0.80、SPI 0.90，成本效率偏低且進度落後。",
+      "CPI 0.89、SPI 1.13，支出大於計畫表示進度超前。"
+    ],
+    "answer": 2,
+    "solution": "CPI 比較已完成工作的預算價值與實際成本，72÷90＝0.80。SPI 比較已完成工作的預算價值與計畫應完成價值，72÷80＝0.90。兩者均低於 1，表示該截點已完成工作的成本偏高，完成的價值又較計畫少；SPI 不直接等於落後天數。",
+    "explanation": "CPI 比較已完成工作的預算價值與實際成本，72÷90＝0.80。SPI 比較已完成工作的預算價值與計畫應完成價值，72÷80＝0.90。兩者均低於 1，表示該截點已完成工作的成本偏高，完成的價值又較計畫少；SPI 不直接等於落後天數。",
+    "optionExplanations": [
+      "顛倒分式才會得到大於 1 的數字。",
+      "交換了成本與進度的分母，且 EV 明顯低於 PV。",
+      "正確：用同一實獲值分別比較實際成本與計畫值，判斷相符。",
+      "拿 PV 與 AC 互相比較，忽略實際完成價值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 GAO：Cost Estimating and Assessment Guide，EVM",
+        "url": "https://www.gao.gov/assets/gao-20-195g.pdf#page=269"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-128",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 128,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "新拌混凝土與均質性",
+    "question": "自充填混凝土自由坍流達目標，J 環試作也未見阻塞，但試作柱在靜置後，底部粗粒料比例比上部高。要直接量測配比的靜態粒料分離傾向，何者適合？",
+    "options": [
+      "只重做自由坍流，讀最終擴展直徑。",
+      "只重做 J 環，以通過障礙能力代替析離程度。",
+      "只測坍流達指定擴展直徑的時間。",
+      "依核准柱狀析離試驗取上下分段，量測粗粒料分布差異。"
+    ],
+    "answer": 3,
+    "solution": "自由坍流主要反映充填流動性，J 環著重通過障礙的能力，都不能替代靜置均質性的量測。柱狀靜態析離試驗按程序靜置並分段，藉上、下部分粗粒料含量的差異直接量化沿高度的分離傾向。",
+    "explanation": "自由坍流主要反映充填流動性，J 環著重通過障礙的能力，都不能替代靜置均質性的量測。柱狀靜態析離試驗按程序靜置並分段，藉上、下部分粗粒料含量的差異直接量化沿高度的分離傾向。",
+    "optionExplanations": [
+      "最終擴展直徑不告知粗粒料是否向底部集中。",
+      "通過性與靜置前後的粒料分布不同。",
+      "擴展速度反映流動特性，但沒量到上下粗粒料含量。",
+      "正確：所量物理量是靜置後兩段中粗粒料的相對分布。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1610/C1610M-24：自充填混凝土柱狀析離試驗",
+        "url": "https://store.astm.org/c1610_c1610m-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-129",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 129,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工地排水與泥砂控制",
+    "question": "公園整地的下游排水溝集中接收多條坡面逕流。承包商擬把原核准只用於攔截薄層漫流的地表攔泥布跨設集流溝，當作唯一截砂設施。何者合理？",
+    "options": [
+      "不要把漫流型攔泥布直接跨設集中流道，改按核准設計採合適的沉砂及排水措施。",
+      "集中流量越大，薄層漫流型攔泥布就越有效。",
+      "把攔泥布移到更陡的坡面，就可讓集流變成漫流。",
+      "攔泥布接上集流溝後，便可免除水理與維護查核。"
+    ],
+    "answer": 0,
+    "solution": "漫流型攔泥布可減慢低能量漫流，使部分粒料沉降；集流溝的流量與速度集中，直接跨設有積水、越流或沖毀風險。宜按設計流況選擇合適的沉砂和排水構造，並考慮巡檢、清淤與安全溢流。",
+    "explanation": "漫流型攔泥布可減慢低能量漫流，使部分粒料沉降；集流溝的流量與速度集中，直接跨設有積水、越流或沖毀風險。宜按設計流況選擇合適的沉砂和排水構造，並考慮巡檢、清淤與安全溢流。",
+    "optionExplanations": [
+      "正確：先依集中流條件判斷措施的適用性。",
+      "大流量可能超出設施工作條件，並非必然提高效果。",
+      "更陡的坡度不會自動把集流分散成片流。",
+      "仍須核對容量、溢流及維護條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Construction Effluent Guidance，silt fence",
+        "url": "https://www.epa.gov/sites/production/files/2015-06/documents/construction_development_dd_2009_chapters_1-11.pdf#page=133"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-130",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 130,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構銲道與磁粒檢測",
+    "question": "可接近的鐵磁性鋼構銲道須查驗焊趾附近細小表面裂紋，題設確認適用合格的磁粒檢測程序。該方法顯示裂紋的物理原因為何？",
+    "options": [
+      "裂縫使隨聲波傳遞的磁粒升溫熔化。",
+      "磁化後裂紋處可能產生漏磁場，使磁粒聚集形成可見指示。",
+      "磁粒先滲入裂縫，再以顯像劑吸出液體。",
+      "磁化後量構件整體硬度即可得裂紋長度、深度。"
+    ],
+    "answer": 1,
+    "solution": "鐵磁性構件施加磁場時，磁力線遇到方向合適的不連續處，局部磁通可能逸出表面形成漏磁場。磁粒在該處聚集後形成指示，供合格人員依程序判讀。不是用聲波在內部反射，也不是靠滲透液進出裂縫。",
+    "explanation": "鐵磁性構件施加磁場時，磁力線遇到方向合適的不連續處，局部磁通可能逸出表面形成漏磁場。磁粒在該處聚集後形成指示，供合格人員依程序判讀。不是用聲波在內部反射，也不是靠滲透液進出裂縫。",
+    "optionExplanations": [
+      "磁粒法不用聲波或粒子熔化產生指示。",
+      "正確：漏磁場可吸引磁粒聚集並標示不連續處。",
+      "較像液體滲透檢測，不是磁粒原理。",
+      "磁粒指示不等同於硬度測定，也不直接給精確深度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Magnetic Particle Testing",
+        "url": "https://infotechnology.fhwa.dot.gov/magnetic-particle-testing-mt/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-131",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 131,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "機電介面與防火風門查驗",
+    "question": "防火風門依核准圖安裝在公共走廊的封閉吊頂內，現有人孔仍無法接觸測試及復歸機構，天花將封板。就日後測試維護而言，哪項處置合適？",
+    "options": [
+      "先封板，故障時再任意切開。",
+      "把風門的檢查標籤貼到人孔，不能接觸機構也不調整。",
+      "按核准細部及產品要求提供合適檢修路徑，封板前確認能執行所需操作。",
+      "用一般風量顯示器取代實體檢修入口。"
+    ],
+    "answer": 2,
+    "solution": "防火風門日後仍須能實地檢查、測試及維護復歸。檢修開口要能實際接近元件，並符合所在組件的防火構造與核准細部。標籤和遠端讀值能提供部分資訊，不能代替原本必須從現場進行的操作。",
+    "explanation": "防火風門日後仍須能實地檢查、測試及維護復歸。檢修開口要能實際接近元件，並符合所在組件的防火構造與核准細部。標籤和遠端讀值能提供部分資訊，不能代替原本必須從現場進行的操作。",
+    "optionExplanations": [
+      "事後任意切割可能影響防火構造，且不能證明可達性。",
+      "標籤不能替代檢修機構所需的操作空間與路徑。",
+      "正確：先完成合適的檢修介面再封板。",
+      "風量讀值不能代替必要的功能檢查與維護。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions：Dampers Marking and Application Guide，檢修通達",
+        "url": "https://www.ul.com/thecodeauthority/knowledge/duct-fire-dampers-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-132",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 132,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪基層與養護劑相容性",
+    "question": "混凝土地坪以成膜型養護劑養護，之後要貼設靠界面黏結的彈性地材。地坪含濕已合格，但養護劑沒有與膠黏劑相容的證明。哪項處置適合？",
+    "options": [
+      "含濕合格即可認定養護膜對黏結無影響。",
+      "多塗一層黏著劑就能取代核准表面處理。",
+      "任用會留不明殘渣的溶劑擦拭後立即鋪設。",
+      "依地材系統程序確認相容性；不相容則按適用工法處理，再驗證黏結條件。"
+    ],
+    "answer": 3,
+    "solution": "含濕測試回答的是基層的水分狀況，不能證明膠黏材能黏住殘存的養護膜。養護膜可能形成不同於裸混凝土的接觸界面，因此須依指定系統取得相容依據；不適用時做合適的表面處理，必要時查驗現場黏結效果。",
+    "explanation": "含濕測試回答的是基層的水分狀況，不能證明膠黏材能黏住殘存的養護膜。養護膜可能形成不同於裸混凝土的接觸界面，因此須依指定系統取得相容依據；不適用時做合適的表面處理，必要時查驗現場黏結效果。",
+    "optionExplanations": [
+      "水分合格與材料界面相容是不同條件。",
+      "增厚膠層不能證明弱表面已清除或黏結足夠。",
+      "未知溶劑或殘渣可能改變基面。",
+      "正確：分開查驗基層狀態與黏結相容性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 UFGS 09 62 38：Resilient Flooring，介面相容與黏結試驗",
+        "url": "https://stg.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2062%2038.pdf#page=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

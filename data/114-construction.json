@@ -2267,7 +2267,7 @@
     "id": "114-construction-36",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "SRC 構造",
     "question": "關於鋼骨鋼筋混凝土(SRC)造的灌漿、構件細部和搗實等等的品質控制,下列敘述何者錯誤?",
     "options": [
       "使用箱型鋼柱且內部要灌漿時,為了防止漿體壓力造成四片鋼板間的銲道承擔過大的應力,須於柱內取適當間隔銲接加勁板",
@@ -2287,7 +2287,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2298,13 +2298,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "箱型鋼柱灌注與搗實",
+    "explanationSummary": "SRC 箱型鋼柱灌注須事先規劃進料、排氣及控制壓力，不是一律按間隔銲內加勁板。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "SRC 施工規範第 7 章要求規劃澆置與搗實，箱型柱應使進料與排氣路徑暢通、避免壓力過大，灌注前去除積水雜物。構造設計若有隔板或加勁板，應按圖施工並確認混凝土仍能通過，不能把它當成通用的施工補救。",
+    "optionExplanations": [
+      "把特定構造細部誤寫成普遍的壓力控制措施。",
+      "難搗實部位應先規劃適合的機具和程序。",
+      "接頭密集可按核定配比選擇較小粗粒料，搗實時應避免振動棒直接撞觸模板、鋼骨等。",
+      "按結構設計設置剪力釘可改善鋼與混凝土界面傳力；不是由工地任意添加。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：鋼骨鋼筋混凝土構造施工規範第7章",
+        "url": "https://www.nlma.gov.tw/uploads/files/75c5b25e4b4075d353c5c5f5b59f674a.pdf#page=23"
+      }
+    ]
   },
   {
     "id": "114-construction-37",
@@ -2380,7 +2407,7 @@
     "id": "114-construction-38",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "樓板施工",
     "question": "下列有關以螺旋鋼製管模製作之中空樓板(Hollow Slab)之敘述,何者最不適當?",
     "options": [
       "鋼管需平行排列,再配置鋼筋、澆置混凝土",
@@ -2400,7 +2427,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2411,13 +2438,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "螺旋鋼管中空板的主筋方向",
+    "explanationSummary": "題示典型單向中空板主筋順著主跨與管向，橫向另配分布筋，不可倒置。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "平行空管作為留孔的模具，管間實體混凝土肋沿管向連續。單向板要沿所設計的主跨配置承擔主要彎矩的鋼筋，垂直方向依圖布置分布或溫度筋；實際支承、雙向作用與孔洞細節均應按設計。空腔會影響熱與聲的傳遞，但不是各種組合在所有條件下都保證改善。",
+    "optionExplanations": [
+      "平行布管、按圖配置鋼筋再澆置，是該工法的基本程序。",
+      "將主跨主筋與橫向分布或溫度鋼筋的角色互換。",
+      "空腔可能改變聲傳，效果看質量、振動與構造組合。",
+      "空腔可影響傳熱，實際仍需檢核整體與熱橋。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "朝陽科技大學：地上結構體工程，螺旋管模中空板",
+        "url": "https://www.cyut.edu.tw/~hctung/cyut-constr%201-%205.htm"
+      }
+    ]
   },
   {
     "id": "114-construction-39",
@@ -3627,7 +3681,7 @@
     "id": "114-construction-59",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "木構造建築進行規劃設計時,下列規定何者錯誤?",
     "options": [
       "木構造建築採非防火構造設計者,若防火間隔為3 m,則屋頂及外牆需選用具1 小時防火時效之不燃材料",
@@ -3647,7 +3701,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國114年考題；簷高、樓層依建築構造編第171條之1，例外依主管機關審核。",
     "image": "assets/114-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3658,13 +3712,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "簷高樓層限制與防火分類",
+    "explanationSummary": "依建築構造編第 171 條之 1，一般木構造簷高不得逾 14 m，也不得逾四層。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "官方選 C 所列的 12 m、三層不符一般規定；供公眾使用且非居住用途者，簷高另有經中央審認的例外。其餘選項涉及防火分類、外牆與屋頂、基地退縮或棟距，不能把材料不燃等同整體防火時效，實案須按詳細條文分項核對。",
+    "optionExplanations": [
+      "A 涉及非防火構造的外牆、屋頂和間隔，不是本題的簷高數字。",
+      "B 涉及防火構造的間隔要求，外牆與屋頂仍須各自判斷。",
+      "簷高及樓層應按 14 m、四層的一般上限，C 的數字均非規定。",
+      "無防火構造的木構造建築，依規定每 500 m² 以具一小時以上防火時效的牆壁分隔。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 10,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築構造編，第171條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070116"
+      }
+    ]
   },
   {
     "id": "114-construction-60",

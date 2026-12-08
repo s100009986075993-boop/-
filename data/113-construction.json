@@ -819,7 +819,7 @@
     "id": "113-construction-14",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "裝修材料",
     "question": "外牆常以二丁掛磁磚進行立面設計,下列何者為其尺寸?",
     "options": [
       "45×95 mm",
@@ -839,7 +839,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -850,13 +850,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "二丁掛外牆磁磚尺寸",
+    "explanationSummary": "本題採臺灣常見二丁掛的名目尺寸 60×227 mm。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "先看形狀和長短比：二丁掛是狹長外牆面磚，長邊名目約 227 mm、短邊約 60 mm，可先排除小矩形與方磚。工地排磚還須考慮縫寬、尺寸公差、轉角異形磚和伸縮縫，不把 60×227 直接當含縫模數。",
+    "optionExplanations": [
+      "45×95 mm 不符此常用二丁掛尺寸。",
+      "60×108 mm 短邊相同，但長邊較短。",
+      "60×227 mm 是題意的常見尺寸。",
+      "100×100 mm 為方磚，不是狹長二丁掛。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部勞動力發展署：磁磚面材舖貼工程教材",
+        "url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E7%A3%81%E7%A3%9A%E9%9D%A2%E6%9D%90%E8%88%96%E8%B2%BC%E5%B7%A5%E7%A8%8B/%E6%96%BD%E5%B7%A5%E9%A0%86%E5%BA%8F/%E9%9D%A2%E6%9D%90%E8%88%96%E8%B2%BC%28%E4%BA%8C%29PTC-CTW0507.pdf#page=24"
+      }
+    ]
   },
   {
     "id": "113-construction-15",
@@ -1002,7 +1029,7 @@
     "id": "113-construction-17",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建材",
     "question": "高性能綠建材中,「屋頂系統或構造」項目的評定基準熱傳透率U 值應為多少?",
     "options": [
       "<0.72 W/m²・K",
@@ -1022,7 +1049,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國113年考題；題列小於0.72，2024年版綠建材評估手冊明列小於等於0.72。",
     "image": "assets/113-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1033,13 +1060,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高性能節能屋頂整體 U 值",
+    "explanationSummary": "官方答案採題列的屋頂 U 值小於 0.72 W/(m²·K)。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "U 是整體屋頂構造的熱傳透率，不是單一材料的熱傳導係數；數值愈低表示相同溫差下的單位面積傳熱愈小。本題選項寫「＜0.72」，建研所 2024 年版評估手冊表 7-11 則列「≤0.72」；臨界值的判斷須依申請適用版本。",
+    "optionExplanations": [
+      "A 對應官方採用的屋頂門檻數字；留意題列不等號與另版手冊有差別。",
+      "0.77 不是該評定項目門檻。",
+      "0.8 也不是該標章的屋頂項門檻，不宜與別種性能規定混用。",
+      "1.8 不是屋頂項的門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：2024年版綠建材解說與評估手冊表7-11",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/328177/a3ceec2d-0b2d-4457-9385-c86ca1390348.pdf#page=182"
+      }
+    ]
   },
   {
     "id": "113-construction-18",
@@ -2550,7 +2604,7 @@
     "id": "113-construction-42",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆工程",
     "question": "建築物外牆貼磁磚,如果只使用黏著劑,經過 20 年後經常掉落,下列那一項方法最不適合防止磁磚掉落?",
     "options": [
       "選擇較大片的磁磚",
@@ -2570,7 +2624,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2581,13 +2635,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "磁磚剝落與鋪貼品質",
+    "explanationSummary": "只把磁磚換成更大的尺寸並不能防止剝落。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "外牆面磚可能因基層劣化、接著劑選用不當、接觸面不足、開放時間過長、背溝型式不佳或熱濕位移而剝落。加大尺寸不會直接改善這些原因，反須檢查重量、翹曲、黏著覆蓋率及固定設計。既有外牆如有鬆動，應交由專業人員查明原因。",
+    "optionExplanations": [
+      "尺寸變大不等於接著良好，最不適合作為單獨的防落手段。",
+      "適當勾縫可保護接縫，但不能補救底層既有剝離。",
+      "適當背溝有助機械咬合，仍須與黏貼作法配合。",
+      "依工法適當壓貼或敲實有助接著接觸，不同於完工後用敲擊檢查剝離。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：外牆瓷磚接著施工技術手冊研擬",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39386"
+      }
+    ]
   },
   {
     "id": "113-construction-43",
@@ -3499,7 +3580,7 @@
     "id": "113-construction-59",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "大地工程",
     "question": "有關地基調查計畫,下列敘述何者錯誤?",
     "options": [
       "基地面積每600 平方公尺,應設一調查點",
@@ -3519,7 +3600,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3530,13 +3611,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地基調查點數與最低值",
+    "explanationSummary": "同一基地原則至少二個調查點，不是至少三點。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "建築構造編的調查密度為基地面積每 600 m² 或基礎涵蓋面積每 300 m² 設一調查點。大型部分逾 6,000 m² 或 3,000 m² 者，可依地形、地層複雜度及結構設計需求評估點數。選項 C 寫兩者均超過，屬可評估情形之一，不代表兩者必須同時超過；D 直接與最低二點的規定不符。",
+    "optionExplanations": [
+      "600 m² 每處對應基地面積密度。",
+      "300 m² 每處對應基礎涵蓋面積密度。",
+      "兩項都超過自然能評估超出部分；正式條文用「或」，不要記成兩項都需符合。",
+      "同一基地最低為二點，不是三點。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 10,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築構造編，地基調查",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070116"
+      }
+    ]
   },
   {
     "id": "113-construction-60",
@@ -4309,7 +4417,7 @@
     "id": "113-construction-72",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防安全",
     "question": "防焰物品的目的在於防止微小火源的擴大,使燃燒初期的火勢受到抑制,而不會繼續擴大蔓延燃燒, 或是使火勢受到阻礙,延緩火勢蔓延的速度。下列何者場所應使用防焰物品?",
     "options": [
       "專用樓地板面積合計三百平方公尺之美術館",
@@ -4329,7 +4437,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國113年考題；依消防法第11條及指定場所、面積表。",
     "image": "assets/113-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4340,13 +4448,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防焰物品適用場所與面積",
+    "explanationSummary": "幼兒園在指定場所表列為「全部」，題列 100 m² 也有義務。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "消防法第 11 條及指定場所表要求管理權人就地毯、窗簾、布幕、展示用廣告板及其他指定品項使用具防焰標示的產品。以本題的用途與專用樓地板面積，幼兒園無面積門檻，前三項各低於該用途門檻。若另屬地下建築物或地面達 11 層等法定情形，須另外判斷。",
+    "optionExplanations": [
+      "美術館類門檻 500 m²，題列 300 m² 未達。",
+      "咖啡廳門檻 300 m²，題列 200 m² 未達。",
+      "補習班門檻 200 m²，題列 150 m² 未達。",
+      "幼兒園列為全部，100 m² 亦適用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 11,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺南市政府消防局：防焰物品使用場所及面積表",
+        "url": "https://119.tainan.gov.tw/News_Content.aspx?n=25523&s=7694579"
+      }
+    ]
   },
   {
     "id": "113-construction-73",

@@ -349,7 +349,7 @@
     "id": "112-construction-08",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎開挖與支撐",
     "question": "有關逆打工法之特性,下列何者錯誤?",
     "options": [
       "擋土的安全性高",
@@ -369,7 +369,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -380,13 +380,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "逆打工法的空間與環境條件",
+    "explanationSummary": "逆打可讓已完成樓板兼當支撐並覆蓋部分工區；不應概括說對噪音、振動防制較無效。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "逆打通常先完成擋土壁、立柱與部分地面層樓板，再逐層向下挖掘並施作地下樓板。樓板可提供橫向支撐，配合施工開口運土；若工作面和工序容許，地上與地下工程可部分並行。樓板覆蓋可減少部分施工噪音外傳，但不表示消除結構傳振，實際仍要看機具、地質及施工配置。",
+    "optionExplanations": [
+      "已完成的樓板能為擋土壁提供側向支撐；安全仍取決於階段設計和施工。",
+      "地上與地下部分並行，有縮短工期的條件，並非工期保證。",
+      "採特定運土孔、機具及交通配置，可減少地表作業占用，但仍要留足通道與作業空間。",
+      "既有樓板能形成遮蔽，且工法效益因場地而異，不能說防制較無效。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 FHWA：道路隧道設計與施工手冊，Top-down construction",
+        "url": "https://www.fhwa.dot.gov/bridge/tunnel/pubs/nhi09010/tunnel_manual.pdf#page=123"
+      }
+    ]
   },
   {
     "id": "112-construction-09",
@@ -654,7 +681,7 @@
     "id": "112-construction-14",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "混凝土外牆開口(如窗戶、電表箱)下方常出現蜂窩,下列何者為最經濟有效之處理方式?",
     "options": [
       "增加該處混凝土坍度",
@@ -674,7 +701,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -685,13 +712,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆開口底部的模板觀察孔",
+    "explanationSummary": "澆置前在開口下緣的模板設觀察孔，有助及早看出混凝土未填滿。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "窗台或箱體底部遮住視線，也可能阻礙空氣逸出和混凝土充填。在核定的模板配置中設觀察孔，配合分層澆置與搗實，可在拆模前檢查是否已滿漿。題目問經濟且有效的作法，著眼於事先防止蜂窩，而非事後修補。",
+    "optionExplanations": [
+      "加大坍度不能取代檢查、排氣與搗實；也不能在現場為此擅改配比。",
+      "事後打鑿增加返工，並有損及鋼筋或埋設物的風險。",
+      "改為人工下料，不代表受遮蔽位置就能填滿。",
+      "觀察孔直接確認開口下混凝土是否充填，能在澆置階段發現問題。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺南市政府：113 年工程查核常見施工缺失改善彙編，開口下緣模板檢視孔",
+        "url": "https://w3fs.tainan.gov.tw/Download.ashx?n=6Ie65Y2X5biC5pS%2F5bqcMTEz5bm05bqm5bel56iL5pa95bel5p%2Bl5qC45bi46KaL57y65aSx6IiH5pS55ZaEbWluLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTU4L3JlbGZpbGUvMjcwNjQvODc1NDE4OC9lY2E1OTMxOS01ODkzLTQwYjMtYjg5NC1lNjY1ODA5Y2NmMDQucGRm#page=159"
+      }
+    ]
   },
   {
     "id": "112-construction-15",
@@ -783,7 +837,7 @@
     "id": "112-construction-17",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "玻璃與外殼材料",
     "question": "下列有關玻璃與其特性之敘述,何者錯誤?",
     "options": [
       "鋼絲網玻璃:係指以金屬網夾入玻璃內部之板玻璃,主要用於耐高溫及防盜使用",
@@ -803,7 +857,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -814,13 +868,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "強化玻璃的加工先後",
+    "explanationSummary": "強化玻璃應先裁切、鑽孔及加工邊緣，再做熱強化，不能在安裝時任意切割。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "熱強化使玻璃表面形成壓應力、內部則與之平衡。成品再切割或鑽孔會擾動應力分布，容易整片破裂。應在熱處理前完成尺寸及加工；若成品尺寸不符，要依正確尺寸重新製作。",
+    "optionExplanations": [
+      "金屬網夾入板玻璃是此類玻璃的構造特徵，但耐火或防盜性能須看產品與組合認證，不能由夾網推定。",
+      "膠合玻璃藉中間膜黏住破片，可降低破片飛散。",
+      "表面壓應力提高抗破壞能力，不代表完成強化後能在安裝時裁切。",
+      "兩片玻璃隔出密封乾燥空腔屬複層玻璃；現行產品也可能填惰性氣體，不限乾燥空氣。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Pilkington：Toughened Glass，強化前加工",
+        "url": "https://www.pilkington.com/en-GB/gbl/architectural-and-technical-glass/product-categories/safety-and-security/pilkington-toughened-glass"
+      }
+    ]
   },
   {
     "id": "112-construction-18",
@@ -1414,7 +1495,7 @@
     "id": "112-construction-29",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎構造與地質調查",
     "question": "關於地基調查,下列敘述何者錯誤?",
     "options": [
       "4 層以下非供公眾使用建築物之基地,如基地面積為 1000 平方公尺,且基礎開挖深度為 5 公尺以內及無地質災害潛勢者,得引用鄰地既有可靠之地下調查資料代替地下探勘調查",
@@ -1434,7 +1515,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國112年考題，按當時基礎構造設計規範判斷；現行條文與規範應分別核對基地面積、建築面積與其他條件。",
     "image": "assets/112-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1445,13 +1526,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鄰地資料替代地下探勘的例外",
+    "explanationSummary": "本題 1,000 m² 基地超過考試當時規範的 600 m² 基地面積限值，不能援引該例外。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "112年試題以當時《建築物基礎構造設計規範》2.3.1 判斷。引用鄰地可靠資料代替地下探勘的例外，並非只符合樓層數與開挖深度即可，尚有面積及地質災害潛勢條件。不要把規範表中的基地面積與《建築技術規則》條文裡的建築面積混為同一名詞，實案須看現行適用條文與設計規範。",
+    "optionExplanations": [
+      "1,000 m² 超過當時規範例外的基地面積上限，即使其他條件符合也不能直接援引。",
+      "公眾使用建築若砂土層有液化疑慮，調查應納入液化潛能評估。",
+      "調查計畫須按初步基礎方案與建物條件規劃深度、位置和試驗。",
+      "淺基礎的調查通常需涵蓋基腳下的受影響深度，題列四倍基腳寬度或可確認承載層是此題的判斷依據。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：考試時適用《建築物基礎構造設計規範》2.3.1",
+        "url": "https://www.nlma.gov.tw/uploads/files/eae780dc06eb6f461525004a032b5401.pdf#page=27"
+      }
+    ]
   },
   {
     "id": "112-construction-30",
@@ -1826,7 +1934,7 @@
     "id": "112-construction-37",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎開挖與支撐",
     "question": "關於基地開挖,下列敘述何者錯誤?",
     "options": [
       "深井排水工法適用於地質均一,透水性大之土壤",
@@ -1846,7 +1954,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1857,13 +1965,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "砂土、高地下水位與砂湧",
+    "explanationSummary": "高地下水位且透水的砂層不能直接視為適合以放坡方式開挖。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "開挖面截到高地下水位砂層時，滲流可能帶走砂粒，也可能降低邊坡穩定性；不能只根據透水性好認定可放坡。施工法要按地下水、地層強度、鄰地限制與擋土及止水條件作整體判斷。",
+    "optionExplanations": [
+      "在均一且可透水的地層，深井抽水有機會有效降水位，但仍須核對抽排與周邊沉陷。",
+      "此為考題的調查深度提示。規範概念也包括依工程條件深入可確認承載層或不透水層，不宜僅背一個倍率。",
+      "高水位、透水砂層易受滲流及失砂影響，不能當成放坡開挖的有利條件，故錯。",
+      "擋土壁底下若存在連通透水砂層，須檢查滲流水力梯度和砂湧安全。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：《建築物基礎構造設計規範》深開挖及調查深度",
+        "url": "https://www.nlma.gov.tw/uploads/files/53651dae74223e6599e20838bb8c4f2a.pdf#page=41"
+      }
+    ]
   },
   {
     "id": "112-construction-38",
@@ -2412,7 +2547,7 @@
     "id": "112-construction-50",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎與回填",
     "question": "有關版基礎開挖後之回填,下列敘述何者正確?",
     "options": [
       "版基礎結構完成後,四周之回填應於基礎混凝土澆置後,立刻開始回填",
@@ -2432,7 +2567,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第50題答B給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2443,19 +2578,46 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "版基礎四周回填的性能目標",
+    "explanationSummary": "回填要兼顧足夠承載力與控制沉陷，材料和壓實都重要。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "挑選符合工程要求的回填料、控制含水狀態並分層壓實，有助達到要求的密實度和承載，並降低後續變形。官方更正為答 B 給分，勿沿用原答案 C。靠近剛完工的混凝土結構時，還須等強度和保護措施達到契約或圖說要求才可作業。",
+    "optionExplanations": [
+      "不能因澆置完成便立即回填，須確認結構狀態及保護措施。",
+      "適宜承載力與較少壓密沉陷是回填的主要性能目標。",
+      "若挖出的材料符合級配、含水及其他要求，經核可後可回用，不是原則上一律拒用。",
+      "高含水沉泥或黏土可能難以壓實，且易出現沉陷，不能視為應優先選用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 FHWA：Engineered Fills，承載和沉陷",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/15080/001.cfm"
+      }
+    ]
   },
   {
     "id": "112-construction-51",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "深基礎與場鑄樁",
     "question": "場鑄樁所使用之材料包括混凝土、鋼筋、穩定液,有關材料之品質規定,下列敘述何者錯誤?",
     "options": [
       "水:混凝土拌合用水必須為潔淨可飲用且不得含有害混凝土或鋼筋之物質",
@@ -2475,7 +2637,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2486,13 +2648,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼筋籠分段接續與材料品質",
+    "explanationSummary": "場鑄樁鋼筋籠的分段主筋不是一律不得用機械續接器。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "場鑄樁常依組裝、運送與吊裝安排鋼筋籠的分節。題目所列配筋標準與機械接頭是兩件事：續接器能否使用，要看圖說、接頭規格、位置和檢驗，不可從鋼筋材料標準推論一律禁用。",
+    "optionExplanations": [
+      "拌合用水不能含會危害混凝土或鋼筋的物質；實案也要按適用規範的水質驗收項目。",
+      "題列無其他規定時的水泥種類；工程可依契約及性能需求選用符合規範的其他材料。",
+      "符合相應規範並通過檢驗的機械續接可在設計允許時使用，「不得」是錯點。",
+      "穩定液應按規範檢查品質，並管控可能污染環境的成分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "水利署施工規範第03210章：鋼筋續接器",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ]
   },
   {
     "id": "112-construction-52",
@@ -3533,7 +3722,7 @@
     "id": "112-construction-73",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程估價與成本",
     "question": "有關正確施工估價之要點,下列敘述何者錯誤?",
     "options": [
       "依圖面上一定之順序進行估算",
@@ -3553,7 +3742,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3564,13 +3753,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "數量估算和材料損耗",
+    "explanationSummary": "精算材料要估計合理損耗，且避免在數量和單價分析中重複列計。",
+    "explanationBatch": "2026-12-07-54",
+    "solution": "圖說算出的是設計淨量，實際下料購入量可能包含裁切、搬運破損等損耗。可按各工項特性及適用估算規則在單價分析反映損耗；若已含在單價，不應再把損耗重複列入計價工程量。估算還應依圖順序檢查漏項，並依市場與工期處理價格假設。",
+    "optionExplanations": [
+      "依圖說按固定順序估算可減少重漏。",
+      "工期長時物價波動可能影響採購及施工成本，應納入評估。",
+      "工料費率應核對市場供應、價格與施工條件。",
+      "材料實耗與淨量不同；一律不考慮損耗會低估。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 10,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "南投縣政府工程預算書編列原則：單價分析與材料損耗",
+        "url": "https://glrs.nantou.gov.tw/LawContent.aspx?id=GL000551"
+      }
+    ]
   },
   {
     "id": "112-construction-74",
