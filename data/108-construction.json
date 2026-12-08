@@ -132,7 +132,7 @@
     "id": "108-construction-04",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "大地工程",
     "question": "在土壤試驗報告中常看到N 值,N 值代表什麼意義?",
     "options": [
       "標準貫入試驗中,測量落錘貫入10 cm 所需落下的次數",
@@ -152,7 +152,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -163,13 +163,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SPT標準貫入N值",
+    "explanationSummary": "N值是取樣器初段打入就位後，再貫入約30公分所需的錘擊總數。",
+    "explanationBatch": "2026-12-07-50",
+    "solution": "一般標準貫入試驗把約45公分分三段，每段15公分紀錄落錘數。第一段是就位段，不列入；後兩段相加是原始N值。例如三段計為4、6、9擊時，N=6+9=15，非19。報告另可能依錘擊能量等條件換算N60，不應混作原始N值。",
+    "optionExplanations": [
+      "10公分不是N值採用的貫入段。",
+      "20公分也不是後兩段合計貫入量。",
+      "後兩段各15公分，合計約30公分。",
+      "40公分不是計算N值的標準區間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA｜Standard Penetration Test",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-NHI-11-032.pdf#page=169"
+      }
+    ]
   },
   {
     "id": "108-construction-05",

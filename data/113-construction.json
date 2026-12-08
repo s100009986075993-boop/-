@@ -1946,7 +1946,7 @@
     "id": "113-construction-33",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "粉刷工程",
     "question": "有關室內牆體水泥砂漿粉刷施工的敘述,下列何者錯誤?",
     "options": [
       "20 m² 以上大面積施工時一律使用機器拌和粉刷材料",
@@ -1966,7 +1966,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1977,13 +1977,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水泥砂漿粉刷的拌和與養護",
+    "explanationSummary": "題列20平方公尺不是第09220章這一版規範要求一律機拌的大面積門檻；該版為30平方公尺。",
+    "explanationBatch": "2026-12-07-50",
+    "solution": "第09220章將大面積拌和、底材清理、配比及現場養護分開。先整備基面，再選適用之底層材料與配比；室內維持通風及濕度，養護早期避免乾熱風直吹。30平方公尺是所引規範版本的要求，個案仍看契約採用版本。",
+    "optionExplanations": [
+      "題目的機拌面積門檻比所引規範的30平方公尺低。",
+      "基面殘料、泥土須先清除並清洗，才能施作打底。",
+      "題列圬工面粉刷底層可用水泥與砂體積比1比3，規範也列合格乾混砂漿。",
+      "養護需要維持通風及濕度，不能把通風解讀為允許乾熱風直接吹襲。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜第09220章水泥砂漿粉刷",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09220.pdf"
+      }
+    ]
   },
   {
     "id": "113-construction-34",

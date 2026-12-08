@@ -279,7 +279,7 @@
     "id": "112-construction-07",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "依據營造安全衛生設施標準,於高度 2 公尺以上施工架上從事作業時,工作臺寬度應在 40 公分以上並舖滿密接之板料,其支撐點應有二處以上,並應綁結固定,無脫落或位移之虞,板料與板料之間縫隙至多不得大於幾公分?",
     "options": [
       "3",
@@ -299,7 +299,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -310,13 +310,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高處施工架工作臺的踏板縫",
+    "explanationSummary": "兩片相鄰踏板間的縫不得大於3公分；不要和工作臺寬度或靠牆間隙混在一起。",
+    "explanationBatch": "2026-12-07-50",
+    "solution": "題目是二公尺以上施工架作業，應查營造安全衛生設施標準第48條第2款。踏板鋪設要密接並固定，工作臺寬度至少40公分，而踏板與踏板之間的縫上限是3公分。題文的支撐點與工作臺寬度是不同的檢核項。",
+    "optionExplanations": [
+      "3公分是該款對相鄰踏板的間隙上限。",
+      "5公分已超過相鄰踏板的上限。",
+      "10公分也不符合踏板密接的數值。",
+      "20公分不是相鄰踏板容許縫寬。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部｜營造安全衛生設施標準第48條",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=48&id=FL015026"
+      }
+    ]
   },
   {
     "id": "112-construction-08",
@@ -408,7 +435,7 @@
     "id": "112-construction-10",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "依據建築技術規則,有關升降機的設置,多少樓層以上應至少設置一座以上之升降機梯通達避難層?",
     "options": [
       "8",
@@ -428,7 +455,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -439,13 +466,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般昇降機樓層數門檻",
+    "explanationSummary": "六層以上建築物，至少一座昇降機須通達避難層。",
+    "explanationBatch": "2026-12-07-50",
+    "solution": "建築技術規則建築設計施工編第55條第一項第一款，分別規定層數、設備數量與動線終點。本題問一般昇降機最低層數門檻，不能套用緊急用昇降機或無障礙設施的其他適用條件。依其他規定必須裝設者，仍應個別檢查。",
+    "optionExplanations": [
+      "八層也在適用範圍內，但不是起始門檻。",
+      "四層不是第55條第一款的層數門檻。",
+      "六層包含在「六層以上」內，至少一座應通達避難層。",
+      "五層不是第55條第一款列的起始層數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第55條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=55"
+      }
+    ]
   },
   {
     "id": "112-construction-11",
@@ -1495,7 +1549,7 @@
     "id": "112-construction-32",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆",
     "question": "下面何項不屬於CNS 帷幕牆風雨試驗之項目?",
     "options": [
       "氣密性能試驗",
@@ -1515,7 +1569,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1526,13 +1580,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "風雨試驗區分整體與材料性能",
+    "explanationSummary": "耐久性能評估有其適用方法，但不是題列CNS帷幕牆風雨試驗項目中的一項。",
+    "explanationBatch": "2026-12-07-50",
+    "solution": "風雨試驗以實大組件檢查外殼在壓差、風雨或樓層相對位移作用下的表現，涵蓋氣密、水密、結構性能和層間變位等。密封材料耐候、腐蝕或老化耐久性則是另一類規格或試驗，不能取代整體風雨測試。",
+    "optionExplanations": [
+      "氣密性能查受控壓差時的漏氣量。",
+      "耐久著重隨時間的劣化，不是題指標準風雨試驗中的獨立項目。",
+      "層間變位測試查看幕牆能否吸收樓層相對位移。",
+      "正風壓結構試驗在指定外壓下確認組件的結構反應。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜第08911章鋁製帷幕牆，風雨試驗與性能",
+        "url": "https://www.nlma.gov.tw/uploads/files/81470c782ec694f5aea8b79fc9764f36.pdf#page=11"
+      }
+    ]
   },
   {
     "id": "112-construction-33",
@@ -1632,7 +1713,7 @@
     "id": "112-construction-35",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "面磚工程",
     "question": "依據我國之國家標準,吸水率為20%之面磚屬於下列那一類?",
     "options": [
       "Ia 類",
@@ -1652,7 +1733,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1663,13 +1744,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "CNS陶瓷面磚吸水率分級",
+    "explanationSummary": "吸水率20%超過II類的10%上限，落在III類。",
+    "explanationBatch": "2026-12-07-50",
+    "solution": "CNS 9737的吸水率分級先由低往高辨認：Ia以0.5%為界，Ib上限3%，II上限10%，III上限50%。20%落在10%至50%之間。考題版次與標檢局的修訂對照就此分類結果一致；用途及成形方法仍須另外核對。",
+    "optionExplanations": [
+      "Ia是吸水率不大於0.5%的低吸水類。",
+      "Ib上限為3%，遠低於20%。",
+      "II上限10%，20%已超過。",
+      "20%大於10%且未超過50%，歸為III。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部標準檢驗局｜CNS 9737修訂對照及吸水率分類",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Data/f1744343710734.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "112-construction-36",
@@ -2433,7 +2541,7 @@
     "id": "112-construction-53",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震工程品管",
     "question": "依結構耐震施工品質管制規定,施工品質管制計畫報告書中不包括下列何者?",
     "options": [
       "工程品質管制表",
@@ -2453,7 +2561,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2464,13 +2572,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "品管計畫與報告書的列舉區別",
+    "explanationSummary": "工程品質管制表列在計畫內容，並非題問的報告書三項最低列舉內容。",
+    "explanationBatch": "2026-12-07-50",
+    "solution": "建築物耐震設計規範及解說第7.4節將兩個清單分開：計畫內容包括品管預定表、工程品管表與自主檢查表；報告書則描述一般工程概要、材料及施工方法、試驗及檢查部位。此為最低列舉，契約仍可要求報告書另附表件。",
+    "optionExplanations": [
+      "工程品質管制表屬計畫內容，故是題問未列於報告書者。",
+      "一般工程概要列在報告書。",
+      "材料及施工方法是報告書的基本內容。",
+      "試驗與檢查部位也在報告書清單內。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物耐震設計規範及解說第7.4節",
+        "url": "https://www.nlma.gov.tw/uploads/files/c329c39e9a3caf4f826049373be38fa5.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "112-construction-54",
@@ -3125,7 +3260,7 @@
     "id": "112-construction-68",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構工程",
     "question": "某鋼構之商場興建工程的現場監工,欲運用非破壞方法檢查鋼構件的接合部品質,下列何者最適合用於銲道內部缺陷的檢測?",
     "options": [
       "磁粒檢測(MT)",
@@ -3145,7 +3280,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3156,13 +3291,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "選擇銲道內部缺陷的非破壞檢測",
+    "explanationSummary": "題列要找銲道內部缺陷，首選超音波檢測，而非只檢查外觀或開口裂隙。",
+    "explanationBatch": "2026-12-07-50",
+    "solution": "依缺陷位置選檢法。UT可利用聲波進入材料後在不連續面反射的現象檢查內部；目視、液滲和磁粒主要查表面或近表面。實際是否能看清特定缺陷仍取決於構件厚度、銲道幾何及核准程序。",
+    "optionExplanations": [
+      "磁粒法須用於適當鐵磁材，主要查表面及近表面。",
+      "目視適合有視線可及的外觀、形狀及表面缺陷。",
+      "超音波可從材料內部回波發現不連續。",
+      "液滲需要檢測液進入表面開口，不能靠它查完全埋於內部的缺陷。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 9,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所｜鋼結構監造手冊之編訂研究，銲道非破壞檢測",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/279372/a7f673fe-1a35-4ae7-8032-e1aff2feca91.pdf#page=113"
+      }
+    ]
   },
   {
     "id": "112-construction-69",
@@ -3211,7 +3373,7 @@
     "id": "112-construction-70",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "樓板隔音",
     "question": "某建築師在一棟RC 造的集合住宅設計案中,針對昇降機房的樓板等進行各種材料組合方案的評估。 在RC 樓板厚度為15 公分的場合,下列那個方案符合建築技術規則設計施工編第46 條之7「昇降機房等放置機械設備空間與下層居室分隔之樓板」之衝擊音隔音構造的規定?",
     "options": [
       "橡膠緩衝材(厚度1.6 cm 以上,動態剛性40 MN/m³ 以下),其上再鋪設混凝土造地板(厚度7 cm 以上,以鋼筋或鋼絲網補強),地板表面材塗布環氧樹脂",
@@ -3231,7 +3393,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3242,13 +3404,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "機房樓板的衝擊音規格",
+    "explanationSummary": "15公分RC底板上用至少1.6公分、動態剛性不大於40 MN/m³的橡膠，再作至少7公分補強混凝土層，可符合題列組合。",
+    "explanationBatch": "2026-12-07-50",
+    "solution": "第46條之7的對象是昇降機房或機械設備空間與下層居室間的樓板，不是普通分戶樓板的較低門檻。依指定橡膠做法逐層核對底板、緩衝材和補強浮築混凝土。該做法的地板表面材不限，故環氧樹脂不造成違反。",
+    "optionExplanations": [
+      "橡膠厚度、動態剛性及補強混凝土厚度均符合，且表面材不限。",
+      "架高木地板是其他條件的作法，題列未示符合本條的構造或認可性能。",
+      "0.8公分、50 MN/m³的橡膠與薄飾面不是本條指定橡膠與混凝土組合。",
+      "岩棉指定作法需至少5公分，補強混凝土至少7公分，題列兩者都不足。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 9,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第46條之7",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=46-7"
+      }
+    ]
   },
   {
     "id": "112-construction-71",

@@ -74,7 +74,7 @@
     "id": "107-construction-02",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "有關材料特性與隔熱性能之敘述,下列何者錯誤?",
     "options": [
       "材料熱阻係數越高,隔熱性能越佳",
@@ -94,7 +94,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -105,13 +105,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱阻、厚度與吸水",
+    "explanationSummary": "吸水通常會削弱多孔材料的隔熱，不會因吸水率增加而自然改善。",
+    "explanationBatch": "2026-12-07-50",
+    "solution": "均質材料層的熱阻為R=d/k，d是厚度，k是熱傳導係數。同厚度下，k越小越能阻止熱傳；同材及同狀態下，厚度增大會提高R。多孔材受潮時，水進入原先由空氣占據的孔隙，通常提高有效熱傳導係數。",
+    "optionExplanations": [
+      "熱阻越大，固定溫差下通過該層的熱量越少。",
+      "同厚度下，熱傳導係數越低，熱阻越大。",
+      "把吸水對多孔隔熱材的通常影響說反。",
+      "同材且含水條件相同時，熱阻隨厚度增加。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所｜建材熱傳與光學性能研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38330"
+      }
+    ]
   },
   {
     "id": "107-construction-03",
@@ -160,7 +187,7 @@
     "id": "107-construction-04",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "有關各種防水工法之敘述,下列何者正確?",
     "options": [
       "熱熔式瀝青(油毛氈)防水工法中,臺灣常用的「七皮」,係指三層瀝青澆置層與四層油毛氈張貼層的交互鋪設",
@@ -180,7 +207,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -191,13 +218,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "塗膜連續性與捲材搭接",
+    "explanationSummary": "液態聚氨酯固化後可成連續防水膜，較無捲材搭接失效的問題。",
+    "explanationBatch": "2026-12-07-50",
+    "solution": "先區分塗佈成膜與片材搭接。PU可順應細部並連續成膜，但仍須控制基面清潔乾燥、材料配比、膜厚及轉角收頭。常溫自黏膜並非各種粗糙面皆可黏貼；露天使用應確認材料耐候性及保護層。",
+    "optionExplanations": [
+      "傳統七皮不能據本選項固定認作三層瀝青加四層油毛氈，須按指定系統與層次。",
+      "液態PU整體成膜，省去片材搭接。",
+      "自黏片材仍須平整、清潔且符合黏著施工條件，粗糙面會影響貼合。",
+      "不能概稱乳化瀝青比丙烯酸類更耐紫外線；須按產品與是否有外露保護判定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市政府｜公有建築物結構體防水工程施工參考注意事項",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNjkvUmVsRmlsZS8xMDUwMS81NjQ2MzQv5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D#page=74"
+      }
+    ]
   },
   {
     "id": "107-construction-05",
@@ -555,7 +609,7 @@
     "id": "107-construction-12",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋工程",
     "question": "工地現場常用的5 號竹節鋼筋,其標稱與直徑,下列何者正確?",
     "options": [
       "D13,15.9 mm",
@@ -575,7 +629,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -586,19 +640,46 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "5號鋼筋與CNS稱號",
+    "explanationSummary": "5號竹節鋼筋為D16，標稱直徑15.9 mm。",
+    "explanationBatch": "2026-12-07-50",
+    "solution": "國內工程常同時使用號數與公制稱號。5號可用5/8英吋快速核對：5/8×25.4=15.875 mm，表列至一位小數為15.9 mm、稱號D16。標稱直徑是規格值，不是現場直接量到竹節凸起的最大外徑。",
+    "optionExplanations": [
+      "15.9 mm應配D16，非D13。",
+      "D13、12.7 mm是4號，不是5號。",
+      "D16正確，但12.7 mm是D13的標稱直徑。",
+      "D16與15.9 mm均符合5號。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "水利署｜第03210章鋼筋，CNS 560 稱號",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ]
   },
   {
     "id": "107-construction-13",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "梁最好儘量不要有穿孔,萬不得已要穿梁時,下列敘述何者最不適當?",
     "options": [
       "梁一旦有穿孔就會因斷面減小而使其抗剪強度與剛性降低,同時孔的周圍也會產生應力集中的現象",
@@ -618,7 +699,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -629,13 +710,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁腹開孔與剪力集中",
+    "explanationSummary": "近柱處通常不是剪力最小處；梁孔不得由機電或工地自行決定。",
+    "explanationBatch": "2026-12-07-50",
+    "solution": "以均布載重簡支梁為例，最大剪力出現在支承附近、跨中剪力為零；實際連續梁、地震或集中載重須另核對剪力、彎矩與補強細部。孔洞會改變鋼筋與混凝土傳力、引起應力集中，即使剪力低也不代表可直接開孔。",
+    "optionExplanations": [
+      "孔洞會減少有效截面，孔緣也可能發生應力集中。",
+      "近柱常是高剪力與重要耐震傳力處，選項把典型受力位置說反。",
+      "圓孔等平滑形狀可減少尖角集中，仍須檢核孔徑和位置。",
+      "斜向補強可協助控制洞角斜裂縫；實際配置須由設計依受力核定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ACI｜鋼筋混凝土梁腹開孔設計實驗研究",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=9699&m=details"
+      }
+    ]
   },
   {
     "id": "107-construction-14",
@@ -1344,7 +1452,7 @@
     "id": "107-construction-28",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋頂工程",
     "question": "有關薄層綠屋頂的結構由上而下排序,下列何者正確?\n①植栽層 \n②介質層 \n③排(蓄)水層 \n④過濾層 \n⑤防水層 \n⑥阻根層 \n⑦樓板",
     "options": [
       "①②③④⑤⑥⑦",
@@ -1364,7 +1472,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1375,14 +1483,41 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "薄層綠屋頂構造分工",
+    "explanationSummary": "由上到下：植栽、介質、過濾、排蓄水、阻根、防水、樓板。",
+    "explanationBatch": "2026-12-07-50",
+    "solution": "考點是細粒和根系各在哪裡被擋住。介質在植栽下，過濾層放於介質與排水層之間，以避免細粒堵塞排水層；排蓄水層疏導多餘雨水；獨立阻根層在防水層上方，避免根傷防水。整合型抗根膜等系統按核准構造，不必強拆為七種產品。",
+    "optionExplanations": [
+      "把過濾放在排水層下，也顛倒了防水與獨立阻根的相對位置。",
+      "把排水放到防水與阻根之下，不符本題的層次。",
+      "過濾先護排水、阻根先護防水，次序正確。",
+      "過濾層若在排水層下，細粒會先進排水層才被阻擋。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所｜屋頂綠化建構技術研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38828"
+      }
+    ]
   },
   {
     "id": "107-construction-29",
@@ -1474,7 +1609,7 @@
     "id": "107-construction-31",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆",
     "question": "下列四種帷幕牆系統中,何者最能因應建築結構體的誤差,可於施工現場裁切帷幕牆材料?",
     "options": [
       "單元式系統(Unit System)",
@@ -1494,7 +1629,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1505,13 +1640,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "直橫料與預組件的現場調整",
+    "explanationSummary": "直橫料系統以單支直料、橫料和面板現場逐件安裝，較便於現場複測裁切。",
+    "explanationBatch": "2026-12-07-50",
+    "solution": "直橫料通常可依現地核對尺寸安裝；單元、板片或柱覆裙板以事先加工的元件為主，現場偏重吊掛與接合。所有系統仍需先設計可調錨件、容許公差及防水細部，不能無限制裁切或破壞已完成的表面處理。",
+    "optionExplanations": [
+      "單元式靠工廠預組與現場接合，調整主要仰賴繫件和接縫。",
+      "柱覆裙板以設計分件的柱覆與層間板為主，不是最可現切直橫料的做法。",
+      "直橫料現場逐件組裝，較有裁切及配合尺寸的彈性。",
+      "板系統以板片為安裝單位，較不適合任意現地裁切。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 5,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所｜帷幕牆系統結構耐風設計手冊研擬",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=5bi35bmV54mG6KiI55Wr5oiQ5p6c5aCx5ZGKMTA3LjAxLjA1LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yNzYwLzE1MjE1MTY5Njh4ZDE5MzMucGRm#page=31"
+      }
+    ]
   },
   {
     "id": "107-construction-32",
