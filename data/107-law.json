@@ -2905,7 +2905,7 @@
     "id": "107-law-61",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "有關室內裝修業應依法令規定置專任專業技術人員之敘述,下列何者與規定不符?",
     "options": [
       "從事設計業務者,其專業設計技術人員1 人以上",
@@ -2925,7 +2925,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依考試當時適用的民國102年3月1日版本；本題要點所涉條次於現行版未變。",
     "image": "assets/107-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2936,13 +2936,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "專任技術人員最低人數",
+    "explanationSummary": "兼營設計與施工可分置各一人以上，也可置兼具雙資格一人以上。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "第9條按業務範圍分別要求專任人員：單做設計，至少一名專業設計技術人員；單做施工，至少一名專業施工技術人員；兩類都做，可以分置至少一名各類人員，也可由至少一名具兩類資格的專任人員擔任。D不僅把門檻改成兩人，也漏掉可以分置這條路徑。",
+    "optionExplanations": [
+      "只承作設計時，至少一名專任的專業設計技術人員，符合規定。",
+      "只承作施工時，至少一名專任的專業施工技術人員，符合規定。",
+      "分別配置一名以上，是同時承做兩類業務的一種合規方式。",
+      "具雙資格者一人以上即可，非必須由兩名以上雙資格人員擔任。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國102年3月1日版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20130301&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "107-law-62",
@@ -3518,7 +3549,7 @@
     "id": "107-law-73",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "依建築物室內裝修管理辦法規定,下列何者非屬室內裝修行為?",
     "options": [
       "高度超過1.2 公尺固定於地板之隔屏",
@@ -3538,7 +3569,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依考試當時適用的民國102年3月1日版本；本題要點所涉條次於現行版未變。",
     "image": "assets/107-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3549,19 +3580,50 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "裝修行為與活動設置的界線",
+    "explanationSummary": "單純活動隔屏、地毯的黏貼或擺設，不是第3條定義的室內裝修。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "讀第3條，要先區分附著建物且列入法定範圍的施工，與明列排除的一般黏貼擺設。題中的固定高隔屏超過1.2公尺、分間牆變更、固著構造體的天花都在範圍內；活動隔屏與地毯單純黏貼或擺設則排除。另有「兼作櫥櫃使用之隔屏裝修」這個條件，不應把1.2公尺當成所有隔屏的唯一界線。",
+    "optionExplanations": [
+      "固定且高於題示門檻，屬第3條第3款。",
+      "分間牆變更是第3條第4款，不因材料輕而直接排除。",
+      "固著在建築物構造體的天花裝修是第3條第1款。",
+      "活動隔屏及地毯的單純黏貼擺設是條文明列的排除項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國102年3月1日版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20130301&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "107-law-74",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "依建築物室內裝修管理辦法規定,下列何者不屬室內裝修從業者?",
     "options": [
       "開業建築師",
@@ -3581,7 +3643,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依考試當時適用的民國102年3月1日版本；本題要點所涉條次於現行版未變。",
     "image": "assets/107-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3592,13 +3654,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定從業者類別與業務範圍",
+    "explanationSummary": "法定室內裝修從業者列三類；泛稱的「室內裝潢人員」不是第四類。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "第4條列出開業建築師、營造業和室內裝修業。依第5條，依法開業建築師可從事裝修設計，依法登記開業的營造業可從事裝修施工，室內裝修業則依相應業務從事設計或施工。第15條的專業技術人員是另一資格概念，不是用行業俗稱在第4條增加類別。",
+    "optionExplanations": [
+      "開業建築師為第4條類別，可依法辦裝修設計。",
+      "營造業為第4條類別，依法登記開業後可從事裝修施工。",
+      "室內裝修業為第4條類別，可依法從事相應的設計或施工業務。",
+      "室內裝潢人員是泛稱，不在第4條法定三類中。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國102年3月1日版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20130301&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "107-law-75",

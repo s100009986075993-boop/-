@@ -2625,7 +2625,7 @@
     "id": "111-law-51",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新建築容積獎勵辦法規定,實施容積管制前已興建完成之合法建築物,其原建築容積高於基準容積者,下列敘述何者正確?",
     "options": [
       "得依原建築容積10%給予獎勵容積",
@@ -2645,7 +2645,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "都市更新建築容積獎勵辦法（民國108年5月15日）第5條；民國114年修正擴及符合條件的已申請建照者。",
     "image": "assets/111-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2656,19 +2656,50 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "原建築容積較高時的兩條替代路徑",
+    "explanationSummary": "可依原建築容積建築，或以原建築基地基準容積計10%獎勵，兩者不是加總。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "依111年考試適用的《都市更新建築容積獎勵辦法》第5條，容積管制前已完工的合法建築如原建築容積高於基準容積，可以原建築容積建築，或以原建築基地基準容積算10%獎勵。現行114年版相關定義及第5條另納入符合條件、於容積管制前已申請建造執照者；題示已完工者的兩條路徑與10%基數不變。",
+    "optionExplanations": [
+      "10%是以原建築基地基準容積計，不是以原建築容積計。",
+      "本條獎勵不是30%。",
+      "兩種法定路徑和10%計算基礎都正確。",
+      "左項把原容積當10%的基數，右項也不應乘30%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜都市更新建築容積獎勵辦法歷史沿革（108及114年版）",
+        "url": "https://uract.nlma.gov.tw/rule/detail/1285?mode=history"
+      },
+      {
+        "title": "全國法規資料庫｜都市更新建築容積獎勵辦法現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070027"
+      }
+    ]
   },
   {
     "id": "111-law-52",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新權利變換實施辦法規定,實施者應訂定期限辦理土地所有權人及權利變換關係人分配位置之申請;未於規定期限內提出申請者,如何處理?",
     "options": [
       "以公開抽籤方式分配之",
@@ -2688,7 +2719,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "都市更新權利變換實施辦法（民國108年6月17日）第17條；現行同。",
     "image": "assets/111-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2699,13 +2730,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "未在期限內申請分配位置的處理",
+    "explanationSummary": "土地所有權人或權利變換關係人逾期未申請位置，依規定公開抽籤分配。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "《都市更新權利變換實施辦法》第17條要求實施者訂定位置申請期限，且期限至少30日。沒有在期限內申請位置的人，位置由公開抽籤分配。這是在決定分配位置，不等於逾期就失去分配資格，也不由實施者任意指定。111年與現行此條相同。",
+    "optionExplanations": [
+      "公開抽籤是第17條規定的逾期處理方式。",
+      "實施者負責訂期限及辦理，不能任意指定位置。",
+      "法規未規定逾期者須申請主管機關代分配。",
+      "法院不是法定的位置分配機關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜都市更新權利變換實施辦法（108年6月17日版，第2、17條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070025"
+      }
+    ]
   },
   {
     "id": "111-law-53",

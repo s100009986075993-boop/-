@@ -1516,7 +1516,7 @@
     "id": "105-law-31",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "申請室內裝修審核時,經主管建築機關查明無前次核准的室內裝修圖說,得以下列何者之簽證,符合規定之現況圖代替之?",
     "options": [
       "室內裝修專業設計技術人員",
@@ -1536,7 +1536,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依考試當時適用的民國102年3月1日版本；本題要點所涉條次於現行版未變。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1547,13 +1547,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "缺前次圖件的現況圖簽證",
+    "explanationSummary": "主管機關查實可適用替代規定時，現況圖須由開業建築師簽證。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "第23條要求原則上提出前次核准的相關圖件。當直轄市、縣（市）主管建築機關查明檔案確無前次核准的使用執照平面圖或室裝平面圖而適用但書時，可用開業建築師簽證的合規現況圖替代。這張圖要標示裝修樓層的防火避難、消防安全設備、防火區劃和主要構造，圖面比例不得小於1:200。第25條一般裝修圖說的署名資格不能直接拿來判斷此題。",
+    "optionExplanations": [
+      "一般裝修圖說可能由設計技術人員署名，但不是第23條但書要求的簽證者。",
+      "施工技術人員的施工工作或簽章資格，不能代替這張現況圖所需的簽證。",
+      "第23條明定由開業建築師簽證合規現況圖。",
+      "公證人員不是這項建築專業簽證的法定資格。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國102年3月1日版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20130301&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "105-law-32",

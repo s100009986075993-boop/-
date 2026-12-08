@@ -2855,7 +2855,7 @@
     "id": "109-law-58",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例規定,實施者擬訂或變更都市更新事業計畫報核時,應經一定比率之私有土地與私有合法建築物所有權人數及所有權面積之同意。但私有土地及私有合法建築物所有權面積均超過多少比例同意者,其所有權人數不予計算?",
     "options": [
       "9/10",
@@ -2875,7 +2875,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "都市更新條例（民國108年1月30日）第37條的面積同意率但書；現行同。",
     "image": "assets/109-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2886,13 +2886,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "事業計畫報核時面積取代人數的條件",
+    "explanationSummary": "私有土地面積及私有合法建物樓地板面積的同意比例都超過九成，才不計人數。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "依108年1月30日版《都市更新條例》第37條，事業計畫報核原則同時看同意人數與面積，並按實施類型適用門檻。但私有土地與私有合法建築物各自的同意面積比例均超過9/10，就免計所有權人數。不能把土地與合法建物面積合併平均；其中一項恰好90%也還沒超過。現行此考點相同。",
+    "optionExplanations": [
+      "兩類面積分別超過9/10時，適用免計人數的但書。",
+      "4/5可能見於其他報核門檻，但不是但書門檻。",
+      "3/4不符合免計人數的門檻。",
+      "2/3不是同條但書的例外數值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜都市更新條例108年1月30日考試適用版本",
+        "url": "https://uract.nlma.gov.tw/rule/detail/2"
+      },
+      {
+        "title": "全國法規資料庫｜都市更新條例現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "109-law-59",
@@ -2941,7 +2972,7 @@
     "id": "109-law-60",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例規定,下列敘述何者正確?",
     "options": [
       "依權利變換計畫申請建築執照,不得以實施者名義為之",
@@ -2961,7 +2992,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "都市更新條例（民國108年1月30日）第55、56條；考題所問的規定現行未變。",
     "image": "assets/109-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2972,19 +3003,50 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "權利變換的建照、銷售與權利承接",
+    "explanationSummary": "改良物拆除或遷移未完成前，不得銷售更新後的土地及建築物。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "考試時第55條分別規定建照名義、檢附文件和銷售時點：得用實施者名義申請建照，並免檢附所列權利證明，但不能因此提前銷售。第56條又規定，原土地所有權人獲分配的不動產，自分配結果確定日起視為原有。現行上述考點未變。",
+    "optionExplanations": [
+      "第55條允許以實施者名義申請。",
+      "按權利變換計畫申請時，條文免檢附所列權利證明文件。",
+      "符合第55條銷售限制的時間條件。",
+      "分配結果確定日起視為原有，不視為新取得。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜都市更新條例108年1月30日考試適用版本",
+        "url": "https://uract.nlma.gov.tw/rule/detail/2"
+      },
+      {
+        "title": "全國法規資料庫｜都市更新條例現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "109-law-61",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例規定,對於更新單元內土地及建築物之稅捐減免,下列敘述何者正確?",
     "options": [
       "實施權利變換,以土地及建築物抵付權利變換負擔者,免徵土地增值稅及契稅",
@@ -3004,7 +3066,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "都市更新條例（民國108年1月30日）第67條第1項第3至6款；考題的法定減免規則與現行條文文字一致。辦理第3款案件另須核對實施年限。",
     "image": "assets/109-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3015,19 +3077,50 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "權利變換稅捐免徵與減徵",
+    "explanationSummary": "以土地及建築物抵付權利變換負擔，免徵土地增值稅及契稅。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "依考試時的《都市更新條例》第67條，先分辨抵付負擔、更新後第一次移轉、不願參加而領現金、以及因土地分配未達最小單元而改領現金。後兩種雖然都領現金，減免效果不同，也不是每個情況都同時涉及土地增值稅與契稅。現行上述四款的考點相同。",
+    "optionExplanations": [
+      "以土地及建築物抵付權利變換負擔，兩稅均免徵。",
+      "第一次移轉的土地增值稅及契稅均減徵40%，不是50%。",
+      "不願參加而領現金補償，土地增值稅減徵40%，不是60%。",
+      "未達最小分配面積而改領現金，土地增值稅為免徵，而非減徵40%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜都市更新條例108年1月30日考試適用版本",
+        "url": "https://uract.nlma.gov.tw/rule/detail/2"
+      },
+      {
+        "title": "全國法規資料庫｜都市更新條例現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "109-law-62",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新建築容積獎勵辦法規定,取得候選綠建築證書者,依其等級給予獎勵容積,下列敘述何者正確?",
     "options": [
       "黃金級:基準容積百分之九",
@@ -3047,7 +3140,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "都市更新建築容積獎勵辦法（民國108年5月15日）第10條；現行比例未變。",
     "image": "assets/109-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3058,13 +3151,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "綠建築容積獎勵等級與基準容積",
+    "explanationSummary": "銀級為基準容積6%；黃金8%、銅4%、合格2%。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "依108年5月15日版《都市更新建築容積獎勵辦法》第10條，候選綠建築等級從鑽石、黃金、銀、銅到合格，獎勵基準容積的比例依序是10%、8%、6%、4%、2%。114年1月13日的修正未更動本條比例。實際申請仍須依條文檢視協議、保證等條件及都市計畫施行細則另訂的最低等級。",
+    "optionExplanations": [
+      "黃金級是8%，不是9%。",
+      "銀級是6%，符合第10條。",
+      "銅級是4%，不是3%。",
+      "合格級是2%，不是1%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜都市更新建築容積獎勵辦法歷史沿革（108及114年版）",
+        "url": "https://uract.nlma.gov.tw/rule/detail/1285?mode=history"
+      },
+      {
+        "title": "全國法規資料庫｜都市更新建築容積獎勵辦法現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070027"
+      }
+    ]
   },
   {
     "id": "109-law-63",

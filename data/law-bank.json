@@ -26334,7 +26334,7 @@
     "id": "104-law-19",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法第50 條之規定,下列何者負責執行建築師懲戒事宜?",
     "options": [
       "公共工程委員會",
@@ -26354,7 +26354,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "建築師法第50條是交付；第51條才是確定後執行。",
     "image": "assets/104-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -26365,13 +26365,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "懲戒交付、決定與執行",
+    "explanationSummary": "由直轄市、縣（市）主管機關交付並在處分確定後執行。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "題幹提到第50條並用「執行」一詞，須把程序拆開。第50條是交付懲戒：利害關係人或建築師公會可提出證據，地方主管機關可交付。第47條是地方主管機關設懲戒委員會處理；若對決定不服，第48條的覆審另向內政部的覆審委員會提出。處分確定後，依第51條仍由地方主管機關執行並刊登公報或公告。兩種讀法都選 C。",
+    "optionExplanations": [
+      "工程會並非法定的建築師懲戒交付或確定處分的執行機關。",
+      "中央負有法定的覆審等角色，不能把它當作地方執行機關。",
+      "直轄市、縣（市）主管機關是第50條的交付機關及第51條的執行機關。",
+      "公會可列舉事實、提出證據，但不因而取得執行處分的職權。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築師法第47至51條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "104-law-20",
@@ -26513,7 +26540,7 @@
     "id": "104-law-23",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "室內裝修申請竣工查驗時,下列何者不屬於應檢附之圖說文件?",
     "options": [
       "申請書",
@@ -26533,7 +26560,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依考試當時適用的民國102年3月1日版本；本題要點所涉條次於現行版未變。",
     "image": "assets/104-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -26544,13 +26571,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "區分前期圖說審核與竣工查驗",
+    "explanationSummary": "第34條的竣工查驗文件不包括選項B所寫的前次核准建築執照平面圖。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "題目問的是完工後的查驗，而不是施工前的圖說審核。依第34條，一般竣工查驗要準備申請書、原來的室裝審核合格文件、實際完工的圖說，以及內政部另指定的文件。第23條才列申請審核時的前次核准使用執照平面圖、室裝平面圖或申請建築執照之平面圖等。不能將這兩個階段的資料直接互換。",
+    "optionExplanations": [
+      "申請書是第34條所列的第1項。",
+      "選項寫的是前次核准建築執照平面圖，並非第34條列舉的竣工查驗文件。",
+      "原領室裝審核合格文件供比對核准內容，屬第34條第2項。",
+      "如內政部另有指定，該文件也在第34條的列舉範圍內。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國102年3月1日版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20130301&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "104-law-24",
@@ -30917,7 +30975,7 @@
     "id": "105-law-31",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "申請室內裝修審核時,經主管建築機關查明無前次核准的室內裝修圖說,得以下列何者之簽證,符合規定之現況圖代替之?",
     "options": [
       "室內裝修專業設計技術人員",
@@ -30937,7 +30995,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依考試當時適用的民國102年3月1日版本；本題要點所涉條次於現行版未變。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -30948,13 +31006,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "缺前次圖件的現況圖簽證",
+    "explanationSummary": "主管機關查實可適用替代規定時，現況圖須由開業建築師簽證。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "第23條要求原則上提出前次核准的相關圖件。當直轄市、縣（市）主管建築機關查明檔案確無前次核准的使用執照平面圖或室裝平面圖而適用但書時，可用開業建築師簽證的合規現況圖替代。這張圖要標示裝修樓層的防火避難、消防安全設備、防火區劃和主要構造，圖面比例不得小於1:200。第25條一般裝修圖說的署名資格不能直接拿來判斷此題。",
+    "optionExplanations": [
+      "一般裝修圖說可能由設計技術人員署名，但不是第23條但書要求的簽證者。",
+      "施工技術人員的施工工作或簽章資格，不能代替這張現況圖所需的簽證。",
+      "第23條明定由開業建築師簽證合規現況圖。",
+      "公證人員不是這項建築專業簽證的法定資格。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國102年3月1日版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20130301&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "105-law-32",
@@ -34736,7 +34825,7 @@
     "id": "106-law-28",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "下列何者不屬於建築師法明定建築師受委託辦理建築物監造時,所應辦理之事項或應遵守之規定?",
     "options": [
       "監督營造業依照設計之圖說施工",
@@ -34756,7 +34845,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "建築師法第18條所列受託監造事項。",
     "image": "assets/106-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -34767,13 +34856,40 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監造明列事項與施工技術",
+    "explanationSummary": "第18條明列的是監督、法定監造事項、材料查核及其他約定事項，不單列指導施工技術。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "先看題目考的是第18條明定的事項，不是所有實務上可能協助的工作。受託監造的建築師要監督營造業依設計圖說施工、遵辦建築法令指定事項、查核材料規格及品質，並處理其他契約約定的監造工作。「指導施工技術」不是第18條單獨列出的監造義務；本題不排除當事人另有合法約定。",
+    "optionExplanations": [
+      "A是第18條第1款所規範的施工監督。",
+      "B是第18條第2款，要求監造人依建築法令辦理。",
+      "C是第18條第3款，查核的不只是規格，也包括品質。",
+      "D未被第18條獨立列為明定義務。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築師法第18條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=18&pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "106-law-29",
@@ -34897,7 +35013,7 @@
     "id": "106-law-31",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "原供公務機關辦公使用之建築物,擬依法變更為供公眾使用之多功能社區中心,在辦理室內裝修許可時應同時辦理:",
     "options": [
       "變更建造執照",
@@ -34917,7 +35033,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依考試當時適用的民國102年3月1日版本；本題要點所涉條次於現行版未變。",
     "image": "assets/106-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -34928,13 +35044,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "變更使用涉及室內裝修的併辦",
+    "explanationSummary": "題設依法變更既有建物用途，涉及裝修時依法併同辦理變更使用執照。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "第22條第2項對應兩類情形：非供公眾轉為供公眾，或原供公眾轉為另一種供公眾使用，且依法要辦變更使用又涉及裝修。這時室裝不是用單獨的施工許可代替用途變更，而是併同變更使用執照辦理。題目已指定這是依法變更用途的案件，不能推成所有名稱變動一律要變更使用。",
+    "optionExplanations": [
+      "題設是既有建物變更使用，不是第39條核定建造圖樣的施工變更情境。",
+      "既有用途的法定變更與室裝須依法併辦，對應變更使用執照。",
+      "雜項執照處理的是雜項工作物等，不代替用途審查。",
+      "第22條沒有為這一類案件指定名為「室內裝修特別許可證」的替代程序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國102年3月1日版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20130301&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "106-law-32",
@@ -40208,7 +40355,7 @@
     "id": "107-law-61",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "有關室內裝修業應依法令規定置專任專業技術人員之敘述,下列何者與規定不符?",
     "options": [
       "從事設計業務者,其專業設計技術人員1 人以上",
@@ -40228,7 +40375,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依考試當時適用的民國102年3月1日版本；本題要點所涉條次於現行版未變。",
     "image": "assets/107-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -40239,13 +40386,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "專任技術人員最低人數",
+    "explanationSummary": "兼營設計與施工可分置各一人以上，也可置兼具雙資格一人以上。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "第9條按業務範圍分別要求專任人員：單做設計，至少一名專業設計技術人員；單做施工，至少一名專業施工技術人員；兩類都做，可以分置至少一名各類人員，也可由至少一名具兩類資格的專任人員擔任。D不僅把門檻改成兩人，也漏掉可以分置這條路徑。",
+    "optionExplanations": [
+      "只承作設計時，至少一名專任的專業設計技術人員，符合規定。",
+      "只承作施工時，至少一名專任的專業施工技術人員，符合規定。",
+      "分別配置一名以上，是同時承做兩類業務的一種合規方式。",
+      "具雙資格者一人以上即可，非必須由兩名以上雙資格人員擔任。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國102年3月1日版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20130301&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "107-law-62",
@@ -40821,7 +40999,7 @@
     "id": "107-law-73",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "依建築物室內裝修管理辦法規定,下列何者非屬室內裝修行為?",
     "options": [
       "高度超過1.2 公尺固定於地板之隔屏",
@@ -40841,7 +41019,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依考試當時適用的民國102年3月1日版本；本題要點所涉條次於現行版未變。",
     "image": "assets/107-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -40852,19 +41030,50 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "裝修行為與活動設置的界線",
+    "explanationSummary": "單純活動隔屏、地毯的黏貼或擺設，不是第3條定義的室內裝修。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "讀第3條，要先區分附著建物且列入法定範圍的施工，與明列排除的一般黏貼擺設。題中的固定高隔屏超過1.2公尺、分間牆變更、固著構造體的天花都在範圍內；活動隔屏與地毯單純黏貼或擺設則排除。另有「兼作櫥櫃使用之隔屏裝修」這個條件，不應把1.2公尺當成所有隔屏的唯一界線。",
+    "optionExplanations": [
+      "固定且高於題示門檻，屬第3條第3款。",
+      "分間牆變更是第3條第4款，不因材料輕而直接排除。",
+      "固著在建築物構造體的天花裝修是第3條第1款。",
+      "活動隔屏及地毯的單純黏貼擺設是條文明列的排除項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國102年3月1日版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20130301&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "107-law-74",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "依建築物室內裝修管理辦法規定,下列何者不屬室內裝修從業者?",
     "options": [
       "開業建築師",
@@ -40884,7 +41093,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依考試當時適用的民國102年3月1日版本；本題要點所涉條次於現行版未變。",
     "image": "assets/107-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -40895,13 +41104,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定從業者類別與業務範圍",
+    "explanationSummary": "法定室內裝修從業者列三類；泛稱的「室內裝潢人員」不是第四類。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "第4條列出開業建築師、營造業和室內裝修業。依第5條，依法開業建築師可從事裝修設計，依法登記開業的營造業可從事裝修施工，室內裝修業則依相應業務從事設計或施工。第15條的專業技術人員是另一資格概念，不是用行業俗稱在第4條增加類別。",
+    "optionExplanations": [
+      "開業建築師為第4條類別，可依法辦裝修設計。",
+      "營造業為第4條類別，依法登記開業後可從事裝修施工。",
+      "室內裝修業為第4條類別，可依法從事相應的設計或施工業務。",
+      "室內裝潢人員是泛稱，不在第4條法定三類中。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國102年3月1日版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20130301&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "107-law-75",
@@ -43782,7 +44022,7 @@
     "id": "108-law-45",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "下列何者不是都市更新權利變換實施辦法所稱權利變換關係人?",
     "options": [
       "土地所有權人",
@@ -43802,7 +44042,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "都市更新權利變換實施辦法（民國108年6月17日）第2條；現行同。",
     "image": "assets/108-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -43813,13 +44053,40 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "權利變換關係人的法定身分",
+    "explanationSummary": "權利變換實施辦法所稱關係人不含單純的土地所有權人；其仍是程序中的獨立權利主體。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "按108年6月17日版《都市更新權利變換實施辦法》第2條，關係人有合法建築物所有權人、地上權人、永佃權人、農育權人及耕地三七五租約承租人。條文在分配程序會將土地所有權人與關係人並列，並非地主不能參與。現行此定義與考試時相同。",
+    "optionExplanations": [
+      "只具土地所有權身分者不是本辦法這個專門定義列的關係人。",
+      "合法建築物所有權人是列舉身分。",
+      "地上權人是列舉身分。",
+      "符合條文的耕地三七五租約承租人也是列舉身分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜都市更新權利變換實施辦法（108年6月17日版，第2、17條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070025"
+      }
+    ]
   },
   {
     "id": "108-law-46",
@@ -44071,7 +44338,7 @@
     "id": "108-law-51",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例規定,經劃定應實施更新之地區,其範圍內私有土地及私有合法建築物所有權人超過X,並其所有土地總面積及合法建築物總樓地板面積超過Y 之同意,始得申請自行劃定更新單元? 試問X 及Y 各為何?",
     "options": [
       "X=1/2;Y=1/2",
@@ -44091,7 +44358,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "都市更新條例（民國108年1月30日）第22條；現行本題的事業概要過半門檻未變。",
     "image": "assets/108-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -44102,13 +44369,44 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "已劃定更新地區的事業概要同意門檻",
+    "explanationSummary": "題設更新單元範圍內，人數與面積的同意比例均須各自超過二分之一。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "依108年1月30日版《都市更新條例》第22條，在已劃定應更新的地區內，可依所定基準自行劃定更新單元後走事業概要程序。私有土地所有權人數、私有合法建物所有權人數、同意土地占總面積比例、同意合法建物占總樓地板面積比例，分別都要過半。正好一半不算超過；若已達第37條門檻，得依規定免擬概要，逕擬事業計畫。現行第22條的考點相同。",
+    "optionExplanations": [
+      "人數與面積兩類均須各自超過二分之一。",
+      "人數不是三分之二，面積也不是三分之一。",
+      "人數數值正確，但面積同樣須超過二分之一。",
+      "人數及面積均不符合本條所列門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜都市更新條例108年1月30日考試適用版本",
+        "url": "https://uract.nlma.gov.tw/rule/detail/2"
+      },
+      {
+        "title": "全國法規資料庫｜都市更新條例現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "108-law-52",
@@ -48502,7 +48800,7 @@
     "id": "109-law-58",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例規定,實施者擬訂或變更都市更新事業計畫報核時,應經一定比率之私有土地與私有合法建築物所有權人數及所有權面積之同意。但私有土地及私有合法建築物所有權面積均超過多少比例同意者,其所有權人數不予計算?",
     "options": [
       "9/10",
@@ -48522,7 +48820,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "都市更新條例（民國108年1月30日）第37條的面積同意率但書；現行同。",
     "image": "assets/109-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -48533,13 +48831,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "事業計畫報核時面積取代人數的條件",
+    "explanationSummary": "私有土地面積及私有合法建物樓地板面積的同意比例都超過九成，才不計人數。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "依108年1月30日版《都市更新條例》第37條，事業計畫報核原則同時看同意人數與面積，並按實施類型適用門檻。但私有土地與私有合法建築物各自的同意面積比例均超過9/10，就免計所有權人數。不能把土地與合法建物面積合併平均；其中一項恰好90%也還沒超過。現行此考點相同。",
+    "optionExplanations": [
+      "兩類面積分別超過9/10時，適用免計人數的但書。",
+      "4/5可能見於其他報核門檻，但不是但書門檻。",
+      "3/4不符合免計人數的門檻。",
+      "2/3不是同條但書的例外數值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜都市更新條例108年1月30日考試適用版本",
+        "url": "https://uract.nlma.gov.tw/rule/detail/2"
+      },
+      {
+        "title": "全國法規資料庫｜都市更新條例現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "109-law-59",
@@ -48588,7 +48917,7 @@
     "id": "109-law-60",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例規定,下列敘述何者正確?",
     "options": [
       "依權利變換計畫申請建築執照,不得以實施者名義為之",
@@ -48608,7 +48937,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "都市更新條例（民國108年1月30日）第55、56條；考題所問的規定現行未變。",
     "image": "assets/109-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -48619,19 +48948,50 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "權利變換的建照、銷售與權利承接",
+    "explanationSummary": "改良物拆除或遷移未完成前，不得銷售更新後的土地及建築物。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "考試時第55條分別規定建照名義、檢附文件和銷售時點：得用實施者名義申請建照，並免檢附所列權利證明，但不能因此提前銷售。第56條又規定，原土地所有權人獲分配的不動產，自分配結果確定日起視為原有。現行上述考點未變。",
+    "optionExplanations": [
+      "第55條允許以實施者名義申請。",
+      "按權利變換計畫申請時，條文免檢附所列權利證明文件。",
+      "符合第55條銷售限制的時間條件。",
+      "分配結果確定日起視為原有，不視為新取得。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜都市更新條例108年1月30日考試適用版本",
+        "url": "https://uract.nlma.gov.tw/rule/detail/2"
+      },
+      {
+        "title": "全國法規資料庫｜都市更新條例現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "109-law-61",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例規定,對於更新單元內土地及建築物之稅捐減免,下列敘述何者正確?",
     "options": [
       "實施權利變換,以土地及建築物抵付權利變換負擔者,免徵土地增值稅及契稅",
@@ -48651,7 +49011,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "都市更新條例（民國108年1月30日）第67條第1項第3至6款；考題的法定減免規則與現行條文文字一致。辦理第3款案件另須核對實施年限。",
     "image": "assets/109-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -48662,19 +49022,50 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "權利變換稅捐免徵與減徵",
+    "explanationSummary": "以土地及建築物抵付權利變換負擔，免徵土地增值稅及契稅。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "依考試時的《都市更新條例》第67條，先分辨抵付負擔、更新後第一次移轉、不願參加而領現金、以及因土地分配未達最小單元而改領現金。後兩種雖然都領現金，減免效果不同，也不是每個情況都同時涉及土地增值稅與契稅。現行上述四款的考點相同。",
+    "optionExplanations": [
+      "以土地及建築物抵付權利變換負擔，兩稅均免徵。",
+      "第一次移轉的土地增值稅及契稅均減徵40%，不是50%。",
+      "不願參加而領現金補償，土地增值稅減徵40%，不是60%。",
+      "未達最小分配面積而改領現金，土地增值稅為免徵，而非減徵40%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜都市更新條例108年1月30日考試適用版本",
+        "url": "https://uract.nlma.gov.tw/rule/detail/2"
+      },
+      {
+        "title": "全國法規資料庫｜都市更新條例現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "109-law-62",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新建築容積獎勵辦法規定,取得候選綠建築證書者,依其等級給予獎勵容積,下列敘述何者正確?",
     "options": [
       "黃金級:基準容積百分之九",
@@ -48694,7 +49085,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "都市更新建築容積獎勵辦法（民國108年5月15日）第10條；現行比例未變。",
     "image": "assets/109-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -48705,13 +49096,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "綠建築容積獎勵等級與基準容積",
+    "explanationSummary": "銀級為基準容積6%；黃金8%、銅4%、合格2%。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "依108年5月15日版《都市更新建築容積獎勵辦法》第10條，候選綠建築等級從鑽石、黃金、銀、銅到合格，獎勵基準容積的比例依序是10%、8%、6%、4%、2%。114年1月13日的修正未更動本條比例。實際申請仍須依條文檢視協議、保證等條件及都市計畫施行細則另訂的最低等級。",
+    "optionExplanations": [
+      "黃金級是8%，不是9%。",
+      "銀級是6%，符合第10條。",
+      "銅級是4%，不是3%。",
+      "合格級是2%，不是1%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜都市更新建築容積獎勵辦法歷史沿革（108及114年版）",
+        "url": "https://uract.nlma.gov.tw/rule/detail/1285?mode=history"
+      },
+      {
+        "title": "全國法規資料庫｜都市更新建築容積獎勵辦法現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070027"
+      }
+    ]
   },
   {
     "id": "109-law-63",
@@ -56181,7 +56603,7 @@
     "id": "111-law-51",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新建築容積獎勵辦法規定,實施容積管制前已興建完成之合法建築物,其原建築容積高於基準容積者,下列敘述何者正確?",
     "options": [
       "得依原建築容積10%給予獎勵容積",
@@ -56201,7 +56623,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "都市更新建築容積獎勵辦法（民國108年5月15日）第5條；民國114年修正擴及符合條件的已申請建照者。",
     "image": "assets/111-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -56212,19 +56634,50 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "原建築容積較高時的兩條替代路徑",
+    "explanationSummary": "可依原建築容積建築，或以原建築基地基準容積計10%獎勵，兩者不是加總。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "依111年考試適用的《都市更新建築容積獎勵辦法》第5條，容積管制前已完工的合法建築如原建築容積高於基準容積，可以原建築容積建築，或以原建築基地基準容積算10%獎勵。現行114年版相關定義及第5條另納入符合條件、於容積管制前已申請建造執照者；題示已完工者的兩條路徑與10%基數不變。",
+    "optionExplanations": [
+      "10%是以原建築基地基準容積計，不是以原建築容積計。",
+      "本條獎勵不是30%。",
+      "兩種法定路徑和10%計算基礎都正確。",
+      "左項把原容積當10%的基數，右項也不應乘30%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜都市更新建築容積獎勵辦法歷史沿革（108及114年版）",
+        "url": "https://uract.nlma.gov.tw/rule/detail/1285?mode=history"
+      },
+      {
+        "title": "全國法規資料庫｜都市更新建築容積獎勵辦法現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070027"
+      }
+    ]
   },
   {
     "id": "111-law-52",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新權利變換實施辦法規定,實施者應訂定期限辦理土地所有權人及權利變換關係人分配位置之申請;未於規定期限內提出申請者,如何處理?",
     "options": [
       "以公開抽籤方式分配之",
@@ -56244,7 +56697,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "都市更新權利變換實施辦法（民國108年6月17日）第17條；現行同。",
     "image": "assets/111-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -56255,13 +56708,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "未在期限內申請分配位置的處理",
+    "explanationSummary": "土地所有權人或權利變換關係人逾期未申請位置，依規定公開抽籤分配。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "《都市更新權利變換實施辦法》第17條要求實施者訂定位置申請期限，且期限至少30日。沒有在期限內申請位置的人，位置由公開抽籤分配。這是在決定分配位置，不等於逾期就失去分配資格，也不由實施者任意指定。111年與現行此條相同。",
+    "optionExplanations": [
+      "公開抽籤是第17條規定的逾期處理方式。",
+      "實施者負責訂期限及辦理，不能任意指定位置。",
+      "法規未規定逾期者須申請主管機關代分配。",
+      "法院不是法定的位置分配機關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜都市更新權利變換實施辦法（108年6月17日版，第2、17條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070025"
+      }
+    ]
   },
   {
     "id": "111-law-53",
