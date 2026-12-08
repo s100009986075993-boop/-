@@ -2071,7 +2071,7 @@
     "id": "100-environment-33",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與建築能源",
     "question": "一般密閉空調型辦公建築之用電量比重,由大至小依序為何?\n①空調用電 \n②動力用電 \n③照明用電",
     "options": [
       "①②③",
@@ -2091,7 +2091,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2102,14 +2102,41 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "中央空調型辦公室的用電組成",
+    "explanationSummary": "一般考題估計為空調＞照明＞動力，個案要看實測和端用分類。",
+    "explanationBatch": "2026-12-07-81",
+    "solution": "題問一般密閉空調型辦公建物的傳統估計。可回看交通機關辦公站舍的早期用電分析：空調約 50%、照明約 30%、其他約 20%，可看出題目的典型排序。其他用電與題目動力並非百分比逐項等同；採樣月份、營運時間與插座負載併計方式都會改變數值，不宜把此排序當成定額或每棟通用結論。",
+    "optionExplanations": [
+      "空調居首合理，但把動力放在照明之前不符合題示典型。",
+      "機電動力通常不是題設類型的主項。",
+      "空調需求高，照明次之，機電動力較小，符合官方排序。",
+      "把空調排至最後與典型耗能結構不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "交通部公路總局｜97年節能管理研究，用電結構實例",
+        "url": "https://ws.thb.gov.tw/001/Upload/OldFile/resource/tmvso/html/doc/%E8%87%AA%E8%A1%8C%E7%A0%94%E7%A9%B6%E6%A1%88/97%E5%B9%B4-%E7%AF%80%E8%83%BD%E7%AE%A1%E7%90%86%28%E6%B0%B4%E9%9B%BB%29.pdf#page=16"
+      }
+    ]
   },
   {
     "id": "100-environment-34",

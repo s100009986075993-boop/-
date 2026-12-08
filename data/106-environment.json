@@ -1586,7 +1586,7 @@
     "id": "106-environment-26",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調容量估算",
     "question": "某臥室面積為20 m²,非頂層樓,開窗面向北面且房間無東西曬,窗戶開口適中並有水平遮陽50 cm,最經濟且高效率的空調主機容量為下列何者?",
     "options": [
       "2500 kcal/hr",
@@ -1606,7 +1606,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1617,13 +1617,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "臥室冷房容量的粗估",
+    "explanationSummary": "中間層、北向且有遮陽，2,500 kcal/h 是最接近題設的一檔。",
+    "explanationBatch": "2026-12-07-81",
+    "solution": "把 20 m² 換成約 6.05 坪，用一般空間每坪約 450 kcal/h 粗估，得到約 2,720 kcal/h，選項 A 2,500 kcal/h（約 2.91 kW）最接近。題示非頂樓、無東西曬，也沒有理由再用不利日射加成。此為選項篩選，不是機型採購或節能保證；實際仍須考慮外殼、換氣、設備、人數及主機部分負載。",
+    "optionExplanations": [
+      "與一般粗估最接近，且題設未給應挑大噸數的強日射條件。",
+      "3,500 比粗估高約 780 kcal/h，且題目沒有加成依據。",
+      "4,000 相當於每坪約 661 kcal/h，對題示偏高。",
+      "6,000 超過本題估值兩倍，不能只因較大就認為更經濟。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "新北市政府｜店面節能設計指引，冷房初估示例",
+        "url": "https://www.edbeis.ntpc.gov.tw/file/%E6%96%B0%E5%8C%97%E5%B8%82%E5%BA%97%E9%9D%A2%E7%AF%80%E8%83%BD%E8%A8%AD%E8%A8%88%E6%8C%87%E5%BC%95%E6%89%8B%E5%86%8A.pdf#page=31"
+      }
+    ]
   },
   {
     "id": "106-environment-27",

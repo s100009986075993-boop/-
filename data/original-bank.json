@@ -28557,5 +28557,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。法規來源為全國法規資料庫。"
+  },
+  {
+    "id": "original-environment-193",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 193,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能源與光電",
+    "question": "屋頂光電陣列在當下可送入 12.4 kW 直流，按題設轉成交流的效率為 97%。逆變器交流輸出上限為 10.0 kW，忽略其他限值。交流輸出及相對沒有上限時的削減量各為何？",
+    "options": [
+      "10.0 kW，削減 2.03 kW",
+      "12.03 kW，不削減",
+      "9.70 kW，削減 2.33 kW",
+      "10.0 kW，削減 2.40 kW"
+    ],
+    "answer": 0,
+    "solution": "先把直流換成未受上限限制的交流功率，12.4×0.97＝12.028 kW；上限本身已在交流側，故輸出為 10.0 kW。兩個交流功率相減得削減約 2.03 kW。這是同一瞬間的功率差，不是累加一日的電量。",
+    "explanation": "先把直流換成未受上限限制的交流功率，12.4×0.97＝12.028 kW；上限本身已在交流側，故輸出為 10.0 kW。兩個交流功率相減得削減約 2.03 kW。這是同一瞬間的功率差，不是累加一日的電量。",
+    "optionExplanations": [
+      "正確：依序使用換算效率、輸出上限，再在同側比較。",
+      "12.03 kW 忽略交流輸出上限。",
+      "把已用交流表示的 10.0 kW 又乘效率。",
+      "12.4 kW 是直流，不能直接減交流上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NLR System Advisor Model｜PVWatts 交流容量上限",
+        "url": "https://samrepo.nlr.gov/help/pvwatts_system_design.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-194",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 194,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能源與太陽熱",
+    "question": "某太陽熱水系統以集熱板和蓄熱槽下部的溫差控制採熱循環。入夜後量得集熱板 25°C、蓄熱槽下部 38°C。無防凍、保護或強制循環指令。此刻應如何控制？",
+    "options": [
+      "繼續循環，槽水較熱表示正在採熱",
+      "停止採熱循環，待集熱側相對槽底重新達啟動溫差再開啟",
+      "增大泵速，使較冷的集熱板更快加熱槽水",
+      "只由室內氣溫判斷，不需集熱板與槽底資料"
+    ],
+    "answer": 1,
+    "solution": "採熱要讓集熱器向蓄熱槽供熱。集熱器比槽底冷時，若仍循環可能把已儲存的熱帶回較冷的一端。在題設排除保護例外後，應依雙測點溫差停止採熱；之後也應在達設定溫差時才啟動，而非單憑是否有日光。",
+    "explanation": "採熱要讓集熱器向蓄熱槽供熱。集熱器比槽底冷時，若仍循環可能把已儲存的熱帶回較冷的一端。在題設排除保護例外後，應依雙測點溫差停止採熱；之後也應在達設定溫差時才啟動，而非單憑是否有日光。",
+    "optionExplanations": [
+      "槽內較熱表示有向較冷的集熱器逆向放熱的可能。",
+      "正確：符合溫差採熱控制目的。",
+      "泵速改變流量，不會把較冷端變成熱源。",
+      "室溫不是題設兩個換熱端的溫差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE Building America：Solar Thermal & Photovoltaic Systems",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/41085.pdf#page=33"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-195",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 195,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境與查驗",
+    "question": "外牆接合處有深色漆面和亮面金屬。以同一發射率設定拍熱像時，金屬顯示溫度隨觀察角度改變。要判斷是否真有表面溫差，何者最直接？",
+    "options": [
+      "把熱像每個像素當室內空氣溫度",
+      "依可見顏色認定反射可忽略，直接判為熱橋",
+      "依材質修正發射率及反射影響，並用接觸式測溫或適當高發射率參考面複核",
+      "只調整熱像圖色階"
+    ],
+    "answer": 2,
+    "solution": "熱像儀以接收的紅外線輻射推算表面溫度。亮面金屬常有較大反射，轉換視角可能讓背景輻射改變，未必是表面真實溫度變動。修正測量設定並用獨立方法複核，確認溫差後，才進一步推斷是否為熱橋。",
+    "explanation": "熱像儀以接收的紅外線輻射推算表面溫度。亮面金屬常有較大反射，轉換視角可能讓背景輻射改變，未必是表面真實溫度變動。修正測量設定並用獨立方法複核，確認溫差後，才進一步推斷是否為熱橋。",
+    "optionExplanations": [
+      "一般熱像不是逐點量測空氣溫度。",
+      "可見顏色不能代表紅外線發射與反射特性。",
+      "正確：處理材質及背景反射並交叉核對。",
+      "色階只改顯示，沒有排除量測誤差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Teledyne FLIR：How Does Emissivity Affect Thermal Imaging?",
+        "url": "https://www.flir.com/en-gb/discover/professional-tools/how-does-emissivity-affect-thermal-imaging/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-196",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 196,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "戶外音環境",
+    "question": "長直道路車流可近似為均勻的不相干線聲源，距道路中心 20 m 測得 74 dBA。忽略屏障、地面額外吸收與有限長度，採每倍距離約降 3 dB 的幾何擴散。距中心 80 m 約為多少？",
+    "options": [
+      "62 dBA",
+      "65 dBA",
+      "71 dBA",
+      "68 dBA"
+    ],
+    "answer": 3,
+    "solution": "20 到 40，再到 80 m，距離共加倍兩次；線聲源的簡化幾何擴散每次減約 3 dB，所以由 74 dBA 減 6 dB。也可用 10log₁₀(80/20) 約 6.02 dB 反驗，不能拿點聲源每加倍降約 6 dB 代算。",
+    "explanation": "20 到 40，再到 80 m，距離共加倍兩次；線聲源的簡化幾何擴散每次減約 3 dB，所以由 74 dBA 減 6 dB。也可用 10log₁₀(80/20) 約 6.02 dB 反驗，不能拿點聲源每加倍降約 6 dB 代算。",
+    "optionExplanations": [
+      "用的是點聲源每加倍降約 6 dB。",
+      "比題設多算一次倍距。",
+      "只降一次，將四倍距離錯當兩倍。",
+      "正確：扣 6 dB 後為 68 dBA。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Acoustical Considerations – Geometrical Spreading",
+        "url": "https://www.fhwa.dot.gov/Environment/noise/noise_barriers/design_construction/design/design03.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-197",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 197,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調風機與系統曲線",
+    "question": "兩台相同風機並聯、同速，支管接共用進出箱，忽略支管額外壓損。單台在原風管系統的工作點為 Q₁，而風管需求壓差隨總流量上升。何者是合理的工作點判讀？",
+    "options": [
+      "在相同壓差下加總風量形成並聯曲線，再與系統曲線求交，不保證等於 2Q₁",
+      "在相同風量下把壓升相加，故流量必不變",
+      "無條件以兩倍 Q₁ 作工作點",
+      "開第二台一定使壓差變成原來一半"
+    ],
+    "answer": 0,
+    "solution": "並聯共用進出口的風機承受同一壓差，因此在同一壓差加總兩台各自風量。接上風管後，流量變動也會改變風管所需的壓差；由合成風機曲線與系統曲線交點得到工作點，並檢查是否落在穩定操作範圍。",
+    "explanation": "並聯共用進出口的風機承受同一壓差，因此在同一壓差加總兩台各自風量。接上風管後，流量變動也會改變風管所需的壓差；由合成風機曲線與系統曲線交點得到工作點，並檢查是否落在穩定操作範圍。",
+    "optionExplanations": [
+      "正確：同壓差合成，再檢查風管需求，而非直接倍增原交點。",
+      "同流量相加壓升主要是理想串聯關係。",
+      "流量改變會使風管壓差改變。",
+      "不能由並聯台數直接推出固定壓差比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AMCA 201-23：Fans and Systems – Parallel Fan Operation",
+        "url": "https://www.amca.org/assets/resources/public/Standards%20for%20Member%20Download/amca-201-23.pdf#page=97"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-198",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 198,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築給排水",
+    "question": "一套儲水式熱水器設有正常的核准防倒流裝置。出水栓全部關閉時形成閉式容積；已排除外來供水超壓，紀錄顯示只有加熱時壓力逐漸上升。哪項是合理的工程方向？",
+    "options": [
+      "以阻塞安全洩壓閥維持供水壓力",
+      "維持防倒流及原安全保護，請專業方檢核膨脹容積或適用裝置",
+      "撤除止回裝置，讓水回到供水幹管",
+      "升高熱水設定，因為加熱會使水縮小"
+    ],
+    "answer": 1,
+    "solution": "水升溫時膨脹，但閉式體積既無出水也不能退至上游，因而可能推高壓力。應調查是否需要符合飲用水系統的膨脹容積，並保留防倒流和安全洩壓功能。這是加熱過程的緩升，與快速關閥造成的水錘不同。",
+    "explanation": "水升溫時膨脹，但閉式體積既無出水也不能退至上游，因而可能推高壓力。應調查是否需要符合飲用水系統的膨脹容積，並保留防倒流和安全洩壓功能。這是加熱過程的緩升，與快速關閥造成的水錘不同。",
+    "optionExplanations": [
+      "安全閥不能堵塞，這不是合法有效的控制。",
+      "正確：同時處理膨脹成因，並維持原安全措施。",
+      "破壞防倒流，不能自行用作常態釋壓。",
+      "一般熱水使用範圍的升溫會膨脹，不是收縮。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Watts：Control Thermal Expansion in Hot Water Supply Systems",
+        "url": "https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/18042-source/638340083920000000/pg-thermexpansion.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-199",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 199,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調系統與噪聲",
+    "question": "會議室的封閉風管已排除風口直達聲、漏氣及吊架傳振。量測顯示某管壁局部振動，聲音主要由外表面向吊頂空間輻射。何者較符合這個傳聲路徑？",
+    "options": [
+      "只檢查另一間房的風口串音",
+      "只核對消音器出口風速",
+      "優先檢視風管壁透出聲與致振來源，依問題頻帶比較管壁或聲學隔離細部",
+      "只歸因於機房窗漏風"
+    ],
+    "answer": 2,
+    "solution": "管內聲壓或其他擾動可使風管壁振動，再向外輻射，稱為風管壁透出聲。這和聲音沿著風路走到出風口，或經吊架把振動傳給結構是不同路徑。先確認頻帶與致振來源，再為該傳聲路徑選擇細部。",
+    "explanation": "管內聲壓或其他擾動可使風管壁振動，再向外輻射，稱為風管壁透出聲。這和聲音沿著風路走到出風口，或經吊架把振動傳給結構是不同路徑。先確認頻帶與致振來源，再為該傳聲路徑選擇細部。",
+    "optionExplanations": [
+      "題設已排除風口路徑，不應改動無關的回風。",
+      "消音器自噪是另一成因，不能取代查驗管壁。",
+      "正確：對準已量到的管壁振動與輻射聲。",
+      "機房窗漏風不符合既有量測的主要路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Noise and Vibration Control – Duct Breakout",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/a23_ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-200",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 200,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築節能與冷卻水塔",
+    "question": "同一水冷冰水主機在等冷房負荷與等外氣濕球條件測得：甲的主機 95 kW、冷卻塔風機 22 kW；乙降低冷卻水供水設定，主機 89 kW、塔風機 32 kW。泵浦相同，只比較主機及塔風機，何者較省且差多少？",
+    "options": [
+      "乙低 6 kW",
+      "甲低 10 kW",
+      "泵浦相同，所以總用電相同",
+      "甲低 4 kW"
+    ],
+    "answer": 3,
+    "solution": "甲為 95＋22＝117 kW；乙為 89＋32＝121 kW。乙節省主機功率 6 kW，卻多花塔風機 10 kW，淨增加 4 kW。相同的泵浦功率不影響差值；單一工作點的結果也不能推論所有天候都應採相同設定。",
+    "explanation": "甲為 95＋22＝117 kW；乙為 89＋32＝121 kW。乙節省主機功率 6 kW，卻多花塔風機 10 kW，淨增加 4 kW。相同的泵浦功率不影響差值；單一工作點的結果也不能推論所有天候都應採相同設定。",
+    "optionExplanations": [
+      "只看主機端，沒有計入塔風機。",
+      "10 kW 是塔的差額，不是兩項合計。",
+      "泵浦差值為零不代表其他項目差值為零。",
+      "正確：比較 117 與 121 kW，甲少 4 kW。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE：Operations and Maintenance Best Practices Guide – Condenser Water Reset",
+        "url": "https://www.energy.gov/sites/default/files/2020/04/f74/omguide_complete_w-eo-disclaimer.pdf#page=180"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

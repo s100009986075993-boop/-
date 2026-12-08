@@ -1904,7 +1904,7 @@
     "id": "103-environment-30",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "人工照明",
     "question": "一般辦公室照明密度應為多少?",
     "options": [
       "5~ 10 W / m²",
@@ -1924,7 +1924,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國103年考題，採考時附近的2012手冊參考值，非現行統一設置門檻。",
     "image": "assets/103-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1935,13 +1935,40 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辦公室照明功率密度與基準時點",
+    "explanationSummary": "考時常用辦公室參考值落於 15–20 W/m²，不是照度。",
+    "explanationBatch": "2026-12-07-81",
+    "solution": "先認量綱：照明功率密度為裝設燈具功率除以參照樓地板面積；照度才用 lx。建研所彙整的 2012 年版 EEWH 主要作業空間評估對一般辦公室採 15 W/m²，落在 B 的範圍。該表是考時附近的參考版本，不是要求現代辦公室一定要裝到該瓦數；燈具效率與照明要求應分開檢查。",
+    "optionExplanations": [
+      "現代高效率方案可能做到此範圍，但不是考時所取的典型辦公室參考值。",
+      "辦公室基準 15 W/m² 落在此範圍。",
+      "25–30 W/m² 遠高於表列一般辦公空間值。",
+      "35–40 W/m² 更高，不宜當成一般辦公室典型功率密度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜第4-3表 EEWH 作業空間照明功率密度跨年比較",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=5oiQ5p6c5aCx5ZGKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yNzE3LzE1MjA5OTI1OTN4NzFlZTgucGRm#page=84"
+      }
+    ]
   },
   {
     "id": "103-environment-31",

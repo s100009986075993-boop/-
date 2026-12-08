@@ -1727,7 +1727,7 @@
     "id": "99-environment-27",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給水設備",
     "question": "有關重力式給水設備系統供水壓力控制的敘述,下列何者正確?",
     "options": [
       "高層或超高層辦公大樓,約每80 公尺應該規劃一個給水分區",
@@ -1747,7 +1747,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1758,13 +1758,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "重力給水與靜水頭",
+    "explanationSummary": "10 m 水頭約有 98 kPa 靜壓，是本題估算而非每件設備的通用最低高差。",
+    "explanationBatch": "2026-12-07-81",
+    "solution": "水槽的自由水面與給水器具間的高差形成靜水頭；p＝ρgh，10 m 約 98 kPa、約 1 kgf/cm²。水流動時還要扣除管路損失，確認末端動壓。規範 §3.4.4 對一般器具與需較高壓的類型有不同值，所以官方 C 可理解為約 1 kgf/cm² 的估算，不宜照抄『必須』當通則。",
+    "optionExplanations": [
+      "辦公給水分區不能一概以 80 m 劃分；這高差本身已相當於約 785 kPa 靜壓。",
+      "65 m 約 638 kPa 靜壓，也不是不同住宅的固定分區尺度。",
+      "10 m 接近題意的 1 kgf/cm² 靜壓估算，個案仍須核對需用動壓。",
+      "壓力過高時可在適當設計下採減壓閥，並非一律不可。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜給水排水設備設計技術規範第3.4.4至3.4.6節",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1090811791a.pdf#page=20"
+      }
+    ]
   },
   {
     "id": "99-environment-28",
@@ -1900,7 +1927,7 @@
     "id": "99-environment-30",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "關於消防設備之敘述,下列何者錯誤?",
     "options": [
       "室內停車空間之外牆開口面積達1/2 以上,免設置自動撒水設備",
@@ -1920,7 +1947,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國99年考題：依自動撒水設備該款樓層與面積門檻，不可忽略其他獨立設置條件。",
     "image": "assets/99-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1931,13 +1958,52 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "自動撒水的樓層門檻及送水口高度",
+    "explanationSummary": "每層面積 100 m² 的這一款從十一層以上起算，不是十層以上。",
+    "explanationBatch": "2026-12-07-81",
+    "solution": "按各類場所消防安全設備設置標準第17條，題考的樓層及面積組合是十一層以上的樓層且樓地板面積達 100 m²。十層以下仍可能因用途、甲類場所面積、地下或無開口等其他條款而應設，不可由本題推出一律免設。室外消防栓的可接近空間與自動撒水送水口的高度，是另外兩種查核。",
+    "optionExplanations": [
+      "室內停車的開放條件須按適用規定查核，題意是外牆非門窗開口達半數的例外。",
+      "把這一款的起算樓層少算一層，十層不能由這組條件直接套用。",
+      "室外消防栓三公尺內保持空曠，避免操作救災受到妨礙。",
+      "自動撒水送水口距基地地面 0.5–1 公尺，係取用所需的設置高度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜各類場所消防安全設備設置標準第17條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=17"
+      },
+      {
+        "title": "同標準第40條｜室外消防栓",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=40"
+      },
+      {
+        "title": "同標準第59條｜自動撒水送水口",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=59"
+      },
+      {
+        "title": "國土管理署｜建築技術規則設計施工編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      }
+    ]
   },
   {
     "id": "99-environment-31",
@@ -2073,7 +2139,7 @@
     "id": "99-environment-33",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基地保水與都市水文",
     "question": "有關城鄉生態之敘述,下列何者錯誤?",
     "options": [
       "水域環境兼顧休閒景觀、防洪的公園綠地系統計畫,為生態上最有效的土地利用模式,但經濟性欠佳",
@@ -2093,7 +2159,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2104,13 +2170,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "藍綠基礎設施與經濟效益",
+    "explanationSummary": "防洪公園不必然經濟性欠佳，經濟比較應計入避免的洪損及多重用途。",
+    "explanationBatch": "2026-12-07-81",
+    "solution": "公園綠地兼顧保水與雨洪管理時，評估不可只算新築與維護支出，也要考慮降低洪峰、避免淹水損失，以及減少其他排水設施需求的效益。所得經濟性依場址而不同；也不把單一公園型式視為每個流域一律最有效的做法。",
+    "optionExplanations": [
+      "把經濟性一概判成欠佳，忽略避免的成本及多重效益。",
+      "用流域尺度檢視水文和逕流，可防只把淹水問題往下游轉移。",
+      "不透水層阻礙入滲，容易提高地表外排量並降低土壤蓄水。",
+      "貯留與滲透分別延緩外排及減少直接外排，有助削峰。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國環保署｜綠色基礎設施的經濟效益與減災成本",
+        "url": "https://www.epa.gov/green-infrastructure/economic-benefits-green-infrastructure"
+      }
+    ]
   },
   {
     "id": "99-environment-34",
@@ -2332,7 +2425,7 @@
     "id": "99-environment-38",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築評估",
     "question": "有關綠建築室內環境指標之敘述,下列何者錯誤?",
     "options": [
       "在帷幕牆、輕量牆板構造部分,隔音性能受到板材、間距、玻璃棉填充厚度及整體面積密度之影響",
@@ -2352,7 +2445,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國99年考題；詳解參照後續2012版手冊類型，非將後版條文溯及適用。",
     "image": "assets/99-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2363,13 +2456,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "自然採光與學校特殊空間的評估範圍",
+    "explanationSummary": "不能把學校展示館及視聽教室一律當一般教室，要做自然採光的同款評估。",
+    "explanationBatch": "2026-12-07-81",
+    "solution": "本題考的是綠建築室內環境指標的光環境規則，不是說學校的各種空間都要用同一採光方式。建研所後續版手冊在學校建築的自然採光評估，把展示及視聽等特殊空間排在一般教室此項要求外，與官方 B 的判讀一致。安靜或控光的特殊使用仍可有其他設計要求，不能把『不列入此項』擴張為完全無光環境要求。",
+    "optionExplanations": [
+      "輕量牆及帷幕的隔音和面密度、構層、空腔及填充都有關，不能只看單一材料。",
+      "把一般教室與需控光的展示、視聽等空間混成同一自然採光評估類別。",
+      "自然通風除了要有符合法規的開口，還得有可用的氣流路徑才真的換氣。",
+      "本考點的認定可按適用手冊提出相關標章、證明或檢測；不是指任何報告都能無條件採認。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜2012 綠建築評估手冊：室內環境指標",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218755/dfe142b9-b571-4bef-9bd8-4c9f512be74b.pdf#page=105"
+      }
+    ]
   },
   {
     "id": "99-environment-39",
