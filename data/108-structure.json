@@ -51,7 +51,7 @@
     "id": "108-structure-02",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力平衡",
     "question": "如圖所示之剛構架,AB、BC、CD 段之長度均為 L,DE 水平距離為 L,B、C 為鉸接。若B 受水平力P 作用,則下列敘述何者正確?",
     "options": [
       "A 支承反力彎矩為PL/3",
@@ -70,7 +70,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -81,7 +81,7 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/108-02.webp",
@@ -93,13 +93,40 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "二力構件與內鉸的零力支路",
+    "explanationSummary": "BC 與右側 CDE 在題示荷重下均不傳力，AB 承擔全部水平力 P。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "BC 兩端鉸接且桿間無載重，是二力桿，對 C 的作用只能沿鉛直的 BC。另取 CDE 為自由體，它只有 C、E 的外力；若非零，這兩力須沿連接 C 與 E 的斜線。C 的同一作用力不可能同時為鉛直與斜向，故為零。B 處的水平 P 全傳給 AB，剪力大小 P，A 的反力矩大小 PL。",
+    "optionExplanations": [
+      "沒有右側分擔水平力，A 的反力矩是 PL，不是 PL/3。",
+      "BC 是兩力桿，但在此題受力狀態下其軸力為零。",
+      "C、E 反力均零且 CDE 無其他外載，不產生題問的彎曲。",
+      "正確，AB 是承受 B 點水平力的懸臂段，剪力大小為 P。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜靜力平衡、剪力與彎矩",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "108-structure-03",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架分析",
     "question": "如圖所示,有關平桁架中斜桿a 之內力與山形桁架中斜桿b 之內力,下列敘述何者正確?",
     "options": [
       "a、b 均受拉",
@@ -118,7 +145,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -129,7 +156,7 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/108-03.webp",
@@ -141,7 +168,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "用截面法比較平桁架與山形桁架的拉壓",
+    "explanationSummary": "平桁架斜桿 a 受拉，山形桁架斜桿 b 受壓。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "由對稱性，兩圖的左支承豎反力都是2.5P。從左取自由體，各截過該斜桿及其上下弦。平桁架上下弦皆水平，左側反力扣兩個 P 還剩0.5P向上，故 a 須向右下拉以平衡。山形桁架的左側斜上弦和水平下弦延長交在左支承，對此點取矩可消掉兩弦力；兩個向下 P 造成順時針矩，假設 b 向右下拉也會是順時針，故 b 實際必為反向的壓力。",
+    "optionExplanations": [
+      "雖判對 a，b 若也受拉會使取矩後的順時針作用無法平衡。",
+      "a 要提供向下的垂直分量，不能是往反方向的壓力。",
+      "正確，平桁架用豎力平衡，山形桁架用兩弦交點取矩。",
+      "兩桿的拉壓都倒轉，與兩張自由體平衡不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜桁架分析：節點法與截面法",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf#page=22"
+      }
+    ]
   },
   {
     "id": "108-structure-04",
@@ -211,7 +265,7 @@
     "id": "108-structure-05",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架分析",
     "question": "如圖所示為梁(OAB)與桁架(BCDE)之複合結構,OA、AB、BC、CD 及 CE 長度均為 L。 有關桁架內力及支承反力之敘述,下列何者錯誤?",
     "options": [
       "CE 內力為拉力P",
@@ -230,7 +284,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -241,7 +295,7 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/108-05.webp",
@@ -253,13 +307,40 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "複合梁與桁架的節點平衡",
+    "explanationSummary": "BC、CD 是靠下的拉桿，不是壓桿。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "以 B 鉸為界切開右側桁架。對 B 取矩，由跨中荷重得 D_y=P/2，再由豎力平衡得 B_y=P/2。C 節點的下弦均水平，因此 CE 須向上拉 P。於 D 取節點平衡，DE 向右下推 D 才能抵銷支承向上反力；CD 則須向左拉來平衡 DE 向右推力。B 側同理，BE 受壓、BC 受拉。",
+    "optionExplanations": [
+      "C 的豎向平衡要求 CE 拉力為 P。",
+      "兩斜桿須提供向下分力以平衡兩側向上反力，均受壓。",
+      "錯誤；BC、CD 須提供向內的水平分力以平衡斜壓桿，兩桿均受拉。",
+      "P 在長度2L的桁架跨中，所以 D 的反力大小是 P/2。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜桁架分析：節點法與截面法",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf#page=22"
+      }
+    ]
   },
   {
     "id": "108-structure-06",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力平衡",
     "question": "圖中為一平面纜索系統的部分簡圖,其中B 為支壓材,A、C 為連接纜索。A 索拉力為 TA、 B 桿壓力為CB、C 索拉力為TC。試從頂端之角度判斷TA、CB、TC 之相對大小(不計正負)?",
     "options": [
       "TA>CB>TC",
@@ -278,7 +359,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -289,7 +370,7 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/108-06.webp",
@@ -301,7 +382,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "斜索與支壓桿的三力平衡",
+    "explanationSummary": "B 壓力最大，其次是 C 索拉力，最後是 A 索拉力。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "先畫頂節點自由體，索力離開節點，B 為壓桿所以其作用方向要反過來。以水平向右為0°、逆時針增加，T_A 約225°，C_B 約100°，T_C 約310°。三力平衡時依拉密定理 T_A/sin150°=C_B/sin85°=T_C/sin125°。三角函數值約0.50、1.00、0.82，故 C_B＞T_C＞T_A。",
+    "optionExplanations": [
+      "把 A 索排在最前，但它對應的 sin150° 最小。",
+      "雖正確判斷 B 最大，但 C 索對應 sin125° 大於 A 的 sin150°。",
+      "把 B 排成最小，與它對應的 sin85° 最大相反。",
+      "正確；須先畫出 B 的反向壓力，再取另外兩力之間的角度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜靜力平衡、剪力與彎矩",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "108-structure-07",
@@ -568,7 +676,7 @@
     "id": "108-structure-11",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構",
     "question": "下列四個工程圖中的敘述,何者正確?",
     "options": [
       "鋼梁與柱弱軸剛接圖中的銲接符號為角銲",
@@ -587,7 +695,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -598,7 +706,7 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/108-11.webp",
@@ -610,7 +718,42 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工程圖上的焊接、螺栓及梁穩定",
+    "explanationSummary": "圖 D 是限制鋼梁翼板側移及梁扭轉的穩定支撐。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "先依構件想限制的自由度判讀。D 的斜撐連接不同鋼梁的部位，提供側向或扭轉拘束，與防止梁側扭挫屈的用途一致。A 要依參考線下的坡口符號判焊型，小旗不代表角焊；B 是懸臂，要確認端部有傳遞彎矩的力偶路徑；C 的螺栓照片沒有未安裝扭斷型螺栓常見的花鍵尾。",
+    "optionExplanations": [
+      "參考線旁的小旗表示現場焊接，焊型仍看坡口符號，非本選項所說的角焊三角形。",
+      "不能把懸臂端想成只傳剪力，未證明其他可靠抗彎路徑前，不能省略圖示翼板接合。",
+      "圖示沒有可供專用工具夾持並扭斷的尾端花鍵，不能判成扭斷控制型。",
+      "正確，斜撐約束梁的側移或扭轉，屬梁穩定支撐。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC｜鋼梁側扭挫屈支撐與構件穩定",
+        "url": "https://www.aisc.org/globalassets/modern-steel/steel-interchange/1993/071993_1993v07_si_web.pdf#page=1"
+      },
+      {
+        "title": "AISC｜螺栓與扭斷型花鍵",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/6-bolting/"
+      },
+      {
+        "title": "AISC｜角銲與坡口銲",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/8-welding/"
+      }
+    ]
   },
   {
     "id": "108-structure-12",
@@ -948,7 +1091,7 @@
     "id": "108-structure-17",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力平衡",
     "question": "如圖所示之剛構架,AB、BC、CD 之長度相等,D 為滾動支承(roller),EI 為梁斷面撓曲剛度,B 為鉸接。若B 受水平力P 作用,則最大彎矩會發生在何處?",
     "options": [
       "A",
@@ -967,7 +1110,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -978,7 +1121,7 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/108-17.webp",
@@ -990,7 +1133,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "內鉸與滾支承下的最大彎矩",
+    "explanationSummary": "右半構架不分擔此荷重，左懸臂固定端 A 的彎矩大小最大。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "從 B 鉸切開，將外力 P 分在左側節點受力圖上。右段 BCD 無其他外載，D 是只能提供豎反力的滾支承。對右段的 B 取矩，由於 D 有非零的水平力臂，得 D_y=0，再由兩向平衡得 B 與右段間的反力全為零。左側 AB 因此獨自承受 B 的水平 P，彎矩從鉸點0線性增到 A 端的 PL。",
+    "optionExplanations": [
+      "正確，固定端距水平外力作用線一個柱高，有最大的彎矩。",
+      "B 是鉸接，不傳彎矩。",
+      "右段在本題無反力與其他作用，C 不產生彎矩。",
+      "D 為滾支承不傳彎矩，而且本題反力亦為零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜靜力平衡、剪力與彎矩",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "108-structure-18",
@@ -2140,7 +2310,7 @@
     "id": "108-structure-35",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "圖示具斜拉索 BC 之懸臂梁 AB 構造,當載重通過矩形梁之斷面形心,則何者不是固定端 A 所承受之應力?",
     "options": [
       "軸應力(axial stress)",
@@ -2159,7 +2329,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2170,7 +2340,7 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/108-35.webp",
@@ -2182,7 +2352,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "形心載重、剪力中心與翹曲",
+    "explanationSummary": "斜索可引入軸力，但通過矩形截面剪力中心的共平面載重不產生扭轉翹曲應力。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "斜索對 B 的拉力可分解出與梁軸平行及垂直的分量，固定端通常有軸力、剪力與彎矩。此矩形截面具有雙對稱，其剪力中心與形心重合；載重與拉索作用都落在圖示的同一主平面，沒有繞梁軸的扭矩，因此在題目的梁模型不產生受拘束扭轉所致的翹曲應力。此結論不替代錨固點局部應力檢核。",
+    "optionExplanations": [
+      "拉索沿梁向的分力可造成固定端截面軸應力。",
+      "垂直載重與斜索的分量可形成固定端彎矩。",
+      "垂直載重與斜索的分量平衡後，仍可在固定端形成橫向剪力。",
+      "正確，題設無偏心扭矩，故沒有扭轉拘束所致的翹曲應力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜偏心載重、剪力中心與扭轉翹曲",
+        "url": "https://ocw.mit.edu/courses/1-571-structural-analysis-and-control-spring-2004/54e4fa5ad6027f5e45116953cdeb9fce_connor_ch11.pdf#page=15"
+      }
+    ]
   },
   {
     "id": "108-structure-36",

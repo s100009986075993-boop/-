@@ -1574,7 +1574,7 @@
     "id": "97-structure-32",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "鋼筋混凝土",
+    "chapter": "混凝土結構",
     "question": "右圖鋼筋混凝土梁承受均佈載重,兩端皆為固定端,下列那一個部位需要配置張力鋼筋?",
     "options": [
       "梁之中心區頂部 W",
@@ -1587,7 +1587,7 @@
       2
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-32.png",
     "sourcePage": 4,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1596,7 +1596,7 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/97-32.webp",
@@ -1608,7 +1608,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "兩端固定梁的負彎矩配筋",
+    "explanationSummary": "均佈載重使固端附近出現負彎矩，上緣受拉，所以兩端區頂部需要張力鋼筋。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "在兩端完全固定、全跨均載且等 EI 的理想情況，兩端彎矩為 −wL²/12，跨中為正彎矩 wL²/24。負彎矩區上緣受拉，跨中央正彎矩區則下緣受拉。題目四項以兩端頂部正確，不表示中央底部或其他部位在實務上無需配筋。",
+    "optionExplanations": [
+      "跨中為正彎矩，主拉筋應看下側而不是頂部。",
+      "斷面中央附近非主要受彎拉力區，也不應把全梁主拉筋配置在同一中間高度。",
+      "兩端負彎矩使上緣受拉，符合題圖。",
+      "兩端區底部在此載重的負彎矩作用下為受壓側。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Illinois｜固定端梁分析與內力圖",
+        "url": "https://www.shitaoshi.web.illinois.edu/resources/tools/03-propped-fixed-beams.html"
+      }
+    ]
   },
   {
     "id": "97-structure-33",

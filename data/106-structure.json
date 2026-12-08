@@ -1187,7 +1187,7 @@
     "id": "106-structure-19",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "下圖剛架中,若梁的勁度趨近於無限大,則柱挫屈的有效長度係數K 值為何?",
     "options": [
       "0.5",
@@ -1206,7 +1206,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1217,7 +1217,7 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/106-19.webp",
@@ -1229,7 +1229,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剛梁門架有側移時的柱有效長度",
+    "explanationSummary": "梁近乎剛體能限制柱頂轉角，但未阻止兩柱頂一起平移；控制側移模態等效 K=1。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "柱腳固定，且依題圖沒有斜撐或其他阻止側移的構件。理想門架對稱側移時，兩柱頂橫向一起移動，剛梁近似不轉動；因此柱是柱底固定、柱頂限制轉角但可橫移的有效端條件。用 Euler 式 P_cr=π²EI/(KH)²描述，這個理想模態取 K=1；並非梁剛就可以把柱頂同時視為對地固定。",
+    "optionExplanations": [
+      "K=0.5對應兩端平移和轉角都限制，題圖沒有阻止門架側移。",
+      "約0.7常見於一固定一鉸且端部側移受限，不是圖示側移模態。",
+      "柱頂可共同側移但轉角受約束，理想控制模態 K=1。",
+      "K=2是固定–自由懸臂的理想情況，柱頂有剛梁拘束而非完全自由。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Virginia Tech｜受壓桿件挫屈與有效長度",
+        "url": "https://www.setareh.arch.vt.edu/safas/007_fdmtl_16_buckling_of_compression_members.html"
+      }
+    ]
   },
   {
     "id": "106-structure-20",

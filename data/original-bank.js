@@ -24414,5 +24414,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-165",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 165,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "等向彈性材料常數",
+    "question": "室內小型鋼構件以均質等向的線彈性模型分析，已知楊氏模數200 GPa與泊松比0.25。依三維等向彈性常數關係，剪力模數G為多少？",
+    "options": [
+      "80 GPa",
+      "100 GPa",
+      "160 GPa",
+      "250 GPa"
+    ],
+    "answer": 0,
+    "solution": "在均質等向線彈性條件下，楊氏模數E、剪力模數G及泊松比ν不是互相獨立，滿足E＝2G(1＋ν)。代入G＝200÷［2×(1＋0.25)］＝80 GPa。此關係不應直接套用至沿不同方向性質不同的正交等向木材。",
+    "explanation": "在均質等向線彈性條件下，楊氏模數E、剪力模數G及泊松比ν不是互相獨立，滿足E＝2G(1＋ν)。代入G＝200÷［2×(1＋0.25)］＝80 GPa。此關係不應直接套用至沿不同方向性質不同的正交等向木材。",
+    "optionExplanations": [
+      "正確：正確，分母包括係數2及1加泊松比。",
+      "這只將200除以2，未計泊松比不是零。",
+      "只除以1＋ν，漏掉因子2。",
+      "把E乘1＋ν，並不是剪力模數換算公式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW｜等向材料的彈性常數",
+        "url": "https://ocw.mit.edu/courses/res-6-003-electromechanical-dynamics-spring-2009/emd_part3.pdf#page=36"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-166",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 166,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "疲勞循環與應力範圍",
+    "question": "某銲接鋼梁細部的應力，在每次重複運轉中於−25 MPa至＋45 MPa間變化，拉應力取正。若只計單次循環的名義應力範圍，而非振幅或平均，結果為何？",
+    "options": [
+      "35 MPa",
+      "70 MPa",
+      "20 MPa",
+      "10 MPa"
+    ],
+    "answer": 1,
+    "solution": "應力範圍是循環最大值減最小值。本題穿越零點，範圍為45−(−25)＝70 MPa。由峰谷計的振幅是35 MPa，平均為10 MPa；這幾個量各自有不同用途，不能互換。",
+    "explanation": "應力範圍是循環最大值減最小值。本題穿越零點，範圍為45−(−25)＝70 MPa。由峰谷計的振幅是35 MPa，平均為10 MPa；這幾個量各自有不同用途，不能互換。",
+    "optionExplanations": [
+      "是範圍的一半，即相對平均應力的振幅，而不是題求範圍。",
+      "正確：正確，保留壓應力的負號後相減。",
+      "若先對兩值取絕對值再相減，只得到差20 MPa，漏掉穿越零點的總變化。",
+      "10 MPa是循環的平均應力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AASHTO/NSBA｜疲勞應力範圍定義",
+        "url": "https://www.aisc.org/media/knmd0ig5/g141-2021-addressing-fatigue-cracking-and-fracture.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-167",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 167,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板弦桿與內力平衡",
+    "question": "將一段樓板當作平面內深梁。某截面由A、B兩條平行弦桿承擔全部軸力與彎矩，兩者距8.0 m，對所選取矩軸等距。題設該截面同時承受60 kN軸向拉力和360 kN·m面內彎矩，且單獨施加該彎矩時A受拉。兩條弦桿軸力為何？",
+    "options": [
+      "A拉45 kN、B壓45 kN",
+      "A拉60 kN、B為零",
+      "A拉75 kN、B壓15 kN",
+      "A壓15 kN、B拉75 kN"
+    ],
+    "answer": 2,
+    "solution": "對稱的兩條弦桿以軸力和彎矩作平衡：純拉分量各30 kN，純彎力偶需360÷8＝45 kN，A受拉、B受壓。兩分量疊加後，A＝30＋45＝75 kN拉，B＝30−45＝−15 kN即壓。回算合力為60 kN拉，且取矩符合360 kN·m。",
+    "explanation": "對稱的兩條弦桿以軸力和彎矩作平衡：純拉分量各30 kN，純彎力偶需360÷8＝45 kN，A受拉、B受壓。兩分量疊加後，A＝30＋45＝75 kN拉，B＝30−45＝−15 kN即壓。回算合力為60 kN拉，且取矩符合360 kN·m。",
+    "optionExplanations": [
+      "只反映純彎矩，沒有重現60 kN的截面軸力。",
+      "雖軸力和為60 kN，但對中軸的力矩只有240 kN·m。",
+      "正確：正確，力與力矩平衡均成立，且符合A是指定彎曲受拉側。",
+      "大小似對但交換了弦桿，造成彎矩方向相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST｜RC 樓板水平隔板的弦桿力",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-42.pdf#page=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-168",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 168,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "消能與搖擺構件復位",
+    "question": "某耐震剪力牆採經設計的可開合搖擺底部接頭，無黏結預力筋事先施力，且設計震動下仍在彈性範圍。水平地震作用減弱後，何者可使牆趨向回到初始位置？",
+    "options": [
+      "一旦接頭張開，任何施加過的預力都必永久消失。",
+      "因為牆底開合，只有塑性耗能才能自行產生全部復位力。",
+      "將牆底視為完全固定，既不允許張開也就等同題設的復位行為。",
+      "彈性預力筋的恢復拉力及適當的重力作用，可提供使開口閉合的恢復力矩。"
+    ],
+    "answer": 3,
+    "solution": "牆底在搖擺時可於一側開口，仍處彈性的預力筋可隨變形產生恢復拉力，並與適當的重力作用一起形成使牆底回合的力矩。復位與耗能是不同性能；實際殘餘變形仍受搖擺行程、連接及其他構件影響，不能由這項機制保證為零。",
+    "explanation": "牆底在搖擺時可於一側開口，仍處彈性的預力筋可隨變形產生恢復拉力，並與適當的重力作用一起形成使牆底回合的力矩。復位與耗能是不同性能；實際殘餘變形仍受搖擺行程、連接及其他構件影響，不能由這項機制保證為零。",
+    "optionExplanations": [
+      "題設筋材仍在線彈性範圍，接頭開合不必然使預力消失。",
+      "耗能可降低振動，但不能自動提供所需方向的恢復力。",
+      "完全固定省略了題示允許的開合與復位機制。",
+      "正確：正確，辨認提供回復的彈性與重力成分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST｜耐震性能與預力搖擺系統",
+        "url": "https://www.nist.gov/programs-projects/building-level-seismic-performance-assessment"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-169",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 169,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼柱殘餘應力與穩定",
+    "question": "兩根名義幾何與鋼材降伏強度相同的中等細長焊接鋼柱。一根簡化分析忽略殘餘應力，另一根考慮製造後的自平衡殘餘應力。同樣施加軸心壓力時，何者最符合殘餘應力影響？",
+    "options": [
+      "局部已處殘餘壓應力的區域可能較早降伏，使中等細長柱的有效勁度與挫屈行為受影響。",
+      "殘餘應力合力為零，所以所有區域都沒有初始應力，分析一定相同。",
+      "只要計入殘餘應力，就必須把鋼材 E 設為零。",
+      "殘餘應力只影響梁的重量，不會影響受壓柱穩定。"
+    ],
+    "answer": 0,
+    "solution": "殘餘應力截面合力可為零，但截面不同部位仍有初始拉、壓分布，疊加外壓後，部分壓應力區可能較早進入非彈性。這可降低該時點的有效截面勁度，改變挫屈反應；仍須共同檢查初始幾何缺陷及邊界條件。",
+    "explanation": "殘餘應力截面合力可為零，但截面不同部位仍有初始拉、壓分布，疊加外壓後，部分壓應力區可能較早進入非彈性。這可降低該時點的有效截面勁度，改變挫屈反應；仍須共同檢查初始幾何缺陷及邊界條件。",
+    "optionExplanations": [
+      "正確：正確，自平衡並不等於每一局部應力為零。",
+      "把零合力錯解為處處零應力，忽略局部提早降伏。",
+      "材料彈性模數並未因此全體歸零，改變的是部分區域的切線反應。",
+      "重量大致不變，但初始應力分布會影響降伏和穩定分析。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC｜柱殘餘應力與結構穩定教具",
+        "url": "https://www.aisc.org/university-programs/educators/teaching-aids/ta-stability-using-computer-software-as-a-virtual-lab-for-learning-structural-stability/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-170",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 170,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "平板柱周沖切剪力鋼筋",
+    "question": "無梁鋼筋混凝土平板的柱周按核准設計配置帶機械錨頭的垂直剪力釘列。這裡不考慮鋼梁與混凝土板的合成。就此細部的主要功能，何者合理？",
+    "options": [
+      "使樓板上層與鋼梁上翼板間的縱向滑移阻力增加。",
+      "釘桿經適當位置及錨定能跨越可能的斜向沖切裂縫，參與樓板對柱的局部剪力傳遞。",
+      "釘頭只用來固定模板，混凝土硬化後應移除全部剪力釘。",
+      "只要有垂直剪力釘，不必再檢查任何柱周控制斷面。"
+    ],
+    "answer": 1,
+    "solution": "平板柱接合的沖切承載可由設計配置的垂直剪力鋼筋補強。剪力釘釘桿跨越潛在斜裂縫，兩端靠適當錨定使其受拉並提供抗剪分量。仍須依適用規則檢查配置、錨定及各應檢核控制斷面，不宜混作合成梁剪力接頭的功能。",
+    "explanation": "平板柱接合的沖切承載可由設計配置的垂直剪力鋼筋補強。剪力釘釘桿跨越潛在斜裂縫，兩端靠適當錨定使其受拉並提供抗剪分量。仍須依適用規則檢查配置、錨定及各應檢核控制斷面，不宜混作合成梁剪力接頭的功能。",
+    "optionExplanations": [
+      "這是鋼梁合成接合剪力釘所處理的界面滑移，不是題示柱周沖切。",
+      "正確：正確，配置目標是抵抗柱周局部沖切作用。",
+      "機械錨頭是受力錨定的一部分，並非施工後移除的模板件。",
+      "設置鋼筋不能取代加強區內外相關控制斷面的檢核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ACI Structural Journal｜樓板沖切剪力釘",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal/m/details/id/3123"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-171",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 171,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁腹板與集中支承反力",
+    "question": "一根薄腹板鋼工字梁直接坐在短承座上，無承壓加勁。整根梁已有側向拘束且整體彎矩、剪力強度均合格，但腹板在支點上方出現局部扭皺或壓陷。哪項檢查最直接？",
+    "options": [
+      "只複查跨中全斷面塑性彎矩，不必看支點反力。",
+      "排除任何腹板問題，因為梁有側向拘束就不會局部失效。",
+      "檢查集中反力引起的腹板局部降伏或壓皺，依需要核對有效承座與支點加勁。",
+      "只提高遠端翼板鋼材抗拉強度即可證明支點腹板安全。"
+    ],
+    "answer": 2,
+    "solution": "短承座使支承反力經較局部的接觸範圍輸入翼板及腹板。腹板在受集中力區可出現局部降伏、壓皺等失效，即使整根梁的側向穩定與截面彎剪計算已合格也須另外檢查。有效承座與承壓加勁可影響局部傳力。",
+    "explanation": "短承座使支承反力經較局部的接觸範圍輸入翼板及腹板。腹板在受集中力區可出現局部降伏、壓皺等失效，即使整根梁的側向穩定與截面彎剪計算已合格也須另外檢查。有效承座與承壓加勁可影響局部傳力。",
+    "optionExplanations": [
+      "跨中塑性強度是另一個位置及失效模式，不能證明支承區安全。",
+      "限制整體側向移動不會消除腹板承受集中壓力的局部效應。",
+      "正確：正確，支點觀察應先連結到集中力的局部傳力與穩定。",
+      "遠處翼板抗拉不能直接解決承座上的腹板壓陷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜集中荷重與腹板壓皺",
+        "url": "https://www.fhwa.dot.gov/bridge/pubs/nhi15044.pdf#page=305"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-172",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 172,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構樓板人行振動",
+    "question": "大跨鋼構辦公樓板通過靜力強度與靜態撓度檢核。啟用後，走路或重複踩踏使座位明顯感到振動，但經查未見損傷。下一步哪種檢討最能回答使用者的不舒適？",
+    "options": [
+      "靜力強度合格即可斷定動態舒適，也無需量測。",
+      "只把使用者體重換算成靜態均布載重，再查一次鋼材是否降伏。",
+      "只量房間空氣音分貝，必然可以代替樓板結構加速度。",
+      "依該用途評估人行激振下的樓板動態反應，核對振態、頻率、阻尼與加速度等舒適指標。"
+    ],
+    "answer": 3,
+    "solution": "樓板靜力合格不一定代表對週期性行走激振無可感振動。使用舒適度可受自然頻率、有效質量、阻尼與人行激振特性影響，應以適用的量測或分析得到加速度等動態反應，再依空間用途判斷，而不是把使用性問題當作已發生強度破壞。",
+    "explanation": "樓板靜力合格不一定代表對週期性行走激振無可感振動。使用舒適度可受自然頻率、有效質量、阻尼與人行激振特性影響，應以適用的量測或分析得到加速度等動態反應，再依空間用途判斷，而不是把使用性問題當作已發生強度破壞。",
+    "optionExplanations": [
+      "靜力檢核與動態使用性回答不同問題。",
+      "靜態均布力遺漏行走的頻率成分與樓板對週期外力的反應。",
+      "空氣音與樓板運動是不同量，不可一概替代。",
+      "正確：正確，對應人行激振、構件響應及使用者舒適度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC｜人行振動與鋼構樓板使用性",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/facts-for-steel-buildings-5-vibrations.pdf#page=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];
