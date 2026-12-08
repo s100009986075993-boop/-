@@ -1841,7 +1841,7 @@
     "id": "104-structure-35",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "鋼筋混凝土方形柱斷面(柱主筋分布均勻),承受軸向壓力與雙向彎矩,可利用軸力、對 x 軸彎矩、 對y 軸彎矩等三軸座標系統,將強度值繪成「破壞包絡面(failure envelope)」。下列敘述何者錯誤?",
     "options": [
       "破壞包絡面對軸力軸呈對稱形狀",
@@ -1860,7 +1860,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -1871,13 +1871,40 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "方形 RC 柱雙向彎曲破壞曲面",
+    "explanationSummary": "固定軸力後的彎矩包絡通常在角部向內收，不是正方形。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "將軸力 P 與雙向彎矩 Mx、My 畫成三維強度面，再以固定 P 切取一平面。雙向彎矩共享斷面的容量，不能同時各取單向極限，故輪廓角部向內收。四分之一圓是題目對單象限的近似說法，形狀依軸力及配筋而異。",
+    "optionExplanations": [
+      "方形且配筋對稱時，輪廓具有相應對稱性。",
+      "同等條件下提高配筋率通常擴大容量包絡。",
+      "正方形意味兩向可各用足單向強度，忽略互制。",
+      "可用向內收的圓弧近似，未必是精確圓。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國陸軍工兵團：RC 柱雙向彎曲",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2104.pdf#page=41"
+      }
+    ]
   },
   {
     "id": "104-structure-36",

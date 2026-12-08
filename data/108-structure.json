@@ -1113,7 +1113,7 @@
     "id": "108-structure-20",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "在下列不同結構系統中,常見跨深比(跨度/桿件斷面高度或厚度)之大小順序為何?",
     "options": [
       "1>2>3>4",
@@ -1132,7 +1132,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1143,13 +1143,40 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "薄膜、薄殼與剛構架的跨深比",
+    "explanationSummary": "依題意常見大到小為薄膜、RC 薄殼、鋼剛構架、RC 剛構架。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "跨深比是跨度除以構件深度或材料厚度。張力薄膜材料薄；RC 薄殼借助曲面幾何與膜內力承載，常較剛架梁薄。具可比條件的常見跨距上，鋼剛架梁可較 RC 梁淺。這只是題目所指的概略比較，不是設計限值，也不能用薄膜垂度或薄殼拱高代替材料厚度。",
+    "optionExplanations": [
+      "把膜與殼排最後，與題目的分母定義不符。",
+      "膜、殼順序合理，但顛倒鋼與 RC 剛架。",
+      "薄殼可用較薄截面承載，不應排在最末。",
+      "④薄膜＞③RC薄殼＞①鋼剛架＞②RC剛架。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "紐約市立理工學院：跨距與常用跨深比",
+        "url": "https://openlab.citytech.cuny.edu/arch2330sp15king/files/2015/03/02-select.pdf#page=10"
+      }
+    ]
   },
   {
     "id": "108-structure-21",

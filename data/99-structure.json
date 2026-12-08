@@ -2151,7 +2151,7 @@
     "id": "99-structure-39",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "一般鋼筋混凝土結構,進行混凝土氯離子檢測,其氯離子含量的最大允許值為何?",
     "options": [
       "0.06 kg/m³",
@@ -2170,7 +2170,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "依民國99年題意及官方最終答案解讀；現行案件另依適用日之規範和正式條文。",
     "image": "assets/99-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2180,13 +2180,40 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "歷屆氯離子限值",
+    "explanationSummary": "99 年考試所據一般鋼筋混凝土的新拌水溶性氯離子上限為 0.30 kg/m³。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "舊《結構混凝土施工規範》將一般鋼筋混凝土及預力混凝土分列，新拌水溶性氯離子限值依序為 0.30、0.15 kg/m³。110 年 9 月 1 日施行的修正另行調整，不宜將歷屆考題用於現行案件。新拌測值按混凝土體積表示，也不能和硬固混凝土按膠結材料質量比例的要求混用。",
+    "optionExplanations": [
+      "不是當年一般 RC 的 kg/m³ 限值。",
+      "非舊版表列的一般 RC 值。",
+      "在該舊表對應預力混凝土。",
+      "是題據的一般 RC 新拌限值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 8,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：結構混凝土施工規範氯離子限量修正對照",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1100809581.pdf#page=12"
+      }
+    ]
   },
   {
     "id": "99-structure-40",

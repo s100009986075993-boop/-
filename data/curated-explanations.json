@@ -21623,5 +21623,335 @@
       }
     ],
     "regulation": "民國114年考題；2025版低蘊含碳評估手冊第3-1、4-2節可對照，區分地下層總量揭露及減碳評估。"
+  },
+  "109-structure-31": {
+    "answerIndex": 1,
+    "chapter": "靜力學",
+    "chapterDetail": "雙懸臂梁的剪力及彎矩",
+    "explanationSummary": "BC 段剪力為 0，但有固定負彎矩 −Pa。",
+    "solution": "由對稱及豎向平衡得 B、C 的豎向反力各為 P，無水平載重使軸力為 0。在 BC 任一內部截面取左段，端點 A 向下 P 與 B 向上 P 抵消，故 V=0；兩力卻相距 a，仍構成力偶，依正彎矩為下緣受拉的慣例得 M=−Pa。兩側懸臂 V 的量值均為 P，彎矩自自由端的 0 線性變至支承處的 −Pa。",
+    "optionExplanations": [
+      "AB、CD 除剪力外也有彎矩，只有端點彎矩為零。",
+      "BC 的垂直外力總和為零但有力偶，所以只有彎矩。",
+      "BC 的剪力為 0，不能將兩側懸臂的 P 帶入。",
+      "最大彎矩量值是 Pa 而非 PL，剪力量值 P 出現在兩側懸臂。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "Baker、Haynes：切面法判讀梁的內力",
+        "url": "https://engineeringstatics.org/internal_force_at_point.html"
+      }
+    ]
+  },
+  "109-structure-24": {
+    "answerIndex": 2,
+    "chapter": "靜力學",
+    "chapterDetail": "曲梁二力體與鉸接",
+    "explanationSummary": "AC 僅在兩端受力，故 A 支承反力的作用線通過 C。",
+    "solution": "單獨取 AC，C 為不傳力矩的鉸接且 AC 無其他載重。對 C 取矩可消掉所有 C 處作用力，為使矩平衡，A 的合反力必沿 AC 兩端的直線，而不是沿曲線切線。同理 B 的合反力沿 BC 兩端連線。整體取矩得兩端豎向反力均為 P/2；因兩線水平與豎向投影相等，兩端水平分量各 P/2，方向相反。",
+    "optionExplanations": [
+      "鉸支承可有水平反力，本題兩端水平分量均非零。",
+      "反力大小相同，但兩端水平分量反向，故反力方向不同。",
+      "對左段以 C 取矩，可知 A 反力的作用線必經 C。",
+      "對右段同樣以 C 取矩，B 反力也必經 C。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "Baker、Haynes：二力構件與桁架節點平衡",
+        "url": "https://engineeringstatics.org/Chapter_06-structures.html"
+      }
+    ]
+  },
+  "109-structure-15": {
+    "answerIndex": 3,
+    "chapter": "靜力學",
+    "chapterDetail": "內鉸門架的支座反力",
+    "explanationSummary": "A 水平反力 15 kN 向左，垂直反力 20 kN 向下。",
+    "solution": "令向右、向上為正。對全架以 A 取矩，6Eᵧ−30×4=0，故 Eᵧ=20 kN。由 ΣFᵧ=0 得 Aᵧ=−20 kN。取 ABC 左半架對內鉸 C 取矩，A 相對 C 的座標是 (−3,−4) m，故 4Aₓ−3Aᵧ=0，得到 Aₓ=−15 kN。A、E 的水平反力合計 −30 kN，與 D 點外力平衡。",
+    "optionExplanations": [
+      "全架豎向平衡及內鉸矩平衡都不支持這兩個方向。",
+      "垂直向下正確，但左半架對 C 取矩得到水平向左。",
+      "水平向左正確，但 E 反力向上，A 必向下。",
+      "兩個未知量均為負值，分別為向左 15 kN 及向下 20 kN。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "Temple University Press：構架、支承反力與靜定性",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%253A_Chapters/1.03%253A_Equilibrium_Structures_Support_Reactions_Determinacy_and_Stability_of_Beams_and_Frames"
+      }
+    ]
+  },
+  "110-structure-32": {
+    "answerIndex": 3,
+    "chapter": "靜力學",
+    "chapterDetail": "桁架節點法：由自由端回推",
+    "explanationSummary": "BF 為 25 kN 拉力，不是 20 kN。",
+    "solution": "由自由端 D 開始，兩非共線桿 CD、ED 遇到無外力節點，故兩桿皆為零。E 點豎向平衡得 EC 拉力 15 kN。C 點因 EC 向下拉，45° 斜桿 FC 必受壓以提供向上 15 kN，其水平分量為向右 15 kN，由 BC 拉力 15 kN 抵消。FC 在 F 點的豎向分量改為向下 15 kN，再加 F 外載 10 kN，BF 須提供向上 25 kN。",
+    "optionExplanations": [
+      "C 點水平平衡得 BC 受拉 15 kN，敘述正確。",
+      "D 為無載重雙非共線桿節點，CD 為零力桿。",
+      "E 點垂直載重 15 kN 由 EC 全數承擔。",
+      "BF 必承擔 10 及 15 kN 的兩個向下分量，因此是 25 kN。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "Baker、Haynes：二力構件與桁架節點平衡",
+        "url": "https://engineeringstatics.org/Chapter_06-structures.html"
+      }
+    ]
+  },
+  "110-structure-36": {
+    "answerIndex": 0,
+    "chapter": "靜力學",
+    "chapterDetail": "三鉸架的水平推力",
+    "explanationSummary": "全架兩端豎向反力均為 30 kN，A 的水平反力為 10 kN 向右。",
+    "solution": "全架對 A 取矩得 6Cᵧ=60×3，所以 Cᵧ=30 kN，Aᵧ 同為 30 kN。取 AB 自由體對 B 鉸取矩；B 處力無力臂，A 反力的力臂為豎向 9 m（Aₓ）及水平 3 m（Aᵧ），故 9Aₓ−3×30=0。Aₓ=10 kN 向右，Cₓ 則同大向左。",
+    "optionExplanations": [
+      "30×3/9=10 kN，是 A 水平反力的量值。",
+      "等於用整個 60 kN 計算左側推力，忽略了垂直反力分配。",
+      "30 kN 是 A 的垂直反力，不是水平反力。",
+      "不滿足 9Aₓ=3×30 的內鉸矩平衡。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "Temple University Press：構架、支承反力與靜定性",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%253A_Chapters/1.03%253A_Equilibrium_Structures_Support_Reactions_Determinacy_and_Stability_of_Beams_and_Frames"
+      }
+    ]
+  },
+  "111-structure-27": {
+    "answerIndex": 3,
+    "chapter": "靜力學",
+    "chapterDetail": "桁架零力桿與斜桿分力",
+    "explanationSummary": "AD 的水平分量為 40 kN，但桿力為 50 kN（壓）。",
+    "solution": "由兩個相鄰的三角化區域及一鉸一滾支承判定架構穩定，桿數 9 加反力數 3 等於 2×6，故靜定。B 無載且只有 AB、BD，兩桿不共線所以皆為零；F 處只有 EF 具水平分力，故 EF 亦為零。A 點 40 kN 向右須由 AD 的水平分量抵銷。AD 的幾何為 3–4–5，故 AD 壓力為 40÷(4/5)=50 kN，其向上分量為 50×3/5=30 kN，由 AC 的 30 kN 拉力向下平衡。",
+    "optionExplanations": [
+      "穩定的三角化幾何加上 m+r=2j，符合靜定。",
+      "B 節點可判 AB、BD 為零，F 節點的水平平衡可判 EF 為零。",
+      "AD 壓力的豎向分量 30 kN 由 AC 張力平衡。",
+      "40 kN 是 AD 的水平分量；桿軸力的量值是 50 kN。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "Baker、Haynes：二力構件與桁架節點平衡",
+        "url": "https://engineeringstatics.org/Chapter_06-structures.html"
+      }
+    ]
+  },
+  "111-structure-28": {
+    "answerIndex": 1,
+    "chapter": "靜力學",
+    "chapterDetail": "桁架水平變位與單位力法",
+    "explanationSummary": "AB 和 AC 有虛功貢獻，A 向右位移 38PL/AE。",
+    "solution": "實際力 4P 向右作用於 A，AB 長 5L、AC 長 3L。A 節點平衡得 N_AB=5P（拉）、N_AC=−3P（壓）；C 點水平平衡得 N_BC=0。再把 4P 改成向右單位力，比例得 n_AB=5/4、n_AC=−3/4，n_BC=0。用 Δ=ΣNnℓ/AE，AB 貢獻 125PL/(4AE)，AC 貢獻 27PL/(4AE)；合計 152PL/(4AE)=38PL/AE，正號表示向右。",
+    "optionExplanations": [
+      "19PL/AE 只得正確總和一半，與兩桿虛功加總不符。",
+      "兩桿的實力與虛力同號，虛功均為正，合計 38PL/AE。",
+      "57PL/AE 多算 19PL/AE；BC 的虛功為零。",
+      "76PL/AE 將正確加總翻倍，虛力應為 1 而不是 2。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "Temple University Press：桁架單位虛載重法",
+        "url": "https://temple.manifoldapp.org/read/structural-analysis/section/936c1221-e29a-431c-99ec-a4c25dc7b700"
+      }
+    ]
+  },
+  "114-structure-16": {
+    "answerIndex": 0,
+    "chapter": "靜力學",
+    "chapterDetail": "桁架受拉與受壓容許力",
+    "explanationSummary": "斜桿先達到 2.5 kN 受壓上限，最大 P 約 4.3 kN。",
+    "solution": "正三角形斜桿與水平夾 60°。C 點對稱，兩斜桿受壓以向上抵抗 P，單桿壓力=P/(2sin60°)=P/√3。底桿用 A 點水平平衡得拉力 (P/√3)cos60°=P/(2√3)。壓力上限要求 P≤2.5√3≈4.33 kN；拉力上限要求 P≤6√3≈10.39 kN。兩條件須同時成立，取較小者，底桿當時僅受拉 1.25 kN。",
+    "optionExplanations": [
+      "4.3 kN 是控制上限 4.33 kN 接近到一位小數的答案。",
+      "P=6.3 kN 時斜桿已約受壓 3.64 kN，超出容許。",
+      "P=8.3 kN 時斜桿已約受壓 4.79 kN，超出容許。",
+      "10.3 kN 雖接近底桿拉力限制，卻超過斜桿受壓限制。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "Baker、Haynes：二力構件與桁架節點平衡",
+        "url": "https://engineeringstatics.org/Chapter_06-structures.html"
+      }
+    ]
+  },
+  "99-structure-39": {
+    "answerIndex": 3,
+    "chapter": "結構系統",
+    "chapterDetail": "歷屆氯離子限值",
+    "explanationSummary": "99 年考試所據一般鋼筋混凝土的新拌水溶性氯離子上限為 0.30 kg/m³。",
+    "solution": "舊《結構混凝土施工規範》將一般鋼筋混凝土及預力混凝土分列，新拌水溶性氯離子限值依序為 0.30、0.15 kg/m³。110 年 9 月 1 日施行的修正另行調整，不宜將歷屆考題用於現行案件。新拌測值按混凝土體積表示，也不能和硬固混凝土按膠結材料質量比例的要求混用。",
+    "optionExplanations": [
+      "不是當年一般 RC 的 kg/m³ 限值。",
+      "非舊版表列的一般 RC 值。",
+      "在該舊表對應預力混凝土。",
+      "是題據的一般 RC 新拌限值。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "國土署：結構混凝土施工規範氯離子限量修正對照",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1100809581.pdf#page=12"
+      }
+    ],
+    "regulation": "依民國99年題意及官方最終答案解讀；現行案件另依適用日之規範和正式條文。"
+  },
+  "101-structure-18": {
+    "answerIndex": 2,
+    "chapter": "結構系統",
+    "chapterDetail": "鋼材升溫與冷卻後性質",
+    "explanationSummary": "約 600°C 時，不能說鋼材的極限強度不受影響。",
+    "solution": "鋼材在高溫當下的應力–應變曲線和室溫不同，彈性係數及強度下降。冷卻後的剩餘性質是另一問題，部分普通結構鋼的彈性係數可趨近原值，不代表所有材料、接頭或變形都恢復。應另外考慮鋼種、歷經最高溫度及冷卻條件。",
+    "optionExplanations": [
+      "升溫時材料曲線初始斜率可降低。",
+      "降伏強度需依溫度折減。",
+      "高溫同樣會影響峰值拉應力，因此這項敘述錯誤。",
+      "題目說可恢復，不是所有火損鋼材都可恢復。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "NIST：高溫下結構鋼應力應變實驗與折減",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1681.pdf#page=149"
+      }
+    ]
+  },
+  "102-structure-37": {
+    "answerIndex": 2,
+    "chapter": "結構系統",
+    "chapterDetail": "高樓收尖外形與風致傾倒",
+    "explanationSummary": "上段較輕不是判斷收尖外形較不抗風傾倒的充分條件。",
+    "solution": "基底風致傾倒矩由各高度水平風力乘其力臂加總。上部縮小迎風面積，能減少高處的風致貢獻，也可能降低渦流沿高度的相關性。自重和基礎抗傾覆的穩定檢核另行考慮；斜外柱配置合宜可利用軸力分量參與抗側。",
+    "optionExplanations": [
+      "收尖外形可改善某些風力反應，不是對所有風向的保證。",
+      "高處迎風面積變小，有利減少長力臂處的風效應。",
+      "只從自重較輕判定較不利，漏掉風力及結構系統的影響。",
+      "斜柱存在軸力的水平分量，可協助抗側。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "收尖高樓橫風振動風洞實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S016761050800086X"
+      }
+    ]
+  },
+  "103-structure-22": {
+    "answerIndex": 2,
+    "chapter": "結構系統",
+    "chapterDetail": "木構造韌性與接合變形",
+    "explanationSummary": "依出題所據規範解說選②③：膠合接合理想化為無滑移，而可降伏的接合可耗能。",
+    "solution": "木材本體的受力破壞與木紋方向有關，例如受拉劈裂可能很脆。螺栓或釘等扣件若能在脆性破壞前受控變形，接合就能在反覆受力下耗能。題幹膠合接合「不得有變形」應按當年解說的理想化理解，不是說膠層物理上完全沒有彈性應變。",
+    "optionExplanations": [
+      "①將木材一概視為高韌性、④否認接合方式影響，均不成立。",
+      "③成立，但④不成立。",
+      "②符合題據理想化，③是延性接合耗能的原理。",
+      "③成立，但①把木材本體一概視為高韌性不成立。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "國土署：木構造規範接合變形解說",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/rule1.pdf#page=1"
+      }
+    ],
+    "regulation": "依民國103年題意及官方最終答案解讀；現行案件另依適用日之規範和正式條文。"
+  },
+  "103-structure-37": {
+    "answerIndex": 3,
+    "chapter": "結構系統",
+    "chapterDetail": "鋼構與 RC 施工及結構表現",
+    "explanationSummary": "鋼構常用預製組裝，不宜概括為工期長、維護費低。",
+    "solution": "工廠預製便於控制尺寸及接合細節，現場吊裝可與部分工序並行，常可縮短現場工期；防火、防蝕及環境則會影響維護。構架週期和耐震表現仍由勁度、質量、韌性及細部共同決定，不能單憑材料名稱判斷。",
+    "optionExplanations": [
+      "工廠加工較利於控制製作品質。",
+      "鋼構可有良好延性，但耐震表現仍取決於設計。",
+      "部分 RC 構架較剛，可能週期較短，非普遍必然。",
+      "把常見預製組裝的工期優勢說反，也不能說維護一定更省。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "AISC：鋼構與其他材料比較",
+        "url": "https://www.aisc.org/architecture-center/resources/the-steel-advantage/comparision-to-other-materials/"
+      }
+    ]
+  },
+  "104-structure-35": {
+    "answerIndex": 2,
+    "chapter": "結構系統",
+    "chapterDetail": "方形 RC 柱雙向彎曲破壞曲面",
+    "explanationSummary": "固定軸力後的彎矩包絡通常在角部向內收，不是正方形。",
+    "solution": "將軸力 P 與雙向彎矩 Mx、My 畫成三維強度面，再以固定 P 切取一平面。雙向彎矩共享斷面的容量，不能同時各取單向極限，故輪廓角部向內收。四分之一圓是題目對單象限的近似說法，形狀依軸力及配筋而異。",
+    "optionExplanations": [
+      "方形且配筋對稱時，輪廓具有相應對稱性。",
+      "同等條件下提高配筋率通常擴大容量包絡。",
+      "正方形意味兩向可各用足單向強度，忽略互制。",
+      "可用向內收的圓弧近似，未必是精確圓。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "美國陸軍工兵團：RC 柱雙向彎曲",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2104.pdf#page=41"
+      }
+    ]
+  },
+  "106-structure-39": {
+    "answerIndex": 0,
+    "chapter": "結構系統",
+    "chapterDetail": "台北101與高雄85的抗風系統",
+    "explanationSummary": "台北101塔樓基礎由深樁承托，不能說兩棟都沒有基樁。",
+    "solution": "比較題中，「兩案都」只要找到一個清楚反例便能否定。台北101原設計資料載明塔樓以深基樁支撐筏板，因此排除無基樁的描述。兩案主體採鋼構，並設有箱型柱內灌高性能混凝土及調諧質量阻尼裝置；阻尼器具體形式不同。",
+    "optionExplanations": [
+      "台北101塔樓有深樁，非無樁筏基。",
+      "兩案皆有鋼構抗側系統，也使用組合構件。",
+      "兩案皆有鋼箱型柱內灌高性能混凝土。",
+      "兩案皆設調諧質量阻尼裝置控制風振。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "設計團隊：台北101結構設計",
+        "url": "https://global.ctbuh.org/resources/papers/download/1650-structural-design-of-taipei-101-the-worlds-tallest-building.pdf"
+      },
+      {
+        "title": "設計顧問：高雄85結構工程",
+        "url": "https://www.tylin.com.tw/ProjectPage?ID=09BD4BEAE05D72883B7DBCF111949901"
+      },
+      {
+        "title": "高雄85：參與團隊工程紀錄",
+        "url": "https://www.egc.com.tw/detail.php?id=4"
+      }
+    ]
+  },
+  "108-structure-20": {
+    "answerIndex": 3,
+    "chapter": "結構系統",
+    "chapterDetail": "薄膜、薄殼與剛構架的跨深比",
+    "explanationSummary": "依題意常見大到小為薄膜、RC 薄殼、鋼剛構架、RC 剛構架。",
+    "solution": "跨深比是跨度除以構件深度或材料厚度。張力薄膜材料薄；RC 薄殼借助曲面幾何與膜內力承載，常較剛架梁薄。具可比條件的常見跨距上，鋼剛架梁可較 RC 梁淺。這只是題目所指的概略比較，不是設計限值，也不能用薄膜垂度或薄殼拱高代替材料厚度。",
+    "optionExplanations": [
+      "把膜與殼排最後，與題目的分母定義不符。",
+      "膜、殼順序合理，但顛倒鋼與 RC 剛架。",
+      "薄殼可用較薄截面承載，不應排在最末。",
+      "④薄膜＞③RC薄殼＞①鋼剛架＞②RC剛架。"
+    ],
+    "batch": "2026-12-07-43",
+    "extraSources": [
+      {
+        "title": "紐約市立理工學院：跨距與常用跨深比",
+        "url": "https://openlab.citytech.cuny.edu/arch2330sp15king/files/2015/03/02-select.pdf#page=10"
+      }
+    ]
   }
 }

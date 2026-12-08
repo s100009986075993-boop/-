@@ -6442,7 +6442,7 @@
     "id": "99-structure-39",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "一般鋼筋混凝土結構,進行混凝土氯離子檢測,其氯離子含量的最大允許值為何?",
     "options": [
       "0.06 kg/m³",
@@ -6461,7 +6461,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "依民國99年題意及官方最終答案解讀；現行案件另依適用日之規範和正式條文。",
     "image": "assets/99-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -6471,13 +6471,40 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "歷屆氯離子限值",
+    "explanationSummary": "99 年考試所據一般鋼筋混凝土的新拌水溶性氯離子上限為 0.30 kg/m³。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "舊《結構混凝土施工規範》將一般鋼筋混凝土及預力混凝土分列，新拌水溶性氯離子限值依序為 0.30、0.15 kg/m³。110 年 9 月 1 日施行的修正另行調整，不宜將歷屆考題用於現行案件。新拌測值按混凝土體積表示，也不能和硬固混凝土按膠結材料質量比例的要求混用。",
+    "optionExplanations": [
+      "不是當年一般 RC 的 kg/m³ 限值。",
+      "非舊版表列的一般 RC 值。",
+      "在該舊表對應預力混凝土。",
+      "是題據的一般 RC 新拌限值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 8,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：結構混凝土施工規範氯離子限量修正對照",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1100809581.pdf#page=12"
+      }
+    ]
   },
   {
     "id": "99-structure-40",
@@ -9732,7 +9759,7 @@
     "id": "101-structure-18",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "有關鋼材受火害作用升溫至600°C後的敘述,下列何者錯誤?",
     "options": [
       "升溫時會使彈性係數(Modulus of Elasticity)降低",
@@ -9751,7 +9778,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -9762,13 +9789,40 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼材升溫與冷卻後性質",
+    "explanationSummary": "約 600°C 時，不能說鋼材的極限強度不受影響。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "鋼材在高溫當下的應力–應變曲線和室溫不同，彈性係數及強度下降。冷卻後的剩餘性質是另一問題，部分普通結構鋼的彈性係數可趨近原值，不代表所有材料、接頭或變形都恢復。應另外考慮鋼種、歷經最高溫度及冷卻條件。",
+    "optionExplanations": [
+      "升溫時材料曲線初始斜率可降低。",
+      "降伏強度需依溫度折減。",
+      "高溫同樣會影響峰值拉應力，因此這項敘述錯誤。",
+      "題目說可恢復，不是所有火損鋼材都可恢復。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST：高溫下結構鋼應力應變實驗與折減",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1681.pdf#page=149"
+      }
+    ]
   },
   {
     "id": "101-structure-19",
@@ -13148,7 +13202,7 @@
     "id": "102-structure-37",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "建築物相同容積以及高度設計下,採用圓錐形設計以及立方體設計結構體之高樓結構系統,下列敘述何者錯誤?",
     "options": [
       "相對於立方體造型,圓錐造型可以減少風壓",
@@ -13167,7 +13221,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -13178,13 +13232,40 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高樓收尖外形與風致傾倒",
+    "explanationSummary": "上段較輕不是判斷收尖外形較不抗風傾倒的充分條件。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "基底風致傾倒矩由各高度水平風力乘其力臂加總。上部縮小迎風面積，能減少高處的風致貢獻，也可能降低渦流沿高度的相關性。自重和基礎抗傾覆的穩定檢核另行考慮；斜外柱配置合宜可利用軸力分量參與抗側。",
+    "optionExplanations": [
+      "收尖外形可改善某些風力反應，不是對所有風向的保證。",
+      "高處迎風面積變小，有利減少長力臂處的風效應。",
+      "只從自重較輕判定較不利，漏掉風力及結構系統的影響。",
+      "斜柱存在軸力的水平分量，可協助抗側。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "收尖高樓橫風振動風洞實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S016761050800086X"
+      }
+    ]
   },
   {
     "id": "102-structure-38",
@@ -14624,7 +14705,7 @@
     "id": "103-structure-22",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "有關木構造之特性,下列敘述何者正確?\n①木材為韌性材料,具延展性以抗脆性破壞 \n②木構造有接合部存在,此接合部若利用膠合者,不得有變形(變位或滑動)存在 \n③木構造韌性,可由接合部之變形獲得 \n④木構造韌性與構材接合方式無關",
     "options": [
       "①④",
@@ -14643,7 +14724,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "依民國103年題意及官方最終答案解讀；現行案件另依適用日之規範和正式條文。",
     "image": "assets/103-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -14654,14 +14735,41 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "木構造韌性與接合變形",
+    "explanationSummary": "依出題所據規範解說選②③：膠合接合理想化為無滑移，而可降伏的接合可耗能。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "木材本體的受力破壞與木紋方向有關，例如受拉劈裂可能很脆。螺栓或釘等扣件若能在脆性破壞前受控變形，接合就能在反覆受力下耗能。題幹膠合接合「不得有變形」應按當年解說的理想化理解，不是說膠層物理上完全沒有彈性應變。",
+    "optionExplanations": [
+      "①將木材一概視為高韌性、④否認接合方式影響，均不成立。",
+      "③成立，但④不成立。",
+      "②符合題據理想化，③是延性接合耗能的原理。",
+      "③成立，但①把木材本體一概視為高韌性不成立。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 5,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：木構造規範接合變形解說",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/rule1.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "103-structure-23",
@@ -15405,7 +15513,7 @@
     "id": "103-structure-37",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "下列有關鋼筋混凝土結構與鋼結構之比較,何者錯誤?",
     "options": [
       "鋼構件之製造過程較易掌控品質,構件尺寸、材質之精密度較鋼筋混凝土為高",
@@ -15424,7 +15532,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -15435,13 +15543,40 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼構與 RC 施工及結構表現",
+    "explanationSummary": "鋼構常用預製組裝，不宜概括為工期長、維護費低。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "工廠預製便於控制尺寸及接合細節，現場吊裝可與部分工序並行，常可縮短現場工期；防火、防蝕及環境則會影響維護。構架週期和耐震表現仍由勁度、質量、韌性及細部共同決定，不能單憑材料名稱判斷。",
+    "optionExplanations": [
+      "工廠加工較利於控制製作品質。",
+      "鋼構可有良好延性，但耐震表現仍取決於設計。",
+      "部分 RC 構架較剛，可能週期較短，非普遍必然。",
+      "把常見預製組裝的工期優勢說反，也不能說維護一定更省。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC：鋼構與其他材料比較",
+        "url": "https://www.aisc.org/architecture-center/resources/the-steel-advantage/comparision-to-other-materials/"
+      }
+    ]
   },
   {
     "id": "103-structure-38",
@@ -17463,7 +17598,7 @@
     "id": "104-structure-35",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "鋼筋混凝土方形柱斷面(柱主筋分布均勻),承受軸向壓力與雙向彎矩,可利用軸力、對 x 軸彎矩、 對y 軸彎矩等三軸座標系統,將強度值繪成「破壞包絡面(failure envelope)」。下列敘述何者錯誤?",
     "options": [
       "破壞包絡面對軸力軸呈對稱形狀",
@@ -17482,7 +17617,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -17493,13 +17628,40 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "方形 RC 柱雙向彎曲破壞曲面",
+    "explanationSummary": "固定軸力後的彎矩包絡通常在角部向內收，不是正方形。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "將軸力 P 與雙向彎矩 Mx、My 畫成三維強度面，再以固定 P 切取一平面。雙向彎矩共享斷面的容量，不能同時各取單向極限，故輪廓角部向內收。四分之一圓是題目對單象限的近似說法，形狀依軸力及配筋而異。",
+    "optionExplanations": [
+      "方形且配筋對稱時，輪廓具有相應對稱性。",
+      "同等條件下提高配筋率通常擴大容量包絡。",
+      "正方形意味兩向可各用足單向強度，忽略互制。",
+      "可用向內收的圓弧近似，未必是精確圓。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國陸軍工兵團：RC 柱雙向彎曲",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2104.pdf#page=41"
+      }
+    ]
   },
   {
     "id": "104-structure-36",
@@ -22423,7 +22585,7 @@
     "id": "106-structure-39",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "臺北101 建築與高雄85 大樓建築分別為臺灣北部及南部第一高建築物,兩者之建築結構敘述下列何者錯誤?",
     "options": [
       "兩棟建築物之基礎皆為無樁之筏基",
@@ -22442,7 +22604,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -22453,13 +22615,48 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "台北101與高雄85的抗風系統",
+    "explanationSummary": "台北101塔樓基礎由深樁承托，不能說兩棟都沒有基樁。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "比較題中，「兩案都」只要找到一個清楚反例便能否定。台北101原設計資料載明塔樓以深基樁支撐筏板，因此排除無基樁的描述。兩案主體採鋼構，並設有箱型柱內灌高性能混凝土及調諧質量阻尼裝置；阻尼器具體形式不同。",
+    "optionExplanations": [
+      "台北101塔樓有深樁，非無樁筏基。",
+      "兩案皆有鋼構抗側系統，也使用組合構件。",
+      "兩案皆有鋼箱型柱內灌高性能混凝土。",
+      "兩案皆設調諧質量阻尼裝置控制風振。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "設計團隊：台北101結構設計",
+        "url": "https://global.ctbuh.org/resources/papers/download/1650-structural-design-of-taipei-101-the-worlds-tallest-building.pdf"
+      },
+      {
+        "title": "設計顧問：高雄85結構工程",
+        "url": "https://www.tylin.com.tw/ProjectPage?ID=09BD4BEAE05D72883B7DBCF111949901"
+      },
+      {
+        "title": "高雄85：參與團隊工程紀錄",
+        "url": "https://www.egc.com.tw/detail.php?id=4"
+      }
+    ]
   },
   {
     "id": "106-structure-40",
@@ -25970,7 +26167,7 @@
     "id": "108-structure-20",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "在下列不同結構系統中,常見跨深比(跨度/桿件斷面高度或厚度)之大小順序為何?",
     "options": [
       "1>2>3>4",
@@ -25989,7 +26186,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -26000,13 +26197,40 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "薄膜、薄殼與剛構架的跨深比",
+    "explanationSummary": "依題意常見大到小為薄膜、RC 薄殼、鋼剛構架、RC 剛構架。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "跨深比是跨度除以構件深度或材料厚度。張力薄膜材料薄；RC 薄殼借助曲面幾何與膜內力承載，常較剛架梁薄。具可比條件的常見跨距上，鋼剛架梁可較 RC 梁淺。這只是題目所指的概略比較，不是設計限值，也不能用薄膜垂度或薄殼拱高代替材料厚度。",
+    "optionExplanations": [
+      "把膜與殼排最後，與題目的分母定義不符。",
+      "膜、殼順序合理，但顛倒鋼與 RC 剛架。",
+      "薄殼可用較薄截面承載，不應排在最末。",
+      "④薄膜＞③RC薄殼＞①鋼剛架＞②RC剛架。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "紐約市立理工學院：跨距與常用跨深比",
+        "url": "https://openlab.citytech.cuny.edu/arch2330sp15king/files/2015/03/02-select.pdf#page=10"
+      }
+    ]
   },
   {
     "id": "108-structure-21",
@@ -28126,7 +28350,7 @@
     "id": "109-structure-15",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "如圖所示構架,A 點水平反力Ax 及垂直反力Ay 各為何?",
     "options": [
       "Ax = 15 kN(→)、Ay = 20 kN(↑)",
@@ -28145,7 +28369,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -28156,7 +28380,7 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/109-15.webp",
@@ -28168,7 +28392,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "內鉸門架的支座反力",
+    "explanationSummary": "A 水平反力 15 kN 向左，垂直反力 20 kN 向下。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "令向右、向上為正。對全架以 A 取矩，6Eᵧ−30×4=0，故 Eᵧ=20 kN。由 ΣFᵧ=0 得 Aᵧ=−20 kN。取 ABC 左半架對內鉸 C 取矩，A 相對 C 的座標是 (−3,−4) m，故 4Aₓ−3Aᵧ=0，得到 Aₓ=−15 kN。A、E 的水平反力合計 −30 kN，與 D 點外力平衡。",
+    "optionExplanations": [
+      "全架豎向平衡及內鉸矩平衡都不支持這兩個方向。",
+      "垂直向下正確，但左半架對 C 取矩得到水平向左。",
+      "水平向左正確，但 E 反力向上，A 必向下。",
+      "兩個未知量均為負值，分別為向左 15 kN 及向下 20 kN。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Temple University Press：構架、支承反力與靜定性",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%253A_Chapters/1.03%253A_Equilibrium_Structures_Support_Reactions_Determinacy_and_Stability_of_Beams_and_Frames"
+      }
+    ]
   },
   {
     "id": "109-structure-16",
@@ -28650,7 +28901,7 @@
     "id": "109-structure-24",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "如圖示,AC 及 BC 均為曲梁,A、B 為鉸支承,C 為鉸接,下列有關支承反力敘述,何者正確?",
     "options": [
       "A 及B 支承無水平反力分量出現",
@@ -28669,7 +28920,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -28680,7 +28931,7 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/109-24.webp",
@@ -28692,7 +28943,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "曲梁二力體與鉸接",
+    "explanationSummary": "AC 僅在兩端受力，故 A 支承反力的作用線通過 C。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "單獨取 AC，C 為不傳力矩的鉸接且 AC 無其他載重。對 C 取矩可消掉所有 C 處作用力，為使矩平衡，A 的合反力必沿 AC 兩端的直線，而不是沿曲線切線。同理 B 的合反力沿 BC 兩端連線。整體取矩得兩端豎向反力均為 P/2；因兩線水平與豎向投影相等，兩端水平分量各 P/2，方向相反。",
+    "optionExplanations": [
+      "鉸支承可有水平反力，本題兩端水平分量均非零。",
+      "反力大小相同，但兩端水平分量反向，故反力方向不同。",
+      "對左段以 C 取矩，可知 A 反力的作用線必經 C。",
+      "對右段同樣以 C 取矩，B 反力也必經 C。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Baker、Haynes：二力構件與桁架節點平衡",
+        "url": "https://engineeringstatics.org/Chapter_06-structures.html"
+      }
+    ]
   },
   {
     "id": "109-structure-25",
@@ -29093,7 +29371,7 @@
     "id": "109-structure-31",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "如下圖之梁結構,兩側懸臂端在集中力P 作用下,下列敘述何者正確?",
     "options": [
       "AB、CD 段之內力只有剪力",
@@ -29112,7 +29390,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -29123,7 +29401,7 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/109-31.webp",
@@ -29135,7 +29413,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙懸臂梁的剪力及彎矩",
+    "explanationSummary": "BC 段剪力為 0，但有固定負彎矩 −Pa。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "由對稱及豎向平衡得 B、C 的豎向反力各為 P，無水平載重使軸力為 0。在 BC 任一內部截面取左段，端點 A 向下 P 與 B 向上 P 抵消，故 V=0；兩力卻相距 a，仍構成力偶，依正彎矩為下緣受拉的慣例得 M=−Pa。兩側懸臂 V 的量值均為 P，彎矩自自由端的 0 線性變至支承處的 −Pa。",
+    "optionExplanations": [
+      "AB、CD 除剪力外也有彎矩，只有端點彎矩為零。",
+      "BC 的垂直外力總和為零但有力偶，所以只有彎矩。",
+      "BC 的剪力為 0，不能將兩側懸臂的 P 帶入。",
+      "最大彎矩量值是 Pa 而非 PL，剪力量值 P 出現在兩側懸臂。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Baker、Haynes：切面法判讀梁的內力",
+        "url": "https://engineeringstatics.org/internal_force_at_point.html"
+      }
+    ]
   },
   {
     "id": "109-structure-32",
@@ -31660,7 +31965,7 @@
     "id": "110-structure-32",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "圖示桁架結構在F、E 點受力分別為P1 = 10 kN 及P2 = 15 kN,下列關於桿件受力大小的敘述何者錯誤?",
     "options": [
       "FBC = 15 kN",
@@ -31679,7 +31984,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -31690,7 +31995,7 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/110-32.webp",
@@ -31702,7 +32007,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "桁架節點法：由自由端回推",
+    "explanationSummary": "BF 為 25 kN 拉力，不是 20 kN。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "由自由端 D 開始，兩非共線桿 CD、ED 遇到無外力節點，故兩桿皆為零。E 點豎向平衡得 EC 拉力 15 kN。C 點因 EC 向下拉，45° 斜桿 FC 必受壓以提供向上 15 kN，其水平分量為向右 15 kN，由 BC 拉力 15 kN 抵消。FC 在 F 點的豎向分量改為向下 15 kN，再加 F 外載 10 kN，BF 須提供向上 25 kN。",
+    "optionExplanations": [
+      "C 點水平平衡得 BC 受拉 15 kN，敘述正確。",
+      "D 為無載重雙非共線桿節點，CD 為零力桿。",
+      "E 點垂直載重 15 kN 由 EC 全數承擔。",
+      "BF 必承擔 10 及 15 kN 的兩個向下分量，因此是 25 kN。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Baker、Haynes：二力構件與桁架節點平衡",
+        "url": "https://engineeringstatics.org/Chapter_06-structures.html"
+      }
+    ]
   },
   {
     "id": "110-structure-33",
@@ -31852,7 +32184,7 @@
     "id": "110-structure-36",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "圖示結構A、C 為鉸端,B 為鉸接,則A 點處水平反力為何?",
     "options": [
       "10 kN",
@@ -31871,7 +32203,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -31882,7 +32214,7 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/110-36.webp",
@@ -31894,7 +32226,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三鉸架的水平推力",
+    "explanationSummary": "全架兩端豎向反力均為 30 kN，A 的水平反力為 10 kN 向右。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "全架對 A 取矩得 6Cᵧ=60×3，所以 Cᵧ=30 kN，Aᵧ 同為 30 kN。取 AB 自由體對 B 鉸取矩；B 處力無力臂，A 反力的力臂為豎向 9 m（Aₓ）及水平 3 m（Aᵧ），故 9Aₓ−3×30=0。Aₓ=10 kN 向右，Cₓ 則同大向左。",
+    "optionExplanations": [
+      "30×3/9=10 kN，是 A 水平反力的量值。",
+      "等於用整個 60 kN 計算左側推力，忽略了垂直反力分配。",
+      "30 kN 是 A 的垂直反力，不是水平反力。",
+      "不滿足 9Aₓ=3×30 的內鉸矩平衡。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Temple University Press：構架、支承反力與靜定性",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%253A_Chapters/1.03%253A_Equilibrium_Structures_Support_Reactions_Determinacy_and_Stability_of_Beams_and_Frames"
+      }
+    ]
   },
   {
     "id": "110-structure-37",
@@ -33772,7 +34131,7 @@
     "id": "111-structure-27",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "一桁架之載重如下圖所示,下列敘述何者錯誤?",
     "options": [
       "此桁架為靜定桁架",
@@ -33791,7 +34150,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -33802,7 +34161,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-27.webp",
@@ -33814,13 +34173,40 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "桁架零力桿與斜桿分力",
+    "explanationSummary": "AD 的水平分量為 40 kN，但桿力為 50 kN（壓）。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "由兩個相鄰的三角化區域及一鉸一滾支承判定架構穩定，桿數 9 加反力數 3 等於 2×6，故靜定。B 無載且只有 AB、BD，兩桿不共線所以皆為零；F 處只有 EF 具水平分力，故 EF 亦為零。A 點 40 kN 向右須由 AD 的水平分量抵銷。AD 的幾何為 3–4–5，故 AD 壓力為 40÷(4/5)=50 kN，其向上分量為 50×3/5=30 kN，由 AC 的 30 kN 拉力向下平衡。",
+    "optionExplanations": [
+      "穩定的三角化幾何加上 m+r=2j，符合靜定。",
+      "B 節點可判 AB、BD 為零，F 節點的水平平衡可判 EF 為零。",
+      "AD 壓力的豎向分量 30 kN 由 AC 張力平衡。",
+      "40 kN 是 AD 的水平分量；桿軸力的量值是 50 kN。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 6,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Baker、Haynes：二力構件與桁架節點平衡",
+        "url": "https://engineeringstatics.org/Chapter_06-structures.html"
+      }
+    ]
   },
   {
     "id": "111-structure-28",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "一桁架之載重及桿件尺寸如圖所示,每根桿件之軸向剛度(AE)值均相同,此桁架於A 點之水平變位△為何?",
     "options": [
       "19 PL/AE",
@@ -33839,7 +34225,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -33850,7 +34236,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-28.webp",
@@ -33862,7 +34248,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "桁架水平變位與單位力法",
+    "explanationSummary": "AB 和 AC 有虛功貢獻，A 向右位移 38PL/AE。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "實際力 4P 向右作用於 A，AB 長 5L、AC 長 3L。A 節點平衡得 N_AB=5P（拉）、N_AC=−3P（壓）；C 點水平平衡得 N_BC=0。再把 4P 改成向右單位力，比例得 n_AB=5/4、n_AC=−3/4，n_BC=0。用 Δ=ΣNnℓ/AE，AB 貢獻 125PL/(4AE)，AC 貢獻 27PL/(4AE)；合計 152PL/(4AE)=38PL/AE，正號表示向右。",
+    "optionExplanations": [
+      "19PL/AE 只得正確總和一半，與兩桿虛功加總不符。",
+      "兩桿的實力與虛力同號，虛功均為正，合計 38PL/AE。",
+      "57PL/AE 多算 19PL/AE；BC 的虛功為零。",
+      "76PL/AE 將正確加總翻倍，虛力應為 1 而不是 2。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 6,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Temple University Press：桁架單位虛載重法",
+        "url": "https://temple.manifoldapp.org/read/structural-analysis/section/936c1221-e29a-431c-99ec-a4c25dc7b700"
+      }
+    ]
   },
   {
     "id": "111-structure-29",
@@ -40480,7 +40893,7 @@
     "id": "114-structure-16",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "圖中所示一正三角形桁架,求可施加之最大負載P,使得無任何桿件受力超過3 kN 之張力或 2.5 kN 之壓力?",
     "options": [
       "4.3",
@@ -40499,7 +40912,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -40510,7 +40923,7 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-16.webp",
@@ -40522,7 +40935,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "桁架受拉與受壓容許力",
+    "explanationSummary": "斜桿先達到 2.5 kN 受壓上限，最大 P 約 4.3 kN。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "正三角形斜桿與水平夾 60°。C 點對稱，兩斜桿受壓以向上抵抗 P，單桿壓力=P/(2sin60°)=P/√3。底桿用 A 點水平平衡得拉力 (P/√3)cos60°=P/(2√3)。壓力上限要求 P≤2.5√3≈4.33 kN；拉力上限要求 P≤6√3≈10.39 kN。兩條件須同時成立，取較小者，底桿當時僅受拉 1.25 kN。",
+    "optionExplanations": [
+      "4.3 kN 是控制上限 4.33 kN 接近到一位小數的答案。",
+      "P=6.3 kN 時斜桿已約受壓 3.64 kN，超出容許。",
+      "P=8.3 kN 時斜桿已約受壓 4.79 kN，超出容許。",
+      "10.3 kN 雖接近底桿拉力限制，卻超過斜桿受壓限制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Baker、Haynes：二力構件與桁架節點平衡",
+        "url": "https://engineeringstatics.org/Chapter_06-structures.html"
+      }
+    ]
   },
   {
     "id": "114-structure-17",

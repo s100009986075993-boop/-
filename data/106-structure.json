@@ -2316,7 +2316,7 @@
     "id": "106-structure-39",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "臺北101 建築與高雄85 大樓建築分別為臺灣北部及南部第一高建築物,兩者之建築結構敘述下列何者錯誤?",
     "options": [
       "兩棟建築物之基礎皆為無樁之筏基",
@@ -2335,7 +2335,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2346,13 +2346,48 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "台北101與高雄85的抗風系統",
+    "explanationSummary": "台北101塔樓基礎由深樁承托，不能說兩棟都沒有基樁。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "比較題中，「兩案都」只要找到一個清楚反例便能否定。台北101原設計資料載明塔樓以深基樁支撐筏板，因此排除無基樁的描述。兩案主體採鋼構，並設有箱型柱內灌高性能混凝土及調諧質量阻尼裝置；阻尼器具體形式不同。",
+    "optionExplanations": [
+      "台北101塔樓有深樁，非無樁筏基。",
+      "兩案皆有鋼構抗側系統，也使用組合構件。",
+      "兩案皆有鋼箱型柱內灌高性能混凝土。",
+      "兩案皆設調諧質量阻尼裝置控制風振。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "設計團隊：台北101結構設計",
+        "url": "https://global.ctbuh.org/resources/papers/download/1650-structural-design-of-taipei-101-the-worlds-tallest-building.pdf"
+      },
+      {
+        "title": "設計顧問：高雄85結構工程",
+        "url": "https://www.tylin.com.tw/ProjectPage?ID=09BD4BEAE05D72883B7DBCF111949901"
+      },
+      {
+        "title": "高雄85：參與團隊工程紀錄",
+        "url": "https://www.egc.com.tw/detail.php?id=4"
+      }
+    ]
   },
   {
     "id": "106-structure-40",

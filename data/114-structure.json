@@ -935,7 +935,7 @@
     "id": "114-structure-16",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力學",
     "question": "圖中所示一正三角形桁架,求可施加之最大負載P,使得無任何桿件受力超過3 kN 之張力或 2.5 kN 之壓力?",
     "options": [
       "4.3",
@@ -954,7 +954,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -965,7 +965,7 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-16.webp",
@@ -977,7 +977,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "桁架受拉與受壓容許力",
+    "explanationSummary": "斜桿先達到 2.5 kN 受壓上限，最大 P 約 4.3 kN。",
+    "explanationBatch": "2026-12-07-43",
+    "solution": "正三角形斜桿與水平夾 60°。C 點對稱，兩斜桿受壓以向上抵抗 P，單桿壓力=P/(2sin60°)=P/√3。底桿用 A 點水平平衡得拉力 (P/√3)cos60°=P/(2√3)。壓力上限要求 P≤2.5√3≈4.33 kN；拉力上限要求 P≤6√3≈10.39 kN。兩條件須同時成立，取較小者，底桿當時僅受拉 1.25 kN。",
+    "optionExplanations": [
+      "4.3 kN 是控制上限 4.33 kN 接近到一位小數的答案。",
+      "P=6.3 kN 時斜桿已約受壓 3.64 kN，超出容許。",
+      "P=8.3 kN 時斜桿已約受壓 4.79 kN，超出容許。",
+      "10.3 kN 雖接近底桿拉力限制，卻超過斜桿受壓限制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Baker、Haynes：二力構件與桁架節點平衡",
+        "url": "https://engineeringstatics.org/Chapter_06-structures.html"
+      }
+    ]
   },
   {
     "id": "114-structure-17",
