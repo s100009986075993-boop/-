@@ -727,7 +727,7 @@
     "id": "114-structure-12",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "如圖所示之甲乙兩支梁承受相同垂直均布靜載重,若兩梁皆為鋼筋混凝土構造,斷面(1)、(2) 皆鄰近梁端點。依圖示載重配置主要拉力鋼筋位置時,下列敘述何者正確?",
     "options": [
       "斷面(1)於甲梁配在梁頂面,乙梁配在梁底面",
@@ -746,7 +746,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -757,7 +757,7 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-12.webp",
@@ -769,7 +769,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "懸臂與撐柱懸臂的拉力側",
+    "explanationSummary": "甲、乙梁的左固定端附近都是負彎矩，因此兩梁斷面(1)的主拉力筋都在上部。",
+    "explanationBatch": "2026-12-07-47",
+    "solution": "甲是懸臂，向下均布載重造成上側受拉，固端附近最大、往自由端趨近零。乙為固定端加右滾支承，等剛度的理想梁右反力是3wL/8，左端內彎矩為−wL²/8；靠右支承內側出現正彎矩、下側受拉。判斷鋼筋側時先畫彎矩正負，不能只看載重方向。",
+    "optionExplanations": [
+      "乙梁左端也是負彎矩，上側受拉。",
+      "甲梁靠自由端仍為負彎矩，乙梁靠右支承則為正彎矩。",
+      "兩梁左端附近均上拉下壓，主拉筋在頂面。",
+      "甲梁右側內段沒有因為靠自由端就成為正彎矩。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、材料及結構分析",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "114-structure-13",
@@ -887,7 +914,7 @@
     "id": "114-structure-15",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "如圖所示的桁架,C 點承受一個集中載重 P 之作用,假設每一支桿件的彈性模數和斷面尺寸均相同,下列敘述何者錯誤?",
     "options": [
       "此桁架為靜定且穩定桁架",
@@ -906,7 +933,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -917,7 +944,7 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-15.webp",
@@ -929,7 +956,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "靜定桁架溫度變形",
+    "explanationSummary": "在無附加拘束下，兩桿可藉C節點移動容納自由熱伸長；升溫會生熱應變，但不另生軸向熱應力。",
+    "explanationBatch": "2026-12-07-47",
+    "solution": "A、B為鉸支承、C為兩非共線桿的接點；m+r=2+4=2j，且幾何穩定。C有兩個平移自由度，可配合兩桿自由熱伸縮而不必額外產生軸力；題有外載P時照常有其軸力。載重位移則可用單位虛載法ΣNnL/EA。",
+    "optionExplanations": [
+      "兩非共線桿與固定位置的兩個鉸支承可於平面穩定抵抗C點外力，亦為靜定。",
+      "溫度引起的自由應變可由節點位移適應，不能將自由熱應變視為熱應力。",
+      "線膨脹式εth=αΔT代表仍有軸向熱應變。",
+      "想求C點的垂直位移，就在C點垂直方向施單位虛力，再用軸力乘積相加。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、材料及結構分析",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "114-structure-16",
@@ -1085,7 +1139,7 @@
     "id": "114-structure-18",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "如圖所示桁架結構,桿件EJ 之軸力為多少kN?",
     "options": [
       "5",
@@ -1104,7 +1158,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1115,7 +1169,7 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-18.webp",
@@ -1127,7 +1181,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "桁架截面法求斜桿軸力",
+    "explanationSummary": "EJ桿的軸力大小是10 kN，按拉力假設解得負號，實際為壓力。",
+    "explanationBatch": "2026-12-07-47",
+    "solution": "全桁架對A取矩：18Gy=6×6+12×9，所以Gy=8 kN。切開DE、EJ、JK並保留右側，自由體上只有EJ有豎向分量。斜桿為3–4–5，假定拉力向左上，ΣFy=8+(4/5)FEJ=0，得−10 kN。",
+    "optionExplanations": [
+      "只取幾何斜邊的5不能得力值；5是不含單位的比例。",
+      "先求支承8 kN再除以豎向方向餘弦4/5，得10 kN。",
+      "12 kN是作用於D的外載，不等於EJ內力。",
+      "右側沒有15 kN的豎向平衡要求；15 kN無法使該截面自由體平衡。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、材料及結構分析",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "114-structure-19",
@@ -1283,7 +1364,7 @@
     "id": "114-structure-22",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "桁架結構如下圖,a~d 桿件中何者軸拉力最大?",
     "options": [
       "a 桿件",
@@ -1302,7 +1383,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1313,7 +1394,7 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-22.webp",
@@ -1325,7 +1406,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "桁架下弦最大拉力",
+    "explanationSummary": "四支指定桿中，中跨下弦d為7.5 kN拉力，大於a及斜桿b、c的拉力。",
+    "explanationBatch": "2026-12-07-47",
+    "solution": "左右對稱，支承各6 kN。左端斜桿方向比為3:4:5，左端接頭平衡得斜桿受壓7.5 kN、a受拉4.5 kN；左上節點承受4 kN後尚有向上分量2 kN，由b的向下分量平衡得b為2.5 kN拉力。其下接頭平衡得c為2.5 kN壓力，並得d為4.5+1.5+1.5=7.5 kN拉力。",
+    "optionExplanations": [
+      "a是4.5 kN拉力，未達d的數值。",
+      "b是2.5 kN拉力。",
+      "c與b方向不同，解得2.5 kN壓力，不是拉力候選。",
+      "d為7.5 kN拉力，在四根中最大。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、材料及結構分析",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "114-structure-23",

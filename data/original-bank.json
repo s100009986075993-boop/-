@@ -18328,5 +18328,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-125",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 125,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎偏心與接觸壓力",
+    "question": "一剛性矩形基腳沿偏心方向寬3.0 m，垂直於此方向長2.0 m。600 kN向下合力的作用線距底面中心1.0 m，偏向趾端。採土壤不承拉、受壓區底壓沿偏心方向線性分布的二維模型；最大底壓是多少？",
+    "options": [
+      "400 kPa",
+      "200 kPa",
+      "300 kPa",
+      "600 kPa"
+    ],
+    "answer": 0,
+    "solution": "作用線距趾端1.5−1.0＝0.5 m，小於全底寬的三分之一，故後側脫離接觸。壓力三角形合力落在距高壓端一個接觸寬的三分之一，因此接觸寬為1.5 m。令三角形壓力積分等於600 kN，得qmax＝2×600/(1.5×2.0)＝400 kPa。",
+    "explanation": "作用線距趾端1.5−1.0＝0.5 m，小於全底寬的三分之一，故後側脫離接觸。壓力三角形合力落在距高壓端一個接觸寬的三分之一，因此接觸寬為1.5 m。令三角形壓力積分等於600 kN，得qmax＝2×600/(1.5×2.0)＝400 kPa。",
+    "optionExplanations": [
+      "正確：三角形同時滿足垂直力及趾端取矩平衡。",
+      "這是把600 kN平均分布於有效接觸面積所得，並非峰值。",
+      "這是延用全底面線性彈性公式得到的趾端值，但該公式同時產生不允許的負底壓。",
+      "600是給定的合力數值，不能省略底壓分布的積分並換成壓力單位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Eccentricity and triangular bearing pressure",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/bridge/14094/004.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-126",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 126,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構振動與阻尼",
+    "question": "一具線性黏性阻尼的欠阻尼單自由度系統作自由振動。在平衡位置同一側，第一個位移峰值為10 mm，隔了兩完整週期的同側峰值為5 mm。其每一週期的對數遞減率約為何？",
+    "options": [
+      "0.173",
+      "0.347",
+      "0.500",
+      "0.693"
+    ],
+    "answer": 1,
+    "solution": "線性黏性阻尼自由振動的峰值包絡按指數衰減。相隔N個完整週期時，單週期對數遞減率δ＝ln(x₁/x₂)/N＝ln(10/5)/2＝0.3466。亦可先由兩週期衰減倍數求單週期峰值比√2，再取自然對數。",
+    "explanation": "線性黏性阻尼自由振動的峰值包絡按指數衰減。相隔N個完整週期時，單週期對數遞減率δ＝ln(x₁/x₂)/N＝ln(10/5)/2＝0.3466。亦可先由兩週期衰減倍數求單週期峰值比√2，再取自然對數。",
+    "optionExplanations": [
+      "這是在題示的兩週期間隔外又多除一次2，低估每週期遞減率。",
+      "正確：先取兩峰值的自然對數比，再除以實際相隔兩週期。",
+      "0.500是末峰除以初峰的原始比值，不是單週期自然對數遞減率。",
+      "0.693是兩週期合計的對數遞減，不是單週期值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW｜Engineering Dynamics: Logarithmic Decrement",
+        "url": "https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/resources/estimation-of-natural-frequencies-and-damping-ratios-from-measured-response-the-logarithmic-decrement/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-127",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 127,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料力學與泊松效應",
+    "question": "均質等向試片遠離夾頭處承受均勻單軸拉力，軸向應力200 MPa、楊氏模數200,000 MPa、泊松比0.30，初始寬度40 mm。試片橫向無拘束，線彈性下的寬度變化是多少？正號表示變寬。",
+    "options": [
+      "＋0.012 mm",
+      "−0.040 mm",
+      "−0.012 mm",
+      "＋0.040 mm"
+    ],
+    "answer": 2,
+    "solution": "單軸拉伸產生正軸向應變200/200,000＝0.001。泊松比定義為負的橫向應變除以軸向應變，因此橫向應變＝−0.30×0.001＝−0.0003。乘原寬40 mm得−0.012 mm，即試片變窄。",
+    "explanation": "單軸拉伸產生正軸向應變200/200,000＝0.001。泊松比定義為負的橫向應變除以軸向應變，因此橫向應變＝−0.30×0.001＝−0.0003。乘原寬40 mm得−0.012 mm，即試片變窄。",
+    "optionExplanations": [
+      "大小正確，但忽略泊松關係的負號，把收縮判成膨脹。",
+      "此值直接把軸向應變套到橫向，沒有乘泊松比。",
+      "正確：軸向伸長時橫向縮短0.012 mm。",
+      "用軸向正應變乘初始寬度，應變方向與符號都不適用於橫向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW｜Mechanics of Materials: Poisson’s Ratio",
+        "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/082fcd712adffa589a670f9f8dfdd49a_MIT3_11F99_pv.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-128",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 128,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構螺栓接合破壞",
+    "question": "一片鋼板末端用螺栓傳入拉力。破壞路徑沿兩列螺栓旁的縱向剪切面延伸，再由末端一條橫向拉裂面把兩者接合，整塊帶孔鋼板被拉出。這是哪一類機制？",
+    "options": [
+      "螺栓桿單剪破壞",
+      "拉桿毛截面降伏",
+      "翼板局部挫屈",
+      "塊狀剪斷（block shear）"
+    ],
+    "answer": 3,
+    "solution": "題示破壞面由大致平行受力方向的剪切段及大致垂直受力方向的拉裂段組成，形成可由母材分離的小塊，因此是塊狀剪斷。辨認時須追蹤實際破壞路徑，不宜只看螺栓數量或截面總面積。",
+    "explanation": "題示破壞面由大致平行受力方向的剪切段及大致垂直受力方向的拉裂段組成，形成可由母材分離的小塊，因此是塊狀剪斷。辨認時須追蹤實際破壞路徑，不宜只看螺栓數量或截面總面積。",
+    "optionExplanations": [
+      "螺栓單剪的斷面在螺栓桿剪切面，而本題描述的是鋼板母材被拉出。",
+      "毛截面降伏主要是整體截面進入塑性，不是沿孔群剪拉組合撕裂。",
+      "翼板局部挫屈是受壓板件面外變形，與本題拉接合破壞不同。",
+      "正確：縱向剪切與橫向拉裂相接、切出一塊母材。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC｜Days of Steel: Block Shear",
+        "url": "https://www.aisc.org/university-programs/educators/teaching-aids/ta-days-of-steel/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-129",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 129,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構受拉接合與剪滯",
+    "question": "一支單角鋼受拉桿只用一肢螺栓接到節點板，另一肢沒有直接連接。比較接頭附近的受力，已計算扣孔後幾何淨面積；下列何者最能解釋有效抗拉面積仍可能較小？",
+    "options": [
+      "連到節點板的一肢先受力，未直接接合的一肢靠斷面內部傳力，接頭附近的拉應力不均。",
+      "未接合的一肢不論距接頭多遠都恆為零應力。",
+      "扣除螺栓孔與剪滯完全相同，計算只需任選其一。",
+      "只要截面形狀不變，傳力長度與接合配置就不可能影響剪滯。"
+    ],
+    "answer": 0,
+    "solution": "外力先從螺栓進入有連接的一肢，再逐步傳至其餘截面。接頭附近截面尚未充分建立均勻拉應力，即使未接合肢沒有孔，其抗拉面積仍不能簡單視為均等發揮。孔洞使幾何淨面積減少，剪滯則處理傳力不均，是不同效應。",
+    "explanation": "外力先從螺栓進入有連接的一肢，再逐步傳至其餘截面。接頭附近截面尚未充分建立均勻拉應力，即使未接合肢沒有孔，其抗拉面積仍不能簡單視為均等發揮。孔洞使幾何淨面積減少，剪滯則處理傳力不均，是不同效應。",
+    "optionExplanations": [
+      "正確：接合路徑使部分截面較晚參與受力。",
+      "力可經母材傳到另一肢，不應把其從整根構件長度上全部剔除。",
+      "扣孔是幾何面積調整；剪滯與力導入方式相關。",
+      "接合長度與直接連接部位能影響應力分布，不能由相同截面斷定不變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC｜Engineering FAQs: Shear Lag",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/5-connections/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-130",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 130,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預力混凝土與時間效應",
+    "question": "先拉式預鑄梁在放張後沒有新增外載，也無端錨滑移。若只比較其後數月的有效預力，下列哪一組是題設下合理的長期預力損失來源？",
+    "options": [
+      "混凝土彈性瞬縮、外部風吸與板面積水",
+      "混凝土潛變、乾燥收縮及預力鋼材鬆弛",
+      "只要沒有新增外載，有效預力必完全不變",
+      "放張時的瞬間彈性縮短，且此瞬縮每天重新發生一次"
+    ],
+    "answer": 1,
+    "solution": "在初始預力轉移後，持續壓應力可使混凝土潛變，乾燥亦使混凝土收縮，兩者會改變鋼材的相容應變。鋼材在一定伸長條件下也可能發生應力鬆弛。這些作用能隨時間降低有效預力，不應與初次放張時的瞬時彈性縮短混為一談。",
+    "explanation": "在初始預力轉移後，持續壓應力可使混凝土潛變，乾燥亦使混凝土收縮，兩者會改變鋼材的相容應變。鋼材在一定伸長條件下也可能發生應力鬆弛。這些作用能隨時間降低有效預力，不應與初次放張時的瞬時彈性縮短混為一談。",
+    "optionExplanations": [
+      "瞬縮屬初期損失，風吸與積水也不是題設三項材料時間效應。",
+      "正確：長期變形與鋼材鬆弛即使沒有新增外載仍可能發生。",
+      "外力不變不代表材料不依時間改變應變或應力。",
+      "瞬縮與預力轉移事件相關，不是每天反覆施加的獨立損失。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Prestressed Concrete Design Example: Prestress Losses",
+        "url": "https://www.fhwa.dot.gov/Bridge/lrfd/pscus054.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-131",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 131,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "深基礎側向反應",
+    "question": "分析一根承受水平樁頭力的樁，採用分層土彈簧的p–y簡化模型。在某深度指定使用當地土層的曲線，何者正確描述p與y的意義？",
+    "options": [
+      "p是樁尖端承力，y是樁頭垂直下沉。",
+      "p是樁截面軸力，y是任何兩樁的中心距。",
+      "p是每單位樁長的側向土反力，y是該深度樁與參考土體間的相對側向位移。",
+      "p是整根樁的彎矩，y是整體建築的扭轉角。"
+    ],
+    "answer": 2,
+    "solution": "p–y曲線將特定深度的局部側向反應表示為單位樁長土反力與相對側向位移的關係，通常依深度和土層條件改變。將各深度反應與樁身彎曲平衡結合後，才得到整體的樁頭位移及樁身內力；曲線本身並不代表單一樁尖端承載。",
+    "explanation": "p–y曲線將特定深度的局部側向反應表示為單位樁長土反力與相對側向位移的關係，通常依深度和土層條件改變。將各深度反應與樁身彎曲平衡結合後，才得到整體的樁頭位移及樁身內力；曲線本身並不代表單一樁尖端承載。",
+    "optionExplanations": [
+      "樁尖軸向端承是另一種受力模式，不是側向分布彈簧。",
+      "p不是樁身軸力，y也不是樁間幾何尺寸。",
+      "正確：兩者所對應的是同一深度的局部側向互制。",
+      "樁彎矩是由分布力與構件變形求得的分析結果，並非p的定義。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Analyses of Lateral Load Tests: p–y Method",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/04043/08.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-132",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 132,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構耐久與疲勞",
+    "question": "室外設備鋼梁的銲接附件承受大量反覆運轉應力，計算的名義最大應力低於降伏。檢查發現裂縫由銲趾附近起始。下列哪種判讀最適當？",
+    "options": [
+      "應力未達降伏已排除疲勞，裂縫只能是鋼材瞬間拉斷。",
+      "疲勞只看平均軸向應力，與每次應力變化幅度無關。",
+      "有裂縫仍可只以原毛截面降伏強度證明剩餘疲勞壽命。",
+      "仍須評估疲勞，核對銲接細節、應力範圍和循環次數。"
+    ],
+    "answer": 3,
+    "solution": "銲趾附近的幾何不連續可造成應力集中，反覆荷載可能令裂縫起始或擴展，即使名義峰值始終低於靜力降伏。初步技術判讀應核對裂縫與銲接細節、循環的應力範圍及次數，不能以未達降伏替代疲勞評估。",
+    "explanation": "銲趾附近的幾何不連續可造成應力集中，反覆荷載可能令裂縫起始或擴展，即使名義峰值始終低於靜力降伏。初步技術判讀應核對裂縫與銲接細節、循環的應力範圍及次數，不能以未達降伏替代疲勞評估。",
+    "optionExplanations": [
+      "靜力降伏與疲勞裂縫成長是不同機制，前者未觸發不能排除後者。",
+      "循環應力範圍是疲勞評估的重要量，不能只取平均值。",
+      "原毛截面強度沒有反映既存裂縫與後續循環，不能證明剩餘壽命。",
+      "正確：按疲勞細節、應力歷程與裂縫證據釐清問題。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST NEHRP archive｜Steel fatigue: Stress Range and Cycles",
+        "url": "https://nehrpsearch.nist.gov/static/files/NIST/PB91184846.pdf#page=187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

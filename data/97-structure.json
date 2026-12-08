@@ -1804,7 +1804,7 @@
     "id": "97-structure-37",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "材料與鋼結構",
+    "chapter": "鋼構耐震",
     "question": "下列有關鋼結構系統採用低降伏比鋼材之敘述,何者不正確?",
     "options": [
       "提早產生塑性鉸以吸收地震能量",
@@ -1817,7 +1817,7 @@
       0
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-37.png",
     "sourcePage": 4,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1826,13 +1826,40 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "降伏比與塑性鉸",
+    "explanationSummary": "低降伏比指Fy/Fu較小，有利降伏後的變形能力，不表示構架必然提早出現塑性鉸。",
+    "explanationBatch": "2026-12-07-47",
+    "solution": "降伏比是降伏強度與抗拉強度之比，不是降伏強度本身。若Fy相同，較高Fu可降低比值，卻不改變相同截面開始降伏的彎矩。材料硬化餘裕有助延展塑性區與提高轉動能力，實際仍受局部挫屈、接頭細節及軸力控制。",
+    "optionExplanations": [
+      "較低Fy/Fu不能單獨推論較低降伏彎矩或較早形成鉸，故選。",
+      "其他條件適當時，降伏後強化可提供更多塑性轉角。",
+      "降伏後可將較高彎矩傳至鄰近斷面，有助延展塑性區。",
+      "可容許較穩定的塑性循環，有助消能，不能取代接頭耐震細節。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "TNO｜材料降伏與極限強度對塑性鉸轉動能力的研究",
+        "url": "https://publications.tno.nl/publication/34637081/OoU5EB/1996-CON-R1224.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "97-structure-38",
@@ -1899,7 +1926,7 @@
     "id": "97-structure-39",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "結構動力與耐震",
+    "chapter": "耐震設計",
     "question": "下列有關結構系統在耐震上之設計理念何者正確?",
     "options": [
       "針對鋼筋混凝土剪力牆開垂直向槽縫將其均勻切割為數塊,雖然剛度及抗剪強度降低,但是可以提高韌度",
@@ -1912,7 +1939,7 @@
       0
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-39.png",
     "sourcePage": 4,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1921,13 +1948,40 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "槽縫牆、偏心斜撐與設備",
+    "explanationSummary": "經設計的垂直槽縫可把整幅牆分為較細長的牆段，降低整體剛度與強度但有機會增加韌性。",
+    "explanationBatch": "2026-12-07-47",
+    "solution": "槽縫改變各牆段的有效高寬比及受力，可能讓彎曲變形主導而減少脆性剪力行為。這是受控設計，不是既有牆可任意切割。偏心斜撐以連桿消能；設備與錨定也有地震需求。",
+    "optionExplanations": [
+      "符合設計妥當的槽縫牆，以部分強度及剛度換取較佳變形能力。",
+      "偏心斜撐主要在梁上偏心連桿降伏，不能認定震後只換斜撐即可。",
+      "同心斜撐承擔側力不代表一概不能配置其他消能元件。",
+      "冷卻水塔仍可能有地震慣性及滑移、傾覆需求，需檢查固定等措施。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所｜建築構架含RC牆之耐震性能研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38504"
+      }
+    ]
   },
   {
     "id": "97-structure-40",

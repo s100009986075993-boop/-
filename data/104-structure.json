@@ -511,7 +511,7 @@
     "id": "104-structure-10",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "風力設計",
     "question": "依「建築物耐風設計規範」規定,下列那一項不是影響風速(Vl0)計算之因素?",
     "options": [
       "建築物之平面配置",
@@ -530,7 +530,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -541,13 +541,40 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "風速高度分布與平面配置",
+    "explanationSummary": "所在地、地況及高度用於考慮來風；建築平面配置主要影響受風效應而非風速本身。",
+    "explanationBatch": "2026-12-07-47",
+    "solution": "先由所在地取基本設計風速，再按地況及高度考量風速或速度壓的垂直變化。建物的外形、平面和風向可能影響風壓係數、受風面積、扭矩或局部效應，不應把影響風荷重等同於是題指風速參數。",
+    "optionExplanations": [
+      "平面配置不是此風速計算的輸入，故選。",
+      "取值高度會影響所對應的風速。",
+      "附近地表粗糙度影響風速垂直剖面。",
+      "所在位置決定分區基本設計風速。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物耐風設計規範及解說",
+        "url": "https://www.nlma.gov.tw/uploads/files/ed1498837647323cbd8cd287ce939972.pdf"
+      }
+    ]
   },
   {
     "id": "104-structure-11",

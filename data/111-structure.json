@@ -398,7 +398,7 @@
     "id": "111-structure-07",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "下圖為一鋼結構的梁柱接頭所使用鋼材之拉力試驗結果,於C 點發生材料斷裂,下列敘述何者正確?",
     "options": [
       "AB 兩點的應力差異越小越好",
@@ -417,7 +417,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -428,7 +428,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-07.webp",
@@ -440,7 +440,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼材拉伸曲線與延性",
+    "explanationSummary": "在材質、試片與試驗條件可比時，斷裂點C的應變較大，代表可承受較多拉伸變形。",
+    "explanationBatch": "2026-12-07-47",
+    "solution": "先看圖的兩軸：縱軸是應力，橫軸是應變。A至B呈降伏後硬化，B至C是工程應力過峰值後的區段，C標示斷裂。延性看斷裂前可發展的變形；應力差、伸長率及耗能不是同一指標。",
+    "optionExplanations": [
+      "A、B的縱座標差不能直接判為越小越好；降伏後仍有多種性能要評估。",
+      "A、C的應變差小一般代表降伏後可用變形較少，不能單憑兩點接近判定耗能佳。",
+      "工程伸長率是標距的增加量除以原始標距，而非最終長度直接除以原長。",
+      "C在橫軸越往右表示斷裂前容許更大的拉伸變形，依題意延性較佳。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、材料及結構分析",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "111-structure-08",

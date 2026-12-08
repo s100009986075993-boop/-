@@ -1596,7 +1596,7 @@
     "id": "112-structure-26",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震力學",
     "question": "下圖中之圖(i)所示為一單跨抗彎矩構架(moment-resisting frame)的示意圖。該構架由兩根鋼筋混凝土柱(1)與(2)支撐灰色區域所示的剛體梁;這兩根柱子的側向力與變形關係曲線繪於圖 (ii)之中[註:柱子的邊界條件與圖(i)相同]。有關此構架行為的敘述,何者正確?",
     "options": [
       "若構架的層間變位是Δ1,則此時施加於構架上的外力為F=V1+V2",
@@ -1615,7 +1615,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1626,7 +1626,7 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/112-26.webp",
@@ -1638,7 +1638,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "平行構件力的疊加",
+    "explanationSummary": "剛體梁使兩柱具有相同側移Δ1，該側移下的兩柱剪力相加即為外力V1+V2。",
+    "explanationBatch": "2026-12-07-47",
+    "solution": "把兩柱視為平行支承：同一水平變位下分別從兩條骨架曲線讀剪力，再由整層水平平衡加總。不能把每支柱各自在V3下的位移相加；卸載及重載也需要遲滯規則，不可只用初始載入曲線推算。",
+    "optionExplanations": [
+      "同位移下剪力可加，依圖在Δ1正是V1與V2。",
+      "兩柱的位移是共同值，V3是給整層的總力，不能把兩柱各受V3時的位移相加。",
+      "曲線只給單調載入，經Δ3卸載後重新到Δ1的剪力不能直接指定為V1。",
+      "相同總力下求位移應加總當前的柱剪力曲線，任意取兩變位的平均不能確定歷程。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、材料及結構分析",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "112-structure-27",

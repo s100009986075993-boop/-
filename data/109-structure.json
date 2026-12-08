@@ -534,7 +534,7 @@
     "id": "109-structure-10",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "樓版與梁",
     "question": "若欲構築大跨距之多層建築,在規劃各層水平構件(樓版與梁)之結構系統時,下列敘述何者正確?",
     "options": [
       "當平面兩向跨距相近時,使用內埋鋼管式的中空樓版較華福版(waffle slab)來得有效率",
@@ -553,7 +553,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -564,13 +564,40 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "狹長平面之斜交格子梁",
+    "explanationSummary": "狹長平面若周邊可支承，斜交格子配置有助減少沿長向的特長跨距，使兩向共同分擔。",
+    "explanationBatch": "2026-12-07-47",
+    "solution": "直交格網若一組梁平行於長邊且只能由端邊支承，易使梁跨度差過大。斜交網可使更多肋在側邊獲得支承，讓兩組梁的跨距比較接近；實際仍要檢核支承、邊梁、扭轉、梁深、變形及機電淨高，並非平面長寬比可以獨自決定最優配置。",
+    "optionExplanations": [
+      "雙向跨距近不等於內埋鋼管中空版必優於華福版，得比較系統剛度及重量。",
+      "斜交格網有機會縮短長向支承路徑，使兩組梁共同工作。",
+      "張弦梁的下弦及撐桿也占整體結構深度，不能必然增加室內淨高。",
+      "平面斜撐主要增強面內傳力，不直接提高樓版面外抗彎到可減厚。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASCE｜Optimum Beam Layout for Large Areas",
+        "url": "https://ascelibrary.com/doi/10.1061/JSDEAG.0002977"
+      }
+    ]
   },
   {
     "id": "109-structure-11",

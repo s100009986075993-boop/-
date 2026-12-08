@@ -722,7 +722,7 @@
     "id": "99-structure-16",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "下列何者不屬於形抗結構之應用?",
     "options": [
       "懸過梁",
@@ -741,7 +741,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -751,13 +751,40 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "形抗與截面抗彎",
+    "explanationSummary": "懸過梁即外伸梁，以梁截面承受彎曲；浪形、折線或殼曲面則能利用幾何形狀提高承載效率。",
+    "explanationBatch": "2026-12-07-47",
+    "solution": "題綱中的形抗重點在構造形狀本身改變傳力。鋼承鈑的波折截面可提高形狀剛度，折板靠彼此相交的板面協作，雙曲拋物面殼利用兩向曲率引導面內力。外伸梁主要仍以梁彎曲與剪力將荷載傳回支承。",
+    "optionExplanations": [
+      "分類重點是梁截面抗彎，故選。",
+      "鋼承鈑用波形截面提高剛度，符合本題形狀發揮的分類。",
+      "折板利用相交板面形成有效幾何深度。",
+      "雙曲拋物面殼以曲面殼體傳力，是典型的形抗例。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ACI｜Concrete Shell Structures—Guide",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/334.1-22_preview.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "99-structure-17",
