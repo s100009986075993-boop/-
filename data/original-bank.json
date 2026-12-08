@@ -27965,5 +27965,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-189",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 189,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構力學與內力圖",
+    "question": "一簡支梁跨長 6 m，僅受由左端 0 線性增至右端 12 kN/m 的向下三角載重，忽略自重。最大正彎矩位於距左支承何處？",
+    "options": [
+      "3.46 m",
+      "3.00 m",
+      "4.00 m",
+      "2.00 m"
+    ],
+    "answer": 0,
+    "solution": "全跨載重 36 kN，合力距左 4 m，故右反力 24、左反力 12 kN。取自左端長 x 的一段，其分布載重面積為 x² kN，剪力是 12−x²。剪力由正轉負、通過零的位置 x＝√12≈3.46 m 即為峰值；合力位置只用於外部平衡。",
+    "explanation": "全跨載重 36 kN，合力距左 4 m，故右反力 24、左反力 12 kN。取自左端長 x 的一段，其分布載重面積為 x² kN，剪力是 12−x²。剪力由正轉負、通過零的位置 x＝√12≈3.46 m 即為峰值；合力位置只用於外部平衡。",
+    "optionExplanations": [
+      "正確：累計載重剛好抵銷左反力，剪力變號。",
+      "本題載重非對稱，不能採均布載重的跨中結果。",
+      "4 m 是全跨合力位置，不是零剪力點。",
+      "從三角形錯的一端量合力位置也不能定位彎矩峰值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT：Statics – Distributed Loads, Shear and Moment",
+        "url": "https://www.mit.edu/course/3/3.11/www/modules/statics.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-190",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 190,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構力學與虛功",
+    "question": "理想對稱人字形桿系由兩根 5 m 斜桿接至同一頂部鉸點，下端位置固定且可轉動。每桿垂直方向餘弦為 0.80，EA 分別為 100,000 與 200,000 kN。頂點只受 80 kN 向下力，僅計線彈性軸向變形。頂點向下位移約為何？",
+    "options": [
+      "1.875 mm",
+      "2.344 mm",
+      "3.750 mm",
+      "4.688 mm"
+    ],
+    "answer": 1,
+    "solution": "頂點水平平衡使兩桿同受 50 kN 壓力；向下加虛擬單位力，兩桿虛擬軸力與單位力的比皆為 −0.625。虛功和為 0.625×50×5×(1/100000＋1/200000)＝0.00234375 m。此桿系靜定，EA 不同不改變平衡所得內力，但頂點可能另外橫移。",
+    "explanation": "頂點水平平衡使兩桿同受 50 kN 壓力；向下加虛擬單位力，兩桿虛擬軸力與單位力的比皆為 −0.625。虛功和為 0.625×50×5×(1/100000＋1/200000)＝0.00234375 m。此桿系靜定，EA 不同不改變平衡所得內力，但頂點可能另外橫移。",
+    "optionExplanations": [
+      "未把兩桿實際軸向勁度正確合入虛功和。",
+      "正確：兩個虛功項皆為正，合計約 2.344 mm 向下。",
+      "這是兩桿自身的軸向短縮直接相加，並非頂點的垂直位移。",
+      "兩桿 EA 不同，不可將正確加權結果再倍增。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Missouri S&T：Structural Analysis – Virtual Work",
+        "url": "https://web.mst.edu/jthomas/classes/3201/09.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-191",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 191,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "非線性結構與勁度",
+    "question": "一層構架的推覆曲線經過原點，側移 30 mm 時力為 150 kN。附近 25 至 35 mm 的曲線恰為直線，兩端力分別為 135 及 165 kN。問 30 mm 處對原點的割線勁度及沿曲線的切線勁度。",
+    "options": [
+      "割線 3、切線 5 kN/mm",
+      "兩者皆 5 kN/mm",
+      "割線 5、切線 3 kN/mm",
+      "兩者皆 3 kN/mm"
+    ],
+    "answer": 2,
+    "solution": "割線由原點連到評估點，斜率為 150÷30＝5 kN/mm。切線看該位置的局部斜率；該段已知為直線，可用 (165−135)÷(35−25)＝3 kN/mm。不能把整體平均變化速度當成該點的變化速度。",
+    "explanation": "割線由原點連到評估點，斜率為 150÷30＝5 kN/mm。切線看該位置的局部斜率；該段已知為直線，可用 (165−135)÷(35−25)＝3 kN/mm。不能把整體平均變化速度當成該點的變化速度。",
+    "optionExplanations": [
+      "數值都出現，但兩種定義顛倒。",
+      "5 只描述原點至評估點的斜率。",
+      "正確：分別用整體比值與局部斜率，得到正確組合。",
+      "3 僅代表局部的切線斜率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST NEHRP 資料庫：推覆曲線中割線與切線勁度（Fig. 2）",
+        "url": "https://nehrpsearch.nist.gov/static/files/NSF/PB95138749.pdf#page=136"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-192",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 192,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "風工程與結構振動",
+    "question": "一支戶外圓形細柱的某橫風自振頻率為 3 Hz，直徑 0.25 m。以簡化渦脫落關係 f_s＝St×U/D，取 St＝0.15，忽略鎖定區寬與其他氣動效應。兩頻率相等時，近似風速為何？",
+    "options": [
+      "0.0125 m/s",
+      "2.0 m/s",
+      "20 m/s",
+      "5.0 m/s"
+    ],
+    "answer": 3,
+    "solution": "交替脫落的渦可能造成橫風週期力。令渦脫落頻率等於此自振頻率，移項得 U＝3×0.25÷0.15＝5.0 m/s。反代可得 3 Hz。頻率接近只是值得檢查的風速條件，不能單靠它推定振幅及安全。",
+    "explanation": "交替脫落的渦可能造成橫風週期力。令渦脫落頻率等於此自振頻率，移項得 U＝3×0.25÷0.15＝5.0 m/s。反代可得 3 Hz。頻率接近只是值得檢查的風速條件，不能單靠它推定振幅及安全。",
+    "optionExplanations": [
+      "以單位或反代即可看出量值與題設不符。",
+      "代回關係式得 1.2 Hz。",
+      "此風速反代得 12 Hz。",
+      "正確：以 5.0 m/s 反代恰得 3 Hz。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA HRT-05-083：Wind-Induced Cable Vibrations – Strouhal Relation",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/bridge/05083/appendc.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-193",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 193,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震分析與振態組合",
+    "question": "某不規則建物的線性反應譜分析中，對同一樓層剪力有顯著貢獻的兩個振態頻率十分接近。計畫允許視適用條件採 SRSS 或含相關係數的 CQC。哪個判讀合理？",
+    "options": [
+      "先檢視振態相關及阻尼，近頻振態可採適用的 CQC，不宜無條件假設峰值互不相關",
+      "保留較大峰值即可，近頻的另一振態必然無效",
+      "把有號峰值代數相加就能還原同時刻反應",
+      "SRSS 保留交互項，CQC 才沒有交互項"
+    ],
+    "answer": 0,
+    "solution": "反應譜通常只提供各振態的峰值，並不保存各峰發生時點。SRSS 忽略振態之間的相關；顯著振態若頻率接近，CQC 可透過頻率比與阻尼設定交互係數。是否適用仍須對照工程規範和計畫，也不保證選某法的結果必較大。",
+    "explanation": "反應譜通常只提供各振態的峰值，並不保存各峰發生時點。SRSS 忽略振態之間的相關；顯著振態若頻率接近，CQC 可透過頻率比與阻尼設定交互係數。是否適用仍須對照工程規範和計畫，也不保證選某法的結果必較大。",
+    "optionExplanations": [
+      "正確：先檢視同一反應量的振態相關，再判斷組合方法。",
+      "兩振態均有貢獻，頻率近不表示其中一個無效。",
+      "不同振態峰值未必同時發生。",
+      "將方法是否包含振態間相關的差異顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Computers and Structures, Inc.：ETABS Response Spectrum Modal Combination",
+        "url": "https://docs.csiamerica.com/help-files/etabs/Menus/Define/Load_Cases/Response_Spectrum.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-194",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 194,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構分析與接合",
+    "question": "鋼梁柱接合的驗證資料表明，在指定側移範圍可傳遞非零彎矩，但梁端與柱面有不可忽略的相對轉角。已有可用的力矩－轉角模型。如何反映其轉動行為最合理？",
+    "options": [
+      "可轉動就當成完全不傳彎矩的鉸",
+      "用適用的轉動彈簧或其他部分拘束模型表達力矩－轉角關係",
+      "能傳彎矩就當成相對轉角必為零的剛接",
+      "只增加梁斷面積，不改接頭模型即可還原接頭反應"
+    ],
+    "answer": 1,
+    "solution": "理想鉸自由轉動且不傳彎矩；完全剛接則把相對轉角限制為零。題設有可度量的非零彎矩以及不可忽略的相對轉角，兩端點不能直接代表驗證結果。應用有依據的接頭關係表達其轉動行為，另檢查接頭強度和轉角需求。",
+    "explanation": "理想鉸自由轉動且不傳彎矩；完全剛接則把相對轉角限制為零。題設有可度量的非零彎矩以及不可忽略的相對轉角，兩端點不能直接代表驗證結果。應用有依據的接頭關係表達其轉動行為，另檢查接頭強度和轉角需求。",
+    "optionExplanations": [
+      "將實測的傳矩行為排除。",
+      "正確：同時反映傳矩及相對轉動兩項證據。",
+      "可傳矩並不代表接合轉角為零。",
+      "增加梁面積無法直接表示接合的轉動關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC：Partially Restrained and Flexible Moment Connections",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?productid=203"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-195",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 195,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤力學與壓密",
+    "question": "兩層理想黏土各厚 8 m，壓密係數相同。甲上可排水、下不透水；乙上下均可排水。同一平均壓密度下，時間正比於最大排水路徑的平方。甲需 160 天，乙約需多久？",
+    "options": [
+      "80 天",
+      "160 天",
+      "40 天",
+      "320 天"
+    ],
+    "answer": 2,
+    "solution": "甲最遠點要排到頂部，路徑 8 m；乙可上下排水，最遠點在中間，最大路徑 4 m。壓密係數及要求的壓密度相同，故時間比例 (4/8)²＝1/4，得 40 天。題目問速度，沒有要求或假定雙面排水會減少最終沉陷。",
+    "explanation": "甲最遠點要排到頂部，路徑 8 m；乙可上下排水，最遠點在中間，最大路徑 4 m。壓密係數及要求的壓密度相同，故時間比例 (4/8)²＝1/4，得 40 天。題目問速度，沒有要求或假定雙面排水會減少最終沉陷。",
+    "optionExplanations": [
+      "少了平方，只將時間減半。",
+      "土層厚度相同不表示最大排水路徑相同。",
+      "正確：路徑減半，達同壓密度時間變成四分之一。",
+      "雙面排水會縮短而非增加最長排水路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA NHI-06-088：Soils and Foundations Vol. I – Consolidation Drainage Paths",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf#page=446"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-196",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 196,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋混凝土與柱板接合",
+    "question": "無梁樓板邊柱在設計荷載組合下同時有柱周剪力及顯著不平衡彎矩。規劃者因已核對合剪力，只想檢查平均剪應力。還應評估哪項沖切影響？",
+    "options": [
+      "合剪力固定代表柱周各點剪應力亦均勻",
+      "邊柱接合完全不需傳遞彎矩",
+      "直接把彎矩和合剪力數值相加，不需看幾何",
+      "檢查不平衡彎矩傳遞對臨界周邊剪應力分布和峰值的影響"
+    ],
+    "answer": 3,
+    "solution": "平均剪應力僅描述合剪力分攤到周邊有效面積的結果，不表示各位置局部應力。當柱板接合傳遞不平衡彎矩，經偏心剪力傳遞的部分可提高一側應力，且邊柱臨界周邊往往不對稱。須按適用模型檢核較不利的位置和其他傳力分量。",
+    "explanation": "平均剪應力僅描述合剪力分攤到周邊有效面積的結果，不表示各位置局部應力。當柱板接合傳遞不平衡彎矩，經偏心剪力傳遞的部分可提高一側應力，且邊柱臨界周邊往往不對稱。須按適用模型檢核較不利的位置和其他傳力分量。",
+    "optionExplanations": [
+      "剪力合力相同，應力分布仍可能因接頭傳矩而變。",
+      "邊柱位置不能取消題設的彎矩。",
+      "力與力矩量綱不同，不能直接相加。",
+      "正確：點出均值漏看的偏心剪力分布和局部峰值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ACI Concrete International：Shear and Moment Transfer at an Edge Column",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=14628&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

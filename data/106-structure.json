@@ -1872,13 +1872,13 @@
     "id": "106-structure-29",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "支承反力與內力",
     "question": "剛架結構受力如下圖,接點C 之內力矩為多少kN-m?",
     "options": [
-      "36 6kN B",
-      "12 C",
-      "24 8m",
-      "30 A 6m 6m"
+      "36",
+      "12",
+      "24",
+      "30"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -1891,7 +1891,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1902,7 +1902,7 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/106-29.webp",
@@ -1914,7 +1914,35 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "切開剛角求內力矩",
+    "explanationSummary": "先對整體求 B 反力 4 kN，再取 CB 段得 C 截面矩量值 24 kN·m。",
+    "explanationBatch": "2026-12-07-79",
+    "solution": "整架對 A 取矩，6 kN 水平力的垂直力臂是 8 m，B 處垂直反力的水平力臂為 12 m，故 Bᵧ×12＝6×8，Bᵧ＝4 kN。從 C 右側切開 CB，繞 C 取矩，B 點距 C 6 m，所以內力矩量值 4×6＝24 kN·m。C 點的 6 kN 對 C 沒有力臂。",
+    "optionExplanations": [
+      "36 是把外力 6 kN 直接當成 CB 上反力去乘 6 m。",
+      "12 相當於用 3 m 的錯誤力臂；圖上 CB 為 6 m。",
+      "4 kN 與 6 m 相乘，得 24 kN·m。",
+      "30 不符合按整體平衡得到的反力及右段力臂。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 6,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue University：Structural Analysis I，剛架平衡及內力分析",
+        "url": "https://engineering.purdue.edu/~ce371/"
+      }
+    ]
   },
   {
     "id": "106-structure-30",

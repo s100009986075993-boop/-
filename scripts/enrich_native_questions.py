@@ -3,6 +3,9 @@ from pathlib import Path
 import json,re,fitz
 ROOT=Path(__file__).resolve().parents[1]
 FIXES={
+ '106-structure-29':{'options':['36','12','24','30']},
+ '98-structure-10':{'options':['圖示 A','圖示 B','圖示 C','圖示 D']},
+ '98-structure-35':{'options':['0','4','4.8','6.4']},
  '99-environment-40':{'options':['此地區經常性的吹北風,而無南風','該處有明顯的海陸風現象','北北西風的出現強風的頻率最高','放射線的粗細程度表示風速的強弱']},
  '114-environment-23':{'options':['市場－油脂截留器','飲食店－油脂截留器','停車場－油水分離器','旅館房間－油水分離器']},
 

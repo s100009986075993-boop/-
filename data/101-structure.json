@@ -2400,7 +2400,7 @@
     "id": "101-structure-39",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "斷面幾何",
     "question": "下圖所示,其面積之形心X 值距參考點O 點為多少cm?",
     "options": [
       "4.6",
@@ -2419,7 +2419,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2430,7 +2430,7 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/101-39.webp",
@@ -2442,7 +2442,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "階梯形區域的組合形心",
+    "explanationSummary": "拆成兩個不重疊的矩形，形心距 O 點水平距離為 4.6 cm。",
+    "explanationBatch": "2026-12-07-79",
+    "solution": "底部矩形寬 8、高 2 cm，面積 16 cm²，形心 x＝4 cm；右上矩形寬 2、高 2 cm，面積 4 cm²，形心 x＝7 cm。先乘各自面積再加總：x̄＝(16×4＋4×7)/(16＋4)＝92/20＝4.6 cm。右上額外面積使整體形心向右偏離底部矩形的中心。",
+    "optionExplanations": [
+      "按兩塊面積加權，得到 4.6 cm。",
+      "4.0 cm 只有底部矩形的權重，漏了右上的面積。",
+      "3.4 cm 落在底矩形中心左邊，和右側新增面積的影響相反。",
+      "2.8 cm 更偏左，不符合題圖的右偏面積。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 8,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics 開放教科書：組合面積形心",
+        "url": "https://engineeringstatics.org/composite-parts.html"
+      }
+    ]
   },
   {
     "id": "101-structure-40",

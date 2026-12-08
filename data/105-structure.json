@@ -243,7 +243,7 @@
     "id": "105-structure-05",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "支承反力",
     "question": "下圖梁中,B 為鉸,C 為滾支承,C 點的反力為何?",
     "options": [
       "0",
@@ -262,7 +262,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -273,7 +273,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-05.webp",
@@ -285,7 +285,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "內鉸切段與無載跨",
+    "explanationSummary": "單獨取無外載的 BC 段，繞內鉸 B 取矩即知 C 反力為 0。",
+    "explanationBatch": "2026-12-07-79",
+    "solution": "P 在 AB 段，不在 BC 段。切開內鉸 B，鉸處可以有水平與垂直傳力，但兩力都通過 B 且內鉸不傳彎矩。BC 自由體中唯一可能對 B 取矩的是 C 的垂直反力，因此 R_C×L＝0，得 R_C＝0。左跨有外力不代表右跨支承在本載況一定分到反力。",
+    "optionExplanations": [
+      "BC 沒有另外的外載或力偶，對 B 取矩可得零反力。",
+      "把負載直接均分到兩個支承，忽略力在另一段。",
+      "P/3 並未滿足 BC 對 B 的力矩平衡。",
+      "全梁有 P 不代表 C 承擔全部，BC 自由體否定這個分配。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics 開放教科書：平面剛體平衡及支承反力",
+        "url": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html"
+      }
+    ]
   },
   {
     "id": "105-structure-06",
@@ -1319,7 +1346,7 @@
     "id": "105-structure-23",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "支承反力",
     "question": "剛架結構受力如下圖,支承A 之水平反力為多少kN?",
     "options": [
       "0",
@@ -1338,7 +1365,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1349,7 +1376,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-23.webp",
@@ -1361,7 +1388,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剛架上的水平力與垂直力偶",
+    "explanationSummary": "A 的水平反力向左，大小 6 kN。",
+    "explanationBatch": "2026-12-07-79",
+    "solution": "外力為 C 點向右 6 kN，B 為設於水平面的滾支承、沒有水平反力，所以全架 ΣFx＝Ax＋6＝0。若另繞 A 取矩可得 B 垂直反力 6×10／12＝5 kN，那是平衡水平外力所生傾覆力矩的垂直力，不是本題要求的 Ax。",
+    "optionExplanations": [
+      "A 是唯一提供水平反力之處，不能為零。",
+      "不能將 6 kN 水平力由兩支承平分，B 不限制水平滑動。",
+      "5 kN 是 B 的垂直反力。",
+      "水平合力為零要求 A 向左 6 kN，選量值 6。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics 開放教科書：平面剛體平衡及支承反力",
+        "url": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html"
+      }
+    ]
   },
   {
     "id": "105-structure-24",

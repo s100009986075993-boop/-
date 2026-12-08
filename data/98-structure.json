@@ -613,11 +613,11 @@
     "id": "98-structure-10",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "梁內力與變形",
     "question": "四種不同支承的梁,在跨度中央承受集中荷重P,在左側支承端,何者之彎矩值最大?",
     "options": [
-      "P",
-      "P",
+      "圖示 A",
+      "圖示 B",
       "圖示 C",
       "圖示 D"
     ],
@@ -632,7 +632,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -643,7 +643,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-10.webp",
@@ -655,7 +655,35 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "支承條件與左端彎矩",
+    "explanationSummary": "同跨中點載重，懸臂梁的左端彎矩量值 PL/2 最大。",
+    "explanationBatch": "2026-12-07-79",
+    "solution": "以梁長 L、跨中向下載重 P 比較左端彎矩量值。兩端固定為 PL/8；懸臂直接對左端取矩為 PL/2；固定加右滾支承時，以懸臂自由端位移相容得滾支承反力 5P/16，所以左端量值 PL/2－5PL/16＝3PL/16；兩端簡支的端彎矩為零。固定支承數多不代表每一點的彎矩都會變大。",
+    "optionExplanations": [
+      "兩端固定把彎矩分配到兩個端部，左端量值 PL/8。",
+      "無右端反力抵銷載重彎矩，左端量值 PL/2。",
+      "右端向上反力降低左端彎矩，得 3PL/16。",
+      "左側鉸只傳力，不提供反力矩。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Structural Analysis III：有撐懸臂梁的跨中點載重例",
+        "url": "https://citeseerx.ist.psu.edu/document?doi=fb0a1066afc832693523175039e1b255458d567c&repid=rep1&type=pdf#page=29"
+      }
+    ]
   },
   {
     "id": "98-structure-11",
@@ -2210,13 +2238,13 @@
     "id": "98-structure-35",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "支承反力",
     "question": "剛架結構受力如圖所示,支承A 之水平反力為多少kN?",
     "options": [
-      "0 8kN B",
-      "4 C",
+      "0",
+      "4",
       "4.8",
-      "6.4 10m A 6m 6m"
+      "6.4"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -2229,7 +2257,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2240,7 +2268,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-35.webp",
@@ -2252,7 +2280,35 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "垂直載重下的水平平衡",
+    "explanationSummary": "右端滾支承沒有水平反力，唯一可能的水平反力 Ax 為零。",
+    "explanationBatch": "2026-12-07-79",
+    "solution": "把整個 ACB 剛架切出自由體。A 處鉸支承可有水平與垂直反力；B 處水平面上的滾支承只有垂直反力。8 kN 外力亦僅向下，所以 ΣFx＝Ax＝0。若另外繞 A 取矩，B 垂直反力為 8×6／12＝4 kN，可用來分辨題目問的方向。",
+    "optionExplanations": [
+      "所有外力無水平分量，ΣFx 直接得 Ax＝0。",
+      "4 kN 是 B 的垂直反力，也等於 A 的垂直反力，不是 Ax。",
+      "題示跨度與高度不會在全架水平平衡式中產生 4.8 kN。",
+      "不應用高度與跨度比例把垂直集中力換成 6.4 kN 的水平力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics 開放教科書：平面剛體平衡及支承反力",
+        "url": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html"
+      }
+    ]
   },
   {
     "id": "98-structure-36",
