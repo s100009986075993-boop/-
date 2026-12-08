@@ -1268,7 +1268,7 @@
     "id": "103-environment-20",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給水與衛生設備",
     "question": "有關國內建築物熱水設備之敘述,下列何者正確?",
     "options": [
       "局部式熱水供給系統適用於大規模建築物,中央式熱水供應系統適用於較小規模之建築物",
@@ -1288,7 +1288,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國103年歷屆考題；水量換算的基準溫度不等於使用端出水溫度要求。",
     "image": "assets/103-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1299,13 +1299,40 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "中央熱水系統的配管與設計水溫",
+    "explanationSummary": "向上式描述配管，貯熱水槽可設低層或高層，並非只能設一端。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "向上式指由下向上供給的配管方式，貯熱水槽可依熱源、壓力與循環條件設於低層或高層，不能只看配管名稱。分散且少量的需求可考慮局部式，需求較多或集中的可採中央式。建研所研究及之後給排水技術規範以60°C估算中央熱水供給量，不代表末端必須直接出水60°C。",
+    "optionExplanations": [
+      "把局部式與中央式的典型服務規模對調。",
+      "冷熱回收要看負荷能否配合；一般辦公用途不能只因要供冷氣就說特別適合。",
+      "向上式配管的貯槽並非只能在頂樓或底樓的其中一處。",
+      "供給量基準按60°C換算，不是80°C；也有不單按人數估算的用途。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜增修訂建築技術規則給排水系統及衛生設備條文與規範，第4章熱水設備",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMjQyLzE0NDc5Mjk5NDYxLnBkZg%3D%3D#page=136"
+      }
+    ]
   },
   {
     "id": "103-environment-21",
@@ -2386,7 +2413,7 @@
     "id": "103-environment-38",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築評估",
     "question": "綠建築標章中外殼節能設計EV 相較於現行法令合格基準EVc 強化多少%?",
     "options": [
       "10",
@@ -2406,7 +2433,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國103年考題；依當年適用之綠建築手冊，20%是基準差，不是實測節能率。",
     "image": "assets/103-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2417,19 +2444,46 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外殼耗能基準再強化20%",
+    "explanationSummary": "當年綠建築外殼評估的 EV 上限約為 0.8 EVc，與法令合格基準相差20%。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "依考試當年版手冊的綠建築評估說明，建築外殼節能效率 EEV 以設計值 EV 除以法令標準 EVc 評估，綠建築臨界值約0.8。以 EVc 為基數，(EVc−0.8EVc)／EVc＝0.2，故答案20%。這是外殼評估基準的差異，不是所有項目的實際用電必然減少20%，也不套用其他年份或現行手冊版本。",
+    "optionExplanations": [
+      "10%會對應約0.9 EVc，不符題意。",
+      "EV 較 EVc 低20%，相當於 EEV 約0.8。",
+      "30%會對應約0.7 EVc。",
+      "40%會對應約0.6 EVc。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜2012年綠建築評估手冊：外殼耗能基準表2-4.1",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218738/7124d5a4-c97b-488d-9e6c-82f0b98fa014.pdf#page=65"
+      }
+    ]
   },
   {
     "id": "103-environment-39",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與水資源",
     "question": "綠建築之生態社區(EEWH-EC)評估系統包括五大軸向,分別為:\n①生態、\n②節能減廢、\n③健康舒適、 \n④社區機能、\n⑤治安維護。今欲對於非住宅為主的社區、街廓建築群(如商業區或科學園區)進行評估, 則需進行那些項目評估?",
     "options": [
       "①③④",
@@ -2449,7 +2503,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "依民國103年該題所考的2012年EEWH-EC分級。",
     "image": "assets/103-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2460,14 +2514,41 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "非住宅社區採物理環境三軸",
+    "explanationSummary": "非住宅為主的社區評估生態、節能減廢及健康舒適，選①②③。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "EEWH-EC五範疇可分兩組：生態、節能減廢、健康舒適是物理環境；社區機能、治安維護是社區環境。商業區或科學園區屬考題所問的非住宅社區，2012版社區手冊按前三軸總分分級。不要把住宅型的完整軸向或鄉村住宅社區的其他分類移來套用。",
+    "optionExplanations": [
+      "加入社區機能且漏掉節能減廢。",
+      "①②③為非住宅社區評估的物理環境三軸。",
+      "治安維護不屬本題三軸，並漏掉節能減廢。",
+      "加入社區環境兩軸，卻漏掉健康舒適。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜2012年綠建築評估手冊－社區類，表1-5.4、1-5.5",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218753/89280156-8070-4f5e-8140-ce4c8fab9a4c.pdf#page=29"
+      }
+    ]
   },
   {
     "id": "103-environment-40",

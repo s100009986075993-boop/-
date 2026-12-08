@@ -27373,5 +27373,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-185",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 185,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與熱回收",
+    "question": "一具不儲水的淋浴排水熱回收器，在淋浴時以隔壁換熱預熱自來水，兩股水不相混。穩定排水溫度36°C、冷水入口14°C。題設冷水側溫升有效度為0.65，定義為實際冷水升溫除以兩股入口溫差。冷水離開熱回收器的溫度為何？",
+    "options": [
+      "28.3°C",
+      "22.0°C",
+      "14.3°C",
+      "36.0°C"
+    ],
+    "answer": 0,
+    "solution": "兩股水的入口溫差為36−14＝22 K，實際冷水升溫為0.65×22＝14.3 K，因此冷水出口為14＋14.3＝28.3°C。回收的是排水熱量而非回用排水；題設沒有儲熱，結果只對兩股水同時穩定流動的淋浴工況成立。",
+    "explanation": "兩股水的入口溫差為36−14＝22 K，實際冷水升溫為0.65×22＝14.3 K，因此冷水出口為14＋14.3＝28.3°C。回收的是排水熱量而非回用排水；題設沒有儲熱，結果只對兩股水同時穩定流動的淋浴工況成立。",
+    "optionExplanations": [
+      "正確：把實際升溫加到14°C入口，符合題設有效度定義。",
+      "22是兩入口的溫差大小，並非冷水出口。",
+      "14.3 K是溫升，不是出口溫度。",
+      "等於排水入口需要完全達到最大可用溫差，不合0.65條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Natural Resources Canada｜Drain Water Heat Recovery",
+        "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/drain-water-heat-recovery.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-186",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 186,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明與維護",
+    "question": "某無窗展示室使用同一燈具與同一調光設定，關閉其他光源。清潔燈具光學罩之前工作面代表點是357 lx，立即清潔後為510 lx。排除光源在這段短時間內衰減及量測設定差異，照度以清潔前除以清潔後表示，結果為何？",
+    "options": [
+      "0.30",
+      "0.70",
+      "1.43",
+      "0.153"
+    ],
+    "answer": 1,
+    "solution": "題目取受積塵影響的讀值與潔淨條件讀值之比，即357÷510＝0.70。相對於清潔後，此點在清潔前少了30%的照度；這是當下及該點的觀察值，不能直接代表整棟或長期的照明維護因子。",
+    "explanation": "題目取受積塵影響的讀值與潔淨條件讀值之比，即357÷510＝0.70。相對於清潔後，此點在清潔前少了30%的照度；這是當下及該點的觀察值，不能直接代表整棟或長期的照明維護因子。",
+    "optionExplanations": [
+      "0.30是相對光損比例，不是仍保有的比值。",
+      "正確：結果可反算510×0.70＝357，符合指定的比較基準。",
+      "1.43接近清潔後除以清潔前，是顛倒比值。",
+      "153 lx是兩讀值差，不是無量綱的比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "IES Lighting Library｜Luminaire Dirt Depreciation",
+        "url": "https://ies.org/definitions/luminaire-dirt-depreciation-ldd/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-187",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 187,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能源與光電",
+    "question": "屋頂光電陣列由多個模組串聯。一個設備外罩在固定時刻只遮住其中一片模組的部分電池，模組內有跨接電池組的旁通二極體。不算確切發電量時，為何不能直接說全串損失等於被遮面積占總面積的比例？",
+    "options": [
+      "旁通二極體能讓全部被遮電池維持原功率，所以遮蔭無影響",
+      "遮蔭只降低照度，不可能影響串聯電流或電壓",
+      "串聯電流受局部遮蔭影響，旁通導通時可能犧牲該電池組的電壓；須依模組分組與電路評估",
+      "只須用屋頂平面投影面積估算，串法與旁通都不影響"
+    ],
+    "answer": 2,
+    "solution": "串接的元件在同一電流路徑上，局部遮蔭可能使一組電池成為限制。旁通二極體若導通，可讓其他串聯部分繼續傳遞電流，但被旁通電池組不再正常提供原有電壓。功率結果取決於電氣配置與工作點，不應只按幾何面積線性外推。",
+    "explanation": "串接的元件在同一電流路徑上，局部遮蔭可能使一組電池成為限制。旁通二極體若導通，可讓其他串聯部分繼續傳遞電流，但被旁通電池組不再正常提供原有電壓。功率結果取決於電氣配置與工作點，不應只按幾何面積線性外推。",
+    "optionExplanations": [
+      "旁通是跨過受影響電池組，不是補發該組電力。",
+      "輻照改變會影響光電電流，並可引起串上電壓變化。",
+      "正確：說明電流關係及旁通的代價，解釋非面積比例的原因。",
+      "投影面積不會揭露哪個串聯群組被遮，或二極體是否導通。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NREL｜Partial Shade Evaluation of Distributed Power Electronics for Photovoltaic Systems",
+        "url": "https://www.nrel.gov/docs/fy09osti/46001.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-188",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 188,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "敷地熱環境",
+    "question": "兩段人行步道午後同一時刻的遮蔽式空氣溫度計都顯示32°C，但一段有連續樹冠，另一段暴露在直射日光且鋪面明顯較熱。行人感到樹蔭較不曬；即使兩處空氣溫度相近，哪一項仍能解釋體感差異？",
+    "options": [
+      "只要空氣溫度相同，人體的輻射得熱量一定一樣",
+      "樹冠唯一作用是增加路面的導熱係數",
+      "樹蔭必須先讓氣溫降低，才能影響任何來自太陽的熱",
+      "樹冠遮住部分直射短波並使地表少受日照，可改變行人的輻射熱負荷"
+    ],
+    "answer": 3,
+    "solution": "遮蔽式氣溫讀值描述空氣本身，不能代表人體接收的太陽短波或來自周圍表面的熱輻射。樹冠會遮住直射日光，也可減少鋪面受日照加熱。蒸散可能另外影響局地環境，但本題即使不量到氣溫差，仍可由輻射暴露解釋體感。",
+    "explanation": "遮蔽式氣溫讀值描述空氣本身，不能代表人體接收的太陽短波或來自周圍表面的熱輻射。樹冠會遮住直射日光，也可減少鋪面受日照加熱。蒸散可能另外影響局地環境，但本題即使不量到氣溫差，仍可由輻射暴露解釋體感。",
+    "optionExplanations": [
+      "乾球溫度相同，不代表日照暴露及周圍表面溫度相同。",
+      "遮蔭並非靠改變原鋪面的材料導熱係數。",
+      "遮擋日照可直接減少人體受照，不需先量到氣溫降低。",
+      "正確：分開辨識空氣溫度與行人的輻射暴露差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國環保署｜Guide to Reducing Heat Islands",
+        "url": "https://www.epa.gov/heatislands/guide-reducing-heat-islands"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-189",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 189,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雨水管理與敷地",
+    "question": "一處舊工業地轉作公共廣場，環境調查已確認有不宜使地表雨水入滲的污染風險，且核准策略要求阻隔雨水與污染土接觸。仍希望在現地用植栽介質過濾部分逕流、暫存後排入已核准的雨水系統，不把地下補注作為目標。哪項較符合？",
+    "options": [
+      "設有連續防滲襯層與可控出流的植栽過濾設施，與下方污染土隔開",
+      "以不設襯層的入滲井將雨水深送至污染地層",
+      "直接擴大透水面積，並取消所有受控排水",
+      "只種樹，不須驗證根區與污染土之間的串流"
+    ],
+    "answer": 0,
+    "solution": "雨水過濾與地下補注不必綁在一起。此處要求不讓雨水進入污染土，仍可用襯層隔離並安排收排水路徑，讓雨水經介質處理、暫存、受控出流。細部須按核准的污染防治及排水方案驗證。",
+    "explanation": "雨水過濾與地下補注不必綁在一起。此處要求不讓雨水進入污染土，仍可用襯層隔離並安排收排水路徑，讓雨水經介質處理、暫存、受控出流。細部須按核准的污染防治及排水方案驗證。",
+    "optionExplanations": [
+      "正確：隔開污染土的同時，允許介質過濾及可控出流。",
+      "將水送往應隔離的地層，違反題設限制。",
+      "增加透水且不控制出口，不能確保與污染土隔開。",
+      "有植栽不等於已完成水力隔離，仍要核對實際水路。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國環保署｜Green Infrastructure and Groundwater Protection",
+        "url": "https://www.epa.gov/green-infrastructure/green-infrastructure-and-groundwater-protection"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-190",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 190,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與熱泵",
+    "question": "一台一體式空氣源熱泵熱水器放在冬季需暖房的室內儲藏室；蒸發器吸入及排出的空氣都留在此室，沒有對外風管。它只以熱泵模式製熱水，短時忽略水槽向環境散熱。評估房間熱平衡時，哪項最合理？",
+    "options": [
+      "製熱水所需的熱全來自電輸入，房間不影響",
+      "熱水器會從室內空氣取熱，可能增加該區冬季暖房需求，需與熱水效率分開核算",
+      "室內空氣一定變暖，因為給水箱的熱會同量釋回室內",
+      "裝置不接戶外風管就不會與室內空氣交換熱量"
+    ],
+    "answer": 1,
+    "solution": "熱泵製熱水同時使用壓縮機電力與蒸發器吸收的環境熱。題設空氣側都在同一房間，故房間會被取走熱量。即使熱水機本身的製熱效率高，若房間要維持室溫，也要檢查多出的暖房負荷，不能只看熱水機效率就推論整棟節能。",
+    "explanation": "熱泵製熱水同時使用壓縮機電力與蒸發器吸收的環境熱。題設空氣側都在同一房間，故房間會被取走熱量。即使熱水機本身的製熱效率高，若房間要維持室溫，也要檢查多出的暖房負荷，不能只看熱水機效率就推論整棟節能。",
+    "optionExplanations": [
+      "忽略將空氣側熱量移入水槽的作用。",
+      "正確：確認熱源在室內，因此須檢查室內暖房的額外負荷。",
+      "題設排除了水槽散熱，運轉對房間的主要作用是取熱。",
+      "沒有對外風管不表示蒸發器不和室內空氣換熱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜Heat Pump Water Heaters",
+        "url": "https://bsesc.energy.gov/energy-basics/water-heaters-heat-pumps"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-191",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 191,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "戶外音環境",
+    "question": "道路噪音的接收點與聲源位置不變。只有一段觀察出現明顯從道路吹往接收點的風，且沿聲音傳播方向的風速分量隨離地高度增加。題設溫度剖面近似不變，排除濕路面、車流變化及麥克風風噪。相對於近靜風，一個合理的傳播機制為何？",
+    "options": [
+      "順風使發聲源的聲功率必然加倍",
+      "只可能是牆面吸音係數變化，風況不會改變戶外傳播",
+      "下風側的有效聲速高度梯度可使聲路向地面彎曲，近地接收點音級可能提高",
+      "順風必讓聲波向上折射，任何距離都會比靜風安靜"
+    ],
+    "answer": 2,
+    "solution": "不同高度的沿程風速使有效傳播速度隨高度改變。在題設的下風方向，較高處沿程風較強，聲線可能向速度較慢的近地面彎曲，提高近地接收點音級。這是傳播路徑變了，不是車流或量測條件變了；做比較時宜記錄風況。",
+    "explanation": "不同高度的沿程風速使有效傳播速度隨高度改變。在題設的下風方向，較高處沿程風較強，聲線可能向速度較慢的近地面彎曲，提高近地接收點音級。這是傳播路徑變了，不是車流或量測條件變了；做比較時宜記錄風況。",
+    "optionExplanations": [
+      "順風不表示聲源功率改變，更無翻倍的必然性。",
+      "風速梯度可改變聲線，不必假設牆面性質改變。",
+      "正確：方向符合題設風速梯度，且音級提高只是一種可能。",
+      "把本工況可能的折射方向說反，還推論所有測點都更安靜。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Acoustical Considerations：Atmospheric Refraction",
+        "url": "https://www.fhwa.dot.gov/ENVIRonment/noise/noise_barriers/design_construction/design/design03.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-192",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 192,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光環境與照明",
+    "question": "白天車輛由日照下的道路進入有頂蓋的長車道。駕駛還在洞口外就覺得入口內像黑洞，很難看見近入口的低對比物體；車道深處照明經查正常。若只問視覺適應與視認性，哪項改善最直接？",
+    "options": [
+      "只提高車道最深處的亮度，入口維持原狀",
+      "入口與深處全部降到同一低亮度，以免不同區差異",
+      "只提高路口外的廣告牌亮度，加速駕駛適應",
+      "依白天外部景觀亮度評估入口段所需路面亮度，並向內分段過渡至內部照明"
+    ],
+    "answer": 3,
+    "solution": "駕駛從明亮外部接近洞口時，眼睛仍適應於外部亮度。入口若突然變暗，低對比物體可能難以察覺。可依外部亮度和視認條件設計入口段與過渡段，使駕駛逐步適應內部亮度，而不是把整條車道無差別加亮。",
+    "explanation": "駕駛從明亮外部接近洞口時，眼睛仍適應於外部亮度。入口若突然變暗，低對比物體可能難以察覺。可依外部亮度和視認條件設計入口段與過渡段，使駕駛逐步適應內部亮度，而不是把整條車道無差別加亮。",
+    "optionExplanations": [
+      "深處加亮不直接改善駕駛在洞口外對入口的視認。",
+      "入口仍過暗，內部均一不能解決與外部的亮度落差。",
+      "更亮的外部視野可能使適應落差更大。",
+      "正確：針對入口與過渡段改善，且亮度依實際外部環境設定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "IES｜Recommended Practice：Tunnel and Threshold Lighting",
+        "url": "https://store.ies.org/product/recommended-practice-lighting-roadway-and-parking-facilities/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

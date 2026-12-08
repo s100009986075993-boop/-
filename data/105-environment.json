@@ -1156,7 +1156,7 @@
     "id": "105-environment-19",
     "year": 105,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給水與衛生設備",
     "question": "關於給水設備之敘述,下列何者錯誤?",
     "options": [
       "建築物之最高容許水壓,約在1~3 kg/cm² 之間",
@@ -1176,7 +1176,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國105年歷屆考題；題中的其他概估參數並非通用法定值。",
     "image": "assets/105-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1187,13 +1187,40 @@
     "originalQuestionLabel": "105 年建築環境控制｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "區分器具水壓、減壓門檻與用水估算",
+    "explanationSummary": "不能把1至3 kgf/cm²當成建築給水的通用最高水壓；考題考的是設計減壓門檻。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "建築物給水排水設備設計技術規範第3.4.6節規定，一般給水壓力超過3.5 kgf/cm²時應採中間水槽、減壓閥等措施，實際壓力還應檢查器具需求、管損與高程。B、C、D是題目採用的分區與容量經驗估算，並非法定通用值；受水槽規範的最低容積另按設計用水量計算。",
+    "optionExplanations": [
+      "混淆器具適用水壓與建築給水減壓門檻，不應當成通用最高水壓。",
+      "分區可控制高層靜壓；50 m是題示概估，不是各案必須值。",
+      "用水量須依用途及人數估算；100至120 L是題示估算。",
+      "一天用水量的一半可作概估，但規範不要求各案固定採一半。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築環境控制原題",
+        "url": "assets/105-environment/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物給水排水設備設計技術規範第3.2.3、3.4.6節",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf"
+      }
+    ]
   },
   {
     "id": "105-environment-20",

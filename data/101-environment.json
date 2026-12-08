@@ -2291,7 +2291,7 @@
     "id": "101-environment-36",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與廢棄物減量",
     "question": "有關綠建築廢棄物減量指標之敘述,下列何者錯誤?",
     "options": [
       "載運廢土之運輸車離開工地前可覆蓋紗網以防塵",
@@ -2311,7 +2311,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "特別區分101年考試時及110年修正後的第13條。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2322,19 +2322,46 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "考時土方運輸防塵覆蓋與減量措施",
+    "explanationSummary": "101年規定的車載土方覆蓋不接受普通紗網，應與現行可用的合規防塵網分開看。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "考時《營建工程空氣污染防制設施管理辦法》第13條要求密閉式貨廂，或以防塵布、其他不透氣覆蓋物緊密覆蓋並防掉落，普通紗網不符。鋪設車行路徑可降低揚塵，合格再生骨材及預鑄乾式工法則可再利用資源和減少源頭廢料。110年修正後的第13條允許符合條件的防塵網，不可套回101年。",
+    "optionExplanations": [
+      "普通紗網不是考時要求的不透氣覆蓋物。",
+      "鋼板或混凝土路面可減少車輛在裸土上的揚塵。",
+      "合格再生骨材可減少原生材料使用，但實案仍受配比與用途規範。",
+      "預鑄和乾式施工可減少現場濕作與施工廢料。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "環境部｜民國101年營建工程運輸防塵第13條函釋",
+        "url": "https://oaout.moenv.gov.tw/law/ExecutiveData.aspx?id=1634&media=print&type=2"
+      }
+    ]
   },
   {
     "id": "101-environment-37",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築評估",
     "question": "下列何種設計手法不是「CO2 減量指標」與「廢棄物減量指標」共同的計算優惠?",
     "options": [
       "建築物輕量化",
@@ -2354,7 +2381,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國101年考題；依2012年版綠建築評估手冊，不直接套用新版指標。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2365,13 +2392,44 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐久性不是兩舊指標的共同優惠",
+    "explanationSummary": "2012年版 CO₂ 減量表有耐久化係數 D，但廢棄物減量表沒有相同的耐久性項目。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "對讀當年版手冊附表1-6及1-7。前者的綠構造計算明列輕量化、再生建材、耐久化，另外可納入舊結構再利用；後者透過構造別減量、再生建材及舊建築再利用等方式調整計分，但沒有同一個耐久化係數。耐久設計能減少長期更換與廢料，不代表它在兩張舊制評估表都獨立給予計算優惠。",
+    "optionExplanations": [
+      "輕量化可反映在CO₂估算與廢棄物計算的構造減量，不是要排除的一項。",
+      "再生建材在兩種評估都有可反映的計算項。",
+      "耐久化是CO₂減量表明列的係數，並非兩者獨立共用。",
+      "舊結構再利用可影響兩種評估，當年的表均有相關欄項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜2012年綠建築評估手冊附表1-6、1-7",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218755/dfe142b9-b571-4bef-9bd8-4c9f512be74b.pdf#page=140"
+      },
+      {
+        "title": "內政部建築研究所｜2012年版廢棄物減量指標評估表",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218755/dfe142b9-b571-4bef-9bd8-4c9f512be74b.pdf#page=141"
+      }
+    ]
   },
   {
     "id": "101-environment-38",

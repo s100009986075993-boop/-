@@ -224,7 +224,7 @@
     "id": "97-environment-05",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "有關建築物之室內環境基準,下列何者正確?",
     "options": [
       "一氧化碳(CO)於100 ppm 以下",
@@ -244,7 +244,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國97年考題；按環保署2005年公告之建議值，非追溯套用現行法。",
     "image": "assets/97-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -255,13 +255,44 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "二氧化碳濃度與換氣",
+    "explanationSummary": "考試時的一般室內空氣品質建議值以二氧化碳1,000 ppm作為選項中的正確值。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "當時環保署2005年第二類室內空氣品質建議值，二氧化碳為8小時值1,000 ppm。這可用於判讀人員活動與換氣，並非表示只有二氧化碳一項就能評定整體空氣品質。現行《室內空氣品質標準》對適用的公告場所仍規定二氧化碳8小時值1,000 ppm，但不可把後來法規追溯為考題當時的法源。",
+    "optionExplanations": [
+      "把一氧化碳上限定為100 ppm過高，不符合該建議值。",
+      "題示的1,000 ppm與當時第二類二氧化碳建議值相符。",
+      "懸浮微粒須辨明粒徑與時間，0.5 mg/m³即500 μg/m³，不是當時表列的第二類PM₁₀二十四小時值。",
+      "室內氣流速度屬熱舒適或通風條件，不能拿1.5 m/s當作該室內空氣品質建議表的污染物濃度值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜表2-2 環保署當年室內空氣品質建議值",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xNTYyLzE0NDc5MzAwMDgxLnBkZg%3D%3D#page=26"
+      },
+      {
+        "title": "環境部｜現行公告場所室內空氣品質標準值",
+        "url": "https://www.moenv.gov.tw/affairs/atmospheric-environment/indoor-air-quality-management/indoor-air-quality-testing-methods/2300.html"
+      }
+    ]
   },
   {
     "id": "97-environment-06",
@@ -4480,7 +4511,7 @@
     "id": "98-environment-33",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "依建築技術規則之規定,養老院在建築外殼節能設計評估中需使用何種指標?",
     "options": [
       "ENVLOAD(醫院類)",
@@ -4500,7 +4531,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國98年考題；按當年住宿類建築物節約能源設計技術規範，現行分類仍須依個案用途核對。",
     "image": "assets/98-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -4511,13 +4542,44 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宿類外殼等價開窗率",
+    "explanationSummary": "考題所述養老院按住宿類建築評估，應選外殼等價開窗率 Req。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "先辨識外殼節能適用的建築類別。題中養老院屬住宿類的典型用途，當時依住宿類節能規範以等價開窗率 Req 評估；Req 不是只看窗洞幾何面積，而會納入不同方位日射、玻璃及遮陽等修正。現行規範的分類示例仍列養老院，實際混合用途案件須按其使用類組和適用條件判斷。",
+    "optionExplanations": [
+      "養老院不因提供照護就等同題示的醫院類。",
+      "等價開窗率 Req 是題設住宿類之外殼評估指標。",
+      "AWSG描述窗面的平均日射取得，不是這道考題指定住宿類所選指標。",
+      "屋頂平均熱傳透率是屋頂構件的性能項目，不能替代住宿類外殼等價開窗率。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜住宿類建築物節約能源設計技術規範（民國98年）",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015124/ch02/type2/gov10/num3/images/Eg07.pdf#page=1"
+      },
+      {
+        "title": "國土管理署｜住宿類分類與外殼節能適用指標",
+        "url": "https://www.nlma.gov.tw/uploads/files/ad1d46151d95afce37ddf77954111364.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "98-environment-34",
@@ -4662,7 +4724,7 @@
     "id": "98-environment-36",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與水資源",
     "question": "有關水資源指標之設計對策,下列何者正確?",
     "options": [
       "大小便器與公共或私人之所有水栓,必須全面採用具省水標章,或同等用水量規格之省水器材",
@@ -4682,7 +4744,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "依考試當時的水資源評估；現行適用範圍另依建築技術規則及適用手冊。",
     "image": "assets/98-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -4693,13 +4755,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "省水設備、中水及雨水利用的分工",
+    "explanationSummary": "達適用規模的案例以雨水貯集或中水利用增加替代水源；其餘敘述過度絕對。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "考時水資源指標兼顧節流與開源。大、小便器及供公眾使用水栓是省水器具評估重點，部分私人或清潔用途水栓例外。按摩浴缸等大耗水項目可用符合規定的省水或替代水源措施彌補，不是一概禁止。針對達適用規模與適用範圍的建築，雨水利用與生活雜排水再利用是替代水源路徑；現行適用範圍須另依設計施工編第298、316條及當期評估手冊核對。",
+    "optionExplanations": [
+      "將所有私人水栓都納為必須選用省水器材，忽略手冊豁免。",
+      "不看流量、關閉機制與使用狀況，不能判定配件一律比較省水。",
+      "大耗水設施可依手冊採彌補措施，並非一律禁用。",
+      "在適用規模與範圍內，設置雨水貯集或中水利用是題示正確方向。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜綠建築綜合分級評估法之研究：水資源指標與耗水彌補",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC83MTEvMTQ0NzkyOTgzNjEucGRm#page=46"
+      }
+    ]
   },
   {
     "id": "98-environment-37",
@@ -5165,7 +5254,7 @@
     "id": "99-environment-04",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "照明節能",
     "question": "下列建築照明節能對策,何者正確?",
     "options": [
       "以白熾燈替代日光燈",
@@ -5185,7 +5274,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -5196,13 +5285,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "傳統日光燈不能只比標稱瓦數",
+    "explanationSummary": "以同年代設備比較，一支40 W日光燈可提供比兩支20 W更高的光通量；比節能須看全燈具。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "民國98年能源局指導的辦公大樓節能手冊示例，以同等數量組合比較：兩支40 W的燈具總輸入約90 W、光通量5,600 lm，四支20 W約100 W、4,200 lm。除標稱功率外，還有燈管效率與安定器耗電，故考題選一支40 W替代兩支20 W的方向。這是傳統燈具比較，現場應以實際燈具光效、照度和配光驗證，不保證任何替換都節能。",
+    "optionExplanations": [
+      "一般白熾燈的發光效率比傳統螢光燈低，等照明需求下不宜往此方向替換。",
+      "傳統鈉氣燈通常比水銀燈有較高發光效率，換成水銀燈不是此題的節能方向。",
+      "考題所指的傳統燈具中，較長燈管及較少安定器有利於相同照明需求下的系統效率。",
+      "只等到標稱壽命才換，沒有處理照度衰減或使用較高效率設備，不能單憑更換時點當成節能措施。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部能源局指導｜辦公大樓節能技術手冊（民國98年），傳統日光燈實測比較",
+        "url": "https://top.energypark.org.tw/topfirm/award/101/Download/3.%E7%AF%80%E7%B4%84%E8%83%BD%E6%BA%90%E6%8A%80%E8%A1%93%E6%89%8B%E5%86%8A/%E8%A1%8C%E6%A5%AD%E5%88%A5%E7%AF%80%E8%83%BD%E6%8A%80%E8%A1%93%E6%89%8B%E5%86%8A/2.%E8%BE%A6%E5%85%AC%E5%A4%A7%E6%A8%93%E6%89%8B%E5%86%8A.pdf#page=24"
+      }
+    ]
   },
   {
     "id": "99-environment-05",
@@ -5434,7 +5550,7 @@
     "id": "99-environment-09",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築氣候",
     "question": "有關臺灣氣候分區之敘述,下列何者錯誤?",
     "options": [
       "北部日照較南部為少,山區又多雲霧,氣候較不炎熱",
@@ -5454,7 +5570,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -5465,13 +5581,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "海拔與冷房度時的關係",
+    "explanationSummary": "一般情況下山地較涼，同一冷房基準下通常不會比附近低地有更高冷房度時。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "冷房度時是將計入的每小時外氣溫比冷房基準高出的部分累加；低於基準的時段不會倒扣。相同緯度與相近條件下，海拔較高通常氣溫較低，超過基準的幅度或時數減少。因此B把山地與平地的典型關係說反。實際基地仍須查當地氣象資料，不由緯度或海拔單獨決定。",
+    "optionExplanations": [
+      "北部及多雲霧山區相對不炎熱，是題目所採的區域性概括。",
+      "山地通常較涼，冷房度時通常較同緯度可比較平地低，不是較高。",
+      "海濱基地暴露於海風和鹽霧，防風與耐鹽害需要納入設計。",
+      "題設以西南沿岸日照情形作氣候分區概括；不代表任何沿岸或內陸測站的數值都符合固定梯度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部｜建築節約能源設計規範：冷房度時定義",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/law_file/0980806013-3.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "99-environment-10",
@@ -7364,13 +7507,13 @@
     "id": "99-environment-40",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築氣候",
     "question": "關於圖中所示的風頻圖,下列敘述何者錯誤?",
     "options": [
       "此地區經常性的吹北風,而無南風",
       "該處有明顯的海陸風現象",
       "北北西風的出現強風的頻率最高",
-      "放射線的粗細程度表示風速的強弱風向頻度百分比 W60% 40% 20% E 靜風: 5.10% S"
+      "放射線的粗細程度表示風速的強弱"
     ],
     "answer": 1,
     "acceptedAnswers": [
@@ -7384,7 +7527,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -7395,7 +7538,7 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/99-40.webp",
@@ -7407,7 +7550,35 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "一張風頻圖不能證明海陸風",
+    "explanationSummary": "圖上北向風最常見；只靠合併統計，無法認定有明顯的日夜海陸風轉向。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "這張圖的放射方向是風的來向，放射長度對照發生頻率，線寬依本題圖法代表風速強弱。圖上北向條最長、北北西線較粗，南向沒有觀測到可辨的風頻，靜風約5.10%。若要判斷海陸風，還要比對白天與夜間風向是否隨時段反轉，並確認海岸方位；僅用這張總圖不能證實。",
+    "optionExplanations": [
+      "圖上北向頻度突出、南向沒有畫出可辨條線；只限圖示統計，不是說當地永不吹南風。",
+      "本圖沒有分時段，缺少確認白天及夜間反向的證據。",
+      "北北西線較粗，強風判讀看風速圖示，不能只挑最長也就是最常出現的一條。",
+      "在本題的圖法中，線寬表風速強弱；別把它當其他風花圖的通用圖例。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜自然通風量計算評估手冊：風花圖",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/213924/937a6be5-abfb-4083-8078-aca623dffeee.pdf#page=161"
+      }
+    ]
   },
   {
     "id": "100-environment-01",
@@ -9016,7 +9187,7 @@
     "id": "100-environment-26",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調負荷",
     "question": "在一般的空調熱負荷計算中,對辦公室人員密度的設定值為多少?",
     "options": [
       "0.05 人/m²",
@@ -9036,7 +9207,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -9047,13 +9218,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辦公室人員密度與人體熱負荷",
+    "explanationSummary": "題目採一般辦公室的設計估算值0.2人/m²，相當於平均5 m²一人。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "建研所辦公室空間負荷建議輸入表採0.2人/m²，再依到場時段調整比例。例如100 m²的辦公區以這個密度估算，高峰時20人，人體顯熱與潛熱都需考慮；這不是法定容留人數，也不取代已知的配位、人數或使用時程。會議室與辦公區密度不同，不宜套同一固定值。",
+    "optionExplanations": [
+      "相當於每人20 m²，低於建研所該辦公模型的估算值。",
+      "每人5 m²，即1÷5＝0.2人/m²，與此題設定相符。",
+      "等於每人2 m²，高於本題一般辦公室的估算密度。",
+      "約每人1.33 m²，更為密集，不是本題所取設定值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜辦公類建築室內條件，辦公室負荷輸入表",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218738/7124d5a4-c97b-488d-9e6c-82f0b98fa014.pdf#page=160"
+      }
+    ]
   },
   {
     "id": "100-environment-27",
@@ -9698,7 +9896,7 @@
     "id": "100-environment-37",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築生態指標",
     "question": "有關綠建築生物多樣性指標之敘述,下列何者錯誤?",
     "options": [
       "公園用地之生物多樣性指標基準值大於科學園區的基準值",
@@ -9718,7 +9916,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國100年考題；以近考試年代的EEWH-BC手冊說明評分分類，不當成植物分類或直接套新版指標。",
     "image": "assets/100-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -9729,13 +9927,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "生物多樣性指標對原生植栽的評分認定",
+    "explanationSummary": "EEWH評估可將長期歸化且與當地生物共生良好的外來植物納入該欄認定；這不同於植物分類學的原生種。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "生物多樣性指標按基地類型查基準值，並從綠地、水岸棲地、植栽及土壤等條件評估。近考試年代的2012基本型手冊說明，長期歸化且共生良好的外來植物可為此指標比照原生植栽。這不是所有外來植物都可採用，也不改變植物學身分。C把評分認定一律排除，與手冊不同。",
+    "optionExplanations": [
+      "公園和科學園區在基準值表分開，公園基準較高。",
+      "水岸小生物棲地與綠地生態都在指標架構之內。",
+      "手冊非一律排除長期歸化且共生良好的非原生植栽。",
+      "題意為以生態方式管理土壤與病蟲害，不是現行藥劑使用建議。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜2012年綠建築評估手冊基本型：生物多樣性及植栽認定",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218755/dfe142b9-b571-4bef-9bd8-4c9f512be74b.pdf#page=28"
+      }
+    ]
   },
   {
     "id": "100-environment-38",
@@ -12207,7 +12432,7 @@
     "id": "101-environment-36",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與廢棄物減量",
     "question": "有關綠建築廢棄物減量指標之敘述,下列何者錯誤?",
     "options": [
       "載運廢土之運輸車離開工地前可覆蓋紗網以防塵",
@@ -12227,7 +12452,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "特別區分101年考試時及110年修正後的第13條。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -12238,19 +12463,46 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "考時土方運輸防塵覆蓋與減量措施",
+    "explanationSummary": "101年規定的車載土方覆蓋不接受普通紗網，應與現行可用的合規防塵網分開看。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "考時《營建工程空氣污染防制設施管理辦法》第13條要求密閉式貨廂，或以防塵布、其他不透氣覆蓋物緊密覆蓋並防掉落，普通紗網不符。鋪設車行路徑可降低揚塵，合格再生骨材及預鑄乾式工法則可再利用資源和減少源頭廢料。110年修正後的第13條允許符合條件的防塵網，不可套回101年。",
+    "optionExplanations": [
+      "普通紗網不是考時要求的不透氣覆蓋物。",
+      "鋼板或混凝土路面可減少車輛在裸土上的揚塵。",
+      "合格再生骨材可減少原生材料使用，但實案仍受配比與用途規範。",
+      "預鑄和乾式施工可減少現場濕作與施工廢料。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "環境部｜民國101年營建工程運輸防塵第13條函釋",
+        "url": "https://oaout.moenv.gov.tw/law/ExecutiveData.aspx?id=1634&media=print&type=2"
+      }
+    ]
   },
   {
     "id": "101-environment-37",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築評估",
     "question": "下列何種設計手法不是「CO2 減量指標」與「廢棄物減量指標」共同的計算優惠?",
     "options": [
       "建築物輕量化",
@@ -12270,7 +12522,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國101年考題；依2012年版綠建築評估手冊，不直接套用新版指標。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -12281,13 +12533,44 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐久性不是兩舊指標的共同優惠",
+    "explanationSummary": "2012年版 CO₂ 減量表有耐久化係數 D，但廢棄物減量表沒有相同的耐久性項目。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "對讀當年版手冊附表1-6及1-7。前者的綠構造計算明列輕量化、再生建材、耐久化，另外可納入舊結構再利用；後者透過構造別減量、再生建材及舊建築再利用等方式調整計分，但沒有同一個耐久化係數。耐久設計能減少長期更換與廢料，不代表它在兩張舊制評估表都獨立給予計算優惠。",
+    "optionExplanations": [
+      "輕量化可反映在CO₂估算與廢棄物計算的構造減量，不是要排除的一項。",
+      "再生建材在兩種評估都有可反映的計算項。",
+      "耐久化是CO₂減量表明列的係數，並非兩者獨立共用。",
+      "舊結構再利用可影響兩種評估，當年的表均有相關欄項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜2012年綠建築評估手冊附表1-6、1-7",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218755/dfe142b9-b571-4bef-9bd8-4c9f512be74b.pdf#page=140"
+      },
+      {
+        "title": "內政部建築研究所｜2012年版廢棄物減量指標評估表",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218755/dfe142b9-b571-4bef-9bd8-4c9f512be74b.pdf#page=141"
+      }
+    ]
   },
   {
     "id": "101-environment-38",
@@ -16325,7 +16608,7 @@
     "id": "103-environment-20",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給水與衛生設備",
     "question": "有關國內建築物熱水設備之敘述,下列何者正確?",
     "options": [
       "局部式熱水供給系統適用於大規模建築物,中央式熱水供應系統適用於較小規模之建築物",
@@ -16345,7 +16628,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國103年歷屆考題；水量換算的基準溫度不等於使用端出水溫度要求。",
     "image": "assets/103-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -16356,13 +16639,40 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "中央熱水系統的配管與設計水溫",
+    "explanationSummary": "向上式描述配管，貯熱水槽可設低層或高層，並非只能設一端。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "向上式指由下向上供給的配管方式，貯熱水槽可依熱源、壓力與循環條件設於低層或高層，不能只看配管名稱。分散且少量的需求可考慮局部式，需求較多或集中的可採中央式。建研所研究及之後給排水技術規範以60°C估算中央熱水供給量，不代表末端必須直接出水60°C。",
+    "optionExplanations": [
+      "把局部式與中央式的典型服務規模對調。",
+      "冷熱回收要看負荷能否配合；一般辦公用途不能只因要供冷氣就說特別適合。",
+      "向上式配管的貯槽並非只能在頂樓或底樓的其中一處。",
+      "供給量基準按60°C換算，不是80°C；也有不單按人數估算的用途。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜增修訂建築技術規則給排水系統及衛生設備條文與規範，第4章熱水設備",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMjQyLzE0NDc5Mjk5NDYxLnBkZg%3D%3D#page=136"
+      }
+    ]
   },
   {
     "id": "103-environment-21",
@@ -17443,7 +17753,7 @@
     "id": "103-environment-38",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築評估",
     "question": "綠建築標章中外殼節能設計EV 相較於現行法令合格基準EVc 強化多少%?",
     "options": [
       "10",
@@ -17463,7 +17773,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國103年考題；依當年適用之綠建築手冊，20%是基準差，不是實測節能率。",
     "image": "assets/103-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -17474,19 +17784,46 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外殼耗能基準再強化20%",
+    "explanationSummary": "當年綠建築外殼評估的 EV 上限約為 0.8 EVc，與法令合格基準相差20%。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "依考試當年版手冊的綠建築評估說明，建築外殼節能效率 EEV 以設計值 EV 除以法令標準 EVc 評估，綠建築臨界值約0.8。以 EVc 為基數，(EVc−0.8EVc)／EVc＝0.2，故答案20%。這是外殼評估基準的差異，不是所有項目的實際用電必然減少20%，也不套用其他年份或現行手冊版本。",
+    "optionExplanations": [
+      "10%會對應約0.9 EVc，不符題意。",
+      "EV 較 EVc 低20%，相當於 EEV 約0.8。",
+      "30%會對應約0.7 EVc。",
+      "40%會對應約0.6 EVc。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜2012年綠建築評估手冊：外殼耗能基準表2-4.1",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218738/7124d5a4-c97b-488d-9e6c-82f0b98fa014.pdf#page=65"
+      }
+    ]
   },
   {
     "id": "103-environment-39",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與水資源",
     "question": "綠建築之生態社區(EEWH-EC)評估系統包括五大軸向,分別為:\n①生態、\n②節能減廢、\n③健康舒適、 \n④社區機能、\n⑤治安維護。今欲對於非住宅為主的社區、街廓建築群(如商業區或科學園區)進行評估, 則需進行那些項目評估?",
     "options": [
       "①③④",
@@ -17506,7 +17843,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "依民國103年該題所考的2012年EEWH-EC分級。",
     "image": "assets/103-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -17517,14 +17854,41 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "非住宅社區採物理環境三軸",
+    "explanationSummary": "非住宅為主的社區評估生態、節能減廢及健康舒適，選①②③。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "EEWH-EC五範疇可分兩組：生態、節能減廢、健康舒適是物理環境；社區機能、治安維護是社區環境。商業區或科學園區屬考題所問的非住宅社區，2012版社區手冊按前三軸總分分級。不要把住宅型的完整軸向或鄉村住宅社區的其他分類移來套用。",
+    "optionExplanations": [
+      "加入社區機能且漏掉節能減廢。",
+      "①②③為非住宅社區評估的物理環境三軸。",
+      "治安維護不屬本題三軸，並漏掉節能減廢。",
+      "加入社區環境兩軸，卻漏掉健康舒適。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜2012年綠建築評估手冊－社區類，表1-5.4、1-5.5",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218753/89280156-8070-4f5e-8140-ce4c8fab9a4c.pdf#page=29"
+      }
+    ]
   },
   {
     "id": "103-environment-40",
@@ -17979,7 +18343,7 @@
     "id": "104-environment-07",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築氣候",
     "question": "圖中所示為臺南某一地區夏季的風頻圖(上方為北向),下列敘述何者錯誤?",
     "options": [
       "白天主要吹西風,晚上吹東南風",
@@ -17999,7 +18363,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -18010,7 +18374,7 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/104-07.webp",
@@ -18022,7 +18386,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "比較白天與夜間風頻圖",
+    "explanationSummary": "圖示晚上東南向風較常見，但不能由東南向長度說夜風較強；白天圖的粗線更醒目。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "原圖左為14時、右為22時，從中心往外的方向是風的來向，長度與頻度有關，線條粗細則按題圖表示風速。白天偏西、西南西，西南西相對西南線較粗；夜間主方向轉為東南、線條較細。西部近岸白天偏向岸、夜間轉離岸，與海陸風判讀相符。方向較常出現與平均風速較高是兩個不同概念。",
+    "optionExplanations": [
+      "左圖偏西、右圖偏東南，符合題圖。",
+      "左圖的西南西線比西南線粗，按其圖法表較高風速。",
+      "夜間線較細，不能用方向頻度推成夜間風速較強。",
+      "日夜的來向轉換符合題示臺南一處的夏季海陸風特徵，不代表每一日都如此。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央氣象署｜臺南弱綜觀降雨分析：日夜向岸風與離岸風",
+        "url": "https://south.cwa.gov.tw/file-manager/%E6%AA%94%E6%A1%88%E6%87%89%E7%94%A8%E5%8D%80/%E5%8A%A0%E5%80%BC%E7%A0%94%E7%A9%B6/%E6%A2%85%E9%9B%A8%E5%AD%A3%E5%8F%8A%E9%A2%B1%E9%A2%A8%E5%AD%A3%E6%9C%9F%E9%96%93%E8%87%BA%E5%8D%97%E5%9C%B0%E5%8D%80%E5%BC%B1%E7%B6%9C%E8%A7%80%E9%99%8D%E9%9B%A8%E5%88%86%E6%9E%90%E5%8F%8A%E5%85%B6%E6%A9%9F%E7%8E%87%E6%8C%87%E5%BC%95%E6%A8%A1%E7%B5%84%E5%8C%96%E4%BD%9C%E6%A5%AD%E7%B5%B1%E8%A8%88.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "104-environment-08",
@@ -21417,7 +21808,7 @@
     "id": "105-environment-19",
     "year": 105,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給水與衛生設備",
     "question": "關於給水設備之敘述,下列何者錯誤?",
     "options": [
       "建築物之最高容許水壓,約在1~3 kg/cm² 之間",
@@ -21437,7 +21828,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國105年歷屆考題；題中的其他概估參數並非通用法定值。",
     "image": "assets/105-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -21448,13 +21839,40 @@
     "originalQuestionLabel": "105 年建築環境控制｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "區分器具水壓、減壓門檻與用水估算",
+    "explanationSummary": "不能把1至3 kgf/cm²當成建築給水的通用最高水壓；考題考的是設計減壓門檻。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "建築物給水排水設備設計技術規範第3.4.6節規定，一般給水壓力超過3.5 kgf/cm²時應採中間水槽、減壓閥等措施，實際壓力還應檢查器具需求、管損與高程。B、C、D是題目採用的分區與容量經驗估算，並非法定通用值；受水槽規範的最低容積另按設計用水量計算。",
+    "optionExplanations": [
+      "混淆器具適用水壓與建築給水減壓門檻，不應當成通用最高水壓。",
+      "分區可控制高層靜壓；50 m是題示概估，不是各案必須值。",
+      "用水量須依用途及人數估算；100至120 L是題示估算。",
+      "一天用水量的一半可作概估，但規範不要求各案固定採一半。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築環境控制原題",
+        "url": "assets/105-environment/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物給水排水設備設計技術規範第3.2.3、3.4.6節",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf"
+      }
+    ]
   },
   {
     "id": "105-environment-20",
@@ -45708,13 +46126,13 @@
     "id": "114-environment-23",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水設備",
     "question": "依據「建築技術規則建築設備編」排水系統應裝設衛生上必要之設備,並依規定裝設截留器、 分離器之建築物,下列何者錯誤?",
     "options": [
-      "市場−油脂截留器",
-      "飲食店−油脂截留器",
-      "停車場−油水分離器",
-      "旅館房間−油水分離器"
+      "市場－油脂截留器",
+      "飲食店－油脂截留器",
+      "停車場－油水分離器",
+      "旅館房間－油水分離器"
     ],
     "answer": 3,
     "acceptedAnswers": [
@@ -45728,7 +46146,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國114年考題；建築技術規則建築設備編第29條第2項。",
     "image": "assets/114-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -45737,11 +46155,9 @@
     "originalAnswer": "D",
     "questionNo": 23,
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 23 題",
-    "textStatus": "needs-review",
-    "extractionIssues": [
-      "數學排版需對照附圖"
-    ],
-    "explanationStatus": "pending",
+    "textStatus": "native",
+    "extractionIssues": [],
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/114-23.webp",
@@ -45753,7 +46169,35 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "油脂截留器與油水分離器的用途",
+    "explanationSummary": "旅館客房不是設備編第29條規定必須設油水分離器的場所。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "設備編第29條第2項按排水來源分類。市場、飲食店與旅館等如附設食品烹飪或調理場所，對該場所水盆及容器落水設油脂截留器；停車場和車輛保養等列舉場所則設油水分離器。旅館內有廚房，不表示客房排水就要設油水分離器；要就各使用部位和排水種類判斷。",
+    "optionExplanations": [
+      "市場若有食品烹飪或調理，相關水盆與容器排水應裝油脂截留器。",
+      "飲食店的烹飪或調理排水屬油脂截留器適用範圍。",
+      "停車場是第29條明列的油水分離器適用場所。",
+      "旅館客房不像停車場或保養等列舉場所，不能以旅館名稱直接要求油水分離器。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設備編第29條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=29"
+      }
+    ]
   },
   {
     "id": "114-environment-24",

@@ -224,7 +224,7 @@
     "id": "97-environment-05",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "有關建築物之室內環境基準,下列何者正確?",
     "options": [
       "一氧化碳(CO)於100 ppm 以下",
@@ -244,7 +244,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國97年考題；按環保署2005年公告之建議值，非追溯套用現行法。",
     "image": "assets/97-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -255,13 +255,44 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "二氧化碳濃度與換氣",
+    "explanationSummary": "考試時的一般室內空氣品質建議值以二氧化碳1,000 ppm作為選項中的正確值。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "當時環保署2005年第二類室內空氣品質建議值，二氧化碳為8小時值1,000 ppm。這可用於判讀人員活動與換氣，並非表示只有二氧化碳一項就能評定整體空氣品質。現行《室內空氣品質標準》對適用的公告場所仍規定二氧化碳8小時值1,000 ppm，但不可把後來法規追溯為考題當時的法源。",
+    "optionExplanations": [
+      "把一氧化碳上限定為100 ppm過高，不符合該建議值。",
+      "題示的1,000 ppm與當時第二類二氧化碳建議值相符。",
+      "懸浮微粒須辨明粒徑與時間，0.5 mg/m³即500 μg/m³，不是當時表列的第二類PM₁₀二十四小時值。",
+      "室內氣流速度屬熱舒適或通風條件，不能拿1.5 m/s當作該室內空氣品質建議表的污染物濃度值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜表2-2 環保署當年室內空氣品質建議值",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xNTYyLzE0NDc5MzAwMDgxLnBkZg%3D%3D#page=26"
+      },
+      {
+        "title": "環境部｜現行公告場所室內空氣品質標準值",
+        "url": "https://www.moenv.gov.tw/affairs/atmospheric-environment/indoor-air-quality-management/indoor-air-quality-testing-methods/2300.html"
+      }
+    ]
   },
   {
     "id": "97-environment-06",

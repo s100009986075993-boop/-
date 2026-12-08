@@ -3,6 +3,9 @@ from pathlib import Path
 import json,re,fitz
 ROOT=Path(__file__).resolve().parents[1]
 FIXES={
+ '99-environment-40':{'options':['此地區經常性的吹北風,而無南風','該處有明顯的海陸風現象','北北西風的出現強風的頻率最高','放射線的粗細程度表示風速的強弱']},
+ '114-environment-23':{'options':['市場－油脂截留器','飲食店－油脂截留器','停車場－油水分離器','旅館房間－油水分離器']},
+
  '104-structure-11':{'question':'下圖所示之鋼製桁架受外力作用，則斜桿 ab 所承受的內力為：'},
  '104-structure-13':{'question':'下列三圖之鋼梁斷面、跨度、材料均相同，受圖中之垂直靜載重作用時，中央點 B 之變形量，由大到小之排列順序為：'},
  '104-structure-21':{'options':['P 向上','P 向下','√2 P 向右上方 45°','√2 P 向左下方 45°']},
