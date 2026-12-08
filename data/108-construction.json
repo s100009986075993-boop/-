@@ -401,7 +401,7 @@
     "id": "108-construction-09",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚石構造",
     "question": "有關紅磚牆體砌築施工之規定,下列敘述何者錯誤?",
     "options": [
       "砌磚時應四周同時並進,每日所砌高度不得超過1 公尺,收工時須砌成階梯形接頭,其露出於接縫之水泥砂漿應在未凝固前刮去,並用草蓆或監造人核可之覆蓋物遮蓋妥善養護",
@@ -421,7 +421,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國108年考題，依紅磚規範第7.5節；不可把紅磚的預濕和砌築限制套用到不同砌體。",
     "image": "assets/108-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -432,13 +432,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "紅磚砌築含水狀態",
+    "explanationSummary": "紅磚進場儲存保持乾燥，不等於乾磚直接砌築。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "依磚構造規範 §7.5，砌築前預濕到飽和面乾：磚孔隙先吸水，表面不留游離水，才不會從新拌灰縫抽走太多水分。乾燥紅磚反而容易吸水，妨礙砂漿水化和界面黏結。把第 (1) 款儲放條件與第 (2) 款砌築前處理分開，便能看出 C 顛倒了兩個階段。",
+    "optionExplanations": [
+      "第 (8) 款確有紅磚每日砌高 1 公尺上限、停工接頭形狀和覆蓋養護要求。",
+      "第 (7) 款要求接觸面灰漿飽滿、灰縫 8–10 mm，並列出頂層填縫與補強作法。",
+      "完全乾燥的紅磚容易吸走砂漿的水，正確狀態是飽和面乾。",
+      "第 (10) 款規定預設鐵件、楔形木磚時須在砌築過程妥善安置，並處理防腐。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部《建築物磚構造設計及施工規範》第 7.5 節",
+        "url": "https://www.nlma.gov.tw/uploads/files/21f35e1b0052a5fa64a7d0d7fd09a73f.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "108-construction-10",
@@ -1144,7 +1171,7 @@
     "id": "108-construction-24",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚石構造",
     "question": "8 層樓高的大學宿舍主結構之外的紅磚隔間牆,若全部改採RC 構造,將會有何改變?",
     "options": [
       "增加整體建築物重量",
@@ -1164,7 +1191,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1175,13 +1202,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "隔間牆自重比較",
+    "explanationSummary": "在隔間尺寸相近的題設下，普通鋼筋混凝土隔間自重較大。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "隔間雖不是主結構，牆重仍是永久載重並傳到樓板及梁。先用相近的牆面積與厚度比較，則體積大致相同，重量依材料單位重而定；通常同體積的普通 RC 較重，故題意選 A。若實案改用明顯較薄的牆或特殊輕質材料，則必須依構造圖重算每平方米重量，不能只看材料名稱。",
+    "optionExplanations": [
+      "同量體下普通 RC 的單位重通常較大，非承重隔間自重同樣計入永久載重。",
+      "裂縫也與收縮、養護、配筋、拘束與施工接縫有關，不能由材質替換必然推出。",
+      "隔音取決於整體牆面質量、縫隙和側向傳音，不能直接說隔壁一定更容易聽見。",
+      "地震倒塌風險須檢核固定、支承、層間變形及面外行為，增加重量不等於必然更易倒塌。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築技術規則建築構造編第15條（牆壁量重）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "108-construction-25",
@@ -2523,7 +2577,7 @@
     "id": "108-construction-52",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚石構造",
     "question": "依據磚構造設計及施工規範,下列敘述何者錯誤?",
     "options": [
       "磚造建築物,建築物高度不得超過9 公尺,簷高不得超過7 公尺",
@@ -2543,7 +2597,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國108年考題，依磚構造規範第1–3章一般規定。特殊設計仍須按適用條件判斷。",
     "image": "assets/108-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2554,13 +2608,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "磚造高度、灰漿與埋管",
+    "explanationSummary": "埋管並非一律禁止，關鍵是不得削弱結構或破壞防火。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "第 1 章限制普通磚造建築物的總高與簷高；第 2 章分別規定磚與砌築用砂漿的強度，不能混用；第 3 章則針對屋頂和陽臺等自由端牆體規定補強。§3.5 對埋管採安全及防火的性能限制，而非一律不得埋管。這不是任意開深槽的許可，實務仍應檢查牆體、管位與防火需求。",
+    "optionExplanations": [
+      "普通磚造建築物在 §1.3.2 的建築物高與簷高分別受 9 m 與 7 m 限制。",
+      "第 2 章紅磚牆用水泥砂漿設計抗壓強度下限為 100 kgf/cm²，這不是紅磚本身的強度。",
+      "§3.4 要求以 RC 梁柱補強這些面外較易傾倒的牆體，不可只用磚砌。",
+      "§3.5 要求不影響結構安全與防火，不是全面禁止，故此敘述錯誤。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部《建築物磚構造設計及施工規範》第 1 至 3 章",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/246"
+      }
+    ]
   },
   {
     "id": "108-construction-53",

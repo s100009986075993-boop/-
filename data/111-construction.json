@@ -46,7 +46,7 @@
     "id": "111-construction-02",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火構造",
     "question": "關於具有1 小時以上防火時效之牆壁,下列敘述何者錯誤?",
     "options": [
       "鋼筋混凝土造、鋼骨鋼筋混凝土造或鋼骨混凝土造厚度在6 公分以上者",
@@ -66,7 +66,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,13 +77,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第 73 條一小時牆壁防火時效",
+    "explanationSummary": "列舉的 RC、SRC 及鋼骨混凝土牆至少厚 7 公分。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "建築設計施工編第 73 條按材料列出具一小時以上防火時效的牆構造。RC、SRC 或鋼骨混凝土須達 7 公分。鋼骨覆面應核對雙面的各別厚度，不能把兩面加總來抵充一面不足；不採列舉做法時，仍可能採符合中央主管建築機關認可的同等以上防火性能構造。",
+    "optionExplanations": [
+      "列舉厚度至少 7 公分，6 公分不足。",
+      "鋼骨雙面覆鐵絲網水泥粉刷各至少 3 公分，列舉砌材則各至少 4 公分。",
+      "磚石、無筋混凝土或水泥空心磚達 7 公分屬列舉路徑。",
+      "經中央建築主管機關認可的同等以上構造也是條文路徑。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 1,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第73條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=73"
+      }
+    ]
   },
   {
     "id": "111-construction-03",
@@ -2768,7 +2795,7 @@
     "id": "111-construction-55",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工與設計",
     "question": "依據「建築物無障礙設施設計規範」設置無障礙樓梯雙層扶手時,下圖中扶手A 及B 的高度為何?",
     "options": [
       "A = 65 cm 及B = 75 cm",
@@ -2788,7 +2815,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2799,7 +2826,7 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/111-55.webp",
@@ -2811,7 +2838,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙層扶手高度",
+    "explanationSummary": "圖 A 下層扶手 65 公分，圖 B 上層扶手 85 公分。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "規範 §304.1 對無障礙樓梯的雙道扶手，指定低道 65、高道 85 公分。讀圖先辨認兩條可抓握的扶手，別把圖中外側欄杆高度或單道扶手的 75–85 公分範圍移用到雙道。雙道的目的，是讓不同可及高度的人有可用的握持位置。",
+    "optionExplanations": [
+      "A 的 65 正確，B 應為 85 而非 75。",
+      "70 和 80 都不是圖示雙道樓梯扶手的指定高度。",
+      "A 65 與 B 85 均相符。",
+      "B 的 85 正確，A 應為 65 而非 60。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 6,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範（108年施行版及勘誤）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      }
+    ]
   },
   {
     "id": "111-construction-56",
@@ -3102,7 +3156,7 @@
     "id": "111-construction-62",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工圖",
     "question": "依「公共建築物建造執照無障礙設施工程圖樣種類及說明書應標示事項表」規定,應標示之構造詳圖比例尺為何?",
     "options": [
       "無規定",
@@ -3122,7 +3176,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3133,13 +3187,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建照構造詳圖最小比例尺",
+    "explanationSummary": "無障礙設施構造詳圖的比例尺不得小於 1:50。",
+    "explanationBatch": "2026-12-07-78",
+    "solution": "先看題問的圖種是構造詳圖，不是位置圖或全棟平面圖。考時舊表定 1:50 為最小比例，使設施尺寸和作法可供清楚審查。同一物件畫成 1:20 比 1:50 大，可更詳細；1:100 及 1:200 則更小。112 年新版表名刪除「公共建築物」，實務請比對新版表與適用範圍。",
+    "optionExplanations": [
+      "舊表設有構造詳圖比例尺下限。",
+      "1:50 就是題示詳圖的最小比例。",
+      "1:100 使物件紙面投影更小，未達最小比例。",
+      "1:200 更小，也不符合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "澎湖縣政府轉載內政部｜考時公共建築物建照無障礙設施工圖表",
+        "url": "https://www.penghu.gov.tw/uploaddowndoc?file=unit02%2F201207161617320.pdf&filedisplay=%E6%96%B0%E5%BB%BA%E5%85%AC%E5%85%B1%E5%BB%BA%E7%AF%89%E7%89%A9+%E2%94%80+%E7%9B%B8%E9%97%9C%E6%B3%95%E4%BB%A4+%E2%94%80+%E6%A8%99%E7%A4%BA.pdf&flag=doc#page=1"
+      }
+    ]
   },
   {
     "id": "111-construction-63",
