@@ -46,7 +46,7 @@
     "id": "97-environment-02",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "有關吸音構造之特性,下列敘述何者正確?",
     "options": [
       "多孔性材料主要吸音頻域為中、低頻域",
@@ -66,7 +66,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,13 +77,40 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "多孔性材料、穿孔板與吸音頻帶",
+    "explanationSummary": "穿孔面板配背腔及多孔填材可擴寬有效吸音頻帶，並非任何構造在所有頻率必然提升。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "穿孔板與背後空氣可在特定頻段共振，配合玻璃棉等多孔材料的耗散，有利於寬頻吸音。沖孔率、孔徑、厚度、背腔深度及填材位置都會改變頻率響應。C 是官方答案，應按題意理解為適當組合可涵蓋較多頻帶，而非每個頻率統統升高。",
+    "optionExplanations": [
+      "一般薄型多孔材偏中高頻吸音，低頻要靠較厚材料或適當背腔。",
+      "板式共振器的空氣腔加深時，通常有助將共振往低頻調，而非愈深愈高。",
+      "穿孔板加多孔層可藉互補增加有效頻帶，C 最合題意。",
+      "穿孔率會改變阻抗和共振頻率，不能視為對中高頻都無影響。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "穿孔板與多孔吸音層的實驗研究",
+        "url": "https://journals.sagepub.com/doi/10.1177/1351010X19886588"
+      }
+    ]
   },
   {
     "id": "97-environment-03",

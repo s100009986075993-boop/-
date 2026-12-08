@@ -20190,5 +20190,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-137",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 137,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風與開口流量",
+    "question": "小型外牆通風口兩側壓差為 9.6 Pa，開口近似單向流動。幾何淨開口面積 0.50 m²、流量係數 0.60，空氣密度 1.20 kg/m³；題設用孔口式 Q＝Cd A√(2ΔP/ρ)。流量約為何？",
+    "options": [
+      "1.20 m³/s",
+      "2.00 m³/s",
+      "4.80 m³/s",
+      "0.30 m³/s"
+    ],
+    "answer": 0,
+    "solution": "由壓差換算理想流速，√(2×9.6÷1.20)＝4.00 m/s。乘流量係數 0.60 後，開口平均流速約 2.40 m/s；再乘所給截面 0.50 m²，流量為 1.20 m³/s。此簡化估算依題設的壓差均一且單向流動。",
+    "explanation": "由壓差換算理想流速，√(2×9.6÷1.20)＝4.00 m/s。乘流量係數 0.60 後，開口平均流速約 2.40 m/s；再乘所給截面 0.50 m²，流量為 1.20 m³/s。此簡化估算依題設的壓差均一且單向流動。",
+    "optionExplanations": [
+      "正確：壓差先轉速度，再乘係數和面積。",
+      "只有理想流速乘面積，少計流量係數。",
+      "將根號內的16直接當速度，少開平方。",
+      "只把面積乘係數，缺少速度，量綱不是流量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：AirflowNetwork Model",
+        "url": "https://bigladdersoftware.com/epx/docs/23-2/engineering-reference/airflownetwork-model.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-138",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 138,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "衛生給水與混合熱平衡",
+    "question": "某混合試驗，22°C 冷水每分鐘 6 kg，58°C 熱水每分鐘 4 kg。兩者比熱相同，達穩態且不與外界換熱、無相變。理想出口水溫為何？",
+    "options": [
+      "32.8°C",
+      "36.4°C",
+      "40.0°C",
+      "43.6°C"
+    ],
+    "answer": 1,
+    "solution": "熱水失熱等於冷水得熱，令出口溫度為 T，則 4(58−T)＝6(T−22)。即 10T＝4×58＋6×22＝364，故 T＝36.4°C。溫度比未加權的中點 40°C 更靠近冷水，因為冷水的質量流率較大。",
+    "explanation": "熱水失熱等於冷水得熱，令出口溫度為 T，則 4(58−T)＝6(T−22)。即 10T＝4×58＋6×22＝364，故 T＝36.4°C。溫度比未加權的中點 40°C 更靠近冷水，因為冷水的質量流率較大。",
+    "optionExplanations": [
+      "對應熱水只佔約三成，不符合題設。",
+      "正確：依相同的比熱，將兩個溫度按質量流率加權即可。",
+      "兩個溫度的算術平均只適合等質量流率。",
+      "將冷、熱的流率 6 與 4 對調，答案會偏暖。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "OpenStax University Physics：Specific Heat and Calorimetry",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-139",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 139,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明物理與漫反射",
+    "question": "不透光且不自行發光的漫反射牆面，對入射光的反射率為 0.65，均勻照度為 400 lx。反射光在所有方向加總的出射度為何？",
+    "options": [
+      "140 lm/m²",
+      "400 lm/m²",
+      "260 lm/m²",
+      "615 lm/m²"
+    ],
+    "answer": 2,
+    "solution": "照度 400 lx 等於每平方公尺入射 400 lm。反射率是反射光通量與入射光通量的比例，因此每平方公尺反射的光通量是 400×0.65＝260 lm/m²。這是由單位面積射出的總光量，不是某一方向的亮度。",
+    "explanation": "照度 400 lx 等於每平方公尺入射 400 lm。反射率是反射光通量與入射光通量的比例，因此每平方公尺反射的光通量是 400×0.65＝260 lm/m²。這是由單位面積射出的總光量，不是某一方向的亮度。",
+    "optionExplanations": [
+      "乘 0.35 得到未反射的部分。",
+      "400 是入射量，未扣除吸收。",
+      "正確：照度乘光反射率，得到每單位面積的反射光通量。",
+      "反射率不是除數；不自行發光時反射不會超過入射。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Illuminating Engineering Society：Lambertian units of luminance",
+        "url": "https://ies.org/definitions/lambertian-units-of-luminance/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-140",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 140,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內空氣品質與戶外煙霧",
+    "question": "社區活動中心有煙霧應變計畫。戶外突發高粒狀污染且室內無明顯源頭，空調可調外氣及循環過濾，但須維持計畫設定的安全最低外氣與適當壓力。何種策略較合適？",
+    "options": [
+      "立刻將戶外風門全開，盡可能通風。",
+      "永久封住所有外氣風門且不監控。",
+      "將室內調成大幅負壓，提高未經過濾的外氣滲入。",
+      "按計畫調整外氣至允許的必要量，使用相容的有效過濾並監測，事件後恢復。"
+    ],
+    "answer": 3,
+    "solution": "當主要粒狀污染源在戶外，依應變計畫管理外氣及滲漏途徑，並加強相容設備的粒狀物過濾。在保留必要通風、適當壓力及室內條件下調整，不宜一律全開或全關。室外空氣改善後再依計畫恢復正常運轉。",
+    "explanation": "當主要粒狀污染源在戶外，依應變計畫管理外氣及滲漏途徑，並加強相容設備的粒狀物過濾。在保留必要通風、適當壓力及室內條件下調整，不宜一律全開或全關。室外空氣改善後再依計畫恢復正常運轉。",
+    "optionExplanations": [
+      "外氣全開可能提高室內粒狀污染物。",
+      "永久封閉忽略必要通風及室內污染源。",
+      "負壓可能使未過濾外氣滲入更多。",
+      "正確：兼顧減少進入、濾除、最低通風及監測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. EPA：Wildland Fire Smoke, Questions for Community Leaders",
+        "url": "https://www.epa.gov/wildfires/frequent-questions-about-wildland-fire-smoke-community-leaders"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-141",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 141,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明與時間調變",
+    "question": "LED 燈具滿亮時視覺正常，改用指定調光器到低亮度時，有人移動視線會覺得光輸出不穩；同點的平均照度與色溫仍合格。要檢查時間光調變，哪項最直接？",
+    "options": [
+      "以足夠取樣率記錄低亮的光輸出時間波形，與滿亮工況比較。",
+      "只再量平均照度，增加小數位數。",
+      "只比較燈具光通量與用電瓦數。",
+      "只檢查色溫是否隨亮度改變，不記錄亮暗變化。"
+    ],
+    "answer": 0,
+    "solution": "時間光調變是光輸出隨時間起伏。調光器與驅動器在不同調光點可提供不同的電流波形。因此平均照度合格不表示亮度穩定；記錄低亮度下的時間波形，才可分析起伏、頻率和形狀是否隨調光而改變。",
+    "explanation": "時間光調變是光輸出隨時間起伏。調光器與驅動器在不同調光點可提供不同的電流波形。因此平均照度合格不表示亮度穩定；記錄低亮度下的時間波形，才可分析起伏、頻率和形狀是否隨調光而改變。",
+    "optionExplanations": [
+      "正確：直接記錄低亮工況的時間變量，且設滿亮作對照。",
+      "平均值無法還原週期變化，小數位數也無法解決。",
+      "光效衡量平均輸出及功率，不呈現時間波形。",
+      "色溫反映外觀色調，並非亮暗變化的量測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE：Flicker Basics，時間光調變",
+        "url": "https://www.energy.gov/cmei/ssl/flicker-basics"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-142",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 142,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風管聲學與消音器",
+    "question": "會議室的風管消音器只以對上游聲音的插入損失選型。題設已排除外牆旁路、機械振動與箱體漏氣，但高速送風時下游仍出現額外噪聲。應優先補查什麼資料？",
+    "options": [
+      "只有送風溫差，需要把它換算成聲學表現。",
+      "設計風速下的消音器氣流自生噪音，並與衰減後的上游噪音一起評估。",
+      "只比較零風量時各候選型號的插入損失。",
+      "直接將插入損失讀值視為會議室接收音級。"
+    ],
+    "answer": 1,
+    "solution": "插入損失描述傳入聲音因插入元件所受的衰減，不表示元件在有氣流時不生聲。氣流穿過消音器通道時可能形成自生噪音；選型應在設計流速比較各頻帶的衰減和氣流自生聲功率，再評估下游接收值。",
+    "explanation": "插入損失描述傳入聲音因插入元件所受的衰減，不表示元件在有氣流時不生聲。氣流穿過消音器通道時可能形成自生噪音；選型應在設計流速比較各頻帶的衰減和氣流自生聲功率，再評估下游接收值。",
+    "optionExplanations": [
+      "送風溫差不直接反映氣流造成的分頻聲功率。",
+      "正確：傳入聲衰減與氣流自生噪音都影響下游結果。",
+      "零風量插入損失不能描述高速氣流造成的新聲源。",
+      "衰減量不是接收端音級，仍需考慮原聲源及傳遞路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Noise and Vibration Control，消音器自生噪音",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/a23_ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-143",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 143,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "生活給水與停滯支管",
+    "question": "整修拆除茶水設備後，給水支管仍由活躍幹管分出數公尺，末端封帽且確定不再使用。幹管每日有正常用水。要直接減少這段支管的水滯留，哪個做法較合適？",
+    "options": [
+      "提高幹管供水壓力，使水穿過已封帽的管段。",
+      "增加其他正常器具的用水，視為已替封帽管換水。",
+      "由合格人員依核准做法在靠近幹管的分出點移除或斷開廢棄支管，避免長盲端。",
+      "加厚封帽管的保溫，讓管內的水定時更換。"
+    ],
+    "answer": 2,
+    "solution": "幹管雖有正常流量，封帽支管沒有出水端，因此水不會沿全長持續通過，可能有較長水齡。若確定支管已廢棄，按核准方式在靠近分出點移除長死管，可直接去除滯留空間；提高壓力或加保溫都不會新增換水路徑。",
+    "explanation": "幹管雖有正常流量，封帽支管沒有出水端，因此水不會沿全長持續通過，可能有較長水齡。若確定支管已廢棄，按核准方式在靠近分出點移除長死管，可直接去除滯留空間；提高壓力或加保溫都不會新增換水路徑。",
+    "optionExplanations": [
+      "壓力升高不會增設出水端。",
+      "幹管換水不等於封帽段已完整換水。",
+      "正確：在分出點附近取消不用的長盲端。",
+      "保溫改變熱傳，不會使封閉端產生貫穿流。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. EPA WaterSense at Work §1.6：Water Quality",
+        "url": "https://www.epa.gov/system/files/documents/2025-05/ws-commercial-watersense-at-work_section1.6_water_quality_considerations.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-144",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 144,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調室內配風",
+    "question": "會議室外氣總量與送風總量均達設計值，但示蹤觀察發現，清潔送風由天花風口射出後立即進入鄰近回風口，遠處使用區換氣不足。哪項改善最直接？",
+    "options": [
+      "只在機房重測總外氣量，維持既有風口配置。",
+      "提高鄰近回風量，讓送風更快被同一回風口吸入。",
+      "將設在使用區的感測點移到回風口旁，用其結果代替使用區。",
+      "調整送回風口配置或射流方向，避免送風短路，再確認使用區成效。"
+    ],
+    "answer": 3,
+    "solution": "有效換氣除了總風量，還取決於清潔空氣是否進入使用區。送風直接進回風屬於氣流短路；應修正風口相對位置或出風方向，再量測總風量並核對使用區的實際氣流。只依總風量儀表判斷會漏掉此類配風問題。",
+    "explanation": "有效換氣除了總風量，還取決於清潔空氣是否進入使用區。送風直接進回風屬於氣流短路；應修正風口相對位置或出風方向，再量測總風量並核對使用區的實際氣流。只依總風量儀表判斷會漏掉此類配風問題。",
+    "optionExplanations": [
+      "總量已達標，不能排除場內分布失衡。",
+      "讓回風更快攔截送風可能加劇短路。",
+      "挪感測點只會改變量測位置，不能改善原使用區。",
+      "正確：調整射流與回風的空間關係，再到使用區驗證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Room Air Distribution，避免氣流短路",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch58/a23_ch58_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];

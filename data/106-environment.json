@@ -329,7 +329,7 @@
     "id": "106-environment-06",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境與熱舒適",
     "question": "下列關於熱舒適性指標之敘述何者錯誤?",
     "options": [
       "WBGT主要用於評估戶外的熱舒適性",
@@ -349,7 +349,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -360,13 +360,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱舒適指標的輸入與適用條件",
+    "explanationSummary": "題目的有效溫度 ET 可考慮風速，不能說無法評估其影響。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "早期有效溫度 ET 的概念是比較人體在不同溫度、濕度和空氣流速下的等效冷暖感；風速會改變對流與汗液蒸發。不要把某些固定風速條件下畫出的等效溫度線，誤認成整個指標不考慮風速。ET、ET*、SET* 等同名近似指標的定義也不完全相同。",
+    "optionExplanations": [
+      "戶外有日照的熱壓力評估常用 WBGT；它也有室內或無日照的用法，不是僅限戶外。",
+      "有效溫度圖表可比較不同氣流速度下的效果；「無法評估」不符合本題所指的有效溫度。",
+      "PMV 用於預測群體在指定室內熱環境的平均熱感，不等於個人票數。",
+      "MRT 是平均輻射溫度，描述人體與周遭表面間的輻射交換；濕度須另以空氣濕度等變數表示。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：Evaporative Cooling，有效溫度與風速",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch53/a23_ch53_si.aspx"
+      }
+    ]
   },
   {
     "id": "106-environment-07",
@@ -814,7 +841,7 @@
     "id": "106-environment-14",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "音環境與隔音",
     "question": "有關單層隔音構造之重合(coincidence)頻率之敘述,下列何者錯誤?",
     "options": [
       "構造材料愈厚,構造重合頻率有愈高之趨勢",
@@ -834,7 +861,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -845,13 +872,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "均質單層板的重合臨界頻率",
+    "explanationSummary": "同一種均質板材，加厚會降低重合臨界頻率，而非升高。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "重合是入射聲波沿板面的波長與板的彎曲波長匹配，隔音量可能出現低谷。單層均質薄板近似下，臨界頻率與 √(面密度／彎曲剛度) 成正比。厚度 h 增加時，面密度約隨 h 增加，剛度約隨 h³ 增加，因此臨界頻率約與 1/h 成正比。",
+    "optionExplanations": [
+      "厚度增加時剛度的增幅更大，重合臨界頻率反而降低，故為本題錯項。",
+      "其他參數不變時，密度增加使面密度增加，臨界頻率有上升趨勢。",
+      "同面密度下，提高材料彎曲剛度會使重合臨界頻率降低。",
+      "官方指定 A；此句不宜外推成通則。聲橋可造成結構傳聲，會改變特定構造的隔音低谷，但單層均質薄板的重合臨界頻率公式沒有通用的聲橋修正項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：Sound and Vibration，單層板重合臨界頻率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch08/F25_Ch08_si.aspx"
+      }
+    ]
   },
   {
     "id": "106-environment-15",
@@ -1314,7 +1368,7 @@
     "id": "106-environment-23",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防與煙控",
     "question": "有關建築物之煙控與防排煙設備之敘述,下列何者錯誤?",
     "options": [
       "防煙垂壁可分為固定式與活動式二種。地下建築之地下通道的垂壁深度規定通常較一般建築物之垂壁深度為高",
@@ -1334,7 +1388,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1345,13 +1399,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "煙層、蓄煙與壓差控制",
+    "explanationSummary": "挑空大空間不能只靠增加防煙垂壁來有效控制煙流。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "防煙垂壁可配合天花形成蓄煙空間，延緩上方煙層向相鄰區域蔓延；大空間煙控則還須看火羽流、蓄煙容積、煙層高度、排煙及補氣。垂壁可作為整體系統的一部分，不能由數量多就推論煙控有效。",
+    "optionExplanations": [
+      "防煙垂壁可固定或在防災時降下；本題比較的是兩種場所的歷史規定，不是以一個尺寸通用。",
+      "適當設計的自然蓄排煙系統可利用熱煙浮力讓煙上升，再由開口排出；風壓與補氣仍會影響效果。",
+      "大型挑空要配合整體的煙層、排煙與補氣設計，不能靠大量垂壁取代。",
+      "相鄰區劃之間可利用機械送排風建立相對壓差，使空氣從較清潔的保護區流向起火區，抑制煙擴散。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：挑空中庭及大型開闊空間煙控研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=37471"
+      }
+    ]
   },
   {
     "id": "106-environment-24",

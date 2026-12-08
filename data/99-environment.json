@@ -241,7 +241,7 @@
     "id": "99-environment-05",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市氣候",
     "question": "下列何者不屬於行人風場是否安全或舒適的主要評估項目?",
     "options": [
       "風速變動性",
@@ -261,7 +261,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -272,19 +272,46 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "行人風場：風速結果與風向輸入",
+    "explanationSummary": "評估行人安全舒適主要看風速、陣風及發生頻率；風向是分析情境，不是單獨的安全尺度。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "用長期風玫瑰選取來風方向與出現頻率，再分析各向來風下地面行人位置的速度與陣風。入口和建物角隅易受局部加速，應檢查上述結果是否符合通行或停留等活動所需的舒適與安全門檻。B 不是不重要，而是風向本身不能直接判定行人可接受程度。",
+    "optionExplanations": [
+      "風速不穩定會有較強瞬時運動，可能影響步行。",
+      "風向對分析重要，但不直接代替行人風速標準，故選。",
+      "角隅強風可能局部不適或有危險，需要檢查。",
+      "陣風可能超過行走或站立可接受門檻，屬相關評估。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "City of London：Wind Microclimate Guidelines（行人舒適與安全）",
+        "url": "https://www.cityoflondon.gov.uk/assets/Services-Environment/wind-microclimate-guidelines.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "99-environment-06",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "下列何者不屬於評估室內空氣品質的因子?",
     "options": [
       "空氣齡",
@@ -304,7 +331,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -315,13 +342,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外氣量、換氣率與空氣齡",
+    "explanationSummary": "氣流方向能幫助辨識污染路徑，但不能單獨量化通風或空氣更新能力。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "換氣量衡量每時間帶入或排出多少空氣，換氣率以空間容積標準化（例如外氣量 Q/V），空氣齡反映某位置的空氣自進入後平均經過時間。相對地室內風向只表方向，不能單獨推算污染濃度或更新快慢；實際仍要掌握污染源與氣流路徑。",
+    "optionExplanations": [
+      "空氣齡可用來衡量空氣更新快慢及分布差異。",
+      "換氣量關係到外氣稀釋或排除污染物的能力。",
+      "室內風向僅描述氣流方向，是本題排除項。",
+      "換氣率為流量對容積的量化，有助比較通風。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：Ventilation and Infiltration（外氣量與空氣齡）",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch16/F25_Ch16_si.aspx"
+      }
+    ]
   },
   {
     "id": "99-environment-07",
@@ -651,7 +705,7 @@
     "id": "99-environment-13",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內溫熱",
     "question": "有關溫熱環境之敘述,下列何者錯誤?",
     "options": [
       "冷氣機有除濕效果,晾衣服易乾",
@@ -671,7 +725,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -682,13 +736,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "含濕環境與靜電累積",
+    "explanationSummary": "常見室內條件下，低濕度更容易積聚靜電，並非空氣越潮濕越容易有靜電。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "接觸與分離可產生表面電荷；乾燥時某些表面導電性較低，電荷較不易洩散。冷房盤管低於露點時可冷凝除濕；煮湯時水分蒸發則增加含濕量。通風促進表面蒸發，但未必讓室內空氣更乾，仍取決於外氣含濕。",
+    "optionExplanations": [
+      "空調若有效除濕且有氣流，可促進衣物水分蒸發，不代表所有冷房條件皆然。",
+      "煮湯蒸發水分，會對室內空氣增加水蒸氣。",
+      "架高通風有助表面乾燥；外氣潮濕時不可把此當除濕。",
+      "D 把乾燥與潮濕的靜電累積趨勢說反，故選。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NASA：MSFC-RQMT-2918（相對濕度與電荷累積）",
+        "url": "https://standards.nasa.gov/sites/default/files/standards/MSFC/E/0/MSFC-RQMT-2918E.pdf#page=23"
+      }
+    ]
   },
   {
     "id": "99-environment-14",

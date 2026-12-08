@@ -46,7 +46,7 @@
     "id": "100-environment-02",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "依據建築技術規則,等價開窗率的計算是將所有窗面的日射取得,以下列何者的日射量為基準之相當開窗比例?",
     "options": [
       "臺北北向日射量",
@@ -66,7 +66,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,13 +77,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "等價開窗率的日射修正基準",
+    "explanationSummary": "等價開窗率的方位日射修正係數以臺北南向冷房日射時為基準。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "各方位窗面的日射負荷不同，不能只把開窗面積直接相加比率。等價開窗率依規範以日射、遮陽與通風等因子修正窗面，再用外殼面積作為比率分母。題問日射方位的基準，非哪個面日射最大；國土署規範的日射修正表亦標明臺北南向為基準。",
+    "optionExplanations": [
+      "臺北北向為另行換算的方位，不是規定基準。",
+      "臺北南向為日射修正係數的基準，故選。",
+      "臺北水平面的日射可用在指定方向計算，並非正規化基準。",
+      "臺中水平面屬另一地區與面向參數，也非基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築物節約能源設計技術規範（日射修正表）",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law2/1080824127a.pdf#page=30"
+      }
+    ]
   },
   {
     "id": "100-environment-03",
@@ -1534,7 +1561,7 @@
     "id": "100-environment-28",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "下列何種火警探測器適用於挑高中庭?",
     "options": [
       "定溫型及差動型",
@@ -1554,7 +1581,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1565,13 +1592,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "挑高中庭探測原理與裝置高度",
+    "explanationSummary": "挑高中庭在適用高度及設置條件下可選偵煙或火焰探測，並非任何高度均可兩者任選。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "煙可藉光電式分離或其他合規偵煙方式偵測；火焰式偵測火焰輻射，因此仍須考量視線與障礙。高處的熱感訊號容易因擴散和高度而延遲，法規會依設置高度限制型式。D 是題列的概念配對；現行個案應按場所與探測器安裝高度逐項確認。",
+    "optionExplanations": [
+      "定溫和差動皆屬熱式，不能當成挑高中庭通用配置。",
+      "保留定溫型，且未列可依條件採用的火焰式。",
+      "差動仍屬感熱，而且此組合未列火焰式。",
+      "D 列出兩種依實際高度及場所可能適用的偵測方式，非要求同時安裝。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：各類場所消防安全設備設置標準（火警探測器選用）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      }
+    ]
   },
   {
     "id": "100-environment-29",

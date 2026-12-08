@@ -46,7 +46,7 @@
     "id": "97-environment-02",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "有關吸音構造之特性,下列敘述何者正確?",
     "options": [
       "多孔性材料主要吸音頻域為中、低頻域",
@@ -66,7 +66,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,13 +77,40 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "多孔性材料、穿孔板與吸音頻帶",
+    "explanationSummary": "穿孔面板配背腔及多孔填材可擴寬有效吸音頻帶，並非任何構造在所有頻率必然提升。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "穿孔板與背後空氣可在特定頻段共振，配合玻璃棉等多孔材料的耗散，有利於寬頻吸音。沖孔率、孔徑、厚度、背腔深度及填材位置都會改變頻率響應。C 是官方答案，應按題意理解為適當組合可涵蓋較多頻帶，而非每個頻率統統升高。",
+    "optionExplanations": [
+      "一般薄型多孔材偏中高頻吸音，低頻要靠較厚材料或適當背腔。",
+      "板式共振器的空氣腔加深時，通常有助將共振往低頻調，而非愈深愈高。",
+      "穿孔板加多孔層可藉互補增加有效頻帶，C 最合題意。",
+      "穿孔率會改變阻抗和共振頻率，不能視為對中高頻都無影響。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "穿孔板與多孔吸音層的實驗研究",
+        "url": "https://journals.sagepub.com/doi/10.1177/1351010X19886588"
+      }
+    ]
   },
   {
     "id": "97-environment-03",
@@ -2232,7 +2259,7 @@
     "id": "98-environment-02",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "良好的電聲系統條件不包括下列何者?",
     "options": [
       "具有足夠的餘響感",
@@ -2252,7 +2279,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -2263,13 +2290,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "電聲擴音與房間餘響",
+    "explanationSummary": "電聲設計重視清晰、均勻與不回授；所需餘響按空間用途決定。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "擴音系統要讓聽眾清楚接收到足夠的聲音，並降低不同座位的聲級差與不必要的回授。餘響主要出自室內容積與表面的吸音反射；某些音樂用途可用電子方法補足餘響，但語音擴音通常要避免過長餘響影響清晰度。",
+    "optionExplanations": [
+      "合適餘響依用途而異，並非所有良好擴音系統一定要製造餘響，故選。",
+      "清晰、自然而低失真是擴音品質目標。",
+      "座位音量宜足夠且差異受控，與揚聲器配置和指向性有關。",
+      "回授會嘯叫並限制可用增益，宜避免。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Shure：Audio Systems Guide for Music Educators（擴音與回授）",
+        "url": "https://www.shure.com/en-US/docs/education/audio-systems-guide-for-music-educators"
+      }
+    ]
   },
   {
     "id": "98-environment-03",
@@ -2621,7 +2675,7 @@
     "id": "98-environment-09",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱舒適",
     "question": "有關室內環境之舒適性指標的敘述,下列何者錯誤?",
     "options": [
       "國際標準化機構(ISO)推薦PMV 之舒適範圍為-0.5<PMV<0.5",
@@ -2641,7 +2695,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -2652,13 +2706,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "PMV、ET*、作用溫度與不快指數",
+    "explanationSummary": "傳統不快指數著重氣溫和濕度，風速不是本題 DI 的獨立參數。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "Thom 型 DI 常可用乾、濕球溫度或空氣溫度與相對濕度表達；不要和會納入氣流的其他熱舒適指標混用。PMV 接近零較接近熱中性；ET*用約定標準環境等效，常用相對濕度50%；作用溫度合併輻射與對流，風速低且二者換熱係數接近時，可近似為平均輻射溫度與空氣溫度的平均。",
+    "optionExplanations": [
+      "−0.5至+0.5為常見舒適級別的判別範圍，ISO 另有不同類別。",
+      "50%RH是本題所指新有效溫度的標準參考狀態之一。",
+      "一般室內低風速下可取近似平均，精算則按輻射與對流加權。",
+      "DI 不是把氣流速度、氣溫及濕度三者一併直接代入的指標，故選。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "E. C. Thom：The Discomfort Index（原始研究）",
+        "url": "https://doi.org/10.1080/00431672.1959.9926960"
+      }
+    ]
   },
   {
     "id": "98-environment-10",
@@ -4631,7 +4712,7 @@
     "id": "99-environment-05",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市氣候",
     "question": "下列何者不屬於行人風場是否安全或舒適的主要評估項目?",
     "options": [
       "風速變動性",
@@ -4651,7 +4732,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -4662,19 +4743,46 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "行人風場：風速結果與風向輸入",
+    "explanationSummary": "評估行人安全舒適主要看風速、陣風及發生頻率；風向是分析情境，不是單獨的安全尺度。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "用長期風玫瑰選取來風方向與出現頻率，再分析各向來風下地面行人位置的速度與陣風。入口和建物角隅易受局部加速，應檢查上述結果是否符合通行或停留等活動所需的舒適與安全門檻。B 不是不重要，而是風向本身不能直接判定行人可接受程度。",
+    "optionExplanations": [
+      "風速不穩定會有較強瞬時運動，可能影響步行。",
+      "風向對分析重要，但不直接代替行人風速標準，故選。",
+      "角隅強風可能局部不適或有危險，需要檢查。",
+      "陣風可能超過行走或站立可接受門檻，屬相關評估。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "City of London：Wind Microclimate Guidelines（行人舒適與安全）",
+        "url": "https://www.cityoflondon.gov.uk/assets/Services-Environment/wind-microclimate-guidelines.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "99-environment-06",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "下列何者不屬於評估室內空氣品質的因子?",
     "options": [
       "空氣齡",
@@ -4694,7 +4802,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -4705,13 +4813,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外氣量、換氣率與空氣齡",
+    "explanationSummary": "氣流方向能幫助辨識污染路徑，但不能單獨量化通風或空氣更新能力。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "換氣量衡量每時間帶入或排出多少空氣，換氣率以空間容積標準化（例如外氣量 Q/V），空氣齡反映某位置的空氣自進入後平均經過時間。相對地室內風向只表方向，不能單獨推算污染濃度或更新快慢；實際仍要掌握污染源與氣流路徑。",
+    "optionExplanations": [
+      "空氣齡可用來衡量空氣更新快慢及分布差異。",
+      "換氣量關係到外氣稀釋或排除污染物的能力。",
+      "室內風向僅描述氣流方向，是本題排除項。",
+      "換氣率為流量對容積的量化，有助比較通風。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：Ventilation and Infiltration（外氣量與空氣齡）",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch16/F25_Ch16_si.aspx"
+      }
+    ]
   },
   {
     "id": "99-environment-07",
@@ -5041,7 +5176,7 @@
     "id": "99-environment-13",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內溫熱",
     "question": "有關溫熱環境之敘述,下列何者錯誤?",
     "options": [
       "冷氣機有除濕效果,晾衣服易乾",
@@ -5061,7 +5196,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -5072,13 +5207,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "含濕環境與靜電累積",
+    "explanationSummary": "常見室內條件下，低濕度更容易積聚靜電，並非空氣越潮濕越容易有靜電。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "接觸與分離可產生表面電荷；乾燥時某些表面導電性較低，電荷較不易洩散。冷房盤管低於露點時可冷凝除濕；煮湯時水分蒸發則增加含濕量。通風促進表面蒸發，但未必讓室內空氣更乾，仍取決於外氣含濕。",
+    "optionExplanations": [
+      "空調若有效除濕且有氣流，可促進衣物水分蒸發，不代表所有冷房條件皆然。",
+      "煮湯蒸發水分，會對室內空氣增加水蒸氣。",
+      "架高通風有助表面乾燥；外氣潮濕時不可把此當除濕。",
+      "D 把乾燥與潮濕的靜電累積趨勢說反，故選。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NASA：MSFC-RQMT-2918（相對濕度與電荷累積）",
+        "url": "https://standards.nasa.gov/sites/default/files/standards/MSFC/E/0/MSFC-RQMT-2918E.pdf#page=23"
+      }
+    ]
   },
   {
     "id": "99-environment-14",
@@ -6663,7 +6825,7 @@
     "id": "100-environment-02",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "依據建築技術規則,等價開窗率的計算是將所有窗面的日射取得,以下列何者的日射量為基準之相當開窗比例?",
     "options": [
       "臺北北向日射量",
@@ -6683,7 +6845,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -6694,13 +6856,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "等價開窗率的日射修正基準",
+    "explanationSummary": "等價開窗率的方位日射修正係數以臺北南向冷房日射時為基準。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "各方位窗面的日射負荷不同，不能只把開窗面積直接相加比率。等價開窗率依規範以日射、遮陽與通風等因子修正窗面，再用外殼面積作為比率分母。題問日射方位的基準，非哪個面日射最大；國土署規範的日射修正表亦標明臺北南向為基準。",
+    "optionExplanations": [
+      "臺北北向為另行換算的方位，不是規定基準。",
+      "臺北南向為日射修正係數的基準，故選。",
+      "臺北水平面的日射可用在指定方向計算，並非正規化基準。",
+      "臺中水平面屬另一地區與面向參數，也非基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築物節約能源設計技術規範（日射修正表）",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law2/1080824127a.pdf#page=30"
+      }
+    ]
   },
   {
     "id": "100-environment-03",
@@ -8151,7 +8340,7 @@
     "id": "100-environment-28",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "下列何種火警探測器適用於挑高中庭?",
     "options": [
       "定溫型及差動型",
@@ -8171,7 +8360,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -8182,13 +8371,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "挑高中庭探測原理與裝置高度",
+    "explanationSummary": "挑高中庭在適用高度及設置條件下可選偵煙或火焰探測，並非任何高度均可兩者任選。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "煙可藉光電式分離或其他合規偵煙方式偵測；火焰式偵測火焰輻射，因此仍須考量視線與障礙。高處的熱感訊號容易因擴散和高度而延遲，法規會依設置高度限制型式。D 是題列的概念配對；現行個案應按場所與探測器安裝高度逐項確認。",
+    "optionExplanations": [
+      "定溫和差動皆屬熱式，不能當成挑高中庭通用配置。",
+      "保留定溫型，且未列可依條件採用的火焰式。",
+      "差動仍屬感熱，而且此組合未列火焰式。",
+      "D 列出兩種依實際高度及場所可能適用的偵測方式，非要求同時安裝。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：各類場所消防安全設備設置標準（火警探測器選用）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      }
+    ]
   },
   {
     "id": "100-environment-29",
@@ -21218,7 +21434,7 @@
     "id": "106-environment-06",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境與熱舒適",
     "question": "下列關於熱舒適性指標之敘述何者錯誤?",
     "options": [
       "WBGT主要用於評估戶外的熱舒適性",
@@ -21238,7 +21454,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -21249,13 +21465,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱舒適指標的輸入與適用條件",
+    "explanationSummary": "題目的有效溫度 ET 可考慮風速，不能說無法評估其影響。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "早期有效溫度 ET 的概念是比較人體在不同溫度、濕度和空氣流速下的等效冷暖感；風速會改變對流與汗液蒸發。不要把某些固定風速條件下畫出的等效溫度線，誤認成整個指標不考慮風速。ET、ET*、SET* 等同名近似指標的定義也不完全相同。",
+    "optionExplanations": [
+      "戶外有日照的熱壓力評估常用 WBGT；它也有室內或無日照的用法，不是僅限戶外。",
+      "有效溫度圖表可比較不同氣流速度下的效果；「無法評估」不符合本題所指的有效溫度。",
+      "PMV 用於預測群體在指定室內熱環境的平均熱感，不等於個人票數。",
+      "MRT 是平均輻射溫度，描述人體與周遭表面間的輻射交換；濕度須另以空氣濕度等變數表示。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：Evaporative Cooling，有效溫度與風速",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch53/a23_ch53_si.aspx"
+      }
+    ]
   },
   {
     "id": "106-environment-07",
@@ -21703,7 +21946,7 @@
     "id": "106-environment-14",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "音環境與隔音",
     "question": "有關單層隔音構造之重合(coincidence)頻率之敘述,下列何者錯誤?",
     "options": [
       "構造材料愈厚,構造重合頻率有愈高之趨勢",
@@ -21723,7 +21966,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -21734,13 +21977,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "均質單層板的重合臨界頻率",
+    "explanationSummary": "同一種均質板材，加厚會降低重合臨界頻率，而非升高。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "重合是入射聲波沿板面的波長與板的彎曲波長匹配，隔音量可能出現低谷。單層均質薄板近似下，臨界頻率與 √(面密度／彎曲剛度) 成正比。厚度 h 增加時，面密度約隨 h 增加，剛度約隨 h³ 增加，因此臨界頻率約與 1/h 成正比。",
+    "optionExplanations": [
+      "厚度增加時剛度的增幅更大，重合臨界頻率反而降低，故為本題錯項。",
+      "其他參數不變時，密度增加使面密度增加，臨界頻率有上升趨勢。",
+      "同面密度下，提高材料彎曲剛度會使重合臨界頻率降低。",
+      "官方指定 A；此句不宜外推成通則。聲橋可造成結構傳聲，會改變特定構造的隔音低谷，但單層均質薄板的重合臨界頻率公式沒有通用的聲橋修正項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：Sound and Vibration，單層板重合臨界頻率",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch08/F25_Ch08_si.aspx"
+      }
+    ]
   },
   {
     "id": "106-environment-15",
@@ -22203,7 +22473,7 @@
     "id": "106-environment-23",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防與煙控",
     "question": "有關建築物之煙控與防排煙設備之敘述,下列何者錯誤?",
     "options": [
       "防煙垂壁可分為固定式與活動式二種。地下建築之地下通道的垂壁深度規定通常較一般建築物之垂壁深度為高",
@@ -22223,7 +22493,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -22234,13 +22504,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "煙層、蓄煙與壓差控制",
+    "explanationSummary": "挑空大空間不能只靠增加防煙垂壁來有效控制煙流。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "防煙垂壁可配合天花形成蓄煙空間，延緩上方煙層向相鄰區域蔓延；大空間煙控則還須看火羽流、蓄煙容積、煙層高度、排煙及補氣。垂壁可作為整體系統的一部分，不能由數量多就推論煙控有效。",
+    "optionExplanations": [
+      "防煙垂壁可固定或在防災時降下；本題比較的是兩種場所的歷史規定，不是以一個尺寸通用。",
+      "適當設計的自然蓄排煙系統可利用熱煙浮力讓煙上升，再由開口排出；風壓與補氣仍會影響效果。",
+      "大型挑空要配合整體的煙層、排煙與補氣設計，不能靠大量垂壁取代。",
+      "相鄰區劃之間可利用機械送排風建立相對壓差，使空氣從較清潔的保護區流向起火區，抑制煙擴散。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：挑空中庭及大型開闊空間煙控研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=37471"
+      }
+    ]
   },
   {
     "id": "106-environment-24",
@@ -23408,7 +23705,7 @@
     "id": "107-environment-04",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與濕空氣",
     "question": "有關市面上使用常溫水噴霧搭配風扇吹出之「冷風扇」,空氣吹出前後在濕空氣線圖上之變化為何?",
     "options": [
       "1→2",
@@ -23428,7 +23725,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -23439,7 +23736,7 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/107-04.webp",
@@ -23451,7 +23748,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "直接蒸發冷卻的線圖方向",
+    "explanationSummary": "噴霧的水蒸發後，乾球溫度降低、含濕量提高，圖上往左上。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "圖的橫軸為乾球溫度，縱軸為絕對濕度。水直接接觸氣流並蒸發，需要的潛熱主要取自空氣的顯熱，所以空氣變涼、含的水蒸氣變多。近似絕熱時可沿近等濕球溫度線朝飽和線移動；從 1 往左、也往上的是 3。",
+    "optionExplanations": [
+      "向右是乾球溫度上升，不符合蒸發吸熱造成的降溫。",
+      "向左上同時表示乾球溫度下降、含濕量上升，與直接蒸發冷卻一致。",
+      "水平向左只降溫、不加濕，更像未結露的顯熱冷卻。",
+      "往左下代表降溫且除濕，與噴霧蒸發進入空氣的水分方向相反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：Evaporative Air-Cooling Equipment，直接蒸發冷卻",
+        "url": "https://handbook.ashrae.org/handbooks/S24/IP/s24_ch41/s24_ch41_ip.aspx"
+      }
+    ]
   },
   {
     "id": "107-environment-05",
@@ -25915,7 +26239,7 @@
     "id": "108-environment-04",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "日射與建築外殼",
     "question": "①臺北 \n②新加坡 \n③香港 \n④巴賽隆納四城市在晴朗無雲的夏至日中午,將建築物南向立面 (垂直於地面)所接受的日射量由大到小排列,下列何者正確?",
     "options": [
       "④①③②",
@@ -25935,7 +26259,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -25946,14 +26270,41 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "夏至正午南向垂直面的日射",
+    "explanationSummary": "正午南立面直射以巴賽隆納較強、臺北次之；香港與新加坡無直射。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "將中午按真太陽正午理解。夏至太陽赤緯約 23.44°N；太陽在觀測點南側，南向垂直面才收到直射。巴賽隆納約 41.4°N、臺北約 25.0°N，太陽的正午高度分別約 72°、88°，南向垂直面的投影因子約 cos72°、cos88°。香港約 22.3°N、新加坡約 1.3°N，當下太陽偏北，理想南立面都無直射。題目官方排序採 ④①③②，但若只比直射，末兩者相同；漫射和地面反射未給資料，不能用緯度單獨證明兩者的嚴格次序。",
+    "optionExplanations": [
+      "官方採此順序；前兩名由直射幾何確定，③與②的嚴格先後不可單靠正午直射推出。",
+      "與 A 同樣先列 ④①；但官方不採末兩名對調，且單考慮直射兩城並列。",
+      "把太陽偏北的新加坡放在南立面直射首位，方向錯誤。",
+      "將香港及新加坡排在臺北和巴賽隆納之前，不符合兩城正午太陽偏北的幾何。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NOAA：太陽位置、赤緯與正午太陽方向",
+        "url": "https://gml.noaa.gov/grad/solcalc/glossary.html"
+      }
+    ]
   },
   {
     "id": "108-environment-05",
@@ -26660,7 +27011,7 @@
     "id": "108-environment-16",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "音環境與隔音",
     "question": "有關室內餘響時間之量測及沙賓(Sabine)對室內餘響時間較長之室內空間所做的實驗結果,下列何者錯誤?",
     "options": [
       "室內餘響時間與音源位置及測定位置無關",
@@ -26680,7 +27031,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -26691,13 +27042,40 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "沙賓公式與量測條件",
+    "explanationSummary": "在沙賓的擴散聲場近似，餘響主要看容積與總等效吸音量，不由吸音材料位置決定。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "沙賓公式 T₆₀≈0.161V/A，SI 制下 V 為 m³，A 是同一頻帶的等效吸音面積（m²）。擴散良好時，聲能可近似均勻，公式只把各表面的等效吸音量加總，不含材料的座標。真實房間若聲音未充分擴散、表面吸音分布不均，實測仍可能有空間差異。",
+    "optionExplanations": [
+      "擴散聲場的理想近似下，量測值不應由單一聲源或接收點位置決定；實務仍用多點取樣。",
+      "公式沒有吸音材料位置變數。題目的「有關」不符合沙賓擴散聲場近似，是錯項。",
+      "若總等效吸音面積 A 維持不變，餘響時間與容積 V 成正比。",
+      "背景噪音較低有助於取得較長的可用衰減動態範圍，降低估算受噪音底干擾的情形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：Sound and Vibration，沙賓公式",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch08/F25_Ch08_si.aspx"
+      }
+    ]
   },
   {
     "id": "108-environment-17",
@@ -27779,7 +28157,7 @@
     "id": "108-environment-34",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "電氣與智慧建築",
     "question": "有關水平幹線配線方式之敘述,下列何者正確?",
     "options": [
       "電線管配線方式主要於樓板內埋設PVC 管配線,適用於開放式建築之彈性隔間",
@@ -27799,7 +28177,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -27810,13 +28188,40 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水平幹線的鋼承板線槽",
+    "explanationSummary": "槽型鋼承板可與配件形成供配線使用的中空線槽。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "依幹線所走的空間辨別：管線埋在混凝土、埋在樓板的專用線槽、活動地板下空間，以及鋼承板系統的槽形空腔，是不同構造。經設計的槽型鋼承板可與附板構成封閉供配線的空間，此為 D 所描述的系統，不代表任何普通鋼承板都能直接當線槽。",
+    "optionExplanations": [
+      "埋入樓板的 PVC 管路端點相對固定，不會因為是電線管就適合頻繁移動隔間與出線。",
+      "樓板線槽可隨樓板施工安排，並不以雙層或中空樓板為必要，也沒有通用的每 3 m 必留設定。",
+      "扁平電纜可依相應系統敷設；用鋁合金方管固定位置與高度不是辨別該配線方式的特徵。",
+      "鋼承板專用中空線槽整合樓板構造與配線空間，與題述相符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "UL 209：Cellular Metal Floor Raceways",
+        "url": "https://shopulstandards.com/ProductDetail.aspx?UniqueKey=23727"
+      }
+    ]
   },
   {
     "id": "108-environment-35",
@@ -40382,7 +40787,7 @@
     "id": "113-environment-23",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "日射與建築外殼",
     "question": "位於嘉南平原空曠處獨棟住宅面南房間,有一面總面積15 m² 之半磚外牆(U = 3 [W/(m²・K)], 預計開一8 mm 厚玻璃窗及一塑鋼門,窗戶面積(含5 cm 寬塑鋼窗框)1 m²,門的面積(含 5 cm 寬塑鋼門框)2.5 m²,假設門窗框為同一材質,且門窗安裝後,達到完全氣密。在夏季連續晴天、夜間外氣溫低於室溫的狀況下,下列何者正確?",
     "options": [
       "改裝後,有空調狀態下,日間空調耗能比改裝前低",
@@ -40402,7 +40807,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -40413,13 +40818,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "窗的太陽得熱與熱傳",
+    "explanationSummary": "本題取無空調、連續晴朗白天的開窗日射增熱情境。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "比較改裝前後，須分開看傳導、太陽得熱和氣密；完全氣密是在題設中排除新增的漏風，並不排除熱傳或日射。南向一般未遮陽透明玻璃可將部分日射引入室內，官方 B 反映此主導情境。沒有門窗 U 值、玻璃 SHGC、遮陽等資料，就不能把選項的溫度或耗能關係當成所有實案必然結果。",
+    "optionExplanations": [
+      "玻璃引入額外太陽得熱，沒有足夠資料可斷定日間開空調一定更省。",
+      "按題意的無遮陽受日射情境，新增玻璃讓日間室內熱得較多，穩態室溫可能較高；這是官方取的比較。",
+      "夜間降溫速率取決於熱容量、整體熱損失係數及初始溫差；氣密性不能單獨證明變慢。",
+      "夜間沒有直接日射，須按門窗與被取代牆體的 U 值、溫差與儲熱比較，無法判定改裝後必然耗能較高。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：門窗 U-factor 與 SHGC",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "113-environment-24",

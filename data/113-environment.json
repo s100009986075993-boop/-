@@ -1463,7 +1463,7 @@
     "id": "113-environment-23",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "日射與建築外殼",
     "question": "位於嘉南平原空曠處獨棟住宅面南房間,有一面總面積15 m² 之半磚外牆(U = 3 [W/(m²・K)], 預計開一8 mm 厚玻璃窗及一塑鋼門,窗戶面積(含5 cm 寬塑鋼窗框)1 m²,門的面積(含 5 cm 寬塑鋼門框)2.5 m²,假設門窗框為同一材質,且門窗安裝後,達到完全氣密。在夏季連續晴天、夜間外氣溫低於室溫的狀況下,下列何者正確?",
     "options": [
       "改裝後,有空調狀態下,日間空調耗能比改裝前低",
@@ -1483,7 +1483,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1494,13 +1494,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "窗的太陽得熱與熱傳",
+    "explanationSummary": "本題取無空調、連續晴朗白天的開窗日射增熱情境。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "比較改裝前後，須分開看傳導、太陽得熱和氣密；完全氣密是在題設中排除新增的漏風，並不排除熱傳或日射。南向一般未遮陽透明玻璃可將部分日射引入室內，官方 B 反映此主導情境。沒有門窗 U 值、玻璃 SHGC、遮陽等資料，就不能把選項的溫度或耗能關係當成所有實案必然結果。",
+    "optionExplanations": [
+      "玻璃引入額外太陽得熱，沒有足夠資料可斷定日間開空調一定更省。",
+      "按題意的無遮陽受日射情境，新增玻璃讓日間室內熱得較多，穩態室溫可能較高；這是官方取的比較。",
+      "夜間降溫速率取決於熱容量、整體熱損失係數及初始溫差；氣密性不能單獨證明變慢。",
+      "夜間沒有直接日射，須按門窗與被取代牆體的 U 值、溫差與儲熱比較，無法判定改裝後必然耗能較高。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：門窗 U-factor 與 SHGC",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "113-environment-24",

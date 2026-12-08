@@ -198,7 +198,7 @@
     "id": "108-environment-04",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "日射與建築外殼",
     "question": "①臺北 \n②新加坡 \n③香港 \n④巴賽隆納四城市在晴朗無雲的夏至日中午,將建築物南向立面 (垂直於地面)所接受的日射量由大到小排列,下列何者正確?",
     "options": [
       "④①③②",
@@ -218,7 +218,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -229,14 +229,41 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "夏至正午南向垂直面的日射",
+    "explanationSummary": "正午南立面直射以巴賽隆納較強、臺北次之；香港與新加坡無直射。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "將中午按真太陽正午理解。夏至太陽赤緯約 23.44°N；太陽在觀測點南側，南向垂直面才收到直射。巴賽隆納約 41.4°N、臺北約 25.0°N，太陽的正午高度分別約 72°、88°，南向垂直面的投影因子約 cos72°、cos88°。香港約 22.3°N、新加坡約 1.3°N，當下太陽偏北，理想南立面都無直射。題目官方排序採 ④①③②，但若只比直射，末兩者相同；漫射和地面反射未給資料，不能用緯度單獨證明兩者的嚴格次序。",
+    "optionExplanations": [
+      "官方採此順序；前兩名由直射幾何確定，③與②的嚴格先後不可單靠正午直射推出。",
+      "與 A 同樣先列 ④①；但官方不採末兩名對調，且單考慮直射兩城並列。",
+      "把太陽偏北的新加坡放在南立面直射首位，方向錯誤。",
+      "將香港及新加坡排在臺北和巴賽隆納之前，不符合兩城正午太陽偏北的幾何。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NOAA：太陽位置、赤緯與正午太陽方向",
+        "url": "https://gml.noaa.gov/grad/solcalc/glossary.html"
+      }
+    ]
   },
   {
     "id": "108-environment-05",
@@ -943,7 +970,7 @@
     "id": "108-environment-16",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "音環境與隔音",
     "question": "有關室內餘響時間之量測及沙賓(Sabine)對室內餘響時間較長之室內空間所做的實驗結果,下列何者錯誤?",
     "options": [
       "室內餘響時間與音源位置及測定位置無關",
@@ -963,7 +990,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -974,13 +1001,40 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "沙賓公式與量測條件",
+    "explanationSummary": "在沙賓的擴散聲場近似，餘響主要看容積與總等效吸音量，不由吸音材料位置決定。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "沙賓公式 T₆₀≈0.161V/A，SI 制下 V 為 m³，A 是同一頻帶的等效吸音面積（m²）。擴散良好時，聲能可近似均勻，公式只把各表面的等效吸音量加總，不含材料的座標。真實房間若聲音未充分擴散、表面吸音分布不均，實測仍可能有空間差異。",
+    "optionExplanations": [
+      "擴散聲場的理想近似下，量測值不應由單一聲源或接收點位置決定；實務仍用多點取樣。",
+      "公式沒有吸音材料位置變數。題目的「有關」不符合沙賓擴散聲場近似，是錯項。",
+      "若總等效吸音面積 A 維持不變，餘響時間與容積 V 成正比。",
+      "背景噪音較低有助於取得較長的可用衰減動態範圍，降低估算受噪音底干擾的情形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：Sound and Vibration，沙賓公式",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch08/F25_Ch08_si.aspx"
+      }
+    ]
   },
   {
     "id": "108-environment-17",
@@ -2062,7 +2116,7 @@
     "id": "108-environment-34",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "電氣與智慧建築",
     "question": "有關水平幹線配線方式之敘述,下列何者正確?",
     "options": [
       "電線管配線方式主要於樓板內埋設PVC 管配線,適用於開放式建築之彈性隔間",
@@ -2082,7 +2136,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2093,13 +2147,40 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水平幹線的鋼承板線槽",
+    "explanationSummary": "槽型鋼承板可與配件形成供配線使用的中空線槽。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "依幹線所走的空間辨別：管線埋在混凝土、埋在樓板的專用線槽、活動地板下空間，以及鋼承板系統的槽形空腔，是不同構造。經設計的槽型鋼承板可與附板構成封閉供配線的空間，此為 D 所描述的系統，不代表任何普通鋼承板都能直接當線槽。",
+    "optionExplanations": [
+      "埋入樓板的 PVC 管路端點相對固定，不會因為是電線管就適合頻繁移動隔間與出線。",
+      "樓板線槽可隨樓板施工安排，並不以雙層或中空樓板為必要，也沒有通用的每 3 m 必留設定。",
+      "扁平電纜可依相應系統敷設；用鋁合金方管固定位置與高度不是辨別該配線方式的特徵。",
+      "鋼承板專用中空線槽整合樓板構造與配線空間，與題述相符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "UL 209：Cellular Metal Floor Raceways",
+        "url": "https://shopulstandards.com/ProductDetail.aspx?UniqueKey=23727"
+      }
+    ]
   },
   {
     "id": "108-environment-35",
