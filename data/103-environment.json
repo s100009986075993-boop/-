@@ -398,7 +398,7 @@
     "id": "103-environment-07",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "自然通風",
     "question": "下列自然通風建築設計,何者之太陽煙囪(solar chimney)通風效果最大?",
     "options": [
       "圖示 A",
@@ -418,7 +418,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -429,7 +429,7 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/103-07.webp",
@@ -441,7 +441,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "太陽煙囪的熱浮力通風",
+    "explanationSummary": "圖 D 用日照加熱連續的高豎井，下方補風、上方排出，最吻合太陽煙囪的工作方式。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "太陽煙囪利用受日照的通道加熱空氣。熱空氣密度較低，豎向高度和室內外密度差形成浮力驅動；具備較低的補風開口和較高的排出口，才能持續交換空氣。題圖 D 同時畫明日照、連續的垂直通道與低進高出路徑，因此在題圖的定性比較中選 D。實際流量仍取決於日射、開口阻力、風壓及高度。",
+    "optionExplanations": [
+      "A 有屋頂與室內通風路徑，未像 D 呈現集中的高豎向集熱通道。",
+      "B 以屋頂造形及穿流為主，未明示 D 所具備的受熱豎井。",
+      "C 顯示樓層與豎向排氣，但未像 D 清楚以受曬豎井作連續集熱通道。",
+      "正確，結合日照增溫、較大豎向高差與完整補排風路徑。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜自然通風與煙囪效應",
+        "url": "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling"
+      }
+    ]
   },
   {
     "id": "103-environment-08",

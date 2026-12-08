@@ -775,7 +775,7 @@
     "id": "99-environment-14",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "通風與空氣品質",
     "question": "如圖利用CO2濃度外氣控制系統進行空調節能時,CO2 濃度探測器最佳的裝設位置為:",
     "options": [
       "A 點",
@@ -795,7 +795,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -806,7 +806,7 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/99-14.webp",
@@ -818,13 +818,40 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單區外氣控制的二氧化碳採樣位置",
+    "explanationSummary": "B 可採得這個單區尚未混入外氣的回風。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "需求控制通風須感知占用空間的代表性濃度。A 是處理後送進空間的風，B 位於回風剛離開室內、還未與外氣混合的位置，較能代表題圖單區的混合狀態；C、D則是角落。多區、混合不均或回風短路時，須用有代表性的分區量測，不能一律依賴總回風。",
+    "optionExplanations": [
+      "A 是混有外氣的送風側，不能代表使用區濃度。",
+      "B 最接近未混入新風的單區回風。",
+      "C 是遠端上方角落，局部濃度不必等於占用區平均。",
+      "D 是近地角落，也不代表整個回風混合狀態。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST｜CO₂需求控制通風及感測位置研究",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=860934"
+      }
+    ]
   },
   {
     "id": "99-environment-15",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱濕環境",
     "question": "如圖,關於空氣線圖變化的敘述,下列何者錯誤?",
     "options": [
       "從0 到1 的變化,溫度降低,絕對濕度沒變",
@@ -844,7 +871,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -855,7 +882,7 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/99-15.webp",
@@ -867,7 +894,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空氣線圖上的定含濕量加熱",
+    "explanationSummary": "水平向右是顯熱加熱，含濕量不變，相對濕度下降。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "空氣線圖的橫軸是乾球溫度，縱軸是含濕量（題稱絕對濕度）。水平移動不改變含濕量；垂直移動不改變乾球溫度。0→3 時水蒸氣含量不變，飽和蒸氣壓卻隨溫度上升，相對濕度因此下降，不會維持不變。",
+    "optionExplanations": [
+      "0→1 向左，乾球溫度下降、含濕量不變。",
+      "0→2 往下，乾球溫度不變、含濕量下降。",
+      "0→3 乾球升高而相對濕度下降，故此項錯誤。",
+      "0→4 同溫加濕，含濕量提高且相對濕度上升。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook｜空氣線圖與熱濕性質",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/f17_ch01/f17_ch01_si.aspx"
+      }
+    ]
   },
   {
     "id": "99-environment-16",
@@ -1516,7 +1570,7 @@
     "id": "99-environment-26",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "如圖所示之1號~4號冷凍機性能曲線,假設機器的冷凍能力與COP 值均相同,下列敘述何者錯誤?",
     "options": [
       "所有機器在全負荷運轉時,耗電量差異不大 100",
@@ -1536,7 +1590,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1547,7 +1601,7 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/99-26.webp",
@@ -1559,7 +1613,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "部分負荷曲線與用電",
+    "explanationSummary": "相同負荷率下越低的曲線用電越少，②不是最佳。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "橫軸是部分負荷率，縱軸是輸入功率修正百分比。題設額定冷凍能力與 COP 一致，所以可在同負荷率比較相對耗電。③在圖中多數部分負荷點較低，②與④約在40%交會；買價相同不代表經濟性相同。全年仍須按各負荷點的時數及系統設備估算。",
+    "optionExplanations": [
+      "滿載時各曲線趨近100%輸入功率。",
+      "圖示部分負荷時③對應較低的功率。",
+      "約40%負荷率處②與④交會，表示同工況下功率相同。",
+      "②並未呈現較好的部分負荷曲線，不能用同售價直接推選它。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "EnergyPlus｜冰水機部分負荷模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=796"
+      }
+    ]
   },
   {
     "id": "99-environment-27",

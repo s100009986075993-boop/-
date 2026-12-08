@@ -29458,5 +29458,325 @@
       }
     ],
     "regulation": "民國107年考題；依考試所指條文解題，個案應另確認適用的法規版本、範圍與地方規定。"
+  },
+  "97-environment-22": {
+    "answerIndex": 1,
+    "chapter": "室內空氣品質",
+    "chapterDetail": "穩態污染物平衡與換氣次數",
+    "explanationSummary": "先算最低外氣量 20 m³/h，再除房間體積 25 m³，得 0.8 次/h。",
+    "solution": "原卷補件列出室內發生量 G=2000 μg/h、外氣濃度 C_o=0 μg/m³、室內容許濃度 C_i=100 μg/m³，且假設立即均勻混合。題設忽略其他去除機制，穩態質量平衡 G+QC_o=QC_i，故最低換氣量 Q=2000/(100−0)=20 m³/h。再除以房間容積 25 m³ 得 0.8 次/h。不要把 m³/h 與次/h 混用。",
+    "optionExplanations": [
+      "0.6 次/h 只供 15 m³/h，穩態室內濃度約 133 μg/m³，超過容許值。",
+      "正確，換氣量 20 m³/h 時濃度剛好維持在 100 μg/m³。",
+      "1.0 次/h 能達標，但相當於 25 m³/h，高於題求的必要最低值。",
+      "1.2 次/h 相當於 30 m³/h，同樣大於所求最低換氣量。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "美國 EPA｜充分混合空間的污染物質量平衡",
+        "url": "https://www.epa.gov/system/files/documents/2023-08/APEX52_UsersGuide_Vol2_June2023.pdf#page=94"
+      }
+    ]
+  },
+  "101-environment-17": {
+    "answerIndex": 3,
+    "chapter": "日照與遮陽",
+    "chapterDetail": "太陽極投影圖方位角",
+    "explanationSummary": "夏至太陽時 15 時約仰角 49°，由正南往西量約 99°。",
+    "solution": "先找圖上夏至路徑與太陽時 15 的交點；午後在西側，夏至交點還略偏北。題圖以南為方位零度，西為 90°，故應讀略大於 90°。可用 sin h=sinφ sinδ+cosφ cosδ cosH 校核：φ≈24°、δ≈23.44°、H=45°，得 h≈49°；以正北順時針約 279°，換成圖的南起西量約 99°，最接近 D。",
+    "optionExplanations": [
+      "仰角與方向都偏離交點，46°在題圖午後的西南方。",
+      "方位 67°仍是西南，仰角 40°亦比圖解值低。",
+      "仰角雖接近，83°會落在正西以南，方向不符。",
+      "正確，48°、100°同時貼近圖讀仰角及南起西量的方位。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "美國 NOAA｜太陽高度角和方位角的計算",
+        "url": "https://www.gml.noaa.gov/grad/solcalc/solareqns.PDF#page=1"
+      }
+    ]
+  },
+  "101-environment-32": {
+    "answerIndex": 0,
+    "chapter": "建築熱環境",
+    "chapterDetail": "平面緊湊度與外牆熱負荷",
+    "explanationSummary": "等面積時圓形周長最短，依題目的比較前提，其側面外殼較少。",
+    "solution": "假定各圖樓層高度、條件與熱負荷的其他成因相近，垂直外殼面積等於平面周長乘高度。同一樓地板面積 A 下，圓的周長 2√(πA) 小於正方形的 4√A，也小於有轉折的 L 形與十字形。開窗率與外殼構造已固定，故以側面外殼傳熱量的比較選圖 A。實際冷房負荷仍須另算各面日射、窗與使用條件。",
+    "optionExplanations": [
+      "正確，圓形在等面積圖形中周長最短，按題設側面外殼量較少。",
+      "正方形比狹長矩形緊湊，但等面積時周長仍大於圓。",
+      "L 形有內凹轉角且外殼較不緊湊，不能達到圓形的最短周長。",
+      "十字形伸出多翼，增加外牆暴露周長。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "美國能源部｜建築外殼與熱傳",
+        "url": "https://www.energy.gov/energysaver/insulation"
+      }
+    ]
+  },
+  "101-environment-33": {
+    "answerIndex": 1,
+    "chapter": "空調系統",
+    "chapterDetail": "中央空調箱與風機盤管辨識",
+    "explanationSummary": "依中央送回風管路辨認為全空氣方式，不是各區設 FCU。",
+    "solution": "圖左是集中空氣處理與送回風設備，由風管分送各空間、收回回風。FCU 是以區域末端設備的盤管和風機直接處理區內空氣，不能把圖中的中央空調箱改認成多台 FCU。集中系統可配合過濾、新風及風量控制，亦可於適用條件下採 VAV 或全熱回收。",
+    "optionExplanations": [
+      "能集中處理外氣、過濾及分配風量，在適當設計與運轉下有利於室內空氣管理。",
+      "本項錯誤；圖是中央空調箱的風管網，而非各區裝風機盤管的配置。",
+      "可在分區採變風量，低負載時在兼顧通風下減少送風所需功率。",
+      "回收排氣的顯熱和潛熱，可降低處理外氣的冷熱需求。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "美國能源部｜外氣、回風、過濾及送風系統",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/slides/Week%203%20-%20Lighting%20HVAC%20and%20Building%20Envelope%20-%20Slide%20Deck_0.pdf#page=33"
+      }
+    ]
+  },
+  "102-environment-34": {
+    "answerIndex": 3,
+    "chapter": "空調系統",
+    "chapterDetail": "水冷箱型機與分區送風",
+    "explanationSummary": "各樓的箱型機取外氣與回風，再由短支管送風，散熱側連到冷卻塔。",
+    "solution": "先看水側：圖中屋頂是冷卻塔，兩條水路接至各樓的機組，圖示未畫居中的冰水主機。再看風側：各箱各自有 OA（外氣）、RA（回風）及 SA（送風），送風分配到多個出風口。按本題的設備命名，這是水冷箱型機併用風管；判讀重點是套裝機組與冷卻水路同時存在，不能只看有無送風管。",
+    "optionExplanations": [
+      "只稱風管機，不能說明圖中接冷卻塔的箱型機組。",
+      "箱體有混風與風機不等於中央冰水空調箱；應連水路一起判讀。",
+      "雖確實有風管，但該選項把本圖水冷箱型機誤認成風管機。",
+      "正確，設備類型和送風管路都吻合。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "美國能源部｜外氣、回風、過濾及送風系統",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/slides/Week%203%20-%20Lighting%20HVAC%20and%20Building%20Envelope%20-%20Slide%20Deck_0.pdf#page=33"
+      }
+    ]
+  },
+  "103-environment-07": {
+    "answerIndex": 3,
+    "chapter": "自然通風",
+    "chapterDetail": "太陽煙囪的熱浮力通風",
+    "explanationSummary": "圖 D 用日照加熱連續的高豎井，下方補風、上方排出，最吻合太陽煙囪的工作方式。",
+    "solution": "太陽煙囪利用受日照的通道加熱空氣。熱空氣密度較低，豎向高度和室內外密度差形成浮力驅動；具備較低的補風開口和較高的排出口，才能持續交換空氣。題圖 D 同時畫明日照、連續的垂直通道與低進高出路徑，因此在題圖的定性比較中選 D。實際流量仍取決於日射、開口阻力、風壓及高度。",
+    "optionExplanations": [
+      "A 有屋頂與室內通風路徑，未像 D 呈現集中的高豎向集熱通道。",
+      "B 以屋頂造形及穿流為主，未明示 D 所具備的受熱豎井。",
+      "C 顯示樓層與豎向排氣，但未像 D 清楚以受曬豎井作連續集熱通道。",
+      "正確，結合日照增溫、較大豎向高差與完整補排風路徑。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "美國能源部｜自然通風與煙囪效應",
+        "url": "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling"
+      }
+    ]
+  },
+  "104-environment-01": {
+    "answerIndex": 2,
+    "chapter": "熱傳與隔熱",
+    "chapterDetail": "壁體隔熱位置與穩態溫度梯度",
+    "explanationSummary": "圖中溫度梯度最陡的丙是隔熱層；A 的丙靠內，並非外隔熱。",
+    "solution": "沿厚度穩態傳熱時，各層通過的熱通量相同，以 |q|=k|dT/dx| 判讀，梯度較大的丙之導熱係數較小。A 和 B 只是重新排列相同材料和厚度，若內外表面熱阻也相同，總熱阻 R=R_si+Σ(t/k)+R_so 相同，所以 U=1/R 相同。A 的丙在乙的室內側，B 則在較外側。增加熱容量會影響非穩態溫度波動，不是改變這條穩態 U 值。",
+    "optionExplanations": [
+      "乙的溫度梯度較緩，在同一熱通量下導熱係數較大。",
+      "厚度、材料與表面條件相同時，串聯熱阻的總和與排列順序無關。",
+      "本項錯誤；A 隔熱層丙靠室內一側，不是外隔熱。",
+      "按考題的動態比較，提高熱容量可緩衝同樣熱擾動下的溫度變動；這不改變圖示穩態熱阻。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "美國能源部｜建築外殼與熱傳",
+        "url": "https://www.energy.gov/energysaver/insulation"
+      }
+    ]
+  },
+  "104-environment-29": {
+    "answerIndex": 3,
+    "chapter": "空調系統",
+    "chapterDetail": "空調箱外氣、混合氣、回氣與送氣溫度",
+    "explanationSummary": "夏日室外進氣最熱，混合氣次之，回氣再其次，冷卻後送氣最低。",
+    "solution": "先沿箭頭辨認：T2 是室外新風、T4 是由室內抽回的回風；兩股進入空調箱混合後在冷卻盤管前量得 T1，T3 是處理後送入房間的送風。題設夏日冷房運轉，取室外乾球溫度高於室內；混合氣乾球介於兩者之間，經冷卻盤管的送氣低於室內，因此 T2＞T1＞T4＞T3。",
+    "optionExplanations": [
+      "T3 是冷卻過的送風，不能排為最高；T2 也不是最低。",
+      "T1 是混合氣，沒有其他加熱作用時不會比進來的熱外氣 T2 更熱。",
+      "此順序把回風 T4 放在混合氣 T1 之前，與熱外氣混入的前提不合。",
+      "正確，依序為外氣、混合氣、回氣及冷卻後的送氣。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "美國能源部｜外氣、回風、過濾及送風系統",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/slides/Week%203%20-%20Lighting%20HVAC%20and%20Building%20Envelope%20-%20Slide%20Deck_0.pdf#page=33"
+      }
+    ]
+  },
+  "97-environment-27": {
+    "answerIndex": 2,
+    "chapter": "音環境",
+    "chapterDetail": "擴散音場的能量建立與衰減",
+    "explanationSummary": "開聲後漸近穩態；停聲後能量先快後慢地下降。",
+    "solution": "擴散音場可近似用 dE/dt=S−kE 描述，S 是聲源輸入，kE 是與當下音能成比例的損失。開聲時 E 由低值趨向穩態；在 tₛ 停聲後 S=0，音能密度指數衰減。本題縱軸是線性音能密度，不是分貝；同一理想衰減改用分貝作圖時才近似直線。",
+    "optionExplanations": [
+      "停聲後曲線由平緩轉陡，不符音能越低每秒損失越小。",
+      "開聲即跳到穩態、停聲即降零，少了建立與殘響過程。",
+      "開聲漸近穩態、停聲後先陡後緩，符合指數衰減。",
+      "把停聲後的線性能量畫成直線，混淆了線性軸與分貝軸。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "Columbia University｜室內聲學與餘響衰減",
+        "url": "https://www.ee.columbia.edu/~dpwe/e6820/lectures/E6820-L02-acous.pdf#page=32"
+      }
+    ]
+  },
+  "97-environment-35": {
+    "answerIndex": 1,
+    "chapter": "音環境",
+    "chapterDetail": "入射、反射、透過與耗散",
+    "explanationSummary": "入射音能固定時，若入射側失去的比例越小，反射音能反而越大。",
+    "solution": "題圖把入射音能 Eᵢ 分成反射 Eᵣ、透過 Eₜ 和材料耗散 Eₐ，因此入射側失去的比例 α=(Eₜ+Eₐ)/Eᵢ=1−Eᵣ/Eᵢ。按題設定義，α下降代表更多音能返回入射側。材料真正耗散的比例 Eₐ/Eᵢ 與隔音用的透過損失要分開，避免把吸音等同隔音。",
+    "optionExplanations": [
+      "透過與耗散兩者都未反射回入射側，依圖中定義可加總。",
+      "Eᵢ 固定時，α 越小，Eᵣ=Eᵢ(1−α) 越大，故本項錯誤。",
+      "吸音率隨頻率而變，通常不能只以單一吸音值概括。",
+      "在單層構造符合質量定律的頻段，增加面密度通常提高透過損失；其他頻段還要看共振等因素。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "Cornell University｜建築聲學：吸音與隔音",
+        "url": "https://www.ergo.human.cornell.edu/studentdownloads/DEA3500notes/Acoustics/Acoustics4.html"
+      }
+    ]
+  },
+  "98-environment-18": {
+    "answerIndex": 3,
+    "chapter": "熱環境",
+    "chapterDetail": "壁體溫度曲線與內側結露",
+    "explanationSummary": "A 的內側表面最冷，在相同室內露點下最容易結露。",
+    "solution": "沿圖從室外讀到室內，末道界線與室內氣溫 θᵢ 的落差為內表面膜溫降。A 的落差最大，牆面離較暖的室內空氣溫度最遠；牆面低於露點時可能結露。在同一牆 C 內，丙的斜率比甲大，穩態熱通量不變時意味丙導熱率較低，且丙靠室內。",
+    "optionExplanations": [
+      "同一牆 C 中丙的溫度坡度較陡，丙的導熱率較小。",
+      "以低導熱的丙在室內側判讀，C 是內側隔熱。",
+      "B 室內側膜溫降比 C 小，同膜熱阻代表 B 熱流較小，不能判 C 的 U 值最小。",
+      "A 的內表面溫度最低，在同室內露點條件下最可能先發生結露。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "美國能源部｜外殼熱流與隔熱原理",
+        "url": "https://bsesc.energy.gov/energy-basics/building-envelope-building-science-intro-heat-flow"
+      }
+    ]
+  },
+  "98-environment-25": {
+    "answerIndex": 1,
+    "chapter": "空調設備",
+    "chapterDetail": "恆溫恆濕空調箱的部件順序",
+    "explanationSummary": "依圖先過濾，再經冰水盤管、熱水盤管與加濕器。",
+    "solution": "外氣和回風混合後由左往右流。濾網先攔截顆粒；冰水盤管降溫，表面冷到露點以下還能除濕。熱水盤管可再熱，將除濕後過冷的空氣調到所需送風溫度；加濕器在空氣偏乾時補水分。各裝置按需求控制，並非全年同時開啟。",
+    "optionExplanations": [
+      "順序前三項正確，但④是加濕器而非另一具除濕器。",
+      "四個環節都和圖示氣流方向對應。",
+      "對調了冰水冷卻除濕與熱水再熱兩段。",
+      "既對調兩段盤管，也將末段加濕器誤作除濕器。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "ASHRAE Handbook｜空氣處理與配送",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch04/s24_ch04_si.aspx"
+      }
+    ]
+  },
+  "99-environment-14": {
+    "answerIndex": 1,
+    "chapter": "通風與空氣品質",
+    "chapterDetail": "單區外氣控制的二氧化碳採樣位置",
+    "explanationSummary": "B 可採得這個單區尚未混入外氣的回風。",
+    "solution": "需求控制通風須感知占用空間的代表性濃度。A 是處理後送進空間的風，B 位於回風剛離開室內、還未與外氣混合的位置，較能代表題圖單區的混合狀態；C、D則是角落。多區、混合不均或回風短路時，須用有代表性的分區量測，不能一律依賴總回風。",
+    "optionExplanations": [
+      "A 是混有外氣的送風側，不能代表使用區濃度。",
+      "B 最接近未混入新風的單區回風。",
+      "C 是遠端上方角落，局部濃度不必等於占用區平均。",
+      "D 是近地角落，也不代表整個回風混合狀態。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "NIST｜CO₂需求控制通風及感測位置研究",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=860934"
+      }
+    ]
+  },
+  "99-environment-15": {
+    "answerIndex": 2,
+    "chapter": "熱濕環境",
+    "chapterDetail": "空氣線圖上的定含濕量加熱",
+    "explanationSummary": "水平向右是顯熱加熱，含濕量不變，相對濕度下降。",
+    "solution": "空氣線圖的橫軸是乾球溫度，縱軸是含濕量（題稱絕對濕度）。水平移動不改變含濕量；垂直移動不改變乾球溫度。0→3 時水蒸氣含量不變，飽和蒸氣壓卻隨溫度上升，相對濕度因此下降，不會維持不變。",
+    "optionExplanations": [
+      "0→1 向左，乾球溫度下降、含濕量不變。",
+      "0→2 往下，乾球溫度不變、含濕量下降。",
+      "0→3 乾球升高而相對濕度下降，故此項錯誤。",
+      "0→4 同溫加濕，含濕量提高且相對濕度上升。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "ASHRAE Handbook｜空氣線圖與熱濕性質",
+        "url": "https://handbook.ashrae.org/Handbooks/F17/SI/f17_ch01/f17_ch01_si.aspx"
+      }
+    ]
+  },
+  "99-environment-26": {
+    "answerIndex": 3,
+    "chapter": "空調設備",
+    "chapterDetail": "部分負荷曲線與用電",
+    "explanationSummary": "相同負荷率下越低的曲線用電越少，②不是最佳。",
+    "solution": "橫軸是部分負荷率，縱軸是輸入功率修正百分比。題設額定冷凍能力與 COP 一致，所以可在同負荷率比較相對耗電。③在圖中多數部分負荷點較低，②與④約在40%交會；買價相同不代表經濟性相同。全年仍須按各負荷點的時數及系統設備估算。",
+    "optionExplanations": [
+      "滿載時各曲線趨近100%輸入功率。",
+      "圖示部分負荷時③對應較低的功率。",
+      "約40%負荷率處②與④交會，表示同工況下功率相同。",
+      "②並未呈現較好的部分負荷曲線，不能用同售價直接推選它。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "EnergyPlus｜冰水機部分負荷模型",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v24.2.0/EngineeringReference.pdf#page=796"
+      }
+    ]
+  },
+  "100-environment-29": {
+    "answerIndex": 0,
+    "chapter": "空調設備",
+    "chapterDetail": "冰水與冷卻水的溫度比較",
+    "explanationSummary": "A 是冷凝器出水，已吸收系統排熱並送往冷卻塔。",
+    "solution": "依箭頭，冷卻水由 B 進冷凝器吸熱、從 A 離開流向冷卻塔。冰水由 C 回蒸發器、在蒸發器內冷卻後從 D 送往用冷端。正常水冷冷房工況下，散熱側的水溫高於供冷側，且冷凝器出口已吸收放熱，因此 A 最高。",
+    "optionExplanations": [
+      "A 是冷凝器出口，為吸收放熱後的冷卻水。",
+      "B 由塔回到冷凝器入口，還沒吸收這段放熱。",
+      "C 為冰水回水，比冰水供水 D 暖，仍低於散熱側的最高溫。",
+      "D 是經蒸發器冷卻後的冰水供水，通常為四者最冷。"
+    ],
+    "batch": "2026-12-07-65",
+    "extraSources": [
+      {
+        "title": "ASHRAE Handbook｜液體冷卻系統",
+        "url": "https://handbook.ashrae.org/Handbooks/S20/SI/s20_ch43/s20_ch43_si.aspx"
+      }
+    ]
   }
 }
