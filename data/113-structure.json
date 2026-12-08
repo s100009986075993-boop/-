@@ -2075,7 +2075,7 @@
     "id": "113-structure-34",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構穩定",
     "question": "下圖之四條趨勢線中,何者符合薄板(thin-plate)鋼結構構件在受壓力作用下的Nult/Ny 對L/r 之關係?",
     "options": [
       "水平線(A)",
@@ -2094,7 +2094,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2105,7 +2105,7 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/113-34.webp",
@@ -2117,7 +2117,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "軸壓強度與長細比",
+    "explanationSummary": "長細比增加時，控制承載的整體挫屈會使命題所示強度比下降，選 D。",
+    "explanationBatch": "2026-12-07-55",
+    "solution": "題目橫軸 L/r 是構件長細比，勿與薄板個別元素的寬厚比 b/t 混用。短粗構件的承載受降伏或板件局部挫屈限制；長細度上升時，整體彎曲挫屈更容易控制。相同端部條件的彈性挫屈範圍內，Pcr＝π²EI/(KL)²，與 1/(KL/r)² 成比例（E、A 固定），所以高長細比端應逐步趨低。圖 D 表示此典型趨勢，不宜把左端畫近 1 當成所有薄板短柱一定能達全斷面降伏。",
+    "optionExplanations": [
+      "A 恆等於 1，忽略長柱可能先挫屈。",
+      "B 隨長細比增加而上升，與高長細比使挫屈強度降低的方向相反。",
+      "C 一開始就急降，未表達題圖所比較的短粗段較平、過渡後走向長柱挫屈的典型趨勢。",
+      "D 在低長細比端維持較高承載，之後隨長細比增加降低，符合題意。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 7,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC 360 解說：受壓構件之局部挫屈與整體長細度",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary.pdf#page=374"
+      }
+    ]
   },
   {
     "id": "113-structure-35",

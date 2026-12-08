@@ -754,7 +754,7 @@
     "id": "110-structure-12",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土耐震",
     "question": "圖示之鋼筋混凝土韌性構架,有關主筋搭接之敘述,下列何者正確?",
     "options": [
       "主筋可在A 區搭接",
@@ -773,7 +773,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -784,7 +784,7 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/110-12.webp",
@@ -796,7 +796,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "韌性柱縱向鋼筋搭接區域",
+    "explanationSummary": "圖中柱中段 B 是題設可安排搭接的區域，不在柱端或梁柱接頭內。",
+    "explanationBatch": "2026-12-07-55",
+    "solution": "韌性抗彎構架的柱端與接頭附近可能出現反覆大變形、保護層剝落及黏結退化。對此類耐震柱，縱向鋼筋搭接應限於柱淨高中央二分之一，並依拉力搭接與橫向圍束要求設計。題圖 B 對應中央區；A、C 靠端部，D 指向接頭附近。",
+    "optionExplanations": [
+      "上柱端鄰近梁柱接頭，需避免把搭接放進可能產生大變形的區域。",
+      "中段 B 對應柱淨高中央區；位置符合後仍須核對搭接長度與箍繫筋。",
+      "C 靠下端，不能當中央搭接區。",
+      "D 在接頭附近，不是本題所允許的柱縱筋搭接位置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築物混凝土結構設計規範，第18章與柱中央搭接",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120815.pdf#page=283"
+      }
+    ]
   },
   {
     "id": "110-structure-13",
@@ -2113,7 +2140,7 @@
     "id": "110-structure-33",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "有一簡支梁承受均布載重如圖所示,若梁自重不計,下列何者所得之最大正彎矩值與此梁相同?",
     "options": [
       "(P ≠0)",
@@ -2132,7 +2159,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2143,7 +2170,7 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/110-33.webp",
@@ -2155,13 +2182,40 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "簡支、連續和固端的跨中彎矩",
+    "explanationSummary": "同跨度、同載重的簡支梁即使加深，最大正彎矩仍為 wL²/8。",
+    "explanationBatch": "2026-12-07-55",
+    "solution": "原簡支梁在均布載重 w 及跨長 L 下，由平衡得兩端反力各 wL/2；剪力在跨中為零，彎矩為 wL²/8。題目忽略自重，梁加深只會改變勁度和同彎矩下的應力、撓度，不改變這根靜定梁的彎矩。其他圖新增了外伸端荷重或改變了支承條件。",
+    "optionExplanations": [
+      "兩端外伸段的向下集中力會在支承產生負彎矩，改變內跨正彎矩。",
+      "受力、跨度和支承都不變，因此彎矩不因加深而改變。",
+      "新增中間支承形成連續梁，中間支點負彎矩與分跨使正彎矩不同。",
+      "兩端固定會出現端部負彎矩；均布載重下跨中正彎矩為 wL²/24，不等於簡支。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：Relations between Loading, Shear and Moment",
+        "url": "https://engineeringstatics.org/VM_relations.html"
+      }
+    ]
   },
   {
     "id": "110-structure-34",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力平衡",
     "question": "圖中構架ABCD 之A 點固端彎矩為何?",
     "options": [
       "2 kN-m",
@@ -2180,7 +2234,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2191,7 +2245,7 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/110-34.webp",
@@ -2203,7 +2257,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剛架的力矩與力偶",
+    "explanationSummary": "以 A 取矩，兩個 2 kN 力的力矩與 D 端已知力偶代數相加，求得 A 端彎矩量值 8 kN·m。",
+    "explanationBatch": "2026-12-07-55",
+    "solution": "以逆時針為正。對 A 點取矩，C 的向右 2 kN 在 4 m 高，產生 −8 kN·m；D 的向上 2 kN 在右方 3 m，產生 +6 kN·m；D 處所示逆時針力偶 +10 kN·m 直接入式，不再乘距離。ΣM_A＝M_A−8＋6＋10＝0，所以 M_A＝−8 kN·m，即順時針。",
+    "optionExplanations": [
+      "2 是兩個 2 kN 力所生力矩的淨量值，少計 D 處力偶。",
+      "4 可能來自把 10−6 當答案，未納入水平力矩且方向處理錯誤。",
+      "6 只是 D 垂直力對 A 的矩，並非合矩。",
+      "三項力矩按正負代數和為 +8，A 反向平衡，量值 8。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：Frames and Machines，鉸接自由體與平衡",
+        "url": "https://engineeringstatics.org/frames-and-machines.html"
+      }
+    ]
   },
   {
     "id": "110-structure-35",
