@@ -32832,5 +32832,289 @@
       }
     ],
     "regulation": "民國112年考題，以原卷年代與題設解讀；現行工程應查適用版本。"
+  },
+  "102-structure-18": {
+    "answerIndex": 0,
+    "chapter": "材料力學",
+    "chapterDetail": "槽形斷面剪力中心",
+    "explanationSummary": "剪力中心落在對稱軸上、腹板外側且與開口相反，為 A。",
+    "solution": "槽形斷面只有一條水平對稱軸，剪力中心在該軸上。以垂直剪力為例，上下翼緣的水平剪流合力大小相等而方向相反，形成力偶；合成的垂直剪力作用線必須偏到腹板背後（開口反側），才與內部剪流的力矩等效。外力通過這條作用線可避免因偏心而扭轉，故為 A 點。",
+    "optionExplanations": [
+      "對稱軸上且位於腹板外側、開口的反側。",
+      "此處靠近腹板中心，不能抵銷翼緣剪流形成的力偶。",
+      "在腹板的開口側，偏移方向相反。",
+      "位於翼緣尖端一側，仍不是剪流合成作用線。"
+    ],
+    "batch": "2026-12-07-75",
+    "extraSources": [
+      {
+        "title": "Duke University MEMS｜剪流與剪力中心",
+        "url": "https://sites.duke.edu/memscapstone/aero-structures-beginner-module/"
+      }
+    ]
+  },
+  "102-structure-21": {
+    "answerIndex": 1,
+    "chapter": "柱挫屈",
+    "chapterDetail": "一端固定一端鉸支",
+    "explanationSummary": "下固上鉸且兩端無橫移，Euler 有效長度係數約 0.7。",
+    "solution": "先辨認上端鉸支可轉動、不可橫移，下端固定則轉動與橫移均受拘束。理想等截面彈性柱在固定－鉸支條件下，最低挫屈模態的 K 約為 0.699，故取 0.7。有效長度 KL 介於兩端固定的 0.5L 與兩端鉸支的 L 之間，再代入 Pcr＝π²EI／(KL)²。",
+    "optionExplanations": [
+      "0.5 對應兩端都固定。",
+      "一端固定、一端鉸支的理想近似值。",
+      "1.0 對應兩端皆鉸支；忽略了下端抗轉。",
+      "2.0 是一端固定、一端自由；圖中上端有鉸支。"
+    ],
+    "batch": "2026-12-07-75"
+  },
+  "102-structure-24": {
+    "answerIndex": 1,
+    "chapter": "靜不定結構",
+    "chapterDetail": "撐桿懸臂梁位移相容",
+    "explanationSummary": "C 點垂直位移為零，疊加後求得向上的反力 3wL／8。",
+    "solution": "移除 C 滾支承，把其向上反力 R_C 當作未知外力。在 EI 恆定的懸臂梁上，全跨均佈載重使端點向下撓 wL⁴／(8EI)，端點集中反力使它向上撓 R_C L³／(3EI)。恢復支承時兩者必須相等，因此 R_C＝3wL／8，方向向上。這不是兩端簡支平均分攤的問題。",
+    "optionExplanations": [
+      "簡支梁的對稱分配不適用，A 端可提供固定端彎矩。",
+      "代回 R_C L³／(3EI)，恰抵銷載重撓度。",
+      "代回後仍殘留下撓，不能滿足 C 點位移為零。",
+      "代回後造成上撓，反力估計過大。"
+    ],
+    "batch": "2026-12-07-75"
+  },
+  "102-structure-29": {
+    "answerIndex": 0,
+    "chapter": "靜力與梁",
+    "chapterDetail": "含懸挑的剪力零點與彎矩",
+    "explanationSummary": "主跨最大正彎矩 882 kN·m，大於支承處負彎矩的大小 800。",
+    "solution": "14 m 全長承受 100 kN/m，合力 1,400 kN 作用於距左支承 7 m。取左端力矩得右反力 980 kN，左反力 420 kN。主跨剪力 V＝420−100x，x＝4.2 m 時為零，M＝420×4.2−100×4.2²／2＝882 kN·m。右支承處由 4 m 懸挑段得到 M＝−100×4²／2＝−800 kN·m；兩端零、各臨界點比較後，全梁最大彎矩大小為 882。",
+    "optionExplanations": [
+      "主跨剪力零點的正彎矩，且絕對值大於右支承處。",
+      "是右支承負彎矩的大小，不是全梁最大。",
+      "以 wL² 代替 wL²／2 會把懸挑彎矩加倍。",
+      "不是剪力零點、支承或梁端的彎矩值。"
+    ],
+    "batch": "2026-12-07-75"
+  },
+  "102-structure-30": {
+    "answerIndex": 3,
+    "chapter": "鋼筋混凝土",
+    "chapterDetail": "垂直剪力箍筋的剪力強度",
+    "explanationSummary": "以 Vs＝Av fy d／s 得 37,338 kgf，最接近 37,300。",
+    "solution": "垂直剪力鋼筋的計算強度為 Vs＝Av fy d／s。代入 Av＝2.54 cm²、fy＝2,800 kgf/cm²、d＝63 cm、s＝12 cm 得 2.54×2,800×63／12＝37,338 kgf。題目已給 Av，不再乘肢數；梁寬 b 不進入這條公式。題目只問 Vs，無須加 Vc 或乘強度折減係數 φ。",
+    "optionExplanations": [
+      "與按題給 d／s、Av、fy 算得的值偏差過大。",
+      "代入原題有效深度與間距不會得到這個值。",
+      "略低於正確計算值，並非最接近的選項。",
+      "37,338 kgf 取最接近的選項為 37,300 kgf。"
+    ],
+    "batch": "2026-12-07-75",
+    "extraSources": [
+      {
+        "title": "內政部國土署｜混凝土結構設計規範 §4.6.7.2，垂直剪力鋼筋，公式參考",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1100801841.pdf#page=63"
+      }
+    ]
+  },
+  "103-structure-19": {
+    "answerIndex": 1,
+    "chapter": "地震工程",
+    "chapterDetail": "短柱側移剛度及剪力分配",
+    "explanationSummary": "相同側移下，柱的側移剛度與淨高三次方成反比，左與右柱剪力為 1：8。",
+    "solution": "題設把梁與窗台牆視為剛體，柱兩端不轉動，且兩柱承受相同水平側移 Δ。相同 EI 的柱在此邊界條件下，側移剛度 k＝12EI／L³，分擔剪力 V＝kΔ。右柱有效長度為左柱一半，因此右柱 k、V 均為左柱八倍，順序左：右為 1：8。",
+    "optionExplanations": [
+      "用了長度平方而不是三次方。",
+      "右柱同位移要產生八倍剪力，順序正確。",
+      "長度次方與左右方向都不符。",
+      "八倍的差距正確，但左右方向顛倒。"
+    ],
+    "batch": "2026-12-07-75"
+  },
+  "103-structure-26": {
+    "answerIndex": 3,
+    "chapter": "靜力與梁",
+    "chapterDetail": "剛架取矩求支承反力",
+    "explanationSummary": "B 的垂直反力為 4 kN，力臂用與垂直力垂直的水平距離。",
+    "solution": "把整座剛架取為自由體，A 是鉸支，繞 A 取矩可消去其水平與垂直反力。B 滾支的反力向上、水平力臂為 8＋4＝12 m；6 kN 外力向下、水平力臂為 8 m。因此 12R_B−6×8＝0，R_B＝4 kN；柱高 10 m 與這兩個垂直力的力矩無關。",
+    "optionExplanations": [
+      "2 kN 是 A 的垂直反力，不是 B。",
+      "與 12R_B＝48 的平衡結果不符。",
+      "若誤用柱高 10 m 當力臂會得到 4.8。",
+      "力臂按垂直作用線到 A 的水平距離計算。"
+    ],
+    "batch": "2026-12-07-75"
+  },
+  "105-structure-24": {
+    "answerIndex": 3,
+    "chapter": "靜力與梁",
+    "chapterDetail": "偏心點載重的最大正彎矩",
+    "explanationSummary": "載重點左右的剪力由正變負，該點彎矩為 12 kN·m。",
+    "solution": "簡支梁全跨 10 m，5 kN 在距 A 6 m、距 B 4 m。繞 A 取矩得 B 反力＝5×6／10＝3 kN，垂直力平衡得 A 反力＝2 kN。載重前 V＝＋2，載重後 V＝−3，彎矩先升後降；在載重處 Mmax＝2×6＝3×4＝12 kN·m。",
+    "optionExplanations": [
+      "5×6 是外力對 A 的力矩，不是截面的內彎矩。",
+      "5×4 是外力對 B 的力矩，不是截面的內彎矩。",
+      "把 B 反力乘了 A 至載重點的距離，力臂配錯。",
+      "左右各取自由體都得到 12 kN·m。"
+    ],
+    "batch": "2026-12-07-75"
+  },
+  "103-structure-29": {
+    "answerIndex": 3,
+    "chapter": "桁架與零力桿",
+    "chapterDetail": "分辨無外力節點的非共線桿",
+    "explanationSummary": "B與E均無外力且各有兩根共線弦桿；兩處唯一的非共線直桿9、11為零。",
+    "solution": "平面理想桁架只傳軸力。在B取垂直平衡，上弦8與7均水平，因此直桿9為零；在E同樣地，底弦2與3均水平，因此直桿11為零。適用條件是該節點沒有外力或反力，不可把受10 kN的F點當成同類。",
+    "optionExplanations": [
+      "2、7分別為底弦與頂弦；共線條件排除的是其相連的非共線桿。",
+      "右支承H有反力，斜桿4須有垂直分力，故這組不可能全為零。",
+      "D點有外力、又匯集多根非共線桿，不能用B、E的判法把10、12列為零力桿。",
+      "B的9與E的11皆由垂直平衡判為零。"
+    ],
+    "batch": "2026-12-07-75",
+    "extraSources": [
+      {
+        "title": "MIT OCW｜Truss Analysis：節點法與截面法",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf"
+      }
+    ]
+  },
+  "104-structure-11": {
+    "answerIndex": 0,
+    "chapter": "桁架與零力桿",
+    "chapterDetail": "單節點平衡與斜桿垂直分量",
+    "explanationSummary": "斜桿ab必須在b提供向上分力，故受壓，大小25 t。",
+    "solution": "取受載節點b，水平桿bc不提供垂直分力。斜桿長由2 m與1.5 m得2.5 m；鉛直分量占1.5/2.5＝0.6，故軸力大小15/0.6＝25 t。斜桿若受拉會把b拉向左下，無法抵住向下荷重；向右上的分力對應受壓。t沿用題目力的記法。",
+    "optionExplanations": [
+      "25 t且受壓，垂直分力15 t向上。",
+      "9 t是把已知鉛直力誤乘0.6，應除以0.6。",
+      "軸力大小對，但受拉會使其垂直分力向下。",
+      "9 t大小錯，且受拉方向也不平衡。"
+    ],
+    "batch": "2026-12-07-75",
+    "extraSources": [
+      {
+        "title": "MIT OCW｜Truss Analysis：節點法與截面法",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf"
+      }
+    ]
+  },
+  "104-structure-13": {
+    "answerIndex": 0,
+    "chapter": "梁撓度與轉角",
+    "chapterDetail": "同跨同EI下三種邊界約束",
+    "explanationSummary": "同為跨中集中力，中央撓度次序為懸臂a＞端部有滾支承b＞兩端固定c。",
+    "solution": "令L為全跨。a只在距固端L/2處載重，其B撓度量值為P(L/2)³/(3EI)＝PL³/(24EI)。b以a為基本系統，由右端位移為零反算右支承反力5P/16，再疊加得B撓度7PL³/(768EI)。c以兩端固定的跨中載重公式得PL³/(192EI)。換成共同分母768，三者為32、7、4倍PL³/(768EI)。",
+    "optionExplanations": [
+      "32＞7＞4，符合正確次序。",
+      "b的右端滾支承使其跨中撓度低於a，不會高於a。",
+      "荷重與EI相同不表示支承約束相同，三者數值不等。",
+      "c限制兩端轉角，撓度最小而非最大。"
+    ],
+    "batch": "2026-12-07-75",
+    "extraSources": [
+      {
+        "title": "MIT OCW｜Mechanics and Materials I：梁撓度與疊加",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/e5a0d036c217b7c10b335ab17b56dcad_lec21.pdf"
+      }
+    ]
+  },
+  "104-structure-14": {
+    "answerIndex": 1,
+    "chapter": "靜定與靜不定",
+    "chapterDetail": "雙固定端梁設一個內鉸",
+    "explanationSummary": "兩固定端與一內鉸的平面梁，計入水平力後為二次靜不定。",
+    "solution": "把內鉸切開成左右兩段剛體：兩端固定支承各三個反力分量，內鉸只傳水平及垂直力、不傳彎矩，共8個未知量；內鉸作用反作用只算一組。兩段各可列三個獨立靜力平衡式，故8−6＝2。也可由原雙固定端三次靜不定，再因一道內鉸釋放一個彎矩約束，得二次。",
+    "optionExplanations": [
+      "若只算豎向彎曲而忽略軸向冗餘才可能誤得1；平面完整計數為2。",
+      "8個未知量減去6個平衡條件，為二次。",
+      "若把內鉸的作用反作用重算，會高估未知數。",
+      "這是未設內鉸的雙固定端完整平面結果，未扣一項釋放。"
+    ],
+    "batch": "2026-12-07-75",
+    "extraSources": [
+      {
+        "title": "Purdue University｜Structural Analysis：結構支承、平衡及靜不定分析",
+        "url": "https://engineering.purdue.edu/~ce371/"
+      }
+    ]
+  },
+  "104-structure-17": {
+    "answerIndex": 3,
+    "chapter": "桁架與零力桿",
+    "chapterDetail": "用截面法辨識會挫屈的上弦桿",
+    "explanationSummary": "題示四桿中AB受壓，有挫屈可能；受拉或零力桿不是這個工況的候選。",
+    "solution": "左右對稱，支承各承2.5W。以同一截面切過AB、AO與DO，取左半，對O取矩以消去AO、DO；左支承及兩處W的合矩為−2.5W×9＋W×6＋W×3＝−13.5W·m，故AB須生正矩抵銷，方向為向左，表示受壓。AB壓力為4.5W。左段垂直淨外力向上0.5W，故AO受拉補向下分力；再由水平平衡得DO受拉。B點無外力且兩上弦桿共線，因此OB為零力桿。",
+    "optionExplanations": [
+      "OA提供左段向下分力，屬拉力。",
+      "OB為無載B點的非共線零力桿。",
+      "OD由水平平衡判為拉力。",
+      "AB受壓，為題示四桿中有挫屈可能者；是否真挫屈須另外驗算。"
+    ],
+    "batch": "2026-12-07-75",
+    "extraSources": [
+      {
+        "title": "Virginia Tech SAFAS｜受壓構材的挫屈",
+        "url": "https://www.setareh.arch.vt.edu/safas/007_fdmtl_16_buckling_of_compression_members.html"
+      }
+    ]
+  },
+  "104-structure-21": {
+    "answerIndex": 3,
+    "chapter": "支承反力",
+    "chapterDetail": "帶內鉸門形構架與二力桿",
+    "explanationSummary": "A反力水平向左P、鉛直向下P，合力√2P向左下45度。",
+    "solution": "BC上下皆鉸且桿身無荷載，所以是二力桿，C反力只有鉛直分量。全構架對A取矩，CᵧL−PL＝0，故Cᵧ＝P向上。由水平平衡得Aₓ＝−P，由垂直平衡得Aᵧ＝−P。兩分量正交且等大，故方向左下45度。",
+    "optionExplanations": [
+      "A鉛直分力是向下且並非只有鉛直分力。",
+      "向下P只有鉛直分量，漏掉水平向左P。",
+      "合力大小正確，但水平、鉛直方向都顛倒。",
+      "左、下各P，合成√2P向左下45度。"
+    ],
+    "batch": "2026-12-07-75",
+    "extraSources": [
+      {
+        "title": "Purdue University｜Structural Analysis：結構支承、平衡及靜不定分析",
+        "url": "https://engineering.purdue.edu/~ce371/"
+      }
+    ]
+  },
+  "105-structure-26": {
+    "answerIndex": 0,
+    "chapter": "桁架與零力桿",
+    "chapterDetail": "從相鄰無載節點逐步找零力桿",
+    "explanationSummary": "先由無載F點判得FL為零，再由L點判EL等於零。",
+    "solution": "F點兩底弦EF與FG共線，唯一非共線桿FL由鉛直平衡得零。到L點，刪去已知零力的FL後，上弦KL與LG共線。L無外力，唯一非共線的EL須為零。J處的10 kN不必求支承分配，就能用局部平衡得到此結論。",
+    "optionExplanations": [
+      "兩個節點依序排除後，EL軸力為零。",
+      "4是每格的水平長度（m），不能當EL的力；EL由局部平衡為零。",
+      "5 kN可由全橋對稱分為兩支承反力，但不是EL軸力。",
+      "以長度比例分配荷重會錯；L點非共線方向無其他分力可平衡。"
+    ],
+    "batch": "2026-12-07-75",
+    "extraSources": [
+      {
+        "title": "MIT OCW｜Truss Analysis：節點法與截面法",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf"
+      }
+    ]
+  },
+  "105-structure-30": {
+    "answerIndex": 3,
+    "chapter": "桁架與零力桿",
+    "chapterDetail": "由端部受力沿共線斜桿傳遞",
+    "explanationSummary": "由G點得FG受壓25 kN；F點兩共線斜桿傳同一軸力，FC也是25 kN。",
+    "solution": "先在G取垂直平衡。GE水平、FG的坡度為6:8，故FG的鉛直分量係數為6/10；須提供向上15 kN，所以FG受壓，大小25 kN。E點無外力且ED、EG共線，因此EF為零。F點扣除EF後，FC與FG共線、FD是唯一非共線桿，故FD為零；FC大小等於FG，亦受壓。",
+    "optionExplanations": [
+      "FC是共線傳力路徑而不是非共線零力桿。",
+      "15 kN為鉛直分量，不是斜桿全軸力。",
+      "20 kN是25 kN軸力的水平分量，不是其大小。",
+      "軸力大小為15÷(6/10)＝25 kN。"
+    ],
+    "batch": "2026-12-07-75",
+    "extraSources": [
+      {
+        "title": "MIT OCW｜Truss Analysis：節點法與截面法",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf"
+      }
+    ]
   }
 }
