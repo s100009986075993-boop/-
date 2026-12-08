@@ -19455,5 +19455,348 @@
       }
     ],
     "regulation": "民國114年考題；《機關委託技術服務廠商評選及計費辦法》第31條另加條件，含經審查同意及不可歸責。"
+  },
+  "103-environment-10": {
+    "answerIndex": 0,
+    "chapter": "室內空氣品質",
+    "chapterDetail": "CO₂與通風控制",
+    "explanationSummary": "本題所據二氧化碳濃度為1,000 ppm；法規採八小時值。",
+    "solution": "需求控制通風可參考 CO₂ 濃度以調整外氣量。臺灣《室內空氣品質標準》第2條以八小時值1,000 ppm為標準。這不等於每台通風控制器必須固定在1,000 ppm才啟動，也不能用 CO₂ 合格取代其他污染物檢核。",
+    "optionExplanations": [
+      "正確：1,000 ppm符合本題所據標準。",
+      "2,000 ppm不是該標準。",
+      "3,000 ppm高於本題所據濃度。",
+      "4,000 ppm不是此標準的八小時值。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "全國法規資料庫：室內空氣品質標準第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0130005&flno=2"
+      }
+    ]
+  },
+  "104-environment-23": {
+    "answerIndex": 2,
+    "chapter": "電氣設備",
+    "chapterDetail": "進相電容補償",
+    "explanationSummary": "進相電容器可補償感性負載的無功功率。",
+    "solution": "感應馬達等感性負載使電流落後於電壓；同樣有功功率下，功率因數偏低會增加視在功率和上游電流。電容的容性無功可抵銷一部分感性無功。改善功率因數不等於負載本身的有功耗電量同比下降。",
+    "optionExplanations": [
+      "濕式變壓器用於變換電壓，其冷卻型式不是無功補償。",
+      "乾式變壓器也不是改善功率因數的專用裝置。",
+      "正確：進相電容器提供容性無功補償。",
+      "電磁安定器限制放電燈電流，非建築集中功因改善裝置。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "美國能源部：改善功率因數與費用",
+        "url": "https://www.energy.gov/sites/prod/files/2014/04/f15/mc60405.pdf#page=3"
+      }
+    ]
+  },
+  "104-environment-25": {
+    "answerIndex": 2,
+    "chapter": "空調設備",
+    "chapterDetail": "冰水FCU與冷媒直膨",
+    "explanationSummary": "典型冰水風機盤管末端流的是冰水，不是直接蒸發的冷媒。",
+    "solution": "直膨在室內蒸發盤管由冷媒直接吸熱；典型冰水風機盤管由中央主機冷卻水，再以冰水管輸送至末端。辨別方式是看室內冷卻盤管的介質，而不是單看有沒有風扇和盤管。",
+    "optionExplanations": [
+      "一般分離式空調以冷媒連接室內外機，室內為直膨盤管。",
+      "題意的一體或組裝箱型冷氣以冷媒直接在盤管吸熱。",
+      "正確：典型FCU以冰水輸送冷量，非冷媒直膨。",
+      "VRV／VRF由冷媒管路連至各室內機，屬直膨型。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "ASHRAE：空調冷卻盤管與冷媒直膨盤管",
+        "url": "https://handbook.ashrae.org/handbooks/S24/IP/s24_ch23/s24_ch23_ip.aspx"
+      }
+    ]
+  },
+  "104-environment-27": {
+    "answerIndex": 1,
+    "chapter": "空調設備",
+    "chapterDetail": "冰水流量與供回水溫差",
+    "explanationSummary": "同負荷下，供回水溫差變小，所需冰水流量反而變大。",
+    "solution": "由 Q＝ṁcₚΔT，負荷和比熱不變，流量和溫差反比。溫差由5降至2.5度，流量要加倍。三通閥可控制末端盤管流量，但旁通可能仍使主管定流；通常用兩通閥配變頻泵做變流量節能，不能把考題C解讀為三通閥必然節能。",
+    "optionExplanations": [
+      "負荷較低時，變水量系統可減少輸送流量。",
+      "錯誤：相同負荷下減少溫差不是減少流量的方法。",
+      "三通閥可調節流經盤管的水量，泵的節能另看管路。",
+      "依負荷與運轉時段分區，可減少無需求區域運轉。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "ASHRAE：冰水系統之流量與供回水溫差",
+        "url": "https://handbook.ashrae.org/handbooks/S20/SI/s20_ch13/s20_ch13_si.aspx"
+      }
+    ]
+  },
+  "104-environment-31": {
+    "answerIndex": 3,
+    "chapter": "光環境",
+    "chapterDetail": "螢光燈電子安定器",
+    "explanationSummary": "電子安定器通常減少嗡聲和低頻可感閃爍，不是使噪音變大。",
+    "solution": "傳統電磁式可能有鐵芯嗡聲及低頻波動，電子式用高頻驅動並處理啟動。瞬時啟動是部分電子安定器的功能；另有設計為預熱啟動的類型。一般高頻可降低肉眼可感閃爍，不代表所有燈在各種調光與故障情境都沒有波動。",
+    "optionExplanations": [
+      "電子式可設計為瞬時啟動，也有預熱型。",
+      "電子式多整合啟動電路，不必另裝傳統啟動器。",
+      "正常高頻運作可減輕肉眼可感低頻閃爍。",
+      "錯誤：電子式通常較少電磁式低頻嗡聲。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "美國能源部：螢光燈電子安定器技術評估",
+        "url": "https://downloads.regulations.gov/EERE-2007-BT-STD-0016-0040/attachment_3.pdf#page=32"
+      }
+    ]
+  },
+  "104-environment-34": {
+    "answerIndex": 1,
+    "chapter": "光環境",
+    "chapterDetail": "鹵素燈的演色與色溫",
+    "explanationSummary": "鹵素燈為熱輻射光源，連續光譜使典型演色性較高。",
+    "solution": "鹵素燈為改良白熾燈，典型一般演色性指數接近100。色溫是光色外觀，與演色不同。明視時人眼約在555 nm最敏感；一般照明的較高色溫外觀偏冷白，典型鈉燈偏黃而非偏藍。",
+    "optionExplanations": [
+      "紅光不是明視視覺的最大靈敏度波段。",
+      "正確：鹵素燈連續光譜，通常演色性較好。",
+      "色溫提高時一般偏冷白或白藍，不是轉暖。",
+      "低壓鈉燈偏黃，高壓鈉燈多偏黃橙。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "美國能源資訊署：照明設備的色溫與演色性",
+        "url": "https://www.eia.gov/analysis/studies/buildings/equipcosts/pdf/appendix-c.pdf#page=53"
+      }
+    ]
+  },
+  "108-environment-20": {
+    "answerIndex": 2,
+    "chapter": "給排水",
+    "chapterDetail": "給水器具水壓與靜水頭",
+    "explanationSummary": "6至7 kgf/cm²並非給水器具一般最高使用壓力。",
+    "solution": "開口水槽底部表壓為ρgh：水深10 m相當於10 m水柱，約98 kPa或1 kgf/cm²。器具應按類別及給水分區選擇水壓，不能套單一偏高值。水錘直接來自流速突然變化，不是靜水壓本身。",
+    "optionExplanations": [
+      "題述是一般器具低壓量級，沖洗閥等特殊設備須另查。",
+      "開口水槽且水深確為10 m時，槽底相對自由液面的靜水頭為10 m。",
+      "錯誤：6至7 kgf/cm²不是給水器具的通用最高使用壓力。",
+      "分區控壓有助避免過壓與衝擊損傷，但水錘仍須看流速驟變。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "內政部國土管理署：給水排水設備設計技術規範3.4",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1090811791a.pdf#page=18"
+      }
+    ]
+  },
+  "108-environment-30": {
+    "answerIndex": 1,
+    "chapter": "昇降設備",
+    "chapterDetail": "電梯尖峰五分鐘輸送能力",
+    "explanationSummary": "常用尖峰輸送能力以五分鐘估算，並非題列十分鐘。",
+    "solution": "先由建築用途及人口估算尖峰需求，再比較梯組每五分鐘可載運的人數或百分比。若有 N 部相同性能電梯平均分派，出發間隔可先以單梯一周運轉時間除以 N 估算；一周包含行駛、停站、開關門及上下客。",
+    "optionExplanations": [
+      "尖峰上下交通量是梯數估算的基本輸入。",
+      "錯誤：一般以尖峰五分鐘輸送能力作比較。",
+      "平均出發間隔是服務水準的指標。",
+      "一周運轉時間能估算單梯周轉與梯組輸送能力。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "加州大學柏克萊分校：尖峰電梯交通研究",
+        "url": "https://citeseerx.ist.psu.edu/document?doi=aceea679520fa21cad530ff64e228052fdd023c0&repid=rep1&type=pdf#page=1"
+      }
+    ]
+  },
+  "111-environment-08": {
+    "answerIndex": 2,
+    "chapter": "空調通風",
+    "chapterDetail": "潔淨區與污染區的壓差",
+    "explanationSummary": "一般手術室與題設的晶圓潔淨室採正壓，廁所通常採負壓。",
+    "solution": "正壓是相對相鄰空間較高，氣流傾向由室內流往鄰區，可降低外部空氣及粒子進入潔淨區的機會。廁所則著重把臭氣留在排風區，不讓它流入相鄰空間。實際壓差方向仍須依使用及專用標準判斷，不是看到潔淨室三字就一律套用。",
+    "optionExplanations": [
+      "含①廁所，通常不採對鄰區正壓。",
+      "雖有③潔淨室，但①廁所不符。",
+      "正確：②一般手術室及③題設晶圓潔淨室均符合潔淨區向外的壓差原則。",
+      "把①廁所誤列為正壓空間。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "CDC：一般手術室與相鄰空間的通風壓差",
+        "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/appendix-b-air.html"
+      },
+      {
+        "title": "FDA：較高潔淨度區採相對正壓的通用原則",
+        "url": "https://www.fda.gov/media/71026/download#page=11"
+      }
+    ]
+  },
+  "111-environment-37": {
+    "answerIndex": 3,
+    "chapter": "室內空氣品質",
+    "chapterDetail": "舊 PSI 與現行 AQI",
+    "explanationSummary": "舊 PSI 納入的是一氧化碳 CO，不是二氧化碳 CO₂。",
+    "solution": "舊 PSI 以 PM₁₀、SO₂、NO₂、CO、O₃各自換算副指標，再取其中最大值。歷史用法以 100 作是否超過相關短期濃度門檻的分界。臺灣已自105年12月1日實施 AQI，加入 PM₂.₅ 等判讀；這題雖考於111年，仍是在問舊 PSI。",
+    "optionExplanations": [
+      "正確：不同污染物濃度不能直接比較，須先各自換算副指標。",
+      "正確：採最大值，不是不同物質副指標平均；題中的0至500為舊指標尺度。",
+      "按歷史指標意義正確，並非保證未列入的項目或長期暴露也符合標準。",
+      "錯誤：PM₁₀列入，但 CO₂不列入，勿與 CO 混淆。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "環境部：舊空氣污染指標 PSI 定義與污染副指標",
+        "url": "https://service.moenv.gov.tw/file/get/MOENV/zh-tw/2169AA172E27B37A#page=48"
+      },
+      {
+        "title": "環境部：105年12月1日起改以 AQI 整合 PSI 與 PM₂.₅",
+        "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/5344"
+      }
+    ],
+    "regulation": "民國111年考題；題問已被 AQI 取代的舊 PSI。現況及尺度應使用現行 AQI 判讀。"
+  },
+  "112-environment-19": {
+    "answerIndex": 0,
+    "chapter": "空調通風",
+    "chapterDetail": "定風量與使用變動",
+    "explanationSummary": "依題設的一般使用型態，國中同班固定教室較易預估人數與運轉時段。",
+    "solution": "CAV 指送風量維持固定，並不代表室溫或送風溫度保持不變。題目以國中固定班級和固定課表的典型條件，與其他空間較變動的負荷相比。實際選系統仍須考慮日射、濕度、最低新風需求、各區差異及能效要求，不可單憑空間名稱決定。",
+    "optionExplanations": [
+      "正確：典型固定班級的人數及時段較規律，符合題意。",
+      "大學選課人數和授課時段可能隨課程而變，並非必然不適用CAV。",
+      "咖啡廳的來客及營業尖峰易變，須據實際負荷評估。",
+      "藝廊展覽、照明及參觀負荷可能變動，且有藏品環境需求，不能從名稱單獨推定。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "美國能源部：空調定風量與變風量的區別",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/commercial_initiative/hvac_volume1_final_report.pdf#page=23"
+      }
+    ]
+  },
+  "112-environment-20": {
+    "answerIndex": 0,
+    "chapter": "空調通風",
+    "chapterDetail": "手術室與相鄰空間壓差",
+    "explanationSummary": "本題為一般手術室維持相對正壓，其他使用需區分污染控制目的。",
+    "solution": "壓力正負須說明相對於哪個空間。一般手術室比鄰接走廊相對正壓，以減少走廊的空氣進入。對需控制室內污染向外逸散的空間，評估方向相反；舉例是空氣傳染隔離空間，不能把保護手術區的壓差套用到各種病房或候診區。",
+    "optionExplanations": [
+      "正確：一般手術室相對鄰接區為正壓。",
+      "將需控制空氣傳播的隔離病房說成對外正壓不當；勿用病房名稱概括各類照護空間。",
+      "急診候診不宜一概定為正壓，須按分區及適用規範判定。",
+      "病理實驗室須依功能與風險判定，不可一概列為正壓。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "CDC：醫療場所通風條件表 B.2，手術室及其他空間",
+        "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/appendix-b-air.html"
+      }
+    ]
+  },
+  "112-environment-37": {
+    "answerIndex": 1,
+    "chapter": "綠建築",
+    "chapterDetail": "空調量體與外殼傳熱",
+    "explanationSummary": "同樣室內容積下，較緊湊的量體一般可減少與外氣接觸的外殼面積。",
+    "solution": "在其他條件相近時，外殼顯熱傳導量級可看 U×面積×溫差。全年空調的量體若較緊湊，通常能降低外殼面積與室內容積之比，從而減少傳導負荷。全年耗能還受遮陽、朝向、採光、內部負荷及新風影響；不能把緊湊化等同每案一定最省電。",
+    "optionExplanations": [
+      "把管路包入梁柱不能自動延長壽命，且難維修更換、須另核對構造限制。",
+      "正確：較少外露面積通常能降低外殼傳導負荷。",
+      "不同來源爐碴性能不一，不能把約30%作成適用所有結構混凝土的替代值。",
+      "Low-E 的核心是抑制紅外線輻射傳熱，不是以隔絕紫外線定義其性能。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "美國能源部：量體面積容積比與外殼熱傳的設計取捨",
+        "url": "https://www.energy.gov/sites/default/files/2013/12/f5/sustainable_guide_ch4.pdf#page=5"
+      }
+    ]
+  },
+  "113-environment-05": {
+    "answerIndex": 1,
+    "chapter": "給排水",
+    "chapterDetail": "給水分區與減壓臨界值",
+    "explanationSummary": "一般建築給水壓力超過 3.5 kgf/cm²，按規範設中間水槽、減壓閥等調整。",
+    "solution": "依給水排水設備設計技術規範3.4.6，高層供水落差大時，下層靜水壓可能超過一般限度。題目查的是一般用水給水壓力的分區與減壓界線，不是某個器具的最低動水壓，也不是消防幫浦的規格。原卷 kg/cm² 是通常用來表達 kgf/cm² 的簡寫。",
+    "optionExplanations": [
+      "1.5 kgf/cm² 非本節的一般給水減壓界線。",
+      "正確：超過3.5 kgf/cm²時須採規範所述的壓力調整。",
+      "7 kgf/cm² 已高於題問的3.5界線，不能當作本項起點。",
+      "15 kgf/cm² 非一般給水壓力界線。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "內政部國土署：建築物給水排水設備設計技術規範3.4.6",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=20"
+      },
+      {
+        "title": "內政部國土署：給排水技術規範沿革及現行附件",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/1487"
+      }
+    ],
+    "regulation": "民國113年考題；供水區劃與一般給水壓力依給排水技術規範3.4.6，不套用消防用水。"
+  },
+  "113-environment-40": {
+    "answerIndex": 0,
+    "chapter": "智慧建築",
+    "chapterDetail": "防災中心與室內空品監控",
+    "explanationSummary": "監控主機、火警廣播及消防通信屬防災功能；室內空品監控通常屬健康舒適功能。",
+    "solution": "辨識系統的主要用途：防災中心要能掌握事件、控制設備、引導疏散、聯絡救災；監控主機和廣播、通信都直接支援這些流程。室內空品監控主要關注使用期空氣品質，並非本題防災設備清單。個案可做整合，但整合不等於指定必設。",
+    "optionExplanations": [
+      "不包括：平時室內空品監控不是本題防災中心的必設項目。",
+      "監控主機用於彙整防災設備與事件資訊。",
+      "控制火警廣播可供通報及疏散引導。",
+      "消防專用通信支援災時聯絡。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "內政部建研所：防災中心設備功能，監控、消防及廣播",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=279273&sms=9489"
+      },
+      {
+        "title": "內政部建研所：智慧建築手冊2024版自113年12月1日起實施",
+        "url": "https://www.abri.gov.tw/News_Content.aspx?Create=1&n=745&s=312593"
+      },
+      {
+        "title": "全國法規資料庫：建築設計施工編第259條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=259"
+      }
+    ],
+    "regulation": "民國113年考題；2024年版智慧建築手冊自113年12月1日實施，實務申請須按適用版次與個案要求。"
+  },
+  "114-environment-22": {
+    "answerIndex": 1,
+    "chapter": "給排水",
+    "chapterDetail": "大便器洗淨方式與防回流",
+    "explanationSummary": "一般洗出式水面較小；題目把它與常見虹吸式的比較寫反。",
+    "solution": "區分便器內平時的滯水面和一次沖水的耗水量。教材與常見產品的比較中，洗出式多靠直接水流沖走污物、滯水面較小；虹吸式可有較大水面，但仍依型號而異。另要區分管路壓力驅動的沖水閥、給水後自閉的水栓及給水與污水間的防回流空氣間隙。",
+    "optionExplanations": [
+      "正確：沖水閥利用上游給水管壓提供沖洗能量，仍須符合器具要求。",
+      "錯誤：典型洗出式滯水面並非比虹吸式大；不要把滯水量與耗水量混用。",
+      "按題意正確：定量或定時型自閉水栓會在使用後自動關閉。",
+      "正確：出水口和器具溢水線應有適當空氣間隙，避免負壓時污水回吸。"
+    ],
+    "batch": "2026-12-07-37",
+    "extraSources": [
+      {
+        "title": "原廠 TOTO：虹吸與洗落式便器滯水面差異",
+        "url": "https://www.twtoto.com.tw/upload/TO_KnowledgeFile/KF_File/%E9%A6%AC%E6%A1%B6%E5%9F%BA%E7%A4%8E%E6%95%99%E8%82%B2.pdf#page=25"
+      }
+    ]
   }
 }

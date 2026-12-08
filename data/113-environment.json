@@ -284,7 +284,7 @@
     "id": "113-environment-05",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水",
     "question": "下列何者是高層建築物設置中間水槽或減壓閥的給水壓力(kg/cm²)臨界標準?",
     "options": [
       "1.5",
@@ -304,7 +304,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國113年考題；供水區劃與一般給水壓力依給排水技術規範3.4.6，不套用消防用水。",
     "image": "assets/113-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -315,13 +315,44 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "給水分區與減壓臨界值",
+    "explanationSummary": "一般建築給水壓力超過 3.5 kgf/cm²，按規範設中間水槽、減壓閥等調整。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "依給水排水設備設計技術規範3.4.6，高層供水落差大時，下層靜水壓可能超過一般限度。題目查的是一般用水給水壓力的分區與減壓界線，不是某個器具的最低動水壓，也不是消防幫浦的規格。原卷 kg/cm² 是通常用來表達 kgf/cm² 的簡寫。",
+    "optionExplanations": [
+      "1.5 kgf/cm² 非本節的一般給水減壓界線。",
+      "正確：超過3.5 kgf/cm²時須採規範所述的壓力調整。",
+      "7 kgf/cm² 已高於題問的3.5界線，不能當作本項起點。",
+      "15 kgf/cm² 非一般給水壓力界線。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築物給水排水設備設計技術規範3.4.6",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=20"
+      },
+      {
+        "title": "內政部國土署：給排水技術規範沿革及現行附件",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/1487"
+      }
+    ]
   },
   {
     "id": "113-environment-06",
@@ -2418,7 +2449,7 @@
     "id": "113-environment-40",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "智慧建築",
     "question": "有關智慧建築安全防災指標中,防災中心內應設置系統中不包括那一項?",
     "options": [
       "室內空氣品質監控系統",
@@ -2438,7 +2469,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國113年考題；2024年版智慧建築手冊自113年12月1日實施，實務申請須按適用版次與個案要求。",
     "image": "assets/113-environment/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2449,12 +2480,47 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防災中心與室內空品監控",
+    "explanationSummary": "監控主機、火警廣播及消防通信屬防災功能；室內空品監控通常屬健康舒適功能。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "辨識系統的主要用途：防災中心要能掌握事件、控制設備、引導疏散、聯絡救災；監控主機和廣播、通信都直接支援這些流程。室內空品監控主要關注使用期空氣品質，並非本題防災設備清單。個案可做整合，但整合不等於指定必設。",
+    "optionExplanations": [
+      "不包括：平時室內空品監控不是本題防災中心的必設項目。",
+      "監控主機用於彙整防災設備與事件資訊。",
+      "控制火警廣播可供通報及疏散引導。",
+      "消防專用通信支援災時聯絡。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：防災中心設備功能，監控、消防及廣播",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=279273&sms=9489"
+      },
+      {
+        "title": "內政部建研所：智慧建築手冊2024版自113年12月1日起實施",
+        "url": "https://www.abri.gov.tw/News_Content.aspx?Create=1&n=745&s=312593"
+      },
+      {
+        "title": "全國法規資料庫：建築設計施工編第259條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=259"
+      }
+    ]
   }
 ]

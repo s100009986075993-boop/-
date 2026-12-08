@@ -550,7 +550,7 @@
     "id": "103-environment-10",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "為兼顧健康與節能,空調系統採用二氧化碳濃度控制外氣量,所依據的二氧化碳濃度上限值為何?",
     "options": [
       "1000 ppm",
@@ -570,7 +570,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -581,13 +581,40 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "CO₂與通風控制",
+    "explanationSummary": "本題所據二氧化碳濃度為1,000 ppm；法規採八小時值。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "需求控制通風可參考 CO₂ 濃度以調整外氣量。臺灣《室內空氣品質標準》第2條以八小時值1,000 ppm為標準。這不等於每台通風控制器必須固定在1,000 ppm才啟動，也不能用 CO₂ 合格取代其他污染物檢核。",
+    "optionExplanations": [
+      "正確：1,000 ppm符合本題所據標準。",
+      "2,000 ppm不是該標準。",
+      "3,000 ppm高於本題所據濃度。",
+      "4,000 ppm不是此標準的八小時值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：室內空氣品質標準第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0130005&flno=2"
+      }
+    ]
   },
   {
     "id": "103-environment-11",

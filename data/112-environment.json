@@ -1203,7 +1203,7 @@
     "id": "112-environment-19",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調通風",
     "question": "下列那一個空間較適合安裝CAV 空調系統?",
     "options": [
       "國中教室",
@@ -1223,7 +1223,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1234,19 +1234,46 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "定風量與使用變動",
+    "explanationSummary": "依題設的一般使用型態，國中同班固定教室較易預估人數與運轉時段。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "CAV 指送風量維持固定，並不代表室溫或送風溫度保持不變。題目以國中固定班級和固定課表的典型條件，與其他空間較變動的負荷相比。實際選系統仍須考慮日射、濕度、最低新風需求、各區差異及能效要求，不可單憑空間名稱決定。",
+    "optionExplanations": [
+      "正確：典型固定班級的人數及時段較規律，符合題意。",
+      "大學選課人數和授課時段可能隨課程而變，並非必然不適用CAV。",
+      "咖啡廳的來客及營業尖峰易變，須據實際負荷評估。",
+      "藝廊展覽、照明及參觀負荷可能變動，且有藏品環境需求，不能從名稱單獨推定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：空調定風量與變風量的區別",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/commercial_initiative/hvac_volume1_final_report.pdf#page=23"
+      }
+    ]
   },
   {
     "id": "112-environment-20",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調通風",
     "question": "關於安裝機械式空調之空間,與其相鄰空間正負壓的規劃,下列敘述何者正確?",
     "options": [
       "手術室應為正壓空間",
@@ -1266,7 +1293,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1277,13 +1304,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "手術室與相鄰空間壓差",
+    "explanationSummary": "本題為一般手術室維持相對正壓，其他使用需區分污染控制目的。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "壓力正負須說明相對於哪個空間。一般手術室比鄰接走廊相對正壓，以減少走廊的空氣進入。對需控制室內污染向外逸散的空間，評估方向相反；舉例是空氣傳染隔離空間，不能把保護手術區的壓差套用到各種病房或候診區。",
+    "optionExplanations": [
+      "正確：一般手術室相對鄰接區為正壓。",
+      "將需控制空氣傳播的隔離病房說成對外正壓不當；勿用病房名稱概括各類照護空間。",
+      "急診候診不宜一概定為正壓，須按分區及適用規範判定。",
+      "病理實驗室須依功能與風險判定，不可一概列為正壓。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "CDC：醫療場所通風條件表 B.2，手術室及其他空間",
+        "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/appendix-b-air.html"
+      }
+    ]
   },
   {
     "id": "112-environment-21",
@@ -2334,7 +2388,7 @@
     "id": "112-environment-37",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "當建築進行節能減碳設計時,下列那一項設計策略正確?",
     "options": [
       "為增加建築生命週期避免提早拆除,給排水衛生管路應設計於柱梁內,以增加管路耐用度",
@@ -2354,7 +2408,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2365,13 +2419,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空調量體與外殼傳熱",
+    "explanationSummary": "同樣室內容積下，較緊湊的量體一般可減少與外氣接觸的外殼面積。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "在其他條件相近時，外殼顯熱傳導量級可看 U×面積×溫差。全年空調的量體若較緊湊，通常能降低外殼面積與室內容積之比，從而減少傳導負荷。全年耗能還受遮陽、朝向、採光、內部負荷及新風影響；不能把緊湊化等同每案一定最省電。",
+    "optionExplanations": [
+      "把管路包入梁柱不能自動延長壽命，且難維修更換、須另核對構造限制。",
+      "正確：較少外露面積通常能降低外殼傳導負荷。",
+      "不同來源爐碴性能不一，不能把約30%作成適用所有結構混凝土的替代值。",
+      "Low-E 的核心是抑制紅外線輻射傳熱，不是以隔絕紫外線定義其性能。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：量體面積容積比與外殼熱傳的設計取捨",
+        "url": "https://www.energy.gov/sites/default/files/2013/12/f5/sustainable_guide_ch4.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "112-environment-38",
