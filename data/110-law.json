@@ -2729,7 +2729,7 @@
     "id": "110-law-61",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法規定,綜合營造業轉交工程予專業營造業時,其轉交工程之施工責任,下列敘述何者正確?",
     "options": [
       "原承攬之綜合營造業無需負責任",
@@ -2749,7 +2749,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年考題；所引條文於考試當年與2026-12-08核對之版本，本題要件相同。",
     "image": "assets/110-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2760,13 +2760,45 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工程轉交的施工連帶責任",
+    "explanationSummary": "原承攬者仍負責，專業營造業只就受轉交部分負連帶責任。",
+    "explanationBatch": "2026-12-07-36",
+    "solution": "第25條允許綜合營造業在未與定作人約定須自行施工時，將承攬的營繕工程或專業工程交專業營造業承攬。須分清施工責任沒有從原承攬者移除，而是對轉交部分多了受轉交者的連帶責任。",
+    "optionExplanations": [
+      "轉交不免除原綜合營造業責任。",
+      "專業營造業並非就原案其他未轉交工項也負連帶責任。",
+      "錯置了原承攬者與受轉交者的法定責任。",
+      "正確：原承攬者仍負責，受轉交者就其部分負連帶責任。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：營造業法第25條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=25",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：營造業法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "110-law-62",

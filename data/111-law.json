@@ -2908,7 +2908,7 @@
     "id": "111-law-63",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法規定,下列何者非營造業之專任工程人員應負責辦理之工作?",
     "options": [
       "查核施工計畫書,並於認可後簽名或蓋章",
@@ -2928,7 +2928,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國111年考題；所引條文於考試當年與2026-12-08核對之版本，本題要件相同。",
     "image": "assets/111-law/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -2939,13 +2939,50 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "專任工程人員與施工日誌分工",
+    "explanationSummary": "按日填報施工日誌是工地主任的職責。",
+    "explanationBatch": "2026-12-07-36",
+    "solution": "第32條規定工地主任按日填施工日誌；第35條則由專任工程人員查核施工計畫書、督察按圖施工、解決施工技術問題，並於法定文件簽章。題目問非屬專任工程人員工作，應選日誌。",
+    "optionExplanations": [
+      "查核施工計畫書並於認可後簽章屬第35條。",
+      "於開工、竣工報告及工程查報表簽章屬第35條。",
+      "督察按圖施工和解決施工技術問題屬第35條。",
+      "正確：此職務列於第32條工地主任工作。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 9,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：營造業法第35條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=35",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：營造業法第32條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=32",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：營造業法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "111-law-64",

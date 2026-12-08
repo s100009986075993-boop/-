@@ -3358,7 +3358,7 @@
     "id": "112-law-66",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法規定,專業營造業登記之專業工程項目,不包括下列何者?",
     "options": [
       "環境保護工程",
@@ -3378,7 +3378,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題；所引條文於考試當年與2026-12-08核對之版本，本題要件相同。",
     "image": "assets/112-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3389,19 +3389,51 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "專業營造業登記項目",
+    "explanationSummary": "環境保護、庭園景觀與防水均為列舉項目，輕隔間不是。",
+    "explanationBatch": "2026-12-07-36",
+    "solution": "第8條考法定專業工程項目，不是實務上常見的工班分類。該條列有環境保護、庭園與景觀、防水等工程；也設有中央主管機關會同相關機關增訂的機制。不能僅由工種需要專業技術便認定已列入。",
+    "optionExplanations": [
+      "環境保護工程明列於第8條。",
+      "庭園、景觀工程明列於第8條。",
+      "防水工程明列於第8條。",
+      "正確：輕隔間不是本條具名項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 7,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：營造業法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=8",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：營造業法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "112-law-67",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法規定,營造業承攬工程,應依照工程圖樣及說明書製作下列何種文件,並負責施工?",
     "options": [
       "地基調查報告",
@@ -3421,7 +3453,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題；所引條文於考試當年與2026-12-08核對之版本，本題要件相同。",
     "image": "assets/112-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3432,19 +3464,51 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工製造圖及施工計畫書",
+    "explanationSummary": "以設計圖樣和說明書為基礎，營造業須作施工製造圖及計畫書。",
+    "explanationBatch": "2026-12-07-36",
+    "solution": "第26條區分既有工程設計資料與承攬後的現場施工文件。營造業應按工程圖樣及說明書製作工地現場施工製造圖和施工計畫書，並負責施工。地基調查、規劃或可行性報告屬不同階段的資料，不能取代此處的文件。",
+    "optionExplanations": [
+      "地基調查報告提供地質等資料，不是題問的兩項施工成果。",
+      "正確：第26條列出施工製造圖及施工計畫書。",
+      "規劃報告屬前期工作，不是此條列舉文件。",
+      "可行性研究與按圖施作前所需的文件不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 7,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：營造業法第26條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=26",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：營造業法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "112-law-68",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法規定,工程主管或主辦機關辦理下列何種事項時,未強制規定營造業之專任工程人員及工地主任應在現場說明?",
     "options": [
       "查驗",
@@ -3464,7 +3528,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題；所引條文於考試當年與2026-12-08核對之版本，本題要件相同。",
     "image": "assets/112-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3475,19 +3539,51 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "勘驗查驗驗收現場說明",
+    "explanationSummary": "依第41條須在現場說明的程序不包含調解。",
+    "explanationBatch": "2026-12-07-36",
+    "solution": "工程主管或主辦機關辦理勘驗、查驗或驗收時，營造業的專任工程人員與工地主任要在場說明，且由專任工程人員在相關文件簽章。調解另屬爭議處理；未列於本條，不等於其他程序不可能要求出席。",
+    "optionExplanations": [
+      "查驗在第41條所列範圍內。",
+      "驗收在第41條所列範圍內。",
+      "正確：調解不在本條所列程序內。",
+      "勘驗在第41條所列範圍內。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 7,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：營造業法第41條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=41",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：營造業法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "112-law-69",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法規定,評鑑為第一級之營造業,並經主管機關或經中央主管機關認可之相關機關(構)辦理複評合格之優良營造業,承攬政府工程時,申領工程預付款,可增加百分之多少?",
     "options": [
       "10",
@@ -3507,7 +3603,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題；所引條文於考試當年與2026-12-08核對之版本，本題要件相同。",
     "image": "assets/112-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3518,13 +3614,45 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "優良營造業政府工程預付款",
+    "explanationSummary": "經評鑑且複評合格的優良營造業，可增加工程預付款 10%。",
+    "explanationBatch": "2026-12-07-36",
+    "solution": "第51條的優良營造業須先評為第一級並經具權責機關或認可機構複評合格。承攬政府工程，申領工程預付款可增加百分之十；押標金、工程保證金及工程保留款則是可降低百分之五十以下的另一項獎勵，不得混用。",
+    "optionExplanations": [
+      "正確：預付款增幅為 10%。",
+      "15% 不是所列增幅。",
+      "20% 不是所列增幅。",
+      "25% 非本條所定，50% 則是其他款項可降低的幅度上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 7,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：營造業法第51條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=51",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：營造業法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "112-law-70",
