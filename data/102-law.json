@@ -1221,7 +1221,7 @@
     "id": "102-law-29",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "依據「建築物無障礙設施設計規範」,廁所盥洗室空間內應設置迴轉空間,直徑至少不得小於多少公分?",
     "options": [
       "105",
@@ -1241,7 +1241,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "102年起施行版 §504.1；現行一般廁所迴轉直徑下限相同。",
     "image": "assets/102-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1252,13 +1252,54 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般廁所輪椅迴轉直徑",
+    "explanationSummary": "一般無障礙廁所盥洗室的迴轉淨空直徑至少150公分。",
+    "explanationBatch": "2026-12-07-40",
+    "solution": "考試舊版與現行第504.1節均以150公分為一般無障礙廁所迴轉直徑下限。配置設備後應檢核可用淨空，而不是只量牆到牆的毛尺寸；只有符合規範的局部淨空才可計入。無障礙客房衛浴則須另按第10章檢核。",
+    "optionExplanations": [
+      "105公分不夠。",
+      "120公分也達不到一般廁所的下限。",
+      "150公分是本項法定下限。",
+      "可放大到180公分，但不是最低要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：無障礙設施設計規範 102年起施行版 第504.1節",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf#page=32",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：無障礙設施設計規範 109勘誤後版 第504.1節",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=52",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "102-law-30",

@@ -3492,7 +3492,7 @@
     "id": "113-law-69",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "有關無障礙設施「輪椅觀眾席位」之規定,下列何者錯誤?",
     "options": [
       "由前方進入之輪椅觀眾席位,深度應為120 公分以上",
@@ -3512,7 +3512,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國113年）採108年7月1日施行版本，並與國土管理署所列109年勘誤後全文核對；查核日為2026-12-08。",
     "image": "assets/113-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3523,19 +3523,55 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輪椅觀眾席進入方向",
+    "explanationSummary": "前入或後入皆至少深120公分；只能側入則至少150公分。",
+    "explanationBatch": "2026-12-07-40",
+    "solution": "703.2看的是席位能從哪個方向進入，不能用前後位置猜不同的深度。前、後可進入時採120公分門檻，僅有側邊可入則需150公分，左入和右入同一標準。另有703.1寬度要求，不能拿寬度替代深度。",
+    "optionExplanations": [
+      "前方進入採120公分正確。",
+      "後方進入同樣是120公分，不是100。",
+      "僅右側進入屬於側入，應達150公分。",
+      "僅左側進入同屬側入，不因方向不同而放寬。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 7,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 703.2",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=75",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "113-law-70",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範規定,輪椅觀眾席之地面應平整、防滑、易於通行,且坡度至多不得大於多少?",
     "options": [
       "1/30",
@@ -3555,7 +3591,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國113年）採108年7月1日施行版本，並與國土管理署所列109年勘誤後全文核對；查核日為2026-12-08。",
     "image": "assets/113-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3566,13 +3602,49 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輪椅觀眾席地面坡度",
+    "explanationSummary": "席位地面最大坡度1/50，也就是2%。",
+    "explanationBatch": "2026-12-07-40",
+    "solution": "702.1把平整、防滑、可通行及坡度上限列為共同要求。坡度是高差除以水平距離，為1/50時每前進100公分高差2公分。分母越小代表越陡，因此選答案時應選法定上限，而不是選最平緩的數字。",
+    "optionExplanations": [
+      "約3.33%，比允許坡度陡。",
+      "2.5%仍超過2%。",
+      "2%正是規範上限。",
+      "約1.67%可低於上限，但不是上限本身。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 7,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 702.1",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=73",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "113-law-71",

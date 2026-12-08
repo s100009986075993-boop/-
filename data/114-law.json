@@ -4095,7 +4095,7 @@
     "id": "114-law-69",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範規定,有關無障礙坡道,下列敘述何者錯誤?",
     "options": [
       "未設樓梯,以坡道取代樓梯者,坡道淨寬最小為120 公分",
@@ -4115,7 +4115,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國114年）採108年7月1日施行版本，並與國土管理署所列109年勘誤後全文核對；查核日為2026-12-08。",
     "image": "assets/114-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4126,13 +4126,49 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坡道淨寬與坡度例外",
+    "explanationSummary": "未另設樓梯、以坡道替代時，坡道淨寬至少150公分。",
+    "explanationBatch": "2026-12-07-40",
+    "solution": "先判斷坡道是否替代樓梯，再另判斷高差。206.2.2一般坡道至少90公分；替代樓梯時至少150公分。206.2.3一般坡度上限1/12，小高差可按表走1/10或1/5，不能把較陡數值套到高差大的坡道。",
+    "optionExplanations": [
+      "把替代樓梯的150公分誤寫為120公分。",
+      "高差超過20公分採一般1/12上限。",
+      "超過5而未達20公分時適用表列1/10。",
+      "超過3而未達5公分時適用表列1/5。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 7,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 206.2.2–206.2.3",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=24",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "114-law-70",
@@ -4181,7 +4217,7 @@
     "id": "114-law-71",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範規定,樓梯上所有梯級之級高及級深應統一,級高(R)應為16 公分以下,級深(T)應為26 公分以上,且應符合下列何者規定?",
     "options": [
       "55 公分≦2 R + T≦70 公分",
@@ -4201,7 +4237,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國114年）採108年7月1日施行版本，並與國土管理署所列109年勘誤後全文核對；查核日為2026-12-08。",
     "image": "assets/114-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4212,13 +4248,49 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梯級組合尺寸",
+    "explanationSummary": "級高、級深各有門檻，另須55≤2R＋T≤65公分。",
+    "explanationBatch": "2026-12-07-40",
+    "solution": "304.1要求各梯級尺寸一致；R不超過16公分，T不少於26公分，並檢查2R＋T。例如R＝16、T＝26時合計58公分，三項都可通過；若T加到36，合計68公分，即使單看R與T分別達標仍不符。",
+    "optionExplanations": [
+      "把上界65放寬到70。",
+      "同時保留55下界及65上界，正確。",
+      "錯把上下界改成50及60。",
+      "55是下界，不是上界。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 7,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 304.1–304.3",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=37",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "114-law-72",
@@ -4267,7 +4339,7 @@
     "id": "114-law-73",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範規定,機車停車位之出入口寬度及通達無障礙機車停車位之車道寬度至少均不得小於多少公分?",
     "options": [
       "120",
@@ -4287,7 +4359,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國114年）採108年7月1日施行版本，並與國土管理署所列109年勘誤後全文核對；查核日為2026-12-08。",
     "image": "assets/114-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4298,13 +4370,49 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙機車位出入口與車道",
+    "explanationSummary": "機車位出入口及通達無障礙機車位的車道都至少180公分。",
+    "explanationBatch": "2026-12-07-40",
+    "solution": "805.2查的是進出與通往停車位的路徑，門檻為180公分；805.1另外規定車格最小長220、寬225公分。設計時須分開核對兩段動線與車格，不是有足夠大的車格就可忽略到達路徑。",
+    "optionExplanations": [
+      "120小於路徑所需180公分。",
+      "150仍不足，不能借用其他設施的尺寸。",
+      "正好是兩個通行部位的規範下限。",
+      "210可大於下限，但不是題求最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 8,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 805.1–805.2",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=81",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "114-law-74",
@@ -4428,7 +4536,7 @@
     "id": "114-law-76",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範有關無障礙昇降設備規定,下列敘述何者錯誤?",
     "options": [
       "昇降機出入口處之地板面,應與機廂地板面保持平整,其與機廂地板面之水平間隙不得大於3.2 公分",
@@ -4448,7 +4556,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國114年）採108年7月1日施行版本，並與國土管理署所列109年勘誤後全文核對；查核日為2026-12-08。",
     "image": "assets/114-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4459,13 +4567,49 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "昇降機廂一般值與H-2",
+    "explanationSummary": "非H-2一般機廂深度至少135公分；125公分是H-2例外。",
+    "explanationBatch": "2026-12-07-40",
+    "solution": "406.1的一般門淨寬至少90、深度至少135公分；H-2住宅或集合住宅才採80、125公分，深度均不扣扶手占用。405.3另外查地板平整與水平間隙，406.2.2、406.7分別處理扶手上緣及語音提示。",
+    "optionExplanations": [
+      "水平間隙不能大於3.2公分，且兩地板應平整。",
+      "門寬90公分屬一般值，但深度125錯用了H-2例外。",
+      "機廂扶手上緣高度75公分符合規範。",
+      "語音系統須報知樓層、行進與開關；H-2得增設開關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 8,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 405.3、406.1–406.7",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=46",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "114-law-77",

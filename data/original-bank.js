@@ -16145,5 +16145,373 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-law-061",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 61,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "無障礙室內通路出入口",
+    "question": "新建辦公室的一般室內出入口位在無障礙通路上，沒有其他門型特別規定。拉門順平無門檻，門框間92公分，但門扇完全開啟時實測可通行淨寬79公分。只依205.2.3，何者正確？",
+    "options": [
+      "門框間距達標，拉門開啟後的淨寬不足",
+      "門框已有92公分，開啟淨寬不必檢核",
+      "不符，因任何拉門開啟淨寬須達90公分",
+      "符合，無門檻即可不受淨寬規定"
+    ],
+    "answer": 0,
+    "solution": "205.2.3把90公分的門框距離和橫拉門開啟後80公分的通行淨寬分開檢核。92達門框間距要求，79則比開啟淨寬下限少1公分，門框間距不能替代實際通行尺寸。",
+    "explanation": "205.2.3把90公分的門框距離和橫拉門開啟後80公分的通行淨寬分開檢核。92達門框間距要求，79則比開啟淨寬下限少1公分，門框間距不能替代實際通行尺寸。",
+    "optionExplanations": [
+      "正確：正確區分兩個獨立尺寸。",
+      "門框達標不代表開啟淨寬合格。",
+      "把門框距離套成開啟後淨寬。",
+      "無門檻是額外條件，不能抵免兩個尺寸。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "國土管理署：建築物無障礙設施設計規範 205.2.3；依 2026-12-08 核對版本，自編考試練習非個案法律意見。",
+    "explanationSources": [
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 205.2.3",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=17",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-law-062",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 62,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "無障礙坡道平台",
+    "question": "新建室內坡道於累積高差75公分處設直線通行的中間平台。平台長145公分，坡度1/60。只依206.3.2檢核長度及坡度，何者正確？",
+    "options": [
+      "兩者都符合",
+      "坡度符合，但長度不足",
+      "長度符合，但坡度過陡",
+      "長度不足，且坡度過陡"
+    ],
+    "answer": 1,
+    "solution": "206.3.2要求中間平台至少長150公分，坡度不得大於1/50。145公分比下限短5公分；1/60約1.67%，較上限1/50的2%小，坡度符合。",
+    "explanation": "206.3.2要求中間平台至少長150公分，坡度不得大於1/50。145公分比下限短5公分；1/60約1.67%，較上限1/50的2%小，坡度符合。",
+    "optionExplanations": [
+      "平台長度不足。",
+      "正確：按坡度與長度各自判斷正確。",
+      "坡度較平緩，且長度未達標。",
+      "平台坡度沒有超過上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "國土管理署：建築物無障礙設施設計規範 206.3.2；依 2026-12-08 核對版本，自編考試練習非個案法律意見。",
+    "explanationSources": [
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 206.3.2",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=26",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-law-063",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 63,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "無障礙設施扶手",
+    "question": "新建公共室內通路需設無障礙扶手，扶手至鄰牆空隙4公分，上緣淨空47公分。只核對207.3.2的兩個尺寸，何者適當？",
+    "options": [
+      "兩項均符合",
+      "上緣加到60公分，牆面不用改",
+      "牆面空隙增至至少5公分，上緣47公分可維持",
+      "上緣縮至40公分，用4公分牆面空隙抵換"
+    ],
+    "answer": 2,
+    "solution": "207.3.2要求扶手距壁面至少5公分，上緣保有至少45公分淨空。4公分少1，47公分則比下限多2。兩個方向的間距各有用途，不能把多出的上方空間拿去抵牆側。",
+    "explanation": "207.3.2要求扶手距壁面至少5公分，上緣保有至少45公分淨空。4公分少1，47公分則比下限多2。兩個方向的間距各有用途，不能把多出的上方空間拿去抵牆側。",
+    "optionExplanations": [
+      "牆側4不足。",
+      "上緣已合格，改它無法補足牆側。",
+      "正確：按兩方向分別查核，結論正確。",
+      "改為40會新增上緣不足，牆側也仍不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "國土管理署：建築物無障礙設施設計規範 207.3.2；依 2026-12-08 核對版本，自編考試練習非個案法律意見。",
+    "explanationSources": [
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 207.3.2",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=29",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-law-064",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 64,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "無障礙昇降機出入口",
+    "question": "辦公大樓無障礙昇降機停靠時，梯廳與機廂地板同一標高，門淨寬合格，但兩地板間的水平間隙為3.3公分。只依405.3，何者正確？",
+    "options": [
+      "同標高就完全符合",
+      "淨寬合格可抵免間隙要求",
+      "可比照其他出入口高差規定而判定符合",
+      "3.3公分已超過水平間隙上限"
+    ],
+    "answer": 3,
+    "solution": "405.3除了要求停靠時梯廳與機廂地板保持平整，也要求水平間隙不大於3.2公分。就水平間隙而言，3.3公分超出0.1公分，不能由無高差或門寬合格抵免。",
+    "explanation": "405.3除了要求停靠時梯廳與機廂地板保持平整，也要求水平間隙不大於3.2公分。就水平間隙而言，3.3公分超出0.1公分，不能由無高差或門寬合格抵免。",
+    "optionExplanations": [
+      "同標高只回應地板平整。",
+      "淨寬不改變兩地板的間隙。",
+      "本點直接規定水平間隙，不能改用其他高差規定。",
+      "正確：3.3超過3.2公分的上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "國土管理署：建築物無障礙設施設計規範 405.3；依 2026-12-08 核對版本，自編考試練習非個案法律意見。",
+    "explanationSources": [
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 405.3",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=46",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-law-065",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 65,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "無障礙昇降機廂",
+    "question": "H-2集合住宅無障礙昇降機門淨寬82公分，機廂深度以不扣扶手占用方式量得124公分。只依406.1核對門寬與深度，何者正確？",
+    "options": [
+      "門寬合格，深度未達125公分",
+      "兩項都合格，門比80公分寬可補深度",
+      "兩項都不合格，須一律用90與135公分",
+      "門寬不合格，深度已合格"
+    ],
+    "answer": 0,
+    "solution": "406.1的H-2條件是門淨寬至少80公分、機廂深度至少125公分，深度不扣扶手占用。一般90公分與135公分不適用本題。82≥80，但124＜125，兩個數值應分別檢核。",
+    "explanation": "406.1的H-2條件是門淨寬至少80公分、機廂深度至少125公分，深度不扣扶手占用。一般90公分與135公分不適用本題。82≥80，但124＜125，兩個數值應分別檢核。",
+    "optionExplanations": [
+      "正確：正確適用H-2的條件。",
+      "門寬不能補深度。",
+      "將一般值誤套到H-2例外。",
+      "把門寬與深度的合否對調。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "國土管理署：建築物無障礙設施設計規範 406.1；依 2026-12-08 核對版本，自編考試練習非個案法律意見。",
+    "explanationSources": [
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 406.1",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=47",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-law-066",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 66,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "無障礙廁所高差與格柵",
+    "question": "無障礙廁所入口無高差，但止水截水溝的方形格柵孔在兩個互相垂直的方向均為1.3公分。只依502.3，何者正確？",
+    "options": [
+      "無高差且等於1.3公分，兩者都符合",
+      "無高差符合，格柵兩方向恰好等於1.3公分不符",
+      "格柵合格，但入口應增加止水門檻",
+      "採截水溝後不須檢查格柵開口"
+    ],
+    "answer": 1,
+    "solution": "502.3允許用截水溝止水，入口仍須無高差。開口要求至少有一方向小於1.3公分，是嚴格小於而非小於或等於。題設兩方向均恰好為1.3，因此只符合無高差一項。",
+    "explanation": "502.3允許用截水溝止水，入口仍須無高差。開口要求至少有一方向小於1.3公分，是嚴格小於而非小於或等於。題設兩方向均恰好為1.3，因此只符合無高差一項。",
+    "optionExplanations": [
+      "把嚴格小於讀成小於或等於。",
+      "正確：分別正確檢核高差及開口。",
+      "加門檻會破壞無高差的條件。",
+      "採截水溝仍需檢核格柵。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "國土管理署：建築物無障礙設施設計規範 502.3；依 2026-12-08 核對版本，自編考試練習非個案法律意見。",
+    "explanationSources": [
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 502.3",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=51",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-law-067",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 67,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "無障礙淋浴間求助裝置",
+    "question": "新建無障礙浴室設有淋浴間，目前只有一個100公分高的求助按鍵，且無服務台或類似空間。只依606.6.1–2，何者最完整？",
+    "options": [
+      "只要高位在範圍內，不必設其他設備",
+      "把唯一按鍵改到20公分即可",
+      "保留高位，再加15至25公分高的低位按鍵，並連到浴室外警示燈或聲響",
+      "兩個按鍵都設90至120公分且僅在室內發聲"
+    ],
+    "answer": 2,
+    "solution": "有淋浴間時，兩處按鍵中心分別設在90至120及15至25公分，低位供跌倒時使用。無服務台或類似空間就應把求助訊號接到無障礙浴室外的警示燈或聲響。",
+    "explanation": "有淋浴間時，兩處按鍵中心分別設在90至120及15至25公分，低位供跌倒時使用。無服務台或類似空間就應把求助訊號接到無障礙浴室外的警示燈或聲響。",
+    "optionExplanations": [
+      "高位符合但缺低位及訊號去向。",
+      "只移低會少了高位。",
+      "正確：兼顧兩種高度及適當的訊號去向。",
+      "兩個高位不能替代低位，訊號也不能只留在浴室內。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "國土管理署：建築物無障礙設施設計規範 606.6.1–2；依 2026-12-08 核對版本，自編考試練習非個案法律意見。",
+    "explanationSources": [
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 606.6.1–2",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=72",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-law-068",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 68,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "無障礙廁所門",
+    "question": "新建公共建物的獨立無障礙廁所畫成外開平開門，淨寬95公分，且沒有適用替代改善方案。僅依504.2，何者正確？",
+    "options": [
+      "只要淨寬足夠，平開門可直接採用",
+      "把平開方向改成向內就符合",
+      "標上無障礙即可不檢查門型",
+      "改用橫向拉門，淨寬至少80公分並核對205.4"
+    ],
+    "answer": 3,
+    "solution": "504.2同時要求橫向拉門、出入口淨寬至少80公分，並檢查205.4的門及配件要求。原圖95公分雖大於最低淨寬，仍不能用多出的寬度替代門型或操作條件。",
+    "explanation": "504.2同時要求橫向拉門、出入口淨寬至少80公分，並檢查205.4的門及配件要求。原圖95公分雖大於最低淨寬，仍不能用多出的寬度替代門型或操作條件。",
+    "optionExplanations": [
+      "忽略門型要求。",
+      "改開向不會將平開門變成橫向拉門。",
+      "標誌不能替代通行與操作條件。",
+      "正確：門型、淨寬和205.4是三項要一起核對的條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "國土管理署：建築物無障礙設施設計規範 504.2；依 2026-12-08 核對版本，自編考試練習非個案法律意見。",
+    "explanationSources": [
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 504.2",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=53",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];

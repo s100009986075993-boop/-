@@ -3240,7 +3240,7 @@
     "id": "105-law-72",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "無障礙設施之室內通路走廊寬度小於150 公分時,通路走廊盡頭應有一多少範圍之迴轉空間?",
     "options": [
       "100公分×100 公分",
@@ -3260,7 +3260,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試舊版 §204.2.3 為150×150公分；現行 §204.2.4 改按直徑檢核。",
     "image": "assets/105-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3271,13 +3271,54 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "窄室內走廊迴轉空間",
+    "explanationSummary": "考試舊版是150×150公分以上；現行改表述為直徑至少150公分。",
+    "explanationBatch": "2026-12-07-40",
+    "solution": "考試當年舊第204.2.3節規定，不足150公分寬的走廊每隔10公尺、走廊盡頭或距盡頭3.5公尺內應布置迴轉空間，並用150×150公分表達。108年改版後第204.2.4節改用直徑150公分的淨空檢查；不能把考古題的方形文字當現行要求。",
+    "optionExplanations": [
+      "100×100公分不滿足舊版。",
+      "120公分常是走廊淨寬考點，不是此處的迴轉尺寸。",
+      "130×130公分仍不足。",
+      "150×150公分為舊版答案，現行應改核迴轉直徑。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 8,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：無障礙設施設計規範 102年起施行版 第204.2.3節",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf#page=10",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：無障礙設施設計規範 109勘誤後版 第204.2.4節",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=15",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "105-law-73",

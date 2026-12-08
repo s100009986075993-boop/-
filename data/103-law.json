@@ -736,7 +736,7 @@
     "id": "103-law-18",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "無障礙坡道高低差大於多少公分,其兩側皆應設置符合規定之連續性扶手?",
     "options": [
       "20",
@@ -756,7 +756,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試舊版 §206.5.1；現行 §206.5 對超過20公分之門檻相同。",
     "image": "assets/103-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -767,13 +767,54 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "連續扶手高差門檻",
+    "explanationSummary": "坡道垂直高差大於20公分，須有雙側連續扶手。",
+    "explanationBatch": "2026-12-07-40",
+    "solution": "考試舊版206.5.1和現行206.5都以高差超過20公分作為本項門檻。高差是兩端標高之差，不是坡道長度或百分比。恰好20公分不因這一條而強制設雙側連續扶手，但防護及其他條件仍須分別檢核。",
+    "optionExplanations": [
+      "20公分是本條的高差門檻。",
+      "30公分會漏掉一部分已達設置條件的坡道。",
+      "45公分不是本條文字。",
+      "60公分同樣不能取代20公分門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：無障礙設施設計規範 102年起施行版 第206.5.1節",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf#page=17",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：無障礙設施設計規範 109勘誤後版 第206.3.2節",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=26",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "103-law-19",
