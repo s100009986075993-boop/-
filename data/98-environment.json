@@ -46,7 +46,7 @@
     "id": "98-environment-02",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "良好的電聲系統條件不包括下列何者?",
     "options": [
       "具有足夠的餘響感",
@@ -66,7 +66,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,13 +77,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "電聲擴音與房間餘響",
+    "explanationSummary": "電聲設計重視清晰、均勻與不回授；所需餘響按空間用途決定。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "擴音系統要讓聽眾清楚接收到足夠的聲音，並降低不同座位的聲級差與不必要的回授。餘響主要出自室內容積與表面的吸音反射；某些音樂用途可用電子方法補足餘響，但語音擴音通常要避免過長餘響影響清晰度。",
+    "optionExplanations": [
+      "合適餘響依用途而異，並非所有良好擴音系統一定要製造餘響，故選。",
+      "清晰、自然而低失真是擴音品質目標。",
+      "座位音量宜足夠且差異受控，與揚聲器配置和指向性有關。",
+      "回授會嘯叫並限制可用增益，宜避免。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Shure：Audio Systems Guide for Music Educators（擴音與回授）",
+        "url": "https://www.shure.com/en-US/docs/education/audio-systems-guide-for-music-educators"
+      }
+    ]
   },
   {
     "id": "98-environment-03",
@@ -435,7 +462,7 @@
     "id": "98-environment-09",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱舒適",
     "question": "有關室內環境之舒適性指標的敘述,下列何者錯誤?",
     "options": [
       "國際標準化機構(ISO)推薦PMV 之舒適範圍為-0.5<PMV<0.5",
@@ -455,7 +482,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -466,13 +493,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "PMV、ET*、作用溫度與不快指數",
+    "explanationSummary": "傳統不快指數著重氣溫和濕度，風速不是本題 DI 的獨立參數。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "Thom 型 DI 常可用乾、濕球溫度或空氣溫度與相對濕度表達；不要和會納入氣流的其他熱舒適指標混用。PMV 接近零較接近熱中性；ET*用約定標準環境等效，常用相對濕度50%；作用溫度合併輻射與對流，風速低且二者換熱係數接近時，可近似為平均輻射溫度與空氣溫度的平均。",
+    "optionExplanations": [
+      "−0.5至+0.5為常見舒適級別的判別範圍，ISO 另有不同類別。",
+      "50%RH是本題所指新有效溫度的標準參考狀態之一。",
+      "一般室內低風速下可取近似平均，精算則按輻射與對流加權。",
+      "DI 不是把氣流速度、氣溫及濕度三者一併直接代入的指標，故選。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "E. C. Thom：The Discomfort Index（原始研究）",
+        "url": "https://doi.org/10.1080/00431672.1959.9926960"
+      }
+    ]
   },
   {
     "id": "98-environment-10",

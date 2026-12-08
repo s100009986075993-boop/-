@@ -204,7 +204,7 @@
     "id": "107-environment-04",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與濕空氣",
     "question": "有關市面上使用常溫水噴霧搭配風扇吹出之「冷風扇」,空氣吹出前後在濕空氣線圖上之變化為何?",
     "options": [
       "1→2",
@@ -224,7 +224,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -235,7 +235,7 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/107-04.webp",
@@ -247,7 +247,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "直接蒸發冷卻的線圖方向",
+    "explanationSummary": "噴霧的水蒸發後，乾球溫度降低、含濕量提高，圖上往左上。",
+    "explanationBatch": "2026-12-07-53",
+    "solution": "圖的橫軸為乾球溫度，縱軸為絕對濕度。水直接接觸氣流並蒸發，需要的潛熱主要取自空氣的顯熱，所以空氣變涼、含的水蒸氣變多。近似絕熱時可沿近等濕球溫度線朝飽和線移動；從 1 往左、也往上的是 3。",
+    "optionExplanations": [
+      "向右是乾球溫度上升，不符合蒸發吸熱造成的降溫。",
+      "向左上同時表示乾球溫度下降、含濕量上升，與直接蒸發冷卻一致。",
+      "水平向左只降溫、不加濕，更像未結露的顯熱冷卻。",
+      "往左下代表降溫且除濕，與噴霧蒸發進入空氣的水分方向相反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：Evaporative Air-Cooling Equipment，直接蒸發冷卻",
+        "url": "https://handbook.ashrae.org/handbooks/S24/IP/s24_ch41/s24_ch41_ip.aspx"
+      }
+    ]
   },
   {
     "id": "107-environment-05",
