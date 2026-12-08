@@ -491,7 +491,7 @@
     "id": "101-environment-09",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築氣候",
     "question": "下列城市何者全年平均日照率最低?",
     "options": [
       "基隆",
@@ -511,7 +511,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -522,13 +522,40 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "都市站長期日照比較",
+    "explanationSummary": "在基隆、臺北、臺中與高雄四站長期比較中，基隆的日照率最低。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "日照率是實際日照時數相對於可照時數的比例，並不是入射太陽能量；同一長期觀測期內，四站全年天文可照時數尺度相近，基隆的年實測日照較短。冬季東北季風帶來較多雲雨是重要背景。比較應看多年氣候統計，不可只取某一天或某一年的晴雨。",
+    "optionExplanations": [
+      "基隆長期雲雨較多，是比較中的最低者。",
+      "臺北同在北部，但此比較的長期日照通常多於基隆。",
+      "臺中長期日照時數高於基隆。",
+      "高雄長期日照亦高於基隆，非最低者。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央氣象署：臺灣氣象站日照時數長期觀測研究",
+        "url": "https://photino.cwa.gov.tw/rdcweb/lib/clm/rep/pap971n.html"
+      }
+    ]
   },
   {
     "id": "101-environment-10",
@@ -1628,7 +1655,7 @@
     "id": "101-environment-28",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "有關自動灑水設備之敘述,下列何者錯誤?",
     "options": [
       "應裝設自動警報逆止閥",
@@ -1648,7 +1675,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1659,13 +1686,40 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "自動灑水的末端查驗及開放、密閉系統",
+    "explanationSummary": "末端查驗閥是密閉式撒水頭系統所列的測試設置；D把開放式和密閉乾式混在一起。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "開放式系統仰賴偵測及一齊開放閥啟動該區灑水；密閉乾式或濕式仍由各支密閉撒水頭的感熱元件開啟。設置標準第56條所述的末端查驗閥適用於密閉式，藉模擬放水檢查反應。不要因題列提及警報閥、檢知、加壓，就假設不同系統的閥件配置完全相同。",
+    "optionExplanations": [
+      "警報逆止閥具有阻止逆流及提供警報機能，實際配置依型式。",
+      "流水檢知用以辨識放水的管系及傳送信號。",
+      "水源及加壓送水須依所需水壓、流量與適用設備查核。",
+      "第56條列的是密閉式撒水頭的末端查驗，D錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：各類場所消防安全設備設置標準第56條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=56"
+      }
+    ]
   },
   {
     "id": "101-environment-29",

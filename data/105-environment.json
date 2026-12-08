@@ -826,7 +826,7 @@
     "id": "105-environment-14",
     "year": 105,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "有關單層隔音構造質量法則之敘述,下列何者錯誤?",
     "options": [
       "是指理想化隔音構造之特性",
@@ -846,7 +846,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -857,13 +857,40 @@
     "originalQuestionLabel": "105 年建築環境控制｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單層質量法則與共振凹谷",
+    "explanationSummary": "質量控制區可近似倍頻增6 dB；構造共振一般在特定低頻造成隔音下降，而不是增加。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "質量法則在其適用頻段有TL隨20 log₁₀(mf)增加的趨勢；表面質量不變，頻率倍增時差約6 dB。低頻共振及中高頻重合效應都會使實測背離簡式；密閉空腔填吸音材屬複層構造補充知識，可耗散空腔聲能，並不等同改變面板的重合頻率。",
+    "optionExplanations": [
+      "A描述理想化質量控制模型，並非所有頻率的精確值。",
+      "在質量控制區，20 log₁₀(2)約為6 dB。",
+      "C並不是單層質量法則本身；可理解為附加阻尼緩和部分凹陷，不要理解成吸音材消除板材重合。",
+      "共振時振動與聲傳可增強，隔音通常變差；D反轉趨勢。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築環境控制原題",
+        "url": "assets/105-environment/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜建築物分間牆隔音性能之研究（一）",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38303"
+      }
+    ]
   },
   {
     "id": "105-environment-15",

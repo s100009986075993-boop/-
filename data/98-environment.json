@@ -354,7 +354,7 @@
     "id": "98-environment-07",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與通風",
     "question": "依建築技術規則建築設備編之規定,下列各房間用途設置機械通風設備時,其通風量由小至大之排序為何?",
     "options": [
       "臥室、集會堂、會議室、餐廳",
@@ -374,7 +374,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -385,13 +385,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第102條：用途別的機械通風量級距",
+    "explanationSummary": "按題目所指表列用途，由低至高為臥室、會議室、餐廳、集會堂觀眾席。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "建築設備編第102條的基準是每平方公尺樓地板面積的最低通風量，不是每人量或整間總量。先查用途類別及採用的送排風方式，不能只按房間名稱估算。就題列一般類型，臥室、會議室、一般餐廳及集會堂觀眾席依序較高；實際用途和通風形式不同時要逐項回表查。",
+    "optionExplanations": [
+      "A將集會堂觀眾席放得太前，且把會議室排在其後。",
+      "B符合所問標準用途的排序。",
+      "C把臥室排成最高、集會堂排成最低，顛倒。",
+      "D將集會堂排在最低，並將臥室放在會議室之後，不符表定級距。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設備編第102條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=102"
+      }
+    ]
   },
   {
     "id": "98-environment-08",

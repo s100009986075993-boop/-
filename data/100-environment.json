@@ -1194,7 +1194,7 @@
     "id": "100-environment-21",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築電氣",
     "question": "下列何者不屬於緊急電源供電範圍之設備?",
     "options": [
       "排氣設備",
@@ -1214,7 +1214,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1225,13 +1225,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第7條：緊急電源項目",
+    "explanationSummary": "一般排氣設備不在該條列舉；出口標示燈、地下室污水幫浦、消防排煙設備則有明文。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "設備編第7條列明建物中應接緊急電源的設備。判題關鍵是一般排氣與消防用排煙不同：後者是維持避難與救災的重要設備。地下室排水或污水幫浦也可能在停電時需繼續運轉。題年與現行的這三個列項一致；個別專案仍可另指定重要負載。",
+    "optionExplanations": [
+      "一般排氣並非第7條所列消防用排煙，故選。",
+      "出口標示燈屬緊急電源列舉項。",
+      "地下室排水及污水抽水幫浦屬列舉項。",
+      "消防用排煙設備屬緊急電源列舉項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設備編第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=7"
+      }
+    ]
   },
   {
     "id": "100-environment-22",
@@ -1680,7 +1707,7 @@
     "id": "100-environment-30",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築照明",
     "question": "照明燈具使用中會有不少因素影響到作業面的照度,稱為光損失係數(LLF),基本上可分為「非可恢復光損失係數」及「可恢復光損失係數」,下列何者不是「可恢復光損失係數」之影響因子?",
     "options": [
       "燈源受塵衰竭係數",
@@ -1700,7 +1727,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1711,13 +1738,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "光損失係數與可清潔回復的衰減",
+    "explanationSummary": "本題逐項比較，燈蕊耐久係數不是燈源、燈具或室表面因積塵而可清除的維護係數。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "光損失係數把初始照度折算成使用中的照度，以免設計只在新裝時達標。三個受塵項都可藉適當清潔，恢復一部分光源透光、燈具出光或室表面反射。題年分類把燈蕊的耐久損耗與這些受塵項分開；勿推成所有因光源老化的照度衰減都不可能藉維護更換恢復。",
+    "optionExplanations": [
+      "燈源表面的灰塵可清除，屬典型可恢復損失。",
+      "B屬器件本身的耐久議題，非本題可恢復的受塵因子。",
+      "燈具表面積塵妨礙透光反射，適當清潔可改善。",
+      "室表面灰塵降低反射，清潔等維護可改善。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "照明工程學會 IES：可恢復光損失係數",
+        "url": "https://ies.org/definitions/recoverable-light-loss-factor/"
+      }
+    ]
   },
   {
     "id": "100-environment-31",
@@ -2011,7 +2065,7 @@
     "id": "100-environment-36",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "有關日常節能指標之敘述,下列何者錯誤?",
     "options": [
       "開窗部位盡量設置外遮陽或陽台以遮陽",
@@ -2031,7 +2085,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2042,13 +2096,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外遮陽、自然通風與CO₂需求控制",
+    "explanationSummary": "題目印的是CO（一氧化碳）；一般人員用途的需求控制通風常用CO₂（二氧化碳）作通風需求指標。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "空調外氣會帶來顯熱和潛熱負荷，但也必須維持衛生通風。在占用人數變化的空間，可用CO₂配合最低外氣量等控制調節外氣，不能把一氧化碳當成同一指標；車庫依污染物控制排風是另一情境。外遮陽、適宜天候的自然通風與高效率照明才是題列其餘節能手法。",
+    "optionExplanations": [
+      "外遮陽或陽台可在玻璃外攔截日射，降低冷房負荷。",
+      "可開啟窗面可在天候合宜時利用自然通風，但仍須控制安全、噪音及外氣品質。",
+      "CO不是此類占用需求控制通風常用的CO₂指標，C錯。",
+      "選擇同等照明需求下更有效率的光源和燈具，有助減少照明用電與發熱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：通風與滲風（外氣與通風需求）",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch16/F25_Ch16_si.aspx"
+      }
+    ]
   },
   {
     "id": "100-environment-37",

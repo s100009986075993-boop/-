@@ -225,7 +225,7 @@
     "id": "104-environment-05",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "濕空氣與熱舒適",
     "question": "使用阿斯曼通風溫濕度計量得某環境之乾球溫度Td 與濕球溫度Tw,若Td 不等於Tw,下列敘述何者錯誤?",
     "options": [
       "Td 與Tw 之熱焓(enthalpy)相同",
@@ -245,7 +245,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -256,13 +256,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通風乾濕球的濕空氣圖判讀",
+    "explanationSummary": "用乾濕球圖比較實際空氣點與濕球溫度的飽和參考點，兩者含濕量並不相同。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "阿斯曼濕球的水蒸發會降溫；乾濕球有差表示空氣未飽和。沿濕球線走到飽和曲線，參考點的含濕量會改變，焓近似相同但不必完全相等。題幹用溫度指代兩個狀態，A是常用濕空氣圖近似；不應將B理解成兩支溫度計在不同位置各自量到一個真實含濕量。",
+    "optionExplanations": [
+      "焓線與濕球線很接近，是考題採用的近似；並非任何條件精確相等。",
+      "實際空氣和濕球溫度下的飽和參考點含濕量不同，B錯。",
+      "參考點相對濕度是100%，未飽和空氣低於100%。",
+      "兩個溫度對應不同的飽和含濕量；高溫的飽和含濕量較高。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIOSH｜濕空氣線圖及相關參數",
+        "url": "https://www.cdc.gov/niosh/docs/2016-106/pdfs/2016-106.pdf#page=98"
+      }
+    ]
   },
   {
     "id": "104-environment-06",
@@ -1127,7 +1154,7 @@
     "id": "104-environment-19",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水衛生",
     "question": "建築排水器具中,有關存水彎設置及構造要點之敘述,下列何者正確?",
     "options": [
       "設備落水口至存水彎堰口之垂直距離,不得大於60 cm",
@@ -1147,7 +1174,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1158,13 +1185,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "存水彎的垂直高度、封水與清潔",
+    "explanationSummary": "壁掛式洗手臺落水口到存水彎堰口的垂直距離上限為60 cm。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "此60 cm限制測的是器具口到堰口，與存水彎內阻隔臭氣的水柱深度是兩個不同尺度。過長會增加自發虹吸破封的機會。封水原則5至10 cm，清潔則要有清潔口或可拆卸構造等維護條件；現行規範另有特殊情況。",
+    "optionExplanations": [
+      "A符合一般壁掛式洗手臺的規定。",
+      "管徑看器具及規範容量條件，不可由選項斷定存水彎管必不小於落水口。",
+      "題用毫米，只有正規範公分數值的十分之一。",
+      "一般要能清潔或拆卸，特定例外不能當成免清潔的通則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署｜建築物給水排水設備設計技術規範，4.4.3至4.4.5",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=50"
+      }
+    ]
   },
   {
     "id": "104-environment-20",
@@ -1809,7 +1863,7 @@
     "id": "104-environment-30",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "下列何處不是空調系統容易滋生病菌之處?",
     "options": [
       "全熱交換器",
@@ -1829,7 +1883,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1840,13 +1894,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空調潮濕部位的維護",
+    "explanationSummary": "以典型且正常運轉的設備比較，較易長期潮濕的部位是冷卻水塔、空調箱濕部位與冰水盤管。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "先找長期有水、凝結水或濕灰塵的表面。水塔有循環水；空調箱的濕濾材與積水盤、以及低於露點運轉的冰水盤管都有濕表面。一般全熱交換器運作目的在回收排氣能量，並非像水塔或濕盤管一樣以接觸液態水運轉，但凝結或維護不良時仍可能污染。",
+    "optionExplanations": [
+      "比較正常運轉的常見設備，A相對不是典型的積水或長期濕部位，並非絕對無風險。",
+      "冷卻水塔循環使用水，須有水質與設備維護。",
+      "空調箱內可能有積水盤、濾材和冷卻段等需維護的濕部位。",
+      "冷卻盤管表面低於氣流露點時會凝結水。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國EPA｜室內空氣品質評估：空調箱、冷卻盤管及冷卻水塔",
+        "url": "https://19january2017snapshot.epa.gov/indoor-air-quality-iaq/heating-ventilation-and-air-conditioning-text-modules-indoor-air-quality_.html"
+      }
+    ]
   },
   {
     "id": "104-environment-31",

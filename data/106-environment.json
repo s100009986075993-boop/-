@@ -976,7 +976,7 @@
     "id": "106-environment-16",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "下列何種建築材料兼具良好之吸音及隔音性能?",
     "options": [
       "12公分厚之鋼筋混凝土牆",
@@ -996,7 +996,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1007,13 +1007,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辨別吸音材料和隔音構造的角色",
+    "explanationSummary": "有孔面板讓聲音進入背襯玻璃棉，可形成吸音面；隔音仍要看整組構造的背板與氣密。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "官方取C，重點是多層材料可各做不同工作：穿孔面使室內聲能進入空腔、玻璃棉耗散聲能。要阻止聲音穿透，仍須有足夠質量的氣密層及妥善接縫。原題只給厚度與材料，沒有背板和量測條件，不能從C直接保證任何隔音量，也不能說D整體隔音一定較差。",
+    "optionExplanations": [
+      "混凝土牆通常阻隔空氣音，但未做吸音表面時對室內反射的控制有限。",
+      "玻璃棉能吸聲，單獨作分隔沒有高質量氣密層，不能當成良好隔音牆。",
+      "C有可吸聲的穿孔表面和填棉構造，符合官方比較；隔音性能仍取決於未說明的背襯與接縫。",
+      "雙面無孔石膏板填棉可改善牆體隔音，但室內聲音不易直接到達填棉層，不等於房間的外露吸音面。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜防音綠建材實驗：穿孔板吸音與複層牆隔音",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=true&key=71&n=861&s=1801"
+      }
+    ]
   },
   {
     "id": "106-environment-17",

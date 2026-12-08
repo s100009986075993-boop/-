@@ -1895,7 +1895,7 @@
     "id": "102-environment-31",
     "year": 102,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "有關箱型冷氣機之敘述,下列何者正確?",
     "options": [
       "不必使用風管亦可對外交換空氣",
@@ -1915,7 +1915,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1926,13 +1926,40 @@
     "originalQuestionLabel": "102 年建築環境控制｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "箱型冷氣水冷與氣冷的冷凝排熱",
+    "explanationSummary": "相近比較條件下，水冷冷凝器較能有效排熱，通常有較佳的主機效率。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "箱型直膨設備使冷媒在室內側吸熱，再由冷凝器把熱排出。在適當水溫與氣候條件下，水冷可用較低冷凝溫度，使壓縮機較省功。氣冷直接排熱給外氣，不需冷卻水；比較季節或整體效益還須計泵、塔、風機、用水與維護，冷凝器並不直接決定室內通風。",
+    "optionExplanations": [
+      "箱型設備的回風循環或冷凝器排熱並不等於供新鮮外氣。",
+      "普通箱型直膨機直接用冷媒吸收室內熱，不是供FCU用的冰水主機。",
+      "同類比較時，水冷可在適當條件下提高冷凝排熱及主機效率。",
+      "室內環境健康取決於通風、衛生維護及污染源，不能只憑冷凝端型式判定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築環境控制原題",
+        "url": "assets/102-environment/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：Best Practices Guide for Energy-Efficient Data Center Design（氣冷與水冷效率比較）",
+        "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf#page=23"
+      }
+    ]
   },
   {
     "id": "102-environment-32",
