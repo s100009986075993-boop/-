@@ -949,7 +949,7 @@
     "id": "105-law-23",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法第39 條規定之敘述,依照核定工程圖樣施工是下列何者的責任?",
     "options": [
       "起造人",
@@ -969,7 +969,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年考題：適用《建築法》，本題各項考點經核對與截至2026-12-08的要件一致；不代表全法規版本相同。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -980,19 +980,51 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第39條：依核定工程圖樣施工的主體",
+    "explanationSummary": "第39條規定的對象是起造人；承造人實際執行施工，不因此取代起造人的法定義務。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "先辨識題目指名的法條，而不是只按現場分工選人。第39條將按核定圖樣與說明書施工的義務列在起造人名下；如施工前或施工中變更，原則上仍須按法定程序，符合但書者才可竣工報驗時補正圖說。",
+    "optionExplanations": [
+      "第39條直接以起造人為規範主體。",
+      "承造人負實際施工及其相關責任，但不是本題第39條主詞。",
+      "設計人負圖說設計，不是本條指定的起造責任主體。",
+      "監造人負監督、查核及不符時依法通知等責任，不能替代起造人。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法（第39、54、58、61條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "105-law-24",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定起造人於領得建造執照之日起,應於多久時限內開工?",
     "options": [
       "3個月",
@@ -1012,7 +1044,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年考題：適用《建築法》，本題各項考點經核對與截至2026-12-08的要件一致；不代表全法規版本相同。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1023,13 +1055,45 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第54條：領照開工期限與展期",
+    "explanationSummary": "自領得建造執照起，原則上須於六個月內開工；不能如期時得按規定申請一次三個月展期。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "第54條同樣適用建造執照和雜項執照。開工前，起造人應會同承造人及監造人，將開工日期及規定資料送主管建築機關備查。六個月是正常起算期限，三個月是有理由依法申請的展期，不可混加成初始期限。",
+    "optionExplanations": [
+      "三個月是一次展期的期間，非通常開工期限。",
+      "六個月，自領得執照日起算。",
+      "法律未給一般案件一年開工期。",
+      "兩年亦非第54條的開工期限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法（第39、54、58、61條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "105-law-25",
@@ -1078,7 +1142,7 @@
     "id": "105-law-26",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法第61 條之規定,建築物在施工中如高度與核定工程圖樣不符,監造人應如何處理?",
     "options": [
       "勒令停工,並分別通知承造人及起造人修改",
@@ -1098,7 +1162,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年考題：適用《建築法》，本題各項考點經核對與截至2026-12-08的要件一致；不代表全法規版本相同。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1109,13 +1173,45 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第58、61條：高度不符的監造處理",
+    "explanationSummary": "監造人應分別通知承造人、起造人修改；未按規定修改，才即申報主管建築機關。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "高度與核定圖樣不符是第58條列舉情形。第61條針對監造人分兩步：先通知兩方修改；未依規定修改再立即申報。第58條的勒令停工是主管建築機關的權限，不能與監造人的通知混為一談。",
+    "optionExplanations": [
+      "監造人不是第58條有權勒令停工的主管機關。",
+      "錯置停工權限，並錯把申報提前至第一次通知。",
+      "先分別通知承造人和起造人修改，符合題目所問階段。",
+      "題目尚未出現未依規定修改的事實，不須通知時即同步申報。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法（第39、54、58、61條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "105-law-27",
