@@ -15256,5 +15256,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-105",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 105,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明效率與選型",
+    "question": "一具LED燈具在指定工況量得輸出5,400 lm，含驅動器的整機輸入45 W，燈具光效為何？",
+    "options": [
+      "120 lm/W",
+      "45 lm/W",
+      "5,400 lm/W",
+      "0.0083 lm/W"
+    ],
+    "answer": 0,
+    "solution": "光效是整具燈具輸出的光通量和整機消耗功率之比，須在同一測試工況比較。5,400÷45＝120 lm/W。它既不是工作面照度，也不應扣除驅動器耗能。",
+    "explanation": "光效是整具燈具輸出的光通量和整機消耗功率之比，須在同一測試工況比較。5,400÷45＝120 lm/W。它既不是工作面照度，也不應扣除驅動器耗能。",
+    "optionExplanations": [
+      "正確：同一工況下用整機光輸出除以整機功率。",
+      "45是功率，不是光效。",
+      "5,400是光通量，仍須除以功率。",
+      "0.0083近似倒數，其單位應為W/lm。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：LED燈具光效",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-commercial-and-industrial-led-luminaires"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-106",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 106,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明與反射眩光",
+    "question": "靠窗座位桌面照度充足，使用者沒直視窗戶，螢幕卻映出明亮窗影，難以辨識文字。處理這種反射最直接的方法是？",
+    "options": [
+      "增加窗面亮度",
+      "調整螢幕相對窗戶與觀看方向，使窗影避開主要視線",
+      "只提高桌面照度",
+      "降低天花高度但保留窗影"
+    ],
+    "answer": 1,
+    "solution": "反射眩光可由窗面經螢幕反射入眼，不必直視窗戶才會發生。調整窗戶、螢幕與視線之間的關係可讓窗影離開主要視線；適當遮光也可降低窗面亮度。",
+    "explanation": "反射眩光可由窗面經螢幕反射入眼，不必直視窗戶才會發生。調整窗戶、螢幕與視線之間的關係可讓窗影離開主要視線；適當遮光也可降低窗面亮度。",
+    "optionExplanations": [
+      "更亮的窗面可能使窗影更干擾。",
+      "正確：調整反射幾何可把亮像移出主要視線。",
+      "工作面照度與螢幕亮斑不是同一指標。",
+      "降低天花板不直接改變窗面到螢幕的反射。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國OSHA：螢幕反射眩光",
+        "url": "https://www.osha.gov/etools/computer-workstations/workstation-environment"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-107",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 107,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外殼與西曬控制",
+    "question": "西向玻璃下午遭低角度直射日光。設計者想沿用另一立面用來擋高角度日射的淺水平挑簷。何者最能回應西曬？",
+    "options": [
+      "只查全年最高太陽高度角",
+      "同長挑簷必定有同樣遮陽效果",
+      "查問題時段太陽高度角、方位角，檢查能擋低角度直射的外遮陽",
+      "只看玻璃U值"
+    ],
+    "answer": 2,
+    "solution": "淺水平挑簷容易遮住特定方向的高角度日射，但低角度光線可能由挑簷下穿入。應按西曬時段實際高度與方位角檢查，對比外部格柵等方案，不直接複製其他朝向。",
+    "explanation": "淺水平挑簷容易遮住特定方向的高角度日射，但低角度光線可能由挑簷下穿入。應按西曬時段實際高度與方位角檢查，對比外部格柵等方案，不直接複製其他朝向。",
+    "optionExplanations": [
+      "最高高度角無法代表問題時段。",
+      "方向不同時遮蔽幾何也不同。",
+      "正確：按實際方向檢視遮蔽成效。",
+      "U值描述溫差傳熱，不等於遮陽性能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：建築外殼、採光與日射控制",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-building-envelope-architectural-considerations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-108",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 108,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "戶外聲環境",
+    "question": "道路隔音牆連續且牆面透聲可忽略，牆頂已遮掉低樓層接收點至聲源的直視線，為何仍可能聽到道路聲？",
+    "options": [
+      "遮住視線後任何頻帶聲音應為零",
+      "一定有未發現的破洞",
+      "聲能只能沿直線傳播",
+      "聲可繞射越過牆頂或側邊，遮線不代表無聲"
+    ],
+    "answer": 3,
+    "solution": "隔音牆可阻斷直達路徑，但有限高度及長度的牆緣仍可繞射，聲能可達到幾何陰影區。衰減量取決於頻率、聲源與接收點位置，以及繞行路徑比直接路徑多出的距離等條件。",
+    "explanation": "隔音牆可阻斷直達路徑，但有限高度及長度的牆緣仍可繞射，聲能可達到幾何陰影區。衰減量取決於頻率、聲源與接收點位置，以及繞行路徑比直接路徑多出的距離等條件。",
+    "optionExplanations": [
+      "把切斷直達聲誤當完全隔絕。",
+      "即使沒有破洞，也可能有牆緣繞射。",
+      "聲波有繞射，不只沿直線傳播。",
+      "正確：牆頂及端部可能有繞射聲路。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國FHWA：隔音屏障繞射及聲學設計",
+        "url": "https://www.fhwa.dot.gov/ENVIRonment/noise/noise_barriers/design_construction/design/design03.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-109",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 109,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地源熱泵",
+    "question": "可逆地源熱泵使用封閉地下換熱迴路，夏季用於冷房、冬季用於暖房。忽略長期地側熱平衡，哪項為正確的淨熱流方向？",
+    "options": [
+      "夏季把熱排入地層，冬季自地層取熱",
+      "兩季都只自地層取熱",
+      "夏季取地熱、冬季向地下排室內熱",
+      "封閉迴路完全不與地層換熱"
+    ],
+    "answer": 0,
+    "solution": "夏季冷房要把室內熱移走，地層為接受熱量端。冬季供暖時熱泵由地下迴路取熱，再提升供熱溫度送往室內。封閉迴路的意思是不直接取用周圍地下水，不是不能交換熱。",
+    "explanation": "夏季冷房要把室內熱移走，地層為接受熱量端。冬季供暖時熱泵由地下迴路取熱，再提升供熱溫度送往室內。封閉迴路的意思是不直接取用周圍地下水，不是不能交換熱。",
+    "optionExplanations": [
+      "正確：換熱方向與冷房、暖房需求皆相符。",
+      "冷房要排出室內熱，並非向地層取熱。",
+      "夏冬的淨熱流方向被顛倒。",
+      "封閉迴路仍能經管壁與地層傳熱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：地源熱泵冷暖房",
+        "url": "https://www.energy.gov/hgeo/geothermal/geothermal-heating-cooling"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-110",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 110,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "顯熱末端與除濕",
+    "question": "辦公樓採無凝結水盤的顯熱冷梁，另由空氣系統處理外氣及室內水氣。雨天室內露點升高，接近冷梁表面。如何避免冷梁結露？",
+    "options": [
+      "再降水溫，靠冷梁凝出更多水氣",
+      "用空氣系統控制除濕，並保持冷梁最冷表面高於室內露點且有裕度",
+      "只比較空氣乾球與水溫",
+      "停止除濕並提高冷梁水流"
+    ],
+    "answer": 1,
+    "solution": "沒有凝結水盤的顯熱冷梁不負責析出室內水氣。雨天應讓空氣系統處理潛熱，並配合調整冷梁控制，以最冷表面與室內露點之間的溫差保留結露裕度。",
+    "explanation": "沒有凝結水盤的顯熱冷梁不負責析出室內水氣。雨天應讓空氣系統處理潛熱，並配合調整冷梁控制，以最冷表面與室內露點之間的溫差保留結露裕度。",
+    "optionExplanations": [
+      "水溫更低會增加表面結露風險。",
+      "正確：同時管控露點與最冷表面，符合系統分工。",
+      "判斷結露的環境量是露點，不是乾球。",
+      "提高水流並不移除空氣水分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：冷梁及防結露控制",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch48/a23_ch48_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-111",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 111,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冷卻水塔排污與補水",
+    "question": "濕式冷卻水塔穩態每日蒸發18 m³，忽略飛散等其他損失，蒸氣不帶走溶解鹽。循環水鹽濃度為補水4倍。每日排污水量為何？",
+    "options": [
+      "4 m³",
+      "4.5 m³",
+      "6 m³",
+      "24 m³"
+    ],
+    "answer": 2,
+    "solution": "設排污為B，水量平衡下補水量為18＋B。只有補水帶鹽進入，排污帶鹽離開，因此鹽平衡18＋B＝4B，得到B＝6 m³/日。補水另為24 m³/日。",
+    "explanation": "設排污為B，水量平衡下補水量為18＋B。只有補水帶鹽進入，排污帶鹽離開，因此鹽平衡18＋B＝4B，得到B＝6 m³/日。補水另為24 m³/日。",
+    "optionExplanations": [
+      "4是濃縮倍數，不是排水體積。",
+      "18÷4漏掉排出的水也須補上。",
+      "正確：水量與鹽量同時平衡。",
+      "24是補水，包含補回蒸發和排污兩部分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部FEMP：冷卻水塔管理",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-10-cooling-tower-management"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-112",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 112,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冷卻水塔水質",
+    "question": "冷卻水塔增設只去除懸浮固體的旁通機械濾器，沒有膜脫鹽或其他除鹽系統。能否據此關掉原本為控制鹽分設的排污？",
+    "options": [
+      "可以，顆粒減少代表所有溶解鹽等比例下降",
+      "可以，有旁通濾器後不再蒸發濃縮",
+      "可以，低濾器壓差即證明鹽濃度下降",
+      "不能據此推定；懸浮物過濾與溶解鹽控制不同，仍須以水質驗證及策略管理排污"
+    ],
+    "answer": 3,
+    "solution": "旁通機械過濾可降低懸浮固體，但不等同於去除溶於水中的鹽。蒸發時鹽留在水內，不能因濁度低或濾器壓差小就認定濃縮已受控。排污仍依循環水質及核准設計策略評估。",
+    "explanation": "旁通機械過濾可降低懸浮固體，但不等同於去除溶於水中的鹽。蒸發時鹽留在水內，不能因濁度低或濾器壓差小就認定濃縮已受控。排污仍依循環水質及核准設計策略評估。",
+    "optionExplanations": [
+      "顆粒被過濾不等於溶解鹽被捕捉。",
+      "冷卻塔仍靠蒸發散熱。",
+      "濾器壓差反映流動阻力，非獨立的鹽量證據。",
+      "正確：分清過濾和溶解物控制，並按水質查核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部FEMP：冷卻水塔旁通過濾",
+        "url": "https://www.energy.gov/cmei/femp/water-efficient-technology-opportunity-side-stream-filtration-cooling-towers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

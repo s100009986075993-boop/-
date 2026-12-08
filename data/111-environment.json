@@ -464,7 +464,7 @@
     "id": "111-environment-08",
     "year": 111,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調通風",
     "question": "下列那些空間須維持正壓?\n①廁所 \n②手術室 \n③半導體晶圓廠之無塵室",
     "options": [
       "①②",
@@ -484,7 +484,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -495,14 +495,45 @@
     "originalQuestionLabel": "111 年建築環境控制｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "潔淨區與污染區的壓差",
+    "explanationSummary": "一般手術室與題設的晶圓潔淨室採正壓，廁所通常採負壓。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "正壓是相對相鄰空間較高，氣流傾向由室內流往鄰區，可降低外部空氣及粒子進入潔淨區的機會。廁所則著重把臭氣留在排風區，不讓它流入相鄰空間。實際壓差方向仍須依使用及專用標準判斷，不是看到潔淨室三字就一律套用。",
+    "optionExplanations": [
+      "含①廁所，通常不採對鄰區正壓。",
+      "雖有③潔淨室，但①廁所不符。",
+      "正確：②一般手術室及③題設晶圓潔淨室均符合潔淨區向外的壓差原則。",
+      "把①廁所誤列為正壓空間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築環境控制原題",
+        "url": "assets/111-environment/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "CDC：一般手術室與相鄰空間的通風壓差",
+        "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/appendix-b-air.html"
+      },
+      {
+        "title": "FDA：較高潔淨度區採相對正壓的通用原則",
+        "url": "https://www.fda.gov/media/71026/download#page=11"
+      }
+    ]
   },
   {
     "id": "111-environment-09",
@@ -2319,7 +2350,7 @@
     "id": "111-environment-37",
     "year": 111,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "有關空氣污染物標準指標(pollutant standards index, PSI),下列敘述何者錯誤?",
     "options": [
       "PSI 值是根據各空氣污染物濃度,換算出該污染物之空氣污染副指標(subindex)",
@@ -2339,7 +2370,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國111年考題；題問已被 AQI 取代的舊 PSI。現況及尺度應使用現行 AQI 判讀。",
     "image": "assets/111-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2350,13 +2381,44 @@
     "originalQuestionLabel": "111 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊 PSI 與現行 AQI",
+    "explanationSummary": "舊 PSI 納入的是一氧化碳 CO，不是二氧化碳 CO₂。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "舊 PSI 以 PM₁₀、SO₂、NO₂、CO、O₃各自換算副指標，再取其中最大值。歷史用法以 100 作是否超過相關短期濃度門檻的分界。臺灣已自105年12月1日實施 AQI，加入 PM₂.₅ 等判讀；這題雖考於111年，仍是在問舊 PSI。",
+    "optionExplanations": [
+      "正確：不同污染物濃度不能直接比較，須先各自換算副指標。",
+      "正確：採最大值，不是不同物質副指標平均；題中的0至500為舊指標尺度。",
+      "按歷史指標意義正確，並非保證未列入的項目或長期暴露也符合標準。",
+      "錯誤：PM₁₀列入，但 CO₂不列入，勿與 CO 混淆。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築環境控制原題",
+        "url": "assets/111-environment/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "環境部：舊空氣污染指標 PSI 定義與污染副指標",
+        "url": "https://service.moenv.gov.tw/file/get/MOENV/zh-tw/2169AA172E27B37A#page=48"
+      },
+      {
+        "title": "環境部：105年12月1日起改以 AQI 整合 PSI 與 PM₂.₅",
+        "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/5344"
+      }
+    ]
   },
   {
     "id": "111-environment-38",

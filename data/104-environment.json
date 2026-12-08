@@ -1272,7 +1272,7 @@
     "id": "104-environment-23",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "電氣設備",
     "question": "為使大樓電力設備之功率因數提高以節省電費,電力系統應加設何種裝置?",
     "options": [
       "濕式變壓器",
@@ -1292,7 +1292,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1303,13 +1303,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "進相電容補償",
+    "explanationSummary": "進相電容器可補償感性負載的無功功率。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "感應馬達等感性負載使電流落後於電壓；同樣有功功率下，功率因數偏低會增加視在功率和上游電流。電容的容性無功可抵銷一部分感性無功。改善功率因數不等於負載本身的有功耗電量同比下降。",
+    "optionExplanations": [
+      "濕式變壓器用於變換電壓，其冷卻型式不是無功補償。",
+      "乾式變壓器也不是改善功率因數的專用裝置。",
+      "正確：進相電容器提供容性無功補償。",
+      "電磁安定器限制放電燈電流，非建築集中功因改善裝置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：改善功率因數與費用",
+        "url": "https://www.energy.gov/sites/prod/files/2014/04/f15/mc60405.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "104-environment-24",
@@ -1358,7 +1385,7 @@
     "id": "104-environment-25",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "下列何者不屬於冷媒直膨式空調系統?",
     "options": [
       "分離式冷氣機",
@@ -1378,7 +1405,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1389,13 +1416,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冰水FCU與冷媒直膨",
+    "explanationSummary": "典型冰水風機盤管末端流的是冰水，不是直接蒸發的冷媒。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "直膨在室內蒸發盤管由冷媒直接吸熱；典型冰水風機盤管由中央主機冷卻水，再以冰水管輸送至末端。辨別方式是看室內冷卻盤管的介質，而不是單看有沒有風扇和盤管。",
+    "optionExplanations": [
+      "一般分離式空調以冷媒連接室內外機，室內為直膨盤管。",
+      "題意的一體或組裝箱型冷氣以冷媒直接在盤管吸熱。",
+      "正確：典型FCU以冰水輸送冷量，非冷媒直膨。",
+      "VRV／VRF由冷媒管路連至各室內機，屬直膨型。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE：空調冷卻盤管與冷媒直膨盤管",
+        "url": "https://handbook.ashrae.org/handbooks/S24/IP/s24_ch23/s24_ch23_ip.aspx"
+      }
+    ]
   },
   {
     "id": "104-environment-26",
@@ -1444,7 +1498,7 @@
     "id": "104-environment-27",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "採用FCU 空調系統時,對於管路系統節能之手法,下列何者錯誤?",
     "options": [
       "採用VWV 方式",
@@ -1464,7 +1518,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1475,13 +1529,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冰水流量與供回水溫差",
+    "explanationSummary": "同負荷下，供回水溫差變小，所需冰水流量反而變大。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "由 Q＝ṁcₚΔT，負荷和比熱不變，流量和溫差反比。溫差由5降至2.5度，流量要加倍。三通閥可控制末端盤管流量，但旁通可能仍使主管定流；通常用兩通閥配變頻泵做變流量節能，不能把考題C解讀為三通閥必然節能。",
+    "optionExplanations": [
+      "負荷較低時，變水量系統可減少輸送流量。",
+      "錯誤：相同負荷下減少溫差不是減少流量的方法。",
+      "三通閥可調節流經盤管的水量，泵的節能另看管路。",
+      "依負荷與運轉時段分區，可減少無需求區域運轉。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE：冰水系統之流量與供回水溫差",
+        "url": "https://handbook.ashrae.org/handbooks/S20/SI/s20_ch13/s20_ch13_si.aspx"
+      }
+    ]
   },
   {
     "id": "104-environment-28",
@@ -1636,7 +1717,7 @@
     "id": "104-environment-31",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "光環境",
     "question": "有關燈具內電子安定器之特性,下列敘述何者錯誤?",
     "options": [
       "可瞬時點燈",
@@ -1656,7 +1737,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1667,13 +1748,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "螢光燈電子安定器",
+    "explanationSummary": "電子安定器通常減少嗡聲和低頻可感閃爍，不是使噪音變大。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "傳統電磁式可能有鐵芯嗡聲及低頻波動，電子式用高頻驅動並處理啟動。瞬時啟動是部分電子安定器的功能；另有設計為預熱啟動的類型。一般高頻可降低肉眼可感閃爍，不代表所有燈在各種調光與故障情境都沒有波動。",
+    "optionExplanations": [
+      "電子式可設計為瞬時啟動，也有預熱型。",
+      "電子式多整合啟動電路，不必另裝傳統啟動器。",
+      "正常高頻運作可減輕肉眼可感低頻閃爍。",
+      "錯誤：電子式通常較少電磁式低頻嗡聲。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：螢光燈電子安定器技術評估",
+        "url": "https://downloads.regulations.gov/EERE-2007-BT-STD-0016-0040/attachment_3.pdf#page=32"
+      }
+    ]
   },
   {
     "id": "104-environment-32",
@@ -1792,7 +1900,7 @@
     "id": "104-environment-34",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "光環境",
     "question": "有關光色之敘述,下列何者正確?",
     "options": [
       "一般照明條件下,人眼對紅光(也就是波長最長的可見光)之感覺最敏銳",
@@ -1812,7 +1920,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1823,13 +1931,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鹵素燈的演色與色溫",
+    "explanationSummary": "鹵素燈為熱輻射光源，連續光譜使典型演色性較高。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "鹵素燈為改良白熾燈，典型一般演色性指數接近100。色溫是光色外觀，與演色不同。明視時人眼約在555 nm最敏感；一般照明的較高色溫外觀偏冷白，典型鈉燈偏黃而非偏藍。",
+    "optionExplanations": [
+      "紅光不是明視視覺的最大靈敏度波段。",
+      "正確：鹵素燈連續光譜，通常演色性較好。",
+      "色溫提高時一般偏冷白或白藍，不是轉暖。",
+      "低壓鈉燈偏黃，高壓鈉燈多偏黃橙。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源資訊署：照明設備的色溫與演色性",
+        "url": "https://www.eia.gov/analysis/studies/buildings/equipcosts/pdf/appendix-c.pdf#page=53"
+      }
+    ]
   },
   {
     "id": "104-environment-35",

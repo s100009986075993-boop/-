@@ -1360,7 +1360,7 @@
     "id": "114-environment-22",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水",
     "question": "有關衛生設備器具的敘述,下列何者錯誤?",
     "options": [
       "沖水閥式設備器具,係利用管路本身之水壓,提供沖廁或清洗之動力",
@@ -1380,7 +1380,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1391,13 +1391,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "大便器洗淨方式與防回流",
+    "explanationSummary": "一般洗出式水面較小；題目把它與常見虹吸式的比較寫反。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "區分便器內平時的滯水面和一次沖水的耗水量。教材與常見產品的比較中，洗出式多靠直接水流沖走污物、滯水面較小；虹吸式可有較大水面，但仍依型號而異。另要區分管路壓力驅動的沖水閥、給水後自閉的水栓及給水與污水間的防回流空氣間隙。",
+    "optionExplanations": [
+      "正確：沖水閥利用上游給水管壓提供沖洗能量，仍須符合器具要求。",
+      "錯誤：典型洗出式滯水面並非比虹吸式大；不要把滯水量與耗水量混用。",
+      "按題意正確：定量或定時型自閉水栓會在使用後自動關閉。",
+      "正確：出水口和器具溢水線應有適當空氣間隙，避免負壓時污水回吸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "原廠 TOTO：虹吸與洗落式便器滯水面差異",
+        "url": "https://www.twtoto.com.tw/upload/TO_KnowledgeFile/KF_File/%E9%A6%AC%E6%A1%B6%E5%9F%BA%E7%A4%8E%E6%95%99%E8%82%B2.pdf#page=25"
+      }
+    ]
   },
   {
     "id": "114-environment-23",

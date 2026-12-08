@@ -1159,7 +1159,7 @@
     "id": "108-environment-20",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水",
     "question": "有關建築物給水系統之敘述,下列何者錯誤?",
     "options": [
       "給水器具最低使用水壓約在0.3~0.7 kg/cm²",
@@ -1179,7 +1179,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1190,13 +1190,40 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "給水器具水壓與靜水頭",
+    "explanationSummary": "6至7 kgf/cm²並非給水器具一般最高使用壓力。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "開口水槽底部表壓為ρgh：水深10 m相當於10 m水柱，約98 kPa或1 kgf/cm²。器具應按類別及給水分區選擇水壓，不能套單一偏高值。水錘直接來自流速突然變化，不是靜水壓本身。",
+    "optionExplanations": [
+      "題述是一般器具低壓量級，沖洗閥等特殊設備須另查。",
+      "開口水槽且水深確為10 m時，槽底相對自由液面的靜水頭為10 m。",
+      "錯誤：6至7 kgf/cm²不是給水器具的通用最高使用壓力。",
+      "分區控壓有助避免過壓與衝擊損傷，但水錘仍須看流速驟變。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：給水排水設備設計技術規範3.4",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1090811791a.pdf#page=18"
+      }
+    ]
   },
   {
     "id": "108-environment-21",
@@ -1770,7 +1797,7 @@
     "id": "108-environment-30",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "昇降設備",
     "question": "有關電梯設備計畫計算電梯數量,下列敘述何者錯誤?",
     "options": [
       "電梯的數量主要是由電梯使用的尖峰時刻的上下交通量來決定",
@@ -1790,7 +1817,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1801,13 +1828,40 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "電梯尖峰五分鐘輸送能力",
+    "explanationSummary": "常用尖峰輸送能力以五分鐘估算，並非題列十分鐘。",
+    "explanationBatch": "2026-12-07-37",
+    "solution": "先由建築用途及人口估算尖峰需求，再比較梯組每五分鐘可載運的人數或百分比。若有 N 部相同性能電梯平均分派，出發間隔可先以單梯一周運轉時間除以 N 估算；一周包含行駛、停站、開關門及上下客。",
+    "optionExplanations": [
+      "尖峰上下交通量是梯數估算的基本輸入。",
+      "錯誤：一般以尖峰五分鐘輸送能力作比較。",
+      "平均出發間隔是服務水準的指標。",
+      "一周運轉時間能估算單梯周轉與梯組輸送能力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "加州大學柏克萊分校：尖峰電梯交通研究",
+        "url": "https://citeseerx.ist.psu.edu/document?doi=aceea679520fa21cad530ff64e228052fdd023c0&repid=rep1&type=pdf#page=1"
+      }
+    ]
   },
   {
     "id": "108-environment-31",
