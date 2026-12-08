@@ -3,7 +3,7 @@
     "id": "114-environment-01",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境",
     "question": "關於熱舒適指標PMV-PPD 評價法,下列敘述何者錯誤?",
     "options": [
       "熱舒適感知主要由皮膚溫度以及汗水產生率決定",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "PMV與人體熱平衡",
+    "explanationSummary": "熱舒適不能只用皮膚溫和汗量概括；PMV需考量六個輸入。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "PMV 預測一群人的平均冷熱感，計算使用環境四因子（空氣溫度、平均輻射溫度、氣流速度、濕度）和人體兩因子（活動量、衣著熱阻）。皮膚溫與排汗是模型內的生理量，在特定代謝與接近熱中性時可描述熱平衡，不能變成普遍只靠兩項判定舒適的結論。PPD再由PMV估算群體不滿意比例。",
+    "optionExplanations": [
+      "把有條件的生理關係概括成通用舒適判準，忽略熱平衡的六項輸入。",
+      "人對熱環境的感受是主觀的，模型預測群體平均。",
+      "活動量固定時，PMV與人體熱負荷成比例；比例係數本身會隨代謝率改變。",
+      "衣著過厚可能超出評估方法適用範圍，不能直接外推。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 1,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：熱舒適中的六因素與PMV模型",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch09/F25_Ch09_ip.aspx"
+      }
+    ]
   },
   {
     "id": "114-environment-02",

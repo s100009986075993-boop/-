@@ -1447,7 +1447,7 @@
     "id": "105-environment-24",
     "year": 105,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "電氣與消防",
     "question": "關於發電機的設置,下列敘述何者錯誤?",
     "options": [
       "一般建築設置之發電機,至少需根據緊急用電設備的容量來決定發電機的容量",
@@ -1467,7 +1467,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國105年原題；實務須再按場所與系統適用的消防設備標準及專章核對。",
     "image": "assets/105-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1478,13 +1478,40 @@
     "originalQuestionLabel": "105 年建築環境控制｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急發電機容量及機房位置",
+    "explanationSummary": "不是離負載中心愈遠愈安全，還要一起看壓降、消防與通風排氣。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "緊急發電配合緊急負載、啟動突波及有效動作時間選擇。遠離負載會增加幹線長度及壓降，不能因此就視為較安全。依消防設備設置標準第38條，一般室內消防栓的緊急電源至少供有效動作30分鐘；若工程另適用特定場所專章，須確認其要求。",
+    "optionExplanations": [
+      "緊急負載決定選用容量，仍要核對啟動負荷。",
+      "第38條要求一般室內消防栓緊急電源可有效動作30分鐘以上。",
+      "並無一概宜遠離負載中心的原則，機房選址應綜合條件。",
+      "良好通風與引擎排氣確是機房選址需要考量的條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築環境控制原題",
+        "url": "assets/105-environment/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：各類場所消防安全設備設置標準第38條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=38"
+      }
+    ]
   },
   {
     "id": "105-environment-25",

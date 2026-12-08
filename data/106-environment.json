@@ -1176,7 +1176,7 @@
     "id": "106-environment-19",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與污水",
     "question": "有關建築污水處理設備之敘述,下列何者錯誤?",
     "options": [
       "單獨處理方式為單獨處理廁所所產生之污水,而不包括廚房、浴室等雜排水",
@@ -1196,7 +1196,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1207,13 +1207,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "氧化槽與不同污水處理單元",
+    "explanationSummary": "氧化槽不是把腐敗槽、滴濾床和滲透設施全部合稱的設備。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "先分進流水來源，再分生物處理單元：單獨與合併處理談哪些排水進入系統；曝氣、滴濾與滲透則是操作原理不同的單元。接觸氧化靠槽內附著微生物及供氧處理；滴濾床的污水灑到濾材，地下滲透則不等於槽內氧化。原題 C 把不同工序一概當成氧化槽的必備組成。",
+    "optionExplanations": [
+      "單獨方式僅以廁所污水為對象，不合併所列雜排水。",
+      "合併方式將廁所污水和相應雜排水一起處理。",
+      "灑水濾床及地下滲透不等於接觸氧化的槽內單元，不能列為所有氧化槽的必要組成。",
+      "延長曝氣法透過較長的曝氣及污泥齡維持處理，增大曝氣容量是題意所描述的做法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：污水處理方法定義與設施原理",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/88"
+      }
+    ]
   },
   {
     "id": "106-environment-20",
@@ -1665,7 +1692,7 @@
     "id": "106-environment-28",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與通風",
     "question": "航站大廳的空調出風口設計以下列何種出風口最適合?",
     "options": [
       "誘導式出風口",
@@ -1685,7 +1712,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1696,13 +1723,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高挑空間送風射程",
+    "explanationSummary": "航站挑高大廳的題意是用方向集中的長射程送風。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "出風口離使用區遠時，首先要確定送風能到達目標區，再驗證終端風速、噪音與冷熱浮力。依原題分類，軸流式是朝主軸定向送風的選項，可對照長射程噴嘴的原理。這不是指任何軸流風扇都可當風口；實際設計須查產品射程並避開直接強風。",
+    "optionExplanations": [
+      "誘導式重視捲吸和混合，不是此題所指的定向長射程選項。",
+      "槽線式常呈線狀或貼頂分布，不能只憑外形保證遠端或下方送風。",
+      "定向射流對應高挑大跨距的題意，須再校核氣流末端。",
+      "廣角擴散可覆蓋近區，但向多方向分散不等於沿軸有足夠遠射程。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：室內空氣分布設備與長射程噴嘴",
+        "url": "https://handbook.ashrae.org/handbooks/S20/SI/S20_Ch20/S20_ch20_si.aspx"
+      }
+    ]
   },
   {
     "id": "106-environment-29",

@@ -1462,7 +1462,7 @@
     "id": "102-environment-24",
     "year": 102,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "有關空調設備之敘述,下列何者錯誤?",
     "options": [
       "空調區劃可依空間之使用時間帶而被採用",
@@ -1482,7 +1482,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1493,13 +1493,40 @@
     "originalQuestionLabel": "102 年建築環境控制｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空調分區與頂層設備隔振",
+    "explanationSummary": "頂層機房便於排氣的情況，不表示更容易隔音及隔振。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "分區可配合不同使用時段，超高層也可分段設置設備。頂層機房隔振要檢查樓板剛度、機座、管線剛性連接和鄰近使用，並非靠近戶外即可解決。蒸氣壓縮循環從蒸發器讀起依序是蒸發吸熱、壓縮升壓、冷凝放熱、膨脹降壓。",
+    "optionExplanations": [
+      "按時段分開供冷，可避免空置區不必要運轉。",
+      "中間設備層可做分段配管，並非所有高層必採。",
+      "排氣方向與結構傳音、設備振動是兩種問題，頂層不會自動消除後者。",
+      "依流向自蒸發器起讀，所列循環次序正確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築環境控制原題",
+        "url": "assets/102-environment/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE：設備噪音與振動控制",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/a23_ch49/a23_ch49_si.aspx"
+      }
+    ]
   },
   {
     "id": "102-environment-25",
@@ -2187,7 +2214,7 @@
     "id": "102-environment-36",
     "year": 102,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "昇降設備",
     "question": "有關昇降機之機坑,下列何者是非必要的?",
     "options": [
       "地面以下應為防水構造",
@@ -2207,7 +2234,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國102年原題；按各選項的適用條件理解設備編第112條，現行工程另核對適用規定。",
     "image": "assets/102-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2218,13 +2245,40 @@
     "originalQuestionLabel": "102 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "相鄰機坑分隔與構造",
+    "explanationSummary": "相鄰昇降機機坑要隔開，但條文未指定一律用RC牆。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "設備編第112條分別規範地下機坑防水、坑下另作使用時的坑底強度、具一定深度的固定爬梯，以及各機坑的分隔。官方 C 的錯是把分隔要求直接等同於唯一材料；原題簡述的強度和爬梯在實務仍需查其適用條件。",
+    "optionExplanations": [
+      "地面以下機坑依法要做防水。",
+      "坑下另有使用時，坑底強度須能抵抗機廂衝擊。",
+      "法規要求隔開，沒有指定只能用鋼筋混凝土牆。",
+      "固定爬梯的條文門檻為機坑深度達1.4 m。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築環境控制原題",
+        "url": "assets/102-environment/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築設備編第112條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=112"
+      }
+    ]
   },
   {
     "id": "102-environment-37",
