@@ -89,7 +89,7 @@
     "id": "108-law-03",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "依建築物室內裝修管理辦法規定,下列何者非屬直轄市、縣(市)主管建築機關應審核項目?",
     "options": [
       "申請圖說文件應齊全",
@@ -109,7 +109,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年考題：適用《建築物室內裝修管理辦法》，本題各項考點經核對與截至2026-12-08的要件一致；不代表全法規版本相同。",
     "image": "assets/108-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -120,13 +120,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第23、26條：送件文件與審核項目",
+    "explanationSummary": "第26條查圖說是否齊備、材料和分間牆是否合規，以及有無妨害法定安全設施；並無獨立的土地權利證明審核項。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "第23條要求提供建築物權利證明，不等於B所稱建築物土地權利證明；第26條的圖說文件齊全仍需查核，不可據B推論任何權利證明均免附。",
+    "optionExplanations": [
+      "圖說文件齊備是第26條第1款。",
+      "土地權利證明不是第26條列舉的獨立項目。",
+      "裝修材料、分間牆構造依法審核，見第2款。",
+      "不得妨害或破壞防火避難、防火區劃與主要構造，見第3款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（第3至5、16至17、23、25至26條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "108-law-04",
@@ -776,7 +808,7 @@
     "id": "108-law-16",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "下列何者不具備建築物室內裝修管理辦法之專業施工技術人員資格?",
     "options": [
       "領有建築師證書者",
@@ -796,7 +828,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年考題：適用《建築物室內裝修管理辦法》，本題各項考點經核對與截至2026-12-08的要件一致；不代表全法規版本相同。",
     "image": "assets/108-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -807,13 +839,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第16、17條：設計與施工技術人員資格",
+    "explanationSummary": "建築工程管理技術士的施工資格路徑須配合裝修工程管理訓練，不是室內設計訓練。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "第17條第1款列建築師及土木、結構工程技師證書作為施工技術人員的資格途徑。技術士途徑則要求相關乙級以上證書及室內裝修工程管理訓練；D將它混成第16條設計途徑的室內設計訓練。108年6月修正後適用申請日前5年內21小時以上並有結業證書，具資格不等於已完成登記。",
+    "optionExplanations": [
+      "建築師證書屬第17條第1款列舉資格。",
+      "結構工程技師證書同樣列舉。",
+      "土木工程技師證書亦屬列舉。",
+      "題列的技術士證類別可適用，但所列訓練類別不對。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（第3至5、16至17、23、25至26條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "108-law-17",

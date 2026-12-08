@@ -297,7 +297,7 @@
     "id": "104-law-07",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "下列何者不是建築物室內裝修管理辦法所稱室內裝修範疇項目?",
     "options": [
       "固著於建築物構造體之天花板",
@@ -317,7 +317,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國104年考題：適用《建築物室內裝修管理辦法》，本題各項考點經核對與截至2026-12-08的要件一致；不代表全法規版本相同。",
     "image": "assets/104-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -328,19 +328,51 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第3條：裝修行為與隔屏高度",
+    "explanationSummary": "一般固定隔屏的法定門檻是超過地板面1.2公尺，不是超過1公尺。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "管理辦法第3條區分裝修與單純擺設：固著天花板、內部牆面、分間牆變更及法定隔屏裝修均有列舉。B條件不足，例如高度1.10公尺的普通固定隔屏雖超過1公尺，仍未超過1.2公尺。兼作櫥櫃的隔屏另有列舉，不應混同活動家具。",
+    "optionExplanations": [
+      "固著於構造體的天花板裝修屬第1款。",
+      "僅稱高於1公尺，不能判定達到法定1.2公尺門檻，故選。",
+      "內部牆面裝修及分間牆變更各有明文。",
+      "兼作櫥櫃使用的隔屏裝修見第3款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（第3至5、16至17、23、25至26條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "104-law-08",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "依建築物室內裝修管理辦法之規定,下列何者不是「室內裝修從業者」?",
     "options": [
       "開業建築師",
@@ -360,7 +392,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國104年考題：適用《建築物室內裝修管理辦法》，本題各項考點經核對與截至2026-12-08的要件一致；不代表全法規版本相同。",
     "image": "assets/104-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -371,13 +403,45 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第4、5條：從業者與業務範圍",
+    "explanationSummary": "本辦法的從業者分為開業建築師、營造業及室內裝修業，機電技師不是以這項資格列入。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "第4條列舉從業者，第5條再分工：開業建築師得辦設計，依法登記開業的營造業得辦施工，室內裝修業依其登記辦理設計或施工。土木包工業屬營造業法所列營造業類型，仍須遵守其登記與承攬限制。",
+    "optionExplanations": [
+      "開業建築師是列舉的室內裝修從業者，可辦設計。",
+      "室內裝修業為明列業別，業務依登記範圍。",
+      "依法登記的土木包工業屬營造業，非題問排除者。",
+      "機電技師可依其專業法規辦理專業工程，但該資格未被第4條列為裝修從業者。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（第3至5、16至17、23、25至26條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "104-law-09",

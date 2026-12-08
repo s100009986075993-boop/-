@@ -25587,7 +25587,7 @@
     "id": "104-law-07",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "下列何者不是建築物室內裝修管理辦法所稱室內裝修範疇項目?",
     "options": [
       "固著於建築物構造體之天花板",
@@ -25607,7 +25607,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國104年考題：適用《建築物室內裝修管理辦法》，本題各項考點經核對與截至2026-12-08的要件一致；不代表全法規版本相同。",
     "image": "assets/104-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -25618,19 +25618,51 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第3條：裝修行為與隔屏高度",
+    "explanationSummary": "一般固定隔屏的法定門檻是超過地板面1.2公尺，不是超過1公尺。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "管理辦法第3條區分裝修與單純擺設：固著天花板、內部牆面、分間牆變更及法定隔屏裝修均有列舉。B條件不足，例如高度1.10公尺的普通固定隔屏雖超過1公尺，仍未超過1.2公尺。兼作櫥櫃的隔屏另有列舉，不應混同活動家具。",
+    "optionExplanations": [
+      "固著於構造體的天花板裝修屬第1款。",
+      "僅稱高於1公尺，不能判定達到法定1.2公尺門檻，故選。",
+      "內部牆面裝修及分間牆變更各有明文。",
+      "兼作櫥櫃使用的隔屏裝修見第3款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（第3至5、16至17、23、25至26條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "104-law-08",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "依建築物室內裝修管理辦法之規定,下列何者不是「室內裝修從業者」?",
     "options": [
       "開業建築師",
@@ -25650,7 +25682,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國104年考題：適用《建築物室內裝修管理辦法》，本題各項考點經核對與截至2026-12-08的要件一致；不代表全法規版本相同。",
     "image": "assets/104-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -25661,13 +25693,45 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第4、5條：從業者與業務範圍",
+    "explanationSummary": "本辦法的從業者分為開業建築師、營造業及室內裝修業，機電技師不是以這項資格列入。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "第4條列舉從業者，第5條再分工：開業建築師得辦設計，依法登記開業的營造業得辦施工，室內裝修業依其登記辦理設計或施工。土木包工業屬營造業法所列營造業類型，仍須遵守其登記與承攬限制。",
+    "optionExplanations": [
+      "開業建築師是列舉的室內裝修從業者，可辦設計。",
+      "室內裝修業為明列業別，業務依登記範圍。",
+      "依法登記的土木包工業屬營造業，非題問排除者。",
+      "機電技師可依其專業法規辦理專業工程，但該資格未被第4條列為裝修從業者。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（第3至5、16至17、23、25至26條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "104-law-09",
@@ -30044,7 +30108,7 @@
     "id": "105-law-23",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法第39 條規定之敘述,依照核定工程圖樣施工是下列何者的責任?",
     "options": [
       "起造人",
@@ -30064,7 +30128,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年考題：適用《建築法》，本題各項考點經核對與截至2026-12-08的要件一致；不代表全法規版本相同。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -30075,19 +30139,51 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第39條：依核定工程圖樣施工的主體",
+    "explanationSummary": "第39條規定的對象是起造人；承造人實際執行施工，不因此取代起造人的法定義務。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "先辨識題目指名的法條，而不是只按現場分工選人。第39條將按核定圖樣與說明書施工的義務列在起造人名下；如施工前或施工中變更，原則上仍須按法定程序，符合但書者才可竣工報驗時補正圖說。",
+    "optionExplanations": [
+      "第39條直接以起造人為規範主體。",
+      "承造人負實際施工及其相關責任，但不是本題第39條主詞。",
+      "設計人負圖說設計，不是本條指定的起造責任主體。",
+      "監造人負監督、查核及不符時依法通知等責任，不能替代起造人。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法（第39、54、58、61條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "105-law-24",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定起造人於領得建造執照之日起,應於多久時限內開工?",
     "options": [
       "3個月",
@@ -30107,7 +30203,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年考題：適用《建築法》，本題各項考點經核對與截至2026-12-08的要件一致；不代表全法規版本相同。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -30118,13 +30214,45 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第54條：領照開工期限與展期",
+    "explanationSummary": "自領得建造執照起，原則上須於六個月內開工；不能如期時得按規定申請一次三個月展期。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "第54條同樣適用建造執照和雜項執照。開工前，起造人應會同承造人及監造人，將開工日期及規定資料送主管建築機關備查。六個月是正常起算期限，三個月是有理由依法申請的展期，不可混加成初始期限。",
+    "optionExplanations": [
+      "三個月是一次展期的期間，非通常開工期限。",
+      "六個月，自領得執照日起算。",
+      "法律未給一般案件一年開工期。",
+      "兩年亦非第54條的開工期限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法（第39、54、58、61條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "105-law-25",
@@ -30173,7 +30301,7 @@
     "id": "105-law-26",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法第61 條之規定,建築物在施工中如高度與核定工程圖樣不符,監造人應如何處理?",
     "options": [
       "勒令停工,並分別通知承造人及起造人修改",
@@ -30193,7 +30321,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年考題：適用《建築法》，本題各項考點經核對與截至2026-12-08的要件一致；不代表全法規版本相同。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -30204,13 +30332,45 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第58、61條：高度不符的監造處理",
+    "explanationSummary": "監造人應分別通知承造人、起造人修改；未按規定修改，才即申報主管建築機關。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "高度與核定圖樣不符是第58條列舉情形。第61條針對監造人分兩步：先通知兩方修改；未依規定修改再立即申報。第58條的勒令停工是主管建築機關的權限，不能與監造人的通知混為一談。",
+    "optionExplanations": [
+      "監造人不是第58條有權勒令停工的主管機關。",
+      "錯置停工權限，並錯把申報提前至第一次通知。",
+      "先分別通知承造人和起造人修改，符合題目所問階段。",
+      "題目尚未出現未依規定修改的事實，不須通知時即同步申報。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法（第39、54、58、61條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "105-law-27",
@@ -34170,7 +34330,7 @@
     "id": "106-law-30",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "辦公空間的室內裝修作業,如需變更原有建築物防火區劃之分間牆,依建築物室內裝修管理辦法, 其室內裝修圖說應經由下列何者簽證?",
     "options": [
       "室內裝修專業設計技術人員",
@@ -34190,7 +34350,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年考題：適用《建築物室內裝修管理辦法》，本題各項考點經核對與截至2026-12-08的要件一致；不代表全法規版本相同。",
     "image": "assets/106-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -34201,13 +34361,45 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第25條：涉及公共安全之分間牆簽證",
+    "explanationSummary": "一般署名與涉及公共安全的簽證要分開：本題變更防火區劃分間牆，應由開業建築師簽證。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "管理辦法第25條一般允許開業建築師或專業設計技術人員署名；如果分間牆的位置變更、增加或減少經審查機構認定涉及公共安全，則應由開業建築師簽證負責。本題以既有防火區劃分間牆變更為情境；簽證不表示允許破壞防火區劃，也不取代相關審核。",
+    "optionExplanations": [
+      "專業設計技術人員得對一般圖說署名，不能取代涉及公共安全時的建築師簽證。",
+      "施工技術人員的角色不同，並非本條指定的圖說簽證人。",
+      "開業建築師是但書指定簽證人。",
+      "消防設備師的專業程序不等同於第25條分間牆變更的建築師簽證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（第3至5、16至17、23、25至26條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "106-law-31",
@@ -40351,7 +40543,7 @@
     "id": "108-law-03",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "依建築物室內裝修管理辦法規定,下列何者非屬直轄市、縣(市)主管建築機關應審核項目?",
     "options": [
       "申請圖說文件應齊全",
@@ -40371,7 +40563,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年考題：適用《建築物室內裝修管理辦法》，本題各項考點經核對與截至2026-12-08的要件一致；不代表全法規版本相同。",
     "image": "assets/108-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -40382,13 +40574,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第23、26條：送件文件與審核項目",
+    "explanationSummary": "第26條查圖說是否齊備、材料和分間牆是否合規，以及有無妨害法定安全設施；並無獨立的土地權利證明審核項。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "第23條要求提供建築物權利證明，不等於B所稱建築物土地權利證明；第26條的圖說文件齊全仍需查核，不可據B推論任何權利證明均免附。",
+    "optionExplanations": [
+      "圖說文件齊備是第26條第1款。",
+      "土地權利證明不是第26條列舉的獨立項目。",
+      "裝修材料、分間牆構造依法審核，見第2款。",
+      "不得妨害或破壞防火避難、防火區劃與主要構造，見第3款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（第3至5、16至17、23、25至26條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "108-law-04",
@@ -41038,7 +41262,7 @@
     "id": "108-law-16",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "下列何者不具備建築物室內裝修管理辦法之專業施工技術人員資格?",
     "options": [
       "領有建築師證書者",
@@ -41058,7 +41282,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年考題：適用《建築物室內裝修管理辦法》，本題各項考點經核對與截至2026-12-08的要件一致；不代表全法規版本相同。",
     "image": "assets/108-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -41069,13 +41293,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第16、17條：設計與施工技術人員資格",
+    "explanationSummary": "建築工程管理技術士的施工資格路徑須配合裝修工程管理訓練，不是室內設計訓練。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "第17條第1款列建築師及土木、結構工程技師證書作為施工技術人員的資格途徑。技術士途徑則要求相關乙級以上證書及室內裝修工程管理訓練；D將它混成第16條設計途徑的室內設計訓練。108年6月修正後適用申請日前5年內21小時以上並有結業證書，具資格不等於已完成登記。",
+    "optionExplanations": [
+      "建築師證書屬第17條第1款列舉資格。",
+      "結構工程技師證書同樣列舉。",
+      "土木工程技師證書亦屬列舉。",
+      "題列的技術士證類別可適用，但所列訓練類別不對。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（第3至5、16至17、23、25至26條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物室內裝修管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "108-law-17",
@@ -60743,7 +60999,7 @@
     "id": "113-law-18",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "有關建築物無障礙設施設計規範之無障礙樓梯級高(R)及級深(T),下列何者符合規定?",
     "options": [
       "級高(R)18 公分,級深(T)26 公分",
@@ -60763,7 +61019,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年考題：建築物無障礙設施設計規範第304.1節，採108年7月1日生效、109年5月11日勘誤版；截至2026-12-08仍為國土管理署所列最新版。",
     "image": "assets/113-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -60774,13 +61030,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓梯級高、級深與步幅",
+    "explanationSummary": "級高16公分、級深26公分，同時通過兩項個別門檻及2R+T檢核。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "304.1有三關：R≤16公分、T≥26公分、55≤2R+T≤65公分，並要求同一樓梯的級高與級深統一。代入16、26得58公分，三關都過。不能只見2R+T落在範圍就答對。",
+    "optionExplanations": [
+      "2R+T為62公分，但級高18公分已超過上限。",
+      "級高與級深剛好達門檻，2R+T為58公分。",
+      "雖然2R+T為60公分，但級高過高且級深不足。",
+      "2R+T為56公分，級深卻不足26公分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範 304節",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=37",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第167條（設計規範授權依據）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "113-law-19",
@@ -62730,7 +63018,7 @@
     "id": "113-law-59",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "營造業法所稱營造業,不包括下列何者?",
     "options": [
       "綜合營造業",
@@ -62750,7 +63038,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年考題：營造業法第3條或第28、29、32、35條（依附連結）。108年6月19日修正公布後，考試當年與截至2026-12-08的本題條文相同。",
     "image": "assets/113-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -62761,19 +63049,51 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "營造業的法定類型",
+    "explanationSummary": "營造業法列的是綜合營造業、專業營造業及土木包工業，不另列電氣水管業。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "依第3條第1款辨認依法許可登記的營造業類型。工程在現場會用到水電等專業工種，但工種、其他法規所管的承裝業與營造業法所列三種營造業，不是同一層次。",
+    "optionExplanations": [
+      "綜理營繕工程施工及管理等整體性工作，屬法定類型。",
+      "從事專業工程的營造業，屬法定類型。",
+      "即使相關工種會參與工程，也不是本條另列的一種營造業。",
+      "從事小型綜合營繕工程的土木包工業，屬本法列舉。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 7,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=3",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：營造業法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "113-law-60",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "營造業法所稱資本額,於營造業以股份有限公司設立者,係指下列何者?",
     "options": [
       "實收資本額",
@@ -62793,7 +63113,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年考題：營造業法第3條或第28、29、32、35條（依附連結）。108年6月19日修正公布後，考試當年與截至2026-12-08的本題條文相同。",
     "image": "assets/113-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -62804,13 +63124,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "股份有限公司之資本額",
+    "explanationSummary": "營造業如以股份有限公司設立，本法所稱資本額指實收資本額。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "先認出公司組織，再依第3條末項直接取值：營造業以股份有限公司設立時以實收資本額判斷，不拿尚未實繳款項或章程記載的授權總量替代。這是資本額的定義，實際申請須再核對各類營造業的門檻與資格。",
+    "optionExplanations": [
+      "實收資本額是該條對股份有限公司形態採用的基準。",
+      "應收款不等同已實際繳入的股本。",
+      "僅看登記或章程名目，不能代替本法所指實收數額。",
+      "交易金額與法定資本額的計算基礎無關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 7,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=3",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：營造業法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "113-law-61",
@@ -62859,7 +63211,7 @@
     "id": "113-law-62",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法規定,下列敘述何者錯誤?",
     "options": [
       "營造業負責人不得為其他營造業之負責人、專任工程人員或工地主任",
@@ -62879,7 +63231,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年考題：營造業法第3條或第28、29、32、35條（依附連結）。108年6月19日修正公布後，考試當年與截至2026-12-08的本題條文相同。",
     "image": "assets/113-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -62890,13 +63242,60 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工地主任與專任工程人員的分工",
+    "explanationSummary": "按日填報施工日誌是第32條工地主任原則職務，不是第35條專任工程人員的一般列舉職務。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "以人員角色對照條號：第28條限制負責人跨業兼任；第29條是技術士現場操作或品管；第32條是工地主任現場執行及日誌；第35條是專任工程人員查核、督察、簽章等。依法免置工地主任的工程，第32條另容許專任工程人員或指定專人承辦其工作。",
+    "optionExplanations": [
+      "第28條確有此跨其他營造業兼任限制。",
+      "第29條確定技術士依專長及作業規範，在現場操作或品管。",
+      "執行按圖施工是第32條明列的工地主任工作。",
+      "把屬於工地主任的一般日誌職掌移給專任工程人員；免置工地主任時才另適用第32條第二項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 7,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第28條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=28",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第29條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=29",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第32條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=32",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第35條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=35",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：營造業法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "113-law-63",
@@ -63118,7 +63517,7 @@
     "id": "113-law-68",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "有關無障礙昇降機機門設有可自動停止並重新開啟的裝置,下列敘述何者正確?",
     "options": [
       "該裝置是讓門遇到物體或人阻礙時的安全設計",
@@ -63138,7 +63537,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年考題：建築物無障礙設施設計規範第405.1至405.3節，採108年7月1日生效、109年5月11日勘誤版；截至2026-12-08仍為國土管理署所列最新版。",
     "image": "assets/113-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -63149,13 +63548,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "昇降機門防夾、停留與高差",
+    "explanationSummary": "遇到物體或人阻擋，門須能停止並重新開啟；這是避免夾傷的安全設計。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "405節分三件事：405.1處理障礙物感應及重新開門；405.2規定開門後保持完全開啟至少10秒；405.3區分垂直平整與水平間隙，出入口與機廂地板平整，水平間隙不得超過3.2公分。",
+    "optionExplanations": [
+      "物體或人擋住門時，應停止閉合並再開啟，符合405.1。",
+      "規範沒有把這個安全裝置的用途限於大型物件搬運。",
+      "完全開啟的最低時間是10秒，不是3秒。",
+      "規範要求地板平整，不許以5公分垂直高差作為允許值；3.2公分是水平間隙。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 7,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範 405節",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=46",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第167條（設計規範授權依據）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "113-law-69",
@@ -63319,7 +63750,7 @@
     "id": "113-law-71",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範之輪椅觀眾席位規定,下列敘述何者錯誤?",
     "options": [
       "輪椅觀眾席位得設於觀眾席不同位置、區域及樓層",
@@ -63339,7 +63770,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年考題：建築物無障礙設施設計規範第702.3至702.3.2節，採108年7月1日生效、109年5月11日勘誤版；截至2026-12-08仍為國土管理署所列最新版。",
     "image": "assets/113-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -63350,19 +63781,51 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輪椅席位看固定銀幕角度",
+    "explanationSummary": "輪椅席位的中間區也有上限：水平夾角不得大於90°。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "依702.3先區分席位安排與視角檢核。可安排在不同區域及樓層；對固定銀幕，平面上由座位看向銀幕兩端，中間區上限90°、兩側區上限60°；剖面由水平視線向銀幕中心仰視的上限為30°。",
+    "optionExplanations": [
+      "席位得分布於不同位置、區域及樓層，並非必須集中。",
+      "中間區並非不限，而是有90°上限。",
+      "兩側區塊按水平夾角60°查驗。",
+      "銀幕中心仰視角採30°，不同於平面上的銀幕兩端夾角。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範 702節",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=73",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第167條（設計規範授權依據）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "113-law-72",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範之無障礙客房規定,下列敘述何者錯誤?",
     "options": [
       "無障礙客房內應設置衛浴設備,衛浴設備至少應包括馬桶、洗面盆及浴缸或淋浴間等",
@@ -63382,7 +63845,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年考題：建築物無障礙設施設計規範第1003.1、1003.2及1003.6.2節，採108年7月1日生效、109年5月11日勘誤版；截至2026-12-08仍為國土管理署所列最新版。",
     "image": "assets/113-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -63393,13 +63856,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙客房衛浴迴轉",
+    "explanationSummary": "客房衛浴迴轉直徑至少135公分；符合膝蓋淨空的邊緣重疊可計20公分，不是30公分。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "題目是第十章客房內衛浴，不套一般獨立無障礙廁所的迴轉門檻。先確認基本衛浴設備、135公分迴轉及規範容許的20公分邊緣計入條件，再查求助鈴與服務台的連接。",
+    "optionExplanations": [
+      "客房至少要有馬桶、洗面盆及浴缸或淋浴間。",
+      "客房衛浴的迴轉直徑至少135公分。",
+      "符合膝蓋淨容納空間時，得納入的邊緣範圍是20公分。",
+      "依1003.6.2連接服務台或類似空間；無服務台時連至客房外警示燈或聲響。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範 1003節",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=83",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第167條（設計規範授權依據）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "113-law-73",
@@ -63448,7 +63943,7 @@
     "id": "113-law-74",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範之無障礙客房規定,下列敘述何者錯誤?",
     "options": [
       "無障礙客房內通路寬度不得小於120 公分",
@@ -63468,7 +63963,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年考題：建築物無障礙設施設計規範第1004.1、1004.3及1005.1節，採108年7月1日生效、109年5月11日勘誤版；截至2026-12-08仍為國土管理署所列最新版。",
     "image": "assets/113-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -63479,13 +63974,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙客房通路、插座與求助鈴",
+    "explanationSummary": "供房客使用的插座與開關高度是70至100公分，距柱、牆角至少30公分。",
+    "explanationBatch": "2026-12-07-48",
+    "solution": "用1004與1005分組記：客房內通路120公分、床間淨寬90公分；插座開關要在可觸及高度並與牆角留距；客房內至少設兩處求助鈴，其中一處供跌倒後使用，各自另有按鍵中心高度要求。",
+    "optionExplanations": [
+      "客房內通路不得小於120公分。",
+      "床間淨寬不得小於90公分，並非通路的一般120公分。",
+      "150公分不是容許高度上限，且還要滿足距牆角的要求。",
+      "至少兩處；一般位置按鍵中心高90至120公分，跌倒使用者的按鍵中心高15至25公分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範 1004節",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=84",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第167條（設計規範授權依據）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "113-law-75",
