@@ -890,7 +890,7 @@
     "id": "100-environment-15",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築音環境",
     "question": "有關音樂廳之音響性能評估的敘述,下列何者錯誤?",
     "options": [
       "獨奏時背景噪音量要求為NC-15",
@@ -910,7 +910,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -921,13 +921,48 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "餘響與音樂廳",
+    "explanationSummary": "沒有一個固定2秒的餘響時間同時最適合所有語音與歌唱。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "餘響時間會受空間容積、頻帶、吸音及使用人數影響，也需配合用途。語音重視字句清楚；某些合唱或管風琴表演，則希望聲音保有較長延續與融合。側向反射可提高空間感，低背景噪音可保留獨奏的細節。本題在辨識用途差異，不是把NC-15當作所有廳堂的強制值。",
+    "optionExplanations": [
+      "原卷用NC-15代表要求很低的背景噪音，不是各案一律採用的門檻；ASHRAE 的表列廳堂參考值亦非一律NC-15。",
+      "錯，為本題答案。應依用途與房間條件選擇，而非固定2秒。",
+      "側向反射與擴散有助於空間感和包圍感。",
+      "管風琴場域常採較長的餘響設計，仍需按樂曲、廳容和清晰度衡量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "雙用途廳堂的語音與音樂音響設計研究",
+        "url": "https://www.nature.com/articles/s41598-025-96139-8"
+      },
+      {
+        "title": "音樂廳側向反射實驗",
+        "url": "https://www.sciencedirect.com/science/article/pii/0022460X71904068"
+      },
+      {
+        "title": "ASHRAE Handbook：廳堂背景噪音指引",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch49/a23_ch49_ip.aspx"
+      }
+    ]
   },
   {
     "id": "100-environment-16",
@@ -1497,7 +1532,7 @@
     "id": "100-environment-25",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築空調",
     "question": "關於冷凍機的敘述,下列何者錯誤?",
     "options": [
       "往復式冷凍機通常用於規模較小的建築物",
@@ -1517,7 +1552,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1528,13 +1563,44 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冷凍機部分負荷",
+    "explanationSummary": "不能只憑離心式或往復式，就判定哪台在低負載時一定較耗電。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "部分負荷性能還取決於調容量方式、冷卻水溫、揚程需求及負載點。離心式配合變速控制，在適用工況能有良好的部分負載效率；選機應用同工況的效率或負載曲線比較。大型系統亦常藉多台機組排序運轉來配合負載。",
+    "optionExplanations": [
+      "往復式是傳統較小冷量的常見選擇，但並不排除其他型式。",
+      "帶供熱功能的吸收式配置可供冷及供熱，須確認機型能否同時提供，不是每台都可以。",
+      "多台分級可在需求改變時調整運轉組合。",
+      "錯，為本題答案。機型名稱不足以推出低負載效率必然較差。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：液體冷卻系統",
+        "url": "https://handbook.ashrae.org/Handbooks/S16/SI/S16_Ch43/s16_ch43_si.aspx"
+      },
+      {
+        "title": "ASHRAE Handbook：可同時供冷熱的吸收式設備",
+        "url": "https://handbook.ashrae.org/handbooks/R18/SI/r18_ch18/r18_ch18_si.aspx"
+      }
+    ]
   },
   {
     "id": "100-environment-26",

@@ -2407,7 +2407,7 @@
     "id": "104-environment-37",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築指標",
     "question": "下列生物多樣性指標之敘述,何者錯誤?",
     "options": [
       "一公頃以上建築開發案才能適用",
@@ -2427,7 +2427,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2438,13 +2438,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "生物多樣性BD",
+    "explanationSummary": "此指標評估棲地設計，不直接用增加多少小生物物種計分。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "2015年基本型手冊的生物多樣性評估，先確認基地適用規模，再按生態網絡、棲地、植物多樣性、土壤生態、照明等設計條件評量。生物通行障礙屬負面因子；是否增加小生物可以是希望達成的成果，並非當時的直接計分方法。",
+    "optionExplanations": [
+      "該版規模是1公頃以上。",
+      "生物移動障礙是扣分設計項目。",
+      "不要求把小生物物種的增加數直接填入此公式。",
+      "BDc分基地類型與條件設定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所：2015綠建築評估手冊基本型",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218738/7124d5a4-c97b-488d-9e6c-82f0b98fa014.pdf"
+      }
+    ]
   },
   {
     "id": "104-environment-38",
@@ -2575,7 +2602,7 @@
     "id": "104-environment-40",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築節能",
     "question": "綠建築標章照明節能評估中,同時針對太陽能、風力等再生能源提供特別優惠係數,故此類再生能源以其節約發電量之多少倍計算於照明節能β1 係數中?",
     "options": [
       "5",
@@ -2595,7 +2622,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2606,12 +2633,39 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊版照明再生能源優惠",
+    "explanationSummary": "2015年手冊的優惠算法是20倍，不等於電量實際乘以20。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "2015年基本型手冊在公式(2-4.9)及表2-4.10，用20.0×Rr表示相關優惠，其中Rr為版內定義的再生能源節能比例。它是該評估的計分優惠，不能用來宣稱設備多發了20倍電量，也不能直接套到新版手冊。",
+    "optionExplanations": [
+      "5倍不是該版倍率。",
+      "10倍不是該版倍率。",
+      "15倍不是該版倍率。",
+      "20倍與歷史手冊公式相符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所：2015綠建築評估手冊基本型",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218738/7124d5a4-c97b-488d-9e6c-82f0b98fa014.pdf"
+      }
+    ]
   }
 ]

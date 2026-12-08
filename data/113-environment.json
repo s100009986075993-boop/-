@@ -696,7 +696,7 @@
     "id": "113-environment-11",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築音環境",
     "question": "有關1/1 八度音頻(octave band)之敘述,下列何者錯誤?",
     "options": [
       "八度音頻之中心頻率約等於上下遮斷頻率(cut-off frequency)之乘積的方根",
@@ -716,7 +716,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -727,13 +727,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "倍頻帶頻寬",
+    "explanationSummary": "1／1倍頻帶頻寬約為中心頻率的0.707倍，不是0.5倍。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "設下、上界為f₁、f₂。f₂約等於2f₁，幾何中心f꜀＝√(f₁f₂)＝√2 f₁，因此頻寬f₂−f₁＝f₁≈0.707f꜀。125到4000 Hz的頻率比為32＝2⁵，兩端之間跨五個倍頻間距；若在列舉包含兩端的標稱中心頻帶，會有六個，不應將兩種計數混用。",
+    "optionExplanations": [
+      "幾何平均是中心頻率的計算方法。",
+      "全倍頻的上、下界之比約為2。",
+      "錯，為本題答案。0.5是以頻寬除以上界的結果，不是除以中心頻率。",
+      "原卷按兩端之間的五個倍頻間距理解。若數含兩端的中心，應是六個。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "OSHA Technical Manual：倍頻帶界線及中心頻率",
+        "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
+      }
+    ]
   },
   {
     "id": "113-environment-12",

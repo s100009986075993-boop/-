@@ -1188,7 +1188,7 @@
     "id": "114-environment-18",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築音環境",
     "question": "相較於中高頻率隔音性能,下列何種構造組合,低頻的隔音性能較佳?",
     "options": [
       "9 mm 矽酸鈣板平貼於混凝土壁面",
@@ -1208,7 +1208,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1219,13 +1219,44 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙層板空腔與低頻",
+    "explanationSummary": "官方選D；它著眼板材質量與空腔彈性對低頻響應的影響。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "原卷比較低頻相對於中高頻的表現，不等於宣告某配方在每個頻帶的絕對隔音量最高。雙層板較重，背後有空腔可形成與直接貼牆不同的聲學耦合；但特定頻率的質量－空氣－質量共振也可能使隔音量下降。實際工程應比較同一配件、固定方式、封縫與頻帶下的整體試驗數據，不能只以是否填棉判斷。",
+    "optionExplanations": [
+      "貼合是另一種構造，沒有此題D所比對的獨立空腔；原混凝土牆的效果不能由面板厚度推出。",
+      "多孔材料可耗散部分空腔內聲能，單層板的面密度與振動特性仍不同。",
+      "多孔填材常可阻尼共振，不宜說它必然比空腔差；此題官方按構造類型相對比較。",
+      "官方答案。雙層重板加空腔代表題目要比較的低頻響應構造，實務仍需看各頻帶試驗。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Acoustics 2019：雙層牆的質量－空氣－質量共振測試",
+        "url": "https://www.acoustics.asn.au/conference_proceedings/AAS2019/papers/p16.pdf"
+      },
+      {
+        "title": "內政部建築研究所：輕質隔間牆隔音性能試驗",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38614"
+      }
+    ]
   },
   {
     "id": "114-environment-19",

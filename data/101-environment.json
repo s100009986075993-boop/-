@@ -1184,7 +1184,7 @@
     "id": "101-environment-19",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "依建築技術規則之定義,有關外周區的敘述何者錯誤?",
     "options": [
       "外周區是受到外界氣候影響空調耗能量的範圍",
@@ -1204,7 +1204,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國101年考題，以原卷年代與題設解讀；現行案件應查適用規範。",
     "image": "assets/101-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1215,13 +1215,40 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外周區面積與屋突",
+    "explanationSummary": "樓梯間屋突占用的非空調部位，不能只因位於屋頂就當作外周區計入。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "外周區以受外殼熱流影響為原理。民國101年相關節能計算規範以外牆中心線內5 m的空調範圍為基本劃分；臨外氣屋頂層另依屋頂規則判定，樓梯間等非空調屋突所占屋頂部位不一律計入。緊接鄰棟或共用牆的部位，也不視為接觸外氣的外周區。",
+    "optionExplanations": [
+      "重點是外界透過建築外殼影響空調熱負荷。",
+      "原卷以外牆中心線起算5 m，是正常外牆區的基本規則。",
+      "錯，為本題答案。非空調樓梯屋突部位有排除條件。",
+      "共用牆或緊接鄰棟的部位不是臨外氣外牆，該側不因此計外周區。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：民國100年旅館餐飲類節約能源設計技術規範第9.1節",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000810233-3.pdf#page=12"
+      }
+    ]
   },
   {
     "id": "101-environment-20",

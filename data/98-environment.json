@@ -116,7 +116,7 @@
     "id": "98-environment-03",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境",
     "question": "有關輻射熱之敘述,下列何者錯誤?",
     "options": [
       "凡溫度高於絕對零度的物體,都可以發射及同時也接受熱輻射",
@@ -136,7 +136,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -147,13 +147,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱輻射的波譜",
+    "explanationSummary": "常見建築溫度下，熱輻射能量主要在紅外線，不在紫外線。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "熱輻射是物體因溫度而發出電磁波，光譜會隨絕對溫度改變。以室溫約293 K為例，維恩位移律給出的峰值約9.9 μm，位在紅外域；高溫物體也能發出可見光。原卷D是工程教材的取用波段，不是熱輻射存在與否的硬邊界。",
+    "optionExplanations": [
+      "高於絕對零度的表面可發射，也可吸收來自周圍的輻射。",
+      "溫度夠高時，有顯著的可見光成分。",
+      "錯，為本題答案。建築常遇溫度下以紅外線為主。",
+      "視為本題工程近似；物理光譜不是到兩端就突然歸零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NASA：黑體輻射光譜",
+        "url": "https://acd-ext.gsfc.nasa.gov/anonftp/acd/daac_ozone/Lecture4/Text/Semifinal/blackbodyintro.html"
+      }
+    ]
   },
   {
     "id": "98-environment-04",
@@ -1721,7 +1748,7 @@
     "id": "98-environment-29",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築電氣",
     "question": "有關台電受電設施之設置,下列何者錯誤?",
     "options": [
       "設置於面臨道路之地面一樓或空地為原則",
@@ -1741,7 +1768,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國98年考題，以原卷年代與題設解讀；現行案件應查適用規範。",
     "image": "assets/98-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1752,13 +1779,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "配電場所的樓層",
+    "explanationSummary": "台電用戶配電場所不得靠增設防火通道來改設到地下二樓以下。",
+    "explanationBatch": "2026-12-07-73",
+    "solution": "這題所稱設施是台電供電設備所在的用戶配電場所，不是任一自備受電室。原卷考點先選面臨道路的地面一樓或地面空地；若非得設地下層，最新台電營業規章仍以地下第一層為限。地面空地則以建照範圍的法定空地為原則，還要檢核設備進出與維護。",
+    "optionExplanations": [
+      "符合台電用戶配電場所的優先設置位置。",
+      "現行設置規範對地面空地亦以建照範圍合法定空地為原則。",
+      "地下設置的層位限制和本選項一致。",
+      "錯，為本題答案。防火通道不是讓它設在地下二樓以下的例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "台灣電力公司營業規章第六章：配電場所",
+        "url": "https://hc1.taipower.com.tw/media/slmh1n33/%E7%AC%AC%E5%85%AD%E7%AB%A0%20%E4%BE%9B%E9%9B%BB%E6%96%B9%E5%BC%8F%E5%8F%8A%E5%B7%A5%E7%A8%8B.pdf?mediaDL=true#page=11"
+      }
+    ]
   },
   {
     "id": "98-environment-30",
