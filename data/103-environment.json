@@ -263,7 +263,7 @@
     "id": "103-environment-05",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "我國建築之冷房度時(cooling degree hour)累算值,是以何溫度做為基準?",
     "options": [
       "18°C",
@@ -283,7 +283,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -294,13 +294,40 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冷房度時與基準外氣溫",
+    "explanationSummary": "題指臺灣建築節能規範的冷房度時，基準為23°C；不是空調設定溫度。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "把規定使用時段內每小時外氣溫超過23°C的部分累加，低於基準的時段不拿來抵銷。例如連續三小時為22、25、28°C，分別貢獻0、2、5 K·h，共7 K·h。這是氣候熱負荷的代表量，並未直接計算設備用電。",
+    "optionExplanations": [
+      "18°C不是此規範的冷房基準。",
+      "23°C是題指定義中的基準，故選。",
+      "28°C高於該基準；即使外氣是28°C，仍要計入5 K·h／小時。",
+      "32°C可以是逐時外氣溫，但不是做累算的門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜098年辦公廳類建築物節約能源設計技術規範，冷房度時定義",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015124/ch02/type2/gov10/num3/images/Eg01.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "103-environment-06",
@@ -2133,7 +2160,7 @@
     "id": "103-environment-36",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "外周區為受到外殼熱流進出影響之外圍空間區域,針對外周區範圍認定,下列敘述何者錯誤?",
     "options": [
       "由外牆中心線起算5 m 內之空調外周區域",
@@ -2153,7 +2180,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2164,19 +2191,46 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "ENVLOAD外周區與屋突排除",
+    "explanationSummary": "外周區看空調空間是否透過外殼和外氣換熱；不能把屋頂突出物下的面積一律納入。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "題年辦公廳規範的圖2和圖4把一般外牆的5 m外周區、臨外氣的屋頂空調區及非空調屋突分開。屋突下方若不是直接面對室外的屋頂面，不因它位於頂層就當成外周區。題年和較新的文件雖章節不同，現行適用案件仍按適用版本與分區條件核算。",
+    "optionExplanations": [
+      "一般臨外氣外牆由中心線向內量5 m，範圍內要是空調區才算。",
+      "不能把機械室、樓梯間、屋突所佔區域不加區分全列入，B錯。",
+      "題意是上方直接受天窗或頂棚影響的空調中庭，其樓地板可納入。",
+      "共用壁不視為臨外氣；仍要保留同一空間從其他外氣側劃出的範圍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部｜098年辦公廳類建築物節約能源設計技術規範，外周區圖2、圖4",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/law_file/0980806013-3.pdf#page=16"
+      }
+    ]
   },
   {
     "id": "103-environment-37",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "資源與減碳",
     "question": "通常建議在混凝土當中添加下列那些摻料可達到減廢及二氧化碳減量的效果?\n①矽灰 \n②飛灰 \n③礦粉 \n④爐石粉",
     "options": [
       "①④",
@@ -2196,7 +2250,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2207,14 +2261,41 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "飛灰與爐石粉部分替代水泥",
+    "explanationSummary": "按官方答案，飛灰和磨細高爐爐石粉是題目指定的兩種常用替代材。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "燃煤飛灰及水淬高爐爐石粉都可當補充膠結材料。若有實際取代一部分波特蘭水泥，而非只在原配比上再添加，在維持效能條件下有機會同時少用熟料並再利用工業副產物。實際減量還取決於原料處理、運距和配比。矽灰也能是工業副產的補充膠結料，不能把考題選項推成「所有矽灰都不減碳」。",
+    "optionExplanations": [
+      "爐石粉在官方組合內，但本題另一項是飛灰，不是矽灰；矽灰仍可有其他用途。",
+      "矽灰有特殊混凝土用途；未定性的礦粉不代表一定等量替代熟料。",
+      "飛灰及明確指爐石粉的材料，符合本題所指常用替代組合。",
+      "飛灰符合，但泛稱礦粉未必是可取代水泥的特定磨細高爐爐石粉。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA｜飛灰、磨細高爐爐石粉及其他補充膠結材料",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/04122/05.cfm"
+      }
+    ]
   },
   {
     "id": "103-environment-38",

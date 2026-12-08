@@ -21413,5 +21413,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-145",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 145,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調蒸發冷卻",
+    "question": "一台直接蒸發冷卻器的進風乾球35°C、濕球23°C，飽和有效度為0.75，假設無風機加熱或其他換熱。採出風乾球降幅等於有效度乘進風乾濕球溫差的模型，出風乾球約為何？",
+    "options": [
+      "26°C",
+      "23°C",
+      "29°C",
+      "32°C"
+    ],
+    "answer": 0,
+    "solution": "可達的理想乾球降幅為35−23＝12 K，有效度0.75代表實際達到其中9 K。出風乾球為35−9＝26°C，仍高於入口濕球溫度，符合有效度非100%的條件。不應用有效度直接乘一個攝氏溫度讀值。",
+    "explanation": "可達的理想乾球降幅為35−23＝12 K，有效度0.75代表實際達到其中9 K。出風乾球為35−9＝26°C，仍高於入口濕球溫度，符合有效度非100%的條件。不應用有效度直接乘一個攝氏溫度讀值。",
+    "optionExplanations": [
+      "正確：按有效度取入口乾濕球溫差的四分之三。",
+      "這是入口濕球溫度，等同假設可達的乾球降幅全部實現。",
+      "29°C對應降6 K，即有效度只有0.50。",
+      "32°C對應降3 K，即把未達到的0.25當作實際有效度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference — Direct Evaporative Coolers, wet-bulb effectiveness",
+        "url": "https://bigladdersoftware.com/epx/docs/26-2/engineering-reference/evaporative-coolers.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-146",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 146,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築實測能源使用強度",
+    "question": "一棟辦公樓的受評總樓地板面積為1,500 m²，一整年現場購入並使用電力150,000 kWh與燃氣，燃氣已依相同能量單位換算為30,000 kWh。無其他能源流。其現場能源使用強度（site EUI）為何？",
+    "options": [
+      "100 kWh/(m²·年)",
+      "120 kWh/(m²·年)",
+      "20 kWh/(m²·年)",
+      "180 kWh/(m²·年)"
+    ],
+    "answer": 1,
+    "solution": "現場EUI以評估範圍內一年的現場用能總量除以總樓地板面積。兩種能源已用相同單位，年總量150,000＋30,000＝180,000 kWh，再除以1,500 m²得120 kWh/(m²·年)。題目不要求把能源換算成上游一次能源。",
+    "explanation": "現場EUI以評估範圍內一年的現場用能總量除以總樓地板面積。兩種能源已用相同單位，年總量150,000＋30,000＝180,000 kWh，再除以1,500 m²得120 kWh/(m²·年)。題目不要求把能源換算成上游一次能源。",
+    "optionExplanations": [
+      "只計電力，漏掉同一邊界的燃氣用能。",
+      "正確：先以同單位合計兩類能源，再除以總樓地板面積。",
+      "只計燃氣，漏掉電力。",
+      "若把面積誤取為1,000 m²才會得到180；題設是1,500 m²。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. EPA ENERGY STAR — What Is Energy Use Intensity?",
+        "url": "https://www.energystar.gov/buildings/benchmark/understand-metrics/what-eui"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-147",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 147,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明功率密度",
+    "question": "某120 m²辦公區的普通照明有16具面板燈，每具完整電輸入48 W，另有6具補助燈，每具完整輸入28 W。題目中兩組皆納入、無例外扣除。此區的已安裝照明功率密度為何？",
+    "options": [
+      "6.4 W/m²",
+      "4.4 W/m²",
+      "7.8 W/m²",
+      "936 W/m²"
+    ],
+    "answer": 2,
+    "solution": "照明功率密度以指定範圍的安裝照明總輸入除以樓地板面積。先按各燈種分別加總：16×48＝768 W、6×28＝168 W，合計936 W。再以936÷120＝7.8 W/m²。日照調光造成的運轉用電變化不改變題示安裝功率。",
+    "explanation": "照明功率密度以指定範圍的安裝照明總輸入除以樓地板面積。先按各燈種分別加總：16×48＝768 W、6×28＝168 W，合計936 W。再以936÷120＝7.8 W/m²。日照調光造成的運轉用電變化不改變題示安裝功率。",
+    "optionExplanations": [
+      "等於只計面板燈768 W除以120 m²，漏計補助照明。",
+      "以不足的總安裝功率估算，16具面板燈單獨已達6.4 W/m²。",
+      "正確：依燈種各自乘數量，加總後除以面積。",
+      "936為總安裝瓦數，尚未除以面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE Building Energy Codes Program — Lighting Power Limits and LPD",
+        "url": "https://www.energycodes.gov/sites/default/files/2019-09/BECP_Resource_Guide_Lighting.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-148",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 148,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣流隔離與熱回收",
+    "question": "甲側排風管和乙側送風管物理分離，兩側各有一組水盤管，以封閉管路和泵循環換熱液。若只問這種間接熱回收的基本機制，何者合理？",
+    "options": [
+      "必須把排風先引到送風管混合，才可完成熱回收。",
+      "兩側不得相距較遠，因為熱只能沿同一股氣流傳送。",
+      "主要把排風水氣直接轉進送風，因此兩股氣流需連通。",
+      "由循環液在兩個盤管間搬運熱量，空氣側仍可維持分離。"
+    ],
+    "answer": 3,
+    "solution": "循環盤管系統讓流體在其中一側與空氣換熱，再以封閉管路流到另一側盤管換熱。兩股氣流不必經共享風道或同一轉輪；設計仍需評估泵能、盤管壓損與氣流端口的其他污染路徑，但這種回收不必把排風直接循環送入室內。",
+    "explanation": "循環盤管系統讓流體在其中一側與空氣換熱，再以封閉管路流到另一側盤管換熱。兩股氣流不必經共享風道或同一轉輪；設計仍需評估泵能、盤管壓損與氣流端口的其他污染路徑，但這種回收不必把排風直接循環送入室內。",
+    "optionExplanations": [
+      "直接混合是另一種手段，不是兩盤管封閉循環的必要條件。",
+      "可以用適當配管連接相隔的氣流，距離主要影響配置與泵能。",
+      "題示只靠封閉流體換熱，不直接將兩風流的水汽互送。",
+      "正確：風流隔離與流體載熱可同時成立。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook — Air-to-Air Energy Recovery Equipment, runaround coil loops",
+        "url": "https://handbook.ashrae.org/handbooks/S24/IP/S24_Ch26/S24_Ch26_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-149",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 149,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學與語音清晰度",
+    "question": "演講廳擴音系統已裝妥。座席平均聲級符合合約，但有些座位仍聽不清播音內容。驗收人員想用客觀指標檢查「聲音經整個擴音與室內傳遞後的語音清晰度」。何者最直接？",
+    "options": [
+      "在座席依適用程序量測語音傳輸指標STI。",
+      "查閱牆面吸音材料的單一NRC，直接視為座席語音清晰度。",
+      "用擴音器最大聲級代替所有語音清晰度的量測。",
+      "只量鄰室隔間的實驗室STC，直接作為座席語音清晰度結果。"
+    ],
+    "answer": 0,
+    "solution": "語音清晰度不只由聲音大小決定，也受環境噪聲、反射或傳遞失真影響。STI以測試訊號評估語音調變資訊經傳遞後保存的程度，能比較不同座位的傳遞品質。吸音、隔音與聲級資料可輔助診斷，但都不等同該系統的語音清晰度。",
+    "explanation": "語音清晰度不只由聲音大小決定，也受環境噪聲、反射或傳遞失真影響。STI以測試訊號評估語音調變資訊經傳遞後保存的程度，能比較不同座位的傳遞品質。吸音、隔音與聲級資料可輔助診斷，但都不等同該系統的語音清晰度。",
+    "optionExplanations": [
+      "正確：STI直接評估題設要判斷的語音傳遞成效。",
+      "NRC描述材料吸聲特性，未涵蓋擴音設備與座席的聲傳路徑。",
+      "更大聲不保證更清楚；噪聲、混響與系統失真仍可能存在。",
+      "STC衡量隔間隔音，不是本廳擴音至聽眾的語音清晰度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "IEC 60268-16:2020 — Objective Rating of Speech Intelligibility by STI",
+        "url": "https://webstore.iec.ch/en/publication/26771"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-150",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 150,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "儲熱水槽與溫度分層",
+    "question": "兩座同容積的理想熱水槽其全槽平均水溫都為45°C。一槽均勻45°C，另一槽上部60°C、下部較冷，能由頂部安靜取水且目前分層穩定。若某設備短時間需入口至少55°C、無後續加熱及混水，何者合理？",
+    "options": [
+      "兩槽平均溫度相同，所以頂部供水溫度必相同。",
+      "分層槽可先由上部供應達55°C的水，但供應時間還取決於熱層體積與混合情形。",
+      "均溫槽一開龍頭即會自己使出口升到55°C。",
+      "平均溫度決定一切，所以分層槽即使由上部取水也必然只有45°C。"
+    ],
+    "answer": 1,
+    "solution": "同樣的平均溫度不表示每個高度都有相同溫度。分層槽有溫度較高的上層，頂部可先取到題示60°C水；混合均勻的槽只有45°C。分層槽能維持多長時間還要看熱層剩餘量、補水條件和出水引起的混合。",
+    "explanation": "同樣的平均溫度不表示每個高度都有相同溫度。分層槽有溫度較高的上層，頂部可先取到題示60°C水；混合均勻的槽只有45°C。分層槽能維持多長時間還要看熱層剩餘量、補水條件和出水引起的混合。",
+    "optionExplanations": [
+      "平均值不能替代局部取水高度的溫度。",
+      "正確：先判斷上層可用溫度，再保留供應量及時間的限制。",
+      "無其他熱源時，45°C的均溫水不能因單純放水就升至55°C。",
+      "上下層不同正是分層特徵，45°C不能代表頂部讀值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference — Stratified Water Thermal Tanks",
+        "url": "https://bigladdersoftware.com/epx/docs/8-3/engineering-reference/water-thermal-tanks.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-151",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 151,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "地下停車場通風控制",
+    "question": "封閉式地下車庫的排風系統依核准設計須因應燃油車廢氣中的一氧化碳，且不得低於計畫要求的最低換氣。規劃者擬用成人人數及二氧化碳感測取代原一氧化碳監測。何者合理？",
+    "options": [
+      "車庫一氧化碳濃度和人員呼吸產生的二氧化碳必維持固定比例，可直接替換。",
+      "以入口人流作為唯一訊號，能保證所有區域的車輛廢氣均受控。",
+      "使用經核准的CO感測及通風控制，並保有最低換氣及故障處置；不能把CO₂當成CO的直接讀值。",
+      "只按時鐘在尖峰排風，其餘時段一律關風機，不考慮廢氣事件。"
+    ],
+    "answer": 2,
+    "solution": "車輛燃燒廢氣中的CO與用作人數代理指標的CO₂不是同一物質，兩者沒有足可互換的固定比例。若本案目標為偵測CO，應依經核准的控制與感測配置管理，仍須符合最低換氣、其他適用污染源和故障應變要求。本題不指定法定門檻值。",
+    "explanation": "車輛燃燒廢氣中的CO與用作人數代理指標的CO₂不是同一物質，兩者沒有足可互換的固定比例。若本案目標為偵測CO，應依經核准的控制與感測配置管理，仍須符合最低換氣、其他適用污染源和故障應變要求。本題不指定法定門檻值。",
+    "optionExplanations": [
+      "CO與CO₂的來源及變化條件可不同，不能靠固定比例替代。",
+      "車輛在車庫的位置、排放與停留情形不一定反映在入口人流。",
+      "正確：直接監測設計指定污染物並保留安全控制條件。",
+      "非尖峰也可能出現局部排放，且一律關閉違反題示最低換氣。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE — High Performance Schools, Enclosed Parking Garage CO Control",
+        "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=309"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-152",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 152,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外殼濕氣與空氣傳輸",
+    "question": "冷房季外氣高溫潮濕，某外牆局部滲入的潮濕空氣會碰到冷表面。測試發現水氣路徑主要是受壓差驅動的縫隙漏氣，不是雨水或材料內的熱橋。哪項改善最直接控制這條傳輸路徑？",
+    "options": [
+      "在遠離縫隙的另一面牆增加吸音棉。",
+      "只換成更低透濕的面板但保留原未密封縫隙。",
+      "提高室內排風使室內更負壓，讓受風面縫隙吸入更多外氣。",
+      "按外殼設計修補氣密層接縫及穿孔，確認漏氣路徑已中斷並檢查必要的乾燥條件。"
+    ],
+    "answer": 3,
+    "solution": "壓差促使潮濕空氣穿越未密封縫隙，空氣攜帶的水蒸氣進入較冷位置後可能凝結。針對這種隨氣流的水氣搬運，需恢復氣密層在接縫與穿孔的連續性；面材透濕性是另一個傳輸特性，不能在保留漏縫時當作唯一處理。本題只針對已確認的路徑。",
+    "explanation": "壓差促使潮濕空氣穿越未密封縫隙，空氣攜帶的水蒸氣進入較冷位置後可能凝結。針對這種隨氣流的水氣搬運，需恢復氣密層在接縫與穿孔的連續性；面材透濕性是另一個傳輸特性，不能在保留漏縫時當作唯一處理。本題只針對已確認的路徑。",
+    "optionExplanations": [
+      "吸音措施與該縫隙的空氣漏流無關。",
+      "低透濕面材不會自動密封原有縫隙。",
+      "負壓增加可能使潮濕空氣由外向內的漏氣更強。",
+      "正確：對症阻斷受壓差驅動的漏氣，並保留整體濕氣評估。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "PNNL Building America Solution Center — Moisture Flow, air transport",
+        "url": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

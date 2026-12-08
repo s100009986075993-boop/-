@@ -1799,7 +1799,7 @@
     "id": "97-environment-33",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水衛生",
     "question": "關於給排水衛生設備,下列敘述何者錯誤?",
     "options": [
       "雙重存水彎會阻礙排水順暢,故現已被禁用",
@@ -1819,7 +1819,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1830,13 +1830,40 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "存水彎口徑與封水深度",
+    "explanationSummary": "存水彎封水深度不是口徑越大便越深，兩者是不同的設計尺寸。",
+    "explanationBatch": "2026-12-07-57",
+    "solution": "封水以一定深度的水柱封住排水管臭氣及病媒；口徑主要配合器具排水與管路容量，不能由管徑大小直接推算封水。現行規範的常見設計範圍為5至10 cm。多設一個水封可能阻滯排水；雜排水槽的通氣與入流水種也應按規範區分，不得任意共用或混接。",
+    "optionExplanations": [
+      "不必要的串聯雙重存水彎可能使排水受阻；實際按器具內建水封和集合式總存水彎規定判斷。",
+      "管徑與封水深度不是必然同向增加，B錯。",
+      "題列雜排水槽的通氣須與其他系統區分，不能自行連通。",
+      "雨水和特殊排水應按各自系統收集與處理，不能當成一般雜排水槽的入流。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築物給水排水設備設計技術規範（存水彎封水）",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=51"
+      }
+    ]
   },
   {
     "id": "97-environment-34",
