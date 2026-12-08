@@ -1606,7 +1606,7 @@
     "id": "100-environment-26",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調負荷",
     "question": "在一般的空調熱負荷計算中,對辦公室人員密度的設定值為多少?",
     "options": [
       "0.05 人/m²",
@@ -1626,7 +1626,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1637,13 +1637,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辦公室人員密度與人體熱負荷",
+    "explanationSummary": "題目採一般辦公室的設計估算值0.2人/m²，相當於平均5 m²一人。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "建研所辦公室空間負荷建議輸入表採0.2人/m²，再依到場時段調整比例。例如100 m²的辦公區以這個密度估算，高峰時20人，人體顯熱與潛熱都需考慮；這不是法定容留人數，也不取代已知的配位、人數或使用時程。會議室與辦公區密度不同，不宜套同一固定值。",
+    "optionExplanations": [
+      "相當於每人20 m²，低於建研所該辦公模型的估算值。",
+      "每人5 m²，即1÷5＝0.2人/m²，與此題設定相符。",
+      "等於每人2 m²，高於本題一般辦公室的估算密度。",
+      "約每人1.33 m²，更為密集，不是本題所取設定值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜辦公類建築室內條件，辦公室負荷輸入表",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218738/7124d5a4-c97b-488d-9e6c-82f0b98fa014.pdf#page=160"
+      }
+    ]
   },
   {
     "id": "100-environment-27",
@@ -2288,7 +2315,7 @@
     "id": "100-environment-37",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築生態指標",
     "question": "有關綠建築生物多樣性指標之敘述,下列何者錯誤?",
     "options": [
       "公園用地之生物多樣性指標基準值大於科學園區的基準值",
@@ -2308,7 +2335,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國100年考題；以近考試年代的EEWH-BC手冊說明評分分類，不當成植物分類或直接套新版指標。",
     "image": "assets/100-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2319,13 +2346,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "生物多樣性指標對原生植栽的評分認定",
+    "explanationSummary": "EEWH評估可將長期歸化且與當地生物共生良好的外來植物納入該欄認定；這不同於植物分類學的原生種。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "生物多樣性指標按基地類型查基準值，並從綠地、水岸棲地、植栽及土壤等條件評估。近考試年代的2012基本型手冊說明，長期歸化且共生良好的外來植物可為此指標比照原生植栽。這不是所有外來植物都可採用，也不改變植物學身分。C把評分認定一律排除，與手冊不同。",
+    "optionExplanations": [
+      "公園和科學園區在基準值表分開，公園基準較高。",
+      "水岸小生物棲地與綠地生態都在指標架構之內。",
+      "手冊非一律排除長期歸化且共生良好的非原生植栽。",
+      "題意為以生態方式管理土壤與病蟲害，不是現行藥劑使用建議。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜2012年綠建築評估手冊基本型：生物多樣性及植栽認定",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218755/dfe142b9-b571-4bef-9bd8-4c9f512be74b.pdf#page=28"
+      }
+    ]
   },
   {
     "id": "100-environment-38",

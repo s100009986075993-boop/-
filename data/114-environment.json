@@ -1546,13 +1546,13 @@
     "id": "114-environment-23",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水設備",
     "question": "依據「建築技術規則建築設備編」排水系統應裝設衛生上必要之設備,並依規定裝設截留器、 分離器之建築物,下列何者錯誤?",
     "options": [
-      "市場−油脂截留器",
-      "飲食店−油脂截留器",
-      "停車場−油水分離器",
-      "旅館房間−油水分離器"
+      "市場－油脂截留器",
+      "飲食店－油脂截留器",
+      "停車場－油水分離器",
+      "旅館房間－油水分離器"
     ],
     "answer": 3,
     "acceptedAnswers": [
@@ -1566,7 +1566,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國114年考題；建築技術規則建築設備編第29條第2項。",
     "image": "assets/114-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1575,11 +1575,9 @@
     "originalAnswer": "D",
     "questionNo": 23,
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 23 題",
-    "textStatus": "needs-review",
-    "extractionIssues": [
-      "數學排版需對照附圖"
-    ],
-    "explanationStatus": "pending",
+    "textStatus": "native",
+    "extractionIssues": [],
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/114-23.webp",
@@ -1591,7 +1589,35 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "油脂截留器與油水分離器的用途",
+    "explanationSummary": "旅館客房不是設備編第29條規定必須設油水分離器的場所。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "設備編第29條第2項按排水來源分類。市場、飲食店與旅館等如附設食品烹飪或調理場所，對該場所水盆及容器落水設油脂截留器；停車場和車輛保養等列舉場所則設油水分離器。旅館內有廚房，不表示客房排水就要設油水分離器；要就各使用部位和排水種類判斷。",
+    "optionExplanations": [
+      "市場若有食品烹飪或調理，相關水盆與容器排水應裝油脂截留器。",
+      "飲食店的烹飪或調理排水屬油脂截留器適用範圍。",
+      "停車場是第29條明列的油水分離器適用場所。",
+      "旅館客房不像停車場或保養等列舉場所，不能以旅館名稱直接要求油水分離器。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設備編第29條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=29"
+      }
+    ]
   },
   {
     "id": "114-environment-24",

@@ -1991,7 +1991,7 @@
     "id": "98-environment-33",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "依建築技術規則之規定,養老院在建築外殼節能設計評估中需使用何種指標?",
     "options": [
       "ENVLOAD(醫院類)",
@@ -2011,7 +2011,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國98年考題；按當年住宿類建築物節約能源設計技術規範，現行分類仍須依個案用途核對。",
     "image": "assets/98-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2022,13 +2022,44 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宿類外殼等價開窗率",
+    "explanationSummary": "考題所述養老院按住宿類建築評估，應選外殼等價開窗率 Req。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "先辨識外殼節能適用的建築類別。題中養老院屬住宿類的典型用途，當時依住宿類節能規範以等價開窗率 Req 評估；Req 不是只看窗洞幾何面積，而會納入不同方位日射、玻璃及遮陽等修正。現行規範的分類示例仍列養老院，實際混合用途案件須按其使用類組和適用條件判斷。",
+    "optionExplanations": [
+      "養老院不因提供照護就等同題示的醫院類。",
+      "等價開窗率 Req 是題設住宿類之外殼評估指標。",
+      "AWSG描述窗面的平均日射取得，不是這道考題指定住宿類所選指標。",
+      "屋頂平均熱傳透率是屋頂構件的性能項目，不能替代住宿類外殼等價開窗率。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜住宿類建築物節約能源設計技術規範（民國98年）",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015124/ch02/type2/gov10/num3/images/Eg07.pdf#page=1"
+      },
+      {
+        "title": "國土管理署｜住宿類分類與外殼節能適用指標",
+        "url": "https://www.nlma.gov.tw/uploads/files/ad1d46151d95afce37ddf77954111364.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "98-environment-34",
@@ -2173,7 +2204,7 @@
     "id": "98-environment-36",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與水資源",
     "question": "有關水資源指標之設計對策,下列何者正確?",
     "options": [
       "大小便器與公共或私人之所有水栓,必須全面採用具省水標章,或同等用水量規格之省水器材",
@@ -2193,7 +2224,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "依考試當時的水資源評估；現行適用範圍另依建築技術規則及適用手冊。",
     "image": "assets/98-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2204,13 +2235,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "省水設備、中水及雨水利用的分工",
+    "explanationSummary": "達適用規模的案例以雨水貯集或中水利用增加替代水源；其餘敘述過度絕對。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "考時水資源指標兼顧節流與開源。大、小便器及供公眾使用水栓是省水器具評估重點，部分私人或清潔用途水栓例外。按摩浴缸等大耗水項目可用符合規定的省水或替代水源措施彌補，不是一概禁止。針對達適用規模與適用範圍的建築，雨水利用與生活雜排水再利用是替代水源路徑；現行適用範圍須另依設計施工編第298、316條及當期評估手冊核對。",
+    "optionExplanations": [
+      "將所有私人水栓都納為必須選用省水器材，忽略手冊豁免。",
+      "不看流量、關閉機制與使用狀況，不能判定配件一律比較省水。",
+      "大耗水設施可依手冊採彌補措施，並非一律禁用。",
+      "在適用規模與範圍內，設置雨水貯集或中水利用是題示正確方向。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜綠建築綜合分級評估法之研究：水資源指標與耗水彌補",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC83MTEvMTQ0NzkyOTgzNjEucGRm#page=46"
+      }
+    ]
   },
   {
     "id": "98-environment-37",

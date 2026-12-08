@@ -387,7 +387,7 @@
     "id": "104-environment-07",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築氣候",
     "question": "圖中所示為臺南某一地區夏季的風頻圖(上方為北向),下列敘述何者錯誤?",
     "options": [
       "白天主要吹西風,晚上吹東南風",
@@ -407,7 +407,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -418,7 +418,7 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/104-07.webp",
@@ -430,7 +430,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "比較白天與夜間風頻圖",
+    "explanationSummary": "圖示晚上東南向風較常見，但不能由東南向長度說夜風較強；白天圖的粗線更醒目。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "原圖左為14時、右為22時，從中心往外的方向是風的來向，長度與頻度有關，線條粗細則按題圖表示風速。白天偏西、西南西，西南西相對西南線較粗；夜間主方向轉為東南、線條較細。西部近岸白天偏向岸、夜間轉離岸，與海陸風判讀相符。方向較常出現與平均風速較高是兩個不同概念。",
+    "optionExplanations": [
+      "左圖偏西、右圖偏東南，符合題圖。",
+      "左圖的西南西線比西南線粗，按其圖法表較高風速。",
+      "夜間線較細，不能用方向頻度推成夜間風速較強。",
+      "日夜的來向轉換符合題示臺南一處的夏季海陸風特徵，不代表每一日都如此。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央氣象署｜臺南弱綜觀降雨分析：日夜向岸風與離岸風",
+        "url": "https://south.cwa.gov.tw/file-manager/%E6%AA%94%E6%A1%88%E6%87%89%E7%94%A8%E5%8D%80/%E5%8A%A0%E5%80%BC%E7%A0%94%E7%A9%B6/%E6%A2%85%E9%9B%A8%E5%AD%A3%E5%8F%8A%E9%A2%B1%E9%A2%A8%E5%AD%A3%E6%9C%9F%E9%96%93%E8%87%BA%E5%8D%97%E5%9C%B0%E5%8D%80%E5%BC%B1%E7%B6%9C%E8%A7%80%E9%99%8D%E9%9B%A8%E5%88%86%E6%9E%90%E5%8F%8A%E5%85%B6%E6%A9%9F%E7%8E%87%E6%8C%87%E5%BC%95%E6%A8%A1%E7%B5%84%E5%8C%96%E4%BD%9C%E6%A5%AD%E7%B5%B1%E8%A8%88.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "104-environment-08",

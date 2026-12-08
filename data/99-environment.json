@@ -198,7 +198,7 @@
     "id": "99-environment-04",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "照明節能",
     "question": "下列建築照明節能對策,何者正確?",
     "options": [
       "以白熾燈替代日光燈",
@@ -218,7 +218,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -229,13 +229,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "傳統日光燈不能只比標稱瓦數",
+    "explanationSummary": "以同年代設備比較，一支40 W日光燈可提供比兩支20 W更高的光通量；比節能須看全燈具。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "民國98年能源局指導的辦公大樓節能手冊示例，以同等數量組合比較：兩支40 W的燈具總輸入約90 W、光通量5,600 lm，四支20 W約100 W、4,200 lm。除標稱功率外，還有燈管效率與安定器耗電，故考題選一支40 W替代兩支20 W的方向。這是傳統燈具比較，現場應以實際燈具光效、照度和配光驗證，不保證任何替換都節能。",
+    "optionExplanations": [
+      "一般白熾燈的發光效率比傳統螢光燈低，等照明需求下不宜往此方向替換。",
+      "傳統鈉氣燈通常比水銀燈有較高發光效率，換成水銀燈不是此題的節能方向。",
+      "考題所指的傳統燈具中，較長燈管及較少安定器有利於相同照明需求下的系統效率。",
+      "只等到標稱壽命才換，沒有處理照度衰減或使用較高效率設備，不能單憑更換時點當成節能措施。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部能源局指導｜辦公大樓節能技術手冊（民國98年），傳統日光燈實測比較",
+        "url": "https://top.energypark.org.tw/topfirm/award/101/Download/3.%E7%AF%80%E7%B4%84%E8%83%BD%E6%BA%90%E6%8A%80%E8%A1%93%E6%89%8B%E5%86%8A/%E8%A1%8C%E6%A5%AD%E5%88%A5%E7%AF%80%E8%83%BD%E6%8A%80%E8%A1%93%E6%89%8B%E5%86%8A/2.%E8%BE%A6%E5%85%AC%E5%A4%A7%E6%A8%93%E6%89%8B%E5%86%8A.pdf#page=24"
+      }
+    ]
   },
   {
     "id": "99-environment-05",
@@ -467,7 +494,7 @@
     "id": "99-environment-09",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築氣候",
     "question": "有關臺灣氣候分區之敘述,下列何者錯誤?",
     "options": [
       "北部日照較南部為少,山區又多雲霧,氣候較不炎熱",
@@ -487,7 +514,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -498,13 +525,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "海拔與冷房度時的關係",
+    "explanationSummary": "一般情況下山地較涼，同一冷房基準下通常不會比附近低地有更高冷房度時。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "冷房度時是將計入的每小時外氣溫比冷房基準高出的部分累加；低於基準的時段不會倒扣。相同緯度與相近條件下，海拔較高通常氣溫較低，超過基準的幅度或時數減少。因此B把山地與平地的典型關係說反。實際基地仍須查當地氣象資料，不由緯度或海拔單獨決定。",
+    "optionExplanations": [
+      "北部及多雲霧山區相對不炎熱，是題目所採的區域性概括。",
+      "山地通常較涼，冷房度時通常較同緯度可比較平地低，不是較高。",
+      "海濱基地暴露於海風和鹽霧，防風與耐鹽害需要納入設計。",
+      "題設以西南沿岸日照情形作氣候分區概括；不代表任何沿岸或內陸測站的數值都符合固定梯度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部｜建築節約能源設計規範：冷房度時定義",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/law_file/0980806013-3.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "99-environment-10",
@@ -2397,13 +2451,13 @@
     "id": "99-environment-40",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築氣候",
     "question": "關於圖中所示的風頻圖,下列敘述何者錯誤?",
     "options": [
       "此地區經常性的吹北風,而無南風",
       "該處有明顯的海陸風現象",
       "北北西風的出現強風的頻率最高",
-      "放射線的粗細程度表示風速的強弱風向頻度百分比 W60% 40% 20% E 靜風: 5.10% S"
+      "放射線的粗細程度表示風速的強弱"
     ],
     "answer": 1,
     "acceptedAnswers": [
@@ -2417,7 +2471,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2428,7 +2482,7 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/99-40.webp",
@@ -2440,6 +2494,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "一張風頻圖不能證明海陸風",
+    "explanationSummary": "圖上北向風最常見；只靠合併統計，無法認定有明顯的日夜海陸風轉向。",
+    "explanationBatch": "2026-12-07-77",
+    "solution": "這張圖的放射方向是風的來向，放射長度對照發生頻率，線寬依本題圖法代表風速強弱。圖上北向條最長、北北西線較粗，南向沒有觀測到可辨的風頻，靜風約5.10%。若要判斷海陸風，還要比對白天與夜間風向是否隨時段反轉，並確認海岸方位；僅用這張總圖不能證實。",
+    "optionExplanations": [
+      "圖上北向頻度突出、南向沒有畫出可辨條線；只限圖示統計，不是說當地永不吹南風。",
+      "本圖沒有分時段，缺少確認白天及夜間反向的證據。",
+      "北北西線較粗，強風判讀看風速圖示，不能只挑最長也就是最常出現的一條。",
+      "在本題的圖法中，線寬表風速強弱；別把它當其他風花圖的通用圖例。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜自然通風量計算評估手冊：風花圖",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/213924/937a6be5-abfb-4083-8078-aca623dffeee.pdf#page=161"
+      }
+    ]
   }
 ]
