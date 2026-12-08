@@ -3773,7 +3773,7 @@
     "id": "113-law-63",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "開標與決標",
     "question": "依政府採購法規定,投標廠商有下列何種情形,機關應不予開標或不予決標?\n①借用或冒用他人名義或證件投標 \n②不同投標廠商間之投標文件內容有重大異常關聯 \n③服務建議書頁數太少 \n④以不實文件投標",
     "options": [
       "僅①②③",
@@ -3793,7 +3793,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年題；依原卷及最終答案，並比對所附法規資料。",
     "image": "assets/113-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3804,14 +3804,41 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "不予開標或決標",
+    "explanationSummary": "①②④分別是政府採購法第50條第1項所列事由。",
+    "explanationBatch": "2026-12-07-72",
+    "solution": "第50條第1項依發現階段分流：開標前發現法定事由不予開標，開標後發現則不決標給該廠商。①冒名或借證、②不同廠商的文件有重大異常關聯、④用不實文件都符合。③單稱頁數太少，不是獨立列舉事由；若另有明確招標文件規定，仍須依實際要求審查。民國113年及現行判讀相同。",
+    "optionExplanations": [
+      "誤把③納入，並漏掉④。",
+      "漏掉①，且誤把③納入。",
+      "正確。①②④都能找到明確對應的法定事由。",
+      "多列③；不能只因建議書短就直接按此條排除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 7,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 50 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=50"
+      }
+    ]
   },
   {
     "id": "113-law-64",

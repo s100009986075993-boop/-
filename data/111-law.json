@@ -245,7 +245,7 @@
     "id": "111-law-05",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "履約爭議",
     "question": "政府採購法中針對調解之敘述,下列何者正確?",
     "options": [
       "廠商得因履約爭議向採購申訴審議委員會申請調解",
@@ -265,7 +265,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國111年題；依原卷及最終答案，並比對所附法規資料。",
     "image": "assets/111-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -276,13 +276,44 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "調解的當事人",
+    "explanationSummary": "廠商申請政府採購履約調解，機關不得拒絕。",
+    "explanationBatch": "2026-12-07-72",
+    "solution": "政府採購法第85條之1處理的是機關和廠商就採購契約履約所生的爭議。協議不成，廠商可向採購申訴審議委員會申請調解，機關不得拒絕。另須區分當事人合意成立調解，與委員會審議、送達調解成立書的程序；後者不是另一個使合意生效的實體條件。",
+    "optionExplanations": [
+      "正確。可向採購申訴審議委員會申請調解。",
+      "分包商彼此的私法契約爭議，不是此條規定的機關與廠商履約爭議。",
+      "合意是成立基礎；別把成立書的審議送達流程當成另一次實體確認。",
+      "廠商申請時，法規明定機關不得拒絕。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 1,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第85條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=85-1"
+      },
+      {
+        "title": "採購履約爭議調解暨收費規則第21、23條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030098"
+      }
+    ]
   },
   {
     "id": "111-law-06",
@@ -2213,7 +2244,7 @@
     "id": "111-law-45",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "依都市計畫法規定,都市計畫不包含下列何者?",
     "options": [
       "市(鎮)計畫",
@@ -2233,7 +2264,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國111年題；依原卷及最終答案，並比對所附法規資料。",
     "image": "assets/111-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2244,13 +2275,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第9條 都市計畫種類",
+    "explanationSummary": "法定三種為市（鎮）計畫、鄉街計畫、特定區計畫。",
+    "explanationBatch": "2026-12-07-72",
+    "solution": "本題以都市計畫法第9條的分類作答，不是辨認實務中可見的其他尺度或區域規劃名稱。都會區計畫不在第9條列舉內。民國111年考時適用110年5月26日公布版本，現行該考點相同。",
+    "optionExplanations": [
+      "市（鎮）計畫屬第1款。",
+      "鄉街計畫屬第2款。",
+      "都會區計畫不是該條法定類型。",
+      "特定區計畫屬第3款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 6,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=9"
+      }
+    ]
   },
   {
     "id": "111-law-46",
@@ -2327,7 +2385,7 @@
     "id": "111-law-47",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "依都市計畫法規定,下列敘述何者錯誤?",
     "options": [
       "都市計畫地區,得視地理形勢,使用現況或軍事安全上之需要,保留農業地區或設置保護區,並限制其建築使用",
@@ -2347,7 +2405,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國111年題；依原卷及最終答案，並比對所附法規資料。",
     "image": "assets/111-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2358,13 +2416,44 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第33、35、38、40條 分區使用與建築管理",
+    "explanationSummary": "都市計畫發布後的建築管理依建築法實施，不是題中所稱營造法。",
+    "explanationBatch": "2026-12-07-72",
+    "solution": "以第40條判斷發布後的建築管理。第33、35、38條另有保護區與農業地區、商業區、特定專用區的使用規定。題問錯誤，應辨識選項是否誤引管理法源；111年考時及現行此考點相同。",
+    "optionExplanations": [
+      "第33條允許依需要保留農業地區、設保護區並限制建築使用。",
+      "第38條禁止特定專用區內土地及建物違反特定用途。",
+      "第40條明定依建築法，選項把法源寫錯。",
+      "第35條要求商業區使用不得妨害商業便利。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 6,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第40條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=40"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫法全文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "111-law-48",
@@ -3368,7 +3457,7 @@
     "id": "111-law-66",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "採購倫理",
     "question": "依政府採購法規定,機關人員對於與採購有關之事項,涉及幾親等以內親屬,或共同生活家屬之利益時,應行迴避?",
     "options": [
       "二親等",
@@ -3388,7 +3477,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國111年題；依原卷及最終答案，並比對所附法規資料。",
     "image": "assets/111-law/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3399,13 +3488,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "採購人員利益迴避",
+    "explanationSummary": "政府採購法第15條以二親等內為親屬判準，另列配偶與共同生活家屬。",
+    "explanationBatch": "2026-12-07-72",
+    "solution": "民國111年及現行政府採購法第15條第2項，本人、配偶、二親等內親屬或共同生活家屬的利益涉及採購事項時，機關人員應迴避。二親等是題目問的親屬門檻；共同生活家屬是獨立類別，不必先通過二親等門檻。",
+    "optionExplanations": [
+      "正確。包括二親等，並不限於一親等。",
+      "三親等不是本條使用的親屬門檻。",
+      "四親等不是本條使用的親屬門檻。",
+      "五親等不是本條使用的親屬門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 9,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 15 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=15"
+      }
+    ]
   },
   {
     "id": "111-law-67",
@@ -3509,7 +3625,7 @@
     "id": "111-law-69",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "廠商管理",
     "question": "依政府採購法規定,機關通知廠商有查驗或驗收不合格情節重大之情形,且該廠商於機關通知日起前 5 年內被任一機關刊登1 次,則經廠商提出異議申訴審議結果並無不實者,自刊登公報之次日起多久期間內不得參加投標或作為決標或分包廠商?",
     "options": [
       "6 個月",
@@ -3529,7 +3645,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國111年題；依原卷及最終答案，並比對所附法規資料。",
     "image": "assets/111-law/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3540,13 +3656,44 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "刊登公報後的投標限制",
+    "explanationSummary": "重大驗收不合格適用累計分級；題設前五年有一次，所以六個月。",
+    "explanationBatch": "2026-12-07-72",
+    "solution": "先將重大查驗或驗收不合格對應第101條第1項第8款，再查第103條第1項第3款。通知日前五年無刊登、一次、累計至少兩次，依序對應三個月、六個月、一年，且紀錄不限同一機關。本題一次，期間從本次刊登公報的次日開始，不是從通知日開始。現行規則相同。",
+    "optionExplanations": [
+      "正確。通知前五年已有一次，從本次刊登次日起六個月。",
+      "同組案件累計至少兩次才落入一年。",
+      "本組的分級沒有兩年。",
+      "三年適用第103條第1項第1款的特定其他事由。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 9,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 103 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=103"
+      },
+      {
+        "title": "政府採購法第 101 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=101"
+      }
+    ]
   },
   {
     "id": "111-law-70",

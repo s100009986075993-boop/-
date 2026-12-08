@@ -3132,7 +3132,7 @@
     "id": "110-law-62",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "招標方式",
     "question": "依政府採購法規定,機關辦理公告金額以上委託技術服務採購,經公開客觀評選為優勝者,得採何種方式招標?",
     "options": [
       "公開招標",
@@ -3152,7 +3152,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年題；依原卷及最終答案，並比對所附法規資料。",
     "image": "assets/110-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3163,13 +3163,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "技術服務公開評選",
+    "explanationSummary": "公開評選是找優勝廠商的程序，並非公開招標的同義詞。",
+    "explanationBatch": "2026-12-07-72",
+    "solution": "民國110年本題的公告金額以上技術服務，經公開客觀評選產生優勝者，適用政府採購法第22條第1項第9款，機關得採限制性招標。讀到「公開」先看它修飾的是評選還是招標，這裡修飾的是評選。現行條文的這項分類相同。",
+    "optionExplanations": [
+      "一般採購可用公開招標，但這裡問的是經公開評選後的適用方式。",
+      "正確。符合第22條第1項第9款，得採限制性招標。",
+      "選擇性招標先審投標資格再邀合格廠商，和本題法定事由不同。",
+      "不是採購法的招標方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 22 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=22"
+      }
+    ]
   },
   {
     "id": "110-law-63",
@@ -3304,7 +3331,7 @@
     "id": "110-law-66",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "招標文件",
     "question": "政府採購招標文件允許投標廠商提出同等品者,得標廠商得於使用同等品前,依契約規定向機關提出相關資料供審查。下列何者不屬於前述資料?",
     "options": [
       "廠牌",
@@ -3324,7 +3351,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年題；依原卷及最終答案，並比對所附法規資料。",
     "image": "assets/110-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3335,13 +3362,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "同等品送審",
+    "explanationSummary": "看施行細則第25條明列資料，不把個案附件當成法定列舉。",
+    "explanationBatch": "2026-12-07-72",
+    "solution": "本題考政府採購法施行細則第25條：招標文件允許同等品且未要求投標時先提的，得標廠商可在使用前依契約提出廠牌、價格與功能、效益、標準或特性相關資料供機關審查。出廠證明不在明列項目，但實際契約可能另要求，並非任何案件都不能要求。",
+    "optionExplanations": [
+      "廠牌在列舉內，可識別擬替用的產品。",
+      "價格在列舉內。",
+      "功能在列舉內，可供比較原規格。",
+      "正確。出廠證明並非本條明列的資料，不等於個案不會要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法施行細則第25條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030058&flno=25"
+      }
+    ]
   },
   {
     "id": "110-law-67",

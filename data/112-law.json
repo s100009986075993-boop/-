@@ -4070,7 +4070,7 @@
     "id": "112-law-71",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "採購前置作業",
     "question": "依政府採購法規定,機關辦理巨額工程採購,應依採購之特性及實際需要,成立下列何種編組,以協助審查採購需求與經費、採購策略及招標文件等事項?",
     "options": [
       "評選委員會",
@@ -4090,7 +4090,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年題；依原卷及最終答案，並比對所附法規資料。",
     "image": "assets/112-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4101,19 +4101,46 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "巨額工程採購編組",
+    "explanationSummary": "採購工作及審查小組協助檢視需求、經費、策略和招標文件。",
+    "explanationBatch": "2026-12-07-72",
+    "solution": "題幹所列工作是在檢視採購怎麼辦，而非評價投標者或查驗施工。民國112年適用且現行仍相同的政府採購法第11條之1，要求辦理巨額工程採購時依案情成立採購工作及審查小組，提供採購審查協助及諮詢。其他採購必要時也可準用。",
+    "optionExplanations": [
+      "評選委員會負責評選，不是題列的審查組織。",
+      "採購稽核小組稽核採購作業，不是此處編組。",
+      "正確。工作和招標文件、需求、預算、策略直接相符。",
+      "工程施工查核小組考的是施工品質等，不是題列事項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第11條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=11-1"
+      }
+    ]
   },
   {
     "id": "112-law-72",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程付款",
     "question": "依政府採購法規定,機關辦理工程採購之付款及審核程序,除契約另有約定外,下列敘述何者錯誤?",
     "options": [
       "定期估驗或分階段付款者,機關應於廠商提出估驗或階段完成之證明文件後,15 日內完成審核程序",
@@ -4133,7 +4160,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年題；依原卷及最終答案，並比對所附法規資料。",
     "image": "assets/112-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4144,13 +4171,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "審核與付款的工作日",
+    "explanationSummary": "題問錯誤：第73條之1用實際工作日，而非日曆天。",
+    "explanationBatch": "2026-12-07-72",
+    "solution": "政府採購法第73條之1的預設是分兩段起算：收到估驗或階段完成證明後15個工作日完成審核，接到請款單據後15個工作日付款；須向上級機關申請核撥補助款時，付款期限另為30工作日。實際工作日排除例假、特定假日及退補日數，且澄清補正原則上應一次通知。民國112年與現行相同。",
+    "optionExplanations": [
+      "正確敘述。第一段從提出估驗或階段完成證明後起算。",
+      "正確敘述。一般付款期限由接到請款單據起算；核撥補助款另有規定。",
+      "錯誤，為本題答案。審核使用實際工作日，不把例假或特定假日列入。",
+      "正確敘述。文件需要澄清或補正的事項應一次通知。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第73條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=73-1"
+      }
+    ]
   },
   {
     "id": "112-law-73",
