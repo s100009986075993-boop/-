@@ -2491,7 +2491,7 @@
     "id": "105-construction-55",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依鋼筋混凝土工程設計規範,混凝土直接澆置於土壤或岩石上,其鋼筋保護層厚度最小為多少mm?",
     "options": [
       "40",
@@ -2511,7 +2511,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "依105年題設直接向土或岩澆置條件；現行表列另查是否直接澆置並永久接觸土壤。",
     "image": "assets/105-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2522,13 +2522,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "對土或岩面直接澆置-保護層",
+    "explanationSummary": "題設最低保護層75 mm，等於7.5公分。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "直接對土或岩澆置時，須考量地面不平與接觸暴露，不能照搬一般室內構件的保護層厚度。現行表也對直接澆置且長期與土相接的類別列75 mm，其他環境與構件仍照適用條件檢核。",
+    "optionExplanations": [
+      "40 mm不足本題下限。",
+      "50 mm仍不足。",
+      "75 mm與7.5公分是同一厚度，符合題設下限。",
+      "100 mm可另由設計要求，但不是法規最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 8,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：混凝土保護層表",
+        "url": "https://www.nlma.gov.tw/uploads/files/011d9249cac7d6c5547786aa348e352a.pdf#page=359"
+      }
+    ]
   },
   {
     "id": "105-construction-56",

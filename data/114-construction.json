@@ -4275,7 +4275,7 @@
     "id": "114-construction-70",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "依據綠建築評估手冊上有關植栽覆土深度的規定,闊葉大喬木及灌木的覆土深度,在屋頂、陽台及露台內,最淺深度應分別為多少?",
     "options": [
       "0.7 m;0.7 m",
@@ -4295,7 +4295,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國114年題問屋頂陽露臺覆土；依官方綠化設計技術規範表1對照，實務依申請適用手冊及另行認定條件。",
     "image": "assets/114-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4306,13 +4306,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂與陽露臺植栽覆土深度",
+    "explanationSummary": "闊葉大喬木至少1.0 m，灌木至少0.4 m。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "先找屋頂、陽臺與露臺欄，再依植栽類別查深度，不能以同一深度適用所有植物。闊葉大喬木與灌木的最低覆土深度分別為1.0、0.4 m；計算時樹穴面積與覆土深度是分開的條件，另須確認樓板荷載、排水及阻根。",
+    "optionExplanations": [
+      "把大喬木混成0.7 m，兩種植栽也不是相同下限。",
+      "0.7與0.3都比題列植物的所需下限小。",
+      "兩種深度比最低值大，不是題問數字。",
+      "對應大喬木1.0 m、灌木0.4 m。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 11,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築基地綠化設計技術規範表1",
+        "url": "https://www.nlma.gov.tw/uploads/files/570f0fafb4e7fc5fd174a4f184618467.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "114-construction-71",
@@ -4369,7 +4396,7 @@
     "id": "114-construction-72",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "依據我國低碳建築評估系統LEBR(Low Embodied-carbon Building Rating System)之內容,下列敘述何者錯誤?",
     "options": [
       "假設在相同規模(樓層數與樓地板面積)、相同格局(平面與立面)與相同結構斷面尺寸的條件下, 木構造較SRC 低碳",
@@ -4389,7 +4416,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國114年考題；2025版低蘊含碳評估手冊第3-1、4-2節可對照，區分地下層總量揭露及減碳評估。",
     "image": "assets/114-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4400,13 +4427,44 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "LEBR主結構減碳的範圍",
+    "explanationSummary": "地下碳排可計入總量揭露，不等於列入主結構的減碳評分。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "LEBR管理材料與建造等蘊含碳，BERS是營運能效評估。LEBR手冊分開地上與地下主結構：地下部分計入全生命週期總蘊含碳資訊，但不列入同一減碳評分範圍。D把地下連續壁及基樁一概納入減碳評估，混淆總量揭露與評分範圍。",
+    "optionExplanations": [
+      "依題設同規模同幾何比較，可理解木構低於SRC的典型方向；實案仍按數量及係數算。",
+      "LEBR與BERS分別對應蘊含碳及營運能效。",
+      "合理跨距能減少材料與額外構造，有助減碳。",
+      "地下相關排放不應直接當成地上主結構減碳評分項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 11,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：2025低蘊含碳建築評估手冊",
+        "url": "https://www.abri.gov.tw/News_Content.aspx?n=20916&s=331447"
+      },
+      {
+        "title": "建研所 2025 LEBR：第4-2節地下工程排除於減碳評估",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=MjAyNeS9jueisyjkvY7omIrlkKvnorMp5bu656%2BJ6KmV5Lyw5omL5YaKKOS4iue2sueJiCkucGRm&u=LzAwMS9VcGxvYWQvNDA0L3JlbGZpbGUvOTUxMi8zMzE0NDcvMjYwOTdlMDMtMWI2Zi00ODJjLTgyYjQtMDNlMjdkYjI0OTAwLnBkZg%3D%3D#page=49"
+      }
+    ]
   },
   {
     "id": "114-construction-73",

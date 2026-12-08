@@ -3238,7 +3238,7 @@
     "id": "104-construction-72",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "下列何種查驗或檢驗工作不屬於澆置混凝土前應有的動作?",
     "options": [
       "鋼筋保護層是否合乎標準",
@@ -3258,7 +3258,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國104年考題，當時結構混凝土施工規範第9.2節；個案另依契約查驗。",
     "image": "assets/104-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3269,13 +3269,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "澆置前檢查與硬固後鑽心",
+    "explanationSummary": "本次新拌混凝土還未澆置，不能把鑽心取樣列為其澆置前查驗。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "澆置會遮蔽模板內部和鋼筋配置，因此應事先清理模板、查核鋼筋號數與支數及其保護層。鑽心是既有硬固混凝土的取樣方法。即使現場另有前一批次取樣，也不是本次灌模前對新拌材料的例行查驗。",
+    "optionExplanations": [
+      "保護層仰賴定位與墊塊，需澆置前檢查。",
+      "模板內雜物先清除，避免包入。",
+      "鑽心是在混凝土硬固之後。",
+      "鋼筋支數與號數應在遮蔽前比對圖說。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 11,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：91年版澆置前查驗",
+        "url": "https://www.nlma.gov.tw/uploads/files/f9a9b71a6f5f5ed478517cb3a58c9876.pdf#page=85"
+      }
+    ]
   },
   {
     "id": "104-construction-73",

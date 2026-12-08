@@ -2198,7 +2198,7 @@
     "id": "106-construction-48",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依據混凝土施工規範之規定,工地新澆置之一般混凝土養護至少須持續若干日?",
     "options": [
       "7",
@@ -2218,7 +2218,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國106年題問普通現場養護；早強、溫度與核准工法等例外另查適用規範。",
     "image": "assets/106-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2229,13 +2229,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般混凝土的現場最低養護期",
+    "explanationSummary": "本題一般混凝土至少養護7天，不是28天。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "養護是控制早期水分及溫度以維持水化；一般混凝土非屬獲准的特殊加速方式時，題據的普通條件取至少7天。28天常是規定抗壓強度的檢驗齡期。養護時數及拆模、載重須分別檢核，不能只用這個數字判斷可否拆支撐。",
+    "optionExplanations": [
+      "7天是所問普通條件的最低養護期。",
+      "14天可能是特定條件的要求，不是本題所問。",
+      "21天不符合此處最低時數。",
+      "28天常用來標記試驗齡期，與最低養護期不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：混凝土現場養護",
+        "url": "https://www.nlma.gov.tw/uploads/files/34f8103d5ef2b7f82dde347c52758207.pdf#page=511"
+      }
+    ]
   },
   {
     "id": "106-construction-49",

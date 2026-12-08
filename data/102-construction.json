@@ -218,7 +218,7 @@
     "id": "102-construction-06",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "有關混凝土材料,下列敘述何者正確?",
     "options": [
       "拌和時的水灰比愈大,混凝土硬固後的抗壓強度愈高",
@@ -238,7 +238,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -249,19 +249,46 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坍度與新拌混凝土工作性",
+    "explanationSummary": "坍度是提筒後材料在自重下的高度下降量，反映部分施工性。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "提起坍度筒後，新拌混凝土因自重變形，以頂面相對原高度的下降量描述其稠度。這和試體硬化後的抗壓強度不同。比較同來源混凝土時，任意增水通常增加孔隙、削弱強度；適當保濕有利繼續水化。",
+    "optionExplanations": [
+      "水灰比增加通常會降低而非提高硬化強度。",
+      "維持濕潤有助水化，不能說先乾比較強。",
+      "泌水正是水與固體分離的表現。",
+      "坍度量的是提筒後新拌材料的高度變化。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：坍度與配比",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=19"
+      }
+    ]
   },
   {
     "id": "102-construction-07",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "結構混凝土在配比設計時以下列何者來保障混凝土的耐久性?",
     "options": [
       "骨料比",
@@ -281,7 +308,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -292,13 +319,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "最大水膠比與耐久性",
+    "explanationSummary": "四項中應選最大水膠比。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "水膠比的分子是拌和水質量、分母是總膠結材料質量，並非單用水泥。限制水膠比有助減少連通孔隙及滲透；限值則與暴露條件相關，還要兼顧保護層及養護，不能單靠配比保證耐久。",
+    "optionExplanations": [
+      "骨材比影響工作性等，但不是題問的主要配比限值。",
+      "最大水膠比是與暴露等級相連的耐久性控制量。",
+      "引氣對凍融有用，但不是本題選的通用控制值。",
+      "凝固比不是這項設計的規範指標。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：配比耐久性",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=19"
+      }
+    ]
   },
   {
     "id": "102-construction-08",
@@ -1714,7 +1768,7 @@
     "id": "102-construction-40",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "鋼筋混凝土柱主筋續接為避免接頭過密排筋的困擾,宜採下列何種方式?",
     "options": [
       "搭接",
@@ -1734,7 +1788,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1745,13 +1799,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "密集柱主筋的機械續接",
+    "explanationSummary": "機械續接器讓主筋同軸對接，減少長段並排搭接。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "搭接需要兩根筋並列一段長度，會擠占箍筋配置及混凝土流入空間。經核可的機械接頭可讓筋端同軸接續；仍須依規範檢核接頭類型、強度、外徑與保護層。瓦斯壓接也能對接，但牽涉加壓加熱的施作條件。",
+    "optionExplanations": [
+      "搭接區兩根筋同時存在，增加題中的擁擠。",
+      "瓦斯壓接須配合設備和操作空間，並非題選優先解。",
+      "榫接不是常見RC柱主筋續接方式。",
+      "機械續接減少長段雙筋重疊。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：鋼筋續接",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=47"
+      }
+    ]
   },
   {
     "id": "102-construction-41",
@@ -1843,7 +1924,7 @@
     "id": "102-construction-43",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "工地現場結構混凝土工程保持水分之養護甚為重要,試問不與模板接觸之混凝土表面在完成澆置及修飾後,下列何種養護方法較不適用?",
     "options": [
       "施以高壓蒸氣",
@@ -1863,7 +1944,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1874,13 +1955,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "現場裸露面的保水養護",
+    "explanationSummary": "高壓蒸氣需要專用環境，不是一般現地裸露面的保水手段。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "現場保水的目的是減少過早乾燥並維持水化，可用保濕覆蓋、封住表面的不透水材，或採適當水養護。高壓蒸氣通常在專用設備中作加速養護，不能視為無受控條件的工地作法。",
+    "optionExplanations": [
+      "需專用壓力設備，最不適合一般現地裸露面。",
+      "濕覆蓋可保水，但媒材應維持濕潤。",
+      "不透水覆蓋可阻止表面水分蒸發。",
+      "持續灑水可保持濕潤，須避免沖壞表面。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：保水養護",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=110"
+      }
+    ]
   },
   {
     "id": "102-construction-44",
@@ -2455,7 +2563,7 @@
     "id": "102-construction-57",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "下列何者為非破壞檢測方式?\n①超音波試驗 \n②彈性反彈錘 \n③透地雷達 \n④鑽心試驗",
     "options": [
       "①②③",
@@ -2475,7 +2583,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2486,14 +2594,41 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "非破壞檢測與鑽心取樣",
+    "explanationSummary": "超音波、反彈錘及雷達可不取材料；鑽心會留下孔洞。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "超音波可由傳播變化推知均勻性或缺陷，反彈錘量的是近表層回彈指標，透地雷達可辨識鋼筋及內部界面。這些方法各有解讀限制，不能無校正推定整體強度。鑽心則直接移除一部分實體試體，有局部破壞。",
+    "optionExplanations": [
+      "①②③均不用移取實體試體。",
+      "②③屬非破壞，但④鑽心不是。",
+      "①③屬非破壞，但④會局部移除材料。",
+      "①②正確，④仍不能計入。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：現地混凝土非破壞檢測",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/18055/hif18055.pdf#page=87"
+      }
+    ]
   },
   {
     "id": "102-construction-58",

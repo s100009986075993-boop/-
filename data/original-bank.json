@@ -16808,5 +16808,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-101",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 101,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土耐久與品管",
+    "question": "某露天混凝土平台在服役期間可能反覆凍融，配比指定引氣。拆模後可看見幾個大蜂窩，承包商說這已證明引氣足夠。何者正確？",
+    "options": [
+      "細小且分布適當的引氣孔可緩衝壓力，大蜂窩不能代替",
+      "孔洞總體積相同，就必定具同樣耐久性",
+      "可延長振動直到看不到氣泡，取代引氣品管",
+      "只量幾何及標高就能判斷引氣狀態"
+    ],
+    "answer": 0,
+    "solution": "硬化混凝土中的細小引氣孔若分布適當，可在反覆凍融循環提供緩衝空間，降低結冰引起的內部壓力。振實不良所致的大孔洞並不等效，需用指定試驗或查驗項目確認。",
+    "explanation": "硬化混凝土中的細小引氣孔若分布適當，可在反覆凍融循環提供緩衝空間，降低結冰引起的內部壓力。振實不良所致的大孔洞並不等效，需用指定試驗或查驗項目確認。",
+    "optionExplanations": [
+      "正確：孔徑、分布及緩衝作用均重要。",
+      "孔隙總量相同也可能分布完全不同。",
+      "振實不能替代引氣的材料查驗。",
+      "尺寸和標高不是含氣量或氣泡分布測試。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：混凝土引氣與凍融耐久",
+        "url": "https://www.fhwa.dot.gov/pavement/pubs/hif17009.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-102",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 102,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄混凝土接合品管",
+    "question": "預鑄柱使用灌漿套筒接續主筋，核准工法要求指定出漿口出現規定狀態的回漿。某套筒沒有出漿，但鄰近柱底接縫有溢漿。哪個判斷適當？",
+    "options": [
+      "接縫溢漿就證明該套筒已滿",
+      "遮蔽前針對該套筒查核紀錄與管路，按核准程序確認填充",
+      "柱垂直即不需再查出漿位置",
+      "把出漿口封平可代替查驗內部"
+    ],
+    "answer": 1,
+    "solution": "接縫溢漿可能來自另一條流路，不能證明指定套筒填充充分。鋼筋接合傳力取決於套筒內的填充及錨定，沒有出現預期回漿時先保存查驗條件，按核准作法確認原因和處置。",
+    "explanation": "接縫溢漿可能來自另一條流路，不能證明指定套筒填充充分。鋼筋接合傳力取決於套筒內的填充及錨定，沒有出現預期回漿時先保存查驗條件，按核准作法確認原因和處置。",
+    "optionExplanations": [
+      "不能由其他流路推定該套筒填滿。",
+      "正確：保留查驗時點，且針對異常的實際套筒。",
+      "柱的位置和接頭灌漿完整度是不同事項。",
+      "表面整平不能證明內部填滿。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：預鑄構件灌漿套筒接合",
+        "url": "https://www.fhwa.dot.gov/bridge/prefab/if09010/01.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-103",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 103,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構銲接工法",
+    "question": "低溫現場要銲接高拘束厚鋼板，銲接程序已有預熱及道間溫度要求。有人建議省略預熱，銲後再目視有無裂紋。何者適當？",
+    "options": [
+      "外觀正常就能回推預熱合格",
+      "只處理銲材，不須量母材溫度",
+      "依核准程序驗證預熱與道間溫度，不用目視替代缺陷預防",
+      "把鋼材加熱到越高越好，不用查道間上限"
+    ],
+    "answer": 2,
+    "solution": "高拘束銲接接頭的氫致裂紋風險會受擴散氫、拘束、冷卻速度與母材影響。溫度控制須依合格銲接程序查驗；銲後目視只能檢查當時可見範圍，不能排除內部或延遲裂紋。",
+    "explanation": "高拘束銲接接頭的氫致裂紋風險會受擴散氫、拘束、冷卻速度與母材影響。溫度控制須依合格銲接程序查驗；銲後目視只能檢查當時可見範圍，不能排除內部或延遲裂紋。",
+    "optionExplanations": [
+      "查的是不同工序，不能回推合格。",
+      "銲材管理不能取代母材及接頭的溫度條件。",
+      "正確：符合避免缺陷及程序確認的作法。",
+      "核准程序可能有溫度上限，不能任意提高。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA／AISC：銲接預熱與氫致裂紋",
+        "url": "https://www.aisc.org/contentassets/171d1e284b36403fa785e20e1c161e19/hif19088.pdf#page=121"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-104",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 104,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構防火被覆查驗",
+    "question": "同樓層兩種截面鋼梁的耐火時效目標相同，使用同一膨脹型防火產品，但核准設計指定不同厚度。廠商擬以同色同產品為由改用同一較薄厚度。何者正確？",
+    "options": [
+      "同產品同顏色就能確保所有梁達同時效",
+      "總用漆量相同即可不量厚度",
+      "梁腹板中央單點合格就能保證所有查驗位置",
+      "依各鋼梁核准系統及查驗位置確認厚度"
+    ],
+    "answer": 3,
+    "solution": "耐火表現由構件截面與被覆系統共同決定。即便材料相同，核准的不同構件設計仍可指定不同厚度，需分別比對設計與實際測點；不能用顏色、品牌或總用量代替。",
+    "explanation": "耐火表現由構件截面與被覆系統共同決定。即便材料相同，核准的不同構件設計仍可指定不同厚度，需分別比對設計與實際測點；不能用顏色、品牌或總用量代替。",
+    "optionExplanations": [
+      "產品相同不表示構造與厚度可互換。",
+      "總量看不出局部過薄。",
+      "單點不能代表全部指定位置。",
+      "正確：依核准構造及實測厚度查驗才相符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions：膨脹型防火被覆的核准厚度",
+        "url": "https://www.ul.com/news/mastic-and-intumescent-coatings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-105",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 105,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "帷幕外窗水密查驗",
+    "question": "新裝外窗的合約要求現場施水並施加壓差。施工方僅以水管在無壓差時沖窗，內側未見漏水。是否可視為完成合約水密查驗？",
+    "options": [
+      "不可，須按合約所定施水、壓差及判定條件查驗",
+      "可以，因壓差不影響進水途徑",
+      "可以，未見水就能證明任何風雨皆不漏",
+      "可用玻璃厚度證明代替現場查驗"
+    ],
+    "answer": 0,
+    "solution": "壓差可把雨水推過接縫與窗框細部。合約要求的實裝水密試驗須在指定施水量與壓差下評估，無壓差沖水只能反映該次的較簡化條件，不可代替合約測試。",
+    "explanation": "壓差可把雨水推過接縫與窗框細部。合約要求的實裝水密試驗須在指定施水量與壓差下評估，無壓差沖水只能反映該次的較簡化條件，不可代替合約測試。",
+    "optionExplanations": [
+      "正確：同時控制施水和壓差，符合題設。",
+      "壓差是進水的一種驅動因素。",
+      "不能把一次簡易沖水外推到全部風雨條件。",
+      "玻璃厚度不代表實裝接縫水密。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1105：安裝後外窗水密及壓差試驗",
+        "url": "https://store.astm.org/e1105-26.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-106",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 106,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "戶外防腐木施工",
+    "question": "已加壓防腐的戶外木構件在現場切短。核准規格要求依使用環境對加工處補處理，施工方以原材證明已防腐決定不做。何者合理？",
+    "options": [
+      "檢查長度即可，不須看新切面",
+      "依核准規格檢查新切端是否經相容補處理",
+      "任一透明漆都能替代補防腐",
+      "切割不會改變暴露的木材區域"
+    ],
+    "answer": 1,
+    "solution": "加壓處理後再切割會露出原本不在外表的部分，其藥劑滲入程度可能和原外表不同。原材證明沒涵蓋現場切端施工結果，應依用途核對加工處是否採用規格允許的補防腐方式。",
+    "explanation": "加壓處理後再切割會露出原本不在外表的部分，其藥劑滲入程度可能和原外表不同。原材證明沒涵蓋現場切端施工結果，應依用途核對加工處是否採用規格允許的補防腐方式。",
+    "optionExplanations": [
+      "構件長度不是防腐覆蓋證據。",
+      "正確：同時檢查加工後的新端面及保護工法。",
+      "外觀透明不代表防腐相容且有效。",
+      "切割本來就會暴露新部位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AWPA：防腐木切端及鑽孔處理",
+        "url": "https://awpa.com/info/technical/builders"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-107",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 107,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工樓板材料堆置",
+    "question": "核定某樓板堆置區平均荷載上限10 kPa。材料含托盤共重24 kN，依核准簡化只分布在其均勻接觸的1.5 m²、不分攤至其他區域。堆置是否符合？",
+    "options": [
+      "符合，平均荷載6.25 kPa",
+      "符合，平均荷載9 kPa",
+      "不符合，平均荷載16 kPa",
+      "符合，可任意採整層樓板平均"
+    ],
+    "answer": 2,
+    "solution": "題設的面積是局部堆置區，不是整層樓地板。24 kN除以1.5 m²得16 kN/m²，等於16 kPa，比10 kPa上限高6 kPa。應依核准配置重新檢查，不能擅自放大分攤面積。",
+    "explanation": "題設的面積是局部堆置區，不是整層樓地板。24 kN除以1.5 m²得16 kN/m²，等於16 kPa，比10 kPa上限高6 kPa。應依核准配置重新檢查，不能擅自放大分攤面積。",
+    "optionExplanations": [
+      "計算未正確使用所給接觸面積。",
+      "依數據不是9 kPa。",
+      "正確：以實際堆置範圍相除再和上限比較，判定正確。",
+      "任意平均到整層會掩蓋局部堆載。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 OSHA：施工材料堆置及樓板荷載",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.250"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-108",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 108,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石材外牆安裝",
+    "question": "高樓石材外牆的核准工法指定以機械掛件承重及抗側固定。試作時工班擬拆掉掛件，改用只指定封縫的膠填滿板縫。何者合理？",
+    "options": [
+      "膠充填飽滿即可取代承重和抗側固定",
+      "只要板縫同寬就可取消掛件",
+      "石材重力一定由膠自動向上傳，不必查錨定",
+      "不能拿封縫替代機械固定，應沿自重及風力路徑查掛件、錨定及基材"
+    ],
+    "answer": 3,
+    "solution": "機械掛裝要透過核准的掛件與固定，把石材自重和風作用傳給基材。若填縫材僅核准用於封縫，膠縫即便飽滿也不能充當結構接合。查驗應核對隱蔽固定及傳力路徑。",
+    "explanation": "機械掛裝要透過核准的掛件與固定，把石材自重和風作用傳給基材。若填縫材僅核准用於封縫，膠縫即便飽滿也不能充當結構接合。查驗應核對隱蔽固定及傳力路徑。",
+    "optionExplanations": [
+      "封縫外觀不證明承重或抗風性能。",
+      "等寬接縫與隱蔽機械連接是兩件事。",
+      "重力須經認可的承托與連接，不是靠膠推定。",
+      "正確：逐段核對板件、固定和基材的傳力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Natural Stone Institute：石材外牆機械固定",
+        "url": "https://pubs.naturalstoneinstitute.org/pubview/2DE67591-E0D4-196E-0566-F134CCA32B13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

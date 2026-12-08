@@ -46,7 +46,7 @@
     "id": "113-construction-02",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "關於建築物減排實現方式來說,下列敘述何者錯誤?",
     "options": [
       "蘊含能源(Embodied energy)可以透過優化建築結構來減少材料使用或通過智能規範和選擇具有較低蘊含碳和能源強度的材料來減少蘊含能源和蘊含碳",
@@ -66,7 +66,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,19 +77,46 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "蘊含能源與營運能源的區分",
+    "explanationSummary": "單純減少用料主要降低蘊含能源與蘊含碳，不會自動降低營運耗能。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "先按生命週期分帳。材料生產、運輸、施工、修繕與拆除都有可能形成蘊含碳；建築啟用後的空調、照明等日常使用屬營運。設計減料通常直接改變前一類，是否也改變使用耗能要再看熱工或設備性能，不能只按材料數量推斷。",
+    "optionExplanations": [
+      "高效結構與低蘊含能源材料能減少材料階段負擔。",
+      "蘊含碳常有大量初期排放，營運碳則隨日常使用累積；「幾乎所有」不是每案都適用的比例。",
+      "高效設備、保溫與再生能源可改善營運耗能或其碳排。",
+      "把減少用料直接當成營運節能，混淆兩個帳目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 1,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：低蘊含碳標示及營運碳區分",
+        "url": "https://www.abri.gov.tw/cp.aspx?n=20130"
+      }
+    ]
   },
   {
     "id": "113-construction-03",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "玻璃構造",
     "question": "以玻璃做為開窗材料時,如開窗尺寸相同,且不用考慮方位、地點等情況下,下列敘述何者正確?",
     "options": [
       "同樣材料情況下,天窗的採光效果與外牆開窗的採光效果相同",
@@ -109,7 +136,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -120,19 +147,46 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "可見光反射與眩光影響",
+    "explanationSummary": "同等條件下，較高外反射會提高對環境造成反射眩光的可能。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "玻璃的可見光穿透與反射是不同性質；窗在屋頂或立面也會接收到不同範圍的天空光。高反射玻璃更可能在有適合入射及觀察角度時形成強光或亮斑。採用前仍須檢查周邊道路、建築、窗向與遮蔭，而不是用反射率單值保證一定有光害。",
+    "optionExplanations": [
+      "尺寸相同的頂窗與側窗天空暴露不同，採光不必相同。",
+      "以鐵含量改變吸收或著色，不能充當安全強化處理。",
+      "反射玻璃不必然有較高的可見光穿透率。",
+      "在其他條件相近時，反射率升高會增加外部強反射風險。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 1,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：玻璃穿透率、採光及天窗",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "113-construction-04",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "玻璃構造",
     "question": "關於玻璃工程,下列敘述何者錯誤?",
     "options": [
       "色板玻璃係指於玻璃原料中添加著色劑而製成之玻璃,又可作為吸熱玻璃",
@@ -152,7 +206,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -163,13 +217,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鐵絲網玻璃與防火認定",
+    "explanationSummary": "鋼絲網能限制破裂後碎片脫落，不會防止玻璃在火災中裂開。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "玻璃在火災時可因溫差而開裂；網絲可在一定條件下保持碎片，不能據此主張不會裂，也不能只以外觀認定防火時效。防火性能須照核准玻璃、框與整個組件查驗。熱強化與膠合安全玻璃的機制也各不相同。",
+    "optionExplanations": [
+      "玻璃可因加入著色成分形成有色板並改變太陽能吸收。",
+      "網絲留住部分碎片，不是讓玻璃不發生熱裂。",
+      "熱強化由加熱及急冷形成表層壓應力；性能仍看具體產品。",
+      "膠合玻璃夾層能留住碎片，經適當驗證可作安全玻璃。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 1,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Pilkington：防火玻璃與網絲玻璃技術",
+        "url": "https://www.pilkington.com/-/media/pilkington/site-content/global-website/about/education/datasheet5fireglazingstechnology.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "113-construction-05",
@@ -1795,7 +1876,7 @@
     "id": "113-construction-32",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "有關辦公室室內裝修的敘述,下列何者錯誤?",
     "options": [
       "因應設備配線採用活動高架地板,又稱OA 地板",
@@ -1815,7 +1896,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1826,13 +1907,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辦公室架高地板及地板送風",
+    "explanationSummary": "地板送風可用於辦公室；不是利用地板下空間就不適用。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "架高地板下可依設計形成配線空間或送風路徑，送風經地板出風口進入人員活動區。大型開放辦公室是可評估使用的類型之一，仍要配置風量、溫控與防漏風等。系統天花另須查機電整合、支撐與耐震。",
+    "optionExplanations": [
+      "活動架高地板能提供設備配線空間。",
+      "將在辦公室可使用的送風配置一概排除。",
+      "天花面材、骨架及設備可整合為系統。",
+      "大尺度吊頂須注意地震時變形及設備墜落風險。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "UC Berkeley CBE：架高地板下送風設計",
+        "url": "https://escholarship.org/uc/item/6k95d6dq"
+      }
+    ]
   },
   {
     "id": "113-construction-33",
@@ -3240,7 +3348,7 @@
     "id": "113-construction-58",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚構造",
     "question": "加強磚牆之門窗與開口的總長度,依規定不得大於牆身長度的:",
     "options": [
       "1/2",
@@ -3260,7 +3368,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第58題答A給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國113年考題；磚構造官方更正為 A；依磚構造規範第4章單片牆開口總長，與整層或剖面積條件不同。",
     "image": "assets/113-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3271,13 +3379,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單片加強磚牆開口長度",
+    "explanationSummary": "單片牆的門窗與其他開口寬度總和，不得超過該牆身長度一半。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "依磚構造規範第4章的單片牆檢查，把同一牆上各門窗與洞口沿牆方向的寬度加總，與該牆總長相比。限制開口是為保留足夠牆段；全樓層的開口總長比較與某些牆剖面積規定是不同問題，不能以它們替代。",
+    "optionExplanations": [
+      "是題問單片牆長度的比例上限。",
+      "2/3不符合題據規範的單片牆上限。",
+      "1/4比規範更嚴，不是本題法定上限。",
+      "2/5也低於規範所問的最大值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 10,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：磚構造規範第4章開口長度",
+        "url": "https://www.nlma.gov.tw/uploads/files/e872e4d5c648caa6f63857680f2b8e7c.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "113-construction-59",
@@ -4573,7 +4708,7 @@
     "id": "113-construction-80",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "目前在普遍缺工情形之下,整體衛浴系統逐漸受到市場關注,下列有關整體衛浴的敘述,何者錯誤?",
     "options": [
       "整體衛浴框體與建築結構體之間採分離施作,並未一體化",
@@ -4593,7 +4728,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4604,12 +4739,39 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "整體衛浴成本與同層排水",
+    "explanationSummary": "相同尺寸不代表整體衛浴的單價一定較低。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "整體衛浴將地盤、牆板或配件以套組整合，可提高場外備製比例、縮短現場工序，亦可降低部分接縫漏水風險。總成本受重複數量、規格、搬運、收邊及維護條件影響，同尺寸不能直接推出單價比傳統工法低。配管仍須另查同層排水及可維護性。",
+    "optionExplanations": [
+      "套組可與結構體分開安裝，不是和主結構一起成形。",
+      "工廠備製與接縫整合可提高效率、減少部分滲漏風險，但不保證不漏。",
+      "成本隨專案改變，不能只靠尺寸判定較低。",
+      "可以和同層排水整合，仍應核對管線構造。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 12,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：整體衛浴與同層排水",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=103&n=861&s=2760"
+      }
+    ]
   }
 ]
