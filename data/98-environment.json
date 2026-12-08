@@ -2045,7 +2045,7 @@
     "id": "98-environment-35",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "建築物設置太陽能光電板,依相關法規之規定施工免申請雜項執照,其設置高度之條件為何?",
     "options": [
       "1 公尺以下",
@@ -2065,7 +2065,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國98年題依96年函釋；現行依設置再生能源設施免請領雜項執照標準等規定另判。",
     "image": "assets/98-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2076,13 +2076,44 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "太陽光電設備舊函釋高度",
+    "explanationSummary": "98年原題採當時函釋，1.5 m 以下得免雜項執照；非現行通則。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "96年11月6日營署建管字第0962918506號函所引結論，當時屋頂等建築物設置太陽光電發電設備高度1.5 m以下者得免請領雜項執照。現行應依《設置再生能源設施免請領雜項執照標準》第5、6條及適用附件，按設置位置與其他要件另判，不能套用以往的單一數值。",
+    "optionExplanations": [
+      "1 m 雖低於舊上限，但不是題問的當年門檻。",
+      "1.5 m 符合原題所據的當時函釋。",
+      "2.0 m 不是該舊函的數值。",
+      "2.5 m 不是原題所引舊函的免照高度門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建管函釋彙編：96年太陽光電設備設置函",
+        "url": "https://www.nlma.gov.tw/uploads/files/0665567ef857d4794e81cc580a70f058.pdf#page=96"
+      },
+      {
+        "title": "現行設置再生能源設施免請領雜項執照標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130042"
+      }
+    ]
   },
   {
     "id": "98-environment-36",

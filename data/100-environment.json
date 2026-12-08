@@ -181,7 +181,7 @@
     "id": "100-environment-04",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內環境控制",
     "question": "當窗戶開口與風向不一致時,於窗口設置翼牆可以改善室內通風效果,下列設計何者的室內通風效果最佳?",
     "options": [
       "圖A",
@@ -201,7 +201,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -212,19 +212,52 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
-    "diagrams": [],
+    "explanationStatus": "draft",
+    "diagrams": [
+      {
+        "src": "assets/native-environment/100-04.webp",
+        "alt": "原題四種翼牆平面，圖 A 至 D，斜風從左下往右上",
+        "kind": "question-supplement"
+      }
+    ],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開口翼牆與風壓",
+    "explanationSummary": "同立面兩窗可藉翼牆拉開局部風壓差；圖 A 的翼牆位置最符合題示風向。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "先照圖中由左下吹向右上的斜風看兩個開口。圖 A 的兩道翼牆在兩窗內側：對迎風序列的前一窗，翼牆在其下游側，較有利於迎風滯壓；對後一窗，翼牆在其上游側，使其落在較低壓的背風區。一高一低才能促成進、排氣。判斷重點是開口落在翼牆哪一側，不是翼牆越多越好；實際通風量仍取決於風向、開口與周邊障礙物。",
+    "optionExplanations": [
+      "A 內側翼牆讓兩窗分處相對高、低壓區，最符合題意。",
+      "B 翼牆改放兩窗外側，沒有以題示風向建立 A 的迎風與背風配置。",
+      "C 兩道翼牆相對各自開口放在相同一側，較難拉開兩窗風壓。",
+      "D 開口分設不同立面，流路與局部風壓不同，並非本圖條件下最佳的翼牆配置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "翼牆配置與自然通風研究（Journal of Building Engineering）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2352710219312690"
+      }
+    ]
   },
   {
     "id": "100-environment-05",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "有關一般室內空氣環境基準之敘述,下列何者正確?",
     "options": [
       "一氧化碳須低於10 ppm,二氧化碳須低於1000 ppm",
@@ -244,7 +277,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國100年題採約略量級；現行八小時值 CO 9 ppm、CO₂ 1,000 ppm。",
     "image": "assets/100-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -255,13 +288,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一氧化碳與二氧化碳濃度量級",
+    "explanationSummary": "考題 A 採 CO 約10 ppm 以下、CO₂ 約1,000 ppm 的量級，和現行精確值要分開。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "兩者雖都用 ppm，其參考濃度相差約兩個數量級。100年原題的 CO 低於10 ppm 是題選表述；現行《室內空氣品質標準》對適用場所分別規定 CO 八小時值9 ppm、CO₂ 八小時值1,000 ppm。比較粉塵時還需辨別粒徑和平均時間，不宜用泛稱的單一濃度取代。",
+    "optionExplanations": [
+      "量級符合官方作答；若寫現行標準，CO 要寫八小時值9 ppm。",
+      "CO 100 ppm 比題設合理量級高約十倍。",
+      "相對濕度20%到60%不是本題採用的一般基準，不能用以替代污染氣體濃度基準。",
+      "粉塵應分粒徑和平均時間，0.5 mg/m³ 的泛稱不是本題基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "環境部｜室內空氣品質標準及八小時基準值",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=FL068252"
+      }
+    ]
   },
   {
     "id": "100-environment-06",

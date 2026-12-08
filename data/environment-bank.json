@@ -1046,13 +1046,13 @@
     "id": "97-environment-19",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
-    "question": "右列各圖為RC 造之外牆,在冬季時,下列敘述何者錯誤?",
+    "chapter": "熱環境",
+    "question": "右列各圖為RC造之外牆，在冬季時，下列敘述何者錯誤？（各圖牆壁、隔熱材之材質和厚度皆相同，且室外熱環境條件亦相同）",
     "options": [
-      "室內側的表面結露,以(乙)最容易發生",
-      "對於外氣溫的變動,(甲)之室內側表面溫度變動最大室室室室室室外內外內外內",
-      "外內外內外內 (乙)和(丙)之熱傳透率相等",
-      "內部結露防止,以(丙)為最具效果牆牆隔隔牆壁熱熱壁材材壁"
+      "室內側的表面結露，以（乙）最容易發生",
+      "對於外氣溫的變動，（甲）之室內側表面溫度變動最大",
+      "（乙）和（丙）之熱傳透率相等",
+      "內部結露防止，以（丙）為最具效果"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -1066,7 +1066,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1077,7 +1077,7 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/97-19.webp",
@@ -1089,7 +1089,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆隔熱位置與冬季結露",
+    "explanationSummary": "甲無隔熱，冬季內表面通常最冷；內隔熱乙的主要疑慮是牆內交界結露。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "由外至內讀圖：甲只有牆體，乙是牆體在外、隔熱層在內，丙是隔熱層在外。穩態一維近似下，甲總熱阻較低，內表面較容易低於室內露點。乙丙材料與厚度相同，串聯總熱阻不因次序而變，故 U 值相同。外隔熱能使內側結構牆較暖；牆內是否結露仍須評估水汽傳輸、氣密與隔汽層。",
+    "optionExplanations": [
+      "將乙的牆內結露風險誤當成室內表面結露；甲缺少隔熱更易冷到露點。",
+      "甲無隔熱層，室內側牆面較容易受外氣變化影響。",
+      "材料、厚度及表面熱阻相同時，乙丙 U 值相同。",
+      "外隔熱使結構牆在暖側，是有利的防結露配置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜外殼熱流與隔熱原理",
+        "url": "https://bsesc.energy.gov/energy-basics/building-envelope-building-science-intro-heat-flow"
+      }
+    ]
   },
   {
     "id": "97-environment-20",
@@ -1501,7 +1528,7 @@
     "id": "97-environment-26",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "光環境",
     "question": "關於照明設備,下列敘述何者錯誤?",
     "options": [
       "採用色溫度低之光源,能顯現出涼爽的氣氛",
@@ -1521,7 +1548,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國97年題；與現行標準比較時須依場所用途檢核地面水平照度。",
     "image": "assets/97-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1532,13 +1559,40 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "色溫與緊急照明",
+    "explanationSummary": "低色溫通常呈暖黃，不是偏冷的光色。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "色溫描述光色，不能當成照度或空氣溫度。一般光源較低色溫呈暖黃，較高色溫呈冷白或偏藍。其他選項要按題年設備背景讀：一般場所緊急照明的 2 lx 是最低量級，非通用值；低壓鈉燈曾用於道路，也不表示今天設計必須選用。",
+    "optionExplanations": [
+      "低色溫呈暖色，原項把光色印象方向顛倒。",
+      "緊急照明供電不能與其他電路任意相連，以免一般電力故障妨礙避難。",
+      "一般場所地面水平照度規定至少 2 lx；地下通道另有較高要求，不可以「左右」放寬下限。",
+      "低壓鈉燈可用在道路，歷史上常見，但演色性差，並非現代選型通則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜各類場所消防安全設備設置標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      }
+    ]
   },
   {
     "id": "97-environment-27",
@@ -1620,7 +1674,7 @@
     "id": "97-environment-28",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築音響",
     "question": "關於吸音材料之吸音特性如下圖所示,下列何者為板狀材料之吸音特性?",
     "options": [
       "圖示 A",
@@ -1640,7 +1694,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1651,7 +1705,7 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/97-28.webp",
@@ -1663,7 +1717,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "板狀吸音構造",
+    "explanationSummary": "板面與背後空氣層形成共振系統，圖 B 最符合偏低頻的吸收峰。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "先辨座標：橫軸向右頻率提高、縱軸向上吸收音率提高。典型板狀吸音構造中，板面可振動，背後空氣層有回復力；接近共振頻帶時振幅變大，阻尼耗散部分聲能。四圖中 B 在較低頻有明顯而較寬的隆起，符合題目典型示意；實際峰值與頻寬會隨板面質量、空腔深度、固定與阻尼改變，不能只靠任何一張曲線唯一反推材料。",
+    "optionExplanations": [
+      "A 主要向高頻提高，沒有本題典型低頻隆起。",
+      "B 在相對低頻有較寬吸收峰，符合題設板狀共振示意。",
+      "C 的窄峰位置更靠高頻，與本題相對位置不符。",
+      "D 隨頻率提高而上升，沒有圖 B 的低頻峰形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "振動膜與低頻吸音實驗（Scientific Reports）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7578840/"
+      }
+    ]
   },
   {
     "id": "97-environment-29",
@@ -1956,7 +2037,7 @@
     "id": "97-environment-34",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "關於消防設備,下列敘述何者錯誤?",
     "options": [
       "緊急用電梯在避難層之位置,自昇降機出口至通往戶外出入口之步行距離不得大於30 m",
@@ -1976,7 +2057,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國97年題；現行建築須按適用消防和避難條文另行設計。",
     "image": "assets/97-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1987,13 +2068,40 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剪刀式樓梯的避難座數",
+    "explanationSummary": "剪刀式樓梯的交疊梯段不能逕算成兩座獨立避難梯。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "這題並列四種不同的避難與消防功能：緊急用昇降機在避難層的出外距離、浴廁撒水頭例外、連結送水管，以及避難梯座數。看見兩股樓梯動線不等於有兩座獨立避難梯，實案還要按適用規定查配置、間距與防火區劃。",
+    "optionExplanations": [
+      "設計施工編第107條的避難層緊急用昇降機對外步行限制為30 m，按實際路徑量測。",
+      "浴廁屬可免設撒水頭的空間類型，不代表同樓層全免。",
+      "連結送水管讓消防車經送水口把水送至樓層放水口，供救災水線使用。",
+      "把剪刀式梯段逕當成兩座獨立樓梯，與題目考查的座數規則不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編：防火避難設施",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "97-environment-35",
@@ -2248,7 +2356,7 @@
     "id": "97-environment-39",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水設備",
     "question": "一般污水設備系統所需之相關設備,依順序排列,下列何者正確?\n①沉澱槽\n②過濾槽\n③腐敗槽\n④ 氧化槽\n⑤消毒槽",
     "options": [
       "②→⑤→③→①→④",
@@ -2268,7 +2376,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2279,14 +2387,41 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "污水設備的處理槽順序",
+    "explanationSummary": "本考題流程是腐敗、沉澱、過濾、氧化，最後消毒。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "腐敗槽先作初期處理，再經沉澱及過濾減少固體，讓後段氧化處理剩餘污染，最後才消毒排出。臺北市環保局的社區污水設備示意可核對這種槽序。這是辨識特定流程，不表示所有污水廠設備都必須採同樣排列。",
+    "optionExplanations": [
+      "把消毒放到主要處理前，也先過濾才進腐敗槽。",
+      "符合題問的腐敗、沉澱、過濾、氧化、消毒。",
+      "把過濾放到初次沉澱前，也把消毒放在氧化前。",
+      "以過濾取代腐敗槽作第一槽，不是本題流程。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市環保局｜社區污水處理設施流程圖",
+        "url": "https://www-ws.gov.taipei/Download.ashx?n=NzExOTEzNTEyMDkwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvcHVibGljL0F0dGFjaG1lbnQvNzExOTEzNTEyMDkwLnBkZg%3D%3D#page=8"
+      }
+    ]
   },
   {
     "id": "97-environment-40",
@@ -4399,7 +4534,7 @@
     "id": "98-environment-35",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "建築物設置太陽能光電板,依相關法規之規定施工免申請雜項執照,其設置高度之條件為何?",
     "options": [
       "1 公尺以下",
@@ -4419,7 +4554,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國98年題依96年函釋；現行依設置再生能源設施免請領雜項執照標準等規定另判。",
     "image": "assets/98-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -4430,13 +4565,44 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "太陽光電設備舊函釋高度",
+    "explanationSummary": "98年原題採當時函釋，1.5 m 以下得免雜項執照；非現行通則。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "96年11月6日營署建管字第0962918506號函所引結論，當時屋頂等建築物設置太陽光電發電設備高度1.5 m以下者得免請領雜項執照。現行應依《設置再生能源設施免請領雜項執照標準》第5、6條及適用附件，按設置位置與其他要件另判，不能套用以往的單一數值。",
+    "optionExplanations": [
+      "1 m 雖低於舊上限，但不是題問的當年門檻。",
+      "1.5 m 符合原題所據的當時函釋。",
+      "2.0 m 不是該舊函的數值。",
+      "2.5 m 不是原題所引舊函的免照高度門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建管函釋彙編：96年太陽光電設備設置函",
+        "url": "https://www.nlma.gov.tw/uploads/files/0665567ef857d4794e81cc580a70f058.pdf#page=96"
+      },
+      {
+        "title": "現行設置再生能源設施免請領雜項執照標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130042"
+      }
+    ]
   },
   {
     "id": "98-environment-36",
@@ -6139,7 +6305,7 @@
     "id": "99-environment-23",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "下列何者是免設撒水頭之場所?",
     "options": [
       "洗手間、浴室、廁所等空間",
@@ -6159,7 +6325,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國99年題；各類場所消防安全設備設置標準第49條仍有明列浴廁。",
     "image": "assets/99-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -6170,13 +6336,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "可免設撒水頭的場所",
+    "explanationSummary": "洗手間、浴室及廁所是明確列舉的免設例外。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "題年與現行《各類場所消防安全設備設置標準》第49條均能找到浴廁、洗手間的列舉。其他空間如符合獨立例外要件應另判，不能由「有水」、「存不燃物」或「整棟防火構造」直接推定。",
+    "optionExplanations": [
+      "洗手間、浴室、廁所是第49條明列的空間。",
+      "廚房及洗衣房都可能用水，並非因此等同於浴廁。",
+      "倉庫所存為不燃物且屬防火構造，仍不能直接判定符合撒水設備例外。",
+      "整棟防火構造不是各樓梯一概免設的判準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜各類場所消防安全設備設置標準第49條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=49"
+      }
+    ]
   },
   {
     "id": "99-environment-24",
@@ -7041,13 +7234,13 @@
     "id": "99-environment-39",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "有關建築物CO2 減量指標之設計對策,下列何者正確?",
     "options": [
       "建築物的形狀只要平面規則、格局方正,樓層高度變化及立面退縮出挑,影響不大",
       "鼓勵採用混凝土構造,或高性能SRC 構造,以減少鋼材金屬使用",
       "耐久化考量,空調設備管路及給排水衛生管路,採用明管設計,以利維修更新",
-      "鼓勵採用再生水泥或再生磚塊,作為建築結構體之材料使用 N"
+      "鼓勵採用再生水泥或再生磚塊,作為建築結構體之材料使用"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -7061,7 +7254,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -7072,7 +7265,7 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/99-39.webp",
@@ -7084,7 +7277,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "明管、維護與材料減碳",
+    "explanationSummary": "可及的明管有助維護更新、減少拆改，符合耐久化減碳方向。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "本題依綠建築 CO₂ 減量指標的設計語境，重點是讓壽命較短的設備不與長壽命的結構、隔間綁死。管線容易檢查和更換，就可能減少修繕時拆除、回填、重做飾面的材料。結構型式和再生材料則須檢核用量、強度與適用位置，不能單從名稱判斷。",
+    "optionExplanations": [
+      "樓層變化、退縮與出挑也會影響傳力及用量，不能只看平面形狀。",
+      "結構種類名稱不能保證碳排或金屬用量較低，要比較整體用量。",
+      "明管可及，能減少更新設備時拆改其他部位，符合耐久化。",
+      "並非所有再生磚與再生材料都可直接作主要結構，須符合相關規格。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部｜綠建築明管設計與耐久化措施",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218754/6eb4a0de-d2ba-4659-b208-bb3ff01469b8.pdf#page=39"
+      }
+    ]
   },
   {
     "id": "99-environment-40",
@@ -7317,7 +7537,7 @@
     "id": "100-environment-04",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內環境控制",
     "question": "當窗戶開口與風向不一致時,於窗口設置翼牆可以改善室內通風效果,下列設計何者的室內通風效果最佳?",
     "options": [
       "圖A",
@@ -7337,7 +7557,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -7348,19 +7568,52 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
-    "diagrams": [],
+    "explanationStatus": "draft",
+    "diagrams": [
+      {
+        "src": "assets/native-environment/100-04.webp",
+        "alt": "原題四種翼牆平面，圖 A 至 D，斜風從左下往右上",
+        "kind": "question-supplement"
+      }
+    ],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開口翼牆與風壓",
+    "explanationSummary": "同立面兩窗可藉翼牆拉開局部風壓差；圖 A 的翼牆位置最符合題示風向。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "先照圖中由左下吹向右上的斜風看兩個開口。圖 A 的兩道翼牆在兩窗內側：對迎風序列的前一窗，翼牆在其下游側，較有利於迎風滯壓；對後一窗，翼牆在其上游側，使其落在較低壓的背風區。一高一低才能促成進、排氣。判斷重點是開口落在翼牆哪一側，不是翼牆越多越好；實際通風量仍取決於風向、開口與周邊障礙物。",
+    "optionExplanations": [
+      "A 內側翼牆讓兩窗分處相對高、低壓區，最符合題意。",
+      "B 翼牆改放兩窗外側，沒有以題示風向建立 A 的迎風與背風配置。",
+      "C 兩道翼牆相對各自開口放在相同一側，較難拉開兩窗風壓。",
+      "D 開口分設不同立面，流路與局部風壓不同，並非本圖條件下最佳的翼牆配置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "翼牆配置與自然通風研究（Journal of Building Engineering）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2352710219312690"
+      }
+    ]
   },
   {
     "id": "100-environment-05",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "有關一般室內空氣環境基準之敘述,下列何者正確?",
     "options": [
       "一氧化碳須低於10 ppm,二氧化碳須低於1000 ppm",
@@ -7380,7 +7633,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國100年題採約略量級；現行八小時值 CO 9 ppm、CO₂ 1,000 ppm。",
     "image": "assets/100-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -7391,13 +7644,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一氧化碳與二氧化碳濃度量級",
+    "explanationSummary": "考題 A 採 CO 約10 ppm 以下、CO₂ 約1,000 ppm 的量級，和現行精確值要分開。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "兩者雖都用 ppm，其參考濃度相差約兩個數量級。100年原題的 CO 低於10 ppm 是題選表述；現行《室內空氣品質標準》對適用場所分別規定 CO 八小時值9 ppm、CO₂ 八小時值1,000 ppm。比較粉塵時還需辨別粒徑和平均時間，不宜用泛稱的單一濃度取代。",
+    "optionExplanations": [
+      "量級符合官方作答；若寫現行標準，CO 要寫八小時值9 ppm。",
+      "CO 100 ppm 比題設合理量級高約十倍。",
+      "相對濕度20%到60%不是本題採用的一般基準，不能用以替代污染氣體濃度基準。",
+      "粉塵應分粒徑和平均時間，0.5 mg/m³ 的泛稱不是本題基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "環境部｜室內空氣品質標準及八小時基準值",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=FL068252"
+      }
+    ]
   },
   {
     "id": "100-environment-06",
@@ -9519,7 +9799,7 @@
     "id": "101-environment-01",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築音響",
     "question": "有關音響之敘述,下列何者錯誤?",
     "options": [
       "建築音響通常以125 Hz~2 kHz 為探討範圍",
@@ -9539,7 +9819,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -9550,13 +9830,40 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "倍頻帶與主觀響度",
+    "explanationSummary": "建築聲學不是只做到 2 kHz；頻帶要看量測目的。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "題目把 125 Hz 至 2 kHz 說成建築音響的一般範圍，限制過窄；例如室內語音及混響量測可同時分析 4 kHz，研究也有分析到 8 kHz。另要分清響度級 phon 是與 1 kHz 參考純音做等響比較；響度 sone 表示主觀聲音大小，不限於純音。不要把聲壓級 dB、響度級 phon 和響度 sone 當作同一物理量。",
+    "optionExplanations": [
+      "A 把建築音響上限概括成 2 kHz，不符常見量測與研究頻帶。",
+      "B phon 表示等響比較所得的響度級，不是直接測得的聲壓級。",
+      "C sone 可描述純音的主觀響度；更精確地說，也可描述非純音，並非專用於純音。",
+      "D 韋伯－費希納說明感覺量可近似隨刺激量的對數變化，不宜當成所有聲音的精密公式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "教室語音與建築聲學倍頻帶量測（JASA）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3283898/"
+      }
+    ]
   },
   {
     "id": "101-environment-02",
@@ -10716,13 +11023,13 @@
     "id": "101-environment-20",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
-    "question": "下列通風路徑設計(風向為由上往下),請依照排除室內污染物的效率,由高至低排序: 1 2 3 4",
+    "chapter": "室內環境控制",
+    "question": "下列通風路徑設計（風向為由上往下），請依照排除室內污染物的效率，由高至低排序：",
     "options": [
-      "圖示 A",
-      "圖示 B",
-      "圖示 C",
-      "圖示 D"
+      "4＞2＞3＞1",
+      "4＞3＞2＞1",
+      "2＞3＞4＞1",
+      "4＞2＞1＞3"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -10736,7 +11043,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -10747,7 +11054,7 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/101-20.webp",
@@ -10759,7 +11066,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通風路徑與空氣短路",
+    "explanationSummary": "按題示上往下的風向與開口位置，判作 4＞2＞3＞1。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "先畫從上側進氣口到出口的主要流路。4 的出入口在相對兩側，路徑跨越整個房深；2、3 的出口同在左側下方，但 3 的進氣口更靠左上角，主氣流更容易集中於同側，2 比 3 更有利於掠過室內。1 的出口在左側靠上，進排靠得近、深處容易形成換氣較差區。排序是題圖的定性比較，換了污染源、風向與壓差，不能直接照搬。",
+    "optionExplanations": [
+      "A 4 優於 2，2 優於 3，靠近上角短路的 1 最後。",
+      "B 顛倒了 2、3，忽略兩者上側進氣口離左牆不同。",
+      "C 把側向排出的 2、3 放在相對開口且跨距大的 4 前面。",
+      "D 1 的出口比 3 更靠上，深處較難被掃過，不應排在 3 前。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：自然通風與冷卻",
+        "url": "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling"
+      }
+    ]
   },
   {
     "id": "101-environment-21",
@@ -11342,7 +11676,7 @@
     "id": "101-environment-30",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境",
     "question": "1.5 公釐厚之鋼浪板若欲達到屋頂熱傳透率低於1.0 W/m².K之隔熱水準,其背襯PU板厚度應至少為多少公分?",
     "options": [
       "1.0",
@@ -11362,7 +11696,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -11373,13 +11707,46 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
-    "diagrams": [],
+    "explanationStatus": "draft",
+    "diagrams": [
+      {
+        "src": "assets/native-environment/101-30.webp",
+        "alt": "原卷熱阻條件：外氣膜0.043、內氣膜0.143 m²·K/W，鋼板熱阻忽略，PU熱導率0.028 W/(m·K)",
+        "kind": "question-supplement"
+      }
+    ],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂串聯熱阻與最小厚度",
+    "explanationSummary": "先解嚴格門檻 d＞2.2792 cm，再從選項取 2.5 cm。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "原卷給外氣膜熱阻 0.043、內氣膜 0.143 m²·K/W，鋼板熱阻忽略，PU 熱導率 k＝0.028 W/(m·K)。令 PU 厚度 d 以 m 計，R＝0.043＋0.143＋d/0.028，U＝1/R。U＜1.0 即 R＞1.0，得 d＞0.028×(1−0.186)＝0.022792 m＝2.2792 cm。選項最薄合格者是 2.5 cm，回代 U 約 0.927 W/(m²·K)。",
+    "optionExplanations": [
+      "A 1.0 cm 代回 R 約 0.543，U 大於 1.0。",
+      "B 1.5 cm 的 R 約 0.722，不足 1.0。",
+      "C 2.0 cm 的 R 約 0.900，仍低於所需熱阻。",
+      "D 2.5 cm 的 R 約 1.079，所以 U 低於 1.0。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：保溫與熱阻",
+        "url": "https://www.energy.gov/energysaver/insulation"
+      }
+    ]
   },
   {
     "id": "101-environment-31",
@@ -11893,7 +12260,7 @@
     "id": "101-environment-40",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調系統與節能",
     "question": "有關建築空調節能設計的對策,下列何者正確?",
     "options": [
       "冷凍主機必要時可以超量設計,採用主機台數控制可以讓超量設計之空調達到節能效果",
@@ -11913,7 +12280,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -11924,13 +12291,40 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "自然通風與設備效率",
+    "explanationSummary": "外氣條件合適時，可用可開啟窗的自然通風取代部分冷房。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "考點是減少冷房運轉時間而非只提高設備容量。冬、春若戶外氣溫與濕度適合，且空氣品質、噪音及安全允許，可經適當進排風路徑使用自然通風，減少壓縮機運轉。這不是「所有建築全開所有窗」的通則；有壓差管理或特殊衛生需求的空間須依用途另判斷。其他策略應看負荷曲線、設備效率、熱源與電價，而非採絕對結論。",
+    "optionExplanations": [
+      "A 台數控制有助負荷匹配，但主機超量可能造成短循環或低效運轉，不能保證節能。",
+      "B 人數少時按需求減少過量外氣，在保留最低通風前提下可減少冷暖與除濕負荷。",
+      "C 外氣合適時以自然通風提供冷卻，可以減少機械冷房。",
+      "D 吸收式冷凍與儲冰各有適用條件；不能只按醫院、旅館或展館分類排除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：自然通風與冷卻",
+        "url": "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling"
+      }
+    ]
   },
   {
     "id": "102-environment-01",
@@ -14131,7 +14525,7 @@
     "id": "102-environment-35",
     "year": 102,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "光環境",
     "question": "有關光的擴散性與光源面積、照度的均齊度,三者之關係敘述,下列何者錯誤?",
     "options": [
       "光的擴散性與光源面積成正比",
@@ -14151,7 +14545,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -14162,13 +14556,40 @@
     "originalQuestionLabel": "102 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "照度水準與均齊度",
+    "explanationSummary": "照度是量，均齊度是比值；整體等比例增亮不會讓均齊度變小。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "以最低照度除平均照度為例：Emin 為 200 lx、Eavg 為 400 lx，比為 0.50；各點等比例增亮一倍成 400 與 800 lx，比仍是 0.50。採反向比值的規範也有同樣尺度不變性。在燈具位置、光束、受照面等條件相近時，較大的有效發光面與較擴散的出光可能讓照度分布更平坦；不能把 A 的「成正比」解為跨不同光學配置的精確公式。",
+    "optionExplanations": [
+      "A 題目將其作比較趨勢：其他光學條件相近時，大面光源通常呈較分散效果，並非精確線性。",
+      "B 擴散光在相近配置下較能補亮原較暗區域，能提高均齊度。",
+      "C 照度提高不必然降低均齊度；各點等比例增亮即是反例。",
+      "D 增大有效發光面在相同受照條件下常使分布平滑，不是所有配置都必然改善。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築環境控制原題",
+        "url": "assets/102-environment/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：道路照明均齊度之比值定義",
+        "url": "https://ops-dr.fhwa.dot.gov/freewaymgmt/publications/frwy_mgmt_handbook/chapter6_02.htm"
+      }
+    ]
   },
   {
     "id": "102-environment-36",
@@ -16151,7 +16572,7 @@
     "id": "103-environment-27",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "設備與安全",
     "question": "某餐廳廚房使用液化石油氣,欲裝設瓦斯洩漏偵測器時,何者為最正確的安裝位置?",
     "options": [
       "A 點",
@@ -16171,7 +16592,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國103年考題；各類場所消防安全設備設置標準第141條所定重於空氣瓦斯檢知位置。",
     "image": "assets/103-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -16182,7 +16603,7 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/103-27.webp",
@@ -16194,7 +16615,38 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "液化石油氣漏氣檢知",
+    "explanationSummary": "液化石油氣比空氣重，圖中 C 同時符合低位與水平距離條件。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "判圖先看相對空氣比重，再看水平距離。液化石油氣屬比重大於一類，漏出後易在低處累積。消防標準第 141 條對該類瓦斯要求，檢知器位於距燃燒器具或管線貫穿牆處水平四公尺內，檢知器上緣在樓地板面以上三十公分範圍內。圖中 C 位於低處且未超出四公尺界線；D 雖低但太遠。",
+    "optionExplanations": [
+      "A 高處不是本題重於空氣瓦斯的規定檢知帶。",
+      "B 水平即使足夠，裝在高處仍不符合重氣檢知高度。",
+      "C 同時位於低處且在題圖四公尺範圍內。",
+      "D 高度接近地面，但水平位置超出題圖四公尺範圍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：各類場所消防安全設備設置標準第141條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=141"
+      },
+      {
+        "title": "民國102年版消防標準（題年適用）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20130501&lser=001&pcode=D0120029"
+      }
+    ]
   },
   {
     "id": "103-environment-28",

@@ -25005,5 +25005,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。請依附列法規來源確認條文。"
+  },
+  {
+    "id": "original-environment-169",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 169,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能源與節能",
+    "question": "某建物本月計費需量取每15分鐘平均功率的最高值，單價每月每kW 220元，無契約最低需量、季節加價或其他調整。原最高與次高分別是180與120 kW，其餘皆不高於120 kW。控制後，原最高時段降為160 kW，移轉負荷僅使原次高時段升為170 kW，當月用電度數不變。單計需量費，本月少付多少？",
+    "options": [
+      "2,200元",
+      "4,400元",
+      "5,500元",
+      "0元"
+    ],
+    "answer": 0,
+    "solution": "調整後必須重排各時段，而不能只看原尖峰。最大值從180降到170 kW，後者出現在原次高時段。需量費少10×220＝2,200元。用電度數不變只表示就此簡化條件沒有度數差，不代表需量費也不變。",
+    "explanation": "調整後必須重排各時段，而不能只看原尖峰。最大值從180降到170 kW，後者出現在原次高時段。需量費少10×220＝2,200元。用電度數不變只表示就此簡化條件沒有度數差，不代表需量費也不變。",
+    "optionExplanations": [
+      "正確：重找最高時段後，計費需量確實少10 kW。",
+      "把原尖峰降幅20 kW當成全月尖峰降幅，忽略移轉後170 kW的時段。",
+      "25 kW不是前後兩次最高計費需量之差。",
+      "以kWh不變推論kW不變，誤把兩個計費基礎混為一談。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE FEMP：Evaluating Your Utility Rate Options",
+        "url": "https://www.energy.gov/cmei/femp/evaluating-your-utility-rate-options"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-170",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 170,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築給排水",
+    "question": "有一座開放式景觀補水槽，設計要求飲用水管與槽水採物理空氣間隙隔開，且無需保留出水後的管內壓力。若有機會加設旁通軟管，哪種配置仍符合這種隔離原理？",
+    "options": [
+      "把補水口浸在槽內，再提高管內常用壓力",
+      "讓補水末端固定懸在槽的溢流邊緣上方並保留規定的淨垂直空距，不設跨過間隙的旁通",
+      "接軟管插入槽內，再把進水流量調小",
+      "讓出水口高於日常水位即可，不用檢查溢流邊緣"
+    ],
+    "answer": 1,
+    "solution": "空氣間隙是供水端和受水容器之間的物理中斷。應由出水端與溢流邊緣核對淨垂直距離，依適用要求決定尺寸；軟管等跨過間隙會使原本隔開的兩側重新相連，不能把日常水位當為最高可能水位。",
+    "explanation": "空氣間隙是供水端和受水容器之間的物理中斷。應由出水端與溢流邊緣核對淨垂直距離，依適用要求決定尺寸；軟管等跨過間隙會使原本隔開的兩側重新相連，不能把日常水位當為最高可能水位。",
+    "optionExplanations": [
+      "正常正壓不是實體隔離，上游失壓時仍有逆虹吸風險。",
+      "正確：此細部阻止槽水與供水出口建立連續液路；間隙尺寸另依適用規範。",
+      "流量調小並未中斷浸水軟管造成的交叉連接。",
+      "日常水位會變，堵塞或異常蓄水時可能淹沒供水出口。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. EPA：Cross-Connection Control Manual（Air Gap）",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/epa816r03002_0.pdf#page=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-171",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 171,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築音環境",
+    "question": "同樓層兩間諮詢室的隔牆已封實到樓板，門縫也符合專案要求。測試發現聲音主要從甲室回風口進入共用風管，再由乙室回風口傳出；量測證實封住甲側風口暫測時傳聲明顯下降。何者最對症？",
+    "options": [
+      "更換甲室桌椅吸音布料，回風不改",
+      "增加共同外牆玻璃厚度",
+      "重新細化兩室回風路徑，設計具所需頻帶衰減的串音抑制細部，並驗證風量與壓損",
+      "只提高隔牆的實驗室隔音等級，原風路不改"
+    ],
+    "answer": 2,
+    "solution": "兩個風口及共用風路形成繞過隔牆的空氣音路徑。對症做法是在支管配置與衰減細部上處理串音，例如改變共用路徑或設計合適的消音段；工程不能把測試用的封口永久保留，須維持應有回風，並核對壓損是否可接受。",
+    "explanation": "兩個風口及共用風路形成繞過隔牆的空氣音路徑。對症做法是在支管配置與衰減細部上處理串音，例如改變共用路徑或設計合適的消音段；工程不能把測試用的封口永久保留，須維持應有回風，並核對壓損是否可接受。",
+    "optionExplanations": [
+      "軟家具可能減少室內反射，但未對已證實的管路路徑提供可驗證的衰減。",
+      "題示沒有把聲音定位在外窗。",
+      "正確：降低的是兩室之間的管路傳聲，且驗證避免以犧牲通風為代價。",
+      "隔牆性能不會自動切斷繞走風管的旁通路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Sound and Vibration（Ductborne Crosstalk）",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch08/F25_Ch08_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-172",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 172,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與通風",
+    "question": "某乾燥地區外氣設備有彼此隔離的主送風與二次氣流。水只在二次側蒸發，二次側與主流間僅經不透水氣的熱交換面傳熱，二次氣流直接排出；題設主流側不凝結也無漏混。啟用這一段後，主送風的乾球與含濕比如何變化？",
+    "options": [
+      "乾球降低，含濕比提高",
+      "乾球不變，含濕比降低",
+      "乾球升高，含濕比提高",
+      "乾球降低，含濕比不變"
+    ],
+    "answer": 3,
+    "solution": "蒸發把二次側可利用的溫度拉低，主側隔著熱交換面把顯熱傳給二次側。在主流沒有水氣傳遞、漏混或凝結的假設下，單位乾空氣攜帶的水量不變；主流降溫後相對濕度仍可能升高，不能把相對濕度與含濕比混為一談。",
+    "explanation": "蒸發把二次側可利用的溫度拉低，主側隔著熱交換面把顯熱傳給二次側。在主流沒有水氣傳遞、漏混或凝結的假設下，單位乾空氣攜帶的水量不變；主流降溫後相對濕度仍可能升高，不能把相對濕度與含濕比混為一談。",
+    "optionExplanations": [
+      "這是把送風直接接觸蒸發水時常見的變化套到間接裝置。",
+      "題設沒有主側除濕機制，而主流確有顯熱交換。",
+      "主流不是受熱加濕，也未接觸水或濕排氣。",
+      "正確：兩側隔離，主流只被顯熱冷卻，含濕比不因另一股氣流蒸發而增加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE：The Building Architectural Design（Direct/Indirect Evaporative Cooling）",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf#page=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-173",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 173,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光環境與照明",
+    "question": "靠窗的小會議室，白天有時不需開普通照明。業主要求有人進門時不自動開燈，但最後一人離開一段時間後，先前開著的普通照明應自動熄滅；緊急照明獨立且不在本題範圍。哪種控制序列最符合要求？",
+    "options": [
+      "手動開啟，無人延時自動關閉",
+      "偵測到人自動開啟，無人仍維持開啟",
+      "依時鐘早上開燈、晚上關燈，不處理室內是否有人",
+      "僅以窗邊日光感測器調光，不設無人關閉程序"
+    ],
+    "answer": 0,
+    "solution": "這是手動開、自動關的離席控制。入室者可依實際光線決定是否開燈；若燈已開，系統在偵測無人達設定時間後關閉。題目判斷的是普通照明兩個事件的控制序列，而不是單單選一種感測器名稱。",
+    "explanation": "這是手動開、自動關的離席控制。入室者可依實際光線決定是否開燈；若燈已開，系統在偵測無人達設定時間後關閉。題目判斷的是普通照明兩個事件的控制序列，而不是單單選一種感測器名稱。",
+    "optionExplanations": [
+      "正確：進門不自動點亮，離室後又不依賴使用者記得關。",
+      "進門自動開和離室不關，兩項都與要求相反。",
+      "時鐘不能根據不固定的最後離席時點判斷。",
+      "照度感測器知道光量，單獨並不能可靠判斷人是否離開。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE FEMP：Wireless Occupancy Sensors for Lighting Controls",
+        "url": "https://www.energy.gov/sites/prod/files/2019/12/f70/wireless_occupancy_sensor_guide.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-174",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 174,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱環境與外殼",
+    "question": "通風雨屏外牆的背後有排水與通風空腔，空腔內側緊鄰低密度纖維保溫層。測試確認冷天外風吹過板縫、局部流經保溫層外側與縫隙，但未流入室內，該區熱損失仍增加。哪項處理最針對所述現象並保留雨屏功能？",
+    "options": [
+      "加強室內除濕，讓外側氣流自行停止",
+      "依組件設計補作能阻止風吹入保溫層的連續防風細部，處理邊緣與接縫，同時保留外側排水與通風",
+      "封死外側所有排水開口，只調整室內風機轉速",
+      "增加室內玻璃透光率以抵銷熱損失"
+    ],
+    "answer": 1,
+    "solution": "這是風洗：戶外氣流進入或流經透氣保溫材及其縫隙，增加對流換熱，所以即使沒有室內穿堂風，保溫性能仍會下降。應阻止風流經保溫層，而不是毫無區分地拿掉雨屏空腔的排水通風功能。",
+    "explanation": "這是風洗：戶外氣流進入或流經透氣保溫材及其縫隙，增加對流換熱，所以即使沒有室內穿堂風，保溫性能仍會下降。應阻止風流經保溫層，而不是毫無區分地拿掉雨屏空腔的排水通風功能。",
+    "optionExplanations": [
+      "室內除濕不會關閉已找到的外側氣流路徑。",
+      "正確：連續防風層和邊緣處理針對氣流，且保留本來需要的室外空腔。",
+      "封死排水帶來水分風險，且室內風速不是此題已定位的驅動。",
+      "日射得熱改變並未修復保溫層遭風洗的問題。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Building Science Corporation：BSD-014 Air Flow Control in Buildings（Wind Washing）",
+        "url": "https://buildingscience.com/documents/digests/bsd-014-air-flow-control-in-buildings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-175",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 175,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "戶外環境與雨水",
+    "question": "一處庭園滴灌仍用預排時間啟動，但要求細雨後即使天氣轉晴，只要根區仍夠濕就略過當日澆灌。打算使用允許或禁止既定澆灌行程的土壤含水控制器，不改成由控制器自行產生時程。哪種設定直接符合目標？",
+    "options": [
+      "只讀屋頂風速，風小便執行既定澆灌",
+      "以屋頂表面是否潮濕當作根區含水量",
+      "將感測器放在代表性根區，當在排程時點讀值達已設定的足夠濕度就跳過該次",
+      "感測器只接顯示螢幕，控制閥永遠照排程啟動"
+    ],
+    "answer": 2,
+    "solution": "這種控制器判斷的是既定時點能否澆灌，而非用來預報天氣或自行啟動未預排的時程。根區代表位置能提供所需的土壤含水資訊；若到時土仍足夠濕，就由控制器攔截原本會啟動的澆灌。",
+    "explanation": "這種控制器判斷的是既定時點能否澆灌，而非用來預報天氣或自行啟動未預排的時程。根區代表位置能提供所需的土壤含水資訊；若到時土仍足夠濕，就由控制器攔截原本會啟動的澆灌。",
+    "optionExplanations": [
+      "風速無法直接顯示根區是否還夠濕。",
+      "屋面乾濕與根區含水受不同材料、排水及曝曬支配，不能等同。",
+      "正確：將代表性讀值與門檻比較，直接決定這次既定行程是否略過。",
+      "量測跟閥門沒有連動，不能阻止不必要的澆灌。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. EPA WaterSense：Soil Moisture-Based Irrigation Controllers",
+        "url": "https://www.epa.gov/watersense/soil-moisture-based-irrigation-controllers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-176",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 176,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光環境與照明",
+    "question": "藝廊比較兩款燈，色溫及展示面照度均相同，TM-30的平均色彩保真指數 Rf 也相近。但策展人關心其中一款是否特別讓藍色過飽和，而不只是想知道所有顏色的平均飽和趨勢。應加看哪項資料？",
+    "options": [
+      "整體照明功率密度",
+      "展示桌面的水平照度重測",
+      "只看TM-30整體色域指數Rg，無須看色相分布",
+      "查藍色所在色相分區的局部彩度偏移，並看色彩向量圖"
+    ],
+    "answer": 3,
+    "solution": "Rf是整體保真摘要，Rg則概括整體色域；不同色相可能一部分擴張、另一部分收縮，整體相近也不能推知藍色的表現。色相分區的局部彩度偏移與色彩向量圖可追到藍色色相在參考光源下的比較變化。",
+    "explanation": "Rf是整體保真摘要，Rg則概括整體色域；不同色相可能一部分擴張、另一部分收縮，整體相近也不能推知藍色的表現。色相分區的局部彩度偏移與色彩向量圖可追到藍色色相在參考光源下的比較變化。",
+    "optionExplanations": [
+      "功率密度說明用電配置，沒有特定色相的再現資訊。",
+      "照度測量描述受光量，不會測出參考與測試光源的藍色彩度差。",
+      "Rg為整體摘要，可以掩蓋各色相方向與大小的差異。",
+      "正確：特定色相分區可判斷該色相平均彩度的增減，向量圖也能呈現方向差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE：TM-30, Color Preference, and More（Gamut Shape）",
+        "url": "https://www.energy.gov/sites/prod/files/2016/04/f30/royer-tm30-color-lightfair2016.pdf#page=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

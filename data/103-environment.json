@@ -1662,7 +1662,7 @@
     "id": "103-environment-27",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "設備與安全",
     "question": "某餐廳廚房使用液化石油氣,欲裝設瓦斯洩漏偵測器時,何者為最正確的安裝位置?",
     "options": [
       "A 點",
@@ -1682,7 +1682,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國103年考題；各類場所消防安全設備設置標準第141條所定重於空氣瓦斯檢知位置。",
     "image": "assets/103-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1693,7 +1693,7 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/103-27.webp",
@@ -1705,7 +1705,38 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "液化石油氣漏氣檢知",
+    "explanationSummary": "液化石油氣比空氣重，圖中 C 同時符合低位與水平距離條件。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "判圖先看相對空氣比重，再看水平距離。液化石油氣屬比重大於一類，漏出後易在低處累積。消防標準第 141 條對該類瓦斯要求，檢知器位於距燃燒器具或管線貫穿牆處水平四公尺內，檢知器上緣在樓地板面以上三十公分範圍內。圖中 C 位於低處且未超出四公尺界線；D 雖低但太遠。",
+    "optionExplanations": [
+      "A 高處不是本題重於空氣瓦斯的規定檢知帶。",
+      "B 水平即使足夠，裝在高處仍不符合重氣檢知高度。",
+      "C 同時位於低處且在題圖四公尺範圍內。",
+      "D 高度接近地面，但水平位置超出題圖四公尺範圍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：各類場所消防安全設備設置標準第141條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=141"
+      },
+      {
+        "title": "民國102年版消防標準（題年適用）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20130501&lser=001&pcode=D0120029"
+      }
+    ]
   },
   {
     "id": "103-environment-28",

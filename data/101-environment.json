@@ -3,7 +3,7 @@
     "id": "101-environment-01",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築音響",
     "question": "有關音響之敘述,下列何者錯誤?",
     "options": [
       "建築音響通常以125 Hz~2 kHz 為探討範圍",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,40 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "倍頻帶與主觀響度",
+    "explanationSummary": "建築聲學不是只做到 2 kHz；頻帶要看量測目的。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "題目把 125 Hz 至 2 kHz 說成建築音響的一般範圍，限制過窄；例如室內語音及混響量測可同時分析 4 kHz，研究也有分析到 8 kHz。另要分清響度級 phon 是與 1 kHz 參考純音做等響比較；響度 sone 表示主觀聲音大小，不限於純音。不要把聲壓級 dB、響度級 phon 和響度 sone 當作同一物理量。",
+    "optionExplanations": [
+      "A 把建築音響上限概括成 2 kHz，不符常見量測與研究頻帶。",
+      "B phon 表示等響比較所得的響度級，不是直接測得的聲壓級。",
+      "C sone 可描述純音的主觀響度；更精確地說，也可描述非純音，並非專用於純音。",
+      "D 韋伯－費希納說明感覺量可近似隨刺激量的對數變化，不宜當成所有聲音的精密公式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "教室語音與建築聲學倍頻帶量測（JASA）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3283898/"
+      }
+    ]
   },
   {
     "id": "101-environment-02",
@@ -1200,13 +1227,13 @@
     "id": "101-environment-20",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
-    "question": "下列通風路徑設計(風向為由上往下),請依照排除室內污染物的效率,由高至低排序: 1 2 3 4",
+    "chapter": "室內環境控制",
+    "question": "下列通風路徑設計（風向為由上往下），請依照排除室內污染物的效率，由高至低排序：",
     "options": [
-      "圖示 A",
-      "圖示 B",
-      "圖示 C",
-      "圖示 D"
+      "4＞2＞3＞1",
+      "4＞3＞2＞1",
+      "2＞3＞4＞1",
+      "4＞2＞1＞3"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -1220,7 +1247,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1231,7 +1258,7 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/101-20.webp",
@@ -1243,7 +1270,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通風路徑與空氣短路",
+    "explanationSummary": "按題示上往下的風向與開口位置，判作 4＞2＞3＞1。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "先畫從上側進氣口到出口的主要流路。4 的出入口在相對兩側，路徑跨越整個房深；2、3 的出口同在左側下方，但 3 的進氣口更靠左上角，主氣流更容易集中於同側，2 比 3 更有利於掠過室內。1 的出口在左側靠上，進排靠得近、深處容易形成換氣較差區。排序是題圖的定性比較，換了污染源、風向與壓差，不能直接照搬。",
+    "optionExplanations": [
+      "A 4 優於 2，2 優於 3，靠近上角短路的 1 最後。",
+      "B 顛倒了 2、3，忽略兩者上側進氣口離左牆不同。",
+      "C 把側向排出的 2、3 放在相對開口且跨距大的 4 前面。",
+      "D 1 的出口比 3 更靠上，深處較難被掃過，不應排在 3 前。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：自然通風與冷卻",
+        "url": "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling"
+      }
+    ]
   },
   {
     "id": "101-environment-21",
@@ -1826,7 +1880,7 @@
     "id": "101-environment-30",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境",
     "question": "1.5 公釐厚之鋼浪板若欲達到屋頂熱傳透率低於1.0 W/m².K之隔熱水準,其背襯PU板厚度應至少為多少公分?",
     "options": [
       "1.0",
@@ -1846,7 +1900,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1857,13 +1911,46 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
-    "diagrams": [],
+    "explanationStatus": "draft",
+    "diagrams": [
+      {
+        "src": "assets/native-environment/101-30.webp",
+        "alt": "原卷熱阻條件：外氣膜0.043、內氣膜0.143 m²·K/W，鋼板熱阻忽略，PU熱導率0.028 W/(m·K)",
+        "kind": "question-supplement"
+      }
+    ],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂串聯熱阻與最小厚度",
+    "explanationSummary": "先解嚴格門檻 d＞2.2792 cm，再從選項取 2.5 cm。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "原卷給外氣膜熱阻 0.043、內氣膜 0.143 m²·K/W，鋼板熱阻忽略，PU 熱導率 k＝0.028 W/(m·K)。令 PU 厚度 d 以 m 計，R＝0.043＋0.143＋d/0.028，U＝1/R。U＜1.0 即 R＞1.0，得 d＞0.028×(1−0.186)＝0.022792 m＝2.2792 cm。選項最薄合格者是 2.5 cm，回代 U 約 0.927 W/(m²·K)。",
+    "optionExplanations": [
+      "A 1.0 cm 代回 R 約 0.543，U 大於 1.0。",
+      "B 1.5 cm 的 R 約 0.722，不足 1.0。",
+      "C 2.0 cm 的 R 約 0.900，仍低於所需熱阻。",
+      "D 2.5 cm 的 R 約 1.079，所以 U 低於 1.0。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：保溫與熱阻",
+        "url": "https://www.energy.gov/energysaver/insulation"
+      }
+    ]
   },
   {
     "id": "101-environment-31",
@@ -2377,7 +2464,7 @@
     "id": "101-environment-40",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調系統與節能",
     "question": "有關建築空調節能設計的對策,下列何者正確?",
     "options": [
       "冷凍主機必要時可以超量設計,採用主機台數控制可以讓超量設計之空調達到節能效果",
@@ -2397,7 +2484,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2408,12 +2495,39 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "自然通風與設備效率",
+    "explanationSummary": "外氣條件合適時，可用可開啟窗的自然通風取代部分冷房。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "考點是減少冷房運轉時間而非只提高設備容量。冬、春若戶外氣溫與濕度適合，且空氣品質、噪音及安全允許，可經適當進排風路徑使用自然通風，減少壓縮機運轉。這不是「所有建築全開所有窗」的通則；有壓差管理或特殊衛生需求的空間須依用途另判斷。其他策略應看負荷曲線、設備效率、熱源與電價，而非採絕對結論。",
+    "optionExplanations": [
+      "A 台數控制有助負荷匹配，但主機超量可能造成短循環或低效運轉，不能保證節能。",
+      "B 人數少時按需求減少過量外氣，在保留最低通風前提下可減少冷暖與除濕負荷。",
+      "C 外氣合適時以自然通風提供冷卻，可以減少機械冷房。",
+      "D 吸收式冷凍與儲冰各有適用條件；不能只按醫院、旅館或展館分類排除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：自然通風與冷卻",
+        "url": "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling"
+      }
+    ]
   }
 ]
