@@ -1149,7 +1149,7 @@
     "id": "108-construction-26",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨鋼筋混凝土",
     "question": "有關鋼骨鋼筋混凝土構造,下列何者錯誤?",
     "options": [
       "矩形斷面鋼骨鋼筋混凝土構材之主筋,以配置在斷面中央為原則",
@@ -1169,7 +1169,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1180,13 +1180,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "矩形 SRC 主筋配置",
+    "explanationSummary": "矩形 SRC 構材的主筋不能集中在中央；四角至少各有一根，並保留保護層與適當澆置淨距。",
+    "explanationBatch": "2026-12-07-34",
+    "solution": "鋼骨與主筋配置要同時考量受力、混凝土充填及握裹。施工規範要求矩形斷面四角各至少一根主筋；梁柱接頭則優先安排主筋直接通過並避免穿過翼板。有必要開孔時，要評估構件受力與強度，並按設計詳圖補強。",
+    "optionExplanations": [
+      "矩形斷面主筋應滿足角部配置要求，不能以集中在中心為原則。",
+      "主筋宜連續通過接頭，不能把鋼骨翼板開孔當成一般作法。",
+      "保護層與間距兼顧耐久性、混凝土充填及鋼筋握裹。",
+      "開孔會削弱有效斷面並可能影響傳力，須由設計檢核，必要時補強。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：鋼骨鋼筋混凝土構造施工規範・鋼筋排置",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/10008054682.pdf#page=11"
+      }
+    ]
   },
   {
     "id": "108-construction-27",
@@ -1851,7 +1878,7 @@
     "id": "108-construction-42",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "混凝土澆置施工時,常需在現場進行取樣及試驗,其不包括下列何者?",
     "options": [
       "混凝土抗壓試體製作",
@@ -1871,7 +1898,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1882,13 +1909,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "配比試拌與現場品質查驗",
+    "explanationSummary": "配比試驗主要於施工前選定混凝土組成，並非澆置當下例行的現場取樣項目。",
+    "explanationBatch": "2026-12-07-34",
+    "solution": "區分生產前的配比驗證與澆置時的批次品質管理。配比驗證先證實用料比例可達強度、耐久性和工作性；澆置時則從送達混凝土取樣，製作抗壓試體，並依規定辦理坍度、氯離子等檢驗。抗壓試體可在現場製作，不代表壓碎試驗也在澆置當下做。",
+    "optionExplanations": [
+      "澆置時取新拌混凝土製作抗壓試體，供日後依規定齡期試驗。",
+      "氯離子含量列入新拌混凝土品質檢驗，檢測頻率依規定或契約。",
+      "配比設計與試拌用來預先選定材料比例，並非常規現場澆置取樣項目。",
+      "坍度試驗用於核對新拌混凝土稠度與配比要求，可於現場辦理。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：第03050章混凝土基本材料及施工一般要求",
+        "url": "https://www.nlma.gov.tw/uploads/files/8f111102deb133c1f82206b15ba23c11.pdf"
+      }
+    ]
   },
   {
     "id": "108-construction-43",
@@ -2109,7 +2163,7 @@
     "id": "108-construction-48",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "有關預拌混凝土在施工現場澆灌,下列敘述何者錯誤?",
     "options": [
       "需檢驗混凝土之氯離子檢測",
@@ -2129,7 +2183,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2140,13 +2194,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預拌混凝土分區澆置計畫",
+    "explanationSummary": "分區澆置須依核准計畫決定順序；沒有一律由左往右的規定。",
+    "explanationBatch": "2026-12-07-34",
+    "solution": "施工計畫應按構件、分區、施工縫位置、供料能力與設備配置訂定澆置順序，並維持作業連續、防止冷縫。現場應依規定檢驗氯離子，泵管須妥善支承，不能任意固定在一般施工架或擅自向混凝土加水；這些要求與平面圖的左右方向無關。",
+    "optionExplanations": [
+      "氯離子是新拌混凝土的規定檢驗項目之一。",
+      "輸送管脈動及荷重應有適當支承，不能將一般施工架當作管路固定支承。",
+      "分區順序依工程條件及核准澆置計畫，不以由左至右為通則。",
+      "此處是指不得為了方便施工擅自加水；受控的坍度調整須依適用規範與監造程序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：結構混凝土施工規範91年版第9章・澆置計畫",
+        "url": "https://www.nlma.gov.tw/uploads/files/f9a9b71a6f5f5ed478517cb3a58c9876.pdf#page=86"
+      }
+    ]
   },
   {
     "id": "108-construction-49",
@@ -2497,7 +2578,7 @@
     "id": "108-construction-56",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "有關混凝土之澆置,下列何者錯誤?",
     "options": [
       "澆置混凝土前,應先清除模板面及接觸面之雜物,如經判斷,其接觸面有有必要增加其黏結性時, 則應使用經認可之接著劑",
@@ -2517,7 +2598,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2528,13 +2609,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "連續分層澆置與冷縫",
+    "explanationSummary": "同次分層澆置應使上下層能結合，不能等下層已凝結之後才照常澆上層。",
+    "explanationBatch": "2026-12-07-34",
+    "solution": "上下層新拌混凝土若能在前層仍可搗實時連續施作，可以融合為一體。前層若已相當凝結，不能把鋪新料視為普通的連續澆置，應由工程師判定並依規定處理界面或施工縫。允許間隔會受氣溫、濕度、用料等影響，不能把兩小時當成必然不會形成冷縫的界線。",
+    "optionExplanations": [
+      "清除模板與接觸面雜物是澆置前的基本工作；增加黏結時採經認可之處理方式。",
+      "新澆支承構材應達到施工所需強度才可承受後續施工荷重。",
+      "澆置應連貫並在適用時間限制內完成，以確保和易性與層間連結。",
+      "下層已凝結再例行澆上層，恰是容易形成冷縫的作法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：結構混凝土施工規範91年版第9章・連續澆置",
+        "url": "https://www.nlma.gov.tw/uploads/files/f9a9b71a6f5f5ed478517cb3a58c9876.pdf#page=86"
+      }
+    ]
   },
   {
     "id": "108-construction-57",

@@ -984,7 +984,7 @@
     "id": "109-construction-22",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "有關混凝土構造,結構混凝土構材與其他材料構材組合之構體,除應依規定設計外,並應考慮諸多因素,其中不包括下列何者?",
     "options": [
       "結構系統之妥適性",
@@ -1004,7 +1004,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1015,13 +1015,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不同構材組合的結構設計",
+    "explanationSummary": "混凝土與別種材料組合，要檢核結構系統、接合與傳力，以及各構材性質；加強不對稱不是條文所列事項。",
+    "explanationBatch": "2026-12-07-34",
+    "solution": "《建築技術規則》建築構造編第332條之1要求，結構混凝土構材與其他材料構材組成構體時，除依各材料構造章節設計，還須檢視合併後的結構系統能否合理工作。各構材的接合、傳力、剛性、韌性與材料特性都屬檢核範圍。不對稱如果存在，應評估其影響，並非要求刻意加強不對稱；此考點在考試及現行條文一致。",
+    "optionExplanations": [
+      "結構系統是否妥適是條文明列事項。",
+      "構材交界處的接合與力如何傳遞也是明列事項。",
+      "材料性質及各構材的剛性與韌性會影響整體行為，應納入。",
+      "加強不對稱不是條文明列的設計考量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築技術規則建築構造編第332條之1",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6174"
+      }
+    ]
   },
   {
     "id": "109-construction-23",

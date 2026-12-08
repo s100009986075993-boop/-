@@ -846,7 +846,7 @@
     "id": "107-construction-20",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨鋼筋混凝土",
     "question": "有關鋼骨鋼筋混凝土構造施工之敘述,下列何者最不適當?",
     "options": [
       "梁柱接頭區內之柱箍筋,可採用4 支L 形箍筋貫穿梁腹板後,再以銲接方式續接",
@@ -866,7 +866,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -877,19 +877,46 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁柱接頭與鋼骨翼板穿孔",
+    "explanationSummary": "不得把在 SRC 鋼梁翼板上開鋼筋貫穿孔當成原則；腹板與翼板對受力的影響不同。",
+    "explanationBatch": "2026-12-07-34",
+    "solution": "梁柱接頭須同時安排鋼筋貫通、鋼骨傳力與混凝土填實。若箍筋需穿過梁腹板，應採設計詳圖核准的孔位及續接細節；翼板對梁的彎矩傳遞至關重要，一般不應為了讓鋼筋穿過就開孔。現場也須保護已安裝的續接件，並留意接頭內及翼板下的灌注死角。",
+    "optionExplanations": [
+      "可按核准詳圖採分件箍筋穿過腹板後續接，不能由工地自行開孔或決定銲接。",
+      "把鋼骨翼板可開貫穿孔當成通則最不適當；宜調整鋼筋配置並維持翼板傳力。",
+      "先銲裝的突出續接器有搬運與吊裝碰撞風險，應加以保護。",
+      "接頭鋼筋密集，翼板下方不易讓混凝土充填與排氣，確有蜂窩風險。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：鋼骨鋼筋混凝土構造設計規範及解說第4章",
+        "url": "https://www.nlma.gov.tw/uploads/files/d5379a671495190301c8cf82c2279245.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "107-construction-21",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "混凝土澆置時,為避免產生蜂窩現象,下列有關鋼筋間距之規定何者錯誤?",
     "options": [
       "同層平行鋼筋間之淨距不得小於1.0 db,或粗粒料標稱最大粒徑1.33 倍,亦不得小於2.5 cm",
@@ -909,7 +936,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國107年考題；原卷數值按考試當時條文。現行混凝土結構設計規範另依不同鋼筋配置條件判定。",
     "image": "assets/107-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -920,13 +947,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "平行鋼筋淨距與分層對齊",
+    "explanationSummary": "分兩層以上配置時，層間淨距至少 2.5 cm，而且上下層鋼筋應對齊，不是交錯排列。",
+    "explanationBatch": "2026-12-07-34",
+    "solution": "分層鋼筋若上下對齊，列間可留出較連續的澆置通道，讓混凝土與粒料通過。題目 B 前半的 2.5 cm 不是錯處，後半說交錯才錯。另須分清淨距是兩鋼筋表面間距，不能拿中心距代替；本題其他數值依考試當時條文辨識，現行工程應按構件類型核對適用規範。",
+    "optionExplanations": [
+      "同層平行筋按題意須滿足鋼筋直徑、最大粗粒料粒徑約 4/3 倍及 2.5 cm 的最低要求，取控制值。",
+      "2.5 cm 正確，但上下鋼筋應對齊留出混凝土通道，不應交錯。",
+      "題列受壓構材主筋要求的較大淨距，有助粒料通過與充填。",
+      "此項考考試當時一般牆版間距上限的敘述，與分層梁筋的淨距無關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範第25章・鋼筋淨間距",
+        "url": "https://www.nlma.gov.tw/uploads/files/011d9249cac7d6c5547786aa348e352a.pdf#page=442"
+      }
+    ]
   },
   {
     "id": "107-construction-22",
@@ -2445,7 +2499,7 @@
     "id": "107-construction-56",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依據結構混凝土規範,有關混凝土的澆置,下列敘述何者錯誤?",
     "options": [
       "混凝土自拌和、輸送至澆置完成應連貫作業不宜中途停頓,須於一定時間內完成,其時間除經監造人依溫度、濕度、運送攪動情況做適當規定者外,應不超過1.5 小時",
@@ -2465,7 +2519,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國107年考題；依當時結構混凝土施工規範第9章。現行案件須按適用版本及契約，不一律套用題中數值。",
     "image": "assets/107-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2476,13 +2530,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "土質澆置面準備與混凝土搗實",
+    "explanationSummary": "土質澆置面不能只夯實；還應灑水潤濕、不得積水，檢查認可後才能澆置。",
+    "explanationBatch": "2026-12-07-34",
+    "solution": "依出題時《結構混凝土施工規範》§9.2.2，土面既要夯實，也要潤濕但不得積水，避免乾土過快吸水或積水局部改變新拌混凝土。§9.1.2 的 1.5 小時是該版一般限值，有題述監造調整條件；§9.4 的振動棒插點間距與跨層插入深度則分別為約 45 cm 與約 10 cm。",
+    "optionExplanations": [
+      "此為題目所據版次的連貫作業一般限值，並保留依實際條件由監造規定的空間。",
+      "表面夯實還不夠；漏列潤濕與不得積水的要求。",
+      "約 45 cm 是題據規範的振動棒插入點間距參考值。",
+      "約 10 cm 指進入前次澆置層的深度，有助兩層連結。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：結構混凝土施工規範91年版第9章・澆置準備及搗實",
+        "url": "https://www.nlma.gov.tw/uploads/files/f9a9b71a6f5f5ed478517cb3a58c9876.pdf#page=85"
+      }
+    ]
   },
   {
     "id": "107-construction-57",
