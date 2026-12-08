@@ -1645,7 +1645,7 @@
     "id": "107-law-35",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫法,都市計畫範圍內土地或建築物之使用,違反都市計畫法規定者,得勒令拆除、改建、 停止使用或恢復原狀。不遵守規定者,除應依法予以行政強制執行外,並得如何處理?",
     "options": [
       "處6 萬元罰金",
@@ -1665,7 +1665,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國107年考題；依考試所指條文解題，個案應另確認適用的法規版本、範圍與地方規定。",
     "image": "assets/107-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1676,13 +1676,40 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "違規不履行恢復原狀命令的效果",
+    "explanationSummary": "都市計畫法第80條規定，違反前條所命恢復措施，除依法行政強制執行外，可處六個月以下有期徒刑或拘役。",
+    "explanationBatch": "2026-12-07-64",
+    "solution": "先分辨違規使用初期的行政裁處與其後不遵守拆除、改建、停止使用或恢復原狀命令。第79條涵蓋行政罰鍰及命令；題目給的是已不遵命令的第二階段，應讀第80條。107年考時與現行的第80條這段刑度相同，不可將第79條的罰鍰當成第80條的刑責。",
+    "optionExplanations": [
+      "把行政罰鍰的概念誤作刑事罰金，也不是第80條答案。",
+      "6萬元涉及第79條初步罰鍰級距，不是本題問的第80條後續刑責。",
+      "六個月以下有期徒刑或拘役，符合第80條。",
+      "一年有期徒刑與條文上限不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 5,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫法第80條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=80"
+      }
+    ]
   },
   {
     "id": "107-law-36",
@@ -1731,7 +1758,7 @@
     "id": "107-law-37",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫法,下列有關都市計畫之擬定、發布及實施,下列敘述何者正確?",
     "options": [
       "人口集居達3,000,而其中工商業人口占就業總人口百分之五十以上之地區,應擬定特定區計畫",
@@ -1751,7 +1778,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國107年考題；依考試所指條文解題，個案應另確認適用的法規版本、範圍與地方規定。",
     "image": "assets/107-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1762,13 +1789,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "主要計畫的核定權限與實施年限",
+    "explanationSummary": "縣政府所在地及縣轄市的主要計畫，由內政部核定。",
+    "explanationBatch": "2026-12-07-64",
+    "solution": "核對107年有效的第11、15、20條：人口3,000且工商業人口占就業人口50%以上是鄉街計畫條件；市鎮計畫實施進度以5年為一期，最長25年；首都主要計畫由內政部核定後報行政院備案。縣政府所在地及縣轄市主要計畫由內政部核定。現行條文對這四個選項的判斷相同。",
+    "optionExplanations": [
+      "該人口與就業結構條件是鄉街計畫，不是特定區計畫。",
+      "5年一期正確，但總年限上限為25年，不是20年。",
+      "行政院負責備案，核定權屬內政部。",
+      "由內政部核定縣政府所在地及縣轄市的主要計畫，符合第20條。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 5,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢系統｜都市計畫法104年12月30日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003591?date=20151230"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "107-law-38",

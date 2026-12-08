@@ -269,7 +269,7 @@
     "id": "106-law-07",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫法,公共設施保留地之取得方式,下列何者錯誤?",
     "options": [
       "徵收",
@@ -289,7 +289,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年考題；依考試所指條文解題，個案應另確認適用的法規版本、範圍與地方規定。",
     "image": "assets/106-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -300,13 +300,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公共設施保留地取得方式",
+    "explanationSummary": "都市計畫法第48條列徵收、區段徵收、市地重劃；權利變換不在該條列舉中。",
+    "explanationBatch": "2026-12-07-64",
+    "solution": "考時及現行第48條區分公用事業設施用地與其他公共設施保留地：供公用事業設施者，由事業機構依法徵收或購買；其餘由權責機關依法依徵收、區段徵收或市地重劃取得。權利變換是都市更新的另一項制度，不能替代本題指定第48條的作答依據。",
+    "optionExplanations": [
+      "徵收是第48條對一般公共設施保留地列舉的取得方法。",
+      "權利變換未列於第48條，故為本題答案。",
+      "區段徵收屬第48條明列方式。",
+      "市地重劃亦屬明列取得方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢系統｜都市計畫法104年12月30日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003591?date=20151230"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "106-law-08",
@@ -1569,7 +1600,7 @@
     "id": "106-law-34",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫法規定,私人企業得經當地縣(市)政府核准後舉辦新市區之建設事業,但其申請建設範圍之土地面積至少應在多少公頃以上?",
     "options": [
       "5",
@@ -1589,7 +1620,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年考題；依考試所指條文解題，個案應另確認適用的法規版本、範圍與地方規定。",
     "image": "assets/106-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1600,13 +1631,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "民間新市區建設申請規模",
+    "explanationSummary": "依都市計畫法第61條，私人或團體申請舉辦新市區建設事業，建設範圍至少10公頃。",
+    "explanationBatch": "2026-12-07-64",
+    "solution": "本題不是一般建照的基地最小面積，而是私人或團體依第61條向地方主管機關申請舉辦新市區建設事業。106年考時適用的條文要求至少10公頃，另須附土地權利證明、細部計畫與財務等計畫書件。110年修正該條後，10公頃門檻仍相同。",
+    "optionExplanations": [
+      "5公頃低於新市區建設的申請下限。",
+      "10公頃即法定最低規模，另應備齊計畫書件。",
+      "15公頃可超過門檻，但不是題目所問最低值。",
+      "20公頃不是法定下限，不需將門檻加倍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢系統｜都市計畫法104年12月30日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003591?date=20151230"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "106-law-35",

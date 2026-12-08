@@ -1282,7 +1282,7 @@
     "id": "110-law-30",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "容積設計",
     "question": "實施容積管制地區,建築物高度依多少比例之斜率,其垂直建築線方向投影於面前道路之陰影面積, 不得超過基地臨接面前道路之長度與該道路寬度乘積之半,且其陰影最大不得超過面前道路對側境界線?",
     "options": [
       "1.5:1",
@@ -1302,7 +1302,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年考題；依考試所指條文解題，個案應另確認適用的法規版本、範圍與地方規定。",
     "image": "assets/110-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1313,13 +1313,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "道路陰影投影斜率",
+    "explanationSummary": "第164條採高度與水平距離 3.6:1 的斜率，另須通過陰影面積與對側邊界兩項檢核。",
+    "explanationBatch": "2026-12-07-64",
+    "solution": "建築設計施工編第164條的斜率定義是高度除以水平距離。以 3.6:1 垂直建築線方向投影至面前道路，通常陰影面積不得超過臨路長 L 乘道路寬 Sw 的一半，且不得跨過道路對側界。對側有永久性空地時，另有陰影面積得加倍的條件。這是法規的量體檢核斜率，不是精確日照角或普遍的百分比高度上限。",
+    "optionExplanations": [
+      "1.5:1 不是第164條為這項道路陰影所訂的高度與水平距離比。",
+      "2.0:1 會將同高度投影得更遠，並非法規指定斜率。",
+      "3.0:1 雖接近，不能取代條文的 3.6:1。",
+      "正確，3.6:1 用於本題投影，還要分別檢查面積及陰影邊界。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署｜建築設計施工編第164條，投影與永久性空地",
+        "url": "https://www.nlma.gov.tw/uploads/files/4db503fc70a52ee9809b1348299ca360.pdf#page=135"
+      },
+      {
+        "title": "全國法規資料庫｜建築設計施工編第164條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=164"
+      }
+    ]
   },
   {
     "id": "110-law-31",
@@ -1497,7 +1528,7 @@
     "id": "110-law-35",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築",
     "question": "依建築技術規則山坡地建築專章規定,除經直轄市、縣(市)政府另定適用規定者,基地範圍依平均坡度計算法得出之坵塊平均坡度值,得計入法定空地面積之最大平均坡度為百分之多少以下?",
     "options": [
       "30",
@@ -1517,7 +1548,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年考題；依考試所指條文解題，個案應另確認適用的法規版本、範圍與地方規定。",
     "image": "assets/110-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1528,13 +1559,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坵塊坡度與法定空地",
+    "explanationSummary": "一般規定下，55% 可以計入，超過 55% 就不得計入；這與可否配置建築物是兩道檢核。",
+    "explanationBatch": "2026-12-07-64",
+    "solution": "建築設計施工編第262條第3項以坵塊圖平均坡度判斷：大於 30% 且不超過 55% 的坵塊，得作法定空地或開放空間，但不能配置建築物；超過 55% 的坵塊不能計入法定空地。題目排除了地方另定規定的情形，因此答案是 55%。不宜把這個界線套在全基地總平均坡度上。",
+    "optionExplanations": [
+      "30% 是進入不得配置建築物這段區間的下界，不是能計法定空地的最高值。",
+      "40% 的坵塊可以落在可計範圍內，但不是上限。",
+      "正確，55% 在未逾 55% 的範圍，仍得作法定空地。",
+      "65% 已超過 55%，在題設沒有地方另定規則的情況不得列計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署｜建築設計施工編第262條，山坡地坵塊",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      },
+      {
+        "title": "全國法規資料庫｜建築設計施工編第262條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=262"
+      }
+    ]
   },
   {
     "id": "110-law-36",
