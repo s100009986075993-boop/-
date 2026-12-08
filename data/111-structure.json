@@ -3,7 +3,7 @@
     "id": "111-structure-01",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "某材料應力與應變關係如圖所示,試問其彈性模數為何?",
     "options": [
       "25 GPa",
@@ -22,7 +22,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -33,7 +33,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-01.webp",
@@ -45,7 +45,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "應力應變與彈性模數",
+    "explanationSummary": "初始線段斜率為 150 MPa÷0.003＝50 GPa。",
+    "explanationBatch": "2026-12-07-35",
+    "solution": "彈性模數 E 是圖形起點附近線彈性段的應力增量除以應變增量。取原點至折點，應力由 0 到 150 MPa、應變由 0 到 0.003；得到 50,000 MPa＝50 GPa。後段水平與硬化區不是線彈性段，250 MPa 則是圖上的峰值應力。",
+    "optionExplanations": [
+      "25 GPa 不是初始線段的斜率，代入 0.003 時只會得到 75 MPa。",
+      "正確：150÷0.003＝50,000 MPa，再除以 1,000 即 50 GPa。",
+      "150 MPa 是折點應力，尚未除以該點應變。",
+      "250 MPa 是峰值應力，不能當作初始斜率。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare：應力—應變初始線性斜率",
+        "url": "https://live.ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec15.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "111-structure-02",
@@ -739,7 +766,7 @@
     "id": "111-structure-13",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "柱1、柱2、柱3 之長度、材料、斷面均同,其最小挫屈載重分別為P1、P2、P3,則: 柱1 柱2 柱3",
     "options": [
       "P3 > P1 > P2",
@@ -758,7 +785,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -769,7 +796,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-13.webp",
@@ -781,7 +808,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "歐拉柱挫屈與有效長度",
+    "explanationSummary": "固定－側向受限可轉動最高；兩端可轉動其次；固定－自由最低。",
+    "explanationBatch": "2026-12-07-35",
+    "solution": "圖中柱1底部鉸接且柱頂側向受限、可轉動，理想 K＝1；柱2底固定、頂自由，K＝2；柱3底固定且柱頂側向受限、可轉動，K 約 0.70。相同 E、I、L 下，Pcr＝π²EI/(KL)²。有效長度最短的柱3最大，柱1其次，柱2最小。",
+    "optionExplanations": [
+      "正確：K3＜K1＜K2，所以 P3＞P1＞P2。",
+      "錯把側向受限且柱腳固定的柱3排到最後。",
+      "柱2頂端自由，有效長度最長，不是最大。",
+      "雖判出柱3最大，卻把柱2和柱1的先後顛倒。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare：柱端條件與彈性挫屈有效長度",
+        "url": "https://ocw.mit.edu/courses/2-002-mechanics-and-materials-ii-spring-2004/9aebe9fc6669d928aa716a5033cc9c9f_lab_1_s04.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "111-structure-14",
@@ -1406,7 +1460,7 @@
     "id": "111-structure-25",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "三層構架如圖所示,假設質量僅分布於梁構件,那些變更會延長其基本振動週期?\n①增加柱斷面 I 值 \n②降低材料 E 值 \n③提升1F 柱之長度 L1 \n④降低3F 重量M3",
     "options": [
       "②④",
@@ -1425,7 +1479,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1436,7 +1490,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-25.webp",
@@ -1449,7 +1503,34 @@
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "勁度質量與基本振動週期",
+    "explanationSummary": "降低 E 或加長首層柱，會降低側向勁度並延長基本週期。",
+    "explanationBatch": "2026-12-07-35",
+    "solution": "單自由度可用 T＝2π√(m/k) 建立直覺；圖示多層構架則由整體質量及勁度分布決定。I 增大會使構架更硬；E 降低使其變軟；在其他條件不變時，加長首層柱也降低首層側向勁度。減少第三層重量相當於減少該層質量，不是延長週期的改變。",
+    "optionExplanations": [
+      "②使週期增加，但④減輕頂層質量，不是延長週期。",
+      "①增大勁度、④減少質量，兩者都不使週期延長。",
+      "正確：②降低 E，③加長首層柱，均降低側向勁度。",
+      "③會延長週期，但①增加 I 會提高側向勁度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 6,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FEMA P-749：質量、勁度分布與建築物基本週期",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_earthquake-resistant-design-concepts_p-749.pdf#page=87"
+      }
+    ]
   },
   {
     "id": "111-structure-26",

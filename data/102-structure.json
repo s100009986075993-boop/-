@@ -1097,7 +1097,7 @@
     "id": "102-structure-20",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "計算建築物設計地震力時,下列何種建築物的「用途係數」必須採用1.50?",
     "options": [
       "國中、小學校舍",
@@ -1116,7 +1116,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國102年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/102-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1127,13 +1127,40 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震用途係數及震災避難校舍",
+    "explanationSummary": "I＝1.50 的校舍條件是供震災避難使用。",
+    "explanationBatch": "2026-12-07-35",
+    "solution": "規範 §2.8 按震後必要機能分類。供震災避難的國中、小學校舍採第一類；一般人群聚集空間則按用途、規模、比例或主管機關認定判斷，不能將所有學校、集會、商業或交通建物直接歸為 1.50。官方 A 簡寫校舍，應連同完整用途條件記憶。",
+    "optionExplanations": [
+      "依官方答案選 A；規範完整條件是供震災避難使用。",
+      "幼兒園、集會堂、活動中心不能單靠名稱一律採 1.50。",
+      "餐廳、百貨、電影院須按聚集用途及其規模等條件判定。",
+      "車站與航運站並非一律 1.50；若有特殊緊急機能須依規範細查。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：耐震設計規範及解說§2.8用途係數",
+        "url": "https://www.nlma.gov.tw/uploads/files/26e22debb8e2339ac04e410f8fa49b44.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "102-structure-21",

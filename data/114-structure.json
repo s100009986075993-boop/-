@@ -1423,7 +1423,7 @@
     "id": "114-structure-26",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下列何者載重分布,使懸臂梁固定端彎矩最大?",
     "options": [
       "(a)",
@@ -1442,7 +1442,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1453,7 +1453,7 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-26.webp",
@@ -1465,7 +1465,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "懸臂梁分佈載重與固定端彎矩",
+    "explanationSummary": "三種合力皆為 wL；圖 (b) 合力距固定端最遠，所以固定端彎矩最大。",
+    "explanationBatch": "2026-12-07-35",
+    "solution": "將分佈載重換成其圖下面積與形心。矩形 (a) 合力在 L/2；由零增至 2w 的三角形 (b) 合力在距固定端 2L/3；由 2w 減為零的 (c) 在 L/3。合力同為 wL，所以三者固定端彎矩的大小分別為 wL²/2、2wL²/3、wL²/3。",
+    "optionExplanations": [
+      "(a) 的力臂只有 L/2，小於圖 (b) 的 2L/3。",
+      "正確：(b) 的高載重端靠自由端，等合力下力臂最長。",
+      "(c) 的高載重端靠固定端，合力的力臂最短。",
+      "三者只在合力大小相同，作用點不同，因此固定端彎矩不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：分佈載重圖形面積、形心與等效力",
+        "url": "https://engineeringstatics.org/distributed-loads.html"
+      }
+    ]
   },
   {
     "id": "114-structure-27",
@@ -1825,7 +1852,7 @@
     "id": "114-structure-33",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "下圖為一偏心斜撐構架(Eccentrically Braced Frame)之示意圖,下列針對此類型鋼結構系統之敘述,何者正確?",
     "options": [
       "地震時會先在部位(i)處產生塑鉸(plastic hinge)",
@@ -1844,7 +1871,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國114年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/114-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1855,7 +1882,7 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-33.webp",
@@ -1867,7 +1894,38 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "偏心斜撐消能部位",
+    "explanationSummary": "圖 (ii) 是斜撐接點之間的連桿，為主要消能部位。",
+    "explanationBatch": "2026-12-07-35",
+    "solution": "辨識偏心斜撐不要只看是否有斜桿，要找斜撐力線在梁上的兩個分開接點。被兩點界定的 (ii) 梁中段為連桿，強震時藉剪切或彎曲的非彈性變形耗能；梁端、柱端和斜撐需配合容量設計，避免它們搶先出現不利破壞。",
+    "optionExplanations": [
+      "(i) 是柱旁梁端，並不是本圖預期最先進入非彈性的部位。",
+      "正確：(ii) 為兩斜撐上端接點之間的梁連桿，負責主要消能。",
+      "(iv) 是斜撐，預期傳遞軸力，而非設為先行降伏的消能段。",
+      "設連桿的目的之一是讓非彈性行為優先在連桿，不能據此說較容易發生斜撐挫屈。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 7,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：耐震設計規範第9章偏心斜撐連桿及設計解說",
+        "url": "https://www.nlma.gov.tw/uploads/files/ac7c3ad5045bd3c895bc12839750325d.pdf#page=22"
+      },
+      {
+        "title": "內政部國土署：建築物耐震設計規範及解說沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "114-structure-34",

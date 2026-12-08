@@ -18632,5 +18632,349 @@
         "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6174"
       }
     ]
+  },
+  "97-structure-29": {
+    "answerIndex": 2,
+    "chapter": "結構系統",
+    "chapterDetail": "耐震用途係數與救災醫院",
+    "explanationSummary": "題列以震後須維持救災功能的醫院作為 I＝1.5 的代表。",
+    "solution": "用途係數按震後機能與用途風險分類，不是看是否位於地下或名稱上有「醫院」。規範 §2.8 將符合條件的教學、區域、公立或政府指定醫院列為第一類；解說另說明急救功能及手術設備。題幹簡稱醫院，在本題選 C，實案要核對功能與適用版本。",
+    "optionExplanations": [
+      "活動中心可能是人群聚集場所，但不能只憑名稱採 1.5。",
+      "地下街不能因位於地下或人多而直接歸入第一類。",
+      "正確：題意以震後仍須維持急救機能的醫院代表第一類。",
+      "殯儀館不因名稱而列入震後救災所需的第一類。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "國土管理署：耐震設計規範及解說§2.8用途係數",
+        "url": "https://www.nlma.gov.tw/uploads/files/26e22debb8e2339ac04e410f8fa49b44.pdf#page=9"
+      }
+    ],
+    "regulation": "民國97年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。"
+  },
+  "97-structure-31": {
+    "answerIndex": 1,
+    "chapter": "結構系統",
+    "chapterDetail": "三種地震水準及性能目標",
+    "explanationSummary": "中小度地震須維持彈性；避免提前降伏的要求可能控制高韌性系統。",
+    "solution": "中小度地震的目標是避免結構先降伏；設計地震可容許塑性變形，但不得超過容許韌性；最大考量地震要求避免崩塌，可利用系統的韌性容量。高韌性系統在較大地震設計可用較大力折減，所以中小度地震保持彈性的下限反而可能決定其設計。",
+    "optionExplanations": [
+      "中小度地震宜保持結構體彈性，對應題列目標。",
+      "錯誤：將規範解說常見的控制情形寫反；各種韌性系統都要滿足此水準。",
+      "設計地震可進入塑性，但仍須控制韌性需求。",
+      "最大考量地震以防止崩塌為目標。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "國土管理署：耐震設計規範及解說第1章設計目標",
+        "url": "https://www.nlma.gov.tw/uploads/files/aecbe2d5916554a9631bacbc69b0f1b7.pdf#page=1"
+      }
+    ],
+    "regulation": "民國97年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。"
+  },
+  "98-structure-18": {
+    "answerIndex": 2,
+    "chapter": "結構系統",
+    "chapterDetail": "不同梁高及鋼柱連續板",
+    "explanationSummary": "柱內連續板要對準各梁翼板的傳力高程。",
+    "solution": "鋼梁彎矩在梁柱接頭可化作上下翼板的拉壓力偶。當梁高或標高不同，翼板集中力進入柱的高程也不同。需要設連續板時應按相應翼板高程建立直接傳力路徑，再檢核接合與柱側局部受力。",
+    "optionExplanations": [
+      "只在翼板外加鋼板，不能建立各翼板力傳入柱內的直接路徑。",
+      "交叉加勁與各梁翼板同高的直接傳力方式不同。",
+      "正確：柱內連續板和相應梁翼板同高，可承接翼板集中力。",
+      "加厚腹板與設連續板的補強功能不全相同，不能直接視為可替代。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "AISC 358：鋼梁柱翼板力與連續板補強",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/A358-16W.pdf#page=182"
+      }
+    ]
+  },
+  "98-structure-28": {
+    "answerIndex": 1,
+    "chapter": "結構系統",
+    "chapterDetail": "鋼柱續接位置與傳力",
+    "explanationSummary": "柱續接不宜以高需求的梁柱接頭作為優先位置。",
+    "solution": "柱續接有兩個問題：接合型式能否傳遞所需內力，以及位置會不會干擾高需求的梁柱接頭。不能只為施工方便在接頭處續接；柱淨高中段可以是題意中的候選位置，但並非每種鋼柱都必須在正中央續接。",
+    "optionExplanations": [
+      "經設計的全滲透銲或高強度螺栓接合，皆可為續接方式。",
+      "錯誤：梁柱接頭負責集中傳力，不是因此而優先選為續接處。",
+      "可比較內力與規範要求，選合宜的受力較小區域。",
+      "中段可能較合宜，但規範、內力及施工條件仍須個別核對。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "國土管理署：鋼骨鋼筋混凝土構造設計規範及解說第8章・鋼骨續接傳力例",
+        "url": "https://www.nlma.gov.tw/uploads/files/81a17efb5ef8039d7c320ff52282ebc0.pdf#page=13"
+      }
+    ],
+    "regulation": "民國98年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。"
+  },
+  "99-structure-25": {
+    "answerIndex": 1,
+    "chapter": "結構系統",
+    "chapterDetail": "窗台牆及短柱效應",
+    "explanationSummary": "窗台不在主要構造清單，卻可能限制柱的側向變形。",
+    "solution": "《建築法》第8條明列樓板和基礎為主要構造。當剛性窗台牆緊貼柱身，它會約束部分柱高，使層間位移主要由剩餘短柱段承擔，造成較大剪力需求。判斷要看有無實際接觸或足夠間隙，不可只依結構物名稱。",
+    "optionExplanations": [
+      "樓板屬主要構造，不符合題目前半。",
+      "正確：窗台不是第8條主要構造，但可能造成短柱效應。",
+      "天花板仍須考慮自身耐震固定，並非題列造成主結構短柱的來源。",
+      "基礎是第8條所列主要構造。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "國土管理署：窗台與短柱效應評估",
+        "url": "https://www.nlma.gov.tw/uploads/files/bb3513524dfc5cef717bccfde6c41666.pdf#page=38"
+      },
+      {
+        "title": "全國法規資料庫：建築法第8條主要構造",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=8"
+      }
+    ]
+  },
+  "99-structure-33": {
+    "answerIndex": 1,
+    "chapter": "結構系統",
+    "chapterDetail": "混凝土鹼性及鋼筋保護",
+    "explanationSummary": "水泥混凝土的孔隙液通常呈高鹼性，不是酸性。",
+    "solution": "水泥水化使混凝土孔隙液維持高 pH，促成鋼筋表面鈍化；碳化會降低 pH，並非表示未劣化的混凝土是酸性。其他選項按一般梁箍筋與柱搭接、竹節筋的考點判讀；現行細部仍須核對材料與構件用途，例如光面螺箍筋另有用途例外。",
+    "optionExplanations": [
+      "一般梁箍筋需妥善環繞並錨定於主筋配置，不能套到所有剪力鋼筋型式。",
+      "錯誤：正常混凝土孔隙液呈鹼性，非酸性。",
+      "柱主筋搭接宜避開預期塑鉸及高需求區，按耐震細部規定辦理。",
+      "依題意一般受力主筋用竹節筋；勿把措辭解成包含光面螺箍筋在內的全面禁止。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "美國聯邦公路管理局：混凝土鹼性與鋼筋腐蝕",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/98088/history.cfm"
+      }
+    ]
+  },
+  "100-structure-14": {
+    "answerIndex": 2,
+    "chapter": "結構系統",
+    "chapterDetail": "強柱弱梁及塑鉸機制",
+    "explanationSummary": "韌性構架以梁端優先發展非彈性變形，避免柱先破壞形成層機構。",
+    "solution": "強柱弱梁比較的是梁柱接頭兩側構件抗彎強度，不是直接比構件尺寸。若同層柱上下端先形成塑鉸，可能形成層機構；若在預計的梁端區域降伏，並有適當剪力設計和圍束細部，則可藉反覆轉動耗能。",
+    "optionExplanations": [
+      "替代傳力路徑有利，但靜不定度並非安全性的唯一判準。",
+      "設置符合規定的箍筋有助圍束與塑鉸變形能力。",
+      "錯誤：強梁弱柱顛倒了 RC 韌性構架的容量設計原則。",
+      "預定部位的塑鉸可耗能，不是讓接頭核心剪壞。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "國土管理署：建築技術規則建築構造編第410、411條",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6174"
+      }
+    ],
+    "regulation": "民國100年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。"
+  },
+  "102-structure-20": {
+    "answerIndex": 0,
+    "chapter": "結構系統",
+    "chapterDetail": "耐震用途係數及震災避難校舍",
+    "explanationSummary": "I＝1.50 的校舍條件是供震災避難使用。",
+    "solution": "規範 §2.8 按震後必要機能分類。供震災避難的國中、小學校舍採第一類；一般人群聚集空間則按用途、規模、比例或主管機關認定判斷，不能將所有學校、集會、商業或交通建物直接歸為 1.50。官方 A 簡寫校舍，應連同完整用途條件記憶。",
+    "optionExplanations": [
+      "依官方答案選 A；規範完整條件是供震災避難使用。",
+      "幼兒園、集會堂、活動中心不能單靠名稱一律採 1.50。",
+      "餐廳、百貨、電影院須按聚集用途及其規模等條件判定。",
+      "車站與航運站並非一律 1.50；若有特殊緊急機能須依規範細查。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "國土管理署：耐震設計規範及解說§2.8用途係數",
+        "url": "https://www.nlma.gov.tw/uploads/files/26e22debb8e2339ac04e410f8fa49b44.pdf#page=9"
+      }
+    ],
+    "regulation": "民國102年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。"
+  },
+  "110-structure-16": {
+    "answerIndex": 2,
+    "chapter": "耐震設計",
+    "chapterDetail": "偏心斜撐連桿",
+    "explanationSummary": "圖中兩斜撐上端之間的短梁段 c 是消能連桿。",
+    "solution": "先找斜撐在同一梁上的接點。兩斜撐不匯在同一點，而在梁上留下短段 c，即連桿。強震時預期它先發展穩定的非彈性剪切或彎曲變形，其他構件按連桿可發展強度設計；短連桿偏剪切主導，較長者可能偏彎曲主導。",
+    "optionExplanations": [
+      "a 為柱，提供整體支承及傳力，不是指定的連桿。",
+      "b 為連桿以外的梁段，須配合把非彈性變形集中在連桿。",
+      "正確：c 是兩斜撐接點之間的短梁段，設計為先降伏消能。",
+      "d 為斜撐，主要經軸力把樓層側力傳至連桿，不應以先挫屈作為此系統的預定機制。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "內政部國土署：耐震設計規範第9章偏心斜撐連桿及設計解說",
+        "url": "https://www.nlma.gov.tw/uploads/files/ac7c3ad5045bd3c895bc12839750325d.pdf#page=22"
+      },
+      {
+        "title": "內政部國土署：建築物耐震設計規範及解說沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ],
+    "regulation": "民國110年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。"
+  },
+  "110-structure-39": {
+    "answerIndex": 2,
+    "chapter": "耐震設計",
+    "chapterDetail": "梁柱接頭的韌性與塑鉸位置",
+    "explanationSummary": "局部減弱梁翼或補強柱面附近，都可用來使非彈性變形離開脆弱接合區。",
+    "solution": "A 在距柱面一段距離的梁翼局部削切，使該梁段優先降伏；B 在接頭附近補強，讓相鄰未補強梁段成為優先降伏區。兩者方向看似相反，卻都藉由調整相對強度，避免大塑性變形集中於柱面附近接合細部，以維持反覆變形所需的韌性。",
+    "optionExplanations": [
+      "是否省料或省工依細部而異，不是兩圖共通的設計目標。",
+      "B 有局部補強，但 A 反而局部削弱梁翼；共同目的不是把所有部位都變強。",
+      "正確：兩者均藉由安排降伏位置，讓接頭具備所需反覆變形能力。",
+      "施工難易不等同於接頭的耐震韌性，是否改善視工法而定。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "AISC 358-16 第5章：削切梁翼接頭與塑鉸位置",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/A358-16W.pdf#page=189"
+      },
+      {
+        "title": "AISC 358-22：側板補強接頭與塑鉸位置",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a358-22w.pdf#page=127"
+      }
+    ],
+    "regulation": "民國110年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。"
+  },
+  "111-structure-01": {
+    "answerIndex": 1,
+    "chapter": "結構力學",
+    "chapterDetail": "應力應變與彈性模數",
+    "explanationSummary": "初始線段斜率為 150 MPa÷0.003＝50 GPa。",
+    "solution": "彈性模數 E 是圖形起點附近線彈性段的應力增量除以應變增量。取原點至折點，應力由 0 到 150 MPa、應變由 0 到 0.003；得到 50,000 MPa＝50 GPa。後段水平與硬化區不是線彈性段，250 MPa 則是圖上的峰值應力。",
+    "optionExplanations": [
+      "25 GPa 不是初始線段的斜率，代入 0.003 時只會得到 75 MPa。",
+      "正確：150÷0.003＝50,000 MPa，再除以 1,000 即 50 GPa。",
+      "150 MPa 是折點應力，尚未除以該點應變。",
+      "250 MPa 是峰值應力，不能當作初始斜率。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare：應力—應變初始線性斜率",
+        "url": "https://live.ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec15.pdf#page=3"
+      }
+    ]
+  },
+  "111-structure-13": {
+    "answerIndex": 0,
+    "chapter": "結構力學",
+    "chapterDetail": "歐拉柱挫屈與有效長度",
+    "explanationSummary": "固定－側向受限可轉動最高；兩端可轉動其次；固定－自由最低。",
+    "solution": "圖中柱1底部鉸接且柱頂側向受限、可轉動，理想 K＝1；柱2底固定、頂自由，K＝2；柱3底固定且柱頂側向受限、可轉動，K 約 0.70。相同 E、I、L 下，Pcr＝π²EI/(KL)²。有效長度最短的柱3最大，柱1其次，柱2最小。",
+    "optionExplanations": [
+      "正確：K3＜K1＜K2，所以 P3＞P1＞P2。",
+      "錯把側向受限且柱腳固定的柱3排到最後。",
+      "柱2頂端自由，有效長度最長，不是最大。",
+      "雖判出柱3最大，卻把柱2和柱1的先後顛倒。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare：柱端條件與彈性挫屈有效長度",
+        "url": "https://ocw.mit.edu/courses/2-002-mechanics-and-materials-ii-spring-2004/9aebe9fc6669d928aa716a5033cc9c9f_lab_1_s04.pdf#page=5"
+      }
+    ]
+  },
+  "111-structure-25": {
+    "answerIndex": 2,
+    "chapter": "耐震設計",
+    "chapterDetail": "勁度質量與基本振動週期",
+    "explanationSummary": "降低 E 或加長首層柱，會降低側向勁度並延長基本週期。",
+    "solution": "單自由度可用 T＝2π√(m/k) 建立直覺；圖示多層構架則由整體質量及勁度分布決定。I 增大會使構架更硬；E 降低使其變軟；在其他條件不變時，加長首層柱也降低首層側向勁度。減少第三層重量相當於減少該層質量，不是延長週期的改變。",
+    "optionExplanations": [
+      "②使週期增加，但④減輕頂層質量，不是延長週期。",
+      "①增大勁度、④減少質量，兩者都不使週期延長。",
+      "正確：②降低 E，③加長首層柱，均降低側向勁度。",
+      "③會延長週期，但①增加 I 會提高側向勁度。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "FEMA P-749：質量、勁度分布與建築物基本週期",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_earthquake-resistant-design-concepts_p-749.pdf#page=87"
+      }
+    ]
+  },
+  "112-structure-08": {
+    "answerIndex": 1,
+    "chapter": "結構力學",
+    "chapterDetail": "串並聯軸向變位",
+    "explanationSummary": "上柱縮短 0.3PL/(AE)，下方兩柱並聯縮短 0.5PL/(AE)。",
+    "solution": "讀圖可知上柱長 0.6L、軸向剛度參數 2AE，承受全部 P，縮短 3PL/(10AE)。下方剛體對稱受力且不轉動，兩根長 L、各為 AE 的柱同沉降，各分 P/2，因此下段縮短 PL/(2AE)。頂端總位移為兩段相加，即 4PL/(5AE)，方向向下。分母請讀為整體 5AE。",
+    "optionExplanations": [
+      "PL/(AE) 不是上段 0.3 與下段 0.5 兩項之和。",
+      "正確：3/10＋1/2＝4/5，上端向下位移。",
+      "3PL/(2AE) 高估變位；下段不可忽略兩根柱共同分載。",
+      "3PL/(5AE) 不等於上、下兩段的變位總和。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare：軸向桿件力—變位關係",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec08.pdf#page=3"
+      }
+    ]
+  },
+  "114-structure-26": {
+    "answerIndex": 1,
+    "chapter": "結構力學",
+    "chapterDetail": "懸臂梁分佈載重與固定端彎矩",
+    "explanationSummary": "三種合力皆為 wL；圖 (b) 合力距固定端最遠，所以固定端彎矩最大。",
+    "solution": "將分佈載重換成其圖下面積與形心。矩形 (a) 合力在 L/2；由零增至 2w 的三角形 (b) 合力在距固定端 2L/3；由 2w 減為零的 (c) 在 L/3。合力同為 wL，所以三者固定端彎矩的大小分別為 wL²/2、2wL²/3、wL²/3。",
+    "optionExplanations": [
+      "(a) 的力臂只有 L/2，小於圖 (b) 的 2L/3。",
+      "正確：(b) 的高載重端靠自由端，等合力下力臂最長。",
+      "(c) 的高載重端靠固定端，合力的力臂最短。",
+      "三者只在合力大小相同，作用點不同，因此固定端彎矩不同。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "Engineering Statics：分佈載重圖形面積、形心與等效力",
+        "url": "https://engineeringstatics.org/distributed-loads.html"
+      }
+    ]
+  },
+  "114-structure-33": {
+    "answerIndex": 1,
+    "chapter": "耐震設計",
+    "chapterDetail": "偏心斜撐消能部位",
+    "explanationSummary": "圖 (ii) 是斜撐接點之間的連桿，為主要消能部位。",
+    "solution": "辨識偏心斜撐不要只看是否有斜桿，要找斜撐力線在梁上的兩個分開接點。被兩點界定的 (ii) 梁中段為連桿，強震時藉剪切或彎曲的非彈性變形耗能；梁端、柱端和斜撐需配合容量設計，避免它們搶先出現不利破壞。",
+    "optionExplanations": [
+      "(i) 是柱旁梁端，並不是本圖預期最先進入非彈性的部位。",
+      "正確：(ii) 為兩斜撐上端接點之間的梁連桿，負責主要消能。",
+      "(iv) 是斜撐，預期傳遞軸力，而非設為先行降伏的消能段。",
+      "設連桿的目的之一是讓非彈性行為優先在連桿，不能據此說較容易發生斜撐挫屈。"
+    ],
+    "batch": "2026-12-07-35",
+    "extraSources": [
+      {
+        "title": "內政部國土署：耐震設計規範第9章偏心斜撐連桿及設計解說",
+        "url": "https://www.nlma.gov.tw/uploads/files/ac7c3ad5045bd3c895bc12839750325d.pdf#page=22"
+      },
+      {
+        "title": "內政部國土署：建築物耐震設計規範及解說沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ],
+    "regulation": "民國114年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。"
   }
 }
