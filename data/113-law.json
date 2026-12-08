@@ -977,7 +977,7 @@
     "id": "113-law-15",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築執照",
     "question": "依建築物部分使用執照核發辦法,所稱建築工程部分完竣,下列敘述何者錯誤?",
     "options": [
       "二幢以上建築物,其中任一幢業經全部施工完竣",
@@ -997,7 +997,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年考題；考試年與截至2026-12-08的適用規定，就本題引述條件無異；法規其他條文版本不一定相同。",
     "image": "assets/113-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1008,13 +1008,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工程部分完竣的判定",
+    "explanationSummary": "第3條的建築面積門檻是8,000平方公尺，不是6,000平方公尺。",
+    "explanationBatch": "2026-12-07-52",
+    "solution": "建築工程部分完竣可依不同情形判定：多幢中一幢全部完成、連棟中一棟完成，或達法定高度、樓層或建築面積門檻而自指定樓層至基地地面均已完工。另須檢視可否獨立使用；「部分完竣」不是自動取得部分使用執照。",
+    "optionExplanations": [
+      "多幢建築中一幢全部完成，屬第3條所列。",
+      "連棟式建築物中一棟完成，也屬列舉。",
+      "36公尺或12層的門檻與自該樓層至地面各層完工的條件相符。",
+      "把建築面積門檻由8,000誤改為6,000平方公尺。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物部分使用執照核發辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070146&flno=3",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物部分使用執照核發辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070146"
+      }
+    ]
   },
   {
     "id": "113-law-16",
@@ -1962,7 +1994,7 @@
     "id": "113-law-34",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙建築物",
     "question": "建築技術規則有關無障礙建築物之規定,下列敘述何者錯誤?",
     "options": [
       "新建或增建建築物,應依規定設置無障礙設施,但供住宅使用之公寓大廈專有及約定專用部分者, 不在此限",
@@ -1982,7 +2014,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年考題；《建築技術規則》建築設計施工編所引條文的本題考點與截至2026-12-08的規定一致。",
     "image": "assets/113-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1993,13 +2025,55 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙設置的面積例外",
+    "explanationSummary": "非公共建築物的基地面積例外是未達150平方公尺，不是200平方公尺。",
+    "explanationBatch": "2026-12-07-52",
+    "solution": "先依第167條排除公共建築物，再分別看基地面積未達150平方公尺，或每棟每層樓地板面積均未達100平方公尺。命中例外不代表地面層可省略無障礙通路；一般設置情形還可對照第167條之2直通樓梯及第167條之4共用浴室。",
+    "optionExplanations": [
+      "住宅公寓大廈的專有及約定專用部分是例外，不等於所有共用部分都免設。",
+      "基地門檻誤寫200平方公尺，也不能省略非公共建築物這個適用條件。",
+      "設置的直通樓梯至少要有一座無障礙樓梯，見第167條之2。",
+      "有共用浴室時每幢至少一處無障礙浴室，見第167條之4。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第167條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第167-2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167-2",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第167-4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167-4",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "113-law-35",
@@ -3581,7 +3655,7 @@
     "id": "113-law-67",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範規定,無障礙坡道至少每高差多少公分,應設置150 公分以上且坡度不得大於1/50 之平台?",
     "options": [
       "60",
@@ -3601,7 +3675,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年考題；適用108年7月1日生效、109年5月11日勘誤版《建築物無障礙設施設計規範》，截至2026-12-08仍為國土管理署所列最新版。",
     "image": "assets/113-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3612,13 +3686,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坡道中間平台的垂直高差",
+    "explanationSummary": "坡道每上升至少達75公分即須有中間平台，且平台長度至少150公分、坡度不得大於1/50。",
+    "explanationBatch": "2026-12-07-52",
+    "solution": "206.3.2同時規定高差、平台長度與平台坡度。75公分看的是垂直高差，不是坡道水平長度；150公分是中間平台最短長度，1/50是平台坡度上限，不是坡道本身允許的坡度。",
+    "optionExplanations": [
+      "可在更早處設平台，但60公分不是此款明定的高差值。",
+      "75公分是坡道高差的門檻。",
+      "若等到高差90公分才必設，已超過75公分。",
+      "高差100公分才設平台同樣超過75公分門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 7,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範206節",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=26",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫｜無障礙設施設計規範授權依據：建築設計施工編第167條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "113-law-68",

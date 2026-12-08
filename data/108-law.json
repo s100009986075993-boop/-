@@ -400,7 +400,7 @@
     "id": "108-law-08",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依據建築法之規定,建築物之新建、增建、改建及修建,應請領那一種建築執照?",
     "options": [
       "使用執照",
@@ -420,7 +420,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年考題；考試年與截至2026-12-08的適用規定，就本題引述條件無異；法規其他條文版本不一定相同。",
     "image": "assets/108-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -431,19 +431,51 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第25、28條：四類建築執照",
+    "explanationSummary": "新建、增建、改建、修建，依第28條均屬建造執照。",
+    "explanationBatch": "2026-12-07-52",
+    "solution": "第28條以工程階段及標的區分建造、雜項、使用、拆除四種執照。四類建造行為集中於第一款的建造執照；雜項工作物、完成後使用、拆除各是其他款。若另有法定免辦或特別規定，再依個別條件檢視。",
+    "optionExplanations": [
+      "使用執照對應完工後的使用，並非新建等行為的許可。",
+      "拆除執照管理拆除，非題問四類建造行為。",
+      "雜項執照對應雜項工作物。",
+      "新建、增建、改建、修建屬建造執照。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "108-law-09",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,有關建築物強制拆除之規定,下列敘述何者錯誤?",
     "options": [
       "施工中建築物妨礙都市計畫者,必要時得強制拆除",
@@ -463,7 +495,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年考題；考試年與截至2026-12-08的適用規定，就本題引述條件無異；法規其他條文版本不一定相同。",
     "image": "assets/108-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -474,13 +506,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第58、86、93條：拆除與復工處置",
+    "explanationSummary": "擅自復工經制止不從的罰金上限是三萬元，不是三萬元以上。",
+    "explanationBatch": "2026-12-07-52",
+    "solution": "第58條處理施工中違規，例如妨礙都市計畫、主要構造與核准不符，必要時得強制拆除。第86條對擅自建造也有此權限。已被勒令停工而擅復工、經制止不從則是第93條：強制拆除或恢復原狀，並可判徒刑、拘役，或科或併科三萬元以下罰金。",
+    "optionExplanations": [
+      "妨礙都市計畫屬第58條列舉，必要時得拆。",
+      "擅自建造按第86條第一款，必要時得拆。",
+      "將「以下」反寫成「以上」，也錯把併科表述成必然。",
+      "主要構造、位置、高度或面積不符核定，是第58條列舉情形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "108-law-10",
@@ -765,7 +829,7 @@
     "id": "108-law-15",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "下列何者非建築法所稱之雜項工作物?",
     "options": [
       "地下儲藏庫",
@@ -785,7 +849,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年考題；考試年與截至2026-12-08的適用規定，就本題引述條件無異；法規其他條文版本不一定相同。",
     "image": "assets/108-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -796,13 +860,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第7條：雜項工作物辨識",
+    "explanationSummary": "地下儲藏庫、機械遊樂設施與瞭望臺皆在第7條列舉；分間牆不在該類。",
+    "explanationBatch": "2026-12-07-52",
+    "solution": "本題按建築法定義辨識，不能因構件事後增作就當成雜項。分間牆是建築內的空間分隔，變更可能屬室內裝修，仍要按個案涉及的構造、防火及其他規定查核。",
+    "optionExplanations": [
+      "地下儲藏庫明列於第7條。",
+      "機械遊樂設施明列於第7條，另有專門的使用管理。",
+      "分間牆不是本法第7條的雜項工作物。",
+      "瞭望臺明列於第7條。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "108-law-16",

@@ -737,7 +737,7 @@
     "id": "104-law-14",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定建築物施工時,下列何者得於竣工後修正竣工圖報驗,免辦理變更設計?",
     "options": [
       "變更結構樑平面位置",
@@ -757,7 +757,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國104年考題；考試年與截至2026-12-08的適用規定，就本題引述條件無異；法規其他條文版本不一定相同。",
     "image": "assets/104-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -768,13 +768,45 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第39條：得竣工一次報驗之變更",
+    "explanationSummary": "單純變更立面窗尺寸，且符合第39條但書，得竣工後補具圖說一次報驗。",
+    "explanationBatch": "2026-12-07-52",
+    "solution": "施工前或施工中變更圖說原則應辦變更設計；同時符合不變更主要構造或位置、不增加高度或面積、不變更建築物設備內容或位置，才可竣工補圖報驗。C按題意為單純立面尺寸；實際仍須檢查採光、防火及結構等條件。",
+    "optionExplanations": [
+      "結構梁屬主要構造，移位不合但書。",
+      "一般高度變更不能當成立面小修；條文具體限制為不得增加高度，還要同時符合其他要件。",
+      "按題意未改主要構造或設備、也未增高增面積，故可一次報驗。",
+      "昇降機屬設備，移位不符但書。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "104-law-15",

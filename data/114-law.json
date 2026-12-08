@@ -848,7 +848,7 @@
     "id": "114-law-12",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築使用管理",
     "question": "依建築物使用類組及變更使用辦法規定,有關變更使用執照相關期限,下列敘述何者錯誤?",
     "options": [
       "建築物申請變更使用經主管建築機關審查合格後,其須施工者,發給同意變更文件時應核定施工期限,最長不得超過2 年",
@@ -868,7 +868,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國114年考題；考試年與截至2026-12-08的適用規定，就本題引述條件無異；法規其他條文版本不一定相同。",
     "image": "assets/114-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -879,13 +879,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "變更使用期限與附期限停車同意",
+    "explanationSummary": "鄰地所有權人得出具有期限的土地使用權同意書；主管機關應核發相應期限的文件。",
+    "explanationBatch": "2026-12-07-52",
+    "solution": "第9條先分須施工與不須施工：須施工核發同意變更文件時先核定施工期限，最長兩年；因故可在期滿前申請一次六個月展期。若須在鄰地增設停車，另有附期限同意及核發相應期限文件的規定，不應與施工期限混為一談。",
+    "optionExplanations": [
+      "須施工案件最初核定的施工期限最長兩年。",
+      "需在期滿前申請，六個月且以一次為限。",
+      "未依法申請展期或展期屆滿仍未完工時，按條文的失效時點處理。",
+      "條文明定得出具附期限同意書，非不得。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物使用類組及變更使用辦法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070141&flno=9",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物使用類組及變更使用辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070141"
+      }
+    ]
   },
   {
     "id": "114-law-13",
@@ -1009,7 +1041,7 @@
     "id": "114-law-15",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築",
     "question": "依山坡地建築管理辦法規定,有關從事山坡地建築,下列敘述何者錯誤?",
     "options": [
       "本辦法所稱山坡地係指直轄市、縣(市)政府依山坡地保育利用條例第3 條規定劃定,報請當地都市計畫委員會核定公告之公、私有土地",
@@ -1029,7 +1061,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國114年考題；考試年與截至2026-12-08的適用規定，就本題引述條件無異；法規其他條文版本不一定相同。",
     "image": "assets/114-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1040,13 +1072,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "山坡地公告與執照申請程序",
+    "explanationSummary": "山坡地的法定公告是報請行政院核定，不是由當地都市計畫委員會核定。",
+    "explanationBatch": "2026-12-07-52",
+    "solution": "依山坡地建築管理辦法第2條辨認法定劃定及核定機關，第3條辨認雜項、建造執照程序，第7條則關乎雜項施工安全。核定坡地範圍、執照的地方主管機關及施工管制是不同權責。",
+    "optionExplanations": [
+      "錯在所列核定機關；本辦法所指公、私有土地應依法劃定報請行政院核定公告。",
+      "一般依先申請雜項執照、再申請建造執照的順序辦理。",
+      "地方政府認定確須合併施工時，得併同申請。",
+      "雜項工程的安全防護另有列舉，不能因兩照併辦而省略。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜山坡地建築管理辦法第2、3、7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070131",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：山坡地建築管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070131"
+      }
+    ]
   },
   {
     "id": "114-law-16",
@@ -1844,7 +1908,7 @@
     "id": "114-law-32",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙建築物",
     "question": "依建築技術規則,有關無障礙設施之規定,下列敘述何者錯誤?",
     "options": [
       "建築物依相關法令規定免裝設衛生設備者,除使用類組為H-2 組住宅或集合住宅外,仍應於每戶內設置至少1 處無障礙廁所盥洗室",
@@ -1864,7 +1928,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國114年考題；《建築技術規則》建築設計施工編所引條文的本題考點與截至2026-12-08的規定一致。",
     "image": "assets/114-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1875,13 +1939,60 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙設施的觸發條件",
+    "explanationSummary": "第167條之3以依法應裝設衛生設備為起點，並非免裝的建築一律還要每戶設無障礙廁所。",
+    "explanationBatch": "2026-12-07-52",
+    "solution": "無障礙廁所盥洗室、浴室、觀眾席及停車位各有自己的適用要件。分別先查設備編衛生設備義務、是否有共用浴室、是否有固定席位，以及法定停車位數量；表列最低數量則隨規模或類組變化，不能全都當成每戶或每幢一套。",
+    "optionExplanations": [
+      "把「依法應裝設」改成「依法免裝設」，並將按幢計算錯說為每戶一處。",
+      "有共用浴室時，每幢至少一處無障礙浴室。",
+      "固定座椅場所至少一席，實際依第167條之5表累計。",
+      "有法定停車位時依第167條之6計算，至少一位且規模大時依分類提高。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第167-3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167-3",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第167-4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167-4",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第167-5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167-5",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第167-6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167-6",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "114-law-33",
@@ -4238,7 +4349,7 @@
     "id": "114-law-70",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙建築物",
     "question": "依建築技術規則規定,為便利行動不便者進出及使用建築物,新建或增建建築物,應依規定設置無障礙設施,下列敘述何者正確?",
     "options": [
       "獨棟或連棟建築物,該棟自地面層至最上層屬2 戶以上之不同單位且第2 層以上僅供住宅使用者, 不在此限",
@@ -4258,7 +4369,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國114年考題；《建築技術規則》建築設計施工編所引條文的本題考點與截至2026-12-08的規定一致。",
     "image": "assets/114-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4269,13 +4380,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅例外、地面通路與核准權責",
+    "explanationSummary": "供住宅使用的公寓大廈專有及約定專用部分屬第167條例外，但地面層仍應設無障礙通路。",
+    "explanationBatch": "2026-12-07-52",
+    "solution": "第167條先定新建增建原則，再列三種例外；獨棟或連棟要看是否整幢是同一住宅單位，基地規模要看150及100平方公尺。另有基地或用途等確有困難時的核准機制，核准者是當地主管建築機關，不是訂定技術規範的中央機關。",
+    "optionExplanations": [
+      "同一住宅單位才符合此款，不是兩戶以上。",
+      "住宅專有及約定專用部分符合例外，仍要注意地面無障礙通路。",
+      "非公共建築的門檻是基地未達150平方公尺或每棟每層均未達100平方公尺。",
+      "誤把當地主管建築機關的核准寫成中央核准。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 7,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第167條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "114-law-71",
@@ -4360,7 +4503,7 @@
     "id": "114-law-72",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範有關無障礙浴室設置浴缸規定,下列敘述何者錯誤?",
     "options": [
       "浴缸內側長度不得大於135 公分,浴缸外側距地板面高度50 公分至55 公分",
@@ -4380,7 +4523,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國114年考題；適用108年7月1日生效、109年5月11日勘誤版《建築物無障礙設施設計規範》，截至2026-12-08仍為國土管理署所列最新版。",
     "image": "assets/114-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4391,13 +4534,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "浴缸尺度、扶手與求助鈴",
+    "explanationSummary": "浴缸內側長度不得大於135公分；浴缸外側高度應40至45公分，不是50至55公分。",
+    "explanationBatch": "2026-12-07-52",
+    "solution": "605.3分辨長度及側邊高度；605.4按浴缸側向牆和出水側對向牆，各有扶手規定，沒有對向牆時按規範移至相應側邊；605.5另查求助鈴。不同無障礙設施的相近高度數字不能互用。",
+    "optionExplanations": [
+      "長度上限正確，但浴缸外側高度誤寫為50至55公分。",
+      "側向牆壁包含水平及垂直扶手要求。",
+      "有對向牆及無對向牆時，均應依條文安排可及的垂直扶手。",
+      "浴缸使用情境應設兩處求助鈴，依規範分配不同位置及高度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 8,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範605節",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=65",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫｜無障礙設施設計規範授權依據：建築設計施工編第167條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "114-law-73",

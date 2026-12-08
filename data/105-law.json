@@ -1099,7 +1099,7 @@
     "id": "105-law-25",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "下列何者違反建築法罰則最重處1 年以下有期徒刑?",
     "options": [
       "擅自承攬建築物之設計業務者,經勒令停止業務,其不遵從而繼續營業者",
@@ -1119,7 +1119,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年考題；考試年與截至2026-12-08的適用規定，就本題引述條件無異；法規其他條文版本不一定相同。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1130,13 +1130,45 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第85條：違法執業且不遵停業",
+    "explanationSummary": "擅自承攬設計後，經勒令停止仍繼續營業，符合第85條的一年以下有期徒刑要件。",
+    "explanationBatch": "2026-12-07-52",
+    "solution": "第85條有兩階段：擅攬設計、監造或承造先受停止業務命令與行政罰；不遵從而繼續營業，才有一年以下徒刑等刑罰。第86條處未領照擅為，第87條處未按圖施工，第91條之1處特定檢查簽證不實，皆不是題列的第85條成立情形。",
+    "optionExplanations": [
+      "具備擅承攬、經勒令停止、不遵仍營業三要件。",
+      "選項所述行為依第86條處置，不等於受命後繼續執業。",
+      "第87條處罰鍰、補辦，必要時勒令停工。",
+      "簽證不實另依第91條之1規定處理，不是本題的刑罰條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "105-law-26",
