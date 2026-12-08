@@ -304,7 +304,7 @@
     "id": "110-law-08",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "依建築法規定,二層以上建築物施工時,其施工部分距離道路境界線或基地境界線至少多少公尺以內者,應設置防止物體墜落之適當圍籬?",
     "options": [
       "1.5",
@@ -324,7 +324,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/110-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -335,13 +335,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防止物體墜落圍籬的距界條件",
+    "explanationSummary": "第66條的距界門檻是2.5 m，條文的精確用語是「不足」。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "建築法第66條要求二層以上建築物施工部分距道路或基地境界線不足二公尺半時，應設適當防墜圍籬；五層以上施工則另成一項觸發條件，不必再用前項距離縮限。原卷問門檻數字，選2.5 m；實務應按「不足」判定，並另遵施工場所的一般防護規定。",
+    "optionExplanations": [
+      "1.5 m 不是此條防墜圍籬距界門檻。",
+      "若用2.0 m作門檻，將漏掉距界2.0至未滿2.5 m的相應工地。",
+      "正確，選項數值為二公尺半；距離臨界應以法條原用語為準。",
+      "3.0 m 高於本條特定距界門檻；不代表其他防護要求一律不適用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 1,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第66條，墜落防護",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=66"
+      }
+    ]
   },
   {
     "id": "110-law-09",
@@ -476,7 +503,7 @@
     "id": "110-law-12",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依建築法規定,下列敘述何者正確?",
     "options": [
       "特種建築物得經直轄市、縣(市)主管建築機關之許可,不適用本法全部或一部之規定",
@@ -496,7 +523,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/110-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -507,13 +534,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特種建物許可與偏遠地區管理簡化",
+    "explanationSummary": "都市計畫以外或偏遠地區的建築管理可依法簡化，並非當然免除全部規定。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "建築法第99-1條允許該類地區管理簡化，得由縣政府擬訂辦法報內政部核定。另有兩組許可要分開：第98條的特種建築物由行政院許可；第99條的紀念性建物及指定港站範圍內的雜項工作物，則屬直轄市、縣市主管建築機關許可事項。據此選 B。",
+    "optionExplanations": [
+      "特種建築物適用第98條的行政院許可，不是選項所列地方建築機關。",
+      "正確，得依第99-1條簡化，並依核定內容看適用範圍。",
+      "紀念性建物列在第99條，許可權不在行政院。",
+      "第99條所列港站等範圍的雜項工作物，由地方主管建築機關許可，不是僅經中央目的事業主管機關即符合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第98、99及99-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "110-law-13",
@@ -605,7 +659,7 @@
     "id": "110-law-15",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依建築法規定,將建築物之一部分拆除,於原建築基地範圍內改造,而不增高或擴大面積者,屬於下列何者之建造行為?",
     "options": [
       "新建",
@@ -625,7 +679,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/110-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -636,13 +690,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "改建、增建、新建與修建",
+    "explanationSummary": "只拆部分、在原基地改造，而且不增高或增加面積，屬改建。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "依建築法第9條，先看拆除範圍，再看改造結果。本案不是全部拆後重作，排除該類新建；沒有增加高度或面積，排除增建；條文所稱修建另以指定構造項目的半數以上修理或變更為判準。題幹明示部分拆除及在原基地改造，適用第3款改建。",
+    "optionExplanations": [
+      "原建物僅一部分拆除，並不是新造或全部拆除後重行建築。",
+      "正確，符合第3款的部分拆除、原基地改造及不增高擴面積。",
+      "修建另看條文列舉構造與修變比例，不能和部分拆除改建直接換用。",
+      "增建關鍵在增加面積或高度，而題目明示兩者都不增加。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第9條，建造行為",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=9"
+      }
+    ]
   },
   {
     "id": "110-law-16",

@@ -1306,7 +1306,7 @@
     "id": "112-law-25",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築執照",
     "question": "依山坡地建築管理辦法第4 條,起造人申請雜項執照,下列何者非為必要檢附的文件?",
     "options": [
       "申請書、土地權利證明文件、工程圖樣及說明書",
@@ -1326,7 +1326,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/112-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1337,13 +1337,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "山坡地雜項執照的書圖文件",
+    "explanationSummary": "第4條未將建築物平面圖與立面圖另列為這一階段的必要檢附文件。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "山坡地申請雜項執照按管理辦法第4條準備申請書、土地權利證明、工程圖樣及說明書、水土保持計畫核定或免擬證明；應實施環評時再附審查通過文件。題目問此階段的清單，不能把建造執照所審的建築物圖面與雜項工程書圖直接當成同一組。",
+    "optionExplanations": [
+      "申請書、土地權利證明、工程圖樣及說明書是第1至3款明列文件。",
+      "正確，在此題指定的第4條中，沒有另列建築物平、立面圖。",
+      "水保計畫核定證明與免擬具證明是依法擇一檢附。",
+      "依規定應環評時才要附審查通過文件，該選項已說明此前提。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜山坡地建築管理辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070131&flno=4"
+      }
+    ]
   },
   {
     "id": "112-law-26",

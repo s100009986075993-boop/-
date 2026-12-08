@@ -863,7 +863,7 @@
     "id": "105-law-21",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "建築法中所定義之「改建」、「修建」,以及都市更新條例處理都市更新時所稱之「重建」、「整建」。下列敘述何者正確?",
     "options": [
       "建築物之基礎、樑柱、樓地板、屋架等,其中任何一種有過半之修理或變更即稱為重建",
@@ -883,7 +883,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/105-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -894,13 +894,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "改建、修建、重建與整建的法定區別",
+    "explanationSummary": "都市更新的整建包括改建、修建或充實設備，並改進區內公共設施。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "用建築法第9條先分辨建造行為：同一基地拆除一部分後不增高、不擴大地改造是改建；法條列舉構造中任一種有過半修理或變更是修建，兩者均為第28條所規範的建造行為。105年考時舊都市更新條例第4條的整建與重建則是都市更新處理方式，不能和建築法的單項行為直接劃等號。",
+    "optionExplanations": [
+      "列舉構造任一種有過半的修理或變更是修建，不是選項說的重建。",
+      "部分拆除、在原基地改造且未增高或擴大，是改建，不是修建。",
+      "修建與改建同屬建造執照的建造行為，不是拿雜項執照處理。",
+      "區內建物改修或充實設備並改進公共設施，符合整建定義。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第9條建造行為定義",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=9"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "105-law-22",
@@ -1845,7 +1876,7 @@
     "id": "105-law-38",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "私有土地及私有合法建築物所有權人依都市更新條例自行劃定更新單元,申請實施該地區之都市更新事業時,應經更新單元範圍內私有土地及私有合法建築物所有權人(X),並其所有土地總面積及合法建築物總樓地板面積(Y)均超過一定比例之同意方能報核,下列數據何者正確?",
     "options": [
       "X:1/2,Y:2/3",
@@ -1865,7 +1896,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/105-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1876,19 +1907,50 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊法未劃定地區事業計畫報核同意比",
+    "explanationSummary": "本題官方答案採舊第11條路徑：人數均超過三分之二，面積均超過四分之三。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "105年舊都市更新條例第22條第1項：在未劃定更新地區自行劃定單元的第11條路徑，兩類所有權人數均超過2/3，兩類所有權面積均超過3/4；另有面積同意均超過4/5時不計人數的舊例外。題面未明講是否已劃定，從官方 C 判讀採此路徑，不可把數字套給舊第10條所有案件。現行同類路徑則要分看第23條的申請及第37條事業計畫報核門檻。",
+    "optionExplanations": [
+      "人數及面積比率均低於官方答案所採的舊第11條報核門檻。",
+      "兩個比率均不是舊第11條的一般要求。",
+      "人數超過2/3、面積超過3/4符合考試所採路徑的通常規定。",
+      "人數符合，但面積應超過3/4而非3/5。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢｜都市更新條例99年5月12日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "105-law-39",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "都市更新計畫之擬定或變更,經審議通過者依規定交當地直轄市、縣(市)主管機關最多應於幾日內公告實施之?",
     "options": [
       "15",
@@ -1908,7 +1970,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/105-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1919,13 +1981,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊法交地方公告實施的期限",
+    "explanationSummary": "考時舊施行細則的特定交辦程序，期限是30日內公告實施。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "依105年適用的都市更新條例施行細則第3條，中央依舊條例第7條第2項逕辦、未涉及都市計畫擬定或變更而經審議通過者，交地方於30日內公告實施。題面省略前段條件；官方答案對應的是「多久內要公告」，與另條所定的公告持續期間是不同概念。現案須依現行條例及細則核對，不能直接沿用舊交辦起算。",
+    "optionExplanations": [
+      "15日不是舊細則第3條規定的交辦地方公告期限。",
+      "30日是本題所問特定程序的最遲公告實施期限。",
+      "60日已超過這一規定的期間。",
+      "90日也不是本程序的公告期限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢｜都市更新條例施行細則103年4月25日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003601?date=20140425"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070010"
+      }
+    ]
   },
   {
     "id": "105-law-40",

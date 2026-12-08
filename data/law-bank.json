@@ -27320,7 +27320,7 @@
     "id": "104-law-40",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "主管機關得於都市更新權利變換計畫書核定後,公告禁止土地及建築物之移轉、分割或設定負擔及建築物之改建、增建或新建及採取土石或變更地形。其禁止期限最長不得超過:",
     "options": [
       "2 年",
@@ -27340,7 +27340,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國104年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/104-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -27351,13 +27351,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "權利變換計畫核定後的禁限建處分",
+    "explanationSummary": "核定權利變換計畫後的權利處分及建築限制，公告期間最長二年。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "104年考時依舊《都市更新條例》第33條；現行移列第54條，二年上限相同。主管機關得限制土地、建築物移轉分割或設定負擔，以及改增新建或變更地形等；不影響權利變換實施者另有例外。別與更新地區劃定或變更後的一般建築限制混用。",
+    "optionExplanations": [
+      "二年是這項權利變換限制的法定最長期限。",
+      "一年半不是本條上限，不能混用別項土地程序期限。",
+      "一年未超過上限，但題目問最久可達多久。",
+      "六個月不是本條的最長公告禁止期。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢｜都市更新條例99年5月12日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "104-law-41",
@@ -27548,7 +27579,7 @@
     "id": "104-law-44",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "都市更新事業計畫,下列敘述何者錯誤?",
     "options": [
       "經核定發布實施應即公告30 日及通知更新範圍之相關人等",
@@ -27568,7 +27599,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國104年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/104-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -27579,19 +27610,54 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公開展覽、主管機關審議與核定公告",
+    "explanationSummary": "依原題採用的舊法順序，計畫擬訂或變更後、主管機關審議前才辦公開展覽。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "104年原題依舊《都市更新條例》第19條的文字，通常是計畫擬訂或變更後公開展覽30日，再送審議；核定發布後另須公告30日。取得全體私有權利人同意可將展期縮短為15日，整建或維護另有法定免辦條件。這裡是原題的展覽順序，不能忽略釋字709所涉正當程序要求。現行須另看第32、33條的公開展覽及聽證規則。",
+    "optionExplanations": [
+      "核定發布後的公告及通知是另一程序，30日符合考時所採條文。",
+      "把審議前的公開展覽寫成審議後，也寫成擬訂或變更前，故錯。",
+      "在仍須展覽的情形，全體私有權利人同意可將期間縮至15日。",
+      "舊條文對整建或維護且符合全體同意的事業列有免辦公聽會規定，不等同一律免聽證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢｜都市更新條例99年5月12日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      },
+      {
+        "title": "憲法法庭｜司法院釋字第709號",
+        "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=100&id=310890&rn=11376"
+      }
+    ]
   },
   {
     "id": "104-law-45",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例,更新地區內之土地及建築物,依規定得減免稅捐,下列何者非其規定?",
     "options": [
       "更新期間,土地無法使用者,免徵地價稅",
@@ -27611,7 +27677,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國104年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/104-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -27622,13 +27688,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "更新期間及更新後的兩類稅捐",
+    "explanationSummary": "更新後房屋稅按規定減半徵收二年，不是完全免徵二年。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "104年考時適用舊《都市更新條例》第46條。更新中土地不能使用原則免徵地價稅，仍能用者減半；更新後地價稅和房屋稅均減半二年。現行第67條保留這項原則，另有符合條件的房屋稅減半延長規定，不能將延長減半誤解為免稅。",
+    "optionExplanations": [
+      "土地於更新期間無法使用時原則免徵地價稅；可歸責於土地所有權人而未依進度辦理者另有規定。",
+      "仍能繼續使用的土地在更新期間原則減半課徵地價稅。",
+      "更新完成後是房屋稅減半而非免徵，故本項錯誤。",
+      "更新後地價稅減半期間為二年，符合規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢｜都市更新條例99年5月12日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "104-law-46",
@@ -30167,7 +30264,7 @@
     "id": "105-law-21",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "建築法中所定義之「改建」、「修建」,以及都市更新條例處理都市更新時所稱之「重建」、「整建」。下列敘述何者正確?",
     "options": [
       "建築物之基礎、樑柱、樓地板、屋架等,其中任何一種有過半之修理或變更即稱為重建",
@@ -30187,7 +30284,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/105-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -30198,13 +30295,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "改建、修建、重建與整建的法定區別",
+    "explanationSummary": "都市更新的整建包括改建、修建或充實設備，並改進區內公共設施。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "用建築法第9條先分辨建造行為：同一基地拆除一部分後不增高、不擴大地改造是改建；法條列舉構造中任一種有過半修理或變更是修建，兩者均為第28條所規範的建造行為。105年考時舊都市更新條例第4條的整建與重建則是都市更新處理方式，不能和建築法的單項行為直接劃等號。",
+    "optionExplanations": [
+      "列舉構造任一種有過半的修理或變更是修建，不是選項說的重建。",
+      "部分拆除、在原基地改造且未增高或擴大，是改建，不是修建。",
+      "修建與改建同屬建造執照的建造行為，不是拿雜項執照處理。",
+      "區內建物改修或充實設備並改進公共設施，符合整建定義。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第9條建造行為定義",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=9"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "105-law-22",
@@ -31149,7 +31277,7 @@
     "id": "105-law-38",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "私有土地及私有合法建築物所有權人依都市更新條例自行劃定更新單元,申請實施該地區之都市更新事業時,應經更新單元範圍內私有土地及私有合法建築物所有權人(X),並其所有土地總面積及合法建築物總樓地板面積(Y)均超過一定比例之同意方能報核,下列數據何者正確?",
     "options": [
       "X:1/2,Y:2/3",
@@ -31169,7 +31297,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/105-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -31180,19 +31308,50 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊法未劃定地區事業計畫報核同意比",
+    "explanationSummary": "本題官方答案採舊第11條路徑：人數均超過三分之二，面積均超過四分之三。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "105年舊都市更新條例第22條第1項：在未劃定更新地區自行劃定單元的第11條路徑，兩類所有權人數均超過2/3，兩類所有權面積均超過3/4；另有面積同意均超過4/5時不計人數的舊例外。題面未明講是否已劃定，從官方 C 判讀採此路徑，不可把數字套給舊第10條所有案件。現行同類路徑則要分看第23條的申請及第37條事業計畫報核門檻。",
+    "optionExplanations": [
+      "人數及面積比率均低於官方答案所採的舊第11條報核門檻。",
+      "兩個比率均不是舊第11條的一般要求。",
+      "人數超過2/3、面積超過3/4符合考試所採路徑的通常規定。",
+      "人數符合，但面積應超過3/4而非3/5。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢｜都市更新條例99年5月12日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "105-law-39",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "都市更新計畫之擬定或變更,經審議通過者依規定交當地直轄市、縣(市)主管機關最多應於幾日內公告實施之?",
     "options": [
       "15",
@@ -31212,7 +31371,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/105-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -31223,13 +31382,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊法交地方公告實施的期限",
+    "explanationSummary": "考時舊施行細則的特定交辦程序，期限是30日內公告實施。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "依105年適用的都市更新條例施行細則第3條，中央依舊條例第7條第2項逕辦、未涉及都市計畫擬定或變更而經審議通過者，交地方於30日內公告實施。題面省略前段條件；官方答案對應的是「多久內要公告」，與另條所定的公告持續期間是不同概念。現案須依現行條例及細則核對，不能直接沿用舊交辦起算。",
+    "optionExplanations": [
+      "15日不是舊細則第3條規定的交辦地方公告期限。",
+      "30日是本題所問特定程序的最遲公告實施期限。",
+      "60日已超過這一規定的期間。",
+      "90日也不是本程序的公告期限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢｜都市更新條例施行細則103年4月25日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003601?date=20140425"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070010"
+      }
+    ]
   },
   {
     "id": "105-law-40",
@@ -34311,7 +34501,7 @@
     "id": "106-law-24",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "都市更新事業計畫範圍內重建區段之土地,經多少比例土地及全體土地及合法建築物所有權人同意者,得以協議合建?",
     "options": [
       "100%",
@@ -34331,7 +34521,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/106-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -34342,13 +34532,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "全體協議合建與混合實施的區別",
+    "explanationSummary": "依舊第25條，本題問全體所有權人同意的協議合建，答案是100%。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "106年舊都市更新條例第25條以權利變換為重建區段的原則，例外包括全體土地及合法建物所有權人同意的協議合建；現行相對應第43條。未全體同意時，舊第25-1條另有依兩類面積都超過4/5就同意部分合建的路徑，現行相對應第44條。不是說只達部分門檻便讓不同意者同時參加全體合建。",
+    "optionExplanations": [
+      "100%對應全體所有權人同意，符合本題設定。",
+      "90%仍未達全體同意。",
+      "另一路徑用的是兩類面積都超過80%，並非全體合建，且等於80%也不是超過。",
+      "75%不是全體同意，也不足以代替部分合建的舊法門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢｜都市更新條例99年5月12日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "106-law-25",
@@ -34965,7 +35186,7 @@
     "id": "106-law-37",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例規定,更新地區範圍內之公共設施保留地,當其全部建築容積已移轉至其他建築基地使用者,原為私有之土地應登記為:",
     "options": [
       "原有土地所有人",
@@ -34985,7 +35206,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/106-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -34996,13 +35217,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "容積全部移轉後的私有送出土地登記",
+    "explanationSummary": "私有送出土地的建築容積全部移出後，依法應登記為公有。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "106年舊都市更新條例第45條規範更新地區公共設施保留地等的容積移出；符合規定且容積全部移出後，原私有土地應登記為公有，現行第66條延續此結果。關鍵是全部完成移出，不能把只移出一部分、仍在申請或只因位於更新地區的案件混用。",
+    "optionExplanations": [
+      "全部移出後，不能由原所有權人維持原登記。",
+      "實施者身分並不使其取得這筆送出土地。",
+      "正確，全部移出後原私有土地依法登記為公有。",
+      "不是由更新單元其他土地所有權人共有。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢｜都市更新條例99年5月12日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "106-law-38",
@@ -40956,7 +41208,7 @@
     "id": "108-law-02",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築執照",
     "question": "依山坡地建築管理辦法規定,若非屬雜項執照併建造執造申請之山坡地,必須取得何種文件,始得申請建造執照?",
     "options": [
       "環境影響評估報告書",
@@ -40976,7 +41228,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/108-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -40987,13 +41239,40 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "山坡地雜項工程完成後的申建門檻",
+    "explanationSummary": "分開申請的山坡地建築，要先取得雜項工程使用執照，才可申請建造執照。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "《山坡地建築管理辦法》第3條將雜項執照與建造執照分成先後階段。按第9條，先做完雜項工程、查驗合格並領得雜項工程使用執照，始能提出建造執照申請。農舍或經地方政府認定需併同施工等得併申請的案件另有例外，而本題明確排除併申請。",
+    "optionExplanations": [
+      "環評文件可能是上游應備文件，但不能證明雜項工程已完工合格。",
+      "水土保持計畫屬另一審查事項，不代替工程查驗後的執照。",
+      "雜項執照是施工前許可，不能和施工完成後的使用執照混用。",
+      "正確，分階段申請時須取得雜項工程使用執照才進入建造執照申請。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜山坡地建築管理辦法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070131&flno=9"
+      }
+    ]
   },
   {
     "id": "108-law-03",
@@ -41723,7 +42002,7 @@
     "id": "108-law-14",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "使用管理",
     "question": "依建築物部分使用執照核發辦法規定,建築工程部分完竣後可供獨立使用者,得核發部分使用執照, 下列敘述何者錯誤?",
     "options": [
       "2 幢以上建築物,其中任一幢業經全部施工完竣",
@@ -41743,7 +42022,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/108-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -41754,13 +42033,40 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "部分使用執照的完竣範圍與門檻",
+    "explanationSummary": "原題的10層門檻錯誤。法條是高度超過36 m、12層樓以上或建築面積超過8,000 m²。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "建築法第70-1條的前提是部分完竣後可獨立使用。核發辦法第2條列舉多幢中任一幢全數施工完竣、連棟中任一棟施工完竣，以及達特定高度、層數或建築面積的建物中，自某樓層至基地地面間各層完竣。第三類的樓層數門檻是12層以上，不是10層；也不能只看門檻就推定已核發。",
+    "optionExplanations": [
+      "兩幢以上中的一幢全部竣工，符合第2條的完竣類型之一。",
+      "連棟建物中的一棟竣工也屬列舉類型。",
+      "本項錯誤，法定高度是超過36 m或層數12層以上，並非以10層作這一條件。",
+      "超過8,000 m²是該類門檻之一，自該樓層到地面仍須各層完竣。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物部分使用執照核發辦法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070146&flno=2"
+      }
+    ]
   },
   {
     "id": "108-law-15",
@@ -46332,7 +46638,7 @@
     "id": "109-law-22",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築執照",
     "question": "下列那一項文件不屬於起造人申請建造執照或雜項執照時,應具備之文件?",
     "options": [
       "工程圖樣及說明書",
@@ -46352,7 +46658,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國109年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/109-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -46363,13 +46669,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建造或雜項執照通用申請文件",
+    "explanationSummary": "建築法第30條的通用書件清單不以建物權利證明為列舉項目。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "按建築法第30條，起造人申請建造執照或雜項執照，須備申請書、土地權利證明文件、工程圖樣及說明書。題目只問這兩類申請的通用清單，不能把其他申請程序或特殊個案可能要求的既有建物資料，當作本條列示的通用文件。",
+    "optionExplanations": [
+      "工程圖樣與說明書列於本條，用於說明施工及設計內容。",
+      "土地權利證明文件是明列書件。",
+      "正確，建物權利證明未列於本條的通用清單。",
+      "本條明定須備具申請書，用以提出執照申請。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第30條，建照與雜項執照文件",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=30"
+      }
+    ]
   },
   {
     "id": "109-law-23",
@@ -49341,7 +49674,7 @@
     "id": "110-law-08",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "依建築法規定,二層以上建築物施工時,其施工部分距離道路境界線或基地境界線至少多少公尺以內者,應設置防止物體墜落之適當圍籬?",
     "options": [
       "1.5",
@@ -49361,7 +49694,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/110-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -49372,13 +49705,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防止物體墜落圍籬的距界條件",
+    "explanationSummary": "第66條的距界門檻是2.5 m，條文的精確用語是「不足」。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "建築法第66條要求二層以上建築物施工部分距道路或基地境界線不足二公尺半時，應設適當防墜圍籬；五層以上施工則另成一項觸發條件，不必再用前項距離縮限。原卷問門檻數字，選2.5 m；實務應按「不足」判定，並另遵施工場所的一般防護規定。",
+    "optionExplanations": [
+      "1.5 m 不是此條防墜圍籬距界門檻。",
+      "若用2.0 m作門檻，將漏掉距界2.0至未滿2.5 m的相應工地。",
+      "正確，選項數值為二公尺半；距離臨界應以法條原用語為準。",
+      "3.0 m 高於本條特定距界門檻；不代表其他防護要求一律不適用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 1,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第66條，墜落防護",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=66"
+      }
+    ]
   },
   {
     "id": "110-law-09",
@@ -49513,7 +49873,7 @@
     "id": "110-law-12",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依建築法規定,下列敘述何者正確?",
     "options": [
       "特種建築物得經直轄市、縣(市)主管建築機關之許可,不適用本法全部或一部之規定",
@@ -49533,7 +49893,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/110-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -49544,13 +49904,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特種建物許可與偏遠地區管理簡化",
+    "explanationSummary": "都市計畫以外或偏遠地區的建築管理可依法簡化，並非當然免除全部規定。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "建築法第99-1條允許該類地區管理簡化，得由縣政府擬訂辦法報內政部核定。另有兩組許可要分開：第98條的特種建築物由行政院許可；第99條的紀念性建物及指定港站範圍內的雜項工作物，則屬直轄市、縣市主管建築機關許可事項。據此選 B。",
+    "optionExplanations": [
+      "特種建築物適用第98條的行政院許可，不是選項所列地方建築機關。",
+      "正確，得依第99-1條簡化，並依核定內容看適用範圍。",
+      "紀念性建物列在第99條，許可權不在行政院。",
+      "第99條所列港站等範圍的雜項工作物，由地方主管建築機關許可，不是僅經中央目的事業主管機關即符合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第98、99及99-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "110-law-13",
@@ -49642,7 +50029,7 @@
     "id": "110-law-15",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依建築法規定,將建築物之一部分拆除,於原建築基地範圍內改造,而不增高或擴大面積者,屬於下列何者之建造行為?",
     "options": [
       "新建",
@@ -49662,7 +50049,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/110-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -49673,13 +50060,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "改建、增建、新建與修建",
+    "explanationSummary": "只拆部分、在原基地改造，而且不增高或增加面積，屬改建。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "依建築法第9條，先看拆除範圍，再看改造結果。本案不是全部拆後重作，排除該類新建；沒有增加高度或面積，排除增建；條文所稱修建另以指定構造項目的半數以上修理或變更為判準。題幹明示部分拆除及在原基地改造，適用第3款改建。",
+    "optionExplanations": [
+      "原建物僅一部分拆除，並不是新造或全部拆除後重行建築。",
+      "正確，符合第3款的部分拆除、原基地改造及不增高擴面積。",
+      "修建另看條文列舉構造與修變比例，不能和部分拆除改建直接換用。",
+      "增建關鍵在增加面積或高度，而題目明示兩者都不增加。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第9條，建造行為",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=9"
+      }
+    ]
   },
   {
     "id": "110-law-16",
@@ -53664,7 +54078,7 @@
     "id": "111-law-17",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "依建築法之規定,建築物在施工中,直轄市、縣(市)(局)主管建築機關,發現有下列那一情事者, 應以書面通知承造人或起造人或監造人,勒令停工或修改;必要時,得強制拆除?",
     "options": [
       "維護公共衛生者",
@@ -53684,7 +54098,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國111年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/111-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -53695,13 +54109,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工中勘驗的公共安全事由",
+    "explanationSummary": "施工危害公共安全，是第58條明列可勒令停工或修改的事由。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "主管建築機關認有必要可於施工中勘驗。發現建築法第58條所列情事，例如危害公共安全，應書面通知相關責任人，勒令停工或修改；達必要程度才可能強制拆除。選項要對應條文列舉的事由，不能把所有公共利益概念視為同一款。",
+    "optionExplanations": [
+      "條文列的是妨礙公共衛生，而非維護公共衛生。",
+      "妨礙社會秩序不是本條所列的獨立概括用語。",
+      "符合圖樣及說明書，與第6款列出的主要構造、位置、高度或面積不符相反。",
+      "正確，危害公共安全明列於第3款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第58條，施工勘驗",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=58"
+      }
+    ]
   },
   {
     "id": "111-law-18",
@@ -58250,7 +58691,7 @@
     "id": "112-law-25",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築執照",
     "question": "依山坡地建築管理辦法第4 條,起造人申請雜項執照,下列何者非為必要檢附的文件?",
     "options": [
       "申請書、土地權利證明文件、工程圖樣及說明書",
@@ -58270,7 +58711,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/112-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -58281,13 +58722,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "山坡地雜項執照的書圖文件",
+    "explanationSummary": "第4條未將建築物平面圖與立面圖另列為這一階段的必要檢附文件。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "山坡地申請雜項執照按管理辦法第4條準備申請書、土地權利證明、工程圖樣及說明書、水土保持計畫核定或免擬證明；應實施環評時再附審查通過文件。題目問此階段的清單，不能把建造執照所審的建築物圖面與雜項工程書圖直接當成同一組。",
+    "optionExplanations": [
+      "申請書、土地權利證明、工程圖樣及說明書是第1至3款明列文件。",
+      "正確，在此題指定的第4條中，沒有另列建築物平、立面圖。",
+      "水保計畫核定證明與免擬具證明是依法擇一檢附。",
+      "依規定應環評時才要附審查通過文件，該選項已說明此前提。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜山坡地建築管理辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070131&flno=4"
+      }
+    ]
   },
   {
     "id": "112-law-26",

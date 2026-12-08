@@ -1106,7 +1106,7 @@
     "id": "106-law-24",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "都市更新事業計畫範圍內重建區段之土地,經多少比例土地及全體土地及合法建築物所有權人同意者,得以協議合建?",
     "options": [
       "100%",
@@ -1126,7 +1126,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/106-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1137,13 +1137,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "全體協議合建與混合實施的區別",
+    "explanationSummary": "依舊第25條，本題問全體所有權人同意的協議合建，答案是100%。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "106年舊都市更新條例第25條以權利變換為重建區段的原則，例外包括全體土地及合法建物所有權人同意的協議合建；現行相對應第43條。未全體同意時，舊第25-1條另有依兩類面積都超過4/5就同意部分合建的路徑，現行相對應第44條。不是說只達部分門檻便讓不同意者同時參加全體合建。",
+    "optionExplanations": [
+      "100%對應全體所有權人同意，符合本題設定。",
+      "90%仍未達全體同意。",
+      "另一路徑用的是兩類面積都超過80%，並非全體合建，且等於80%也不是超過。",
+      "75%不是全體同意，也不足以代替部分合建的舊法門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢｜都市更新條例99年5月12日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "106-law-25",
@@ -1760,7 +1791,7 @@
     "id": "106-law-37",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例規定,更新地區範圍內之公共設施保留地,當其全部建築容積已移轉至其他建築基地使用者,原為私有之土地應登記為:",
     "options": [
       "原有土地所有人",
@@ -1780,7 +1811,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/106-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1791,13 +1822,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "容積全部移轉後的私有送出土地登記",
+    "explanationSummary": "私有送出土地的建築容積全部移出後，依法應登記為公有。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "106年舊都市更新條例第45條規範更新地區公共設施保留地等的容積移出；符合規定且容積全部移出後，原私有土地應登記為公有，現行第66條延續此結果。關鍵是全部完成移出，不能把只移出一部分、仍在申請或只因位於更新地區的案件混用。",
+    "optionExplanations": [
+      "全部移出後，不能由原所有權人維持原登記。",
+      "實施者身分並不使其取得這筆送出土地。",
+      "正確，全部移出後原私有土地依法登記為公有。",
+      "不是由更新單元其他土地所有權人共有。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢｜都市更新條例99年5月12日歷史全文",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      },
+      {
+        "title": "全國法規資料庫｜現行都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "106-law-38",

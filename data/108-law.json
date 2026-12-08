@@ -46,7 +46,7 @@
     "id": "108-law-02",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築執照",
     "question": "依山坡地建築管理辦法規定,若非屬雜項執照併建造執造申請之山坡地,必須取得何種文件,始得申請建造執照?",
     "options": [
       "環境影響評估報告書",
@@ -66,7 +66,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/108-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,13 +77,40 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "山坡地雜項工程完成後的申建門檻",
+    "explanationSummary": "分開申請的山坡地建築，要先取得雜項工程使用執照，才可申請建造執照。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "《山坡地建築管理辦法》第3條將雜項執照與建造執照分成先後階段。按第9條，先做完雜項工程、查驗合格並領得雜項工程使用執照，始能提出建造執照申請。農舍或經地方政府認定需併同施工等得併申請的案件另有例外，而本題明確排除併申請。",
+    "optionExplanations": [
+      "環評文件可能是上游應備文件，但不能證明雜項工程已完工合格。",
+      "水土保持計畫屬另一審查事項，不代替工程查驗後的執照。",
+      "雜項執照是施工前許可，不能和施工完成後的使用執照混用。",
+      "正確，分階段申請時須取得雜項工程使用執照才進入建造執照申請。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜山坡地建築管理辦法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070131&flno=9"
+      }
+    ]
   },
   {
     "id": "108-law-03",
@@ -813,7 +840,7 @@
     "id": "108-law-14",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "使用管理",
     "question": "依建築物部分使用執照核發辦法規定,建築工程部分完竣後可供獨立使用者,得核發部分使用執照, 下列敘述何者錯誤?",
     "options": [
       "2 幢以上建築物,其中任一幢業經全部施工完竣",
@@ -833,7 +860,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年考題；依考試所指條文解題，個案另確認適用版本、範圍及地方規定。",
     "image": "assets/108-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -844,13 +871,40 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "部分使用執照的完竣範圍與門檻",
+    "explanationSummary": "原題的10層門檻錯誤。法條是高度超過36 m、12層樓以上或建築面積超過8,000 m²。",
+    "explanationBatch": "2026-12-07-68",
+    "solution": "建築法第70-1條的前提是部分完竣後可獨立使用。核發辦法第2條列舉多幢中任一幢全數施工完竣、連棟中任一棟施工完竣，以及達特定高度、層數或建築面積的建物中，自某樓層至基地地面間各層完竣。第三類的樓層數門檻是12層以上，不是10層；也不能只看門檻就推定已核發。",
+    "optionExplanations": [
+      "兩幢以上中的一幢全部竣工，符合第2條的完竣類型之一。",
+      "連棟建物中的一棟竣工也屬列舉類型。",
+      "本項錯誤，法定高度是超過36 m或層數12層以上，並非以10層作這一條件。",
+      "超過8,000 m²是該類門檻之一，自該樓層到地面仍須各層完竣。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物部分使用執照核發辦法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070146&flno=2"
+      }
+    ]
   },
   {
     "id": "108-law-15",
