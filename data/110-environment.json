@@ -1262,7 +1262,7 @@
     "id": "110-environment-20",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築光環境",
     "question": "在開單面側窗且外部無障礙物的情形下,下列示意圖中何者較符合漫射日光在室內的照度分布狀況?",
     "options": [
       "圖示 A",
@@ -1282,7 +1282,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1293,7 +1293,7 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/110-20.webp",
@@ -1305,7 +1305,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單側開窗的照度衰減",
+    "explanationSummary": "靠窗最高且先降得快；往深處照度較低、變化趨緩。",
+    "explanationBatch": "2026-12-07-41",
+    "solution": "題圖窗在左側。即使沒有室外遮擋，工作面越遠離窗戶，窗所占的有效視角越小，直接收到的漫射天空光快速減弱。深處仍可受室內反射影響，照度不必降成零。依圖選近窗處變化大、深處變化變小的C；這是定性圖形，不是固定公式。",
+    "optionExplanations": [
+      "A把最大衰減放在遠窗處。",
+      "B假定照度隨進深線性變化。",
+      "C先陡降再趨平，符合單側窗的典型分布。",
+      "D無視近窗和室內深處的受光差異。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：側窗有效採光進深",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf#page=15"
+      }
+    ]
   },
   {
     "id": "110-environment-21",

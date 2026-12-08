@@ -20956,5 +20956,342 @@
       }
     ],
     "regulation": "考試當年（民國114年）採108年7月1日施行版本，並與國土管理署所列109年勘誤後全文核對；查核日為2026-12-08。"
+  },
+  "103-environment-28": {
+    "answerIndex": 1,
+    "chapter": "電氣設備",
+    "chapterDetail": "直擊式避雷針的保護角",
+    "explanationSummary": "普通建築物採富蘭克林避雷針時，保護角上限60°。",
+    "solution": "保護角是以針尖為頂點，從豎直針體量到圓錐保護邊界的半頂角，不是整個頂角，也不是對水平線量。現行建築設備編第24條的通常門檻同樣為60°，危險物品倉庫則採較嚴的45°。",
+    "optionExplanations": [
+      "75°超過普通建築物的上限。",
+      "60°是題求上限。",
+      "50°可較保守，但不是最大允許值。",
+      "45°是題據規範另列較嚴用途的上限。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "全國法規資料庫：建築技術規則建築設備編第24、24-1、25條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070117"
+      }
+    ],
+    "regulation": "民國103年考題；一般直擊式保護角考點以設備編第24條對照。"
+  },
+  "104-environment-20": {
+    "answerIndex": 0,
+    "chapter": "給排水",
+    "chapterDetail": "自來水受水槽構造分離",
+    "explanationSummary": "以筏式基礎內部充當受水槽，不能只靠防水補救。",
+    "solution": "受水槽除水密外還要能從外部檢查周壁及上下表面，不能讓槽體兼作建築主要構造。另須規劃溢流、通氣及人孔，考慮檢修與避免污染。這些條件各有用途，不能用防水層代替維修可及性。",
+    "optionExplanations": [
+      "與基礎分離及槽體外可維修不能靠局部防水替代。",
+      "相鄰構造須留可檢查空間；尺寸及例外以適用規範為準。",
+      "以溢流口及開放排水處理溢水，避免污水直接連通。",
+      "人孔有助於清潔、檢查與維修。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "國土管理署：受水槽與樓板及維修空間釋示",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/16429"
+      }
+    ]
+  },
+  "104-environment-21": {
+    "answerIndex": 2,
+    "chapter": "電氣設備",
+    "chapterDetail": "受電配置與供電備援",
+    "explanationSummary": "單回路只有一條供電路徑，失效時不能改走另一路。",
+    "solution": "先假設各方案的設備品質與電源條件接近。單回路線路任一關鍵部分失效就可能中斷供電；開路環線在隔離故障後可用另一側轉供，閉路環線及雙回路也可保有另一條路徑。實際還要檢核保護協調及共用設備是否造成共同故障。",
+    "optionExplanations": [
+      "開放環路存在故障隔離後的轉供可能。",
+      "封閉環路有另一方向，仍須配合保護。",
+      "單回路沒有替代供電路徑，為本題最低。",
+      "第二回路能提供備援，實效與獨立程度有關。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "NREL：供電系統配置與信賴度",
+        "url": "https://www.nrel.gov/docs/fy18osti/70183.pdf#page=16"
+      }
+    ]
+  },
+  "104-environment-26": {
+    "answerIndex": 0,
+    "chapter": "空調設備",
+    "chapterDetail": "冰水主機型式與適用條件",
+    "explanationSummary": "離心式常用於中大型中央冰水系統，不能用100 USRT以下且便宜概括。",
+    "solution": "離心機用葉輪提高冷媒能量，選型依所需容量及實際產品。往復式壓縮機的週期運轉須考量隔振；吸收式需吸收器、發生器與散熱設備，常占較大空間，但有適用廢熱時可用它供熱驅動。",
+    "optionExplanations": [
+      "把離心式的典型容量和成本方向概括錯誤。",
+      "往復運動會引起振動，需檢核隔振。",
+      "吸收式需配合較多熱交換與散熱構件，通常有空間需求。",
+      "可用廢熱是評估吸收式的常見理由。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "美國能源部：吸收式冰水機與廢熱利用",
+        "url": "https://www.energy.gov/sites/default/files/2017/06/f35/CHP-Absorption%20Chiller-compliant.pdf"
+      }
+    ]
+  },
+  "104-environment-35": {
+    "answerIndex": 3,
+    "chapter": "綠建築",
+    "chapterDetail": "營建廢棄物減量指標",
+    "explanationSummary": "工程廢棄土、施工廢料與拆除固體廢棄物是營建減廢項目，施工排放水不是本題所列減廢對象。",
+    "solution": "先區分施工與拆除的固體物料流，以及施工產生的廢水。挖填平衡、減少施工耗料，以及提高拆除材料可回收性，都能從前者減量。廢水另有排放與污染控制要求，未列入此題減廢指標並不代表可以不處理。",
+    "optionExplanations": [
+      "挖填不平衡所生工程廢棄土屬減廢考量。",
+      "施工固體廢料是減廢對象。",
+      "拆除固體廢棄物可從減量及回收著手。",
+      "施工排放水另行管理，不是本題指標項目。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "內政部建築研究所：營建減廢設計",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38979"
+      }
+    ]
+  },
+  "104-environment-36": {
+    "answerIndex": 2,
+    "chapter": "節能設計",
+    "chapterDetail": "格子遮陽的深度比",
+    "explanationSummary": "先按兩向分別算深度比，再平均得0.15。",
+    "solution": "題據的格子遮陽表以(X₂/X₁＋Y₂/Y₁)/2作深度比。依題給深度0.4 m及兩向跨度4、2 m，得到0.10及0.20，再取平均：0.15。這是無因次的幾何值，不是直接把尺寸換算成遮陽係數；後者須照適用版本查表。",
+    "optionExplanations": [
+      "7.5不是依深度除跨度後取平均的結果。",
+      "0.3是兩向比值相加而沒有除以2。",
+      "0.15是0.10與0.20的平均。",
+      "1.5比正確值大十倍，尺寸同單位不用另乘10。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "國土管理署：101年節能技術規範格子遮陽深度比",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1010810270.pdf#page=26"
+      }
+    ],
+    "regulation": "民國104年考題，使用101年節能規範格子遮陽表；版本變動時應查對應表列。"
+  },
+  "105-environment-39": {
+    "answerIndex": 2,
+    "chapter": "無障礙設施",
+    "chapterDetail": "輪椅觀眾席看銀幕的仰角",
+    "explanationSummary": "由輪椅席水平視線抬望固定銀幕中心，仰角最多30°。",
+    "solution": "本題要分席位數、尺寸和能見度。依當年座位數表，1800個固定座位需要13個輪椅席位。席前有高差時舊版欄杆高度為75公分，後續文字另查。輪椅席單席至少寬90公分，多席相鄰時每席至少85公分；上述尺寸都不能代替銀幕視線30°的角度判定。",
+    "optionExplanations": [
+      "1800席查表為13席而非10。",
+      "當年條文的欄杆高度不是90公分。",
+      "座位水平視線與銀幕中心視線夾角上限30°。",
+      "相鄰每席寬至少85公分，不是75。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "國土管理署：輪椅觀眾席設計規範沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：設計施工編第167條之5輪椅觀眾席",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167-5"
+      }
+    ],
+    "regulation": "民國105年題據當時第167-5條及無障礙規範第7章。席位數、防護及視線判定應依實案適用版次。"
+  },
+  "107-environment-31": {
+    "answerIndex": 1,
+    "chapter": "電氣設備",
+    "chapterDetail": "避雷裝置接地電阻",
+    "explanationSummary": "考試當年系統的總接地電阻應為10 Ω以下，不是小於20 Ω。",
+    "solution": "保護角描述避雷針接閃保護幾何，接地電阻檢核放電路徑。普通建築物60°及總接地電阻10 Ω以下是這題的兩個關鍵；針體外形、材料與相對高度屬舊條文細節，工程用值應依實際申請版本再查。",
+    "optionExplanations": [
+      "普通建築物直擊式避雷針的保護角上限60°。",
+      "20 Ω放寬過度，總接地電阻應為10 Ω以下。",
+      "舊題所據條文明訂銅棒及尖端形狀。",
+      "原卷後半語序不清；按舊規範應從被保護物往上量，針尖須高出至少25公分。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "內政部建築研究所：舊版避雷設備條文與接地電阻",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xODIwLzE0NDc5MzAwNDkxLnBkZg%3D%3D#page=29"
+      },
+      {
+        "title": "全國法規資料庫：建築設備編第25條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=25"
+      }
+    ],
+    "regulation": "民國107年考題；保留當時答案與原卷文字，針體細節依適用版次核對。"
+  },
+  "110-environment-20": {
+    "answerIndex": 2,
+    "chapter": "建築光環境",
+    "chapterDetail": "單側開窗的照度衰減",
+    "explanationSummary": "靠窗最高且先降得快；往深處照度較低、變化趨緩。",
+    "solution": "題圖窗在左側。即使沒有室外遮擋，工作面越遠離窗戶，窗所占的有效視角越小，直接收到的漫射天空光快速減弱。深處仍可受室內反射影響，照度不必降成零。依圖選近窗處變化大、深處變化變小的C；這是定性圖形，不是固定公式。",
+    "optionExplanations": [
+      "A把最大衰減放在遠窗處。",
+      "B假定照度隨進深線性變化。",
+      "C先陡降再趨平，符合單側窗的典型分布。",
+      "D無視近窗和室內深處的受光差異。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "美國能源部：側窗有效採光進深",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf#page=15"
+      }
+    ]
+  },
+  "111-environment-40": {
+    "answerIndex": 3,
+    "chapter": "建築光環境",
+    "chapterDetail": "開窗形式、日射得熱與眩光",
+    "explanationSummary": "圖D的上凸弧形頂採光最直接暴露於天空及日射。",
+    "solution": "依圖比較窗的開口方向而非只看屋頂外形。D在屋面以曲面直接取光，外部可見天空範圍大，也較有機會接收高角度直射日光，因而可能同時增加太陽得熱與亮度反差。實際表現仍會受玻璃、朝向、開口面積與遮陽影響；題目比較未另給遮陽條件的示意配置。",
+    "optionExplanations": [
+      "A是偏向一側的高窗，主要從側向取光。",
+      "B是凸起側向高窗，並非完整向上的弧形採光口。",
+      "C斜屋面的主要開口在一側高處，不是屋面的弧形開口。",
+      "D的弧形頂窗最容易引入高角度日射與亮度反差。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "美國能源部：窗與天窗的自然採光及日射得熱",
+        "url": "https://bsesc.energy.gov/energy-basics/natural-light-and-daylighting"
+      }
+    ]
+  },
+  "112-environment-26": {
+    "answerIndex": 1,
+    "chapter": "建築設備",
+    "chapterDetail": "高層電梯分區及梯廳配置",
+    "explanationSummary": "多梯不必一律單排；梯廳配置不能單憑單排判定運轉週期。",
+    "solution": "電梯車廂的循環時間會受運行距離、停站、加減速、開關門及乘客進出影響。梯廳配置還要兼顧走路距離、視線與排隊空間；梯數多時可採相對配置或分群。應按實際交通模擬選擇分區或空中轉換層，題內60層是規劃建議，並非普遍強制門檻。",
+    "optionExplanations": [
+      "高樓可利用分區或轉乘來調節長距離運輸。",
+      "單排不是眾多電梯的唯一或必然較快的配置。",
+      "服務樓層、距離及速度是輸送效率的關鍵因子。",
+      "空中轉換在超高樓可供評估，題述是建議而非硬性門檻。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "OTIS：梯群及梯廳配置圖",
+        "url": "https://www.otis.com/documents/256045/25972431/%EC%98%A4%ED%8B%B0%EC%8A%A4_%EC%97%98%EB%A6%AC%EB%B2%A0%EC%9D%B4%ED%84%B0_%ED%94%8C%EB%9E%98%EB%8B%9D_%EA%B0%80%EC%9D%B4%EB%93%9C.pdf#page=8"
+      }
+    ]
+  },
+  "112-environment-30": {
+    "answerIndex": 2,
+    "chapter": "空調設備",
+    "chapterDetail": "冷凍循環的膨脹閥相態",
+    "explanationSummary": "膨脹閥使壓力下降而焓近似不變，圖中出口為氣液混合。",
+    "solution": "圖的橫軸是焓h，縱軸是壓力p，飽和穹頂內部表示氣液兩相。3→4沿近乎垂直的等焓節流線往低壓走，且點4落在穹頂內，故不是純氣體。接著4→1向右進行，在蒸發器吸熱，使混合冷媒蒸發。",
+    "optionExplanations": [
+      "由1到2壓力和焓均增加，符合壓縮。",
+      "2至3在高壓側放熱，冷媒冷凝。",
+      "點4在兩相區，錯在寫成純氣態。",
+      "蒸發過程在低壓側吸熱，使冷媒焓上升。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "NIST：蒸氣壓縮循環熱力模型",
+        "url": "https://nvlpubs.nist.gov/nistpubs/NSRDS/NIST.NSRDS.49-2017.pdf"
+      }
+    ]
+  },
+  "113-environment-08": {
+    "answerIndex": 2,
+    "chapter": "建築光環境",
+    "chapterDetail": "照度與色溫的視覺感受",
+    "explanationSummary": "低色溫偏暖，照度提高並不會使色調變冷。",
+    "solution": "照度描述表面收到的光量，色溫則描述光色傾向。高照度能讓工作面顯亮，但若光源色溫低，仍呈偏黃偏暖的感覺。因此不能只因照度高就稱其清新涼爽；其餘選項是常見的主觀搭配，非任何空間都會得到同一感受。",
+    "optionExplanations": [
+      "高照度顯亮，高色溫偏白藍，符合題目常用配對。",
+      "偏暗而暖的場景常用於休息。",
+      "高照度並不會把低色溫的暖色調改成冷色。",
+      "低照度配偏冷光可能給人冷清感，是情境描述。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "IES：色溫的暖色及冷色",
+        "url": "https://www.ies.org/wp-content/uploads/2023/04/RP-8-22-comprimido_compressed.pdf#page=171"
+      }
+    ]
+  },
+  "113-environment-27": {
+    "answerIndex": 2,
+    "chapter": "建築設備",
+    "chapterDetail": "細胞式線槽與架高地板",
+    "explanationSummary": "細胞式線槽利用鋼樓板內成型通路，不宜概括為施工特別困難、成本必然較高。",
+    "solution": "樓板管槽或預埋管把路徑固定在結構內，通常需在施工前協調。架高地板下的可及空間較容易因格局變動而增線。細胞式系統則利用鋼承板成型槽、橫向集線及出線配件預先整理路徑；須配合整體樓板，不能據此一概斷定比其他方式複雜或高價。",
+    "optionExplanations": [
+      "描述樓板內配線路徑與預留出線位置。",
+      "架高地板下可維修，可提高改線彈性。",
+      "前半的適用樓板有依據，後半的絕對比較不是固定特性。",
+      "預埋管線的路徑和容量受原預留條件限制。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "Cal Poly：鋼樓板細胞式線槽及出線構造",
+        "url": "https://afd.calpoly.edu/facilities/planning-capital-projects/construction-standard/docs/standard-specifications/division-26-electrical/division-26_electrical.pdf#page=84"
+      }
+    ]
+  },
+  "114-environment-04": {
+    "answerIndex": 2,
+    "chapter": "空調設備",
+    "chapterDetail": "空氣線圖的飽和線與投影",
+    "explanationSummary": "位在同一條飽和線的e、f，兩者相對濕度都為100%。",
+    "solution": "乾球溫度看水平軸座標，含濕量看豎直軸座標，熱焓沿斜線方向判讀。a、b位置不重合，c、d也不等高；g、h在斜向焓刻度的不同位置。e和f雖不在同一溫度或含濕量，卻同在相對濕度100%的飽和邊界，故相對濕度相等。",
+    "optionExplanations": [
+      "a、b橫向座標不同。",
+      "c、d高度不同，圖上含濕量不同。",
+      "e、f都在飽和線，因而均為100%。",
+      "g、h落在不同熱焓刻度，不能因同在刻度線上而判相同。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "Cornell ES1：空氣線圖與濕空氣參數",
+        "url": "https://es.aap.cornell.edu/ESCourseReader/psychrometrics.html"
+      }
+    ]
+  },
+  "114-environment-09": {
+    "answerIndex": 3,
+    "chapter": "通風與換氣",
+    "chapterDetail": "雙向開口的自然通風潛力",
+    "explanationSummary": "有效可開面積3 m²按對流權重乘3，除以25 m²，得到0.36。",
+    "solution": "依題指的評估法，圖示相鄰方向的兩窗可在無阻隔的同室形成貫穿對流路徑。取可開啟面積1和2 m²，兩者均作為對流開口計入，單側項為零；檢討樓地板面積為5×5＝25 m²，VP＝3×(1＋2)/25＝0.36。不可用整扇窗的玻璃面積，也不能用室內容積作分母。",
+    "optionExplanations": [
+      "將有效開口加總後除以樓地板面積，漏掉對流加權。",
+      "相當於用兩扇窗的總面積5 m²直接除以樓地板面積。",
+      "只計較大的可開窗2 m²進入加權。",
+      "有效開口合計3 m²，乘對流係數3，再除25 m²。"
+    ],
+    "batch": "2026-12-07-41",
+    "extraSources": [
+      {
+        "title": "國土管理署：自然通風空調節能評估法附錄三",
+        "url": "https://www.nlma.gov.tw/uploads/files/1860ada30044d9e4098432b693707872.pdf#page=2"
+      },
+      {
+        "title": "國土管理署：110年1月1日生效節能規範沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6187"
+      }
+    ],
+    "regulation": "民國114年題目指定2021年版的自然通風潛力算法；工程案應確認適用版次、可開口及實際路徑。"
   }
 }

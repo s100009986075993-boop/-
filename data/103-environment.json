@@ -1599,7 +1599,7 @@
     "id": "103-environment-28",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "電氣設備",
     "question": "依據建築技術規則規定普通建築物設置直擊式避雷針,其保護角不得超過多少度?",
     "options": [
       "75°",
@@ -1619,7 +1619,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國103年考題；一般直擊式保護角考點以設備編第24條對照。",
     "image": "assets/103-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1630,13 +1630,40 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "直擊式避雷針的保護角",
+    "explanationSummary": "普通建築物採富蘭克林避雷針時，保護角上限60°。",
+    "explanationBatch": "2026-12-07-41",
+    "solution": "保護角是以針尖為頂點，從豎直針體量到圓錐保護邊界的半頂角，不是整個頂角，也不是對水平線量。現行建築設備編第24條的通常門檻同樣為60°，危險物品倉庫則採較嚴的45°。",
+    "optionExplanations": [
+      "75°超過普通建築物的上限。",
+      "60°是題求上限。",
+      "50°可較保守，但不是最大允許值。",
+      "45°是題據規範另列較嚴用途的上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設備編第24、24-1、25條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070117"
+      }
+    ]
   },
   {
     "id": "103-environment-29",
