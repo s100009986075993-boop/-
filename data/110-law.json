@@ -1869,7 +1869,7 @@
     "id": "110-law-43",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "下列何種更新地區之劃定程序,得逕由各級主管機關劃定公告實施之,免送各級都市計畫委員會審議?",
     "options": [
       "建築物窳陋且非防火構造或鄰棟間隔不足,有妨害公共安全之虞",
@@ -1889,7 +1889,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 110 年）：適用當年《都市更新條例》；所引條文自110年5月28日版至查核日未改變，113年修正第65條不影響本題。 現行截至 2026-12-08 核對。",
     "image": "assets/110-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1900,19 +1900,56 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "更新地區劃定的簡化程序",
+    "explanationSummary": "全區採整建或維護，可走第9條直接公告程序。",
+    "explanationBatch": "2026-12-07-60",
+    "solution": "一般更新地區先分是否涉及都市計畫擬定或變更，再決定準用細部計畫或遵循都市計畫法程序。第9條第2項另讓全區採整建或維護，以及依第7條劃定或變更的更新地區，採直接公告。題目四個情形只有 D 符合。",
+    "optionExplanations": [
+      "建物窳陋及一般公共安全疑慮屬第6條優先劃定，單憑此點不能逕行公告。",
+      "牽涉擬定或變更都市計畫，原則上先走相應程序。",
+      "重大建設可成為優先理由，但不是當然省略程序的事由。",
+      "全區採整建或維護是第9條第2項明定的情形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=9",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：都市更新條例 110 年 5 月 28 日歷史版本",
+        "url": "https://uract.nlma.gov.tw/rule/detail/1069",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "110-law-44",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "下列那一種情形得免辦理都市更新事業計畫之公開展覽?",
     "options": [
       "採重建方式辦理,且實施者已取得更新單元內全體私有土地及私有合法建築物所有權人同意者",
@@ -1932,7 +1969,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 110 年）：適用當年《都市更新條例》；所引條文自110年5月28日版至查核日未改變，113年修正第65條不影響本題。 現行截至 2026-12-08 核對。",
     "image": "assets/110-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1943,19 +1980,61 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "變更事業計畫時免公開展覽",
+    "explanationSummary": "已核定計畫的景觀項目變更，經認定不影響原核定計畫，可適用簡化程序。",
+    "explanationBatch": "2026-12-07-60",
+    "solution": "第36條第1項第10款列有都市設計或景觀計畫。變更此項並經主管機關認定不影響原核定計畫，依第34條第3款可省略公聽會、公開展覽與徵求同意。這不是所有重建案在首次提出時都享有的豁免。",
+    "optionExplanations": [
+      "全體私有權利人同意可使一般重建案的展覽期間縮短，不能據此免辦。",
+      "歷史文化價值是優先劃定理由之一，與此處的程序豁免不同。",
+      "景觀計畫是第10款事項，且有不影響原核定計畫的認定。",
+      "主管機關自行辦理屬主導方式，不等於一定免展覽。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第34條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=34",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第36條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=36",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：都市更新條例 110 年 5 月 28 日歷史版本",
+        "url": "https://uract.nlma.gov.tw/rule/detail/1069",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "110-law-45",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "有關都市更新事業計畫範圍內公有土地及建築物之處理,下列敘述何者正確?",
     "options": [
       "除另有合理之利用計畫,確無法併同實施都市更新事業者外,於舉辦都市更新事業時,應一律參加都市更新",
@@ -1975,7 +2054,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 110 年）：適用當年《都市更新條例》；所引條文自110年5月28日版至查核日未改變，113年修正第65條不影響本題。 現行截至 2026-12-08 核對。",
     "image": "assets/110-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1986,19 +2065,56 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公有房地參與及處理方式",
+    "explanationSummary": "公有房地原則應參與；另有合理利用計畫且不能一併實施，才有例外。",
+    "explanationBatch": "2026-12-07-60",
+    "solution": "第46條規定依更新計畫處理公有房地，並排除條文明列的一般公產限制。個別處分方式隨實施方式而異。權利變換可參與分配、領取補償金或讓售實施者；協議合建也可能依法標售或專案讓售。",
+    "optionExplanations": [
+      "同時符合應參與的原則以及兩個要件並存的例外。",
+      "條文有排除若干土地、公產或預算規定，不是一律按一般程序。",
+      "標售或專案讓售是協議合建情形可採的法定方法。",
+      "權利變換也可讓售實施者，不能限縮為分配或補償。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第46條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=46",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：都市更新條例 110 年 5 月 28 日歷史版本",
+        "url": "https://uract.nlma.gov.tw/rule/detail/1069",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "110-law-46",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "都市更新事業計畫由實施者擬訂,送由當地直轄巿、縣(巿)主管機關審議通過後核定發布實施,並即公告。其公告時間為:",
     "options": [
       "30 日",
@@ -2018,7 +2134,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 110 年）：適用當年《都市更新條例》；所引條文自110年5月28日版至查核日未改變，113年修正第65條不影響本題。 現行截至 2026-12-08 核對。",
     "image": "assets/110-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2029,13 +2145,50 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "事業計畫核定發布後的公告",
+    "explanationSummary": "事業計畫核定發布實施後，應立即公告30日。",
+    "explanationBatch": "2026-12-07-60",
+    "solution": "時間題先畫出核定前後。第32條第2項是核定發布實施後的30日公告與通知義務，變更時亦同；第3項另談送審前的展覽，符合特定全體同意條件時才可能縮短。題目問前者，不能把兩種期間混在一起。",
+    "optionExplanations": [
+      "30日是第32條第2項核定後的公告期間。",
+      "20日不是本款期間。",
+      "15日可見於特定送審前展覽，不能替代核定後公告。",
+      "10日不是本題的核定後公告時間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第32條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=32",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：都市更新條例 110 年 5 月 28 日歷史版本",
+        "url": "https://uract.nlma.gov.tw/rule/detail/1069",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "110-law-47",

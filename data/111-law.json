@@ -2398,7 +2398,7 @@
     "id": "111-law-50",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例規定,更新地區劃定或變更後,直轄市、縣(市)主管機關得視實際需要,公告禁止更新地區範圍內建築物之改建、增建或新建及採取土石或變更地形,其禁止期限,最長不得超過幾年?",
     "options": [
       "1",
@@ -2418,7 +2418,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 111 年）：適用當年《都市更新條例》；所引條文自110年5月28日版至查核日未改變，113年修正第65條不影響本題。 現行截至 2026-12-08 核對。",
     "image": "assets/111-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2429,13 +2429,50 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "更新地區劃定後的禁限建",
+    "explanationSummary": "限制期間應依需要決定，最長二年。",
+    "explanationBatch": "2026-12-07-60",
+    "solution": "依第42條，直轄市、縣市在更新地區劃定或變更後，可視需要公告限制改建、增建、新建、採土石及變更地形；不影響事業實施者另有例外。期間可短於二年，不代表每案都必須禁滿二年。",
+    "optionExplanations": [
+      "一年可以在上限內，但不是法定最長。",
+      "第42條第2項的最長期間就是二年。",
+      "三年已超過上限。",
+      "四年已超過上限，不能用預估工期取代。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第42條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=42",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：都市更新條例 110 年 5 月 28 日歷史版本",
+        "url": "https://uract.nlma.gov.tw/rule/detail/1069",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "111-law-51",

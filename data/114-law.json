@@ -2524,7 +2524,7 @@
     "id": "114-law-43",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫定期通盤檢討",
     "question": "依都市計畫定期通盤檢討實施辦法規定,下列敘述何者錯誤?",
     "options": [
       "都市計畫發布實施已屆滿計畫年限或20 年者,應予全面通盤檢討",
@@ -2544,7 +2544,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）：適用114年7月22日修正版《都市計畫定期通盤檢討實施辦法》第2至4條；與查核日規定相同。 現行截至 2026-12-08 核對。",
     "image": "assets/114-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2555,13 +2555,55 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "定期、全面、相鄰與主要細部",
+    "explanationSummary": "全面檢討的年限門檻是計畫年限屆滿或滿25年。",
+    "explanationBatch": "2026-12-07-60",
+    "solution": "先區分週期性檢討和全面檢討：依實施辦法第2條，定期檢討得視情形分期、分區處理；達到計畫年限或發布實施已滿25年時才是該條明列的全面檢討門檻。A 把25年縮成20年。第3、4條分別處理相鄰計畫合併、必要修正及一併檢討主要計畫。",
+    "optionExplanations": [
+      "法定的年份是25年，不是20年；計畫年限屆滿是另一條件。",
+      "第3條允許相鄰計畫合併辦理，不是每案都必須分開。",
+      "第4條第2項允許涉及的主要計畫部分一併檢討。",
+      "第4條第1項要求考量未來發展、參考各方建議並作必要修正。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫定期通盤檢討實施辦法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070004&flno=2",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫定期通盤檢討實施辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070004&flno=3",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫定期通盤檢討實施辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070004&flno=4",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫定期通盤檢討實施辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070004"
+      }
+    ]
   },
   {
     "id": "114-law-44",

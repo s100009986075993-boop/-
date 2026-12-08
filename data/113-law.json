@@ -2365,7 +2365,7 @@
     "id": "113-law-41",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "依都市計畫法規定,下列何者非更新計畫應表明之事項?",
     "options": [
       "人口之成長、分布、組成、計畫年期內人口與經濟發展之推計",
@@ -2385,7 +2385,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）：適用110年5月26日修正版《都市計畫法》；本題條文與查核日相同。 現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2396,19 +2396,56 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊市區更新計畫圖說",
+    "explanationSummary": "人口推計屬主要計畫，不是第65條所列更新圖說。",
+    "explanationBatch": "2026-12-07-60",
+    "solution": "先分辨題目問的是《都市計畫法》第65條的舊市區更新計畫，不是第15條的主要計畫。第65條所列內容聚焦在更新範圍內如何設計、使用土地、改善公共設施及執行；人口與經濟推計是主要計畫用來判斷整體發展的資料，故本題選 A。",
+    "optionExplanations": [
+      "第15條列為主要計畫事項，不在第65條的更新圖說清單。",
+      "第65條第2款列入土地使用計畫。",
+      "第65條第1款列入各處理地段的詳細設計。",
+      "第65條第3款列入公共設施的興修或改善設計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫法第65條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=65",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫法第15條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=15",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "113-law-42",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "有關都市計畫法規定之組織與經費,下列敘述何者錯誤?",
     "options": [
       "中央、直轄市或縣(市)政府為實施都市計畫或土地徵收,得發行公債",
@@ -2428,7 +2465,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）：適用110年5月26日修正版《都市計畫法》；本題條文與查核日相同。 現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2439,19 +2476,61 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "都委會組織及經費",
+    "explanationSummary": "設置委員會的機關，不等於決定委員會組織的機關。",
+    "explanationBatch": "2026-12-07-60",
+    "solution": "第74條分開處理兩件事：各該中央及地方機關負責設置其委員會，但委員會的組織由行政院定。第75條另規定專業人員，第78條則處理實施都市計畫或徵收的公債。C 將行政院的組織訂定權錯換成地方政府。",
+    "optionExplanations": [
+      "中央、直轄市、縣市為實施都市計畫或徵收得發行公債，發行另依法辦理。",
+      "符合第74條第1項，各級設委員會審議、研究。",
+      "第74條第2項將組織訂定權交給行政院，而非各地方政府。",
+      "符合第75條，不能有委員會就省略專業承辦人員。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫法第74條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=74",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫法第75條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=75",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫法第78條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=78",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "113-law-43",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "有關都市更新條例用語之敘述,下列何者正確?",
     "options": [
       "都市更新:在都市計畫範圍或非都市土地,實施重建、整建或維護措施",
@@ -2471,7 +2550,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）：適用當年《都市更新條例》；所引條文自110年5月28日版至查核日未改變，113年修正第65條不影響本題。 現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2482,19 +2561,56 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "適用範圍與整建定義",
+    "explanationSummary": "整建以改修或充實既有建築物為主，可併改善公共設施。",
+    "explanationBatch": "2026-12-07-60",
+    "solution": "用第3、4條逐項拆解：適用範圍是都市計畫範圍，實施者是條例列舉的組織；重建不是禁止所有土地使用性質或密度調整。整建著重保留並改善既有建物及其設施，不等於拆除重蓋，故 D 是四項中正確的定義。",
+    "optionExplanations": [
+      "條例第3條不包含一般非都市土地。",
+      "不能將實施者泛化為任何團體或自然人；須符合第3條第6款的列舉。",
+      "第4條容許變更土地使用性質或密度，非絕對禁止，仍須依適用程序。",
+      "改修既有建物或提升設備並改善公共設施，正是第4條的整建。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=3",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=4",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "113-law-44",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "依都市更新條例規定,下列敘述何者錯誤?",
     "options": [
       "都市更新計畫係指依都市更新條例規定程序,載明更新地區應遵循事項,作為擬訂都市更新事業計畫之指導",
@@ -2514,7 +2630,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）：適用當年《都市更新條例》；所引條文自110年5月28日版至查核日未改變，113年修正第65條不影響本題。 現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2525,19 +2641,61 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "更新單元與多種處理方式",
+    "explanationSummary": "同一更新事業可結合重建、整建或維護。",
+    "explanationBatch": "2026-12-07-60",
+    "solution": "更新地區是政策和計畫所指的範圍，更新單元則要能獨立實施。單元內建物狀況可以不同，所以第4條第2項允許併用前項的兩種以上處理方式。B 把可組合的方式錯寫成只能三選一；其餘各項可對應第3或第6條。",
+    "optionExplanations": [
+      "更新計畫指導事業計畫，是第3條的定義。",
+      "第4條第2項明定得採兩種以上，非只能採一種。",
+      "可獨立實施一項更新事業的範圍就是更新單元。",
+      "建物不符都市機能屬第6條的優先劃定事由，非必劃。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=3",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=4",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=6",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "113-law-45",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "依都市更新條例規定,對於都市更新公開評選申請及審核程序之爭議申訴,下列何者錯誤?",
     "options": [
       "依主辦機關屬中央或地方機關(構),分別由中央或直轄市、縣(市)主管機關設都市更新公開評選申訴審議會處理",
@@ -2557,7 +2715,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）：適用當年《都市更新條例》；所引條文自110年5月28日版至查核日未改變，113年修正第65條不影響本題。 現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2568,19 +2726,61 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公開評選申訴的撤回及補正",
+    "explanationSummary": "送達前可以撤回；撤回後不得重提同一申訴。",
+    "explanationBatch": "2026-12-07-60",
+    "solution": "把主管機關、提起日期、程序補正和撤回效果分開判斷：依主辦機關層級分流，誤投以原收受日計，可補正的程序瑕疵先限期處理。第17條准許在判斷送達前撤回，卻不准撤回後再提同一申訴，因此 D 後半句錯。",
+    "optionExplanations": [
+      "第15條依中央或地方主辦分由相對應的審議會處理。",
+      "第16條使誤投機關的收受日視為提起日期，由該機關移送。",
+      "第17條准補正者先定期補正；逾期未補正不予受理。",
+      "撤回的時點正確，但同一申訴不得再提一次。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第15條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=15",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第16條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=16",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第17條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=17",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "113-law-46",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫容積移轉",
     "question": "依都市計畫容積移轉實施辦法規定,非屬位於整體開發地區、實施都市更新地區、面臨永久性空地或其他都市計畫指定地區範圍內接受基地之可移入容積,以不超過該接受基地基準容積百分之多少為原則?",
     "options": [
       "20",
@@ -2600,7 +2800,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）：適用103年8月4日修正版《都市計畫容積移轉實施辦法》第8條；本題比率與查核日相同。 現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2611,19 +2811,51 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "接受基地的一般與例外上限",
+    "explanationSummary": "一般接受基地以基準容積三成為原則。",
+    "explanationBatch": "2026-12-07-60",
+    "solution": "讀題先圈出不屬整體開發、都市更新、永久性空地或其他都市計畫指定地區。依實施辦法第8條第1項，一般可移入上限以接受基地自己的基準容積乘30%為原則，例如基準容積2,000平方公尺，原則為600平方公尺。四成屬第2項特定地區的上限，不可套回本題。",
+    "optionExplanations": [
+      "兩成不是第8條第1項的一般比率。",
+      "三成是一般接受基地的原則，分母是該接受基地基準容積。",
+      "四成是指定情形酌增時的上限，本題排除了該類情形。",
+      "五成並非本條的一般門檻，亦超過本條列出的酌增上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫容積移轉實施辦法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070028&flno=8",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市計畫容積移轉實施辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070028"
+      }
+    ]
   },
   {
     "id": "113-law-47",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "依都市更新條例規定,有關權利變換之敘述,何者錯誤?",
     "options": [
       "權利變換計畫書核定發布實施後2 個月內,土地所有權人對其權利價值有異議時,應以書面敘明理由,向各級主管機關提出",
@@ -2643,7 +2875,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）：適用當年《都市更新條例》；所引條文自110年5月28日版至查核日未改變，113年修正第65條不影響本題。 現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2654,13 +2886,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "權利變換價值異議與現金找補",
+    "explanationSummary": "提出價值異議不使事業自動停辦。",
+    "explanationBatch": "2026-12-07-60",
+    "solution": "第53條將個別權利價值的救濟與事業推進分開。核定發布實施後，土地所有權人可於兩個月內書面異議；在處理或行政救濟期間，實施者未獲主管機關核准不能停止。結果與評定價值不同時用現金找補，核復期間另依規定扣除專業工作時間。",
+    "optionExplanations": [
+      "書面附理由，從計畫核定發布實施後起算兩個月。",
+      "規則是未經核准不得停辦，不是有異議即須停辦。",
+      "評定有差額時，現金找補不必等同全面重作分配。",
+      "扣除專業技術諮商和重新查估所需期間，是第53條第4項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例第53條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=53",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "113-law-48",
