@@ -1605,7 +1605,7 @@
     "id": "107-structure-27",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構",
     "question": "如下圖所示之鋼結構接合部位設計方式(鋼梁翼板未銲接,腹板以螺栓固定),下列敘述何者正確?",
     "options": [
       "該接合部位主要係用以傳遞梁彎矩及剪力",
@@ -1624,7 +1624,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1635,7 +1635,7 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/107-27.webp",
@@ -1647,7 +1647,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "腹板螺栓接合的主要傳力",
+    "explanationSummary": "腹板以螺栓固定、翼板未銲接的圖示接頭，主要用來傳遞梁剪力。",
+    "explanationBatch": "2026-12-07-63",
+    "solution": "辨認荷重路徑：上下翼板常形成抵抗彎矩的拉壓偶，腹板則通常承擔主要剪力。圖中的螺栓與連接板集中在腹板，且未提供題目指定的上下翼板力偶連接，故是以傳遞梁端剪力為主的接頭。這是主要設計作用，不代表實際接頭的轉動勁度或偶然彎矩完全為零。",
+    "optionExplanations": [
+      "雖可傳剪力，但圖示不是以彎矩與剪力均為主要設計作用的剛接細節。",
+      "缺少明確翼板力偶傳力路徑，不能判為主要傳遞梁彎矩。",
+      "腹板上的板件與螺栓為梁剪力的主要傳力構件。",
+      "圖中未示以抵抗扭矩為主的專門細節，不能只因有成排螺栓就判為扭矩接頭。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 6,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC｜鋼構接合設計教材",
+        "url": "https://www.aisc.org/university-programs/teaching-aids-library/steel-connections-a-teaching-aid-for-design-considerations/"
+      }
+    ]
   },
   {
     "id": "107-structure-28",

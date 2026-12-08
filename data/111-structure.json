@@ -1971,7 +1971,7 @@
     "id": "111-structure-30",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構",
     "question": "四組鋼造構架經耐震設計如下圖所示,其門型框架與斜撐斷面均同,僅斜撐配置不同,其中桿件6為BRB。若四組構架頂部受側力後位移均為△,下列敘述何者正確?",
     "options": [
       "若構架B 桿件3發生挫屈,則該結構系統變為不穩定",
@@ -1990,7 +1990,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2001,7 +2001,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-30.webp",
@@ -2013,7 +2013,30 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "同位移比較斜撐構架",
+    "explanationSummary": "同位移下，初始側向勁度越高，需要的側力越大。",
+    "explanationBatch": "2026-12-07-63",
+    "solution": "按圖作同尺寸、初始彈性且斜撐未挫屈的比較，P=kΔ。C 只有門型框架，主要靠梁柱彎曲；A 增加一支斜撐的軸向勁度；B 的交叉雙斜撐在這個階段兩支都能分擔側力，因此得到 P_C<P_A<P_B。若 B 的受壓撐挫屈，會降低勁度及承載能力，但另一支受拉撐和框架仍可提供抗側力。D 的 BRB 藉外部拘束抑制核心整體挫屈，不表示耐震構件永不失效。",
+    "optionExplanations": [
+      "B 仍有受拉斜撐及門型框架，單支挫屈不等於整個系統立即成為機構。",
+      "這把相同 Δ 下的勁度排序反過來了，無撐 C 初始勁度最低。",
+      "⑥是挫屈束制斜撐，不能因同位移就判定它最早挫屈。",
+      "正確；在圖示初始彈性比較下，無撐、單撐、交叉雙撐所需側力依序增加。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "111-structure-31",

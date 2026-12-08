@@ -1416,7 +1416,7 @@
     "id": "106-structure-23",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架分析",
     "question": "如圖所示桁架,桿件ED 的內力為何?",
     "options": [
       "6tf 壓力 G",
@@ -1435,7 +1435,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1446,7 +1446,7 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/106-23.webp",
@@ -1458,7 +1458,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "沿節點逐步找零力桿",
+    "explanationSummary": "先判定 BC=0，再於 C 得 CD=0，最後於 D 得 ED=0。",
+    "explanationBatch": "2026-12-07-63",
+    "solution": "由 B 開始：B 無外力且 AB、BD 共線，唯一離線桿 BC 必為零。到 C，扣掉 BC 後，CA、CE 仍共線，唯一離線桿 CD 也為零。最後看 D，DB 與 DF 共線，已知 CD 為零，剩下的不共線豎桿 DE 無法平衡任何鉛直外力，因此為零。無需先解牆上的支承反力。",
+    "optionExplanations": [
+      "6 tf 是 A 點外力，不會直接等於 D 點 ED 桿的壓力。",
+      "B、C、D 的節點平衡依序給出 BC、CD、ED 均為零。",
+      "D 點沒有可與 ED 的鉛直分力平衡的力，故不可能有10 tf壓力。",
+      "即使改為張力，仍無其它鉛直分量可平衡，故不是6 tf張力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜靜力平衡與平面桁架",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec3/"
+      }
+    ]
   },
   {
     "id": "106-structure-24",

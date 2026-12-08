@@ -1147,7 +1147,7 @@
     "id": "112-structure-18",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "圖中所示為三根鋼結構構件的斷面形狀與尺寸。如果這三根構件的長度一致並使用相同的材料,下列敘述何者正確?",
     "options": [
       "若作為柱子使用,則斷面(i)可承受最高的軸向負載",
@@ -1166,7 +1166,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1177,7 +1177,7 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/112-18.webp",
@@ -1189,7 +1189,30 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "斷面模數與剪應力",
+    "explanationSummary": "依圖示強軸取 S=I/c，工字形斷面 (ii) 的彈性斷面模數最大。",
+    "explanationBatch": "2026-12-07-63",
+    "solution": "假設同鋼材、同側向支承且比較強軸首次彎曲降伏，M_y=F_yI/c。(i) 的 S=40×40²/6≈10,667 cm³；(ii) 的 I=(40×68³−28×40³)/12，除以 c=34，S≈26,435 cm³；(iii) 的 S=(50⁴−30⁴)/(12×25)≈18,133 cm³，故選 (ii)。三者面積都是 1,600 cm²，但柱挫屈、梁剪力及扭轉不能直接以面積或 S 排名。實設仍須檢核側扭挫屈與局部挫屈。",
+    "optionExplanations": [
+      "等面積使短柱名義降伏力相同；長柱還要看最小迴轉半徑與有效長度，(i) 不會只因實心就最高。",
+      "正確；在題圖彎曲方向及同降伏強度下，(ii) 的 S 最大。",
+      "中性軸用 τ=VQ/(Ib)，(iii) 每單位 V 的最大彈性剪應力係數約 0.00135 cm⁻²，大於 (i) 的 0.00094，不能判 (iii) 最抗剪。",
+      "實心不保證最抗扭；(iii) 是較大的閉合箱形，可沿周邊傳遞閉合剪流。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "112-structure-19",
@@ -1912,7 +1935,7 @@
     "id": "112-structure-30",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構",
     "question": "以下鋼結構斜撐系統中,何者側向勁度最高?",
     "options": [
       "圖示 A",
@@ -1931,7 +1954,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1942,7 +1965,7 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/112-30.webp",
@@ -1954,7 +1977,30 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "斜撐配置與傳力路徑",
+    "explanationSummary": "本圖的交叉斜撐直接接到樓層的梁柱節點。",
+    "explanationBatch": "2026-12-07-63",
+    "solution": "在各構件條件相近的題圖比較中，C 的對角桿件直接將樓層水平作用以軸力傳向對側梁柱節點。層間小側移時，跨整層的兩斜桿伸縮，提供有效的水平恢復力，並較少依賴梁跨中或柱中段彎曲。A 與 B 的斜撐力進入梁跨內，D 則進柱中段。這是對題圖的定性比較，任意不同斷面、接頭、角度的系統仍須實算。",
+    "optionExplanations": [
+      "V 形斜桿在梁跨中交會，該處位移與梁彎曲會影響有效勁度。",
+      "斜撐連至梁跨內，斜撐力仍需由梁傳往節點，不同於完整的對角直傳。",
+      "正確；兩斜撐連接梁柱角點，樓層剪力可藉軸向傳力直接抵抗。",
+      "K 形連至柱中段，該段彎曲與結點位移不能忽略。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 7,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "112-structure-31",

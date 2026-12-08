@@ -2317,7 +2317,7 @@
     "id": "110-structure-35",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力平衡",
     "question": "下圖的結構中,關於支承A、B 點之反力的敘述何者錯誤?",
     "options": [
       "Ax = 300 N",
@@ -2336,7 +2336,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2347,7 +2347,7 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/110-35.webp",
@@ -2359,7 +2359,30 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "內鉸構架及二力構件",
+    "explanationSummary": "右段兩端力沿 CB 共線；聯立全構架平衡得 A 點豎向反力約 80 N。",
+    "explanationBatch": "2026-12-07-63",
+    "solution": "令右、上為正、A 為原點。C=(0.75,1.299) m，B=(1.75,0.299) m。右側 B–C 構件只有兩端外力，故 Bx=−By。AC 上垂直於桿件的均佈載重合成 600 N，作用在 AC 中點，分量 (+519.6,−300) N，對 A 之力矩為 −450 N·m。由 ΣM_A=0 得 1.75By−0.299Bx=450，解得 By≈219.6 N、Bx≈−219.6 N。由 ΣFx=ΣFy=0 得 Ax≈−300 N、Ay≈80.4 N。原選項以反力大小比較，應選錯誤的 B。",
+    "optionExplanations": [
+      "300 N 是 Ax 的大小，方向實為向左。",
+      "100 N 不符豎向平衡；300−219.6≈80.4 N，故本項錯誤。",
+      "220 N 是 Bx 的四捨五入大小，方向向左。",
+      "220 N 是 By 的四捨五入大小，方向向上。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "110-structure-36",

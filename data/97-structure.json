@@ -97,7 +97,7 @@
     "id": "97-structure-03",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "材料與鋼結構",
+    "chapter": "鋼結構",
     "question": "右圖H 型鋼之表示方式為何?",
     "options": [
       "圖示 A",
@@ -110,7 +110,7 @@
       2
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-03.png",
     "sourcePage": 1,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -119,7 +119,7 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/97-03.webp",
@@ -131,7 +131,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "H 型鋼斷面尺寸標示",
+    "explanationSummary": "依總深、翼板寬、腹板厚、翼板厚依序寫為 H600×400×19×40。",
+    "explanationBatch": "2026-12-07-63",
+    "solution": "第一個數值是從上翼板外緣到下翼板外緣的總高600 mm；第二個是翼板全寬400 mm。腹板是中間豎板，沿水平方向量得19 mm厚；翼板是上下兩塊橫板，圖上沿鉛直方向標40 mm厚。標示採 H×B×t_w×t_f 的順序。",
+    "optionExplanations": [
+      "前兩個尺寸正確，但將腹板與翼板的厚度互換。",
+      "第二個數值應寫翼板全寬400 mm，而非腹板厚19 mm。",
+      "依序對應600 mm總高、400 mm翼板寬、19 mm腹板厚、40 mm翼板厚。",
+      "除總高外，後三個欄位並非正確標示次序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "東和鋼鐵｜熱軋H型鋼斷面尺寸表",
+        "url": "https://www.tunghosteel.com/Files/papp/400/Section%20Size%20Dimensions%20Standard.pdf"
+      }
+    ]
   },
   {
     "id": "97-structure-04",
@@ -617,7 +644,7 @@
     "id": "97-structure-13",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "結構力學",
+    "chapter": "梁與內力",
     "question": "右圖梁承受一集中力P 於懸臂端,圖中標示位置之中何者剪應力最大?",
     "options": [
       "A 點 A B",
@@ -630,7 +657,7 @@
       2
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-13.png",
     "sourcePage": 2,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -639,7 +666,7 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/97-13.webp",
@@ -651,7 +678,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剪力大小與中立軸剪應力",
+    "explanationSummary": "C 位在懸臂側的中立軸附近，同時遇到較大的截面剪力和最大的矩形截面剪應力。",
+    "explanationBatch": "2026-12-07-63",
+    "solution": "把左、右支承分別視為 x=L、3L，左端 x=0 受向下 P。對左支承取矩，右反力為向下 P/2；左反力是向上3P/2。所以支承左側剪力絕對值為 P，右側為 P/2。矩形梁內橫剪應力按 τ=VQ/(Ib)，同一截面在中立軸最大、上緣最小；圖中 C 在左側且靠近中立軸。",
+    "optionExplanations": [
+      "A 雖在剪力較大的左側，但靠近上邊緣，截面內剪應力不如 C。",
+      "B 在剪力較小的一側，又接近上緣。",
+      "C 同時處於較大截面剪力區及靠近中立軸的高剪應力位置。",
+      "D 亦接近中立軸，但所在區段剪力絕對值只有 P/2。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Illinois｜矩形截面橫剪應力",
+        "url": "https://courses.physics.illinois.edu/tam251/su2021/TAM251_Chapter7_TransverseShear_postlecture_Johnson_July14.pdf#page=10"
+      }
+    ]
   },
   {
     "id": "97-structure-14",
