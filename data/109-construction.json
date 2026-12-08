@@ -3,7 +3,7 @@
     "id": "109-construction-01",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "營建材料表面粗糙時,陽光照在上面有助於何種光學行為的產生?",
     "options": [
       "折射",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "粗糙面的漫反射",
+    "explanationSummary": "粗糙面的局部朝向不同，使反射光較容易向多方向散開。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "相對於平滑面較集中特定方向的反射，粗糙面有許多不同朝向的小面，反射光在較廣方向分布。題目尋找粗糙面突出的現象，因此選較精確的漫射。它依然是反射的一種，不是粗糙面完全不反光。",
+    "optionExplanations": [
+      "折射是光進入另一介質改變傳播方向。",
+      "反射光分布到較多方向，是漫反射。",
+      "反射一詞過廣，未說出粗糙面造成的分散。",
+      "直射不需借表面反射，不是粗糙面造成的現象。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 1,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "CIE：漫反射定義",
+        "url": "https://cie.co.at/eilvterm/17-24-054"
+      }
+    ]
   },
   {
     "id": "109-construction-02",

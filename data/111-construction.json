@@ -3101,7 +3101,7 @@
     "id": "111-construction-67",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆與門窗細部",
     "question": "建築構造細部設計中所謂「滴水」之主要目的為何?",
     "options": [
       "立面線條美觀",
@@ -3121,7 +3121,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3132,13 +3132,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "滴水線控制牆面逕流",
+    "explanationSummary": "滴水切斷水膜，使雨水在離牆處滴落，減少牆面污痕。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "窗台、簷口或女兒牆壓頂有水流時，表面張力可能使水沿突緣底面回到牆上。滴水槽或滴水邊提供不連續點，使水在外緣脫落，減少溶出物和髒水流過牆面。它是控水細節，不等同阻擋牆內滲漏的泛水或防水層。",
+    "optionExplanations": [
+      "立面線條能否更整齊是次要效果，不是滴水的主要功能。",
+      "讓流下的雨水離牆滴落，減少外牆污染及流掛痕。",
+      "可降低牆面淋水量，但不單靠它解決接縫或構造漏水。",
+      "收邊可與滴水同時設計，不代表所有收邊都具滴水作用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國PNNL：窗台滴水邊與立面污痕",
+        "url": "https://basc.pnnl.gov/resource-guides/window-performance-grades-and-installation-details-multifamily-buildings"
+      }
+    ]
   },
   {
     "id": "111-construction-68",
@@ -3188,7 +3215,7 @@
     "id": "111-construction-69",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料管理",
     "question": "在建築工地中袋裝水泥應存放於下列何種空間最佳?",
     "options": [
       "空氣流通的空間",
@@ -3208,7 +3235,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3219,13 +3246,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "袋裝水泥儲存",
+    "explanationSummary": "防潮、離地，不讓袋裝水泥過度堆疊。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "水泥受潮就可能提前水化結塊，材料品質不宜只看外袋是否完整。選乾燥、防雨位置並妥善離地；堆置高度與荷重還須符合現場安全及材料管理條件。四項中 B 同時關注乾燥與避免重壓，最符合。",
+    "optionExplanations": [
+      "有空氣流通不保證防雨、乾燥和安全堆置。",
+      "乾燥且避免過量堆疊，降低結塊和袋裝損壞風險。",
+      "可大量堆疊不是適合水泥存放的必要條件，易造成超荷和包裝受損。",
+      "場地即使大，潮濕仍是存放水泥的不利因素。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "水利署：第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748&sms=9191"
+      }
+    ]
   },
   {
     "id": "111-construction-70",
@@ -3498,7 +3552,7 @@
     "id": "111-construction-76",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工預算與價值工程",
     "question": "有關價值工程之敘述,下列何者錯誤?",
     "options": [
       "價值工程講求的是提供可靠服務功能的最低費用",
@@ -3518,7 +3572,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3529,19 +3583,46 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "價值分析的導入時點",
+    "explanationSummary": "越早能改規格、配置與工法，越能發揮價值工程。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "價值工程從必須達成的功能出發，比較可滿足安全、品質及可靠度的方案和生命週期成本。規劃設計早期仍可改變系統與尺寸，避免圖說定案或已發包後的重作；不能說早期效益反而較小。重複的低價項目也可能形成顯著累計支出。",
+    "optionExplanations": [
+      "在可靠服務功能相當的前提下，尋求更具成本效益的方案。",
+      "早期方案選擇和調整幅度較大，改變成本較低，本項反向。",
+      "高造價工項節省比例即便不高，也可能有較大的金額影響。",
+      "大量反覆採購時，微小的單項改善可累積。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：價值工程與早期規劃",
+        "url": "https://www.fhwa.dot.gov/ve/vefaq.cfm"
+      }
+    ]
   },
   {
     "id": "111-construction-77",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工估價與數量",
     "question": "有關建築施工估價與數量計算之敘述,下列何者錯誤?",
     "options": [
       "施工架以立面之面積計算,單位為平方公尺",
@@ -3561,7 +3642,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3572,13 +3653,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼筋計價單位",
+    "explanationSummary": "鋼筋可先丈量長度，但估價通常換算成重量，不以公尺直接計價。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "由配筋圖分直徑求各根下料長度，再乘每米單位重量，匯總為公斤或公噸；料長是計算過程，不代表鋼筋正式計價用長度。耗損還要看定尺、續接、裁切最佳化與契約。模板面積與混凝土體積的比值、混凝土預估損耗也只是原題給的概算經驗，不可當固定規定。",
+    "optionExplanations": [
+      "施工架常按所在立面的施作面積估列，仍須依契約計量。",
+      "8到10是題意中的面積對體積概算係數，不能代替實際模板接觸面丈量。",
+      "將鋼筋下料的長度和列入預算的重量混為一談，也不能固定套用其耗損率。",
+      "混凝土計量通常為立方公尺；損耗依工地條件調整，不是定額。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：預算編列與單價分析",
+        "url": "https://www.nlma.gov.tw/uploads/files/d788f1e1793c7b3631a67be37a4aec7c.pdf#page=254"
+      }
+    ]
   },
   {
     "id": "111-construction-78",
@@ -3627,7 +3735,7 @@
     "id": "111-construction-79",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購實務",
     "question": "政府採購法所謂公告金額是指工程、財物及勞務採購達到新臺幣多少元?",
     "options": [
       "100 萬元",
@@ -3647,7 +3755,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "考試當年（民國111年）100萬元；自112年1月1日起為150萬元，依工程會111年12月23日令。",
     "image": "assets/111-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3658,13 +3766,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公告金額的歷史版本",
+    "explanationSummary": "111年考試答案100萬元；112年1月1日起改為150萬元。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "先對時間再選金額。題目在111年考試，當時工程、財物及勞務採購的公告金額皆為100萬元。工程會在111年12月23日修正，生效日是112年1月1日，將公告金額提高至150萬元。公告、查核與巨額是不同級距，遇現行題不要套用舊選項。",
+    "optionExplanations": [
+      "100萬元是111年考題所適用的門檻。",
+      "500萬元不是該年三類採購共用的公告金額。",
+      "1,000萬元不是本題公告門檻，應與其他分類級距區分。",
+      "5,000萬元可見於工程採購查核級距，不能替代公告金額。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：112年生效的政府採購公告金額",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg028245/ch06/type1/gov51/num20/Eg.htm"
+      }
+    ]
   },
   {
     "id": "111-construction-80",

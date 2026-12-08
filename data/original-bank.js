@@ -22934,5 +22934,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-141",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 141,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工放樣與矩形對角",
+    "question": "矩形機房兩條相鄰施工控制邊的設計水平長度為9.00 m和12.00 m。兩邊已量定，現要用連接兩遠端點的對角線檢查直角，設計水平長度應為何？",
+    "options": [
+      "15.00 m",
+      "21.00 m",
+      "10.50 m",
+      "3.00 m"
+    ],
+    "answer": 0,
+    "solution": "矩形兩鄰邊互相垂直，遠端點間形成直角三角形的斜邊。由畢氏定理得√(9²＋12²)＝√225＝15.00 m。現場應採相同的水平基準，並依要求容許差及其他控制點一併檢查。",
+    "explanation": "矩形兩鄰邊互相垂直，遠端點間形成直角三角形的斜邊。由畢氏定理得√(9²＋12²)＝√225＝15.00 m。現場應採相同的水平基準，並依要求容許差及其他控制點一併檢查。",
+    "optionExplanations": [
+      "正確：兩垂直邊長平方和再開根號。",
+      "21是兩邊相加的折線路徑。",
+      "10.50是算術平均，未反映兩邊夾角。",
+      "3是兩邊長差，斜邊不會比任一直角邊短。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國海軍工程訓練教材：放樣及對角校核",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-W-03a728f32b526bcf223e31931ff1c3b2/pdf/GOVPUB-W-03a728f32b526bcf223e31931ff1c3b2.pdf#page=127"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-142",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 142,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "瀝青鋪面黏層估算",
+    "question": "已稀釋乳化瀝青噴灑0.48 kg/m²，按質量含75%原乳化瀝青、25%另加水；原乳化瀝青中有60%最後殘留為瀝青。假設水分均蒸發且無飛散，殘留瀝青質量為何？",
+    "options": [
+      "0.288 kg/m²",
+      "0.216 kg/m²",
+      "0.360 kg/m²",
+      "0.480 kg/m²"
+    ],
+    "answer": 1,
+    "solution": "先扣稀釋另加的水，未稀釋乳化瀝青是0.48×0.75＝0.36 kg/m²。再以原乳化液的殘留比率計算0.36×0.60＝0.216 kg/m²，因此不能將噴灑濕重直接等同有效瀝青量。",
+    "explanation": "先扣稀釋另加的水，未稀釋乳化瀝青是0.48×0.75＝0.36 kg/m²。再以原乳化液的殘留比率計算0.36×0.60＝0.216 kg/m²，因此不能將噴灑濕重直接等同有效瀝青量。",
+    "optionExplanations": [
+      "只算殘留比率，漏扣後加稀釋水。",
+      "正確：先扣另加水，再算原乳化液的殘留量。",
+      "仍含原乳化瀝青的水分。",
+      "是還未扣除任何水分的噴灑量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：黏層殘留瀝青量",
+        "url": "https://www.fhwa.dot.gov/pavement/asphalt/pubs/hif16017.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-143",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 143,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工吊索與角度",
+    "question": "理想靜態吊裝時，重60 kN的構件由兩根對稱直吊索吊起，各索和水平線夾30°。忽略吊索重、衝擊及偏心，只求單根張力的力學值，不作為吊具額定承載判定。張力為何？",
+    "options": [
+      "30 kN",
+      "34.6 kN",
+      "60 kN",
+      "120 kN"
+    ],
+    "answer": 2,
+    "solution": "對稱時各索水平分力互相抵銷，垂直分力各負擔一半重力，即T sin30°＝30 kN。由於角度由水平線量起，T＝30÷0.5＝60 kN。這只是平衡需求，實際設備與吊具應依法及依核准起重計畫另行檢核。",
+    "explanation": "對稱時各索水平分力互相抵銷，垂直分力各負擔一半重力，即T sin30°＝30 kN。由於角度由水平線量起，T＝30÷0.5＝60 kN。這只是平衡需求，實際設備與吊具應依法及依核准起重計畫另行檢核。",
+    "optionExplanations": [
+      "只算單索垂直分力，並非索力。",
+      "把30°當成與鉛直線的角度。",
+      "正確：兩索各提供30 kN垂直分力，單索60 kN。",
+      "將兩根索的張力大小相加，不是單根。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "OSHA：吊索角度與雙索示意",
+        "url": "https://www.osha.gov/safe-sling-use/tables-figures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-144",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 144,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "新拌混凝土的代表性抽樣",
+    "question": "預拌車到場，核准的一般驗收抽樣法要求取得有代表性的複合樣。工班只打算從第一股出料舀一小勺，再分裝多份。何者適當？",
+    "options": [
+      "同一小勺分裝就等同不同卸料時段的部分樣。",
+      "製作試體的數量夠即可，不須考慮樣品代表性。",
+      "挑外觀最均勻的一小勺而不用按程序抽樣。",
+      "依程序在適用的卸料階段取各部分樣，再合成複合樣。"
+    ],
+    "answer": 3,
+    "solution": "複合樣要讓受測材料能較好反映該批交付混凝土。按核准程序在適用卸料階段取各部分樣後合併，再依規定製作試體。將同一個局部樣本分成多份不能消除原來的取樣偏差。",
+    "explanation": "複合樣要讓受測材料能較好反映該批交付混凝土。按核准程序在適用卸料階段取各部分樣後合併，再依規定製作試體。將同一個局部樣本分成多份不能消除原來的取樣偏差。",
+    "optionExplanations": [
+      "分裝沒有增加取樣時段或材料來源。",
+      "增加同一部分樣的試體數不能修正偏差。",
+      "按外觀挑選反而引入選樣偏差，且未遵守程序。",
+      "正確：先按規定取得有代表性的複合樣，再製備試體。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASTM C172/C172M：新拌混凝土採樣",
+        "url": "https://store.astm.org/standards/c172_c172m"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-145",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 145,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "噴凝土回彈料處置",
+    "question": "噴凝土試作時，部分料粒撞到受噴面後落地。工班擬將回彈料混回待噴材料，或填入即將被覆蓋的牆角。對正式構件而言，何者適當？",
+    "options": [
+      "清除回彈料，不混回或埋入正式構件。",
+      "只放到隱蔽角落就不影響品質。",
+      "只要地面乾淨，回彈料便完全等同原配比。",
+      "把回彈料直接取代任何核准原料。"
+    ],
+    "answer": 0,
+    "solution": "回彈料是在衝擊後未附著的部分材料，其粗粒料與漿體比例可能已不同於原配比，也可能受污染。埋在後續噴層下會形成不均勻區域，應依核准工法移除，不視為等效的噴料。",
+    "explanation": "回彈料是在衝擊後未附著的部分材料，其粗粒料與漿體比例可能已不同於原配比，也可能受污染。埋在後續噴層下會形成不均勻區域，應依核准工法移除，不視為等效的噴料。",
+    "optionExplanations": [
+      "正確：排除回彈料以避免夾層或局部品質降低。",
+      "看不見不等於材料符合要求。",
+      "回彈本身就可能改變漿體和骨材比例。",
+      "即使骨材比例偏多，也不符合任意替代的條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "American Shotcrete Association：回彈料與不可再使用",
+        "url": "https://shotcrete.org/wp-content/uploads/2020/03/2016SummerShotcreteEMag.pdf#page=30"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-146",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 146,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鄰房施工振動紀錄",
+    "question": "工程將在既有老屋旁打樁，開工前已發現若干裂縫。哪項可同時留下既有屋況及施工期間的振動查核資料？",
+    "options": [
+      "只在完工後拍照，依照片推算打樁的瞬時振動。",
+      "開工前留下定位現況紀錄，施工中按核准計畫記錄振動並對照作業時段。",
+      "只記每天打樁支數，作為鄰房振動值。",
+      "只在開工前拍照，不留施工中量測及時間紀錄。"
+    ],
+    "answer": 1,
+    "solution": "開工前的定位、照片及裂縫紀錄建立既有狀態；施工期間的監測讀值與作業時序提供振動實測依據。兩者都需要，且可比對事件在時間上是否相符，但不能單靠時間重合就判定因果。",
+    "explanation": "開工前的定位、照片及裂縫紀錄建立既有狀態；施工期間的監測讀值與作業時序提供振動實測依據。兩者都需要，且可比對事件在時間上是否相符，但不能單靠時間重合就判定因果。",
+    "optionExplanations": [
+      "完工照無法補回施工前基線或實測振動時程。",
+      "正確：前測與施工中量測分別對應兩個查核目的。",
+      "每日工作量不等於傳到鄰房的實測振動。",
+      "只有開工前紀錄，沒有施工期量測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：打樁施工現況調查及振動監測",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf#page=109"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-147",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 147,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "非鐵磁銲道表面檢測",
+    "question": "清潔可接近的非鐵磁性鋁合金銲道，需由合格人員依核准程序查找開口至表面的微裂紋，不追查深埋缺陷。哪項方法直接適用？",
+    "options": [
+      "以磁粒尋找鋁合金裂紋漏磁。",
+      "只量鋁材厚度判定裂紋。",
+      "液體滲透檢測，利用表面開口內的滲透液顯像。",
+      "用油漆乾膜厚度計量測裂紋長度和深度。"
+    ],
+    "answer": 2,
+    "solution": "在清潔且非多孔的表面，滲透液可進入開口缺陷，去除表面多餘液體並顯像後可辨認指示。它不要求材料具鐵磁性，適用題設的鋁合金表面；不能藉此判定深部未開口處沒有缺陷。",
+    "explanation": "在清潔且非多孔的表面，滲透液可進入開口缺陷，去除表面多餘液體並顯像後可辨認指示。它不要求材料具鐵磁性，適用題設的鋁合金表面；不能藉此判定深部未開口處沒有缺陷。",
+    "optionExplanations": [
+      "磁粒需適用的鐵磁材料，不符題設。",
+      "厚度量測不能直接顯示表面微裂紋。",
+      "正確：方法吻合材料和缺陷種類。",
+      "乾膜厚度不是裂紋指示。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：液體滲透表面檢測程序",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/ltbp/16007/038.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-148",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 148,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "給水壓力管的試驗介質",
+    "question": "某PE給水管工程已核准依指定程序做水壓試驗。取水延誤，工班想直接用壓縮空氣做到相同錶壓。就這項施工決策，何者適當？",
+    "options": [
+      "同錶壓就自動等效，可以直接改用。",
+      "縮短充氣時間即可視為等效。",
+      "使用普通通風機且不量壓力，更能證明管路耐壓。",
+      "不能自行替換，應依管材、適用規範及核准程序評估。"
+    ],
+    "answer": 3,
+    "solution": "水和壓縮氣體的可壓縮性不同。同一錶壓下，失效時釋放能量的風險與試驗判讀條件可不同，不能以取得材料是否方便來決定換介質。應依指定的PE壓力管試驗方法及專業核准程序處理。",
+    "explanation": "水和壓縮氣體的可壓縮性不同。同一錶壓下，失效時釋放能量的風險與試驗判讀條件可不同，不能以取得材料是否方便來決定換介質。應依指定的PE壓力管試驗方法及專業核准程序處理。",
+    "optionExplanations": [
+      "相同錶壓不能證明風險或判讀方式相同。",
+      "時間較短並不證明安全或等效。",
+      "沒有合規的控制壓力及方法就不能完成指定試驗。",
+      "正確：材料、風險與方法需經核對，不能自行改動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Plastics Pipe Institute：PE壓力管試驗指引",
+        "url": "https://www.plasticpipe.org/MunicipalIndustrial/MunicipalAdvisoryBoard/Navigation/Connection-Menu/Pressure-Testing.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];

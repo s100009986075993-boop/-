@@ -3622,7 +3622,7 @@
     "id": "112-construction-67",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "下列有關高爐石混凝土的敘述何者正確?",
     "options": [
       "高爐石混凝土的單位體積質量比普通混凝土稍低",
@@ -3642,7 +3642,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3653,13 +3653,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水淬高爐石粉對混凝土性質的影響",
+    "explanationSummary": "通常在相近配比下以較低比重爐石粉部分取代水泥，密度可略低。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "水淬磨細高爐石粉屬混凝土膠結材料，不能和電弧爐煉鋼爐碴互換。其比重通常較水泥低，其他配比接近時能解釋官方所取 A；實際單位重還受粒料、含氣量等影響。典型配比初期強度發展不一定較快，後期可持續成長，工作性和搗實亦應看試拌。",
+    "optionExplanations": [
+      "在相近配比的比較前提，官方答案取密度略低，並非任一爐石混凝土都較輕。",
+      "一般初期強度發展反而可能較慢，適當養護下後期可繼續增長。",
+      "高爐煉鐵的水淬爐石粉與電弧爐煉鋼產物不同。",
+      "適量高爐石粉可能改善工作性，不能斷定普通混凝土一定較易澆置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 9,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：爐碴與混凝土力學及耐久性能",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38995"
+      }
+    ]
   },
   {
     "id": "112-construction-68",
@@ -4281,7 +4308,7 @@
     "id": "112-construction-79",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程排程與管理",
     "question": "假設某一建築工程之作業項目、作業時間及前置作業關係如下表所示,該建築工程最短總工期需要多少日?",
     "options": [
       "11",
@@ -4301,7 +4328,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4312,19 +4339,52 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
-    "diagrams": [],
+    "explanationStatus": "draft",
+    "diagrams": [
+      {
+        "src": "assets/native-construction/112-79.webp",
+        "alt": "作業時間及前置作業表",
+        "kind": "question-supplement"
+      }
+    ],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三路匯合的要徑正推",
+    "explanationSummary": "等待最晚完成的前置工作，最短工期12日。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "從第0日正推：D 需等 A 完成，2＋4＝6；F 要走 A→C→F，2＋3＋2＝7；G 要走 B→E→G，3＋1＋2＝6。H 要等 D、F、G 全部完成才可開工，取最晚的7日，加 H 的5日得12日。要徑為 A→C→F→H。",
+    "optionExplanations": [
+      "11日只等到6日的前置路徑，會在F未完成前開工。",
+      "以三條前置路徑的最大值7再加5，符合全部前置條件。",
+      "13日比正推結果多1日，題目沒有額外等待條件。",
+      "14日比正推結果多2日，題目沒有指定其他等待。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 10,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "GAO：要徑與排程正推法",
+        "url": "https://www.gao.gov/assets/gao-16-89g.pdf#page=44"
+      }
+    ]
   },
   {
     "id": "112-construction-80",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程估價與管理",
     "question": "依據下表「新砌1/2B 磚牆」之單價分析表,試算新砌1/2B 磚牆之工程單價每平方公尺多少元?",
     "options": [
       "2,923 元/m²",
@@ -4344,7 +4404,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4355,12 +4415,45 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
-    "diagrams": [],
+    "explanationStatus": "draft",
+    "diagrams": [
+      {
+        "src": "assets/native-construction/112-80.webp",
+        "alt": "新砌半磚牆之單價分析表",
+        "kind": "question-supplement"
+      }
+    ],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "半磚牆單價分析表",
+    "explanationSummary": "數量乘單價再加總，每平方公尺705元。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "按每平方公尺所需的四項資源計算複價：紅磚70×3＝210元；砂漿0.03×2,500＝75元；砌工1×400＝400元；工具損耗及零星工料1×20＝20元。四項合計210＋75＋400＋20＝705元／平方公尺。不要把不同計量單位的單價直接相加。",
+    "optionExplanations": [
+      "2,923是3＋2,500＋400＋20的裸單價和，漏乘各項數量。",
+      "1,105剛好多計一次400元砌工，題表砌工僅計1時。",
+      "四項均先按用量換算後相加，共705元。",
+      "650比完整的四項合計少55元，並非依原表所得。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 10,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：預算編列與單價分析",
+        "url": "https://www.nlma.gov.tw/uploads/files/d788f1e1793c7b3631a67be37a4aec7c.pdf#page=254"
+      }
+    ]
   }
 ]

@@ -2158,7 +2158,7 @@
     "id": "108-construction-46",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎與開挖",
     "question": "基礎開挖時對擋土結構體變形及傾斜之安全監測應採下列何種儀器為宜?",
     "options": [
       "沉陷觀測釘",
@@ -2178,7 +2178,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2189,13 +2189,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "擋土結構側向變形監測",
+    "explanationSummary": "傾度管可沿深度量測傾斜變化，換算側向位移剖面。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "開挖逐階加深時，擋土壁可能彎曲，地表單點不能顯示深處側移。設於牆體或指定位置的傾度管，可配合測斜儀由基線和各深度傾斜變化換算橫移，辨識最大變形位置與發展趨勢。沉陷、底鼓與水壓還要用相應設備量測。",
+    "optionExplanations": [
+      "追蹤測點垂直高程，不能直接得到壁體側移剖面。",
+      "可沿深度追蹤擋土壁側向位移。",
+      "主要監測坑底或指定土層的垂直隆起量。",
+      "量測孔隙水壓，不直接顯示壁體變位。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物基礎構造設計規範開挖監測",
+        "url": "https://www.nlma.gov.tw/uploads/files/53651dae74223e6599e20838bb8c4f2a.pdf#page=283"
+      }
+    ]
   },
   {
     "id": "108-construction-47",
@@ -3749,7 +3776,7 @@
     "id": "108-construction-79",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "當某一工程欲縮短工期時,有關直接與間接成本之變化,下列敘述何者正確?",
     "options": [
       "直接成本愈高,間接成本愈低",
@@ -3769,7 +3796,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3780,13 +3807,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "趕工的直接與間接成本",
+    "explanationSummary": "典型趕工增加直接成本，但可降低按工期累計的間接成本。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "縮短總工期通常需壓縮可趕工的要徑作業，可能加班、增班或增派設備，直接成本隨之上升。工期縮短可減少日數型的管理、臨設租金等間接成本。兩項加總不一定下降，要比較每增加一單位趕工投入可省下多少費用。",
+    "optionExplanations": [
+      "直接施工投入增加，日數型管理開支減少。",
+      "典型模型中的日數型間接費用不是增加。",
+      "趕工額外施工投入不會使直接成本自然下降。",
+      "此項將一般的直接與間接成本方向寫反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 9,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Carnegie Mellon University：施工排程時間成本分析",
+        "url": "https://www.cmu.edu/cee/projects/PMbook/11_Advanced_Scheduling_Techniques.html"
+      }
+    ]
   },
   {
     "id": "108-construction-80",
