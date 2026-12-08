@@ -17880,7 +17880,7 @@
     "id": "102-construction-06",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "有關混凝土材料,下列敘述何者正確?",
     "options": [
       "拌和時的水灰比愈大,混凝土硬固後的抗壓強度愈高",
@@ -17900,7 +17900,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -17911,19 +17911,46 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坍度與新拌混凝土工作性",
+    "explanationSummary": "坍度是提筒後材料在自重下的高度下降量，反映部分施工性。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "提起坍度筒後，新拌混凝土因自重變形，以頂面相對原高度的下降量描述其稠度。這和試體硬化後的抗壓強度不同。比較同來源混凝土時，任意增水通常增加孔隙、削弱強度；適當保濕有利繼續水化。",
+    "optionExplanations": [
+      "水灰比增加通常會降低而非提高硬化強度。",
+      "維持濕潤有助水化，不能說先乾比較強。",
+      "泌水正是水與固體分離的表現。",
+      "坍度量的是提筒後新拌材料的高度變化。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：坍度與配比",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=19"
+      }
+    ]
   },
   {
     "id": "102-construction-07",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "結構混凝土在配比設計時以下列何者來保障混凝土的耐久性?",
     "options": [
       "骨料比",
@@ -17943,7 +17970,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -17954,13 +17981,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "最大水膠比與耐久性",
+    "explanationSummary": "四項中應選最大水膠比。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "水膠比的分子是拌和水質量、分母是總膠結材料質量，並非單用水泥。限制水膠比有助減少連通孔隙及滲透；限值則與暴露條件相關，還要兼顧保護層及養護，不能單靠配比保證耐久。",
+    "optionExplanations": [
+      "骨材比影響工作性等，但不是題問的主要配比限值。",
+      "最大水膠比是與暴露等級相連的耐久性控制量。",
+      "引氣對凍融有用，但不是本題選的通用控制值。",
+      "凝固比不是這項設計的規範指標。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：配比耐久性",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=19"
+      }
+    ]
   },
   {
     "id": "102-construction-08",
@@ -19376,7 +19430,7 @@
     "id": "102-construction-40",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "鋼筋混凝土柱主筋續接為避免接頭過密排筋的困擾,宜採下列何種方式?",
     "options": [
       "搭接",
@@ -19396,7 +19450,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -19407,13 +19461,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "密集柱主筋的機械續接",
+    "explanationSummary": "機械續接器讓主筋同軸對接，減少長段並排搭接。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "搭接需要兩根筋並列一段長度，會擠占箍筋配置及混凝土流入空間。經核可的機械接頭可讓筋端同軸接續；仍須依規範檢核接頭類型、強度、外徑與保護層。瓦斯壓接也能對接，但牽涉加壓加熱的施作條件。",
+    "optionExplanations": [
+      "搭接區兩根筋同時存在，增加題中的擁擠。",
+      "瓦斯壓接須配合設備和操作空間，並非題選優先解。",
+      "榫接不是常見RC柱主筋續接方式。",
+      "機械續接減少長段雙筋重疊。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：鋼筋續接",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=47"
+      }
+    ]
   },
   {
     "id": "102-construction-41",
@@ -19505,7 +19586,7 @@
     "id": "102-construction-43",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "工地現場結構混凝土工程保持水分之養護甚為重要,試問不與模板接觸之混凝土表面在完成澆置及修飾後,下列何種養護方法較不適用?",
     "options": [
       "施以高壓蒸氣",
@@ -19525,7 +19606,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -19536,13 +19617,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "現場裸露面的保水養護",
+    "explanationSummary": "高壓蒸氣需要專用環境，不是一般現地裸露面的保水手段。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "現場保水的目的是減少過早乾燥並維持水化，可用保濕覆蓋、封住表面的不透水材，或採適當水養護。高壓蒸氣通常在專用設備中作加速養護，不能視為無受控條件的工地作法。",
+    "optionExplanations": [
+      "需專用壓力設備，最不適合一般現地裸露面。",
+      "濕覆蓋可保水，但媒材應維持濕潤。",
+      "不透水覆蓋可阻止表面水分蒸發。",
+      "持續灑水可保持濕潤，須避免沖壞表面。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：保水養護",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=110"
+      }
+    ]
   },
   {
     "id": "102-construction-44",
@@ -20117,7 +20225,7 @@
     "id": "102-construction-57",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "下列何者為非破壞檢測方式?\n①超音波試驗 \n②彈性反彈錘 \n③透地雷達 \n④鑽心試驗",
     "options": [
       "①②③",
@@ -20137,7 +20245,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -20148,14 +20256,41 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "非破壞檢測與鑽心取樣",
+    "explanationSummary": "超音波、反彈錘及雷達可不取材料；鑽心會留下孔洞。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "超音波可由傳播變化推知均勻性或缺陷，反彈錘量的是近表層回彈指標，透地雷達可辨識鋼筋及內部界面。這些方法各有解讀限制，不能無校正推定整體強度。鑽心則直接移除一部分實體試體，有局部破壞。",
+    "optionExplanations": [
+      "①②③均不用移取實體試體。",
+      "②③屬非破壞，但④鑽心不是。",
+      "①③屬非破壞，但④會局部移除材料。",
+      "①②正確，④仍不能計入。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：現地混凝土非破壞檢測",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/18055/hif18055.pdf#page=87"
+      }
+    ]
   },
   {
     "id": "102-construction-58",
@@ -28015,7 +28150,7 @@
     "id": "104-construction-72",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "下列何種查驗或檢驗工作不屬於澆置混凝土前應有的動作?",
     "options": [
       "鋼筋保護層是否合乎標準",
@@ -28035,7 +28170,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國104年考題，當時結構混凝土施工規範第9.2節；個案另依契約查驗。",
     "image": "assets/104-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -28046,13 +28181,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "澆置前檢查與硬固後鑽心",
+    "explanationSummary": "本次新拌混凝土還未澆置，不能把鑽心取樣列為其澆置前查驗。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "澆置會遮蔽模板內部和鋼筋配置，因此應事先清理模板、查核鋼筋號數與支數及其保護層。鑽心是既有硬固混凝土的取樣方法。即使現場另有前一批次取樣，也不是本次灌模前對新拌材料的例行查驗。",
+    "optionExplanations": [
+      "保護層仰賴定位與墊塊，需澆置前檢查。",
+      "模板內雜物先清除，避免包入。",
+      "鑽心是在混凝土硬固之後。",
+      "鋼筋支數與號數應在遮蔽前比對圖說。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 11,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：91年版澆置前查驗",
+        "url": "https://www.nlma.gov.tw/uploads/files/f9a9b71a6f5f5ed478517cb3a58c9876.pdf#page=85"
+      }
+    ]
   },
   {
     "id": "104-construction-73",
@@ -30897,7 +31059,7 @@
     "id": "105-construction-55",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依鋼筋混凝土工程設計規範,混凝土直接澆置於土壤或岩石上,其鋼筋保護層厚度最小為多少mm?",
     "options": [
       "40",
@@ -30917,7 +31079,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "依105年題設直接向土或岩澆置條件；現行表列另查是否直接澆置並永久接觸土壤。",
     "image": "assets/105-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -30928,13 +31090,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "對土或岩面直接澆置-保護層",
+    "explanationSummary": "題設最低保護層75 mm，等於7.5公分。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "直接對土或岩澆置時，須考量地面不平與接觸暴露，不能照搬一般室內構件的保護層厚度。現行表也對直接澆置且長期與土相接的類別列75 mm，其他環境與構件仍照適用條件檢核。",
+    "optionExplanations": [
+      "40 mm不足本題下限。",
+      "50 mm仍不足。",
+      "75 mm與7.5公分是同一厚度，符合題設下限。",
+      "100 mm可另由設計要求，但不是法規最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 8,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：混凝土保護層表",
+        "url": "https://www.nlma.gov.tw/uploads/files/011d9249cac7d6c5547786aa348e352a.pdf#page=359"
+      }
+    ]
   },
   {
     "id": "105-construction-56",
@@ -34247,7 +34436,7 @@
     "id": "106-construction-48",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依據混凝土施工規範之規定,工地新澆置之一般混凝土養護至少須持續若干日?",
     "options": [
       "7",
@@ -34267,7 +34456,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國106年題問普通現場養護；早強、溫度與核准工法等例外另查適用規範。",
     "image": "assets/106-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -34278,13 +34467,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般混凝土的現場最低養護期",
+    "explanationSummary": "本題一般混凝土至少養護7天，不是28天。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "養護是控制早期水分及溫度以維持水化；一般混凝土非屬獲准的特殊加速方式時，題據的普通條件取至少7天。28天常是規定抗壓強度的檢驗齡期。養護時數及拆模、載重須分別檢核，不能只用這個數字判斷可否拆支撐。",
+    "optionExplanations": [
+      "7天是所問普通條件的最低養護期。",
+      "14天可能是特定條件的要求，不是本題所問。",
+      "21天不符合此處最低時數。",
+      "28天常用來標記試驗齡期，與最低養護期不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：混凝土現場養護",
+        "url": "https://www.nlma.gov.tw/uploads/files/34f8103d5ef2b7f82dde347c52758207.pdf#page=511"
+      }
+    ]
   },
   {
     "id": "106-construction-49",
@@ -58123,7 +58339,7 @@
     "id": "113-construction-02",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "關於建築物減排實現方式來說,下列敘述何者錯誤?",
     "options": [
       "蘊含能源(Embodied energy)可以透過優化建築結構來減少材料使用或通過智能規範和選擇具有較低蘊含碳和能源強度的材料來減少蘊含能源和蘊含碳",
@@ -58143,7 +58359,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -58154,19 +58370,46 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "蘊含能源與營運能源的區分",
+    "explanationSummary": "單純減少用料主要降低蘊含能源與蘊含碳，不會自動降低營運耗能。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "先按生命週期分帳。材料生產、運輸、施工、修繕與拆除都有可能形成蘊含碳；建築啟用後的空調、照明等日常使用屬營運。設計減料通常直接改變前一類，是否也改變使用耗能要再看熱工或設備性能，不能只按材料數量推斷。",
+    "optionExplanations": [
+      "高效結構與低蘊含能源材料能減少材料階段負擔。",
+      "蘊含碳常有大量初期排放，營運碳則隨日常使用累積；「幾乎所有」不是每案都適用的比例。",
+      "高效設備、保溫與再生能源可改善營運耗能或其碳排。",
+      "把減少用料直接當成營運節能，混淆兩個帳目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 1,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：低蘊含碳標示及營運碳區分",
+        "url": "https://www.abri.gov.tw/cp.aspx?n=20130"
+      }
+    ]
   },
   {
     "id": "113-construction-03",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "玻璃構造",
     "question": "以玻璃做為開窗材料時,如開窗尺寸相同,且不用考慮方位、地點等情況下,下列敘述何者正確?",
     "options": [
       "同樣材料情況下,天窗的採光效果與外牆開窗的採光效果相同",
@@ -58186,7 +58429,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -58197,19 +58440,46 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "可見光反射與眩光影響",
+    "explanationSummary": "同等條件下，較高外反射會提高對環境造成反射眩光的可能。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "玻璃的可見光穿透與反射是不同性質；窗在屋頂或立面也會接收到不同範圍的天空光。高反射玻璃更可能在有適合入射及觀察角度時形成強光或亮斑。採用前仍須檢查周邊道路、建築、窗向與遮蔭，而不是用反射率單值保證一定有光害。",
+    "optionExplanations": [
+      "尺寸相同的頂窗與側窗天空暴露不同，採光不必相同。",
+      "以鐵含量改變吸收或著色，不能充當安全強化處理。",
+      "反射玻璃不必然有較高的可見光穿透率。",
+      "在其他條件相近時，反射率升高會增加外部強反射風險。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 1,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：玻璃穿透率、採光及天窗",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "113-construction-04",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "玻璃構造",
     "question": "關於玻璃工程,下列敘述何者錯誤?",
     "options": [
       "色板玻璃係指於玻璃原料中添加著色劑而製成之玻璃,又可作為吸熱玻璃",
@@ -58229,7 +58499,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -58240,13 +58510,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鐵絲網玻璃與防火認定",
+    "explanationSummary": "鋼絲網能限制破裂後碎片脫落，不會防止玻璃在火災中裂開。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "玻璃在火災時可因溫差而開裂；網絲可在一定條件下保持碎片，不能據此主張不會裂，也不能只以外觀認定防火時效。防火性能須照核准玻璃、框與整個組件查驗。熱強化與膠合安全玻璃的機制也各不相同。",
+    "optionExplanations": [
+      "玻璃可因加入著色成分形成有色板並改變太陽能吸收。",
+      "網絲留住部分碎片，不是讓玻璃不發生熱裂。",
+      "熱強化由加熱及急冷形成表層壓應力；性能仍看具體產品。",
+      "膠合玻璃夾層能留住碎片，經適當驗證可作安全玻璃。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 1,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Pilkington：防火玻璃與網絲玻璃技術",
+        "url": "https://www.pilkington.com/-/media/pilkington/site-content/global-website/about/education/datasheet5fireglazingstechnology.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "113-construction-05",
@@ -59872,7 +60169,7 @@
     "id": "113-construction-32",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "有關辦公室室內裝修的敘述,下列何者錯誤?",
     "options": [
       "因應設備配線採用活動高架地板,又稱OA 地板",
@@ -59892,7 +60189,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -59903,13 +60200,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辦公室架高地板及地板送風",
+    "explanationSummary": "地板送風可用於辦公室；不是利用地板下空間就不適用。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "架高地板下可依設計形成配線空間或送風路徑，送風經地板出風口進入人員活動區。大型開放辦公室是可評估使用的類型之一，仍要配置風量、溫控與防漏風等。系統天花另須查機電整合、支撐與耐震。",
+    "optionExplanations": [
+      "活動架高地板能提供設備配線空間。",
+      "將在辦公室可使用的送風配置一概排除。",
+      "天花面材、骨架及設備可整合為系統。",
+      "大尺度吊頂須注意地震時變形及設備墜落風險。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "UC Berkeley CBE：架高地板下送風設計",
+        "url": "https://escholarship.org/uc/item/6k95d6dq"
+      }
+    ]
   },
   {
     "id": "113-construction-33",
@@ -61317,7 +61641,7 @@
     "id": "113-construction-58",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚構造",
     "question": "加強磚牆之門窗與開口的總長度,依規定不得大於牆身長度的:",
     "options": [
       "1/2",
@@ -61337,7 +61661,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第58題答A給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國113年考題；磚構造官方更正為 A；依磚構造規範第4章單片牆開口總長，與整層或剖面積條件不同。",
     "image": "assets/113-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -61348,13 +61672,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單片加強磚牆開口長度",
+    "explanationSummary": "單片牆的門窗與其他開口寬度總和，不得超過該牆身長度一半。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "依磚構造規範第4章的單片牆檢查，把同一牆上各門窗與洞口沿牆方向的寬度加總，與該牆總長相比。限制開口是為保留足夠牆段；全樓層的開口總長比較與某些牆剖面積規定是不同問題，不能以它們替代。",
+    "optionExplanations": [
+      "是題問單片牆長度的比例上限。",
+      "2/3不符合題據規範的單片牆上限。",
+      "1/4比規範更嚴，不是本題法定上限。",
+      "2/5也低於規範所問的最大值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 10,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：磚構造規範第4章開口長度",
+        "url": "https://www.nlma.gov.tw/uploads/files/e872e4d5c648caa6f63857680f2b8e7c.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "113-construction-59",
@@ -62650,7 +63001,7 @@
     "id": "113-construction-80",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "目前在普遍缺工情形之下,整體衛浴系統逐漸受到市場關注,下列有關整體衛浴的敘述,何者錯誤?",
     "options": [
       "整體衛浴框體與建築結構體之間採分離施作,並未一體化",
@@ -62670,7 +63021,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -62681,13 +63032,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "整體衛浴成本與同層排水",
+    "explanationSummary": "相同尺寸不代表整體衛浴的單價一定較低。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "整體衛浴將地盤、牆板或配件以套組整合，可提高場外備製比例、縮短現場工序，亦可降低部分接縫漏水風險。總成本受重複數量、規格、搬運、收邊及維護條件影響，同尺寸不能直接推出單價比傳統工法低。配管仍須另查同層排水及可維護性。",
+    "optionExplanations": [
+      "套組可與結構體分開安裝，不是和主結構一起成形。",
+      "工廠備製與接縫整合可提高效率、減少部分滲漏風險，但不保證不漏。",
+      "成本隨專案改變，不能只靠尺寸判定較低。",
+      "可以和同層排水整合，仍應核對管線構造。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 12,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：整體衛浴與同層排水",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=103&n=861&s=2760"
+      }
+    ]
   },
   {
     "id": "114-construction-01",
@@ -66965,7 +67343,7 @@
     "id": "114-construction-70",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "依據綠建築評估手冊上有關植栽覆土深度的規定,闊葉大喬木及灌木的覆土深度,在屋頂、陽台及露台內,最淺深度應分別為多少?",
     "options": [
       "0.7 m;0.7 m",
@@ -66985,7 +67363,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國114年題問屋頂陽露臺覆土；依官方綠化設計技術規範表1對照，實務依申請適用手冊及另行認定條件。",
     "image": "assets/114-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -66996,13 +67374,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂與陽露臺植栽覆土深度",
+    "explanationSummary": "闊葉大喬木至少1.0 m，灌木至少0.4 m。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "先找屋頂、陽臺與露臺欄，再依植栽類別查深度，不能以同一深度適用所有植物。闊葉大喬木與灌木的最低覆土深度分別為1.0、0.4 m；計算時樹穴面積與覆土深度是分開的條件，另須確認樓板荷載、排水及阻根。",
+    "optionExplanations": [
+      "把大喬木混成0.7 m，兩種植栽也不是相同下限。",
+      "0.7與0.3都比題列植物的所需下限小。",
+      "兩種深度比最低值大，不是題問數字。",
+      "對應大喬木1.0 m、灌木0.4 m。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 11,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築基地綠化設計技術規範表1",
+        "url": "https://www.nlma.gov.tw/uploads/files/570f0fafb4e7fc5fd174a4f184618467.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "114-construction-71",
@@ -67059,7 +67464,7 @@
     "id": "114-construction-72",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "依據我國低碳建築評估系統LEBR(Low Embodied-carbon Building Rating System)之內容,下列敘述何者錯誤?",
     "options": [
       "假設在相同規模(樓層數與樓地板面積)、相同格局(平面與立面)與相同結構斷面尺寸的條件下, 木構造較SRC 低碳",
@@ -67079,7 +67484,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國114年考題；2025版低蘊含碳評估手冊第3-1、4-2節可對照，區分地下層總量揭露及減碳評估。",
     "image": "assets/114-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -67090,13 +67495,44 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "LEBR主結構減碳的範圍",
+    "explanationSummary": "地下碳排可計入總量揭露，不等於列入主結構的減碳評分。",
+    "explanationBatch": "2026-12-07-42",
+    "solution": "LEBR管理材料與建造等蘊含碳，BERS是營運能效評估。LEBR手冊分開地上與地下主結構：地下部分計入全生命週期總蘊含碳資訊，但不列入同一減碳評分範圍。D把地下連續壁及基樁一概納入減碳評估，混淆總量揭露與評分範圍。",
+    "optionExplanations": [
+      "依題設同規模同幾何比較，可理解木構低於SRC的典型方向；實案仍按數量及係數算。",
+      "LEBR與BERS分別對應蘊含碳及營運能效。",
+      "合理跨距能減少材料與額外構造，有助減碳。",
+      "地下相關排放不應直接當成地上主結構減碳評分項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 11,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：2025低蘊含碳建築評估手冊",
+        "url": "https://www.abri.gov.tw/News_Content.aspx?n=20916&s=331447"
+      },
+      {
+        "title": "建研所 2025 LEBR：第4-2節地下工程排除於減碳評估",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=MjAyNeS9jueisyjkvY7omIrlkKvnorMp5bu656%2BJ6KmV5Lyw5omL5YaKKOS4iue2sueJiCkucGRm&u=LzAwMS9VcGxvYWQvNDA0L3JlbGZpbGUvOTUxMi8zMzE0NDcvMjYwOTdlMDMtMWI2Zi00ODJjLTgyYjQtMDNlMjdkYjI0OTAwLnBkZg%3D%3D#page=49"
+      }
+    ]
   },
   {
     "id": "114-construction-73",
