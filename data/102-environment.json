@@ -2122,7 +2122,7 @@
     "id": "102-environment-34",
     "year": 102,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調系統",
     "question": "依照下圖之空調設備構成,下列何者是正確之空調系統方式?",
     "options": [
       "風管機系統",
@@ -2142,7 +2142,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2153,7 +2153,7 @@
     "originalQuestionLabel": "102 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/102-34.webp",
@@ -2165,7 +2165,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水冷箱型機與分區送風",
+    "explanationSummary": "各樓的箱型機取外氣與回風，再由短支管送風，散熱側連到冷卻塔。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "先看水側：圖中屋頂是冷卻塔，兩條水路接至各樓的機組，圖示未畫居中的冰水主機。再看風側：各箱各自有 OA（外氣）、RA（回風）及 SA（送風），送風分配到多個出風口。按本題的設備命名，這是水冷箱型機併用風管；判讀重點是套裝機組與冷卻水路同時存在，不能只看有無送風管。",
+    "optionExplanations": [
+      "只稱風管機，不能說明圖中接冷卻塔的箱型機組。",
+      "箱體有混風與風機不等於中央冰水空調箱；應連水路一起判讀。",
+      "雖確實有風管，但該選項把本圖水冷箱型機誤認成風管機。",
+      "正確，設備類型和送風管路都吻合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築環境控制原題",
+        "url": "assets/102-environment/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜外氣、回風、過濾及送風系統",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/slides/Week%203%20-%20Lighting%20HVAC%20and%20Building%20Envelope%20-%20Slide%20Deck_0.pdf#page=33"
+      }
+    ]
   },
   {
     "id": "102-environment-35",

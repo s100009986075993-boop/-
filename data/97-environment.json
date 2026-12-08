@@ -1225,7 +1225,7 @@
     "id": "97-environment-22",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "發生氣體污染物質之房間,室容積為 25 m³,在甲、乙、丙污染物質濃度之條件下,下列何者為其必要之換氣量?",
     "options": [
       "0.6 次/ h",
@@ -1245,7 +1245,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1256,13 +1256,46 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
-    "diagrams": [],
+    "explanationStatus": "draft",
+    "diagrams": [
+      {
+        "src": "assets/native-environment/97-22.webp",
+        "alt": "第22題原卷條件：發生量 2000 微克／小時、外氣 0 微克／立方公尺、室內容許 100 微克／立方公尺，污染物立即均勻混合",
+        "kind": "question-supplement"
+      }
+    ],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "穩態污染物平衡與換氣次數",
+    "explanationSummary": "先算最低外氣量 20 m³/h，再除房間體積 25 m³，得 0.8 次/h。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "原卷補件列出室內發生量 G=2000 μg/h、外氣濃度 C_o=0 μg/m³、室內容許濃度 C_i=100 μg/m³，且假設立即均勻混合。題設忽略其他去除機制，穩態質量平衡 G+QC_o=QC_i，故最低換氣量 Q=2000/(100−0)=20 m³/h。再除以房間容積 25 m³ 得 0.8 次/h。不要把 m³/h 與次/h 混用。",
+    "optionExplanations": [
+      "0.6 次/h 只供 15 m³/h，穩態室內濃度約 133 μg/m³，超過容許值。",
+      "正確，換氣量 20 m³/h 時濃度剛好維持在 100 μg/m³。",
+      "1.0 次/h 能達標，但相當於 25 m³/h，高於題求的必要最低值。",
+      "1.2 次/h 相當於 30 m³/h，同樣大於所求最低換氣量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 EPA｜充分混合空間的污染物質量平衡",
+        "url": "https://www.epa.gov/system/files/documents/2023-08/APEX52_UsersGuide_Vol2_June2023.pdf#page=94"
+      }
+    ]
   },
   {
     "id": "97-environment-23",
@@ -1511,7 +1544,7 @@
     "id": "97-environment-27",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "音環境",
     "question": "於室內,時刻t=0 時發出聲音,當室內音場呈穩定狀態後,時刻t=ts 時停止聲音。有關室內音響能量密度從上昇至衰減過程之表示,下圖中何者正確?",
     "options": [
       "音能密度0 t t s 時間",
@@ -1531,7 +1564,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1542,7 +1575,7 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/97-27.webp",
@@ -1554,7 +1587,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "擴散音場的能量建立與衰減",
+    "explanationSummary": "開聲後漸近穩態；停聲後能量先快後慢地下降。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "擴散音場可近似用 dE/dt=S−kE 描述，S 是聲源輸入，kE 是與當下音能成比例的損失。開聲時 E 由低值趨向穩態；在 tₛ 停聲後 S=0，音能密度指數衰減。本題縱軸是線性音能密度，不是分貝；同一理想衰減改用分貝作圖時才近似直線。",
+    "optionExplanations": [
+      "停聲後曲線由平緩轉陡，不符音能越低每秒損失越小。",
+      "開聲即跳到穩態、停聲即降零，少了建立與殘響過程。",
+      "開聲漸近穩態、停聲後先陡後緩，符合指數衰減。",
+      "把停聲後的線性能量畫成直線，混淆了線性軸與分貝軸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Columbia University｜室內聲學與餘響衰減",
+        "url": "https://www.ee.columbia.edu/~dpwe/e6820/lectures/E6820-L02-acous.pdf#page=32"
+      }
+    ]
   },
   {
     "id": "97-environment-28",
@@ -1939,7 +1999,7 @@
     "id": "97-environment-35",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "音環境",
     "question": "下圖為關於聲音入射至某牆壁之示意,有關此圖下列敘述何者錯誤?",
     "options": [
       "牆壁之吸音率α,則α=(Et+Ea)/ Ei",
@@ -1959,7 +2019,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1970,7 +2030,7 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/97-35.webp",
@@ -1982,7 +2042,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "入射、反射、透過與耗散",
+    "explanationSummary": "入射音能固定時，若入射側失去的比例越小，反射音能反而越大。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "題圖把入射音能 Eᵢ 分成反射 Eᵣ、透過 Eₜ 和材料耗散 Eₐ，因此入射側失去的比例 α=(Eₜ+Eₐ)/Eᵢ=1−Eᵣ/Eᵢ。按題設定義，α下降代表更多音能返回入射側。材料真正耗散的比例 Eₐ/Eᵢ 與隔音用的透過損失要分開，避免把吸音等同隔音。",
+    "optionExplanations": [
+      "透過與耗散兩者都未反射回入射側，依圖中定義可加總。",
+      "Eᵢ 固定時，α 越小，Eᵣ=Eᵢ(1−α) 越大，故本項錯誤。",
+      "吸音率隨頻率而變，通常不能只以單一吸音值概括。",
+      "在單層構造符合質量定律的頻段，增加面密度通常提高透過損失；其他頻段還要看共振等因素。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Cornell University｜建築聲學：吸音與隔音",
+        "url": "https://www.ergo.human.cornell.edu/studentdownloads/DEA3500notes/Acoustics/Acoustics4.html"
+      }
+    ]
   },
   {
     "id": "97-environment-36",

@@ -3,7 +3,7 @@
     "id": "104-environment-01",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱傳與隔熱",
     "question": "下圖為冬季穩定狀態,外牆A、B 之內部溫度分布,則下列敘述何者錯誤?",
     "options": [
       "熱傳導率乙比丙大",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,7 +34,7 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/104-01.webp",
@@ -46,7 +46,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "壁體隔熱位置與穩態溫度梯度",
+    "explanationSummary": "圖中溫度梯度最陡的丙是隔熱層；A 的丙靠內，並非外隔熱。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "沿厚度穩態傳熱時，各層通過的熱通量相同，以 |q|=k|dT/dx| 判讀，梯度較大的丙之導熱係數較小。A 和 B 只是重新排列相同材料和厚度，若內外表面熱阻也相同，總熱阻 R=R_si+Σ(t/k)+R_so 相同，所以 U=1/R 相同。A 的丙在乙的室內側，B 則在較外側。增加熱容量會影響非穩態溫度波動，不是改變這條穩態 U 值。",
+    "optionExplanations": [
+      "乙的溫度梯度較緩，在同一熱通量下導熱係數較大。",
+      "厚度、材料與表面條件相同時，串聯熱阻的總和與排列順序無關。",
+      "本項錯誤；A 隔熱層丙靠室內一側，不是外隔熱。",
+      "按考題的動態比較，提高熱容量可緩衝同樣熱擾動下的溫度變動；這不改變圖示穩態熱阻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜建築外殼與熱傳",
+        "url": "https://www.energy.gov/energysaver/insulation"
+      }
+    ]
   },
   {
     "id": "104-environment-02",
@@ -1814,7 +1841,7 @@
     "id": "104-environment-29",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調系統",
     "question": "如圖所示夏日正常運轉的空調箱系統,在T1~T4 各點裝設溫度計,請按所量測到的溫度高低依序排列組合: T4 T1 T3 T2 (AHU)",
     "options": [
       "T3>T4>T1>T2",
@@ -1834,7 +1861,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1845,7 +1872,7 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/104-29.webp",
@@ -1857,7 +1884,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空調箱外氣、混合氣、回氣與送氣溫度",
+    "explanationSummary": "夏日室外進氣最熱，混合氣次之，回氣再其次，冷卻後送氣最低。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "先沿箭頭辨認：T2 是室外新風、T4 是由室內抽回的回風；兩股進入空調箱混合後在冷卻盤管前量得 T1，T3 是處理後送入房間的送風。題設夏日冷房運轉，取室外乾球溫度高於室內；混合氣乾球介於兩者之間，經冷卻盤管的送氣低於室內，因此 T2＞T1＞T4＞T3。",
+    "optionExplanations": [
+      "T3 是冷卻過的送風，不能排為最高；T2 也不是最低。",
+      "T1 是混合氣，沒有其他加熱作用時不會比進來的熱外氣 T2 更熱。",
+      "此順序把回風 T4 放在混合氣 T1 之前，與熱外氣混入的前提不合。",
+      "正確，依序為外氣、混合氣、回氣及冷卻後的送氣。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜外氣、回風、過濾及送風系統",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/slides/Week%203%20-%20Lighting%20HVAC%20and%20Building%20Envelope%20-%20Slide%20Deck_0.pdf#page=33"
+      }
+    ]
   },
   {
     "id": "104-environment-30",

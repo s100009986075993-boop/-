@@ -1658,7 +1658,7 @@
     "id": "100-environment-29",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "如圖所示,在冷凍機周邊水管裝設溫度監測器,設備正常運轉情況下,何者量測的溫度最高?",
     "options": [
       "A 管路",
@@ -1678,7 +1678,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1689,7 +1689,7 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/100-29.webp",
@@ -1701,7 +1701,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冰水與冷卻水的溫度比較",
+    "explanationSummary": "A 是冷凝器出水，已吸收系統排熱並送往冷卻塔。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "依箭頭，冷卻水由 B 進冷凝器吸熱、從 A 離開流向冷卻塔。冰水由 C 回蒸發器、在蒸發器內冷卻後從 D 送往用冷端。正常水冷冷房工況下，散熱側的水溫高於供冷側，且冷凝器出口已吸收放熱，因此 A 最高。",
+    "optionExplanations": [
+      "A 是冷凝器出口，為吸收放熱後的冷卻水。",
+      "B 由塔回到冷凝器入口，還沒吸收這段放熱。",
+      "C 為冰水回水，比冰水供水 D 暖，仍低於散熱側的最高溫。",
+      "D 是經蒸發器冷卻後的冰水供水，通常為四者最冷。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook｜液體冷卻系統",
+        "url": "https://handbook.ashrae.org/Handbooks/S20/SI/s20_ch43/s20_ch43_si.aspx"
+      }
+    ]
   },
   {
     "id": "100-environment-30",

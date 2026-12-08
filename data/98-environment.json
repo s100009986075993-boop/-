@@ -1022,7 +1022,7 @@
     "id": "98-environment-18",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境",
     "question": "假設室內、外之氣候條件皆相同,下圖為冬季穩定狀態下,A、B、C 三種外牆內部之溫度分布圖,則下列敘述何者正確?",
     "options": [
       "甲之熱傳導率比丙小",
@@ -1042,7 +1042,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1053,7 +1053,7 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/98-18.webp",
@@ -1065,7 +1065,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "壁體溫度曲線與內側結露",
+    "explanationSummary": "A 的內側表面最冷，在相同室內露點下最容易結露。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "沿圖從室外讀到室內，末道界線與室內氣溫 θᵢ 的落差為內表面膜溫降。A 的落差最大，牆面離較暖的室內空氣溫度最遠；牆面低於露點時可能結露。在同一牆 C 內，丙的斜率比甲大，穩態熱通量不變時意味丙導熱率較低，且丙靠室內。",
+    "optionExplanations": [
+      "同一牆 C 中丙的溫度坡度較陡，丙的導熱率較小。",
+      "以低導熱的丙在室內側判讀，C 是內側隔熱。",
+      "B 室內側膜溫降比 C 小，同膜熱阻代表 B 熱流較小，不能判 C 的 U 值最小。",
+      "A 的內表面溫度最低，在同室內露點條件下最可能先發生結露。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜外殼熱流與隔熱原理",
+        "url": "https://bsesc.energy.gov/energy-basics/building-envelope-building-science-intro-heat-flow"
+      }
+    ]
   },
   {
     "id": "98-environment-19",
@@ -1445,7 +1472,7 @@
     "id": "98-environment-25",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "在台灣某實驗室所需之恆溫恆濕空調箱,圖上各部位的名稱,以下何者組合最為正確?",
     "options": [
       "①空調濾網 ②冰水盤管 ③熱水盤管 ④除濕器",
@@ -1465,7 +1492,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1476,7 +1503,7 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/98-25.webp",
@@ -1488,7 +1515,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "恆溫恆濕空調箱的部件順序",
+    "explanationSummary": "依圖先過濾，再經冰水盤管、熱水盤管與加濕器。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "外氣和回風混合後由左往右流。濾網先攔截顆粒；冰水盤管降溫，表面冷到露點以下還能除濕。熱水盤管可再熱，將除濕後過冷的空氣調到所需送風溫度；加濕器在空氣偏乾時補水分。各裝置按需求控制，並非全年同時開啟。",
+    "optionExplanations": [
+      "順序前三項正確，但④是加濕器而非另一具除濕器。",
+      "四個環節都和圖示氣流方向對應。",
+      "對調了冰水冷卻除濕與熱水再熱兩段。",
+      "既對調兩段盤管，也將末段加濕器誤作除濕器。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook｜空氣處理與配送",
+        "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch04/s24_ch04_si.aspx"
+      }
+    ]
   },
   {
     "id": "98-environment-26",

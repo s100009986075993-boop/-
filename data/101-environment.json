@@ -1016,7 +1016,7 @@
     "id": "101-environment-17",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "日照與遮陽",
     "question": "請依北緯24 度之極投影圖,計算夏至日下午3 點,臺中地區太陽的高度角與方位角最接近下列何者?",
     "options": [
       "高度角27°,方位角46°",
@@ -1036,7 +1036,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1047,7 +1047,7 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/101-17.webp",
@@ -1059,7 +1059,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "太陽極投影圖方位角",
+    "explanationSummary": "夏至太陽時 15 時約仰角 49°，由正南往西量約 99°。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "先找圖上夏至路徑與太陽時 15 的交點；午後在西側，夏至交點還略偏北。題圖以南為方位零度，西為 90°，故應讀略大於 90°。可用 sin h=sinφ sinδ+cosφ cosδ cosH 校核：φ≈24°、δ≈23.44°、H=45°，得 h≈49°；以正北順時針約 279°，換成圖的南起西量約 99°，最接近 D。",
+    "optionExplanations": [
+      "仰角與方向都偏離交點，46°在題圖午後的西南方。",
+      "方位 67°仍是西南，仰角 40°亦比圖解值低。",
+      "仰角雖接近，83°會落在正西以南，方向不符。",
+      "正確，48°、100°同時貼近圖讀仰角及南起西量的方位。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 NOAA｜太陽高度角和方位角的計算",
+        "url": "https://www.gml.noaa.gov/grad/solcalc/solareqns.PDF#page=1"
+      }
+    ]
   },
   {
     "id": "101-environment-18",
@@ -1885,7 +1912,7 @@
     "id": "101-environment-32",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築熱環境",
     "question": "假設樓地板面積、開窗率及外殼構造均相同,下列何種建築物平面之空調外殼熱負荷最小?",
     "options": [
       "圖示 A",
@@ -1905,7 +1932,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1916,7 +1943,7 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/101-32.webp",
@@ -1928,13 +1955,40 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "平面緊湊度與外牆熱負荷",
+    "explanationSummary": "等面積時圓形周長最短，依題目的比較前提，其側面外殼較少。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "假定各圖樓層高度、條件與熱負荷的其他成因相近，垂直外殼面積等於平面周長乘高度。同一樓地板面積 A 下，圓的周長 2√(πA) 小於正方形的 4√A，也小於有轉折的 L 形與十字形。開窗率與外殼構造已固定，故以側面外殼傳熱量的比較選圖 A。實際冷房負荷仍須另算各面日射、窗與使用條件。",
+    "optionExplanations": [
+      "正確，圓形在等面積圖形中周長最短，按題設側面外殼量較少。",
+      "正方形比狹長矩形緊湊，但等面積時周長仍大於圓。",
+      "L 形有內凹轉角且外殼較不緊湊，不能達到圓形的最短周長。",
+      "十字形伸出多翼，增加外牆暴露周長。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜建築外殼與熱傳",
+        "url": "https://www.energy.gov/energysaver/insulation"
+      }
+    ]
   },
   {
     "id": "101-environment-33",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調系統",
     "question": "依下方空調系統構成圖所示,下列敘述何者錯誤?",
     "options": [
       "本系統對室內空氣品質有較佳之控制效力",
@@ -1954,7 +2008,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1965,7 +2019,7 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/101-33.webp",
@@ -1977,7 +2031,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "中央空調箱與風機盤管辨識",
+    "explanationSummary": "依中央送回風管路辨認為全空氣方式，不是各區設 FCU。",
+    "explanationBatch": "2026-12-07-65",
+    "solution": "圖左是集中空氣處理與送回風設備，由風管分送各空間、收回回風。FCU 是以區域末端設備的盤管和風機直接處理區內空氣，不能把圖中的中央空調箱改認成多台 FCU。集中系統可配合過濾、新風及風量控制，亦可於適用條件下採 VAV 或全熱回收。",
+    "optionExplanations": [
+      "能集中處理外氣、過濾及分配風量，在適當設計與運轉下有利於室內空氣管理。",
+      "本項錯誤；圖是中央空調箱的風管網，而非各區裝風機盤管的配置。",
+      "可在分區採變風量，低負載時在兼顧通風下減少送風所需功率。",
+      "回收排氣的顯熱和潛熱，可降低處理外氣的冷熱需求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜外氣、回風、過濾及送風系統",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/slides/Week%203%20-%20Lighting%20HVAC%20and%20Building%20Envelope%20-%20Slide%20Deck_0.pdf#page=33"
+      }
+    ]
   },
   {
     "id": "101-environment-34",
