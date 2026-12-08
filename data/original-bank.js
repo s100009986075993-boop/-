@@ -28854,5 +28854,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-181",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 181,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土拌合與品質控制",
+    "question": "一批混凝土以飽和面乾（SSD）粒料為配比基準，需要有效拌合水 180 kg。配比中的砂為烘乾等值質量 600 kg；砂吸水率為 1.0%、現場總含水率 5.0%，均以烘乾質量為基準。忽略其他水分來源，現場要秤多少濕砂、另加多少水？",
+    "options": [
+      "濕砂 630 kg，另加水 156 kg",
+      "濕砂 606 kg，另加水 156 kg",
+      "濕砂 630 kg，另加水 150 kg",
+      "濕砂 600 kg，另加水 180 kg"
+    ],
+    "answer": 0,
+    "solution": "現場砂的總水分為 600×5%＝30 kg，所以需秤 630 kg 濕砂。配比以 SSD 為基準，砂內已吸收的 600×1%＝6 kg 不從有效拌合水扣除。超出 SSD 的表面自由水 24 kg 算入拌合水，因此另加 180−24＝156 kg。",
+    "explanation": "現場砂的總水分為 600×5%＝30 kg，所以需秤 630 kg 濕砂。配比以 SSD 為基準，砂內已吸收的 600×1%＝6 kg 不從有效拌合水扣除。超出 SSD 的表面自由水 24 kg 算入拌合水，因此另加 180−24＝156 kg。",
+    "optionExplanations": [
+      "正確：先把乾質量換成濕砂秤重，再扣真正帶入的自由水。",
+      "606 kg 是同量砂的 SSD 質量，不是含水率 5% 的現場秤重。",
+      "把所有 30 kg 水都扣除，漏了 SSD 基準原已包含的 6 kg。",
+      "同時漏算濕砂額外質量與混合水修正。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ACI｜Correction for Absorbed and Surface Water in Aggregates",
+        "url": "https://www.concrete.org/frequentlyaskedquestions.aspx?faqid=757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-182",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 182,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工計畫與資源排程",
+    "question": "改修工程的甲、乙可從第 0 天開始，分別需 4、3 天，兩者全程獨占同一工班，不能重疊或分段。甲完成才可做丙 5 天；乙完成才可做丁 1 天。丙、丁各用其他工班，可重疊。兩支線都結束才可完工。如何最早完成？",
+    "options": [
+      "先乙後甲，第 8 天完工",
+      "先甲後乙，第 9 天完工",
+      "甲乙同時開始，第 9 天完工",
+      "先甲後乙，第 13 天完工"
+    ],
+    "answer": 1,
+    "solution": "先甲時，甲在第 4 天結束、乙在第 7 天結束；丙可在第 9 天完成、丁在第 8 天完成，最晚為第 9 天。先乙時，甲要到第 7 天才做完，丙接續至第 12 天。工班不能重疊的情況只有這兩種先後順序，插入閒置時間也無法提前後續作業。",
+    "explanation": "先甲時，甲在第 4 天結束、乙在第 7 天結束；丙可在第 9 天完成、丁在第 8 天完成，最晚為第 9 天。先乙時，甲要到第 7 天才做完，丙接續至第 12 天。工班不能重疊的情況只有這兩種先後順序，插入閒置時間也無法提前後續作業。",
+    "optionExplanations": [
+      "先乙會使丙要到第 12 天完成。",
+      "正確：逐一比較兩條支線，且符合資源限制。",
+      "甲乙共用同一班組，不能同時執行。",
+      "丙丁可用別的工班重疊進行，不需要全部串聯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. GAO｜Schedule Assessment Guide，Resource Leveling",
+        "url": "https://www.gao.gov/assets/gao-16-89g.pdf#page=74"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-183",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 183,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工安全與天候",
+    "question": "屋面工班即將開始一項無法迅速中止的長作業。預警已達核准雷雨應變計畫的停工條件，指定避難處與路線均可用。何種決定合理？",
+    "options": [
+      "等工區下第一滴雨才停",
+      "繼續作業，改站在屋面金屬設備旁",
+      "不開始長作業，按預案前往指定防雷避難處，確認解除條件後才復工",
+      "用附近開敞風雨棚取代指定避難處"
+    ],
+    "answer": 2,
+    "solution": "戶外雷擊威脅可能早於工區降雨；高處作業要考量離開工區及抵達避難空間所需時間。停工門檻既已達到，不應開始難以即時中止的作業。撤至已核准避難處，依應變計畫確認復工條件，不以主觀看起來還沒下雨來代替預警。",
+    "explanation": "戶外雷擊威脅可能早於工區降雨；高處作業要考量離開工區及抵達避難空間所需時間。停工門檻既已達到，不應開始難以即時中止的作業。撤至已核准避難處，依應變計畫確認復工條件，不以主觀看起來還沒下雨來代替預警。",
+    "optionExplanations": [
+      "降雨不是遭遇雷擊的前提，不能等下雨才撤。",
+      "屋面金屬設備不是可靠防雷庇護。",
+      "正確：把停工、避難與核准復工程序都納入。",
+      "開敞棚不是已指定適合防雷的場所。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. OSHA / NOAA｜Lightning Safety When Working Outdoors",
+        "url": "https://www.osha.gov/sites/default/files/publications/OSHA3863.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-184",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 184,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工品質與首件查驗",
+    "question": "一面機械固定的外牆板將重複施工四十跨。材料已送審、完成工法交底，但第一跨的接縫與固定配置不符核准詳圖。依首件品管原則，下一步何者適當？",
+    "options": [
+      "材料已核可，後續實際安裝自然合格",
+      "交底已完成，不必處理第一跨的差異",
+      "先記下差異，繼續同樣施作",
+      "暫停複製同一缺失，按核准文件修正並核對首件，再抽查後續"
+    ],
+    "answer": 3,
+    "solution": "材料核可與交底只是準備階段的證據，首件是對實際工法、固定和完成品質的檢驗。發現不合格，應先處理並複核，再依同一標準持續查驗，避免錯誤在大量重複及封閉之後才被查出，不能只在完工文件紀錄差異。",
+    "explanation": "材料核可與交底只是準備階段的證據，首件是對實際工法、固定和完成品質的檢驗。發現不合格，應先處理並複核，再依同一標準持續查驗，避免錯誤在大量重複及封閉之後才被查出，不能只在完工文件紀錄差異。",
+    "optionExplanations": [
+      "材料符合不代表固定位置與施作品質符合。",
+      "交底說明規則，首件差異仍是要處理的事實。",
+      "續作會讓同一缺失擴大且變得難以查驗。",
+      "正確：先修正與複核首件，再驗證後續是否維持相同標準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "UFGS 01 45 00｜施工品質管制：初次及後續查驗",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/01%2045%2000.pdf#page=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-185",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 185,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "拆除與施工安全",
+    "question": "使用中的老建物擬局部拆除樓板旁的一面牆，原圖不足以認定其是否承重，並有管線跨過拆除區。未做既有構架及管線調查。哪項開工決策合理？",
+    "options": [
+      "由有能力的專業人員先判明承載、穩定與管線狀態，確認保護及順序後再開始",
+      "牆不厚，可按非承重處理且不查管線",
+      "先拆一段看樓板是否移動，再決定要不要調查",
+      "切斷電源即可，既有結構與其他管線不用查"
+    ],
+    "answer": 0,
+    "solution": "局部拆除可能改變重力或側向傳力，也可能傷及仍在使用的管線。當資料不足時，應在拆除前確認牆與相鄰構件的功能和未計畫倒塌的風險，再根據調查結果決定必要的管線隔離、保護與施工順序，而不是用拆除作試驗。",
+    "explanation": "局部拆除可能改變重力或側向傳力，也可能傷及仍在使用的管線。當資料不足時，應在拆除前確認牆與相鄰構件的功能和未計畫倒塌的風險，再根據調查結果決定必要的管線隔離、保護與施工順序，而不是用拆除作試驗。",
+    "optionExplanations": [
+      "正確：在動到構件前處理未知承載及管線問題。",
+      "厚度不能證明承重角色或管線安全。",
+      "在可見變形前就可能有危險，不能先拆再查。",
+      "停電只處理一部分公用設施風險。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. OSHA｜Demolition Preparatory Operations",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.850"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-186",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 186,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構製造與防蝕",
+    "question": "中空鋼欄杆內有隔片及封板，製作後要整體熱浸鍍鋅。為了表面好看，加工者想在送鍍前焊死圖定的排氣排液孔。何者適當？",
+    "options": [
+      "封死孔可確保熔鋅接觸每一面",
+      "送鍍前按製造細部與廠方要求核對各隔間的排氣及排液路徑，不自行封孔",
+      "外表磨光即可忽略內腔是否封閉",
+      "封閉構件先入槽，完成鍍鋅後再補開孔"
+    ],
+    "answer": 1,
+    "solution": "熱浸製程中空構件須讓空氣排出，也須讓前處理液與熔鋅依預定路徑進出。隔片可能讓原本看似相通的管件形成封閉腔室，密閉既影響內面鍍層，又可能造成製程安全問題。孔位變更須由專業方及鍍鋅廠確認，而非為外觀任意封孔。",
+    "explanation": "熱浸製程中空構件須讓空氣排出，也須讓前處理液與熔鋅依預定路徑進出。隔片可能讓原本看似相通的管件形成封閉腔室，密閉既影響內面鍍層，又可能造成製程安全問題。孔位變更須由專業方及鍍鋅廠確認，而非為外觀任意封孔。",
+    "optionExplanations": [
+      "封閉會使液體無法接觸應鍍的內面。",
+      "正確：事前檢核符合製程安全及覆蓋需求。",
+      "磨光外表不能移除內腔困留的空氣與液體。",
+      "浸鍍時就有風險，事後開孔不能補救。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "American Galvanizers Association｜Venting & Drainage",
+        "url": "https://galvanizeit.org/design-and-fabrication/design-considerations/venting-and-drainage"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-187",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 187,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工安全與熱負荷",
+    "question": "新進工人尚未適應高溫，需在曝曬屋頂穿著防護裝備搬運材料。核准熱危害計畫要求按現場環境、工作負荷與熱適應管理。何種安排合理？",
+    "options": [
+      "只記錄附近測站的乾球溫度",
+      "第一天按資深員工的全量工作",
+      "按現場熱負荷調整工時與強度，給新進者漸進適應、遮蔭休息及飲水",
+      "發水後不改工作安排，也不用留意是否已適應"
+    ],
+    "answer": 2,
+    "solution": "現場的熱負荷包括氣溫、日照熱輻射、作業強度和防護裝備，不能只憑遠處測站的氣溫。新進人員需依計畫逐步調整曝曬與負荷，安排遮蔭、休息、補水與觀察。此處問工地管理，不是個別勞工的診斷。",
+    "explanation": "現場的熱負荷包括氣溫、日照熱輻射、作業強度和防護裝備，不能只憑遠處測站的氣溫。新進人員需依計畫逐步調整曝曬與負荷，安排遮蔭、休息、補水與觀察。此處問工地管理，不是個別勞工的診斷。",
+    "optionExplanations": [
+      "單一遠端氣溫不能代表屋頂人員的實際熱負荷。",
+      "首日滿量不符合漸進適應。",
+      "正確：同時降低熱暴露，保留工作負荷與人員適應的管理。",
+      "飲水有幫助，但不能取代休息、曝曬控制與觀察。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. OSHA｜Heat Exposure：Protecting New Workers",
+        "url": "https://www.osha.gov/heat-exposure/protecting-new-workers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-188",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 188,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管線施工與埋設",
+    "question": "柔性埋設 PE 管做初期回填。圖說要求管身兩側分層對稱回填且填實管下腋角，但工班單側已堆到管頂，另一側下方留空。何者適當？",
+    "options": [
+      "上層夯實合格就不必管腋角",
+      "從管頂重夯，讓管線自行移入空隙",
+      "柔性管只靠本身環剛度，不須回填土支撐",
+      "依核准細部修正腋角填料及對稱回填，再確認管位及其他施工條件"
+    ],
+    "answer": 3,
+    "solution": "柔性管承重時會與周圍回填土共同工作，管身下側及兩旁的支承均重要。留空或單邊回填過高會使支承不均，也可能在夯實時推動管位。上層壓實的合格紀錄並不能證明管周已施作妥當，應先修正隱蔽部位再覆土。",
+    "explanation": "柔性管承重時會與周圍回填土共同工作，管身下側及兩旁的支承均重要。留空或單邊回填過高會使支承不均，也可能在夯實時推動管位。上層壓實的合格紀錄並不能證明管周已施作妥當，應先修正隱蔽部位再覆土。",
+    "optionExplanations": [
+      "表層密度無法證明看不見的腋角已填實。",
+      "重夯可能導致管線移動或管形變化，不是修正支承的方法。",
+      "柔性管的系統行為仰賴適當側填，不能任意取消。",
+      "正確：先恢復管周支承與對稱作法，再查驗管位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Plastics Pipe Institute｜Underground Installation of PE Piping",
+        "url": "https://conduitcalc.plasticpipe.org/pdf/chapter07.pdf#page=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];

@@ -3322,7 +3322,7 @@
     "id": "106-construction-71",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理與建築法",
     "question": "建築物在施工中,主管機關認有必要時,得隨時勘驗,勘驗結果有下列何者狀況時,應以書面通知承造人或起造人或監造人,勒令停工或修改?\n①危害公共安全 \n②妨礙公共交通 \n③妨礙公共衛生 \n④妨礙都市景觀",
     "options": [
       "②③④",
@@ -3342,7 +3342,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國106年考題；建築法第58條。",
     "image": "assets/106-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3353,20 +3353,47 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "勘驗後書面勒停或修改的理由",
+    "explanationSummary": "①公共安全、②公共交通、③公共衛生是第58條列舉事項。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "建築法第58條授權地方主管機關於施工中認有必要時勘驗，發現條文列舉事項之一，應書面通知承造人、起造人或監造人，令停工或修改。條文也列妨礙都市計畫等其他事由，但題目④說的是『妨礙都市景觀』，不是相同的法定事由。應以逐款列舉核對，不用總則政策文字補入一個新條件。",
+    "optionExplanations": [
+      "含非所列的④，漏掉①。",
+      "①②③皆能在第58條找到相應事由。",
+      "含④，漏掉條文明列的③。",
+      "含④，漏掉條文明列的②。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第58條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=58"
+      }
+    ]
   },
   {
     "id": "106-construction-72",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程與統包",
     "question": "機關辦理統包工程時,如人力與能力不足,施工期間的監造工作應由下列何者執行?",
     "options": [
       "統包團隊的設計單位",
@@ -3386,7 +3413,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國106年考題；須依公共工程統包契約及政府採購法之權責分工判定。",
     "image": "assets/106-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3397,13 +3424,44 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "委外監造須與統包履約分立",
+    "explanationSummary": "主辦機關欠缺監造人力或能力時，應另行委任合格的監造單位。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "統包把設計與施工整合在同一採購關係，但監造是機關從業主立場所做的施工查核與品質保證，不是統包團隊自己的品管。題設機關無足夠能力自辦，因此應另行委託有能力且符合資格的監造服務，避免同一團隊一方面履約、另一方面自行監督自己的契約成果。",
+    "optionExplanations": [
+      "統包團隊的設計單位仍是設計履約的一方，不應被當作獨立監造。",
+      "主辦機關雖有監督責任，但題設其人力與能力不足，不能據此認定由其自辦。",
+      "施工單位負施工與自主品管，不是獨立監造。",
+      "另行委任可補足專業人力並維持委託監造的角色區分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公共工程委員會｜統包招標作業參考手冊（105年）",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=57Wx5YyF5oub5qiZ5YmN572u5L2c5qWt5Y%2BD6ICD5omL5YaKXzEwNTA0MDHmoLjlrprnmbzmlocucGRm&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8wOTM3ODc5Yy1hOGE2LTRkZmEtOTc3MC1mMTk5ZGY2NjRlMDIucGRm#page=2"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第39條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=39"
+      }
+    ]
   },
   {
     "id": "106-construction-73",

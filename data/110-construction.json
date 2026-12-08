@@ -3328,7 +3328,7 @@
     "id": "110-construction-62",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "依「結構混凝土施工規範」,下列關於混凝土品質管制的敘述,何者正確?",
     "options": [
       "混凝土產製單位必須提供30 組以上的試體送測強度並求取標準差s",
@@ -3348,7 +3348,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3359,13 +3359,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "粗粒料粒徑與配比品管",
+    "explanationSummary": "粗粒料標稱最大粒徑應受模板、板厚及鋼筋淨間距限制。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "當模板間距小、樓板厚度有限或鋼筋密集時，大粒徑可能阻礙混凝土順利通過和搗實，增加局部孔洞與蜂窩風險。另一方面，施工規範第3.7、3.8節分別處理配比目標強度、標準差與樣本紀錄，不是固定加一次標準差，也不是所有情況都要求重新送測三十組。",
+    "optionExplanations": [
+      "以三十組以上既有資料是一般條件；符合條件的十五至二十九組紀錄有修正方式。",
+      "配比目標強度須查規範公式或表格，不是一律 f′c＋s。",
+      "模板、板厚、鋼筋間距均會限制粒料通過，確實是控制條件。",
+      "任意增水會提高水膠比，未必能維持強度、穩定性和耐久性。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範：配比及品質管制",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf"
+      }
+    ]
   },
   {
     "id": "110-construction-63",
@@ -3956,7 +3983,7 @@
     "id": "110-construction-73",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備施工",
     "question": "依據我國「住宅性能評估制度」之規定,何者不屬於新建集合住宅「住宅維護性能」評估基準A 級至 C 級的規定檢討項目?",
     "options": [
       "污水排水管的設置位置與管子是否埋設在結構體內",
@@ -3976,7 +4003,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3987,19 +4014,46 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅維護性能與管道間",
+    "explanationSummary": "維護性能評估看能否檢查及換管，不是檢修口門材。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "依新建住宅維護性能評估附表一之八，A 到 C 級需檢查管線能否接近、維修或汰換，包括管線位置、排列、分隔與檢修口可用空間。題問的檢修門材質不在此維護性能表的檢討項；在個案中，門仍可能依防火或其他用途規定另行檢核。",
+    "optionExplanations": [
+      "排水管埋在結構體內可能影響維修，屬評估內容。",
+      "本表不按檢修門的材質計入維護性能，故選。",
+      "水、電管道間是否獨立是表列的配置內容。",
+      "電氣幹管排列與檢修口尺寸關係到實際換管，均屬評估。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 10,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部不動產資訊平台｜新建住宅維護性能評估附表一之八",
+        "url": "https://pip.moi.gov.tw/Upload/File/Policy/41df1c29-d7ae-4ac4-b509-ea0fe3775871.pdf#page=44"
+      }
+    ]
   },
   {
     "id": "110-construction-74",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修施工",
     "question": "根據懸吊式輕鋼架天花板耐震施工指南之燈具安裝,下列敘述何者錯誤?",
     "options": [
       "重量超過25 公斤的燈具應以經核可的懸吊鉤具直接連接上方的結構體作支撐",
@@ -4019,7 +4073,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4030,13 +4084,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輕鋼架天花板燈具固定與防落",
+    "explanationSummary": "配電用硬式電線管不是燈具的核可固定件。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "依題示施工指南第3.3節，要分辨燈具承重固定、備援吊線，以及配電管所各自承擔的功能。較重燈具及自懸式燈具須依規定把力傳到上方結構。重型懸吊系統的小模矩例外僅針對燈具角落所加的指定吊線，不是把燈具的其他固定措施也一併取消。",
+    "optionExplanations": [
+      "逾二十五公斤的燈具須依指南以核可吊具直接連上方結構。",
+      "硬式電線管不能代替獨立的燈具固定，故此項錯。",
+      "指南列出自懸燈具用直徑 3.8 mm（#9）吊線直接結構，也容許核可的等效支承。",
+      "重型系統且在小模矩條件內，可免該款角落附加吊線，但不免其他固定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 10,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜懸吊式輕鋼架天花板施工指南第3.3節",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMTQ4LzE0NDc5Mjk5MzcxLnBkZg%3D%3D#page=54"
+      }
+    ]
   },
   {
     "id": "110-construction-75",

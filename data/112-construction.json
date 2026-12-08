@@ -3205,7 +3205,7 @@
     "id": "112-construction-58",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學施工",
     "question": "下方詳圖為15 cm RC 樓板上方鋪設隔音材料之詳圖,下列那種材料組合符合建築技術規則建築設計施工篇第46 條之6 有關分戶樓板之衝擊音隔音構造?",
     "options": [
       "a.橡膠緩衝材(厚度 0.4 cm 以上),b.架高地板其木質地板厚度合計在 1.2 cm 以上者,c.密度在 50 kg/m³ 以上、厚度在5 cm 以上之玻璃棉、岩棉或陶瓷棉填充,d.橡膠緩衝材(厚度0.4 cm 以上)",
@@ -3225,7 +3225,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3236,7 +3236,7 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/112-58.webp",
@@ -3248,7 +3248,38 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分戶架高樓板的隔音構造",
+    "explanationSummary": "木質地板至少 2 cm，橡膠緩衝至少 0.5 cm，填料至少 60 kg/m³ 且厚 5 cm。",
+    "explanationBatch": "2026-12-07-82",
+    "solution": "核對原圖 b 木質地板、c 架高空隙填料和 d 角材或基座下的緩衝材料，a 為牆邊緩衝位置。設計施工編第46條之6所列的 15 cm RC 樓板架高做法，木質地板須達 2 cm，樓板與角材或基座間若用橡膠至少 0.5 cm、若用玻璃棉至少 0.8 cm。空隙填充另須同時滿足至少 60 kg/m³ 的密度及 5 cm 的厚度，不得拿一項達標來補另一項不足。",
+    "optionExplanations": [
+      "木面板厚度、橡膠緩衝和填料密度均不足。",
+      "橡膠厚度符合，木地板 1.8 cm 和填料密度 55 kg/m³ 仍不足。",
+      "木面層、橡膠緩衝及填料三項都達最低條件。",
+      "0.6 cm 的玻璃棉緩衝材沒有達到 0.8 cm。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 7,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築技術規則設計施工編第46條之6",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6175"
+      },
+      {
+        "title": "內政部｜建築防音法規解說及設計技術手冊，架高樓板詳圖",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=6Ziy6Z%2Bz5rOV6KaP6Kej6Kqq5oyH5byVKOWFqOaWh%2BeJiCktLTEwOTEyMjQtMS5wZGY%3D&u=LzAwMS9VcGxvYWQvNDA0L3JlbGZpbGUvOTUxMi8zMjMwNDQvYjU4N2YzZDItYTdlZi00OWY2LWJlNGUtYjVmNTI1OWE5Njk1LnBkZg%3D%3D#page=49"
+      }
+    ]
   },
   {
     "id": "112-construction-59",
