@@ -2739,7 +2739,7 @@
     "id": "106-law-55",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法與營造業法",
     "question": "依建築師法與營造業法規定,下列敘述何者錯誤?",
     "options": [
       "工地現場施工製造圖及施工計畫書係由建築師事務所製作",
@@ -2759,7 +2759,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年考題；以考時法規及官方更正答案作答。相關條文與適用時點見詳解及來源。",
     "image": "assets/106-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2770,19 +2770,58 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "承攬廠商施工製造圖與監造審查",
+    "explanationSummary": "工地施工製造圖與廠商施工計畫，不是由建築師事務所一概代作。",
+    "explanationBatch": "2026-12-07-80",
+    "solution": "將設計圖說、施工深化圖與監造審查分開：設計文件由受託設計人依法負責；承攬方依工程條件製作施工所需資料，營造業專任工程人員查核施工計畫，工地主任依計畫按圖施工。監造單位可依契約審查，並不是因此取代承攬廠商編撰。另依建築師法第25條及營造業法第31條就兼任與公會分別判斷。",
+    "optionExplanations": [
+      "將承攬方的施工文件編撰與設計、監造方的工作混在一起。",
+      "第25條第2款列有營造業之主任技師或技師。",
+      "為營造業承攬工程作保也是第25條第2款所列禁止事項。",
+      "工地主任本人有入會義務，但營造業聘任不須公會同意。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築師法第25條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=25"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第31條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=31"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第35條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=35"
+      },
+      {
+        "title": "行政院公共工程委員會｜公共工程技術服務契約修正說明（監造審查施工廠商文件）",
+        "url": "https://www.pcc.gov.tw/DL.aspx?icon=.pdf&n=5YWs5YWx5bel56iL5oqA6KGT5pyN5YuZ5aWR57SE56%2BE5pysKDEwOeW5tDEy5pyIMuaXpeW3peeoi%2BS8geWtl%2BesrDEwOTAxMDA3NzDomZ%2Flh73kv67mraMpLnBkZg%3D%3D&nodeid=1199&sitessn=297&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9lNThkNzM1OS00NGU3LTRlYTQtYjJjMy04ZDI1MDJkMDMwMjYucGRm#page=4"
+      }
+    ]
   },
   {
     "id": "106-law-56",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "有關營造業法之敘述,下列何者正確?",
     "options": [
       "未經許可而經營營造業業務者,勒令其停業,並處新臺幣100 萬元以上1,000 萬元以下罰鍰",
@@ -2802,7 +2841,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年考題；以考時法規及官方更正答案作答。相關條文與適用時點見詳解及來源。",
     "image": "assets/106-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2813,13 +2852,40 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "違規行為、對象與處分",
+    "explanationSummary": "未經許可經營營造業，應勒令停業並處 100 萬至 1,000 萬元罰鍰。",
+    "explanationBatch": "2026-12-07-80",
+    "solution": "按第52至55條分開對象及違規行為。無許可營業走第52條，除勒令停業外有百萬到千萬元罰鍰。不按規範施作而情節重大的技術士，處停止執行業務；交付登記證書供他人經營，則涉及核發許可的營造業與廢止許可。未加入公會即營業也罰，但金額是另一級距。",
+    "optionExplanations": [
+      "第52條的停業與罰鍰並行，數額與選項相符。",
+      "第53條的最低停業務期間是三個月，不是半年。",
+      "第54條是 100 萬至 500 萬元，並廢止許可，不是最高 1,000 萬元。",
+      "第55條未入會經營的罰鍰為 10 萬至 50 萬元，不是 100 萬元。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第52至55條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "106-law-57",

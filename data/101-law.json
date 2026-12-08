@@ -2621,7 +2621,7 @@
     "id": "101-law-58",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "營造業法將營造業分為那三類?",
     "options": [
       "綜合營造業、專業營造業、土木包工業",
@@ -2641,7 +2641,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國101年考題；以考時法規及官方更正答案作答。相關條文與適用時點見詳解及來源。",
     "image": "assets/101-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2652,13 +2652,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "營造業類別與綜合營造業等級",
+    "explanationSummary": "營造業的三類與綜合營造業的三等不同。",
+    "explanationBatch": "2026-12-07-80",
+    "solution": "第6條的分類分別為綜合營造業、專業營造業、土木包工業。前者承作整體施工及管理，專業營造業經營法定專業工程，土木包工業承作法規允許的小型綜合營繕工程。第7條才在綜合營造業這一類裡分為甲、乙、丙等；當年與現行的類別區分相同。",
+    "optionExplanations": [
+      "列的正是第6條的三個類別。",
+      "零星包工不是第6條的名稱，且未列專業營造業。",
+      "工程領域或裝修名稱不同於法定營造業三類。",
+      "甲、乙、丙是綜合營造業等級，不是第6條的類別。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 6,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第6、7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      },
+      {
+        "title": "臺北市法規查詢系統｜民國100年修正版（101年考題適用）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL022978?date=20110126"
+      }
+    ]
   },
   {
     "id": "101-law-59",

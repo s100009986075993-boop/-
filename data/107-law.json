@@ -826,7 +826,7 @@
     "id": "107-law-16",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "綜合營造業應結合依法具有下列何項資格者,始得以統包方式承攬?",
     "options": [
       "監造、維護資格者",
@@ -846,7 +846,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國107年考題；以考時法規及官方更正答案作答。相關條文與適用時點見詳解及來源。",
     "image": "assets/107-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -857,19 +857,50 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "綜合營造業統包資格",
+    "explanationSummary": "綜合營造業須結合依法具規劃、設計資格者，才得統包。",
+    "explanationBatch": "2026-12-07-80",
+    "solution": "第22條問的是綜合營造業以統包承攬的結合資格。營造廠是承攬施工及管理的一方，須結合依法具規劃及設計資格的人。第3條的統包定義說明工程規劃、設計、施工、安裝等活動可以按工程特性合併招標，但不能拿可能的服務清單取代第22條的門檻。",
+    "optionExplanations": [
+      "監造及維護不是條文明定須結合的兩項資格。",
+      "營運管理與監造不等於規劃及設計。",
+      "同時具備第22條寫明的兩類資格。",
+      "施工、監造並非本條所要結合的規劃及設計資格。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第22條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=22"
+      },
+      {
+        "title": "臺北市法規查詢系統｜民國104年修正版",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL022978?date=20150204"
+      }
+    ]
   },
   {
     "id": "107-law-17",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法規定,評鑑為第一級之優良營造業,承攬政府工程時,那些項目得降低百分之五十以下? \n①押標金 \n②工程保證金 \n③工程保留款 \n④工程保固金",
     "options": [
       "①②③",
@@ -889,7 +920,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國107年考題；以考時法規及官方更正答案作答。相關條文與適用時點見詳解及來源。",
     "image": "assets/107-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -900,14 +931,41 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "優良營造業承攬政府工程的獎勵",
+    "explanationSummary": "押標金、工程保證金、工程保留款可降低至多 50%。",
+    "explanationBatch": "2026-12-07-80",
+    "solution": "依第51條，評鑑第一級的營造業還須經主管機關或其認可機關（構）複評合格，才是條文所稱優良營造業。承攬政府工程的降低措施指押標金、工程保證金與工程保留款；此處的百分之五十是降幅上限，不是三項無條件各減半。另有工程預付款規定，不要和本題四項混算。",
+    "optionExplanations": [
+      "①②③均屬第51條所列降低項目。",
+      "漏了①押標金，且加入未以此名目列出的④。",
+      "第51條列有③保留款，不可換成④工程保固金。",
+      "漏了②工程保證金，並加了④。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第51條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=51"
+      }
+    ]
   },
   {
     "id": "107-law-18",
@@ -956,7 +1014,7 @@
     "id": "107-law-19",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法規定,工程主管或主辦機關於辦理下列那些事項時,營造業之專任工程人員及工地主任應在現場說明?",
     "options": [
       "申請建造或使用執照",
@@ -976,7 +1034,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國107年考題；以考時法規及官方更正答案作答。相關條文與適用時點見詳解及來源。",
     "image": "assets/107-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -987,13 +1045,40 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "勘驗查驗驗收的到場及文件簽署",
+    "explanationSummary": "勘驗、查驗或驗收時，專任工程人員及工地主任要在現場說明。",
+    "explanationBatch": "2026-12-07-80",
+    "solution": "第41條所定觸發事項是工程主管或主辦機關辦理勘驗、查驗或驗收。兩種營造業人員都須在場說明，但在該次文件簽名或蓋章的人是專任工程人員。若未依規定辦理，主管或主辦機關應不予該次勘驗、查驗或驗收。不能把這個到場條件直接推到所有建照或消防程序。",
+    "optionExplanations": [
+      "申領建造或使用執照並非第41條列舉的三個到場事由。",
+      "設計審查、材料檢查不是這項特定到場義務的列舉文字。",
+      "消防檢查與材料試驗另有要求，不是本條所問的三類程序。",
+      "勘驗、查驗和驗收正是第41條列舉事項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第41條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=41"
+      }
+    ]
   },
   {
     "id": "107-law-20",
@@ -2626,7 +2711,7 @@
     "id": "107-law-56",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "有關違反建築師法懲戒最重可撤銷或廢止開業證書者之敘述,下列何者錯誤?",
     "options": [
       "允諾他人假借其名義執行業務",
@@ -2646,7 +2731,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國107年考題；以考時法規及官方更正答案作答。相關條文與適用時點見詳解及來源。",
     "image": "assets/107-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2657,13 +2742,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不同違反事由的懲戒級距",
+    "explanationSummary": "單以洩漏業務知悉的秘密論，第46條對應申誡或停止執行業務。",
+    "explanationBatch": "2026-12-07-80",
+    "solution": "先看每個行為各自對應的懲戒，不要把獨立的累計規則套成單次違反的上限。洩漏業務秘密屬第27條，依第46條第2款應申誡或停止執行業務。借名執業與同法第4條的失格原因則落在第46條第5款；停止執行業務累計達五年，另外依第45條廢止開業證書。",
+    "optionExplanations": [
+      "允許他人假借名義違反第26條，適用第46條第5款。",
+      "洩密對應第46條第2款，並沒有在該款直接以撤銷或廢止開業證書處理。",
+      "受破產宣告尚未復權是第4條失格事由，依第46條第5款處理。",
+      "停止執行業務累計滿五年另依第45條廢止，不是單次停五年才適用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築師法第45條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=45"
+      },
+      {
+        "title": "全國法規資料庫｜建築師法第46條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=46"
+      }
+    ]
   },
   {
     "id": "107-law-57",
