@@ -1392,7 +1392,7 @@
     "id": "99-environment-23",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "下列何者是免設撒水頭之場所?",
     "options": [
       "洗手間、浴室、廁所等空間",
@@ -1412,7 +1412,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國99年題；各類場所消防安全設備設置標準第49條仍有明列浴廁。",
     "image": "assets/99-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1423,13 +1423,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "可免設撒水頭的場所",
+    "explanationSummary": "洗手間、浴室及廁所是明確列舉的免設例外。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "題年與現行《各類場所消防安全設備設置標準》第49條均能找到浴廁、洗手間的列舉。其他空間如符合獨立例外要件應另判，不能由「有水」、「存不燃物」或「整棟防火構造」直接推定。",
+    "optionExplanations": [
+      "洗手間、浴室、廁所是第49條明列的空間。",
+      "廚房及洗衣房都可能用水，並非因此等同於浴廁。",
+      "倉庫所存為不燃物且屬防火構造，仍不能直接判定符合撒水設備例外。",
+      "整棟防火構造不是各樓梯一概免設的判準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜各類場所消防安全設備設置標準第49條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=49"
+      }
+    ]
   },
   {
     "id": "99-environment-24",
@@ -2294,13 +2321,13 @@
     "id": "99-environment-39",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "有關建築物CO2 減量指標之設計對策,下列何者正確?",
     "options": [
       "建築物的形狀只要平面規則、格局方正,樓層高度變化及立面退縮出挑,影響不大",
       "鼓勵採用混凝土構造,或高性能SRC 構造,以減少鋼材金屬使用",
       "耐久化考量,空調設備管路及給排水衛生管路,採用明管設計,以利維修更新",
-      "鼓勵採用再生水泥或再生磚塊,作為建築結構體之材料使用 N"
+      "鼓勵採用再生水泥或再生磚塊,作為建築結構體之材料使用"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -2314,7 +2341,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2325,7 +2352,7 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/99-39.webp",
@@ -2337,7 +2364,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "明管、維護與材料減碳",
+    "explanationSummary": "可及的明管有助維護更新、減少拆改，符合耐久化減碳方向。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "本題依綠建築 CO₂ 減量指標的設計語境，重點是讓壽命較短的設備不與長壽命的結構、隔間綁死。管線容易檢查和更換，就可能減少修繕時拆除、回填、重做飾面的材料。結構型式和再生材料則須檢核用量、強度與適用位置，不能單從名稱判斷。",
+    "optionExplanations": [
+      "樓層變化、退縮與出挑也會影響傳力及用量，不能只看平面形狀。",
+      "結構種類名稱不能保證碳排或金屬用量較低，要比較整體用量。",
+      "明管可及，能減少更新設備時拆改其他部位，符合耐久化。",
+      "並非所有再生磚與再生材料都可直接作主要結構，須符合相關規格。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部｜綠建築明管設計與耐久化措施",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218754/6eb4a0de-d2ba-4659-b208-bb3ff01469b8.pdf#page=39"
+      }
+    ]
   },
   {
     "id": "99-environment-40",

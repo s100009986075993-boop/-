@@ -2198,7 +2198,7 @@
     "id": "102-environment-35",
     "year": 102,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "光環境",
     "question": "有關光的擴散性與光源面積、照度的均齊度,三者之關係敘述,下列何者錯誤?",
     "options": [
       "光的擴散性與光源面積成正比",
@@ -2218,7 +2218,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2229,13 +2229,40 @@
     "originalQuestionLabel": "102 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "照度水準與均齊度",
+    "explanationSummary": "照度是量，均齊度是比值；整體等比例增亮不會讓均齊度變小。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "以最低照度除平均照度為例：Emin 為 200 lx、Eavg 為 400 lx，比為 0.50；各點等比例增亮一倍成 400 與 800 lx，比仍是 0.50。採反向比值的規範也有同樣尺度不變性。在燈具位置、光束、受照面等條件相近時，較大的有效發光面與較擴散的出光可能讓照度分布更平坦；不能把 A 的「成正比」解為跨不同光學配置的精確公式。",
+    "optionExplanations": [
+      "A 題目將其作比較趨勢：其他光學條件相近時，大面光源通常呈較分散效果，並非精確線性。",
+      "B 擴散光在相近配置下較能補亮原較暗區域，能提高均齊度。",
+      "C 照度提高不必然降低均齊度；各點等比例增亮即是反例。",
+      "D 增大有效發光面在相同受照條件下常使分布平滑，不是所有配置都必然改善。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築環境控制原題",
+        "url": "assets/102-environment/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：道路照明均齊度之比值定義",
+        "url": "https://ops-dr.fhwa.dot.gov/freewaymgmt/publications/frwy_mgmt_handbook/chapter6_02.htm"
+      }
+    ]
   },
   {
     "id": "102-environment-36",

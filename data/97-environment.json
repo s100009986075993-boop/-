@@ -1046,13 +1046,13 @@
     "id": "97-environment-19",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
-    "question": "右列各圖為RC 造之外牆,在冬季時,下列敘述何者錯誤?",
+    "chapter": "熱環境",
+    "question": "右列各圖為RC造之外牆，在冬季時，下列敘述何者錯誤？（各圖牆壁、隔熱材之材質和厚度皆相同，且室外熱環境條件亦相同）",
     "options": [
-      "室內側的表面結露,以(乙)最容易發生",
-      "對於外氣溫的變動,(甲)之室內側表面溫度變動最大室室室室室室外內外內外內",
-      "外內外內外內 (乙)和(丙)之熱傳透率相等",
-      "內部結露防止,以(丙)為最具效果牆牆隔隔牆壁熱熱壁材材壁"
+      "室內側的表面結露，以（乙）最容易發生",
+      "對於外氣溫的變動，（甲）之室內側表面溫度變動最大",
+      "（乙）和（丙）之熱傳透率相等",
+      "內部結露防止，以（丙）為最具效果"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -1066,7 +1066,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1077,7 +1077,7 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/97-19.webp",
@@ -1089,7 +1089,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆隔熱位置與冬季結露",
+    "explanationSummary": "甲無隔熱，冬季內表面通常最冷；內隔熱乙的主要疑慮是牆內交界結露。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "由外至內讀圖：甲只有牆體，乙是牆體在外、隔熱層在內，丙是隔熱層在外。穩態一維近似下，甲總熱阻較低，內表面較容易低於室內露點。乙丙材料與厚度相同，串聯總熱阻不因次序而變，故 U 值相同。外隔熱能使內側結構牆較暖；牆內是否結露仍須評估水汽傳輸、氣密與隔汽層。",
+    "optionExplanations": [
+      "將乙的牆內結露風險誤當成室內表面結露；甲缺少隔熱更易冷到露點。",
+      "甲無隔熱層，室內側牆面較容易受外氣變化影響。",
+      "材料、厚度及表面熱阻相同時，乙丙 U 值相同。",
+      "外隔熱使結構牆在暖側，是有利的防結露配置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜外殼熱流與隔熱原理",
+        "url": "https://bsesc.energy.gov/energy-basics/building-envelope-building-science-intro-heat-flow"
+      }
+    ]
   },
   {
     "id": "97-environment-20",
@@ -1501,7 +1528,7 @@
     "id": "97-environment-26",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "光環境",
     "question": "關於照明設備,下列敘述何者錯誤?",
     "options": [
       "採用色溫度低之光源,能顯現出涼爽的氣氛",
@@ -1521,7 +1548,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國97年題；與現行標準比較時須依場所用途檢核地面水平照度。",
     "image": "assets/97-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1532,13 +1559,40 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "色溫與緊急照明",
+    "explanationSummary": "低色溫通常呈暖黃，不是偏冷的光色。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "色溫描述光色，不能當成照度或空氣溫度。一般光源較低色溫呈暖黃，較高色溫呈冷白或偏藍。其他選項要按題年設備背景讀：一般場所緊急照明的 2 lx 是最低量級，非通用值；低壓鈉燈曾用於道路，也不表示今天設計必須選用。",
+    "optionExplanations": [
+      "低色溫呈暖色，原項把光色印象方向顛倒。",
+      "緊急照明供電不能與其他電路任意相連，以免一般電力故障妨礙避難。",
+      "一般場所地面水平照度規定至少 2 lx；地下通道另有較高要求，不可以「左右」放寬下限。",
+      "低壓鈉燈可用在道路，歷史上常見，但演色性差，並非現代選型通則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜各類場所消防安全設備設置標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      }
+    ]
   },
   {
     "id": "97-environment-27",
@@ -1620,7 +1674,7 @@
     "id": "97-environment-28",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築音響",
     "question": "關於吸音材料之吸音特性如下圖所示,下列何者為板狀材料之吸音特性?",
     "options": [
       "圖示 A",
@@ -1640,7 +1694,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1651,7 +1705,7 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/97-28.webp",
@@ -1663,7 +1717,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "板狀吸音構造",
+    "explanationSummary": "板面與背後空氣層形成共振系統，圖 B 最符合偏低頻的吸收峰。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "先辨座標：橫軸向右頻率提高、縱軸向上吸收音率提高。典型板狀吸音構造中，板面可振動，背後空氣層有回復力；接近共振頻帶時振幅變大，阻尼耗散部分聲能。四圖中 B 在較低頻有明顯而較寬的隆起，符合題目典型示意；實際峰值與頻寬會隨板面質量、空腔深度、固定與阻尼改變，不能只靠任何一張曲線唯一反推材料。",
+    "optionExplanations": [
+      "A 主要向高頻提高，沒有本題典型低頻隆起。",
+      "B 在相對低頻有較寬吸收峰，符合題設板狀共振示意。",
+      "C 的窄峰位置更靠高頻，與本題相對位置不符。",
+      "D 隨頻率提高而上升，沒有圖 B 的低頻峰形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "振動膜與低頻吸音實驗（Scientific Reports）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7578840/"
+      }
+    ]
   },
   {
     "id": "97-environment-29",
@@ -1956,7 +2037,7 @@
     "id": "97-environment-34",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "關於消防設備,下列敘述何者錯誤?",
     "options": [
       "緊急用電梯在避難層之位置,自昇降機出口至通往戶外出入口之步行距離不得大於30 m",
@@ -1976,7 +2057,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國97年題；現行建築須按適用消防和避難條文另行設計。",
     "image": "assets/97-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1987,13 +2068,40 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剪刀式樓梯的避難座數",
+    "explanationSummary": "剪刀式樓梯的交疊梯段不能逕算成兩座獨立避難梯。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "這題並列四種不同的避難與消防功能：緊急用昇降機在避難層的出外距離、浴廁撒水頭例外、連結送水管，以及避難梯座數。看見兩股樓梯動線不等於有兩座獨立避難梯，實案還要按適用規定查配置、間距與防火區劃。",
+    "optionExplanations": [
+      "設計施工編第107條的避難層緊急用昇降機對外步行限制為30 m，按實際路徑量測。",
+      "浴廁屬可免設撒水頭的空間類型，不代表同樓層全免。",
+      "連結送水管讓消防車經送水口把水送至樓層放水口，供救災水線使用。",
+      "把剪刀式梯段逕當成兩座獨立樓梯，與題目考查的座數規則不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編：防火避難設施",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "97-environment-35",
@@ -2248,7 +2356,7 @@
     "id": "97-environment-39",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水設備",
     "question": "一般污水設備系統所需之相關設備,依順序排列,下列何者正確?\n①沉澱槽\n②過濾槽\n③腐敗槽\n④ 氧化槽\n⑤消毒槽",
     "options": [
       "②→⑤→③→①→④",
@@ -2268,7 +2376,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2279,14 +2387,41 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "污水設備的處理槽順序",
+    "explanationSummary": "本考題流程是腐敗、沉澱、過濾、氧化，最後消毒。",
+    "explanationBatch": "2026-12-07-69",
+    "solution": "腐敗槽先作初期處理，再經沉澱及過濾減少固體，讓後段氧化處理剩餘污染，最後才消毒排出。臺北市環保局的社區污水設備示意可核對這種槽序。這是辨識特定流程，不表示所有污水廠設備都必須採同樣排列。",
+    "optionExplanations": [
+      "把消毒放到主要處理前，也先過濾才進腐敗槽。",
+      "符合題問的腐敗、沉澱、過濾、氧化、消毒。",
+      "把過濾放到初次沉澱前，也把消毒放在氧化前。",
+      "以過濾取代腐敗槽作第一槽，不是本題流程。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市環保局｜社區污水處理設施流程圖",
+        "url": "https://www-ws.gov.taipei/Download.ashx?n=NzExOTEzNTEyMDkwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvcHVibGljL0F0dGFjaG1lbnQvNzExOTEzNTEyMDkwLnBkZg%3D%3D#page=8"
+      }
+    ]
   },
   {
     "id": "97-environment-40",
