@@ -2320,7 +2320,7 @@
     "id": "108-law-41",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "依都市計畫法,下列何者非屬應按閭鄰單位或居民分布情形適當配置之公共設施?",
     "options": [
       "中小學校",
@@ -2340,7 +2340,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年題；依原卷及最終答案，並比對所附法規資料。",
     "image": "assets/108-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2351,19 +2351,50 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第46條 閭鄰公共設施配置",
+    "explanationSummary": "加油站不在第46條按閭鄰單位或居民分布配置的設施列舉內。",
+    "explanationBatch": "2026-12-07-72",
+    "solution": "第46條的配置尺度著眼於居民分布與日常服務，題示的中小學校、社教場所及社會福利設施都在列。不能僅因加油站服務民眾，就推定是該條列舉的設施。依108年考時適用的104年12月30日修正版；現行第46條在這個考點相同。",
+    "optionExplanations": [
+      "中小學校是明列項目。",
+      "加油站不在該條明列項目中，本題選它。",
+      "社教場所是明列項目。",
+      "社會福利設施是明列項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第46條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=46"
+      },
+      {
+        "title": "臺北市法規查詢系統｜都市計畫法（104年12月30日歷史全文）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawExport/FL003591?date=20151230&type=0"
+      }
+    ]
   },
   {
     "id": "108-law-42",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "依都市計畫法,都市計畫發布實施後,其土地上原有建築物不合土地使用分區規定者,下列敘述何者正確?",
     "options": [
       "除准修繕及增建外,不得改建",
@@ -2383,7 +2414,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年題；依原卷及最終答案，並比對所附法規資料。",
     "image": "assets/108-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2394,19 +2425,50 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第41條 既有建物不符使用分區",
+    "explanationSummary": "計畫發布後，原有建物不符分區者，准修繕，但不得增建或改建。",
+    "explanationBatch": "2026-12-07-72",
+    "solution": "先區別既有不合分區建物可做的工程，和主管機關必要時得命限期變更使用或遷移的另一路徑。第41條並未允許以修繕為名增建、改建；因被命變更或遷移而受損失，才涉及另段補償。108年與現行條文的修繕限制相同；110年修正後不再使用縣（市）（局）的原表述。",
+    "optionExplanations": [
+      "把增建列入可做，與第41條相反。",
+      "只保留修繕，增改建均禁止。",
+      "改建並不因允許修繕而被允許。",
+      "變更使用是另行處置路徑，不能取代條文准許的修繕。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第41條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=41"
+      },
+      {
+        "title": "臺北市法規查詢系統｜都市計畫法（104年12月30日歷史全文）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawExport/FL003591?date=20151230&type=0"
+      }
+    ]
   },
   {
     "id": "108-law-43",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "依都市計畫法對公共設施保留地規定,下列敘述何者正確?",
     "options": [
       "依都市計畫法指定之公共設施保留地,得繼續為原來之使用或改為妨礙目的較輕之使用",
@@ -2426,7 +2488,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年題；依原卷及最終答案，並比對所附法規資料。",
     "image": "assets/108-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2437,19 +2499,54 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第50條、第50條之2及第51條 公設保留地",
+    "explanationSummary": "保留地仍可維持原使用，或改成較不妨礙指定目的的使用。",
+    "explanationBatch": "2026-12-07-72",
+    "solution": "先看第51條：原則上不能妨礙指定用途，但原使用及妨礙較輕的替代使用為例外。再分辨第50條的未取得前臨時建築申請與第50條之2的私有土地交換，兩者均不是一概禁止。108年考時及現行條文在此相同。",
+    "optionExplanations": [
+      "符合第51條對原使用及較輕妨礙使用的例外。",
+      "私有保留地可依第50條之2申請與公有非公用土地交換。",
+      "第50條授權的使用辦法由內政部訂定，不是各地方政府。",
+      "未取得前正是可提出臨時建築使用申請的期間，但並非自動准許。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第51條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=51"
+      },
+      {
+        "title": "臺北市法規查詢系統｜都市計畫法（104年12月30日歷史全文）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawExport/FL003591?date=20151230&type=0"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫法全文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "108-law-44",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "依都市計畫法之規定,下列何者非為市鎮計畫書應表明之事?",
     "options": [
       "行政區域及計畫地區範圍",
@@ -2469,7 +2566,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年題；依原卷及最終答案，並比對所附法規資料。",
     "image": "assets/108-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2480,13 +2577,44 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第15條 市鎮主要計畫書",
+    "explanationSummary": "主要計畫的法定內容不含工程施工計畫書。",
+    "explanationBatch": "2026-12-07-72",
+    "solution": "市鎮計畫先擬定主要計畫書，並視情形表明條列事項。選項A、D對應第2、3款；C屬第8款區域性公共設施用地的內容。不要將工程實際施工安排與都市主要計畫文書等同。108年與現行第15條在此相同。",
+    "optionExplanations": [
+      "對應第2款的行政範圍與計畫範圍。",
+      "施工計畫書並非第15條列舉事項。",
+      "學校、大型公園及全區使用設施用地屬第8款。",
+      "人口資訊及人口、經濟發展推計屬第3款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第15條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=15"
+      },
+      {
+        "title": "臺北市法規查詢系統｜都市計畫法（104年12月30日歷史全文）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawExport/FL003591?date=20151230&type=0"
+      }
+    ]
   },
   {
     "id": "108-law-45",
@@ -2535,7 +2663,7 @@
     "id": "108-law-46",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "都市計畫應依據現在及既往情況,並預計多少年內之發展情形訂定之?",
     "options": [
       "30",
@@ -2555,7 +2683,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年題；依原卷及最終答案，並比對所附法規資料。",
     "image": "assets/108-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2566,13 +2694,44 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第5條 整體發展推計年期",
+    "explanationSummary": "都市計畫的發展推計年期是25年。",
+    "explanationBatch": "2026-12-07-72",
+    "solution": "題目問第5條擬定都市計畫的推計時間，不是事業完成期限或優先發展區期程。第5條先以現況和既往情形為依據，再推計未來25年發展。此年期在108年考時至現行均相同。",
+    "optionExplanations": [
+      "30年不是第5條年期。",
+      "25年才是整體發展推計年期。",
+      "20年不符第5條年期。",
+      "15年與第5條明文不合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=5"
+      },
+      {
+        "title": "臺北市法規查詢系統｜都市計畫法（104年12月30日歷史全文）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawExport/FL003591?date=20151230&type=0"
+      }
+    ]
   },
   {
     "id": "108-law-47",
