@@ -1723,7 +1723,7 @@
     "id": "105-environment-29",
     "year": 105,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與節能",
     "question": "一般中央空調系統的主機熱源耗能約占全部空調系統耗能的比率為何?",
     "options": [
       "33%",
@@ -1743,7 +1743,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1754,13 +1754,44 @@
     "originalQuestionLabel": "105 年建築環境控制｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "中央空調主機耗能比例",
+    "explanationSummary": "這道題採中央空調熱源主機約占空調系統能耗六成的概略值。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "分母是空調系統總用電，包含主機、循環泵、冷卻塔及空調箱等，並非全棟用電。台灣中央空調研究常以冰水主機約占系統耗能50%到60%為概略說明，四個選項中選60%。個案應等量測或模擬出氣候、負載與設備效率的結果。",
+    "optionExplanations": [
+      "與題據主機常占約半數以上的概略估計不符。",
+      "低於源資料常用的50%到60%區間。",
+      "接近常用估計，且不是指全棟的比例。",
+      "此為較高個案才可能出現的比例，不是題目所採概略值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築環境控制原題",
+        "url": "assets/105-environment/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央空調冰水主機耗能研究及系統比較",
+        "url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22099NCIT5703027%22.&searchmode=basic"
+      },
+      {
+        "title": "經濟部能源署：高效率冰水主機案例",
+        "url": "https://ea03.moeaea.gov.tw/e0405/01/Case/Content?ID=80"
+      }
+    ]
   },
   {
     "id": "105-environment-30",

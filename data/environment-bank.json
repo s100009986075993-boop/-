@@ -10317,7 +10317,7 @@
     "id": "101-environment-29",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "有關建築消防火警探測器之敘述,下列何者正確?",
     "options": [
       "差動式探測器,當裝置點溫度達到探測器定格溫度時即行動作",
@@ -10337,7 +10337,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國101年題目所據建築設備編；本題考點與2026-12-08查得之條文相同。實案依設備型式及消防適用條文檢討。",
     "image": "assets/101-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -10348,13 +10348,44 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "定溫、差動、補償與偵煙",
+    "explanationSummary": "偵煙可用煙霧造成的遮光程度來判斷，不是感測溫升。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "定溫型看絕對溫度；差動型主要看升溫速率；補償式兼具差動與定溫性能；光電偵煙則可利用煙對光束的遮蔽或散射。本題選項B對應以裝置點的遮光程度描述偵煙，不代表所有現代偵煙裝置都採用相同的光學原理。",
+    "optionExplanations": [
+      "到特定溫度後觸發是定溫型。",
+      "以煙霧造成的遮光程度判斷，符合題意。",
+      "補償式是差動加定溫，不是加偵煙。",
+      "膨脹或熱電偶感測熱，不等於以光學機制偵煙。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築設備編第67條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=67"
+      },
+      {
+        "title": "全國法規資料庫：建築設備編沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070117"
+      }
+    ]
   },
   {
     "id": "101-environment-30",
@@ -10587,7 +10618,7 @@
     "id": "101-environment-35",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "有關日常節能指標之敘述,下列何者錯誤?",
     "options": [
       "辦公建築開窗率最好在35%以下,住家開窗率最好在25%以下",
@@ -10607,7 +10638,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "按民國101年原題判讀；選項的照明器材及開口建議不是現行通用強制規定。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -10618,13 +10649,40 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "儲冰移峰與全天電量",
+    "explanationSummary": "夜間製冰及白天融冰可移轉尖峰用電，但不保證全天總用電一定較低。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "儲冰系統可在離峰時先製冰，白天再融冰供冷，因此有機會下降尖峰需量及分時電費。製冰需較低蒸發溫度，可能降低冷凍機效率，還有泵送與蓄冷損失，故不能把尖峰 kW 或電費的減少等同於 kWh 必然下降。",
+    "optionExplanations": [
+      "限制不利開口有助降低窗面得熱，該比例非現行通用門檻。",
+      "降低水平天窗熱穿透有助降低冷房負荷。",
+      "將尖峰轉移錯當成總用電必然下降。",
+      "是題年高挑空照明的高效率光源對策，現行可考慮適當LED。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：蓄熱與蓄冷技術",
+        "url": "https://www.energy.gov/sites/default/files/2021/03/f83/Thermal_Energy_Storage_Fact_Sheet.pdf"
+      }
+    ]
   },
   {
     "id": "101-environment-36",
@@ -10716,7 +10774,7 @@
     "id": "101-environment-38",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "下列何種中央空調水冷式系統構件,其耗能比例最高?",
     "options": [
       "冷卻水塔",
@@ -10736,7 +10794,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -10747,13 +10805,40 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水冷式中央空調用能",
+    "explanationSummary": "典型水冷式中央空調最大用電設備是冷凍主機。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "冷凍主機藉壓縮機推動冷媒循環，把冰水吸收的熱移往冷凝側。冷卻水塔排熱，送風機送空氣，冰水泵送冰水，三者也需耗電。題目問典型構成；若要判斷實際比例，須量測或估算各設備的效率、控制、負荷及運轉時數。",
+    "optionExplanations": [
+      "水塔通常以風機促進排熱，非典型最大耗能者。",
+      "送風能耗與風量、壓力損失等有關，通常低於冷凍主機。",
+      "冷凍主機的壓縮循環是主要電力負荷。",
+      "冰水泵促進水循環，但非題據典型最大負荷。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部能源局：政府機關辦公室節能技術手冊",
+        "url": "https://member.hvac-net.org.tw/menu/download/AH03.pdf#page=69"
+      }
+    ]
   },
   {
     "id": "101-environment-39",
@@ -13197,7 +13282,7 @@
     "id": "102-environment-40",
     "year": 102,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "空調節能技術中,有關儲冰空調系統的敘述,下列何者正確?",
     "options": [
       "建築物採用儲冰空調系統,可以明顯降低建築能源的使用量與耗電量",
@@ -13217,7 +13302,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -13228,13 +13313,40 @@
     "originalQuestionLabel": "102 年建築環境控制｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "儲冰主機側與分時電價",
+    "explanationSummary": "儲冰是熱源側的冷量生產與時間移轉策略。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "在離峰時段由主機製冰蓄冷，尖峰時融冰釋冷，因而改變主機供冷時間，屬熱源側技術。尖峰需量、全天總電量及分時電費是三個不同指標。溴化鋰則是部分吸收式機組的吸收劑，並非儲冰的一般冷媒。",
+    "optionExplanations": [
+      "總電量須看製冰效率和附加能耗，不保證降低。",
+      "通常安排離峰製冰、尖峰釋冷。",
+      "主機端生產、儲存及釋放冷量，符合熱源側分類。",
+      "溴化鋰不是儲冰的一般冷媒，儲能可依冰水相變。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築環境控制原題",
+        "url": "assets/102-environment/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：蓄熱與蓄冷技術",
+        "url": "https://www.energy.gov/sites/default/files/2021/03/f83/Thermal_Energy_Storage_Fact_Sheet.pdf"
+      }
+    ]
   },
   {
     "id": "103-environment-01",
@@ -16092,7 +16204,7 @@
     "id": "104-environment-10",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "若要將香菸的煙霧與氣味完全從室內排除,下列處理方式何者最有效?",
     "options": [
       "利用高性能集塵裝置過濾室內空氣",
@@ -16112,7 +16224,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -16123,13 +16235,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "氣相及粒相污染控制",
+    "explanationSummary": "題列做法中，引入室外空氣換氣能降低氣相與粒相濃度；不代表二手菸暴露可安全接受。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "一般粒子濾網及集塵設備主要處理微粒，煙味中的氣態物仍可能留在室內。室內循環冷氣未必有外氣。對題中的幾個選項，換入適當外氣最能同時移除兩相的污染物；但無法確保消除持續吸菸的暴露，實務最有效是室內不吸菸。",
+    "optionExplanations": [
+      "集塵只處理部分來源，不能當成全面去除氣味。",
+      "普通粒子濾網不能直接移除所有氣相污染物。",
+      "循環冷房不一定引入外氣或排出污染。",
+      "換氣對兩相都有稀釋效果，但不等於可消除二手菸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國環保署：二手菸與通風、過濾的限制",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/secondhand-smoke-and-electronic-cigarette-aerosols"
+      }
+    ]
   },
   {
     "id": "104-environment-11",
@@ -16395,7 +16534,7 @@
     "id": "104-environment-15",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "有關聲音傳播受阻因素之敘述,下列何者錯誤?",
     "options": [
       "地面吸音是戶外音量吸收因素之一",
@@ -16415,7 +16554,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -16426,13 +16565,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空氣吸收及建築傳聲",
+    "explanationSummary": "一般建築聲學條件下，高頻相較低頻更容易因空氣吸收衰減。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "空氣吸收受頻率、溫濕度及距離影響；在題目的典型範圍，高頻通常衰減較多。戶外地面也會依材質與傳播條件改變接收聲級。室內則有固體受激振、沿結構傳遞後再向空氣放射的途徑。",
+    "optionExplanations": [
+      "地面反射及吸收會影響傳播。",
+      "把高低頻的常見空氣吸收趨勢反過來。",
+      "不同氣溫會影響傳播，溫度梯度還可能使聲線折射。",
+      "結構可以先傳振再放射成室內聲。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國聯邦公路管理局：地面效應與大氣吸收",
+        "url": "https://www.fhwa.dot.gov/ENVIRonment/noise/noise_barriers/design_construction/design/design03.cfm"
+      }
+    ]
   },
   {
     "id": "104-environment-16",
@@ -17513,7 +17679,7 @@
     "id": "104-environment-33",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築照明",
     "question": "圖書館開架閱覽空間採用何種照明方式,較符合節能之需求?",
     "options": [
       "全面照明",
@@ -17533,7 +17699,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -17544,13 +17710,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "圖書館一般及作業照明",
+    "explanationSummary": "以一般照明維持背景照度，再用局部照明補足閱讀需求，是混合照明。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "先以一般照明服務走道安全、空間辨認及開架，再提高閱讀桌的局部作業面照度，比把全室都做到閱讀照度更能配合需求。節能仍和燈具、配光、日光及分區控制有關，不能單看照明方法名稱。",
+    "optionExplanations": [
+      "整體按閱讀桌高照度設計可能用掉不必要的電力。",
+      "兼顧一般通行及局部閱讀作業，是本題最佳選項。",
+      "只有局部照明不能兼顧一般通行與書架。",
+      "分區全面照明有其用途，但不等同本題所指兩層混合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞倫斯柏克萊國家實驗室：一般及作業照明節能",
+        "url": "https://bies.lbl.gov/publications/energy-cost-savings-systems-based"
+      }
+    ]
   },
   {
     "id": "104-environment-34",
@@ -17809,7 +18002,7 @@
     "id": "104-environment-38",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "有關臺灣地區日射量的分布敘述,下列何者正確?",
     "options": [
       "臺灣地區水平日射量較北向日射量低",
@@ -17829,7 +18022,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -17840,13 +18033,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "台灣西向開口及午後日射",
+    "explanationSummary": "對有西曬的空調建築，宜減少未遮蔽西向開口，或提供適當外遮陽。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "比較日射量須交代方位、時間與天氣，水平面和北向立面接收的直射條件不同，雲量與晴雨也會影響區域日射。午後西陽常呈低角度，短水平挑簷難攔截；依實際入射角，可評估垂直或複合式外遮陽。",
+    "optionExplanations": [
+      "全年一般情況不能說水平面較北向立面接收少。",
+      "題稱沿東北到西南遞減，和一般區域分布不符。",
+      "雲雨及日照時數會影響日射，並非無關。",
+      "是合理的西曬熱負荷控制方向，不表示西窗一律不准設。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：開口方位與外遮陽研究",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xNjgvMTQ0NzkyOTc3MjEucGRm#page=27"
+      }
+    ]
   },
   {
     "id": "104-environment-39",
@@ -19670,7 +19890,7 @@
     "id": "105-environment-29",
     "year": 105,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與節能",
     "question": "一般中央空調系統的主機熱源耗能約占全部空調系統耗能的比率為何?",
     "options": [
       "33%",
@@ -19690,7 +19910,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -19701,13 +19921,44 @@
     "originalQuestionLabel": "105 年建築環境控制｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "中央空調主機耗能比例",
+    "explanationSummary": "這道題採中央空調熱源主機約占空調系統能耗六成的概略值。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "分母是空調系統總用電，包含主機、循環泵、冷卻塔及空調箱等，並非全棟用電。台灣中央空調研究常以冰水主機約占系統耗能50%到60%為概略說明，四個選項中選60%。個案應等量測或模擬出氣候、負載與設備效率的結果。",
+    "optionExplanations": [
+      "與題據主機常占約半數以上的概略估計不符。",
+      "低於源資料常用的50%到60%區間。",
+      "接近常用估計，且不是指全棟的比例。",
+      "此為較高個案才可能出現的比例，不是題目所採概略值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築環境控制原題",
+        "url": "assets/105-environment/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央空調冰水主機耗能研究及系統比較",
+        "url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22099NCIT5703027%22.&searchmode=basic"
+      },
+      {
+        "title": "經濟部能源署：高效率冰水主機案例",
+        "url": "https://ea03.moeaea.gov.tw/e0405/01/Case/Content?ID=80"
+      }
+    ]
   },
   {
     "id": "105-environment-30",
@@ -20677,7 +20928,7 @@
     "id": "106-environment-05",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "氣候與熱環境",
     "question": "下列何者不是地表日射量的影響因子?",
     "options": [
       "經度",
@@ -20697,7 +20948,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -20708,13 +20959,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "日射量、經度與太陽時",
+    "explanationSummary": "題目比較同樣太陽條件時，經度主要改變太陽時的換算，不是輻射量的獨立主因。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "緯度會改變入射角與日長，海拔會改變大氣光程及衰減，水氣則會吸收部分波段。經度用來把鐘錶時間換成地方太陽時；同緯度、同日、同地方太陽時及同大氣條件下，光照幾何不因經度而獨立變化。若固定同一 UTC 時刻比較不同地點，經度仍影響當時的太陽位置，勿擴張成經度在任何比較都無關。",
+    "optionExplanations": [
+      "在地方太陽時已控制的比較下，不另決定日射強度。",
+      "影響高度角、日長及入射條件。",
+      "大氣水氣會吸收部分太陽輻射。",
+      "海拔高度影響輻射到達地面前的大氣衰減。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NOAA：地方太陽時與太陽位置",
+        "url": "https://gml.noaa.gov/grad/solcalc/glossary.html"
+      }
+    ]
   },
   {
     "id": "106-environment-06",
@@ -21064,7 +21342,7 @@
     "id": "106-environment-12",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "通風與室內空氣品質",
     "question": "下列何者不屬於通風換氣的主要目的?",
     "options": [
       "供給新鮮空氣,移除氣味和污染物",
@@ -21084,7 +21362,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -21095,13 +21373,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通風換氣的直接目的",
+    "explanationSummary": "防止材料劣化不是本題所問的主要通風換氣目的。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "先區分主要目的與附帶效益：引入合適外氣可置換污染空氣；當外氣適於降溫時也能帶走室內顯熱；適當的氣流增加皮膚熱交換和汗水蒸發，有助人體舒適。材料耐久還受施工、溫濕、化學環境影響，通風可助防潮，但不等於主要目的就是防止材料劣化。",
+    "optionExplanations": [
+      "補外氣、排除氣味與污染物是直接目的。",
+      "外氣條件合適時，通風可降低室內熱負荷。",
+      "改善濕度可能間接護材，但此項不是題目所問的主要目的。",
+      "合宜氣流可促進汗水蒸發與體表散熱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE：通風及可接受室內空氣品質標準目的",
+        "url": "https://www.ashrae.org/technical-resources/standards-and-guidelines/titles-purposes-and-scopes"
+      }
+    ]
   },
   {
     "id": "106-environment-13",
@@ -21502,7 +21807,7 @@
     "id": "106-environment-20",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水",
     "question": "有關熱水設備容量,計算一日熱水使用量與一小時最大熱水使用量,下列參數何者錯誤?",
     "options": [
       "熱水使用人員數",
@@ -21522,7 +21827,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -21533,13 +21838,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "按人數估每日與尖峰熱水量",
+    "explanationSummary": "人數、人均日用量及尖峰小時比例是題目所用方法的參數。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "按人數與建築用途估算時，日總量 Q_day＝用水人數×每人每日熱水量，再用尖峰一小時占日用量比例估 Q_peak。這套公式沒有直接乘上器具數或有效樓地板面積。實務另有按器具或同時使用率等估算法，不能因此說器具永遠無關。",
+    "optionExplanations": [
+      "人數用來將每人用量換為建物每日總量。",
+      "用途不同，每人每日熱水量可能不同。",
+      "用尖峰一小時和全日用量的比率求尖峰。",
+      "不是本題按人數與尖峰比例計算的直接參數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：熱水日需求、尖峰需求和估算法",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/SI/a19_ch51/a19_ch51_si.aspx"
+      }
+    ]
   },
   {
     "id": "106-environment-21",
@@ -22254,7 +22586,7 @@
     "id": "106-environment-34",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "採光照明",
     "question": "視覺輝度與室內表面裝修材料反射率有關,因此教室各部位裝修面材料的反射率須做適當選擇,教室天花面之適當反射率為何?",
     "options": [
       "70-85%",
@@ -22274,7 +22606,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -22285,13 +22617,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "教室天花面反射率",
+    "explanationSummary": "教室天花宜用較高反射率表面；題目對應70–85%。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "高反射率的淺色天花能提高光分布的均勻性及間接光利用率。教室常以天花為室內反射率最高的大面，牆面採中等值，地板相對低。選70–85%是這道題的適當區間，不是所有教室的法規最低值；實際還須檢核照度、眩光及表面光澤。",
+    "optionExplanations": [
+      "這是選項中符合淺色高反射天花的範圍。",
+      "較常用於牆面等中等反射面。",
+      "作為教室天花偏低，不利間接採光。",
+      "屬低反射表面範圍，非此題天花的適值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "North Dakota State University：教室照明設計的表面反射率",
+        "url": "https://www.ndsu.edu/sites/default/files/fileadmin/provost/LSEC/NDSU_Classroom_Design_Manual.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "106-environment-35",
@@ -29799,7 +30158,7 @@
     "id": "109-environment-34",
     "year": 109,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "氣候與熱環境",
     "question": "臺灣近10 年來之平均日照時數統計,那個城市最低?",
     "options": [
       "高雄",
@@ -29819,7 +30178,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -29830,13 +30189,40 @@
     "originalQuestionLabel": "109 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "測站年日照時數比較",
+    "explanationSummary": "依官方答案，四個城市的比較以臺北最低。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "日照時數是量測達到規定強度的時間，不是平均太陽高度或日射總能量。北臺灣受東北季風時雲雨影響較明顯，臺北在四站比較中常見較少日照。題目未明列十年的起訖，所附氣象署長期統計可用來理解四站排序，不能拿來當成題目期間的精確平均。",
+    "optionExplanations": [
+      "南部高雄相較臺北通常有較多日照。",
+      "臺中不是四站中較低者。",
+      "符合考選部答案，也符合官方長期資料的相對比較。",
+      "臺東的年日照通常也多於臺北。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築環境控制原題",
+        "url": "assets/109-environment/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央氣象署：各地平地測站年日照歷年比較",
+        "url": "https://photino.cwa.gov.tw/rdcweb/lib/clm/rep/pap971n.html"
+      }
+    ]
   },
   {
     "id": "109-environment-35",
@@ -31860,7 +32246,7 @@
     "id": "110-environment-26",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "依據建築技術規則建築設備編,火警探測器之裝置位置,下列敘述何者錯誤?",
     "options": [
       "應裝置在天花板下方30 公分範圍內",
@@ -31880,7 +32266,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國110年題目所據建築設備編；本題考點與2026-12-08查得之條文相同。實案依設備型式及消防適用條文檢討。",
     "image": "assets/110-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -31891,13 +32277,44 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "排氣口與出風口的探測器距離",
+    "explanationSummary": "依題指定的建築設備編第70條，有排氣口時應設於周邊1公尺內。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "本題先區分排氣口和出風口。題據第70條規定探測器位於天花板下方30公分範圍；排氣口周圍為1公尺內，天花板出風口為距1公尺以上，牆面出風口為距3公尺以上。這些是題目指定條文的條件；個案還須查適用的消防規則與設備型式。",
+    "optionExplanations": [
+      "符合該條一般安裝高度。",
+      "把應在排氣口周邊1公尺內錯換為2公尺外。",
+      "符合該條天花板上出風口的條件。",
+      "符合牆面出風口的條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設備編第70條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=70"
+      },
+      {
+        "title": "全國法規資料庫：建築設備編沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070117"
+      }
+    ]
   },
   {
     "id": "110-environment-27",
@@ -39669,7 +40086,7 @@
     "id": "113-environment-25",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水",
     "question": "根據省水標章管理辦法,下列敘述何者錯誤?",
     "options": [
       "省水標章圖樣,普級採藍色標準色,金級採金色標準色",
@@ -39689,7 +40106,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國113年考題。所引附件的兩段式馬桶與小便器分級門檻與2026-12-08查核公開資料相同。",
     "image": "assets/113-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -39700,13 +40117,48 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "普級及金級省水馬桶規格",
+    "explanationSummary": "普級兩段式大、小號為6.0、3.0 L以下；4.8 L大號屬金級上限。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "讀附表時先區分設備種類，再比等級。兩段式馬桶的兩級小號上限同為3.0 L，但金級大號上限4.8 L比普級6.0 L低。感應式水龍頭以每分鐘流量檢核，小便器則以每次沖水量檢核，不能混用單位。",
+    "optionExplanations": [
+      "普級為藍色、金級為金色，對應標章的等級識別。",
+      "將金級的大號上限錯套給普級，因此是錯項。",
+      "感應式水龍頭題據流量為0.5–9.0 L/min。",
+      "題據小便器金級及普級的每次用水上限分別為1.5和3.0 L。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：省水標章管理辦法及附件",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110104"
+      },
+      {
+        "title": "水利署：兩段式省水馬桶等項目之修正對照",
+        "url": "https://web.wra.gov.tw/waterlabel/manage/upload/news/206/show_type2/%E7%9C%81%E6%B0%B4%E6%A8%99%E7%AB%A0%E7%AE%A1%E7%90%86%E8%BE%A6%E6%B3%95%E9%83%A8%E5%88%86%E6%A2%9D%E6%96%87%E4%BF%AE%E6%AD%A3%E6%A2%9D%E6%96%87%E5%B0%8D%E7%85%A7%E8%A1%A8.pdf#page=6"
+      },
+      {
+        "title": "水利署：標章產品比較及小便器分級",
+        "url": "https://www.wra.gov.tw/waterlabel.htm"
+      }
+    ]
   },
   {
     "id": "113-environment-26",

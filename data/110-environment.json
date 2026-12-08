@@ -1647,7 +1647,7 @@
     "id": "110-environment-26",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "依據建築技術規則建築設備編,火警探測器之裝置位置,下列敘述何者錯誤?",
     "options": [
       "應裝置在天花板下方30 公分範圍內",
@@ -1667,7 +1667,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國110年題目所據建築設備編；本題考點與2026-12-08查得之條文相同。實案依設備型式及消防適用條文檢討。",
     "image": "assets/110-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1678,13 +1678,44 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "排氣口與出風口的探測器距離",
+    "explanationSummary": "依題指定的建築設備編第70條，有排氣口時應設於周邊1公尺內。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "本題先區分排氣口和出風口。題據第70條規定探測器位於天花板下方30公分範圍；排氣口周圍為1公尺內，天花板出風口為距1公尺以上，牆面出風口為距3公尺以上。這些是題目指定條文的條件；個案還須查適用的消防規則與設備型式。",
+    "optionExplanations": [
+      "符合該條一般安裝高度。",
+      "把應在排氣口周邊1公尺內錯換為2公尺外。",
+      "符合該條天花板上出風口的條件。",
+      "符合牆面出風口的條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設備編第70條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=70"
+      },
+      {
+        "title": "全國法規資料庫：建築設備編沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070117"
+      }
+    ]
   },
   {
     "id": "110-environment-27",

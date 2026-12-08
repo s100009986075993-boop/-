@@ -517,7 +517,7 @@
     "id": "104-environment-10",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "若要將香菸的煙霧與氣味完全從室內排除,下列處理方式何者最有效?",
     "options": [
       "利用高性能集塵裝置過濾室內空氣",
@@ -537,7 +537,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -548,13 +548,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "氣相及粒相污染控制",
+    "explanationSummary": "題列做法中，引入室外空氣換氣能降低氣相與粒相濃度；不代表二手菸暴露可安全接受。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "一般粒子濾網及集塵設備主要處理微粒，煙味中的氣態物仍可能留在室內。室內循環冷氣未必有外氣。對題中的幾個選項，換入適當外氣最能同時移除兩相的污染物；但無法確保消除持續吸菸的暴露，實務最有效是室內不吸菸。",
+    "optionExplanations": [
+      "集塵只處理部分來源，不能當成全面去除氣味。",
+      "普通粒子濾網不能直接移除所有氣相污染物。",
+      "循環冷房不一定引入外氣或排出污染。",
+      "換氣對兩相都有稀釋效果，但不等於可消除二手菸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國環保署：二手菸與通風、過濾的限制",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/secondhand-smoke-and-electronic-cigarette-aerosols"
+      }
+    ]
   },
   {
     "id": "104-environment-11",
@@ -820,7 +847,7 @@
     "id": "104-environment-15",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "有關聲音傳播受阻因素之敘述,下列何者錯誤?",
     "options": [
       "地面吸音是戶外音量吸收因素之一",
@@ -840,7 +867,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -851,13 +878,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空氣吸收及建築傳聲",
+    "explanationSummary": "一般建築聲學條件下，高頻相較低頻更容易因空氣吸收衰減。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "空氣吸收受頻率、溫濕度及距離影響；在題目的典型範圍，高頻通常衰減較多。戶外地面也會依材質與傳播條件改變接收聲級。室內則有固體受激振、沿結構傳遞後再向空氣放射的途徑。",
+    "optionExplanations": [
+      "地面反射及吸收會影響傳播。",
+      "把高低頻的常見空氣吸收趨勢反過來。",
+      "不同氣溫會影響傳播，溫度梯度還可能使聲線折射。",
+      "結構可以先傳振再放射成室內聲。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國聯邦公路管理局：地面效應與大氣吸收",
+        "url": "https://www.fhwa.dot.gov/ENVIRonment/noise/noise_barriers/design_construction/design/design03.cfm"
+      }
+    ]
   },
   {
     "id": "104-environment-16",
@@ -1938,7 +1992,7 @@
     "id": "104-environment-33",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築照明",
     "question": "圖書館開架閱覽空間採用何種照明方式,較符合節能之需求?",
     "options": [
       "全面照明",
@@ -1958,7 +2012,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1969,13 +2023,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "圖書館一般及作業照明",
+    "explanationSummary": "以一般照明維持背景照度，再用局部照明補足閱讀需求，是混合照明。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "先以一般照明服務走道安全、空間辨認及開架，再提高閱讀桌的局部作業面照度，比把全室都做到閱讀照度更能配合需求。節能仍和燈具、配光、日光及分區控制有關，不能單看照明方法名稱。",
+    "optionExplanations": [
+      "整體按閱讀桌高照度設計可能用掉不必要的電力。",
+      "兼顧一般通行及局部閱讀作業，是本題最佳選項。",
+      "只有局部照明不能兼顧一般通行與書架。",
+      "分區全面照明有其用途，但不等同本題所指兩層混合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞倫斯柏克萊國家實驗室：一般及作業照明節能",
+        "url": "https://bies.lbl.gov/publications/energy-cost-savings-systems-based"
+      }
+    ]
   },
   {
     "id": "104-environment-34",
@@ -2234,7 +2315,7 @@
     "id": "104-environment-38",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "有關臺灣地區日射量的分布敘述,下列何者正確?",
     "options": [
       "臺灣地區水平日射量較北向日射量低",
@@ -2254,7 +2335,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2265,13 +2346,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "台灣西向開口及午後日射",
+    "explanationSummary": "對有西曬的空調建築，宜減少未遮蔽西向開口，或提供適當外遮陽。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "比較日射量須交代方位、時間與天氣，水平面和北向立面接收的直射條件不同，雲量與晴雨也會影響區域日射。午後西陽常呈低角度，短水平挑簷難攔截；依實際入射角，可評估垂直或複合式外遮陽。",
+    "optionExplanations": [
+      "全年一般情況不能說水平面較北向立面接收少。",
+      "題稱沿東北到西南遞減，和一般區域分布不符。",
+      "雲雨及日照時數會影響日射，並非無關。",
+      "是合理的西曬熱負荷控制方向，不表示西窗一律不准設。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：開口方位與外遮陽研究",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xNjgvMTQ0NzkyOTc3MjEucGRm#page=27"
+      }
+    ]
   },
   {
     "id": "104-environment-39",

@@ -259,7 +259,7 @@
     "id": "106-environment-05",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "氣候與熱環境",
     "question": "下列何者不是地表日射量的影響因子?",
     "options": [
       "經度",
@@ -279,7 +279,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -290,13 +290,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "日射量、經度與太陽時",
+    "explanationSummary": "題目比較同樣太陽條件時，經度主要改變太陽時的換算，不是輻射量的獨立主因。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "緯度會改變入射角與日長，海拔會改變大氣光程及衰減，水氣則會吸收部分波段。經度用來把鐘錶時間換成地方太陽時；同緯度、同日、同地方太陽時及同大氣條件下，光照幾何不因經度而獨立變化。若固定同一 UTC 時刻比較不同地點，經度仍影響當時的太陽位置，勿擴張成經度在任何比較都無關。",
+    "optionExplanations": [
+      "在地方太陽時已控制的比較下，不另決定日射強度。",
+      "影響高度角、日長及入射條件。",
+      "大氣水氣會吸收部分太陽輻射。",
+      "海拔高度影響輻射到達地面前的大氣衰減。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NOAA：地方太陽時與太陽位置",
+        "url": "https://gml.noaa.gov/grad/solcalc/glossary.html"
+      }
+    ]
   },
   {
     "id": "106-environment-06",
@@ -646,7 +673,7 @@
     "id": "106-environment-12",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "通風與室內空氣品質",
     "question": "下列何者不屬於通風換氣的主要目的?",
     "options": [
       "供給新鮮空氣,移除氣味和污染物",
@@ -666,7 +693,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -677,13 +704,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通風換氣的直接目的",
+    "explanationSummary": "防止材料劣化不是本題所問的主要通風換氣目的。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "先區分主要目的與附帶效益：引入合適外氣可置換污染空氣；當外氣適於降溫時也能帶走室內顯熱；適當的氣流增加皮膚熱交換和汗水蒸發，有助人體舒適。材料耐久還受施工、溫濕、化學環境影響，通風可助防潮，但不等於主要目的就是防止材料劣化。",
+    "optionExplanations": [
+      "補外氣、排除氣味與污染物是直接目的。",
+      "外氣條件合適時，通風可降低室內熱負荷。",
+      "改善濕度可能間接護材，但此項不是題目所問的主要目的。",
+      "合宜氣流可促進汗水蒸發與體表散熱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE：通風及可接受室內空氣品質標準目的",
+        "url": "https://www.ashrae.org/technical-resources/standards-and-guidelines/titles-purposes-and-scopes"
+      }
+    ]
   },
   {
     "id": "106-environment-13",
@@ -1084,7 +1138,7 @@
     "id": "106-environment-20",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水",
     "question": "有關熱水設備容量,計算一日熱水使用量與一小時最大熱水使用量,下列參數何者錯誤?",
     "options": [
       "熱水使用人員數",
@@ -1104,7 +1158,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1115,13 +1169,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "按人數估每日與尖峰熱水量",
+    "explanationSummary": "人數、人均日用量及尖峰小時比例是題目所用方法的參數。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "按人數與建築用途估算時，日總量 Q_day＝用水人數×每人每日熱水量，再用尖峰一小時占日用量比例估 Q_peak。這套公式沒有直接乘上器具數或有效樓地板面積。實務另有按器具或同時使用率等估算法，不能因此說器具永遠無關。",
+    "optionExplanations": [
+      "人數用來將每人用量換為建物每日總量。",
+      "用途不同，每人每日熱水量可能不同。",
+      "用尖峰一小時和全日用量的比率求尖峰。",
+      "不是本題按人數與尖峰比例計算的直接參數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：熱水日需求、尖峰需求和估算法",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/SI/a19_ch51/a19_ch51_si.aspx"
+      }
+    ]
   },
   {
     "id": "106-environment-21",
@@ -1836,7 +1917,7 @@
     "id": "106-environment-34",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "採光照明",
     "question": "視覺輝度與室內表面裝修材料反射率有關,因此教室各部位裝修面材料的反射率須做適當選擇,教室天花面之適當反射率為何?",
     "options": [
       "70-85%",
@@ -1856,7 +1937,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1867,13 +1948,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "教室天花面反射率",
+    "explanationSummary": "教室天花宜用較高反射率表面；題目對應70–85%。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "高反射率的淺色天花能提高光分布的均勻性及間接光利用率。教室常以天花為室內反射率最高的大面，牆面採中等值，地板相對低。選70–85%是這道題的適當區間，不是所有教室的法規最低值；實際還須檢核照度、眩光及表面光澤。",
+    "optionExplanations": [
+      "這是選項中符合淺色高反射天花的範圍。",
+      "較常用於牆面等中等反射面。",
+      "作為教室天花偏低，不利間接採光。",
+      "屬低反射表面範圍，非此題天花的適值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "North Dakota State University：教室照明設計的表面反射率",
+        "url": "https://www.ndsu.edu/sites/default/files/fileadmin/provost/LSEC/NDSU_Classroom_Design_Manual.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "106-environment-35",

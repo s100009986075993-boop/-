@@ -2160,7 +2160,7 @@
     "id": "109-environment-34",
     "year": 109,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "氣候與熱環境",
     "question": "臺灣近10 年來之平均日照時數統計,那個城市最低?",
     "options": [
       "高雄",
@@ -2180,7 +2180,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2191,13 +2191,40 @@
     "originalQuestionLabel": "109 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "測站年日照時數比較",
+    "explanationSummary": "依官方答案，四個城市的比較以臺北最低。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "日照時數是量測達到規定強度的時間，不是平均太陽高度或日射總能量。北臺灣受東北季風時雲雨影響較明顯，臺北在四站比較中常見較少日照。題目未明列十年的起訖，所附氣象署長期統計可用來理解四站排序，不能拿來當成題目期間的精確平均。",
+    "optionExplanations": [
+      "南部高雄相較臺北通常有較多日照。",
+      "臺中不是四站中較低者。",
+      "符合考選部答案，也符合官方長期資料的相對比較。",
+      "臺東的年日照通常也多於臺北。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築環境控制原題",
+        "url": "assets/109-environment/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央氣象署：各地平地測站年日照歷年比較",
+        "url": "https://photino.cwa.gov.tw/rdcweb/lib/clm/rep/pap971n.html"
+      }
+    ]
   },
   {
     "id": "109-environment-35",

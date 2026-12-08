@@ -17737,5 +17737,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-121",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 121,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與節能",
+    "question": "一個兩支路並聯的冰水系統在全流量測試時，總流量已為設計值 20 L/s，近端支路量得 14 L/s，遠端為 6 L/s，設計皆為 10 L/s。兩支路未堵塞、末端閥均開，泵可在調整期間維持總量。哪一作法最符合水力平衡的目的？",
+    "options": [
+      "逐步增加超流近端支路的平衡阻力，並重測兩支路至接近設計流量",
+      "先節流已低於設計流量的遠端支路",
+      "兩支路同時全關，再讀取總流量",
+      "總量已達標，不必檢核支路"
+    ],
+    "answer": 0,
+    "solution": "並聯支路的流量會依水力阻力分配。總量雖等於20 L/s，近支路卻超出4 L/s，遠支路短少4 L/s。在題設泵可維持總量時，調整近端平衡閥以減少其過量，並重測遠端及近端，才能驗證兩支路接近10 L/s。",
+    "explanation": "並聯支路的流量會依水力阻力分配。總量雖等於20 L/s，近支路卻超出4 L/s，遠支路短少4 L/s。在題設泵可維持總量時，調整近端平衡閥以減少其過量，並重測遠端及近端，才能驗證兩支路接近10 L/s。",
+    "optionExplanations": [
+      "正確：處理超流支路並以兩個實測值驗證分配。",
+      "遠端已不足，進一步節流不符合需求。",
+      "關閉支路無法量到正常全流量分配。",
+      "總量合格不表示流量分配正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：水系統測試、調整及平衡",
+        "url": "https://handbook.ashrae.org/Handbooks/A15/SI/A15_CH38/a15_ch38_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-122",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 122,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學",
+    "question": "機房同測點、相同時長及 A 加權，抽風機開啟的總音級 75 dBA，關閉時背景 70 dBA。背景穩定且與抽風機聲音互不相關。抽風機單獨貢獻約多少？",
+    "options": [
+      "5.0 dBA",
+      "73.3 dBA",
+      "72.5 dBA",
+      "78.0 dBA"
+    ],
+    "answer": 1,
+    "solution": "不能直接扣分貝。以背景的相對均方聲壓為1，總聲能比例是10^[(75−70)/10]約3.162。扣掉背景後，抽風機部分為2.162；以 70＋10log₁₀(2.162) 換回約73.35 dBA，取選項最接近值。",
+    "explanation": "不能直接扣分貝。以背景的相對均方聲壓為1，總聲能比例是10^[(75−70)/10]約3.162。扣掉背景後，抽風機部分為2.162；以 70＋10log₁₀(2.162) 換回約73.35 dBA，取選項最接近值。",
+    "optionExplanations": [
+      "只是兩筆讀值之差。",
+      "正確：先扣均方聲壓再換算，符合指定結果。",
+      "兩分貝作算術平均不會扣除背景能量。",
+      "在互不相關的條件下，單一來源不高於總值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 OSHA：分貝能量計算與倍頻帶",
+        "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-123",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 123,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開口部與氣密",
+    "question": "兩款同尺寸外窗在同壓差、同標準下測得風量漏氣率。甲較低、乙較高；甲乙整窗 U 值與 SHGC 相同。測試標的是窗產品，不含現場和牆的接口。哪項判斷合理？",
+    "options": [
+      "因 U 值相同，所以甲乙在同壓差下的漏氣量一定相同",
+      "乙的漏氣率較高，表示乙的太陽得熱一定較高",
+      "同測試條件下，甲窗產品本體較少漏氣；現場接口氣密仍須另外確認",
+      "三個指標可互換，不必另量漏氣率"
+    ],
+    "answer": 2,
+    "solution": "漏氣率描述在指定壓差下穿過窗產品的空氣流量，和傳熱係數 U 值、太陽得熱係數 SHGC 分開評等。甲的產品氣密表現較好，但既然試件沒有含牆窗接縫，就不能由產品試驗保證完工後的整體氣密。",
+    "explanation": "漏氣率描述在指定壓差下穿過窗產品的空氣流量，和傳熱係數 U 值、太陽得熱係數 SHGC 分開評等。甲的產品氣密表現較好，但既然試件沒有含牆窗接縫，就不能由產品試驗保證完工後的整體氣密。",
+    "optionExplanations": [
+      "U 值不代表指定壓差下的漏氣率。",
+      "漏氣不等於太陽得熱。",
+      "正確：正確區分試驗條件、產品及現場接縫。",
+      "三者描述不同的物理量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "EPA ENERGY STAR：窗氣密試驗與各項性能指標",
+        "url": "https://www.energystar.gov/independently-tested-and-certified-energy-performance"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-124",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 124,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與用水",
+    "question": "某區景觀噴灌時近端噴頭出現水霧與飄散。無風、噴嘴未堵塞，量得運轉壓力高於廠商建議。要針對已確認的成因改善，何者適合？",
+    "options": [
+      "只縮短澆灌時間",
+      "把供水壓力再提高",
+      "保持壓力並延長噴灌",
+      "調整區域運轉壓力至噴頭建議範圍，檢查灑水分布"
+    ],
+    "answer": 3,
+    "solution": "噴頭在壓力超標時可能霧化並過量出水，容易造成分布不勻。針對成因須使噴頭運轉壓力回到合適範圍，可依系統選用調壓方式，再檢查實際涵蓋是否均勻。調整時長只能變更總供水量，不能解決運轉壓力。",
+    "explanation": "噴頭在壓力超標時可能霧化並過量出水，容易造成分布不勻。針對成因須使噴頭運轉壓力回到合適範圍，可依系統選用調壓方式，再檢查實際涵蓋是否均勻。調整時長只能變更總供水量，不能解決運轉壓力。",
+    "optionExplanations": [
+      "時間短也仍以過高壓力出水。",
+      "會加劇而非減少壓力問題。",
+      "延長時間不消除霧化。",
+      "正確：處理成因並重新驗證覆蓋。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense：景觀噴頭的壓力控制",
+        "url": "https://www.epa.gov/watersense/spray-sprinkler-bodies"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-125",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 125,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內空氣品質",
+    "question": "樣板房內有建材持續逸散氣態污染物，逸散材料可移除，室外空氣狀況合適。承包商建議只裝 HEPA 濾網並取消換氣。哪項評估合理？",
+    "options": [
+      "先處理逸散源並維持適當換氣，不把 HEPA 當成除氣設備",
+      "HEPA 可等量去除顆粒和任何氣體，故可取消換氣",
+      "提高循環風速就必然把污染排到室外",
+      "移除逸散材無效，只能等濾網吸附"
+    ],
+    "answer": 0,
+    "solution": "可先移除或降低持續排放的來源，再以適當室外空氣稀釋。HEPA 主要捕集顆粒，不可當成去除氣態成分的通用工具。若需處理特定氣體，須另依該污染物及裝置效率評估氣相過濾。",
+    "explanation": "可先移除或降低持續排放的來源，再以適當室外空氣稀釋。HEPA 主要捕集顆粒，不可當成去除氣態成分的通用工具。若需處理特定氣體，須另依該污染物及裝置效率評估氣相過濾。",
+    "optionExplanations": [
+      "正確：源頭與換氣處理持續的氣體污染。",
+      "粒子濾效不能直接轉成氣相去除率。",
+      "內循環不是室內外空氣交換。",
+      "移除來源可降低污染負荷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：室內空氣濾清設備指南",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-126",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 126,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "採光照明",
+    "question": "單側採光的辦公室，晴天窗邊工作面已達照度，內區仍不足。兩區任務需求相同，燈光可分路調光。怎樣才兼顧日光利用與內區照度？",
+    "options": [
+      "全室只依窗邊感測值一起調暗",
+      "窗邊及內區分路調光，校正各區代表性工作面照度",
+      "兩區都只由同一人感訊號控制全亮或全關",
+      "量室外照度，固定兩區燈具輸出相同"
+    ],
+    "answer": 1,
+    "solution": "窗邊及內區的日光得益不相同，需要補足的電照明量也不同。分路後，窗邊可減光，內區仍得到必要輸出；在代表性工作面量測並校正，才能確認各區達到目標，不僅是讀取一顆感測器。",
+    "explanation": "窗邊及內區的日光得益不相同，需要補足的電照明量也不同。分路後，窗邊可減光，內區仍得到必要輸出；在代表性工作面量測並校正，才能確認各區達到目標，不僅是讀取一顆感測器。",
+    "optionExplanations": [
+      "窗邊不代表內區，統一調暗可能造成不足。",
+      "正確：讓兩區各取所需的電照明。",
+      "人感不辨識兩區的日光差異。",
+      "室外量測若搭配相同輸出，仍不能分別補差額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：日光調控與照明分區",
+        "url": "https://integratedlightingcampaign.energy.gov/sites/default/files/2024-10/LED%20and%20Controls%20Guidance%20for%20GSA_0.pdf#page=52"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-127",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 127,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與除濕",
+    "question": "濕盤管模型把出風視為一部分進風保持原來狀態，另一部分達盤管裝置露點（ADP）狀態，再混合。進風及 ADP 固定時，旁通因子較低意味什麼？",
+    "options": [
+      "出風更接近進風狀態",
+      "盤管必轉為乾盤管",
+      "出風更接近飽和的 ADP 狀態",
+      "室外新風量必增加"
+    ],
+    "answer": 2,
+    "solution": "旁通因子表示等效模型下未達理想盤管處理狀態的比例。其值較小，未處理成分較少，故出風在焓濕圖的混合線上較接近飽和的裝置露點。這個模型不代表機組內必然存在看得見的旁通漏風點。",
+    "explanation": "旁通因子表示等效模型下未達理想盤管處理狀態的比例。其值較小，未處理成分較少，故出風在焓濕圖的混合線上較接近飽和的裝置露點。這個模型不代表機組內必然存在看得見的旁通漏風點。",
+    "optionExplanations": [
+      "旁通因子提高才會往進風端靠近。",
+      "不能單從旁通因子判定盤管乾濕。",
+      "正確：出風狀態靠近盤管的 ADP。",
+      "這個參數不代表外氣占比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus Engineering Reference：盤管 ADP 與旁通因子",
+        "url": "https://bigladdersoftware.com/epx/docs/23-1/engineering-reference/coils.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-128",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 128,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學",
+    "question": "會議室有空調隆隆聲，但手邊只有全頻 dBA 讀值。設計端要找出突出的頻率範圍，並比對風管消音器在該範圍的性能。應追加什麼量測？",
+    "options": [
+      "增加全頻讀值的小數位數",
+      "只重測兩次全頻 dBA 後取高值",
+      "改測照度及溫度",
+      "分倍頻帶量測聲壓級，再比對各頻帶插入損失"
+    ],
+    "answer": 3,
+    "solution": "A 加權總音級將頻率資訊彙整成單值，不能從總值反推出哪段聲音最突出。另取倍頻帶聲壓級可顯示主導頻帶，再依候選消音器各頻帶的插入損失比對，並一起檢核氣流相關性能。",
+    "explanation": "A 加權總音級將頻率資訊彙整成單值，不能從總值反推出哪段聲音最突出。另取倍頻帶聲壓級可顯示主導頻帶，再依候選消音器各頻帶的插入損失比對，並一起檢核氣流相關性能。",
+    "optionExplanations": [
+      "小數位增加不會還原頻譜。",
+      "多個總值仍無法分辨頻帶。",
+      "照度及溫度不是噪音頻譜。",
+      "正確：正確取得可與消音器頻帶數據比較的資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 OSHA：分貝能量計算與倍頻帶",
+        "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];
