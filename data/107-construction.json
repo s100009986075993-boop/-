@@ -468,7 +468,7 @@
     "id": "107-construction-09",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建材",
     "question": "下列建材何者無法符合綠建材評定標準?",
     "options": [
       "使用天然材料80%(體積比或重量比)以上之壁紙",
@@ -488,7 +488,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -499,13 +499,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "先判通則，再判生態、健康與再生分類",
+    "explanationSummary": "含石綿的板材違反各類綠建材共通要求，不能以摻再生料或其他性能抵銷。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "標章先查各類共用通則，再查產品適用的專項性能。天然材料比例可能與生態類有關，低甲醛及低揮發性有機物逸散屬健康類評估，回收材料比例是再生類指標。個別敘述不表示已取得標章；建研所107年資料明列不得含石綿。",
+    "optionExplanations": [
+      "天然材料比例可作生態類審查依據，仍須符合通則與其他基準。",
+      "合成來源不等於不能符合健康類，逸散量須實測符合限值。",
+      "再生混凝土地磚有機會依回收料與產品性能條件申請。",
+      "含石綿違反通則，D為排除者。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：107年綠建材標章與石綿通則",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=true&key=80&n=861&s=2085"
+      }
+    ]
   },
   {
     "id": "107-construction-10",
@@ -921,7 +948,7 @@
     "id": "107-construction-18",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎施工",
     "question": "下列何者為以連續壁作為擋土設施的地下室逆打工法,由先而後之施工順序,下列何者正確?\n①連續壁擋土設施構築 \n②抽排水及開挖棄土 \n③梁版及逆打柱頭工程 \n④基樁及逆打鋼柱插放 \n⑤二次牆柱及無收縮水泥砂漿灌注工程",
     "options": [
       "①④②③⑤",
@@ -941,7 +968,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -952,14 +979,41 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "地下室逆打的工序",
+    "explanationSummary": "先完成連續壁與永久支承，再分層開挖及施作梁版，最後完成二次牆柱等工程。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "逆打先做上層樓版再往地下逐層施工，已完成的樓版可成為擋土壁的水平支撐。依題分項順序為①連續壁、④基樁與逆打柱、②抽排水及開挖、③梁版及柱頭、⑤二次牆柱與灌漿；②③隨樓層重複，而非整個地下室挖完才開始做樓版。",
+    "optionExplanations": [
+      "①④②③⑤符合先擋土與豎向支承再分層開挖的工序。",
+      "把基樁、逆打柱放在梁版後，顛倒支承先後。",
+      "連續壁完成前先辦題示地下開挖，不符擋土工序。",
+      "連續壁過晚，二次牆柱又提前到主要樓版前。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築物基礎構造設計規範（逆打工法）",
+        "url": "https://www.nlma.gov.tw/uploads/files/53651dae74223e6599e20838bb8c4f2a.pdf#page=257"
+      }
+    ]
   },
   {
     "id": "107-construction-19",
@@ -1148,7 +1202,7 @@
     "id": "107-construction-22",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構施工",
     "question": "有關鋼材塗裝施工規範之敘述,下列何者錯誤?",
     "options": [
       "鋼材應在表面處理完成後4 小時內進行防銹底漆之塗裝",
@@ -1168,7 +1222,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1179,13 +1233,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "現場銲接預留區與塗裝順序",
+    "explanationSummary": "不能為了顏色一致，在銲接前把現場銲區全面塗滿；按規範預留現場銲區。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "鋼結構施工規範第7章區分一般塗裝面和工地銲接附近的保留面。提前塗一般塗料可能污染接合、妨礙銲接與檢驗。等待銲接期間，槽口仍按規定防銹；不能把留空解讀成一律不得有核准的暫時保護。",
+    "optionExplanations": [
+      "題年規範要求表面處理後4小時內施作防銹底漆。",
+      "同一噴塗面按題年規範用相容且同廠牌塗料，預塗底漆須按例外處理。",
+      "C以色澤為由不留銲接區，誤用一般面的塗裝程序。",
+      "鋼表面過熱可能起泡；規範解說提及超過50°C應停止。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：鋼結構施工規範第7章表面處理與塗裝",
+        "url": "https://www.nlma.gov.tw/uploads/files/043a934b67b4c20c466ce040c8f70c5a.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "107-construction-23",

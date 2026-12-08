@@ -807,7 +807,7 @@
     "id": "109-construction-16",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "下列何者不是物理強化玻璃之特性?",
     "options": [
       "物理強化玻璃耐壓力及衝力是普通玻璃的3~5 倍",
@@ -827,7 +827,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -838,13 +838,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱強化玻璃須在強化前定尺加工",
+    "explanationSummary": "切割、鑽孔或切缺口應在物理熱強化前完成。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "物理熱強化使表層形成殘餘壓應力，中心則為拉應力，提高抗彎與抗衝擊能力。強化後切割或鑽孔可能破壞應力平衡，使玻璃碎裂。題中強度倍率與耐溫差屬通常比較，不是脫離產品、檢測及安裝條件的性能保證。",
+    "optionExplanations": [
+      "強化後相對普通玻璃更能承受衝擊，倍率仍視產品而定。",
+      "成品不能像普通玻璃那樣再加工，為非特性。",
+      "充分強化的玻璃破裂後傾向形成較小顆粒，仍非絕對無傷害。",
+      "抗熱應力較佳，但250°C不是所有產品皆適用的保證值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "National Glass Association：熱處理前完成玻璃加工",
+        "url": "https://members.glass.org/cvweb/cgi-bin/msascartdll.dll/ProductInfo?productcd=IMPORTANCEFABRICATIO"
+      }
+    ]
   },
   {
     "id": "109-construction-17",
@@ -893,7 +920,7 @@
     "id": "109-construction-18",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建材",
     "question": "下列何者應列入檢討綠建材之建築物戶外地面材料面積?",
     "options": [
       "戶外地面車道面積",
@@ -913,7 +940,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -924,13 +951,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "戶外地面綠建材計算的納入項",
+    "explanationSummary": "一般有鋪材的戶外人行道，若不在列舉扣除項，仍納入綠建材檢討。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "先判斷哪些面積進入計算，再算使用綠建材的比例。題年技術規範列有車道、汽車出入緩衝空間、消防救災活動空間及無須鋪材料等扣除情形；一般人行道不能因位在戶外就直接免計，個案仍要核對使用部位和鋪材。",
+    "optionExplanations": [
+      "戶外地面車道屬題列扣除項。",
+      "汽車出入緩衝區屬題列扣除項。",
+      "消防救災活動空間有其扣除項。",
+      "一般人行道不在這三項排除中，仍應檢討。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：綠建材設計技術規範（戶外地面免檢討面積）",
+        "url": "https://www.nlma.gov.tw/uploads/files/088e237ac521f3c0990afd300b16fb93.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "109-construction-19",
@@ -1022,7 +1076,7 @@
     "id": "109-construction-21",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "SRC工法",
     "question": "有關SRC 柱梁主筋之敘述,下列何者正確?",
     "options": [
       "SRC 梁之主筋排列,為避免主筋在梁柱接頭處受柱內鋼骨阻擋,可配置於鋼梁翼板之正上方或正下方",
@@ -1042,7 +1096,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1053,13 +1107,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁翼板與柱主筋的碰撞",
+    "explanationSummary": "在矩形SRC柱接頭，避開翼板遮擋的區域，才能配置連續的柱主筋。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "同時看平面與接頭剖面，檢查鋼柱、鋼梁翼板及主筋的淨空。規範解說避免在翼板正上或正下附近配置會碰撞的鋼筋。若需變動，依工程細部判斷端部錨定與樓板內部分配筋，不能只為了穿過接頭就臨場改筋。",
+    "optionExplanations": [
+      "把梁筋往翼板正上下排列不一定能避開，反而可能出現碰撞。",
+      "B抓到翼板會妨礙柱主筋通過接頭的實質。",
+      "依規定可採適當錨定，不是每支都只能貫穿接頭。",
+      "部分梁筋得按設計置於樓板內，仍須檢查保護層及錨定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：鋼骨鋼筋混凝土構造施工規範（梁柱主筋配置）",
+        "url": "https://www.nlma.gov.tw/uploads/files/75c5b25e4b4075d353c5f5b59f674a.pdf#page=11"
+      }
+    ]
   },
   {
     "id": "109-construction-22",
@@ -1178,7 +1259,7 @@
     "id": "109-construction-24",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構施工",
     "question": "有關鋼結構之構材接合方式,下列那一接合方式已較少使用?",
     "options": [
       "鉚釘",
@@ -1198,7 +1279,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1209,13 +1290,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "現代接合與既有鉚接構件",
+    "explanationSummary": "新建鋼構已較少採鉚釘，現代常用高強度螺栓與銲接。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "老鋼構及鋼橋可見熱鉚接；現代螺栓接合便於按標準管理，銲接則用於工廠和經設計的工地接頭。題問現代新工程的一般用法，不能因此任意更換既有鉚釘或將鉚接當成無法維護。",
+    "optionExplanations": [
+      "鉚釘較常見在老構造或特殊維修。",
+      "螺栓是現代常用接法，規格須依設計。",
+      "高強度螺栓廣泛用於結構，部分接頭須給定預拉力。",
+      "電銲仍常用，須依規範控制施工與檢驗。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：鋼結構銲接之外接合法與鉚釘沿革（橋梁手冊）",
+        "url": "https://www.aisc.org/media/lc4hc5xt/nhi15047.pdf#page=532"
+      }
+    ]
   },
   {
     "id": "109-construction-25",
@@ -1405,7 +1513,7 @@
     "id": "109-construction-28",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震構造",
     "question": "有關剪力牆構造之敘述,下列何者正確?",
     "options": [
       "一定要用鋼筋混凝土構造",
@@ -1425,7 +1533,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1436,13 +1544,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼板剪力牆的側力路徑",
+    "explanationSummary": "剪力牆不限定鋼筋混凝土，鋼板與周圍鋼構可組成抗側力系統。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "剪力牆是承抵樓層水平力的構造系統，不是單一材料名稱。鋼板剪力牆的鋼板可由適當的鋼梁柱邊界約束發展斜向拉力場；接合、邊界強度與穩定都須按設計。純未補強砌體不能僅憑外形是牆就視為合規的耐震系統。",
+    "optionExplanations": [
+      "「一定要RC」忽略合規的鋼剪力牆。",
+      "純磚牆不能直接視為合規抗側系統；補強砌體應另依法設計。",
+      "純石砌牆同樣不能直接把形式當成抗側性能證明。",
+      "鋼板與周邊鋼構可組成合規的鋼板剪力牆。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC 341：結構鋼耐震規範（鋼板剪力牆章）",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a341-22w.pdf#page=147"
+      }
+    ]
   },
   {
     "id": "109-construction-29",
