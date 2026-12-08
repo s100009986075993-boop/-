@@ -1341,7 +1341,7 @@
     "id": "106-law-28",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "下列何者不屬於建築師法明定建築師受委託辦理建築物監造時,所應辦理之事項或應遵守之規定?",
     "options": [
       "監督營造業依照設計之圖說施工",
@@ -1361,7 +1361,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "建築師法第18條所列受託監造事項。",
     "image": "assets/106-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1372,13 +1372,40 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監造明列事項與施工技術",
+    "explanationSummary": "第18條明列的是監督、法定監造事項、材料查核及其他約定事項，不單列指導施工技術。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "先看題目考的是第18條明定的事項，不是所有實務上可能協助的工作。受託監造的建築師要監督營造業依設計圖說施工、遵辦建築法令指定事項、查核材料規格及品質，並處理其他契約約定的監造工作。「指導施工技術」不是第18條單獨列出的監造義務；本題不排除當事人另有合法約定。",
+    "optionExplanations": [
+      "A是第18條第1款所規範的施工監督。",
+      "B是第18條第2款，要求監造人依建築法令辦理。",
+      "C是第18條第3款，查核的不只是規格，也包括品質。",
+      "D未被第18條獨立列為明定義務。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築師法第18條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=18&pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "106-law-29",
@@ -1502,7 +1529,7 @@
     "id": "106-law-31",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "原供公務機關辦公使用之建築物,擬依法變更為供公眾使用之多功能社區中心,在辦理室內裝修許可時應同時辦理:",
     "options": [
       "變更建造執照",
@@ -1522,7 +1549,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依考試當時適用的民國102年3月1日版本；本題要點所涉條次於現行版未變。",
     "image": "assets/106-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1533,13 +1560,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "變更使用涉及室內裝修的併辦",
+    "explanationSummary": "題設依法變更既有建物用途，涉及裝修時依法併同辦理變更使用執照。",
+    "explanationBatch": "2026-12-07-76",
+    "solution": "第22條第2項對應兩類情形：非供公眾轉為供公眾，或原供公眾轉為另一種供公眾使用，且依法要辦變更使用又涉及裝修。這時室裝不是用單獨的施工許可代替用途變更，而是併同變更使用執照辦理。題目已指定這是依法變更用途的案件，不能推成所有名稱變動一律要變更使用。",
+    "optionExplanations": [
+      "題設是既有建物變更使用，不是第39條核定建造圖樣的施工變更情境。",
+      "既有用途的法定變更與室裝須依法併辦，對應變更使用執照。",
+      "雜項執照處理的是雜項工作物等，不代替用途審查。",
+      "第22條沒有為這一類案件指定名為「室內裝修特別許可證」的替代程序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國102年3月1日版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20130301&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法現行版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "106-law-32",
