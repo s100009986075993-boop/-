@@ -701,7 +701,7 @@
     "id": "110-construction-15",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建材",
     "question": "依據建築技術規則,建築物應使用綠建材,建築物室內裝修材料、樓地板面材料及窗,其綠建材使用率應達總面積百分之多少以上,但窗未使用綠建材者,得不計入總面積檢討?",
     "options": [
       "30%",
@@ -721,7 +721,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國110年考題；設計施工編第321條，現行該項目的60%與窗排除條件仍可核對。",
     "image": "assets/110-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -732,13 +732,44 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內綠建材使用率與窗面積",
+    "explanationSummary": "題述室內裝修、樓地板面及窗的綠建材使用率為60%以上；未用綠建材的窗得不計入分母。",
+    "explanationBatch": "2026-12-07-70",
+    "solution": "依110年適用《建築技術規則》設計施工編第321條，先區分室內與其他項目，再依條文確認檢討的材料及面積。窗如未用綠建材，得不納入總面積計算，而不是把它列入綠建材面積。現行同項目仍有60%基準及此分母處理原則。",
+    "optionExplanations": [
+      "30%不是題述室內項目的最低值。",
+      "45%低於考時適用門檻。",
+      "50%仍低於考時門檻。",
+      "60%是題述項目的最低適用使用率。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜108年建築技術規則第321條修正條文",
+        "url": "https://www.nlma.gov.tw/filesys/file/rule/1080813597.pdf#page=10"
+      },
+      {
+        "title": "全國法規資料庫：現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=321"
+      }
+    ]
   },
   {
     "id": "110-construction-16",
@@ -987,7 +1018,7 @@
     "id": "110-construction-21",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土構造",
     "question": "依建築技術規則建築構造編,壁式預鑄鋼筋混疑土造之建築物,其簷高最高不得超過多少公尺?",
     "options": [
       "15",
@@ -1007,7 +1038,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國110年考題；建築構造編第475條之1，現行仍可核對15公尺及5層上限。",
     "image": "assets/110-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1018,13 +1049,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "壁式預鑄鋼筋混凝土的簷高",
+    "explanationSummary": "題問法定簷高上限為15 m，另有最多5層的限制。",
+    "explanationBatch": "2026-12-07-70",
+    "solution": "110年考時及現行《建築技術規則》建築構造編第475條之1均把層數與簷高分別設限。題目問簷高，直接取15 m，不能用其他構造條款之數值，也不能用五層反推可超過15 m。實案須同時符合兩個條件。",
+    "optionExplanations": [
+      "15 m符合壁式預鑄鋼筋混凝土造的簷高上限。",
+      "16 m超過15 m。",
+      "18 m不能由允許5層推算而放寬簷高。",
+      "20 m不是本項構造的簷高上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署｜建築構造編第475條之1",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "110-construction-22",
@@ -2539,7 +2597,7 @@
     "id": "110-construction-53",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造與材料",
     "question": "框組壁式工法(亦稱為2 × 4 工法)為常見於北美的一種木構造工法,其特徵為各木構件均以規格化之斷面尺寸進行施工及設計,試問臺灣此工法常見之構件尺寸為何?",
     "options": [
       "5 cm × 10 cm",
@@ -2559,7 +2617,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2570,13 +2628,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "2×4標稱尺寸與實際截面",
+    "explanationSummary": "2×4是標稱英吋規格，常見完成截面約1.5×3.5英吋，即3.8×8.9 cm。",
+    "explanationBatch": "2026-12-07-70",
+    "solution": "題目問常用完成截面，不是直接將標稱2×4乘2.54。這種常用規格材完成後約1.5×3.5英吋；乘2.54得3.81×8.89 cm，取題目所列3.8×8.9 cm。實案依規格與到場實測確認。",
+    "optionExplanations": [
+      "5×10 cm近似標稱尺寸換算，而非題目所問完成尺寸。",
+      "3.8×8.9 cm約等於1.5×3.5英吋。",
+      "10.5×10.5 cm是方料截面，不是2×4。",
+      "12×12 cm也是方料，與2×4標稱截面形狀不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "農業部｜框組壁式木構造與2×4構件實際尺寸",
+        "url": "https://www.moa.gov.tw/ws.php?id=20182"
+      }
+    ]
   },
   {
     "id": "110-construction-54",
@@ -2852,7 +2937,7 @@
     "id": "110-construction-60",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基樁與基礎",
     "question": "依建築技術規則建築構造編,基樁以整支應用為原則,樁必須接合施工時,其接頭應不得在基礎版面下多少公尺以內,樁接頭不得發生脫節或彎曲之現象?",
     "options": [
       "3",
@@ -2872,7 +2957,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國110年考題；建築構造編第100條。112年修正對照表仍保留3公尺禁設距離。",
     "image": "assets/110-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2883,13 +2968,44 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "接樁位置與完整性",
+    "explanationSummary": "基樁以整支為原則；需接樁時，接頭不得設於基礎版面下3 m以內。",
+    "explanationBatch": "2026-12-07-70",
+    "solution": "依110年適用《建築技術規則》建築構造編第100條，距離從基礎版面向下量，不是從地面或樁尖起算。須接合時，接頭亦不得脫節或彎曲。112年修正後條文仍保留3 m禁設範圍；實案另依最新構造規範與設計要求檢核。",
+    "optionExplanations": [
+      "3 m是自基礎版面向下計算的禁設範圍。",
+      "4 m並非第100條所列數值。",
+      "5 m也不能代替3 m門檻。",
+      "6 m不是本項接樁位置限制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜建築構造編第100條新舊對照",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029085/ch02/type1/gov10/num4/images/AA.pdf#page=69"
+      },
+      {
+        "title": "全國法規資料庫：現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=100"
+      }
+    ]
   },
   {
     "id": "110-construction-61",
@@ -3067,7 +3183,7 @@
     "id": "110-construction-65",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎與開挖",
     "question": "依據建築物基礎構造設計規範,基地開挖若採用邊坡式開挖,其基地狀況通常必須具有之各項條件, 下列何者最不適宜?",
     "options": [
       "基地為一般平地地形",
@@ -3087,7 +3203,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3098,19 +3214,46 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "邊坡式開挖的地下水限制",
+    "explanationSummary": "高地下水位與透水砂層並存時，滲流和土砂流失風險高。",
+    "explanationBatch": "2026-12-07-70",
+    "solution": "邊坡式開挖依賴地盤自身穩定。除放坡空間，還要看土層與地下水；高水位的透水砂層容易流入、沖蝕，或因滲流降低有效應力。基礎構造設計規範第8.4節列為不宜採邊坡式開挖的情況；不能只憑地上平坦判定安全。",
+    "optionExplanations": [
+      "平地較有機會放坡，但仍須確認基地界線與鄰房。",
+      "無斷層、節理等弱帶通常有利於穩定。",
+      "非疏鬆或軟弱地層符合放坡的基本考量，仍須分析。",
+      "高水位加高透水砂層是不利組合，應選D。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 9,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範第8.4節邊坡式開挖",
+        "url": "https://www.nlma.gov.tw/uploads/files/53651dae74223e6599e20838bb8c4f2a.pdf#page=254"
+      }
+    ]
   },
   {
     "id": "110-construction-66",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "載重與構造",
     "question": "依建築技術規則建築構造編,辦公室或類似應用之建築物,如採用活動隔牆,應按每平方公尺多少公斤均佈活載重設計之?",
     "options": [
       "50",
@@ -3130,7 +3273,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國110年考題；建築構造編第20條，為活動隔牆的載重項目。",
     "image": "assets/110-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3141,13 +3284,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辦公室活動隔牆均佈載重",
+    "explanationSummary": "辦公室的活動隔牆依法按100 kg/m²均佈活載重設計。",
+    "explanationBatch": "2026-12-07-70",
+    "solution": "依110年考時及現行《建築技術規則》建築構造編第20條，活動隔牆應以每平方公尺100公斤的均佈活載重設計。原因是隔牆位置可能變更，不能只按一條固定線荷重。100 kg/m²是活動隔牆項目，不是整個辦公室樓地板全部的活載重。",
+    "optionExplanations": [
+      "50 kg/m²低於第20條活動隔牆的數值。",
+      "100 kg/m²就是條文規定的設計項目。",
+      "150 kg/m²不是此項規定值。",
+      "200 kg/m²並非此項條文的數值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 9,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築構造編第20條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=20"
+      }
+    ]
   },
   {
     "id": "110-construction-67",

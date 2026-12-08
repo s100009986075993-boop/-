@@ -31133,5 +31133,338 @@
       }
     ],
     "regulation": "民國100年題採約略量級；現行八小時值 CO 9 ppm、CO₂ 1,000 ppm。"
+  },
+  "113-construction-13": {
+    "answerIndex": 2,
+    "chapter": "金屬材料",
+    "chapterDetail": "6063-T5 鋁擠型辨識",
+    "explanationSummary": "6063 是鋁合金牌號，T5 是熱加工後冷卻並人工時效的狀態。",
+    "solution": "把標示拆開讀：6063 是 6xxx 系鋁鎂矽合金，常用於窗框等鋁擠型；T5 說明擠出等高溫成形後冷卻再人工時效，不是鍍層名稱，也不是鋼材的形狀分類。因此四種材料中應選鋁擠型。",
+    "optionExplanations": [
+      "角鋼描述 L 形截面；不能從 6063-T5 推成角鋼。",
+      "輕鋼構的材料屬鋼材，這組牌號與狀態指向鋁材。",
+      "6063-T5 是常見鋁擠型的合金與時效狀態標示。",
+      "鍍鋅鋼表示鋼材具有鋅鍍層，與 6063-T5 無關。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "Hydro：EN AW-6063 擠型技術資料",
+        "url": "https://www.hydro.com/globalassets/08-about-hydro/hydro-worldwide/germany/extrusion-germany/alloy-data-sheets/hydro-en-aw-6063.pdf#page=1"
+      }
+    ]
+  },
+  "113-construction-24": {
+    "answerIndex": 0,
+    "chapter": "木構造",
+    "chapterDetail": "木梁柱節點之分析理想化",
+    "explanationSummary": "題圖的局部緊固件群以傳力為主，結構分析取鉸接。",
+    "solution": "題圖木梁端的連結集中於柱側局部，未配置可明確傳遞大端彎矩的上下力偶路徑。考題建立簡化模型時，以可轉動並傳遞端剪力等作用的鉸接理解。實際木接頭會有滑移與一定轉動剛度；分析若要依半剛性計入端彎矩，必須有接頭構造與剛度依據，不能只看緊固件數量。",
+    "optionExplanations": [
+      "A 符合題圖的分析理想化：可傳力，端彎矩不作剛接傳遞。",
+      "B 半剛性須有可採用的轉角與彎矩關係，不能僅因有數個緊固件即判定。",
+      "C 圖中未示上下弦等抗彎力偶細部，不宜假定梁柱轉角完全連續。",
+      "D 即使細部採釘或銷，這是五金或工法分類，不是題問的分析轉動條件。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "美國林務局 Wood Handbook：木構緊固接合",
+        "url": "https://research.fs.usda.gov/treesearch/62253"
+      }
+    ]
+  },
+  "113-construction-50": {
+    "answerIndex": 2,
+    "chapter": "給排水施工",
+    "chapterDetail": "降板式同層排水的剖面",
+    "explanationSummary": "下層結構板降板深度要容納管徑、排水坡度和上層地坪構造。",
+    "solution": "圖中管線在本戶降板空間內接入管道間的立管，不須把橫管掛到下戶天花。下層結構板降深應由最大管件、管路坡度及上層地坪構造反推，建研所資料亦列典型降板式約 30～60 cm；這不是各案的法定固定值。上下防水及下層排水、檢修方式仍要依完整設計，不能從「同層」就推出免拆。",
+    "optionExplanations": [
+      "上層板需有可靠支承；管道間是否用結構牆或梁分隔仍須與穿管路徑協調，不能把圖中單一細部概括成優選。",
+      "圖中降板底部亦有防水與排水細部，不能說只做上層、不做下層。",
+      "部位③是降板後的結構樓板；30～60 cm 是此類構造的常見尺度，需依配管與地坪檢核。",
+      "管線留在本戶不等於不用拆；沒有可達口時仍可能要拆上層地坪或部分防水。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "內政部建研所：降板式同層排水工法與尺度",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=94&n=861&s=2491"
+      }
+    ]
+  },
+  "113-construction-51": {
+    "answerIndex": 2,
+    "chapter": "防水工程",
+    "chapterDetail": "片狀防水的女兒牆收頭",
+    "explanationSummary": "片狀材料的一種收頭不能直接套用於所有防水系統。",
+    "solution": "沿屋面防水層上翻到女兒牆，末端要避免雨水沿收頭鑽入；立面層還需固定或保護。水平保護層與直立牆交界留可變形分隔，才不會把熱脹推力直接傳到上翻防水層。這套片材收頭不能不問相容性就照搬到塗膜、水泥系或專用組件。",
+    "optionExplanations": [
+      "突出收頭保護有助擋水，但仍須處理混凝土裂縫和牆面防水連續性。",
+      "圖中部位②保護／固定立面，金屬壓條也可作為相容系統中的收頭固定方式。",
+      "不同材料需要各自的上翻、端部固定與保護方式；無法泛稱都能用。",
+      "周邊分隔可容納保護層與女兒牆的相對位移，避免推擠拉扯。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "桃園市工務局：施工規範屋頂防水層及改質瀝青屋頂防水",
+        "url": "https://pwb.tycg.gov.tw/cp.aspx?n=5079"
+      }
+    ]
+  },
+  "113-construction-52": {
+    "answerIndex": 3,
+    "chapter": "內裝施工",
+    "chapterDetail": "輕隔間接頭與厚度",
+    "explanationSummary": "輕隔間厚度沒有一律 15 公分，需看骨架、面板與性能要求。",
+    "solution": "讀 A～C 時先認相鄰構造：A 有型鋼梁及上下定位；B 上方是鋼承板波槽，需要依設計把接縫處理完整；C 有濕區側防水與底部止水墩。D 只是某個典型鋼骨架加面材及填充組合；牆高、立柱規格與間距、防火時效、隔音、抗衝擊等都可能改變組件尺寸及適用性。",
+    "optionExplanations": [
+      "A 可辨出型鋼梁穿越位置，是隔間遇梁的剖面細部。",
+      "B 剖面上方為鋼承板，封堵要配合板波槽與相關性能。",
+      "C 可見濕側防水與止水墩，並非一般乾區底部。",
+      "D 總厚不能一律取15 cm，牆高及性能需求會影響設計。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "USG：石膏板輕隔間的高度限制與控制縫",
+        "url": "https://stg65.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/good-construction-practices-WB2334.pdf#page=2"
+      }
+    ]
+  },
+  "113-construction-53": {
+    "answerIndex": 3,
+    "chapter": "防水工程",
+    "chapterDetail": "屋頂保護層的伸縮縫",
+    "explanationSummary": "無收縮砂漿不是可隨熱變形的彈性封縫材料。",
+    "solution": "剖面分辨①連續防水、②隔熱、③上部保護層內的抗裂網，④把保護層切開形成可容許位移的縫。無收縮描述硬化期間的體積變化控制，並非表示材料長期可伸縮；若用剛性砂漿將伸縮縫填死，就可能把熱變形集中成裂縫或剝離。",
+    "optionExplanations": [
+      "PU 可作所示防水層的一類系統，產品相容性及乾膜厚度須按細部。",
+      "PS 類隔熱板可作隔熱；實案仍核對吸水及受壓性能。",
+      "點焊鋼絲網可控制保護層裂縫寬度，但不能取代應留的伸縮縫。",
+      "無收縮砂漿硬化後仍偏剛，不能當作接縫可位移所需的彈性填縫。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "水利署：第03150章混凝土附屬品與伸縮縫",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=12006&sms=9191"
+      }
+    ]
+  },
+  "113-construction-54": {
+    "answerIndex": 2,
+    "chapter": "外牆施工",
+    "chapterDetail": "乾掛石材的背面錨固",
+    "explanationSummary": "③ 指向石材板背的錨固件，並非插入板邊的插梢。",
+    "solution": "讀圖先沿箭頭找箭尖：①是跨接的金屬支架，②是連接板片的吊掛件；③在板背孔內下方，是背面機械錨固的連接點，不是由石材板邊插入的銷梢方式。空縫面板外側並非完整水密，④在背牆一側，要以背後防水／排水系統處理進水。",
+    "optionExplanations": [
+      "金屬支架須經可靠固定路徑把荷載傳到結構體。",
+      "吊掛件位在外牆空腔，使用適合暴露條件的耐蝕材料是合理原則。",
+      "圖中③由背面錨接，和以板邊插梢固定的錨法不同。",
+      "④位於背牆側，作為處理空縫後水分的防線，而不是封住外表縫。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "桃園市工務局：第04400章石工乾式工法",
+        "url": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1051/b5ba64cc-c998-443a-94e8-0fab314d20a2.pdf#page=7"
+      }
+    ]
+  },
+  "113-construction-56": {
+    "answerIndex": 2,
+    "chapter": "門窗工程",
+    "chapterDetail": "窗框製造尺寸與結構預留",
+    "explanationSummary": "尺寸④是牆體粗開口，須比尺寸③的窗框外尺寸大，才能留固定與填縫空間。",
+    "solution": "同一剖面有四套不同基準：①外側裝修完成線，②框內可見淨距，③窗框外尺寸，④結構粗開口。沿尺寸引線看，④跨到框外以保留安裝空間；圖示的焊接固定做法，官方採 C 的尺度關係。5 cm 不是所有窗型固定的法定差值，工地要按深化圖確認各邊餘量。排煙另看扇開啟方式及實際有效開口。",
+    "optionExplanations": [
+      "門窗表的標稱尺寸要看圖面基準，不能逕當作③的工廠製造尺寸。",
+      "本圖①的端點外跨③，不是一般必小於③。",
+      "粗開口須留固定、調平和填縫空間；以題圖的施工方式，④大於③。",
+      "排煙有效面積不能只取一個框內線性尺寸，還要看實際開啟方式與淨開口。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "桃園市工務局：鋁窗定位、固定及施工預留",
+        "url": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/b581f5dc-14ad-4626-ba46-8910496e1b0c.pdf#page=6"
+      }
+    ]
+  },
+  "110-construction-15": {
+    "answerIndex": 3,
+    "chapter": "綠建材",
+    "chapterDetail": "室內綠建材使用率與窗面積",
+    "explanationSummary": "題述室內裝修、樓地板面及窗的綠建材使用率為60%以上；未用綠建材的窗得不計入分母。",
+    "solution": "依110年適用《建築技術規則》設計施工編第321條，先區分室內與其他項目，再依條文確認檢討的材料及面積。窗如未用綠建材，得不納入總面積計算，而不是把它列入綠建材面積。現行同項目仍有60%基準及此分母處理原則。",
+    "optionExplanations": [
+      "30%不是題述室內項目的最低值。",
+      "45%低於考時適用門檻。",
+      "50%仍低於考時門檻。",
+      "60%是題述項目的最低適用使用率。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "國土管理署｜108年建築技術規則第321條修正條文",
+        "url": "https://www.nlma.gov.tw/filesys/file/rule/1080813597.pdf#page=10"
+      },
+      {
+        "title": "全國法規資料庫：現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=321"
+      }
+    ],
+    "regulation": "民國110年考題；設計施工編第321條，現行該項目的60%與窗排除條件仍可核對。"
+  },
+  "110-construction-21": {
+    "answerIndex": 0,
+    "chapter": "混凝土構造",
+    "chapterDetail": "壁式預鑄鋼筋混凝土的簷高",
+    "explanationSummary": "題問法定簷高上限為15 m，另有最多5層的限制。",
+    "solution": "110年考時及現行《建築技術規則》建築構造編第475條之1均把層數與簷高分別設限。題目問簷高，直接取15 m，不能用其他構造條款之數值，也不能用五層反推可超過15 m。實案須同時符合兩個條件。",
+    "optionExplanations": [
+      "15 m符合壁式預鑄鋼筋混凝土造的簷高上限。",
+      "16 m超過15 m。",
+      "18 m不能由允許5層推算而放寬簷高。",
+      "20 m不是本項構造的簷高上限。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "內政部國土署｜建築構造編第475條之1",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ],
+    "regulation": "民國110年考題；建築構造編第475條之1，現行仍可核對15公尺及5層上限。"
+  },
+  "110-construction-53": {
+    "answerIndex": 1,
+    "chapter": "木構造與材料",
+    "chapterDetail": "2×4標稱尺寸與實際截面",
+    "explanationSummary": "2×4是標稱英吋規格，常見完成截面約1.5×3.5英吋，即3.8×8.9 cm。",
+    "solution": "題目問常用完成截面，不是直接將標稱2×4乘2.54。這種常用規格材完成後約1.5×3.5英吋；乘2.54得3.81×8.89 cm，取題目所列3.8×8.9 cm。實案依規格與到場實測確認。",
+    "optionExplanations": [
+      "5×10 cm近似標稱尺寸換算，而非題目所問完成尺寸。",
+      "3.8×8.9 cm約等於1.5×3.5英吋。",
+      "10.5×10.5 cm是方料截面，不是2×4。",
+      "12×12 cm也是方料，與2×4標稱截面形狀不同。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "農業部｜框組壁式木構造與2×4構件實際尺寸",
+        "url": "https://www.moa.gov.tw/ws.php?id=20182"
+      }
+    ]
+  },
+  "110-construction-60": {
+    "answerIndex": 0,
+    "chapter": "基樁與基礎",
+    "chapterDetail": "接樁位置與完整性",
+    "explanationSummary": "基樁以整支為原則；需接樁時，接頭不得設於基礎版面下3 m以內。",
+    "solution": "依110年適用《建築技術規則》建築構造編第100條，距離從基礎版面向下量，不是從地面或樁尖起算。須接合時，接頭亦不得脫節或彎曲。112年修正後條文仍保留3 m禁設範圍；實案另依最新構造規範與設計要求檢核。",
+    "optionExplanations": [
+      "3 m是自基礎版面向下計算的禁設範圍。",
+      "4 m並非第100條所列數值。",
+      "5 m也不能代替3 m門檻。",
+      "6 m不是本項接樁位置限制。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "行政院公報｜建築構造編第100條新舊對照",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029085/ch02/type1/gov10/num4/images/AA.pdf#page=69"
+      },
+      {
+        "title": "全國法規資料庫：現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=100"
+      }
+    ],
+    "regulation": "民國110年考題；建築構造編第100條。112年修正對照表仍保留3公尺禁設距離。"
+  },
+  "110-construction-65": {
+    "answerIndex": 3,
+    "chapter": "基礎與開挖",
+    "chapterDetail": "邊坡式開挖的地下水限制",
+    "explanationSummary": "高地下水位與透水砂層並存時，滲流和土砂流失風險高。",
+    "solution": "邊坡式開挖依賴地盤自身穩定。除放坡空間，還要看土層與地下水；高水位的透水砂層容易流入、沖蝕，或因滲流降低有效應力。基礎構造設計規範第8.4節列為不宜採邊坡式開挖的情況；不能只憑地上平坦判定安全。",
+    "optionExplanations": [
+      "平地較有機會放坡，但仍須確認基地界線與鄰房。",
+      "無斷層、節理等弱帶通常有利於穩定。",
+      "非疏鬆或軟弱地層符合放坡的基本考量，仍須分析。",
+      "高水位加高透水砂層是不利組合，應選D。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範第8.4節邊坡式開挖",
+        "url": "https://www.nlma.gov.tw/uploads/files/53651dae74223e6599e20838bb8c4f2a.pdf#page=254"
+      }
+    ]
+  },
+  "110-construction-66": {
+    "answerIndex": 1,
+    "chapter": "載重與構造",
+    "chapterDetail": "辦公室活動隔牆均佈載重",
+    "explanationSummary": "辦公室的活動隔牆依法按100 kg/m²均佈活載重設計。",
+    "solution": "依110年考時及現行《建築技術規則》建築構造編第20條，活動隔牆應以每平方公尺100公斤的均佈活載重設計。原因是隔牆位置可能變更，不能只按一條固定線荷重。100 kg/m²是活動隔牆項目，不是整個辦公室樓地板全部的活載重。",
+    "optionExplanations": [
+      "50 kg/m²低於第20條活動隔牆的數值。",
+      "100 kg/m²就是條文規定的設計項目。",
+      "150 kg/m²不是此項規定值。",
+      "200 kg/m²並非此項條文的數值。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "全國法規資料庫｜建築構造編第20條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=20"
+      }
+    ],
+    "regulation": "民國110年考題；建築構造編第20條，為活動隔牆的載重項目。"
+  },
+  "111-construction-34": {
+    "answerIndex": 3,
+    "chapter": "室內裝修與法規",
+    "chapterDetail": "室內裝修與單純換地坪",
+    "explanationSummary": "只在原地更換地坪面磚，不屬第3條列舉的室內裝修行為。",
+    "solution": "按111年考時及現行《建築物室內裝修管理辦法》第3條，固著天花、內部牆面裝修、高度達規定的固定隔屏與分間牆變更均屬定義內。D只更換地面鋪面而未做上述工程；這不表示地坪可不受無障礙、防滑或其他適用規定拘束。應按實際施工內容判斷。",
+    "optionExplanations": [
+      "1.3 m固定隔屏高於1.2 m，屬條文的固定隔屏裝修。",
+      "吸音天花板固定於樓板下，符合固著天花裝修。",
+      "新增ALC分間牆改變室內分隔，屬分間牆變更。",
+      "單純地坪面磚更換未列於第3條，故選D。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070148&flno=3"
+      }
+    ],
+    "regulation": "民國111年考題；建築物室內裝修管理辦法第3條，依實際工項判定。"
+  },
+  "111-construction-42": {
+    "answerIndex": 3,
+    "chapter": "基地保水與生態",
+    "chapterDetail": "生態池容量與安全溢流",
+    "explanationSummary": "生態池兼顧保水、入滲與棲地，但不能因此一概禁止溢流。",
+    "solution": "常水位下可藉留水、深淺變化與緩坡維持棲地；較高岸帶可安排透水材。強降雨若超過滯蓄容量，超額水量仍需透過妥善的溢流與排放路徑，避免向附近建物任意漫流。是否接排水系統及出口位置應依基地與水理條件決定。",
+    "optionExplanations": [
+      "常水位池底保水、高水位岸帶入滲，分別處理棲地與保水。",
+      "深淺變化、石塊及多孔材增加水深層次與庇護。",
+      "平緩岸坡可連接陸水棲地；必要支護應按土質與穩定設計。",
+      "入滲與安全溢流不互斥，一概禁止溢流口是錯誤做法。"
+    ],
+    "batch": "2026-12-07-70",
+    "extraSources": [
+      {
+        "title": "內政部建築研究所｜低衝擊開發設施的蓄水與溢流設計",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=true&key=69&n=861&s=1723"
+      }
+    ]
   }
 }

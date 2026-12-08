@@ -770,7 +770,7 @@
     "id": "113-construction-13",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "金屬材料",
     "question": "一般於建築施工詳圖中,金屬材料如標示6063-T5 通常是指下列何種材料?",
     "options": [
       "角鋼",
@@ -790,7 +790,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -801,7 +801,7 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/113-13.webp",
@@ -813,7 +813,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "6063-T5 鋁擠型辨識",
+    "explanationSummary": "6063 是鋁合金牌號，T5 是熱加工後冷卻並人工時效的狀態。",
+    "explanationBatch": "2026-12-07-70",
+    "solution": "把標示拆開讀：6063 是 6xxx 系鋁鎂矽合金，常用於窗框等鋁擠型；T5 說明擠出等高溫成形後冷卻再人工時效，不是鍍層名稱，也不是鋼材的形狀分類。因此四種材料中應選鋁擠型。",
+    "optionExplanations": [
+      "角鋼描述 L 形截面；不能從 6063-T5 推成角鋼。",
+      "輕鋼構的材料屬鋼材，這組牌號與狀態指向鋁材。",
+      "6063-T5 是常見鋁擠型的合金與時效狀態標示。",
+      "鍍鋅鋼表示鋼材具有鋅鍍層，與 6063-T5 無關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Hydro：EN AW-6063 擠型技術資料",
+        "url": "https://www.hydro.com/globalassets/08-about-hydro/hydro-worldwide/germany/extrusion-germany/alloy-data-sheets/hydro-en-aw-6063.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "113-construction-14",
@@ -1477,7 +1504,7 @@
     "id": "113-construction-24",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "設計木結構時,下列圖例之接合節點在結構分析上屬於何種接合?",
     "options": [
       "鉸接合",
@@ -1497,7 +1524,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1508,7 +1535,7 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/113-24.webp",
@@ -1520,7 +1547,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木梁柱節點之分析理想化",
+    "explanationSummary": "題圖的局部緊固件群以傳力為主，結構分析取鉸接。",
+    "explanationBatch": "2026-12-07-70",
+    "solution": "題圖木梁端的連結集中於柱側局部，未配置可明確傳遞大端彎矩的上下力偶路徑。考題建立簡化模型時，以可轉動並傳遞端剪力等作用的鉸接理解。實際木接頭會有滑移與一定轉動剛度；分析若要依半剛性計入端彎矩，必須有接頭構造與剛度依據，不能只看緊固件數量。",
+    "optionExplanations": [
+      "A 符合題圖的分析理想化：可傳力，端彎矩不作剛接傳遞。",
+      "B 半剛性須有可採用的轉角與彎矩關係，不能僅因有數個緊固件即判定。",
+      "C 圖中未示上下弦等抗彎力偶細部，不宜假定梁柱轉角完全連續。",
+      "D 即使細部採釘或銷，這是五金或工法分類，不是題問的分析轉動條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林務局 Wood Handbook：木構緊固接合",
+        "url": "https://research.fs.usda.gov/treesearch/62253"
+      }
+    ]
   },
   {
     "id": "113-construction-25",
@@ -3118,7 +3172,7 @@
     "id": "113-construction-50",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水施工",
     "question": "下圖為一種浴廁「同層排水(Same Floor Draining System)」作法的縱剖面詳圖,下列敘述何者正確?",
     "options": [
       "部位1浴廁降板區與垂直管道間之間最好能以結構撐牆或結構樑分隔,以利於支撐上層板,防止地板沉陷開裂",
@@ -3138,7 +3192,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3149,7 +3203,7 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/113-50.webp",
@@ -3161,13 +3215,40 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "降板式同層排水的剖面",
+    "explanationSummary": "下層結構板降板深度要容納管徑、排水坡度和上層地坪構造。",
+    "explanationBatch": "2026-12-07-70",
+    "solution": "圖中管線在本戶降板空間內接入管道間的立管，不須把橫管掛到下戶天花。下層結構板降深應由最大管件、管路坡度及上層地坪構造反推，建研所資料亦列典型降板式約 30～60 cm；這不是各案的法定固定值。上下防水及下層排水、檢修方式仍要依完整設計，不能從「同層」就推出免拆。",
+    "optionExplanations": [
+      "上層板需有可靠支承；管道間是否用結構牆或梁分隔仍須與穿管路徑協調，不能把圖中單一細部概括成優選。",
+      "圖中降板底部亦有防水與排水細部，不能說只做上層、不做下層。",
+      "部位③是降板後的結構樓板；30～60 cm 是此類構造的常見尺度，需依配管與地坪檢核。",
+      "管線留在本戶不等於不用拆；沒有可達口時仍可能要拆上層地坪或部分防水。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 7,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：降板式同層排水工法與尺度",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=94&n=861&s=2491"
+      }
+    ]
   },
   {
     "id": "113-construction-51",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "下圖為屋頂防水工法的收頭方式之一,下列敘述何者錯誤?",
     "options": [
       "部位1是為了防止水由防水層的末端進入,但混凝土施工很容易有裂縫而失敗,所以女兒牆面最好也加塗防水層",
@@ -3187,7 +3268,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3198,7 +3279,7 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/113-51.webp",
@@ -3210,13 +3291,40 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "片狀防水的女兒牆收頭",
+    "explanationSummary": "片狀材料的一種收頭不能直接套用於所有防水系統。",
+    "explanationBatch": "2026-12-07-70",
+    "solution": "沿屋面防水層上翻到女兒牆，末端要避免雨水沿收頭鑽入；立面層還需固定或保護。水平保護層與直立牆交界留可變形分隔，才不會把熱脹推力直接傳到上翻防水層。這套片材收頭不能不問相容性就照搬到塗膜、水泥系或專用組件。",
+    "optionExplanations": [
+      "突出收頭保護有助擋水，但仍須處理混凝土裂縫和牆面防水連續性。",
+      "圖中部位②保護／固定立面，金屬壓條也可作為相容系統中的收頭固定方式。",
+      "不同材料需要各自的上翻、端部固定與保護方式；無法泛稱都能用。",
+      "周邊分隔可容納保護層與女兒牆的相對位移，避免推擠拉扯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 7,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市工務局：施工規範屋頂防水層及改質瀝青屋頂防水",
+        "url": "https://pwb.tycg.gov.tw/cp.aspx?n=5079"
+      }
+    ]
   },
   {
     "id": "113-construction-52",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "內裝施工",
     "question": "下列有關輕隔間詳圖之敘述,何者錯誤?",
     "options": [
       "圖A:為輕隔間穿樑剖面之作法",
@@ -3236,7 +3344,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3247,7 +3355,7 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/113-52.webp",
@@ -3259,13 +3367,40 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輕隔間接頭與厚度",
+    "explanationSummary": "輕隔間厚度沒有一律 15 公分，需看骨架、面板與性能要求。",
+    "explanationBatch": "2026-12-07-70",
+    "solution": "讀 A～C 時先認相鄰構造：A 有型鋼梁及上下定位；B 上方是鋼承板波槽，需要依設計把接縫處理完整；C 有濕區側防水與底部止水墩。D 只是某個典型鋼骨架加面材及填充組合；牆高、立柱規格與間距、防火時效、隔音、抗衝擊等都可能改變組件尺寸及適用性。",
+    "optionExplanations": [
+      "A 可辨出型鋼梁穿越位置，是隔間遇梁的剖面細部。",
+      "B 剖面上方為鋼承板，封堵要配合板波槽與相關性能。",
+      "C 可見濕側防水與止水墩，並非一般乾區底部。",
+      "D 總厚不能一律取15 cm，牆高及性能需求會影響設計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USG：石膏板輕隔間的高度限制與控制縫",
+        "url": "https://stg65.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/good-construction-practices-WB2334.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "113-construction-53",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "下圖為某案場屋頂平台地坪詳圖,下列敘述何者錯誤?",
     "options": [
       "1如為防水層時可採用快速硬化PU",
@@ -3285,7 +3420,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3296,7 +3431,7 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/113-53.webp",
@@ -3308,13 +3443,40 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂保護層的伸縮縫",
+    "explanationSummary": "無收縮砂漿不是可隨熱變形的彈性封縫材料。",
+    "explanationBatch": "2026-12-07-70",
+    "solution": "剖面分辨①連續防水、②隔熱、③上部保護層內的抗裂網，④把保護層切開形成可容許位移的縫。無收縮描述硬化期間的體積變化控制，並非表示材料長期可伸縮；若用剛性砂漿將伸縮縫填死，就可能把熱變形集中成裂縫或剝離。",
+    "optionExplanations": [
+      "PU 可作所示防水層的一類系統，產品相容性及乾膜厚度須按細部。",
+      "PS 類隔熱板可作隔熱；實案仍核對吸水及受壓性能。",
+      "點焊鋼絲網可控制保護層裂縫寬度，但不能取代應留的伸縮縫。",
+      "無收縮砂漿硬化後仍偏剛，不能當作接縫可位移所需的彈性填縫。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "水利署：第03150章混凝土附屬品與伸縮縫",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=12006&sms=9191"
+      }
+    ]
   },
   {
     "id": "113-construction-54",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆施工",
     "question": "下圖為常見之外牆石材空縫設計平剖詳圖,下列敘述何者錯誤?",
     "options": [
       "1為金屬支架,需固定於結構體",
@@ -3334,7 +3496,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3345,7 +3507,7 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/113-54.webp",
@@ -3357,7 +3519,34 @@
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "乾掛石材的背面錨固",
+    "explanationSummary": "③ 指向石材板背的錨固件，並非插入板邊的插梢。",
+    "explanationBatch": "2026-12-07-70",
+    "solution": "讀圖先沿箭頭找箭尖：①是跨接的金屬支架，②是連接板片的吊掛件；③在板背孔內下方，是背面機械錨固的連接點，不是由石材板邊插入的銷梢方式。空縫面板外側並非完整水密，④在背牆一側，要以背後防水／排水系統處理進水。",
+    "optionExplanations": [
+      "金屬支架須經可靠固定路徑把荷載傳到結構體。",
+      "吊掛件位在外牆空腔，使用適合暴露條件的耐蝕材料是合理原則。",
+      "圖中③由背面錨接，和以板邊插梢固定的錨法不同。",
+      "④位於背牆側，作為處理空縫後水分的防線，而不是封住外表縫。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 9,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市工務局：第04400章石工乾式工法",
+        "url": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1051/b5ba64cc-c998-443a-94e8-0fab314d20a2.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "113-construction-55",
@@ -3412,7 +3601,7 @@
     "id": "113-construction-56",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗工程",
     "question": "下圖為常見的鋁窗(推開窗)安裝及收頭作法的縱剖面圖,下列敘述何者正確?",
     "options": [
       "一般在建照圖說及建築發包圖的門窗圖上的標稱尺寸指的是尺寸(3),也就是鋁窗的製造尺寸",
@@ -3432,7 +3621,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3443,7 +3632,7 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/113-56.webp",
@@ -3455,7 +3644,34 @@
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "窗框製造尺寸與結構預留",
+    "explanationSummary": "尺寸④是牆體粗開口，須比尺寸③的窗框外尺寸大，才能留固定與填縫空間。",
+    "explanationBatch": "2026-12-07-70",
+    "solution": "同一剖面有四套不同基準：①外側裝修完成線，②框內可見淨距，③窗框外尺寸，④結構粗開口。沿尺寸引線看，④跨到框外以保留安裝空間；圖示的焊接固定做法，官方採 C 的尺度關係。5 cm 不是所有窗型固定的法定差值，工地要按深化圖確認各邊餘量。排煙另看扇開啟方式及實際有效開口。",
+    "optionExplanations": [
+      "門窗表的標稱尺寸要看圖面基準，不能逕當作③的工廠製造尺寸。",
+      "本圖①的端點外跨③，不是一般必小於③。",
+      "粗開口須留固定、調平和填縫空間；以題圖的施工方式，④大於③。",
+      "排煙有效面積不能只取一個框內線性尺寸，還要看實際開啟方式與淨開口。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 9,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市工務局：鋁窗定位、固定及施工預留",
+        "url": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/b581f5dc-14ad-4626-ba46-8910496e1b0c.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "113-construction-57",

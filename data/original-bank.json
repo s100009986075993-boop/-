@@ -25301,5 +25301,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-157",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 157,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工放樣與查驗",
+    "question": "鋪面試作的同一橫斷面上，完成面高點至排水側低點的水平投影距離為2.40 m。核准設計指定單一橫坡1.75%，由高點降向低點。若高點完工標高為EL 100.000 m，低點該放多少？",
+    "options": [
+      "EL 99.958 m",
+      "EL 99.9825 m",
+      "EL 100.042 m",
+      "EL 99.580 m"
+    ],
+    "answer": 0,
+    "solution": "橫坡百分數以高程變化量除以水平距離。將1.75%寫成0.0175，乘2.40 m得落差0.042 m。排水側是低點，從100.000扣掉0.042，得到99.958 m；現場同時應核對坡向，不能只看數值大小。",
+    "explanation": "橫坡百分數以高程變化量除以水平距離。將1.75%寫成0.0175，乘2.40 m得落差0.042 m。排水側是低點，從100.000扣掉0.042，得到99.958 m；現場同時應核對坡向，不能只看數值大小。",
+    "optionExplanations": [
+      "正確：低42 mm且方向正確，代回高差除以水平距離得1.75%。",
+      "只把0.0175當成落差公尺數，沒有乘2.40 m。",
+      "42 mm的量值正確，但加到高點上反轉坡向。",
+      "落差420 mm對應本段17.5%，百分數小數點用錯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Bridge Geometry Manual（Cross Slope）",
+        "url": "https://www.fhwa.dot.gov/bridge/pubs/hif22034.pdf#page=53"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-158",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 158,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "排水工程與管線",
+    "question": "一段回填後可進行檢測的柔性重力排水管，專案以基準內徑300 mm的95%作為最小有效通過尺寸，須以等尺寸剛性通規查驗。已排除異物與接頭錯口，通規在一處疑似橢圓段停下，不得強拉。下列何者合理？",
+    "options": [
+      "應改用300 mm通規，原停點仍可直接驗收",
+      "應用285 mm通規；不通過應標記調查，不能用水密合格替代",
+      "應用315 mm通規，因許可變形要加回基準值",
+      "應改用284 mm通規，只要它過就視為原標準合格"
+    ],
+    "answer": 1,
+    "solution": "專案最小限值是300×0.95＝285 mm。通規檢查的是指定尺寸是否可通過，不是測漏；到停點應記錄範圍並依核准程序複查管形與支承。不能把通規硬拉過去或換小通規，否則無法證明達到原門檻。",
+    "explanation": "專案最小限值是300×0.95＝285 mm。通規檢查的是指定尺寸是否可通過，不是測漏；到停點應記錄範圍並依核准程序複查管形與支承。不能把通規硬拉過去或換小通規，否則無法證明達到原門檻。",
+    "optionExplanations": [
+      "300 mm是基準而非題設限值，且卡點不能未經調查直接接受。",
+      "正確：285 mm對應要求，卡點應按幾何查驗目的另查。",
+      "乘上1.05將通規變成比基準管徑還大，與允許縮減的語意相反。",
+      "284 mm僅為基準的94.67%左右，過了也不能證明285 mm可通過。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Plastics Pipe Institute：Drainage Handbook Chapter 10, Inspection, Maintenance and Repair",
+        "url": "https://www.plasticpipe.org/common/Uploaded%20files/1-PPI/Manuals-Design%20Guides/Drainage%20Handbook/1st%20Edition/Chapter%2010%20-%20InspMaintRpr_Final.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-159",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 159,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "土方與路面工程",
+    "question": "施工道路的粒料底層放在潮濕、細料多的路床上。核准圖指定相容的分隔用地工織物；樣段在缺布處經車輛反覆通行後，細泥進入原本潔淨的粒料層。針對此問題，哪項查驗最有效？",
+    "options": [
+      "只補足粒料的顏色與標稱粒徑，不處理缺布",
+      "在表面塗防水漆，把所有水都留在路面",
+      "覆蓋前核對分隔織物完整與搭接做法，修復破損及缺口，再依核准工法覆蓋",
+      "只提升施工車輛輪壓，使粒料更快沉入路床"
+    ],
+    "answer": 2,
+    "solution": "此處分隔層的主要任務是防止路床細料上移及粗粒下陷造成兩層混雜。覆蓋前要確認容易失去分隔功能的邊緣、搭接及破損位置。織物仍須符合專案對透水、保土及施工耐損的要求，不是任意薄膜即可替代。",
+    "explanation": "此處分隔層的主要任務是防止路床細料上移及粗粒下陷造成兩層混雜。覆蓋前要確認容易失去分隔功能的邊緣、搭接及破損位置。織物仍須符合專案對透水、保土及施工耐損的要求，不是任意薄膜即可替代。",
+    "optionExplanations": [
+      "粒料與規格一致無法補上一條仍開放的混雜路徑。",
+      "表面塗層沒有恢復兩層中間的分隔功能，也未核對整體排水。",
+      "正確：修復在界面上會讓細料穿入的缺口，目標與已觀察到的機制相符。",
+      "輪壓提高不能替代分隔，還可能加重擾動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Geotechnical Aspects of Pavements（Geotextile Separation）",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/07d.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-160",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 160,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工安全與臨時工程",
+    "question": "室內整修要在金屬隔牆的一側熱作，另一側是堆有可燃物且從熱作位置看不到的房間。牆上另有可讓火花通過的不封閉孔。何項是開工前最適當的決策？",
+    "options": [
+      "只在火花可見的作業面擺一具滅火器，就算另一側已受控制",
+      "從隔牆正面摸到不燙，免查另一側",
+      "熱作完成才派人進另一側檢查，作業中不處理",
+      "先依現場熱作計畫查核並移除或保護兩側可燃物、控制孔隙火花，依風險配置監火及作業後巡查；不能控制就不開工"
+    ],
+    "answer": 3,
+    "solution": "熱作的火花可穿過孔隙，金屬也可能把熱傳至視線外。在開工前將牆兩側納入風險控制、必要時安排監火及工後巡查，才能處理真正的暴露區；本題不訂各地適用時數或許可規定。",
+    "explanation": "熱作的火花可穿過孔隙，金屬也可能把熱傳至視線外。在開工前將牆兩側納入風險控制、必要時安排監火及工後巡查，才能處理真正的暴露區；本題不訂各地適用時數或許可規定。",
+    "optionExplanations": [
+      "正面有滅火器不會移除背側可燃物，也不能觀察背側火星。",
+      "單次觸摸無法預測升溫或火花穿孔，不應據此開工。",
+      "延後查看讓熱作過程中已可能發生的引燃無人處理。",
+      "正確：在施工開始前控制兩側風險並維持必要監測，符合熱作防火原理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. OSHA：Construction Welding Fire Prevention §§1926.352(e)–(f)",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-161",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 161,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄與組裝工程",
+    "question": "工地現澆後翻豎的一片大型混凝土牆板，目前已校到垂直並設有核准的臨時斜撐。固定牆板側向穩定的永久連接尚未完工。工班想先拆斜撐讓外部鋪面施工。何者適當？",
+    "options": [
+      "保留核准臨時支撐，直到永久連接具備所要求的承載及整體穩定並經核准解除；如需改工序，先核定替代支撐",
+      "垂直度合格代表牆板能獨自承受施工期側力",
+      "只要起重吊具已拆，斜撐也能同時拆",
+      "以加重牆腳附近的未固定材料堆代替核准斜撐"
+    ],
+    "answer": 0,
+    "solution": "放樣校正證明牆板的位置符合要求，不能證明現階段已建立抗側力路徑。臨時斜撐須維持到永久連接確已具備承載與穩定能力；拆除時點依計畫確認，涉及工序改變也應先有替代措施核准。",
+    "explanation": "放樣校正證明牆板的位置符合要求，不能證明現階段已建立抗側力路徑。臨時斜撐須維持到永久連接確已具備承載與穩定能力；拆除時點依計畫確認，涉及工序改變也應先有替代措施核准。",
+    "optionExplanations": [
+      "正確：辨明兩種工況的抗側力路徑，未完成移交前不自行拆除。",
+      "幾何垂直不等同於能抵抗風、施工碰撞等側力。",
+      "能鬆吊鉤只證明核准的安裝狀態，並非永久穩定。",
+      "材料堆不是可靠或經核准的正向支撐，且可能造成新荷載。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ACI：Design Guide for Tilt-Up Concrete Panels，Chapter 12",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/551_2R-15_PREVIEW.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-162",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 162,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工機具與搬運",
+    "question": "標有額定荷重及特定荷重中心的堆高機，要搬運質量低於銘牌荷重、但重心比銘牌載重中心更遠的長設備。目前沒有該伸距與提升高度的核准能力資料。何者適當？",
+    "options": [
+      "重量低於銘牌，任何重心位置都可搬運",
+      "先不搬運，依實際荷重中心、提升高度及附件確認該機核准能力或改用合適裝備",
+      "先升到最高測試尾輪會不會離地，沒離地才算合格",
+      "加人站在車體後端當配重即可使用銘牌能力"
+    ],
+    "answer": 1,
+    "solution": "額定載重只對相應荷重中心與規定配置成立。重心前移使荷重力矩增加，可能在重量未超銘牌時先逼近穩定或設備限制；應按實際吊載配置查合格資料與程序，不能把簡單力矩估算或實際試翻當作核准額定值。",
+    "explanation": "額定載重只對相應荷重中心與規定配置成立。重心前移使荷重力矩增加，可能在重量未超銘牌時先逼近穩定或設備限制；應按實際吊載配置查合格資料與程序，不能把簡單力矩估算或實際試翻當作核准額定值。",
+    "optionExplanations": [
+      "同一重量，重心越遠對前傾的力矩越大。",
+      "正確：以核准載重資料查證當前配置，缺資料先停工。",
+      "接近翻覆的現場試驗不是安全的額定查證方法。",
+      "以人當臨時配重危險，且改變機具配置，未經核准不可行。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. OSHA：Powered Industrial Trucks, Load Handling",
+        "url": "https://www.osha.gov/etools/powered-industrial-trucks/operating-forklift/load-handling"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-163",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 163,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "基礎工程與試驗",
+    "question": "鑽掘樁已按核准方案預埋通暢的聲測管。監造要確認不同兩管之間的樁體混凝土是否有可疑深度區段，並不要求此試驗直接提供軸向承載力。哪一項最符合本次查驗目標？",
+    "options": [
+      "做樁頂靜力載重試驗，載重曲線即可直接標出各管對間異常深度",
+      "只測澆置時的坍度，據此判斷硬化後的每一深度",
+      "用跨孔聲波檢測對不同管對量測波傳遞，標出異常深度供工程評估",
+      "只查預拌出貨時間，用它取代成樁完整性查驗"
+    ],
+    "answer": 2,
+    "solution": "跨孔聲波法在一管放發射探頭、另一管放接收探頭，沿深度比較到達時間與訊號變化，定位該管對所採樣區域的可疑位置。結果不直接給出軸向承載力，也不能保證查遍聲測管包圍範圍以外的所有混凝土，異常應另行判釋。",
+    "explanation": "跨孔聲波法在一管放發射探頭、另一管放接收探頭，沿深度比較到達時間與訊號變化，定位該管對所採樣區域的可疑位置。結果不直接給出軸向承載力，也不能保證查遍聲測管包圍範圍以外的所有混凝土，異常應另行判釋。",
+    "optionExplanations": [
+      "載重試驗主要提供樁與土整體的荷重位移反應，不等於管對間深度掃描。",
+      "坍度屬新拌混凝土工作性，不量出硬化樁內局部狀況。",
+      "正確：量測方向與深度正對應本次完整性查驗目的，異常可後續調查。",
+      "出貨紀錄有助溯源，不能量到兩管間的波傳或既成異常。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Design and Construction of Continuous Flight Auger Piles, §7.5.3",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec8/gec8.pdf#page=209"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-164",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 164,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "飾面與磁磚工程",
+    "question": "大尺寸地磚的樣段剛貼完，仍在核准可調整時間內。表面看來平整，但尚未查驗黏結砂漿是否接觸磚背各區，特別是邊和角。哪一作法最直接檢查實際覆蓋？",
+    "options": [
+      "量面磚平整度，合格即把覆蓋率視為合格",
+      "只按用掉的砂漿袋數除以面積，不必看分布",
+      "先把磚縫填滿，靠縫隙外觀判斷磚底空隙",
+      "依核准抽查方式趁新鮮掀取代表磚，觀察磚背與基底的實際砂漿接觸、邊角及梳紋塌合情形，再按程序復裝"
+    ],
+    "answer": 3,
+    "solution": "覆蓋率描述磚背與砂漿實際接觸的分布。面層平齊仍可能有大面空隙或邊角不受支承，因此樣段應趁砂漿尚可處理時依核准程序掀片查看，以本案條件核對是否需調整工法，再恢復抽查位置。",
+    "explanation": "覆蓋率描述磚背與砂漿實際接觸的分布。面層平齊仍可能有大面空隙或邊角不受支承，因此樣段應趁砂漿尚可處理時依核准程序掀片查看，以本案條件核對是否需調整工法，再恢復抽查位置。",
+    "optionExplanations": [
+      "平整度描述外露面的高程與高低差，不能證明背面黏結。",
+      "總用量相同仍可能局部有厚料與大空洞。",
+      "填縫不代表砂漿已充實磚背，還會妨礙調整。",
+      "正確：新鮮掀片提供被遮蔽界面的直接證據，並可立即修正工法。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MAPEI：Ultralite Mortar Technical Data Sheet, Product Application",
+        "url": "https://cdnmedia.mapei.com/docs/librariesprovider10/products-documents/1_3000138_mapei-ultralite-mortar-_en-us_4e2161111a37475ea5ded5a7c87eb678.pdf?sfvrsn=6f646d5_0#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]
