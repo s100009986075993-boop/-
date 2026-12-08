@@ -3873,7 +3873,7 @@
     "id": "112-law-75",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "百貨公司之無障礙設施樓梯,梯級的規定,下列何者錯誤?",
     "options": [
       "級高應為16 公分以下",
@@ -3893,7 +3893,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國112年）採108年7月1日施行版本，並與國土管理署所列109年勘誤後全文核對；查核日為2026-12-08。",
     "image": "assets/112-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3904,13 +3904,49 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梯級突沿及防滑",
+    "explanationSummary": "梯級突沿彎曲半徑上限是1.3公分，不是3公分。",
+    "explanationBatch": "2026-12-07-40",
+    "solution": "百貨公司適用一般無障礙梯級設計。304.1規定R≤16公分、T≥26公分，還須符合組合尺寸；304.2另限制突沿彎曲半徑至1.3公分。304.3的防滑處理要與踏面有色差並維持順平，不可因加貼而形成新的絆腳高差。",
+    "optionExplanations": [
+      "R≤16公分是一般梯級條件。",
+      "T≥26公分是一般梯級條件。",
+      "將鼻端圓角的1.3公分上限放寬成3公分。",
+      "防滑、可辨識與不凸起要同時符合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 304.1–304.3",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=37",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "112-law-76",
@@ -4045,7 +4081,7 @@
     "id": "112-law-79",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範之無障礙停車空間,下列敘述何者正確?",
     "options": [
       "單一停車位之汽車停車位長度不得小於600 公分、寬度不得小於350 公分",
@@ -4065,7 +4101,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國112年）採108年7月1日施行版本，並與國土管理署所列109年勘誤後全文核對；查核日為2026-12-08。",
     "image": "assets/112-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4076,13 +4112,49 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "汽車位與下車區",
+    "explanationSummary": "單格至少600×350公分，總寬包含150公分下車區。",
+    "explanationBatch": "2026-12-07-40",
+    "solution": "規範804.1的600公分長和350公分寬是單格檢核值，350公分已包含150公分下車區；804.2的兩格相鄰作法可共用此區，其合計平面至少600×550公分。不可把單格寬、兩格總寬與下車區寬互相替用。",
+    "optionExplanations": [
+      "單格長寬均正確。",
+      "下車區為150公分，不是135。",
+      "所述600公分長正確，但雙格合計寬度至少550公分。",
+      "即便共用，所需下車區仍是150公分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範 804.1–804.2",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=80",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "112-law-80",

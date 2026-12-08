@@ -589,7 +589,7 @@
     "id": "104-law-13",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "無障礙設施之室外通路淨高依規定至少要多少cm 以上?",
     "options": [
       "170",
@@ -609,7 +609,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試舊版及現行 §203.2.6 的室外淨高下限均200公分。",
     "image": "assets/104-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -620,13 +620,54 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室外通路淨高",
+    "explanationSummary": "室外無障礙通路淨高至少200公分。",
+    "explanationBatch": "2026-12-07-40",
+    "solution": "考試舊版及現行第203.2.6節的下限都是200公分。應由完成地面向上檢核通行空間，側向突出物還有另外的限制與必要防護。190公分是室內走廊淨高的考點，位置不一樣不可互套。",
+    "optionExplanations": [
+      "170公分低於室外通路下限。",
+      "180公分也低於下限。",
+      "190公分混用室內走廊數值。",
+      "200公分為室外通路的最小淨高。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：無障礙設施設計規範 102年起施行版 第203.2.6節",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf#page=9",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：無障礙設施設計規範 109勘誤後版 第203.2.6節",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=12",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "國土管理署：規範沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第167條（授權訂定規範）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "104-law-14",
