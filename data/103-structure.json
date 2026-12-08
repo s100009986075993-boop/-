@@ -1471,7 +1471,7 @@
     "id": "103-structure-25",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架與零力桿",
     "question": "下圖桁架於C 點承受一垂直載重P,則下列何者正確?",
     "options": [
       "此桁架為靜定結構",
@@ -1490,7 +1490,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1501,7 +1501,7 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/103-25.webp",
@@ -1513,7 +1513,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "交叉斜桿的局部力平衡",
+    "explanationSummary": "假設 BE 受拉，則 B 處的 BC、AB 都要受壓才能平衡。",
+    "explanationBatch": "2026-12-07-79",
+    "solution": "兩斜桿交叉但未標接合，於整體數 5 節點、8 桿、3 外反力；穩定且一次靜不定。C 點的載重線在跨中，D 反力向上 P/2。D 節點的 CD 必須提供向下分力，故受壓；DE 則受拉。在無外載的 B，若 BE 拉向右下，BC 須推向左而 AB 須推向上，因此兩桿都受壓。",
+    "optionExplanations": [
+      "交叉斜桿形成內部冗餘，m＋r−2j＝1。",
+      "D 有上向支承反力，CD 在 D 的鉛直內力分量須向下，故受壓。",
+      "DE 在 D 須拉向左以抵銷 CD 的右向分量。",
+      "BE 拉力向右下，另兩桿的壓力可使 B 平衡。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 6,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare：Truss Analysis，節點與截面平衡",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf"
+      }
+    ]
   },
   {
     "id": "103-structure-26",

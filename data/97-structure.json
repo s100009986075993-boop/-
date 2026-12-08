@@ -57,7 +57,7 @@
     "id": "97-structure-02",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "結構動力與耐震",
+    "chapter": "結構動力",
     "question": "下圖所示 4 個結構,柱的材料相同,梁為剛體,假定質量全部集中在梁,則下列 4 個結構的振動週期,何者最長?",
     "options": [
       "結構(a)",
@@ -70,7 +70,7 @@
       3
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-02.png",
     "sourcePage": 1,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -79,7 +79,7 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/97-02.webp",
@@ -91,7 +91,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剛性梁構架的週期比較",
+    "explanationSummary": "柱高較大且集中質量也較大的結構 (d)，基本週期最長。",
+    "explanationBatch": "2026-12-07-79",
+    "solution": "視剛梁平移為一自由度，柱上下端不轉動，兩根同樣的柱合計側向勁度 k＝24EI/h³。週期 T＝2π√(m/k)，所以以 (a) 為 1，(b) 為 √(27/8)、(c) 為 √2、(d) 為 √(27/4)。題目梁是剛體，跨度差不是這個簡化模型的比較因子。",
+    "optionExplanations": [
+      "質量 M、柱高 H，作為比較基準。",
+      "柱高增加至 1.5H，但質量仍為 M，週期短於同柱高的 (d)。",
+      "質量加倍，但柱高仍為 H，週期小於柱也增高的 (d)。",
+      "質量加倍、柱高增為 1.5H，兩因素都延長週期。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "伊利諾大學 Shi Lab 結構動力課程：振型與振動週期",
+        "url": "https://www.shitaoshi.web.illinois.edu/bootcamp/csa/07-modal-analysis.html"
+      }
+    ]
   },
   {
     "id": "97-structure-03",

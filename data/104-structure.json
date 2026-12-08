@@ -1122,7 +1122,7 @@
     "id": "104-structure-19",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "剛架側移",
     "question": "如圖所示構架結構受一水平力作用,其中梁之剛度遠大於柱,使得構架呈現剪力屋架(shear building) 變形模式,若已知左柱負擔側力為54 kN,則右柱負擔側力應大約為多少kN?",
     "options": [
       "27",
@@ -1141,7 +1141,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1152,7 +1152,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-19.webp",
@@ -1164,7 +1164,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "同側移下依柱勁度分配側力",
+    "explanationSummary": "右柱較長，雖有兩倍 EI，分得側力仍只有 32 kN。",
+    "explanationBatch": "2026-12-07-79",
+    "solution": "梁遠較柱剛，依剪力屋架理想化，兩柱頂側移相同且端轉角受約束。固定端柱側移勁度與 EI/h³ 成正比。左柱高 2 m、勁度參數 EI；右柱高 3 m、參數 2EI，故 F右/F左＝2(2/3)³＝16/27，F右＝54×16/27＝32 kN。",
+    "optionExplanations": [
+      "27 kN 等於左柱側力的一半，沒有按題示 EI 與柱高三次方取比例。",
+      "32 kN 由相同側移 × 各柱側向勁度算出。",
+      "36 kN 只按柱高一次比 2/3 折算，即使看對變化方向也漏掉截面及三次方。",
+      "40 kN 不符合右柱對左柱的 16/27 勁度比。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "A. K. Chopra，《Dynamics of Structures》：剪力屋架理想化與柱側向勁度",
+        "url": "https://gacbe.ac.in/images/E%20books/Dynamics%20of%20Structures%20Theory%20and%20Applications%20to%20Earthquake%20Engineering%20A.K.%20Chopra_NNN_bb.pdf#page=345"
+      }
+    ]
   },
   {
     "id": "104-structure-20",
