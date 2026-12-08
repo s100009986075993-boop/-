@@ -903,7 +903,7 @@
     "id": "105-structure-16",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "下圖剛架受水平地震力時,最少出現幾個塑鉸時就會崩塌?",
     "options": [
       "2 個",
@@ -922,7 +922,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -933,7 +933,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-16.webp",
@@ -945,7 +945,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "固定柱腳門形剛架的側移塑鉸機構",
+    "explanationSummary": "圖示僅受水平力，基本的側移崩塌機構需要兩個柱腳及兩個柱頂共4個塑鉸。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "在不計局部挫屈、以彎曲塑鉸分析的理想門架，兩柱底和兩個梁柱角各釋放一處轉動拘束後，整個門架可左右側移成機構。也可由此門架有3個整體靜不定彎曲拘束、形成此獨立機構需再多一道釋放，核對得4；不是任意結構都能直接套用的計數捷徑。",
+    "optionExplanations": [
+      "兩處塑鉸不足以解除此完整門架的側移拘束。",
+      "三處釋放仍不足以構成題圖水平載重的側移崩塌機構。",
+      "柱頂、柱腳兩側各一處，共4處，門架可形成側移機構。",
+      "達到4處的有效機構即可崩塌，5處不是最小值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Steel Construction Institute｜門形剛架塑性分析與機構",
+        "url": "https://steelconstruction.info/upload/Wiki-Files/b/b8/SBE_SS4.pdf#page=22"
+      }
+    ]
   },
   {
     "id": "105-structure-17",
@@ -1388,7 +1415,7 @@
     "id": "105-structure-25",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架分析",
     "question": "桁架結構受力如下圖,桿件FC 之軸向力為多少kN?",
     "options": [
       "3",
@@ -1407,7 +1434,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1418,7 +1445,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-25.webp",
@@ -1430,7 +1457,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "截面法求斜桿FC軸力",
+    "explanationSummary": "切過 FG、FC、BC 後用鉛直平衡，求得 FC 的軸向力大小5 kN，實際為壓力。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "桁架跨長32 m，12 kN向下載重距 A 為8 m；由整體取矩得 E 向上3 kN，A向上9 kN。切過 FG、FC、BC 取左半，FG 與 BC 水平，不出現在鉛直平衡。假設 FC 受拉，其在左半指向右下，斜率為6:8、斜長10 m；故9−12−(6/10)F_FC=0，解得 F_FC=−5 kN，負號代表壓力。",
+    "optionExplanations": [
+      "3 kN是右支承反力，也是 FC 的鉛直分量大小，並非斜桿軸力。",
+      "鉛直分量3 kN除以6/10，得軸力5 kN。",
+      "4 kN是 FC 的水平分量大小，不是合成後沿桿軸的內力。",
+      "6 m是桁架高度，不可直接當6 kN的內力大小。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜桁架分析：節點法與截面法",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf#page=22"
+      }
+    ]
   },
   {
     "id": "105-structure-26",

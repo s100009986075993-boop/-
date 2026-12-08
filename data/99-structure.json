@@ -455,7 +455,7 @@
     "id": "99-structure-10",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力平衡",
     "question": "梁結構受力如圖所示,支承B 之垂直反力為多少kN?",
     "options": [
       "3 5kN",
@@ -474,7 +474,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -484,7 +484,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-10.webp",
@@ -496,7 +496,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非跨中集中載重的支承反力",
+    "explanationSummary": "對 A 取矩得到10B_y=5×6，因此 B 的向上反力為3 kN。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "A到荷重6 m，荷重到B是4 m，故梁跨長10 m。對A取矩可消去A反力，得到B_y×10−5×6=0，故 B_y=3 kN。再以鉛直力平衡可得A_y=2 kN，與荷重較靠近B所以B反力較大相符。",
+    "optionExplanations": [
+      "用荷重距A的6 m為力臂，得B垂直反力3 kN向上。",
+      "5 kN是總載重，並不全由 B 承受。",
+      "2 kN是A反力，交換荷重力臂就容易選錯。",
+      "對本題單一集中力，位於跨中時兩支承才會各受2.5 kN。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜靜力平衡、剪力與彎矩",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "99-structure-11",

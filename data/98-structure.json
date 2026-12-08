@@ -388,7 +388,7 @@
     "id": "98-structure-07",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "下列何者為靜定梁結構?",
     "options": [
       "圖示 A",
@@ -407,7 +407,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -418,7 +418,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-07.webp",
@@ -430,13 +430,40 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "內鉸如何降低梁的靜不定度",
+    "explanationSummary": "C的左固右滾若沒有內鉸本屬一度靜不定；內鉸提供額外平衡條件，成為穩定靜定梁。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "A左固右滾有4個外反力未知量，整體只有3個平衡方程。B、C、D 各有內鉸，可切為兩個自由體，得到6個平衡方程，同時新增2個作用反作用的鉸力分量。C共有4+2=6個未知量且幾何穩定；B有6+2=8，D有5+2=7，故都不是靜定。",
+    "optionExplanations": [
+      "沒有內鉸，4個外反力未知量比3式多1。",
+      "有一個內鉸但兩端皆固定，切開後仍多2個未知量。",
+      "切開內鉸後6個未知量與6式相配、幾何穩定。",
+      "除固定端外有2個滾支承，切鉸後仍多1個未知量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Asia Pacific｜結構穩定性與靜定判斷",
+        "url": "https://www.uap-bd.edu/ce/anam/Anam_files/Structural%20Engineering%20I.pdf"
+      }
+    ]
   },
   {
     "id": "98-structure-08",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架分析",
     "question": "下圖所示之桁架結構,ad 桿件之受力大小為:",
     "options": [
       "3P b",
@@ -455,7 +482,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -466,7 +493,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-08.webp",
@@ -478,7 +505,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "對稱支承反力與3-4-5斜桿",
+    "explanationSummary": "左右反力各3P，左端斜桿的水平分力為4P，因此 ad 承受大小4P的拉力。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "以整個桁架取矩或利用對稱可得 a、c 各向上3P，a 的水平反力為零。切出 a 接點，ab 為水平4 m、鉛直3 m 的斜桿；要抵消向上3P的反力，ab 必須壓向接點，大小為3P÷(3/5)=5P。ab 對 a 的水平分力向左且大小5P×4/5=4P，故 ad 向右拉住 a。",
+    "optionExplanations": [
+      "3P是單側鉛直反力，不是水平桿 ad 軸力。",
+      "ad 的拉力大小為4P，與 ab 的水平分力平衡。",
+      "5P 是斜桿 ab 的內力大小，不是 ad。",
+      "6P 是外加集中力，也等於 d 接點豎向桿所需力，不是 ad。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜桁架分析：節點法與截面法",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf#page=22"
+      }
+    ]
   },
   {
     "id": "98-structure-09",

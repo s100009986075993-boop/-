@@ -2329,7 +2329,7 @@
     "id": "107-structure-38",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架分析",
     "question": "下圖桁架的穩定與可定性質為何?",
     "options": [
       "不穩定",
@@ -2348,7 +2348,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2359,7 +2359,7 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/107-38.webp",
@@ -2371,7 +2371,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "交叉撐桁架的靜不定度",
+    "explanationSummary": "桁架有6個節點、10根桿、4個反力分量；穩定時靜不定度為10+4−12=2。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "圖上只有標出接點的交會才計為節點，中央兩斜桿交叉處未畫接點，因此節點 j=6、桿件 m=10。兩端為鉸支承，各有水平及鉛直反力，r=4。幾何由三角化構形穩定，故用平面桁架 m+r−2j 算總靜不定度2，其中可辨識中央多一道斜向約束，以及兩鉸支承多一個外反力分量。",
+    "optionExplanations": [
+      "構形三角化且支承足以消除剛體運動，不會形成幾何機構。",
+      "總未知量比節點平衡方程多2，不是靜定。",
+      "只算內部交叉斜桿或只算外部支承，會漏掉另一度冗餘。",
+      "考慮10桿、4反力及6節點的12式，穩定且為2次靜不定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Asia Pacific｜結構穩定性與靜定判斷",
+        "url": "https://www.uap-bd.edu/ce/anam/Anam_files/Structural%20Engineering%20I.pdf"
+      }
+    ]
   },
   {
     "id": "107-structure-39",

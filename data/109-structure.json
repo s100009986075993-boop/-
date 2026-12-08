@@ -806,7 +806,7 @@
     "id": "109-structure-14",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架分析",
     "question": "如圖所示,AB 為梁,BCDE 為桁架,B、C 及 E 均為鉸接,AB 長度為 2L,BC、CD 及 CE 長度均為 L。下列敘述何者錯誤?",
     "options": [
       "D 支承垂直反力為3P/4",
@@ -825,7 +825,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -836,7 +836,7 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/109-14.webp",
@@ -848,7 +848,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "由內鉸切分梁與桁架反力",
+    "explanationSummary": "桁架受跨中力 P，D 分得 P/2，所以說 3P/4 的 A 選項錯誤。",
+    "explanationBatch": "2026-12-07-67",
+    "solution": "從 B 鉸切開右邊桁架，BC=CD=L，C 點荷重 P 到 B 的力臂為 L，D 的力臂為2L。對 B 取矩得 D_y=P/2，豎力平衡得 B_y=P/2。C 節點須由 CE 向上拉 P。B 的反作用力是作用於左懸臂端的 P/2 向下，故 A 的豎反力 P/2，力矩大小 (P/2)×2L=PL。",
+    "optionExplanations": [
+      "錯誤；取 B 力矩時 D 的力臂是荷重力臂的兩倍，反力只能為 P/2。",
+      "CE 在 C 點須提供向上的拉力，平衡 P。",
+      "左梁端 B 傳入向下 P/2，所以 A 的豎反力為 P/2。",
+      "該荷重到 A 的力臂是2L，因此固定端反力矩大小 PL。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜桁架分析：節點法與截面法",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf#page=22"
+      }
+    ]
   },
   {
     "id": "109-structure-15",
