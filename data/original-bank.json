@@ -22637,5 +22637,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-153",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 153,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "滯洪與連續方程",
+    "question": "一座滯洪池原有12 m³蓄水，接下來10分鐘入流量維持45 L/s、出流量20 L/s。容量足夠且忽略溢流、蒸發及入滲，十分鐘後蓄水多少？",
+    "options": [
+      "27 m³",
+      "15 m³",
+      "39 m³",
+      "51 m³"
+    ],
+    "answer": 0,
+    "solution": "淨流入為45−20＝25 L/s。10分鐘為600秒，故增加15,000 L＝15 m³。加上初始的12 m³，最後為27 m³。先確認題目所問的是最後總量，不是期間內的淨增量。",
+    "explanation": "淨流入為45−20＝25 L/s。10分鐘為600秒，故增加15,000 L＝15 m³。加上初始的12 m³，最後為27 m³。先確認題目所問的是最後總量，不是期間內的淨增量。",
+    "optionExplanations": [
+      "正確：先計淨增加量，再加原蓄水。",
+      "這是淨增加量，漏加12 m³。",
+      "原量加上27 m³入流，卻未扣12 m³出流。",
+      "把入流27和出流12均當成增加量，再加原量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：蓄水與流量連續方程",
+        "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24007.pdf#page=255"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-154",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 154,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內熱舒適與操作溫度",
+    "question": "某座位空氣溫度26°C、平均輻射溫度22°C，題設分別以對流係數3與輻射係數5 W/(m²·K)對兩者加權。此位置的操作溫度約為何？",
+    "options": [
+      "24.0°C",
+      "23.5°C",
+      "24.5°C",
+      "26.0°C"
+    ],
+    "answer": 1,
+    "solution": "操作溫度以對流與輻射的換熱係數加權：(3×26＋5×22)÷(3＋5)＝188÷8＝23.5°C。輻射權重較大，答案理應較靠近22°C，而不是偏向26°C。",
+    "explanation": "操作溫度以對流與輻射的換熱係數加權：(3×26＋5×22)÷(3＋5)＝188÷8＝23.5°C。輻射權重較大，答案理應較靠近22°C，而不是偏向26°C。",
+    "optionExplanations": [
+      "把係數視為相等才會得到24°C。",
+      "正確：分別給空氣及平均輻射溫度3與5的權重。",
+      "把兩種換熱係數對調，錯誤偏向較暖空氣。",
+      "只用空氣溫度，漏掉人體與環境的輻射換熱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Standard 55 附錄：操作溫度係數",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/55_2010_i_k_l_m_n_r_final_07092013.pdf#page=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-155",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 155,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風機比功率與現場查驗",
+    "question": "一組平衡機械通風設備的送風與排風均為1,500 L/s，兩台風機含驅動器的實測電輸入為1,800 W及900 W。若整組風機比功率定義為兩台電輸入和除以送風量，結果是？",
+    "options": [
+      "0.6 W/(L/s)",
+      "1.2 W/(L/s)",
+      "1.8 W/(L/s)",
+      "0.9 W/(L/s)"
+    ],
+    "answer": 2,
+    "solution": "指定的系統邊界包含兩台風機，所以電輸入合計2,700 W。除以1,500 L/s得1.8 W/(L/s)。送入與排出是同一平衡通風量的兩端；本題的分母定義沒有要求把它們相加。",
+    "explanation": "指定的系統邊界包含兩台風機，所以電輸入合計2,700 W。除以1,500 L/s得1.8 W/(L/s)。送入與排出是同一平衡通風量的兩端；本題的分母定義沒有要求把它們相加。",
+    "optionExplanations": [
+      "只用900 W，漏掉送風機。",
+      "只用1,800 W，漏掉排風機。",
+      "正確：使用兩台功率和及指定的送風量。",
+      "把送風與排風都計進分母，不符合定義。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "UK government：Approved Document L，Specific Fan Power",
+        "url": "https://assets.publishing.service.gov.uk/media/6a9a8db2df4246cf45e46934/Approved_Document_L__Volume_2_Buildings_other_than_dwellings.pdf#page=64"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-156",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 156,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調冷凝水排放",
+    "question": "拉風式空調箱的凝結水盤位於風機上游的負壓區。排水管沒有雜物、坡度正常，但未依設備細部配置水封，運轉時排水口吸氣且盤中積水。何者最應查驗？",
+    "options": [
+      "接上更大的無水封開口。",
+      "封死出水管等待蒸發。",
+      "只換一台更大的風機。",
+      "按工作負壓與設備要求核對水封，驗證運轉中能排水。"
+    ],
+    "answer": 3,
+    "solution": "排水口位於負壓區時，若水封不能抵抗該壓差，空氣可能沿管被吸入，阻礙排水。應依設備要求核對管路與水封尺寸，並實測風機運轉時的排水；停機可排不代表運轉也可排。",
+    "explanation": "排水口位於負壓區時，若水封不能抵抗該壓差，空氣可能沿管被吸入，阻礙排水。應依設備要求核對管路與水封尺寸，並實測風機運轉時的排水；停機可排不代表運轉也可排。",
+    "optionExplanations": [
+      "加大無水封的開口仍可吸氣。",
+      "封住出水口就無從正常排水。",
+      "功率更大的風機沒有消除水封與壓差問題。",
+      "正確：依負壓與水封的壓力條件查驗，正對應現象。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Trane：空調箱負壓凝結水排水細部",
+        "url": "https://www.trane.com/getyourliterature/downLoad.aspx?LON=CLCH-SVX03C-EN&OID=1372430&creditjobNbr=W106858#page=50"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-157",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 157,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱回收型變冷媒流量",
+    "question": "辦公樓過渡季核心區需冷房、外圍區同時需暖房。選用可同時供冷供暖的熱回收型VRF，且負荷和系統條件可用回收模式。其主要優點是？",
+    "options": [
+      "把部分冷房區移出的熱經冷媒系統供給暖房區。",
+      "全棟同一時間只能供冷或供暖。",
+      "先停掉冷房，再開始回收暖房。",
+      "直接把冷房區的回風送入暖房區以取代冷媒。"
+    ],
+    "answer": 0,
+    "solution": "具熱回收能力的系統可使不同室內機在適當工況同時供冷、供暖，冷房區移出的部分熱可經冷媒迴路供暖房區使用，減少從戶外取熱或向戶外排熱的需求，但系統仍需耗電。",
+    "explanation": "具熱回收能力的系統可使不同室內機在適當工況同時供冷、供暖，冷房區移出的部分熱可經冷媒迴路供暖房區使用，減少從戶外取熱或向戶外排熱的需求，但系統仍需耗電。",
+    "optionExplanations": [
+      "正確：利用同時發生的兩類負荷移轉熱量。",
+      "題設型式可同時執行兩種模式。",
+      "停止冷房後無法在題示條件下同時提供回收熱源。",
+      "此為冷媒移轉熱，不以兩區空氣直接混合實現。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE / 美國能源部：VRF同時供冷供暖",
+        "url": "https://www1.eere.energy.gov/buildings/appliance_standards/pdfs/ashrae_presentation_nopr.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-158",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 158,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明與人臉辨識",
+    "question": "服務櫃台水平桌面照度合格，但服務人員與訪客面對面時難以辨識表情。要檢查臉部直接受光不足，最適合補測何項？",
+    "options": [
+      "只測桌面水平照度。",
+      "在臉部代表高度依面向方向測垂直照度。",
+      "只測整層照明消耗的總瓦數。",
+      "只核對燈具相關色溫。"
+    ],
+    "answer": 1,
+    "solution": "照度是相對於受光面描述的。水平桌面並不能代表近似垂直的人臉，所以可依交談位置、代表高度及面向量測垂直照度，再評估配光、陰影與背景。題目沒有假設所有場合都適用同一照度門檻。",
+    "explanation": "照度是相對於受光面描述的。水平桌面並不能代表近似垂直的人臉，所以可依交談位置、代表高度及面向量測垂直照度，再評估配光、陰影與背景。題目沒有假設所有場合都適用同一照度門檻。",
+    "optionExplanations": [
+      "方向不同，水平量測不能代替實際臉部受光。",
+      "正確：量測平面與位置符合交談時的人臉受光問題。",
+      "耗電不能反推出某位置、某方向接到的光。",
+      "色溫反映色調，不反映此處入射光量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "IES：辦公照明與垂直照度",
+        "url": "https://ies.org/fires/circadian-lighting-in-offices-feasibility-boundaries-and-design-trade-offs/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-159",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 159,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲學與曲面聚焦",
+    "question": "表演廳後方硬質凹曲面使反射聲在觀眾席局部集中，該處座位的反射格外強。要針對聚焦而非提高整室音量，何種改善最合理？",
+    "options": [
+      "保留原幾何並增加其反射能量，讓反射自然平均。",
+      "只提高擴音輸出。",
+      "調整問題曲面幾何或散射、吸音，再測受影響座位。",
+      "只提高外牆隔音。"
+    ],
+    "answer": 2,
+    "solution": "特定聲源和座位位置下，硬質凹曲面會使反射路徑局部集中。修改幾何或增加有針對性的散射、局部吸收能改變不利的反射；驗證時應量測受影響座位，而不能只看全室平均音量。",
+    "explanation": "特定聲源和座位位置下，硬質凹曲面會使反射路徑局部集中。修改幾何或增加有針對性的散射、局部吸收能改變不利的反射；驗證時應量測受影響座位，而不能只看全室平均音量。",
+    "optionExplanations": [
+      "維持原聚焦幾何及增加反射可能加重問題。",
+      "擴音輸出不能取消問題表面造成的路徑。",
+      "正確：針對聚焦來源改變反射方向或減少其能量。",
+      "室內反射並非鄰室透聲，外牆隔音不直接處理聚焦。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Penn State：McKinnon Theater凹曲面反射實錄",
+        "url": "https://www.acs.psu.edu/drussell/Demos/McKinnon/McKinnon.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-160",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 160,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內空氣品質與土壤氣體",
+    "question": "既有首層地坪經調查確認，主要氡源為板下土壤氣體。專業方考慮主動式板下減壓，哪項描述最符合其控制原理？",
+    "options": [
+      "令室內比板下更低壓。",
+      "只用一般懸浮粒子濾網便可代替源頭控制。",
+      "提高板下壓力，把土壤氣體由裂縫推進室內。",
+      "使板下集氣區相對室內為負壓，透過獨立路徑排到適當室外位置。"
+    ],
+    "answer": 3,
+    "solution": "主動板下減壓用低壓集氣區攔截地盤中的土壤氣體，並由專用路徑抽排以減少其經地坪縫隙進入室內。這不是刻意將室內變為更低壓，也不是以粒子濾網除氡；完成後仍要依適用程序驗證效果。",
+    "explanation": "主動板下減壓用低壓集氣區攔截地盤中的土壤氣體，並由專用路徑抽排以減少其經地坪縫隙進入室內。這不是刻意將室內變為更低壓，也不是以粒子濾網除氡；完成後仍要依適用程序驗證效果。",
+    "optionExplanations": [
+      "會增加把土壤氣體吸進室內的風險，壓力方向相反。",
+      "一般粒子濾網不能取代對氡氣入口的控制。",
+      "較高板下壓力可能推動氣體進入室內。",
+      "正確：板下減壓與專用排放路徑，對應源頭控制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國EPA：主動式板下抽氣與氡氣減量",
+        "url": "https://19january2021snapshot.epa.gov/sites/static/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

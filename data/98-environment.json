@@ -559,7 +559,7 @@
     "id": "98-environment-10",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "音環境",
     "question": "進行大型音樂廳設計時,有關中頻域之滿席餘響時間的敘述,下列何者適當?",
     "options": [
       "2.5 秒",
@@ -579,7 +579,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -590,13 +590,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "大型滿席音樂廳的中頻餘響",
+    "explanationSummary": "大型音樂廳滿席中頻約2.0秒，是本題的設計量級。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "餘響時間 T₆₀ 是停止聲源後聲級下降60 dB所需時間。交響樂需要反射聲延續以融合，又不可過長而掩蓋快速樂句。題目限定大型滿席及中頻，取2.0秒。觀眾與座椅會吸音，空廳數據、不同樂種和演講廳不能一概套用。",
+    "optionExplanations": [
+      "2.5秒相對偏長，不能不分用途套用。",
+      "2.0秒在本題兼顧延續與音符細節。",
+      "1.5秒相對較乾，可能另適合其他場館或樂種。",
+      "1.0秒較接近需要較短餘響的用途，例如偏向語音清晰的空間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Leo Beranek：音樂廳聲學研究",
+        "url": "https://www.ioa.org.uk/system/files/publications/LL%20BERANEK%20CONCERT%20HALL%20ACOUSTICS%2025%20YEARS%20OF%20EXPERIENCE.pdf"
+      }
+    ]
   },
   {
     "id": "98-environment-11",
@@ -1283,7 +1310,7 @@
     "id": "98-environment-23",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "光環境",
     "question": "明亮的感覺是由輝度決定,而作業時所必須的明亮度由照度來決定,則下列何者正確?",
     "options": [
       "明度越大、照度越大、輝度越大",
@@ -1303,7 +1330,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1314,13 +1341,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "漫反射表面照度與輝度",
+    "explanationSummary": "兩個因子同增，理想漫反射表面的輝度上升。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "把題目的明度理解為材色明暗，較高明度通常對應較高反射率。照度 E 是落到平面的光；輝度 L 表示朝觀察方向的光。理想漫反射近似 L＝ρE／π，反射率與照度同時增加則輝度增加；一增一減必須看乘積，不能僅看其中一個量。",
+    "optionExplanations": [
+      "反射率和照度都升高，ρE乘積增加。",
+      "兩個正因子同時增加，不會讓理想漫反射亮度降低。",
+      "反射率增加而照度降低，結果取決於兩者的變化幅度。",
+      "同為一升一降，不能保證結果一定降低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "CIE：漫反射面照度和輝度",
+        "url": "https://files.cie.co.at/x046_2019/x046-OP73.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "98-environment-24",

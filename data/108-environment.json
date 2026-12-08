@@ -1170,7 +1170,7 @@
     "id": "108-environment-19",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與省水",
     "question": "下列何項設備未達省水標章之規格?",
     "options": [
       "一段式馬桶每次沖水量在6 公升以下",
@@ -1190,7 +1190,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年原題；來源為考試前水利署省水標章各項產品規格。現行器材須核對申請時按規格分級與測試條件。",
     "image": "assets/108-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1201,13 +1201,40 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "馬桶沖水量與水栓流量",
+    "explanationSummary": "兩段式馬桶小號上限為3公升／次，4公升不是符合規格的判斷上限。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "依考試期間水利署的規格表，馬桶用每次沖水量判斷，水龍頭與蓮蓬頭用每分鐘流量判斷。兩段式普級大號上限6、小號3公升，金級大號更低、小號仍3。寫成小號4公升以下會把超過3公升的產品納入，因此選 B。",
+    "optionExplanations": [
+      "考試期間一段式普級馬桶採6公升／次上限。",
+      "4公升上限不合；例如小號沖3.5公升會符合這句話、卻不符合標章。",
+      "原題所列0.5至9公升／分鐘符合當時感應式水龍頭流量項目。",
+      "5至10公升／分鐘是當時題目對應的蓮蓬頭流量範圍，不能拿來核對馬桶。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "水利署：民國107年省水標章產品規格表",
+        "url": "https://web-ws.wra.gov.tw/Download.ashx?icon=..pdf&n=Tm8yMi02X%2BecgeawtOaomeeroF8yMDE4MDUyODE4MDczMS5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS93Y2lzL0ZpbGVzL0Vib29rL05vMjItNl%2FnnIHmsLTmqJnnq6BfMjAxODA1MjgxODA3MzEucGRm#page=2"
+      }
+    ]
   },
   {
     "id": "108-environment-20",
@@ -1348,7 +1375,7 @@
     "id": "108-environment-22",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與通氣",
     "question": "有關存水彎破封之作用原因,下列敘述何者錯誤?",
     "options": [
       "因衛生器具長時間不使用,使封水逐漸喪失之現象稱為蒸發作用",
@@ -1368,7 +1395,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1379,13 +1406,40 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "存水彎破封的機制",
+    "explanationSummary": "交互震盪是封水波動，不等同以正壓推移封水的背壓。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "用造成水封流失的直接原因來分型。靜置水量漸少是蒸發，纖維像導水芯是毛細；器具本身排水造成下游負壓，可出現自行虹吸。背壓指排水管側的正壓推擠封水；吹風或急排造成的來回震盪不能直接認定為單純背壓，故 C 的名詞配對錯。",
+    "optionExplanations": [
+      "長期未用使封水蒸發，並不需要水流或壓差。",
+      "毛髮纖維跨接濕面時，毛細作用可能持續帶走水分。",
+      "震盪可由多種壓力變動引起，與單向的正壓推水不同。",
+      "在同一器具自身排水的前提是自行虹吸；別處排水吸走水封則是誘導虹吸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Heriot-Watt University：建築排水通氣的正負壓暫態與封水損失",
+        "url": "https://researchportal.hw.ac.uk/en/publications/control-and-suppression-of-air-pressure-transients-in-building-dr/"
+      }
+    ]
   },
   {
     "id": "108-environment-23",

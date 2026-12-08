@@ -2178,7 +2178,7 @@
     "id": "100-environment-38",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "有關綠建築室內環境指標之敘述,下列何者錯誤?",
     "options": [
       "病態大樓症候群之症狀在下班後,特別在週末及假日,症狀就會減輕或消失",
@@ -2198,7 +2198,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國100年原題；室內環境子項依當年度分類，現行認證核對其適用版。",
     "image": "assets/100-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2209,13 +2209,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "歷年室內環境指標與病態大樓",
+    "explanationSummary": "當時評分指標並未把溫濕度分布列為獨立項。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "影響舒適的因素不一定就是指定版 EEWH 的評分子項。題年室內環境評估著眼於音環境、光環境、通風換氣與室內建材裝修；不等於另列溫濕度分布。外氣不足、維護欠佳及離開場所後症狀減輕是病態大樓的常見線索，不能單靠一項就確定原因。",
+    "optionExplanations": [
+      "離開疑似環境後症狀減輕是線索，不代表已有診斷。",
+      "換氣不足或維護不佳可使污染物累積。",
+      "FCU多處理室內循環空氣，沒有適當外氣補給仍可能通風不足。",
+      "溫濕度會影響舒適，但不是題年該項獨立評分子項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：綠建築室內環境分類",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=true&key=54&n=861&s=1254"
+      }
+    ]
   },
   {
     "id": "100-environment-39",

@@ -1268,7 +1268,7 @@
     "id": "97-environment-23",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "光環境",
     "question": "學校普通教室之室內平均照度,下列何者最適當?",
     "options": [
       "500 lux",
@@ -1288,7 +1288,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1299,13 +1299,40 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "普通教室作業面照度",
+    "explanationSummary": "普通教室讀寫的桌面平均照度，本題取500 lx。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "題目說普通教室，指桌面讀寫的平均照度，不是走道或黑板某點的垂直照度。500 lx 是這幾個選項中適當的設計值，也是建研所調查使用過的比較基準。工程檢查仍要依適用規範查量測平面、均勻度和眩光。",
+    "optionExplanations": [
+      "500 lx是本題適合普通教室作業面的設計值。",
+      "200 lx較低，不宜用通行空間的照度代替讀寫作業面。",
+      "1,500 lx較接近可能需要更強照明的精細作業，不是全室普通讀寫需求。",
+      "2,000 lx不是愈高愈好，還有眩光和耗能問題。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：課桌面照度調查",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38953"
+      }
+    ]
   },
   {
     "id": "97-environment-24",
@@ -2799,7 +2826,7 @@
     "id": "98-environment-10",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "音環境",
     "question": "進行大型音樂廳設計時,有關中頻域之滿席餘響時間的敘述,下列何者適當?",
     "options": [
       "2.5 秒",
@@ -2819,7 +2846,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -2830,13 +2857,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "大型滿席音樂廳的中頻餘響",
+    "explanationSummary": "大型音樂廳滿席中頻約2.0秒，是本題的設計量級。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "餘響時間 T₆₀ 是停止聲源後聲級下降60 dB所需時間。交響樂需要反射聲延續以融合，又不可過長而掩蓋快速樂句。題目限定大型滿席及中頻，取2.0秒。觀眾與座椅會吸音，空廳數據、不同樂種和演講廳不能一概套用。",
+    "optionExplanations": [
+      "2.5秒相對偏長，不能不分用途套用。",
+      "2.0秒在本題兼顧延續與音符細節。",
+      "1.5秒相對較乾，可能另適合其他場館或樂種。",
+      "1.0秒較接近需要較短餘響的用途，例如偏向語音清晰的空間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Leo Beranek：音樂廳聲學研究",
+        "url": "https://www.ioa.org.uk/system/files/publications/LL%20BERANEK%20CONCERT%20HALL%20ACOUSTICS%2025%20YEARS%20OF%20EXPERIENCE.pdf"
+      }
+    ]
   },
   {
     "id": "98-environment-11",
@@ -3523,7 +3577,7 @@
     "id": "98-environment-23",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "光環境",
     "question": "明亮的感覺是由輝度決定,而作業時所必須的明亮度由照度來決定,則下列何者正確?",
     "options": [
       "明度越大、照度越大、輝度越大",
@@ -3543,7 +3597,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -3554,13 +3608,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "漫反射表面照度與輝度",
+    "explanationSummary": "兩個因子同增，理想漫反射表面的輝度上升。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "把題目的明度理解為材色明暗，較高明度通常對應較高反射率。照度 E 是落到平面的光；輝度 L 表示朝觀察方向的光。理想漫反射近似 L＝ρE／π，反射率與照度同時增加則輝度增加；一增一減必須看乘積，不能僅看其中一個量。",
+    "optionExplanations": [
+      "反射率和照度都升高，ρE乘積增加。",
+      "兩個正因子同時增加，不會讓理想漫反射亮度降低。",
+      "反射率增加而照度降低，結果取決於兩者的變化幅度。",
+      "同為一升一降，不能保證結果一定降低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "CIE：漫反射面照度和輝度",
+        "url": "https://files.cie.co.at/x046_2019/x046-OP73.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "98-environment-24",
@@ -9011,7 +9092,7 @@
     "id": "100-environment-38",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "有關綠建築室內環境指標之敘述,下列何者錯誤?",
     "options": [
       "病態大樓症候群之症狀在下班後,特別在週末及假日,症狀就會減輕或消失",
@@ -9031,7 +9112,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國100年原題；室內環境子項依當年度分類，現行認證核對其適用版。",
     "image": "assets/100-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -9042,13 +9123,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "歷年室內環境指標與病態大樓",
+    "explanationSummary": "當時評分指標並未把溫濕度分布列為獨立項。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "影響舒適的因素不一定就是指定版 EEWH 的評分子項。題年室內環境評估著眼於音環境、光環境、通風換氣與室內建材裝修；不等於另列溫濕度分布。外氣不足、維護欠佳及離開場所後症狀減輕是病態大樓的常見線索，不能單靠一項就確定原因。",
+    "optionExplanations": [
+      "離開疑似環境後症狀減輕是線索，不代表已有診斷。",
+      "換氣不足或維護不佳可使污染物累積。",
+      "FCU多處理室內循環空氣，沒有適當外氣補給仍可能通風不足。",
+      "溫濕度會影響舒適，但不是題年該項獨立評分子項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：綠建築室內環境分類",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=true&key=54&n=861&s=1254"
+      }
+    ]
   },
   {
     "id": "100-environment-39",
@@ -12957,7 +13065,7 @@
     "id": "102-environment-24",
     "year": 102,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "有關空調設備之敘述,下列何者錯誤?",
     "options": [
       "空調區劃可依空間之使用時間帶而被採用",
@@ -12977,7 +13085,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -12988,13 +13096,40 @@
     "originalQuestionLabel": "102 年建築環境控制｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空調分區與頂層設備隔振",
+    "explanationSummary": "頂層機房便於排氣的情況，不表示更容易隔音及隔振。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "分區可配合不同使用時段，超高層也可分段設置設備。頂層機房隔振要檢查樓板剛度、機座、管線剛性連接和鄰近使用，並非靠近戶外即可解決。蒸氣壓縮循環從蒸發器讀起依序是蒸發吸熱、壓縮升壓、冷凝放熱、膨脹降壓。",
+    "optionExplanations": [
+      "按時段分開供冷，可避免空置區不必要運轉。",
+      "中間設備層可做分段配管，並非所有高層必採。",
+      "排氣方向與結構傳音、設備振動是兩種問題，頂層不會自動消除後者。",
+      "依流向自蒸發器起讀，所列循環次序正確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築環境控制原題",
+        "url": "assets/102-environment/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE：設備噪音與振動控制",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/a23_ch49/a23_ch49_si.aspx"
+      }
+    ]
   },
   {
     "id": "102-environment-25",
@@ -13682,7 +13817,7 @@
     "id": "102-environment-36",
     "year": 102,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "昇降設備",
     "question": "有關昇降機之機坑,下列何者是非必要的?",
     "options": [
       "地面以下應為防水構造",
@@ -13702,7 +13837,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國102年原題；按各選項的適用條件理解設備編第112條，現行工程另核對適用規定。",
     "image": "assets/102-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -13713,13 +13848,40 @@
     "originalQuestionLabel": "102 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "相鄰機坑分隔與構造",
+    "explanationSummary": "相鄰昇降機機坑要隔開，但條文未指定一律用RC牆。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "設備編第112條分別規範地下機坑防水、坑下另作使用時的坑底強度、具一定深度的固定爬梯，以及各機坑的分隔。官方 C 的錯是把分隔要求直接等同於唯一材料；原題簡述的強度和爬梯在實務仍需查其適用條件。",
+    "optionExplanations": [
+      "地面以下機坑依法要做防水。",
+      "坑下另有使用時，坑底強度須能抵抗機廂衝擊。",
+      "法規要求隔開，沒有指定只能用鋼筋混凝土牆。",
+      "固定爬梯的條文門檻為機坑深度達1.4 m。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築環境控制原題",
+        "url": "assets/102-environment/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築設備編第112條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=112"
+      }
+    ]
   },
   {
     "id": "102-environment-37",
@@ -15470,7 +15632,7 @@
     "id": "103-environment-25",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "旅館或醫院建築物的使用需求,需要同時都能夠有冰水、熱水的供應,下列何種冷凍機最適合這樣的任務?",
     "options": [
       "往復式冷凍機",
@@ -15490,7 +15652,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -15501,13 +15663,40 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "可同時供冷熱的吸收式冷溫水機",
+    "explanationSummary": "吸收式有可供冷及供熱的機型，仍要核對具體機型能否同時輸出。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "旅館、醫院可能同時需要空調冰水與洗浴熱水。可選有並行供應設計的吸收式冷溫水機，核對雙側出水溫度和容量。這是題目想辨認的設備功能，不表示一般吸收式都可同時出水；其他循環若另設合宜熱回收，在工程上也可能滿足需求。",
+    "optionExplanations": [
+      "往復式只說明壓縮機機構，不能據以保證冷熱同時輸出。",
+      "離心式一般用於冰水機，還需另核對是否具備熱回收。",
+      "吸收式冷溫水機有符合題意的並行供應機型，仍以產品能力為準。",
+      "迴轉式也是機構名稱，與是否有同時輸出功能不是同一層級。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "YORK：雙效直燃吸收式冷溫水機",
+        "url": "https://www.york.com/products-and-solutions/chilled-water-systems/absorption-chillers/yhau_cg_ap/yhau-cg-ca-double-effect-direct-fired-chiller-heaters"
+      }
+    ]
   },
   {
     "id": "103-environment-26",
@@ -20428,7 +20617,7 @@
     "id": "105-environment-24",
     "year": 105,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "電氣與消防",
     "question": "關於發電機的設置,下列敘述何者錯誤?",
     "options": [
       "一般建築設置之發電機,至少需根據緊急用電設備的容量來決定發電機的容量",
@@ -20448,7 +20637,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國105年原題；實務須再按場所與系統適用的消防設備標準及專章核對。",
     "image": "assets/105-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -20459,13 +20648,40 @@
     "originalQuestionLabel": "105 年建築環境控制｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急發電機容量及機房位置",
+    "explanationSummary": "不是離負載中心愈遠愈安全，還要一起看壓降、消防與通風排氣。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "緊急發電配合緊急負載、啟動突波及有效動作時間選擇。遠離負載會增加幹線長度及壓降，不能因此就視為較安全。依消防設備設置標準第38條，一般室內消防栓的緊急電源至少供有效動作30分鐘；若工程另適用特定場所專章，須確認其要求。",
+    "optionExplanations": [
+      "緊急負載決定選用容量，仍要核對啟動負荷。",
+      "第38條要求一般室內消防栓緊急電源可有效動作30分鐘以上。",
+      "並無一概宜遠離負載中心的原則，機房選址應綜合條件。",
+      "良好通風與引擎排氣確是機房選址需要考量的條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築環境控制原題",
+        "url": "assets/105-environment/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：各類場所消防安全設備設置標準第38條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=38"
+      }
+    ]
   },
   {
     "id": "105-environment-25",
@@ -22686,7 +22902,7 @@
     "id": "106-environment-19",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與污水",
     "question": "有關建築污水處理設備之敘述,下列何者錯誤?",
     "options": [
       "單獨處理方式為單獨處理廁所所產生之污水,而不包括廚房、浴室等雜排水",
@@ -22706,7 +22922,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -22717,13 +22933,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "氧化槽與不同污水處理單元",
+    "explanationSummary": "氧化槽不是把腐敗槽、滴濾床和滲透設施全部合稱的設備。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "先分進流水來源，再分生物處理單元：單獨與合併處理談哪些排水進入系統；曝氣、滴濾與滲透則是操作原理不同的單元。接觸氧化靠槽內附著微生物及供氧處理；滴濾床的污水灑到濾材，地下滲透則不等於槽內氧化。原題 C 把不同工序一概當成氧化槽的必備組成。",
+    "optionExplanations": [
+      "單獨方式僅以廁所污水為對象，不合併所列雜排水。",
+      "合併方式將廁所污水和相應雜排水一起處理。",
+      "灑水濾床及地下滲透不等於接觸氧化的槽內單元，不能列為所有氧化槽的必要組成。",
+      "延長曝氣法透過較長的曝氣及污泥齡維持處理，增大曝氣容量是題意所描述的做法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：污水處理方法定義與設施原理",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/88"
+      }
+    ]
   },
   {
     "id": "106-environment-20",
@@ -23175,7 +23418,7 @@
     "id": "106-environment-28",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與通風",
     "question": "航站大廳的空調出風口設計以下列何種出風口最適合?",
     "options": [
       "誘導式出風口",
@@ -23195,7 +23438,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -23206,13 +23449,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高挑空間送風射程",
+    "explanationSummary": "航站挑高大廳的題意是用方向集中的長射程送風。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "出風口離使用區遠時，首先要確定送風能到達目標區，再驗證終端風速、噪音與冷熱浮力。依原題分類，軸流式是朝主軸定向送風的選項，可對照長射程噴嘴的原理。這不是指任何軸流風扇都可當風口；實際設計須查產品射程並避開直接強風。",
+    "optionExplanations": [
+      "誘導式重視捲吸和混合，不是此題所指的定向長射程選項。",
+      "槽線式常呈線狀或貼頂分布，不能只憑外形保證遠端或下方送風。",
+      "定向射流對應高挑大跨距的題意，須再校核氣流末端。",
+      "廣角擴散可覆蓋近區，但向多方向分散不等於沿軸有足夠遠射程。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：室內空氣分布設備與長射程噴嘴",
+        "url": "https://handbook.ashrae.org/handbooks/S20/SI/S20_Ch20/S20_ch20_si.aspx"
+      }
+    ]
   },
   {
     "id": "106-environment-29",
@@ -25826,7 +26096,7 @@
     "id": "107-environment-30",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "有關輸送設備之敘述,下列何者錯誤?",
     "options": [
       "辦公大樓電梯等候時間一般低於集合住宅",
@@ -25846,7 +26116,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -25857,13 +26127,40 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空中梯廳與電梯井疊置",
+    "explanationSummary": "空中梯廳讓不同高度的區內電梯疊置，降低下部核心的井道需求。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "超高層若各分區的電梯都從地面直達，許多井道仍須通過下部樓層。空中梯廳先用接駁梯把乘客送到轉乘層，高區區內梯可以只存在於高區；同一核心位置甚至可在不同高度重複使用。B 把相對減省井道的方向倒過來。其他選項屬常見設計或運轉條件，不宜當成絕對性能保證。",
+    "optionExplanations": [
+      "辦公尖峰集中，通常採比集合住宅更短的設計等候目標。",
+      "空中梯廳可避免每一高區電梯都貫穿低層，題目敘述反向。",
+      "雙層車廂可同站同時服務相鄰兩層，在停站及配對合適時可縮短一周，不是無條件縮短。",
+      "購物人流連續時，扶梯不必等車廂到站，有較高的連續輸送能力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "CTBUH：Ping An Finance Center 電梯井及空中梯廳實例",
+        "url": "https://global.ctbuh.org/resources/papers/2232-Malott_2014_DesigningChinasTallestDNAofthePingAnFinanceCenter.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "107-environment-31",
@@ -26189,7 +26486,7 @@
     "id": "107-environment-36",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "綠化量指標中總二氧化碳固定量基準值 TCO2c=1.5×(0.5×A’×β),其中 β 為單位綠地 CO2 固定量基準(kg/m²),依使用分區或用地而有所不同,故當進行校園規劃設計時,應選用β 值為何?",
     "options": [
       "300(kg/ m²)",
@@ -26209,7 +26506,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "依原題年度的學校用地分類與綠化量公式。實務依申請所適用的手冊及建築基地綠化規範版本核對。",
     "image": "assets/107-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -26220,13 +26517,40 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "校園綠化量基準值",
+    "explanationSummary": "依本題採用的分類，學校用地 β＝500 kg/m²。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "β 是用地類別查表值，不是由校園已有的樹種或基地面積反算。題目指定學校用地，查表先取500 kg/m²；再乘以題給的1.5、0.5和有效面積 A′ 才得到固定量基準。題目只問 β，不用把面積乘進答案。",
+    "optionExplanations": [
+      "300是該歷史分類中的商業、工業用地基準，不是學校。",
+      "400是該比較表的一般基地分類數值，不是學校。",
+      "學校用地採500 kg/m²，單位是每平方米的基準。",
+      "600不是本題用地對照表中的校園基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：綠化量附表及β分類",
+        "url": "https://gazette.nat.gov.tw/egFront/fileView.do?fileName=0369f1184f54e94a705e472c6bdc8746bf2530f119147a270ae6ae850feaa55f7d145786744089a8&fileType=fileroot#page=6"
+      }
+    ]
   },
   {
     "id": "107-environment-37",
@@ -27643,7 +27967,7 @@
     "id": "108-environment-19",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與省水",
     "question": "下列何項設備未達省水標章之規格?",
     "options": [
       "一段式馬桶每次沖水量在6 公升以下",
@@ -27663,7 +27987,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年原題；來源為考試前水利署省水標章各項產品規格。現行器材須核對申請時按規格分級與測試條件。",
     "image": "assets/108-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -27674,13 +27998,40 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "馬桶沖水量與水栓流量",
+    "explanationSummary": "兩段式馬桶小號上限為3公升／次，4公升不是符合規格的判斷上限。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "依考試期間水利署的規格表，馬桶用每次沖水量判斷，水龍頭與蓮蓬頭用每分鐘流量判斷。兩段式普級大號上限6、小號3公升，金級大號更低、小號仍3。寫成小號4公升以下會把超過3公升的產品納入，因此選 B。",
+    "optionExplanations": [
+      "考試期間一段式普級馬桶採6公升／次上限。",
+      "4公升上限不合；例如小號沖3.5公升會符合這句話、卻不符合標章。",
+      "原題所列0.5至9公升／分鐘符合當時感應式水龍頭流量項目。",
+      "5至10公升／分鐘是當時題目對應的蓮蓬頭流量範圍，不能拿來核對馬桶。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "水利署：民國107年省水標章產品規格表",
+        "url": "https://web-ws.wra.gov.tw/Download.ashx?icon=..pdf&n=Tm8yMi02X%2BecgeawtOaomeeroF8yMDE4MDUyODE4MDczMS5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS93Y2lzL0ZpbGVzL0Vib29rL05vMjItNl%2FnnIHmsLTmqJnnq6BfMjAxODA1MjgxODA3MzEucGRm#page=2"
+      }
+    ]
   },
   {
     "id": "108-environment-20",
@@ -27821,7 +28172,7 @@
     "id": "108-environment-22",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與通氣",
     "question": "有關存水彎破封之作用原因,下列敘述何者錯誤?",
     "options": [
       "因衛生器具長時間不使用,使封水逐漸喪失之現象稱為蒸發作用",
@@ -27841,7 +28192,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -27852,13 +28203,40 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "存水彎破封的機制",
+    "explanationSummary": "交互震盪是封水波動，不等同以正壓推移封水的背壓。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "用造成水封流失的直接原因來分型。靜置水量漸少是蒸發，纖維像導水芯是毛細；器具本身排水造成下游負壓，可出現自行虹吸。背壓指排水管側的正壓推擠封水；吹風或急排造成的來回震盪不能直接認定為單純背壓，故 C 的名詞配對錯。",
+    "optionExplanations": [
+      "長期未用使封水蒸發，並不需要水流或壓差。",
+      "毛髮纖維跨接濕面時，毛細作用可能持續帶走水分。",
+      "震盪可由多種壓力變動引起，與單向的正壓推水不同。",
+      "在同一器具自身排水的前提是自行虹吸；別處排水吸走水封則是誘導虹吸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Heriot-Watt University：建築排水通氣的正負壓暫態與封水損失",
+        "url": "https://researchportal.hw.ac.uk/en/publications/control-and-suppression-of-air-pressure-transients-in-building-dr/"
+      }
+    ]
   },
   {
     "id": "108-environment-23",
@@ -41289,7 +41667,7 @@
     "id": "113-environment-24",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給水設備",
     "question": "有關給水水壓,下列敘述何者錯誤?",
     "options": [
       "給水器具適用水壓為1.0~3.0 kg/cm²",
@@ -41309,7 +41687,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國113年考題的設備選項；設計最低壓力、產品適用壓力和配水區最高壓力並非同一概念。",
     "image": "assets/113-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -41320,13 +41698,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "供水壓力的上下限",
+    "explanationSummary": "不能把0.7 kgf/cm²當成蓮蓬頭一律不許超過的最高壓力。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "選項混用了設備啟動或正常供水所需的壓力與供水上限。技術規範以最低供水水壓為設計起點，直接沖洗閥另有較高最低值；蓮蓬頭實際操作壓力要看器具規格和尖峰壓力損失。某參考供水值不能直接冒充所有蓮蓬頭的最高水壓，因此原卷選 C。",
+    "optionExplanations": [
+      "此區間是題目沿用的器具常用供水經驗值，不是替所有產品訂統一上下限。",
+      "若採直接沖洗閥，相關規範的最低壓力是1.0 kgf/cm²。",
+      "將0.7 kgf/cm²當成最高限值，混淆操作需求和壓力上限。",
+      "這是題目所用的住宅配水設計參考值，還應以設備及實案分區條件核算。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：建築物給水排水設備設計技術規範3.4.4",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1090811791a.pdf#page=18"
+      }
+    ]
   },
   {
     "id": "113-environment-25",
@@ -42453,7 +42858,7 @@
     "id": "114-environment-01",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱環境",
     "question": "關於熱舒適指標PMV-PPD 評價法,下列敘述何者錯誤?",
     "options": [
       "熱舒適感知主要由皮膚溫度以及汗水產生率決定",
@@ -42473,7 +42878,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -42484,13 +42889,40 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "PMV與人體熱平衡",
+    "explanationSummary": "熱舒適不能只用皮膚溫和汗量概括；PMV需考量六個輸入。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "PMV 預測一群人的平均冷熱感，計算使用環境四因子（空氣溫度、平均輻射溫度、氣流速度、濕度）和人體兩因子（活動量、衣著熱阻）。皮膚溫與排汗是模型內的生理量，在特定代謝與接近熱中性時可描述熱平衡，不能變成普遍只靠兩項判定舒適的結論。PPD再由PMV估算群體不滿意比例。",
+    "optionExplanations": [
+      "把有條件的生理關係概括成通用舒適判準，忽略熱平衡的六項輸入。",
+      "人對熱環境的感受是主觀的，模型預測群體平均。",
+      "活動量固定時，PMV與人體熱負荷成比例；比例係數本身會隨代謝率改變。",
+      "衣著過厚可能超出評估方法適用範圍，不能直接外推。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 1,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：熱舒適中的六因素與PMV模型",
+        "url": "https://handbook.ashrae.org/handbooks/F25/IP/F25_Ch09/F25_Ch09_ip.aspx"
+      }
+    ]
   },
   {
     "id": "114-environment-02",

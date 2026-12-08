@@ -1268,7 +1268,7 @@
     "id": "97-environment-23",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "光環境",
     "question": "學校普通教室之室內平均照度,下列何者最適當?",
     "options": [
       "500 lux",
@@ -1288,7 +1288,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1299,13 +1299,40 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "普通教室作業面照度",
+    "explanationSummary": "普通教室讀寫的桌面平均照度，本題取500 lx。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "題目說普通教室，指桌面讀寫的平均照度，不是走道或黑板某點的垂直照度。500 lx 是這幾個選項中適當的設計值，也是建研所調查使用過的比較基準。工程檢查仍要依適用規範查量測平面、均勻度和眩光。",
+    "optionExplanations": [
+      "500 lx是本題適合普通教室作業面的設計值。",
+      "200 lx較低，不宜用通行空間的照度代替讀寫作業面。",
+      "1,500 lx較接近可能需要更強照明的精細作業，不是全室普通讀寫需求。",
+      "2,000 lx不是愈高愈好，還有眩光和耗能問題。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：課桌面照度調查",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38953"
+      }
+    ]
   },
   {
     "id": "97-environment-24",

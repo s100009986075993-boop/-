@@ -1893,7 +1893,7 @@
     "id": "107-environment-30",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "有關輸送設備之敘述,下列何者錯誤?",
     "options": [
       "辦公大樓電梯等候時間一般低於集合住宅",
@@ -1913,7 +1913,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1924,13 +1924,40 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空中梯廳與電梯井疊置",
+    "explanationSummary": "空中梯廳讓不同高度的區內電梯疊置，降低下部核心的井道需求。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "超高層若各分區的電梯都從地面直達，許多井道仍須通過下部樓層。空中梯廳先用接駁梯把乘客送到轉乘層，高區區內梯可以只存在於高區；同一核心位置甚至可在不同高度重複使用。B 把相對減省井道的方向倒過來。其他選項屬常見設計或運轉條件，不宜當成絕對性能保證。",
+    "optionExplanations": [
+      "辦公尖峰集中，通常採比集合住宅更短的設計等候目標。",
+      "空中梯廳可避免每一高區電梯都貫穿低層，題目敘述反向。",
+      "雙層車廂可同站同時服務相鄰兩層，在停站及配對合適時可縮短一周，不是無條件縮短。",
+      "購物人流連續時，扶梯不必等車廂到站，有較高的連續輸送能力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "CTBUH：Ping An Finance Center 電梯井及空中梯廳實例",
+        "url": "https://global.ctbuh.org/resources/papers/2232-Malott_2014_DesigningChinasTallestDNAofthePingAnFinanceCenter.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "107-environment-31",
@@ -2256,7 +2283,7 @@
     "id": "107-environment-36",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "綠化量指標中總二氧化碳固定量基準值 TCO2c=1.5×(0.5×A’×β),其中 β 為單位綠地 CO2 固定量基準(kg/m²),依使用分區或用地而有所不同,故當進行校園規劃設計時,應選用β 值為何?",
     "options": [
       "300(kg/ m²)",
@@ -2276,7 +2303,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "依原題年度的學校用地分類與綠化量公式。實務依申請所適用的手冊及建築基地綠化規範版本核對。",
     "image": "assets/107-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2287,13 +2314,40 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "校園綠化量基準值",
+    "explanationSummary": "依本題採用的分類，學校用地 β＝500 kg/m²。",
+    "explanationBatch": "2026-12-07-61",
+    "solution": "β 是用地類別查表值，不是由校園已有的樹種或基地面積反算。題目指定學校用地，查表先取500 kg/m²；再乘以題給的1.5、0.5和有效面積 A′ 才得到固定量基準。題目只問 β，不用把面積乘進答案。",
+    "optionExplanations": [
+      "300是該歷史分類中的商業、工業用地基準，不是學校。",
+      "400是該比較表的一般基地分類數值，不是學校。",
+      "學校用地採500 kg/m²，單位是每平方米的基準。",
+      "600不是本題用地對照表中的校園基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：綠化量附表及β分類",
+        "url": "https://gazette.nat.gov.tw/egFront/fileView.do?fileName=0369f1184f54e94a705e472c6bdc8746bf2530f119147a270ae6ae850feaa55f7d145786744089a8&fileType=fileroot#page=6"
+      }
+    ]
   },
   {
     "id": "107-environment-37",
