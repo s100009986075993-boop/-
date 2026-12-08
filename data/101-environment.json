@@ -1671,7 +1671,7 @@
     "id": "101-environment-29",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "有關建築消防火警探測器之敘述,下列何者正確?",
     "options": [
       "差動式探測器,當裝置點溫度達到探測器定格溫度時即行動作",
@@ -1691,7 +1691,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國101年題目所據建築設備編；本題考點與2026-12-08查得之條文相同。實案依設備型式及消防適用條文檢討。",
     "image": "assets/101-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1702,13 +1702,44 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "定溫、差動、補償與偵煙",
+    "explanationSummary": "偵煙可用煙霧造成的遮光程度來判斷，不是感測溫升。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "定溫型看絕對溫度；差動型主要看升溫速率；補償式兼具差動與定溫性能；光電偵煙則可利用煙對光束的遮蔽或散射。本題選項B對應以裝置點的遮光程度描述偵煙，不代表所有現代偵煙裝置都採用相同的光學原理。",
+    "optionExplanations": [
+      "到特定溫度後觸發是定溫型。",
+      "以煙霧造成的遮光程度判斷，符合題意。",
+      "補償式是差動加定溫，不是加偵煙。",
+      "膨脹或熱電偶感測熱，不等於以光學機制偵煙。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築設備編第67條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=67"
+      },
+      {
+        "title": "全國法規資料庫：建築設備編沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070117"
+      }
+    ]
   },
   {
     "id": "101-environment-30",
@@ -1941,7 +1972,7 @@
     "id": "101-environment-35",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "有關日常節能指標之敘述,下列何者錯誤?",
     "options": [
       "辦公建築開窗率最好在35%以下,住家開窗率最好在25%以下",
@@ -1961,7 +1992,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "按民國101年原題判讀；選項的照明器材及開口建議不是現行通用強制規定。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1972,13 +2003,40 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "儲冰移峰與全天電量",
+    "explanationSummary": "夜間製冰及白天融冰可移轉尖峰用電，但不保證全天總用電一定較低。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "儲冰系統可在離峰時先製冰，白天再融冰供冷，因此有機會下降尖峰需量及分時電費。製冰需較低蒸發溫度，可能降低冷凍機效率，還有泵送與蓄冷損失，故不能把尖峰 kW 或電費的減少等同於 kWh 必然下降。",
+    "optionExplanations": [
+      "限制不利開口有助降低窗面得熱，該比例非現行通用門檻。",
+      "降低水平天窗熱穿透有助降低冷房負荷。",
+      "將尖峰轉移錯當成總用電必然下降。",
+      "是題年高挑空照明的高效率光源對策，現行可考慮適當LED。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：蓄熱與蓄冷技術",
+        "url": "https://www.energy.gov/sites/default/files/2021/03/f83/Thermal_Energy_Storage_Fact_Sheet.pdf"
+      }
+    ]
   },
   {
     "id": "101-environment-36",
@@ -2070,7 +2128,7 @@
     "id": "101-environment-38",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "下列何種中央空調水冷式系統構件,其耗能比例最高?",
     "options": [
       "冷卻水塔",
@@ -2090,7 +2148,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2101,13 +2159,40 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水冷式中央空調用能",
+    "explanationSummary": "典型水冷式中央空調最大用電設備是冷凍主機。",
+    "explanationBatch": "2026-12-07-45",
+    "solution": "冷凍主機藉壓縮機推動冷媒循環，把冰水吸收的熱移往冷凝側。冷卻水塔排熱，送風機送空氣，冰水泵送冰水，三者也需耗電。題目問典型構成；若要判斷實際比例，須量測或估算各設備的效率、控制、負荷及運轉時數。",
+    "optionExplanations": [
+      "水塔通常以風機促進排熱，非典型最大耗能者。",
+      "送風能耗與風量、壓力損失等有關，通常低於冷凍主機。",
+      "冷凍主機的壓縮循環是主要電力負荷。",
+      "冰水泵促進水循環，但非題據典型最大負荷。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部能源局：政府機關辦公室節能技術手冊",
+        "url": "https://member.hvac-net.org.tw/menu/download/AH03.pdf#page=69"
+      }
+    ]
   },
   {
     "id": "101-environment-39",
