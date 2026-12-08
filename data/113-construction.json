@@ -851,7 +851,7 @@
     "id": "113-construction-16",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "永續建材",
     "question": "下列何者不屬於我國「高性能防音綠建材」標章的吸音建材範疇?",
     "options": [
       "玻璃棉",
@@ -871,7 +871,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國113年考題；依當時高性能防音綠建材分類，現行個別產品之評定須查申請版本。",
     "image": "assets/113-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -882,13 +882,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "吸音及衝擊音隔離",
+    "explanationSummary": "橡膠緩衝材的標章性能屬衝擊音隔音，不是空氣吸音。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "吸音材降低室內反射聲，常以吸音係數判讀；孔洞或纖維可幫助耗散聲能。橡膠緩衝材在地坪構造中利用彈性隔開撞擊源與樓板，著重減少固體傳聲；動態剛性是該類評定項目。材料能列入類別不表示任一產品都通過標章。",
+    "optionExplanations": [
+      "玻璃棉纖維孔隙可耗散聲能，屬吸音範疇。",
+      "不屬：橡膠緩衝材在此標章系統歸入衝擊音隔音性能。",
+      "穿孔鋁板可搭配空腔和吸音背材形成吸音構造。",
+      "礦纖板的多孔纖維通常用作吸音材。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：高性能防音綠建材橡膠緩衝材評定",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=true&key=93&n=861&s=2430"
+      }
+    ]
   },
   {
     "id": "113-construction-17",
@@ -1120,7 +1147,7 @@
     "id": "113-construction-21",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨鋼筋混凝土",
     "question": "有關鋼骨鋼筋混凝土構造(SRC 造),下列敘述何者最不恰當?",
     "options": [
       "一般而言,SRC 構材的勁度比 S 造之構材為大,有助於降低構材的變形量與減少建築物整體的側向位移",
@@ -1140,7 +1167,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1151,13 +1178,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SRC包覆、淨距與主筋",
+    "explanationSummary": "不能為了傳力將主筋與鋼骨緊貼，須保留灌置及握裹所需的淨距。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "包覆型SRC藉鋼骨、鋼筋與混凝土共同受力。混凝土包覆可增加勁度並約束鋼板局部挫屈，但須有適切的配置與填實。主筋應留淨距和保護層；剪力由不同組件依規範分擔，箍筋數量仍須個案設計。",
+    "optionExplanations": [
+      "在可比的配置及載重下，混凝土包覆可提高構材勁度。",
+      "包覆與適當圍束可抑制鋼骨局部挫屈，施工缺失會削弱效果。",
+      "錯誤：緊貼鋼骨不利混凝土充填與握裹，並非正確傳力細部。",
+      "題意指鋼骨能分擔剪力；不得延伸成所有SRC梁的箍筋必少於RC梁。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：鋼骨鋼筋混凝土構造施工規範",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/10008054682.pdf#page=12"
+      }
+    ]
   },
   {
     "id": "113-construction-22",
@@ -1407,7 +1461,7 @@
     "id": "113-construction-26",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "木構造建築中,關於柱樑系統(或樑柱構架、軸組式)的房屋,下列敘述何者錯誤?",
     "options": [
       "與承重牆系統相較,柱樑系統設計自由度與改修的彈性較高",
@@ -1427,7 +1481,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1438,13 +1492,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "軸組柱腳與上拔傳力",
+    "explanationSummary": "柱腳須有連續抗拔路徑，不能把不用金屬接合視為設計原則。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "柱梁承重可讓平面隔間較有調整彈性，但仍須保護承重與抗側力構件。可靠的接頭可傳遞設計力，斜撐或經設計的牆體可抵抗側力。柱底須查剪力、上拔及耐久等；金屬錨定件並未被排除。",
+    "optionExplanations": [
+      "柱梁承重能減少對部分隔牆的依賴，修改仍應檢核抗側構件。",
+      "經設計的鋼板與螺栓可作為接頭零件。",
+      "斜撐或可有效傳力的牆體能增進抗側能力。",
+      "錯誤：不應為增加變形而刻意取消柱腳錨定金屬件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築構造編木構造柱腳鐵件與錨定",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "113-construction-27",
@@ -2053,7 +2134,7 @@
     "id": "113-construction-38",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨鋼筋混凝土",
     "question": "關於鋼骨鋼筋混凝土(SRC)的柱、樑構件及其主筋,下列敘述何者正確?",
     "options": [
       "主筋的中心距係依鋼筋直徑的倍數和粗粒料粒徑等檢討",
@@ -2073,7 +2154,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2084,13 +2165,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "主筋連續與有效錨定",
+    "explanationSummary": "不能動員所需應力的未連續或未錨定鋼筋，不能按完整主筋計入強度。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "梁柱接頭的主筋須有可靠的傳力路徑。既未連續通過接頭、又未適當錨定的筋，即使物理上放在斷面內，也不得作有效主筋計算。鋼筋間距請區分淨距與中心距；經檢核的特殊腹板穿孔不代表允許主筋穿過鋼骨翼板。",
+    "optionExplanations": [
+      "供混凝土充填的規定以淨距判定，不能將中心距直接代入。",
+      "正確：未取得有效傳力的補助筋不計入構材強度。",
+      "角隅配置是矩形件的相關原則，不代表梁只需上下各一根。",
+      "腹板的特定開孔須檢核；不能把主筋穿鋼骨翼板作一般方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：鋼骨鋼筋混凝土構造施工規範主筋配置及錨定",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/10008054682.pdf#page=12"
+      }
+    ]
   },
   {
     "id": "113-construction-39",
@@ -3288,7 +3396,7 @@
     "id": "113-construction-61",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "某建築師依據公寓大廈防墜設施設置原則,針對既有集合住宅某住戶之居室的水平式推拉窗戶,進行防墜圍籬的規劃,下列檢討內容何者合乎前述設置原則之規定?",
     "options": [
       "防墜圍籬材料採用鋼索時,其間距的最大拉寬不得大於10 公分",
@@ -3308,7 +3416,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國113年考題；依公寓大廈防墜設施設置原則第2、4點，及公寓大廈管理條例第8條。",
     "image": "assets/113-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3319,13 +3427,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "既有住宅推拉窗防墜圍籬",
+    "explanationSummary": "鋼索間距的最大拉寬不得大於10公分。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "水平推拉窗可依開啟限制或防墜格柵與圍籬設計，題幹指定鋼索圍籬。設置原則第2及第4點要求最大拉寬不超過10公分、鋼索抗拉強度大於140 kgf，且不得設水平橫條；並依公寓大廈管理條例保持逃生，不突出外牆面。",
+    "optionExplanations": [
+      "正確：查驗的是受拉後的最大間距，不只是靜態圖面的排距。",
+      "不得另外加設可形成攀爬條件的水平式橫條。",
+      "規定為大於140 kgf，而非大於100 kgf。",
+      "規定是不突出外牆面及不妨礙逃生，不是任何情況一律只能裝在窗內側。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 10,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：公寓大廈防墜設施設置原則第2、4點",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/1424"
+      }
+    ]
   },
   {
     "id": "113-construction-62",
@@ -3600,7 +3735,7 @@
     "id": "113-construction-67",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "木構造建築之防蟻工法依白蟻種類、鄰接建築物蝕害程度、周圍環境及建地條件上有所不同,下列施工方式何者無法有效防治白蟻?",
     "options": [
       "廚房、浴室及洗臉台等之排水周圍部分,盡可能集中,使其構材成為不會濕潤之構造",
@@ -3620,7 +3755,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3631,13 +3766,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木構防蟻與潮氣控制",
+    "explanationSummary": "不應在木地板下用植被吸引白蟻；要減少入侵與潮濕條件。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "木構防蟻要一併考慮與土壤接近處、易潮濕點、隱蔽構件及連續入侵路徑。通風、讓構件與潮濕介面分離及適當防蟻處理能降低風險；植被或留存有機物做誘集不能視為本題有效的防治細部。",
+    "optionExplanations": [
+      "排水設施集中便於防漏、檢查，重點是降低構件受潮。",
+      "合理分離木地檻與易潮基礎介面，可降低受潮與侵入風險；仍須配合核准細部。",
+      "錯誤：鋪植被吸引白蟻不能當成木造防蟻策略。",
+      "對適合通風的構造，換氣減少水分滯留；不能單獨取代必要防蟻阻隔。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 11,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：木構造設計施工技術規範第8章防蟻",
+        "url": "https://www.nlma.gov.tw/uploads/files/e6febf42376440f1c693e1393b03d8bd.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "113-construction-68",
@@ -4130,7 +4292,7 @@
     "id": "113-construction-76",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "金屬材料",
     "question": "若有一棟位於海邊(高鹽害環境、高度日曬)的私人豪宅別墅,其外牆及屋頂指定採用金屬板材料, 下列何種金屬材料最符合需求?",
     "options": [
       "鐵",
@@ -4150,7 +4312,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4161,13 +4323,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "海岸金屬外裝耐蝕",
+    "explanationSummary": "四種材料中，重鹽害且耐蝕優先的題設以鈦最符合。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "鈦在表面形成穩定的保護性氧化膜，在高鹽分環境具有良好耐蝕性。題目不是問造價最低或只看日照；正式設計尚須比較板材牌號、異材接觸、接縫排水、風力固定及可能的表面變色。",
+    "optionExplanations": [
+      "裸鐵在潮濕含鹽環境易鏽蝕，須另採防護系統。",
+      "鋅有保護作用，但在重鹽害條件下不能等同鈦板的耐蝕表現。",
+      "正確：題列鈦最符合以海岸耐蝕為優先的要求。",
+      "銅可形成保護性鏽層，仍可能受特殊海岸環境影響，不是本題最佳選擇。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 12,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "日本製鐵實測：建築用鈦板於高鹽環境的耐蝕與表面特性",
+        "url": "https://www.nipponsteel.com/en/tech/report/pdf/128-11.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "113-construction-77",
@@ -4313,7 +4502,7 @@
     "id": "113-construction-79",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "下列何者屬於公共工程工程管理費之範疇?\n①建築證照費 \n②公共藝術執行費用 \n③仲裁費用 \n④評選作業費 \n⑤設計監造費",
     "options": [
       "①②③",
@@ -4333,7 +4522,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國113年考題；以當時中央政府各機關工程管理費支用要點第3點判讀，機關專案仍應核對適用規定。",
     "image": "assets/113-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4344,14 +4533,41 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "工程管理費與專項費用",
+    "explanationSummary": "①建築證照費、③仲裁費與④評選作業費列在工程管理費範圍。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "依中央政府各機關工程管理費支用要點第3點，證照費、評選作業費以及工程爭議仲裁相關費用分別有列。公共藝術執行與委託設計監造服務不屬題目的列舉組合，應依各自經費制度、專案與機關規定判讀。",
+    "optionExplanations": [
+      "含②公共藝術執行費，且漏④評選。",
+      "含②公共藝術執行費，且漏①建築證照。",
+      "把⑤設計監造服務費納入題目所問組合，漏①。",
+      "正確：①③④對應支用要點的列舉項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 12,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市政府公布：中央政府各機關工程管理費支用要點110年修正版",
+        "url": "https://www.civil.taichung.gov.tw/21804/21807/21843/21864/91183/"
+      }
+    ]
   },
   {
     "id": "113-construction-80",

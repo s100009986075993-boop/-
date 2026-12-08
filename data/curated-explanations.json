@@ -19798,5 +19798,330 @@
         "url": "https://www.twtoto.com.tw/upload/TO_KnowledgeFile/KF_File/%E9%A6%AC%E6%A1%B6%E5%9F%BA%E7%A4%8E%E6%95%99%E8%82%B2.pdf#page=25"
       }
     ]
+  },
+  "107-construction-01": {
+    "answerIndex": 3,
+    "chapter": "防水與隔熱",
+    "chapterDetail": "平屋頂倒置式防水層序",
+    "explanationSummary": "由下而上為結構混凝土、防水、PS隔熱板、PC保護層與塑木地板。",
+    "solution": "本題採倒置式層序，防水塗膜在結構基面，隔熱板在膜上，PC作為隔熱板的覆面及上部鋪面基層，最後是使用面。此為題設的組合，不能由剖面層序推定所有系統的膜厚、排水或收邊。",
+    "optionExplanations": [
+      "將隔熱板放在完成面上方，失去覆面保護。",
+      "將防水層鋪在PS板上，與倒置式配置相反。",
+      "PC位於PS下方時無法作為其上方覆面。",
+      "正確：結構、防水、隔熱、保護、使用面依序。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "內政部建研所：屋頂隔熱材料與防水層配置實證",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38824"
+      }
+    ]
+  },
+  "107-construction-08": {
+    "answerIndex": 2,
+    "chapter": "鋼筋混凝土",
+    "chapterDetail": "水灰比與混凝土水密性",
+    "explanationSummary": "適度減少水灰比可提高水密性，不是使水密性變差。",
+    "solution": "水灰比是用水質量除以水泥質量。單靠加水提高比值，流動性通常上升，但也可能增加泌水；硬化後連通毛細孔增多，不利阻水。在仍可充分搗實及正確養護時，較低水灰比一般有助水密性。不同收縮型態不可一概類推。",
+    "optionExplanations": [
+      "其他條件相近時增加拌和水常使流動性上升。",
+      "自由水較多可能造成更多泌水和初期沉陷。",
+      "錯誤：較低水灰比在題設條件下通常提高水密性。",
+      "較少用水可降低部分乾燥收縮風險，不代表所有自體收縮下降。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "美國FHWA：混凝土水灰比與透水性",
+        "url": "https://www.fhwa.dot.gov/pavement/materials/hmec/pubs/module_g/participant_workbook.pdf#page=37"
+      }
+    ]
+  },
+  "107-construction-23": {
+    "answerIndex": 3,
+    "chapter": "鋼筋混凝土",
+    "chapterDetail": "新拌混凝土泌水控制",
+    "explanationSummary": "提高水灰比常增加自由水，與抑制泌水的方向相反。",
+    "solution": "混凝土固體顆粒在尚未凝結時沉降，自由水向上移動形成泌水。較細水泥與適當輸氣可提高新拌材料穩定性；縮短塑性階段可能限制泌水時間，具體添加物仍須適用規範及試拌，不宜任意套用。",
+    "optionExplanations": [
+      "水泥較細通常保水性較好。",
+      "題意是促進凝結可能減少可泌水時間，不是鼓勵任意加高鹼摻料。",
+      "適當輸氣可改善新拌材料穩定性。",
+      "錯誤：增加水灰比不屬於降低自由泌水的作法。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "美國FHWA：混凝土材料及泌水",
+        "url": "https://rosap.ntl.bts.gov/view/dot/42865/dot_42865_DS1.pdf#page=135"
+      }
+    ]
+  },
+  "107-construction-37": {
+    "answerIndex": 1,
+    "chapter": "防水與隔熱",
+    "chapterDetail": "多層硬質屋頂隔熱板錯縫",
+    "explanationSummary": "多層隔熱板的上下層板縫應錯開，不宜對齊。",
+    "solution": "上下板縫重合易形成連續空隙與局部熱橋。多層鋪設宜讓上層板跨越下層板縫。配合屋面與泛水的切割、收邊及固定仍以核准系統為準，並非所有材種及施工條件都能套同一細部。",
+    "optionExplanations": [
+      "依板材允許的作法修整配合屋面。",
+      "錯誤：接縫應錯開，非上下對齊。",
+      "垂直面與泛水須按核准詳圖留出適當收邊空間。",
+      "確實固定並避免板變形或破損。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "GAF：多層屋頂隔熱板錯縫",
+        "url": "https://www.gaf.com/en-us/roofing-materials/commercial-roofing-materials/insulation/energyguard-polyiso-insulation"
+      }
+    ]
+  },
+  "107-construction-41": {
+    "answerIndex": 0,
+    "chapter": "鋼筋混凝土",
+    "chapterDetail": "澆置方向與梁板柱澆置順序",
+    "explanationSummary": "混凝土落料宜盡量垂直，並非固定呈45度。",
+    "solution": "依出題時《結構混凝土施工規範》9.3，落料應盡量垂直以減少材料分離，不要靠過多流動搬運到最後位置。斜面從低處往上逐步澆置，是施作區推進的方向，不等於讓混凝土沿斜坡滑落。梁板與柱牆同次施作另有等待條件。",
+    "optionExplanations": [
+      "錯誤：不要把45度當成卸料通則。",
+      "先後間隔過久，可能使上下層不能融合。",
+      "斜面施作由下往上符合題據版次。",
+      "該版在柱牆失去塑性且至少經過兩小時後再澆梁板。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "內政部國土署：結構混凝土施工規範91年版第9.3節",
+        "url": "https://www.nlma.gov.tw/uploads/files/f9a9b71a6f5f5ed478517cb3a58c9876.pdf#page=86"
+      }
+    ],
+    "regulation": "民國107年考題，依當時施工規範第9.3節；個案須核對適用版本與核准計畫。"
+  },
+  "108-construction-07": {
+    "answerIndex": 1,
+    "chapter": "防水與隔熱",
+    "chapterDetail": "矽酸鈉系防水劑",
+    "explanationSummary": "水玻璃在本題是矽酸鈉系的俗稱。",
+    "solution": "以成分區分題列四種防水摻劑。可溶性的矽酸鈉溶液通常稱水玻璃；它與脂肪酸或高分子乳膠系統不同。能用外觀或俗名辨認種類，不表示可直接推定產品的用量、防水效果和適用環境。",
+    "optionExplanations": [
+      "脂肪酸系以脂肪酸或其鹽類為基礎。",
+      "正確：水玻璃是矽酸鈉溶液的常見稱法。",
+      "EVA乳膠屬聚合物系統。",
+      "壓克力乳膠亦為聚合物分散液。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "美國國家醫學圖書館：矽酸鈉相關材料及水玻璃",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sodium_metasilicate"
+      }
+    ]
+  },
+  "108-construction-27": {
+    "answerIndex": 1,
+    "chapter": "鋼骨鋼筋混凝土",
+    "chapterDetail": "包覆型與鋼管混凝土柱接合",
+    "explanationSummary": "依建築構造編第508條，鋼管混凝土柱與梁接合應採鋼梁。",
+    "solution": "若是鋼筋混凝土包覆鋼骨的柱，可接包覆型SRC梁或鋼梁；而鋼管混凝土柱按第508條須使用鋼梁。梁柱接頭主筋原則上直接通過，不可穿翼板；必要穿孔與補強依詳圖在工廠完成。",
+    "optionExplanations": [
+      "可依規範考量合成斷面各部分的力學貢獻，不表示可任意把各斷面解相加。",
+      "錯誤：把包覆型柱的配梁選項套到鋼管混凝土柱。",
+      "主筋須維持傳力，並不得貫穿鋼骨翼板。",
+      "必要穿孔與補強應依規定事先於工廠施工。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "全國法規資料庫：建築構造編第508條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=508"
+      }
+    ],
+    "regulation": "民國108年考題；依建築構造編第508、509及519條的配梁、主筋與必要穿孔要求。"
+  },
+  "109-construction-27": {
+    "answerIndex": 2,
+    "chapter": "鋼筋混凝土",
+    "chapterDetail": "局部非結構性蜂窩修補",
+    "explanationSummary": "小範圍非結構性蜂窩先去除缺陷再填補，C最符題列作法。",
+    "solution": "先確認範圍、深度、是否露筋及是否影響有效斷面。本題限定少量且不影響結構安全，去除鬆動料至堅實面、清潔後按核准方式填補。C的1比2水泥砂漿加壓克力樹脂是考題列法，不能套給所有實際蜂窩缺陷。",
+    "optionExplanations": [
+      "去除缺陷是對的，但不是題列最完整的黏結修補組合。",
+      "不清除鬆脆料而只覆蓋，不能確保修補可靠。",
+      "正確：先清除蜂窩，依題列填入經改質且具黏結的砂漿。",
+      "裝修遮掩不是修復，不可代替缺陷查驗。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "內政部國土署：混凝土施工規範第10章表面缺陷修補",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=92"
+      }
+    ]
+  },
+  "113-construction-16": {
+    "answerIndex": 1,
+    "chapter": "永續建材",
+    "chapterDetail": "吸音及衝擊音隔離",
+    "explanationSummary": "橡膠緩衝材的標章性能屬衝擊音隔音，不是空氣吸音。",
+    "solution": "吸音材降低室內反射聲，常以吸音係數判讀；孔洞或纖維可幫助耗散聲能。橡膠緩衝材在地坪構造中利用彈性隔開撞擊源與樓板，著重減少固體傳聲；動態剛性是該類評定項目。材料能列入類別不表示任一產品都通過標章。",
+    "optionExplanations": [
+      "玻璃棉纖維孔隙可耗散聲能，屬吸音範疇。",
+      "不屬：橡膠緩衝材在此標章系統歸入衝擊音隔音性能。",
+      "穿孔鋁板可搭配空腔和吸音背材形成吸音構造。",
+      "礦纖板的多孔纖維通常用作吸音材。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "內政部建研所：高性能防音綠建材橡膠緩衝材評定",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=true&key=93&n=861&s=2430"
+      }
+    ],
+    "regulation": "民國113年考題；依當時高性能防音綠建材分類，現行個別產品之評定須查申請版本。"
+  },
+  "113-construction-21": {
+    "answerIndex": 2,
+    "chapter": "鋼骨鋼筋混凝土",
+    "chapterDetail": "SRC包覆、淨距與主筋",
+    "explanationSummary": "不能為了傳力將主筋與鋼骨緊貼，須保留灌置及握裹所需的淨距。",
+    "solution": "包覆型SRC藉鋼骨、鋼筋與混凝土共同受力。混凝土包覆可增加勁度並約束鋼板局部挫屈，但須有適切的配置與填實。主筋應留淨距和保護層；剪力由不同組件依規範分擔，箍筋數量仍須個案設計。",
+    "optionExplanations": [
+      "在可比的配置及載重下，混凝土包覆可提高構材勁度。",
+      "包覆與適當圍束可抑制鋼骨局部挫屈，施工缺失會削弱效果。",
+      "錯誤：緊貼鋼骨不利混凝土充填與握裹，並非正確傳力細部。",
+      "題意指鋼骨能分擔剪力；不得延伸成所有SRC梁的箍筋必少於RC梁。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "內政部國土署：鋼骨鋼筋混凝土構造施工規範",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/10008054682.pdf#page=12"
+      }
+    ]
+  },
+  "113-construction-26": {
+    "answerIndex": 3,
+    "chapter": "木構造",
+    "chapterDetail": "軸組柱腳與上拔傳力",
+    "explanationSummary": "柱腳須有連續抗拔路徑，不能把不用金屬接合視為設計原則。",
+    "solution": "柱梁承重可讓平面隔間較有調整彈性，但仍須保護承重與抗側力構件。可靠的接頭可傳遞設計力，斜撐或經設計的牆體可抵抗側力。柱底須查剪力、上拔及耐久等；金屬錨定件並未被排除。",
+    "optionExplanations": [
+      "柱梁承重能減少對部分隔牆的依賴，修改仍應檢核抗側構件。",
+      "經設計的鋼板與螺栓可作為接頭零件。",
+      "斜撐或可有效傳力的牆體能增進抗側能力。",
+      "錯誤：不應為增加變形而刻意取消柱腳錨定金屬件。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "內政部國土署：建築構造編木構造柱腳鐵件與錨定",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
+  },
+  "113-construction-38": {
+    "answerIndex": 1,
+    "chapter": "鋼骨鋼筋混凝土",
+    "chapterDetail": "主筋連續與有效錨定",
+    "explanationSummary": "不能動員所需應力的未連續或未錨定鋼筋，不能按完整主筋計入強度。",
+    "solution": "梁柱接頭的主筋須有可靠的傳力路徑。既未連續通過接頭、又未適當錨定的筋，即使物理上放在斷面內，也不得作有效主筋計算。鋼筋間距請區分淨距與中心距；經檢核的特殊腹板穿孔不代表允許主筋穿過鋼骨翼板。",
+    "optionExplanations": [
+      "供混凝土充填的規定以淨距判定，不能將中心距直接代入。",
+      "正確：未取得有效傳力的補助筋不計入構材強度。",
+      "角隅配置是矩形件的相關原則，不代表梁只需上下各一根。",
+      "腹板的特定開孔須檢核；不能把主筋穿鋼骨翼板作一般方式。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "內政部國土署：鋼骨鋼筋混凝土構造施工規範主筋配置及錨定",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/10008054682.pdf#page=12"
+      }
+    ]
+  },
+  "113-construction-61": {
+    "answerIndex": 0,
+    "chapter": "施工安全",
+    "chapterDetail": "既有住宅推拉窗防墜圍籬",
+    "explanationSummary": "鋼索間距的最大拉寬不得大於10公分。",
+    "solution": "水平推拉窗可依開啟限制或防墜格柵與圍籬設計，題幹指定鋼索圍籬。設置原則第2及第4點要求最大拉寬不超過10公分、鋼索抗拉強度大於140 kgf，且不得設水平橫條；並依公寓大廈管理條例保持逃生，不突出外牆面。",
+    "optionExplanations": [
+      "正確：查驗的是受拉後的最大間距，不只是靜態圖面的排距。",
+      "不得另外加設可形成攀爬條件的水平式橫條。",
+      "規定為大於140 kgf，而非大於100 kgf。",
+      "規定是不突出外牆面及不妨礙逃生，不是任何情況一律只能裝在窗內側。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "內政部國土署：公寓大廈防墜設施設置原則第2、4點",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/1424"
+      }
+    ],
+    "regulation": "民國113年考題；依公寓大廈防墜設施設置原則第2、4點，及公寓大廈管理條例第8條。"
+  },
+  "113-construction-67": {
+    "answerIndex": 2,
+    "chapter": "木構造",
+    "chapterDetail": "木構防蟻與潮氣控制",
+    "explanationSummary": "不應在木地板下用植被吸引白蟻；要減少入侵與潮濕條件。",
+    "solution": "木構防蟻要一併考慮與土壤接近處、易潮濕點、隱蔽構件及連續入侵路徑。通風、讓構件與潮濕介面分離及適當防蟻處理能降低風險；植被或留存有機物做誘集不能視為本題有效的防治細部。",
+    "optionExplanations": [
+      "排水設施集中便於防漏、檢查，重點是降低構件受潮。",
+      "合理分離木地檻與易潮基礎介面，可降低受潮與侵入風險；仍須配合核准細部。",
+      "錯誤：鋪植被吸引白蟻不能當成木造防蟻策略。",
+      "對適合通風的構造，換氣減少水分滯留；不能單獨取代必要防蟻阻隔。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "內政部國土署：木構造設計施工技術規範第8章防蟻",
+        "url": "https://www.nlma.gov.tw/uploads/files/e6febf42376440f1c693e1393b03d8bd.pdf#page=7"
+      }
+    ]
+  },
+  "113-construction-76": {
+    "answerIndex": 2,
+    "chapter": "金屬材料",
+    "chapterDetail": "海岸金屬外裝耐蝕",
+    "explanationSummary": "四種材料中，重鹽害且耐蝕優先的題設以鈦最符合。",
+    "solution": "鈦在表面形成穩定的保護性氧化膜，在高鹽分環境具有良好耐蝕性。題目不是問造價最低或只看日照；正式設計尚須比較板材牌號、異材接觸、接縫排水、風力固定及可能的表面變色。",
+    "optionExplanations": [
+      "裸鐵在潮濕含鹽環境易鏽蝕，須另採防護系統。",
+      "鋅有保護作用，但在重鹽害條件下不能等同鈦板的耐蝕表現。",
+      "正確：題列鈦最符合以海岸耐蝕為優先的要求。",
+      "銅可形成保護性鏽層，仍可能受特殊海岸環境影響，不是本題最佳選擇。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "日本製鐵實測：建築用鈦板於高鹽環境的耐蝕與表面特性",
+        "url": "https://www.nipponsteel.com/en/tech/report/pdf/128-11.pdf#page=1"
+      }
+    ]
+  },
+  "113-construction-79": {
+    "answerIndex": 3,
+    "chapter": "施工管理",
+    "chapterDetail": "工程管理費與專項費用",
+    "explanationSummary": "①建築證照費、③仲裁費與④評選作業費列在工程管理費範圍。",
+    "solution": "依中央政府各機關工程管理費支用要點第3點，證照費、評選作業費以及工程爭議仲裁相關費用分別有列。公共藝術執行與委託設計監造服務不屬題目的列舉組合，應依各自經費制度、專案與機關規定判讀。",
+    "optionExplanations": [
+      "含②公共藝術執行費，且漏④評選。",
+      "含②公共藝術執行費，且漏①建築證照。",
+      "把⑤設計監造服務費納入題目所問組合，漏①。",
+      "正確：①③④對應支用要點的列舉項目。"
+    ],
+    "batch": "2026-12-07-38",
+    "extraSources": [
+      {
+        "title": "臺中市政府公布：中央政府各機關工程管理費支用要點110年修正版",
+        "url": "https://www.civil.taichung.gov.tw/21804/21807/21843/21864/91183/"
+      }
+    ],
+    "regulation": "民國113年考題；以當時中央政府各機關工程管理費支用要點第3點判讀，機關專案仍應核對適用規定。"
   }
 }

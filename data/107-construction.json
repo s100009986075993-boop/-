@@ -3,7 +3,7 @@
     "id": "107-construction-01",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與隔熱",
     "question": "RC 平屋頂採複合式防水材兩底三度塗佈膜厚 3 mm 以上作防水,並以 PS 隔熱板隔熱時,下列構造排列由下至上何者正確?\n①結構混凝土 \n②複合式防水材 \n③6 cm 厚 3000 PSI PC \n④塑木地板 \n⑤PS隔熱板",
     "options": [
       "①②③④⑤",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,14 +34,41 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "平屋頂倒置式防水層序",
+    "explanationSummary": "由下而上為結構混凝土、防水、PS隔熱板、PC保護層與塑木地板。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "本題採倒置式層序，防水塗膜在結構基面，隔熱板在膜上，PC作為隔熱板的覆面及上部鋪面基層，最後是使用面。此為題設的組合，不能由剖面層序推定所有系統的膜厚、排水或收邊。",
+    "optionExplanations": [
+      "將隔熱板放在完成面上方，失去覆面保護。",
+      "將防水層鋪在PS板上，與倒置式配置相反。",
+      "PC位於PS下方時無法作為其上方覆面。",
+      "正確：結構、防水、隔熱、保護、使用面依序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：屋頂隔熱材料與防水層配置實證",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38824"
+      }
+    ]
   },
   {
     "id": "107-construction-02",
@@ -317,7 +344,7 @@
     "id": "107-construction-08",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "有關水灰比對混凝土之影響,下列敘述何者錯誤?",
     "options": [
       "水灰比愈大,坍度及流度也會增大",
@@ -337,7 +364,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -348,13 +375,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水灰比與混凝土水密性",
+    "explanationSummary": "適度減少水灰比可提高水密性，不是使水密性變差。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "水灰比是用水質量除以水泥質量。單靠加水提高比值，流動性通常上升，但也可能增加泌水；硬化後連通毛細孔增多，不利阻水。在仍可充分搗實及正確養護時，較低水灰比一般有助水密性。不同收縮型態不可一概類推。",
+    "optionExplanations": [
+      "其他條件相近時增加拌和水常使流動性上升。",
+      "自由水較多可能造成更多泌水和初期沉陷。",
+      "錯誤：較低水灰比在題設條件下通常提高水密性。",
+      "較少用水可降低部分乾燥收縮風險，不代表所有自體收縮下降。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國FHWA：混凝土水灰比與透水性",
+        "url": "https://www.fhwa.dot.gov/pavement/materials/hmec/pubs/module_g/participant_workbook.pdf#page=37"
+      }
+    ]
   },
   {
     "id": "107-construction-09",
@@ -1029,7 +1083,7 @@
     "id": "107-construction-23",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "新拌混凝土減少泌水現象之方法,下列何者錯誤?",
     "options": [
       "增加水泥細度",
@@ -1049,7 +1103,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1060,13 +1114,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "新拌混凝土泌水控制",
+    "explanationSummary": "提高水灰比常增加自由水，與抑制泌水的方向相反。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "混凝土固體顆粒在尚未凝結時沉降，自由水向上移動形成泌水。較細水泥與適當輸氣可提高新拌材料穩定性；縮短塑性階段可能限制泌水時間，具體添加物仍須適用規範及試拌，不宜任意套用。",
+    "optionExplanations": [
+      "水泥較細通常保水性較好。",
+      "題意是促進凝結可能減少可泌水時間，不是鼓勵任意加高鹼摻料。",
+      "適當輸氣可改善新拌材料穩定性。",
+      "錯誤：增加水灰比不屬於降低自由泌水的作法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國FHWA：混凝土材料及泌水",
+        "url": "https://rosap.ntl.bts.gov/view/dot/42865/dot_42865_DS1.pdf#page=135"
+      }
+    ]
   },
   {
     "id": "107-construction-24",
@@ -1651,7 +1732,7 @@
     "id": "107-construction-37",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與隔熱",
     "question": "有關在混凝土樓板安裝屋頂硬質隔熱材料時,下列敘述何者錯誤?",
     "options": [
       "將隔熱板片與樓板邊緣平行放置,隔熱板表面或底面視需要加以刻痕以配合屋頂曲度",
@@ -1671,7 +1752,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1682,13 +1763,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "多層硬質屋頂隔熱板錯縫",
+    "explanationSummary": "多層隔熱板的上下層板縫應錯開，不宜對齊。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "上下板縫重合易形成連續空隙與局部熱橋。多層鋪設宜讓上層板跨越下層板縫。配合屋面與泛水的切割、收邊及固定仍以核准系統為準，並非所有材種及施工條件都能套同一細部。",
+    "optionExplanations": [
+      "依板材允許的作法修整配合屋面。",
+      "錯誤：接縫應錯開，非上下對齊。",
+      "垂直面與泛水須按核准詳圖留出適當收邊空間。",
+      "確實固定並避免板變形或破損。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 5,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "GAF：多層屋頂隔熱板錯縫",
+        "url": "https://www.gaf.com/en-us/roofing-materials/commercial-roofing-materials/insulation/energyguard-polyiso-insulation"
+      }
+    ]
   },
   {
     "id": "107-construction-38",
@@ -1823,7 +1931,7 @@
     "id": "107-construction-41",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "有關混凝土澆置時之注意事項,下列敘述何者錯誤?",
     "options": [
       "澆置時應保持混凝土落下之方向與澆置面呈45 度",
@@ -1843,7 +1951,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國107年考題，依當時施工規範第9.3節；個案須核對適用版本與核准計畫。",
     "image": "assets/107-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1854,13 +1962,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "澆置方向與梁板柱澆置順序",
+    "explanationSummary": "混凝土落料宜盡量垂直，並非固定呈45度。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "依出題時《結構混凝土施工規範》9.3，落料應盡量垂直以減少材料分離，不要靠過多流動搬運到最後位置。斜面從低處往上逐步澆置，是施作區推進的方向，不等於讓混凝土沿斜坡滑落。梁板與柱牆同次施作另有等待條件。",
+    "optionExplanations": [
+      "錯誤：不要把45度當成卸料通則。",
+      "先後間隔過久，可能使上下層不能融合。",
+      "斜面施作由下往上符合題據版次。",
+      "該版在柱牆失去塑性且至少經過兩小時後再澆梁板。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 6,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：結構混凝土施工規範91年版第9.3節",
+        "url": "https://www.nlma.gov.tw/uploads/files/f9a9b71a6f5f5ed478517cb3a58c9876.pdf#page=86"
+      }
+    ]
   },
   {
     "id": "107-construction-42",

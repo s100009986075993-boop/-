@@ -1227,7 +1227,7 @@
     "id": "109-construction-27",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "混凝土蜂窩嚴重時應重新施作,如有不影響結構安全之少量蜂窩時應如何修補?",
     "options": [
       "打除蜂窩,再用一般水泥砂漿填補即可",
@@ -1247,7 +1247,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1258,13 +1258,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "局部非結構性蜂窩修補",
+    "explanationSummary": "小範圍非結構性蜂窩先去除缺陷再填補，C最符題列作法。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "先確認範圍、深度、是否露筋及是否影響有效斷面。本題限定少量且不影響結構安全，去除鬆動料至堅實面、清潔後按核准方式填補。C的1比2水泥砂漿加壓克力樹脂是考題列法，不能套給所有實際蜂窩缺陷。",
+    "optionExplanations": [
+      "去除缺陷是對的，但不是題列最完整的黏結修補組合。",
+      "不清除鬆脆料而只覆蓋，不能確保修補可靠。",
+      "正確：先清除蜂窩，依題列填入經改質且具黏結的砂漿。",
+      "裝修遮掩不是修復，不可代替缺陷查驗。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：混凝土施工規範第10章表面缺陷修補",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=92"
+      }
+    ]
   },
   {
     "id": "109-construction-28",
