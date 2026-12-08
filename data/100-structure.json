@@ -1091,13 +1091,13 @@
     "id": "100-structure-18",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "塑性分析",
     "question": "圖示為一兩端固定之梁,在梁承受垂直均布載重條件下,a(梁左端)、b(梁中央)、c(梁右端) 發生塑性鉸之順序由先而後應為何?",
     "options": [
-      "a→b→c",
-      "c→b→a",
-      "b→a 與c 同時 a c b",
-      "a 與c 同時→b"
+      "a → b → c",
+      "c → b → a",
+      "b → a 與 c 同時",
+      "a 與 c 同時 → b"
     ],
     "answer": 3,
     "acceptedAnswers": [
@@ -1110,7 +1110,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1121,7 +1121,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-18.webp",
@@ -1133,7 +1133,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "固定梁均佈載重與塑鉸",
+    "explanationSummary": "等塑性強度下，兩端同時先達負彎矩容量，跨中再達正彎矩容量。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "理想等截面梁上三處塑性彎矩容量大小均為 Mₚ。彈性階段兩端負彎矩大小各 wL²/12，跨中正彎矩為 wL²/24，因此兩端先同時達 Mₚ。繼續加載時在理想塑性模型下端矩維持 −Mₚ，跨中 wL²/8−Mₚ 持續增加，至 Mₚ 時形成第三塑鉸和撓曲崩塌機構。",
+    "optionExplanations": [
+      "對稱條件下兩端 a、c 不會先後達到相同容量。",
+      "左右端同時先達容量，不是 c 先、a 最後。",
+      "彈性階段端矩大小是跨中的兩倍，跨中不先。",
+      "a、c 同時先形成塑鉸，再於 b 形成第三鉸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Steel Construction Institute｜塑性分析與崩塌機構",
+        "url": "https://steelconstruction.info/upload/Wiki-Files/b/b8/SBE_SS4.pdf#page=22"
+      }
+    ]
   },
   {
     "id": "100-structure-19",

@@ -291,8 +291,8 @@
     "id": "107-structure-06",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "一懸臂梁如圖所示,其斷面所承受之最大彎矩為 β•WL2,試問 β 值為何?",
+    "chapter": "剪力與彎矩",
+    "question": "一懸臂梁如圖所示，其斷面所承受之最大彎矩為 β·WL²，試問 β 值為何？",
     "options": [
       "1/2",
       "1/4",
@@ -310,7 +310,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -321,7 +321,7 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/107-06.webp",
@@ -333,7 +333,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三角載重合力與懸臂固定端彎矩",
+    "explanationSummary": "三角載重合力是 WL/2，離較大載重的固定端 L/3，故 β＝1/6。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "圖中自由端載重為零，固定端強度為 W。先以三角形面積得等效合力 R＝WL/2；作用點在三角形形心，從較高的固定端往自由端量 L/3。固定端承受全跨載重所生彎矩，大小為 R×L/3＝WL²/6；由於載重同向，其他斷面只負擔其自由端一側部分，絕對值不會超過固定端。",
+    "optionExplanations": [
+      "1/2 是全跨均佈 W 的懸臂端矩係數，不可套用於三角分布。",
+      "1/4 相當於把合力 WL/2 放在跨中，三角形合力不在跨中。",
+      "1/6 由 WL/2 乘正確力臂 L/3 得到。",
+      "1/8 會低估本圖合力對固定端的作用，與形心位置不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：等效分布載重與形心",
+        "url": "https://engineeringstatics.org/distributed-loads.html"
+      }
+    ]
   },
   {
     "id": "107-structure-07",
@@ -408,7 +435,7 @@
     "id": "107-structure-08",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架",
     "question": "圖示桁架結構在外力作用下,AB 桿件之內力為何?",
     "options": [
       "6 kN張力",
@@ -427,7 +454,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -438,7 +465,7 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/107-08.webp",
@@ -450,7 +477,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "支承取矩與下弦桿拉壓",
+    "explanationSummary": "先求左支承反力 8 kN，再由 A 節點得 AB＝8 kN 張力。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "以 A 取矩，右支承 D 的向上反力滿足 D_y×3L＝6×L＋12×2L，故 D_y＝10 kN；全桁架豎向平衡得 A_y＝18−10＝8 kN。A 點無水平外力，其 45° 斜桿 AE 必向下提供 8 kN 分量，因此 AE 受壓，並有向左 8 kN 分量。AB 以向右 8 kN 平衡，桿力離開 A 節點，故為張力。",
+    "optionExplanations": [
+      "6 kN 是 E 點外載，不是 A 點反力或 AB 桿力。",
+      "A 點 AB 向右拉，需平衡 AE 向左 8 kN 分量。",
+      "大小不是 6 kN，且 AB 在 A 點不是推桿。",
+      "8 kN 大小對，但 AB 在 A 點向右，為張力而非壓力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：桁架、節點法、截面法與零力桿",
+        "url": "https://engineeringstatics.org/Chapter_06-trusses"
+      }
+    ]
   },
   {
     "id": "107-structure-09",
@@ -531,7 +585,7 @@
     "id": "107-structure-10",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架",
     "question": "如下圖所示之桁架,關於A、B、C 三桿件的受力敘述,何者正確?",
     "options": [
       "A桿、B 桿均受張力",
@@ -550,7 +604,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -561,7 +615,7 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/107-10.webp",
@@ -573,7 +627,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "截面法與零力桿",
+    "explanationSummary": "下弦 B 受張力；C 的下端接點沒有豎向荷載，故 C 是零力桿。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "下弦 C 節點左右兩桿共線且沒有外力，豎向的 C＝0。另取全桁架平衡：左支承抵消 1 tf 水平外力，右支承豎反力為 (3＋7.5＋1)/9＝1.278 tf，左豎反力約 0.722 tf。切過 A、B 及上弦，取左段對 A 與上弦交點取矩，B 的力臂為 1 m；假設 B 拉力向右，算出 3×0.722＋1＝3.17 tf 為正。左段豎向平衡時 A 必提供向下分量，因此 A 受壓。",
+    "optionExplanations": [
+      "A 的方向是壓力而非張力，所以不能說 A、B 均受拉。",
+      "A 受壓、B 受拉，與本選項兩個方向都相反。",
+      "B 為張力，且 C 下端節點的豎向平衡要求 C 為零。",
+      "A 受壓雖正確，C 是零力桿，不受張力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：桁架、節點法、截面法與零力桿",
+        "url": "https://engineeringstatics.org/Chapter_06-trusses"
+      }
+    ]
   },
   {
     "id": "107-structure-11",

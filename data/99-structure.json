@@ -97,13 +97,13 @@
     "id": "99-structure-03",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "已知圖示系統之固端彎矩分別為M 1及M 2, P w M1 M2 L 若其一端由固端改為鉸支承,如下圖所示,則新系統之固端彎矩M 為: P w M L w M M w M M",
+    "chapter": "靜不定結構",
+    "question": "已知圖示系統之固端彎矩分別為 M₁ 及 M₂，若其一端由固端改為鉸支承，如下圖所示，則新系統之固端彎矩 M 為：",
     "options": [
-      "w M1 +M2 + 2",
-      "M2 M1 + 2",
-      "M1 w +M2 + 2 2",
-      "M1 M2 + 2 2"
+      "M₁＋M₂＋w/2",
+      "M₁＋M₂/2",
+      "M₁/2＋M₂＋w/2",
+      "M₁/2＋M₂/2"
     ],
     "answer": 1,
     "acceptedAnswers": [
@@ -116,7 +116,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -126,7 +126,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-03.webp",
@@ -138,7 +138,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鉸支釋放及二分之一傳遞",
+    "explanationSummary": "消去右固端矩，反向釋放矩有一半傳至仍固定的左端。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "從兩端固定梁的解加入修正工況，讓右端合成彎矩為零。右端修正矩與原圖 M₂ 反向；等截面梁遠端固定的傳遞係數是1/2，修正矩傳至左端後按原圖 M₁ 箭頭方向增加 M₂/2。故 M＝M₁＋M₂/2，原 P、w 的效應已含在原端矩中。",
+    "optionExplanations": [
+      "把右端效應全量加到左端，且另加不同量綱的 w/2。",
+      "保留原左端值並加上右端釋放矩傳入的一半。",
+      "原左端值不折半，也不另加 w/2。",
+      "折半的是右端釋放的傳入項，不是兩項一起除以二。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue University｜彎矩分配與傳遞算例",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/MomentDistribution_FrameNoSway_example01.pdf"
+      }
+    ]
   },
   {
     "id": "99-structure-04",
@@ -191,13 +218,13 @@
     "id": "99-structure-05",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "一簡支梁於左右兩端均承受M1之彎矩作用產生θ = 1 之轉角如圖示,則彎矩M 1值為: 2EI",
+    "chapter": "梁撓度與轉角",
+    "question": "一簡支梁於左右兩端均承受 M₁ 之彎矩作用，產生 θ＝1 之轉角如圖示，則彎矩 M₁ 值為：",
     "options": [
-      "2EI M L 1 M 1 3EI",
-      "3EI 材料性質 E,I L 4EI θ θ",
-      "4EI L 6EI",
-      "6EI L L 2EI"
+      "2EI/L",
+      "3EI/L",
+      "4EI/L",
+      "6EI/L"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -210,7 +237,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -220,7 +247,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-05.webp",
@@ -232,7 +259,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "常曲率與對稱端斜率",
+    "explanationSummary": "兩端等大反向外加偶矩使梁內為等彎矩，端轉角大小 M₁L/(2EI)。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "圖中兩個偶矩方向相反，跨內沒有橫向載重，梁內彎矩大小恆為 M₁。由曲率關係，兩端斜率相差的量值為 M₁L/EI。支承與載重對稱，跨中斜率為零、兩端斜率反向，所以差量為2θ。令 θ＝1弧度得 M₁＝2EI/L；僅是題設理論代入，不是實際可容許的轉角。",
+    "optionExplanations": [
+      "兩端斜率差2θ等於M₁L/EI，故為2EI/L。",
+      "代入會使每一端轉角為1.5，不是1。",
+      "代入會使每一端轉角為2。",
+      "代入會使每一端轉角為3。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW Mechanics & Materials I｜梁的內力、彎曲與撓度講義",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "99-structure-06",

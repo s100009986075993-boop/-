@@ -1797,13 +1797,13 @@
     "id": "106-structure-28",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架與零力桿",
     "question": "桁架結構受力如下圖,桿件EC 之軸向力為多少kN?",
     "options": [
-      "2 2 E F G",
-      "4 2 4m",
-      "3 2 A B C D",
-      "2 6kN 3kN 4m 4m 4m 4m"
+      "2√2",
+      "4√2",
+      "3√2",
+      "√2"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -1816,7 +1816,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1827,7 +1827,7 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/106-28.webp",
@@ -1839,7 +1839,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "截面法求45度斜桿軸力",
+    "explanationSummary": "EC 斜桿提供向上3 kN分量，桿受壓、軸力大小3√2 kN。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "整體對 A 取矩，D反力×12＝6×4＋3×16，故 Dᵧ＝6 kN、Aᵧ＝3 kN。切斷 EF、EC、BC 取左段，水平兩桿無垂直分力；外力豎向合計3−6＝−3 kN，故 EC 必須提供向上3 kN。45°斜桿要推左段向左上才有向上分量，因此是壓力，大小為3/sin45°＝3√2 kN。",
+    "optionExplanations": [
+      "2 kN垂直分量不足以平衡左段。",
+      "4 kN垂直分量超過所需。",
+      "3 kN垂直分量且受壓，符合平衡。",
+      "1 kN垂直分量不足。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 6,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW Mechanics & Materials I｜桁架節點與截面平衡（Lecture 3）",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "106-structure-29",

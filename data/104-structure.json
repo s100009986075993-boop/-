@@ -1549,7 +1549,7 @@
     "id": "104-structure-28",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架與零力桿",
     "question": "下圖桁架中,那些桿件可改以鋼索取代?",
     "options": [
       "a、c",
@@ -1568,7 +1568,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1579,7 +1579,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-28.webp",
@@ -1591,7 +1591,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "拉力桿換成鋼索的條件",
+    "explanationSummary": "題示工況中 b、d 受拉；鋼索無法承擔壓力。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "兩端由對稱各反力1.5P。左上角無載重且兩桿不共線，均為零力。左支點由豎向平衡得 a 受壓、水平平衡得 b 受拉。左起第一個上弦受載節點的豎桿為零（下端兩底弦共線且無外力），a 在上節點向上分量1.5P，d 必提供向下0.5P而受拉。c 平衡 a、d 在該節點向右的分量，故受壓。換索僅對題設工況比較。",
+    "optionExplanations": [
+      "a、c 都受壓，不能用鋼索替代。",
+      "b、d 均受拉，符合本題比較。",
+      "b 受拉，但 a 受壓。",
+      "b 受拉，但 c 受壓。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW Mechanics & Materials I｜桁架節點與截面平衡（Lecture 3）",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "104-structure-29",

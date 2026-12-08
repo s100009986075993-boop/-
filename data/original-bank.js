@@ -25598,5 +25598,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-173",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 173,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料力學與組合梁",
+    "question": "一組合梁的上部翼板以兩列相同緊固件接到腹部，兩列對稱且在相同縱向位置各一支。指定區段的剪力V為80 kN，整梁對中性軸的I為60×10⁶ mm⁴，上翼板對該軸的面積一次矩Q為120×10³ mm³。縱向間距150 mm，理想均分且q＝VQ/I在該段不變。單支緊固件傳遞的縱向剪力為何？",
+    "options": [
+      "12 kN",
+      "24 kN",
+      "0.16 kN",
+      "48 kN"
+    ],
+    "answer": 0,
+    "solution": "將80 kN換成80,000 N，介面總剪力流q＝80,000×120,000÷60,000,000＝160 N/mm。每一排距長度需傳24,000 N；同一位置有兩支共同分擔，各12,000 N。反驗兩支合力除以150 mm確為160 N/mm。",
+    "explanation": "將80 kN換成80,000 N，介面總剪力流q＝80,000×120,000÷60,000,000＝160 N/mm。每一排距長度需傳24,000 N；同一位置有兩支共同分擔，各12,000 N。反驗兩支合力除以150 mm確為160 N/mm。",
+    "optionExplanations": [
+      "正確：將單位長度的介面力乘排距、再在兩支之間均分。",
+      "24 kN是該排兩支的總和，不是每支。",
+      "0.16是以kN/mm表示的剪力流數值，未乘排距或分配。",
+      "將整排需求又乘以兩列，重複計入緊固件數目。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "University of Illinois：Mechanics Reference – Transverse Shear Flow",
+        "url": "https://mechref.engr.illinois.edu/sol/transverse.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-174",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 174,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼結構與接合",
+    "question": "一受拉平鋼板寬180 mm、厚10 mm。只比較兩條指定的幾何淨斷面路徑：直線穿過1個孔、鋸齒線穿過2個孔且僅有1段交錯。每孔有效扣除寬已取22 mm，兩孔沿拉力方向錯距s為40 mm、垂直拉力方向的橫距g為50 mm，以s²/(4g)加回交錯路徑寬度。忽略剪滯和其他破壞，哪條路徑控制且面積多少？",
+    "options": [
+      "直線，1,580 mm²",
+      "鋸齒線，1,440 mm²",
+      "鋸齒線，1,360 mm²",
+      "鋸齒線，1,520 mm²"
+    ],
+    "answer": 1,
+    "solution": "直線淨寬為180−22＝158 mm。鋸齒線淨寬為180−44＋40²/(4×50)＝144 mm；加回僅8 mm，尚不足抵銷第二孔22 mm的扣除。比較兩路徑，較小的144 mm乘10 mm得1,440 mm²。",
+    "explanation": "直線淨寬為180−22＝158 mm。鋸齒線淨寬為180−44＋40²/(4×50)＝144 mm；加回僅8 mm，尚不足抵銷第二孔22 mm的扣除。比較兩路徑，較小的144 mm乘10 mm得1,440 mm²。",
+    "optionExplanations": [
+      "算出直線面積，但它較大，不是幾何控制面。",
+      "正確：同時適用交錯修正與最小淨面判定。",
+      "兩孔都扣了，但漏掉8 mm交錯加回。",
+      "交錯只有一段，重複加回8 mm才會得到此值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC/NSBA：Steel Bridge Design Handbook（Staggered Hole Net Area）",
+        "url": "https://www.aisc.org/globalassets/nsba/design-resources/steel-bridge-design-handbook/b904_sbdh_chapter4.pdf#page=71"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-175",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 175,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構力學與變位",
+    "question": "一彈性梁A至B區段EI固定為30,000 kN·m²。該段的M圖由互不重疊的兩個三角形組成：第一段底長2 m、正峰值120 kN·m；第二段底長1 m、負峰值−60 kN·m。採曲率與轉角微分同號的慣例，求θB−θA。",
+    "options": [
+      "＋0.0050 rad",
+      "−0.0030 rad",
+      "＋0.0030 rad",
+      "＋0.0060 rad"
+    ],
+    "answer": 2,
+    "solution": "第一力矩面積定理以M/EI圖的有號面積求兩點轉角差。正三角形面積120 kN·m²，負三角形−30 kN·m²；淨值90 kN·m²。除以EI得＋0.0030 rad。也可分別得到＋0.0040與−0.0010 rad再相加。",
+    "explanation": "第一力矩面積定理以M/EI圖的有號面積求兩點轉角差。正三角形面積120 kN·m²，負三角形−30 kN·m²；淨值90 kN·m²。除以EI得＋0.0030 rad。也可分別得到＋0.0040與−0.0010 rad再相加。",
+    "optionExplanations": [
+      "把兩三角形都當正面積，錯將120與30相加。",
+      "積分確有正負，但本題正區影響較大，結果應為正。",
+      "正確：使用有號面積並除以固定EI，所得是指定方向的轉角差。",
+      "把兩段三角形都當同峰值矩形，面積失去1/2係數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Purdue CE 474：Introductory Review – Moment-Area Theorems",
+        "url": "https://engineering.purdue.edu/~aprakas/CE474/CE474-Ch1-IntroReview.pdf#page=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-176",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 176,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤力學與耐震",
+    "question": "一飽和砂層測點在短時間內的垂直總應力可視為130 kPa不變。震動前孔隙水壓40 kPa，循環作用期間升到115 kPa。用垂直有效應力＝垂直總應力−孔隙水壓。哪一項同時正確計算震前、震中兩值，並指出物理意義？",
+    "options": [
+      "90、245 kPa；水壓越大顆粒承壓越高",
+      "130、130 kPa；只要總應力不變就沒有土骨架應力改變",
+      "90、55 kPa；應從總應力只扣震動所增的水壓",
+      "90、15 kPa；顆粒骨架承受的垂直有效應力降低"
+    ],
+    "answer": 3,
+    "solution": "震前骨架有效應力是130−40＝90 kPa；震中是130−115＝15 kPa。孔隙水壓增75 kPa，有效應力在總應力不變時恰減75 kPa。這解釋飽和砂在震時可能弱化，但僅憑兩個數值不能做完整液化判定。",
+    "explanation": "震前骨架有效應力是130−40＝90 kPa；震中是130−115＝15 kPa。孔隙水壓增75 kPa，有效應力在總應力不變時恰減75 kPa。這解釋飽和砂在震時可能弱化，但僅憑兩個數值不能做完整液化判定。",
+    "optionExplanations": [
+      "245 kPa把震中水壓加到總應力，與有效應力關係相反。",
+      "總應力固定仍會在孔隙水與土骨架之間重新分配。",
+      "130減水壓增量75不是震中有效值，漏掉既有40 kPa水壓。",
+      "正確：正確扣除兩個時點各自水壓，結果顯示骨架承壓降低。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "USGS：What Are the Effects of Earthquakes? — Liquefaction",
+        "url": "https://www.usgs.gov/programs/earthquake-hazards/what-are-effects-earthquakes"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-177",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 177,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震系統與載重路徑",
+    "question": "某輕構造樓層的樓板原在平面內傳遞水平地震力。增設大樓梯開口後，開口切斷原直達剪力牆的傳力帶，剩餘板帶狹窄。題設不問規範免檢門檻。何者最接近必要的結構檢核？",
+    "options": [
+      "重建開口周圍的平面內傳力路徑，驗算剩餘板帶、必要的弦桿與集力構件、以及接合到抗側構件的連續性",
+      "只要新增樓梯能承受人員重量，即自動恢復原本面內路徑",
+      "只檢查開口兩側梁的垂直彎矩，樓層面內力不需更新",
+      "只核對樓板總面積減少比例，比例較小便能忽略位置"
+    ],
+    "answer": 0,
+    "solution": "樓板隔板把地震慣性力送進牆或構架。開口切到原路徑後，力須從邊緣及剩餘板帶繞行，可能改變板帶剪力、弦桿軸力與集力接合需求；須用可連接到抗側系統的模型追蹤力流，不能僅檢核垂直承載。",
+    "explanation": "樓板隔板把地震慣性力送進牆或構架。開口切到原路徑後，力須從邊緣及剩餘板帶繞行，可能改變板帶剪力、弦桿軸力與集力接合需求；須用可連接到抗側系統的模型追蹤力流，不能僅檢核垂直承載。",
+    "optionExplanations": [
+      "正確：同時處理繞行路徑、構件承載和接合連續性。",
+      "樓梯的重力承重功能不保證能傳遞隔板設計內力。",
+      "垂直彎矩驗算不能代表水平隔板剪力或弦桿拉壓。",
+      "同大小開口位於不同傳力帶的效果不同，面積比不足以判斷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-232：Homebuilders’ Guide to Earthquake-Resistant Design and Construction，Floor Openings",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-232_september2024.pdf#page=99"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-178",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 178,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木構造與耐震",
+    "question": "一木構架覆板剪力牆受水平力，牆底沿長度的錨栓已足以抵抗平移滑動，但靠某端的上拔力超出該端可依專案計入的重力穩定作用。只問未補足的主要傳力需求，何者正確？",
+    "options": [
+      "只增大跨中底板錨栓的抗剪能力",
+      "在受拉端建立經設計的抗拔拉結，將端柱拉力傳到下方承重構件或基礎",
+      "把受壓端的承壓墊取消，讓牆底靠摩擦承受上拔",
+      "將面板換成更厚但不補端柱到下層的接合"
+    ],
+    "answer": 1,
+    "solution": "水平力除了引起牆底滑移，也形成傾覆矩，後者常由兩端的一拉一壓形成力偶。題示滑移錨栓足夠但重力不足補足端部拉力，因此受拉端到下方結構需要連續抗拔路徑。實際反向荷載亦須按設計檢視另一端。",
+    "explanation": "水平力除了引起牆底滑移，也形成傾覆矩，後者常由兩端的一拉一壓形成力偶。題示滑移錨栓足夠但重力不足補足端部拉力，因此受拉端到下方結構需要連續抗拔路徑。實際反向荷載亦須按設計檢視另一端。",
+    "optionExplanations": [
+      "增加底部抗剪不能直接解決端部拉力傳到下層的需求。",
+      "正確：拉結對應端部抗拔，需同時驗算相關下游接合。",
+      "摩擦不能傳遞端部抬升造成的拉力。",
+      "提高面板本體能力不會補上端柱至下部結構的傳力缺口。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：Using Dead Loads to Resist Shear Wall Overturning",
+        "url": "https://www.woodworks.org/resources/using-dead-loads-to-resist-shear-wall-overturning/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-179",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 179,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋混凝土與時間效應",
+    "question": "一條混凝土試件在乾燥過程中的軸向縮短受到剛性夾具拘束。另一比較模型的自由收縮歷程、材料初始彈性與拘束相同，實際模型另允許拉伸徐變。只比較相同時點、尚未開裂的拘束拉應力，何者合理？",
+    "options": [
+      "兩模型的拉應力永遠相同，因為自由收縮曲線相同",
+      "允許徐變就完全不會累積拉應力",
+      "拉伸徐變可容納部分機械拉應變，因此可使拘束拉應力比無徐變的彈性預測低",
+      "拘束收縮一定形成純壓力，徐變只會讓壓力增加"
+    ],
+    "answer": 2,
+    "solution": "試件本來要縮短，外部拘束卻維持長度，因而產生抵消自由收縮的機械拉應變。無徐變模型須以即時彈性拉應變補足；可徐變模型則能隨時間以部分拉伸徐變分擔，故拉應力會相對鬆弛，仍可能大到造成開裂。",
+    "explanation": "試件本來要縮短，外部拘束卻維持長度，因而產生抵消自由收縮的機械拉應變。無徐變模型須以即時彈性拉應變補足；可徐變模型則能隨時間以部分拉伸徐變分擔，故拉應力會相對鬆弛，仍可能大到造成開裂。",
+    "optionExplanations": [
+      "自由收縮相同，不表示維持長度所需的應力歷程相同。",
+      "有鬆弛不等於沒有應力，也不能據此保證不開裂。",
+      "正確：固定拘束下，時間依賴的拉伸變形使應力相對降低。",
+      "抵抗自然縮短需要把試件拉回原長，軸向反力為拉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ACI 224R：Control of Cracking in Concrete Structures，Restrained Shrinkage",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/224R_01Ch3.pdf?ver=Tnl1b2T-OS95d_JUQKCNtg%3D%3D#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-180",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 180,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼結構與接合",
+    "question": "厚軋製鋼板組成高拘束T形接頭。無服役荷載時已有板內階梯狀裂面，大致沿軋製面分布；調查指出銲道冷卻收縮對母板厚度方向造成很大應變。應優先檢討哪種現象及其風險因子？",
+    "options": [
+      "梁翼板側扭挫屈，僅因未支撐長度過長",
+      "螺栓孔壁承壓，於孔壁碰到螺桿後才會出現",
+      "鋼板疲勞，須先累積多年車輛循環荷載才符合題意",
+      "母板的層狀撕裂，應分析厚度方向延性與銲縮拘束"
+    ],
+    "answer": 3,
+    "solution": "層狀撕裂可能在高拘束厚板接合的製作期，由銲道冷卻收縮引發厚度方向應變；裂面與軋鋼方向性及母材厚度方向延性相關。應由合格者檢討細部與材料；現場徵象不是免除檢測即可確認缺陷的依據。",
+    "explanation": "層狀撕裂可能在高拘束厚板接合的製作期，由銲道冷卻收縮引發厚度方向應變；裂面與軋鋼方向性及母材厚度方向延性相關。應由合格者檢討細部與材料；現場徵象不是免除檢測即可確認缺陷的依據。",
+    "optionExplanations": [
+      "側扭挫屈是受彎構材的整體不穩定，不解釋製作時母板階梯裂面。",
+      "題目未出現承壓螺栓或孔壁變形，且裂面在母板內。",
+      "疲勞需反覆應力，題目給的是製作收縮與拘束的線索。",
+      "正確：與厚度向銲縮應變、母板方向性及製作階段均相符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC：Connections FAQ，Lamellar Tearing",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/5-connections/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];
