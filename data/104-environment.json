@@ -1116,7 +1116,7 @@
     "id": "104-environment-20",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水",
     "question": "有關自來水受水槽之設置,下列何者錯誤?",
     "options": [
       "設於筏式基礎之內,受水槽周圍澈底防水",
@@ -1136,7 +1136,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1147,19 +1147,46 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "自來水受水槽構造分離",
+    "explanationSummary": "以筏式基礎內部充當受水槽，不能只靠防水補救。",
+    "explanationBatch": "2026-12-07-41",
+    "solution": "受水槽除水密外還要能從外部檢查周壁及上下表面，不能讓槽體兼作建築主要構造。另須規劃溢流、通氣及人孔，考慮檢修與避免污染。這些條件各有用途，不能用防水層代替維修可及性。",
+    "optionExplanations": [
+      "與基礎分離及槽體外可維修不能靠局部防水替代。",
+      "相鄰構造須留可檢查空間；尺寸及例外以適用規範為準。",
+      "以溢流口及開放排水處理溢水，避免污水直接連通。",
+      "人孔有助於清潔、檢查與維修。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：受水槽與樓板及維修空間釋示",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/16429"
+      }
+    ]
   },
   {
     "id": "104-environment-21",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "電氣設備",
     "question": "下列那種受電方式之供電信賴度最低?",
     "options": [
       "開放式環路受電(open loop)",
@@ -1179,7 +1206,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1190,13 +1217,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "受電配置與供電備援",
+    "explanationSummary": "單回路只有一條供電路徑，失效時不能改走另一路。",
+    "explanationBatch": "2026-12-07-41",
+    "solution": "先假設各方案的設備品質與電源條件接近。單回路線路任一關鍵部分失效就可能中斷供電；開路環線在隔離故障後可用另一側轉供，閉路環線及雙回路也可保有另一條路徑。實際還要檢核保護協調及共用設備是否造成共同故障。",
+    "optionExplanations": [
+      "開放環路存在故障隔離後的轉供可能。",
+      "封閉環路有另一方向，仍須配合保護。",
+      "單回路沒有替代供電路徑，為本題最低。",
+      "第二回路能提供備援，實效與獨立程度有關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NREL：供電系統配置與信賴度",
+        "url": "https://www.nrel.gov/docs/fy18osti/70183.pdf#page=16"
+      }
+    ]
   },
   {
     "id": "104-environment-22",
@@ -1455,7 +1509,7 @@
     "id": "104-environment-26",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "有關空調設備之敘述,下列何者錯誤?",
     "options": [
       "離心式冷凍機適用於100 USRT 以下空調系統,價格便宜",
@@ -1475,7 +1529,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1486,13 +1540,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冰水主機型式與適用條件",
+    "explanationSummary": "離心式常用於中大型中央冰水系統，不能用100 USRT以下且便宜概括。",
+    "explanationBatch": "2026-12-07-41",
+    "solution": "離心機用葉輪提高冷媒能量，選型依所需容量及實際產品。往復式壓縮機的週期運轉須考量隔振；吸收式需吸收器、發生器與散熱設備，常占較大空間，但有適用廢熱時可用它供熱驅動。",
+    "optionExplanations": [
+      "把離心式的典型容量和成本方向概括錯誤。",
+      "往復運動會引起振動，需檢核隔振。",
+      "吸收式需配合較多熱交換與散熱構件，通常有空間需求。",
+      "可用廢熱是評估吸收式的常見理由。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：吸收式冰水機與廢熱利用",
+        "url": "https://www.energy.gov/sites/default/files/2017/06/f35/CHP-Absorption%20Chiller-compliant.pdf"
+      }
+    ]
   },
   {
     "id": "104-environment-27",
@@ -1970,7 +2051,7 @@
     "id": "104-environment-35",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "有關綠建築廢棄物減量指標,下列何者不包括在內?",
     "options": [
       "工程廢棄土",
@@ -1990,7 +2071,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2001,19 +2082,46 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "營建廢棄物減量指標",
+    "explanationSummary": "工程廢棄土、施工廢料與拆除固體廢棄物是營建減廢項目，施工排放水不是本題所列減廢對象。",
+    "explanationBatch": "2026-12-07-41",
+    "solution": "先區分施工與拆除的固體物料流，以及施工產生的廢水。挖填平衡、減少施工耗料，以及提高拆除材料可回收性，都能從前者減量。廢水另有排放與污染控制要求，未列入此題減廢指標並不代表可以不處理。",
+    "optionExplanations": [
+      "挖填不平衡所生工程廢棄土屬減廢考量。",
+      "施工固體廢料是減廢對象。",
+      "拆除固體廢棄物可從減量及回收著手。",
+      "施工排放水另行管理，不是本題指標項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：營建減廢設計",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38979"
+      }
+    ]
   },
   {
     "id": "104-environment-36",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "節能設計",
     "question": "依據建築節約能源設計技術規範,建築物開口部為格子遮陽,水平部分 Xl(寬度)= 4 m,X2(深度)= 0.4 m;垂直部分Yl(高度)= 2 m,Y2(深度)= 0.4 m;此開口部之深度比為何?",
     "options": [
       "7.5",
@@ -2033,7 +2141,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國104年考題，使用101年節能規範格子遮陽表；版本變動時應查對應表列。",
     "image": "assets/104-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2044,13 +2152,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "格子遮陽的深度比",
+    "explanationSummary": "先按兩向分別算深度比，再平均得0.15。",
+    "explanationBatch": "2026-12-07-41",
+    "solution": "題據的格子遮陽表以(X₂/X₁＋Y₂/Y₁)/2作深度比。依題給深度0.4 m及兩向跨度4、2 m，得到0.10及0.20，再取平均：0.15。這是無因次的幾何值，不是直接把尺寸換算成遮陽係數；後者須照適用版本查表。",
+    "optionExplanations": [
+      "7.5不是依深度除跨度後取平均的結果。",
+      "0.3是兩向比值相加而沒有除以2。",
+      "0.15是0.10與0.20的平均。",
+      "1.5比正確值大十倍，尺寸同單位不用另乘10。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：101年節能技術規範格子遮陽深度比",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1010810270.pdf#page=26"
+      }
+    ]
   },
   {
     "id": "104-environment-37",

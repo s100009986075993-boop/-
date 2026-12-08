@@ -16513,5 +16513,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-113",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 113,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學波動",
+    "question": "機房量到125 Hz的主要低頻成分。取空氣聲速340 m/s且介質近似均勻，這個頻率在空氣中的波長為何？",
+    "options": [
+      "2.72 m",
+      "0.368 m",
+      "0.008 m",
+      "42,500 m"
+    ],
+    "answer": 0,
+    "solution": "頻率是每秒週期數，一個週期內波所傳的距離就是波長。用 λ＝v/f，把340 m/s除以125 s⁻¹，得2.72 m；波長與頻率成反比，不是把聲速乘上頻率。",
+    "explanation": "頻率是每秒週期數，一個週期內波所傳的距離就是波長。用 λ＝v/f，把340 m/s除以125 s⁻¹，得2.72 m；波長與頻率成反比，不是把聲速乘上頻率。",
+    "optionExplanations": [
+      "正確：340÷125，化簡後單位為m。",
+      "顛倒除法，量綱並非長度。",
+      "0.008是週期，以秒表示。",
+      "把聲速乘以頻率，量綱不對。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：聲速、頻率與波長",
+        "url": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-114",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 114,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築儲熱與顯熱",
+    "question": "儲熱水槽內有750 kg水，比熱4.2 kJ/(kg·K)。水由42°C冷卻至34°C，不發生相變，忽略槽體熱量與對外損失。水可交付多少顯熱？",
+    "options": [
+      "0.875 kWh",
+      "7.0 kWh",
+      "25.2 kWh",
+      "25,200 kWh"
+    ],
+    "answer": 1,
+    "solution": "用 Q＝mcΔT，降溫幅度為8 K，釋放750×4.2×8＝25,200 kJ。1 kWh等於3600 kJ，除以3600得7.0 kWh。這是熱量，不是供熱設備一定會耗用的電量。",
+    "explanation": "用 Q＝mcΔT，降溫幅度為8 K，釋放750×4.2×8＝25,200 kJ。1 kWh等於3600 kJ，除以3600得7.0 kWh。這是熱量，不是供熱設備一定會耗用的電量。",
+    "optionExplanations": [
+      "只計降溫1 K會得到此值，漏乘8。",
+      "正確：溫差及熱量單位均正確。",
+      "25.2是MJ數值，不能直接當kWh。",
+      "25,200是kJ數值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "OpenStax：比熱及顯熱",
+        "url": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-115",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 115,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築再生能源",
+    "question": "屋面光電模組面積18 m²，此時模組平面平均輻照度為800 W/m²，光電轉換效率20%。忽略其他損失，模組端的瞬時直流功率為何？",
+    "options": [
+      "0.16 kW",
+      "14.4 kW",
+      "2.88 kW",
+      "2.88 kWh"
+    ],
+    "answer": 2,
+    "solution": "已知的是模組面輻照度，不必再換算朝向或投影。照到模組的功率為18×800＝14,400 W，乘0.20得2880 W，即2.88 kW；未給時長，不能把瞬時功率視為發電量。",
+    "explanation": "已知的是模組面輻照度，不必再換算朝向或投影。照到模組的功率為18×800＝14,400 W，乘0.20得2880 W，即2.88 kW；未給時長，不能把瞬時功率視為發電量。",
+    "optionExplanations": [
+      "只有每平方公尺的數值，未乘上模組面積。",
+      "是入射功率，未乘轉換效率。",
+      "正確：正確將入射功率轉為電功率。",
+      "kWh是能量，不是功率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NREL：光電模組面日照與功率",
+        "url": "https://www.nrel.gov/docs/fy22osti/80881.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-116",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 116,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風與風壓",
+    "question": "忽略機械通風與煙囪效應，兩外牆開口的風壓係數為＋0.55、−0.25。取風速5 m/s、空氣密度1.2 kg/m³，以p＝Cp×ρv²/2估算，兩開口外側的風壓差大小為何？",
+    "options": [
+      "4.5 Pa",
+      "7.2 Pa",
+      "15 Pa",
+      "12 Pa"
+    ],
+    "answer": 3,
+    "solution": "參考速度壓為0.5×1.2×5²＝15 Pa。兩開口的風壓係數一正一負，差值0.55−(−0.25)＝0.80。因此開口外側壓差0.80×15＝12 Pa。壓差不等於已知的實際換氣量。",
+    "explanation": "參考速度壓為0.5×1.2×5²＝15 Pa。兩開口的風壓係數一正一負，差值0.55−(−0.25)＝0.80。因此開口外側壓差0.80×15＝12 Pa。壓差不等於已知的實際換氣量。",
+    "optionExplanations": [
+      "把兩個係數絕對值相減而忽略符號。",
+      "沒有用題設計算出的速度壓15 Pa。",
+      "這是速度壓，不是兩開口的外側壓差。",
+      "正確：係數差乘速度壓所得12 Pa。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE：建築物風壓與風壓係數",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch24/F25_Ch24_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-117",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 117,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然採光導光設計",
+    "question": "教室有上部採光窗與下部視野窗，並可選明亮的漫反射天花。若希望把部分高窗光投送至較深區域，哪種作法符合採光反射板的原理？",
+    "options": [
+      "以採光反射板把光導向天花再擴散入室",
+      "封閉高窗並以深色吸光材降低反射",
+      "把高窗下的光吸收後讓深處自行亮起",
+      "不管反射方向，任意定角即可保證後排照度"
+    ],
+    "answer": 0,
+    "solution": "採光反射板可把來自高窗的光導向室內上部，由較亮的天花反射到較深處。實際效果須一起檢查板面角度、窗向、反射率及眩光，並用照度模擬或試做確認。",
+    "explanation": "採光反射板可把來自高窗的光導向室內上部，由較亮的天花反射到較深處。實際效果須一起檢查板面角度、窗向、反射率及眩光，並用照度模擬或試做確認。",
+    "optionExplanations": [
+      "正確：同時利用高窗、反射板和天花。",
+      "封掉採光來源且降低反射，無法作此導光。",
+      "吸收可見光不會有效把光輸送到深處。",
+      "板面方向會改變光路，不能忽略。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：學校採光與反射板",
+        "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=96"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-118",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 118,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "人體熱舒適",
+    "question": "同房間甲乙所在位置的空氣溫度、平均輻射溫度、濕度和風速相同。甲穿毛衣坐著工作，乙穿短袖持續搬運。為何兩人的熱感不一定相同？",
+    "options": [
+      "同房間可以視為所有個人因子完全相同",
+      "衣著熱阻與活動代謝可能不同，會改變熱平衡",
+      "只有濕度影響熱感，兩人感受必定一致",
+      "衣著與代謝只在室外日曬時才影響人體"
+    ],
+    "answer": 1,
+    "solution": "衣著會影響人體對外散熱的阻力，活動強度影響體內產熱。兩人環境相同，但個人因子並不相同；衣著與活動造成的影響方向也可能不同，不能僅憑題述確定誰更熱。",
+    "explanation": "衣著會影響人體對外散熱的阻力，活動強度影響體內產熱。兩人環境相同，但個人因子並不相同；衣著與活動造成的影響方向也可能不同，不能僅憑題述確定誰更熱。",
+    "optionExplanations": [
+      "同房間的環境相同不代表個人條件相同。",
+      "正確：兩種個人因子都影響熱平衡。",
+      "濕度只是環境因子之一。",
+      "室內舒適評估一樣考慮個人條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 55：熱舒適因子",
+        "url": "https://www.ashrae.org/technical-resources/bookstore/standard-55-thermal-environmental-conditions-for-human-occupancy"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-119",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 119,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內吸音與隔音指標",
+    "question": "會議室牆內側加裝高NRC吸音板，室內殘響減少。設計者要判斷隔間的實驗室空氣音隔音等級是否提高，何者合理？",
+    "options": [
+      "NRC提高會讓隔間STC按同數值增加",
+      "殘響變短就能證明隔間隔音性能合格",
+      "NRC可衡量吸音，但殘響改善不能取代隔間隔音資料",
+      "NRC可直接算出隔間重量，不用查測試構造"
+    ],
+    "answer": 2,
+    "solution": "吸音處理改變音在房內反射後仍剩的能量，隔音處理關注穿透牆、門等構造的能量。NRC是材料吸音表現的指標，室內殘響變短不能證明隔間實驗室隔音等級提高。",
+    "explanation": "吸音處理改變音在房內反射後仍剩的能量，隔音處理關注穿透牆、門等構造的能量。NRC是材料吸音表現的指標，室內殘響變短不能證明隔間實驗室隔音等級提高。",
+    "optionExplanations": [
+      "不同測法不能直接換算。",
+      "室內反射與聲穿透是兩個問題。",
+      "正確：分別用吸音及隔音的合適資料查核。",
+      "NRC不等於面密度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 GSA：吸音與隔音",
+        "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_%28Dec_2011%29_508.pdf#page=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-120",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 120,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣流速與人體熱感",
+    "question": "室內空氣比人體皮膚冷，環境也非極端高濕。開循環吊扇後短時間內乾球及平均輻射溫度都未改變，使用者卻覺得較涼。何者最合理？",
+    "options": [
+      "吊扇本身製冷，室溫必定低於原設定",
+      "循環空氣即可直接移除室內全部水蒸氣",
+      "只要乾球不降，人體散熱便不受風速影響",
+      "風速提高可加強對流與汗液蒸發散熱，不必先降低乾球溫度"
+    ],
+    "answer": 3,
+    "solution": "循環扇增加人體周圍的流速；在空氣較冷、又容許蒸發的題設下，可加強對流散熱與汗液蒸發散熱，因此熱感能改善。這不代表吊扇像空調那樣降低室溫或除濕。",
+    "explanation": "循環扇增加人體周圍的流速；在空氣較冷、又容許蒸發的題設下，可加強對流散熱與汗液蒸發散熱，因此熱感能改善。這不代表吊扇像空調那樣降低室溫或除濕。",
+    "optionExplanations": [
+      "題設室溫沒降，吊扇也沒有冷媒製冷。",
+      "空氣流動並不等於除濕。",
+      "流速仍會影響傳熱與傳質。",
+      "正確：正確解釋乾球不變也可能感到較涼。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE：熱舒適與風速",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch09/F25_Ch09_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];

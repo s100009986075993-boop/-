@@ -2335,7 +2335,7 @@
     "id": "105-environment-39",
     "year": 105,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "依據「建築物無障礙設施設計規範」有關「輪椅觀眾席」之規定,下列敘述何者正確?",
     "options": [
       "固定座椅席位數量達1800 個時,輪椅觀眾席位數量不得少於10 個",
@@ -2355,7 +2355,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國105年題據當時第167-5條及無障礙規範第7章。席位數、防護及視線判定應依實案適用版次。",
     "image": "assets/105-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2366,13 +2366,44 @@
     "originalQuestionLabel": "105 年建築環境控制｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輪椅觀眾席看銀幕的仰角",
+    "explanationSummary": "由輪椅席水平視線抬望固定銀幕中心，仰角最多30°。",
+    "explanationBatch": "2026-12-07-41",
+    "solution": "本題要分席位數、尺寸和能見度。依當年座位數表，1800個固定座位需要13個輪椅席位。席前有高差時舊版欄杆高度為75公分，後續文字另查。輪椅席單席至少寬90公分，多席相鄰時每席至少85公分；上述尺寸都不能代替銀幕視線30°的角度判定。",
+    "optionExplanations": [
+      "1800席查表為13席而非10。",
+      "當年條文的欄杆高度不是90公分。",
+      "座位水平視線與銀幕中心視線夾角上限30°。",
+      "相鄰每席寬至少85公分，不是75。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築環境控制原題",
+        "url": "assets/105-environment/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：輪椅觀眾席設計規範沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      },
+      {
+        "title": "全國法規資料庫：設計施工編第167條之5輪椅觀眾席",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167-5"
+      }
+    ]
   },
   {
     "id": "105-environment-40",

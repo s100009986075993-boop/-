@@ -1662,7 +1662,7 @@
     "id": "112-environment-26",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "關於高層建築電梯與梯廳之配置規劃,下列敘述何者錯誤?",
     "options": [
       "高層建築電梯配置規劃需設定空中轉換層或分流系統來調節",
@@ -1682,7 +1682,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1693,13 +1693,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高層電梯分區及梯廳配置",
+    "explanationSummary": "多梯不必一律單排；梯廳配置不能單憑單排判定運轉週期。",
+    "explanationBatch": "2026-12-07-41",
+    "solution": "電梯車廂的循環時間會受運行距離、停站、加減速、開關門及乘客進出影響。梯廳配置還要兼顧走路距離、視線與排隊空間；梯數多時可採相對配置或分群。應按實際交通模擬選擇分區或空中轉換層，題內60層是規劃建議，並非普遍強制門檻。",
+    "optionExplanations": [
+      "高樓可利用分區或轉乘來調節長距離運輸。",
+      "單排不是眾多電梯的唯一或必然較快的配置。",
+      "服務樓層、距離及速度是輸送效率的關鍵因子。",
+      "空中轉換在超高樓可供評估，題述是建議而非硬性門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "OTIS：梯群及梯廳配置圖",
+        "url": "https://www.otis.com/documents/256045/25972431/%EC%98%A4%ED%8B%B0%EC%8A%A4_%EC%97%98%EB%A6%AC%EB%B2%A0%EC%9D%B4%ED%84%B0_%ED%94%8C%EB%9E%98%EB%8B%9D_%EA%B0%80%EC%9D%B4%EB%93%9C.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "112-environment-27",
@@ -1915,7 +1942,7 @@
     "id": "112-environment-30",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "下圖為某冷媒的p-h 線圖(Mollier Chart),關於冷凍循環之敘述何者錯誤?",
     "options": [
       "1→2 為壓縮機,將氣態冷媒壓縮成高壓氣態",
@@ -1935,7 +1962,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1946,7 +1973,7 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/112-30.webp",
@@ -1958,7 +1985,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冷凍循環的膨脹閥相態",
+    "explanationSummary": "膨脹閥使壓力下降而焓近似不變，圖中出口為氣液混合。",
+    "explanationBatch": "2026-12-07-41",
+    "solution": "圖的橫軸是焓h，縱軸是壓力p，飽和穹頂內部表示氣液兩相。3→4沿近乎垂直的等焓節流線往低壓走，且點4落在穹頂內，故不是純氣體。接著4→1向右進行，在蒸發器吸熱，使混合冷媒蒸發。",
+    "optionExplanations": [
+      "由1到2壓力和焓均增加，符合壓縮。",
+      "2至3在高壓側放熱，冷媒冷凝。",
+      "點4在兩相區，錯在寫成純氣態。",
+      "蒸發過程在低壓側吸熱，使冷媒焓上升。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST：蒸氣壓縮循環熱力模型",
+        "url": "https://nvlpubs.nist.gov/nistpubs/NSRDS/NIST.NSRDS.49-2017.pdf"
+      }
+    ]
   },
   {
     "id": "112-environment-31",

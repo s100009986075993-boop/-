@@ -190,7 +190,7 @@
     "id": "114-environment-04",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設備",
     "question": "下圖中的甲與乙分別是空氣線圖(Psychrometric chart)上的兩個空氣狀態,下列敘述何者正確?",
     "options": [
       "a 與b 的乾球溫度相同",
@@ -210,7 +210,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -221,7 +221,7 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/114-04.webp",
@@ -233,7 +233,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空氣線圖的飽和線與投影",
+    "explanationSummary": "位在同一條飽和線的e、f，兩者相對濕度都為100%。",
+    "explanationBatch": "2026-12-07-41",
+    "solution": "乾球溫度看水平軸座標，含濕量看豎直軸座標，熱焓沿斜線方向判讀。a、b位置不重合，c、d也不等高；g、h在斜向焓刻度的不同位置。e和f雖不在同一溫度或含濕量，卻同在相對濕度100%的飽和邊界，故相對濕度相等。",
+    "optionExplanations": [
+      "a、b橫向座標不同。",
+      "c、d高度不同，圖上含濕量不同。",
+      "e、f都在飽和線，因而均為100%。",
+      "g、h落在不同熱焓刻度，不能因同在刻度線上而判相同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Cornell ES1：空氣線圖與濕空氣參數",
+        "url": "https://es.aap.cornell.edu/ESCourseReader/psychrometrics.html"
+      }
+    ]
   },
   {
     "id": "114-environment-05",
@@ -492,7 +519,7 @@
     "id": "114-environment-09",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "通風與換氣",
     "question": "某房間的長度5 m、寬度5 m、高度 2.5 m,共有兩扇窗戶:A 窗(面積2 m²,可開啟面積為 1 m²)、B 窗(面積3 m²,可開啟面積為2 m²),依據2021 綠建築設計技術規範,該房間的自然通風潛力VP 應為多少?",
     "options": [
       "0.12",
@@ -512,7 +539,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國114年題目指定2021年版的自然通風潛力算法；工程案應確認適用版次、可開口及實際路徑。",
     "image": "assets/114-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -523,7 +550,7 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/114-09.webp",
@@ -535,7 +562,38 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙向開口的自然通風潛力",
+    "explanationSummary": "有效可開面積3 m²按對流權重乘3，除以25 m²，得到0.36。",
+    "explanationBatch": "2026-12-07-41",
+    "solution": "依題指的評估法，圖示相鄰方向的兩窗可在無阻隔的同室形成貫穿對流路徑。取可開啟面積1和2 m²，兩者均作為對流開口計入，單側項為零；檢討樓地板面積為5×5＝25 m²，VP＝3×(1＋2)/25＝0.36。不可用整扇窗的玻璃面積，也不能用室內容積作分母。",
+    "optionExplanations": [
+      "將有效開口加總後除以樓地板面積，漏掉對流加權。",
+      "相當於用兩扇窗的總面積5 m²直接除以樓地板面積。",
+      "只計較大的可開窗2 m²進入加權。",
+      "有效開口合計3 m²，乘對流係數3，再除25 m²。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：自然通風空調節能評估法附錄三",
+        "url": "https://www.nlma.gov.tw/uploads/files/1860ada30044d9e4098432b693707872.pdf#page=2"
+      },
+      {
+        "title": "國土管理署：110年1月1日生效節能規範沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6187"
+      }
+    ]
   },
   {
     "id": "114-environment-10",

@@ -490,7 +490,7 @@
     "id": "113-environment-08",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築光環境",
     "question": "色溫及照度的搭配可呈現不同的空間氣氛,下列那種照明組合的效果敘述最不適當?",
     "options": [
       "高照度高色溫:明亮清爽",
@@ -510,7 +510,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -521,13 +521,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "照度與色溫的視覺感受",
+    "explanationSummary": "低色溫偏暖，照度提高並不會使色調變冷。",
+    "explanationBatch": "2026-12-07-41",
+    "solution": "照度描述表面收到的光量，色溫則描述光色傾向。高照度能讓工作面顯亮，但若光源色溫低，仍呈偏黃偏暖的感覺。因此不能只因照度高就稱其清新涼爽；其餘選項是常見的主觀搭配，非任何空間都會得到同一感受。",
+    "optionExplanations": [
+      "高照度顯亮，高色溫偏白藍，符合題目常用配對。",
+      "偏暗而暖的場景常用於休息。",
+      "高照度並不會把低色溫的暖色調改成冷色。",
+      "低照度配偏冷光可能給人冷清感，是情境描述。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "IES：色溫的暖色及冷色",
+        "url": "https://www.ies.org/wp-content/uploads/2023/04/RP-8-22-comprimido_compressed.pdf#page=171"
+      }
+    ]
   },
   {
     "id": "113-environment-09",
@@ -1608,7 +1635,7 @@
     "id": "113-environment-27",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "有關資訊系統配線方式,下列何者錯誤?",
     "options": [
       "樓板線槽係指於樓板內埋設電纜配管,並在一定間隔設出線口,主要於電力、電話及通訊的配線",
@@ -1628,7 +1655,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1639,13 +1666,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "細胞式線槽與架高地板",
+    "explanationSummary": "細胞式線槽利用鋼樓板內成型通路，不宜概括為施工特別困難、成本必然較高。",
+    "explanationBatch": "2026-12-07-41",
+    "solution": "樓板管槽或預埋管把路徑固定在結構內，通常需在施工前協調。架高地板下的可及空間較容易因格局變動而增線。細胞式系統則利用鋼承板成型槽、橫向集線及出線配件預先整理路徑；須配合整體樓板，不能據此一概斷定比其他方式複雜或高價。",
+    "optionExplanations": [
+      "描述樓板內配線路徑與預留出線位置。",
+      "架高地板下可維修，可提高改線彈性。",
+      "前半的適用樓板有依據，後半的絕對比較不是固定特性。",
+      "預埋管線的路徑和容量受原預留條件限制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Cal Poly：鋼樓板細胞式線槽及出線構造",
+        "url": "https://afd.calpoly.edu/facilities/planning-capital-projects/construction-standard/docs/standard-specifications/division-26-electrical/division-26_electrical.pdf#page=84"
+      }
+    ]
   },
   {
     "id": "113-environment-28",
