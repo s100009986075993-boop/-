@@ -2418,7 +2418,7 @@
     "id": "107-environment-38",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "智慧建築",
     "question": "有關我國智慧建築標章之敘述,下列何者正確?",
     "options": [
       "各評估指標之鼓勵項目中,以「健康舒適」項目所占之配分為最高",
@@ -2438,7 +2438,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國107年考題，依當時2016年版智慧建築評估手冊，不是現行版通用門檻。",
     "image": "assets/107-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2449,13 +2449,40 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "2016 年版智慧建築標章系統整合",
+    "explanationSummary": "考時 2016 年版表 4.1 第 3.2.1 要求中央監控採 Web 化操作。",
+    "explanationBatch": "2026-12-07-81",
+    "solution": "民國107年適用建研所 2016 年版手冊。系統整合要能將不同設備納管並共同運作，中央監控 Web 操作是表 4.1 列出的具體要求；不同設備可以有不同通訊方式，不能把可整合解讀成底層一律同協定。鼓勵項目的配分另依建築類別，安全防災也不只火警，請把這版課題與後續修訂分開。",
+    "optionExplanations": [
+      "表 1.4 依建築類別列鼓勵配分，健康舒適不是所有類別一律最高。",
+      "表 4.1 第 3.2.1 正是中央監控 Web 化操作要求。",
+      "必要的是系統互通與納管，而不是所有子系統採單一通訊協定。",
+      "安全防災章納入門禁、停車管理及緊急求救等項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜2016年版智慧建築評估手冊表4.1",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=5pm65oWn5bu656%2BJ6KmV5Lyw5omL5YaKMjAxNuW5tOeJiC3liIrnmbvntrLnq5l2Mi5wZGY%3D&u=LzAwMS9VcGxvYWQvNDA0L3JlbGZpbGUvOTUxMi8zMjMwNjAvYWE0ODNiYjEtMzE3NC00Y2YzLThjY2MtODIzNWE0MmI4M2FmLnBkZg%3D%3D#page=66"
+      }
+    ]
   },
   {
     "id": "107-environment-39",

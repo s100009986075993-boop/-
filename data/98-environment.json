@@ -894,7 +894,7 @@
     "id": "98-environment-15",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內光環境",
     "question": "有關室內人工照明設計之敘述,下列何者錯誤?",
     "options": [
       "會議室中照度基準約為300~750 LX",
@@ -914,7 +914,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -925,13 +925,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "光源方向與直接眩光",
+    "explanationSummary": "發光面靠近水平視線時更容易被直視，不能一概以小於 40° 防眩。",
+    "explanationBatch": "2026-12-07-81",
+    "solution": "與水平視線的夾角愈小，高輝度發光面愈容易落入視野；題目 C 把這個方向當成防眩條件。實務還要看燈具遮光、安裝及座位的相對位置、光源亮度。不宜將固定角度當成所有場所的法定門檻。",
+    "optionExplanations": [
+      "300–750 lx 可作考題的會議室用途參考，實務應依活動與標準選擇。",
+      "作業面和近旁區域可取約 3:1 的輝度比作參考，不是整間任一處。",
+      "小仰角使光源更接近水平視線，不能一律當作防直接眩光。",
+      "低色溫通常呈偏黃紅的暖色調。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜智慧建築解說與評估手冊2011年版：照度與眩光",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218797/8d184758-2076-4b7c-98b9-55f7d4ce073b.pdf#page=187"
+      }
+    ]
   },
   {
     "id": "98-environment-16",

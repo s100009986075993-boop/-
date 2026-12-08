@@ -3,7 +3,7 @@
     "id": "97-environment-01",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "有關室內消防栓之各消防瞄子之水壓及放水量要求,下列何者正確?",
     "options": [
       "水壓不得小於1.7kg/m²,放水量不得小於130 公升/分",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國97年考題：原卷壓力單位誤印，依官方答案作答並以法規單位為準。",
     "image": "assets/97-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,40 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第一種室內消防栓的壓力及流量",
+    "explanationSummary": "官方答案 A；原卷把壓力單位印為 kg/m²，應依規範理解為 kgf/cm²。",
+    "explanationBatch": "2026-12-07-81",
+    "solution": "原卷四項的壓力單位都寫成 kg/m²，並非轉錄少字。對照設置標準第34條，第一種室內消防栓在規範所定同樓層同時使用條件下，每個瞄子的放水壓力至少為 1.7 kgf/cm²（約 0.17 MPa），放水量至少每分鐘 130 公升。因此按官方答案選 A，但讀數與原卷單位不能照抄成實務要求；其他型式還須查各自規定。",
+    "optionExplanations": [
+      "數字與第一種的門檻相符，壓力單位須按規範讀成 kgf/cm²。",
+      "壓力 0.7 和流量 150 不是本型式的法定門檻組合。",
+      "2.7 與 150 不是第一種的最低值。",
+      "3.7 與 230 不是第一種的最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜各類場所消防安全設備設置標準第34條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=34"
+      }
+    ]
   },
   {
     "id": "97-environment-02",
@@ -623,7 +650,7 @@
     "id": "97-environment-11",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙環境",
     "question": "有關無障礙廁所之相關內容,下列何者錯誤?",
     "options": [
       "公眾場所必需設置一處以上供坐輪椅者使用之廁所或盥洗室",
@@ -643,7 +670,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國97年考題：考時門寬與後來的出入口淨寬用語及尺度不同，請分開閱讀。",
     "image": "assets/97-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -654,13 +681,44 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙廁所所需操作空間",
+    "explanationSummary": "無障礙廁所不能用 60 公分作出入口及通道的有效寬度。",
+    "explanationBatch": "2026-12-07-81",
+    "solution": "民國97年公布的規範 §504.1 要求留足輪椅迴轉空間（直徑至少 150 公分），§504.2 對門寬則規定至少 90 公分。後來版本改以出入口淨寬至少 80 公分描述，名詞與測量方式須依版本，不能把 60 公分當成門口或通路的通用值。設置範圍另依考時法令決定；本題比較的是輪椅能否進出、轉向並使用便器。",
+    "optionExplanations": [
+      "依法應設無障礙設施的公眾使用場所，須有可供輪椅使用的廁所盥洗室；不是由此句推論所有建物無條件適用。",
+      "由門口進入、接近便器與迴轉須一併檢查。",
+      "題示 40–45 公分與考時座位高度相符，扶手須按兩側配置細節安排。",
+      "60 公分不符合題示無障礙出入口需求；應從適用版本核對門寬與通路規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜民國97年建築物無障礙設施設計規範",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014068/ch02/type2/gov10/num1/Eg.pdf"
+      },
+      {
+        "title": "國土管理署｜修訂版無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf"
+      }
+    ]
   },
   {
     "id": "97-environment-12",

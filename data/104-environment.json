@@ -1558,7 +1558,7 @@
     "id": "104-environment-24",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防排煙設計",
     "question": "下列何者不屬於排煙區劃的煙控計畫內容?",
     "options": [
       "需要對應於建築物用途設置防煙區劃",
@@ -1578,7 +1578,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1589,13 +1589,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防煙區劃不等於火警分區",
+    "explanationSummary": "火警監控分區並非排煙區劃的劃界依據，警報與排煙功能仍可適當連動。",
+    "explanationBatch": "2026-12-07-81",
+    "solution": "排煙區劃是依空間用途、防火區劃與煙氣路徑等條件控制煙擴散。火警分區則用來辨認警報位置，不能由此推出兩套範圍必須一致。排煙時控制一般空調通風是此題所考策略；直到民國110年修正設置標準第188條，才明文增列排煙口開啟連動停止空氣調節及通風設備的要求。",
+    "optionExplanations": [
+      "空間用途影響煙氣控制及排煙安排。",
+      "火警分區著重偵知及定位，不是決定煙控區邊界的必要對應。",
+      "排煙分區應與防火區劃協調，減少跨區煙流。",
+      "排煙時停止一般空調通風是煙控做法；別把後來的條文明文溯及考時。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部｜110年消防安全設備設置標準修正說明",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=145&s=220807"
+      }
+    ]
   },
   {
     "id": "104-environment-25",
