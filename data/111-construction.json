@@ -2714,7 +2714,7 @@
     "id": "111-construction-58",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造與材料",
     "question": "木構造中常見框架系統內有建構木斜撐壁體,其接合處常以五金鐵件或螺栓細部予以與梁柱框架接合,該斜撐壁體的作用相當RC 結構的:",
     "options": [
       "梁",
@@ -2734,7 +2734,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2745,13 +2745,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木斜撐牆的抗側力功能",
+    "explanationSummary": "斜撐木牆和 RC 剪力牆的機制不同，但都能作鉛直抗側力構件。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "木框架受風或地震側推時，斜撐的三角構形限制層間變形，並將水平作用轉成桿件軸力，經接合及錨定傳到支承。RC 剪力牆多靠面內剪力及彎矩工作；題問的是抗側功能相當的構件，不要求兩種材料作用機制完全相同。",
+    "optionExplanations": [
+      "梁主要傳遞樓板等荷重，並非題示整個斜撐壁體。",
+      "柱可承軸力及彎矩，但題目比的是壁體整體抗側功能。",
+      "樓板可作水平隔板分配水平力，不等同承受樓層剪力的鉛直抗側構件。",
+      "剪力牆與斜撐壁體同為鉛直抗側系統，功能最接近。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署｜木構造設計及施工技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/960"
+      }
+    ]
   },
   {
     "id": "111-construction-59",
@@ -2972,7 +2999,7 @@
     "id": "111-construction-64",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "建築工程發包文件中,說明材料特性和施工原則的是:",
     "options": [
       "施工規範",
@@ -2992,7 +3019,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3003,13 +3030,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "發包圖說與施工規範的分工",
+    "explanationSummary": "材料品質、施作方法與驗收要求主要看施工規範。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "施工規範說明材料性能、施工要求及檢驗；圖面主要表達幾何及接合；裝修表對照不同空間的飾面；項目與數量表用於列項及計量。實務須合讀各文件，但此題問材料特性及工法要求，主文件是施工規範。",
+    "optionExplanations": [
+      "規範可以同時列材料性能、工法與檢驗條件，符合題意。",
+      "裝修表重在各空間指定的飾面及項目，不能取代工法規範。",
+      "外牆剖面圖著重層次、尺寸與接合位置，不完整說明通用要求。",
+      "項目與數量表偏估價和計量，不是材料性能與工法的主文件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署｜施工規範實例：連續壁",
+        "url": "https://www.nlma.gov.tw/uploads/files/feb7d8636bfceb64e40033bbde488982.pdf"
+      }
+    ]
   },
   {
     "id": "111-construction-65",

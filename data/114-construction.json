@@ -3,7 +3,7 @@
     "id": "114-construction-01",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "金屬材料",
     "question": "依據下圖中之衝擊韌性試片結果圖,假設於相同溫度下,試由高至低順序排列出該試片衝擊韌性值結果之大小,下列選項中何者正確?",
     "options": [
       "(1)>(2)>(3)",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,7 +34,7 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/114-01.webp",
@@ -46,7 +46,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "衝擊韌性與延性破壞外觀",
+    "explanationSummary": "依圖定性判讀，塑性變形程度約為（3）＞（2）＞（1），對應選項 B。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "夏比衝擊試驗用擺錘衝斷缺口試片，依擺錘能量差量測吸收能量。圖（1）斷面較平，周圍塑性變形最少；（2）出現較多變形；（3）缺口附近變形及剪切斷裂特徵最明顯。同溫、同幾何及試驗條件下，按題圖以塑性變形多寡推估韌性排序為（3）＞（2）＞（1）。斷口照片只能做定性判讀，不能拿來讀出實測焦耳數。",
+    "optionExplanations": [
+      "把塑性變形最少的（1）排成最韌，與圖示相反。",
+      "正確，（3）變形最明顯、（2）居中、（1）最少。",
+      "誤把變形更明顯的（3）排在最末。",
+      "（2）雖有延性破壞特徵，但未及（3）明顯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 1,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST｜夏比衝擊試驗與吸收能量",
+        "url": "https://www.nist.gov/programs-projects/charpy-machine-verification-program"
+      }
+    ]
   },
   {
     "id": "114-construction-02",
@@ -496,7 +523,7 @@
     "id": "114-construction-09",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "木材會因含水率有不同的乾縮變化,沿著木材斷面的弦切方向稱為弦向、半徑方向稱為徑向、纖維方向稱為直向。一般而言,為了防止木材在斷面上有不規則的乾縮裂縫產生,會在斷面上進行如下圖所示的預裂行為。此預裂主要為避免何種乾縮行為所造成的木材不規則乾縮裂縫?",
     "options": [
       "弦向",
@@ -516,7 +543,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -527,7 +554,7 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/114-09.webp",
@@ -539,7 +566,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "乾縮異向性與預裂",
+    "explanationSummary": "切口雖沿徑向開設，主要釋放的卻是木材乾燥時的弦向收縮應力。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "含水率降到纖維飽和點以下時，木材通常弦向收縮較徑向大，沿纖維的直向收縮則小得多。圓木截面中，年輪方向想縮得更多，內外各處又彼此牽制，於是截面可能出現沿徑向展開的裂縫。預設一條切口，讓較多變形集中在可控制的位置，並不是阻止木材收縮。",
+    "optionExplanations": [
+      "正確，弦向收縮較大是環向不相容變形的重要來源。",
+      "徑向乾縮存在，但切口的方向不等同它主要釋放的乾縮應力方向。",
+      "直向是沿纖維長度，通常乾縮較小，非圖中橫斷面預裂的主要原因。",
+      "預裂取決於乾縮所造成的應力及變形，不能說兩者無關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林務署｜木材工程手冊，乾燥收縮與 CLT",
+        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+      }
+    ]
   },
   {
     "id": "114-construction-10",
@@ -3196,7 +3250,7 @@
     "id": "114-construction-50",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆修繕",
     "question": "如下圖所示,網釘工法是一種針對老舊建物外牆瓷磚改修的技術,其特性在於可最大限度地減少全面打除舊瓷磚所造成之環境影響。此方法乃是先在既有外牆瓷磚的表面塗佈底料,再於其上鋪設合成纖維網或玻璃纖維網,並用錨釘固定以確保既有瓷磚不致掉落,而後施以壓層塗料作為新的粉刷施作面, 其視設計需求可選用不同之面飾材。有關該工法的施作注意事項之敘述,下列何者錯誤?",
     "options": [
       "此工法的優勢係藉由強力之錨釘,將瀕臨脫落的既有粉刷層與面磚牢固於RC 牆面,因此在選用這種工法之前,不須事先確認RC 結構牆有否劣化",
@@ -3216,7 +3270,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3227,7 +3281,7 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/114-50.webp",
@@ -3239,13 +3293,40 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "網釘工法與既有結構基底",
+    "explanationSummary": "用網和錨釘保留既有飾面，不代表能省略 RC 結構牆的劣化調查。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "按題圖，新飾面和網層的作用最後經錨釘傳給既有 RC 基底。若混凝土已剝落、裂損或錨定區品質不足，再長的錨釘也不自動等於可靠。施工前須調查劣化與適用性；可保留的表面要清潔，有鼓起鬆動則按修繕設計處理，錨釘應穿過非結構粉刷層並達有效基材。",
+    "optionExplanations": [
+      "本項錯誤，承受錨力的結構基底正是前期必須確認的部分。",
+      "清除污染物和粉塵，可避免表面影響底料黏著。",
+      "已鼓起鬆動的部位不能只在上面覆蓋，應先按圖修補基面。",
+      "既有粉刷厚度會消耗錨釘長度，須留下合規的有效錨入深度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 7,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜外牆瓷磚劣化及網釘工法",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39554"
+      }
+    ]
   },
   {
     "id": "114-construction-51",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "水泥與飾面",
     "question": "戶外磨石子磚樓梯容易產生白華現象,下列敘述何者錯誤?",
     "options": [
       "戶外氣候潮濕多雨,階梯磚縫易吸入水分",
@@ -3265,7 +3346,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3276,7 +3357,7 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/114-51.webp",
@@ -3288,13 +3369,40 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "磨石子磚樓梯白華",
+    "explanationSummary": "不能把白華簡化為磨石子磚本身遇水就會吐出氫氧化鈣。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "題圖磨石子磚下有水泥砂漿，雨水可沿縫隙浸入、溶出水泥基材中的可溶成分；溶液移向表面後，水分蒸發並可能與空氣的二氧化碳反應，留下碳酸鈣等沉積。判讀這題要分開看鹽分來源、進水路徑及表面析出；修繕仍應先查進水、排水與接縫條件。",
+    "optionExplanations": [
+      "戶外磚縫可能讓雨水進入底層，提供溶解和搬運所需水分。",
+      "水泥水化產物中的鈣成分經水搬運後可和二氧化碳生成白色碳酸鈣沉積。",
+      "在確認適合材料與接縫條件後，減少入水可減緩白華，但不等於保證根治。",
+      "本項錯誤，不能單憑磨石子磚接觸水判定白華源自磚面本身。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 8,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ACI｜水分遷移與白華",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?i=51735989&m=details"
+      }
+    ]
   },
   {
     "id": "114-construction-52",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "隔間與防音",
     "question": "依據建築技術規則有關牆板隔音之規定,下圖所示的輕隔間系統可用於何種空間之牆面?",
     "options": [
       "昇降機道與社會住宅住戶單元相鄰的分戶牆",
@@ -3314,7 +3422,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國114年考題；建築技術規則建築設計施工編第46-3、46-4條。以題示規格式核對，不代替性能認可或其他檢核。",
     "image": "assets/114-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3325,7 +3433,7 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/114-52.webp",
@@ -3337,13 +3445,40 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分間牆、分戶牆與昇降機道",
+    "explanationSummary": "圖示 11 cm 厚牆符合病房間分間牆的規格式隔音構造，未達另三種用途的規格式門檻。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "依考題適用的建築設計施工編第46-3、46-4條，圖上數值為板材總面密度58 kg/m²、玻璃棉80 kg/m³、填厚8 cm、牆厚11 cm。一般分間牆這類輕骨架做法門檻依序是44、60、7.5、10，皆通過。一般分戶牆的總厚須至少12 cm；昇降機道與居室相鄰的分間牆或分戶牆採較高標準65、60、10、15。這是在題示規格式路徑下判斷，不能把圖面視為另有通過認可的隔音或防火證明。",
+    "optionExplanations": [
+      "昇降機道毗鄰住家居室按較高規格式門檻，面密度、填厚及總厚均未達。",
+      "一般住宅分戶牆雖通過板重與填料條件，11 cm 仍低於12 cm。",
+      "旅館客房屬居室，鄰昇降機道同樣按較高門檻判讀；圖示做法未達。",
+      "正確，病房與病房間的普通分間牆依題圖四項數值均達標。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 8,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築設計施工編第46-3、46-4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "114-construction-53",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "下圖為某案場輕隔間牆轉角詳圖,下列有關使用材料的敘述何者最不恰當?",
     "options": [
       "1為自攻螺絲,將板材固定於立柱上",
@@ -3363,7 +3498,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3374,7 +3509,7 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/114-53.webp",
@@ -3386,13 +3521,40 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輕隔間轉角護角與批土",
+    "explanationSummary": "護角或強化帶是為了修飾和保護角部，不是增加骨架的結構承載力。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "先按圖分出面板固定與接縫修飾的材料：①自攻螺絲將板材固定在立柱；②護角或強化帶維持轉角成形、保護板邊與減少碰損；③第一道批土覆護角，④後一道塗得較寬，讓厚度緩順過渡。護角有局部抗碰傷的作用，不等於構造骨架的支撐。",
+    "optionExplanations": [
+      "螺絲是板材與立柱的機械固定件，與圖示一致。",
+      "本項最不恰當，護角非結構性撐材；不可用它替代骨架或支撐。",
+      "約50 mm 為題中常見第一道批土示意，實際按系統細節施工。",
+      "第二道批土向外擴寬以羽化找平，與圖示層次一致。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 8,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USG｜石膏板轉角護角與批土",
+        "url": "https://www.usg.com/content/dam/USG_Marketing_Communications/canada/product_promotional_materials/finished_assets/cgc-construction-handbook-ch05-finishing-drywall-systems-can-en.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "114-construction-54",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆",
     "question": "下圖為一建築物帷幕外牆平面圖,根據本圖,下列敘述何者最不適當?",
     "options": [
       "A 處接縫通常採用防水性填縫劑來進行填充",
@@ -3412,7 +3574,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3423,7 +3585,7 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/114-54.webp",
@@ -3435,13 +3597,40 @@
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "結構黏結與外側防水接縫",
+    "explanationSummary": "圖中 C 是玻璃與鋁構件的黏結部，不能把一般防水填縫膠與結構膠視為可任意互換。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "先判定三處功能：A 在外側玻璃接縫，小圓棒作背襯，外側耐候填縫控制雨水滲透；B 在玻璃與鋁型材之間是間隔件，可控制黏膠層間距；C 是題圖具有結構黏結作用的膠縫。結構黏結須確認相容性、有效黏結尺寸與受力性能。即使有同時取得結構與耐候用途的產品，仍須符合該系統設計，不能以普通防水膠替換。",
+    "optionExplanations": [
+      "A 的外側接縫與背襯可配合適用的耐候防水填縫材料。",
+      "B 可採系統指定的相容耐久墊材，圖示位置對應間隔功能。",
+      "本項錯誤，結構膠縫不能未經驗證擇一般防水膠替代。",
+      "B 定位玻璃與鋁件並維持膠層空間；黏結寬度仍須依受力獨立檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 9,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Dow｜結構玻璃黏結系統設計指引",
+        "url": "https://www.dow.com/documents/63/63-6132-01-structural-sealant-glazing-manual-asia.pdf?iframe=true#page=16"
+      }
+    ]
   },
   {
     "id": "114-construction-55",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "關於下圖工程木材之描述,何者最恰當?",
     "options": [
       "此工程木材各層的木材均以紋理平行方向進行膠合",
@@ -3461,7 +3650,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3472,7 +3661,7 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/114-55.webp",
@@ -3484,7 +3673,34 @@
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "直交集成板與集成材",
+    "explanationSummary": "圖中的直交層及平行層表示 CLT，常用為木構造牆板和樓板。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "從剖面標示可見，木板逐層以不同方向層壓，含直交層，因此是直交集成板（CLT）。相鄰層交錯改善面板雙向穩定，板件常用作樓板、屋板或承重牆系統。一般結構用集成材（GLT 或 glulam）通常讓單片纖維沿構件長向，常形成梁柱型材；不能用兩者都膠合來混稱。",
+    "optionExplanations": [
+      "圖已標直交層，不能說各層紋理一律平行。",
+      "梁柱加間柱及封板是不同系統描述，不是這張厚板剖面的主要用途。",
+      "正確，直交集成板可作為樓牆板等主要板式構件。",
+      "GLT 的典型層板沿構件長向膠合；圖中的直交特徵更符合 CLT。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 9,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林務署｜木材工程手冊，乾燥收縮與 CLT",
+        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+      }
+    ]
   },
   {
     "id": "114-construction-56",
