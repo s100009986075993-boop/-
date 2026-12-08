@@ -1249,7 +1249,7 @@
     "id": "105-law-27",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,下列敘述何者錯誤?",
     "options": [
       "建築師開業證書有效期間為6 年",
@@ -1269,7 +1269,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 105 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1280,13 +1280,45 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開業限制、證書效期及專業分工",
+    "explanationSummary": "依公務人員任用法任用者，不得兼任開業建築師。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "第25條列舉依公務人員任用法任用者、營造業等及建築材料商的兼任或兼營限制。另第9條之1規範開業證書效期，第19條另規範委託專業技師的分工，對五層以下且非供公眾使用的建物設有例外。",
+    "optionExplanations": [
+      "第9條之1規定開業證書有效期間六年。",
+      "第25條第1款禁止此一兼任，而非允許。",
+      "禁止兼營營造業是第25條明定事項。",
+      "五層以下且非供公眾使用符合第19條的分工例外要件；實案還要查其他適用規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法（第4、7–9之1、17–19、25–27、45–46條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "105-law-28",
