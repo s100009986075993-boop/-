@@ -2694,7 +2694,7 @@
     "id": "99-law-64",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "下列何者非屬營造業法之立法宗旨?",
     "options": [
       "健全營造業發展",
@@ -2714,7 +2714,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國99年考題；以考時法規及官方更正答案作答。相關條文與適用時點見詳解及來源。",
     "image": "assets/99-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2724,13 +2724,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "立法目的",
+    "explanationSummary": "第1條未列促進經濟發展為立法目的。",
+    "explanationBatch": "2026-12-07-80",
+    "solution": "題目問「非屬」。民國99年考試適用的第1條列出營造技術、施工品質、營造業健全發展與公共福祉四個面向，現行條文亦同。經濟發展可作為產業健全的可能外部效益，但不是本條列出的目的，不可用一般政策用語取代法條文字。",
+    "optionExplanations": [
+      "營造業健全發展是條文明列目的。",
+      "確保施工品質是立法目的之一。",
+      "公共福祉是明列目標。",
+      "一般經濟發展不在第1條列舉，故選。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=1"
+      },
+      {
+        "title": "臺北市法規查詢系統｜民國99年營造業法",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL022978?date=20100526"
+      }
+    ]
   },
   {
     "id": "99-law-65",

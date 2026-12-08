@@ -3714,7 +3714,7 @@
     "id": "108-law-64",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "下列何者非營造業之專任工程人員應負責辦理之工作?",
     "options": [
       "查核施工計畫書,並於認可後簽名或蓋章",
@@ -3734,7 +3734,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年考題；以考時法規及官方更正答案作答。相關條文與適用時點見詳解及來源。",
     "image": "assets/108-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3745,13 +3745,40 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工地主任的通報與專任工程人員處理",
+    "explanationSummary": "通常由工地主任通報緊急異常，專任工程人員接獲通報後處理。",
+    "explanationBatch": "2026-12-07-80",
+    "solution": "從第32及35條分配現場角色：工地主任負責緊急異常狀況通報，專任工程人員依通報處理，並查核施工計畫與督察按圖施工。若工程依法免置工地主任，第32條第2項另有專任工程人員或指定專人代辦的安排。本題選的是通常角色分工中不歸專任工程人員發動的通報。",
+    "optionExplanations": [
+      "查核施工計畫並認可簽章屬第35條第1款。",
+      "開工、竣工及查報相關表單簽章屬第35條第2款。",
+      "督察按圖施工及處理施工技術問題屬第35條第3款。",
+      "一般的緊急異常通報歸工地主任；專任工程人員接獲後處理。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第32及35條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "108-law-65",

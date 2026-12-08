@@ -3472,7 +3472,7 @@
     "id": "111-law-65",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業承攬工程造價限額工程規模範圍申報淨值及一定期間承攬總額認定辦法規定,營造業承攬造價限額之敘述,下列何者錯誤?",
     "options": [
       "丙等綜合營造業承攬造價限額為新臺幣2,700 萬元",
@@ -3492,7 +3492,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國111年考題；以考時法規及官方更正答案作答。相關條文與適用時點見詳解及來源。",
     "image": "assets/111-law/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3503,13 +3503,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "承攬造價限額",
+    "explanationSummary": "專業營造業的承攬造價限額為資本額十倍，並非八倍。",
+    "explanationBatch": "2026-12-07-80",
+    "solution": "依本題的認定辦法，第4條對丙、乙等綜合營造業規定通常造價限額 2,700 萬與 9,000 萬元，甲等按資本額十倍；第5條的專業營造業也是十倍。限額、可承攬工程規模、一定期間承攬總額是三個概念，亦須留意第4條之1對未依規定增資者的明定情形。",
+    "optionExplanations": [
+      "丙等通常造價限額 2,700 萬元，適用情形另按條文。",
+      "乙等通常限額 9,000 萬元。",
+      "第5條專業營造業是十倍，不是八倍。",
+      "甲等也是資本額十倍；規模不受限制不等於造價沒有限額。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 9,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造業承攬工程造價等認定辦法第4至5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070161"
+      }
+    ]
   },
   {
     "id": "111-law-66",

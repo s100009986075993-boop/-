@@ -2568,7 +2568,7 @@
     "id": "100-law-56",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "二家以上之綜合營造業共同承攬同一工程之契約行為稱為:",
     "options": [
       "聯合承攬",
@@ -2588,7 +2588,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國100年考題；以考時法規及官方更正答案作答。相關條文與適用時點見詳解及來源。",
     "image": "assets/100-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2599,13 +2599,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "聯合承攬",
+    "explanationSummary": "兩家以上綜合營造業共同承攬同一工程，法定名稱是聯合承攬。",
+    "explanationBatch": "2026-12-07-80",
+    "solution": "民國100年適用的第3條第7款，以同一工程由兩家以上綜合營造業共同承攬為特徵；第24條另規定共同具名簽約，附協議書且共負契約責任。統包則著重不同工程階段合併招標，不把廠商數量當成判準。104年修法未變更本題所涉的第6及第7款。",
+    "optionExplanations": [
+      "承攬人是多家、標的同一件，符合法定聯合承攬。",
+      "分包沒有讓下游分包商成為原工程契約共同承攬人。",
+      "統包重點在合併招標內容，不在參與公司的家數。",
+      "「共同承攬」是描述，法定名稱是「聯合承攬」。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 6,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法第3、24條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      },
+      {
+        "title": "臺北市法規查詢系統｜民國100年營造業法",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL022978?date=20110126"
+      }
+    ]
   },
   {
     "id": "100-law-57",
