@@ -1772,7 +1772,7 @@
     "id": "104-structure-34",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "有關混凝土性質的敘述,下列何者錯誤?",
     "options": [
       "抗壓強度試驗中,加載速度愈快者,所得強度值愈小",
@@ -1791,7 +1791,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -1802,13 +1802,40 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混凝土抗壓試驗加載速率",
+    "explanationSummary": "較快的加載通常使量得的峰值偏高，不是偏低。",
+    "explanationBatch": "2026-12-07-39",
+    "solution": "混凝土抗壓試驗要按指定加載速率，否則強度數值不可直接比較。水泥量會影響水化熱；養護與環境相近時，較密實的高強度混凝土通常較不易中性化；28天是常見檢驗齡期，但試體實測峰值與設計規定強度 f′c 是不同概念。",
+    "optionExplanations": [
+      "加載較快通常使實測峰值偏高，與此敘述相反。",
+      "水泥量較低通常可降低水化熱及溫差裂縫風險。",
+      "較密實且低滲透的混凝土通常較不易中性化。",
+      "可按一般28天齡期檢驗，另有規定則從其規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：加載速率與混凝土抗壓測試",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/hpc/97030/chap4.cfm"
+      }
+    ]
   },
   {
     "id": "104-structure-35",
@@ -2096,7 +2123,7 @@
     "id": "104-structure-40",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "鋼構造之外牆以帷幕牆系統為主,其材質有金屬帷幕牆、玻璃帷幕牆、PC 帷幕牆等,惟不適宜採用現場搗實澆鑄之鋼筋混凝土牆,下列何者最不可能為其原因?",
     "options": [
       "會增加施工架費用",
@@ -2115,7 +2142,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2126,12 +2153,39 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼構外殼與層間變位",
+    "explanationSummary": "增加經設計的抗側力能力不是採現澆RC外牆的施工缺點。",
+    "explanationBatch": "2026-12-07-39",
+    "solution": "鋼構外殼須容許風震造成的樓層間相對移動。剛性外牆若將骨架鎖死，可能產生裂縫、飾面剝落或非預期互制；現澆亦增加模板、支撐、養護與工期。想讓RC牆承擔側力須另行設計牆體、連接及傳力路徑。",
+    "optionExplanations": [
+      "現場模板、架體及施工會增加成本。",
+      "與骨架變位不相容確實可能使外牆受損。",
+      "經設計增加側力抵抗不是外殼及現澆工序的缺點。",
+      "組模、澆置、養護與拆模均占工期。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "WBDG：建築外殼受層間變位的影響",
+        "url": "https://legacy.wbdg.org/resources/seismic-safety-building-envelope"
+      }
+    ]
   }
 ]

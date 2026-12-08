@@ -983,7 +983,7 @@
     "id": "114-structure-17",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "圖中桁架結構有幾支零桿?",
     "options": [
       "5",
@@ -1002,7 +1002,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1013,7 +1013,7 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-17.webp",
@@ -1025,7 +1025,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "由無荷載節點逐步消去零桿",
+    "explanationSummary": "頂端 2 支、左側中節點再 2 支、底部水平 1 支，共 5 支。",
+    "explanationBatch": "2026-12-07-39",
+    "solution": "由頂點起算：沒有外力，僅有兩支不共線桿相交，因此兩支皆為零。來到左側中節點，移除通往頂點的桿後，只剩向左下的斜桿與中間水平桿，兩桿不共線且無外力，亦為零。右下滾支的反力和向上直桿同為鉛直，水平平衡令底部水平桿為零。剩餘桿為左下到受力點的斜桿及右下到受力點的直桿。",
+    "optionExplanations": [
+      "依序由頂部、左中、右下判別，共 5 支。",
+      "漏計右下滾支的水平平衡。",
+      "未完整套用左中節點的二力不共線規則。",
+      "只掃描最高點，尚未逐節點回代。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：節點法",
+        "url": "https://engineeringstatics.org/method-of-joints.html"
+      }
+    ]
   },
   {
     "id": "114-structure-18",
@@ -1277,7 +1304,7 @@
     "id": "114-structure-23",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "在圖示之三鉸拱結構中,A 點之水平反力為何?",
     "options": [
       "3P",
@@ -1296,7 +1323,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1307,7 +1334,7 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-23.webp",
@@ -1319,7 +1346,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三鉸拱水平推力",
+    "explanationSummary": "先用全體求 Ay＝2P，再用內鉸零彎矩求 Ax＝2P。",
+    "explanationBatch": "2026-12-07-39",
+    "solution": "圖示 A 在 x＝0、右支承在 x＝3L，6P 作用於 x＝2L。全架對右支承取矩得 −3L×Ay＋6P×L＝0，故 Ay＝2P 向上。切開左半架，內鉸相對 A 向右 L、向上 L，且該段無其他外載；對內鉸取矩得到 L×Ax−L×Ay＝0，因此 A 的水平反力為 2P 向右。內鉸能傳力，但不傳彎矩。",
+    "optionExplanations": [
+      "3P 把荷載假設在跨中，忽略圖上的偏心位置。",
+      "以實際力臂代入，全架與左架的力矩平衡不給 3P/2。",
+      "Ay＝2P，且左半內鉸的兩個力臂相等，Ax＝2P。",
+      "L 是幾何長度，不是把 6P 直接除以 6 的理由。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：構架自由體與內鉸傳力",
+        "url": "https://engineeringstatics.org/frames-and-machines.html"
+      }
+    ]
   },
   {
     "id": "114-structure-24",

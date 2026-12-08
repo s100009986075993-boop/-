@@ -930,7 +930,7 @@
     "id": "99-structure-20",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "一棟平面與立面皆為方整矩形的建築物,受到側向風力作用時,則下列何者正確?",
     "options": [
       "迎風面承受正風壓,屋頂面與背風面皆承受負風壓",
@@ -949,7 +949,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國99年歷屆考題；適用範圍與條文版本應依來源及個案適用日期另外確認。",
     "image": "assets/99-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -959,13 +959,40 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "迎風壓與背風吸力",
+    "explanationSummary": "典型方整平屋頂受側風時，迎風牆正壓、背風牆和屋面負壓。",
+    "explanationBatch": "2026-12-07-39",
+    "solution": "來風在迎風牆前減速，造成外正壓，力指向牆內。流線越過屋頂邊緣與背風側時分離，通常形成負外壓，即吸力。較陡斜屋面或其他風向的分布可能不同，實際設計也要另合併內風壓。",
+    "optionExplanations": [
+      "迎風牆正壓、平屋面與背風面負壓。",
+      "把典型平屋面的吸力誤寫成正壓。",
+      "迎風面與屋頂都判反。",
+      "三個主要表面的典型風壓正負號均判反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：牆與屋頂外風壓係數",
+        "url": "https://www.nlma.gov.tw/uploads/files/31dfde31df0c1be76c1b8d92e4285d76.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "99-structure-21",

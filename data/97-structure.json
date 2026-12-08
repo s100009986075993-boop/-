@@ -556,7 +556,7 @@
     "id": "97-structure-12",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "結構動力與耐震",
+    "chapter": "結構系統",
     "question": "下列有關地震之敘述,何者最為正確?",
     "options": [
       "震央為地震錯動的起始點",
@@ -569,7 +569,7 @@
       3
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-12.png",
     "sourcePage": 2,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -578,13 +578,40 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "震源、震央與舊版震度分級",
+    "explanationSummary": "97年考試的舊制為震度0至7共八級；109年新制將5、6級各細分強弱。",
+    "explanationBatch": "2026-12-07-39",
+    "solution": "斷層開始錯動的位置叫震源，投影到地表才是震央。同規模且其他條件相近時，淺層震通常在震央附近更容易造成強烈搖晃。臺灣位於歐亞板塊與菲律賓海板塊交界。D 的「現行」是指考試當年，不能用於今天。",
+    "optionExplanations": [
+      "錯動起始點是地下的震源，不是地表震央。",
+      "同規模且條件接近時，震源較深不表示地表搖晃更強。",
+      "臺灣附近的兩板塊應為歐亞板塊與菲律賓海板塊。",
+      "0到7共八級在當年正確，新制細分後為十級。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央氣象署：震度分級沿革與臺灣板塊位置",
+        "url": "https://edu.cwa.gov.tw/PopularScience/ec/ec_21.html"
+      }
+    ]
   },
   {
     "id": "97-structure-13",
