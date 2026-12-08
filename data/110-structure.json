@@ -538,7 +538,7 @@
     "id": "110-structure-09",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構穩定",
     "question": "下圖結構的穩定與可定性質為何?",
     "options": [
       "不穩定",
@@ -557,7 +557,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -568,7 +568,7 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/110-09.webp",
@@ -580,7 +580,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三鉸共線與瞬間機構",
+    "explanationSummary": "兩支承鉸與內鉸共線，雖然反力數量看似足夠，仍會形成瞬間機構。",
+    "explanationBatch": "2026-12-07-51",
+    "solution": "把中央內鉸兩側各視為剛體。圖中三鉸位於同一條斜線，兩側剛體繞各自支承鉸微轉時，內鉸速度都垂直這條線，可選擇相容轉動而不需構材先變形。故不是有足夠反力未知數就一定穩定。",
+    "optionExplanations": [
+      "三鉸共線允許相容微轉，存在瞬間機構，應判不穩定。",
+      "只有在幾何約束獨立且穩定時，未知數與平衡式數目相當才可稱靜定。",
+      "沒有先滿足穩定性，就不能依反力個數認定一次靜不定。",
+      "支承數增加不代表有效約束方向獨立；本圖也非二次靜不定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "110-structure-10",
@@ -1936,7 +1963,7 @@
     "id": "110-structure-31",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "原有一剛構架進行耐震補強,在兩側增設圖示之桿件,其中 A、D 為固端,B、C 為鉸接。 請問原本之構架在補強後,靜不定度增加了多少?",
     "options": [
       "2",
@@ -1955,7 +1982,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1966,7 +1993,7 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/110-31.webp",
@@ -1978,7 +2005,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "固定支臂與內鉸的冗餘反力",
+    "explanationSummary": "每側新增兩個獨立冗餘，共增加四次靜不定。",
+    "explanationBatch": "2026-12-07-51",
+    "solution": "看新加的一側桿件：底部固接可提供兩力及一彎矩，與原構架相接的內鉸可傳水平及垂直力，不傳彎矩。隔離該側有五個未知量，扣除平面剛體三個平衡式，剩兩個；兩側合計4。",
+    "optionExplanations": [
+      "2只算了其中一邊。",
+      "兩側各增加兩次，共增加四次。",
+      "6是把兩個固端反力的總數直接相加，忽略各側的內鉸和平衡關係。",
+      "在兩側各多算未知量，圖示鉸接點不能提供彎矩。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "110-structure-32",

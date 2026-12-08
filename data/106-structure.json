@@ -775,7 +775,7 @@
     "id": "106-structure-13",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構靜力",
     "question": "下圖簡支梁受三角形載重,則B 點反力為多少?",
     "options": [
       "q0L/6",
@@ -794,7 +794,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -805,7 +805,7 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/106-13.webp",
@@ -817,7 +817,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三角形分布載重的支承反力",
+    "explanationSummary": "三角形載重合力為q₀L/2，作用於距A有2L/3，故B反力為q₀L/3。",
+    "explanationBatch": "2026-12-07-51",
+    "solution": "把三角形面積等效成集中力。圖上A端為零、B端為q₀，合力靠近B，距A為2L/3而不是L/3。對A取矩：RB×L=(q₀L/2)(2L/3)，所以RB=q₀L/3；再由豎向平衡得RA=q₀L/6，總反力等於合力。",
+    "optionExplanations": [
+      "q₀L/6是A端反力。",
+      "q₀L/3符合圖示載重較集中在B端。",
+      "q₀L/2是全部載重合力，不是單一端反力。",
+      "2q₀L/3甚至超過整體載重，常見於把三角形合力當成q₀L的誤算。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "106-structure-14",

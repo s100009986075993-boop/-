@@ -872,7 +872,7 @@
     "id": "101-structure-16",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "附圖所示為一實心圓棒構造,該圓棒左端固定於堅實的牆面上,而於右端施加一扭矩力 T 且產生一旋轉角φ。若將該圓棒的直徑D 增加一倍,則其旋轉角將為: 旋轉角φ D 扭矩力T",
     "options": [
       "φ /2",
@@ -891,7 +891,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -902,7 +902,7 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/101-16.webp",
@@ -914,7 +914,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "圓軸扭轉與直徑四次方",
+    "explanationSummary": "實心圓棒直徑加倍，扭轉慣性矩增為16倍，轉角變為原來的1/16。",
+    "explanationBatch": "2026-12-07-51",
+    "solution": "小變形線彈性實心圓棒扭轉角φ=TL/(GJ)，J=πD⁴/32。直徑變2D使J′/J=2⁴=16，因此在扭矩、長度和材料不變時，φ′=φ/16。求的是扭轉角，不與面積比例或最大剪應力的D³比例混用。",
+    "optionExplanations": [
+      "φ/2誤用直徑一次方。",
+      "φ/4使用面積平方比例，沒用極慣性矩。",
+      "φ/8對應三次方比例，不是轉角。",
+      "φ/16符合J和D⁴的關係。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Mechanics & Materials I：梁與扭轉",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "101-structure-17",

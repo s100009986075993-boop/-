@@ -1058,7 +1058,7 @@
     "id": "100-structure-19",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "下圖所示為一懸臂梁。梁之跨度為 L,彈性模數為 E,斷面之慣性矩為 I。今於其自由端處施加一集中載重P,則該梁於自由端處之撓度應為: P",
     "options": [
       "PL3 / (4EI) E,I",
@@ -1077,7 +1077,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1088,7 +1088,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-19.webp",
@@ -1100,7 +1100,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "懸臂末端集中力之撓度",
+    "explanationSummary": "等EI懸臂梁的自由端受集中力P，末端撓度大小為PL³/(3EI)。",
+    "explanationBatch": "2026-12-07-51",
+    "solution": "由固定端x=0計，曲率大小為P(L−x)/(EI)。積分得轉角θ(x)=P(Lx−x²/2)/(EI)，再積分得v(x)=P(Lx²/2−x³/6)/(EI)。固定端位移與轉角皆為零，代x=L得v(L)=PL³/(3EI)，方向與P相同。",
+    "optionExplanations": [
+      "1/4非本荷載與邊界條件的積分係數。",
+      "2/3將自由端撓度放大兩倍。",
+      "積分並代入固定端的兩項邊界條件，得到1/3。",
+      "1/2是把固定端最大曲率錯套到整段所得，並非本題撓度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Mechanics & Materials I：梁與扭轉",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "100-structure-20",
@@ -1362,7 +1389,7 @@
     "id": "100-structure-25",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構靜力",
     "question": "下圖所示為一個三鉸拱(three-hinged arch)結構,拱跨度為12 m,拱高為4 m。今於拱頂鉸接處施加一個向下的載重1000 kgf,則該拱於支承處之水平反力應為多少kgf?",
     "options": [
       "600 1000 kgf",
@@ -1381,7 +1408,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1392,7 +1419,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-25.webp",
@@ -1404,7 +1431,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三鉸拱之水平推力",
+    "explanationSummary": "對稱下每端垂直反力500 kgf；以頂鉸取矩，水平反力為500×6/4=750 kgf。",
+    "explanationBatch": "2026-12-07-51",
+    "solution": "整體對稱且兩腳等高，垂直反力各負擔1000 kgf的一半。將拱沿頂鉸分開，取左半拱對頂鉸之力矩；鉸不傳彎矩，其鉸力與作用在鉸處的載重對此點均無力臂。左腳垂直力力臂為半跨6 m、水平力力臂為拱高4 m，兩矩相抵。",
+    "optionExplanations": [
+      "600 kgf乘4 m無法平衡3000 kgf·m。",
+      "640 kgf也不符合頂鉸零彎矩條件。",
+      "720 kgf仍不足以平衡500×6。",
+      "750 kgf乘4 m恰為3000 kgf·m。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：靜力、支承與平面構架",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "100-structure-26",
