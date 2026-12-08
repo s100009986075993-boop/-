@@ -3,7 +3,7 @@
     "id": "110-construction-01",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造與材料",
     "question": "木材在纖維飽和點以下時,有關其各方向之膨脹率,下列排序何者正確?",
     "options": [
       "纖維方向>徑向>弦向",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "纖維飽和點以下的吸濕膨脹",
+    "explanationSummary": "木材同樣吸濕時，一般弦向變形大於徑向，纖維方向最小。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "在纖維飽和點以下，細胞壁結合水增減會使木材膨脹與收縮。弦向沿年輪切線，通常變化最大；徑向垂直年輪，變化次之；沿樹幹纖維方向最小。這是一般方向性，實際比例仍取決於樹種、材況與取材方向。",
+    "optionExplanations": [
+      "把通常最小的纖維方向排在最前。",
+      "未把弦向列為最大，也把纖維方向排得太高。",
+      "弦向、徑向、纖維方向由大到小符合常見次序。",
+      "雖把纖維方向排在最後，卻把弦向和徑向對調。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 1,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA木材手冊：含水率與尺寸變化",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/chapter_04_fpl_gtr282.pdf"
+      }
+    ]
   },
   {
     "id": "110-construction-02",
@@ -448,7 +475,7 @@
     "id": "110-construction-11",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造與材料",
     "question": "木材在進行含水率測試時,常用絕乾法進行。絕乾法為將試片置於烘箱中乾燥至恆量之過程。若有一試片乾燥前質量(m1)為500 g,乾燥後之質量(m0)為450 g,試問本結構用木材之含水率為何?",
     "options": [
       "9%",
@@ -468,7 +495,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -479,13 +506,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "絕乾法的乾基含水率",
+    "explanationSummary": "以絕乾重為分母，50÷450約為11.1%。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "乾燥前500 g、絕乾後450 g，去除的水重為50 g。木材乾基含水量用水重除以絕乾重再乘100%，結果是50÷450×100%約11.11%，最接近11%。若除濕重500 g，則計算的是不同的濕基比率。",
+    "optionExplanations": [
+      "9%低於乾基的計算結果。",
+      "10%來自誤用濕重500 g作分母。",
+      "以絕乾重計算約11.11%，選11%。",
+      "11.11%取最接近的整數是11%，不是12%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA木材手冊：含水率與尺寸變化",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/chapter_04_fpl_gtr282.pdf"
+      }
+    ]
   },
   {
     "id": "110-construction-12",
@@ -1437,7 +1491,7 @@
     "id": "110-construction-33",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造施工",
     "question": "下列何種銲道非破壞性檢測,檢測時間過長時對人體較有危害?",
     "options": [
       "目視",
@@ -1457,7 +1511,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1468,13 +1522,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "銲道檢測與游離輻射",
+    "explanationSummary": "放射線檢查涉及游離輻射，人員曝露時間影響累積劑量。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "射線檢驗和目視、液體滲透、磁粉檢測的成像或指示機制不同。其特有風險來自暴露在有游離輻射的區域，同樣曝露率下時間愈長，累積劑量愈大。不能把檢驗總工時直接等同個別人員所受劑量；須由專業單位依放射防護制度管制。",
+    "optionExplanations": [
+      "以可見表面的觀察判定，不需游離輻射。",
+      "滲透液進入表面開口，依顯像觀察。",
+      "磁粉聚集於缺陷的漏磁場，不是射線成像。",
+      "四種方法中此法涉及游離輻射和累積曝露控制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "IAEA：工業放射線檢驗輻射安全",
+        "url": "https://www.iaea.org/sites/default/files/22/05/iaea_2021_4.1_industrial_radiography_rf.pdf"
+      }
+    ]
   },
   {
     "id": "110-construction-34",
@@ -1609,7 +1690,7 @@
     "id": "110-construction-37",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地工與基礎",
     "question": "下列何種地質狀況於地震時最可能發生液化之現象?",
     "options": [
       "砂性地層地下水位低",
@@ -1629,7 +1710,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1640,13 +1721,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "飽和砂土液化的條件",
+    "explanationSummary": "砂質鬆散地層加上較高地下水位，具典型地震液化條件。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "鬆散砂土受地震反覆剪動會傾向緊密化；在飽和且水來不及排出時，孔隙水壓上升、有效應力降低，因而喪失部分抗剪強度。四項中地下水位高的砂土最接近題意；實際評估仍須看密實度、細粒與地震作用。",
+    "optionExplanations": [
+      "低地下水位下淺層砂土較不易到飽和。",
+      "高水位有利於砂層飽和，鬆散或強震下較易液化。",
+      "低水位且為黏性土，均非本題典型情境。",
+      "高水位具飽和因素，但一般塑性黏土不是題目的典型砂土液化對象。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USGS：地震地盤效應與液化",
+        "url": "https://www.usgs.gov/programs/earthquake-hazards/what-are-effects-earthquakes"
+      }
+    ]
   },
   {
     "id": "110-construction-38",
@@ -2068,7 +2176,7 @@
     "id": "110-construction-47",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "下列何者係屬於變質岩之天然裝修石材?",
     "options": [
       "花崗岩",
@@ -2088,7 +2196,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2099,13 +2207,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "天然石材及成因",
+    "explanationSummary": "大理石由碳酸鹽類原岩變質再結晶而成。",
+    "explanationBatch": "2026-12-07-62",
+    "solution": "比較岩石的形成途徑：花崗岩由地下岩漿冷卻，安山岩由火山活動的岩漿或熔岩形成，砂岩由砂粒等沉積物固結；石灰岩或白雲岩受熱與壓力後再結晶可形成大理石。地質分類不一定與市場對石材的命名完全一致。",
+    "optionExplanations": [
+      "花崗岩屬深成火成岩。",
+      "安山岩屬火山火成岩。",
+      "砂岩屬沉積岩。",
+      "大理石由碳酸鹽岩變質而來。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USGS：變質岩與大理石",
+        "url": "https://www.usgs.gov/faqs/what-are-metamorphic-rocks"
+      }
+    ]
   },
   {
     "id": "110-construction-48",
