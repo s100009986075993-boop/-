@@ -381,7 +381,7 @@
     "id": "110-construction-09",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "裝修材料",
     "question": "目前塗料在建築及室內使用日漸廣泛,關於塗料敘述下列何者錯誤?",
     "options": [
       "依使用機能不同,塗料可分為耐候、耐火、光學、防銹、防霉等種類",
@@ -401,7 +401,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -412,13 +412,44 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "塗料與底材處理",
+    "explanationSummary": "液態塗料不能直接用不平整面來保證附著和耐久。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "附著力取決於底材狀況、表面處理、相容底漆與塗裝條件。規範常要求除油除塵、清除鬆動物及先處理表面缺陷；指定的粗化與任意凹凸或疏鬆面不是一回事。耐候、抗鏽等應按性能選用，也要注意溶劑型塗料的VOC暴露。",
+    "optionExplanations": [
+      "指不同使用目的，確可依必要性能選用。",
+      "樹脂體系會影響耐候性，配方與曝露環境也重要。",
+      "溶劑和其他成分可能釋出VOC，影響室內空氣。",
+      "錯，為本題答案。未處理不平整面不會自動增加附著及耐久。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "原住民族委員會工程規範：油漆工程，施工前底材處理",
+        "url": "https://www.cip.gov.tw/data/bid/202302/T-59188054.pdf?c=14F95C51179472D97FED357A44F45ABD&fn=12D8EF27EF8F47D038AC75AEDB597236&s=117488C8A963B9DD#page=53"
+      },
+      {
+        "title": "美國環保署：室內塗料與揮發性有機物",
+        "url": "https://www.epa.gov/iaq-schools/controlling-pollutants-and-sources-indoor-air-quality-design-tools-schools"
+      }
+    ]
   },
   {
     "id": "110-construction-10",
@@ -1174,7 +1205,7 @@
     "id": "110-construction-24",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構混凝土",
     "question": "混凝土裂縫原因甚多,從設計、材料及施工面上,關於裂縫之防範對策何者正確?",
     "options": [
       "增加水泥量補強",
@@ -1194,7 +1225,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1205,19 +1236,46 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "溫度收縮筋與裂縫控制",
+    "explanationSummary": "考量溫度筋有助限制裂縫寬度，不代表完全不裂。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "混凝土降溫或乾縮時，若受支承、鄰構件等約束會出現拉應力。適量且分布合宜的鋼筋，有助於裂縫分散及控制寬度。還需分別處理水化熱、材料配比、接縫及養護，不能只加水泥或把摻合劑一律排除。",
+    "optionExplanations": [
+      "增加膠結材料可能提高水化熱；不能泛稱為裂縫控制。",
+      "正確。按構件需求配置溫度收縮筋，控制受拘束時裂縫。",
+      "適當的摻合劑可改善性能，並非一律不可用。",
+      "不能把供水養護等同摻水或直接沖刷新拌表面；應採適時、適當的保濕措施。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ACI：早齡混凝土裂縫與溫度控制",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?i=51687731&m=details"
+      }
+    ]
   },
   {
     "id": "110-construction-25",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構樓板",
     "question": "「混凝土鋼承板樓板」是鋼構造常用的組合樓板構造,下列敘述何者錯誤?",
     "options": [
       "若鋼承板只充作混凝土的底模之用,不計入樓板的結構強度,則鋼承板可以不必施加防火被覆",
@@ -1237,7 +1295,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1248,13 +1306,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼承板的施工與使用階段",
+    "explanationSummary": "鋼承板能否免支撐，須先驗算新澆混凝土及施工荷載。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "鋼承板澆置時承擔自重、濕混凝土和施工荷載，混凝土尚未硬化，不可預先計入後續合成強度。免支撐與否取決於板型、跨距、強度、撓度及施工載重等。樓板防火要看整體認可構造，底筋方向亦不免除必要的分布與負彎矩鋼筋。",
+    "optionExplanations": [
+      "只作底模時可不以鋼板本身做耐火承載設計；樓板仍應滿足適用防火性能。",
+      "錯，為本題答案。未完成合成前不保證免支撐或足以承受較大跨距。",
+      "題列屬可能固定方式。實際須採核准接合細節。",
+      "主跨常按單向設計；底層主筋方向不等於全板不用其他方向配筋。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：鋼骨鋼筋混凝土構造施工規範，第6.4.3節",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/10008054682.pdf#page=21"
+      }
+    ]
   },
   {
     "id": "110-construction-26",
@@ -2108,7 +2193,7 @@
     "id": "110-construction-43",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地工與基礎",
     "question": "關於地基調查的相關內容,下列何者錯誤?",
     "options": [
       "就工作需要而言,如以探查承載層或岩盤深度為目的之調查,可採用衝鑽法,以節省工期及經費",
@@ -2128,7 +2213,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國110年考題，以原卷年代與題設解讀；現行工程應查適用版本。",
     "image": "assets/110-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2139,13 +2224,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "淺基礎的地基調查深度",
+    "explanationSummary": "該年代淺基礎一般為基腳底面以下四倍基腳寬，不是二倍。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "民國110年原卷考的是基礎構造設計規範的調查基準。一般淺基礎自基腳底面向下至少查至四倍基腳寬，或達可確認的承載層；二倍可能出現在應力增量說明，不是一般調查深度的法定替代值。調查點數與方法仍應依地層變異與工程需要調整。",
+    "optionExplanations": [
+      "確認層位或探查深度時可視條件採用衝鑽，與保留完整岩芯目的不同。",
+      "需要辨認岩性或取得岩樣時可用鑽心取樣。",
+      "錯，為本題答案。一般標準寫四倍，而非二倍。",
+      "為該規範條件下的原則性密度，小基地仍通常至少兩處；實務有調整及例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：考試年代適用《建築物基礎構造設計規範》，地基調查章",
+        "url": "https://www.nlma.gov.tw/uploads/files/eae780dc06eb6f461525004a032b5401.pdf#page=37"
+      }
+    ]
   },
   {
     "id": "110-construction-44",
@@ -2765,7 +2877,7 @@
     "id": "110-construction-56",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工",
     "question": "除獨棟或連棟建築物另有規定外,依據建築物無障礙設施設計規範,下列有關室外通路之規定何者錯誤?",
     "options": [
       "地面坡度不得大於1/15",
@@ -2785,7 +2897,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國110年考題，以原卷年代與題設解讀；現行工程應查適用版本。",
     "image": "assets/110-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2796,13 +2908,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室外通路坡度、淨寬與淨高",
+    "explanationSummary": "一般室外無障礙通路至少130 cm寬，不能用120 cm代替。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "依第203.2，一般室外通路坡度不陡於1/15，通路至少130 cm寬；突出物處的淨高至少200 cm。必要的水溝格柵應以主要行進方向檢核開口限制，避免輪椅或手杖卡入。題幹已排除獨棟、連棟特殊規定。",
+    "optionExplanations": [
+      "一般坡度的限制是1/15。",
+      "錯，為本題答案。室外通路的一般下限是130 cm。",
+      "突出物位置的淨高至少200 cm。",
+      "格柵開口沿主要行進方向不大於1.3 cm。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：無障礙設施設計規範第203.2節、附錄A102.2",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      }
+    ]
   },
   {
     "id": "110-construction-57",
@@ -3140,7 +3279,7 @@
     "id": "110-construction-64",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "壁磚施工",
     "question": "依據公共工程施工綱要規範第9310 章「鋪貼壁磚」之規定,下列敘述何者正確?",
     "options": [
       "無論用何種接著劑作為面磚貼著之材料,業主可要求面磚貼著後隔日進行取樣以實施拉拔試驗",
@@ -3160,7 +3299,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國110年考題，以原卷年代與題設解讀；現行工程應查適用版本。",
     "image": "assets/110-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3171,13 +3310,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "多孔基面與吸水調整",
+    "explanationSummary": "多孔底材會搶吸砂漿中的水，適當吸水調整有助於水化與黏著。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "公共工程第09310章說明多孔基面吸水快，會讓水泥砂漿或水泥系黏著劑水分過早流失。可按材料與基面條件使用吸水調整材，避免在黏著界面失水；仍要查驗基面清理、養護，並遵照適用規範。",
+    "optionExplanations": [
+      "不能不分材料與養護條件，一律貼後隔日拉拔。",
+      "正確。規範容許按基面情況調整其吸水性。",
+      "結構縫應對位預留，並非禁止使用規定的彈性密封材料。",
+      "該章第3.2.17節的替代是1：2防水砂漿，不是1：3。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：施工綱要規範第09310章舖貼壁磚",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09310.pdf"
+      }
+    ]
   },
   {
     "id": "110-construction-65",
@@ -3515,7 +3681,7 @@
     "id": "110-construction-71",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火構造",
     "question": "下列那項構造不符合建築技術規則中二小時以上之防火時效要求?",
     "options": [
       "厚度在10 公分以上之鋼筋混凝土造牆壁",
@@ -3535,7 +3701,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國110年考題，以原卷年代與題設解讀；現行工程應查適用版本。",
     "image": "assets/110-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3546,13 +3712,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "二小時防火時效列舉構造",
+    "explanationSummary": "SRC牆只厚7 cm不足，列舉構造的厚度至少10 cm。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "建築技術規則設計施工編第72條先區分牆、柱等構件，再比對各材料及厚度。RC及SRC牆至少10 cm；經規定製程的蒸壓輕質泡沫混凝土板至少7.5 cm；RC柱短邊至少25 cm。題列7 cm的SRC牆不符此類做法。",
+    "optionExplanations": [
+      "RC牆厚10 cm符合對應基準。",
+      "錯，為本題答案。7 cm未達SRC牆的10 cm。",
+      "RC柱短邊30 cm達到25 cm下限。",
+      "規定型式板材10 cm厚達到7.5 cm下限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 10,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築設計施工編第72條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=72"
+      }
+    ]
   },
   {
     "id": "110-construction-72",

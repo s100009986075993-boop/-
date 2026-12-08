@@ -875,7 +875,7 @@
     "id": "112-construction-16",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築隔音",
     "question": "下列何者不符合建築技術規則關於分戶樓板之衝擊音隔音構造?",
     "options": [
       "鋼筋混凝土造樓板厚度在15 公分以上,其上鋪設橡膠緩衝材(厚度0.8 公分以上,動態剛性50 百萬牛頓/立方公尺以下),其上再鋪設混凝土造地板(厚度5 公分以上,以鋼筋或鋼絲網補強),地板表面材得不受限",
@@ -895,7 +895,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國112年考題，以原卷年代與題設解讀；現行工程應查適用版本。",
     "image": "assets/112-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -906,13 +906,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "架高木地板緩衝厚度",
+    "explanationSummary": "架高支承下的玻璃棉至少0.8 cm，橡膠才可用0.5 cm厚度門檻。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "第46條之6的選擇須看完整樓板組合，而非只檢查木面層。架高木地板處應兼顧面層合計厚度、支承下的橡膠或玻璃棉，及在架高區的填棉要求。此處玻璃棉支承至少0.8 cm，空隙填棉需至少60 kg/m³且厚5 cm。",
+    "optionExplanations": [
+      "RC樓板與橡膠緩衝、補強混凝土地板符合所列組合。",
+      "鋼承板樓板、玻璃棉與木地板的題設條件相符。",
+      "錯，為本題答案。把支承下的玻璃棉厚度寫成0.5 cm。",
+      "鋼承板加指定岩棉及補強混凝土地板是可用的列舉構法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築設計施工編第46條之6",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=46-6"
+      }
+    ]
   },
   {
     "id": "112-construction-17",
@@ -1113,7 +1140,7 @@
     "id": "112-construction-20",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築隔音",
     "question": "有關新建建築物居室牆體之空氣音隔音構造需求,下列敘述何者錯誤?",
     "options": [
       "分戶牆為鋼筋混凝土造者,其總厚度含粉刷須在15 公分以上",
@@ -1133,7 +1160,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國112年考題，以原卷年代與題設解讀；現行工程應查適用版本。",
     "image": "assets/112-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1144,13 +1171,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般分間牆與分戶牆",
+    "explanationSummary": "分戶牆認可性能路徑的Rw門檻是50 dB，不是45 dB。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "第46條之3規範一般分間牆，第46條之4規範分戶牆。除可用條文列舉構造外，若用認可性能路徑，一般分間牆門檻45 dB，分戶牆門檻50 dB。昇降機道與居室相鄰等另有條件，不能把各類牆體的門檻互換。",
+    "optionExplanations": [
+      "RC分戶牆含粉刷15 cm為列舉構造之一。",
+      "實心紅磚分間牆總厚12 cm符合此列舉組合。",
+      "覆板面密度高於44 kg/m²的分間牆門檻，題示填充與總厚條件亦符合。",
+      "錯，為本題答案。混用分間牆及分戶牆的Rw值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築設計施工編第46條之3及之4",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "112-construction-21",
@@ -3200,7 +3254,7 @@
     "id": "112-construction-59",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工",
     "question": "下列何者不符合有關建築物無障礙設施設計規範中通行寬度之規定?",
     "options": [
       "圖示 A",
@@ -3220,7 +3274,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國112年考題，以原卷年代與題設解讀；現行工程應查適用版本。",
     "image": "assets/112-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3231,7 +3285,7 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/112-59.webp",
@@ -3243,7 +3297,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "附錄A102.2的通行寬度",
+    "explanationSummary": "輪椅與拐杖使用者雙向通行至少150 cm，圖C標示的135 cm不足。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "依附錄A102.2，圖A為輪椅單向90 cm，圖B是輪椅與一般行人雙向120 cm，圖C是輪椅與拐杖使用者雙向應至少150 cm，圖D是雙輪椅180 cm。這是依使用者組合查圖的基本尺度，不能當成所有室內外通路的同一淨寬規定。",
+    "optionExplanations": [
+      "輪椅單向90 cm符合附錄尺度。",
+      "輪椅與一般行人雙向120 cm符合。",
+      "錯，為本題答案。輪椅與使用拐杖者的通行寬應至少150 cm。",
+      "雙輪椅雙向180 cm符合附錄尺度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 7,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：無障礙設施設計規範第203.2節、附錄A102.2",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      }
+    ]
   },
   {
     "id": "112-construction-60",
