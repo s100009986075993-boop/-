@@ -2870,7 +2870,7 @@
     "id": "108-law-61",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "營造業法規定,受聘於營造業,擔任其所承攬工程之工地事務及施工管理之人員係指下列何者?",
     "options": [
       "工地主任",
@@ -2890,7 +2890,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國108年考題；所引條文於考試當年與2026-12-08核對之版本，本題要件相同。",
     "image": "assets/108-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2901,13 +2901,55 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工地主任與專任工程人員",
+    "explanationSummary": "受聘管理工地事務與施工者，是法定職務工地主任。",
+    "explanationBatch": "2026-12-07-36",
+    "solution": "《營造業法》第3條第10款所稱工地主任，指受聘於營造業、擔任承攬工程工地事務及施工管理的人員。專任工程人員則綜理施工技術，依法查核及簽章。區分角色可比對第32條的工地主任任務與第35條的專任工程人員任務。",
+    "optionExplanations": [
+      "正確：工地主任符合第3條第10款。",
+      "品管人員辦理品質管理，非所問的法定職務。",
+      "專任工程人員著重技術查核及簽章，不等同工地主任。",
+      "工程領班帶班施作，非此款定義職稱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：營造業法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=3",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：營造業法第32條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=32",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：營造業法第35條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=35",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：營造業法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "108-law-62",

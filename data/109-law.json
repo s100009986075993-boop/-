@@ -3230,7 +3230,7 @@
     "id": "109-law-71",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法之規定,聯合承攬協議書之內容,下列何者正確?",
     "options": [
       "工作範圍、出資比率、權利義務",
@@ -3250,7 +3250,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國109年考題；所引條文於考試當年與2026-12-08核對之版本，本題要件相同。",
     "image": "assets/109-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3261,13 +3261,45 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "聯合承攬協議書的法定內容",
+    "explanationSummary": "工作範圍、出資比率、權利義務都要列入聯合承攬協議書。",
+    "explanationBatch": "2026-12-07-36",
+    "solution": "第24條要求聯合承攬各方共同具名、檢附協議書並共負工程契約責任。協議書要載明各方工作範圍、出資比率、權利義務，以及中央主管機關規定的其他必要事項。材料等級可在工程契約或規範約定，但不是本條前三項具名事項。",
+    "optionExplanations": [
+      "正確：三項均是第24條的法定記載事項。",
+      "材料等級不能代替權利義務。",
+      "材料等級不能代替工作範圍。",
+      "材料等級不能代替出資比率。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：營造業法第24條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=24",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：營造業法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "109-law-72",
