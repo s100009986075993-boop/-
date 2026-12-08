@@ -265,7 +265,7 @@
     "id": "98-structure-05",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力平衡",
     "question": "如圖所示構架,B 點垂直反力為何?",
     "options": [
       "P(↓) P",
@@ -284,7 +284,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -295,7 +295,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-05.webp",
@@ -307,7 +307,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高程不同的三鉸構架反力",
+    "explanationSummary": "先隔離右半對內鉸 C 取矩，再對整體的 A 取矩，可得 B 垂直反力向上8P/11。",
+    "explanationBatch": "2026-12-07-63",
+    "solution": "以向右、向上和逆時針為正。由 C 到 B 向右3 m、向下4 m，因此右半對 C 取矩為 3B_y+4B_x=0；由 A 到 B 向右8 m、向上4 m，水平 P 作用線在 A 上方8 m，故整體對 A 取矩為8B_y−4B_x−8P=0。相加得到11B_y=8P，正號即向上。",
+    "optionExplanations": [
+      "大小 P 與方向均不符兩個力矩條件。",
+      "方向正確，但忽略 B 的水平分力亦對 A 產生力矩。",
+      "8P/11 的大小正確，向下則與計算正號相反。",
+      "內鉸與整體力矩平衡同時成立時，B_y 為向上8P/11。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜力、力矩與靜力平衡",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "98-structure-06",

@@ -1360,7 +1360,7 @@
     "id": "113-structure-22",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震系統",
     "question": "下列那種牆設計對於建築物耐震時水平強度的提升效果最好?",
     "options": [
       "結構牆(i)",
@@ -1379,7 +1379,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1390,7 +1390,7 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/113-22.webp",
@@ -1402,7 +1402,30 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "牆開口與抗側力連續性",
+    "explanationSummary": "開口靠同一側時，保留的寬牆肢可以連續由梁下通到底部。",
+    "explanationBatch": "2026-12-07-63",
+    "solution": "先找圖中由底部一直連到上梁、沒有被門窗切開的寬牆帶。以相同材料、厚度和構架比較，(iv) 將門與窗集中於右側，保留左側一整片寬而連續的牆，可提供較完整的抗剪與彎曲傳力路徑。並非只按開口面積排名；高度、位置、牆肢、連接與補強也都會影響實際耐震能力。",
+    "optionExplanations": [
+      "頂部橫向帶狀開口使牆未直接連到上梁，妨礙全高傳力。",
+      "中央全高開口把牆分為兩個較窄牆肢，沒有保留同樣寬的連續牆帶。",
+      "各種開口散布於牆面，會減少連續斷面並在開口角部產生應力集中。",
+      "正確；右側開口集中，左側留下完整寬牆肢。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "113-structure-23",
@@ -2081,7 +2104,7 @@
     "id": "113-structure-33",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構",
     "question": "下列鋼結構斜撐構架中,地震時何種耐震性能最差?",
     "options": [
       "圖(a)",
@@ -2100,7 +2123,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2111,7 +2134,7 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/113-33.webp",
@@ -2123,7 +2146,30 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "K 形斜撐與地震反覆載重",
+    "explanationSummary": "Ｋ形斜撐的不平衡力直接作用於柱中段，可能牽連重力系統。",
+    "explanationBatch": "2026-12-07-63",
+    "solution": "地震反向載重下，斜撐受拉、受壓交替；受壓撐挫屈後其殘餘抗力降低，與受拉撐的軸力不等。圖 (d) 的兩撐在柱中段相交，不平衡橫力使承受樓層重力的柱另受彎矩和剪力，可能過早形成柱機構。這是題圖配置的脆弱點，不是對任何材料及細部的絕對排序。",
+    "optionExplanations": [
+      "單斜撐有拉壓不對稱問題，但斜撐連在梁柱節點，沒有本題的柱中段集中需求。",
+      "交叉斜撐可由受拉支路分擔側力，且斜撐接樓層角點。",
+      "人字撐的不平衡豎向力主要落在梁跨中，須設計梁承受；不是K形的柱中段問題。",
+      "正確；兩撐不平衡力導入柱中段，較可能影響關鍵重力柱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 7,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "113-structure-34",

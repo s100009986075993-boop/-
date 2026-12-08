@@ -1263,7 +1263,7 @@
     "id": "104-structure-24",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "下圖各柱之斷面及長度 L 皆相同,當出現彈性挫屈時,其有效長度表示為 KiL,Ki為有效長度因子, 其中i=a, b, c, d。下列敘述何者正確?",
     "options": [
       "Ka>Kc>Kd",
@@ -1282,7 +1282,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1293,7 +1293,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-24.webp",
@@ -1305,7 +1305,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "端部拘束與挫屈有效長度",
+    "explanationSummary": "b 固接–自由的 K=2，d 頂端可側移但不可轉動的 K=1，c 固接–相當於鉸接的 K≈0.7，所以 Kb＞Kd＞Kc。",
+    "explanationBatch": "2026-12-07-63",
+    "solution": "依圖辨識挫屈平面內的平移、轉角：a 兩端皆允許轉角且限制側移，在挫屈平面等效兩端鉸接，K_a=1；b 一端固定一端自由，K_b=2；c 下端固定、頂端側移受限而可轉，K_c≈0.699；d 下端固定、頂端沿水平導軌能側移但轉角受限，K_d=1。用 P_cr=π²EI/(KL)² 可檢核：同 EI 與 L，K 越大則理想挫屈荷重越小。",
+    "optionExplanations": [
+      "K_c 約0.7，小於 K_d=1，後段排序顛倒。",
+      "K_b 最大正確，但 K_a 與 K_d 都是1，不是大於關係。",
+      "K_d 與 K_a 相等，第一個比較不成立。",
+      "2＞1＞0.699，符合 b、d、c 三者的挫屈有效長度因子次序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Virginia Tech｜柱端拘束與挫屈",
+        "url": "https://www.setareh.arch.vt.edu/safas/007_fdmtl_16_buckling_of_compression_members.html"
+      }
+    ]
   },
   {
     "id": "104-structure-25",
@@ -1380,7 +1407,7 @@
     "id": "104-structure-26",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力平衡",
     "question": "梁結構受力如下圖,支承B 之垂直反力為多少kN?",
     "options": [
       "2",
@@ -1399,7 +1426,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1410,7 +1437,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-26.webp",
@@ -1422,13 +1449,36 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "簡支梁與均佈載重",
+    "explanationSummary": "左半跨均佈載重等效為 4 kN，對 A 取矩得 B 反力 1 kN。",
+    "explanationBatch": "2026-12-07-63",
+    "solution": "先畫全梁自由體圖。左半跨長 4 m、均佈載重 1 kN/m，合力 4 kN 作用在距 A 2 m 處；支承間距為 8 m。以逆時針為正，對 A 取矩：8R_B−4×2=0，故 R_B=1 kN 向上。再由豎向力平衡得 R_A=3 kN；載重偏左，A 較大也符合直覺。",
+    "optionExplanations": [
+      "2 kN 是把偏左的合力當成全跨對稱而平分。",
+      "1 kN 正確，B 的 8 m 力臂平衡載重 4 kN 的 2 m 力臂。",
+      "4 kN 是載重合力，不是 B 單獨承擔的反力。",
+      "0.5 kN 只提供 4 kN·m 反力矩，無法平衡 8 kN·m。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "104-structure-27",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "梁內力",
     "question": "【前題條件】梁結構受力如下圖,支承B 之垂直反力為多少kN?\n【本題】承上題,則最大內力矩為多少kN-m?",
     "options": [
       "4.0",
@@ -1447,7 +1497,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1458,13 +1508,42 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
-    "diagrams": [],
+    "explanationStatus": "draft",
+    "diagrams": [
+      {
+        "src": "assets/native-structure/104-27.webp",
+        "alt": "第26、27題共用簡支梁、均佈載重及跨距",
+        "kind": "question-supplement"
+      }
+    ],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "最大彎矩與零剪力",
+    "explanationSummary": "最大彎矩在距 A 3 m 處，而不是載重終點。",
+    "explanationBatch": "2026-12-07-63",
+    "solution": "由同一張梁圖，R_A=3 kN、R_B=1 kN。以 x 自 A 向右量，在 0≤x≤4 m，剪力 V=3−x（kN），彎矩 M=3x−x²/2（kN·m）。因 dM/dx=V，剪力在 x=3 m 由正轉負，得 M=9−4.5=4.5 kN·m。在 4≤x≤8 m 沒有分佈載重，V=−1 kN，M 由 4 降至支承 B 的 0，故不另有更大峰值。",
+    "optionExplanations": [
+      "4.0 kN·m 是 x=4 m 的彎矩，此處剪力已是 −1 kN，彎矩正在降低。",
+      "4.5 kN·m 正確，是左半跨內剪力由正轉負的峰值。",
+      "5.0 kN·m 超過左段拋物線的最大值，右段起始亦只有 4。",
+      "5.5 kN·m 與同一梁的反力及 dM/dx=V 不符，右段不會再上升。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "104-structure-28",
@@ -1566,7 +1645,7 @@
     "id": "104-structure-30",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土結構",
     "question": "鋼筋混凝土懸臂梁在自由端承受外力P,則張力鋼筋須配置在此梁斷面的何處?",
     "options": [
       "P 鋼筋放置斷面上方 M L 梁斷面的上側",
@@ -1585,7 +1664,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1596,7 +1675,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-30.webp",
@@ -1608,7 +1687,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "懸臂梁負彎矩的拉力主筋位置",
+    "explanationSummary": "自由端向下受力，懸臂梁上部受拉，張力主筋應配置在上側並妥善錨定於固定端。",
+    "explanationBatch": "2026-12-07-63",
+    "solution": "以 x 從固端量至自由端，圖示載重使梁內彎矩 M(x)=−P(L−x)；固定端負彎矩絕對值最大。負彎矩使梁上側伸長、下側縮短，所以主要受彎拉筋應置於上側。實務仍需依設計提供保護層、發展長度及其他所需鋼筋；題目只問這個荷重配置下的受彎拉筋所在側。",
+    "optionExplanations": [
+      "上側是此向下端部荷重引致的受拉區。",
+      "斷面中央附近不是主要受拉側，把主筋放中間也減少有效力臂。",
+      "下側在此負彎矩情形是壓側，不能照搬一般簡支跨中下部受拉的配置。",
+      "梁斷面彎曲時有受拉與受壓區，不能說鋼筋在所有斷面一律受壓。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 7,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜純彎曲與截面應力",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/"
+      }
+    ]
   },
   {
     "id": "104-structure-31",
