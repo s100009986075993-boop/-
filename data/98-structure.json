@@ -340,13 +340,13 @@
     "id": "98-structure-06",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "一簡支梁如圖所示,A、B兩點分別受彎矩M1、M2作用,且|M1|>|M2|,則下列的彎矩圖何者正確?",
+    "chapter": "剪力與彎矩圖",
+    "question": "一簡支梁如圖所示，A、B兩點分別受彎矩 M₁、M₂ 作用，且 |M₁|＞|M₂|，則下列的彎矩圖何者正確？（繪於壓力側）",
     "options": [
-      "M1 + - M 2",
-      "M1 + M 2 + M 2",
-      "- M2 M1",
-      "2 - M1"
+      "圖示 A",
+      "圖示 B",
+      "圖示 C",
+      "圖示 D"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -359,7 +359,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -370,7 +370,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-06.webp",
@@ -382,7 +382,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "端偶矩與內力符號",
+    "explanationSummary": "同向外加端偶矩不代表內部兩端彎矩同號；兩端的內力值以直線連接。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "以正彎矩為下緣受拉。取左端內側截面左段得 M(0＋)＝＋|M₁|，取右端內側截面右段得 M(L−)＝−|M₂|。跨內無分布橫載重，剪力為常數，故 M 沿梁線性下降並在跨內過零。正彎矩的上緣受壓，依題意畫在梁上方；負彎矩相反。",
+    "optionExplanations": [
+      "左正右負，且跨內線性，符合兩端平衡。",
+      "將右端也畫成正彎矩，方向錯誤。",
+      "將左端畫成負彎矩，也漏掉零交點。",
+      "雖有跨內零點，但將兩端正負顛倒。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW Mechanics & Materials I｜梁的內力、彎曲與撓度講義",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "98-structure-07",
@@ -1014,13 +1041,13 @@
     "id": "98-structure-17",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "梁撓度與轉角",
     "question": "各圖示梁之EI 值均相同,下列那一項之簡支梁最大撓度與圖示之懸臂梁最大撓度相同?",
     "options": [
-      "L L 2 2 2P",
-      "L L 2P",
-      "L L",
-      "1.5L 1.5L"
+      "跨長 L，跨中央作用 P",
+      "跨長 2L，跨中央作用 P",
+      "跨長 2L，跨中央作用 2P",
+      "跨長 3L，跨中央作用 2P"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -1033,7 +1060,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1044,7 +1071,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-17.webp",
@@ -1056,7 +1083,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "中央集中載重與有效跨長",
+    "explanationSummary": "懸臂端撓度 PL³/(3EI)；簡支梁跨長2L且中央力2P會得到同值。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "端載重懸臂在自由端的最大撓度為 PL³/(3EI)；簡支梁跨長ℓ、中央力Q的最大撓度為 Qℓ³/(48EI)。C 的 ℓ＝2L、Q＝2P，代入得 2P×8L³/(48EI)＝PL³/(3EI)。要讀全跨長，不能只看半跨的標註。",
+    "optionExplanations": [
+      "跨長L、力P，得 PL³/(48EI)，是目標的1/16。",
+      "跨長2L、力P，得 PL³/(6EI)，是目標的1/2。",
+      "跨長2L、力2P，恰為 PL³/(3EI)。",
+      "跨長3L、力2P，得 9PL³/(8EI)，超過目標。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC 梁分析表｜載重與最大撓度（Duke 大學存檔）",
+        "url": "https://people.duke.edu/~hpgavin/egr201/CourseNotes/BeamAnalysisTables-AISC.pdf"
+      }
+    ]
   },
   {
     "id": "98-structure-18",
@@ -1364,13 +1418,13 @@
     "id": "98-structure-23",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "已知圖示系統之固端彎矩在集中荷重P作用下分別為M1及M2 P M1 M2 L 4 L 當疊加之集中荷重P1及P2如下圖所示時,則下列何者為固端彎矩M3?",
+    "chapter": "靜不定結構",
+    "question": "已知圖示系統之固端彎矩在集中荷重 P 作用下分別為 M₁ 及 M₂。當疊加之集中荷重 P₁ 及 P₂ 如下圖所示時，則下列何者為固端彎矩 M₃？",
     "options": [
-      "M =M ⎜ 1 ⎟ 3 1⎝ P ⎠ ⎛P ⎞ ⎛P ⎞",
-      "M =M ⎜ 1 ⎟ 3 2⎝ P ⎠ ⎛P ⎞ ⎛P ⎞",
-      "M =M ⎜ 1⎟+M ⎜ 2 ⎟ 3 1⎝ P ⎠ 2⎝ P ⎠",
-      "M =M ⎜ 1⎟+M ⎜ 2 ⎟ 3 2⎝ P ⎠ 1⎝ P ⎠"
+      "M₃＝M₁(P₁/P)",
+      "M₃＝M₂(P₁/P)",
+      "M₃＝M₁(P₁/P)＋M₂(P₂/P)",
+      "M₃＝M₂(P₁/P)＋M₁(P₂/P)"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -1383,7 +1437,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1394,7 +1448,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-23.webp",
@@ -1406,7 +1460,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "固端彎矩線性疊加與鏡射",
+    "explanationSummary": "左側 P₁ 乘原左端係數，鏡射位置的 P₂ 乘原右端係數，兩項相加。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "在線彈性小變形的同一固定梁上，端矩隨同位置荷重線性縮放。P₁ 的位置與原 P 相同，左端增量為 M₁P₁/P；P₂ 位置是原 P 的鏡像，左右端效應互換，按題圖端矩箭頭表示，左端增量為 M₂P₂/P。兩效應相加得到 M₃。",
+    "optionExplanations": [
+      "只含 P₁，漏掉 P₂ 對左端的貢獻。",
+      "漏掉 P₂，也把 P₁ 的左端係數取成原右端值。",
+      "同時按各力的位置與比例，疊加兩個左端增量。",
+      "將近端和遠端的端矩係數對調。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW Mechanics & Materials I｜梁撓度與疊加",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/e5a0d036c217b7c10b335ab17b56dcad_lec21.pdf"
+      }
+    ]
   },
   {
     "id": "98-structure-24",

@@ -3,7 +3,7 @@
     "id": "109-structure-01",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料與彎曲",
     "question": "有一圓形斷面原木,因乾縮出現斷面開裂,若擬作為簡支梁承受垂直向下載重,在考慮彎矩強度時下列何種擺放方式最不佳?",
     "options": [
       "圖示 A",
@@ -22,7 +22,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -33,7 +33,7 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/109-01.webp",
@@ -45,7 +45,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "原木裂口位於拉側",
+    "explanationSummary": "簡支梁向下載重時下緣受拉，原卷圖 D 把乾縮裂口放在最不利位置。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "向下載重造成跨中正彎矩：截面上緣受壓，下緣受拉，越遠離中性軸的正常彎曲應力通常越大。比較題設近似相同的裂口，D 讓裂口由高拉應力的下緣往內延伸，最不利於受拉側截面。這只是既定四個方向的比較，不能由轉向就判定有裂的原木符合結構使用條件。",
+    "optionExplanations": [
+      "A 裂口起於上緣壓側，不是題問最不利的下緣拉側。",
+      "B 裂口位於上方斜側，仍在上半部，不是下緣最大拉應力處。",
+      "C 裂口起於側方較靠近中性軸，與 D 的下緣位置不同。",
+      "D 裂口在下緣拉側，最不利於本題的正彎矩承載。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林務局 Wood Handbook：木材基本力學性質",
+        "url": "https://research.fs.usda.gov/treesearch/62244"
+      }
+    ]
   },
   {
     "id": "109-structure-02",
@@ -486,7 +513,7 @@
     "id": "109-structure-09",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土結構",
     "question": "如圖所示,鋼筋混凝土剪力牆因開口而形成短梁,如圖中圈選處。若此結構承受來自左方的水平載重,短梁區域可能出現之剪力方向及開裂形式,下列何者正確?",
     "options": [
       "圖示 A",
@@ -505,7 +532,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -516,7 +543,7 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/109-09.webp",
@@ -528,7 +555,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剪力牆連接梁斜裂縫",
+    "explanationSummary": "題示側推下，圖 B 的左端向下／右端向上，斜裂縫從左上往右下。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "樓層向右側移時，題圖兩側牆肢帶動短連接梁端作同向順時針轉動，形成雙曲率。就隔離短梁畫端剪力，左端向下、右端向上。依小區塊的剪應力轉換，這個剪力方向的主拉應力沿左下至右上；混凝土裂面約垂直主拉方向，故呈左上至右下。方向取決於題圖載重，反向時應反向判讀。",
+    "optionExplanations": [
+      "A 的端剪力方向符合，但把裂縫畫成與題示主拉方向同向。",
+      "B 的兩端剪力與主拉應力的垂直裂縫方向皆符合。",
+      "C 的兩個剪力箭頭是相反的受力組合，不是題示方向。",
+      "D 雖有同斜率裂線，但左右端剪力與題示不合，不能只看裂線。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Paulay：RC 剪力牆連接梁的實驗及分析",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/JSDEAG.0002848"
+      }
+    ]
   },
   {
     "id": "109-structure-10",
@@ -956,7 +1010,7 @@
     "id": "109-structure-16",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "剪力與彎矩",
     "question": "如圖所示為左右對稱之平面構架,承受垂直均佈載重。若將彎矩圖繪於張力側,最有可能為下列何者?",
     "options": [
       "圖示 A",
@@ -975,7 +1029,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -986,7 +1040,7 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/109-16.webp",
@@ -998,7 +1052,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙鉸橫梁與張力側彎矩圖",
+    "explanationSummary": "橫梁兩端是內鉸，均佈荷重下正彎矩呈拋物線，畫在下方張力側。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "先看上方兩節點的空心圓，表示梁端不傳彎矩。對稱垂直均佈載重下，兩端豎反力各為 wL/2；梁內 M(x)＝wLx/2−wx²/2，中間為正彎矩，最大值 wL²/8。理想線性模型中直立柱承軸力、不因這組對稱豎載產生彎矩。圖中僅 D 以拋物線畫出梁下張力區，且兩柱無彎矩。",
+    "optionExplanations": [
+      "A 把內鉸兩側畫成非零端矩，柱也有彎矩。",
+      "B 均佈載重的彎矩不是折線，且內鉸端矩應為零。",
+      "C 有反曲形柱矩與梁端矩，不符合此內鉸及對稱載重。",
+      "D 端點回零、跨中下方拋物線，柱無彎矩，符合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：內力與剪力彎矩圖",
+        "url": "https://engineeringstatics.org/Chapter_08-internal-forces"
+      }
+    ]
   },
   {
     "id": "109-structure-17",
@@ -1977,8 +2058,8 @@
     "id": "109-structure-32",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "如圖示之剛構架,AB、BC、CD 之長度均為 L 且為相同斷面,EI = 撓曲剛度,B、C 均為鉸接。當 P 作用在 BC 梁之中間位置時,此剛架之彈性挫曲載重(elastic buckling load)為 Pcr = k × EI(π/L)2,則k 值為何?",
+    "chapter": "穩定與挫屈",
+    "question": "如圖示之剛構架，AB、BC、CD 之長度均為 L 且為相同斷面，EI 為撓曲剛度，B、C 均為鉸接。當 P 作用在 BC 梁之中間位置時，此剛架之彈性挫曲載重為 Pcr＝k×EI(π/L)²，則 k 值為何？",
     "options": [
       "1",
       "1/2",
@@ -1996,7 +2077,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2007,7 +2088,7 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/109-32.webp",
@@ -2019,7 +2100,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "可側移框架兩柱的總臨界力",
+    "explanationSummary": "每柱受 P/2，柱腳固定而柱頂鉸接可共同側移，等效 K＝2，總係數 k＝1/2。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "BC 梁把兩柱頂連在一起，但沒有對地的水平支撐，整組可以同向側移；鉸接也不限制柱頂轉角。對稱載重使兩柱軸力各為 P/2。以小變形彈性挫屈的對稱側移模態，每柱等效固定—自由長度 2L，其 Euler 臨界力為 π²EI/(2L)²。兩柱同時達該軸力，外載 Pcr＝2π²EI/(2L)²＝(1/2)EI(π/L)²。",
+    "optionExplanations": [
+      "1 未反映題示可側移條件與每柱分擔一半外載。",
+      "1/2 等於兩支柱各 π²EI/(2L)² 之和。",
+      "1/4 是單一柱相對題目 EI(π/L)² 的係數，不是框架總載重。",
+      "1/8 會再將力除以二，外載應是兩柱力相加。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "亞利桑那大學：Euler 挫屈與有效長度",
+        "url": "https://wp.optics.arizona.edu/optomech/wp-content/uploads/sites/53/2016/10/OPTI_222_W18.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "109-structure-33",
@@ -2100,7 +2208,7 @@
     "id": "109-structure-34",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "剛架分析",
     "question": "如圖示之剛構架,AB、BC、CD 之長度及斷面均相同,A 為固定端,D 為鉸支承,EA = 軸向剛度,EI = 撓曲剛度,C 為鉸接,當CD 因均勻溫度升高而伸展,則剛架最大彎矩及最大剪力同時發生在何處?",
     "options": [
       "A",
@@ -2119,7 +2227,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2130,7 +2238,7 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/109-34.webp",
@@ -2142,7 +2250,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "溫升伸長與彎矩剪力位置",
+    "explanationSummary": "CD 的溫升透過 C 鉸傳入垂直力；BC 在 B 端同時有最大剪力幅值與最大彎矩。",
+    "explanationBatch": "2026-12-07-71",
+    "solution": "CD 在 C、D 都是鉸，沒有橫向外載，於小變形理想化下為豎直二力桿；受拘束升溫時對剛接部分 ABC 施加 C 端豎直力 F。沿 BC 由 C 往 B，剪力量值等於 |F|，彎矩由 C 的零增至 B 的 |F|L。柱 AB 傳遞軸力與端偶矩，不承同一橫剪；A 即使有同量值固定端彎矩，亦不是兩者同時最大之處。",
+    "optionExplanations": [
+      "A 可有固定端彎矩，但 AB 的橫剪不等同 BC 的剪力。",
+      "B 在梁端同時達彎矩最大與剪力量值最大。",
+      "C 鉸處剪力量值可達最大，但端彎矩為零。",
+      "D 鉸不傳彎矩，CD 只傳理想化軸力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：平面構架及二力構件",
+        "url": "https://engineeringstatics.org/Chapter_06-structures.html"
+      }
+    ]
   },
   {
     "id": "109-structure-35",
