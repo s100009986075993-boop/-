@@ -261,7 +261,7 @@
     "id": "108-construction-07",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與隔熱",
     "question": "下列各種運用於混凝土構造之水泥砂漿防水劑,何者俗稱水玻璃?",
     "options": [
       "脂肪酸系水泥砂漿防水劑",
@@ -281,7 +281,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -292,13 +292,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "矽酸鈉系防水劑",
+    "explanationSummary": "水玻璃在本題是矽酸鈉系的俗稱。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "以成分區分題列四種防水摻劑。可溶性的矽酸鈉溶液通常稱水玻璃；它與脂肪酸或高分子乳膠系統不同。能用外觀或俗名辨認種類，不表示可直接推定產品的用量、防水效果和適用環境。",
+    "optionExplanations": [
+      "脂肪酸系以脂肪酸或其鹽類為基礎。",
+      "正確：水玻璃是矽酸鈉溶液的常見稱法。",
+      "EVA乳膠屬聚合物系統。",
+      "壓克力乳膠亦為聚合物分散液。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國國家醫學圖書館：矽酸鈉相關材料及水玻璃",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sodium_metasilicate"
+      }
+    ]
   },
   {
     "id": "108-construction-08",
@@ -1219,7 +1246,7 @@
     "id": "108-construction-27",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨鋼筋混凝土",
     "question": "有關鋼骨鋼筋混凝土(SRC)之敘述,下列何者錯誤?",
     "options": [
       "SRC 造力學原理是將鋼骨造(S)與鋼筋混凝土造(RC)分開計算後再互相累加計算",
@@ -1239,7 +1266,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國108年考題；依建築構造編第508、509及519條的配梁、主筋與必要穿孔要求。",
     "image": "assets/108-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1250,13 +1277,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "包覆型與鋼管混凝土柱接合",
+    "explanationSummary": "依建築構造編第508條，鋼管混凝土柱與梁接合應採鋼梁。",
+    "explanationBatch": "2026-12-07-38",
+    "solution": "若是鋼筋混凝土包覆鋼骨的柱，可接包覆型SRC梁或鋼梁；而鋼管混凝土柱按第508條須使用鋼梁。梁柱接頭主筋原則上直接通過，不可穿翼板；必要穿孔與補強依詳圖在工廠完成。",
+    "optionExplanations": [
+      "可依規範考量合成斷面各部分的力學貢獻，不表示可任意把各斷面解相加。",
+      "錯誤：把包覆型柱的配梁選項套到鋼管混凝土柱。",
+      "主筋須維持傳力，並不得貫穿鋼骨翼板。",
+      "必要穿孔與補強應依規定事先於工廠施工。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築構造編第508條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=508"
+      }
+    ]
   },
   {
     "id": "108-construction-28",

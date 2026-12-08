@@ -15553,5 +15553,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-093",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 93,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "自充填混凝土查驗",
+    "question": "同批自充填混凝土自由坍流符合要求，J環試驗加入模擬鋼筋後擴展顯著變小。何者最適當？",
+    "options": [
+      "自由坍流合格不保證能通過密集鋼筋，通過性須另查",
+      "自由坍流合格就可忽略J環",
+      "證明28天抗壓偏低",
+      "用J環代替抗壓試驗"
+    ],
+    "answer": 0,
+    "solution": "自由坍流量測沒有障礙時的擴展，J環加入立桿模擬受限通過條件。兩種擴展有明顯落差時，不能以自由流動性推定鋼筋間的通過能力，仍須依個案允收標準分別判讀。",
+    "explanation": "自由坍流量測沒有障礙時的擴展，J環加入立桿模擬受限通過條件。兩種擴展有明顯落差時，不能以自由流動性推定鋼筋間的通過能力，仍須依個案允收標準分別判讀。",
+    "optionExplanations": [
+      "正確：分開兩種施工性。",
+      "兩個量測結果不能互相抵充。",
+      "差異顯示新拌性質，不是硬化強度。",
+      "J環非抗壓試驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1621：自充填混凝土 J 環通過性",
+        "url": "https://store.astm.org/c1621_c1621m-17r23.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-094",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 94,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低溫混凝土施工",
+    "question": "寒流可能使新澆露天混凝土在第一夜受凍。工班認為翌日回暖即可抵消損傷。何者正確？",
+    "options": [
+      "回暖必定修復損傷",
+      "按核准方式防止未具足夠早期強度的混凝土凍結",
+      "受凍只改變表面色澤",
+      "是否防凍只靠外觀判斷"
+    ],
+    "answer": 1,
+    "solution": "混凝土在強度尚低時，孔隙水凍結可能損傷早齡組織。回暖可使水化繼續，但不能據此推定已生損傷完全消失，應按施工計畫先做好初期的防護。",
+    "explanation": "混凝土在強度尚低時，孔隙水凍結可能損傷早齡組織。回暖可使水化繼續，但不能據此推定已生損傷完全消失，應按施工計畫先做好初期的防護。",
+    "optionExplanations": [
+      "回暖並不保證修復。",
+      "正確：先阻止凍結，不以事後回暖替代。",
+      "損傷可發生在材料內部。",
+      "應核對計畫、環境及養護紀錄。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NRMCA CIP 27：低溫澆置與早期防凍",
+        "url": "https://www.nrmca.org/wp-content/uploads/2021/01/27pr.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-095",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 95,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "開挖保護系統",
+    "question": "管線溝槽設有核准遮護箱，施工者說箱外所有土壁等同已支撐。如何判斷？",
+    "options": [
+      "遮護和支撐都保證土壁絕不崩落",
+      "有箱體就能忽略鄰近荷載",
+      "遮護箱主要保護其內人員，不能視為已支撐土壁",
+      "人員離箱後仍受同等保護"
+    ],
+    "answer": 2,
+    "solution": "遮護箱著重承受可能崩落作用、保護遮護範圍；支撐系統則著重穩定側壁。兩者不一定提供同等的土壁位移控制，不能單憑設箱就判定鄰地或土壁變形安全。",
+    "explanation": "遮護箱著重承受可能崩落作用、保護遮護範圍；支撐系統則著重穩定側壁。兩者不一定提供同等的土壁位移控制，不能單憑設箱就判定鄰地或土壁變形安全。",
+    "optionExplanations": [
+      "保護人和控制壁面崩落不是同一件事。",
+      "鄰近荷載仍需評估。",
+      "正確：功能分辨正確。",
+      "箱外沒有相同實體防護。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國OSHA：溝槽遮護箱與支撐功能",
+        "url": "https://www.osha.gov/sites/default/files/2021-04/Excavation%20Hazards%20Trainer%20Binder.pdf#page=149"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-096",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 96,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有預力樓板施工介面",
+    "question": "既有後拉預力樓板要增設穿管孔，竣工圖只有鋼腱大致方向。施工前應如何安排？",
+    "options": [
+      "依示意方向畫線即可保證避開",
+      "先試鑽，碰鋼腱也不影響受力",
+      "移到跨中就一律免查",
+      "停下鑽孔，先由合格人員定位鋼腱及審核開口對結構的影響"
+    ],
+    "answer": 3,
+    "solution": "後拉鋼腱在樓板內的平面位置及高程都可能變化，靠概略方向無法保證不碰到。誤傷已張拉鋼腱有安全及結構風險，應先確認紀錄及現況、經結構審查後，依核准方案施工。",
+    "explanation": "後拉鋼腱在樓板內的平面位置及高程都可能變化，靠概略方向無法保證不碰到。誤傷已張拉鋼腱有安全及結構風險，應先確認紀錄及現況、經結構審查後，依核准方案施工。",
+    "optionExplanations": [
+      "概略方向不等於實際位置。",
+      "試鑽也可能遇到鋼腱。",
+      "跨中仍可能有鋼腱。",
+      "正確：先定位及審查，避免不可逆誤傷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Post-Tensioning Institute：既有預力樓板開孔及鋼腱定位",
+        "url": "https://www.post-tensioning.org/Portals/13/Files/PDFs/Publications/Reprints/2006%20July/Krauser%20Reprint.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-097",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 97,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋面熱焊防水查驗",
+    "question": "熱塑性屋面搭接縫已熱焊並冷卻。只想查搭接邊有否局部未焊合，不是查整面膜針孔。何者最直接？",
+    "options": [
+      "按核准方式以適用鈍探具查焊縫邊，標記問題並於修補後重查",
+      "只查膜厚",
+      "未冷卻時用刀割入焊縫",
+      "只看接縫是否筆直"
+    ],
+    "answer": 0,
+    "solution": "接縫表面平順不能證明局部都熔合。依核准工法，在接縫已冷卻時以不傷膜的探具查看搭接邊，來辨認可探入的未合處；修補後應再查同一部位。",
+    "explanation": "接縫表面平順不能證明局部都熔合。依核准工法，在接縫已冷卻時以不傷膜的探具查看搭接邊，來辨認可探入的未合處；修補後應再查同一部位。",
+    "optionExplanations": [
+      "正確：查的是接縫連續性，且有複驗。",
+      "厚度不能證明接縫熔合。",
+      "尖銳工具或提前探查可造成損傷。",
+      "線形不能證明焊合完整。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "GAF：熱塑性屋面接縫探測與修補",
+        "url": "https://www.gaf.com/en-us/document-library/documents/manuals/everguard-tpo-pvc-induction-welded-attachment-roofing-system-manual-version-2.0.pdf#page=54"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-098",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 98,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地下防水保護層",
+    "question": "地下室外牆防水膜覆蓋前查驗合格，圖說指定回填前設相容保護板。施工者說膜已驗收可省略。何者正確？",
+    "options": [
+      "保護板只作外觀",
+      "查驗反映當時膜況，保護板可降低回填時穿刺刮傷風險",
+      "一律改薄塗料即可",
+      "驗收後不可能出現新缺陷"
+    ],
+    "answer": 1,
+    "solution": "覆蓋前查驗只反映查驗時的狀態；後續搬運、工具與回填碎粒仍可碰撞或刺穿防水膜。保護板提供物理防護，不能以之前的水密或外觀檢測取代。",
+    "explanation": "覆蓋前查驗只反映查驗時的狀態；後續搬運、工具與回填碎粒仍可碰撞或刺穿防水膜。保護板提供物理防護，不能以之前的水密或外觀檢測取代。",
+    "optionExplanations": [
+      "其主要用途非裝飾。",
+      "正確：分清查驗時點與後續風險。",
+      "塗料不當然等同抗穿刺保護板。",
+      "過去合格不能保證後續不受損。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國UFGS：地下片材防水層的保護",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2007%2013%2053.pdf#page=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-099",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 99,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "乾式牆隔音細部",
+    "question": "乾式牆指定用彈性槽條隔開面板與立柱，但過長面板螺絲穿過槽條並鎖入立柱。何者最能說明問題？",
+    "options": [
+      "螺絲越深隔音越佳",
+      "只改外觀，與隔音無關",
+      "螺絲可構成剛性旁通路徑，使槽條脫耦效果降低",
+      "加吸音棉一定能消除螺絲傳振"
+    ],
+    "answer": 2,
+    "solution": "彈性槽條藉降低面板和骨架的機械耦合，減少固體傳振。螺絲直接鎖到立柱可能繞過彈性路徑，形成剛性橋接。空腔吸音材不會主動拆除跨接螺絲，兩者不能互相抵充。",
+    "explanation": "彈性槽條藉降低面板和骨架的機械耦合，減少固體傳振。螺絲直接鎖到立柱可能繞過彈性路徑，形成剛性橋接。空腔吸音材不會主動拆除跨接螺絲，兩者不能互相抵充。",
+    "optionExplanations": [
+      "深鎖可能加強剛性連結。",
+      "題設影響的是傳振路徑。",
+      "正確：正確描述彈性層的聲橋。",
+      "吸音棉和去除硬接點的功能不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "USG：彈性槽條系統與聲學脫耦",
+        "url": "https://www.usg.com/content/dam/USG/pdpmovedocuments/fire-acoustics-manual-SCP100.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-100",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 100,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "塗裝拉拔試驗",
+    "question": "混凝土地坪塗裝拉拔時，拉頭與塗層間的試驗黏著膠先失效，塗層與混凝土接面未分離。如何判讀？",
+    "options": [
+      "數字就是欲測介面的真實破壞強度",
+      "是混凝土本體破壞",
+      "證明塗層完全無黏著力",
+      "記錄拉頭膠合處先失效，不能直接當目標介面強度，依規定判讀或重測"
+    ],
+    "answer": 3,
+    "solution": "拉拔的承載鏈包含拉頭、黏著膠、塗層與混凝土；量測值須連同先發生破壞的位置解讀。本次並未測到塗層從混凝土分離，不能把讀值直接報成該介面的真實破壞強度。",
+    "explanation": "拉拔的承載鏈包含拉頭、黏著膠、塗層與混凝土；量測值須連同先發生破壞的位置解讀。本次並未測到塗層從混凝土分離，不能把讀值直接報成該介面的真實破壞強度。",
+    "optionExplanations": [
+      "未量到該介面先破壞。",
+      "題設是拉頭黏膠，不是混凝土先失效。",
+      "無法推論被測介面沒有黏著力。",
+      "正確：應先記錄破壞面，再按試驗規則判讀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASTM D7234：混凝土塗層拉拔與破壞面",
+        "url": "https://store.astm.org/standards/d7234"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];
