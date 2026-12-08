@@ -294,7 +294,7 @@
     "id": "111-construction-07",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火設備",
     "question": "有關常時關閉式之防火門之規定,下列敘述何者錯誤?",
     "options": [
       "免用鑰匙即可開啟,並應裝設經開啟後可自行關閉之裝置",
@@ -314,7 +314,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國111年考題，以原卷年代與題設解讀；現行工程應查適用版本。",
     "image": "assets/111-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -325,13 +325,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "常時關閉式防火門的單扇限制",
+    "explanationSummary": "單一門扇面積不能超過3 m²，並非6 m²。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "第76條對常時關閉式防火門要求不用鑰匙即可開啟、開後自行關閉、不得設門止、要有標示，並限制單扇面積。辨認題幹指單扇而非雙門整組開口；面積限制與是否具閉門裝置要分開逐項確認。",
+    "optionExplanations": [
+      "免鑰匙開啟、自動關閉是規定。",
+      "錯，為本題答案。單扇不應超過3 m²。",
+      "不得用門止使門長期撐開。",
+      "門扇或門樘須標示該類防火門。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 1,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築設計施工編第76條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=76"
+      }
+    ]
   },
   {
     "id": "111-construction-08",
@@ -450,7 +477,7 @@
     "id": "111-construction-10",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土耐久",
     "question": "有關混凝土中性化之敘述,下列何者錯誤?",
     "options": [
       "中性化是指空氣中二氧化碳與混凝土中的氫氧化鈣作用,使混凝土酸鹼質從鹼性降為中性,導致鋼筋腐蝕",
@@ -470,7 +497,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -481,13 +508,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "碳化深度與鋼筋保護層",
+    "explanationSummary": "減薄保護層不會讓碳化前緣走得慢，反而縮短抵達鋼筋的距離。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "空氣中CO₂進入水泥材料，降低孔隙液鹼性。碳化前緣到達鋼筋附近時，鋼筋鈍化保護會受削弱；適當水分與氧氣存在時，鏽蝕產物膨脹可使保護層裂開或剝落。緻密配比能影響侵入速度，保護層厚度是另一個控制抵達時間的因素。",
+    "optionExplanations": [
+      "反映CO₂反應降低鹼性的原理；不要求pH剛好等於7，鏽蝕亦有環境條件。",
+      "鏽蝕產物可能膨脹，造成開裂與剝落。",
+      "同等材料與養護下，緻密孔隙結構通常可延緩侵入。",
+      "錯，為本題答案。減薄保護層縮短侵入路徑；配比緻密不能代替必要厚度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "The experimental investigation of concrete carbonation depth",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0008884604003357"
+      }
+    ]
   },
   {
     "id": "111-construction-11",
@@ -1680,7 +1734,7 @@
     "id": "111-construction-35",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工",
     "question": "依據建築物無障礙設施設計規範,有關無障礙廁所盥洗室之規定,下列何者錯誤?",
     "options": [
       "淨空間:廁所盥洗室空間內應設置迴轉空間,其直徑不得小於150 公分",
@@ -1700,7 +1754,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國111年考題，以原卷年代與題設解讀；現行工程應查適用版本。",
     "image": "assets/111-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1711,19 +1765,46 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "廁所求助鈴的兩處位置",
+    "explanationSummary": "第504.4.1要求兩處，兼顧坐於馬桶時和跌倒後求助。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "依民國111年原卷適用的無障礙規範，第504節分別處理迴轉、門、鏡及求助鈴。廁所需有150 cm迴轉空間、80 cm橫拉門淨寬；鏡面下緣不高於90 cm且鏡高至少90 cm。求助鈴一處靠馬桶，另一處按鈕中心距地15–25 cm供跌倒後使用。",
+    "optionExplanations": [
+      "150 cm直徑為一般廁所盥洗室迴轉空間的基準。",
+      "橫向拉門與80 cm淨寬依504.2，防夾細部另按205.4檢核。",
+      "鏡面下緣不高於90 cm，鏡面本身至少90 cm。",
+      "錯，為本題答案。只有一個求助點不能兼顧兩種使用情況，且不符條文。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：無障礙設施設計規範，第504節",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=53"
+      }
+    ]
   },
   {
     "id": "111-construction-36",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工地安全",
     "question": "依據建築技術規則建築設計施工編,有關工作台、階梯及走道之施工安全措施規定,下列何者錯誤?",
     "options": [
       "走道坡度應為 30 度以下,其為 15 度以上者應加釘間距小於 30 公分之止滑板條,並應裝設適當高度之扶手",
@@ -1743,7 +1824,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國111年考題，以原卷年代與題設解讀；現行工程應查適用版本。",
     "image": "assets/111-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1754,13 +1835,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工作台護欄及臨時走道",
+    "explanationSummary": "工作台護欄下垂直空間不得超過90 cm，非1 m。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "民國111年原卷引用第156條的工作台及第157條的樓梯、走道。1 m是工作台面低於施工架立柱頂的尺度，與護欄下90 cm空間不是同項。走道坡度、踏板寬度與階梯平台間距應各按原條件檢核。",
+    "optionExplanations": [
+      "在規定坡度範圍需設止滑板條及扶手。",
+      "普通走道木板至少30 cm，兼運料至少60 cm。",
+      "達8 m的臨時階梯設平台，間隔不大於7 m。",
+      "錯，為本題答案。護欄下空間用90 cm標準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築設計施工編第156、157條",
+        "url": "https://www.nlma.gov.tw/uploads/files/b900e8541e7bf949c03f44d1fa2add27.pdf#page=157"
+      }
+    ]
   },
   {
     "id": "111-construction-37",
@@ -2144,7 +2252,7 @@
     "id": "111-construction-45",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木作與數量計算",
     "question": "一塊長5 台尺,寬3 台寸,厚度0.6 台寸的木材,其材積為多少才?",
     "options": [
       "3",
@@ -2164,7 +2272,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2175,13 +2283,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "台制木材材積",
+    "explanationSummary": "以長寬台尺、厚台寸相乘，5×0.3×0.6＝0.9才。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "家具木工的台制材積把1才表示為1台尺長、1台尺寬、1台寸厚。題設寬3台寸＝0.3台尺，厚0.6台寸保持原單位，所以材積5×0.3×0.6＝0.9才。若全部換為台尺，立方體積是0.09立方台尺，再乘10也得0.9才。",
+    "optionExplanations": [
+      "未同時正確處理寬與厚。",
+      "正確。只將3台寸的寬換成0.3台尺。",
+      "把台尺與台寸的換算倍率算錯。",
+      "三邊皆非零，不該因尺寸不到一整單位就截去。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部勞動力發展署：家具木工單位換算與材積",
+        "url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E5%AE%B6%E5%85%B7%E6%9C%A8%E5%B7%A5/%E6%88%90%E6%9C%AC%E8%A8%88%E7%AE%97/%E5%96%AE%E4%BD%8D%E6%8F%9B%E7%AE%97%E8%88%87%E8%A8%88%E7%AE%97PCF-CBM1901.pdf#page=23"
+      }
+    ]
   },
   {
     "id": "111-construction-46",
@@ -3010,7 +3145,7 @@
     "id": "111-construction-63",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙停車",
     "question": "依據建築物無障礙設施設計規範,有關無障礙汽、機車停車位之尺寸,下列何者錯誤?",
     "options": [
       "單一汽車停車位長度不得小於600 公分、寬度不得小於350 公分",
@@ -3030,7 +3165,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國111年考題，以原卷年代與題設解讀；現行工程應查適用版本。",
     "image": "assets/111-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3041,13 +3176,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "機車出入口與車道淨寬",
+    "explanationSummary": "通達無障礙機車位的車道至少180 cm，不是150 cm。",
+    "explanationBatch": "2026-12-07-74",
+    "solution": "無障礙設施設計規範第8章分別檢核汽車格、機車格和接近車道。汽車單一格至少長600、寬350 cm，相鄰兩格可依一般題設配置為總寬550 cm；機車格至少長220、寬225 cm。第805.2的機車位出入口與通達車道寬度皆至少180 cm。",
+    "optionExplanations": [
+      "與單一汽車位幾何尺寸相符。",
+      "相鄰兩位在一般共用下車區配置下為長600、總寬550 cm。",
+      "與機車停車位本身的最小尺寸相符。",
+      "錯，為本題答案。把機車位出入口和車道的180 cm寫成150 cm。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：無障礙設施設計規範，第8章",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=81"
+      }
+    ]
   },
   {
     "id": "111-construction-64",

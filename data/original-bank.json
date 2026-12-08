@@ -26485,5 +26485,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-165",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 165,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "模板與混凝土施工",
+    "question": "3.0 m高的直立自充填混凝土牆模，題設採全靜水側壓，單位重24 kN/m³。頂面通大氣，忽略超壓。取沿牆長1 m寬，只算側力合力，大小及離底高度為何？",
+    "options": [
+      "108 kN，1.00 m",
+      "108 kN，1.50 m",
+      "216 kN，1.50 m",
+      "72 kN，1.00 m"
+    ],
+    "answer": 0,
+    "solution": "頂端壓力為零，底部24×3＝72 kPa，沿高為三角形分布。1 m寬的模板帶受力等於三角形面積36×3×1＝108 kN，作用點距高壓端為高度的三分之一，離底1.00 m。這不是拉桿的容許載重。",
+    "explanation": "頂端壓力為零，底部24×3＝72 kPa，沿高為三角形分布。1 m寬的模板帶受力等於三角形面積36×3×1＝108 kN，作用點距高壓端為高度的三分之一，離底1.00 m。這不是拉桿的容許載重。",
+    "optionExplanations": [
+      "正確：合力及形心皆依三角形計算。",
+      "均勻荷載作用點才在中間。",
+      "把最大壓力用於全高，面積算成矩形。",
+      "72是底部局部壓力，不是全高合力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ACI 347R：澆置模板側壓",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/CEU-347R-14.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-166",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 166,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "瀝青材料與路面施工",
+    "question": "瀝青鋪面芯樣毛體積比重Gmb＝2.352，混合料最大理論比重Gmm＝2.450。題設以Va＝100×(1−Gmb/Gmm)算空隙率，結果為何？",
+    "options": [
+      "96.0%",
+      "4.0%",
+      "0.098%",
+      "4.17%"
+    ],
+    "answer": 1,
+    "solution": "以無氣隙的理論混合料為基準，芯樣的相對密實比例是2.352÷2.450＝0.96，剩餘比例1−0.96為0.04，即空隙率4.0%。可乘回理論比重反算；本題不判定現場合格門檻。",
+    "explanation": "以無氣隙的理論混合料為基準，芯樣的相對密實比例是2.352÷2.450＝0.96，剩餘比例1−0.96為0.04，即空隙率4.0%。可乘回理論比重反算；本題不判定現場合格門檻。",
+    "optionExplanations": [
+      "96%是比重之比，不是空隙率。",
+      "正確：為密實比例的補數，且百分數正確。",
+      "是比重差數值，未按理論比重縮放。",
+      "把差量除以錯誤的分母2.352。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：瀝青路面試驗與空隙率",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/06066/chapt2.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-167",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 167,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構塗裝與查驗",
+    "question": "用第一型機械式磁力測厚計量測噴砂鋼板乾膜。按核准程序，裸鋼代表區基材讀值24 μm，塗裝區原始讀值178 μm。單點修正膜厚是多少？",
+    "options": [
+      "202 μm",
+      "178 μm",
+      "154 μm",
+      "24 μm"
+    ],
+    "answer": 2,
+    "solution": "粗糙裸鋼即使無塗膜，也會因量測面狀況產生表觀厚度。題設採指定基材讀值修正：178−24＝154 μm，才是這筆修正值。單點結果與批次接受或塗層最小厚度判定不同。",
+    "explanation": "粗糙裸鋼即使無塗膜，也會因量測面狀況產生表觀厚度。題設採指定基材讀值修正：178−24＝154 μm，才是這筆修正值。單點結果與批次接受或塗層最小厚度判定不同。",
+    "optionExplanations": [
+      "應扣除而不是加上裸材表觀偏移。",
+      "含有已辨識的基材影響，還沒修正。",
+      "正確：扣除24 μm後所得的厚度。",
+      "只有基材讀值，不是塗膜厚度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "DeFelsko：乾膜測厚儀基材讀值",
+        "url": "https://www.defelsko.com/resources/calibration-terms-coating-thickness-gages"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-168",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 168,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "後拉預力與施工查驗",
+    "question": "後拉鋼腱的核准預計伸長為120 mm，允許±7%。千斤頂荷重達指示值，實測伸長108 mm，單位已核對且鋼腱尾端未切除。如何處理較合理？",
+    "options": [
+      "誤差小於5%，直接切除多餘鋼腱",
+      "只需看荷重，不必保留伸長資料",
+      "自行加壓直至伸長120 mm",
+      "差10%已超限，先暫停不可逆工序，按核准程序查因"
+    ],
+    "answer": 3,
+    "solution": "實測少12 mm，12÷120＝10%；本案範圍為111.6至128.4 mm。荷重與伸長是不同查驗資訊，不能擇一忽略。保留未切尾的查驗狀態，依核准程序核對量測基準、設備及傳力條件，不自行超載。",
+    "explanation": "實測少12 mm，12÷120＝10%；本案範圍為111.6至128.4 mm。荷重與伸長是不同查驗資訊，不能擇一忽略。保留未切尾的查驗狀態，依核准程序核對量測基準、設備及傳力條件，不自行超載。",
+    "optionExplanations": [
+      "按120 mm計算為10%，不是小於5%。",
+      "表讀荷重不保證整束鋼腱伸長符合。",
+      "自行超過核准荷重可能危及人員與構材。",
+      "正確：算對差額，亦保留後續查明的條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：後拉預力鋼腱施工與伸長量",
+        "url": "https://www.fhwa.dot.gov/bridge/construction/pubs/hif13026.pdf#page=116"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-169",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 169,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木構與施工查驗",
+    "question": "CLT板緣接合有核准螺釘最小邊距。施工遇五金干涉，擬將螺釘移近外緣使邊距低於核准值，支數不變。何者較合理？",
+    "options": [
+      "暫停該處施作，請設計權責人員核對替代位置、板層方向與承載",
+      "支數沒減少就可忽略邊距",
+      "將螺釘鎖得更深，即不受邊距限制",
+      "改用粗一級螺釘，可免檢討"
+    ],
+    "answer": 0,
+    "solution": "CLT木紋方向分層交替。螺釘入釘方向、所穿板層及距外緣的位置會影響接合力流和木材局部劈裂。支數不變並不表示接合仍有原承載能力；遇干涉應先核對及核准替代細部。",
+    "explanation": "CLT木紋方向分層交替。螺釘入釘方向、所穿板層及距外緣的位置會影響接合力流和木材局部劈裂。支數不變並不表示接合仍有原承載能力；遇干涉應先核對及核准替代細部。",
+    "optionExplanations": [
+      "正確：核對受改動影響的主要條件，再採核准替代方案。",
+      "支數與邊距是不同設計限制。",
+      "增加埋入深度不是補足邊距。",
+      "改粗也可能改變間距、金屬件與木板要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks：質量木構接合索引中的CLT板緣",
+        "url": "https://www.woodworks.org/wp-content/uploads/woodworks-mass-timber-connection-indices.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-170",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 170,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "水泥混凝土鋪面",
+    "question": "可張合鋪面縫使用光圓傳力桿及核准滑動構造。未澆置前，量測見多支桿水平偏斜且軸向不一致，超出本案允差。即使材質與桿徑合格，哪項評估合理？",
+    "options": [
+      "有滑動構造就不必檢查方向",
+      "可能限制板塊順設計方向相對滑移，按核准圖在澆置前修正",
+      "不同方向會增加板塊可動自由度",
+      "只要縫線畫在桿中央即可"
+    ],
+    "answer": 1,
+    "solution": "傳力桿跨縫分擔輪載，也要讓板塊伸縮。多根桿的方向不一致時，一塊板無法同時沿不同軸線滑動，會形成拘束，可能引起邊角裂損。材質、位置、方向是各自必須查驗的項目。",
+    "explanation": "傳力桿跨縫分擔輪載，也要讓板塊伸縮。多根桿的方向不一致時，一塊板無法同時沿不同軸線滑動，會形成拘束，可能引起邊角裂損。材質、位置、方向是各自必須查驗的項目。",
+    "optionExplanations": [
+      "滑動細部無法自行把偏斜桿對齊。",
+      "正確：辨識鎖縫風險並在還可修正的階段處理。",
+      "板塊無法同時朝多個不一致的方向自由滑移。",
+      "縫線居中無法校正桿的方向偏差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：混凝土鋪面傳力桿對位量測",
+        "url": "https://www.fhwa.dot.gov/pavement/pub_details.cfm?id=352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-171",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 171,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體工程與材料試驗",
+    "question": "灌漿混凝土砌塊牆依專案要求做砌體稜柱試驗。廠商提出同批單粒砌塊的抗壓報告，能否當作完成稜柱驗證？",
+    "options": [
+      "單粒強度高於目標即等同組合體",
+      "把三種材料強度相加即得組合強度",
+      "須依核准方法驗證代表性砌塊、砂漿與灌漿構成的稜柱",
+      "改用一般混凝土圓柱試驗即可"
+    ],
+    "answer": 2,
+    "solution": "稜柱在本案用來查驗砌塊、砂漿與指定灌漿料組合後的抗壓行為，試體製作與養護需依核准方法。單粒報告只有一種組件；就算某些工作另允許按單元強度判定，也不能自行取代本案定下的試驗。",
+    "explanation": "稜柱在本案用來查驗砌塊、砂漿與指定灌漿料組合後的抗壓行為，試體製作與養護需依核准方法。單粒報告只有一種組件；就算某些工作另允許按單元強度判定，也不能自行取代本案定下的試驗。",
+    "optionExplanations": [
+      "單塊材料的抗壓不是砌築組成後的表現。",
+      "界面及拘束影響抗壓行為，不可簡單加總。",
+      "正確：查驗材料及試驗方法符合契約要求。",
+      "圓柱不含砌築組合的砂漿界面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 18-01D：砌體抗壓強度稜柱試驗",
+        "url": "https://www.masonryandhardscapes.org/?create-tek-pdf=1&filename=TEK+18-01D&post_id=520938#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-172",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 172,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪工程與品質查驗",
+    "question": "低透濕地材鋪貼前須按契約做板內相對濕度檢查。上週A區合格，但昨日B區被雨水浸入後擦乾，尚未測B區。如何處理？",
+    "options": [
+      "A區合格代表本樓板每個位置都合格",
+      "確認B區表面乾，沿用A區數值",
+      "改用本樓層任一過去讀值",
+      "依核准程序取得受影響區的檢測結果，未確認前不以舊值作覆蓋依據"
+    ],
+    "answer": 3,
+    "solution": "板內相對濕度只代表實際量測位置與時間的狀態。B區新進水可能讓板內濕度不同於A區，即使表面沒有水也不能推知深處。按核准程序查驗受影響區，需要時延後覆蓋，不將A區舊值挪作B區的證明。",
+    "explanation": "板內相對濕度只代表實際量測位置與時間的狀態。B區新進水可能讓板內濕度不同於A區，即使表面沒有水也不能推知深處。按核准程序查驗受影響區，需要時延後覆蓋，不將A區舊值挪作B區的證明。",
+    "optionExplanations": [
+      "連續構件不代表各區有相同進水歷史。",
+      "表面乾燥不等同板內相對濕度合格。",
+      "重受水後，其他時間和區域的結果不能直接套用。",
+      "正確：查驗位置及時間符合已辨認的受影響範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASTM F2170：板內相對濕度量測之用途",
+        "url": "https://store.astm.org/standards/f2170"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]
