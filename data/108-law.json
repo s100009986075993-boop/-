@@ -1105,7 +1105,7 @@
     "id": "108-law-19",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法之規定,建築師得兼任或兼營下列何種職業?",
     "options": [
       "依公務人員任用法任用之公務人員",
@@ -1125,7 +1125,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 108 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/108-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1136,19 +1136,51 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "兼任兼營的列舉限制",
+    "explanationSummary": "室內裝修公司並非第25條明列的禁業，仍應另外符合裝修業法規。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "第25條的限制包括依公務人員任用法任用的公務人員、營造業等職務及建築材料商。室內裝修業與營造業是不同業別；C 僅表示第25條未一概禁止成立裝修公司，不等於取得建築師開業證書後就自然取得室內裝修施工資格，也不可藉此實質兼營禁業。",
+    "optionExplanations": [
+      "A 是第25條第1款的身分限制。",
+      "B 是第25條第2款明列的禁業。",
+      "C 未列入第25條，依裝修業法規另行判斷。",
+      "建築材料商屬第25條第3款限制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法（第4、7–9之1、17–19、25–27、45–46條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "108-law-20",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法之規定,領有建築師證書者,應至少具有幾年建築工程經驗,始得申請開業證書?",
     "options": [
       "1 年",
@@ -1168,7 +1200,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 108 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/108-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1179,19 +1211,51 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "初次請領開業證書的年資",
+    "explanationSummary": "領有建築師證書，並具二年以上建築工程經驗，得申請開業證書。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "第7條規範的是開業申請，不是參加考試或及格後請領建築師證書的年限。證書與至少二年工程經驗是兩項並列條件；適用第8條申請時，須備建築師證書及經歷證明等文件。別與六年開業證書效期混淆。",
+    "optionExplanations": [
+      "一年不足法定門檻。",
+      "二年是最低工程經驗門檻。",
+      "三年雖超過門檻，不是法定最低年資。",
+      "四年也已超過，不是第7條的要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法（第4、7–9之1、17–19、25–27、45–46條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "108-law-21",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,建築師於施工期間之職責不包括下列何者?",
     "options": [
       "辦理變更設計",
@@ -1211,7 +1275,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 108 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/108-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1222,13 +1286,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設計變更、監造與施工方法",
+    "explanationSummary": "按圖監督是監造責任；指導承包商採何種施工方法並非第18條明列的監造事項。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "第18條列有監督依圖施工、遵守監造法令、查核材料規格與品質，以及其他約定事項。受託者可於施工階段依法辦理變更設計；施工方法與技術指導原則上由承造營造業及其專任工程人員處理，不等於建築師的按圖監督。",
+    "optionExplanations": [
+      "依法辦理變更設計可以是受託的設計服務。",
+      "查核材料規格與品質是明列的監造事項。",
+      "指導承包商的施工方法與查核按圖施工不同，故選。",
+      "監督營造業依圖說施作由第18條明定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法（第4、7–9之1、17–19、25–27、45–46條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "108-law-22",

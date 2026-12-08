@@ -856,7 +856,7 @@
     "id": "104-law-16",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "建築師法第46 條有關建築師違反建築師法之規定,下列何者為唯一撤照處分?",
     "options": [
       "允諾他人假借其名義執行業務",
@@ -876,7 +876,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 104 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/104-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -887,13 +887,45 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第26、46條：允諾他人借名執業",
+    "explanationSummary": "允諾他人假借名義執業，依法應撤銷或廢止開業證書。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "第26條禁止允諾他人借名執業，第46條第5款將違反本條列為撤銷或廢止開業證書。題目所問是在四個情形中比較；並非除了允諾借名，任何其他情事都不會導致撤照。",
+    "optionExplanations": [
+      "允諾借名違反第26條，對應第46條第5款，故選。",
+      "洩密屬第27條，對應申誡或停止執業，不是該款直接撤照。",
+      "違反第25條兼任兼營限制先停止執業；不遵從仍執業才廢止開業證書。",
+      "拒絕襄助指定事項涉及第24條，對應申誡或停止執業。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法（第4、7–9之1、17–19、25–27、45–46條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "104-law-17",

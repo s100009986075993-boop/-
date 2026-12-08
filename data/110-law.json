@@ -734,7 +734,7 @@
     "id": "110-law-18",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法之規定,開業證書有效期間幾年?",
     "options": [
       "3 年",
@@ -754,7 +754,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 110 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/110-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -765,13 +765,45 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開業證書有效期間",
+    "explanationSummary": "開業證書有效期間為 6 年，與換發前的申請時間不同。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "本題問的是開業證書的效期。《建築師法》第 9 條之 1 將效期定為六年，另規範屆滿前三個月提出換發申請，須向所在地的地方主管機關辦理。別把六年的證書效期、三個月的換發時間，以及初次申請時的工程經驗年資互相混用。",
+    "optionExplanations": [
+      "三年不是本條的開業證書效期。",
+      "四年不是開業證書的期限。",
+      "五年不可由其他懲戒或年資規定推到此處。",
+      "六年符合第 9 條之 1。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築師法》第9之1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=9-1",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "110-law-19",

@@ -347,7 +347,7 @@
     "id": "107-law-09",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "建築師法有關開業規定之敘述,何者為錯誤?",
     "options": [
       "領有建築師證書,具有2 年以上建築工程經驗者,得申請發給開業證書",
@@ -367,7 +367,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 107 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/107-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -378,13 +378,45 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "資格證書與開業證書的受理機關",
+    "explanationSummary": "初次開業證書向事務所所在地主管機關申請，不是直接向內政部請領。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "建築師證書與開業證書是不同資格文件。依第5條，前者由內政部核發；依第8條，後者由所在地主管機關審查登記發給，在直轄市由工務局辦理。第7條規範初次開業資格，第9條之1則涉及六年效期、換發與授權訂定辦法。",
+    "optionExplanations": [
+      "A 列出第7條的基本資格。",
+      "開業證書效期確為六年。",
+      "C 把中央核發建築師證書與地方辦理開業證書混在一起。",
+      "內政部訂定換發辦法，與初次開業證書受理機關並不相同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法（第4、7–9之1、17–19、25–27、45–46條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "107-law-10",
@@ -2579,7 +2611,7 @@
     "id": "107-law-57",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法之規定,建築師受申誡處分幾次以上,應另受停止執行業務時限之處分?",
     "options": [
       "2 次",
@@ -2599,7 +2631,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 107 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/107-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2610,19 +2642,51 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "申誡累積與加重處分",
+    "explanationSummary": "受申誡三次以上，應另受定期停止執行業務的處分。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "第45條有兩階段：申誡達三次，會另受停止執行業務的處分；若受停止執行業務的處分累計滿五年，則應廢止開業證書。本題問第一階段的最低申誡次數，不是計算停業年數。",
+    "optionExplanations": [
+      "兩次尚未達門檻。",
+      "三次是觸發停止執行業務處分的最低次數。",
+      "四次已超過，並非法定最低次數。",
+      "五是停業累計五年的另一門檻，不是申誡次數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法（第4、7–9之1、17–19、25–27、45–46條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "107-law-58",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法之規定,下列不得充任建築師的原因消滅後,仍不得依建築師法之規定,請領建築師證書?",
     "options": [
       "受監護或輔助宣告,尚未撤銷",
@@ -2642,7 +2706,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 107 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/107-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2653,13 +2717,45 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不得充任的原因消滅後再請領",
+    "explanationSummary": "第4條允許再請領的範圍限第1至第3款，不包括受廢止開業證書之懲戒。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "第4條列出不得充任建築師的事由；已充任者由中央主管機關撤銷或廢止建築師證書。其中監護或輔助、依法認定不能執業、破產未復權等前三款，原因消滅可依規定重新請領；因受廢止開業證書懲戒而落入第5款者不適用這個例外。",
+    "optionExplanations": [
+      "監護或輔助宣告撤銷，屬第一款原因消滅，可依法再請領。",
+      "依適當程序確認第二款原因消滅，屬再請領範圍。",
+      "破產復權符合第三款原因消滅的例外。",
+      "廢止開業證書懲戒是第五款，不在第二項的再請領適用範圍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法（第4、7–9之1、17–19、25–27、45–46條）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "107-law-59",

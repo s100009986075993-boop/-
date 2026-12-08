@@ -366,7 +366,7 @@
     "id": "112-law-06",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法之規定,下列何者非中華民國全國建築師公會的會員?",
     "options": [
       "臺北市建築師公會",
@@ -386,7 +386,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/112-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -397,13 +397,60 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "全國公會的會員層級",
+    "explanationSummary": "全國公會由直轄市與縣（市）公會組織，原臺灣省公會不是現行架構的會員。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "《建築師法》第 29 至 31 條要分個人和組織兩層：開業建築師依法加入地方公會，而地方公會共同組織全國公會。原臺灣省建築師公會及其辦事處適用組織轉型規定；別將舊省公會、地方公會與全國公會當作同級會員。",
+    "optionExplanations": [
+      "臺北市公會為直轄市公會，符合全國公會的會員層級。",
+      "桃園市公會也屬直轄市公會，且列於全國公會會員名單。",
+      "彰化縣公會是縣級公會，屬全國公會會員。",
+      "原臺灣省公會不屬直轄市或縣（市）公會，故選。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築師法》第31條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=31",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "《建築師法》第31之1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=31-1",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "《建築師法》第28條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=28",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "中華民國全國建築師公會：會員公會一覽",
+        "url": "https://www.naa.org.tw/Associations.php",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "112-law-07",

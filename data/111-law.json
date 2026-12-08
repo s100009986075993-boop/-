@@ -3,7 +3,7 @@
     "id": "111-law-01",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法之規定,下列何者非建築師開業執行業務的必要條件?",
     "options": [
       "設立建築師事務所",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 111 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/111-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,55 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開業證書、事務所和地方公會",
+    "explanationSummary": "成立室內裝修公司不是建築師開業執行業務的必要條件。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "《建築師法》第 6 條要求以建築師事務所或聯合建築師事務所登記開業，第 9 條限制未領開業證書不得執業，第 28 條另有加入該管地方公會的要求。室內裝修業有自己的管理制度，不能將成立室內裝修公司加成建築師開業條件。",
+    "optionExplanations": [
+      "開業須以事務所或聯合事務所執行業務。",
+      "建築師證書不能取代開業證書；未領開業證書不得執業。",
+      "成立室內裝修公司不是三條規定的開業條件，故選。",
+      "領開業證書後還須依法加入該管直轄市或縣（市）建築師公會。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 1,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築師法》第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=6",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "《建築師法》第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=9",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "《建築師法》第28條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=28",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "111-law-02",
@@ -1096,7 +1138,7 @@
     "id": "111-law-25",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,建築師開業後,下列何種情形無須報直轄市、縣(市)主管機關登記?",
     "options": [
       "事務所地址變更",
@@ -1116,7 +1158,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 111 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/111-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1127,19 +1169,56 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開業後須報地方主管機關的變更",
+    "explanationSummary": "事務所地址、從業建築師或技術人員受聘解僱需報登記；資本額異動不在這一條的列舉中。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "按照《建築師法》第 11 條區分所在地與人員變動。單純換地址屬本條登記事項；如果搬到原登記的直轄市、縣（市）以外，第 12 條另有由原主管機關核轉的程序。題目只問建築師法上的事務所變更登記，不延伸到其他類型事業或稅籍手續。",
+    "optionExplanations": [
+      "地址變更是第 11 條明列事項。",
+      "聘任從業建築師須報地方主管機關登記。",
+      "解僱從業技術人員也屬登記事項。",
+      "資本額異動不在此條的列舉內，故選。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築師法》第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=11",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "《建築師法》第12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=12",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "111-law-26",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,下列何者非直轄市、縣(市)主管機關應備具開業建築師登記簿之載明事項?",
     "options": [
       "獎懲種類、期限及事由",
@@ -1159,7 +1238,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 111 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/111-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1170,19 +1249,51 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開業建築師登記簿的法定內容",
+    "explanationSummary": "每一件受託設計或監造的案件紀錄不是開業登記簿的法定列載事項。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "《建築師法》第 15 條的登記簿記錄開業申請及證書、人員、變更、獎懲和停止執業等狀況。受委託執行的個別設計或監造工作，即使另有應簽契約或案件存檔，也不等同於登記簿的法定欄目。",
+    "optionExplanations": [
+      "獎懲種類、期限和事由是法定登載項目。",
+      "法條未將個別設計或監造紀錄列為此登記簿欄目。",
+      "從業建築師及技術人員的姓名、受聘或解僱日期應列載。",
+      "已登記事項有變更，也要反映於登記簿。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築師法》第15條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=15",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "111-law-27",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "建築師法第7 條規定,領有建築師證書,具有2 年以上建築工程經驗者,得申請發給開業證書。下列何者不符合「具2 年以上建築工程經驗」之條件?",
     "options": [
       "在開業建築師事務所從事建築工程實際工作累計2 年以上",
@@ -1202,7 +1313,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 111 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/111-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1213,19 +1324,60 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開業前工程經驗與教學替代",
+    "explanationSummary": "若以專科以上教學認列，需講授二門建築主科且各累計二年以上，不是只教一門。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "《建築師法》第 7 條的兩年以上經驗，依施行細則第 4 條可由合格場所的實際建築工程工作認列，也可用符合條件的教職與教學認列。選項 C 只提出一門課，未達二門主科各二年的門檻。不同途徑的應繳證明另見施行細則。",
+    "optionExplanations": [
+      "在開業建築師事務所實際從事相關工程工作累積二年，屬法定途徑。",
+      "登記有案的民營事業機構，也可按實際建築工程工作年資認列。",
+      "即使教學年資足夠，只有一門也不符兩門主科、各自達年資的條件。",
+      "在政府機關實際從事建築工程工作累計二年，符合途徑之一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築師法》第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=7",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "《建築師法施行細則》第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070125&flno=4",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      },
+      {
+        "title": "全國法規資料庫：建築師法施行細則沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070125"
+      }
+    ]
   },
   {
     "id": "111-law-28",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "有關建築師法對於建築師獎懲之相關規定,下列敘述何者錯誤?",
     "options": [
       "建築師未經領有開業證書、未加入建築師公會而擅自執業者,除勒令停業外,並處新臺幣1 萬元以上3 萬元以下之罰鍰;其不遵從而繼續執業者,得按次連續處罰",
@@ -1245,7 +1397,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 111 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/111-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1256,13 +1408,60 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無照擅業、開業證逾期及懲戒的區別",
+    "explanationSummary": "開業證書逾期未換發仍執業，適用第 43 條之 1，而非套用未領證擅業或另行交付懲戒。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "先分清第 43 條的未領證等擅業情形與第 43 條之 1 的逾期未辦換發仍執業。後者處 6,000 至 15,000 元並限期補辦，逾期仍執業可按次裁罰。D 把罰鍰上限寫成 30,000 元，且錯列處理程序。另第 45 條管懲戒的累計，第 47 條管通知答辯。",
+    "optionExplanations": [
+      "A 的勒令停業、罰鍰範圍及按次裁罰屬第 43 條。",
+      "申誡三次以上另受停止執業，停業累計滿五年應廢止開業證書，依第 45 條。",
+      "地方主管機關設懲戒委員會，通知後限二十日答辯或陳述，是第 47 條的程序。",
+      "第 43 條之 1 的上限是 15,000 元，屆期仍執業可按次處罰，故 D 錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築師法》第43條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=43",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "《建築師法》第43之1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=43-1",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "《建築師法》第45條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=45",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "《建築師法》第47條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=47",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "111-law-29",
@@ -3258,7 +3457,7 @@
     "id": "111-law-70",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "有關建築師法對於建築師開業及執行業務之相關規定,下列敘述何者錯誤?",
     "options": [
       "建築師在未領得開業證書前,不得執行業務",
@@ -3278,7 +3477,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 111 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/111-law/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3289,13 +3488,60 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "停止執業與書面委託",
+    "explanationSummary": "自行停業應向原登記主管機關申請註銷，不是向中央主管機關申請。",
+    "explanationBatch": "2026-12-07-56",
+    "solution": "《建築師法》第 13 條指定開業證書的註銷向原登記主管機關辦理。不能因建築師證書由內政部核發，就推論開業證書的註銷也由內政部受理。第 9、22、24 條分別規範開業前不得執業、書面約定及公益事項的協助。",
+    "optionExplanations": [
+      "第 9 條以開業證書作為執業前提。",
+      "應檢具開業證書向原登記主管機關申請註銷，選項的「中央」錯誤。",
+      "第 22 條要求工作範圍及酬金應事前訂立書面契約。",
+      "指定其襄助辦理公共安全、社會福利或預防災害相關建築事項，符合第 24 條。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 9,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "《建築師法》第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=9",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "《建築師法》第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=13",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "《建築師法》第22條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=22",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "《建築師法》第24條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=24",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "111-law-71",
