@@ -1739,7 +1739,7 @@
     "id": "109-construction-32",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木質裝修材料",
     "question": "室內裝修木作櫥櫃經常使用木心板貼木皮,而非實木板,下列那一項不是主要原因?",
     "options": [
       "大面積實木板取得不易",
@@ -1759,7 +1759,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1770,13 +1770,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木心板貼木皮的選材目的",
+    "explanationSummary": "常見考量是幅寬、成本和外觀；容易受濕變形不是選用理由。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "木心板可只以薄木皮做表面，不必整塊用較昂貴的寬幅實木，外觀也可換不同樹種與紋理。構成和貼合適當時能降低大幅實木板常見的尺寸變化問題，但木質芯、膠合及表層仍受濕度影響；相對穩定不等於防水。",
+    "optionExplanations": [
+      "同寬實木板受樹種、徑級及取材限制，木心板較易取得大幅面板。",
+      "只在表面使用較貴木材有機會降低成本。",
+      "容易受濕變形是使用風險，並非選用優點。",
+      "不同表層木皮可呈現不同色澤與紋理。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA｜木質複合板材技術手冊",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr113/ch10.pdf"
+      }
+    ]
   },
   {
     "id": "109-construction-33",

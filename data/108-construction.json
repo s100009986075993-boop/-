@@ -665,7 +665,7 @@
     "id": "108-construction-15",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內環境與材料",
     "question": "某一小型辦公空間面積為100 m²,室內淨高為3 m。若換氣次數為0.5 次/hr,空氣混合率40%採用合板輕隔間(表面積60 m²,甲醛實際逸散速率為0.05 mg/m².hr),則推算室內合板產生甲醛濃度值約為多少?",
     "options": [
       "0.03 mg/m³",
@@ -685,7 +685,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -696,13 +696,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "合板逸散的穩態濃度",
+    "explanationSummary": "依題設折算有效換氣量60 m³/h，再用逸散量3 mg/h求濃度0.05 mg/m³。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "室容積100×3=300 m³，名義換氣量0.5×300=150 m³/h。本題以40%混合率折算有效風量為150×0.40=60 m³/h；合板逸散量60×0.05=3 mg/h。穩態時以逸散量除以有效風量，得到相對於背景的濃度增量0.05 mg/m³。實測值還受背景、材料、時間及分布影響。",
+    "optionExplanations": [
+      "0.03 mg/m³對應有效風量100 m³/h，不符題設。",
+      "3 mg/h÷60 m³/h=0.05 mg/m³，數值和單位都合題。",
+      "0.08 mg/m³相當於有效風量約37.5 m³/h，低於計得風量。",
+      "0.10 mg/m³等於再把有效風量減半，題目未給此條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 EPA｜木製品甲醛與室內濃度模型",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/fiam-pwp_v2_0_user_guide.pdf"
+      }
+    ]
   },
   {
     "id": "108-construction-16",
@@ -3063,7 +3090,7 @@
     "id": "108-construction-64",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "住宅構法",
     "question": "盛行於日本、歐洲的開放式建築為 1968 年由荷蘭學者John Habraken 所提出來的概念。他主張把住宅依據生命週期特性,區分為支架體(Support)與填充體(Infill)。前者主要為結構體、幹管等建築物的骨幹,為不可動的部分;後者則是可依使用者居住與維護的需求有所變更,故採用可彈性調整的建築組件或設備。若臺灣某一建商想依據「開放式」的原理來推集合住宅建案,則下列何種空間處理的構法,不符合開放式建築其「可彈性調整且易於維護」的精神?",
     "options": [
       "明管明線、當層檢修,且設置足夠面積的管道維修空間與較大面積的檢修門",
@@ -3083,7 +3110,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3094,13 +3121,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開放式建築的填充體可變更性",
+    "explanationSummary": "填充體的重點是可替換、好維護；把各道隔間固化並不利於調整。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "開放式建築區分長生命週期的支架體與可更新的填充體。管線可達、同層可修、內部隔間可換，可減少維護時破壞結構或干擾其他住戶。灌漿骨架牆及砌築 ALC 牆雖可能比傳統厚重牆體輕，但拆改仍會破壞黏結與飾面；輕量不等於容易拆卸。",
+    "optionExplanations": [
+      "較大的檢修空間與可達管線能減少拆除與維修干擾。",
+      "同層接入幹管能減少跨戶檢修的干擾。",
+      "預留地板、天花內的可達空間與可調管線有利於改造。",
+      "全採灌漿或砌築會增加拆改作業，與題目要求的可動化不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Habraken｜支架體與可變住宅",
+        "url": "https://habraken.com/html/supports.htm"
+      }
+    ]
   },
   {
     "id": "108-construction-65",

@@ -24118,5 +24118,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-149",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 149,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "土方估算與平均端面法",
+    "question": "一段直線排水溝開挖，兩測站相距18 m，兩處開挖橫斷面積分別2.4及3.6 m²。題設用平均端面法，僅計兩站之間原狀土體積，不計鬆方、超挖或回填。結果為何？",
+    "options": [
+      "54.0 m³",
+      "43.2 m³",
+      "64.8 m³",
+      "108.0 m³"
+    ],
+    "answer": 0,
+    "solution": "平均端面法將兩端的面積平均值視為該段等效截面。平均為(2.4＋3.6)÷2＝3.0 m²，乘測站間距18 m得54.0 m³。這是題定方法所得原狀幾何量，不是車上鬆方量；若面積變化複雜，實務可加密斷面。",
+    "explanation": "平均端面法將兩端的面積平均值視為該段等效截面。平均為(2.4＋3.6)÷2＝3.0 m²，乘測站間距18 m得54.0 m³。這是題定方法所得原狀幾何量，不是車上鬆方量；若面積變化複雜，實務可加密斷面。",
+    "optionExplanations": [
+      "正確：正確，兩端面積先平均，再乘測站間距。",
+      "全段只以較小端的2.4 m²計算，未納入另一端。",
+      "全段只以較大端的3.6 m²計算，未取平均。",
+      "把兩端面積相加直接乘長度，少除以2。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜平均端面法土方體積估算",
+        "url": "https://highways.fhwa.dot.gov/federal-lands/pddm/dpg/earthwork-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-150",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 150,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄構件的現場承座查驗",
+    "question": "現場預鑄梁端量得幾何搭座長108 mm。按核准細部，支承前緣的11 mm倒角及內側8 mm未落在承壓墊上的區段都不得算入，兩段互不重疊。專案要求有效承座至少95 mm。何者正確？",
+    "options": [
+      "有效承座108 mm，已符合。",
+      "有效承座89 mm，短少6 mm，應按核准程序處理。",
+      "有效承座97 mm，已符合，因為只需扣倒角。",
+      "有效承座100 mm，已符合，因為只需扣未落墊部分。"
+    ],
+    "answer": 1,
+    "solution": "有效承座是設計允許形成壓力傳遞的接觸長度，不是測到的整段幾何搭接。題設兩段皆應扣且不重疊，故108−11−8＝89 mm，小於95 mm下限6 mm。應按核准程序評估或修正，不能按外觀已有搭座逕行放行。",
+    "explanation": "有效承座是設計允許形成壓力傳遞的接觸長度，不是測到的整段幾何搭接。題設兩段皆應扣且不重疊，故108−11−8＝89 mm，小於95 mm下限6 mm。應按核准程序評估或修正，不能按外觀已有搭座逕行放行。",
+    "optionExplanations": [
+      "漏扣兩段不納入有效承壓的區域。",
+      "正確：正確，兩段同時扣除後有效承座不足6 mm。",
+      "97 mm漏扣了內側未落在承壓墊上的8 mm。",
+      "100 mm漏扣了前緣的11 mm倒角。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "PCI｜預鑄構件支承與容許差",
+        "url": "https://www.pci.org/PCIMS/PCI/Design_Resources/Guides_and_Manuals/Tolerances.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-151",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 151,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外牆接縫寬度與變位容量",
+    "question": "某外牆密封膠允許相對於固化時原縫寬伸長或壓縮25%。設計要求該縫由安裝位置最多張開5 mm、最多閉合3 mm。題設只核算變位能力，忽略施作公差及其他最小縫寬限制，原縫寬至少為何？",
+    "options": [
+      "12 mm",
+      "16 mm",
+      "20 mm",
+      "32 mm"
+    ],
+    "answer": 2,
+    "solution": "許可變位是原縫寬的25%，應分別檢查張開5 mm與閉合3 mm，取較嚴格的張開需求。最小原縫寬為5÷0.25＝20 mm，此時容許伸壓各5 mm，亦足以容納閉合3 mm。兩方向以同一安裝位置為起點，不能把位移幅度相加再除以25%。",
+    "explanation": "許可變位是原縫寬的25%，應分別檢查張開5 mm與閉合3 mm，取較嚴格的張開需求。最小原縫寬為5÷0.25＝20 mm，此時容許伸壓各5 mm，亦足以容納閉合3 mm。兩方向以同一安裝位置為起點，不能把位移幅度相加再除以25%。",
+    "optionExplanations": [
+      "此寬只提供3 mm容許變位，僅滿足閉合。",
+      "此寬容許4 mm變位，仍小於需張開的5 mm。",
+      "正確：正確，採兩個方向較大的單側變位需求。",
+      "將張開與閉合合成8 mm全行程後仍使用單側25%限制，過度增加需求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Sika｜外殼密封膠變位能力與縫寬",
+        "url": "https://can.sika.com/dms/getdocument.get/cff18608-c29d-3e52-917d-f9e92701df11/Sealant%20Solutions%20for%20the%20Building%20Envelope.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-152",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 152,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木構結構板的安裝縫",
+    "question": "屋頂使用OSB結構面板。核准作法要求在板邊與端部依產品說明預留間隙，工班打算將每片板頂緊，以消除可見縫。若之後施工濕氣使板材膨脹，哪項風險最直接？",
+    "options": [
+      "板材膨脹後縫隙會變得更寬，因此需要把板頂緊。",
+      "板縫一旦頂緊，板材吸濕變形即由材料自己消除。",
+      "只要面板仍可釘在樑上，板邊就不會有局部變形。",
+      "鄰板間缺少膨脹空間，可能形成壓應力與局部隆起；應依核准產品細部保留間隙。"
+    ],
+    "answer": 3,
+    "solution": "木質結構板含水率增加時會有面內尺寸增加的趨勢。相鄰板若緊密頂住且同時膨脹，接縫可能受擠壓，造成板邊面外隆起或鋪面不平。留縫是給濕度變形預留容量，適用尺寸要看指定產品及施工詳圖。",
+    "explanation": "木質結構板含水率增加時會有面內尺寸增加的趨勢。相鄰板若緊密頂住且同時膨脹，接縫可能受擠壓，造成板邊面外隆起或鋪面不平。留縫是給濕度變形預留容量，適用尺寸要看指定產品及施工詳圖。",
+    "optionExplanations": [
+      "膨脹通常會縮小留縫，而非使它變寬。",
+      "頂緊只改變變形拘束，不消除材料對含濕的反應。",
+      "固定於骨架不保證板面無局部挫曲，拘束有時反而增加壓應力。",
+      "正確：正確，辨別封閉留縫後的擠壓及板面變形風險。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "APA｜避免木質結構板隆起",
+        "url": "https://www.apawood.org/guides-tools-training/technical-document-library/technical-notes/minimizing-buckling-of-wood-structural-panels/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-153",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 153,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外牆施工架拉結變更",
+    "question": "鋼管施工架已有核准拉結配置。外牆工班因拉結阻礙飾面，想在架體仍使用時先拆該跨數處拉結，待完工再裝回；現場未有經核准的替代支撐。何者較合理？",
+    "options": [
+      "不得直接拆除；先依核准的變更方案建立替代穩定措施，經查驗後再調整施工安排。",
+      "只要架腳無沉陷，任何高度的拉結均可先拆。",
+      "拉結只影響方便性，與受到側風的整體穩定無關。",
+      "同一跨先拆多處再裝回，不會改變拆除期間的受力狀態。"
+    ],
+    "answer": 0,
+    "solution": "拉結是施工架的臨時側向拘束，與底座承壓及作業平台各有不同功能。拆除可能切斷風力、偏心載重等作用的側向傳遞路徑，須在改動前由合格人員評估並實施核准替代，且不能將日後裝回視作拆除期間的支持。",
+    "explanation": "拉結是施工架的臨時側向拘束，與底座承壓及作業平台各有不同功能。拆除可能切斷風力、偏心載重等作用的側向傳遞路徑，須在改動前由合格人員評估並實施核准替代，且不能將日後裝回視作拆除期間的支持。",
+    "optionExplanations": [
+      "正確：正確，先保持或重建已核准的穩定路徑，才能調整原拉結。",
+      "基腳穩固只能說明部分垂直支承，不能代替高處側向拘束。",
+      "拉結可抑制側移或傾覆，並非只是作業便利。",
+      "拆除至復設之間是一個獨立且可能不穩的施工階段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 OSHA｜施工架側向拘束技術參考",
+        "url": "https://www.osha.gov/etools/scaffolding/general-requirements"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-154",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 154,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構銲接順序與角變形",
+    "question": "一件雙側銲的鋼件試做，工班先在同一側完成所有長銲道、冷卻後才銲另一側，量測出明顯角變形。對下一件相同鋼件，在核准銲接程序及夾持條件下，哪項原理較能針對問題？",
+    "options": [
+      "繼續先完成單側全部銲道，單側集中收縮一定比平衡施銲小。",
+      "規劃兩側相對平衡的分段銲接順序，減少熱量及收縮集中在同一側，再量測確認。",
+      "把成品變形視為無關，因只要銲道外觀平順就不必檢查尺寸。",
+      "任意取消其中一側原要求的銲道，即可視為維持原設計性能。"
+    ],
+    "answer": 1,
+    "solution": "銲接熱循環令銲件近區膨脹、冷卻時收縮。長銲道集中於同一側易使收縮不對稱而產生角變形；依適用工法平衡兩側施銲與拘束，可降低此風險。實際調整須遵守銲接程序及品質要求，並以尺寸查驗確認結果。",
+    "explanation": "銲接熱循環令銲件近區膨脹、冷卻時收縮。長銲道集中於同一側易使收縮不對稱而產生角變形；依適用工法平衡兩側施銲與拘束，可降低此風險。實際調整須遵守銲接程序及品質要求，並以尺寸查驗確認結果。",
+    "optionExplanations": [
+      "單側集中熱量及收縮會使不對稱變形更值得注意。",
+      "正確：正確，從銲接熱輸入與順序對症處理角變形。",
+      "外觀合格不能取代成品幾何公差查驗。",
+      "減少核准銲道可能影響承載與細部性能，不能逕行取消。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AASHTO/NSBA｜施銲順序與變形控制",
+        "url": "https://www.aisc.org/globalassets/nsba/aashto-nsba-collab-docs/g14.2-2023-field-repairs-and-retrofits-of-steel-bridges.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-155",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 155,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工地臨時用電與破損延長線",
+    "question": "半戶外工區剛淋雨，一條給手持電動工具用的臨時延長線外皮破裂，接頭周圍也潮濕。工班擬用布包住後繼續使用。何者適當？",
+    "options": [
+      "用布包住即可阻止漏電，雨停就不必更換。",
+      "只把工具功率調低，破損電線就不需要移除。",
+      "停止使用並由合格人員隔離、更換不合格線材；確認接地故障保護與適用的防潮措施後再用。",
+      "不處理損傷，改用容量較大的斷路器即可。"
+    ],
+    "answer": 2,
+    "solution": "破損外皮與潮濕接頭可能形成觸電或漏電路徑，包布不具合格絕緣或防水功能。應先停用並依安全程序處理，以合格線材和適用濕區設備復工，另確認臨時迴路有規定的接地故障保護。保護裝置不能替代破損設備的更換。",
+    "explanation": "破損外皮與潮濕接頭可能形成觸電或漏電路徑，包布不具合格絕緣或防水功能。應先停用並依安全程序處理，以合格線材和適用濕區設備復工，另確認臨時迴路有規定的接地故障保護。保護裝置不能替代破損設備的更換。",
+    "optionExplanations": [
+      "布不是有額定絕緣與防潮性能的修理材料。",
+      "功率降低仍可能發生漏電，與破皮的絕緣缺陷不同。",
+      "正確：正確，先移除危害，再核對線材、防潮與保護措施。",
+      "提高過電流保護額定值不會修復絕緣，反而可能降低保護。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 OSHA｜工地可撓式電線安全技術參考",
+        "url": "https://www.osha.gov/etools/construction/electrical-incidents/flexible-cords"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-156",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 156,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "冰水配管保溫與阻濕接縫",
+    "question": "冰水配管包覆的保溫厚度經查符合設計，運轉後卻在吊架和外包覆搭接處反覆出現凝水。排除管線本體、接頭漏水後，發現要求連續的阻濕層在這些位置未封嚴。何者適當？",
+    "options": [
+      "只增加遠離漏縫的直管段厚度，不修補吊架處。",
+      "在凝水處打更多孔洞，保證外界濕氣不會進入。",
+      "外包覆只影響外觀，厚度合規即可不檢查接縫。",
+      "按核准配管保溫系統修復吊架及搭接處的阻濕連續性，再在相同使用工況複查。"
+    ],
+    "answer": 3,
+    "solution": "冰水管低於周圍空氣溫度，潮濕空氣或水蒸氣可經阻濕層的中斷接近冷面，冷卻時可能凝結。保溫厚度與阻濕層連續性是不同查驗項目；既已定位不連續處，須依產品密封和吊架收邊細部修復，並按使用條件驗證。",
+    "explanation": "冰水管低於周圍空氣溫度，潮濕空氣或水蒸氣可經阻濕層的中斷接近冷面，冷卻時可能凝結。保溫厚度與阻濕層連續性是不同查驗項目；既已定位不連續處，須依產品密封和吊架收邊細部修復，並按使用條件驗證。",
+    "optionExplanations": [
+      "遠處加厚不能阻止水蒸氣從吊架或搭接縫進入。",
+      "新增孔洞破壞阻濕連續性，與控制方向相反。",
+      "指定的封合層是功能性構造，不能只看厚度及外觀。",
+      "正確：正確，直接修復水氣通道並核對修復後表現。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 手冊｜設備與配管保溫、阻濕層",
+        "url": "https://handbook.ashrae.org/Handbooks/F21/SI/f21_ch23/F21_Ch23_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];

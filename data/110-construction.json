@@ -787,7 +787,7 @@
     "id": "110-construction-17",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎與開挖",
     "question": "MHL 工法的地下連續壁其施工順序為何?\n①澆置混凝土 \n②以挖掘斗挖掘壁溝 \n③設置導牆與導溝 \n④吊放鋼筋籠",
     "options": [
       "③②①④",
@@ -807,7 +807,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -818,14 +818,41 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "地下連續壁成槽和澆置順序",
+    "explanationSummary": "導牆定位、挖斗挖槽、吊放鋼筋籠、混凝土澆置。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "導牆先建立壁體線位並維持槽口穩定。成槽時依施工計畫維持穩定液；達設計深度且完成清槽與檢查後，方可吊放鋼筋籠，再用特密管等方式澆置混凝土。在題目的四項作業中，順序為③②④①。",
+    "optionExplanations": [
+      "澆置完成才吊筋籠，無法依程序將其定位於壁體內。",
+      "挖槽和吊籠都早於導牆，顛倒了定位與施工先後。",
+      "漏了先設導牆，並把澆置排在吊筋籠前。",
+      "導牆、挖槽、吊籠、澆置的先後正確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署｜第02266章連續壁施工規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/feb7d8636bfceb64e40033bbde488982.pdf"
+      }
+    ]
   },
   {
     "id": "110-construction-18",
@@ -1647,7 +1674,7 @@
     "id": "110-construction-36",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地盤工程",
     "question": "有關各種地盤改良工法之敘述,下列何者正確?",
     "options": [
       "砂墊法係將基地內上層較軟弱的土層全部挖除,再填上緊密的砂土層並將其壓實,其適用於砂質地盤且施作深度可超過20 公尺",
@@ -1667,7 +1694,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1678,13 +1705,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地盤改良工法與用途",
+    "explanationSummary": "灌注法按地盤和目的選漿材注入，以固結補強或降低滲透。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "地表換填或砂墊是改善淺層或提供排水路徑；垂直排水材常用於縮短飽和軟弱細粒土的排水距離，配合加載加速壓密；生石灰吸水與反應則通常用於適合的軟弱細粒土。灌注效果要看土粒級配、裂隙、水文和漿材，不能把各漿材當成可任意互換。",
+    "optionExplanations": [
+      "淺層砂墊不是題述深逾20 m的通用砂質地盤處理。",
+      "生石灰樁不宜概括為一般砂質地盤的排水法。",
+      "紙帶等排水材常用於飽和細粒土壓密，不以砂土或裂岩為典型對象。",
+      "正確，適合的漿材能為地盤補強或止水。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署｜基礎構造設計規範地盤改良",
+        "url": "https://www.nlma.gov.tw/uploads/files/eae780dc06eb6f461525004a032b5401.pdf#page=223"
+      }
+    ]
   },
   {
     "id": "110-construction-37",
@@ -3334,7 +3388,7 @@
     "id": "110-construction-72",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "下列何者不是綠化屋頂之主要效益?",
     "options": [
       "隔熱節能",
@@ -3354,7 +3408,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3365,13 +3419,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂綠化的主要效益",
+    "explanationSummary": "隔熱、熱島減緩和適當條件下的空間利用，與違建管理是不同的事。",
+    "explanationBatch": "2026-12-07-66",
+    "solution": "植栽和介質可遮蔽及調節屋面熱量，蒸散可減少屋頂高溫。在載重、防水排水、防墜及維護條件允許時，可設屋頂休憩空間或農園；違建仍屬建築管理及使用管制，不能靠植栽本身防止。",
+    "optionExplanations": [
+      "遮蔭、介質與蒸散可減少炎熱時的屋面熱負荷。",
+      "違建的認定與管制不是綠屋頂的主要效益，故應選本項。",
+      "符合法規與安全條件時，屋頂可規劃為休憩或種植空間。",
+      "增加遮蔭與蒸散可減少裸露熱屋面，幫助減緩都市熱島。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 10,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 EPA｜綠屋頂與熱島減緩",
+        "url": "https://www.epa.gov/heatislands/using-green-roofs-reduce-heat-islands"
+      }
+    ]
   },
   {
     "id": "110-construction-73",
