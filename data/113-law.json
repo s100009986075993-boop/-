@@ -773,7 +773,7 @@
     "id": "113-law-11",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依建築師法規定,已充任建築師,得由中央主管機關撤銷或廢止其建築師證書之情形,不包含下列何者?",
     "options": [
       "受監護或輔助宣告,尚未撤銷",
@@ -793,7 +793,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -804,13 +804,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不得充任與撤銷建築師證書",
+    "explanationSummary": "喪失中華民國國籍不是本題所問建築師法第4條列舉的事由。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "第4條列有尚未撤銷的監護或輔助宣告、由主管機關按法定程序認定不能執行業務、破產未復權、特定業務犯罪的判刑，以及受廢止開業證書的懲戒等。題目問中央主管機關依本條撤銷或廢止建築師證書，不宜推到外國人開業另須符合何種條件。",
+    "optionExplanations": [
+      "監護或輔助宣告尚未撤銷是第1款。",
+      "具有題述醫師諮詢及主管機關認定要件時是第2款。",
+      "受破產宣告尚未復權是第3款。",
+      "喪失國籍未列於第4條，故為本題答案。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=4",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "113-law-12",

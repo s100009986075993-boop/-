@@ -1164,7 +1164,7 @@
     "id": "105-law-28",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法第22 條之規定,建築師受委託辦理業務,應遵守相關規定,下列何者正確?",
     "options": [
       "應與委託人於事前約定工作酬金及工作範圍後方可進行服務,事後補訂書面契約",
@@ -1184,7 +1184,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 105 年）官方最終答案。建築師法第22條服務與書面契約的先後關係與現行同。 現行截至2026-12-08核對。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1195,13 +1195,45 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築師委託契約的時點",
+    "explanationSummary": "與委託人事前約定酬金、工作範圍並簽書面契約，才能進行服務。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "第22條將先行約定酬金、先行約定工作範圍和訂定書面契約都放在開始服務之前。即使酬金與範圍先有口頭共識，仍然不等於三個要件都已完成，不能用事後補簽取代書面契約的時點。",
+    "optionExplanations": [
+      "範圍、酬金先談，但事後才簽不符合。",
+      "三個要件都在服務前完成。",
+      "工作範圍與書面契約都不應延後。",
+      "不能先做完才確認酬金。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第22條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=22",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "105-law-29",

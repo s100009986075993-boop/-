@@ -1195,7 +1195,7 @@
     "id": "101-law-28",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法第16 條之規定,下列何者並非建築師業務?",
     "options": [
       "測量",
@@ -1215,7 +1215,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 101 年）官方最終答案。建築師法第16條本題明列項目與現行同。 現行截至2026-12-08核對。",
     "image": "assets/101-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1226,13 +1226,45 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築師業務與地質鑽探",
+    "explanationSummary": "地質鑽探不是建築師法第16條列舉的業務。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "第16條可受委託的業務包含建築物及實質環境的調查、測量、設計、監造、估價、檢查及鑑定等。建築師可利用相關地質調查成果整合設計，但不能單以本條說地質鑽探屬建築師法明列業務。",
+    "optionExplanations": [
+      "測量出現在第16條。",
+      "估價出現在第16條。",
+      "檢查與鑑定均有列舉。",
+      "地質鑽探不是本條列舉項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第16條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=16",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "101-law-29",

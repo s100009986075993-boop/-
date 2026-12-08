@@ -819,7 +819,7 @@
     "id": "108-law-17",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依違章建築處理辦法規定,違章建築經直轄市、縣(市)主管建築機關實施勘查認定尚未構成拆除要件者,違建人應於收到通知後多少日內,依建築法規定補行申請執照?",
     "options": [
       "5 日",
@@ -839,7 +839,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 108 年）官方最終答案。違章建築處理辦法第5條本題期限與現行同。 現行截至2026-12-08核對。",
     "image": "assets/108-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -850,13 +850,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "違建通知補照期限",
+    "explanationSummary": "已勘查且認定尚未構成拆除要件時，自收受補照通知起30日內申請。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "第5條有兩段期限。主管機關收到違建查報後應在5日內勘查；認定尚未構成拆除要件者，違建人從收到通知起算30日內，依建築法第30條補辦執照申請。不是所有違建都能補照，逾期或審查不符另依規定處理。",
+    "optionExplanations": [
+      "5日是機關勘查的期限。",
+      "15日不是本條規定的補照期。",
+      "30日從違建人收到通知後起算。",
+      "60日不是本條期間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：違章建築處理辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070124&flno=5",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：違章建築處理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070124"
+      }
+    ]
   },
   {
     "id": "108-law-18",
