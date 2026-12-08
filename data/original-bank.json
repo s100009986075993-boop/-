@@ -14027,5 +14027,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-097",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 97,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地雨洪與生態滯留",
+    "question": "一處接收廣場逕流的下凹植栽設施，原地土壤入滲率低。設計在種植介質下設穿孔排水管，表面另有高位溢流口。若只問正常排水與超量雨水的分工，何者最合理？",
+    "options": [
+      "下排水管收集滲過介質的水；高位溢流口在超過設計蓄水高程時導出超量水",
+      "下排水管的目的在讓地表所有雨水不經介質直接排走",
+      "高位溢流口應在任何降雨一開始就接走全部逕流",
+      "只要有耐濕植栽，原地低入滲就不必設計任何出水路徑"
+    ],
+    "answer": 0,
+    "solution": "下凹植栽設施先暫存進流水，水可穿過種植介質；下伏土不易入滲時，穿孔下排水管可收集穿過介質的水並送往出水處。高位溢流口則在積水達設計高程時提供備援，兩者不同於從入口直接旁通。",
+    "explanation": "下凹植栽設施先暫存進流水，水可穿過種植介質；下伏土不易入滲時，穿孔下排水管可收集穿過介質的水並送往出水處。高位溢流口則在積水達設計高程時提供備援，兩者不同於從入口直接旁通。",
+    "optionExplanations": [
+      "正確：分別說明濾後水的正常出路及高水位的超量出路。",
+      "設在介質下的排水管接收已流經介質的水，並非直接搬走地表所有雨水。",
+      "高位溢流口須等水位升至設計高度才發揮溢流功能。",
+      "耐濕植栽不能取代出水路徑及容量檢核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA｜生態滯留設計手冊：介質、下排水及溢流",
+        "url": "https://www.epa.gov/system/files/documents/2023-11/bioretentiondesignhandbook_plainnov2023.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-098",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 98,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "透水鋪面與維護",
+    "question": "一處透水鋪面剛完工時下雨不易積水，鄰近工程完成後，泥砂大量被帶到表面。現場檢查確認雨水仍可順利流出下方排水管，但表層孔隙被細泥填塞，水從表面進入變慢。何者最直接恢復原功能？",
+    "options": [
+      "只更換下方管徑較大的排水管",
+      "使用符合鋪面系統的清孔或吸除細泥方式，並減少上游泥砂再進入",
+      "用不透水塗層把鋪面所有孔隙封住",
+      "增加室外環境排風，讓泥砂乾燥後留在原孔隙中"
+    ],
+    "answer": 1,
+    "solution": "透水鋪面若被表層細粒堵塞，會在雨水進入鋪面時就遇到阻力，即使下方排水管仍通暢也會積水。應依材料及維護規劃將沉積物移除，並控制泥砂來源，避免新清出的孔隙再被填回。",
+    "explanation": "透水鋪面若被表層細粒堵塞，會在雨水進入鋪面時就遇到阻力，即使下方排水管仍通暢也會積水。應依材料及維護規劃將沉積物移除，並控制泥砂來源，避免新清出的孔隙再被填回。",
+    "optionExplanations": [
+      "下排水暢通已是題設條件，改管未處理表面堵塞。",
+      "正確：清除細泥與控制來源，分別處理既有缺陷與再堵風險。",
+      "封孔會取消透水功能，目的相反。",
+      "乾泥仍可留在孔隙內，並不等於清通。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA｜綠色基礎設施安裝、運轉及維護：透水鋪面",
+        "url": "https://www.epa.gov/green-infrastructure/green-infrastructure-installation-operation-and-maintenance"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-099",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 99,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地再生水利用",
+    "question": "一棟宿舍擬將淋浴排水收集後供沖廁，已確認該用途須依適用規定管理。設計提案指出水看起來清澈，所以可比照飲用自來水直接接入，不必確認水質。哪種技術觀念最合理？",
+    "options": [
+      "來源是淋浴排水，因此保存後自動等同飲用水",
+      "設計只須核算每日可收集體積，完全不必顧及再用途",
+      "須根據收集水的特性與沖廁用途決定處理及水質要求，並以獨立非飲用水系統供給",
+      "一律把屋頂雨水與淋浴排水混在一起，便不需處理或識別水路"
+    ],
+    "answer": 2,
+    "solution": "淋浴排水即使沒有明顯顏色，其原水性質仍不同於飲用水。應先比對來源和沖廁用途所需的水質與處理，再確認非飲用水專用管路及用水安全；只看清澈度或收集量不能代替這些設計判斷。",
+    "explanation": "淋浴排水即使沒有明顯顏色，其原水性質仍不同於飲用水。應先比對來源和沖廁用途所需的水質與處理，再確認非飲用水專用管路及用水安全；只看清澈度或收集量不能代替這些設計判斷。",
+    "optionExplanations": [
+      "外觀清澈不等同飲用水水質。",
+      "可收集量只是容量評估，非水質與管路安全的替代。",
+      "正確：應依原水與用途決定處理，並將非飲用水供應識別區分。",
+      "混水不會自動提升水質，也不能免去專用管路辨識。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense｜建築現地替代水源、處理與沖廁回用",
+        "url": "https://www.epa.gov/system/files/documents/2023-05/ws-commercial-watersense-at-work_Section_8_Alternative_Water.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-100",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 100,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水泵浦與氣蝕",
+    "question": "某離心式給水泵運轉時出現類似碎石撞擊的聲音。檢查已排除入口吸入外部空氣及軸承故障；題設量測顯示葉輪入口的局部絕對壓力低於該水溫的飽和蒸氣壓。何者最符合氣蝕機制？",
+    "options": [
+      "水槽水位一定超過泵浦高度，所以泵浦吸入外部空氣",
+      "高壓區先生出水蒸氣泡，再於低壓區壓潰",
+      "破壞機制是不論管速如何，快關下游閥都會直接刮傷葉輪",
+      "低壓處形成蒸氣泡，隨水流進入較高壓區後崩潰，可造成噪音及侵蝕"
+    ],
+    "answer": 3,
+    "solution": "若泵內局部絕對壓力低於液體蒸氣壓，水可能汽化成泡。氣泡移到壓力較高處後崩潰，造成局部衝擊、噪音和可能的葉輪侵蝕；這些泡來自液體汽化，不是外部漏入的空氣。",
+    "explanation": "若泵內局部絕對壓力低於液體蒸氣壓，水可能汽化成泡。氣泡移到壓力較高處後崩潰，造成局部衝擊、噪音和可能的葉輪侵蝕；這些泡來自液體汽化，不是外部漏入的空氣。",
+    "optionExplanations": [
+      "題設已排除吸入外界空氣，水位條件也未由題目給定。",
+      "汽化與崩潰的相對壓力方向寫反。",
+      "快關閥所產生的壓力突波不是題設所描述的氣蝕機理。",
+      "正確：完整指出低壓汽化及較高壓處氣泡崩潰的過程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE 工程基礎手冊｜離心泵氣蝕與吸入條件",
+        "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=106"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-101",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 101,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水管路與水錘",
+    "question": "一段長給水管原本有穩定水流，末端快速關閥時出現敲擊聲，壓力記錄也顯示短暫突升，隨後回到較穩定的數值。何者最能解釋這種水錘現象？",
+    "options": [
+      "閥門使流速突然改變，壓力擾動以波的形式沿管路傳播",
+      "關閥後水溫一定迅速增加，使管路永久膨脹",
+      "聲音是由樓板混凝土徐變造成，不涉及管內水流",
+      "發生壓力尖峰表示管內每一處的穩定靜壓從此永久增加"
+    ],
+    "answer": 0,
+    "solution": "水流有慣性，閥門快速關閉使流速突變，液體與管壁的彈性使此擾動以壓力波傳播，產生短暫突升或其他瞬態變化。這和設備維持新工況後的穩定靜壓不同。",
+    "explanation": "水流有慣性，閥門快速關閉使流速突變，液體與管壁的彈性使此擾動以壓力波傳播，產生短暫突升或其他瞬態變化。這和設備維持新工況後的穩定靜壓不同。",
+    "optionExplanations": [
+      "正確：說明突變流速和瞬態壓力波的直接因果。",
+      "題設沒有瞬間升溫的證據，水錘本身也不是靠加熱形成。",
+      "題設同時出現管路敲擊和瞬態水壓，應先用流體機理解釋。",
+      "壓力尖峰是瞬態，不能視為永久提高整條管路靜壓。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE 工程基礎手冊｜流體流動、水錘及壓力突波",
+        "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf#page=65"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-102",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 102,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱水供應與循環",
+    "question": "多支路生活熱水回水系統已運轉。測得靠近循環泵的一支回水量過大，遠端支路卻流量偏低，久未用水後遠端龍頭要等很久。熱源、保溫與管路皆已查驗，且沒有堵塞。最對症的後續是什麼？",
+    "options": [
+      "只測總回水量，達總量就代表每個分支都符合設計",
+      "查核各循環支路並依核准方式做流量平衡，以讓遠近支路達到各自設計條件",
+      "完全關閉遠端回水支路，讓熱水更容易往該支路移動",
+      "拆掉管路保溫，藉散熱增加來修正各支路流量差異"
+    ],
+    "answer": 1,
+    "solution": "總循環量不表示每條並聯支路都流量足夠；近端阻力較小時，可能分走較多流量，遠端熱水補給不足。依個別支路量測結果調整平衡裝置，並核對遠端使用表現，才是在處理分配失衡。",
+    "explanation": "總循環量不表示每條並聯支路都流量足夠；近端阻力較小時，可能分走較多流量，遠端熱水補給不足。依個別支路量測結果調整平衡裝置，並核對遠端使用表現，才是在處理分配失衡。",
+    "optionExplanations": [
+      "總量合格仍可能同時存在一支過量、一支不足。",
+      "正確：個別量測與平衡直接修正分流問題。",
+      "關閉遠端回水會使該段失去循環，不符合改善目的。",
+      "拆保溫增加熱損失，不能當成水力平衡措施。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Caleffi 技術手冊 idronics｜多支路生活熱水循環與平衡",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_21_NA_Recirculating%20domestic%20hot%20water%20systems.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-103",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 103,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備振動與聲環境",
+    "question": "屋頂設備已裝有彈簧隔振器，樓下仍出現與設備運轉同步的低頻振動。查驗發現一段剛性管路把設備本體接到固定於樓板的支架，測試確認振動主要經此路徑傳遞。哪個改善最對症？",
+    "options": [
+      "僅貼吸音材在樓下牆壁，保留設備至樓板的剛性連接",
+      "將隔振底座鎖死，使設備與樓板貼緊",
+      "查核管路及支架的振動跨接，按核准方式加入柔性連接及合適支承",
+      "只加厚樓下的窗玻璃，不更動設備或管線支承"
+    ],
+    "answer": 2,
+    "solution": "設備底座的隔振器只能削弱經底座傳遞的振動。若設備同時有通往樓板的剛性管路，振動就可能繞過隔振底座；應針對管路及固定點設計柔性連接及適當支承，並核對其不另形成剛性短路。",
+    "explanation": "設備底座的隔振器只能削弱經底座傳遞的振動。若設備同時有通往樓板的剛性管路，振動就可能繞過隔振底座；應針對管路及固定點設計柔性連接及適當支承，並核對其不另形成剛性短路。",
+    "optionExplanations": [
+      "吸音材主要影響室內空氣聲，未處理已確認的結構傳振路徑。",
+      "鎖死底座會破壞底座原有的隔振作用。",
+      "正確：直接切入實測確認的旁通傳振機制。",
+      "玻璃隔聲改善不會解除管路對樓板的振動傳遞。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜設備噪音、隔振與柔性連接",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-104",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 104,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "辦公空間聲環境",
+    "question": "開放辦公室不增隔間，擬以電子聲遮蔽降低鄰座談話被聽懂的程度。建築構造及發話聲量均不變，也不主張增加隔音性能。何者最符合聲遮蔽的作用？",
+    "options": [
+      "用喇叭把每句話反向播放，以便在室內所有座位完全消去人聲",
+      "只要喇叭一開，隔間的實驗室隔音等級就會提高",
+      "刻意將談話者的音量逐句放大，便會提高其他座位的私密性",
+      "加入適度、經調整的背景聲，使鄰座談話相對背景較不易辨識"
+    ],
+    "answer": 3,
+    "solution": "聲遮蔽不是增加牆體的隔音量，而是在維持舒適的前提下，提供分布及頻譜合適的低量背景聲。談話到達鄰座時與背景的差異變小，語音較不易辨認；這也不能保證所有位置的談話都完全不可聽見。",
+    "explanation": "聲遮蔽不是增加牆體的隔音量，而是在維持舒適的前提下，提供分布及頻譜合適的低量背景聲。談話到達鄰座時與背景的差異變小，語音較不易辨認；這也不能保證所有位置的談話都完全不可聽見。",
+    "optionExplanations": [
+      "背景聲遮蔽不是逐句反相的全室主動消音。",
+      "未改牆體構造，不應宣稱隔間本身實驗室隔音等級提高。",
+      "放大談話通常增加可辨識度，與遮蔽目的相反。",
+      "正確：描述背景聲降低語音可辨識度的機制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 GSA Sound Matters｜辦公聲環境與電子聲遮蔽",
+        "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_%28Dec_2011%29_508.pdf#page=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

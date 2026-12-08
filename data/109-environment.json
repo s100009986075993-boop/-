@@ -1513,7 +1513,7 @@
     "id": "109-environment-24",
     "year": 109,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築防災",
     "question": "為防止建築物內發生火災時之火勢延燒,下列有關裝修材料敘述何者錯誤?",
     "options": [
       "應優先使裝潢材料、傢俱等物品不燃化",
@@ -1533,7 +1533,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國109年考題；建築設計施工編第1條第28、29款定義，以及第88條附表。",
     "image": "assets/109-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1544,13 +1544,44 @@
     "originalQuestionLabel": "109 年建築環境控制｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐燃等級與內部裝修",
+    "explanationSummary": "技術規則所稱耐火板對應耐燃二級，不是耐燃一級。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "依建築設計施工編第1條辨明法規名詞：不燃材料列混凝土、磚、瓦等；耐火板則舉木絲水泥板、耐燃石膏板及認定符合耐燃二級的材料。材料的耐燃分級不可與牆、樓板或門窗的防火時效相混。第88條另按用途、樓層、區劃和空間功能規定裝修材等級。",
+    "optionExplanations": [
+      "符合減少火載量的防火原則；並不是說所有家具一律須依此條成為不燃材。",
+      "錯誤：法規定義中的耐火板是耐燃二級類別，不能單憑商品名認定為耐燃一級。",
+      "正確：混凝土、磚、空心磚、瓦都是第1條所列不燃材料。",
+      "符合題設的第88條附表：11層以上部分採500 m²內防火區劃者，該列居室或使用部分須採耐燃一級。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築環境控制原題",
+        "url": "assets/109-environment/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第88條及附表",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=88"
+      }
+    ]
   },
   {
     "id": "109-environment-25",
@@ -2280,7 +2311,7 @@
     "id": "109-environment-37",
     "year": 109,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "依據綠建材設計技術規範,下列那些標章的產品得列入綠建材使用率之計算?\n①綠建材標章 \n②環保標章 \n③節能標章 \n④省水標章",
     "options": [
       "僅①②",
@@ -2300,7 +2331,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國109年考題；依綠建材設計技術規範第9點與其適用材料範圍。不能把環保標章的所有品項全部計入。",
     "image": "assets/109-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2311,14 +2342,41 @@
     "originalQuestionLabel": "109 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "綠建材使用率與標章",
+    "explanationSummary": "題目所列標章中，符合規範的綠建材標章與第一類環保標章建材可列計。",
+    "explanationBatch": "2026-12-07-33",
+    "solution": "判斷先看產品是否在綠建材認可範圍，再核對實際用途、面積及適用材料。綠建材設計技術規範第9點列有綠建材標章建材、符合類別的第一類環保標章建材和主管機關認定同等性能者。節能標章與省水標章各管不同性能，不能僅憑該標章直接充抵使用率。",
+    "optionExplanations": [
+      "正確：①②是本題四項標章中可列計者，②須符合所列第一類環保標章建材類別。",
+      "錯誤：①②可，③節能標章本身不代表屬認可綠建材。",
+      "錯誤：漏掉符合條件的②，並把③④誤當可直接列計。",
+      "錯誤：節能與省水並非本題計算基礎；個別產品若具雙標，仍須憑符合規範的綠建材資格。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築環境控制原題",
+        "url": "assets/109-environment/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：綠建材設計技術規範第9點函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/13059"
+      }
+    ]
   },
   {
     "id": "109-environment-38",
