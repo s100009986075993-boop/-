@@ -623,7 +623,7 @@
     "id": "114-law-09",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依建築基地法定空地分割辦法規定,某建築基地之法定空地併同建築物之分割,分割後建築基地之法定空地與建築物所占地面連接部分最小寬度,至少幾公尺?",
     "options": [
       "1.5",
@@ -643,7 +643,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）官方最終答案。法定空地分割辦法第3條末次修正於75年12月22日，99年調整只涉及第6條。 現行截至2026-12-08核對。",
     "image": "assets/114-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -654,13 +654,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定空地併同建築物分割",
+    "explanationSummary": "法定空地與建物所占地面相接部分，法定最小寬度是2公尺。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "分割的是原建築基地，而法定空地要併同建築物分割。依辦法第3條第1款，分出每宗都要保有法定空地和建物所占地面的連接，寬度至少2公尺。建蔽率、與建築線的連接、可否獨立申請建築、獨立出入口也是另行檢核項目，不能只量這一條寬度就判斷全案。",
+    "optionExplanations": [
+      "1.5公尺不足該條的下限。",
+      "2公尺符合第3條第1款最小值。",
+      "3公尺可以滿足此單一條件，但不是題問下限。",
+      "5公尺不是本款的最小門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 1,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築基地法定空地分割辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070113&flno=3",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築基地法定空地分割辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070113"
+      }
+    ]
   },
   {
     "id": "114-law-10",
@@ -741,7 +773,7 @@
     "id": "114-law-11",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依招牌廣告及樹立廣告管理辦法規定,下列何者非屬適用範圍?",
     "options": [
       "固著於建築物牆面上之電腦顯示板",
@@ -761,7 +793,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）官方最終答案。招牌廣告及樹立廣告管理辦法112年4月19日僅增訂第14條之1，第2條定義未變。 現行截至2026-12-08核對。",
     "image": "assets/114-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -772,13 +804,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "招牌廣告與樹立廣告的定義",
+    "explanationSummary": "題設是用繩索繫綁的帆布，不是第2條例示以支架固定的帆布。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "按安裝型式判斷，不只看材質或文字。牆上固著的電腦顯示板是招牌廣告；地面牌樓以及屋頂廣告塔是樹立廣告。帆布若以支架固定且固著於牆面，可落入招牌廣告定義；本題繫繩的型式非該選項。其他廣告或地方自治規範仍應另查。",
+    "optionExplanations": [
+      "牆上固著之電腦顯示板屬招牌廣告。",
+      "題示單以繩索固定的帆布非本辦法所舉的支架固定型式。",
+      "地面牌樓屬條文的樹立廣告。",
+      "屋頂架設廣告塔亦為樹立廣告。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：招牌廣告及樹立廣告管理辦法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070140&flno=2",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：招牌廣告及樹立廣告管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070140"
+      }
+    ]
   },
   {
     "id": "114-law-12",

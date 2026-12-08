@@ -660,7 +660,7 @@
     "id": "100-law-16",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法第18 條之規定,建築師受委託辦理建築物監造時,應遵守相關規定,下列何者並非其應監造事項?",
     "options": [
       "監督營造業依圖說施工",
@@ -680,7 +680,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 100 年）官方最終答案。建築師法第18條本題列舉與現行同。 現行截至2026-12-08核對。",
     "image": "assets/100-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -691,19 +691,51 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監造查核規格與品質",
+    "explanationSummary": "第18條明列查核建材規格及品質，沒有在同款列入數量。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "法定監造要求監督營造業依設計圖說施工，遵守建築法令的監造事項，並核對材料規格及品質。題目只問第18條的明列工作；契約、計價或其他規範仍可能另訂數量的查核責任，不能由這一選項推論永遠不需查數量。",
+    "optionExplanations": [
+      "依圖說施工是第1款的監督事項。",
+      "建材規格列在第3款。",
+      "建材品質也列在第3款。",
+      "數量不在本條第3款的文字中。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第18條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=18",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "100-law-17",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法建築工程部分完竣,可取得部分使用執照,下列何者不屬部分完竣?",
     "options": [
       "二幢以上建築物,其中一幢全部施工完竣",
@@ -723,7 +755,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 100 年）官方最終答案。91年3月14日版部分使用執照核發辦法第3、4條，本題要件與現行同。 現行截至2026-12-08核對。",
     "image": "assets/100-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -734,19 +766,51 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "部分使用執照的部分完竣範圍",
+    "explanationSummary": "只完工地下部而地上部未完工，不屬題據辦法列舉的部分完竣類型。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "申請部分使用執照要同時確認部分完竣及可獨立使用。第3條列多幢中的任一幢完工、連棟的一棟完工，以及符合規模條件的建築，自任一樓層至基地地面各層完成。單純地下部完工而地上部未完工，不是該條的類型。能否獨立使用另依第4條確認。",
+    "optionExplanations": [
+      "多幢中完成一幢屬第3條第1款。",
+      "只完成地面以下不屬列舉項目。",
+      "連棟中完成一棟屬第3條第2款。",
+      "符合規模且該層至基地地面間均完竣，可屬第3條第3款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築物部分使用執照核發辦法第3、4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070146",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物部分使用執照核發辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070146"
+      }
+    ]
   },
   {
     "id": "100-law-18",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法第50 條之規定,下列有關懲戒建築師之敘述,何者正確?",
     "options": [
       "中央主管建築機關不論是否為利害關係人,均有權報請交付懲戒",
@@ -766,7 +830,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 100 年）官方最終答案。建築師法第50條本題涉及的報請對象與現行同。 現行截至2026-12-08核對。",
     "image": "assets/100-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -777,13 +841,45 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "交付建築師懲戒的發動者",
+    "explanationSummary": "利害關係人可敘明事實、提出證據，報請交付建築師懲戒。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "建築師涉及第46條列舉事項時，第50條容許利害關係人、直轄市或縣市主管機關及建築師公會提具事實和證據，再報請或由地方主管機關交付懲戒。報請交付與作最後懲戒決定不是同一程序。",
+    "optionExplanations": [
+      "中央主管建築機關不在本條無條件發動者的清單中。",
+      "地方主管機關已明列，並非必須具利害關係人身分。",
+      "建築師公會是獨立明列角色。",
+      "利害關係人可提具事實和證據報請交付。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第50條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=50",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "100-law-19",
@@ -2265,7 +2361,7 @@
     "id": "100-law-53",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "下列何者不是依建築法訂定?",
     "options": [
       "建築技術規則",
@@ -2285,7 +2381,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 100 年）官方最終答案。題重法源辨識，本題授權與獨立法律的分類與現行同，適用範圍應另查。 現行截至2026-12-08核對。",
     "image": "assets/100-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2296,13 +2392,63 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築法授權子法與獨立法律",
+    "explanationSummary": "建築師法與建築法同屬法律，不是建築法的授權命令。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "辨認法規位階及各辦法的授權來源：《建築技術規則》依建築法第97條；《實施區域計畫地區建築管理辦法》依第3條第3項；《實施都市計畫以外地區建築物管理辦法》第1條明載依建築法第100條。《建築師法》則是獨立法律。題目辨的是授權來源，不是查三種辦法對個案的適用。",
+    "optionExplanations": [
+      "技術規則有第97條授權。",
+      "區域計畫地區辦法有第3條第3項授權。",
+      "都市計畫以外地區辦法有第100條授權。",
+      "建築師法另以法律制定，並非建築法的法規命令。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 6,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法第3、97、100條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：實施都市計畫以外地區建築物管理辦法第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070009&flno=1",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：實施區域計畫地區建築管理辦法第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070123&flno=1",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：實施都市計畫以外地區建築物管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070009"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      },
+      {
+        "title": "全國法規資料庫：實施區域計畫地區建築管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070123"
+      }
+    ]
   },
   {
     "id": "100-law-54",

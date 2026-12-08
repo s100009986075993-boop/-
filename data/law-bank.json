@@ -11431,7 +11431,7 @@
     "id": "100-law-16",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法第18 條之規定,建築師受委託辦理建築物監造時,應遵守相關規定,下列何者並非其應監造事項?",
     "options": [
       "監督營造業依圖說施工",
@@ -11451,7 +11451,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 100 年）官方最終答案。建築師法第18條本題列舉與現行同。 現行截至2026-12-08核對。",
     "image": "assets/100-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -11462,19 +11462,51 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監造查核規格與品質",
+    "explanationSummary": "第18條明列查核建材規格及品質，沒有在同款列入數量。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "法定監造要求監督營造業依設計圖說施工，遵守建築法令的監造事項，並核對材料規格及品質。題目只問第18條的明列工作；契約、計價或其他規範仍可能另訂數量的查核責任，不能由這一選項推論永遠不需查數量。",
+    "optionExplanations": [
+      "依圖說施工是第1款的監督事項。",
+      "建材規格列在第3款。",
+      "建材品質也列在第3款。",
+      "數量不在本條第3款的文字中。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第18條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=18",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "100-law-17",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法建築工程部分完竣,可取得部分使用執照,下列何者不屬部分完竣?",
     "options": [
       "二幢以上建築物,其中一幢全部施工完竣",
@@ -11494,7 +11526,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 100 年）官方最終答案。91年3月14日版部分使用執照核發辦法第3、4條，本題要件與現行同。 現行截至2026-12-08核對。",
     "image": "assets/100-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -11505,19 +11537,51 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "部分使用執照的部分完竣範圍",
+    "explanationSummary": "只完工地下部而地上部未完工，不屬題據辦法列舉的部分完竣類型。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "申請部分使用執照要同時確認部分完竣及可獨立使用。第3條列多幢中的任一幢完工、連棟的一棟完工，以及符合規模條件的建築，自任一樓層至基地地面各層完成。單純地下部完工而地上部未完工，不是該條的類型。能否獨立使用另依第4條確認。",
+    "optionExplanations": [
+      "多幢中完成一幢屬第3條第1款。",
+      "只完成地面以下不屬列舉項目。",
+      "連棟中完成一棟屬第3條第2款。",
+      "符合規模且該層至基地地面間均完竣，可屬第3條第3款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築物部分使用執照核發辦法第3、4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070146",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築物部分使用執照核發辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070146"
+      }
+    ]
   },
   {
     "id": "100-law-18",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法第50 條之規定,下列有關懲戒建築師之敘述,何者正確?",
     "options": [
       "中央主管建築機關不論是否為利害關係人,均有權報請交付懲戒",
@@ -11537,7 +11601,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 100 年）官方最終答案。建築師法第50條本題涉及的報請對象與現行同。 現行截至2026-12-08核對。",
     "image": "assets/100-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -11548,13 +11612,45 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "交付建築師懲戒的發動者",
+    "explanationSummary": "利害關係人可敘明事實、提出證據，報請交付建築師懲戒。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "建築師涉及第46條列舉事項時，第50條容許利害關係人、直轄市或縣市主管機關及建築師公會提具事實和證據，再報請或由地方主管機關交付懲戒。報請交付與作最後懲戒決定不是同一程序。",
+    "optionExplanations": [
+      "中央主管建築機關不在本條無條件發動者的清單中。",
+      "地方主管機關已明列，並非必須具利害關係人身分。",
+      "建築師公會是獨立明列角色。",
+      "利害關係人可提具事實和證據報請交付。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第50條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=50",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "100-law-19",
@@ -13036,7 +13132,7 @@
     "id": "100-law-53",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "下列何者不是依建築法訂定?",
     "options": [
       "建築技術規則",
@@ -13056,7 +13152,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 100 年）官方最終答案。題重法源辨識，本題授權與獨立法律的分類與現行同，適用範圍應另查。 現行截至2026-12-08核對。",
     "image": "assets/100-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -13067,13 +13163,63 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築法授權子法與獨立法律",
+    "explanationSummary": "建築師法與建築法同屬法律，不是建築法的授權命令。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "辨認法規位階及各辦法的授權來源：《建築技術規則》依建築法第97條；《實施區域計畫地區建築管理辦法》依第3條第3項；《實施都市計畫以外地區建築物管理辦法》第1條明載依建築法第100條。《建築師法》則是獨立法律。題目辨的是授權來源，不是查三種辦法對個案的適用。",
+    "optionExplanations": [
+      "技術規則有第97條授權。",
+      "區域計畫地區辦法有第3條第3項授權。",
+      "都市計畫以外地區辦法有第100條授權。",
+      "建築師法另以法律制定，並非建築法的法規命令。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 6,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法第3、97、100條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：實施都市計畫以外地區建築物管理辦法第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070009&flno=1",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：實施區域計畫地區建築管理辦法第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070123&flno=1",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：實施都市計畫以外地區建築物管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070009"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      },
+      {
+        "title": "全國法規資料庫：實施區域計畫地區建築管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070123"
+      }
+    ]
   },
   {
     "id": "100-law-54",
@@ -15488,7 +15634,7 @@
     "id": "101-law-28",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法第16 條之規定,下列何者並非建築師業務?",
     "options": [
       "測量",
@@ -15508,7 +15654,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 101 年）官方最終答案。建築師法第16條本題明列項目與現行同。 現行截至2026-12-08核對。",
     "image": "assets/101-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -15519,13 +15665,45 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築師業務與地質鑽探",
+    "explanationSummary": "地質鑽探不是建築師法第16條列舉的業務。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "第16條可受委託的業務包含建築物及實質環境的調查、測量、設計、監造、估價、檢查及鑑定等。建築師可利用相關地質調查成果整合設計，但不能單以本條說地質鑽探屬建築師法明列業務。",
+    "optionExplanations": [
+      "測量出現在第16條。",
+      "估價出現在第16條。",
+      "檢查與鑑定均有列舉。",
+      "地質鑽探不是本條列舉項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第16條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=16",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "101-law-29",
@@ -18176,7 +18354,7 @@
     "id": "102-law-07",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法之相關規定,有關建築期限之規定,下列何者錯誤?",
     "options": [
       "以開工之日起算",
@@ -18196,7 +18374,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 102 年）官方最終答案。建築法第53、54條本題起算時點與現行同。 現行截至2026-12-08核對。",
     "image": "assets/102-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -18207,13 +18385,50 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築期限的起算點",
+    "explanationSummary": "第53條的建築期限從開工日算，並非發照日。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "發給建造執照或雜項執照時，機關依基準核定建築期限，但起算日為開工日。承造人不能於建築期限內完工可申請展期一年一次。不要與第54條混淆，後者才是領照日起算至開工的期間。",
+    "optionExplanations": [
+      "施工的建築期限由開工日起算。",
+      "誤把領照日起算的開工期限當成建築期限。",
+      "完工展期以一次為限。",
+      "一年是第53條完工展期的長度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法第53條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=53",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法第54條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=54",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "102-law-08",
@@ -30044,7 +30259,7 @@
     "id": "105-law-28",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法第22 條之規定,建築師受委託辦理業務,應遵守相關規定,下列何者正確?",
     "options": [
       "應與委託人於事前約定工作酬金及工作範圍後方可進行服務,事後補訂書面契約",
@@ -30064,7 +30279,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 105 年）官方最終答案。建築師法第22條服務與書面契約的先後關係與現行同。 現行截至2026-12-08核對。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -30075,13 +30290,45 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築師委託契約的時點",
+    "explanationSummary": "與委託人事前約定酬金、工作範圍並簽書面契約，才能進行服務。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "第22條將先行約定酬金、先行約定工作範圍和訂定書面契約都放在開始服務之前。即使酬金與範圍先有口頭共識，仍然不等於三個要件都已完成，不能用事後補簽取代書面契約的時點。",
+    "optionExplanations": [
+      "範圍、酬金先談，但事後才簽不符合。",
+      "三個要件都在服務前完成。",
+      "工作範圍與書面契約都不應延後。",
+      "不能先做完才確認酬金。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第22條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=22",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "105-law-29",
@@ -40834,7 +41081,7 @@
     "id": "108-law-17",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依違章建築處理辦法規定,違章建築經直轄市、縣(市)主管建築機關實施勘查認定尚未構成拆除要件者,違建人應於收到通知後多少日內,依建築法規定補行申請執照?",
     "options": [
       "5 日",
@@ -40854,7 +41101,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 108 年）官方最終答案。違章建築處理辦法第5條本題期限與現行同。 現行截至2026-12-08核對。",
     "image": "assets/108-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -40865,13 +41112,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "違建通知補照期限",
+    "explanationSummary": "已勘查且認定尚未構成拆除要件時，自收受補照通知起30日內申請。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "第5條有兩段期限。主管機關收到違建查報後應在5日內勘查；認定尚未構成拆除要件者，違建人從收到通知起算30日內，依建築法第30條補辦執照申請。不是所有違建都能補照，逾期或審查不符另依規定處理。",
+    "optionExplanations": [
+      "5日是機關勘查的期限。",
+      "15日不是本條規定的補照期。",
+      "30日從違建人收到通知後起算。",
+      "60日不是本條期間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：違章建築處理辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070124&flno=5",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：違章建築處理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070124"
+      }
+    ]
   },
   {
     "id": "108-law-18",
@@ -56723,7 +57002,7 @@
     "id": "112-law-33",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依建築法規定,建築法施行前,供公眾使用之建築物而未領有使用執照者,其所有權人應如何處理?",
     "options": [
       "應申請核發使用執照",
@@ -56743,7 +57022,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）官方最終答案。建築法第96條的既有建築物要件相同。 現行截至2026-12-08核對。",
     "image": "assets/112-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -56754,13 +57033,45 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "既有供公眾使用建築物補領使照",
+    "explanationSummary": "建築法施行前已供公眾使用、尚未領使照者，所有權人應申請核發使用執照。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "第96條先以建築法施行前及未領使照為共同前提，再依用途區分：供公眾使用的所有權人負申請義務；都市計畫範圍內非供公眾使用才是得申請。核發與安全處理細節由地方建築管理規則規定，不等於只憑建築年代即可領照。",
+    "optionExplanations": [
+      "應申請使用執照，符合第96條。",
+      "條文未要求循拆除重建才能處理。",
+      "建造執照不是本條要求申請的執照。",
+      "雜項執照不是本條的既有建築物使照。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法第96條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=96",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "112-law-34",
@@ -56841,7 +57152,7 @@
     "id": "112-law-35",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依建築法規定,山坡地建築之審查許可、施工管理及使用管理等事項之辦法,由下列何者定之?",
     "options": [
       "中央山坡地主管機關",
@@ -56861,7 +57172,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）官方最終答案。建築法第97條之1指定的訂定機關相同。 現行截至2026-12-08核對。",
     "image": "assets/112-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -56872,19 +57183,51 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "山坡地建築辦法制定機關",
+    "explanationSummary": "建築法第97條之1把山坡地建築管理辦法的訂定權授予中央主管建築機關。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "題目問的是誰訂管理辦法，而不是個案由哪個機關受理。山坡地建築的審查許可、施工及使用管理辦法，由中央主管建築機關依法訂定。水土保持及山坡地保育利用的其他主管權限，不會改變此條授權。",
+    "optionExplanations": [
+      "不是泛指主管山坡地保育的中央機關。",
+      "地方山坡地主管機關不是本條的訂定機關。",
+      "中央主管建築機關是法定授權對象。",
+      "地方辦理個案不等於有本條授權的訂定權。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法第97條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=97-1",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "112-law-36",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依建築法規定,百貨公司設置一定規模以上之招牌廣告,應向下列何者申請審查許可?",
     "options": [
       "中央商業主管機關",
@@ -56904,7 +57247,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）官方最終答案。建築法第97條之3的許可機關未變，所附管理辦法第5條亦同。 現行截至2026-12-08核對。",
     "image": "assets/112-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -56915,13 +57258,54 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "招牌廣告審查許可權限",
+    "explanationSummary": "招牌廣告的審查許可主管機關為設置地直轄市、縣（市）的主管建築機關。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "第97條之3區分三層：中央主管建築機關訂管理辦法，地方主管建築機關受理並許可，相關專業團體可以受託審查。即使申請人是百貨業也不因此改向商業主管機關；達須辦雜項執照的規模時，審查許可與雜照併同申請。",
+    "optionExplanations": [
+      "百貨是商業用途，不等於向中央商業機關辦招牌。",
+      "地方受理的是建築機關而非商業主管機關。",
+      "中央定辦法，本題問個案審查許可的機關。",
+      "地方主管建築機關是第97條之3指定的機關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法第97條之3",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=97-3",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：招牌廣告及樹立廣告管理辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070140&flno=5",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      },
+      {
+        "title": "全國法規資料庫：招牌廣告及樹立廣告管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070140"
+      }
+    ]
   },
   {
     "id": "112-law-37",
@@ -57045,7 +57429,7 @@
     "id": "112-law-39",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依建築法規定,下列敘述何者正確?",
     "options": [
       "監造人認為不合規定或承造人擅自施工,至必須修改、拆除、重建或予補強,經主管建築機關認定者,由承造人及監造人負賠償責任",
@@ -57065,7 +57449,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）官方最終答案。建築法第60條的兩款責任區分相同。 現行截至2026-12-08核對。",
     "image": "assets/112-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -57076,13 +57460,45 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "未按圖施工與監造賠償界線",
+    "explanationSummary": "依建築法第60條第1款，監造人認為施工不合規定等，經機關認定須修改等，由承造人賠償。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "先看監造人判定。第1款是監造人認為不合規定或承造人擅自施工，至須修改等且由機關認定，承造人賠償。第2款則是未按核准圖說施工但監造人認為合格，經機關勘驗仍不合規定且須修改等，承造人負賠償責任，其專任工程人員與監造人負連帶責任。",
+    "optionExplanations": [
+      "把第2款的連帶責任套入第1款。",
+      "符合第1款的情形及賠償責任分配。",
+      "在第2款將專任工程人員誤列為免責。",
+      "在第2款將監造人誤列為免責。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法第60條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=60",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "112-law-40",
@@ -57131,7 +57547,7 @@
     "id": "112-law-41",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依建築法規定,下列敘述何者正確?",
     "options": [
       "起造人自領得建造執照之日起,應於12 個月內開工",
@@ -57151,7 +57567,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 112 年）官方最終答案。建築法第53、54條的起算及展期規定相同。 現行截至2026-12-08核對。",
     "image": "assets/112-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -57162,13 +57578,50 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開工期限與完工展期",
+    "explanationSummary": "逾完工期限的展期依第53條，承造人得申請一年，以一次為限。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "別把領照至開工與開工後至完工混在一起。第54條是起造人領照起六個月內開工，不能如期時敘明原因得辦一次三個月的展期。第53條的建築期限從開工日起算，承造人不能如期完工，得展期一年一次；建築期限的基準由建築管理規則訂定。",
+    "optionExplanations": [
+      "領照後開工期是六個月，不是十二個月。",
+      "開工展期一次三個月，而不是六個月。",
+      "是完工期限延展的正確主體、長度及次數。",
+      "建築期限基準是建築管理規則，不是建築技術規則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法第53條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=53",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法第54條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=54",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "112-law-42",
@@ -59957,7 +60410,7 @@
     "id": "113-law-11",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依建築師法規定,已充任建築師,得由中央主管機關撤銷或廢止其建築師證書之情形,不包含下列何者?",
     "options": [
       "受監護或輔助宣告,尚未撤銷",
@@ -59977,7 +60430,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 113 年）適用條文與現行相同：112年12月6日修正僅涉及建築師法第28-1條，未變動本題條文；現行截至 2026-12-08 核對。",
     "image": "assets/113-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -59988,13 +60441,45 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不得充任與撤銷建築師證書",
+    "explanationSummary": "喪失中華民國國籍不是本題所問建築師法第4條列舉的事由。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "第4條列有尚未撤銷的監護或輔助宣告、由主管機關按法定程序認定不能執行業務、破產未復權、特定業務犯罪的判刑，以及受廢止開業證書的懲戒等。題目問中央主管機關依本條撤銷或廢止建築師證書，不宜推到外國人開業另須符合何種條件。",
+    "optionExplanations": [
+      "監護或輔助宣告尚未撤銷是第1款。",
+      "具有題述醫師諮詢及主管機關認定要件時是第2款。",
+      "受破產宣告尚未復權是第3款。",
+      "喪失國籍未列於第4條，故為本題答案。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=4",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築師法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "113-law-12",
@@ -63884,7 +64369,7 @@
     "id": "114-law-09",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依建築基地法定空地分割辦法規定,某建築基地之法定空地併同建築物之分割,分割後建築基地之法定空地與建築物所占地面連接部分最小寬度,至少幾公尺?",
     "options": [
       "1.5",
@@ -63904,7 +64389,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）官方最終答案。法定空地分割辦法第3條末次修正於75年12月22日，99年調整只涉及第6條。 現行截至2026-12-08核對。",
     "image": "assets/114-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -63915,13 +64400,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定空地併同建築物分割",
+    "explanationSummary": "法定空地與建物所占地面相接部分，法定最小寬度是2公尺。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "分割的是原建築基地，而法定空地要併同建築物分割。依辦法第3條第1款，分出每宗都要保有法定空地和建物所占地面的連接，寬度至少2公尺。建蔽率、與建築線的連接、可否獨立申請建築、獨立出入口也是另行檢核項目，不能只量這一條寬度就判斷全案。",
+    "optionExplanations": [
+      "1.5公尺不足該條的下限。",
+      "2公尺符合第3條第1款最小值。",
+      "3公尺可以滿足此單一條件，但不是題問下限。",
+      "5公尺不是本款的最小門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 1,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築基地法定空地分割辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070113&flno=3",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：建築基地法定空地分割辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070113"
+      }
+    ]
   },
   {
     "id": "114-law-10",
@@ -64002,7 +64519,7 @@
     "id": "114-law-11",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依招牌廣告及樹立廣告管理辦法規定,下列何者非屬適用範圍?",
     "options": [
       "固著於建築物牆面上之電腦顯示板",
@@ -64022,7 +64539,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "考試當年（民國 114 年）官方最終答案。招牌廣告及樹立廣告管理辦法112年4月19日僅增訂第14條之1，第2條定義未變。 現行截至2026-12-08核對。",
     "image": "assets/114-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -64033,13 +64550,45 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "招牌廣告與樹立廣告的定義",
+    "explanationSummary": "題設是用繩索繫綁的帆布，不是第2條例示以支架固定的帆布。",
+    "explanationBatch": "2026-12-07-44",
+    "solution": "按安裝型式判斷，不只看材質或文字。牆上固著的電腦顯示板是招牌廣告；地面牌樓以及屋頂廣告塔是樹立廣告。帆布若以支架固定且固著於牆面，可落入招牌廣告定義；本題繫繩的型式非該選項。其他廣告或地方自治規範仍應另查。",
+    "optionExplanations": [
+      "牆上固著之電腦顯示板屬招牌廣告。",
+      "題示單以繩索固定的帆布非本辦法所舉的支架固定型式。",
+      "地面牌樓屬條文的樹立廣告。",
+      "屋頂架設廣告塔亦為樹立廣告。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：招牌廣告及樹立廣告管理辦法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070140&flno=2",
+        "version": "2026-12-08 查核"
+      },
+      {
+        "title": "全國法規資料庫：招牌廣告及樹立廣告管理辦法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070140"
+      }
+    ]
   },
   {
     "id": "114-law-12",
