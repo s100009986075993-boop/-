@@ -26781,5 +26781,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-181",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 181,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構力學與支承位移",
+    "question": "一根跨長6.0 m、EI＝18,000 kN·m²的線彈性等截面梁，兩端均限制轉角。右端相對左端向下沉陷12 mm，無荷載且無顯著軸向效應。按小撓度斜率變位法，單一梁端因沉陷誘發的彎矩絕對值為何？",
+    "options": [
+      "36 kN·m",
+      "0 kN·m",
+      "12 kN·m",
+      "72 kN·m"
+    ],
+    "answer": 0,
+    "solution": "兩端轉角雖為零，端點變位卻不同，故仍有被拘束的梁弦轉角。代入沉陷端矩大小6EIΔ/L²，即6×18,000×0.012÷36＝36 kN·m。也可用兩端零斜率的三次撓曲線，兩端曲率絕對值皆6Δ/L²，乘EI得到相同端矩。",
+    "explanation": "兩端轉角雖為零，端點變位卻不同，故仍有被拘束的梁弦轉角。代入沉陷端矩大小6EIΔ/L²，即6×18,000×0.012÷36＝36 kN·m。也可用兩端零斜率的三次撓曲線，兩端曲率絕對值皆6Δ/L²，乘EI得到相同端矩。",
+    "optionExplanations": [
+      "正確：用相對沉陷並換算毫米，得到每一端的端矩大小。",
+      "端部轉角為零不代表端矩為零，仍有相對沉陷這一項。",
+      "12對應本題端剪力的kN值，並不是彎矩。",
+      "72是兩端支承反力矩絕對值的總和，不是單一端值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "University of Maryland｜Slope-Deflection Equations – Settlement",
+        "url": "https://user.eng.umd.edu/~austin/ence353.d/lecture-material2016/SlopeDeflectionEquations.pdf#page=46"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-182",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 182,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構動力與振態",
+    "question": "某對稱雙翼構架用兩個水平自由度表示，兩翼質量相等，基底同方向等量平移。對一個反對稱振型，兩翼相對位移分量為＋1與−1，且無其他自由度參與。哪個結論符合線性模態分析？",
+    "options": [
+      "此模態必為結構週期最長的振態",
+      "此振型可存在，但兩個等值反向分量使均勻基底平移的模態輸入相消",
+      "此模態不存在，因兩翼在任一振型都必同向",
+      "以同方向基底輸入時，兩翼振型分量的絕對值相加決定模態作用"
+    ],
+    "answer": 1,
+    "solution": "對同方向均勻基底加速度，某振型的廣義輸入與其振型向量和質量加權輸入的內積有關。兩個質量相同，所以＋m與−m相加為零，此理想激振方向不直接激發該模態；不能由此推論偏心或非均勻荷載下也必為零。",
+    "explanation": "對同方向均勻基底加速度，某振型的廣義輸入與其振型向量和質量加權輸入的內積有關。兩個質量相同，所以＋m與−m相加為零，此理想激振方向不直接激發該模態；不能由此推論偏心或非均勻荷載下也必為零。",
+    "optionExplanations": [
+      "參與程度由質量及振型投影判斷，不直接排序週期。",
+      "正確：正負加權量抵銷，所以存在模態不等於這種輸入會激發它。",
+      "對稱系統可以有反對稱模態，題目已指定該模態。",
+      "取絕對值會抹掉方向資訊，把應抵銷的項誤加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Dassault Systèmes Abaqus｜Base Motions in Modal-Based Procedures",
+        "url": "https://docs.software.vt.edu/abaqusv2026/English/SIMACAETHERefMap/simathe-c-basemotions.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-183",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 183,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎與樁土作用",
+    "question": "一根受樁頂壓力的直樁，其周圍正在壓密。檢討者已找到一個中性面：其上土體相對樁往下移、樁身受向下摩擦；其下樁相對土往下、樁身受向上摩擦。題設忽略樁自重，且只有這兩區的連續側摩擦與樁底反力。沿樁深的最大壓縮軸力最可能在哪裡？",
+    "options": [
+      "樁頂，因側摩擦大小不會改變軸力",
+      "樁底，因兩區側摩擦均會一直加到樁頂壓力上",
+      "中性面附近，因上方負摩擦逐段累加、下方正摩擦向上分擔",
+      "中性面軸力一定等於零，最大值只能在另外兩端"
+    ],
+    "answer": 2,
+    "solution": "從樁頂往下取上段自由體，上部向下側摩擦逐段加入原有壓力，使軸力增大。越過中性面後，下段新增的是向上側摩擦，開始扣減通過更深截面的壓力，因此峰值在符號轉換附近。中性面說的是土與樁的相對位移，不表示軸力為零。",
+    "explanation": "從樁頂往下取上段自由體，上部向下側摩擦逐段加入原有壓力，使軸力增大。越過中性面後，下段新增的是向上側摩擦，開始扣減通過更深截面的壓力，因此峰值在符號轉換附近。中性面說的是土與樁的相對位移，不表示軸力為零。",
+    "optionExplanations": [
+      "上部側摩擦是額外向下外力，通過下部截面的壓力會增加。",
+      "下部向上摩擦不會繼續增加深處軸力。",
+      "正確：符合兩區摩擦方向與力平衡，最大值在轉換附近。",
+      "相對位移中性與樁截面軸力為零是兩種不同條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Liquefaction-Induced Downdrag on Continuous Flight Auger Piles – Neutral Plane",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/17060/17060.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-184",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 184,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震設計與相撞",
+    "question": "兩棟相鄰結構在某同一地震時刻、同一高程的邊緣位移分別為左棟＋24 mm與右棟−18 mm，座標均以向右為正。未變形時該處縫寬40 mm。先以彼此未接觸的模型看這一刻的自由位移，哪個判讀合理？",
+    "options": [
+      "自由位移顯示縫寬由40增加到82 mm",
+      "兩棟只相對接近6 mm，不可能在這一刻碰觸",
+      "只看左棟24 mm；右棟屬不同系統，無須納入縫寬",
+      "兩邊緣自由位移合計相向42 mm，超過40 mm，須考慮接觸而不能信任自由重疊量"
+    ],
+    "answer": 3,
+    "solution": "新縫寬＝原縫寬＋右邊位移−左邊位移＝40−18−24＝−2 mm。負值並非兩棟真的互相穿入，而是未含接觸的模型預測相向位移超過淨空，表示此位置須考慮碰撞；只比較同一時刻，不另作規範間隙公式的判定。",
+    "explanation": "新縫寬＝原縫寬＋右邊位移−左邊位移＝40−18−24＝−2 mm。負值並非兩棟真的互相穿入，而是未含接觸的模型預測相向位移超過淨空，表示此位置須考慮碰撞；只比較同一時刻，不另作規範間隙公式的判定。",
+    "optionExplanations": [
+      "兩棟朝向對方，應扣閉合量而不是加。",
+      "忽略共同座標下兩位移符號相反，把兩個量值誤相減。",
+      "淨空由兩個邊緣共同決定，不可只看一側位移。",
+      "正確：42 mm大於40 mm，解讀為接觸風險而非實體穿越。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-749｜Earthquake-Resistant Design Concepts – Separation from Adjacent Structures",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-749-earthquake-resistant-design-concepts_112022.pdf#page=67"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-185",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 185,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "風力與屋頂荷載",
+    "question": "一平屋頂的同一片20 m²區域，某瞬間外側風吸力使屋頂面受向上1.0 kPa；迎風開口使室內正壓另從下方對屋頂施加向上0.30 kPa。兩值在該區可視為均勻，忽略自重與其他作用。該片屋頂的淨風力為何？",
+    "options": [
+      "向上26 kN",
+      "向上14 kN",
+      "向下26 kN",
+      "向上1.30 kN"
+    ],
+    "answer": 0,
+    "solution": "外側吸力相對於屋頂向外上拉，內側正壓由下方同樣上推；兩個對屋頂面的作用方向都向上。合計1.30 kN/m²，乘20 m²得26 kN。這是該均勻區的簡化風合力，不代表所有屋面分區都承受相同風壓。",
+    "explanation": "外側吸力相對於屋頂向外上拉，內側正壓由下方同樣上推；兩個對屋頂面的作用方向都向上。合計1.30 kN/m²，乘20 m²得26 kN。這是該均勻區的簡化風合力，不代表所有屋面分區都承受相同風壓。",
+    "optionExplanations": [
+      "正確：壓力同向疊加，且乘所作用面積。",
+      "將同向作用誤當成反向相抵。",
+      "量值相同，但與題設明示的兩個向上方向相反。",
+      "1.30是壓力kPa數值，未積分成力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-762｜Local Officials Guide – Roof Suction and Positive Internal Pressure",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-762-local-officials-guide-coastal-construction_0.pdf#page=48"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-186",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 186,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預力混凝土與局部受力",
+    "question": "後拉預力梁用小面積端錨把很大的壓力傳入混凝土。錨板局部平均承壓已檢核，但設計仍配置跨越錨後預期裂面的橫向爆裂鋼筋。哪項解釋符合這類鋼筋的力學角色？",
+    "options": [
+      "端錨給的是壓力，任何方向都不可能出現拉應力",
+      "集中壓力向梁身較大截面擴散時會伴生橫向拉力，鋼筋用來跨裂面傳遞這種拉力",
+      "中跨抗彎筋只要增量，就會自動取代端區爆裂配筋",
+      "橫向鋼筋的主要用途是抵銷鋼腱與套管間摩擦損失"
+    ],
+    "answer": 1,
+    "solution": "錨板承壓合格僅代表狹小位置的局部接觸應力已檢查。壓力要向較寬的梁截面擴散，傾斜的壓力流伴有橫向拉力需求；在適當位置配置且能錨定的橫向筋可跨越爆裂裂面。兩個驗算的對象不同，不能互代。",
+    "explanation": "錨板承壓合格僅代表狹小位置的局部接觸應力已檢查。壓力要向較寬的梁截面擴散，傾斜的壓力流伴有橫向拉力需求；在適當位置配置且能錨定的橫向筋可跨越爆裂裂面。兩個驗算的對象不同，不能互代。",
+    "optionExplanations": [
+      "集中壓力不代表所有應力分量都為壓應力。",
+      "正確：說明端區內力擴散與橫向拉結，與配筋位置一致。",
+      "中跨抗彎和錨後局部橫拉不在同一力路或位置。",
+      "鋼腱摩擦是預力傳遞的一項損失，非此鋼筋的主要角色。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ACI｜Anchorage Zones Reinforced with Discrete Reinforcing Bars and Continuous Meshes",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=51749305&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-187",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 187,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構接合與載重路徑",
+    "question": "某鋼柱的樓層拼接在重力組合中主要靠加工吻合的端面直接承壓。另一設計組合會使接面完全張開且須傳遞軸向拉力。若不計接觸面黏著，哪項檢核不可省？",
+    "options": [
+      "維持端面平整便能可靠地把拉力跨過張開接面",
+      "照抄壓力組合的承壓面積計算，即可作為拉力強度",
+      "確認有螺栓接合板、銲接或其他經設計的連續拉力路徑跨過張開處",
+      "加大兩柱重力下的承壓面，就會讓張開接面抵銷拉力"
+    ],
+    "answer": 2,
+    "solution": "直接接觸在接面壓緊時能傳壓，一旦張開且不計黏著，接面無法自身傳拉。因此拉力組合必須另外沿接合元件、母材及另一段柱追蹤足夠的連續拉力路徑；不能把單向受力能力用另一符號硬套。",
+    "explanation": "直接接觸在接面壓緊時能傳壓，一旦張開且不計黏著，接面無法自身傳拉。因此拉力組合必須另外沿接合元件、母材及另一段柱追蹤足夠的連續拉力路徑；不能把單向受力能力用另一符號硬套。",
+    "optionExplanations": [
+      "平整只改善接觸承壓，不能跨越已張開的不連續面。",
+      "承壓驗算不包含接合元件的拉力傳遞與破壞模式。",
+      "正確：提供不依賴面接觸的連續拉結，正對應題設載重反向。",
+      "壓力分布面積加大不會在接面開口時提供拉力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC｜Design of Structural Connections – Column Splices",
+        "url": "https://www.aisc.org/media/4sblfyaa/connections-vi.pdf#page=431"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-188",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 188,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料力學與變形模型",
+    "question": "兩個線彈性梁模型的EI、跨距、端部邊界與載重相同。一模型忽略橫向剪應變；另一模型納入有限橫向剪切勁度。此處以一端固接的短深梁承受端部橫向力作比較，遠離局部支承效應，哪個判斷合理？",
+    "options": [
+      "納入有限剪切勁度一定提高彎曲EI",
+      "同樣EI保證兩個模型在任何剪力下自由端撓度相同",
+      "只要納入剪應變，端部集中力便不會造成彎曲",
+      "納入橫向剪切變形時會增加自由端撓度；不能只因EI相同就視變位相同"
+    ],
+    "answer": 3,
+    "solution": "本題兩模型的彎曲撓度成分相同，且懸臂剪力在跨內不為零。容許橫向剪應變的梁模型另計一項與剪力和有效剪切勁度有關的位移；低剪切勁度或短深梁下，這一項相對彎曲撓度更顯著，並不需要調低彎曲EI來解釋差異。",
+    "explanation": "本題兩模型的彎曲撓度成分相同，且懸臂剪力在跨內不為零。容許橫向剪應變的梁模型另計一項與剪力和有效剪切勁度有關的位移；低剪切勁度或短深梁下，這一項相對彎曲撓度更顯著，並不需要調低彎曲EI來解釋差異。",
+    "optionExplanations": [
+      "是否考慮剪應變與設定的彎曲勁度是分開的。",
+      "有限剪切勁度會使非零剪力引起額外變形。",
+      "剪力與彎矩均存在，加入一種變形不會抹除另一種。",
+      "正確：正確區分彎曲和剪切變形，對題設懸臂可預期額外撓度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Dassault Systèmes Abaqus｜Choosing a Beam Element – Transverse Shear Deformation",
+        "url": "https://ceae-server.colorado.edu/v2016/books/usb/pt06ch29s03alm08.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

@@ -1012,7 +1012,7 @@
     "id": "102-structure-18",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "附圖所示為一槽形斷面。該斷面的剪力中心是那一點?",
     "options": [
       "A",
@@ -1031,7 +1031,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1042,7 +1042,7 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/102-18.webp",
@@ -1054,7 +1054,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "槽形斷面剪力中心",
+    "explanationSummary": "剪力中心落在對稱軸上、腹板外側且與開口相反，為 A。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "槽形斷面只有一條水平對稱軸，剪力中心在該軸上。以垂直剪力為例，上下翼緣的水平剪流合力大小相等而方向相反，形成力偶；合成的垂直剪力作用線必須偏到腹板背後（開口反側），才與內部剪流的力矩等效。外力通過這條作用線可避免因偏心而扭轉，故為 A 點。",
+    "optionExplanations": [
+      "對稱軸上且位於腹板外側、開口的反側。",
+      "此處靠近腹板中心，不能抵銷翼緣剪流形成的力偶。",
+      "在腹板的開口側，偏移方向相反。",
+      "位於翼緣尖端一側，仍不是剪流合成作用線。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Duke University MEMS｜剪流與剪力中心",
+        "url": "https://sites.duke.edu/memscapstone/aero-structures-beginner-module/"
+      }
+    ]
   },
   {
     "id": "102-structure-19",
@@ -1193,8 +1220,8 @@
     "id": "102-structure-21",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "π EI 長柱構件臨界荷重Pcr = ,下圖有效長度係數K 值為: (K.L)2 鉸端 EI L 固端",
+    "chapter": "柱挫屈",
+    "question": "長柱構件臨界荷重 Pcr＝π²EI／(K·L)²，下圖有效長度係數 K 值為：",
     "options": [
       "0.5",
       "0.7",
@@ -1212,7 +1239,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1223,7 +1250,7 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/102-21.webp",
@@ -1235,7 +1262,31 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "一端固定一端鉸支",
+    "explanationSummary": "下固上鉸且兩端無橫移，Euler 有效長度係數約 0.7。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "先辨認上端鉸支可轉動、不可橫移，下端固定則轉動與橫移均受拘束。理想等截面彈性柱在固定－鉸支條件下，最低挫屈模態的 K 約為 0.699，故取 0.7。有效長度 KL 介於兩端固定的 0.5L 與兩端鉸支的 L 之間，再代入 Pcr＝π²EI／(KL)²。",
+    "optionExplanations": [
+      "0.5 對應兩端都固定。",
+      "一端固定、一端鉸支的理想近似值。",
+      "1.0 對應兩端皆鉸支；忽略了下端抗轉。",
+      "2.0 是一端固定、一端自由；圖中上端有鉸支。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-structure-22",
@@ -1358,13 +1409,13 @@
     "id": "102-structure-24",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜不定結構",
     "question": "圖示梁結構受到一均佈載重(單位長度之載重為w)作用,C 點之反力為何?",
     "options": [
-      "wL 向上 2",
-      "3wL 向上 8",
-      "wL 向上 3",
-      "4wL 向上 9"
+      "wL/2 向上",
+      "3wL/8 向上",
+      "wL/3 向上",
+      "4wL/9 向上"
     ],
     "answer": 1,
     "acceptedAnswers": [
@@ -1377,7 +1428,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1388,7 +1439,7 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/102-24.webp",
@@ -1400,7 +1451,31 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "撐桿懸臂梁位移相容",
+    "explanationSummary": "C 點垂直位移為零，疊加後求得向上的反力 3wL／8。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "移除 C 滾支承，把其向上反力 R_C 當作未知外力。在 EI 恆定的懸臂梁上，全跨均佈載重使端點向下撓 wL⁴／(8EI)，端點集中反力使它向上撓 R_C L³／(3EI)。恢復支承時兩者必須相等，因此 R_C＝3wL／8，方向向上。這不是兩端簡支平均分攤的問題。",
+    "optionExplanations": [
+      "簡支梁的對稱分配不適用，A 端可提供固定端彎矩。",
+      "代回 R_C L³／(3EI)，恰抵銷載重撓度。",
+      "代回後仍殘留下撓，不能滿足 C 點位移為零。",
+      "代回後造成上撓，反力估計過大。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-structure-25",
@@ -1598,7 +1673,7 @@
     "id": "102-structure-29",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力與梁",
     "question": "下圖中最大的彎矩值為多少kN-m?",
     "options": [
       "882",
@@ -1617,7 +1692,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1628,7 +1703,7 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/102-29.webp",
@@ -1640,14 +1715,37 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "含懸挑的剪力零點與彎矩",
+    "explanationSummary": "主跨最大正彎矩 882 kN·m，大於支承處負彎矩的大小 800。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "14 m 全長承受 100 kN/m，合力 1,400 kN 作用於距左支承 7 m。取左端力矩得右反力 980 kN，左反力 420 kN。主跨剪力 V＝420−100x，x＝4.2 m 時為零，M＝420×4.2−100×4.2²／2＝882 kN·m。右支承處由 4 m 懸挑段得到 M＝−100×4²／2＝−800 kN·m；兩端零、各臨界點比較後，全梁最大彎矩大小為 882。",
+    "optionExplanations": [
+      "主跨剪力零點的正彎矩，且絕對值大於右支承處。",
+      "是右支承負彎矩的大小，不是全梁最大。",
+      "以 wL² 代替 wL²／2 會把懸挑彎矩加倍。",
+      "不是剪力零點、支承或梁端的彎矩值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 6,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-structure-30",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "附圖所示為一矩形混凝土梁斷面之配筋圖。若剪力鋼筋為垂直肋筋,間距為s = 12 cm,降伏應力為 f = 2,800 kgf/cm²。已知A = 2.54 cm²,梁寬b = 30 cm,梁斷面有效深度為d = 63 cm,則該斷面剪力 y v 鋼筋之剪力計算強度Vs 為多少kgf?",
+    "chapter": "鋼筋混凝土",
+    "question": "附圖所示為一矩形混凝土梁斷面之配筋圖。若剪力鋼筋為垂直肋筋，間距為 s＝12 cm，降伏應力為 fᵧ＝2,800 kgf/cm²。已知 Aᵥ＝2.54 cm²，梁寬 b＝30 cm，梁斷面有效深度為 d＝63 cm，則該斷面剪力鋼筋之剪力計算強度 Vₛ 為多少 kgf？",
     "options": [
       "31,800",
       "33,200",
@@ -1665,7 +1763,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1676,7 +1774,7 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/102-30.webp",
@@ -1688,7 +1786,35 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "垂直剪力箍筋的剪力強度",
+    "explanationSummary": "以 Vs＝Av fy d／s 得 37,338 kgf，最接近 37,300。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "垂直剪力鋼筋的計算強度為 Vs＝Av fy d／s。代入 Av＝2.54 cm²、fy＝2,800 kgf/cm²、d＝63 cm、s＝12 cm 得 2.54×2,800×63／12＝37,338 kgf。題目已給 Av，不再乘肢數；梁寬 b 不進入這條公式。題目只問 Vs，無須加 Vc 或乘強度折減係數 φ。",
+    "optionExplanations": [
+      "與按題給 d／s、Av、fy 算得的值偏差過大。",
+      "代入原題有效深度與間距不會得到這個值。",
+      "略低於正確計算值，並非最接近的選項。",
+      "37,338 kgf 取最接近的選項為 37,300 kgf。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 7,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署｜混凝土結構設計規範 §4.6.7.2，垂直剪力鋼筋，公式參考",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1100801841.pdf#page=63"
+      }
+    ]
   },
   {
     "id": "102-structure-31",

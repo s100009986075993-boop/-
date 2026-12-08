@@ -3,6 +3,14 @@ from pathlib import Path
 import json,re,fitz
 ROOT=Path(__file__).resolve().parents[1]
 FIXES={
+ '104-structure-11':{'question':'下圖所示之鋼製桁架受外力作用，則斜桿 ab 所承受的內力為：'},
+ '104-structure-13':{'question':'下列三圖之鋼梁斷面、跨度、材料均相同，受圖中之垂直靜載重作用時，中央點 B 之變形量，由大到小之排列順序為：'},
+ '104-structure-21':{'options':['P 向上','P 向下','√2 P 向右上方 45°','√2 P 向左下方 45°']},
+
+ '102-structure-21':{'question':'長柱構件臨界荷重 Pcr＝π²EI／(K·L)²，下圖有效長度係數 K 值為：'},
+ '102-structure-24':{'options':['wL/2 向上','3wL/8 向上','wL/3 向上','4wL/9 向上']},
+ '102-structure-30':{'question':'附圖所示為一矩形混凝土梁斷面之配筋圖。若剪力鋼筋為垂直肋筋，間距為 s＝12 cm，降伏應力為 fᵧ＝2,800 kgf/cm²。已知 Aᵥ＝2.54 cm²，梁寬 b＝30 cm，梁斷面有效深度為 d＝63 cm，則該斷面剪力鋼筋之剪力計算強度 Vₛ 為多少 kgf？'},
+
  '104-law-20':{'options':['L1＋L2＋L3＋L4＋L5＋L6＋L7','L2＋L6','L2＋L3＋L4＋L5＋L6','L2＋L4＋L6']},
  '106-construction-26':{'question':'跨距6米長的RC構造梁，梁深60公分，有兩支直徑12公分的管線須穿過此梁，下列何者較恰當（圖中單位為公分）？','options':['圖示 A','圖示 B','圖示 C','圖示 D']},
  '97-structure-04':{'question':'RC結構之混凝土抗壓強度 f′c＝245 kg/cm²，其值轉換成英制單位 psi 時，最接近於何值？','options':['3000 psi','3500 psi','4000 psi','4500 psi']},

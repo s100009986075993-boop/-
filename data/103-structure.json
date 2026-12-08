@@ -1106,7 +1106,7 @@
     "id": "103-structure-19",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地震工程",
     "question": "構架如圖示,若梁受到樓版及其他構材的束制,其EI 值相較於柱可視為無窮大,而柱之上下端皆為完全剛性且具相同斷面性質,當右柱受到剛性窗台牆的束制而使柱之等值淨高為原淨高之半,若此時剛性梁受到水平側推之外力下,左右柱分擔之剪力比值為何?",
     "options": [
       "1:4",
@@ -1125,7 +1125,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1136,7 +1136,7 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/103-19.webp",
@@ -1148,7 +1148,30 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "短柱側移剛度及剪力分配",
+    "explanationSummary": "相同側移下，柱的側移剛度與淨高三次方成反比，左與右柱剪力為 1：8。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "題設把梁與窗台牆視為剛體，柱兩端不轉動，且兩柱承受相同水平側移 Δ。相同 EI 的柱在此邊界條件下，側移剛度 k＝12EI／L³，分擔剪力 V＝kΔ。右柱有效長度為左柱一半，因此右柱 k、V 均為左柱八倍，順序左：右為 1：8。",
+    "optionExplanations": [
+      "用了長度平方而不是三次方。",
+      "右柱同位移要產生八倍剪力，順序正確。",
+      "長度次方與左右方向都不符。",
+      "八倍的差距正確，但左右方向顛倒。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "103-structure-20",
@@ -1496,7 +1519,7 @@
     "id": "103-structure-26",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力與梁",
     "question": "剛架結構受力如下圖,支承B 之垂直反力為多少kN?",
     "options": [
       "2",
@@ -1515,7 +1538,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1526,7 +1549,7 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/103-26.webp",
@@ -1538,7 +1561,30 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剛架取矩求支承反力",
+    "explanationSummary": "B 的垂直反力為 4 kN，力臂用與垂直力垂直的水平距離。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "把整座剛架取為自由體，A 是鉸支，繞 A 取矩可消去其水平與垂直反力。B 滾支的反力向上、水平力臂為 8＋4＝12 m；6 kN 外力向下、水平力臂為 8 m。因此 12R_B−6×8＝0，R_B＝4 kN；柱高 10 m 與這兩個垂直力的力矩無關。",
+    "optionExplanations": [
+      "2 kN 是 A 的垂直反力，不是 B。",
+      "與 12R_B＝48 的平衡結果不符。",
+      "若誤用柱高 10 m 當力臂會得到 4.8。",
+      "力臂按垂直作用線到 A 的水平距離計算。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 6,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "103-structure-27",
@@ -1658,7 +1704,7 @@
     "id": "103-structure-29",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架與零力桿",
     "question": "下圖桁架中有那些桿件之軸力為零?",
     "options": [
       "桿件2,7",
@@ -1677,7 +1723,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1688,7 +1734,7 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/103-29.webp",
@@ -1700,7 +1746,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分辨無外力節點的非共線桿",
+    "explanationSummary": "B與E均無外力且各有兩根共線弦桿；兩處唯一的非共線直桿9、11為零。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "平面理想桁架只傳軸力。在B取垂直平衡，上弦8與7均水平，因此直桿9為零；在E同樣地，底弦2與3均水平，因此直桿11為零。適用條件是該節點沒有外力或反力，不可把受10 kN的F點當成同類。",
+    "optionExplanations": [
+      "2、7分別為底弦與頂弦；共線條件排除的是其相連的非共線桿。",
+      "右支承H有反力，斜桿4須有垂直分力，故這組不可能全為零。",
+      "D點有外力、又匯集多根非共線桿，不能用B、E的判法把10、12列為零力桿。",
+      "B的9與E的11皆由垂直平衡判為零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 6,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜Truss Analysis：節點法與截面法",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf"
+      }
+    ]
   },
   {
     "id": "103-structure-30",

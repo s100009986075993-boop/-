@@ -580,8 +580,8 @@
     "id": "104-structure-11",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "下圖所示之鋼製桁架受外力作用,則斜桿ab 所承受的內力為: c 15 t b 1.5 m a 2 m",
+    "chapter": "桁架與零力桿",
+    "question": "下圖所示之鋼製桁架受外力作用，則斜桿 ab 所承受的內力為：",
     "options": [
       "壓力25 t",
       "壓力9 t",
@@ -599,7 +599,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -610,7 +610,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-11.webp",
@@ -622,7 +622,35 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "單節點平衡與斜桿垂直分量",
+    "explanationSummary": "斜桿ab必須在b提供向上分力，故受壓，大小25 t。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "取受載節點b，水平桿bc不提供垂直分力。斜桿長由2 m與1.5 m得2.5 m；鉛直分量占1.5/2.5＝0.6，故軸力大小15/0.6＝25 t。斜桿若受拉會把b拉向左下，無法抵住向下荷重；向右上的分力對應受壓。t沿用題目力的記法。",
+    "optionExplanations": [
+      "25 t且受壓，垂直分力15 t向上。",
+      "9 t是把已知鉛直力誤乘0.6，應除以0.6。",
+      "軸力大小對，但受拉會使其垂直分力向下。",
+      "9 t大小錯，且受拉方向也不平衡。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜Truss Analysis：節點法與截面法",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf"
+      }
+    ]
   },
   {
     "id": "104-structure-12",
@@ -692,8 +720,8 @@
     "id": "104-structure-13",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "下列三圖之鋼梁斷面、跨度、材料均相同,受圖中之垂直靜載重作用時,中央點 B 之變形量,由大到小之排列順序為: P P P B B B (a) (b) (c)",
+    "chapter": "梁撓度與轉角",
+    "question": "下列三圖之鋼梁斷面、跨度、材料均相同，受圖中之垂直靜載重作用時，中央點 B 之變形量，由大到小之排列順序為：",
     "options": [
       "a>b>c",
       "b>a>c",
@@ -711,7 +739,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -722,7 +750,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-13.webp",
@@ -734,13 +762,41 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "同跨同EI下三種邊界約束",
+    "explanationSummary": "同為跨中集中力，中央撓度次序為懸臂a＞端部有滾支承b＞兩端固定c。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "令L為全跨。a只在距固端L/2處載重，其B撓度量值為P(L/2)³/(3EI)＝PL³/(24EI)。b以a為基本系統，由右端位移為零反算右支承反力5P/16，再疊加得B撓度7PL³/(768EI)。c以兩端固定的跨中載重公式得PL³/(192EI)。換成共同分母768，三者為32、7、4倍PL³/(768EI)。",
+    "optionExplanations": [
+      "32＞7＞4，符合正確次序。",
+      "b的右端滾支承使其跨中撓度低於a，不會高於a。",
+      "荷重與EI相同不表示支承約束相同，三者數值不等。",
+      "c限制兩端轉角，撓度最小而非最大。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜Mechanics and Materials I：梁撓度與疊加",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/e5a0d036c217b7c10b335ab17b56dcad_lec21.pdf"
+      }
+    ]
   },
   {
     "id": "104-structure-14",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜定與靜不定",
     "question": "下圖所示梁結構靜不定度為:",
     "options": [
       "1",
@@ -759,7 +815,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -770,7 +826,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-14.webp",
@@ -782,7 +838,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙固定端梁設一個內鉸",
+    "explanationSummary": "兩固定端與一內鉸的平面梁，計入水平力後為二次靜不定。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "把內鉸切開成左右兩段剛體：兩端固定支承各三個反力分量，內鉸只傳水平及垂直力、不傳彎矩，共8個未知量；內鉸作用反作用只算一組。兩段各可列三個獨立靜力平衡式，故8−6＝2。也可由原雙固定端三次靜不定，再因一道內鉸釋放一個彎矩約束，得二次。",
+    "optionExplanations": [
+      "若只算豎向彎曲而忽略軸向冗餘才可能誤得1；平面完整計數為2。",
+      "8個未知量減去6個平衡條件，為二次。",
+      "若把內鉸的作用反作用重算，會高估未知數。",
+      "這是未設內鉸的雙固定端完整平面結果，未扣一項釋放。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue University｜Structural Analysis：結構支承、平衡及靜不定分析",
+        "url": "https://engineering.purdue.edu/~ce371/"
+      }
+    ]
   },
   {
     "id": "104-structure-15",
@@ -900,7 +983,7 @@
     "id": "104-structure-17",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架與零力桿",
     "question": "下圖的桁架結構,那一桿件有發生挫屈之可能性?",
     "options": [
       "OA",
@@ -919,7 +1002,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -930,7 +1013,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-17.webp",
@@ -942,7 +1025,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "用截面法辨識會挫屈的上弦桿",
+    "explanationSummary": "題示四桿中AB受壓，有挫屈可能；受拉或零力桿不是這個工況的候選。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "左右對稱，支承各承2.5W。以同一截面切過AB、AO與DO，取左半，對O取矩以消去AO、DO；左支承及兩處W的合矩為−2.5W×9＋W×6＋W×3＝−13.5W·m，故AB須生正矩抵銷，方向為向左，表示受壓。AB壓力為4.5W。左段垂直淨外力向上0.5W，故AO受拉補向下分力；再由水平平衡得DO受拉。B點無外力且兩上弦桿共線，因此OB為零力桿。",
+    "optionExplanations": [
+      "OA提供左段向下分力，屬拉力。",
+      "OB為無載B點的非共線零力桿。",
+      "OD由水平平衡判為拉力。",
+      "AB受壓，為題示四桿中有挫屈可能者；是否真挫屈須另外驗算。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Virginia Tech SAFAS｜受壓構材的挫屈",
+        "url": "https://www.setareh.arch.vt.edu/safas/007_fdmtl_16_buckling_of_compression_members.html"
+      }
+    ]
   },
   {
     "id": "104-structure-18",
@@ -1124,13 +1234,13 @@
     "id": "104-structure-21",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "支承反力",
     "question": "下圖結構物於P 力作用下,A 點反力為多少?",
     "options": [
       "P 向上",
       "P 向下",
-      "2 P 向右上方45°",
-      "2 P 向左下方45°"
+      "√2 P 向右上方 45°",
+      "√2 P 向左下方 45°"
     ],
     "answer": 3,
     "acceptedAnswers": [
@@ -1143,7 +1253,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1154,7 +1264,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-21.webp",
@@ -1166,7 +1276,35 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "帶內鉸門形構架與二力桿",
+    "explanationSummary": "A反力水平向左P、鉛直向下P，合力√2P向左下45度。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "BC上下皆鉸且桿身無荷載，所以是二力桿，C反力只有鉛直分量。全構架對A取矩，CᵧL−PL＝0，故Cᵧ＝P向上。由水平平衡得Aₓ＝−P，由垂直平衡得Aᵧ＝−P。兩分量正交且等大，故方向左下45度。",
+    "optionExplanations": [
+      "A鉛直分力是向下且並非只有鉛直分力。",
+      "向下P只有鉛直分量，漏掉水平向左P。",
+      "合力大小正確，但水平、鉛直方向都顛倒。",
+      "左、下各P，合成√2P向左下45度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue University｜Structural Analysis：結構支承、平衡及靜不定分析",
+        "url": "https://engineering.purdue.edu/~ce371/"
+      }
+    ]
   },
   {
     "id": "104-structure-22",

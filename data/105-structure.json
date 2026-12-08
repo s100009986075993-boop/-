@@ -1367,7 +1367,7 @@
     "id": "105-structure-24",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜力與梁",
     "question": "梁結構受力如下圖,最大內力矩為多少kN-m?",
     "options": [
       "30",
@@ -1386,7 +1386,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1397,7 +1397,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-24.webp",
@@ -1409,7 +1409,30 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "偏心點載重的最大正彎矩",
+    "explanationSummary": "載重點左右的剪力由正變負，該點彎矩為 12 kN·m。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "簡支梁全跨 10 m，5 kN 在距 A 6 m、距 B 4 m。繞 A 取矩得 B 反力＝5×6／10＝3 kN，垂直力平衡得 A 反力＝2 kN。載重前 V＝＋2，載重後 V＝−3，彎矩先升後降；在載重處 Mmax＝2×6＝3×4＝12 kN·m。",
+    "optionExplanations": [
+      "5×6 是外力對 A 的力矩，不是截面的內彎矩。",
+      "5×4 是外力對 B 的力矩，不是截面的內彎矩。",
+      "把 B 反力乘了 A 至載重點的距離，力臂配錯。",
+      "左右各取自由體都得到 12 kN·m。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "105-structure-25",
@@ -1490,7 +1513,7 @@
     "id": "105-structure-26",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架與零力桿",
     "question": "桁架結構受力如下圖,桿件EL 之軸向力為多少kN?",
     "options": [
       "0",
@@ -1509,7 +1532,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1520,7 +1543,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-26.webp",
@@ -1532,7 +1555,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "從相鄰無載節點逐步找零力桿",
+    "explanationSummary": "先由無載F點判得FL為零，再由L點判EL等於零。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "F點兩底弦EF與FG共線，唯一非共線桿FL由鉛直平衡得零。到L點，刪去已知零力的FL後，上弦KL與LG共線。L無外力，唯一非共線的EL須為零。J處的10 kN不必求支承分配，就能用局部平衡得到此結論。",
+    "optionExplanations": [
+      "兩個節點依序排除後，EL軸力為零。",
+      "4是每格的水平長度（m），不能當EL的力；EL由局部平衡為零。",
+      "5 kN可由全橋對稱分為兩支承反力，但不是EL軸力。",
+      "以長度比例分配荷重會錯；L點非共線方向無其他分力可平衡。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜Truss Analysis：節點法與截面法",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf"
+      }
+    ]
   },
   {
     "id": "105-structure-27",
@@ -1690,7 +1740,7 @@
     "id": "105-structure-30",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架與零力桿",
     "question": "桁架結構受力如圖所示,桿件FC 之軸向力為多少kN?",
     "options": [
       "0",
@@ -1709,7 +1759,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1720,7 +1770,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-30.webp",
@@ -1732,7 +1782,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "由端部受力沿共線斜桿傳遞",
+    "explanationSummary": "由G點得FG受壓25 kN；F點兩共線斜桿傳同一軸力，FC也是25 kN。",
+    "explanationBatch": "2026-12-07-75",
+    "solution": "先在G取垂直平衡。GE水平、FG的坡度為6:8，故FG的鉛直分量係數為6/10；須提供向上15 kN，所以FG受壓，大小25 kN。E點無外力且ED、EG共線，因此EF為零。F點扣除EF後，FC與FG共線、FD是唯一非共線桿，故FD為零；FC大小等於FG，亦受壓。",
+    "optionExplanations": [
+      "FC是共線傳力路徑而不是非共線零力桿。",
+      "15 kN為鉛直分量，不是斜桿全軸力。",
+      "20 kN是25 kN軸力的水平分量，不是其大小。",
+      "軸力大小為15÷(6/10)＝25 kN。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW｜Truss Analysis：節點法與截面法",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf"
+      }
+    ]
   },
   {
     "id": "105-structure-31",
