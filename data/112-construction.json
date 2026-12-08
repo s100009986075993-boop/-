@@ -419,7 +419,7 @@
     "id": "112-construction-09",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工",
     "question": "依據無障礙設計技術規範,除第2 層以上供住宅使用之公寓大廈,且各樓層之樓地板面積小於240 平方公尺者另有規定外,樓梯上所有梯級之級高及級深應統一,且級高不得大於多少公分?",
     "options": [
       "15",
@@ -439,7 +439,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國112年考題；現行所列一般級高上限相同。",
     "image": "assets/112-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -450,13 +450,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梯級級高、級深及步幅關係",
+    "explanationSummary": "一般適用的無障礙樓梯級高上限為16公分。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "依考試適用的無障礙設施設計規範304.1，梯級的級高及級深須統一，級高R不超過16 cm、級深T至少26 cm，另需同時滿足55≤2R＋T≤65 cm。先判斷題示小面積住宅例外，再比較一般規定的上限。",
+    "optionExplanations": [
+      "15 cm在上限以內，但不是條文問的最大值。",
+      "16 cm是一般無障礙梯級的級高上限，仍須查級深與步幅。",
+      "18 cm高於這項無障礙尺寸上限。",
+      "20 cm同樣超過上限，不可用其他用途的樓梯規定取代。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜建築物無障礙設施設計規範304.1",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg025003/ch02/type2/gov10/num1/Eg.pdf#page=39"
+      }
+    ]
   },
   {
     "id": "112-construction-10",
@@ -638,7 +665,7 @@
     "id": "112-construction-13",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工",
     "question": "依據建築物無障礙設施設計規範,有關無障礙客房之空間規定,下列何者錯誤?",
     "options": [
       "房間內通路寬度不得小於120 公分",
@@ -658,7 +685,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國112年考題；現行第1004、1005點核對結果相同。",
     "image": "assets/112-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -669,13 +696,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "客房走道、床間及雙高度求助鈴",
+    "explanationSummary": "無障礙客房房間內至少需要兩處求助鈴，並非只有較高的一處。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "依第1004.1點先檢查走道淨寬及床與床之間的距離；另依第1005點，客房內一處求助鈴按鍵中心高90至120 cm，另一處高15至25 cm，以便跌倒後仍能使用。訊號接服務台或類似空間；沒有服務台時接客房外部的警示燈或聲響。",
+    "optionExplanations": [
+      "一般客房內通路最小寬度120 cm。",
+      "床間最小淨寬90 cm，是另一個獨立尺寸。",
+      "只設一處較高求助鈴漏掉跌倒後可及的低位求助鈴，本題選C。",
+      "有服務台或類似空間時，按規定把訊號接至該處；沒有時用室外警示。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物無障礙設施設計規範1004、1005",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=84"
+      }
+    ]
   },
   {
     "id": "112-construction-14",
@@ -751,7 +805,7 @@
     "id": "112-construction-15",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙施工",
     "question": "依據建築物無障礙設施設計規範,無障礙坡道每高差達多少公分時,應設置中間平台?",
     "options": [
       "75",
@@ -771,7 +825,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國112年考題；依一般新建規範，非既有建築核准替代改善。",
     "image": "assets/112-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -782,13 +836,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坡道垂直高差與中間平台",
+    "explanationSummary": "一般無障礙坡道每上升75公分設一處中間平台。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "依206.3.2，分段看的是坡道兩端標高差，不是斜面或水平投影長度。中間平台長度至少150 cm，坡度不得大於1/50。例如若坡道坡度為1/12，升高75 cm的斜坡水平投影為9 m，這9 m不含平台。",
+    "optionExplanations": [
+      "A的75 cm是垂直高差門檻。",
+      "若到80 cm才設平台，已超過75 cm。",
+      "85 cm同樣超過高差上限。",
+      "90 cm可能使人聯想到坡道淨寬，不能拿來當垂直高差。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜建築物無障礙設施設計規範206.3.2",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg025003/ch02/type2/gov10/num1/Eg.pdf#page=26"
+      }
+    ]
   },
   {
     "id": "112-construction-16",
@@ -962,7 +1043,7 @@
     "id": "112-construction-19",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "一般情況下,木構造建築物之簷高與樓層數限制為何?",
     "options": [
       "簷高不得超過11 公尺,樓高不得超過3 層樓",
@@ -982,7 +1063,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國112年考題；建築構造編現行第171條之1的一般上限相同。",
     "image": "assets/112-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -993,13 +1074,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "簷高與樓層數須同時符合",
+    "explanationSummary": "一般木構造建築物除了簷高不超過14 m，樓層數也不能超過4層。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "依建築技術規則建築構造編第171條之1，簷高與層數是雙重上限；即使簷高合格而有5層，仍不符本條一般限制。簷高不是籠統指整棟建物最高點，實際須按法定定義與適用條件核算。",
+    "optionExplanations": [
+      "A比法定一般上限都更嚴，不是正確上限組合。",
+      "14 m及4層均與第171條之1相符。",
+      "17 m及5層都超過題問上限。",
+      "20 m及6層亦皆超過題問上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築技術規則建築構造編第171條之1",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "112-construction-20",
@@ -2332,7 +2440,7 @@
     "id": "112-construction-45",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "有關人字臂起重桿之安全管理,下列敘述何者錯誤?",
     "options": [
       "設置於屋外之人字臂起重桿,瞬間風速有超過每秒 30 公尺之虞時,為預防吊桿動搖,致人字臂起重桿破損,應採取吊桿固定緊縛於主桿或地面固定物等必要措施",
@@ -2352,7 +2460,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國112年考題；現行起重升降機具安全規則第49、50條相同。",
     "image": "assets/112-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2363,19 +2471,46 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "人字臂起重桿的停工、固定和拉條",
+    "explanationSummary": "拉條最低數量是牽索式6條、單索式3條；題目列的2條和1條不符。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "第49條是操作及惡劣天候安全管理，第50條另定人字臂起重桿拉條。名稱「單索」不是拉條只需一條。作業有危險要停工；屋外瞬間強風可能超過門檻時另須採防止吊桿動搖等措施，不能把固定措施當作准許繼續操作。",
+    "optionExplanations": [
+      "屋外可能出現超過30 m/s的瞬間風速時，須採固定等必要防護。",
+      "吊有荷重時操作人員不得擅離操作位置。",
+      "強風、大雨或大雪造成作業危險時應禁止工作。",
+      "D把基準6條、3條改成2條、1條，錯誤。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜起重升降機具安全規則第49、50條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060013"
+      }
+    ]
   },
   {
     "id": "112-construction-46",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "依營造安全衛生設施標準規定,對於施工構臺應辦理項目,下列敘述何者錯誤?",
     "options": [
       "支柱應依施工場所之土壤性質,埋入適當深度或於柱腳部襯以墊板、座鈑等以防止滑動或下沉",
@@ -2395,7 +2530,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國112年考題；題年採110年版第62條之1，現行覆工板間隙上限仍為3公分。",
     "image": "assets/112-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2406,13 +2541,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工構臺覆工板間隙與支撐固定",
+    "explanationSummary": "高度2 m以上的施工構臺，覆工板等板料的間隙上限是3 cm。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "考試適用的營造安全衛生設施標準第62條之1，分別要求柱腳防滑防沉、連接構件固定、覆工板間隙受限、以及作業寬度。題目把高度條件2 m與間隙尺寸混在同一選項；高度條件未錯，但間隙上限並非5 cm。",
+    "optionExplanations": [
+      "柱腳依土壤條件埋設或以墊板、座鈑等防滑防沉。",
+      "以金屬連結器材固定接點，目的在避免變位及脫落。",
+      "法定最大間隙是3 cm，5 cm不符。",
+      "施工計畫應保留設備通行及作業區域，包含外伸撐座或材料堆置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部｜營造安全衛生設施標準第62條之1，民國110年修正版",
+        "url": "https://laws.mol.gov.tw/FLAW/PrintFLAWDOC01.aspx?flno=62-1&id=FL015026"
+      }
+    ]
   },
   {
     "id": "112-construction-47",
@@ -3277,7 +3439,7 @@
     "id": "112-construction-64",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料耐久",
     "question": "下列何者是正確的鋼材防蝕方法?",
     "options": [
       "戶外構件不塗漆,淋雨形成保護層",
@@ -3297,7 +3459,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3308,19 +3470,46 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼材表面防蝕及氯鹽風險",
+    "explanationSummary": "適合環境與材料的表面鍍膜，可隔絕腐蝕因子或提供犧牲性保護。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "鍍鋅是鋅層防蝕例子；塗層也可減少水、氧或鹽分接觸鋼材。一般碳鋼不能單靠雨淋防鏽。混凝土對埋入鋼材的自然保護主要有鹼性環境的鈍化作用，不是保持酸性。氯鹽可破壞保護條件，塗鹽水並不防蝕。",
+    "optionExplanations": [
+      "普通鋼材淋雨可能加快鏽蝕；特種耐候鋼也有使用環境限制。",
+      "混凝土孔隙液通常呈鹼性，選項把機制反過來。",
+      "表面鍍膜是正確的防蝕方式之一，須按曝露環境選擇。",
+      "鹽水不是鋼材防蝕材料，其中氯離子可能促進腐蝕。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 9,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國FHWA｜金屬鍍層、氯鹽與鋼材防蝕",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/bridge/11060/005.cfm"
+      }
+    ]
   },
   {
     "id": "112-construction-65",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工環保",
     "question": "依據營建工程空氣污染防制設施管理辦法中相關用詞之敘述,下列何者錯誤?",
     "options": [
       "路面色差:指道路表面因砂土等粒狀污染物附著,造成與乾淨路面有顏色差異之情形",
@@ -3340,7 +3529,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國112年考題；依111年施行版本第2條，現行所列分界相同。",
     "image": "assets/112-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3351,13 +3540,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "半阻隔式圍籬與工地用語定義",
+    "explanationSummary": "半阻隔式圍籬的分界是離地80 cm，不是60 cm。",
+    "explanationBatch": "2026-12-07-58",
+    "solution": "依考試適用的營建工程空氣污染防制設施管理辦法第2條，半阻隔式圍籬由下方非鏤空部分與離地80 cm以上的網狀部分組成。不要把圍籬的總高度與下部實體高度混為一談，也不要把「簡易圍籬」的材料形態直接套用到半阻隔式。",
+    "optionExplanations": [
+      "道路附著砂土等粒狀污染物後與乾淨路面有色差，符合定義。",
+      "簡易圍籬的材料、下部非鏤空要求及拒馬、紐澤西護欄等型態，符合題目所引概念。",
+      "60 cm不是半阻隔式圍籬的規定分界，本題選C。",
+      "防溢座是設在圍籬下方或洗車設備周圍，用於阻止廢水外溢。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 9,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "環境部｜營建工程空氣污染防制設施管理辦法第2條",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=FL024889"
+      }
+    ]
   },
   {
     "id": "112-construction-66",

@@ -21710,5 +21710,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-133",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 133,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋下料與搭接數量",
+    "question": "一條直線鋼筋自起點到終點須覆蓋9.60 m。核准詳圖以兩支同號直筋搭接一次，重疊長0.60 m，無彎鉤、端部額外伸長或裁切耗損。若有12條相同的鋼筋線，實際應計入材料表的鋼筋總長是多少？",
+    "options": [
+      "122.4 m",
+      "115.2 m",
+      "108.0 m",
+      "129.6 m"
+    ],
+    "answer": 0,
+    "solution": "重疊區只增加一次線形覆蓋長度，卻有兩支鋼筋同時占據；單條鋼筋線的實際用量為9.60＋0.60＝10.20 m。十二條合計122.40 m。題設搭接長度已核准，本題僅估算實際材料，不反推搭接設計。",
+    "explanation": "重疊區只增加一次線形覆蓋長度，卻有兩支鋼筋同時占據；單條鋼筋線的實際用量為9.60＋0.60＝10.20 m。十二條合計122.40 m。題設搭接長度已核准，本題僅估算實際材料，不反推搭接設計。",
+    "optionExplanations": [
+      "正確：把重疊段第二支鋼筋的長度另計，每條再乘數量。",
+      "只計12條的覆蓋長度，漏了重疊的用量。",
+      "將搭接從覆蓋長度扣掉，實際材料反而應比覆蓋長度長。",
+      "每條加兩次0.60 m，重疊區多算一支。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Concrete Reinforcing Steel Institute — Lap Splices",
+        "url": "https://www.crsi.org/reinforcing-basics/reinforcing-steel/splicing-bars/lap-splices/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-134",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 134,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "塗裝工程材料估算",
+    "question": "室內牆面總面積86 m²，其中不塗裝的開口共8 m²，不計洞口側面。面漆須兩道，每道每公升可覆蓋9 m²。無施工耗損，產品每桶4 L且只賣整桶。至少採購多少桶？",
+    "options": [
+      "3桶",
+      "5桶",
+      "4桶",
+      "6桶"
+    ],
+    "answer": 1,
+    "solution": "先扣除開口，單道面積為78 m²，兩道合計相當於156 m²的覆蓋需求。每桶可完成4×9＝36 m²的單道等效面積，156÷36約4.33桶，所以最少5桶。題目排除側面、底漆及耗損，不另添量。",
+    "explanation": "先扣除開口，單道面積為78 m²，兩道合計相當於156 m²的覆蓋需求。每桶可完成4×9＝36 m²的單道等效面積，156÷36約4.33桶，所以最少5桶。題目排除側面、底漆及耗損，不另添量。",
+    "optionExplanations": [
+      "3桶只能覆蓋108 m²，可能是少算第二道或誤用面積。",
+      "正確：兩道覆蓋量除以每桶供應量，再無條件進位。",
+      "4桶總共可覆蓋144 m²，仍短少12 m²。",
+      "6桶也可滿足，但不符合最少採購桶數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Sherwin-Williams — Painting FAQs, surface area and product coverage",
+        "url": "https://www.sherwin-williams.com/en-us/project-center/faqs/paint-faq"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-135",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 135,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土非破壞檢測",
+    "question": "既有混凝土牆兩側的表面養護與含濕狀況不同，一側的回彈錘讀值普遍較高。未建立該牆混凝土的強度相關曲線。只根據這次回彈試驗，下列何者適當？",
+    "options": [
+      "可直接用回彈值當MPa，判定兩側強度差。",
+      "回彈值較高的一面必然代表全牆核心混凝土強度較高。",
+      "回彈反映表面特性；先檢查表面差異，若需判定強度則按核准方法建立關聯或補做驗證。",
+      "將兩面回彈值平均，即可消除所有表面影響並取得真實抗壓強度。"
+    ],
+    "answer": 2,
+    "solution": "回彈讀值與表面硬度有關，含濕、材質、老化及測試條件都會影響。兩側表面條件不同，且沒有適用的強度相關曲線，因此不能直接等同構件抗壓強度。可以先比較相近條件的讀數；若要估計實體強度則另做適當驗證。",
+    "explanation": "回彈讀值與表面硬度有關，含濕、材質、老化及測試條件都會影響。兩側表面條件不同，且沒有適用的強度相關曲線，因此不能直接等同構件抗壓強度。可以先比較相近條件的讀數；若要估計實體強度則另做適當驗證。",
+    "optionExplanations": [
+      "回彈讀值不是抗壓強度，不能直接當作MPa。",
+      "表面較硬不能證明深部或整體一定較強。",
+      "正確：量測對象和轉換強度所需的依據不同，都要核對。",
+      "平均不能消除表面條件造成的系統性偏差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA — Guide to Nondestructive Testing of Concrete, rebound hammer",
+        "url": "https://www.fhwa.dot.gov/pavement/pubs/006641.pdf#page=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-136",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 136,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃組件面序與施工查驗",
+    "question": "某雙層中空玻璃由室外向室內編號，合約核准低放射鍍膜在第2面。工廠已正確標示室外面，現場卻將整片玻璃內外倒裝。依同一編號規則，該鍍膜將處於哪一面？",
+    "options": [
+      "第1面",
+      "仍在第2面",
+      "第4面",
+      "第3面"
+    ],
+    "answer": 3,
+    "solution": "以室外至室內把四個表面編為1至4。整片倒裝後順序反轉，原第1面成第4面、原第2面成第3面。膜仍在原本玻璃的同一物理面，但相對建物的朝向與面序改變，不能因看似相同就當成符合核准詳圖。",
+    "explanation": "以室外至室內把四個表面編為1至4。整片倒裝後順序反轉，原第1面成第4面、原第2面成第3面。膜仍在原本玻璃的同一物理面，但相對建物的朝向與面序改變，不能因看似相同就當成符合核准詳圖。",
+    "optionExplanations": [
+      "原第2面仍在空腔，不成為外露第1面。",
+      "面序從建物室外側重新計數，不保證同一物理面仍是第2面。",
+      "倒裝後第4面對應原第1面。",
+      "正確：倒裝後面序2對應3，應依核准朝向安裝。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Vitro Architectural Glass — Low-e Coating Placement for Double- and Triple-Glazed IGUs",
+        "url": "https://glassed.vitroglazings.com/optimal-low-e-coating-placement-for-double-and-triple-glazed-igus"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-137",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 137,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄構件與吊點查驗",
+    "question": "預鑄牆板到場後發現一個專用吊件周圍有明顯爆角及裂縫。牆板尚未吊運，起重機及吊索已有合格證明。下一步哪項最適當？",
+    "options": [
+      "暫停使用該吊點，依核准吊裝程序由專業方評估吊件與周圍混凝土，確認處置後再起吊。",
+      "起重機額定載重合格，表示其餘所有傳力處都已確認。",
+      "用未納入吊裝設計的外露主筋代為繫掛即可。",
+      "先令受損吊件承受完整吊重，無裂紋擴大便算完成正式查驗。"
+    ],
+    "answer": 0,
+    "solution": "吊運荷載由吊索經吊件和錨定區混凝土傳到構件。起重設備合格只驗證其中一段。爆角或裂縫可能削弱局部承載或錨定，應先停止使用異常吊點，再由專業方依核准程序評估及處置，不能採未核准替代吊點。",
+    "explanation": "吊運荷載由吊索經吊件和錨定區混凝土傳到構件。起重設備合格只驗證其中一段。爆角或裂縫可能削弱局部承載或錨定，應先停止使用異常吊點，再由專業方依核准程序評估及處置，不能採未核准替代吊點。",
+    "optionExplanations": [
+      "正確：以完整承載路徑評估異常吊點，先阻止未確認的受載。",
+      "起重機額定能力不能代表混凝土及鑄入吊件已合格。",
+      "未按吊裝荷載核准的外露主筋不得替代吊點。",
+      "加完整吊重可能使未知承載的吊點失效，不能取代專業驗證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. OSHA — Requirements for Precast Concrete, Lifting Inserts",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.704"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-138",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 138,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防腐木構接合材料",
+    "question": "一座露天平台使用銅系加壓防腐木，且常受雨。核准規格要求使用與這種藥劑及暴露條件相容的五金，供貨商想用同尺寸、未標防蝕等級的普通碳鋼螺絲替代。何者適當？",
+    "options": [
+      "木料本身已防腐，故未標防蝕螺絲一定不會腐蝕。",
+      "核對處理藥劑、暴露環境與五金材質相容性，未確認前不能以同尺寸替代。",
+      "只要換成較長的普通螺絲，就能忽略腐蝕的可能。",
+      "只檢查木料的含水率，並以木料合格推定螺絲腐蝕耐久合格。"
+    ],
+    "answer": 1,
+    "solution": "木料防腐處理主要保護木材，不能同時保護五金。某些含銅藥劑在潮濕條件可能增加普通鋼件腐蝕風險，因此要依核准文件確認材質、鍍層與曝露環境的相容性；螺絲尺寸相同不代表耐久等同。",
+    "explanation": "木料防腐處理主要保護木材，不能同時保護五金。某些含銅藥劑在潮濕條件可能增加普通鋼件腐蝕風險，因此要依核准文件確認材質、鍍層與曝露環境的相容性；螺絲尺寸相同不代表耐久等同。",
+    "optionExplanations": [
+      "木材防腐和防止金屬腐蝕是不同問題。",
+      "正確：按實際藥劑、濕潤曝露及核准五金規格查驗。",
+      "增加長度不能證明腐蝕耐久性。",
+      "含水率不能代替五金與藥劑的相容性評估。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks — Effective Termite Protection for Wood Buildings, hardware with copper-based treatments",
+        "url": "https://www.woodworks.org/wp-content/uploads/wood_solution_paper-Effective-Termite-Protection.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-139",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 139,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "瀝青鋪面溫度與夯壓",
+    "question": "一批熱拌瀝青混合料到場溫度合格，但攤鋪後遇冷風，壓路機進入時已低於本案核准的有效壓實溫度範圍。最適當的處理是什麼？",
+    "options": [
+      "只看卡車到場溫度；壓實階段可直接視為符合。",
+      "只增加冷卻後的壓路機趟數，即可證明一定達到密度。",
+      "以攤鋪層實際溫度及密度查驗，未符合時依核准程序處理，並調整後續攤鋪與滾壓協調。",
+      "往低溫的鋪層大量灑水，就能使混合料恢復原工作性。"
+    ],
+    "answer": 2,
+    "solution": "溫度會影響瀝青黏結材的黏度和粒料能否重新排列。料車到場合格不代表滾壓時仍在有效範圍；離開時間窗口後增加趟數也不能證明密度。應依專案程序評估已攤鋪區段，並查驗成品狀況，而非只憑出貨或到場資料。",
+    "explanation": "溫度會影響瀝青黏結材的黏度和粒料能否重新排列。料車到場合格不代表滾壓時仍在有效範圍；離開時間窗口後增加趟數也不能證明密度。應依專案程序評估已攤鋪區段，並查驗成品狀況，而非只憑出貨或到場資料。",
+    "optionExplanations": [
+      "材料在施工時仍會降溫，到場溫度不等於滾壓工況。",
+      "趟數不能取代實際溫度與密度查驗。",
+      "正確：核對鋪層狀況與實際成品，並改善後續工序。",
+      "灑水沒有提供熱量，不能使已冷混合料回復原工作性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA — Hot Mix Asphalt Pavement Guidelines, compaction control",
+        "url": "https://www.fhwa.dot.gov/construction/reviews/revhma01.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-140",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 140,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋機械接續查驗",
+    "question": "工地使用錐形螺紋機械續接器，核准程序要求施加廠商指定扭矩。接頭已手轉組好且外觀整齊，沒有扭矩查驗紀錄，下一道工序將遮蔽。何者最適當？",
+    "options": [
+      "看不到套筒外露螺紋，就可不做任何指定扭矩檢查。",
+      "拿到鋼筋材證後即可視為每個接頭的工地扭矩已確認。",
+      "用普通工具任意轉到最緊，無須辨識產品設定值。",
+      "依核准產品程序，以適當且可驗證的工具確認安裝扭矩等要求，記錄後再遮蔽。"
+    ],
+    "answer": 3,
+    "solution": "錐形螺紋機械續接器應按核准的產品程序安裝。材料證明、外觀與手轉接合都不能證明已施加指定扭矩；封閉前應查驗及記錄，異常按核准程序處理，不自行超額加扭或推定合格。實際數值取決於指定產品。",
+    "explanation": "錐形螺紋機械續接器應按核准的產品程序安裝。材料證明、外觀與手轉接合都不能證明已施加指定扭矩；封閉前應查驗及記錄，異常按核准程序處理，不自行超額加扭或推定合格。實際數值取決於指定產品。",
+    "optionExplanations": [
+      "外觀可做為查驗的一部分，但不能替代指定扭矩。",
+      "材證只能說明材料，不能證明現場組裝符合要求。",
+      "任意施力可能不足或超過，不能證明合格。",
+      "正確：查驗內容應與指定產品和核准工法一致。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Concrete Reinforcing Steel Institute — Splicing Bars, taper threaded mechanical splices",
+        "url": "https://www.crsi.org/reinforcing-basics/reinforcing-steel/splicing-bars/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];
