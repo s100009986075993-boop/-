@@ -927,7 +927,7 @@
     "id": "98-structure-18",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "當高程不同的鋼梁銲接於同一根H 型鋼柱上時,應如何處理?",
     "options": [
       "增設輔助鋼鈑銲接於鋼柱翼板外側",
@@ -946,7 +946,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -957,13 +957,40 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不同梁高及鋼柱連續板",
+    "explanationSummary": "柱內連續板要對準各梁翼板的傳力高程。",
+    "explanationBatch": "2026-12-07-35",
+    "solution": "鋼梁彎矩在梁柱接頭可化作上下翼板的拉壓力偶。當梁高或標高不同，翼板集中力進入柱的高程也不同。需要設連續板時應按相應翼板高程建立直接傳力路徑，再檢核接合與柱側局部受力。",
+    "optionExplanations": [
+      "只在翼板外加鋼板，不能建立各翼板力傳入柱內的直接路徑。",
+      "交叉加勁與各梁翼板同高的直接傳力方式不同。",
+      "正確：柱內連續板和相應梁翼板同高，可承接翼板集中力。",
+      "加厚腹板與設連續板的補強功能不全相同，不能直接視為可替代。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC 358：鋼梁柱翼板力與連續板補強",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/A358-16W.pdf#page=182"
+      }
+    ]
   },
   {
     "id": "98-structure-19",
@@ -1504,7 +1531,7 @@
     "id": "98-structure-28",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "依據我國鋼結構設計規範之要求,有關鋼結構大樓建築「鋼柱續接」規定之敘述,下列何者錯誤?",
     "options": [
       "鋼柱之續接應採全滲透銲或高強度螺栓接合",
@@ -1523,7 +1550,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國98年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/98-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1534,13 +1561,40 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼柱續接位置與傳力",
+    "explanationSummary": "柱續接不宜以高需求的梁柱接頭作為優先位置。",
+    "explanationBatch": "2026-12-07-35",
+    "solution": "柱續接有兩個問題：接合型式能否傳遞所需內力，以及位置會不會干擾高需求的梁柱接頭。不能只為施工方便在接頭處續接；柱淨高中段可以是題意中的候選位置，但並非每種鋼柱都必須在正中央續接。",
+    "optionExplanations": [
+      "經設計的全滲透銲或高強度螺栓接合，皆可為續接方式。",
+      "錯誤：梁柱接頭負責集中傳力，不是因此而優先選為續接處。",
+      "可比較內力與規範要求，選合宜的受力較小區域。",
+      "中段可能較合宜，但規範、內力及施工條件仍須個別核對。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：鋼骨鋼筋混凝土構造設計規範及解說第8章・鋼骨續接傳力例",
+        "url": "https://www.nlma.gov.tw/uploads/files/81a17efb5ef8039d7c320ff52282ebc0.pdf#page=13"
+      }
+    ]
   },
   {
     "id": "98-structure-29",

@@ -473,7 +473,7 @@
     "id": "112-structure-08",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "一結構如圖所示,上部為一個短柱,底部為兩個面積較小的長柱支撐,中間塗黑部分為剛體, 當頂端受到一外力P 作用時,最頂部的位移為多少?",
     "options": [
       "PL/AE",
@@ -492,7 +492,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -503,7 +503,7 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/112-08.webp",
@@ -515,7 +515,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "串並聯軸向變位",
+    "explanationSummary": "上柱縮短 0.3PL/(AE)，下方兩柱並聯縮短 0.5PL/(AE)。",
+    "explanationBatch": "2026-12-07-35",
+    "solution": "讀圖可知上柱長 0.6L、軸向剛度參數 2AE，承受全部 P，縮短 3PL/(10AE)。下方剛體對稱受力且不轉動，兩根長 L、各為 AE 的柱同沉降，各分 P/2，因此下段縮短 PL/(2AE)。頂端總位移為兩段相加，即 4PL/(5AE)，方向向下。分母請讀為整體 5AE。",
+    "optionExplanations": [
+      "PL/(AE) 不是上段 0.3 與下段 0.5 兩項之和。",
+      "正確：3/10＋1/2＝4/5，上端向下位移。",
+      "3PL/(2AE) 高估變位；下段不可忽略兩根柱共同分載。",
+      "3PL/(5AE) 不等於上、下兩段的變位總和。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare：軸向桿件力—變位關係",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec08.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "112-structure-09",

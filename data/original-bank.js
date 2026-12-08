@@ -14620,5 +14620,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-101",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 101,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拱與支承反力",
+    "question": "一理想對稱三鉸拱的兩拱腳同高，跨度 8 m，跨中拱冠鉸比拱腳高 3 m。只有拱冠施加向下集中力 30 kN，忽略自重。問左拱腳對拱的水平反力大小及方向。",
+    "options": [
+      "20 kN，向右",
+      "20 kN，向左",
+      "15 kN，向右",
+      "40 kN，向右"
+    ],
+    "answer": 0,
+    "solution": "整拱因對稱，兩腳豎向反力各為 15 kN。沿拱冠鉸拆開取左半拱，拱冠鉸的力和拱冠外力對該鉸皆無力矩。以逆時針為正，拱腳水平反力 H 應滿足 3H－15×4＝0，故 H＝20 kN，向右。",
+    "explanation": "整拱因對稱，兩腳豎向反力各為 15 kN。沿拱冠鉸拆開取左半拱，拱冠鉸的力和拱冠外力對該鉸皆無力矩。以逆時針為正，拱腳水平反力 H 應滿足 3H－15×4＝0，故 H＝20 kN，向右。",
+    "optionExplanations": [
+      "正確：左腳向拱跨內側的反力對拱冠產生所需逆時針矩。",
+      "20 kN 的數值正確，但向左是拱對左支承的作用方向。",
+      "15 kN 是豎向反力，不能用作水平反力。",
+      "此數值相當於用全跨 8 m 代替左腳至拱冠的水平距離 4 m。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "密西根大學建築系 Architecture 314｜三鉸拱靜力及水平反力",
+        "url": "https://structures1.tcaup.umich.edu/lectures/Lec13/314F24_13_3H_Arches_Notes.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-102",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 102,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料力學與扭轉",
+    "question": "一均質圓軸長 2.0 m，左右端承受等大反向扭矩 1.2 kN·m。材料剪力模數 G＝80 GPa，截面的極慣性矩 J＝3.0×10⁻⁶ m⁴。忽略端部局部效應，按線彈性圓軸扭轉求兩端相對轉角大小。",
+    "options": [
+      "0.005 rad",
+      "0.010 rad",
+      "0.020 rad",
+      "0.100 rad"
+    ],
+    "answer": 1,
+    "solution": "全段內扭矩大小為 1.2 kN·m，扭轉率為 T/(GJ)，故相對轉角為 TL/(GJ)。將 1.2 kN·m 換成 1,200 N·m、80 GPa 換成 80×10⁹ Pa，得 1,200×2/(80×10⁹×3.0×10⁻⁶)＝0.010 rad。",
+    "explanation": "全段內扭矩大小為 1.2 kN·m，扭轉率為 T/(GJ)，故相對轉角為 TL/(GJ)。將 1.2 kN·m 換成 1,200 N·m、80 GPa 換成 80×10⁹ Pa，得 1,200×2/(80×10⁹×3.0×10⁻⁶)＝0.010 rad。",
+    "optionExplanations": [
+      "0.005 對應每公尺的扭轉率，未乘 2.0 m 軸長。",
+      "正確：用同一單位制代入整段長度，得所求兩端相對轉角。",
+      "平衡的一對端扭矩不是相加成兩倍內扭矩。",
+      "數值比正確結果大十倍，應再核對 GPa 或 J 的次方。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare｜圓軸線彈性扭轉與變形",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/emech8_04.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-103",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 103,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁的變形",
+    "question": "一長 4.0 m 的理想懸臂梁，彎曲剛度 EI＝24,000 kN·m²，全跨均一。只有自由端施加大小 18 kN·m 的力偶；採小變形 Euler–Bernoulli 模型。自由端截面相對於固定端的轉角大小為何？",
+    "options": [
+      "0.00075 rad",
+      "0.0060 rad",
+      "0.0030 rad",
+      "0.0120 rad"
+    ],
+    "answer": 2,
+    "solution": "末端力偶使全跨內彎矩大小為 18 kN·m；採線彈性小變形梁模型，曲率大小為 18/24,000＝0.00075 m⁻¹。固定端轉角為零，積分全段曲率得到自由端轉角，即 0.00075×4＝0.0030 rad。",
+    "explanation": "末端力偶使全跨內彎矩大小為 18 kN·m；採線彈性小變形梁模型，曲率大小為 18/24,000＝0.00075 m⁻¹。固定端轉角為零，積分全段曲率得到自由端轉角，即 0.00075×4＝0.0030 rad。",
+    "optionExplanations": [
+      "0.00075 是曲率數值，單位 m⁻¹，不是全梁轉角。",
+      "0.0060 m 恰為此模型的端點撓度大小，並非轉角。",
+      "正確：用全跨曲率求相對轉角，與固定端零轉角相容。",
+      "使用 L² 會把曲率乘上面積量綱，不能直接得到轉角。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare｜材料力學：梁彎矩、曲率及剛度",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/47d38fd6ffa939a3c349db089066b5cd_lec23.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-104",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 104,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "擋土牆土壓計算",
+    "question": "一座高 6 m 的擋土牆，按簡化模型承受乾燥回填土的主動側壓，深度 z 自牆頂向下，側壓 p＝Kaγz。取 Ka＝1/3、γ＝18 kN/m³，不考慮上載、地下水、牆重和其他力量。每公尺牆長的土壓對牆底所致傾覆矩大小為何？",
+    "options": [
+      "108 kN·m/m",
+      "324 kN·m/m",
+      "432 kN·m/m",
+      "216 kN·m/m"
+    ],
+    "answer": 3,
+    "solution": "牆底側壓為 (1/3)×18×6＝36 kPa；由頂端零壓至牆底最大形成三角形。每公尺牆長的合力為 36×6/2＝108 kN/m，作用線在底部上方 6/3＝2 m，故傾覆矩為 108×2＝216 kN·m/m。",
+    "explanation": "牆底側壓為 (1/3)×18×6＝36 kPa；由頂端零壓至牆底最大形成三角形。每公尺牆長的合力為 36×6/2＝108 kN/m，作用線在底部上方 6/3＝2 m，故傾覆矩為 108×2＝216 kN·m/m。",
+    "optionExplanations": [
+      "108 是合力數值，不是力矩。",
+      "324 使用牆高中點 3 m，錯把三角形分布當成均布載重取形心。",
+      "432 把形心的距牆頂 4 m 錯當成距牆底的力臂。",
+      "正確：三角形合力乘正確的距底部高度 2 m。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA｜擋土構造靜態土壓與側壓分布",
+        "url": "https://www.fhwa.dot.gov/clas/ctip/rockery_design_construction_guidelines/ch_4_recommended.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-105",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 105,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁剪力中心",
+    "question": "一根直線等斷面槽鋼在彈性範圍受橫向力，題設截面剪力中心與形心不重合，彎扭以細長梁簡化分析。只問要使這個外力不額外引入繞梁縱軸的扭矩，作用線應如何配置？",
+    "options": [
+      "通過剪力中心",
+      "只要通過形心就一定可以",
+      "通過翼板的任何一點都可以",
+      "作用線與剪力中心距離越大，越不會產生扭矩"
+    ],
+    "answer": 0,
+    "solution": "剪力中心用於區分橫向力所致的彎曲及扭轉。當力作用線通過剪力中心，對該中心的額外偏心扭矩為零；在不對稱截面上，形心與剪力中心可能不是同一點，不能將兩者互換。",
+    "explanation": "剪力中心用於區分橫向力所致的彎曲及扭轉。當力作用線通過剪力中心，對該中心的額外偏心扭矩為零；在不對稱截面上，形心與剪力中心可能不是同一點，不能將兩者互換。",
+    "optionExplanations": [
+      "正確：剪力中心到橫向力作用線的垂直距離為零，故不產生此偏心矩。",
+      "題設兩點不同，通過形心不保證對剪力中心無力臂。",
+      "位於翼板不代表其作用線通過剪力中心。",
+      "通常須看垂直力臂，距離增加不能避免偏心扭矩。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare Structural Mechanics｜剪力中心與無扭轉條件",
+        "url": "https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/pages/calendar/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-106",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 106,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構局部挫屈",
+    "question": "一根工字形鋼梁有可靠側向及扭轉拘束，題設已排除整根梁的側向扭轉挫屈。但受壓翼板很寬且薄，在梁軸未整體側移的情況下出現局部波浪狀面外變形。何者最合理？",
+    "options": [
+      "整個構件必然已發生歐拉柱整體彎曲挫屈",
+      "這可能是受壓翼板的局部挫屈，應與整體失穩分開判讀",
+      "梁有側向支撐即排除任何板件挫屈，不必檢查寬厚比",
+      "未發生整根梁側移，表示鋼材必已全面張拉斷裂"
+    ],
+    "answer": 1,
+    "solution": "整體側向扭轉挫屈描述整段梁的側移及扭轉；局部挫屈則可先在受壓的薄翼板或薄腹板出現波狀變形，並不要求整根梁先側移。因此整體拘束有效，並不能取代板件幾何與局部穩定檢核。",
+    "explanation": "整體側向扭轉挫屈描述整段梁的側移及扭轉；局部挫屈則可先在受壓的薄翼板或薄腹板出現波狀變形，並不要求整根梁先側移。因此整體拘束有效，並不能取代板件幾何與局部穩定檢核。",
+    "optionExplanations": [
+      "題設問題集中在翼板，不是整支細長受壓柱的整體彎曲模式。",
+      "正確：變形位置及型態和板件局部挫屈相符。",
+      "整體側向拘束與薄板局部穩定是不同事項。",
+      "題設描述的是受壓板件變形，不能據此推論全截面拉斷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC 研究工作小組｜鋼構截面板件局部挫屈與寬厚比",
+        "url": "https://www.aisc.org/media/a0jdm5pv/localbuckling-limits-report_aisc_adhoctg.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-107",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 107,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼與混凝土合成梁",
+    "question": "某辦公樓的鋼梁與混凝土樓板設計為合成梁，圖上在上翼板設有帶頭剪力釘，澆置後埋入樓板。只比較合成彎曲時該接合的主要功能，下列何者最適當？",
+    "options": [
+      "只作樓板澆置前的臨時厚度標記",
+      "只負擔樓板與梁間的正常垂直承壓，沿梁方向不必傳力",
+      "傳遞梁板交界面的縱向剪力，限制相對滑移並使兩者共同受力",
+      "以剪力釘取代鋼梁腹板及樓板全部鋼筋"
+    ],
+    "answer": 2,
+    "solution": "合成梁彎曲時，鋼梁與混凝土板在接面須互相傳遞沿梁長方向的力，否則兩者會依各自變形而相對滑移。剪力釘提供接面剪力傳遞機制，使梁板可按設計共同參與彎曲承載。",
+    "explanation": "合成梁彎曲時，鋼梁與混凝土板在接面須互相傳遞沿梁長方向的力，否則兩者會依各自變形而相對滑移。剪力釘提供接面剪力傳遞機制，使梁板可按設計共同參與彎曲承載。",
+    "optionExplanations": [
+      "剪力釘是永久傳力件，不只是施工標記。",
+      "單靠垂直接觸壓力不能證明具備設計所需縱向剪力傳遞。",
+      "正確：說明縱向接面剪力及控制相對滑移的合成作用。",
+      "剪力釘沒有取代梁腹板或樓板鋼筋的功能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA｜鋼梁與混凝土板合成作用及接面剪力釘",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/nhi16016.pdf#page=141"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-108",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 108,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板水平力分配",
+    "question": "某長形矩形屋蓋，理想化為充分柔性樓板，面上慣性力分布均勻，直接把側向作用傳給兩條平行牆線。兩條牆線的幾何分擔面積相同，側向剛度卻不同；不考慮其他力線、扭轉或非線性。依柔性樓板的分擔面積法，何者正確？",
+    "options": [
+      "一定按兩條牆線的側向剛度比例分配，而與面積無關",
+      "較柔的牆線承擔整個樓板力，較剛的牆線無反力",
+      "慣性力均勻表示每條牆線都要承受全樓板力",
+      "按各牆線的分擔面積分配；在題設分擔面積相同時，兩者設計分配力相同"
+    ],
+    "answer": 3,
+    "solution": "理想柔性樓板不強制所有抗側線隨樓板一起作相同平移，題設採分擔面積法，用各牆線對應的面積及均勻面力求其分力。兩個分擔面積相等，設計分配力相同；此結果不表示牆線變形也相同。",
+    "explanation": "理想柔性樓板不強制所有抗側線隨樓板一起作相同平移，題設採分擔面積法，用各牆線對應的面積及均勻面力求其分力。兩個分擔面積相等，設計分配力相同；此結果不表示牆線變形也相同。",
+    "optionExplanations": [
+      "按牆線剛度比例是另一種兼容條件下的方式，不是題設指定方法。",
+      "剛度較低不意味著獨自承擔所有面力。",
+      "對各牆分配整體總力會重複計算慣性作用。",
+      "正確：分配力相同源於面力及分擔面積相同，不要求同樣側移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 FEMA NEHRP｜柔性與剛性樓板的側力分配",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_earthquakes_2015-nehrp-provisions-volume-ii--part-3-resource-papers-p-1050-2.pdf#page=57"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];

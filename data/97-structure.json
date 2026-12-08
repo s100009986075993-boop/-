@@ -1316,7 +1316,7 @@
     "id": "97-structure-29",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "結構動力與耐震",
+    "chapter": "結構系統",
     "question": "依我國之建築技術規則或規範,地震靜力分析時,下列何者,其用途係數(Occupancy Importance Factor) I=1.5 ?",
     "options": [
       "活動中心",
@@ -1329,7 +1329,7 @@
       2
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "民國97年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/97-structure/q-29.png",
     "sourcePage": 4,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1338,13 +1338,40 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震用途係數與救災醫院",
+    "explanationSummary": "題列以震後須維持救災功能的醫院作為 I＝1.5 的代表。",
+    "explanationBatch": "2026-12-07-35",
+    "solution": "用途係數按震後機能與用途風險分類，不是看是否位於地下或名稱上有「醫院」。規範 §2.8 將符合條件的教學、區域、公立或政府指定醫院列為第一類；解說另說明急救功能及手術設備。題幹簡稱醫院，在本題選 C，實案要核對功能與適用版本。",
+    "optionExplanations": [
+      "活動中心可能是人群聚集場所，但不能只憑名稱採 1.5。",
+      "地下街不能因位於地下或人多而直接歸入第一類。",
+      "正確：題意以震後仍須維持急救機能的醫院代表第一類。",
+      "殯儀館不因名稱而列入震後救災所需的第一類。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：耐震設計規範及解說§2.8用途係數",
+        "url": "https://www.nlma.gov.tw/uploads/files/26e22debb8e2339ac04e410f8fa49b44.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "97-structure-30",
@@ -1405,7 +1432,7 @@
     "id": "97-structure-31",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "結構動力與耐震",
+    "chapter": "結構系統",
     "question": "下列有關耐震設計基本原則之敘述何者不正確?",
     "options": [
       "中小度地震時保持彈性限度內,地震後結構體沒有任何損壞",
@@ -1418,7 +1445,7 @@
       1
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "民國97年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/97-structure/q-31.png",
     "sourcePage": 4,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1427,13 +1454,40 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三種地震水準及性能目標",
+    "explanationSummary": "中小度地震須維持彈性；避免提前降伏的要求可能控制高韌性系統。",
+    "explanationBatch": "2026-12-07-35",
+    "solution": "中小度地震的目標是避免結構先降伏；設計地震可容許塑性變形，但不得超過容許韌性；最大考量地震要求避免崩塌，可利用系統的韌性容量。高韌性系統在較大地震設計可用較大力折減，所以中小度地震保持彈性的下限反而可能決定其設計。",
+    "optionExplanations": [
+      "中小度地震宜保持結構體彈性，對應題列目標。",
+      "錯誤：將規範解說常見的控制情形寫反；各種韌性系統都要滿足此水準。",
+      "設計地震可進入塑性，但仍須控制韌性需求。",
+      "最大考量地震以防止崩塌為目標。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：耐震設計規範及解說第1章設計目標",
+        "url": "https://www.nlma.gov.tw/uploads/files/aecbe2d5916554a9631bacbc69b0f1b7.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "97-structure-32",

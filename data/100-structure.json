@@ -754,7 +754,7 @@
     "id": "100-structure-14",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "有關鋼筋混凝土耐震設計的敘述,下列何者不正確?",
     "options": [
       "靜不定度數愈高,其安全性愈佳",
@@ -773,7 +773,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國100年歷屆考題，按當年官方答案解讀；所附國土署耐震規範與沿革供核對相應條件。現行案件不得直接套用舊題。",
     "image": "assets/100-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -784,13 +784,40 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "強柱弱梁及塑鉸機制",
+    "explanationSummary": "韌性構架以梁端優先發展非彈性變形，避免柱先破壞形成層機構。",
+    "explanationBatch": "2026-12-07-35",
+    "solution": "強柱弱梁比較的是梁柱接頭兩側構件抗彎強度，不是直接比構件尺寸。若同層柱上下端先形成塑鉸，可能形成層機構；若在預計的梁端區域降伏，並有適當剪力設計和圍束細部，則可藉反覆轉動耗能。",
+    "optionExplanations": [
+      "替代傳力路徑有利，但靜不定度並非安全性的唯一判準。",
+      "設置符合規定的箍筋有助圍束與塑鉸變形能力。",
+      "錯誤：強梁弱柱顛倒了 RC 韌性構架的容量設計原則。",
+      "預定部位的塑鉸可耗能，不是讓接頭核心剪壞。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築技術規則建築構造編第410、411條",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6174"
+      }
+    ]
   },
   {
     "id": "100-structure-15",

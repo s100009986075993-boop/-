@@ -1223,7 +1223,7 @@
     "id": "99-structure-25",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "下列何者不屬於建築法規定之建築物主要構造,但在評估結構耐震性能時,應考慮其對結構行為之影響?",
     "options": [
       "樓版",
@@ -1242,7 +1242,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1252,13 +1252,44 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "窗台牆及短柱效應",
+    "explanationSummary": "窗台不在主要構造清單，卻可能限制柱的側向變形。",
+    "explanationBatch": "2026-12-07-35",
+    "solution": "《建築法》第8條明列樓板和基礎為主要構造。當剛性窗台牆緊貼柱身，它會約束部分柱高，使層間位移主要由剩餘短柱段承擔，造成較大剪力需求。判斷要看有無實際接觸或足夠間隙，不可只依結構物名稱。",
+    "optionExplanations": [
+      "樓板屬主要構造，不符合題目前半。",
+      "正確：窗台不是第8條主要構造，但可能造成短柱效應。",
+      "天花板仍須考慮自身耐震固定，並非題列造成主結構短柱的來源。",
+      "基礎是第8條所列主要構造。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：窗台與短柱效應評估",
+        "url": "https://www.nlma.gov.tw/uploads/files/bb3513524dfc5cef717bccfde6c41666.pdf#page=38"
+      },
+      {
+        "title": "全國法規資料庫：建築法第8條主要構造",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=8"
+      }
+    ]
   },
   {
     "id": "99-structure-26",
@@ -1727,7 +1758,7 @@
     "id": "99-structure-33",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "有關鋼筋混凝土結構之敘述,下列何者錯誤?",
     "options": [
       "剪力鋼筋一定要繞過主筋",
@@ -1746,7 +1777,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1756,13 +1787,40 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混凝土鹼性及鋼筋保護",
+    "explanationSummary": "水泥混凝土的孔隙液通常呈高鹼性，不是酸性。",
+    "explanationBatch": "2026-12-07-35",
+    "solution": "水泥水化使混凝土孔隙液維持高 pH，促成鋼筋表面鈍化；碳化會降低 pH，並非表示未劣化的混凝土是酸性。其他選項按一般梁箍筋與柱搭接、竹節筋的考點判讀；現行細部仍須核對材料與構件用途，例如光面螺箍筋另有用途例外。",
+    "optionExplanations": [
+      "一般梁箍筋需妥善環繞並錨定於主筋配置，不能套到所有剪力鋼筋型式。",
+      "錯誤：正常混凝土孔隙液呈鹼性，非酸性。",
+      "柱主筋搭接宜避開預期塑鉸及高需求區，按耐震細部規定辦理。",
+      "依題意一般受力主筋用竹節筋；勿把措辭解成包含光面螺箍筋在內的全面禁止。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國聯邦公路管理局：混凝土鹼性與鋼筋腐蝕",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/98088/history.cfm"
+      }
+    ]
   },
   {
     "id": "99-structure-34",
