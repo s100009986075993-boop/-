@@ -19261,5 +19261,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-117",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 117,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土配比與膠結料",
+    "question": "核准試拌每立方公尺膠結料總量為360 kg，其中飛灰按膠結料總質量取代水泥25%，其餘膠結料只有水泥。有效拌和水為162 kg。投料與水膠比的正確組合為何？",
+    "options": [
+      "水泥270 kg、飛灰90 kg，水膠比0.45",
+      "水泥360 kg、飛灰90 kg，水膠比0.36",
+      "水泥270 kg、飛灰90 kg，水膠比0.60",
+      "水泥288 kg、飛灰72 kg，水膠比0.45"
+    ],
+    "answer": 0,
+    "solution": "題設的百分比以全部膠結料為基準，因此飛灰為360×0.25＝90 kg，水泥為360−90＝270 kg。水膠比的分母包含這兩種核准膠結料，故162÷360＝0.45。飛灰是替代部分水泥，不是外加到原膠結料總量上。",
+    "explanation": "題設的百分比以全部膠結料為基準，因此飛灰為360×0.25＝90 kg，水泥為360−90＝270 kg。水膠比的分母包含這兩種核准膠結料，故162÷360＝0.45。飛灰是替代部分水泥，不是外加到原膠結料總量上。",
+    "optionExplanations": [
+      "正確：飛灰佔總膠結料四分之一，水膠比分母為360 kg。",
+      "把替代誤成外加，造成總量達450 kg。",
+      "0.60是162除以單獨水泥270，與水膠比定義不合。",
+      "72 kg只佔360 kg的20%，不符合指定的25%。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Fly Ash in Portland Cement Concrete",
+        "url": "https://www.fhwa.dot.gov/Pavement/recycling/fach03.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-118",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 118,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "巨積混凝土溫控",
+    "question": "一厚筏基的核准溫控計畫規定，中心測點不得高於70°C，且中心與表面同時間的溫差不得超過20°C。某時中心66°C，表面41°C。只評估這筆讀值，何者正確？",
+    "options": [
+      "兩項均合格，因中心不超過70°C。",
+      "中心溫度合格，但中心與表面溫差超限5°C。",
+      "中心溫度超限4°C，溫差合格。",
+      "兩項均不合格，因二者平均超過20°C。"
+    ],
+    "answer": 1,
+    "solution": "中心66°C距上限70°C尚有4°C，這一項合格。但同時間中心減表面為66−41＝25°C，高於溫差限值20°C達5°C。兩項必須分開核對：最高溫與內外溫差控制處理的風險並不相同；本題上限取自虛構專案。",
+    "explanation": "中心66°C距上限70°C尚有4°C，這一項合格。但同時間中心減表面為66−41＝25°C，高於溫差限值20°C達5°C。兩項必須分開核對：最高溫與內外溫差控制處理的風險並不相同；本題上限取自虛構專案。",
+    "optionExplanations": [
+      "只核對最高溫，遺漏控制熱裂風險的內外溫差。",
+      "正確：分開核對讀值上限與溫差上限。",
+      "4°C是中心溫度低於上限的差，不是超限。",
+      "20°C是中心與表面的差值限制，不是兩者平均的上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ACI｜Temperature Limits for Mass Concrete",
+        "url": "https://www.concrete.org/frequentlyaskedquestions/faqid/889.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-119",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 119,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工污染防治",
+    "question": "戶外混凝土澆置完成後，預拌車需清洗溜槽。旁邊有雨水集水口，排放去向為公共雨水系統；現場已有完好的指定洗車廢水收集設施。針對含水泥漿的清洗液及固體，下列何者合理？",
+    "options": [
+      "通過雨水口格柵即可排放，由格柵去除水泥漿。",
+      "倒在碎石回填上，讓清洗水和細料自然進入土層。",
+      "在核准的防漏收集設施內清洗，集中保留廢水與固體，再依工程廢棄物程序處理。",
+      "用大量自來水稀釋後即可排入雨水系統，無須收集固體。"
+    ],
+    "answer": 2,
+    "solution": "混凝土清洗液可含高鹼性水及細懸浮物，雨水格柵不會降低鹼性或去除細料。將泥水及固體在源頭導入防漏的指定收集設施，可避免滲入地面或透過雨水管輸送到下游。後續按核准措施處理或回收，不能以稀釋代替管制。",
+    "explanation": "混凝土清洗液可含高鹼性水及細懸浮物，雨水格柵不會降低鹼性或去除細料。將泥水及固體在源頭導入防漏的指定收集設施，可避免滲入地面或透過雨水管輸送到下游。後續按核准措施處理或回收，不能以稀釋代替管制。",
+    "optionExplanations": [
+      "格柵只能攔截部分粗物，不能去除強鹼清洗液與細水泥顆粒。",
+      "碎石不是廢水容器，易把污染帶向土層。",
+      "正確：從源頭集中收集固體和液體並防漏。",
+      "稀釋未回收污染物，不能自行推定可以排入雨水系統。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. EPA｜Stormwater BMP: Concrete Washout",
+        "url": "https://www.epa.gov/sites/default/files/2015-11/documents/concretewashout.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-120",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 120,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工衛生與粉塵控制",
+    "question": "室內改修用切割機切割含結晶型二氧化矽的混凝土。承包商想改採與設備相容的濕式抑塵工法；試作時，一段切割期間刀口供水中斷。只問粉塵控制，哪個處置最合理？",
+    "options": [
+      "刀口起初有水就足夠，之後無水仍屬同等濕切。",
+      "關閉施工區通風，讓可見粉塵留在室內沉降。",
+      "切完立即用壓縮空氣吹乾泥漿，取代粉塵控制。",
+      "停止未受控切割，依核准程序恢復刀口持續適量供水，並妥善處理泥漿及其他暴露控制。"
+    ],
+    "answer": 3,
+    "solution": "濕切是在粉塵產生處持續送水抑制揚塵，並非開工前一次灑濕。供水中斷可能使可吸入粉塵重新升高，應先復原控制，再依施工場所要求管理泥漿與其餘防護措施。濕切也不能直接證明任何作業均無暴露。",
+    "explanation": "濕切是在粉塵產生處持續送水抑制揚塵，並非開工前一次灑濕。供水中斷可能使可吸入粉塵重新升高，應先復原控制，再依施工場所要求管理泥漿與其餘防護措施。濕切也不能直接證明任何作業均無暴露。",
+    "optionExplanations": [
+      "已濕過的材料不能補償後續刀口乾切。",
+      "切斷通風不能消除粉塵來源，也可能增加室內暴露。",
+      "吹氣可使細料再次進入空氣，不能補救切割時的暴露。",
+      "正確：恢復源頭抑制，並處理切割中與切割後的風險。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. OSHA｜Respirable Crystalline Silica: Wet-Method Controls",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1153"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-121",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 121,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "模板與澆置前查驗",
+    "question": "核准施工規格允許在模板接觸面使用指定脫模劑，但不得沾到鋼筋。施工班於鋼筋綁紮後噴塗，部分鋼筋可見新鮮油膜。澆置前哪項處理符合目的？",
+    "options": [
+      "先依核准程序去除鋼筋上的污染並複查，再保有模板所需的適當薄膜。",
+      "補噴少量脫模劑，把鋼筋全數均勻覆蓋。",
+      "鋼筋是帶肋鋼筋，故依靠肋形即可跳過污染查驗。",
+      "立即澆置，假設水泥漿一定能洗掉油膜。"
+    ],
+    "answer": 0,
+    "solution": "脫模劑的用途是讓模板與混凝土容易分離，不是為鋼筋表面形成隔離層。規格要求避免接觸鋼筋，已沾污時應採核准方法清除並檢查合格，再進入不可逆的澆置。後續施作也應避免過量或飛濺造成重複污染。",
+    "explanation": "脫模劑的用途是讓模板與混凝土容易分離，不是為鋼筋表面形成隔離層。規格要求避免接觸鋼筋，已沾污時應採核准方法清除並檢查合格，再進入不可逆的澆置。後續施作也應避免過量或飛濺造成重複污染。",
+    "optionExplanations": [
+      "正確：模板面需脫模，鋼筋須保有潔淨的界面，兩處要求不同。",
+      "均勻覆油擴大污染，不符合鋼筋不得沾染的要求。",
+      "帶肋不代表可忽略界面品質及核准規格。",
+      "不能把澆置當成清理工序，事後很難查證已包覆的鋼筋表面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "U.S. DoD UFGS 03 30 00｜Cast-in-Place Concrete, Form Release Agent",
+        "url": "https://stg.wbdg.org/FFC/DOD/UFGS/UFGS%2003%2030%2000.pdf#page=60"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-122",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 122,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "配筋砌體與材料分工",
+    "question": "一面砌塊承重牆按圖在指定直孔中配置鋼筋及專用灌漿料。供貨延誤，工班打算以相同水泥品牌的砌築砂漿原配比取代孔內灌漿，理由是砂漿也能把砌塊黏住。何者最適當？",
+    "options": [
+      "只要水泥品牌相同，灰縫砂漿可直接取代灌漿，不必審查。",
+      "兩者用途及施工性不同，不能把砌築砂漿直接視為能充滿指定孔並包裹鋼筋的核准灌漿料。",
+      "只要把砂漿灌到孔口看得到，就可證明孔底與鋼筋周圍填實。",
+      "增厚牆面灰縫即可代替孔內的灌漿與鋼筋接合功能。"
+    ],
+    "answer": 1,
+    "solution": "砌築砂漿主要在砌塊之間黏結並形成灰縫。灌漿料必須按選定的方式填實指定孔腔和鋼筋周圍，使鋼筋與砌體形成設計所需的作用。品牌相同或孔口出現材料，不足以證明配比、流動及整段填充符合要求。",
+    "explanation": "砌築砂漿主要在砌塊之間黏結並形成灰縫。灌漿料必須按選定的方式填實指定孔腔和鋼筋周圍，使鋼筋與砌體形成設計所需的作用。品牌相同或孔口出現材料，不足以證明配比、流動及整段填充符合要求。",
+    "optionExplanations": [
+      "同品牌並不等於配比、工作性及用途相同。",
+      "正確：先辨認不同功能，再依核准材料及施工工法確認。",
+      "孔口出現材料不能證明下方無架橋或未填實區。",
+      "外部接縫不能替代配筋孔腔對鋼筋的包覆和傳力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "CMHA｜Concrete Masonry Construction: Mortar and Grout",
+        "url": "https://www.cmha.org/resource/tek-03-08a/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-123",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 123,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "土方回填與含水控制",
+    "question": "在試驗已建立核准夯實控制範圍的均質填料區，降雨後該層實測含水率超過本案可施工上限。題設排除其他地盤因素，且下道工程要求夯實合格。此時哪個處理合適？",
+    "options": [
+      "立即覆蓋下一層，假設下層會自行達到夯實要求。",
+      "再均勻噴水，讓已過濕的填料更容易達核准含水範圍。",
+      "用核准方式翻鬆曝乾或調整後重測含水，再按規定夯實與確認密度。",
+      "改用更重的機具一次通過，便無須檢查含水與密度。"
+    ],
+    "answer": 2,
+    "solution": "特定土料的最佳夯實效果受含水量與夯實能量共同影響。雨後超過核准含水範圍時，應用允許的翻鬆曝乾或其他調濕方法，確認進入控制範圍後按核准程序夯實，最後用現地密度等查驗證明成品達標。",
+    "explanation": "特定土料的最佳夯實效果受含水量與夯實能量共同影響。雨後超過核准含水範圍時，應用允許的翻鬆曝乾或其他調濕方法，確認進入控制範圍後按核准程序夯實，最後用現地密度等查驗證明成品達標。",
+    "optionExplanations": [
+      "覆蓋前未解決超限問題，也讓不合格層難以處理及查驗。",
+      "加水適用於過乾情形，已過濕再加水會遠離目標。",
+      "正確：先調整土料狀態，再驗證夯實成效。",
+      "更重機具不能代替含水控制及規定的密度驗證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Construction Program Management and Inspection Guide: Earthwork",
+        "url": "https://www.fhwa.dot.gov/construction/cpmi04b8.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-124",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 124,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防火乾式隔牆與組件查驗",
+    "question": "管道間的核准防火隔牆組件要求同一側雙層石膏板的內外層接縫錯開。查驗發現板材型號、厚度和螺絲配置均相符，但內外層接縫成一直線重合。何者合理？",
+    "options": [
+      "相同總厚度即可，接縫位置不屬組件查驗。",
+      "把外層接縫批得較平整，便可假定與核准錯縫組件等效。",
+      "全部封完再拍外觀照片，即可證明內外層錯縫。",
+      "應依核准組件更正接縫配置或提交可證明的核准替代，不可只據板材總厚度判定合格。"
+    ],
+    "answer": 3,
+    "solution": "防火性能對應完整組件及其細部，不是板材單品或厚度總和。本案錯縫使一層的板縫不與另一層形成對齊的局部弱線；接縫重合即與核准構造不符，宜在遮蔽前依組件細部修正並確認，不能逕行宣稱原有性能仍成立。",
+    "explanation": "防火性能對應完整組件及其細部，不是板材單品或厚度總和。本案錯縫使一層的板縫不與另一層形成對齊的局部弱線；接縫重合即與核准構造不符，宜在遮蔽前依組件細部修正並確認，不能逕行宣稱原有性能仍成立。",
+    "optionExplanations": [
+      "整體組件含板縫配置，厚度相同不能取代細部驗證。",
+      "表面平整是外觀，不能證明錯縫組件的性能。",
+      "外側外觀不能顯示已被遮蔽的底層接縫。",
+      "正確：以核准細部或經核准替代作為施工查驗依據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-08",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "USG Shaft & Stair Wall Systems Evaluation Report｜Staggered Joints",
+        "url": "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/usg-shaft-and-airwall-system-pei-evaluation-sheet-en-AER09038.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]
