@@ -218,7 +218,7 @@
     "id": "107-law-06",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "政府採購法所稱之統包,指將工程或財物採購中那些項目,併於同一採購契約辦理招標?",
     "options": [
       "設計與監造",
@@ -238,7 +238,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國107年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/107-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -249,19 +249,46 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "統包定義與工程整合範圍",
+    "explanationSummary": "統包把設計和施工、供應或安裝放入同一採購契約，非設計與監造的組合。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國107年考題，依政府採購法第24條第2項。機關基於效率與品質可以採統包；它把工程或財物採購中的設計，和施工、供應、安裝或一定期間的維修等事項併入同一契約招標。選項 B 同時具備設計與實現設施的工作；D 的監造不是此定義中的設計替代。現行第24條的同契約與工作組合原則一致。",
+    "optionExplanations": [
+      "設計與監造是常見技術服務組合，沒有把施工、供應或安裝等併進去。",
+      "正確列出設計及施工、供應、安裝等可整合工作。",
+      "施工與維修僅列執行端，少了題目要考的設計整合。",
+      "監造加施工缺少設計，也混淆監督與施作角色。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第24條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=24"
+      }
+    ]
   },
   {
     "id": "107-law-07",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法規定,有關政府工程採購驗收,下列敘述何者錯誤?",
     "options": [
       "採購之主驗人為承辦採購單位之主辦人員",
@@ -281,7 +308,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國107年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/107-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -292,13 +319,40 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "採購驗收的權責分隔",
+    "explanationSummary": "承辦採購單位的人員不得擔任所辦採購的主驗人。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國107年考題，依政府採購法第71至73條。第71條要求工程採購限期驗收，機關首長或授權者指派適當人員主驗，承辦採購單位人員不得為所辦採購的主驗人或樣品材料檢驗人。第72條允許必要時對隱蔽部分拆驗或化驗；第73條區分驗收與監驗人員的簽認。A 把應隔離的承辦與主驗角色合為一人，與本題規則相反；現行仍同。",
+    "optionExplanations": [
+      "這正是法條禁止兼任的角色。",
+      "必要時為看清隱蔽施工內容，可以拆驗或化驗。",
+      "工程採購依法須在規定期限內辦理驗收。",
+      "完畢後驗收與監驗角色分別簽認，不是由承辦人一人取代。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第71至73條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "107-law-08",
@@ -422,7 +476,7 @@
     "id": "107-law-10",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法及相關規定,有關選擇性招標之敘述,下列何者錯誤?",
     "options": [
       "選擇性招標得預先辦理資格審查,建立合格廠商名單",
@@ -442,7 +496,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國107年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/107-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -453,13 +507,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "選擇性招標的合格廠商名單",
+    "explanationSummary": "常態名單對經常性採購須有六家以上；逾一年就須逐年公告，非逾三年。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國107年考題，政府採購法第20條列得採選擇性招標的情形，第21條允許預審建名單；特定個案應邀請所有合格者，經常性採購原則建六家以上。施行細則第20條另規定，有效期逾一年者就要逐年公告辦理資格審查並檢討名單。D 的家數沒錯，但把一年改成三年，整項因此錯。現行條件同此判讀。",
+    "optionExplanations": [
+      "選擇性招標可先辦資格審查建名單。",
+      "投標文件審查須費時長久是法定適用情形。",
+      "特定個案預審後，應邀請所有符合資格者。",
+      "六家門檻正確，但逐年公告在有效期逾一年即觸發。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第20、21條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法施行細則第20條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030058&flno=20"
+      }
+    ]
   },
   {
     "id": "107-law-11",
@@ -3182,7 +3267,7 @@
     "id": "107-law-64",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築物依建築法得「勒令停工」之情況,不包含下列何者?",
     "options": [
       "妨礙都市計畫或區域計畫者",
@@ -3202,7 +3287,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國107年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/107-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3213,13 +3298,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工中勒令停工的法定事由",
+    "explanationSummary": "用工比例不是建築法第58條所列的建築工程停工事由。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國107年考題，依建築法第58條。主管建築機關於施工中認有法定情事，依該條書面通知勒令停工或修改；如妨礙都市或區域計畫，主要構造、位置、高度或面積與核定圖樣及說明不符，這兩類是直接列舉。逾期未申請展期者，先依第53條判斷建照效力；若在失效後仍施工，得按第58條第7款處理，並非第58條另外列有字面相同的一款。C 的僱用本國勞工比例不在本條；這不等於用工永遠不受其他法規或契約約束。現行條文對各選項的判讀相同。",
+    "optionExplanations": [
+      "妨礙都市或區域計畫是列舉情形。",
+      "主要構造與核定圖樣說明不符是列舉情形。",
+      "用工比例不是第58條停工事由，故本題選 C。",
+      "須合讀第53條及第58條第7款：執照失效後仍施工，屬違反建築法的施工。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第58條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=58"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第53條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=53"
+      }
+    ]
   },
   {
     "id": "107-law-65",

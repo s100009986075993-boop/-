@@ -3046,7 +3046,7 @@
     "id": "113-law-48",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "依國土計畫法規定,國土計畫中央主管機關應設置國土永續發展基金,下列何者屬基金來源之一?",
     "options": [
       "使用許可案件所收取之國土影響費",
@@ -3066,7 +3066,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年歷屆題；答案按當年度適用條文與考選部最終答案。 考試版本為民國109年4月21日修正；現行差異與過渡適用請見解析。",
     "image": "assets/113-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3077,13 +3077,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "國土永續發展基金的法定收入",
+    "explanationSummary": "基金孳息列在來源中；使用許可收的是國土保育費。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "依民國113年考試適用的國土計畫法第44條第1項，基金來源包括國土保育費、政府預算移撥、依法附徵的水電費用、罰鍰按比例提撥、捐贈、基金孳息等。迷惑點是把費目換成近似名稱或自行加入未列收入。114年修法未改第44條。",
+    "optionExplanations": [
+      "使用許可案件對應的是國土保育費，並非本項所稱費目。",
+      "工程受益費不是本條明列來源。",
+      "基金孳息列在第7款。",
+      "條文列違規罰鍰按比率提撥，不是土地增值稅提撥。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜國土計畫法第44條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=44"
+      },
+      {
+        "title": "臺北市法規查詢系統｜考試時國土計畫法版本（109.04.21）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      }
+    ]
   },
   {
     "id": "113-law-49",
@@ -3132,7 +3163,7 @@
     "id": "113-law-50",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "依國土計畫法規定,國土復育計畫之擬定及定期檢討,下列何者正確?",
     "options": [
       "國土復育促進地區經劃定者應以保育和適度開發行為及設施之設置兩者併行為原則",
@@ -3152,7 +3183,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年歷屆題；答案按當年度適用條文與考選部最終答案。 考試版本為民國109年4月21日修正；現行差異與過渡適用請見解析。",
     "image": "assets/113-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3163,13 +3194,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "國土復育計畫的核定與變更",
+    "explanationSummary": "核定與變更的對象不同；實施後每5年通盤檢討。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "依民國113年考試適用的國土計畫法第36條，復育促進地區以保育及禁止開發行為、設施設置為原則。劃定機關擬訂復育計畫，送中央目的事業主管機關核定。核定實施後每5年通盤檢討；必要時得隨時報行政院核准變更。114年修法未改本條。",
+    "optionExplanations": [
+      "條文以保育與禁止開發為原則，不是把適度開發與保育並列。",
+      "須報中央目的事業主管機關，不是泛指國土計畫中央主管機關。",
+      "每5年通盤檢討是條文明定。",
+      "變更須報行政院核准，不是一律報原核定機關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜國土計畫法第36條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=36"
+      },
+      {
+        "title": "臺北市法規查詢系統｜考試時國土計畫法版本（109.04.21）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      }
+    ]
   },
   {
     "id": "113-law-51",
@@ -3261,7 +3323,7 @@
     "id": "113-law-53",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "下列何者是直轄市、縣(市)國土計畫審議會應辦理事項?",
     "options": [
       "國土復育促進地區之劃定及擬訂復育計畫之審議",
@@ -3281,7 +3343,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年歷屆題；答案按當年度適用條文與考選部最終答案。 考試版本為民國109年4月21日修正；現行差異與過渡適用請見解析。 民國114年1月20日修正第7條，題目依修法前版本。",
     "image": "assets/113-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3292,13 +3354,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地方國土計畫審議會的權責",
+    "explanationSummary": "地方審議農業及城鄉發展的一般許可，保育或海洋資源分區另由中央審議。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "依民國113年考試適用的國土計畫法第7條第3項第2款，地方審議會審議農業、城鄉發展地區的一般使用許可、變更及廢止。114年修正第7條，對第24條第3項但書案件的中央審議權責作明文補充，不改這題 D 的選擇。第35、36條另有國土復育促進地區與復育計畫程序，不能與使用許可互換。",
+    "optionExplanations": [
+      "國土復育劃定及計畫有專章權責，不是地方審議會本題的法列工作。",
+      "國土保育地區的許可審議屬中央。",
+      "海洋資源地區同樣由中央審議。",
+      "農業發展地區的一般許可、變更、廢止屬地方審議會。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜國土計畫法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=7"
+      },
+      {
+        "title": "臺北市法規查詢系統｜考試時國土計畫法版本（109.04.21）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      }
+    ]
   },
   {
     "id": "113-law-54",

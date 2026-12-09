@@ -30464,7 +30464,7 @@
     "id": "105-law-18",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築法之適用範圍不包括下列何者?",
     "options": [
       "實施都市計畫地區",
@@ -30484,7 +30484,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/105-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -30495,13 +30495,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築法的地域及建物適用範圍",
+    "explanationSummary": "條文用「區域計畫」，沒有「實施綜合計畫地區」這項。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國105年考題，依建築法第3條。第1項列實施都市計畫地區、實施區域計畫地區及經內政部指定地區；第2項把本法對供公眾使用及公有建築物之建造與使用的規定，延伸至前列以外地區。因此選項唯一誤列「綜合計畫」者是 B。現行條文這兩項用語仍同；個案管理程序另外查適用的土地計畫與建築管理辦法。",
+    "optionExplanations": [
+      "都市計畫地區是第1項第1款。",
+      "這不是法列地區，正確名稱是實施區域計畫地區。",
+      "經內政部指定地區是第1項第3款。",
+      "這是第2項的建物類型延伸，雖非地域名稱仍在適用範圍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=3"
+      }
+    ]
   },
   {
     "id": "105-law-19",
@@ -30667,7 +30694,7 @@
     "id": "105-law-22",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法第13 條之規定,建築物中部分專業工程之設計與監造,應由承辦建築師交由依法登記開業之專業工業技師負責辦理,下列何者正確?",
     "options": [
       "景觀照明與水土保持工程",
@@ -30687,7 +30714,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -30698,13 +30725,48 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "專業設備工程委由技師辦理",
+    "explanationSummary": "考的是同一選項的兩個項目都成立，電力及中央空調皆是明確設備例。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國105年考題，建築法第13條由建築師原則負責設計與監造，但結構與設備等專業工程，除五層以下且非供公眾使用者外，應交依法登記開業專業工業技師辦理，建築師負連帶責任。第10條將敷設於建築物的電力、空氣調節列為設備；主管機關對電力與中央系統空調的既有解釋亦確認其適用。不要把給技師簽證的範圍擴大成一切景觀、植栽、視聽或水保項目一律適用第13條。",
+    "optionExplanations": [
+      "不能用第13條把景觀照明和水土保持視為這組必由該條專業工業技師辦理的項目；水保另有專法。",
+      "電力與中央空調皆是明列的建築物設備，亦有主管機關解釋。",
+      "結構是明列項目，但不能由此推論該組另一項的音響設備必同樣交辦。",
+      "消防是法列設備類型，但庭園植栽並非同一法定專業設備項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第10、13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      },
+      {
+        "title": "國土管理署｜電力設備圖說專業簽證解釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/9668"
+      },
+      {
+        "title": "國土管理署｜中央空調專業簽證解釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/9670"
+      }
+    ]
   },
   {
     "id": "105-law-23",
@@ -36353,7 +36415,7 @@
     "id": "106-law-51",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈管理條例",
     "question": "依公寓大廈管理條例,下列何項非為管理委員會之職務?",
     "options": [
       "指派管理服務人員辦理管理維護事務",
@@ -36373,7 +36435,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/106-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -36384,13 +36446,40 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "管委會的法定職務與專業服務",
+    "explanationSummary": "法定用語是委任、僱傭及監督管理服務人；不是將「指派人員辦理」列作獨立職務。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國106年考題，公寓大廈管理條例第36條第1款是執行區權會決議，第7款是收益、公共基金及其他經費的收支、保管及運用，第9款是管理服務人的委任、僱傭及監督。A 說的是指派服務人員辦理管理維護，並非第36條列舉的管委會職務用語；判斷此題要區分委託、僱用與監督的權責與實際執行事務，而非宣稱管委會不能分派任何工作。現行上述款次未變。",
+    "optionExplanations": [
+      "不是第36條列舉的管委會職務方式。",
+      "第1款規定執行區權會決議。",
+      "第7款規定收益、基金及其他經費的收支等。",
+      "第9款明列委任、僱傭及監督管理服務人。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜公寓大廈管理條例第36條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=36"
+      }
+    ]
   },
   {
     "id": "106-law-52",
@@ -36791,7 +36880,7 @@
     "id": "106-law-59",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法規定,政府機關辦理招標,有關繳納押標金之敘述,下列何者正確?",
     "options": [
       "以議價方式辦理採購,應繳押標金",
@@ -36811,7 +36900,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/106-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -36822,19 +36911,50 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "投標押標金的例外",
+    "explanationSummary": "勞務採購「得」免收，屬例外而非每案必收或必免。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國106年考題，以當年政府採購法第30條考收取押標金的例外。原則上招標文件規定投標廠商繳納押標金，但勞務採購以免收為原則，法定情形得免收；以議價方式辦理也是得免的類型，未達公告金額案件亦非一律需收。押標金是投標階段的擔保，不能概括延至得標後再補。修法後讀現行第30條也須區分例外，不能把免收寫成所有案一律免。",
+    "optionExplanations": [
+      "以議價方式辦理是可免收的情形，不是必繳。",
+      "勞務採購可免收，符合條文。",
+      "原則不等於例外不存在；未達公告金額等情形可依法免。",
+      "押標金是投標階段擔保，不能一概延後到得標後才繳。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會｜政府採購法歷史版",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第30條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=30"
+      }
+    ]
   },
   {
     "id": "106-law-60",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "押標金及保證金除由廠商以現金、金融機構簽發之本票或支票外,下列何者不是政府採購法規定允許的保證?",
     "options": [
       "郵政匯票",
@@ -36854,7 +36974,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/106-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -36865,19 +36985,50 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "押標金及保證金的合格憑證",
+    "explanationSummary": "公司自行簽發的普通支票，不等於金融機構簽發的支票或保付支票。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國106年考題，政府採購法第30條列投標押標金與保證金的可接受工具，包括郵政匯票、銀行書面連帶保證及保險公司連帶保證保險單。普通公司支票不是法律列出的金融機構簽發支票，也不是經保付的支票，所以選 B。其餘方式仍須符合招標文件與擔保作業程序。現行第30條對本題四項的結論相同。",
+    "optionExplanations": [
+      "郵政匯票是法列票據。",
+      "一般公司自行開立的普通支票不是法列方式。",
+      "法條允許取具保險公司連帶保證保險單。",
+      "法條允許取具銀行書面連帶保證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會｜政府採購法歷史版",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第30條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=30"
+      }
+    ]
   },
   {
     "id": "106-law-61",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關政府採購法及其施行細則之規定,下列敘述何者錯誤?",
     "options": [
       "投標文件置於不透明之信封或容器內,並以漿糊、膠水、膠帶、釘書針、繩索或其他類似材料封裝",
@@ -36897,7 +37048,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/106-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -36908,19 +37059,50 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "書面密封、投標送達及一標原則",
+    "explanationSummary": "投標文件可依法郵遞或專人送達，並非一律只能投政府郵政信箱。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國106年考題，採購法第33條是投標送達母法，施行細則第29條把密封方式具體化為不透明容器、外標廠商名稱地址及封裝；施行細則第33條另定同一廠商就同一採購原則一標。D 把選擇適當的送達場所誤作一律唯一郵政信箱，與母法的郵遞、專人送達及指定地點選項不符。採購法第33條另有招標文件明訂時的電子遞送機制，不影響本題對書面投標選項的辨識。",
+    "optionExplanations": [
+      "符合施行細則所定書面密封方式。",
+      "符合投標信封或容器外的註記要求。",
+      "符合施行細則對同一廠商同一採購一標的原則。",
+      "機關或其指定場所可收件，沒有全案只能用郵政信箱的要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第33條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=33"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法施行細則第29、33條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030058"
+      }
+    ]
   },
   {
     "id": "106-law-62",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關政府採購法及相關規定中,對於決標方式之敘述,下列何者錯誤?",
     "options": [
       "訂定底價,在底價內之最低標",
@@ -36940,7 +37122,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/106-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -36951,13 +37133,40 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "最低標、最有利標與複數決標",
+    "explanationSummary": "分列價格不表示有多個得標結果；複數決標須保留項目或數量的選擇組合。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國106年考題，採購法第52條規定決標原則依招標文件載明。有底價最低標看底價；無底價最低標按規定看預算並須符合標價合理等要件；最有利標不是單看價格。複數決標是機關於招標規則保留採購項目或數量的組合權利，分項報價但不分項決標本身不能證明就是複數決標，故按考題選 D。現行條文同樣保留項目或數量選擇；不能反推複數決標永遠只能依項目分標，亦可依數量。",
+    "optionExplanations": [
+      "是有底價最低標的核心，仍須合於招標文件。",
+      "預算範圍是無底價最低標的條件之一，法律另要求標價合理。",
+      "最有利標依法按招標文件所定方法評出。",
+      "僅分項報價而不分項決標，不能由此認定複數決標，還要有項目或數量組合的規則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第52條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=52"
+      }
+    ]
   },
   {
     "id": "106-law-63",
@@ -38036,7 +38245,7 @@
     "id": "107-law-06",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "政府採購法所稱之統包,指將工程或財物採購中那些項目,併於同一採購契約辦理招標?",
     "options": [
       "設計與監造",
@@ -38056,7 +38265,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國107年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/107-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -38067,19 +38276,46 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "統包定義與工程整合範圍",
+    "explanationSummary": "統包把設計和施工、供應或安裝放入同一採購契約，非設計與監造的組合。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國107年考題，依政府採購法第24條第2項。機關基於效率與品質可以採統包；它把工程或財物採購中的設計，和施工、供應、安裝或一定期間的維修等事項併入同一契約招標。選項 B 同時具備設計與實現設施的工作；D 的監造不是此定義中的設計替代。現行第24條的同契約與工作組合原則一致。",
+    "optionExplanations": [
+      "設計與監造是常見技術服務組合，沒有把施工、供應或安裝等併進去。",
+      "正確列出設計及施工、供應、安裝等可整合工作。",
+      "施工與維修僅列執行端，少了題目要考的設計整合。",
+      "監造加施工缺少設計，也混淆監督與施作角色。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第24條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=24"
+      }
+    ]
   },
   {
     "id": "107-law-07",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法規定,有關政府工程採購驗收,下列敘述何者錯誤?",
     "options": [
       "採購之主驗人為承辦採購單位之主辦人員",
@@ -38099,7 +38335,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國107年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/107-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -38110,13 +38346,40 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "採購驗收的權責分隔",
+    "explanationSummary": "承辦採購單位的人員不得擔任所辦採購的主驗人。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國107年考題，依政府採購法第71至73條。第71條要求工程採購限期驗收，機關首長或授權者指派適當人員主驗，承辦採購單位人員不得為所辦採購的主驗人或樣品材料檢驗人。第72條允許必要時對隱蔽部分拆驗或化驗；第73條區分驗收與監驗人員的簽認。A 把應隔離的承辦與主驗角色合為一人，與本題規則相反；現行仍同。",
+    "optionExplanations": [
+      "這正是法條禁止兼任的角色。",
+      "必要時為看清隱蔽施工內容，可以拆驗或化驗。",
+      "工程採購依法須在規定期限內辦理驗收。",
+      "完畢後驗收與監驗角色分別簽認，不是由承辦人一人取代。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第71至73條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "107-law-08",
@@ -38240,7 +38503,7 @@
     "id": "107-law-10",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法及相關規定,有關選擇性招標之敘述,下列何者錯誤?",
     "options": [
       "選擇性招標得預先辦理資格審查,建立合格廠商名單",
@@ -38260,7 +38523,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國107年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/107-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -38271,13 +38534,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "選擇性招標的合格廠商名單",
+    "explanationSummary": "常態名單對經常性採購須有六家以上；逾一年就須逐年公告，非逾三年。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國107年考題，政府採購法第20條列得採選擇性招標的情形，第21條允許預審建名單；特定個案應邀請所有合格者，經常性採購原則建六家以上。施行細則第20條另規定，有效期逾一年者就要逐年公告辦理資格審查並檢討名單。D 的家數沒錯，但把一年改成三年，整項因此錯。現行條件同此判讀。",
+    "optionExplanations": [
+      "選擇性招標可先辦資格審查建名單。",
+      "投標文件審查須費時長久是法定適用情形。",
+      "特定個案預審後，應邀請所有符合資格者。",
+      "六家門檻正確，但逐年公告在有效期逾一年即觸發。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第20、21條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法施行細則第20條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030058&flno=20"
+      }
+    ]
   },
   {
     "id": "107-law-11",
@@ -41000,7 +41294,7 @@
     "id": "107-law-64",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築物依建築法得「勒令停工」之情況,不包含下列何者?",
     "options": [
       "妨礙都市計畫或區域計畫者",
@@ -41020,7 +41314,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國107年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/107-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -41031,13 +41325,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工中勒令停工的法定事由",
+    "explanationSummary": "用工比例不是建築法第58條所列的建築工程停工事由。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國107年考題，依建築法第58條。主管建築機關於施工中認有法定情事，依該條書面通知勒令停工或修改；如妨礙都市或區域計畫，主要構造、位置、高度或面積與核定圖樣及說明不符，這兩類是直接列舉。逾期未申請展期者，先依第53條判斷建照效力；若在失效後仍施工，得按第58條第7款處理，並非第58條另外列有字面相同的一款。C 的僱用本國勞工比例不在本條；這不等於用工永遠不受其他法規或契約約束。現行條文對各選項的判讀相同。",
+    "optionExplanations": [
+      "妨礙都市或區域計畫是列舉情形。",
+      "主要構造與核定圖樣說明不符是列舉情形。",
+      "用工比例不是第58條停工事由，故本題選 C。",
+      "須合讀第53條及第58條第7款：執照失效後仍施工，屬違反建築法的施工。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第58條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=58"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第53條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=53"
+      }
+    ]
   },
   {
     "id": "107-law-65",
@@ -63151,7 +63476,7 @@
     "id": "112-law-52",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "依國土計畫法規定,城鄉發展地區規劃基本原則下列何者錯誤?",
     "options": [
       "以確保糧食安全為原則",
@@ -63171,7 +63496,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年歷屆題；答案按當年度適用條文與考選部最終答案。 考試版本為民國109年4月21日修正；現行差異與過渡適用請見解析。",
     "image": "assets/112-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -63182,19 +63507,50 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "城鄉發展與農業發展地區的規劃原則",
+    "explanationSummary": "糧食安全屬農業發展地區原則；城鄉發展區重集約利用與成長管理。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "依民國112年考試適用的國土計畫法第6條第5、6款，農業發展地區的重點是保障糧食供應及維護重要農業生產環境；城鄉發展地區則重視集約發展、成長管理、居住和生產環境以及公共設施配套。114年修法未改第6條，本題區分仍相同。",
+    "optionExplanations": [
+      "糧食安全屬農業發展地區，題目問城鄉發展地區的錯項。",
+      "成長管理是城鄉發展地區原則。",
+      "改善生活品質和生產效率是城鄉發展目標。",
+      "完整的公共設施配套也是城鄉發展原則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜國土計畫法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=6"
+      },
+      {
+        "title": "臺北市法規查詢系統｜考試時國土計畫法版本（109.04.21）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      }
+    ]
   },
   {
     "id": "112-law-53",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "依國土計畫法規定,若有下列情事各級國土計畫得適時檢討變更之。惟何者為錯誤?",
     "options": [
       "因戰爭、地震、水災、風災、火災或其他重大事變遭受損壞",
@@ -63214,7 +63570,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年歷屆題；答案按當年度適用條文與考選部最終答案。 考試版本為民國109年4月21日修正；現行差異與過渡適用請見解析。",
     "image": "assets/112-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -63225,19 +63581,50 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "適時檢討變更與定期通盤檢討",
+    "explanationSummary": "一般性的經濟發展需要不是這條列舉的提前變更事由。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "依民國112年考試適用的國土計畫法第15條，第3項列得適時檢討變更的情形，包括重大事變受損、加強資源保育或防災、政府興辦國防或重大公共設施或公用事業，以及特定層級計畫的配合事項。同項亦規定全國每10年、地方每5年的通盤檢討。114年修法未改此條。",
+    "optionExplanations": [
+      "重大事變造成受損是法列事由。",
+      "資源保育或防止重大災害是法列事由。",
+      "國防及重大公共設施、公用事業計畫是法列事由。",
+      "一般經濟發展需要不是本條另列的獨立事由。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜國土計畫法第15條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=15"
+      },
+      {
+        "title": "臺北市法規查詢系統｜考試時國土計畫法版本（109.04.21）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      }
+    ]
   },
   {
     "id": "112-law-54",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "依據國土計畫法規定,於符合國土功能分區及其分類之使用原則下,從事一定規模以上或性質特殊之土地使用,下列敘述何者正確?",
     "options": [
       "一定規模以上或性質特殊之土地使用,其認定標準,由所在地直轄市、縣(市)主管機關認定",
@@ -63257,7 +63644,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年歷屆題；答案按當年度適用條文與考選部最終答案。 考試版本為民國109年4月21日修正；現行差異與過渡適用請見解析。",
     "image": "assets/112-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -63268,19 +63655,50 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "使用許可的受理、審議與認定權",
+    "explanationSummary": "地方收件不一定由地方審議；跨兩個以上地方行政區由中央審議。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "依民國112年考試適用的國土計畫法第24條，中央訂一定規模或性質特殊使用的認定標準。申請原則由地方受理；國土保育與海洋資源地區由地方核轉中央，跨兩個以上直轄市或縣市及填海造地等也由中央審議。不能將地方受理與地方審議混為同一步。114年修法未改本條；實際案件仍須查制度的過渡適用。",
+    "optionExplanations": [
+      "法定認定標準是中央訂，不是由地方自行認定。",
+      "當地收件後應核轉中央審議保育地區案件。",
+      "二個以上地方行政區的案件由中央審議。",
+      "填海造地是中央審議的情形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜國土計畫法第24條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=24"
+      },
+      {
+        "title": "臺北市法規查詢系統｜考試時國土計畫法版本（109.04.21）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      }
+    ]
   },
   {
     "id": "112-law-55",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "依國土計畫法規定,直轄市、縣(市)主管機關有諸多應辦理事項,下列何者正確?",
     "options": [
       "全國國土計畫之擬定、公告、變更及實施",
@@ -63300,7 +63718,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年歷屆題；答案按當年度適用條文與考選部最終答案。 考試版本為民國109年4月21日修正；現行差異與過渡適用請見解析。",
     "image": "assets/112-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -63311,13 +63729,44 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "中央與地方主管機關的分工",
+    "explanationSummary": "中央定全國制度；地方負責區內計畫、執行管制與指定分區的一般許可。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "依民國112年考試適用的國土計畫法第4條，全國計畫、分區順序及原則、許可制度與全國性管制的擬定由中央辦理。地方端負責地方國土計畫、功能分區劃設、管制執行，並對農業或城鄉發展地區的一般使用許可、變更與廢止有核定權；跨區等事項另依第24條。114年修法未改第4條。",
+    "optionExplanations": [
+      "全國國土計畫是中央辦，地方辦自己的地方國土計畫。",
+      "分區順序及原則由中央規劃，地方劃設須依這個架構。",
+      "兩項全國性制度由中央擬定，地方負責其全國性管制的執行。",
+      "是第4條列舉的地方權責。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜國土計畫法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=4"
+      },
+      {
+        "title": "臺北市法規查詢系統｜考試時國土計畫法版本（109.04.21）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      }
+    ]
   },
   {
     "id": "112-law-56",
@@ -63366,7 +63815,7 @@
     "id": "112-law-57",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫法規",
     "question": "依區域計畫法施行細則規定,各級主管機關擬定區域計畫時,其計畫年期以不超過多少年為原則?",
     "options": [
       "30 年",
@@ -63386,7 +63835,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/112-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -63397,19 +63846,50 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "區域計畫的擬定年期",
+    "explanationSummary": "計畫年期以不超過25年為原則，不是通盤檢討週期。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國112年考試適用的區域計畫法施行細則第3條規定，各級主管機關擬定區域計畫的計畫年期原則不超過25年。目前公布的細則文字相同。這不是國土計畫的定期通盤檢討間隔；依國土計畫法第45條，直轄市、縣市主管機關公告國土功能分區圖起，區域計畫法停止適用。",
+    "optionExplanations": [
+      "30年超過本條的原則上限。",
+      "25年是明文的原則上限。",
+      "20年雖低於該數值，卻不是題目問的上限。",
+      "10年不是本題限度，不可混同全國國土計畫的通盤檢討週期。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜區域計畫法施行細則第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070031&flno=3"
+      },
+      {
+        "title": "全國法規資料庫｜國土計畫法第45條過渡適用",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=45"
+      }
+    ]
   },
   {
     "id": "112-law-58",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫法規",
     "question": "依區域計畫法規定,申請開發許可案件之審議期限,下列何者正確?",
     "options": [
       "直轄市、縣(市)政府應於受理後120 日內,報請各區域計畫擬定機關辦理許可審議",
@@ -63429,7 +63909,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/112-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -63440,13 +63920,44 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開發許可期限與上級代辦程序",
+    "explanationSummary": "地方原則60日報審、擬定機關90日通知；地方逾限有上級督促程序。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "依民國112年考試適用且目前公布文字相同的區域計畫法第15條之4、之5，地方受理後原則60日內報審，區域計畫擬定機關原則90日內通知審議結果。情形特殊得延一次，延長不超過各自的原期限。地方未依限報審，上級可先命定期辦理；逾期仍未完成，上級得依申請逕辦審議。個案先確認所在地過渡適用狀態。",
+    "optionExplanations": [
+      "地方報審原期限是60日，不是120日。",
+      "審議結果的通知原期限是90日，不是120日。",
+      "延長上限各依原期限，而不是統一120日。",
+      "先命限期，仍未辦理則由上級依申請逕行審議，符合條文。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜區域計畫法第15條之4、之5",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070030"
+      },
+      {
+        "title": "全國法規資料庫｜國土計畫法第45條過渡適用",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=45"
+      }
+    ]
   },
   {
     "id": "112-law-59",
@@ -67893,7 +68404,7 @@
     "id": "113-law-48",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "依國土計畫法規定,國土計畫中央主管機關應設置國土永續發展基金,下列何者屬基金來源之一?",
     "options": [
       "使用許可案件所收取之國土影響費",
@@ -67913,7 +68424,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年歷屆題；答案按當年度適用條文與考選部最終答案。 考試版本為民國109年4月21日修正；現行差異與過渡適用請見解析。",
     "image": "assets/113-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -67924,13 +68435,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "國土永續發展基金的法定收入",
+    "explanationSummary": "基金孳息列在來源中；使用許可收的是國土保育費。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "依民國113年考試適用的國土計畫法第44條第1項，基金來源包括國土保育費、政府預算移撥、依法附徵的水電費用、罰鍰按比例提撥、捐贈、基金孳息等。迷惑點是把費目換成近似名稱或自行加入未列收入。114年修法未改第44條。",
+    "optionExplanations": [
+      "使用許可案件對應的是國土保育費，並非本項所稱費目。",
+      "工程受益費不是本條明列來源。",
+      "基金孳息列在第7款。",
+      "條文列違規罰鍰按比率提撥，不是土地增值稅提撥。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜國土計畫法第44條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=44"
+      },
+      {
+        "title": "臺北市法規查詢系統｜考試時國土計畫法版本（109.04.21）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      }
+    ]
   },
   {
     "id": "113-law-49",
@@ -67979,7 +68521,7 @@
     "id": "113-law-50",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "依國土計畫法規定,國土復育計畫之擬定及定期檢討,下列何者正確?",
     "options": [
       "國土復育促進地區經劃定者應以保育和適度開發行為及設施之設置兩者併行為原則",
@@ -67999,7 +68541,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年歷屆題；答案按當年度適用條文與考選部最終答案。 考試版本為民國109年4月21日修正；現行差異與過渡適用請見解析。",
     "image": "assets/113-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -68010,13 +68552,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "國土復育計畫的核定與變更",
+    "explanationSummary": "核定與變更的對象不同；實施後每5年通盤檢討。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "依民國113年考試適用的國土計畫法第36條，復育促進地區以保育及禁止開發行為、設施設置為原則。劃定機關擬訂復育計畫，送中央目的事業主管機關核定。核定實施後每5年通盤檢討；必要時得隨時報行政院核准變更。114年修法未改本條。",
+    "optionExplanations": [
+      "條文以保育與禁止開發為原則，不是把適度開發與保育並列。",
+      "須報中央目的事業主管機關，不是泛指國土計畫中央主管機關。",
+      "每5年通盤檢討是條文明定。",
+      "變更須報行政院核准，不是一律報原核定機關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜國土計畫法第36條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=36"
+      },
+      {
+        "title": "臺北市法規查詢系統｜考試時國土計畫法版本（109.04.21）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      }
+    ]
   },
   {
     "id": "113-law-51",
@@ -68108,7 +68681,7 @@
     "id": "113-law-53",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "下列何者是直轄市、縣(市)國土計畫審議會應辦理事項?",
     "options": [
       "國土復育促進地區之劃定及擬訂復育計畫之審議",
@@ -68128,7 +68701,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年歷屆題；答案按當年度適用條文與考選部最終答案。 考試版本為民國109年4月21日修正；現行差異與過渡適用請見解析。 民國114年1月20日修正第7條，題目依修法前版本。",
     "image": "assets/113-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -68139,13 +68712,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地方國土計畫審議會的權責",
+    "explanationSummary": "地方審議農業及城鄉發展的一般許可，保育或海洋資源分區另由中央審議。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "依民國113年考試適用的國土計畫法第7條第3項第2款，地方審議會審議農業、城鄉發展地區的一般使用許可、變更及廢止。114年修正第7條，對第24條第3項但書案件的中央審議權責作明文補充，不改這題 D 的選擇。第35、36條另有國土復育促進地區與復育計畫程序，不能與使用許可互換。",
+    "optionExplanations": [
+      "國土復育劃定及計畫有專章權責，不是地方審議會本題的法列工作。",
+      "國土保育地區的許可審議屬中央。",
+      "海洋資源地區同樣由中央審議。",
+      "農業發展地區的一般許可、變更、廢止屬地方審議會。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜國土計畫法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=7"
+      },
+      {
+        "title": "臺北市法規查詢系統｜考試時國土計畫法版本（109.04.21）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      }
+    ]
   },
   {
     "id": "113-law-54",
