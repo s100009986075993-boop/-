@@ -37811,5 +37811,344 @@
       }
     ],
     "regulation": "民國112年考選部更正給分不變。此為觀念解析，不等同官方給分理由。"
+  },
+  "110-construction-03": {
+    "answerIndex": 0,
+    "chapter": "外殼節能",
+    "chapterDetail": "外遮陽與牆體傳熱",
+    "explanationSummary": "有直接日射時，外遮陽優先在建築外截斷太陽輻射。",
+    "solution": "出題把外殼受日照當作判斷重點。外遮陽在太陽輻射到達外牆或開口前就攔下其中一部分，可減少表面吸熱及向室內的熱增益；內側隔熱則是在牆受熱後，增加熱阻以抑制傳導。兩者可以同時使用。若牆長期背陰或熱流主要來自室內外溫差，不能把本題答案變成所有外牆的優先順序。",
+    "optionExplanations": [
+      "正確：先阻擋直接日射，避免這部分熱量到達外殼。",
+      "內隔熱能降低傳導，但不是在外側截斷入射能量。",
+      "雙層帷幕的成效還取決於玻璃、遮陽與夾層通風，光有兩層不能保證。",
+      "在類似材質下，反射率降低通常反而增加吸收，與減少表面吸熱的方向不同。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "美國能源部：建築外殼與外部遮陽",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-building-envelope-architectural-considerations"
+      }
+    ]
+  },
+  "110-construction-12": {
+    "answerIndex": 0,
+    "chapter": "建築玻璃",
+    "chapterDetail": "Low-E半球放射率",
+    "explanationSummary": "110年原題的CNS 15833門檻為半球放射率小於0.2。",
+    "solution": "Low-E 的 E 指 emissivity，即放射率。玻璃鍍膜的低放射率可減少表面之間的長波輻射換熱；本題考的是標準所定的放射率指標，不是玻璃總成的熱傳透率U、太陽熱取得率或可見光透過率。照110年原題表述，ε須小於0.2。",
+    "optionExplanations": [
+      "正確：小於0.2才是本題採用的界線，不能改為小於等於。",
+      "小於0.3更寬鬆，例如ε＝0.25會通過這個選項，卻不符原題標準。",
+      "大於0.2把判定方向寫反。",
+      "大於0.3也與低放射率門檻相反。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "台灣電子檢驗中心：低輻射玻璃之放射率測試",
+        "url": "https://www.etc.org.tw/files/quarterly_publication/1676344138433.pdf#page=51"
+      },
+      {
+        "title": "公開專利 TW201940328A：引述 CNS 15833 放射率條件",
+        "url": "https://patentimages.storage.googleapis.com/89/8f/2d/ce27364390a94c/TW201940328A.pdf#page=16"
+      }
+    ],
+    "regulation": "民國110年考題；依該題所引CNS 15833的門檻。"
+  },
+  "110-construction-75": {
+    "answerIndex": 2,
+    "chapter": "基礎與地基",
+    "chapterDetail": "地下探勘與鄰地資料",
+    "explanationSummary": "構造編第64條的鄰地資料例外上限是開挖5公尺，不是6公尺。",
+    "solution": "分三步：先看是否達地上五層或供公眾使用，符合即須地下探勘；未達五層且非供公眾使用，才看基礎開挖是否在5公尺以內及鄰地資料是否既有可靠；仍須檢查建築面積，達600平方公尺者應進行探勘。「得引用」不是所有小規模基地均可免查。",
+    "optionExplanations": [
+      "五層以上是條文明定須進行地下探勘的條件。",
+      "供公眾使用是另一獨立條件，不必同時達五層。",
+      "本題所求錯項：開挖深度門檻為5公尺以內，不是6公尺以內。",
+      "建築面積達600平方公尺，應進行地下探勘。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "全國法規資料庫：建築技術規則建築構造編第64條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=64"
+      }
+    ],
+    "regulation": "民國110年考題；按當時構造編第64條判斷，現行條文所列5公尺與600平方公尺門檻相同。"
+  },
+  "111-construction-37": {
+    "answerIndex": 0,
+    "chapter": "基礎工程",
+    "chapterDetail": "打入式擴底樁與鑽掘式基樁",
+    "explanationSummary": "百利達樁的典型工序以打入、夯壓形成擴底，不是鑽掘取土。",
+    "solution": "按孔是怎麼形成來分類，不要只看成樁後是否為混凝土。百利達樁典型做法是將管打入土中，以重錘夯壓管端混凝土形成擴大樁底；全套管鑽掘、反循環及土鑽都會用鑽掘移除土體，差別主要在護壁、排碴與取土方法。",
+    "optionExplanations": [
+      "正確：以打入及夯壓成形為特徵，不是旋轉鑽掘排土。",
+      "本題所指全套管式為鑽掘樁，套管支撐孔壁。",
+      "反循環把鑽碴隨循環液經鑽管排出，仍屬鑽掘工法。",
+      "土鑽以旋轉鑽具取土，屬機械鑽掘。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "Pedestal 樁原始工法與施工技術沿革",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/2475-8876.70098"
+      },
+      {
+        "title": "美國聯邦公路總署：Design and Construction of Driven Pile Foundations",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf#page=230"
+      }
+    ]
+  },
+  "112-construction-28": {
+    "answerIndex": 2,
+    "chapter": "景觀與鋪面",
+    "chapterDetail": "透水鋪面的實體塊材面積",
+    "explanationSummary": "60×60公分的實體塊材面積0.36平方公尺，超過0.25平方公尺。",
+    "solution": "規範對以縫隙透水的實體塊材，限制每塊表層面積0.25平方公尺以下，並要求採乾砌；有孔洞植草磚例外。用長×寬而非體積判斷：0.6×0.6＝0.36；0.5×0.5＝0.25。天然石材只符合尺寸，不是石板本身會透水，仍須有可進水的接縫及合適的下部構造。",
+    "optionExplanations": [
+      "無細骨材混凝土可以連通孔隙透水，須按設計配比與構造確認。",
+      "多孔隙瀝青可由連通孔隙透水，原理不同於實體塊材的接縫。",
+      "本題所求：面積0.36平方公尺，大於0.25平方公尺上限。",
+      "0.25平方公尺恰達上限，但仍須符合乾砌、透水縫及整體鋪面設計。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "內政部國土管理署：建築基地保水設計技術規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/0f741327224b557bd4f672ad1d610c46.pdf#page=14"
+      }
+    ],
+    "regulation": "民國112年考題；依考試當時之建築基地保水設計技術規範，工程適用版本應另查。"
+  },
+  "112-construction-43": {
+    "answerIndex": 3,
+    "chapter": "乾式外牆",
+    "chapterDetail": "金屬面板與芯材的複合作用",
+    "explanationSummary": "廠製複合夾芯板不能把芯材當成無須與面板結合的鬆置墊材。",
+    "solution": "金屬三明治板通常由兩側金屬面與芯材一起做成廠製板。面層與芯材形成複合斷面，接合與其整體強度、變形表現有關。不同廠牌可用不同黏結或成型方式；這不等於所有現場分層施工的金屬牆都要把岩棉黏在外板上。",
+    "optionExplanations": [
+      "廠製板的標準寬度、可製長度等由工廠系統決定，現場以組裝為主。",
+      "開大孔、切邊可能改變有效斷面、承力與接縫，須依系統限制。",
+      "耐火、隔熱、隔音須按整體構造及專案性能要求核對。",
+      "本題所求錯項：不得僅因芯材是岩棉等就宣稱無須與金屬面層結合。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "ICC-ES：金屬面複合夾芯牆板評估報告",
+        "url": "https://metlspan.com/wp-content/uploads/2022/11/ESR-2218-UPDATED-FINAL.pdf#page=1"
+      },
+      {
+        "title": "Kingspan PAROC：鋼面與結構岩棉芯共同作用",
+        "url": "https://damcdn.kingspan.com/assets/product/public/original/ASS_533988.pdf#page=4"
+      }
+    ]
+  },
+  "113-construction-07": {
+    "answerIndex": 2,
+    "chapter": "防火區劃",
+    "chapterDetail": "線性接縫與設備貫穿孔",
+    "explanationSummary": "膨脹防火紮帶典型用途是包覆特定管道貫穿部，不是填補一般樓板線性間隙。",
+    "solution": "先分辨樓板構件之間的「線性接縫」與管線穿過樓板形成的「貫穿孔」。膨脹紮帶通常環繞可燃管，升溫作用是填補管材軟化後的空間，因此可出現在經測試的樓板管線貫穿構造，不能據此當作一般縫填材。選型仍看整個阻火系統的基材、縫寬、移動能力與耐火試驗。",
+    "optionExplanations": [
+      "防火泥可用於其試驗適用的接縫構造，不是任何防火泥都通用。",
+      "矽質阻火發泡材若列入適用的接縫系統，能作為填補材料。",
+      "本題所求：紮帶主要包覆特定貫穿物，不作為一般線性間隙填充。",
+      "膨脹型阻火發泡劑須依驗證構造使用，不可把一般填縫泡沫當成阻火產品。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "Hilti：膨脹型阻火紮帶的適用情形",
+        "url": "https://www.hilti.com/c/CLS_FIRESTOP_PROTECTION_7131/CLS_FIRESTOP_COLLARS_WRAPS_BANDAGES_7131/r3093"
+      },
+      {
+        "title": "Hilti：貫穿孔與防火接縫系統試驗分類",
+        "url": "https://www.hilti.com/content/hilti/W1/US/en/business/business/engineering/fire-protection.html"
+      }
+    ]
+  },
+  "113-construction-66": {
+    "answerIndex": 2,
+    "chapter": "室內裝修",
+    "chapterDetail": "超薄石材的透光背襯與吊掛",
+    "explanationSummary": "透光石材需同時保留背光光路和提供可靠支撐；不透明圬工背襯會遮光。",
+    "solution": "薄石片單獨易碎，透光牆片需選可支撐且不妨礙背照的複合背板。例如可透光的膠合玻璃背襯可與薄石片組成板件；蜂巢背襯也須選為背光設計的系統，並非一般不透明金屬蜂巢板都可用。吊掛還需核對板件到次構件、次構件到主結構的受力路徑。",
+    "optionExplanations": [
+      "既然題設要背透效果，須先設計背光光源、配線及配置。",
+      "可採與透光需求相容的複合背板，例如透光膠合玻璃；蜂巢背板須另確認光學性能。",
+      "本題所求錯項：採不透明的圬工背面貼合，會遮斷背光光路。",
+      "懸吊板件須設計主、次接合件，不能只以裝飾面材接著力取代吊掛設計。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "GPI Design：薄石與結構玻璃透光複合板",
+        "url": "https://gpidesign.com/wp-content/uploads/2015/01/gpi-design-dura-light-product-info.pdf#page=2"
+      }
+    ]
+  },
+  "111-construction-18": {
+    "answerIndex": 0,
+    "chapter": "建築材料",
+    "chapterDetail": "生態、再生、環保與健康綠建材",
+    "explanationSummary": "生態綠建材強調可持續取得的天然材料與低人工處理。",
+    "solution": "建研所就生態綠建材強調天然原料供應可延續，例如竹材或再生林木材，以及減少人工處理。再生項目從回收原料能否合規製成建材著眼；健康項目看甲醛與揮發性有機物逸散。題幹的「環保性」是性能概念，不是標章額外的第五類。",
+    "optionExplanations": [
+      "把天然材料改成人工材料，顛倒生態性辨別條件。",
+      "再生材料仍須符合產品性能及廢棄物使用限制。",
+      "低污染、省資源與回收再利用都是廣義環保性能。",
+      "低甲醛與低VOC逸散是健康綠建材的重要方向。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "內政部建築研究所：綠建材標章四類及性質",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=115&n=861&s=3113"
+      }
+    ]
+  },
+  "111-construction-39": {
+    "answerIndex": 2,
+    "chapter": "外牆與帷幕",
+    "chapterDetail": "直橫料式帷幕的現場安裝",
+    "explanationSummary": "直橫料式在工地逐件組裝，常需外側施工架提供作業面。",
+    "solution": "直橫料式先在樓板裝固定錨件，接著現場組立直料、橫料，再裝層間板、玻璃等面材並封縫。施工人員需分層接近多個固定與接縫位置，因此是選項中最典型與鷹架配合者，但非所有工程都必須用固定外架。",
+    "optionExplanations": [
+      "單元式多由工廠組裝板片再吊裝。",
+      "格版式偏向較大型面板或框格，現場方式依框格及固定設計而異。",
+      "直橫料與面材逐件安裝，施工架可供反覆接近安裝點。",
+      "窗間牆按樓層與窗間構造區段組成，不是本題最典型方式。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "內政部建築研究所：帷幕牆系統結構耐風設計手冊研擬，直橫料式工序",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=5bi35bmV54mG6KiI55Wr5oiQ5p6c5aCx5ZGKMTA3LjAxLjA1LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yNzYwLzE1MjE1MTY5Njh4ZDE5MzMucGRm#page=31"
+      }
+    ]
+  },
+  "111-construction-54": {
+    "answerIndex": 3,
+    "chapter": "景觀與鋪面",
+    "chapterDetail": "透水磚鋪面的路緣約束",
+    "explanationSummary": "圖中齊平的路緣石主要固定鋪面邊界，不是水密屏障。",
+    "solution": "依原圖，路緣位於透水磚與草地之間，將鋪面邊緣固定，可對抗行車造成的側向剪移，使邊列磚不易鬆動。路緣頂與鋪面頂齊平，水量須由入滲、地面坡度與必要排水、溢流設計控制，不可仰賴齊平路緣阻絕跨界水流。",
+    "optionExplanations": [
+      "路緣提供側向約束，減少透水磚移往草皮側。",
+      "車輪煞車或轉向時有水平力；固定邊列可減少位移。",
+      "路緣分隔草皮，可延緩草皮侵入，但仍要養護。",
+      "本圖沒有專設攔水構造，齊平邊界不能阻絕漫流。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "內政部國土管理署：透水鋪面、停車格與混凝土路緣",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/nup/nuplid42.pdf#page=61"
+      }
+    ]
+  },
+  "111-construction-56": {
+    "answerIndex": 2,
+    "chapter": "外牆與石材",
+    "chapterDetail": "外牆石材從整理牆面到清理成品",
+    "explanationSummary": "先修整底面與放樣，才可定位石材固定件。",
+    "solution": "先修整基底，使基準線與完成面能落在實際施工面；按設計放樣後，才定位錨件及石材。安裝校正後處理接縫，最後清除殘料、保護成品。此處「表面清潔」指完成前的整體清潔，不代表密封膠黏結面於填縫前不必清理。",
+    "optionExplanations": [
+      "先放樣再整理，修整可能移除記號或改變定位面。",
+      "把最終清潔放在填縫前，會漏掉填縫後的成品清理。",
+      "先完成基底與定位，再固定、填縫與最終清潔。",
+      "同時顛倒基底整理與放樣，以及填縫與最終清潔。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "內政部國土管理署施工規範第04400章：石材放樣、錨碇與施工",
+        "url": "https://www.nlma.gov.tw/uploads/files/d4207845745a55fdd03610a82700d658.pdf#page=6"
+      }
+    ]
+  },
+  "112-construction-24": {
+    "answerIndex": 2,
+    "chapter": "木構造",
+    "chapterDetail": "住宅屋面瓦的材料與自重",
+    "explanationSummary": "黏土瓦、水泥瓦是不同原料的屋面瓦；重量不必然有利於耐風耐震。",
+    "solution": "國家標準名錄分列黏土瓦與不同形狀的水泥瓦。木造住宅可用不同屋頂形式，屋簷、排水、通風與隔熱表現視整體構造而定；風掀要檢查固定與邊角風壓，地震須考慮屋面質量帶來的慣性力。",
+    "optionExplanations": [
+      "不能以平屋頂概括木構造住宅，出簷由外殼及氣候設計決定。",
+      "屋瓦的耐久性須按材質與工法評估，整體隔熱也不只取決單片瓦。",
+      "黏土瓦以黏土為原料，水泥瓦以水泥膠結材料為主。",
+      "重量增加可能使地震慣性力增大，抗風不能只靠自重。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "經濟部標準檢驗局：國家標準名錄所列黏土瓦及水泥瓦",
+        "url": "https://www.bsmi.gov.tw/bsmiGIP/wSite/public/Data/f1423713091758.pdf#page=29"
+      }
+    ]
+  },
+  "112-construction-27": {
+    "answerIndex": 3,
+    "chapter": "建築材料",
+    "chapterDetail": "聚合物接縫材料與紫外線老化",
+    "explanationSummary": "紫外線引起光化學劣化，是填縫材料性能衰退的原因之一。",
+    "solution": "NIST氣候老化研究把溫度、濕度、紫外線與機械荷載分別控制。紫外線可能誘發易劣化的聚合物斷鏈、氧化，影響密封材的硬度、延伸性或黏結；耐候性應依配方、試驗和使用條件判斷，不能只憑聚合物名稱推知。",
+    "optionExplanations": [
+      "PU有不同配方與系統，不能一概指定露出或排除覆蓋。",
+      "木質素光降解確會使表面變色，但水洗與風化等也影響色澤，不宜一概等同白化。",
+      "耐候不能簡化成碳氟鍵「抵抗紅外線」，光化學劣化與紅外線加熱是不同機制。",
+      "紫外線可能改變高分子化學結構，是老化因素之一。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "美國NIST：填縫材耐候與使用年限研究",
+        "url": "https://www.nist.gov/publications/service-life-prediction-sealants"
+      }
+    ]
+  },
+  "114-construction-40": {
+    "answerIndex": 3,
+    "chapter": "鋼構造",
+    "chapterDetail": "薄壁冷軋型鋼框架的連接方式",
+    "explanationSummary": "薄壁C／U型框架一般組立不優先採現場銲接。",
+    "solution": "冷軋型鋼可採依設計驗證的螺栓、螺絲、鉚接或銲接。對題設1.5毫米薄壁框組牆的一般組立，機械接合可降低薄板受熱變形、局部燒穿與鍍層受損風險；若採銲接仍須有合格程序、節點及防蝕處理，並非全面禁止。",
+    "optionExplanations": [
+      "有雙側操作空間且節點經設計時才可用螺栓，另查薄板孔緣與承壓。",
+      "拉釘是薄板機械接合之一，受力用途須核對節點容量。",
+      "合適的攻牙或自鑽螺絲是常見薄壁接合，規格要按設計。",
+      "現場銲接的熱影響和品管負擔對題設薄板較不利。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "內政部建築研究所：冷軋型鋼構造施工規範研究，接合方法",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMTI3LzE0NDc5MzAwODIxLnBkZg%3D%3D#page=13"
+      }
+    ]
+  },
+  "114-construction-79": {
+    "answerIndex": 1,
+    "chapter": "施工估價",
+    "chapterDetail": "施工架面積計量與分項",
+    "explanationSummary": "一般外部施工架以平方公尺估列，不以立方公尺通用計量。",
+    "solution": "臺北市工程施工規範以建築物或構造物表面積計價。題目的外部架可用需搭設周長乘高度估列；若需搭至女兒牆，應納入相應高度，室內天花作業則可按水平面積估算。分項及局部高低差仍須按專案規範與契約確認。",
+    "optionExplanations": [
+      "依材質或系統分項，有助反映搭設方式及單價。",
+      "平方公尺和立方公尺量綱不同，一般以搭設服務面積計。",
+      "周邊整體搭設且等高時，周長乘需搭設高度得到服務面積。",
+      "對整層天花的簡化估算，可按該樓板水平面積。"
+    ],
+    "batch": "2026-12-07-90",
+    "extraSources": [
+      {
+        "title": "臺北市工程施工規範：施工架第4.2.1節",
+        "url": "https://www.laws.taipei.gov.tw/law/LawSearch/LawExport/FL103224?date=20250715&type=2#page=28"
+      }
+    ]
   }
 }

@@ -3,6 +3,9 @@ from pathlib import Path
 import json,re,fitz
 ROOT=Path(__file__).resolve().parents[1]
 FIXES={
+ # These two official items were visually/textually checked; only the automatic math flag was false.
+ '114-construction-40':{},
+ '114-construction-79':{},
  '97-environment-30':{'options':['音壓級 Lp＝10 log₁₀(P/P₀)，P₀＝2×10⁻⁵ Pa','音強級 LI＝10 log₁₀(I/I₀)，I₀＝10⁻¹² W/m²','音能密度級 LE＝10 log₁₀(E/E₀)，E₀＝2.94×10⁻¹⁵ W·s/m³','音響功率級 Lw＝10 log₁₀(W/W₀)，W₀＝10⁻¹² W/m²']},
  '105-environment-03':{'question':'在臺灣5月份某日正午時，某建築物之南向開窗設計如下，若在相同遮陽深度條件下，請依照遮陽效果按優劣順序排序：','options':['③＞②＞①＞④','①＞③＞②＞④','③＞①＞②＞④','②＞③＞①＞④']},
  '113-environment-21':{'question':'室溫26°C無風房間內，有數塊相同尺寸（30 cm長×30 cm高×5 cm厚）但不同材質的板材，板材表面溫度均為26°C，以手掌碰觸其表面，下列敘述何者正確？','options':['材質比重越高，其表面的手感越熱','材質比熱越高，其表面的手感越冷','材質熱輻射係數越高，其表面的手感越熱','材質熱傳導係數越高，其表面溫度的手感越冷']},

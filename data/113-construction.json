@@ -377,7 +377,7 @@
     "id": "113-construction-07",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火區劃",
     "question": "下列何種防火阻絕材料不適用於建築物樓地板間之間隙?",
     "options": [
       "防火泥",
@@ -397,7 +397,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -408,13 +408,44 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "線性接縫與設備貫穿孔",
+    "explanationSummary": "膨脹防火紮帶典型用途是包覆特定管道貫穿部，不是填補一般樓板線性間隙。",
+    "explanationBatch": "2026-12-07-90",
+    "solution": "先分辨樓板構件之間的「線性接縫」與管線穿過樓板形成的「貫穿孔」。膨脹紮帶通常環繞可燃管，升溫作用是填補管材軟化後的空間，因此可出現在經測試的樓板管線貫穿構造，不能據此當作一般縫填材。選型仍看整個阻火系統的基材、縫寬、移動能力與耐火試驗。",
+    "optionExplanations": [
+      "防火泥可用於其試驗適用的接縫構造，不是任何防火泥都通用。",
+      "矽質阻火發泡材若列入適用的接縫系統，能作為填補材料。",
+      "本題所求：紮帶主要包覆特定貫穿物，不作為一般線性間隙填充。",
+      "膨脹型阻火發泡劑須依驗證構造使用，不可把一般填縫泡沫當成阻火產品。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Hilti：膨脹型阻火紮帶的適用情形",
+        "url": "https://www.hilti.com/c/CLS_FIRESTOP_PROTECTION_7131/CLS_FIRESTOP_COLLARS_WRAPS_BANDAGES_7131/r3093"
+      },
+      {
+        "title": "Hilti：貫穿孔與防火接縫系統試驗分類",
+        "url": "https://www.hilti.com/content/hilti/W1/US/en/business/business/engineering/fire-protection.html"
+      }
+    ]
   },
   {
     "id": "113-construction-08",
@@ -4259,7 +4290,7 @@
     "id": "113-construction-66",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "採用4 mm 厚度以下薄石材版片作為室內裝修透光牆版面吊掛施作,那項前置作業錯誤?",
     "options": [
       "背透照明採光設計施工",
@@ -4279,7 +4310,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4290,13 +4321,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "超薄石材的透光背襯與吊掛",
+    "explanationSummary": "透光石材需同時保留背光光路和提供可靠支撐；不透明圬工背襯會遮光。",
+    "explanationBatch": "2026-12-07-90",
+    "solution": "薄石片單獨易碎，透光牆片需選可支撐且不妨礙背照的複合背板。例如可透光的膠合玻璃背襯可與薄石片組成板件；蜂巢背襯也須選為背光設計的系統，並非一般不透明金屬蜂巢板都可用。吊掛還需核對板件到次構件、次構件到主結構的受力路徑。",
+    "optionExplanations": [
+      "既然題設要背透效果，須先設計背光光源、配線及配置。",
+      "可採與透光需求相容的複合背板，例如透光膠合玻璃；蜂巢背板須另確認光學性能。",
+      "本題所求錯項：採不透明的圬工背面貼合，會遮斷背光光路。",
+      "懸吊板件須設計主、次接合件，不能只以裝飾面材接著力取代吊掛設計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 11,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "GPI Design：薄石與結構玻璃透光複合板",
+        "url": "https://gpidesign.com/wp-content/uploads/2015/01/gpi-design-dura-light-product-info.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "113-construction-67",

@@ -2601,7 +2601,7 @@
     "id": "114-construction-40",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "以輕型鋼結構或另稱冷軋型鋼之造屋方式,若使用斷面C 型或U 型冷軋型鋼50 mm×100 mm,厚度 1.5 mm 作為骨架組立成型之框組式牆體,其骨架接合方式何者最不適宜?",
     "options": [
       "公母螺帽螺栓",
@@ -2621,7 +2621,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2630,11 +2630,9 @@
     "originalAnswer": "D",
     "questionNo": 40,
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 40 題",
-    "textStatus": "needs-review",
-    "extractionIssues": [
-      "數學排版需對照附圖"
-    ],
-    "explanationStatus": "pending",
+    "textStatus": "native",
+    "extractionIssues": [],
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/114-40.webp",
@@ -2646,7 +2644,35 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "薄壁冷軋型鋼框架的連接方式",
+    "explanationSummary": "薄壁C／U型框架一般組立不優先採現場銲接。",
+    "explanationBatch": "2026-12-07-90",
+    "solution": "冷軋型鋼可採依設計驗證的螺栓、螺絲、鉚接或銲接。對題設1.5毫米薄壁框組牆的一般組立，機械接合可降低薄板受熱變形、局部燒穿與鍍層受損風險；若採銲接仍須有合格程序、節點及防蝕處理，並非全面禁止。",
+    "optionExplanations": [
+      "有雙側操作空間且節點經設計時才可用螺栓，另查薄板孔緣與承壓。",
+      "拉釘是薄板機械接合之一，受力用途須核對節點容量。",
+      "合適的攻牙或自鑽螺絲是常見薄壁接合，規格要按設計。",
+      "現場銲接的熱影響和品管負擔對題設薄板較不利。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：冷軋型鋼構造施工規範研究，接合方法",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMTI3LzE0NDc5MzAwODIxLnBkZg%3D%3D#page=13"
+      }
+    ]
   },
   {
     "id": "114-construction-41",
@@ -5259,7 +5285,7 @@
     "id": "114-construction-79",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工估價",
     "question": "施工架為便於工程施工而建造之臨時性設施,下列為其估價要點,何者錯誤?",
     "options": [
       "施工架依使用不同之材料分項編列",
@@ -5279,7 +5305,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -5288,11 +5314,9 @@
     "originalAnswer": "B",
     "questionNo": 79,
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 79 題",
-    "textStatus": "needs-review",
-    "extractionIssues": [
-      "數學排版需對照附圖"
-    ],
-    "explanationStatus": "pending",
+    "textStatus": "native",
+    "extractionIssues": [],
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/114-79.webp",
@@ -5304,7 +5328,35 @@
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "施工架面積計量與分項",
+    "explanationSummary": "一般外部施工架以平方公尺估列，不以立方公尺通用計量。",
+    "explanationBatch": "2026-12-07-90",
+    "solution": "臺北市工程施工規範以建築物或構造物表面積計價。題目的外部架可用需搭設周長乘高度估列；若需搭至女兒牆，應納入相應高度，室內天花作業則可按水平面積估算。分項及局部高低差仍須按專案規範與契約確認。",
+    "optionExplanations": [
+      "依材質或系統分項，有助反映搭設方式及單價。",
+      "平方公尺和立方公尺量綱不同，一般以搭設服務面積計。",
+      "周邊整體搭設且等高時，周長乘需搭設高度得到服務面積。",
+      "對整層天花的簡化估算，可按該樓板水平面積。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 12,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市工程施工規範：施工架第4.2.1節",
+        "url": "https://www.laws.taipei.gov.tw/law/LawSearch/LawExport/FL103224?date=20250715&type=2#page=28"
+      }
+    ]
   },
   {
     "id": "114-construction-80",

@@ -31222,5 +31222,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-197",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 197,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工",
+    "question": "樓板溫度感測器記錄首24小時：前6小時平均18°C、接著10小時26°C、最後8小時16°C。核准成熟度法採各段（平均溫度減基準溫度）乘時數再相加，基準溫度為−5°C。溫度時間因子為何？",
+    "options": [
+      "616°C·h",
+      "496°C·h",
+      "376°C·h",
+      "720°C·h"
+    ],
+    "answer": 0,
+    "solution": "三段對基準溫度的差分別為23、31、21°C。按各段時數累加：23×6＋31×10＋21×8＝138＋310＋168＝616°C·h。這是成熟度指標，不是試體強度；推估強度另須用適用於該配比與施工條件的強度－成熟度關係。",
+    "explanation": "三段對基準溫度的差分別為23、31、21°C。按各段時數累加：23×6＋31×10＋21×8＝138＋310＋168＝616°C·h。這是成熟度指標，不是試體強度；推估強度另須用適用於該配比與施工條件的強度－成熟度關係。",
+    "optionExplanations": [
+      "正確：按正確基準及各段時數累加。",
+      "僅用18×6＋26×10＋16×8，漏了基準修正。",
+      "把減去負5誤算成減去正5。",
+      "720等同假設24小時加權平均25°C；依紀錄約20.7°C。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Nurse–Saul溫度時間因子",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/93042/93042.pdf#page=153"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-198",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 198,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "測量與放樣",
+    "question": "工地水準路線由已知標高36.425 m的A點到已知標高36.493 m的B點。後視和3.255 m、前視和3.181 m。閉合差定義為「測得B標高減已知B標高」，允差絕對值4 mm。怎麼判讀？",
+    "options": [
+      "−6 mm，超差",
+      "＋6 mm，超差",
+      "＋4 mm，合格",
+      "＋74 mm，超差"
+    ],
+    "answer": 1,
+    "solution": "後視和減前視和為3.255−3.181＝0.074 m。測得B標高36.425＋0.074＝36.499 m，比已知值36.493 m高0.006 m，所以閉合差＋6 mm。絕對值超過4 mm，應查紀錄與測站，再依核准程序複測。",
+    "explanation": "後視和減前視和為3.255−3.181＝0.074 m。測得B標高36.425＋0.074＝36.499 m，比已知值36.493 m高0.006 m，所以閉合差＋6 mm。絕對值超過4 mm，應查紀錄與測站，再依核准程序複測。",
+    "optionExplanations": [
+      "符號倒置；實測B高於已知值。",
+      "正確：實測比已知B高6 mm，絕對值超過4 mm。",
+      "4 mm是容許值，不是實測誤差。",
+      "74 mm是觀測高差，還沒扣掉兩點已知高差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NOAA National Geodetic Survey：Geodetic Leveling Manual",
+        "url": "https://www.ngs.noaa.gov/PUBS_LIB/GeodeticLeveling_Manual_NOS_NGS_3.pdf#page=127"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-199",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 199,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工安全與吊裝",
+    "question": "某吊裝荷重表在最不利作業半徑及實際支腿、吊臂配置下，列8.2 t總額定容量，明定計入吊鉤組與吊具。構件7.6 t、吊鉤組0.5 t、吊梁及吊索共0.4 t。只核荷重表的這項條件，何者正確？",
+    "options": [
+      "構件7.6 t小於8.2 t，可按原方案起吊",
+      "總荷重8.0 t，在額定內",
+      "總荷重8.5 t，超過8.2 t",
+      "總荷重8.1 t，在額定內"
+    ],
+    "answer": 2,
+    "solution": "容量須和設備支承的整組重量比較。總荷重7.6＋0.5＋0.4＝8.5 t，比本配置的8.2 t大0.3 t。亦可倒算，額定值扣去0.9 t附件，構件上限僅7.3 t。這只是其中一項容量判定，不能取代完整吊裝查核。",
+    "explanation": "容量須和設備支承的整組重量比較。總荷重7.6＋0.5＋0.4＝8.5 t，比本配置的8.2 t大0.3 t。亦可倒算，額定值扣去0.9 t附件，構件上限僅7.3 t。這只是其中一項容量判定，不能取代完整吊裝查核。",
+    "optionExplanations": [
+      "漏計吊鉤組及吊具。",
+      "漏計0.5 t吊鉤組。",
+      "正確：計入所有題設重量並與指定半徑及配置容量比較。",
+      "漏計0.4 t吊梁及吊索。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "OSHA：起重設備額定負載",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.180"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-200",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 200,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "給排水管線施工",
+    "question": "PE管對接熱熔已完成對正與合攏，熔珠外觀均勻。核准程序要求在夾具內按指定壓力冷卻；時間未到，工班想先卸壓鬆夾並拖動管線。何者適當？",
+    "options": [
+      "熔珠均勻就表示內部已冷卻，可先搬動",
+      "可以鬆夾，只要用手握住兩端不讓它們轉動",
+      "用現場冷水急淬可自動縮短規定冷卻時間",
+      "維持規定夾持及壓力至指定冷卻完成，搬運按工法限制"
+    ],
+    "answer": 3,
+    "solution": "合攏後的熔融區不會因外部熔珠整齊就立刻能承受拉扯與彎曲。提前卸夾或拖動可能擾動接頭、造成變形。應依該管材及設備的核准程序，保持對位與規定壓力直到冷卻完成，另確認可搬運和受力的時機。",
+    "explanation": "合攏後的熔融區不會因外部熔珠整齊就立刻能承受拉扯與彎曲。提前卸夾或拖動可能擾動接頭、造成變形。應依該管材及設備的核准程序，保持對位與規定壓力直到冷卻完成，另確認可搬運和受力的時機。",
+    "optionExplanations": [
+      "熔珠外觀不能代替必要冷卻時間。",
+      "手扶無法維持指定壓力、對位與穩定。",
+      "未核准的急淬不能取代已定冷卻程序。",
+      "正確：遵守已定的持壓、冷卻和搬運條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Plastics Pipe Institute：Butt Fusion—Join/Hold",
+        "url": "https://plasticpipe.org/PowerCommunications/MunicipalAdvisoryBoard/Navigation/Fusion-Menu/Heating-Cooling-Pages/JoinHold.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-201",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 201,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工地環境與排水",
+    "question": "開挖工區原有核准沉砂設施，並以普通濾布攔泥柵處理坡面薄層漫流。工班想讓兩側排水匯入同一溝，再用攔泥柵橫截集中水流，取代沉砂設施。何者較合理？",
+    "options": [
+      "攔泥柵留在面狀逕流處，集中水流按核准方案導入適用設施",
+      "普通濾布疊兩層就可替代沉砂設施",
+      "用不透水薄膜封溝，不留核准溢流路徑",
+      "濾布前的水流愈快，泥砂通常沉降得愈完整"
+    ],
+    "answer": 0,
+    "solution": "普通濾布攔泥柵主要讓分散的地表逕流暫緩，以沉降及攔截泥砂；逕流集中成溝後，其容量和沖刷作用不同，橫攔可能溢頂、淘空或損壞。應按核准水力及沉砂安排導入合適設施，變更須先確認處理能力。",
+    "explanation": "普通濾布攔泥柵主要讓分散的地表逕流暫緩，以沉降及攔截泥砂；逕流集中成溝後，其容量和沖刷作用不同，橫攔可能溢頂、淘空或損壞。應按核准水力及沉砂安排導入合適設施，變更須先確認處理能力。",
+    "optionExplanations": [
+      "正確：按水流型態選設施，不拿面流裝置硬擋集中流。",
+      "加厚未證明具有所需容量與穩定性。",
+      "完全堵塞且無溢流路徑可能讓水改道或沖毀措施。",
+      "較高流速通常不利沉降，也可能再挾帶沉積泥砂。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國環保署：Silt Fences",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100EKRL.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-202",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 202,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內裝修與隔音",
+    "question": "公寓浮式砂漿地坪的墊層已合格，核准細部要求牆腳以柔性邊條隔開。查驗見數段邊條被割掉，硬砂漿直接碰到牆腳。只問衝擊聲傳遞，何者合理？",
+    "options": [
+      "中央墊層仍在就無須處理牆腳",
+      "硬接觸形成傳聲旁路，應依核准細部恢復周邊隔離",
+      "在牆腳加釘穿透墊層，可改善隔音",
+      "增加砂漿厚度即可消除任何硬接影響"
+    ],
+    "answer": 1,
+    "solution": "浮式地坪的彈性隔離可降低衝擊振動傳入主體。邊緣硬砂漿與牆腳接成一體時，振動可循剛性接觸繞過墊層，再沿牆傳遞。查驗應確認牆腳隔離連續性並按原構造修正，不能只看中央墊層有無鋪好。",
+    "explanation": "浮式地坪的彈性隔離可降低衝擊振動傳入主體。邊緣硬砂漿與牆腳接成一體時，振動可循剛性接觸繞過墊層，再沿牆傳遞。查驗應確認牆腳隔離連續性並按原構造修正，不能只看中央墊層有無鋪好。",
+    "optionExplanations": [
+      "中央墊層只控制一條傳遞路徑。",
+      "正確：辨識剛性聲橋並恢復邊界隔離。",
+      "釘穿彈性層可能另造剛性傳振路徑。",
+      "厚度不能移除現有直接接觸。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Schluter：浮式砂漿地坪的周邊隔離條",
+        "url": "https://www.schluter.com/schluter-us/en_US/Modular-Screed-Systems/Schluter-BEKOTEC-BRS-KF/p/product?productCode=BEKOTEC_BRS%2FKF"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-203",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 203,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內裝修與機電介面",
+    "question": "走廊格柵天花將封板。核准圖上風管以獨立吊架接到結構，現場有一段直接放在未計入該重量的格柵上。哪個處置合適？",
+    "options": [
+      "封板後只量格柵撓度，不必修正支承",
+      "在另一側放同重風管平衡，便可避免超載",
+      "封板前依核准配置補做獨立吊架並查驗接點",
+      "加密裝飾面板固定點，就可代替風管吊架"
+    ],
+    "answer": 2,
+    "solution": "天花格柵與風管各有設計的荷重及傳遞路徑。風管自重與其他設計作用須送到經查核的結構吊點，不能轉嫁給未設計承重的格柵。應在封板前重建支承並完成查驗，才能檢視吊點、路徑與應有拘束。",
+    "explanation": "天花格柵與風管各有設計的荷重及傳遞路徑。風管自重與其他設計作用須送到經查核的結構吊點，不能轉嫁給未設計承重的格柵。應在封板前重建支承並完成查驗，才能檢視吊點、路徑與應有拘束。",
+    "optionExplanations": [
+      "撓度未超限不代表具備承載設備的能力。",
+      "重量並未減少，也沒建立核准傳力路徑。",
+      "正確：恢復原定傳力路徑，在隱蔽前驗證。",
+      "面板固定點無法代替接到結構的支承。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FEMA E-74：懸吊天花與設備支承",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_earthquakes_reducing-the-risks-of-nonstructural-earthquake-damage%E2%80%94a-practical-guide-fema-e-74.pdf#page=188"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-204",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 204,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構銲接",
+    "question": "鋼抗彎構架的梁下翼板接柱，核准全熔透槽銲詳圖明定銲後移除鋼背襯並處理根部。工班見正面平整，想留下背襯直接塗裝。何者適當？",
+    "options": [
+      "背襯可支撐熔銲金屬，所以留置必然提高服役性能",
+      "正面平整就已滿足根部處理要求",
+      "加厚防蝕塗料可取代移除及查驗",
+      "按核准細部移除背襯，處理根部並查驗後再塗裝"
+    ],
+    "answer": 3,
+    "solution": "背襯可在施工時支撐熔融金屬，但不能因此假定可永久保留。接頭交界可能有缺口或局部應力集中，移除及處理根部是此核准連接的指定要求。應按設計查驗後再遮蔽；其他接頭能否保留背襯，仍應依各自詳圖。",
+    "explanation": "背襯可在施工時支撐熔融金屬，但不能因此假定可永久保留。接頭交界可能有缺口或局部應力集中，移除及處理根部是此核准連接的指定要求。應按設計查驗後再遮蔽；其他接頭能否保留背襯，仍應依各自詳圖。",
+    "optionExplanations": [
+      "施工中的功能不能證明留置後對反覆載重有利。",
+      "正面外觀不是背面根部性能的驗證。",
+      "防腐塗層不能替代銲根幾何處理及檢驗。",
+      "正確：符合核准設計、銲後處理及遮蔽前查驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 358-22：梁下翼板銲接背襯處理",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a358-22w.pdf#page=41"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];

@@ -1463,7 +1463,7 @@
     "id": "112-construction-24",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "下列對於木構造柱樑構架住宅屋頂之敘述,何者正確?",
     "options": [
       "木構造住宅一般採用平屋頂形式,屋簷會懸挑出外牆面",
@@ -1483,7 +1483,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1494,13 +1494,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅屋面瓦的材料與自重",
+    "explanationSummary": "黏土瓦、水泥瓦是不同原料的屋面瓦；重量不必然有利於耐風耐震。",
+    "explanationBatch": "2026-12-07-90",
+    "solution": "國家標準名錄分列黏土瓦與不同形狀的水泥瓦。木造住宅可用不同屋頂形式，屋簷、排水、通風與隔熱表現視整體構造而定；風掀要檢查固定與邊角風壓，地震須考慮屋面質量帶來的慣性力。",
+    "optionExplanations": [
+      "不能以平屋頂概括木構造住宅，出簷由外殼及氣候設計決定。",
+      "屋瓦的耐久性須按材質與工法評估，整體隔熱也不只取決單片瓦。",
+      "黏土瓦以黏土為原料，水泥瓦以水泥膠結材料為主。",
+      "重量增加可能使地震慣性力增大，抗風不能只靠自重。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部標準檢驗局：國家標準名錄所列黏土瓦及水泥瓦",
+        "url": "https://www.bsmi.gov.tw/bsmiGIP/wSite/public/Data/f1423713091758.pdf#page=29"
+      }
+    ]
   },
   {
     "id": "112-construction-25",
@@ -1625,7 +1652,7 @@
     "id": "112-construction-27",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "下列有關材料在陽光下耐候性的敘述,何者正確?",
     "options": [
       "聚胺脂(Polyurethane, PU)塗布防水材對陽光皆具有良好的耐候性,因此適合採用露出工法,不適合採用覆蓋工法",
@@ -1645,7 +1672,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1656,19 +1683,46 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "聚合物接縫材料與紫外線老化",
+    "explanationSummary": "紫外線引起光化學劣化，是填縫材料性能衰退的原因之一。",
+    "explanationBatch": "2026-12-07-90",
+    "solution": "NIST氣候老化研究把溫度、濕度、紫外線與機械荷載分別控制。紫外線可能誘發易劣化的聚合物斷鏈、氧化，影響密封材的硬度、延伸性或黏結；耐候性應依配方、試驗和使用條件判斷，不能只憑聚合物名稱推知。",
+    "optionExplanations": [
+      "PU有不同配方與系統，不能一概指定露出或排除覆蓋。",
+      "木質素光降解確會使表面變色，但水洗與風化等也影響色澤，不宜一概等同白化。",
+      "耐候不能簡化成碳氟鍵「抵抗紅外線」，光化學劣化與紅外線加熱是不同機制。",
+      "紫外線可能改變高分子化學結構，是老化因素之一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國NIST：填縫材耐候與使用年限研究",
+        "url": "https://www.nist.gov/publications/service-life-prediction-sealants"
+      }
+    ]
   },
   {
     "id": "112-construction-28",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "景觀與鋪面",
     "question": "以下何種面材最不適合應用於「建築基地保水設計技術規範」規定之「透水鋪面」?",
     "options": [
       "無細骨材混凝土",
@@ -1688,7 +1742,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國112年考題；依考試當時之建築基地保水設計技術規範，工程適用版本應另查。",
     "image": "assets/112-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1699,13 +1753,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "透水鋪面的實體塊材面積",
+    "explanationSummary": "60×60公分的實體塊材面積0.36平方公尺，超過0.25平方公尺。",
+    "explanationBatch": "2026-12-07-90",
+    "solution": "規範對以縫隙透水的實體塊材，限制每塊表層面積0.25平方公尺以下，並要求採乾砌；有孔洞植草磚例外。用長×寬而非體積判斷：0.6×0.6＝0.36；0.5×0.5＝0.25。天然石材只符合尺寸，不是石板本身會透水，仍須有可進水的接縫及合適的下部構造。",
+    "optionExplanations": [
+      "無細骨材混凝土可以連通孔隙透水，須按設計配比與構造確認。",
+      "多孔隙瀝青可由連通孔隙透水，原理不同於實體塊材的接縫。",
+      "本題所求：面積0.36平方公尺，大於0.25平方公尺上限。",
+      "0.25平方公尺恰達上限，但仍須符合乾砌、透水縫及整體鋪面設計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：建築基地保水設計技術規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/0f741327224b557bd4f672ad1d610c46.pdf#page=14"
+      }
+    ]
   },
   {
     "id": "112-construction-29",
@@ -2462,7 +2543,7 @@
     "id": "112-construction-43",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "乾式外牆",
     "question": "有關廠製金屬三明治板外牆,下列敘述何者錯誤?",
     "options": [
       "廠製金屬三明治板外牆屬乾式外牆,乾式外牆的製造尺寸範圍,在工廠製造加工時就已決定",
@@ -2482,7 +2563,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2493,13 +2574,44 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "金屬面板與芯材的複合作用",
+    "explanationSummary": "廠製複合夾芯板不能把芯材當成無須與面板結合的鬆置墊材。",
+    "explanationBatch": "2026-12-07-90",
+    "solution": "金屬三明治板通常由兩側金屬面與芯材一起做成廠製板。面層與芯材形成複合斷面，接合與其整體強度、變形表現有關。不同廠牌可用不同黏結或成型方式；這不等於所有現場分層施工的金屬牆都要把岩棉黏在外板上。",
+    "optionExplanations": [
+      "廠製板的標準寬度、可製長度等由工廠系統決定，現場以組裝為主。",
+      "開大孔、切邊可能改變有效斷面、承力與接縫，須依系統限制。",
+      "耐火、隔熱、隔音須按整體構造及專案性能要求核對。",
+      "本題所求錯項：不得僅因芯材是岩棉等就宣稱無須與金屬面層結合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ICC-ES：金屬面複合夾芯牆板評估報告",
+        "url": "https://metlspan.com/wp-content/uploads/2022/11/ESR-2218-UPDATED-FINAL.pdf#page=1"
+      },
+      {
+        "title": "Kingspan PAROC：鋼面與結構岩棉芯共同作用",
+        "url": "https://damcdn.kingspan.com/assets/product/public/original/ASS_533988.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "112-construction-44",
