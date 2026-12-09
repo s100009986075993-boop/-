@@ -1318,7 +1318,7 @@
     "id": "113-environment-20",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "關於懸浮微粒(PM10)與細懸浮微粒(PM2.5)的敘述,下列何者錯誤?",
     "options": [
       "環保署空氣品質指標AQI 的項目中包含PM2.5",
@@ -1346,7 +1346,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第20題答B或C或BC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國113年考選部更正給分不變。此為觀念解析，不等同官方給分理由。",
     "image": "assets/113-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1357,13 +1357,48 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "粒徑、質量濃度及 AQI",
+    "explanationSummary": "官方 B、C 或 BC 給分；PM₁₀ 的10指微米，濃度標準才是微克每立方公尺。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "臺灣室內空氣品質標準的24小時值是 PM₁₀ 75、PM₂.₅ 35 μg/m³，因此前者的法定值不是較低。PM₁₀、PM₂.₅ 的數字是空氣動力粒徑分類的尺度，單位 μm，μg 或 μg/m³ 分別量質量及質量濃度。室外監測的 AQI 也納入 PM₂.₅，但不能把戶外 AQI 換算門檻當成室內法定值。",
+    "optionExplanations": [
+      "臺灣 AQI 納入 PM₂.₅ 的分項指標。",
+      "錯誤：室內24小時標準 PM₁₀ 75 高於 PM₂.₅ 35 μg/m³，而非較低。",
+      "錯誤：粒徑用長度 μm，不是質量 μg。",
+      "交通排放、營建揚塵的細粒部分和露天燃燒都可能貢獻細懸浮微粒。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "室內空氣品質標準｜全國法規資料庫",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0130005"
+      },
+      {
+        "title": "環境部：空氣品質指標",
+        "url": "https://airtw.moenv.gov.tw/cht/Information/Standard/AirQualityIndicatorNew.aspx"
+      },
+      {
+        "title": "美國環保署：粒徑與懸浮微粒來源",
+        "url": "https://www.epa.gov/pm-pollution/particulate-matter-pm-basics"
+      }
+    ]
   },
   {
     "id": "113-environment-21",

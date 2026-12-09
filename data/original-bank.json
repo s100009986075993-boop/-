@@ -30925,5 +30925,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-209",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 209,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境與外殼",
+    "question": "某不透光屋面面積120 m²，U＝0.40 W/(m²·K)，室外33°C、室內26°C。屋面日射640 W/m²，太陽吸收率0.70，外表面綜合換熱係數20 W/(m²·K)。忽略長波修正與蓄熱，取等效室外溫度為室外氣溫加吸收日射除以外表面換熱係數。流入室內的穩態熱率最接近何值？",
+    "options": [
+      "1.41 kW",
+      "0.34 kW",
+      "1.08 kW",
+      "53.76 kW"
+    ],
+    "answer": 0,
+    "solution": "日射造成的等效溫升為0.70×640/20＝22.4 K，等效室外溫度為55.4°C。相對室內的等效溫差是29.4 K；乘整體傳熱係數及面積，得到0.40×120×29.4＝1,411.2 W，約1.41 kW。此模型不會把全部日射直接傳入，也未描述真實屋面的逐時蓄熱。",
+    "explanation": "日射造成的等效溫升為0.70×640/20＝22.4 K，等效室外溫度為55.4°C。相對室內的等效溫差是29.4 K；乘整體傳熱係數及面積，得到0.40×120×29.4＝1,411.2 W，約1.41 kW。此模型不會把全部日射直接傳入，也未描述真實屋面的逐時蓄熱。",
+    "optionExplanations": [
+      "正確：同時計入空氣溫差、日射等效溫升及屋面傳熱阻。",
+      "只算0.40×120×(33−26)，漏了吸收日射。",
+      "只算0.40×120×22.4，漏了室內外氣溫差。",
+      "這是全屋面吸收的日射功率，不是傳進室內的穩態熱率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Fundamentals：非住宅冷、暖房負荷（Sol-Air Temperature）",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-210",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 210,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調水系統",
+    "question": "冰水支路在相同設計流量下，二通控制閥全開壓降18 kPa，其餘支路管件及盤管合計42 kPa。題設定義閥權度為「閥全開壓降／閥全開時整個受控支路總壓降」。此工況閥權度是多少？",
+    "options": [
+      "約0.43",
+      "0.30",
+      "0.70",
+      "約0.57"
+    ],
+    "answer": 1,
+    "solution": "同一設計流量下，串聯的全開閥和其餘設備壓降相加，支路共18＋42＝60 kPa。閥全開壓降占18 kPa，閥權度18/60＝0.30，沒有單位。此值反映控制元件在題定可用壓降中的比重，不能視為任一變流量工況均不變。",
+    "explanation": "同一設計流量下，串聯的全開閥和其餘設備壓降相加，支路共18＋42＝60 kPa。閥全開壓降占18 kPa，閥權度18/60＝0.30，沒有單位。此值反映控制元件在題定可用壓降中的比重，不能視為任一變流量工況均不變。",
+    "optionExplanations": [
+      "用18除以42會漏計閥本身的壓降。",
+      "正確：閥壓降除以同流量下包括閥在內的總壓降。",
+      "42/60是其餘元件的份額。",
+      "1−18/42仍錯把其餘設備壓降當總額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Danfoss：Valve Sizing 及 Valve Authority",
+        "url": "https://assets.danfoss.com/documents/latest/99887/AF168586478742en-GB0401.pdf#page=27"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-211",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 211,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲環境",
+    "question": "兩個設備機房於相同測點條件下量到相同 LAeq。甲的 LCeq 比 LAeq 高15 dB，乙只高2 dB。儀器正常、時段與工況可比。對甲較大的 C–A 差值，哪項判斷合理？",
+    "options": [
+      "15 dB就是牆體的隔音量",
+      "A加權在低頻加成比C加權多，甲最可能只有高頻問題",
+      "C–A較大提示甲可能有較明顯低頻成分，可再查頻帶頻譜",
+      "LAeq相同，證明頻譜和主觀感受全部相同"
+    ],
+    "answer": 2,
+    "solution": "A加權對低頻一般比C加權衰減更多。兩種加權量在同一測點與時段差很多，較強的低頻成分是應查的線索，但不能只用差值定頻率或找聲源。可追加倍頻帶或三分之一倍頻帶量測，再比對設備運轉工況。",
+    "explanation": "A加權對低頻一般比C加權衰減更多。兩種加權量在同一測點與時段差很多，較強的低頻成分是應查的線索，但不能只用差值定頻率或找聲源。可追加倍頻帶或三分之一倍頻帶量測，再比對設備運轉工況。",
+    "optionExplanations": [
+      "兩讀值來自同一聲場而非分隔兩側，不能當隔音量。",
+      "把低頻較受 A 加權衰減的方向說反了。",
+      "正確：正確使用差值當線索而非替代頻譜。",
+      "相同 A 加權總量可能由不同頻譜形成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "OSHA Technical Manual：Frequency Weighting",
+        "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-212",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 212,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明設計",
+    "question": "社區步道地面照度已足夠，但鄰戶二樓窗內能直視沿線燈具發光面，光度資料顯示不必要的近水平與向上出光。希望保留路面必要照明，應優先改哪一項？",
+    "options": [
+      "維持配光、只調暖色溫即可確定消除鄰窗侵擾",
+      "增加總光通量，把天空照亮以沖淡亮點",
+      "把燈傾向鄰戶，只縮短開燈時間",
+      "限制側向及上射出光，調整瞄準方向後核對路面及鄰窗"
+    ],
+    "answer": 3,
+    "solution": "發光面可見和向鄰窗出光是這次問題的關鍵。用向下配光、適當側向遮蔽及安裝角度來處理，調整後分別核對步道及鄰窗處光分布，不讓路面失去必要照明。暖色光與時段控制可補充，但不會自動切斷錯誤的光路。",
+    "explanation": "發光面可見和向鄰窗出光是這次問題的關鍵。用向下配光、適當側向遮蔽及安裝角度來處理，調整後分別核對步道及鄰窗處光分布，不讓路面失去必要照明。暖色光與時段控制可補充，但不會自動切斷錯誤的光路。",
+    "optionExplanations": [
+      "改光色不直接改變照射方向和可見發光面。",
+      "輸出增加可能使侵擾更嚴重。",
+      "朝向鄰戶使直射更強，縮時間不會改善亮燈當下的光路。",
+      "正確：改正光路，並驗證受保護鄰窗及需照明路面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "DarkSky／IES：Five Principles for Responsible Outdoor Lighting",
+        "url": "https://darksky.org/resources/guides-and-how-tos/lighting-principles/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-213",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 213,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅給排水與節水",
+    "question": "住宅有專用熱水回水管，希望遠端浴室不必久等熱水，也希望不用水時減少管路散熱。假設衛生與安全條件另行滿足，且可裝控制器。哪項較兼顧兩個目標？",
+    "options": [
+      "保溫管線，依需求啟動回水泵，達設定溫度停止",
+      "熱管不保溫，回水泵整天運轉",
+      "取消回水通路，只提高回水泵速度",
+      "增大出水量，多排掉一段冷水以縮短等待"
+    ],
+    "answer": 0,
+    "solution": "久候熱水常與管內已冷卻的水量有關。需求式循環可按請求把冷卻的熱水管內水送回，讓熱水移到離用水點較近的位置，達控制條件後停止。保溫可減少管路散熱，總能耗仍需比對管長、用水時間及泵的控制。",
+    "explanation": "久候熱水常與管內已冷卻的水量有關。需求式循環可按請求把冷卻的熱水管內水送回，讓熱水移到離用水點較近的位置，達控制條件後停止。保溫可減少管路散熱，總能耗仍需比對管長、用水時間及泵的控制。",
+    "optionExplanations": [
+      "正確：分別縮短用水等待及管線維持高溫的時段。",
+      "持續循環且不保溫會使泵運轉與管路散熱一直發生。",
+      "無回水通路，提高專用回水泵轉速不能提供這種循環。",
+      "靠多放水無法降低閒置時的管路散熱，還可能增加用水。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense：需求式熱水循環",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P101G8TM.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-214",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 214,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調自動控制",
+    "question": "多區 VAV 平時固定較低的送風溫度，過渡季多個末端在最小風量仍開再熱；另一時段西曬區接近冷房風量上限。若符合最小外氣及除濕條件，對依需求調高送風設定的哪項判斷合理？",
+    "options": [
+      "任何天候都把送風調到最暖，冷房區與總耗電必同時下降",
+      "較暖送風可減少部分再熱，但冷房區可能需更大風量，須合併檢討容量、風機能耗及濕度",
+      "送風調暖後，要帶走相同顯熱所需風量一定變少",
+      "只查再熱閥開度，不須驗證西曬區或濕度"
+    ],
+    "answer": 1,
+    "solution": "在低負荷區，同一最小風量若沒那麼冷，就不用補回同樣多的熱量。但仍有冷負荷的區域，送風溫度接近室溫時，送風與室內的溫差變小；帶走同樣顯熱可能需要增大風量，增加風機負擔或碰到風量上限。設定應隨需求調整，並檢討冷房能力、再熱、外氣及濕度。",
+    "explanation": "在低負荷區，同一最小風量若沒那麼冷，就不用補回同樣多的熱量。但仍有冷負荷的區域，送風溫度接近室溫時，送風與室內的溫差變小；帶走同樣顯熱可能需要增大風量，增加風機負擔或碰到風量上限。設定應隨需求調整，並檢討冷房能力、再熱、外氣及濕度。",
+    "optionExplanations": [
+      "不必然更省，高負荷區也可能無法達標。",
+      "正確：同時辨認再熱減少和部分冷房流量增大兩項影響。",
+      "冷量固定而溫差縮小時，所需質量流量反而可能增加。",
+      "忽略最不利區域、濕度及風量會低估代價。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：Minimizing Reheat Guide",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/alliances/minimizing_reheat_guide.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-215",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 215,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然採光",
+    "question": "頂層無外窗走廊用屋面集光罩、反射導光管和天花擴散罩導入日光。兩方案的集光罩、擴散罩與方位相同；甲用較短直管，乙需加長且有多個彎頭。只考慮管內傳輸，何者合理？",
+    "options": [
+      "乙必較亮，光在管內走得更久",
+      "只要集光罩一致，管形對出光毫無影響",
+      "管材相同、反射率未達100%時應比較反射損失，通常優先評估較短少轉折的甲",
+      "改用低反射的內面可提高出光"
+    ],
+    "answer": 2,
+    "solution": "導光管靠反射把日光送至擴散罩，不是新增光源。反射率小於1時，反射次數越多通常保留越少；彎頭也可能使入光方向和傳輸效率改變。可先比較短而少轉折的路徑，再用對應的產品光度資料校核末端採光，不能只靠管長推定實際照度。",
+    "explanation": "導光管靠反射把日光送至擴散罩，不是新增光源。反射率小於1時，反射次數越多通常保留越少；彎頭也可能使入光方向和傳輸效率改變。可先比較短而少轉折的路徑，再用對應的產品光度資料校核末端採光，不能只靠管長推定實際照度。",
+    "optionExplanations": [
+      "多走一段不會創造光能。",
+      "相同集光並不保證管內反射損失相同。",
+      "正確：辨識原始集光量與沿路傳輸損失為不同變因。",
+      "低反射內面會多吸收光，不會增益。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Solatube：導光管長度與彎頭｜商用問答",
+        "url": "https://solatube.com/commercial/faq/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-environment-216",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 216,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "衛生排水設備",
+    "question": "校園假期後，清潔間少用地排出現臭味。已排除其他器具排水造成的瞬時負壓及漏水，確認是存水彎長期蒸發失去水封，補水後暫時無臭。最直接的管理改善為何？",
+    "options": [
+      "把附近大流量器具的沖水量調低",
+      "拆去存水彎讓排水管通風",
+      "增強室內排風，把管內異味抽出",
+      "定期維持水封水量，或依規定採適用的水封補水裝置"
+    ],
+    "answer": 3,
+    "solution": "存水彎靠保留的水隔開室內空氣和排水管氣體。長期不用，蒸發可使水位低到無法隔氣；補水後無臭支持此機制。已排除漏水或水封被壓力吸走的情況，應針對乾涸安排補水或評估適用的自動補水裝置，而非只靠排風掩蓋。",
+    "explanation": "存水彎靠保留的水隔開室內空氣和排水管氣體。長期不用，蒸發可使水位低到無法隔氣；補水後無臭支持此機制。已排除漏水或水封被壓力吸走的情況，應針對乾涸安排補水或評估適用的自動補水裝置，而非只靠排風掩蓋。",
+    "optionExplanations": [
+      "已排除排水造成的虹吸，改沖水量未對應蒸發成因。",
+      "移除存水彎會取消阻氣。",
+      "排風並不恢復水封，且可能增大把異味抽入的壓差。",
+      "正確：維持水位才能直接恢復阻隔氣體的作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：校園空品自查（地排）",
+        "url": "https://www.epa.gov/iaq-schools/recommended-action-checklists-improving-indoor-air-quality-schools"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

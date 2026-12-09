@@ -738,7 +738,7 @@
     "id": "105-environment-12",
     "year": 105,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內空氣品質",
     "question": "下列揮發性有機化合物,何者之沸點最低?",
     "options": [
       "甲苯",
@@ -766,7 +766,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第12題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國105年考選部更正給分不變。此為觀念解析，不等同官方給分理由。",
     "image": "assets/105-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -777,13 +777,52 @@
     "originalQuestionLabel": "105 年建築環境控制｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "揮發性物質常壓沸點",
+    "explanationSummary": "官方 B、D 或 BD 均給分；按純物質常壓沸點比較，最低的是 D 乙烯。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "比較沸點要指定壓力，也要分清純物質與溶液。NIST 常壓沸點資料的近似值依低到高為乙烯約−104°C、甲醛約−19°C、甲苯約111°C、乙苯約136°C。因此按物性資料，D 乙烯最低；考選部更正表另接受 B、D 或同選 BD，保留原給分規則，不將甲醛與乙烯的沸點說成相同。",
+    "optionExplanations": [
+      "甲苯約111°C，高於兩個低沸點選項。",
+      "甲醛約−19°C，高於乙烯；按官方更正仍可得分，並不是純物質比較的最低值。",
+      "乙苯約136°C，四者中級序靠高，不是最低。",
+      "乙烯約−104°C，在同一壓力下是四者最低，官方也給分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築環境控制原題",
+        "url": "assets/105-environment/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST Chemistry WebBook：Ethylene",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C74851&Mask=4"
+      },
+      {
+        "title": "NIST Chemistry WebBook：Formaldehyde",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C50000&Mask=4"
+      },
+      {
+        "title": "NIST Chemistry WebBook：Toluene",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C108883&Mask=4"
+      },
+      {
+        "title": "NIST Chemistry WebBook：Ethylbenzene",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C100414&Mask=4"
+      }
+    ]
   },
   {
     "id": "105-environment-13",

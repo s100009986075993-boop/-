@@ -1325,7 +1325,7 @@
     "id": "107-environment-21",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水與衛生",
     "question": "依據建築物給水排水設備設計技術規範,有關受水槽、屋頂水槽或水塔之規定,下列敘述何者錯誤?",
     "options": [
       "應設置適當之人孔、通氣管及溢流排水設備",
@@ -1345,7 +1345,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國107年歷屆題；歷史給分與現行法規判讀分列。",
     "image": "assets/107-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1356,13 +1356,44 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "受水槽檢修空間與洩水",
+    "explanationSummary": "官方 C；一般檢修淨距至少60公分，不是30公分。50 mm也不是通用的進水管最小徑。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "建築物給水排水設備設計技術規範第3.2.2節要求人孔、通氣及溢排水設備，槽底洩水坡至少1/50，一般檢修空間至少60公分，與結構柱緊鄰時的例外仍至少45公分。考選部最終給分為 C。D 也不宜背成通則：第3.2.4節的50 mm是低於地面之進水口達一定口徑時觸發附加措施的條件；第3.1.3節才是進水管徑設計的通用起點。",
+    "optionExplanations": [
+      "A 的設備要求符合第3.2.2節。",
+      "1/50是槽底洩水坡度的下限；用2%幫助記憶。",
+      "官方錯誤選項，30公分低於一般60公分及鄰柱例外45公分。",
+      "不屬官方給分選項，但條文不是把進水管徑一律定為大於50 mm；要看特定安裝條件及系統設計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：給水排水設備設計技術規範 §3.1–3.2",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=14"
+      },
+      {
+        "title": "國土署：舊版給水排水設備設計技術規範 §3.2",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1090811791a.pdf#page=14"
+      }
+    ]
   },
   {
     "id": "107-environment-22",
@@ -2232,7 +2263,7 @@
     "id": "107-environment-35",
     "year": 107,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "環境科學",
     "question": "有關臭氧層的破壞,下列敘述何者錯誤?",
     "options": [
       "大氣層臭氧的含量非常少,但卻集中在成層圈的下層,因此被稱為臭氧層",
@@ -2260,7 +2291,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第35題答A或B或AB者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國107年考選部更正給分不變。此為觀念解析，不等同官方給分理由。",
     "image": "assets/107-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2271,13 +2302,40 @@
     "originalQuestionLabel": "107 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "臭氧層分布與紫外線吸收",
+    "explanationSummary": "官方 A、B 或 AB 給分；B 把紫外線寫成紅外線，A 的下層說法需區分定義。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "臭氧為 O₃，約九成大氣臭氧在平流層並吸收有害的紫外線。分布峰值視採數密度或混合比、緯度及季節而不同；NASA 的平均混合比約在30至35公里最高，不能把「下層」寫成無條件精確定義。更正表並未交代接受 A 的理由，勿擅自把接受組合當作唯一的科學分類。",
+    "optionExplanations": [
+      "大氣中占比低、臭氧主要位於平流層可成立，但「下層」欠明確，官方接受 A。",
+      "臭氧分子確由三個氧原子構成，對生物的主要保護來自吸收紫外線，不是此處所稱紅外線。",
+      "某些含氯、含溴的臭氧消耗物質可釋出活性成分，加速平流層臭氧破壞。",
+      "臭氧會影響平流層熱結構，與氣候亦有交互作用；生態影響不宜只歸於單一路徑。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築環境控制原題",
+        "url": "assets/107-environment/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NASA Ozone Watch：臭氧的分布與紫外線吸收",
+        "url": "https://ozonewatch.gsfc.nasa.gov/facts/"
+      }
+    ]
   },
   {
     "id": "107-environment-36",
