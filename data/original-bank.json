@@ -34709,5 +34709,375 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-233",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 233,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "濕空氣與熱環境",
+    "question": "某空間總氣壓100.0 kPa、乾球30°C、相對濕度55%。題設30°C的飽和水蒸氣壓為4.24 kPa，並採含濕比 W＝0.622pv/(p−pv)，其中pv為實際水蒸氣分壓。每公斤乾空氣含水約多少公克？",
+    "options": [
+      "14.9 g/kg",
+      "27.5 g/kg",
+      "23.3 g/kg",
+      "2.33 g/kg"
+    ],
+    "answer": 0,
+    "solution": "相對濕度是實際水蒸氣分壓與同溫飽和分壓的比值，故pv＝0.55×4.24＝2.332 kPa。乾空氣分壓為100.0−2.332＝97.668 kPa；W＝0.622×2.332/97.668≈0.01485 kg水/kg乾空氣，換成每公斤乾空氣約14.9 g水。不要把水蒸氣分壓直接當成質量比。",
+    "explanation": "相對濕度是實際水蒸氣分壓與同溫飽和分壓的比值，故pv＝0.55×4.24＝2.332 kPa。乾空氣分壓為100.0−2.332＝97.668 kPa；W＝0.622×2.332/97.668≈0.01485 kg水/kg乾空氣，換成每公斤乾空氣約14.9 g水。不要把水蒸氣分壓直接當成質量比。",
+    "optionExplanations": [
+      "正確：先求分壓再換算含濕比。",
+      "直接以飽和分壓代入，等於假定相對濕度100%。",
+      "將水蒸氣分壓除總壓所得比例誤當質量比。",
+      "2.33是水蒸氣的分壓數值，不是g/kg。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設條件下的概念與計算；非現行法規或設備選型保證。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—Fundamentals：Psychrometrics",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch01/F25_Ch01_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與單位參考。"
+  },
+  {
+    "id": "original-environment-234",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 234,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內氣流分布",
+    "question": "會議室總送、回風量均達設計值。更動回風口後，測試示蹤氣流由送風口到相鄰回風口很快出現，較遠座位附近的示蹤訊號卻明顯遲到。若要以現有風量改善占用區送風分布，優先複查什麼？",
+    "options": [
+      "只提高過濾等級",
+      "檢查送回風口相對位置及送風射流方向，避免短路並在占用區複驗",
+      "讓兩風口再靠近，只要總風量不變即可",
+      "只重測風機耗電"
+    ],
+    "answer": 1,
+    "solution": "總風量達標只證明系統總輸送量，未證明各位置都獲得適當的送風分布。題示送風迅速被附近回風帶走，遠端卻反應慢，支持短路或局部通風不足。應檢查風口方向、投射距離與回風位置，並在占用區重新量測。",
+    "explanation": "總風量達標只證明系統總輸送量，未證明各位置都獲得適當的送風分布。題示送風迅速被附近回風帶走，遠端卻反應慢，支持短路或局部通風不足。應檢查風口方向、投射距離與回風位置，並在占用區重新量測。",
+    "optionExplanations": [
+      "濾網等級不會直接讓射流到達遠端。",
+      "正確：針對量到的流動路徑調整，並在占用區驗證。",
+      "更靠近可能更易在氣流抵達使用區前被抽走。",
+      "風機用電不代表局部流場。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設條件下的概念與計算；非現行法規或設備選型保證。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Room Air Distribution",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch58/a23_ch58_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與單位參考。"
+  },
+  {
+    "id": "original-environment-235",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 235,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲環境",
+    "question": "小型展演室拍手可聽到快速交替的重複回聲。已定位兩側平行且硬的長牆反覆反射；天花平均吸音已足夠，沒有單獨明顯的後牆延遲聲。何項是最針對性的修正？",
+    "options": [
+      "加重兩側牆背的結構層",
+      "只增加未外露的天花內吸音材",
+      "在兩側牆的反覆反射路徑上加入吸音、擴散或適當改變面向",
+      "將兩面反射牆做得更平整、更平行"
+    ],
+    "answer": 2,
+    "solution": "平行硬面可讓鏡面反射來回，形成具有規律間隔的顫動回聲。即使室內平均吸音量不低，主要反射路徑仍可能存在。應在該路徑上減弱、分散或改變反射方向，以脈衝響應或聽測查驗，不把增加隔音當成室內反射控制。",
+    "explanation": "平行硬面可讓鏡面反射來回，形成具有規律間隔的顫動回聲。即使室內平均吸音量不低，主要反射路徑仍可能存在。應在該路徑上減弱、分散或改變反射方向，以脈衝響應或聽測查驗，不把增加隔音當成室內反射控制。",
+    "optionExplanations": [
+      "隔音影響穿透聲，不一定會改變室內反射。",
+      "題示反射路徑是側牆，非天花空腔。",
+      "正確：直接破壞規律反彈的路徑。",
+      "更平整且平行反而維持鏡面反覆反射。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設條件下的概念與計算；非現行法規或設備選型保證。",
+    "explanationSources": [
+      {
+        "title": "Acoustical Society of America：David Lubman，平行牆面與顫動回聲",
+        "url": "https://acoustics.org/pressroom/httpdocs/152nd/lubman.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與單位參考。"
+  },
+  {
+    "id": "original-environment-236",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 236,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外殼與日射控制",
+    "question": "同一樘窗在盛夏直射時比較兩個方案：甲是在玻璃室內側裝深色吸光布；乙是離玻璃一小段距離的通風外遮陽，能在玻璃前攔下大量日射。兩方案都能遮住視線中的直射光。只比較日射變成室內冷負荷的途徑，何者合理？",
+    "options": [
+      "視覺亮度下降相同就表示日射得熱相同",
+      "甲吸光後之熱全由外氣帶走",
+      "乙吸收的熱一定全部傳入室內",
+      "乙先在日射進入玻璃前攔截，通常更有利於減少這段日射的室內得熱"
+    ],
+    "answer": 3,
+    "solution": "外遮陽先在玻璃外截住直射，裝置吸收的一部分熱可與室外交換；室內深色遮蔽攔到的光多已穿過玻璃，吸收後能經對流及輻射向室內放熱。兩者都可減少眩光，但得熱量仍取決於玻璃與遮陽的光熱性及空氣交換。",
+    "explanation": "外遮陽先在玻璃外截住直射，裝置吸收的一部分熱可與室外交換；室內深色遮蔽攔到的光多已穿過玻璃，吸收後能經對流及輻射向室內放熱。兩者都可減少眩光，但得熱量仍取決於玻璃與遮陽的光熱性及空氣交換。",
+    "optionExplanations": [
+      "視覺透射與太陽能最終的熱去向不是同一量。",
+      "室內布能向室內放熱，非全部排到室外。",
+      "外部構件吸熱可和戶外交換。",
+      "正確：指出外遮蔽的能量進入順序，符合此處夏季直日射情境。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設條件下的概念與計算；非現行法規或設備選型保證。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE：Energy Savings from Window Attachments",
+        "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/energy_savings_from_windows_attachments.pdf#page=67"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與單位參考。"
+  },
+  {
+    "id": "original-environment-237",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 237,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "材料濕熱特性",
+    "question": "同樣的室內短期濕度週期下，試驗讓甲區使用大面積外露吸濕材料，乙區在相同材料外加近乎不透濕的連續覆面。兩區都沒有額外把水排出。就短期濕度緩衝，何者合理？",
+    "options": [
+      "外露材料可高濕時吸濕、低濕時釋放；阻濕覆面會減弱交換",
+      "只要吸濕就能把房內全部水分永久移除",
+      "覆面愈不透濕，交換愈容易",
+      "牆厚相同即可保證變化完全相同"
+    ],
+    "answer": 0,
+    "solution": "一些材料在周遭濕度升高時暫時吸濕、較乾時再釋放，能形成短期濕度緩衝；不是把水永久移出房間。具體效果取決於可交換的表面、材料及濕度週期。不透濕的覆面阻隔了材料與空氣，會降低參與室內緩衝的程度。",
+    "explanation": "一些材料在周遭濕度升高時暫時吸濕、較乾時再釋放，能形成短期濕度緩衝；不是把水永久移出房間。具體效果取決於可交換的表面、材料及濕度週期。不透濕的覆面阻隔了材料與空氣，會降低參與室內緩衝的程度。",
+    "optionExplanations": [
+      "正確：吸放可逆，且表面是否接觸室內空氣很重要。",
+      "吸到材料裡的水未離開房間。",
+      "覆面會阻礙而非加速交換。",
+      "覆面不同，即使牆厚相同也可能有不同緩衝效果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設條件下的概念與計算；非現行法規或設備選型保證。",
+    "explanationSources": [
+      {
+        "title": "Technical University of Denmark／NORDTEST：Moisture Buffering of Building Materials",
+        "url": "https://orbit.dtu.dk/en/publications/nordtest-project-moisture-buffering-of-building-materials/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與單位參考。"
+  },
+  {
+    "id": "original-environment-238",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 238,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明控制與維護",
+    "question": "閉館後無日光及占用控制干擾，博物館想補償同批LED燈具隨運轉時間發生的預期光衰。選用具有恆定光輸出（CLO）功能的相容驅動器，並保留調整餘裕。何者正確？",
+    "options": [
+      "初期滿載、後續保持同設定便能恆光",
+      "依老化曲線在初期限制輸出，隨運轉逐步提升驅動以補光衰",
+      "必須有日照或觀眾才能補光衰",
+      "可保證展品表面照度不受積塵、電源故障與元件老化影響"
+    ],
+    "answer": 1,
+    "solution": "恆定光輸出驅動器可根據預定光衰補償曲線及累積運轉時間調整輸出。設計保留餘裕時，初期不必使用最大電流，之後逐步增加以維持目標燈具輸出。這不是即時日光控制，也不等於自動補償所有髒污或每點照度，仍須維護與複測。",
+    "explanation": "恆定光輸出驅動器可根據預定光衰補償曲線及累積運轉時間調整輸出。設計保留餘裕時，初期不必使用最大電流，之後逐步增加以維持目標燈具輸出。這不是即時日光控制，也不等於自動補償所有髒污或每點照度，仍須維護與複測。",
+    "optionExplanations": [
+      "保持同設定時，光源自身老化仍可造成光通下降。",
+      "正確：初期保留餘量，後續依預期光衰補償。",
+      "日光、占用控制是不同的輸入與功能。",
+      "預定補償不能保證避免積塵、故障造成的偏差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設條件下的概念與計算；非現行法規或設備選型保證。",
+    "explanationSources": [
+      {
+        "title": "Signify Philips：Constant Light Output",
+        "url": "https://www.docs.lighting.philips.com/en_gb/oem/download/xitanium/SIG_Xitanium_SR_LED_Xtreme_driver_DIG_A09.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與單位參考。"
+  },
+  {
+    "id": "original-environment-239",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 239,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱水節能與量測",
+    "question": "一個水箱停機12小時，期間無水進出、無加熱、箱內水均混，忽略箱體熱容量。200 kg水從58.0°C降為54.4°C，比熱4.184 kJ/(kg·K)。只以水的能量減少估算平均待機失熱率，何者最接近？",
+    "options": [
+      "0.837 W",
+      "251 W",
+      "69.7 W",
+      "837 W"
+    ],
+    "answer": 2,
+    "solution": "水的降溫為3.6 K，減少顯熱為200×4.184×3.6＝3,012.48 kJ，即0.8368 kWh。除以12小時得0.06973 kW，即69.7 W。這是12小時期間的平均失熱，並不代表瞬時失熱率固定，也不含抽水或再加熱負荷。",
+    "explanation": "水的降溫為3.6 K，減少顯熱為200×4.184×3.6＝3,012.48 kJ，即0.8368 kWh。除以12小時得0.06973 kW，即69.7 W。這是12小時期間的平均失熱，並不代表瞬時失熱率固定，也不含抽水或再加熱負荷。",
+    "optionExplanations": [
+      "把kWh誤抄成瓦，未扣時間及轉換單位。",
+      "把251.04 kJ/h當成251.04 W，少除3.6。",
+      "正確：先求熱量變化，再除以時間。",
+      "把0.837 kWh當一小時的損失，漏了實際12小時。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設條件下的概念與計算；非現行法規或設備選型保證。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE：Test Procedure for Consumer Water Heaters，Standby Loss",
+        "url": "https://www.energy.gov/sites/default/files/2022-07/rwh-tp-snopr.pdf#page=41"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與單位參考。"
+  },
+  {
+    "id": "original-environment-240",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 240,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外窗熱橋與結露",
+    "question": "同一樘中空玻璃窗擬只更換間隔條；玻璃、氣體、鍍膜、窗框和冬季室內外條件皆不變。原窗僅玻璃四邊的室內表面偏冷，已查證是間隔條熱橋。改用低熱傳的暖邊間隔條，哪種影響較符合？",
+    "options": [
+      "使中央玻璃膜放射率變零",
+      "使室內側玻璃邊緣更冷",
+      "保證任何室內相對濕度都不結露",
+      "可讓室內側玻璃邊緣通常較暖，降低該處結露風險"
+    ],
+    "answer": 3,
+    "solution": "中空玻璃間隔條若容易導熱，可能成為繞過中央氣層熱阻的局部熱橋。其他條件相同時，提高邊緣熱阻可減少局部熱流，並使冬季室內側邊緣較暖。是否仍結露，要看改善後的表面溫度與室內露點，而非只看間隔條。",
+    "explanation": "中空玻璃間隔條若容易導熱，可能成為繞過中央氣層熱阻的局部熱橋。其他條件相同時，提高邊緣熱阻可減少局部熱流，並使冬季室內側邊緣較暖。是否仍結露，要看改善後的表面溫度與室內露點，而非只看間隔條。",
+    "optionExplanations": [
+      "換間隔條不改變中央玻璃原有鍍膜。",
+      "低熱傳間隔條是要減少邊緣導熱。",
+      "若露點還高於改善後的表面溫度，仍可能結露。",
+      "正確：指出經由邊緣表面溫度改善而降低的結露風險。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設條件下的概念與計算；非現行法規或設備選型保證。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE Building America：Energy-Efficient Window Performance and Selection，Warm-Edge Spacers",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_windows.pdf#page=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與單位參考。"
+  },
+  {
+    "id": "original-environment-241",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 241,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調氣流量測",
+    "question": "某管段兩工況實際體積流率均為2.20 m³/s。甲空氣密度1.20 kg/m³、乙0.98 kg/m³。流量未轉成標準狀態，量測截面足夠代表。乙的質量流率與比甲減少的百分比為何？",
+    "options": [
+      "約2.16 kg/s，少18.3%",
+      "2.64 kg/s，不減少",
+      "約2.16 kg/s，少22.4%",
+      "約2.24 kg/s，少2.2%"
+    ],
+    "answer": 0,
+    "solution": "實際質量流率為實際體積流率乘該工況密度。乙為2.20×0.98＝2.156 kg/s，甲為2.20×1.20＝2.64 kg/s。以甲為基準，少(2.64−2.156)/2.64≈18.3%。同一體積的空氣不一定有同一質量，若流量已換成標準狀態，處理便不同。",
+    "explanation": "實際質量流率為實際體積流率乘該工況密度。乙為2.20×0.98＝2.156 kg/s，甲為2.20×1.20＝2.64 kg/s。以甲為基準，少(2.64−2.156)/2.64≈18.3%。同一體積的空氣不一定有同一質量，若流量已換成標準狀態，處理便不同。",
+    "optionExplanations": [
+      "正確：使用乙密度，且以原甲工況為分母。",
+      "漏掉空氣密度不同。",
+      "錯把減少量除以乙工況。",
+      "誤將體積流率除密度，不能得到kg/s。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設條件下的概念與計算；非現行法規或設備選型保證。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—Fundamentals：Ventilation and Infiltration",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch16/F25_Ch16_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與單位參考。"
+  },
+  {
+    "id": "original-environment-242",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 242,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內空氣品質",
+    "question": "展間已先移除主要異味來源，想再處理殘留且可被指定活性碳吸附的氣態成分。現有裝置的細粒子過濾合格。管理者想只加密粒子濾網，不再監測吸附材料。何者適當？",
+    "options": [
+      "粒子濾網升級即可按相同效率去除所有氣態分子",
+      "選相容吸附材並管理使用壽命，不能拿粒子濾效代替氣態處理效能",
+      "活性碳最初有效就不用換",
+      "粒子濃度及氣態成分一定同比例下降"
+    ],
+    "answer": 1,
+    "solution": "粒子捕集與氣相吸附不是同一機制。若題設成分可被活性碳吸附，要選適合的吸附媒材並顧及材料使用後的有限容量及更換。源頭控制仍優先；粒子濃度達標不能單獨證明關注的氣體也已下降，兩種性能應分別檢查。",
+    "explanation": "粒子捕集與氣相吸附不是同一機制。若題設成分可被活性碳吸附，要選適合的吸附媒材並顧及材料使用後的有限容量及更換。源頭控制仍優先；粒子濃度達標不能單獨證明關注的氣體也已下降，兩種性能應分別檢查。",
+    "optionExplanations": [
+      "粒子捕集效率不代表特定氣體吸附效果。",
+      "正確：區分媒材與成分類型，並管理耗用。",
+      "吸附材料的容量有限。",
+      "僅有粒相讀值不足以判定氣相變化。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設條件下的概念與計算；非現行法規或設備選型保證。",
+    "explanationSources": [
+      {
+        "title": "U.S. EPA：Residential Air Cleaners—A Technical Summary，Gas-Phase Media",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100UX5R.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與單位參考。"
   }
 ]

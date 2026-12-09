@@ -3,7 +3,7 @@
     "id": "112-construction-01",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構施工",
     "question": "木材作為結構材料時應注意木紋斜率(tan θ),為達到受彎木料的最佳應力,下列何者正確?",
     "options": [
       "在1/10 以下",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,7 +34,7 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/112-01.webp",
@@ -46,7 +46,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木紋斜率與抗彎強度",
+    "explanationSummary": "四項中選木紋最接近構件長軸的 1/10 以下。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "木材具有方向性。木紋斜率 tanθ 表示纖維偏離構件長軸的程度，越小越接近順紋，通常越能保持抗彎強度。美國林務署手冊的比較中，1:10 相對直紋已有強度折減，不能把 1:10 視為任何木構材一律適用的分等門檻；它是本題四項較佳者。",
+    "optionExplanations": [
+      "不逾 1/10 表示在四項中偏離最小。",
+      "1/5 為0.20，較0.10大。",
+      "1/4 為0.25，偏離更大。",
+      "1/3 以上至少約0.33，不利於保持順紋力學性能。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA Forest Products Laboratory：Wood Handbook，木紋斜率",
+        "url": "https://research.fs.usda.gov/download/treesearch/7149.pdf#page=30"
+      }
+    ]
   },
   {
     "id": "112-construction-02",
@@ -3902,7 +3929,7 @@
     "id": "112-construction-61",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋頂工程",
     "question": "下圖為一種屋頂防水收頭的縱剖面圖,下列敘述何者錯誤?",
     "options": [
       "1的主要功能包括支撐2,以防止2下垂開裂",
@@ -3922,7 +3949,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3933,7 +3960,7 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/112-61.webp",
@@ -3945,13 +3972,40 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "垂直防水上翻與端部收頭",
+    "explanationSummary": "①是外側保護；②是上方收頭，不靠①承重防止下垂。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "依題卷剖面，屋面防水層向上轉折。①覆在其外，可保護上翻層、降低受外力拉扯剝離的風險並提供飾面基底。②在上方凸出部位形成收頭，主要防止水從防水端頭背後侵入，不應將①誤認成②的承托件。",
+    "optionExplanations": [
+      "兩者主要分工是立面保護與端部防水，不是①承托②。",
+      "立面保護使上翻防水層不易受外力拉扯而剝離。",
+      "收頭用於阻礙端部進水。",
+      "①可作保護及飾面附著基底。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：工程施工規範07505屋頂防水層",
+        "url": "https://www.nlma.gov.tw/uploads/files/3f20edef3f709c845816b78109e31b4c.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "112-construction-62",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆工程",
     "question": "下圖為外牆石材乾掛工法常見作法的縱剖面圖,以下敘述何者錯誤?",
     "options": [
       "1上通常有垂直方向的長孔,用以調整石材水平方向的位置",
@@ -3971,7 +4025,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3982,7 +4036,7 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/112-62.webp",
@@ -3994,13 +4048,40 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "乾掛石材角件的調整方向",
+    "explanationSummary": "長孔沿長軸微調，垂直長孔用於高低，不是調左右。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "原卷①在貼結構面的垂直角件上，螺栓固定前沿垂直長孔調整上下。②是向外伸出的承托件，配合水平向調整處校正石材前後出入面。開放接縫後的繫件可能接觸水氣，設計須考量耐蝕性及正確安裝插銷。",
+    "optionExplanations": [
+      "垂直長孔調高低，非 A 所述左右位移。",
+      "②沿牆面法線伸出，包含前後出入面調整。",
+      "③若開放，後方金屬可能接觸水氣，耐蝕性有助長期安全。",
+      "④所涉插銷孔或槽應按核定圖說加工，不可自行擴孔損傷石板。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：外牆乾掛石材施工缺失與繫件",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=true&key=79&n=861&s=2052"
+      }
+    ]
   },
   {
     "id": "112-construction-63",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "下圖為RC 外牆龜裂誘發縫的橫剖面圖,以下敘述何者最不適當:",
     "options": [
       "123皆須於灌漿前預埋接縫材(角材或其他斷面的材料),通常(d1+d2+d3)/d 須>0.2 才有誘發裂縫的效果",
@@ -4020,7 +4101,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4031,7 +4112,7 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/112-63.webp",
@@ -4043,7 +4124,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆誘裂縫的有效缺口深度",
+    "explanationSummary": "誘裂缺口以原混凝土截面為準，後貼砂漿及磁磚不計入。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "圖中 d 是 RC 牆本體厚度，d1、d2、d3 為此有效截面的局部削弱尺寸。以較小截面誘導裂縫優先在指定位置發生，對室外側仍需做密封與防水。砂漿和磁磚後加在表面，未削弱原混凝土，不能算進 d1。題中百分比是此圖的檢核語境，不是所有牆的固定規範值。",
+    "optionExplanations": [
+      "預留減薄截面是誘裂機理；約20%依題中的圖示脈絡。",
+      "室外誘裂線可能進水，須處理密封。",
+      "埋置件可使有效截面變小，但不能把一般管線逕當免設計的誘裂件。",
+      "飾面可對齊縫線，厚度不算原混凝土缺口。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中華民國結構工程學會研討：混凝土牆誘發縫原理與案例",
+        "url": "https://www.ctsee.org.tw/download/2017SCHM/Yang20170811slides.pdf#page=39"
+      }
+    ]
   },
   {
     "id": "112-construction-64",

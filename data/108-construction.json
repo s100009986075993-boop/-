@@ -471,7 +471,7 @@
     "id": "108-construction-10",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "玻璃節能",
     "question": "複層 Low-E 玻璃為近來極受建築師採用的建築材料,在臺灣為達到較佳的隔熱效果,其氧化金屬鍍膜最好位於下圖何處?",
     "options": [
       "A",
@@ -491,7 +491,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -502,7 +502,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-10.webp",
@@ -514,7 +514,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙層玻璃鍍膜面編號",
+    "explanationSummary": "冷房需求較高、以降低日射得熱為目標時，通常選外片玻璃的中空層一側，就是圖 B。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "複層玻璃由室外往室內依序編為 1 至 4 面：外片外面 A、外片內面 B、內片外面 C、內片內面 D。一般冷房型配置把 Low-E 膜設於第 2 面，以降低日射入熱並避免膜直接暴露；題目是按相同類別玻璃比較與定位，實際選材仍應讀整窗 SHGC、U 值與可見光透過率。",
+    "optionExplanations": [
+      "A 是室外暴露的第 1 面，不是題中的冷房型標準位置。",
+      "B 是第 2 面，外片玻璃朝中空層，最符合題意。",
+      "C 是第 3 面，也可做膜面；本題並非問保留冬季太陽得熱的配置。",
+      "D 是第 4 面，朝室內；不是題圖所問的冷房型典型鍍膜位置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：Energy-Efficient Window Performance and Selection，第 3.1.2.2 節",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_windows.pdf#page=19"
+      }
+    ]
   },
   {
     "id": "108-construction-11",
@@ -606,7 +633,7 @@
     "id": "108-construction-13",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "膜構造",
     "question": "下列何項不是在臺灣設計薄膜構造建築物之優點?",
     "options": [
       "可跨越大空間",
@@ -626,7 +653,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -637,13 +664,36 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輕量跨距與熱工",
+    "explanationSummary": "輕質曲面膜能有效跨距；單層薄膜不天然具高熱阻。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "薄膜藉預張力與雙曲曲面以面內拉力工作，可用少量材料覆蓋大跨度。自重較小有利於減少地震慣性作用，但整體抗震仍須看支承及接頭；熱阻、日射透過與表面輻射則視膜材、層數和組件，不可從輕薄推定隔熱好。",
+    "optionExplanations": [
+      "膜面與邊界拉力系統可跨越大空間。",
+      "小厚度帶來低面重量。",
+      "在題意中，質量低有利於減少慣性作用，不等於免做耐震設計。",
+      "隔熱能力不是單層薄膜可直接保證的優點，本題選 D。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "108-construction-14",
@@ -832,7 +882,7 @@
     "id": "108-construction-17",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震構造",
     "question": "有關耐震構造,下列敘述何者錯誤?",
     "options": [
       "耐震構造是一種透過建築物各層結構構材的降伏變形來吸收地震能量的構造",
@@ -852,7 +902,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -863,13 +913,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高樓週期與隔制震",
+    "explanationSummary": "高樓的整體基本週期多較長，不能說較短而由地盤迅速消散。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "簡化為單自由度，T＝2π√(m/k)，整體側向柔度提高通常會延長週期，高層建築多非短週期。耐震依賴完整力流及適當韌性，制震藉裝置耗能或控制反應，隔震則讓變形主要集中於較柔的隔震層。週期和反應也受結構系統及地盤影響。",
+    "optionExplanations": [
+      "韌性耐震可利用可控降伏耗能，不是要求所有構材都降伏。",
+      "把多數高樓的週期特性說反，也不能據此稱地震能量迅速消散。",
+      "制震可使用裝置降低反應，題意合理。",
+      "隔震層水平方向較柔，常設於下部；不表示只能設在基礎。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FEMA P-749：Earthquake-Resistant Design Concepts",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_earthquake-resistant-design-concepts_p-749.pdf"
+      }
+    ]
   },
   {
     "id": "108-construction-18",
@@ -1241,7 +1318,7 @@
     "id": "108-construction-25",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋頂隔熱",
     "question": "屋頂隔熱材料裝設於RC 屋頂板下,其隔熱效果比起裝設於RC 屋頂板上較為不好的原因為何?",
     "options": [
       "無法施作空氣層",
@@ -1261,7 +1338,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1272,13 +1349,36 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "RC 屋頂板與熱容量",
+    "explanationSummary": "板上隔熱可先擋住向屋頂板輸入的熱，減少混凝土蓄熱再釋出。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "板上隔熱把 RC 板保留在熱邊界內，日照造成的高表面溫度較少直接傳給混凝土。板下隔熱時，RC 位在外側，仍可能受熱並經板邊等未連續區域形成熱橋。題中 B 對應熱經混凝土傳入的機制；不能推成相同熱阻的兩層互換便必然改變一維穩態 U 值。",
+    "optionExplanations": [
+      "兩種配置皆可有其他空氣層，非必然原因。",
+      "為題中正解：重點是混凝土可傳導及蓄放熱，並非與金屬相比導熱特別高。",
+      "施工難度是可施工性，不是隔熱的物理原因。",
+      "維修便利不是熱流原因。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "108-construction-26",
@@ -1516,7 +1616,7 @@
     "id": "108-construction-30",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋頂防水",
     "question": "有關RC 屋頂之敘述,下列何者錯誤?",
     "options": [
       "屋頂構造在設計時就須考慮是否供人行走、屋頂隔熱構造等",
@@ -1536,7 +1636,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1547,13 +1647,36 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基層驗收與落水細部",
+    "explanationSummary": "不應把剛澆完的新鮮混凝土當成可立即鋪貼瀝青毯的基層。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "瀝青防水毯要依系統確認混凝土基面已達要求，表面堅實、平整、潔淨，且含水或乾燥條件合格；新澆置基層未達條件就鋪貼，會有起泡、剝離及黏結不穩的風險。屋頂防水還是包含上翻、收頭、穿出物與排水口的連續系統。",
+    "optionExplanations": [
+      "使用荷載、排水與隔熱本來就應納入設計。",
+      "剛灌漿未確認基面及含水，不是立即鋪貼的最佳時機，因此選 B。",
+      "女兒牆、壓頂與連接位置也要管控進水。",
+      "立體式落水頭可降低片狀雜物大面積封堵的機率，仍須清理。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "108-construction-31",
@@ -1825,7 +1948,7 @@
     "id": "108-construction-37",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基地排水",
     "question": "有關複式草溝設計與施工之敘述,下列何者錯誤?",
     "options": [
       "日照不足以供草類正常成長或砂礫地及含石量較多之土地均不適用",
@@ -1845,7 +1968,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1856,19 +1979,46 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "草溝斷面與坡度流量",
+    "explanationSummary": "草溝斷面不能只看現況，還要一起檢討流量、坡度和粗糙度。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "草溝功能不只有景觀，還要安全輸送設計逕流。以明渠概念看，流量與過水面積、水力半徑、縱坡及粗糙度都有關；斷面不能脫離坡度與預期流量。至於是否採砌石、卵礫石或其他護底，要區分本題複式構造的語境與一般植生草溝，視專案設計。",
+    "optionExplanations": [
+      "題中植生設計須能維持草生，日照及基地條件需要評估。",
+      "逕流估算應採合用的排水設計依據，而非憑目測。",
+      "題中指複式溝底材料，不是說所有植生草溝都須石材鋪底。",
+      "稱與兩者無關，違反明渠水理及防沖刷檢核，故選 D。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 EPA：Green Streets Handbook",
+        "url": "https://www.epa.gov/sites/default/files/2021-04/documents/green_streets_design_manual_feb_2021_web_res_small_508.pdf"
+      }
+    ]
   },
   {
     "id": "108-construction-38",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "隔震構造",
     "question": "免震構造內,積層橡膠之特徵與用途,下列何者錯誤?",
     "options": [
       "積層橡膠全部都是橡膠交互相疊而成的構造",
@@ -1888,7 +2038,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1899,13 +2049,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "積層橡膠支承",
+    "explanationSummary": "橡膠和鋼板交替積層，使支承豎向承載而水平可剪切。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "一般積層橡膠隔震支承將橡膠與薄鋼板疊合。受壓時鋼板抑制橡膠側向鼓出，使垂直壓縮勁度較高；受水平作用時由橡膠層剪切變形，提供較低的水平勁度。不同隔震支承的耗能來源不盡相同，不是只由是否有橡膠決定。",
+    "optionExplanations": [
+      "材料並非全部都是橡膠；一般積層支承包含薄鋼板，所以選 A。",
+      "受壓側向鼓脹受到拘束，有利於垂直承載。",
+      "橡膠剪切變形容許較大水平位移，仍有設計限值。",
+      "不同型式的積層橡膠支承可見於橋梁、防振或建築隔震。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FEMA P-749：Earthquake-Resistant Design Concepts",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_earthquake-resistant-design-concepts_p-749.pdf"
+      }
+    ]
   },
   {
     "id": "108-construction-39",
@@ -2110,7 +2287,7 @@
     "id": "108-construction-43",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築接縫",
     "question": "建築物屋頂及外牆皆留有伸縮縫時,該如何處置?",
     "options": [
       "應配合施作伸縮管",
@@ -2130,7 +2307,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2141,19 +2318,42 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "管線跨伸縮縫",
+    "explanationSummary": "接縫的相對位移需在管線跨接處容許，不能留待變位才補做。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "屋頂與外牆留結構伸縮縫，讓相鄰構件得以相對移動。管線若跨越該縫而連接仍為剛性，變位可能集中於管接頭或固定點。題意應預先配合設計伸縮管件或能容許預期變位的經檢核接頭，並與建築防水細部協調。",
+    "optionExplanations": [
+      "跨越時以可容許預期位移的管件處理，符合題意。",
+      "忽略相對位移會使管跨接部位受額外變形。",
+      "應在設計與界面協調時確定，不由現場自行省略。",
+      "既有位移發生後才處理將增加失效風險。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "108-construction-44",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地下室防水",
     "question": "建築物地下室防水工程之施作概念,何者最佳?",
     "options": [
       "於室內阻擋水流,使之不流入室內",
@@ -2173,7 +2373,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2184,19 +2384,42 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "迎水面與室內排水",
+    "explanationSummary": "迎水面阻水加上殘餘水的可控排放，是本題提出的雙層防線。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "先從外側管理地下水與入滲路徑，控制水到達結構；另外，對設計准許收集的殘餘水，規劃可檢修的導排路徑，避免散入使用空間。外側防水與內側導排的分工是本題考點，不表示各案可容許滲漏，也不是單靠抽水取代防水。",
+    "optionExplanations": [
+      "只有內側阻擋，外水仍會先抵達結構與接縫。",
+      "只有戶外導水，無法涵蓋多一道備援的題意。",
+      "雙重作法符合題目，應各自依水壓與使用需求設計。",
+      "雙層牆是構造型式，未說明止水及導排功能。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "108-construction-45",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "機電系統",
     "question": "下列何者不屬於弱電系統?",
     "options": [
       "電信系統",
@@ -2216,7 +2439,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2227,13 +2450,36 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "弱電訊號與電力供應",
+    "explanationSummary": "這題按系統主要功能分類，不是看到設備有電源就列強電。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "電信傳遞通訊訊號，廣播傳遞音訊，監視傳遞影像或警報；以建築系統分工通常歸弱電。電力系統主要輸送與分配設備所需能源，並設保護設備，屬強電；攝影機使用電源不改變監視系統的功能分類。",
+    "optionExplanations": [
+      "電信傳送訊號，屬本題所指弱電。",
+      "廣播的主要用途是音訊傳送。",
+      "監視的主要用途是影像、控制和監控資訊。",
+      "電力分配為強電，所以選 D。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "108-construction-46",
@@ -2479,7 +2725,7 @@
     "id": "108-construction-50",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工品質",
     "question": "下列何者不屬於統計品質管制之手法?",
     "options": [
       "特性要因圖",
@@ -2499,7 +2745,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2510,7 +2756,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-50.webp",
@@ -2522,7 +2768,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "品管七大手法",
+    "explanationSummary": "查檢表收資料、魚骨圖找原因、柏拉圖訂優先；風險圖不在基本七法。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "辦理品質異常分析可先以查檢表按分類記錄缺失，再用柏拉圖將缺失依頻次或影響排序，最後以特性要因圖組織可能原因。風險圖常把發生可能性和後果分級，以安排風險處置，功能重要但非傳統品管七手法。",
+    "optionExplanations": [
+      "特性要因圖又名魚骨圖，屬基本手法。",
+      "柏拉圖按重要性排列，辨認優先改善項。",
+      "風險圖屬風險評估，本題選 C。",
+      "題中的檢驗表相當於品管分類記錄用的查檢表。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 6,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASQ：Seven Basic Quality Tools",
+        "url": "https://asq.org/quality-resources/seven-basic-quality-tools"
+      }
+    ]
   },
   {
     "id": "108-construction-51",
@@ -3284,7 +3557,7 @@
     "id": "108-construction-66",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "假設工程",
     "question": "下列工項何者不是假設工程?",
     "options": [
       "施工架",
@@ -3304,7 +3577,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3315,13 +3588,36 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "臨時措施與永久構造",
+    "explanationSummary": "假設工程供施工期間使用；成為基礎的預鑄樁是永久工項。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "這題按完工後工項是否繼續扮演建物功能分類。施工架、臨時道路和現場材料儲存場提供操作、運輸與暫存，完工後通常拆除或恢復；預鑄樁即使施工早期打設，仍以永久基礎構件傳遞荷重。",
+    "optionExplanations": [
+      "施工架提供施工人員或材料的暫時工作面。",
+      "臨時道路用於施工運輸。",
+      "現場內儲存場是施工期間的配置。",
+      "預鑄樁屬永久基礎，非題意的假設工程。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "108-construction-67",
@@ -3370,7 +3666,7 @@
     "id": "108-construction-68",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地盤改良",
     "question": "有關土壤液化及灌漿補強工法之敘述,下列何者錯誤?",
     "options": [
       "地下水位較高且細砂質之地盤,地震時較容易發生土壤液化",
@@ -3390,7 +3686,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3401,13 +3697,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "滲透與噴射灌漿",
+    "explanationSummary": "砂土可適用高壓噴射，不能一概排除；滲透式則更在意孔隙可灌性。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "地震反覆剪動下，飽和鬆散砂質地盤可能因超額孔隙水壓升高而降低有效應力。滲透灌漿靠原本連通孔隙；脈狀注入允許地層形成脈裂；噴射灌漿切削混合原土與漿材，並不排除砂土。實際選法仍須看土層、材料及試驗。",
+    "optionExplanations": [
+      "描述符合典型易液化條件，重點還須考慮飽和、鬆密與細料。",
+      "乾淨砂的連通孔隙通常較可灌。",
+      "脈狀注入利用劈裂，不以既有孔隙滲流為唯一機制。",
+      "高壓噴射可應用於多種土層，砂土不是原理上不適用，故選 D。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：Ground Modification Methods Reference Manual, Volume II，第 8 章",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi16028.pdf"
+      }
+    ]
   },
   {
     "id": "108-construction-69",
