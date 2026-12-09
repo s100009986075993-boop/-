@@ -1701,7 +1701,7 @@
     "id": "101-law-38",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "按都市計畫容積移轉實施辦法,下列何者不包括於送出基地之准許範圍?",
     "options": [
       "縣(市)主管機關認為有保存價值之建築所定著之私有土地",
@@ -1721,7 +1721,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/101-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1732,19 +1732,50 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "容積移轉與市地重劃",
+    "explanationSummary": "都市計畫已指定以市地重劃整體取得的保留地不走容積移轉取得。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "101 年適用 99 年版《都市計畫容積移轉實施辦法》第 6 條。先確認是否屬保存、公共開放空間或私有公設保留地，再查都市計畫書是否已指定整體開發取地。現行第 6 條同樣排除這種市地重劃案件。",
+    "optionExplanations": [
+      "地方主管機關認定有保存價值的建築定著土地屬第一類。",
+      "為改善都市環境而供作公共開放空間的可建築土地可屬第二類。",
+      "未落入整體開發例外的私有都市計畫公共設施保留地是第三類。",
+      "計畫規定以市地重劃取得已落入排除條件，故選此。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫容積移轉實施辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070028"
+      },
+      {
+        "title": "99 年版（101 年前後考試適用）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003616?date=20101105"
+      }
+    ]
   },
   {
     "id": "101-law-39",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "依都市更新條例第4 條之規定,下列何者不是都市更新的處理方式?",
     "options": [
       "維護",
@@ -1764,7 +1795,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/101-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1775,13 +1806,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "都市更新法定三種方式",
+    "explanationSummary": "重建、整建、維護是三種方式；拆遷是可能出現的作業。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "101 年適用 99 年版《都市更新條例》第 4 條。判斷關鍵是區分計畫採用的法定方式和實施中的工作，拆除或遷移可能出現在重建，不另成第四種。現行仍列重建、整建、維護。",
+    "optionExplanations": [
+      "維護偏向加強使用及建築管理、保持現況功能。",
+      "拆遷可以是重建作業，不是法定方式名稱。",
+      "整建可包含改建、修建、充實設備及改善公設。",
+      "重建可拆除既有建物重新建築並安排住戶安置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例現行法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      },
+      {
+        "title": "99 年公布之歷史版都市更新條例",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      }
+    ]
   },
   {
     "id": "101-law-40",
@@ -1982,7 +2044,7 @@
     "id": "101-law-43",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "按都市更新條例,有關更新地區內之土地及建築物之減免稅捐之敘述,下列何者錯誤?",
     "options": [
       "更新期間土地無法使用者免徵地價稅",
@@ -2002,7 +2064,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/101-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2013,13 +2075,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "更新前後減免稅捐",
+    "explanationSummary": "更新後兩年地價稅和房屋稅基本規則是減半，不是免徵。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "101 年的舊《都市更新條例》第 46 條先按更新期間、完成後及第一次移轉區分。更新期間無法使用的土地原則免徵地價稅，完成後地價稅及房屋稅減半兩年，依權利變換首度移轉或不參加改領現金再另計。現行第 67 條仍以兩年減半為基本規則，另有特定房屋稅延長條件。",
+    "optionExplanations": [
+      "更新期間土地不能用可免地價稅；可歸責而延誤者仍依規定課徵。",
+      "把減半誤成免徵，故錯。",
+      "權利變換取得後第一次移轉的土地增值稅及契稅可各減徵四成。",
+      "不願參加而領現金補償者，土地增值稅減徵四成。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例現行法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      },
+      {
+        "title": "99 年公布之歷史版都市更新條例",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      }
+    ]
   },
   {
     "id": "101-law-44",
@@ -2111,7 +2204,7 @@
     "id": "101-law-46",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "依都市更新條例之規定,都市更新計畫核定後主管機關得隨時或定時檢查實施者對該事業計畫之執行情形,實施者無正當理由拒絕、妨礙或規避者,處以何種罰鍰?",
     "options": [
       "新臺幣五萬元以上,四十萬元以下",
@@ -2131,7 +2224,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/101-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2142,13 +2235,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "妨礙主管機關檢查的罰鍰",
+    "explanationSummary": "實施者無正當理由阻礙檢查，罰 6 萬至 30 萬元。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "101 年時依舊《都市更新條例》第 55、59 條，主管機關可查核事業計畫執行情形；無正當理由拒絕、妨礙或規避者，處 6 萬至 30 萬元，並得按次處罰。現行對應第 75、81 條，金額相同。",
+    "optionExplanations": [
+      "5 萬及 40 萬都不是本條上下限。",
+      "上限對，下限不是 10 萬。",
+      "兩端均合於法定金額。",
+      "8 萬和 40 萬都非本條門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例現行法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      },
+      {
+        "title": "99 年公布之歷史版都市更新條例",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      }
+    ]
   },
   {
     "id": "101-law-47",
@@ -3663,7 +3787,7 @@
     "id": "101-law-76",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "按都市計畫法,縣(市)政府依規定辦理土地重劃,公告期間重劃區內土地所有權人多少比率(X) 以上,而其所有土地面積超過重劃地區土地總面積多少比率(Y)以上者表示反對時,該管地政機關應參酌反對理由修訂土地重劃計畫書?",
     "options": [
       "X:1/2 Y:2/3",
@@ -3683,7 +3807,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/101-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3694,13 +3818,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "土地重劃公告的雙半數",
+    "explanationSummary": "人數為半數以上；其持有面積必須超過半數。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "101 年時《都市計畫法》第 58 條要求公告期內同時滿足兩條件：反對的所有權人達半數，且合計土地面積超過重劃區總面積半數，地政機關才依反對意見修訂並重新報核。110 年修正不改雙門檻；面積正好 50% 尚不足。",
+    "optionExplanations": [
+      "面積無須超過三分之二。",
+      "所有權人門檻不是三分之二。",
+      "兩欄分數正確，但「以上」只用於人數，面積要嚴格大於。",
+      "把兩個門檻都錯提高為三分之二。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 8,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第 58 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=58"
+      },
+      {
+        "title": "都市計畫法沿革",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL003591"
+      }
+    ]
   },
   {
     "id": "101-law-77",

@@ -1715,7 +1715,7 @@
     "id": "100-law-38",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "依都市計畫容積移轉實施辦法,可作為容積送出基地之敘述,下列何者不符?",
     "options": [
       "為改善都市環境或景觀,提供作為公共開放空間使用之可建築土地",
@@ -1735,7 +1735,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/100-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1746,13 +1746,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "土地容積移轉送出基地",
+    "explanationSummary": "採區段徵收整體取得的公共設施保留地不屬送出基地。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "100 年適用 99 年修正的《都市計畫容積移轉實施辦法》第 6 條。公共設施保留地雖是送出類別之一，都市計畫書已規定以區段徵收、市地重劃等整體開發取得者仍排除。現行第 6 條維持此邏輯。",
+    "optionExplanations": [
+      "供作公共開放空間的可建築土地列為第二類，另有面積及坵形等條件。",
+      "都市計畫表明應保存的建築定著土地屬第一類。",
+      "地方主管機關認定有保存價值的建築定著土地也可列入第一類。",
+      "區段徵收是第三類的排除事由，故不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫容積移轉實施辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070028"
+      },
+      {
+        "title": "99 年版（101 年前後考試適用）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003616?date=20101105"
+      }
+    ]
   },
   {
     "id": "100-law-39",
@@ -2004,7 +2035,7 @@
     "id": "100-law-44",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "都市更新事業計畫範圍內重建區段之土地,以權利變換方式實施,但由主管機關或其他機關辦理者, 得以下列何種方式實施?\n①徵收 \n②協議合建 \n③區段徵收 \n④市地重劃",
     "options": [
       "①②④",
@@ -2024,7 +2055,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/100-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2035,14 +2066,45 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "公辦重建區段的實施途徑",
+    "explanationSummary": "主管機關或其他機關辦理者，可用徵收、區段徵收或市地重劃。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "100 年的舊《都市更新條例》第 25 條先以權利變換為原則，再列政府機關辦理的三種途徑。協議合建係其他法律規定或取得同意時的另一途徑，並非本題對機關特設的三者之一。現行對應第 43 條。",
+    "optionExplanations": [
+      "含協議合建且漏區段徵收。",
+      "①徵收、③區段徵收、④市地重劃正確。",
+      "含協議合建且漏市地重劃。",
+      "含協議合建且漏一般徵收。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例現行法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      },
+      {
+        "title": "99 年公布之歷史版都市更新條例",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      }
+    ]
   },
   {
     "id": "100-law-45",
@@ -2091,7 +2153,7 @@
     "id": "100-law-46",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "依都市計畫容積移轉實施辦法,可移入容積不得超過該接受基地基準容積百分之四十的基地,有關其區位條件之規定,下列何者錯誤?",
     "options": [
       "面臨永久性空地",
@@ -2111,7 +2173,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/100-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2122,13 +2184,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "接受基地可移入容積",
+    "explanationSummary": "一般原則 30%，法定特定區位得酌增但最多 40%。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "100 年適用 99 年版《都市計畫容積移轉實施辦法》第 8 條。須位於整體開發或實施都更地區、面臨永久性空地、或有都市計畫指定，才得從 30% 原則酌增到最高 40%；40% 並非一律給足。現行同條判斷相同。",
+    "optionExplanations": [
+      "面臨永久性空地是明列條件。",
+      "臨農業用地不當然等於面臨永久性空地，故不是獨立條件。",
+      "整體開發地區是明列條件。",
+      "實施都市更新地區是明列條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫容積移轉實施辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070028"
+      },
+      {
+        "title": "99 年版（101 年前後考試適用）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003616?date=20101105"
+      }
+    ]
   },
   {
     "id": "100-law-47",
@@ -3805,7 +3898,7 @@
     "id": "100-law-76",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法,下列何者不屬於“財物\"之認定?",
     "options": [
       "農漁產品",
@@ -3825,7 +3918,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/100-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3836,13 +3929,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "財物的法定定義",
+    "explanationSummary": "生鮮農漁產品不在採購法財物定義內。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "100 年考試的依據是《政府採購法》第 7 條：財物涵蓋物品、材料、設備、機具和其他動產、不動產、權利等，但排除生鮮農漁產品。A 把「生鮮」省略；依官方 A 作答時應將它理解為指生鮮品，不可延伸為加工農漁產品全部排除。現行同條保留此區分。",
+    "optionExplanations": [
+      "官方選項；應限縮為生鮮農漁產品。",
+      "材料和設備明列在財物定義。",
+      "權利不必具有實體形態，仍為法定財物。",
+      "動產與不動產均屬財物。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 8,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 7 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=7"
+      }
+    ]
   },
   {
     "id": "100-law-77",

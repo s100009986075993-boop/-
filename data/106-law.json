@@ -2124,7 +2124,7 @@
     "id": "106-law-42",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用管制規則",
     "question": "依「非都市土地使用管制規則」遊憩用地之建蔽率及容積率最大不得超過下列何項規定?",
     "options": [
       "建蔽率60%,容積率240%",
@@ -2144,7 +2144,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/106-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2155,13 +2155,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "遊憩用地開發強度",
+    "explanationSummary": "遊憩用地一般建蔽率 40%，容積率 120%。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "106 年與現行《非都市土地使用管制規則》第 9 條第 1 項第 7 款均按 40% 及 120% 管制。可先以基地面積分別乘兩比率理解兩種上限，實務再查核專案或其他附帶條件。",
+    "optionExplanations": [
+      "60%／240% 為不同類別，兩值均高於遊憩用地一般值。",
+      "60%／180% 是特定目的事業用地的一般組合。",
+      "建蔽率吻合，容積率 160% 不符。",
+      "40%／120% 正確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第 9 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=9"
+      },
+      {
+        "title": "苗栗縣政府 107 年法規留存版",
+        "url": "https://webws.miaoli.gov.tw/Download.ashx?n=MjAxODExMjEwODI3Mjc4NDUzNDcyMjgwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDU4L3JlbGZpbGUvMTA1NjEvMTU0Nzc2L2Q4YzhlYmU0LTA1MmItNGViZS1hNmVhLWI1MjY5YjYzNzEyNS5wZGY%3D#page=3"
+      }
+    ]
   },
   {
     "id": "106-law-43",

@@ -87,7 +87,7 @@
     "id": "98-law-03",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法第17 條之規定,建築師受委託設計須對其圖說文件內容負相關責任,下列敘述何者錯誤?",
     "options": [
       "設計內容應能使營造業及其他設備廠商,得以正確估價",
@@ -107,7 +107,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/98-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -117,19 +117,46 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "圖說可估價、可施作",
+    "explanationSummary": "建築師要提供可正確估價、按圖施作的法定圖說，不必包辦承商工序。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "第17條要求受委託設計的圖樣、說明及其他文件合於建築法及相關子法，並讓營造業或設備廠商正確估價、按圖施工。承商的工法、現場程序或施工計畫有其施工責任，不是本條要求設計者完整替代。",
+    "optionExplanations": [
+      "可正確估價是條文明列目的。",
+      "把可按照施工擴大成每一步工法與工序均由設計者安排，不是本條用意。",
+      "合法是設計文件的基本要求。",
+      "技術規則及建築管理規則皆屬適用要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築師法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "98-law-04",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築師執行監造業務時,承商發現某些結構細部施工困難,與建築師討論後,發現必須變更設計, 但因所須變更牽涉結構的變更,此時建築師應採取的正常步驟為何?",
     "options": [
       "先取得業主及結構技師同意,向執照核發單位辦理變更設計,待核准後再施工",
@@ -149,7 +176,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/98-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -159,13 +186,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工中主要結構變更",
+    "explanationSummary": "主要構造變更原則先辦核准，協調業主及技師不等於完成報審。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "《建築法》第39條要求按核定圖說施工，變更原則應申請；不變更主要構造、位置等的特定微小變動才可能事後報備。題目涉及結構，應由設計及專業技師確認並由適格申請人辦理，不能讓承商先照口頭同意任意施作。",
+    "optionExplanations": [
+      "完成專業及業主協調、向建管辦變更並在核准後施工，符合原則。",
+      "不得跳過業主及先施作未核定變更部分。",
+      "結構變更不適用一般竣工圖一次修正例外。",
+      "契約兩方同意不能取代主管機關核准。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "98-law-05",
@@ -1138,7 +1192,7 @@
     "id": "98-law-28",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "下列何者不包含於建築物室內裝修管理辦法第 3 條所稱之室內裝修?\n①固著於建築構造體之天花板\n②高度低於1.2 公尺固定於地板之隔屏\n③窗簾、壁布、壁紙之裝設與黏貼\n④兼做櫥櫃使用之隔屏之裝修施工\n⑤分間牆之變更",
     "options": [
       "①④",
@@ -1158,7 +1212,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/98-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1168,14 +1222,45 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "固定隔屏與表面裝飾",
+    "explanationSummary": "低於1.2公尺的一般固定隔屏，以及窗簾壁紙壁布，均不在題定義內。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "依考期《建築物室內裝修管理辦法》第3條，固定隔屏要超過1.2公尺才落入該項，但若同時作櫥櫃則另列。窗簾與壁紙壁布屬明文排除的黏貼擺設。固著天花、櫥櫃隔屏及分間牆變動均不宜列入排除。",
+    "optionExplanations": [
+      "①固著天花及④櫥櫃隔屏都受規範。",
+      "②是低隔屏且未述兼櫃，③是排除的表面裝飾。",
+      "⑤分間牆變更明列在室內裝修。",
+      "①與⑤均明列，非題目所問排除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法，92 年舊版",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20030624&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法，現行",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "98-law-29",
@@ -1377,7 +1462,7 @@
     "id": "98-law-33",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "下列何者屬建築師之業務範圍?",
     "options": [
       "建築物之估價",
@@ -1397,7 +1482,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/98-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1407,13 +1492,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築師的法定業務",
+    "explanationSummary": "建築物及其實質環境的估價屬建築師業務，監造不能混成監工或施工。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "《建築師法》第16條列舉建築師得受委託辦理調查、測量、設計、監造、估價等。監造屬獨立專業服務，施工與工地管理則由承造相關角色處理；買賣建築物不因持有建築師資格而成為法定專業業務。",
+    "optionExplanations": [
+      "建築物之估價是第16條列舉項目。",
+      "法條所列是監造，並非承商的監工角色。",
+      "承造施工不是開業建築師依本項資格辦理的職務。",
+      "建築物買賣不是本條專業技術服務之一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築師法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "98-law-34",
@@ -2621,7 +2733,7 @@
     "id": "98-law-61",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "政府採購法第 4 條規定,法人或團體接受機關補助經費辦理採購⋯,須受該機關之監督,下列敘述何者正確?",
     "options": [
       "補助金額占採購金額三分之一以上,或採購金額達公告金額以上任一情況者",
@@ -2641,7 +2753,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/98-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2651,13 +2763,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "補助團體的雙門檻",
+    "explanationSummary": "補助比例達採購金額半數且補助金額達公告金額，兩個條件同時成立。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "考期政府採購法第4條以接受補助的法人或團體為對象。判斷比率時用補助額除以採購額，另把補助額本身和公告門檻相比；需雙雙達標才依本法並受補助機關監督。現行其他附加例外仍依個案及現行條文。",
+    "optionExplanations": [
+      "比率不是三分之一，且不是任一條件即可。",
+      "這兩門檻不是或的關係。",
+      "比例與補助絕對金額兩項均正確。",
+      "用三分之一且錯把總採購額作公告門檻基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法及現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法沿革，含91年及108年修正範圍",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "98-law-62",
@@ -3087,7 +3230,7 @@
     "id": "98-law-72",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "機關辦理招標有 3 家以上合格廠商投標,即應依招標之文件所定時間開標決標。有關不予開標決標之敘述,下列何者錯誤?",
     "options": [
       "變更或補充招標文件內容者",
@@ -3107,7 +3250,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/98-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3117,13 +3260,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不予開標決標的法定事由",
+    "explanationSummary": "變更招標文件、計畫變更或採購公正受影響，可不決標；事後抗議不等同。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "《政府採購法》第48條處理公開招標何時開決標及所列例外。具足以影響公正的不當行為、採購計畫變更、文件變更補充時，可依條文不予開標或決標；廠商有意見須循異議申訴等救濟，不能直接把對結果抗議視為本款事由。",
+    "optionExplanations": [
+      "變更或補充招標文件為第48條列名情形。",
+      "對決標結果提出抗議不是第48條獨立列項。",
+      "公正性受到足夠程度的不當行為影響，可適用。",
+      "計畫變更也是明列例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "98-law-73",
@@ -3171,7 +3341,7 @@
     "id": "98-law-74",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "有關政府採購法第1 條明訂制定本法之宗旨,下列何者錯誤?",
     "options": [
       "採購程序公開、公平",
@@ -3191,7 +3361,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/98-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3201,13 +3371,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "母法立法宗旨",
+    "explanationSummary": "政府採購法第1條強調公平公開、效率與功能及品質，不以降低成本列為明文宗旨。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "本題問第1條的明文內容。採購仍應注意預算及成本，但立法目的的表述是建立制度及公平公開程序、提高效率與功能、確保品質。答題不能把實務上可能的附帶效益或廉價導向擴充成法條列舉。",
+    "optionExplanations": [
+      "公平及公開程序屬第1條文字要旨。",
+      "降低成本不是該條明列宗旨。",
+      "效率及功能是法條明列目標。",
+      "確保採購品質也是法條主要目的。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "98-law-75",
@@ -3381,7 +3578,7 @@
     "id": "98-law-79",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "有關政府採購法第八章第93 條之1 規定機關辦理採購形式之敘述,下列何者正確?",
     "options": [
       "得以電子化方式為之,其電子化資料並視同正式文件,得免另備書面文件",
@@ -3401,7 +3598,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/98-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3411,13 +3608,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "採購電子化文件效力",
+    "explanationSummary": "機關得以電子形式辦理，電子化資料視同正式文件，得免另備紙本。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "採購法第93條之1授權電子化辦理，法律效力重點是得採電子方式及其資料視同正式文件。依公告和電子採購規範完成身分、傳送與留存等程序後，不因沒有另備書面而當然不生效。",
+    "optionExplanations": [
+      "兩個關鍵均正確：得採電子方式，且正式效力不必依額外紙本。",
+      "把得電子化改成所有案件應電子化。",
+      "電子資料不具正式效力的敘述相反。",
+      "不是一般義務紙電並行，更不是僅急件副本。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "98-law-80",

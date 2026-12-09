@@ -120,7 +120,7 @@
     "id": "109-law-03",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "依都市計畫法,新訂、擴大或變更都市計畫時,得先行劃定計畫地區範圍,經由該管都市計畫委員會通過後,得禁止該地區內一切建築物之新建、增建、改建。其禁建範圍及期限,應報請下列何者核定?",
     "options": [
       "行政院",
@@ -140,7 +140,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/109-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -151,13 +151,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "禁建範圍及期限核定",
+    "explanationSummary": "委員會通過與行政院核定是兩個不同程序。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "109 年及現行《都市計畫法》第 81 條：新訂、擴大或變更都市計畫時，先經該管都市計畫委員會通過才得按本條施行禁建，範圍和期限另報行政院核定，期限最長 2 年。",
+    "optionExplanations": [
+      "條文明定行政院核定範圍及期限。",
+      "內政部得定特許施工的相關辦法，不是核定本題範圍期限者。",
+      "地方政府可能主辦計畫，但此處不是最終核定者。",
+      "立法院不負此行政核定工作。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 1,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第 81 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=81"
+      },
+      {
+        "title": "109 年都市計畫法第九章",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawChapterArticle/FL003591?chapterno=9&date=20200115"
+      }
+    ]
   },
   {
     "id": "109-law-04",
@@ -281,7 +312,7 @@
     "id": "109-law-06",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關巨額採購金額之敘述,下列何者正確?\n①工程採購,為新臺幣2 億元以上 \n②工程採購,為新臺幣1 億元以上 \n③勞務採購,為新臺幣2000 萬元以上 \n④勞務採購,為新臺幣5000 萬元以上",
     "options": [
       "①③",
@@ -301,7 +332,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/109-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -312,14 +343,45 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "巨額採購門檻",
+    "explanationSummary": "工程 2 億元、勞務 2,000 萬元；1 億元是財物門檻。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "109 年及現行《投標廠商資格與特殊或巨額採購認定標準》第 8 條依工程、財物、勞務分為 2 億、1 億、2,000 萬元。逐一核對，只有①與③吻合。不要把巨額與公告金額或查核金額混用。",
+    "optionExplanations": [
+      "①及③均是正確類別門檻。",
+      "①正確，④的 5,000 萬元不是勞務巨額標準。",
+      "③正確，②的 1 億元是財物門檻。",
+      "②及④均不符合所配對的類別。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 1,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "投標廠商資格與特殊或巨額採購認定標準第 8 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030099&flno=8"
+      },
+      {
+        "title": "工程會歷史法規",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2859&type=C"
+      }
+    ]
   },
   {
     "id": "109-law-07",

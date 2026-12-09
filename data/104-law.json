@@ -2585,7 +2585,7 @@
     "id": "104-law-48",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用管制規則",
     "question": "非都市土地建蔽率及容積率之規定,下列何者錯誤?",
     "options": [
       "甲種建築用地:建蔽率60%,容積率240%",
@@ -2605,7 +2605,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/104-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2616,13 +2616,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "甲乙丙丁強度配對",
+    "explanationSummary": "甲、乙均為 60% 及 240%；乙種並不是 50% 及 200%。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "以 104 年時《非都市土地使用管制規則》第 9 條的通常上限為準：甲、乙皆 60%／240%，丙 40%／120%，丁 70%／300%。現行同條亦如此；須看使用地編定，而不是看到非都市土地就使用同一上限。",
+    "optionExplanations": [
+      "甲種基本表列 60%／240%。",
+      "乙種應比照其表列 60%／240%，故本項錯。",
+      "丙種基本表列 40%／120%。",
+      "丁種基本表列 70%／300%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第 9 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=9"
+      },
+      {
+        "title": "苗栗縣政府 107 年法規留存版",
+        "url": "https://webws.miaoli.gov.tw/Download.ashx?n=MjAxODExMjEwODI3Mjc4NDUzNDcyMjgwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDU4L3JlbGZpbGUvMTA1NjEvMTU0Nzc2L2Q4YzhlYmU0LTA1MmItNGViZS1hNmVhLWI1MjY5YjYzNzEyNS5wZGY%3D#page=3"
+      }
+    ]
   },
   {
     "id": "104-law-49",

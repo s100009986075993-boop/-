@@ -4026,7 +4026,7 @@
     "id": "108-law-68",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "廠商對於機關辦理採購,認為違反法令致損害其權利或利益者,得於一定期限內以書面向招標機關提出異議;如對招標文件規定提出異議,且假設等標期為28 日,則應自公告之次日起多少天內提出異議?",
     "options": [
       "14",
@@ -4046,7 +4046,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/108-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4057,13 +4057,40 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "招標文件異議期限",
+    "explanationSummary": "四分之一若少於 10 日，仍按 10 日。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "108 年 5 月修正後及現行《政府採購法》第 75 條，對原招標文件規定的異議，自公告或邀標之次日起計等標期四分之一，不足一日進位且不得少於 10 日。28÷4＝7，低於最低期限，答案是 10 日。",
+    "optionExplanations": [
+      "14 日是 28 日的一半，比例錯。",
+      "10 日為條文的最低期限。",
+      "7 日只是第一步，不得忽略保底。",
+      "4 日不是法定比例或保底。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 75 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=75"
+      }
+    ]
   },
   {
     "id": "108-law-69",
