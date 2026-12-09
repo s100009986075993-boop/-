@@ -3257,7 +3257,7 @@
     "id": "109-construction-58",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "冷軋型鋼構材係由碳鋼、低合金鋼板或鋼片冷軋成型,其鋼材厚度不得超過多少公釐(cm)?",
     "options": [
       "26.4",
@@ -3277,7 +3277,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3288,13 +3288,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冷軋型鋼構材規範適用厚度",
+    "explanationSummary": "109 年題目的規範上限是 25.4 mm；原題括號 cm 與「公釐」不一致。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "依國土管理署公布《冷軋型鋼構造建築物結構設計規範及解說》1.1，該規範適用碳鋼或低合金鋼板、鋼片冷軋成型之構材，鋼材厚度不得超過 25.4 mm，亦即 2.54 cm。原題同時印「公釐（cm）」是題紙單位矛盾，不是以 25.4 cm 作答；考選部最終答案為 D。",
+    "optionExplanations": [
+      "26.4 mm 比規範上限多 1 mm。",
+      "27.4 mm 比規範上限多 2 mm。",
+      "28.4 mm 比規範上限多 3 mm。",
+      "25.4 是以公釐計的正確上限，不可讀成 25.4 cm。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：冷軋型鋼構造建築物結構設計規範及解說 1.1",
+        "url": "https://www.nlma.gov.tw/uploads/files/0a543f70a144365bca45105b11b9dd65.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "109-construction-59",

@@ -48682,5 +48682,1415 @@
         "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
       }
     ]
+  },
+  "97-construction-01": {
+    "answerIndex": 2,
+    "chapter": "鋼構造",
+    "chapterDetail": "合成梁剪力連接",
+    "explanationSummary": "植焊釘的主要作用是提供鋼板與混凝土間的機械剪力傳遞。",
+    "solution": "混凝土與平滑鋼面貼合不代表能可靠抵抗界面滑移。植焊有頭剪力釘後，力由鋼材經焊接部、釘桿與周圍混凝土傳遞，使兩種材料更能共同受力；實際承載力仍依釘尺寸、配置及混凝土等條件設計。",
+    "optionExplanations": [
+      "不是為綁筋而設的主要接點。",
+      "穿透式焊接可能同時穿過鋼承板，但固定承板不等於主要合成作用。",
+      "題目以握裹力描述釘提供的機械咬合與抗界面滑移。",
+      "目的不是增加散熱。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構設計技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/7176"
+      }
+    ]
+  },
+  "97-construction-03": {
+    "answerIndex": 3,
+    "chapter": "混凝土",
+    "chapterDetail": "工作度與泵送",
+    "explanationSummary": "四個選項中，坍度最直接反映新拌料是否容易供泵輸送。",
+    "solution": "坍度提供新拌料稠度的現場指標，過乾拌合物流動阻力大，供料與壓送易不連續；過流也可能離析。實務泵送性還要看黏聚性、細料比例、配管及壓力，不是靠加水把坍度做大。",
+    "optionExplanations": [
+      "收縮描述體積變化，非這四者中首選。",
+      "耐性是服役性能，不直接表示流動性。",
+      "水化會影響工作度保留，但不是現場最直接比較項。",
+      "坍度直接反映新拌混凝土稠度。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "97-construction-05": {
+    "answerIndex": 1,
+    "chapter": "木構造",
+    "chapterDetail": "合板層向",
+    "explanationSummary": "交錯疊合木單板可改善面內兩方向性質差異，限制單向變形。",
+    "solution": "木材沿纖維與橫跨纖維的強度和伸縮不同；合板把相鄰單板纖維方向通常轉九十度，分擔兩方向應力並抑制翹曲。交錯並不保證每一方向完全等強，面層方向及厚度仍會影響設計值。",
+    "optionExplanations": [
+      "常見構成講究對稱交錯，不能以所列層數當主要特性。",
+      "交錯九十度就是削弱單向性的方法。",
+      "能否作單板取決於木材加工與膠合性，不能以此一概否定柳安。",
+      "含水與耐水取決於使用環境、膠合類別，不是固定18%。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "美國林產品實驗室｜木材乾縮與方向性",
+        "url": "https://www.fpl.fs.usda.gov/documnts/usda/ah188/chapter01.pdf#page=12"
+      }
+    ]
+  },
+  "97-construction-07": {
+    "answerIndex": 2,
+    "chapter": "鋼構造",
+    "chapterDetail": "SRC預留開孔",
+    "explanationSummary": "核准的開孔與補強宜在工廠配合尺寸與焊接品管同步完成。",
+    "solution": "開孔會改變鋼骨有效斷面與力流，應先由設計確認位置、尺寸和補強方式，再依詳圖於工廠預作、查驗。如此可控制加工尺寸、焊接姿勢及檢驗，亦能降低現場臨時切割或與鋼筋管線衝突。",
+    "optionExplanations": [
+      "現場臨時決定切孔不利尺寸與焊接品質控制。",
+      "孔先加工而補強到現場，仍留下待處理的弱化與品管。",
+      "先核准，工廠完成開孔及補強，最利品質管理。",
+      "先補強不代表任意時點即可切孔，仍受設計及施工程序約束。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜鋼骨鋼筋混凝土構造施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/1219"
+      }
+    ]
+  },
+  "97-construction-08": {
+    "answerIndex": 0,
+    "chapter": "地工與基礎",
+    "chapterDetail": "淺基礎選擇",
+    "explanationSummary": "承載良好且無差異沉陷疑慮時，可用分散的單柱獨立基腳。",
+    "solution": "題目限定載重小、柱距均勻且地盤理想，不需要把相鄰柱基連成大面積承載體。獨立基腳把單柱之力擴散到局部地盤，通常只需各柱周邊局部開挖；仍需依基地的承載、沉陷和連繫需求驗證。",
+    "optionExplanations": [
+      "可局部開挖，符合題目最小擾動要求。",
+      "帶狀連續基礎會挖出連續溝帶。",
+      "聯合基礎常用於相鄰柱或偏心受限，題設不需。",
+      "筏基在整個底面形成承載板，並非本題的最小侵擾選擇。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
+  },
+  "97-construction-13": {
+    "answerIndex": 0,
+    "chapter": "耐震與隔震",
+    "chapterDetail": "鉛心橡膠支承",
+    "explanationSummary": "鉛心橡膠支承由鋼板與橡膠交疊，鉛心負責降伏耗能。",
+    "solution": "鋼板約束橡膠受壓時的側向鼓脹，使支承在承受重力方向較硬；橡膠層能在水平方向剪變形以隔離振動。中央鉛芯反覆剪降伏產生遲滯耗能。題目用銅板替換鋼板，是明確錯誤。",
+    "optionExplanations": [
+      "積層金屬片是鋼板，不是題述的銅板。",
+      "鉛芯沿中央孔形成連續耗能元件。",
+      "層疊系統兼顧垂直支撐及水平彈性。",
+      "鉛芯剪降伏可消散輸入能量。"
+    ],
+    "batch": "2026-12-07-106"
+  },
+  "97-construction-14": {
+    "answerIndex": 1,
+    "chapter": "耐震與隔震",
+    "chapterDetail": "隔震與韌性支撐",
+    "explanationSummary": "BRB 是抗側力及耗能支撐，不屬題目所問的隔震支承。",
+    "solution": "隔震支承位在上下構造之間，容許水平相對運動並支承垂直載重。BRB 則通常配置在構架的對角方向，讓核心鋼材在拉壓下穩定降伏；其抑制挫屈及耗能的機理，不等同在隔震界面承托建物。",
+    "optionExplanations": [
+      "鉛心橡膠支承屬隔震裝置。",
+      "挫屈束制支撐是構架抗側力元件。",
+      "摩擦單擺以曲面滑動及摩擦提供隔震。",
+      "高阻尼橡膠支承是隔震支承的一類。"
+    ],
+    "batch": "2026-12-07-106"
+  },
+  "97-construction-17": {
+    "answerIndex": 0,
+    "chapter": "混凝土",
+    "chapterDetail": "水灰比與工作性",
+    "explanationSummary": "在相同材料和條件下，多加水常提高流動性，但強度耐久不因此上升。",
+    "solution": "只比較水灰比、其餘條件相近時，較多水通常使新拌料流動較容易，然而硬化後多餘水分留下毛細孔，常不利於強度和抗滲。同時兼顧坍度及較低水灰比的做法是經核准的配比與減水劑，不是現場任意補水。",
+    "optionExplanations": [
+      "此為四選項中最正確，須在其他條件相近下比較。",
+      "降低水灰比在充分搗實養護時通常有利強度。",
+      "密實且養護適當的低水灰比混凝土通常較不透水。",
+      "較多拌和水通常不會使乾燥收縮必然較小。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "97-construction-21": {
+    "answerIndex": 2,
+    "chapter": "混凝土",
+    "chapterDetail": "摻料與工作性",
+    "explanationSummary": "快凝劑的用途是縮短凝結，不是讓新拌料更容易攤鋪。",
+    "solution": "不同摻料應從主要功能區分：強塑劑能使粒子分散，合宜的飛灰可改善流動，輸氣形成微細氣泡也有助特定配比的工作性。快凝劑加速凝結，可能縮短可操作時間，因此不是改善工作性的選擇。",
+    "optionExplanations": [
+      "強塑劑可在用水量相近時改善流動。",
+      "適當飛灰的粒形有助新拌流動。",
+      "快凝重點在加速凝結，不是延長或提高工作性。",
+      "均勻細微氣泡在適量時可助拌合料的可施工性。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "97-construction-24": {
+    "answerIndex": 1,
+    "chapter": "鋼構造",
+    "chapterDetail": "梁腹板剪力接頭",
+    "explanationSummary": "簡單剪力接頭以腹板提供剪力路徑，避免用上下翼板形成抗彎力偶。",
+    "solution": "垂直剪力主要經梁腹板、連接板與螺栓傳至柱。若上下翼板均形成能傳大量軸向力的連接，翼板拉壓會形成彎矩力偶；縮頸翼板則常是特殊抗彎接頭控制塑鉸位置的做法，不能只按有無螺栓分類。",
+    "optionExplanations": [
+      "縮頸翼板針對抗彎構架的延性，不是剪力接頭的判據。",
+      "腹板接連接板，提供垂直剪力的直接傳遞路徑。",
+      "上下翼板連柱會介入傳彎矩。",
+      "柱內橫隔加勁配合梁翼板力傳遞，非單純腹板剪力連接。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構設計技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/7176"
+      }
+    ]
+  },
+  "97-construction-33": {
+    "answerIndex": 3,
+    "chapter": "預鑄施工",
+    "chapterDetail": "模矩及接合",
+    "explanationSummary": "預鑄要讓異地生產的構件到場可交換、可組裝，模矩特別重要。",
+    "solution": "預鑄件先在工廠成形，現場再吊裝。統一定位網格、元件尺寸與接口，同時設定製造及安裝容許差，可重複利用模具、減少現場修補，並保持構件群之間的接合相容性。",
+    "optionExplanations": [
+      "預力是先施加預壓，並非最能說明模矩。",
+      "預壘先堆骨材再灌漿，和元件模數不同。",
+      "預熟不是本題指的構件尺寸協調系統。",
+      "預鑄構件的製造、定位和接合都倚賴模矩協調。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜建築物預鑄混凝土結構施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/7213"
+      }
+    ]
+  },
+  "97-construction-50": {
+    "answerIndex": 1,
+    "chapter": "混凝土",
+    "chapterDetail": "梁垂直彎曲裂縫",
+    "explanationSummary": "跨中底面正彎矩拉應力大，裂縫常近垂直於梁軸。",
+    "solution": "常見跨中受正彎矩的梁，上側受壓、下側受拉。混凝土抗拉較弱，裂縫先從下緣向上發展，典型呈近垂直於梁軸的方向。若是靠支點的斜裂縫才通常優先聯想到剪力；實案須另作現勘。",
+    "optionExplanations": [
+      "正彎矩的受壓區通常位於梁頂，不符合底縫。",
+      "底緣受拉而出現近垂直裂縫，符合題意。",
+      "剪裂縫通常較斜，常見於近支點區。",
+      "扭轉較可能沿構件各面呈斜向發展。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "97-construction-51": {
+    "answerIndex": 1,
+    "chapter": "混凝土",
+    "chapterDetail": "保濕與特殊加速養護",
+    "explanationSummary": "現場保濕可覆蓋或持續供水，高壓蒸氣不是題述的一般養護。",
+    "solution": "通常針對澆置修飾後的暴露面，養護重在避免水分流失，讓水化延續。可保濕覆蓋、以膜阻止蒸發或依時機持續灑水。高壓蒸氣屬特殊設備與特定製程，不能與普通現場保濕等同。",
+    "optionExplanations": [
+      "濕覆蓋可降低表面失水。",
+      "高壓蒸氣不是一般場鑄暴露面養護法。",
+      "不透水材料可降低蒸發，搭接收頭須完整。",
+      "持續適當供水可維持表面濕潤。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "97-construction-54": {
+    "answerIndex": 3,
+    "chapter": "混凝土",
+    "chapterDetail": "早強水泥及拆模",
+    "explanationSummary": "選早強水泥可利於取得早期強度，拆模仍須查證現場強度。",
+    "solution": "目標是讓混凝土在較早時間達到承受拆模時載重的強度。早強波特蘭水泥係針對早期強度發展；即使選用早強水泥，仍應依構件、跨距、支撐及現場強度確認，不可用材料名稱取代拆模檢核。",
+    "optionExplanations": [
+      "低熱型著重溫升控制。",
+      "改良型不是專為高早期強度。",
+      "抗硫型用於硫酸鹽暴露耐久，不表示可提早拆模。",
+      "早強水泥最直接對應題設目標。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "97-construction-55": {
+    "answerIndex": 0,
+    "chapter": "混凝土",
+    "chapterDetail": "設計強度及抗壓試驗",
+    "explanationSummary": "設計常用的混凝土強度指規定齡期的抗壓強度 f′c。",
+    "solution": "對一般鋼筋混凝土，設計圖說標示的 f′c 為規定抗壓強度，通常用按規定取樣及養護的圓柱試體，在規定齡期進行壓縮試驗。抗拉、劈裂及抗彎等試驗有其用途，但不直接就是 f′c。",
+    "optionExplanations": [
+      "抗壓強度對應一般圖說的 f′c。",
+      "混凝土抗拉強度另有試驗與估算。",
+      "抗彎強度常用於梁式試體或路面，不等同 f′c。",
+      "撓度是變形議題；所謂抗撓強度也不是此定義。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "97-construction-57": {
+    "answerIndex": 2,
+    "chapter": "混凝土",
+    "chapterDetail": "名目材料配比",
+    "explanationSummary": "傳統 1：2：4 是水泥、細粒料、粗粒料的體積次序。",
+    "solution": "施工教材的名目配比依序為水泥、砂、石子，表示每份水泥配兩份細粒料和四份粗粒料；水不在此三個數中。這並不是所有混凝土的強度保證，工程應依性能要求與試拌後的品質控制。",
+    "optionExplanations": [
+      "水不是名目三項之一，砂與石應分列。",
+      "同樣誤把水列入，且反轉水泥位置。",
+      "水泥、砂、石子依次對應 1、2、4。",
+      "材料次序為水泥在先，不是題列之末。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "97-construction-62": {
+    "answerIndex": 2,
+    "chapter": "砌體構造",
+    "chapterDetail": "白華的遷移",
+    "explanationSummary": "白華需要可溶鹽和把鹽帶到蒸發面的水分。",
+    "solution": "水溶解材料或鄰近部位中的可溶鹽，沿孔隙遷移到表面；水蒸發後鹽晶析出。硫酸鹽是題中的可溶鹽來源，潮濕提供傳輸條件。乾燥可促使析晶，但只有鹽與乾燥而無水，並不能讓鹽遷移。",
+    "optionExplanations": [
+      "風不是取代液態水運移的必要條件。",
+      "只有鹽和乾燥，漏掉帶鹽遷移的水。",
+      "鹽源加上水分形成白華的關鍵條件。",
+      "漏掉可溶鹽來源。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "美國國家公園署｜歷史砌體水分與白華",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-01-cleaning-masonry.pdf#page=13"
+      }
+    ]
+  },
+  "97-construction-68": {
+    "answerIndex": 1,
+    "chapter": "混凝土",
+    "chapterDetail": "振動搗實",
+    "explanationSummary": "振動棒用於密實，不用來水平推移混凝土。",
+    "solution": "新料應就近卸到適當位置，視構件分層澆置。內部振動棒通常按有系統的插點由上而下插入、適量穿入前層，再徐徐抽出，使兩層連結。用斜插驅趕拌合料會增加材料分離風險，非平整的方法。",
+    "optionExplanations": [
+      "依品管計畫在澆置前查核坍度屬常用程序。",
+      "不得拿振動棒當推料工具，這是錯誤選項。",
+      "分層有助充分搗實，厚度依設備和規範而非統一死值。",
+      "施工縫應事先核定，選剪力需求低處是題目原則。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "97-construction-70": {
+    "answerIndex": 0,
+    "chapter": "鋼構造",
+    "chapterDetail": "縮減梁翼板接頭",
+    "explanationSummary": "切削梁端附近翼板是把塑鉸移離柱面焊道的耐震細節。",
+    "solution": "特定耐震抗彎接頭在靠柱但離開焊線的梁翼板區段縮減斷面，使彎曲降伏優先發生在可控制的位置，降低柱面與銲道的高塑性應變需求。這是整套驗證的接頭設計，並非現場任意切梁。",
+    "optionExplanations": [
+      "在梁翼板預定區域縮減斷面，提供塑鉸位置控制。",
+      "縮減柱斷面不符合希望柱端保有強度的目的。",
+      "焊接加厚不等於已完成塑鉸轉移或韌性設計。",
+      "柱鋼板加厚滿焊不是題述目的的特定解法。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構設計技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/7176"
+      }
+    ]
+  },
+  "97-construction-75": {
+    "answerIndex": 1,
+    "chapter": "地工與基礎",
+    "chapterDetail": "連續壁導溝功能",
+    "explanationSummary": "導溝定位、保護槽口與支承臨時設備，不是基地排水溝。",
+    "solution": "連續壁開挖前做導溝，先定出壁的中線和寬度，提供挖掘設備導向並穩定槽頂土體。吊放鋼筋籠或架設特密管時可依設計用作臨時支承及定位；地表逕流應另作排水路徑。",
+    "optionExplanations": [
+      "導溝是挖掘的定位及導向設施。",
+      "導溝功能不是全基地集排水。",
+      "控制槽口及吊放定位可提升施工精度。",
+      "按施工計畫可提供鋼筋籠與特密管的臨時掛放支承。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
+  },
+  "97-construction-79": {
+    "answerIndex": 3,
+    "chapter": "施工管理",
+    "chapterDetail": "工期成本互抵",
+    "explanationSummary": "趕工可能減少管理時間，也可能增加直接成本，不能承諾雙降。",
+    "solution": "壓縮要徑通常需增加班次、設備或工人，導致直接成本上升；工期延長則可能增加工地管理等按時間計算的間接成本。比較總成本時可尋找最低點，但沒有工程師必然能同時使工期與總成本變小的保證。",
+    "optionExplanations": [
+      "加班或增員通常會抬升趕工直接成本。",
+      "場地與管理按時間計費，延長工期可能增加間接費。",
+      "在以總成本最低為目標的分析中，此點可稱最佳工期。",
+      "同時趕工與降低總成本須看具體曲線及條件，不是必然能力。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "美國政府問責署｜專案排程評估指引，要徑與餘裕",
+        "url": "https://www.gao.gov/assets/690/687052.pdf#page=89"
+      }
+    ]
+  },
+  "97-construction-80": {
+    "answerIndex": 0,
+    "chapter": "施工管理",
+    "chapterDetail": "趕工與多條要徑",
+    "explanationSummary": "有沒有前置作業不決定趕工效果；須看作業是否控制完工日。",
+    "solution": "先重排剩餘作業和邏輯，找出控制完工里程碑的要徑，再判斷其中哪項可透過工法和資源縮短。調整後須重算，因首條要徑縮短後平行路徑可能接手；多條要徑有時必須一併處理。",
+    "optionExplanations": [
+      "無前置不等於要徑，優先開做不一定讓全案提前。",
+      "須先辨認可壓縮的工作及限制。",
+      "縮短控制完工的要徑才可能使全案提前。",
+      "追蹤多條要徑，避免只縮短其中一支而全案不動。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "美國政府問責署｜專案排程評估指引，要徑與餘裕",
+        "url": "https://www.gao.gov/assets/690/687052.pdf#page=89"
+      }
+    ]
+  },
+  "98-construction-01": {
+    "answerIndex": 2,
+    "chapter": "混凝土",
+    "chapterDetail": "粒料面乾飽和",
+    "explanationSummary": "面乾內飽和的骨材基本上不吸走拌和水，也不另帶表面自由水。",
+    "solution": "混凝土配比常以面乾內飽和狀態作基準：開口孔隙已被水填滿，表面卻不掛水。實際骨材偏濕時應扣除自由表面水，偏乾時須考量其吸水量，才能控制所需有效水量及水灰比。",
+    "optionExplanations": [
+      "絕乾骨材容易從拌合物吸水。",
+      "面乾但內部未飽和仍可能吸水。",
+      "表面乾且內部飽和，最能維持題設拌和水量。",
+      "帶表面自由水會額外增加有效拌和水。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "98-construction-02": {
+    "answerIndex": 2,
+    "chapter": "混凝土",
+    "chapterDetail": "氯離子腐蝕",
+    "explanationSummary": "過量氯離子可破壞鋼筋鈍化膜，促進局部腐蝕及混凝土劣化。",
+    "solution": "混凝土高鹼環境通常使鋼表面形成鈍化膜。氯離子達足以破壞鈍化的條件，配合水與氧，鋼筋可能發生局部腐蝕；鏽蝕產物也可能造成保護層開裂或剝落。重點是氯離子對耐久的不利影響。",
+    "optionExplanations": [
+      "不能把含鹽量視為砂漿膠結能力。",
+      "鏽蝕開裂反可能削弱握裹，不能作為增益。",
+      "氯離子增加鋼筋腐蝕風險。",
+      "不是用以提升水泥水化品質的做法。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "98-construction-03": {
+    "answerIndex": 3,
+    "chapter": "混凝土",
+    "chapterDetail": "抗壓強度換算",
+    "explanationSummary": "5000 psi 約等於 351.5 kgf/cm²，對應最接近的 350。",
+    "solution": "psi 是每平方英寸的磅力；1 psi≈6894.757 Pa，1 kgf/cm²≈98066.5 Pa。將 5000×6894.757÷98066.5，得約 351.53 kgf/cm²。乘法捷徑是 1 psi 約 0.0703 kgf/cm²，不能忽略力和面積單位。",
+    "optionExplanations": [
+      "175 近似約 2500 psi。",
+      "210 近似約 3000 psi。",
+      "280 近似約 4000 psi。",
+      "350 最接近換算得到的 351.5。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "NIST｜壓力及應力之 SI 換算",
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9"
+      }
+    ]
+  },
+  "98-construction-07": {
+    "answerIndex": 3,
+    "chapter": "門窗與玻璃",
+    "chapterDetail": "U值與日射得熱",
+    "explanationSummary": "一般雙層玻璃主要降低熱貫流；遮陽能力要另看 SHGC。",
+    "solution": "雙層玻璃靠中間氣層減少傳導或對流，若再有低輻射鍍膜又可削弱長波輻射交換。日射得熱卻另受鍍膜、顏色與系統影響，不能把片數當成遮陽性能的充分代理；不同玻璃仍應查產品 U 值與 SHGC。",
+    "optionExplanations": [
+      "不同低輻射鍍膜可選擇性控制特定波段穿透。",
+      "玻璃厚度對玻璃層熱阻有影響，整窗還看中空層與框。",
+      "相近條件下中空雙層通常比單層降低熱貫流。",
+      "主要優勢不是必然遮陽；須另查 SHGC。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "美國能源部｜窗戶 U 值與日射得熱係數",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
+  },
+  "98-construction-08": {
+    "answerIndex": 2,
+    "chapter": "門窗與玻璃",
+    "chapterDetail": "熱強化加工先後",
+    "explanationSummary": "熱處理後不能再依普通玻璃方式切割鑽孔，尺寸加工須先做。",
+    "solution": "玻璃熱強化後，表面形成壓應力而中心形成平衡拉應力。若成品再做切割、鑽孔或深度磨邊會破壞既有應力平衡，可能引發整片碎裂；尺寸、孔位與邊緣加工應在熱處理前完成並檢查。",
+    "optionExplanations": [
+      "表面預壓提升可承受的彎曲或衝擊應力。",
+      "較能承受一定範圍的溫差引起的熱應力。",
+      "常規切割、鑽孔和磨邊須在強化前，非強化後。",
+      "全強化玻璃多裂成較小顆粒，通常可降低割傷風險，但仍非無風險。"
+    ],
+    "batch": "2026-12-07-106"
+  },
+  "98-construction-66": {
+    "answerIndex": 2,
+    "chapter": "施工管理",
+    "chapterDetail": "總浮時定義",
+    "explanationSummary": "不改變既定完工日可延後的時間，是作業的總浮時。",
+    "solution": "在工期網圖完成前推與後推後，總浮時可用 LS－ES 或 LF－EF 計算，表示作業在不推遲界定完工日之下的機動時間。這和不影響緊後作業最早開始的自由浮時，所採限制不同。",
+    "optionExplanations": [
+      "最早完成是特定時點，不是容許延遲天數。",
+      "最晚完成也是時點，與最早完成相減才是浮時。",
+      "浮時對應題問，按全案完工限制是總浮時。",
+      "剩餘工作天數不是此網圖名詞。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "美國政府問責署｜專案排程評估指引，要徑與餘裕",
+        "url": "https://www.gao.gov/assets/690/687052.pdf#page=89"
+      }
+    ]
+  },
+  "98-construction-68": {
+    "answerIndex": 3,
+    "chapter": "施工管理",
+    "chapterDetail": "公共工程三級品管",
+    "explanationSummary": "第三級是工程施工品質查核，與廠商自主品管、機關監造分開。",
+    "solution": "在考題的三級架構，第一級由承包商做施工品質管制，第二級是主辦機關及其監造品質保證，第三級是上級等依法組成的工程施工查核。現行制度仍應看主管機關與查核小組法定權責，不把上級一詞理解成任意管理職。",
+    "optionExplanations": [
+      "主辦機關監督與監造屬品質保證層次。",
+      "監造抽查抽驗屬第二級作業。",
+      "施工單位自主檢查與矯正是第一級。",
+      "上級單位在選項中對應第三級施工查核。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "工程會｜公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
+  },
+  "98-construction-69": {
+    "answerIndex": 0,
+    "chapter": "施工管理",
+    "chapterDetail": "生命週期成本",
+    "explanationSummary": "把初設、運作、維修與更換一併評估，是生命週期成本分析。",
+    "solution": "分析起點不是只挑最低造價，而是設定同一分析期間，納入初始投資、能源運轉、保養及更換等成本，必要時折現並考量殘值，才能比較各替選方案終身成本。現值只是加總不同時點金額的一種方法。",
+    "optionExplanations": [
+      "完整列入使用期間各成本，符合生命週期觀點。",
+      "現值法可作計算工具，但不直接界定成本的涵蓋期間。",
+      "可行性分析還包含技術及其他條件，並非題列專名。",
+      "損益兩平是在求收入與成本相等的點。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "美國能源部｜建築生命週期成本分析",
+        "url": "https://www.energy.gov/cmei/femp/building-life-cycle-cost-programs"
+      }
+    ]
+  },
+  "98-construction-77": {
+    "answerIndex": 3,
+    "chapter": "地工與基礎",
+    "chapterDetail": "夯實曲線",
+    "explanationSummary": "固定試驗夯實能量下，乾密度最高點對應最佳含水量。",
+    "solution": "在不同含水量下對同一種土施加相同規定的夯實能量，量測乾密度並繪圖；峰值表明該試驗方法下的最大乾密度及最佳含水量。過乾不易重排；過濕則有效孔隙被水占據，不能一味加水。",
+    "optionExplanations": [
+      "透水試驗主要取得滲透係數。",
+      "相對密度比較砂土的鬆緊狀態而非含水峰值。",
+      "壓密試驗是排水條件下的時間性壓縮。",
+      "實驗室夯實曲線提供最佳含水。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "FHWA｜夯實與最佳含水量試驗",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/13066/002.cfm"
+      }
+    ]
+  },
+  "99-construction-02": {
+    "answerIndex": 1,
+    "chapter": "木構造",
+    "chapterDetail": "異向乾縮",
+    "explanationSummary": "木材尺寸變化通常弦向最大、徑向次之、縱向最小。",
+    "solution": "木材降到纖維飽和點以下時，結合水變化使細胞壁收縮或膨脹；沿年輪切線的尺寸變化一般大於由髓心向外的徑向，也遠大於順纖維方向。這種差異是木板翹曲與尺寸控制的重點。",
+    "optionExplanations": [
+      "一般正常木材沿纖維方向變化最小。",
+      "平行年輪的弦向通常變化最大。",
+      "穿越年輪的徑向通常小於弦向。",
+      "木材有異向性，各向不等。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "美國林產品實驗室｜木材乾縮與方向性",
+        "url": "https://www.fpl.fs.usda.gov/documnts/usda/ah188/chapter01.pdf#page=12"
+      }
+    ]
+  },
+  "99-construction-04": {
+    "answerIndex": 1,
+    "chapter": "地工與基礎",
+    "chapterDetail": "土壤密實與承載",
+    "explanationSummary": "同類土壤經有效夯實而減少空隙，一般有助承載與減少沉陷。",
+    "solution": "在土料種類和含水條件可比時，夯實讓土粒重新排列，較小的孔隙比常對應較高的乾密度與較穩定的顆粒骨架，因此承載性能通常改善。固體土粒本身的比重不因單純重新排列而變。",
+    "optionExplanations": [
+      "含水率須加水或失水才變，不能只由孔隙率推定。",
+      "密實的顆粒骨架一般有助提高承載。",
+      "土粒比重是固體材料性質。",
+      "孔隙減少未必提高透水率，細粒土通常反而降低。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
+  },
+  "99-construction-07": {
+    "answerIndex": 1,
+    "chapter": "混凝土",
+    "chapterDetail": "輕質混凝土強度",
+    "explanationSummary": "輕質混凝土強度不只受骨材控制，還受漿體、界面與配比影響。",
+    "solution": "輕質粒料有時先達到其強度限制，因此是重要因素。但膠結漿體強度、水膠比、骨材與漿體介面、搗實及養護也影響整體裂縫與承載表現；不可用粒料強度一項代替配比及試驗。",
+    "optionExplanations": [
+      "七成粒料是可接受的典型概念量級，不是所有配比的定值。",
+      "用完全二字排除漿體、界面等因素，故錯。",
+      "適當飛灰與養護可細化孔隙，有助水密。",
+      "同類材料與養護下較高水灰比通常有較高孔隙及較低強度。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "99-construction-08": {
+    "answerIndex": 3,
+    "chapter": "混凝土",
+    "chapterDetail": "輸氣的耐凍融效益",
+    "explanationSummary": "輸氣劑可改善抗凍融及部分施工性能，但氣孔不會使抗壓強度必然增加。",
+    "solution": "穩定的細微氣泡可在孔隙水結冰膨脹時提供壓力釋放空間，也有利適當配比的黏聚與可施工性。但在水膠比等條件不變時，增加氣孔會減少有效承壓面積，通常不是提高抗壓強度的方式。",
+    "optionExplanations": [
+      "許多適當的輸氣配比具有較佳可施工性。",
+      "細氣泡提供凍結膨脹的緩衝空間。",
+      "合宜輸氣及配比可減少離析與泌水。",
+      "增加強度不是輸氣劑的功能。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "美國聯邦公路署｜混凝土耐凍融與輸氣",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/06117/01.cfm"
+      }
+    ]
+  },
+  "99-construction-10": {
+    "answerIndex": 3,
+    "chapter": "材料性能",
+    "chapterDetail": "熱導率和熱貫流率",
+    "explanationSummary": "熱導率是材料性質，U 值是多層構造的整體傳熱性能，兩者不可混用。",
+    "solution": "以 SI 單位看，材料熱導率 λ 用 W/(m·K)，同一材料層厚度 L 的面積熱阻為 L/λ。牆體熱貫流率 U 是包含各層與表面熱阻之總和的倒數，單位 W/(m²·K)。選項把材料與構造兩個不同層級名詞混為一談。",
+    "optionExplanations": [
+      "溫度提升通常使材料在宏觀上膨脹。",
+      "熱容量以物體整體每升高一度需要的熱量表示。",
+      "快速改變溫度可因熱應力造成破壞。",
+      "熱導率與熱貫流率的意義與面積長度次方不同。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "美國能源部｜窗戶 U 值與日射得熱係數",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
+  },
+  "99-construction-24": {
+    "answerIndex": 2,
+    "chapter": "地工與基礎",
+    "chapterDetail": "地錨拉力路徑",
+    "explanationSummary": "地錨由鋼腱承受預拉力，藉固定段漿體將力傳給土層。",
+    "solution": "由千斤頂施加鋼腱拉力、在錨頭鎖定。自由段讓鋼腱得以伸長，固定段藉漿體與土或岩的黏結把力傳進穩定地層。鋼筋型錨桿也可能作為拉力元件，但對題中典型預力地錨，應找鋼腱這個功能名稱。",
+    "optionExplanations": [
+      "一般配筋不是題目指的地錨受拉元件。",
+      "鋼梁可作圍令分配荷載，而非深部傳力鋼腱。",
+      "鋼腱是拉力傳遞的主要元件。",
+      "漿體以黏結傳力，不是以混凝土本身承擔鋼腱拉力。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
+  },
+  "99-construction-26": {
+    "answerIndex": 2,
+    "chapter": "混凝土",
+    "chapterDetail": "保護層收縮控制",
+    "explanationSummary": "鋸出部分深度的規律弱面，目的是讓硬化收縮裂縫落在預定位置。",
+    "solution": "混凝土保護層乾燥及降溫時會縮短，若縮短受拘束便易任意裂開。預設雙向鋸切可把收縮裂縫集中在規劃好的線位。真正分段施工、容許膨脹位移或將構件脫開，分別是其他種類接縫的功能。",
+    "optionExplanations": [
+      "施工縫是分次澆置的界面，不是事後鋸切。",
+      "伸縮縫以容納相對位移為主，通常不是這類部分深鋸刻。",
+      "控制乾燥收縮裂紋走向，屬收縮縫。",
+      "隔離縫隔開地坪與柱牆等不同構件。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "99-construction-30": {
+    "answerIndex": 1,
+    "chapter": "地工與基礎",
+    "chapterDetail": "SPT標準貫入",
+    "explanationSummary": "標準貫入先座入約15公分，N值加總後兩段各約15公分。",
+    "solution": "標準分管取樣器在規定落錘條件下，通常記下三段各約15公分之打擊數。首段是座入以減少孔底擾動影響，第二段與第三段相加才是未修正 N 值，共約30公分，不直接等於能量修正後 N60。",
+    "optionExplanations": [
+      "15公分為一段長度，不是 N 值的計數總長。",
+      "後兩段共30公分，計入 N 值。",
+      "45公分是包含首段座入的典型總貫入。",
+      "60公分不是此標準程序的 N 值區間。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
+  },
+  "99-construction-36": {
+    "answerIndex": 3,
+    "chapter": "鋼構造",
+    "chapterDetail": "焊道無損檢驗",
+    "explanationSummary": "超音波以回波異常定位內部不連續，不需切取焊道試樣。",
+    "solution": "焊接檢測可用換能器將聲波射入鋼材，依缺陷處的反射及走時判斷位置。金相切片、彎曲或拉伸須切取或使試驗件產生永久變形，與題問的現地非破壞檢測相異。",
+    "optionExplanations": [
+      "常規金相要做切片研磨，非本題所問。",
+      "彎曲試驗需使試片彎曲變形。",
+      "抗張試驗使試片受拉至降伏或破壞。",
+      "超音波不取走材料，屬非破壞檢測。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/157"
+      }
+    ]
+  },
+  "99-construction-39": {
+    "answerIndex": 2,
+    "chapter": "混凝土",
+    "chapterDetail": "新拌料現場查驗",
+    "explanationSummary": "現場抽樣可測坍度、氯離子及製作試體，配比試驗應在澆置前完成。",
+    "solution": "商品混凝土依核定配比出貨，現場品管應抽查運到工地的新拌混凝土，確認工作度及必要的氯離子，另做供後續抗壓之試體。配比設計與必要試拌屬供料前的選材與驗證，目的和現場取樣不同。",
+    "optionExplanations": [
+      "現在製作試體、硬化後再試驗抗壓。",
+      "新拌料可按規定抽驗氯離子含量。",
+      "配比驗證是正式澆置前完成的工作。",
+      "坍度可於澆置前現場檢查。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "99-construction-40": {
+    "answerIndex": 1,
+    "chapter": "混凝土",
+    "chapterDetail": "預壘與預鑄的差別",
+    "explanationSummary": "先在模板內置粗骨材、後壓入漿體是預壘，而非預先製成構件。",
+    "solution": "題目提示了三個步驟：先成形模板與粗粒料堆體，配置能送漿的管路，最後以壓力讓漿體流入顆粒間隙。施工成敗取決於孔隙能否灌滿，名稱稱預壘，區別於把已拌好的料一般澆進模板。",
+    "optionExplanations": [
+      "預鑄強調構件在施作位置以外成形，並非題述程序。",
+      "先壘粗粒料再壓漿，是預壘混凝土。",
+      "真空工法不是以壓力灌入砂漿。",
+      "填充混凝土是比較泛的用途名，非題述專名。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "99-construction-42": {
+    "answerIndex": 1,
+    "chapter": "地工與基礎",
+    "chapterDetail": "開挖砂湧與底隆起",
+    "explanationSummary": "砂湧發生於上升水流使砂粒失去有效壓力，不是典型純黏土機制。",
+    "solution": "擋土壁兩側有水頭差時，地下水往低水頭開挖區上冒。砂層較易產生上升滲流，若滲流力大到抵消土的有效重量，顆粒易流動與翻湧。黏土的開挖底面隆起或承壓水頂破，宜另依機制判斷。",
+    "optionExplanations": [
+      "可視為砂粒開始失穩的流砂現象之一。",
+      "純黏土地盤的典型底隆起與題述砂湧不同。",
+      "水頭差造成向上滲流，水砂可湧出。",
+      "開挖面下砂層是常見的砂湧條件。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
+  },
+  "99-construction-44": {
+    "answerIndex": 0,
+    "chapter": "混凝土",
+    "chapterDetail": "冷縫與乳漿",
+    "explanationSummary": "過長的接澆間隔及界面乳漿，直接使新舊層無法良好結合。",
+    "solution": "舊層若已開始凝結，下一層難再透過適當搗實與它融合；泌水形成浮漿或乳漿時，界面還可能積聚低強度細料。逾時應依施工縫程序處理而非蓋掉弱層。高水灰比可能增加泌水，但題目的直接組合是①②。",
+    "optionExplanations": [
+      "過久已接近凝結並有乳漿弱層，兩者最直接。",
+      "減水劑不能與未處理乳漿並列為一般直接成因。",
+      "只提減水劑和水灰比，沒有直接界面條件。",
+      "高水灰比可能間接惡化泌水，但題給直接成因是乳漿界面。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "99-construction-48": {
+    "answerIndex": 3,
+    "chapter": "門窗與玻璃",
+    "chapterDetail": "Low-E與防火不同",
+    "explanationSummary": "Low-E 是輻射及日射控制；防火性能須有獨立認定。",
+    "solution": "複層中空部位與低輻射膜可降低熱交換，部分鍍膜也降低日射透過。這些光熱指標測的是節能特性，無法替代耐火爐試驗或防火構造認可；普通 Low-E 玻璃並不是可直接當防火玻璃使用的產品。",
+    "optionExplanations": [
+      "有選擇性膜的系統可讓不同波段通過程度不同。",
+      "中空及低發射率表面通常改善熱阻。",
+      "某些選擇性品種可降低日射透過，程度要看產品。",
+      "單有 Low-E 及複層組成不能證明防火時效。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "美國能源部｜窗戶 U 值與日射得熱係數",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
+  },
+  "99-construction-50": {
+    "answerIndex": 0,
+    "chapter": "施工管理",
+    "chapterDetail": "施工網圖的用途",
+    "explanationSummary": "施工網圖最直接用於控制工序與工期，亦可作其他管理的資料。",
+    "solution": "先把工作與前後依存排入網狀關係，再據各工作工期計算及更新最早、最晚時點和要徑。這能看出哪個延誤會影響完工；品質、成本、安全可連結排程作整合，但不等於傳統施工網圖的首要用途。",
+    "optionExplanations": [
+      "顯示工序、餘裕與完工日，最直接是進度管制。",
+      "品質另靠品質計畫、管制標準及抽驗紀錄。",
+      "成本可與排程連結，但仍需要獨立成本資料。",
+      "安全由危害辨識與安全管理程序執行。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "美國政府問責署｜專案排程評估指引，要徑與餘裕",
+        "url": "https://www.gao.gov/assets/690/687052.pdf#page=89"
+      }
+    ]
+  },
+  "99-construction-54": {
+    "answerIndex": 0,
+    "chapter": "混凝土",
+    "chapterDetail": "預拌運送與工作性保持",
+    "explanationSummary": "限制到場時間是讓混凝土在可接受的工作性內完成輸送與澆置。",
+    "solution": "預拌混凝土一旦加水拌合，水化與時間、溫度造成的稠度改變會使運到現場的拌合物較難施工。運輸、卸料時間及必要的適用措施由相關規範和核定配比決定，不能靠任意加水補回流動性。",
+    "optionExplanations": [
+      "限制運輸工時可降低新拌料工作性衰減的風險。",
+      "限時不是為提高出廠坍度。",
+      "高溫常使坍度損失加速，不是目標。",
+      "不是要讓這車混凝土的體積變小。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "99-construction-55": {
+    "answerIndex": 2,
+    "chapter": "混凝土",
+    "chapterDetail": "巨積混凝土溫升與裂縫",
+    "explanationSummary": "增加水泥量一般使水化熱升高，反而不利控制溫度裂縫。",
+    "solution": "巨積構件表面和核心散熱速度不同；早期升溫及後續冷卻若受拘束，會造成足以裂開混凝土的拉應力。預冷、冷卻管和低熱配比可控制熱歷程，提高一般水泥用量通常增加可釋出的水化熱。",
+    "optionExplanations": [
+      "冰水以降低新拌料初始溫度為目的。",
+      "設管可讓核心熱量受控移除。",
+      "增加水泥量通常提高水化熱，是錯誤的減熱策略。",
+      "低熱水泥有助限制水化升溫。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "99-construction-62": {
+    "answerIndex": 0,
+    "chapter": "施工管理",
+    "chapterDetail": "材料抽樣的定義",
+    "explanationSummary": "抽驗前應先定義批、如何選試樣、如何測量與判定。",
+    "solution": "要有代表性地判定一批材料，須先界定批號與範圍，再用適當取樣程序取得試樣，並使用事先確定的試驗方法及判定標準。頻度分布圖可整理抽驗結果，但不是未執行檢查前不可缺的一項基本要件。",
+    "optionExplanations": [
+      "批、取樣及試驗方法三項皆是抽驗基本。",
+      "缺少界定量測要代表哪一批材料。",
+      "抽驗前缺少如何選取代表性試樣。",
+      "有取樣但漏掉按何種方法進行試驗。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "工程會｜公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
+  },
+  "99-construction-63": {
+    "answerIndex": 2,
+    "chapter": "施工管理",
+    "chapterDetail": "第一級品質管制",
+    "explanationSummary": "第一級落在施工承包商，重點是自己的製程與品質自主檢查。",
+    "solution": "承包商須建立品管組織及作業程序，對進料、工序和成品自主檢查，紀錄不合格及改善。監造所作的抽查抽驗是品質保證，第三級由工程施工查核機制運作，三者的紀錄及權責不能互相取代。",
+    "optionExplanations": [
+      "監造主要執行品質保證與抽驗。",
+      "PCM 可能協助主辦機關專案管理，但不等於承包商自主品管。",
+      "承包商是第一級施工品質管制執行者。",
+      "主辦機關負制度與監造督導，非第一級執行者。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "工程會｜公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
+  },
+  "99-construction-64": {
+    "answerIndex": 3,
+    "chapter": "施工管理",
+    "chapterDetail": "施工規範與圖說",
+    "explanationSummary": "施工規範說明材料、作法與檢驗要求；圖樣定位和表達幾何關係。",
+    "solution": "施工規範是書面技術要求，說明用什麼材料、怎麼施工、作業及驗收按何標準。施工圖則呈現平面、標高、剖面及尺寸。實際契約兩者應合讀，但考題把哪幾項歸進規範內容，不能把施工圖樣併為定義。",
+    "optionExplanations": [
+      "含施工圖樣，漏作業步驟及標準。",
+      "含施工圖樣且欠缺材料規格。",
+      "含圖樣而沒有施工方法。",
+      "材料、施工方法、步驟及標準均屬規範文字。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "工程會｜公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
+  },
+  "99-construction-66": {
+    "answerIndex": 1,
+    "chapter": "施工管理",
+    "chapterDetail": "多要徑與零浮時",
+    "explanationSummary": "同長最長路徑可以有多條；不存在所有工程都只有一條要徑的限制。",
+    "solution": "在無額外日期限制的標準 CPM 模型，從始到終點的最長路徑決定完工時間。兩條或多條路徑若同為最長，都可能讓延誤直接導致完工延後；此模型下要徑上的總餘裕為零，最早與最晚開始相同。",
+    "optionExplanations": [
+      "單條要徑須是依邏輯連續相接的路徑。",
+      "多條路徑可能同為最長，故只允許一條為錯。",
+      "標準模型下總餘裕零，故 ES＝LS。",
+      "在通常的無約束模型下，總餘裕為零。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "美國政府問責署｜專案排程評估指引，要徑與餘裕",
+        "url": "https://www.gao.gov/assets/690/687052.pdf#page=89"
+      }
+    ]
+  },
+  "99-construction-72": {
+    "answerIndex": 3,
+    "chapter": "混凝土",
+    "chapterDetail": "坍度不等於抗壓",
+    "explanationSummary": "坍度反映新拌料稠度，不能單靠坍度直接推定硬化後強度。",
+    "solution": "某一配比若只加水，坍度可能提高而強度降低，但減水劑可以不加水而改變坍度。強度還受水膠比、材料、搗實與養護決定，因此跨不同配比不能成立固定關係，兩者需用不同試驗判定。",
+    "optionExplanations": [
+      "高坍度不表示高強度。",
+      "同配比單純加水時可能呈相反影響，不是通用反比。",
+      "不存在不分配比的固定對數式。",
+      "兩者各別反映新拌和硬化後性質，沒有直接通用關係。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
+  },
+  "103-construction-15": {
+    "answerIndex": 3,
+    "chapter": "木構造",
+    "chapterDetail": "防火安全斷面與接縫阻火",
+    "explanationSummary": "不用被覆不等於免驗；防火時效後的安全斷面與接縫阻火構造是兩項要點。",
+    "solution": "考年適用木構造設計施工技術規範第九章容許梁柱主構材以時效內炭化後的剩餘安全斷面檢核承載，故②正確。框組式的被覆板接縫須密合，內側得設足夠斷面的木材等阻擋延燒，故④正確。梁柱接合處同樣須考慮防火，且防火時效是整組構造的能力，不能只看板材、填料是否耐燃。",
+    "optionExplanations": [
+      "①忽略接合部的防火檢核；④雖正確，這組不是完全正確。",
+      "③不能以耐燃材料名稱取代整組構造條件；④本身正確。",
+      "①免檢接合部與③只看材料，均不足。",
+      "②安全斷面承載、④接縫內側阻火，兩項均符合規範原理。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署：木構造建築物設計及施工技術規範，第九章防火規定",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/rule9.pdf"
+      }
+    ]
+  },
+  "104-construction-18": {
+    "answerIndex": 2,
+    "chapter": "混凝土材料",
+    "chapterDetail": "水淬高爐石粉與早期強度",
+    "explanationSummary": "適當使用爐石粉可改善長期性能，通常不會讓早期強度發展加快。",
+    "solution": "公共工程高爐石混凝土使用手冊指出，爐石混凝土的水合熱通常較低，早期強度發展相對較慢，後期仍持續增長。在合宜配比及養護下，孔隙連通性與滲透性可降低，對耐久有利。這是水淬高爐石粉做膠結料的適用說明，不能推論所有爐碴可用或一律不鏽蝕。",
+    "optionExplanations": [
+      "配比與養護適當時，較緻密的基質有助減少入水及腐蝕介質，並非完全杜絕。",
+      "降低水合熱是高爐石混凝土常見效益，對控制早期溫升有幫助。",
+      "把較慢的早期強度發展寫為更快，是題問錯誤。",
+      "長期反應與良好養護可使結構較緻密並改善耐久，非所有配比的保證。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "工程會：公共工程高爐石混凝土使用手冊（新北市政府轉載）",
+        "url": "https://www.planning.ntpc.gov.tw/uploaddowndoc?file=anounce%2F201903151333480.pdf&filedisplay=%E9%99%84%E4%BB%B6%E4%B8%80%E9%AB%98%E7%88%90%E5%8F%A3%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A.pdf&flag=doc"
+      }
+    ]
+  },
+  "105-construction-49": {
+    "answerIndex": 1,
+    "chapter": "混凝土施工",
+    "chapterDetail": "模板脫模劑施作時點",
+    "explanationSummary": "先把模板工作面準備好，排放鋼筋前完成脫模劑塗敷。",
+    "solution": "依結構混凝土施工規範 4.5，模板面塗敷脫模劑應於排置鋼筋前完成，且不得過量或污染新舊混凝土接觸面。題設一般現場組模順序，選模板組立後、尚未放置鋼筋，便於按工作面薄塗。可拆式模具或工廠生產若有專用作法，重點仍是防止污染、符合契約，不把所有工序一律套本題。",
+    "optionExplanations": [
+      "一般現場作業題中此時尚未完整定位工作面，不是最適切組模節點；條文重點在排筋前。",
+      "組模後且未排筋，符合題選的接觸面處理順序。",
+      "排放鋼筋後再塗，增加污染及影響握裹的風險。",
+      "等待即將澆置才著手通常已完成排筋及澆置前查驗，不能視作正常安排。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署：結構混凝土施工規範與歷年版",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      },
+      {
+        "title": "國土管理署：結構混凝土施工規範 4.5",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=41"
+      }
+    ]
+  },
+  "106-construction-14": {
+    "answerIndex": 1,
+    "chapter": "木構造",
+    "chapterDetail": "集成材纖維方向與 CNS",
+    "explanationSummary": "結構用集成材早有 CNS 11031，不是未建立國家標準。",
+    "solution": "結構用集成材以木料纖維大致同方向疊合膠合，與相鄰層交錯方向的直交集成板概念不同。考年可用《木構造建築物設計及施工技術規範》查得 CNS 11031 結構用集成材，已足以推翻尚無相應國家標準的概括說法。通過材質或產品標準後仍須按設計檢核尺寸與接合，現場不能隨意削弱有效斷面。",
+    "optionExplanations": [
+      "集成材的典型疊合方向與纖維平行，為本題所用的結構用集成材。",
+      "既有 CNS 11031 足以否定其全面否認有相應國家標準的敘述。",
+      "切口或鑽孔會改變斷面與力流，應按設計或核可辦理。",
+      "合規結構用集成材可作結構構材，但仍需完成工程設計。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署：木構造建築物設計及施工技術規範沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/960"
+      },
+      {
+        "title": "國土管理署：木構造建築物設計及施工技術規範第 7 章（CNS 11031）",
+        "url": "https://www.nlma.gov.tw/uploads/files/d7ec75e8a53db79b399ef77b658a4a2f.pdf#page=1"
+      }
+    ]
+  },
+  "108-construction-06": {
+    "answerIndex": 3,
+    "chapter": "木構造",
+    "chapterDetail": "防火保護與空腔阻火",
+    "explanationSummary": "單純留下空心夾層，不能據此認定木構造的防火時效增加。",
+    "solution": "木構造防火須看經認可的整組構造、被覆和連續性。外側有效被覆或經合格評估的防火處理可能有助表面火反應或延緩受熱，但不能只憑塗料或處理名稱換算時效。第九章指出空腔一旦進入火焰易成為延燒路徑，應有適當區劃或阻火構造，因此 D 的單純留空心夾層不可作為有效保護。",
+    "optionExplanations": [
+      "具有合規防火層的外覆作法能隔開熱源；效果取決於整體構造。",
+      "防火塗層可能有效，須以認可與適用條件驗證，不能只看「防火漆」三字。",
+      "合格阻燃處理可改善部分火反應指標，未必單獨增加承載防火時效。",
+      "沒有阻火細節的空腔可能成為隱蔽延燒路徑，不能以留空當作答案要求的措施。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署：木構造建築物設計及施工技術規範，第九章防火規定",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/rule9.pdf"
+      }
+    ]
+  },
+  "103-construction-70": {
+    "answerIndex": 1,
+    "chapter": "公共工程管理",
+    "chapterDetail": "同等品之送審權責",
+    "explanationSummary": "施工階段分工表區分廠商辦理、監造審查與機關核定。",
+    "solution": "查工程會公有建築及公共工程之施工階段契約約定權責分工表，「工程材料資料送審（同等品）」由承攬廠商備妥資料，監造審查；依有無委託專案管理，尚有審定分工，最終依契約由機關核定。先辨題目問的是審查而非審定、核定；明載個案權責者仍從契約。",
+    "optionExplanations": [
+      "有委託專案管理之表通常列其審定，不是此列的審查。",
+      "監造人以契約標準及性能資料審查同等品。",
+      "設計人可能提供意見，但分工表該列不把審查列給設計人。",
+      "起造機關在分工表通常辦理核定，與審查階段不同。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "工程會：公有建築物／公共工程施工階段契約約定權責分工表（含同等品送審）",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5LiJ56ugLeWFrOWFseW3peeoi%2BWxpee0hOeuoeeQhl8xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9kN2U4NDhmZS05Yzg2LTRkZWUtOTIxNC1lOTkxN2Y0MzQ5ZTAucGRm#page=120"
+      }
+    ]
+  },
+  "103-construction-77": {
+    "answerIndex": 1,
+    "chapter": "公共工程管理",
+    "chapterDetail": "三級品管角色",
+    "explanationSummary": "縣市建管的建築勘驗業務，不是以「建管單位」身分列為公共工程三級品管一層。",
+    "solution": "公共工程三層級由施工廠商自主管制、主辦機關與監造查證、機關設置的施工查核小組外部查核構成。工程會與工程主管機關有制度或施工查核角色。縣市政府可能以工程機關身分參與，但其建管單位依建築法辦理的管理或勘驗，不因此成為題問的品質體系角色。",
+    "optionExplanations": [
+      "工程會訂定品管制度並在其權責範圍處理公共工程查核。",
+      "縣市「建管單位」的法定勘驗與這套三級品管角色不同。",
+      "工程主管機關參與督導或依權責辦理施工查核。",
+      "營造廠辦理第一級自主品質管制。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "工程會：82 年公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      },
+      {
+        "title": "經濟部：103 年工程資料中的三級品管分工",
+        "url": "https://www.moea.gov.tw/Mns/CNC/content/wHandMenuFile.ashx?file_id=1525#page=20"
+      }
+    ]
+  },
+  "103-construction-78": {
+    "answerIndex": 2,
+    "chapter": "混凝土施工",
+    "chapterDetail": "泵送混凝土的澆置代表性取樣",
+    "explanationSummary": "若要代表泵送後實際澆置的新拌混凝土，應在出料管尾依規定取樣。",
+    "solution": "原題選項預設混凝土經泵送，考的是澆置現場的品質樣品。經濟部公開工程文件列明泵送方式採管尾取樣；可代表到達澆置點的材料，區分出廠品質、輸送前驗證與終端取樣。現場新拌混凝土氯離子檢測仍須從適用的主管機關要點、CNS 方法、契約與安全程序，不把所有抽驗都僅限管尾。",
+    "optionExplanations": [
+      "廠內樣品可反映出廠品質，未經運送及泵送。",
+      "運送中途不能作為此題所問的現場澆置取樣點。",
+      "泵送端出口才代表到達澆置位置的新拌混凝土。",
+      "管頭在泵送前端，不代表經輸送後實際入模的材料。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "經濟部：混凝土澆置作業，泵送管尾取樣",
+        "url": "https://www.moea.gov.tw/mns/CNC/content/wHandMenuFile.ashx?file_id=767#page=62"
+      },
+      {
+        "title": "國土管理署：施工中建築物混凝土氯離子含量管理實施要點",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/1319"
+      }
+    ]
+  },
+  "104-construction-71": {
+    "answerIndex": 0,
+    "chapter": "公共工程管理",
+    "chapterDetail": "機關與監造同層級",
+    "explanationSummary": "主辦機關與監造同在第二級品質查證，並不代表兩者職責相同。",
+    "solution": "三級品質管理的施工廠商是第一級品質管制；主辦機關透過監造體系落實第二級品質查證；工程施工查核是第三級。問主辦機關和監造單位的層級，不是在問監造權限等同機關，或監造可取代承攬廠商自主管制。",
+    "optionExplanations": [
+      "兩者同屬第二級，分別按機關及監造權責辦理。",
+      "第一級是施工廠商，不是題列任一方。",
+      "監造不因查驗就成為第三級查核小組。",
+      "這套制度沒有題示的第四級。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "工程會：82 年公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      },
+      {
+        "title": "經濟部：103 年工程資料中的三級品管分工",
+        "url": "https://www.moea.gov.tw/Mns/CNC/content/wHandMenuFile.ashx?file_id=1525#page=20"
+      }
+    ]
+  },
+  "105-construction-76": {
+    "answerIndex": 2,
+    "chapter": "營造業管理",
+    "chapterDetail": "督察按圖施工及施工技術",
+    "explanationSummary": "《營造業法》明列此項是營造業專任工程人員職責。",
+    "solution": "考年與現行《營造業法》第 35 條第 3 款，營造業專任工程人員負責督察按圖施工與解決施工技術問題。第 32 條的工地主任依施工計畫執行按圖施工，兩者不是同一層面的法定工作；監造建築師依職責查核、監督，不因此接手承商的施工技術決策。",
+    "optionExplanations": [
+      "營造業負責人有經營與法定管理責任，但本句不是其法定職掌條目。",
+      "工地主任著重依施工計畫執行按圖施工，不能把「執行」當成第 35 條的技術督察。",
+      "選項與第 35 條第 3 款直接對應。",
+      "監造可監督是否依圖說施工，不是此條規定的營造業技術負責角色。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "法務部：營造業法第 35 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=35"
+      }
+    ]
+  },
+  "108-construction-75": {
+    "answerIndex": 3,
+    "chapter": "工地安全",
+    "chapterDetail": "丁類危險性工作場所規模",
+    "explanationSummary": "17 m 開挖深度及 300 m² 開挖面積不達題示丁類開挖規模。",
+    "solution": "依考年及後續《危險性工作場所審查及檢查辦法》第 2 條第 4 款，建物高度達 80 m 為一項；開挖須深度至少 18 m 且面積至少 500 m²；模板支撐須高度至少 7 m 且面積至少 330 m²。逐類比較即可，不以旅館或住宅用途取代規模條件。D 不因這組開挖數值列入丁類，但其他適用條款與一般勞安義務照常檢核。",
+    "optionExplanations": [
+      "85 m 已達 80 m 的建築工程門檻。",
+      "19 m 及 550 m² 同時達到開挖兩門檻。",
+      "9 m 及 350 m² 同時達到模板支撐兩門檻。",
+      "17 m 和 300 m² 都未達開挖列管條件。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "法務部：危險性工作場所審查及檢查辦法第 2 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0070019&flno=2"
+      }
+    ]
+  },
+  "108-construction-76": {
+    "answerIndex": 1,
+    "chapter": "建築工程管理",
+    "chapterDetail": "法定勘驗與竣工使用",
+    "explanationSummary": "施工中必須勘驗部分，由承造人會同監造人申報，不是起造人。",
+    "solution": "依考年與現行《建築法》第 56 條，核定建築計畫時指定之必須勘驗部分，由承造人會同監造人按時申報，之後才能繼續施工；主管機關得隨時勘驗。第 53 條的工期展期、第 60 條的擅自施工等經認定後賠償，以及第 73 條領照後使用，各有獨立適用條件；第 73 條另有例外，選項 D 宜理解為一般規則。",
+    "optionExplanations": [
+      "第 53 條以開工起算，申請一年展期並以一次為限是一般規則。",
+      "把承造人錯換成起造人，與第 56 條不同。",
+      "第 60 條在題述法定情形及主管機關認定下，由承造人負賠償責任。",
+      "為第 73 條的一般要求；條文對經許可接水接電等另有例外。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "法務部：建築法第 53、56、60、73 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
+  },
+  "104-construction-31": {
+    "answerIndex": 2,
+    "chapter": "建築給排水",
+    "chapterDetail": "雨水立管與分流",
+    "explanationSummary": "題示屋頂雨水宜採獨立立管置於管道間，而非埋柱或與他系統共管。",
+    "solution": "主管機關 93 年函及後續建築設備編均可對照雨水與污、雜排水分流。題目另要求在結構與排水間選擇較佳路徑：獨立管道間可避免把大口徑立管藏入承重柱，提供檢修空間，並讓屋頂大量雨水不致倒灌其他設備排水支線。實際排放端應依基地排水核定圖說，不表示每案必須直接接邊溝。",
+    "optionExplanations": [
+      "在 RC 柱內布置雨水立管不利結構淨斷面及維修。",
+      "雨水不得與污、雜排水共用，且「其他排水」未能保證獨立安全。",
+      "獨立立管在管道間可兼顧分流、維修和結構避讓。",
+      "不以共用空調冷凝水管承接屋頂逕流，避免負荷及倒灌問題。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署：93 年給排水分流函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/8267"
+      },
+      {
+        "title": "國土管理署：建築技術規則建築設備編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6172"
+      }
+    ]
+  },
+  "104-construction-74": {
+    "answerIndex": 2,
+    "chapter": "公共工程管理",
+    "chapterDetail": "營建餘土運送流向申報",
+    "explanationSummary": "實際辦理運送與逐批申報的主體是承造人；不是指主管機關不用稽查。",
+    "solution": "依營建剩餘土石方的處理架構，承造人執行出土、運送及流向資料申報，主管或主辦機關另負審查與抽查、監造依契約查核。歷年地方規範也可見承造人申報流向之規定。題目問日常辦理者；現場案件仍須分公、私工程及地方規定，不能用考題排除業主應負的審核或管理責任。",
+    "optionExplanations": [
+      "起造人可負計畫與申報程序的相關責任，但不取代承造人實際管理運送流向。",
+      "監造人可依契約查核，不是安排運送並申報流向的施工主體。",
+      "承造人負責施工及實際出土流向管理，對應考題。",
+      "專案管理可督導，並不因主管理就成為出土申報主體。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署：營建剩餘土石方處理方案",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/9"
+      },
+      {
+        "title": "臺中市政府：原臺中市營建剩餘土石方管理自治條例",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=FL026742"
+      }
+    ]
+  },
+  "106-construction-68": {
+    "answerIndex": 0,
+    "chapter": "建築給排水",
+    "chapterDetail": "昇降機道不得配置給水管",
+    "explanationSummary": "昇降機道不是給水管路空間，做水壓試驗也不能例外。",
+    "solution": "本題重點是位置限制與試驗合格是兩回事。建築設備編的昇降機道規定，機廂及附屬機械裝置之外不得在機道放置其他物件；給水管路配置規定亦排除昇降機道。管路水壓試驗只能證明其耐壓與防漏，不能代替機道安全限制。排煙設備涉及耐燃或不燃要求時仍依適用條款、材料與認可構造檢核。",
+    "optionExplanations": [
+      "給水管不得穿行昇降機道；附加水壓試驗也不構成例外。",
+      "加工後的彎曲半徑須依設計及材料規格，避免截面縮小或受損。",
+      "天然排煙開口仍須依適用消防規定檢核與煙接觸部分的用材，不能以給水管的試驗取代。",
+      "污水處理設備應避免滲漏污染並使用符合設計及環境曝露的材料。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署：建築技術規則建築設備編，給排水及昇降設備規定",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6172"
+      }
+    ]
+  },
+  "106-construction-79": {
+    "answerIndex": 1,
+    "chapter": "公共工程管理",
+    "chapterDetail": "監造派駐現場人員解除登錄",
+    "explanationSummary": "工程會考年可援用函釋的關鍵，是工程竣工並經機關同意依規定初驗。",
+    "solution": "工程會 95 年 11 月 20 日函說明，當施工廠商提報竣工，且機關已同意依政府採購程序辦理初驗，就可解除該受訓合格監造現場人員登錄並轉登；後續用語改為監造單位派駐現場人員。這裡的竣工不是廠商單方報完工，也不能自動免除契約尚應辦的初驗、驗收及配合作業。",
+    "optionExplanations": [
+      "驗收是後續程序，不是考題函釋所定的最早時點。",
+      "提報竣工且獲機關同意辦初驗時，即對應函釋認定。",
+      "使用執照是建管程序，非工程會登錄解除的此項判準。",
+      "完成結算更晚，函釋不要求等到此時。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "工程會：95.11.20 監造現場人員解除登錄函釋",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=52EF28EFFC873BF8"
+      }
+    ]
+  },
+  "109-construction-58": {
+    "answerIndex": 3,
+    "chapter": "鋼構造",
+    "chapterDetail": "冷軋型鋼構材規範適用厚度",
+    "explanationSummary": "109 年題目的規範上限是 25.4 mm；原題括號 cm 與「公釐」不一致。",
+    "solution": "依國土管理署公布《冷軋型鋼構造建築物結構設計規範及解說》1.1，該規範適用碳鋼或低合金鋼板、鋼片冷軋成型之構材，鋼材厚度不得超過 25.4 mm，亦即 2.54 cm。原題同時印「公釐（cm）」是題紙單位矛盾，不是以 25.4 cm 作答；考選部最終答案為 D。",
+    "optionExplanations": [
+      "26.4 mm 比規範上限多 1 mm。",
+      "27.4 mm 比規範上限多 2 mm。",
+      "28.4 mm 比規範上限多 3 mm。",
+      "25.4 是以公釐計的正確上限，不可讀成 25.4 cm。"
+    ],
+    "batch": "2026-12-07-106",
+    "extraSources": [
+      {
+        "title": "國土管理署：冷軋型鋼構造建築物結構設計規範及解說 1.1",
+        "url": "https://www.nlma.gov.tw/uploads/files/0a543f70a144365bca45105b11b9dd65.pdf#page=5"
+      }
+    ]
   }
 }

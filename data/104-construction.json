@@ -889,7 +889,7 @@
     "id": "104-construction-18",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "採用高爐水泥加強CO2 減量效益,下列敘述何者錯誤?",
     "options": [
       "添加高爐石粉可減少混凝土的細孔量提升混凝土的水密性,防止水的滲透及鋼筋銹蝕",
@@ -909,7 +909,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -920,13 +920,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水淬高爐石粉與早期強度",
+    "explanationSummary": "適當使用爐石粉可改善長期性能，通常不會讓早期強度發展加快。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "公共工程高爐石混凝土使用手冊指出，爐石混凝土的水合熱通常較低，早期強度發展相對較慢，後期仍持續增長。在合宜配比及養護下，孔隙連通性與滲透性可降低，對耐久有利。這是水淬高爐石粉做膠結料的適用說明，不能推論所有爐碴可用或一律不鏽蝕。",
+    "optionExplanations": [
+      "配比與養護適當時，較緻密的基質有助減少入水及腐蝕介質，並非完全杜絕。",
+      "降低水合熱是高爐石混凝土常見效益，對控制早期溫升有幫助。",
+      "把較慢的早期強度發展寫為更快，是題問錯誤。",
+      "長期反應與良好養護可使結構較緻密並改善耐久，非所有配比的保證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：公共工程高爐石混凝土使用手冊（新北市政府轉載）",
+        "url": "https://www.planning.ntpc.gov.tw/uploaddowndoc?file=anounce%2F201903151333480.pdf&filedisplay=%E9%99%84%E4%BB%B6%E4%B8%80%E9%AB%98%E7%88%90%E5%8F%A3%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A.pdf&flag=doc"
+      }
+    ]
   },
   {
     "id": "104-construction-19",
@@ -1562,7 +1589,7 @@
     "id": "104-construction-31",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築給排水",
     "question": "雨水排水管線自屋頂下至地面邊溝,從結構和排水的觀點,其路徑以何者為佳?",
     "options": [
       "RC 柱內",
@@ -1582,7 +1609,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1593,13 +1620,44 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雨水立管與分流",
+    "explanationSummary": "題示屋頂雨水宜採獨立立管置於管道間，而非埋柱或與他系統共管。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "主管機關 93 年函及後續建築設備編均可對照雨水與污、雜排水分流。題目另要求在結構與排水間選擇較佳路徑：獨立管道間可避免把大口徑立管藏入承重柱，提供檢修空間，並讓屋頂大量雨水不致倒灌其他設備排水支線。實際排放端應依基地排水核定圖說，不表示每案必須直接接邊溝。",
+    "optionExplanations": [
+      "在 RC 柱內布置雨水立管不利結構淨斷面及維修。",
+      "雨水不得與污、雜排水共用，且「其他排水」未能保證獨立安全。",
+      "獨立立管在管道間可兼顧分流、維修和結構避讓。",
+      "不以共用空調冷凝水管承接屋頂逕流，避免負荷及倒灌問題。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：93 年給排水分流函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/8267"
+      },
+      {
+        "title": "國土管理署：建築技術規則建築設備編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6172"
+      }
+    ]
   },
   {
     "id": "104-construction-32",
@@ -3577,7 +3635,7 @@
     "id": "104-construction-71",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程管理",
     "question": "依公共工程施工品質管理制度,主辦機關與監造單位屬於何種關係?",
     "options": [
       "同一層級關係",
@@ -3597,7 +3655,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3608,13 +3666,44 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "機關與監造同層級",
+    "explanationSummary": "主辦機關與監造同在第二級品質查證，並不代表兩者職責相同。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "三級品質管理的施工廠商是第一級品質管制；主辦機關透過監造體系落實第二級品質查證；工程施工查核是第三級。問主辦機關和監造單位的層級，不是在問監造權限等同機關，或監造可取代承攬廠商自主管制。",
+    "optionExplanations": [
+      "兩者同屬第二級，分別按機關及監造權責辦理。",
+      "第一級是施工廠商，不是題列任一方。",
+      "監造不因查驗就成為第三級查核小組。",
+      "這套制度沒有題示的第四級。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 11,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：82 年公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      },
+      {
+        "title": "經濟部：103 年工程資料中的三級品管分工",
+        "url": "https://www.moea.gov.tw/Mns/CNC/content/wHandMenuFile.ashx?file_id=1525#page=20"
+      }
+    ]
   },
   {
     "id": "104-construction-72",
@@ -3734,7 +3823,7 @@
     "id": "104-construction-74",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程管理",
     "question": "營建工程剩餘土石之流向管制應由何者辦理?",
     "options": [
       "起造人",
@@ -3754,7 +3843,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -3765,13 +3854,44 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "營建餘土運送流向申報",
+    "explanationSummary": "實際辦理運送與逐批申報的主體是承造人；不是指主管機關不用稽查。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "依營建剩餘土石方的處理架構，承造人執行出土、運送及流向資料申報，主管或主辦機關另負審查與抽查、監造依契約查核。歷年地方規範也可見承造人申報流向之規定。題目問日常辦理者；現場案件仍須分公、私工程及地方規定，不能用考題排除業主應負的審核或管理責任。",
+    "optionExplanations": [
+      "起造人可負計畫與申報程序的相關責任，但不取代承造人實際管理運送流向。",
+      "監造人可依契約查核，不是安排運送並申報流向的施工主體。",
+      "承造人負責施工及實際出土流向管理，對應考題。",
+      "專案管理可督導，並不因主管理就成為出土申報主體。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 12,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：營建剩餘土石方處理方案",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/9"
+      },
+      {
+        "title": "臺中市政府：原臺中市營建剩餘土石方管理自治條例",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=FL026742"
+      }
+    ]
   },
   {
     "id": "104-construction-75",

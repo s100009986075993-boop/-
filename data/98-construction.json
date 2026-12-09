@@ -3,7 +3,7 @@
     "id": "98-construction-01",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "下列何者為混凝土拌和時骨料含水的最佳狀態?",
     "options": [
       "絕對乾燥",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,19 +34,46 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "粒料面乾飽和",
+    "explanationSummary": "面乾內飽和的骨材基本上不吸走拌和水，也不另帶表面自由水。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "混凝土配比常以面乾內飽和狀態作基準：開口孔隙已被水填滿，表面卻不掛水。實際骨材偏濕時應扣除自由表面水，偏乾時須考量其吸水量，才能控制所需有效水量及水灰比。",
+    "optionExplanations": [
+      "絕乾骨材容易從拌合物吸水。",
+      "面乾但內部未飽和仍可能吸水。",
+      "表面乾且內部飽和，最能維持題設拌和水量。",
+      "帶表面自由水會額外增加有效拌和水。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
   },
   {
     "id": "98-construction-02",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "海砂做為混凝土材料含有氯離子,下列敘述何者正確?",
     "options": [
       "氯離子會強化砂料膠合作用",
@@ -66,7 +93,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,19 +104,46 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "氯離子腐蝕",
+    "explanationSummary": "過量氯離子可破壞鋼筋鈍化膜，促進局部腐蝕及混凝土劣化。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "混凝土高鹼環境通常使鋼表面形成鈍化膜。氯離子達足以破壞鈍化的條件，配合水與氧，鋼筋可能發生局部腐蝕；鏽蝕產物也可能造成保護層開裂或剝落。重點是氯離子對耐久的不利影響。",
+    "optionExplanations": [
+      "不能把含鹽量視為砂漿膠結能力。",
+      "鏽蝕開裂反可能削弱握裹，不能作為增益。",
+      "氯離子增加鋼筋腐蝕風險。",
+      "不是用以提升水泥水化品質的做法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
   },
   {
     "id": "98-construction-03",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "混凝土抗壓強度5,000 psi等於多少kgf/cm²?",
     "options": [
       "175",
@@ -109,7 +163,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -120,13 +174,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "抗壓強度換算",
+    "explanationSummary": "5000 psi 約等於 351.5 kgf/cm²，對應最接近的 350。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "psi 是每平方英寸的磅力；1 psi≈6894.757 Pa，1 kgf/cm²≈98066.5 Pa。將 5000×6894.757÷98066.5，得約 351.53 kgf/cm²。乘法捷徑是 1 psi 約 0.0703 kgf/cm²，不能忽略力和面積單位。",
+    "optionExplanations": [
+      "175 近似約 2500 psi。",
+      "210 近似約 3000 psi。",
+      "280 近似約 4000 psi。",
+      "350 最接近換算得到的 351.5。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST｜壓力及應力之 SI 換算",
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9"
+      }
+    ]
   },
   {
     "id": "98-construction-04",
@@ -274,7 +355,7 @@
     "id": "98-construction-07",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗與玻璃",
     "question": "有關建築開口部玻璃材料與節能關聯之敘述,下列何者錯誤?",
     "options": [
       "Low-E 玻璃為一種選擇性日射透過玻璃",
@@ -294,7 +375,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -305,19 +386,46 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "U值與日射得熱",
+    "explanationSummary": "一般雙層玻璃主要降低熱貫流；遮陽能力要另看 SHGC。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "雙層玻璃靠中間氣層減少傳導或對流，若再有低輻射鍍膜又可削弱長波輻射交換。日射得熱卻另受鍍膜、顏色與系統影響，不能把片數當成遮陽性能的充分代理；不同玻璃仍應查產品 U 值與 SHGC。",
+    "optionExplanations": [
+      "不同低輻射鍍膜可選擇性控制特定波段穿透。",
+      "玻璃厚度對玻璃層熱阻有影響，整窗還看中空層與框。",
+      "相近條件下中空雙層通常比單層降低熱貫流。",
+      "主要優勢不是必然遮陽；須另查 SHGC。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜窗戶 U 值與日射得熱係數",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "98-construction-08",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗與玻璃",
     "question": "有關強化玻璃的敘述,下列何者錯誤?",
     "options": [
       "比普通玻璃強度高",
@@ -337,7 +445,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -348,13 +456,36 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱強化加工先後",
+    "explanationSummary": "熱處理後不能再依普通玻璃方式切割鑽孔，尺寸加工須先做。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "玻璃熱強化後，表面形成壓應力而中心形成平衡拉應力。若成品再做切割、鑽孔或深度磨邊會破壞既有應力平衡，可能引發整片碎裂；尺寸、孔位與邊緣加工應在熱處理前完成並檢查。",
+    "optionExplanations": [
+      "表面預壓提升可承受的彎曲或衝擊應力。",
+      "較能承受一定範圍的溫差引起的熱應力。",
+      "常規切割、鑽孔和磨邊須在強化前，非強化後。",
+      "全強化玻璃多裂成較小顆粒，通常可降低割傷風險，但仍非無風險。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "98-construction-09",
@@ -2883,7 +3014,7 @@
     "id": "98-construction-66",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "製作工程進度網圖時,某項作業在不影響工程完工日期下,可以延遲的天數稱為:",
     "options": [
       "最早完成日期",
@@ -2903,7 +3034,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2914,13 +3045,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "總浮時定義",
+    "explanationSummary": "不改變既定完工日可延後的時間，是作業的總浮時。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "在工期網圖完成前推與後推後，總浮時可用 LS－ES 或 LF－EF 計算，表示作業在不推遲界定完工日之下的機動時間。這和不影響緊後作業最早開始的自由浮時，所採限制不同。",
+    "optionExplanations": [
+      "最早完成是特定時點，不是容許延遲天數。",
+      "最晚完成也是時點，與最早完成相減才是浮時。",
+      "浮時對應題問，按全案完工限制是總浮時。",
+      "剩餘工作天數不是此網圖名詞。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國政府問責署｜專案排程評估指引，要徑與餘裕",
+        "url": "https://www.gao.gov/assets/690/687052.pdf#page=89"
+      }
+    ]
   },
   {
     "id": "98-construction-67",
@@ -2969,7 +3127,7 @@
     "id": "98-construction-68",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "三級品管制度中之第三級品管由下列何者執行?",
     "options": [
       "主辦單位",
@@ -2989,7 +3147,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3000,19 +3158,46 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公共工程三級品管",
+    "explanationSummary": "第三級是工程施工品質查核，與廠商自主品管、機關監造分開。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "在考題的三級架構，第一級由承包商做施工品質管制，第二級是主辦機關及其監造品質保證，第三級是上級等依法組成的工程施工查核。現行制度仍應看主管機關與查核小組法定權責，不把上級一詞理解成任意管理職。",
+    "optionExplanations": [
+      "主辦機關監督與監造屬品質保證層次。",
+      "監造抽查抽驗屬第二級作業。",
+      "施工單位自主檢查與矯正是第一級。",
+      "上級單位在選項中對應第三級施工查核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會｜公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
   },
   {
     "id": "98-construction-69",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "吾人規劃設計建築物時,應從使用年限評估其持有成本,包括初期成本、運作成本、更換成本、維修成本等,以更有效使用資源。此方法係屬下列何者?",
     "options": [
       "生命周期成本(Life Cycle Costing)",
@@ -3032,7 +3217,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3043,13 +3228,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "生命週期成本",
+    "explanationSummary": "把初設、運作、維修與更換一併評估，是生命週期成本分析。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "分析起點不是只挑最低造價，而是設定同一分析期間，納入初始投資、能源運轉、保養及更換等成本，必要時折現並考量殘值，才能比較各替選方案終身成本。現值只是加總不同時點金額的一種方法。",
+    "optionExplanations": [
+      "完整列入使用期間各成本，符合生命週期觀點。",
+      "現值法可作計算工具，但不直接界定成本的涵蓋期間。",
+      "可行性分析還包含技術及其他條件，並非題列專名。",
+      "損益兩平是在求收入與成本相等的點。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜建築生命週期成本分析",
+        "url": "https://www.energy.gov/cmei/femp/building-life-cycle-cost-programs"
+      }
+    ]
   },
   {
     "id": "98-construction-70",
@@ -3368,7 +3580,7 @@
     "id": "98-construction-77",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地工與基礎",
     "question": "填土滾壓夯實的最佳含水量是由下列何種試驗來估計?",
     "options": [
       "透水試驗",
@@ -3388,7 +3600,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3399,13 +3611,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "夯實曲線",
+    "explanationSummary": "固定試驗夯實能量下，乾密度最高點對應最佳含水量。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "在不同含水量下對同一種土施加相同規定的夯實能量，量測乾密度並繪圖；峰值表明該試驗方法下的最大乾密度及最佳含水量。過乾不易重排；過濕則有效孔隙被水占據，不能一味加水。",
+    "optionExplanations": [
+      "透水試驗主要取得滲透係數。",
+      "相對密度比較砂土的鬆緊狀態而非含水峰值。",
+      "壓密試驗是排水條件下的時間性壓縮。",
+      "實驗室夯實曲線提供最佳含水。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA｜夯實與最佳含水量試驗",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/13066/002.cfm"
+      }
+    ]
   },
   {
     "id": "98-construction-78",

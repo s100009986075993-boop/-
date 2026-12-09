@@ -46,7 +46,7 @@
     "id": "99-construction-02",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "木材在其濕脹、乾縮時,體積變化最大的方向為:",
     "options": [
       "纖維方向縱向",
@@ -66,7 +66,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,13 +77,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "異向乾縮",
+    "explanationSummary": "木材尺寸變化通常弦向最大、徑向次之、縱向最小。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "木材降到纖維飽和點以下時，結合水變化使細胞壁收縮或膨脹；沿年輪切線的尺寸變化一般大於由髓心向外的徑向，也遠大於順纖維方向。這種差異是木板翹曲與尺寸控制的重點。",
+    "optionExplanations": [
+      "一般正常木材沿纖維方向變化最小。",
+      "平行年輪的弦向通常變化最大。",
+      "穿越年輪的徑向通常小於弦向。",
+      "木材有異向性，各向不等。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林產品實驗室｜木材乾縮與方向性",
+        "url": "https://www.fpl.fs.usda.gov/documnts/usda/ah188/chapter01.pdf#page=12"
+      }
+    ]
   },
   {
     "id": "99-construction-03",
@@ -132,7 +159,7 @@
     "id": "99-construction-04",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地工與基礎",
     "question": "下列何者是降低土壤孔隙率產生之主要功能?",
     "options": [
       "土壤含水率提高",
@@ -152,7 +179,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -163,13 +190,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "土壤密實與承載",
+    "explanationSummary": "同類土壤經有效夯實而減少空隙，一般有助承載與減少沉陷。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "在土料種類和含水條件可比時，夯實讓土粒重新排列，較小的孔隙比常對應較高的乾密度與較穩定的顆粒骨架，因此承載性能通常改善。固體土粒本身的比重不因單純重新排列而變。",
+    "optionExplanations": [
+      "含水率須加水或失水才變，不能只由孔隙率推定。",
+      "密實的顆粒骨架一般有助提高承載。",
+      "土粒比重是固體材料性質。",
+      "孔隙減少未必提高透水率，細粒土通常反而降低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "99-construction-05",
@@ -262,7 +316,7 @@
     "id": "99-construction-07",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "有關混凝土材料的敘述,下列何者錯誤?",
     "options": [
       "普通混凝土材料由約70%的骨材與約30%的水泥漿體構成",
@@ -282,7 +336,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -293,19 +347,46 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輕質混凝土強度",
+    "explanationSummary": "輕質混凝土強度不只受骨材控制，還受漿體、界面與配比影響。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "輕質粒料有時先達到其強度限制，因此是重要因素。但膠結漿體強度、水膠比、骨材與漿體介面、搗實及養護也影響整體裂縫與承載表現；不可用粒料強度一項代替配比及試驗。",
+    "optionExplanations": [
+      "七成粒料是可接受的典型概念量級，不是所有配比的定值。",
+      "用完全二字排除漿體、界面等因素，故錯。",
+      "適當飛灰與養護可細化孔隙，有助水密。",
+      "同類材料與養護下較高水灰比通常有較高孔隙及較低強度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
   },
   {
     "id": "99-construction-08",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "有關混凝土輸氣劑的功能,下列敘述何者錯誤?",
     "options": [
       "工作性的改善",
@@ -325,7 +406,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -336,13 +417,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輸氣的耐凍融效益",
+    "explanationSummary": "輸氣劑可改善抗凍融及部分施工性能，但氣孔不會使抗壓強度必然增加。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "穩定的細微氣泡可在孔隙水結冰膨脹時提供壓力釋放空間，也有利適當配比的黏聚與可施工性。但在水膠比等條件不變時，增加氣孔會減少有效承壓面積，通常不是提高抗壓強度的方式。",
+    "optionExplanations": [
+      "許多適當的輸氣配比具有較佳可施工性。",
+      "細氣泡提供凍結膨脹的緩衝空間。",
+      "合宜輸氣及配比可減少離析與泌水。",
+      "增加強度不是輸氣劑的功能。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國聯邦公路署｜混凝土耐凍融與輸氣",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/06117/01.cfm"
+      }
+    ]
   },
   {
     "id": "99-construction-09",
@@ -397,7 +505,7 @@
     "id": "99-construction-10",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料性能",
     "question": "有關材料熱學性質的敘述,下列何者錯誤?",
     "options": [
       "材料的熱膨脹是材料中原子因得到能量而增加振動距離,促使材料尺寸增大的現象",
@@ -417,7 +525,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -428,13 +536,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱導率和熱貫流率",
+    "explanationSummary": "熱導率是材料性質，U 值是多層構造的整體傳熱性能，兩者不可混用。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "以 SI 單位看，材料熱導率 λ 用 W/(m·K)，同一材料層厚度 L 的面積熱阻為 L/λ。牆體熱貫流率 U 是包含各層與表面熱阻之總和的倒數，單位 W/(m²·K)。選項把材料與構造兩個不同層級名詞混為一談。",
+    "optionExplanations": [
+      "溫度提升通常使材料在宏觀上膨脹。",
+      "熱容量以物體整體每升高一度需要的熱量表示。",
+      "快速改變溫度可因熱應力造成破壞。",
+      "熱導率與熱貫流率的意義與面積長度次方不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜窗戶 U 值與日射得熱係數",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "99-construction-11",
@@ -1008,7 +1143,7 @@
     "id": "99-construction-24",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地工與基礎",
     "question": "地錨係藉由下列何者施加拉力傳遞至堅實的地層中,以達到穩定地盤之功能?",
     "options": [
       "鋼筋",
@@ -1028,7 +1163,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1039,13 +1174,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地錨拉力路徑",
+    "explanationSummary": "地錨由鋼腱承受預拉力，藉固定段漿體將力傳給土層。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "由千斤頂施加鋼腱拉力、在錨頭鎖定。自由段讓鋼腱得以伸長，固定段藉漿體與土或岩的黏結把力傳進穩定地層。鋼筋型錨桿也可能作為拉力元件，但對題中典型預力地錨，應找鋼腱這個功能名稱。",
+    "optionExplanations": [
+      "一般配筋不是題目指的地錨受拉元件。",
+      "鋼梁可作圍令分配荷載，而非深部傳力鋼腱。",
+      "鋼腱是拉力傳遞的主要元件。",
+      "漿體以黏結傳力，不是以混凝土本身承擔鋼腱拉力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "99-construction-25",
@@ -1094,7 +1256,7 @@
     "id": "99-construction-26",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "吾人於屋面防水層表面施作12 cm 厚之混凝土保護層,並於表面鋸縫(雙向),此縫屬下列何者?",
     "options": [
       "施工縫",
@@ -1114,7 +1276,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1125,13 +1287,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保護層收縮控制",
+    "explanationSummary": "鋸出部分深度的規律弱面，目的是讓硬化收縮裂縫落在預定位置。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "混凝土保護層乾燥及降溫時會縮短，若縮短受拘束便易任意裂開。預設雙向鋸切可把收縮裂縫集中在規劃好的線位。真正分段施工、容許膨脹位移或將構件脫開，分別是其他種類接縫的功能。",
+    "optionExplanations": [
+      "施工縫是分次澆置的界面，不是事後鋸切。",
+      "伸縮縫以容納相對位移為主，通常不是這類部分深鋸刻。",
+      "控制乾燥收縮裂紋走向，屬收縮縫。",
+      "隔離縫隔開地坪與柱牆等不同構件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
   },
   {
     "id": "99-construction-27",
@@ -1266,7 +1455,7 @@
     "id": "99-construction-30",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地工與基礎",
     "question": "標準貫入試驗之N 值,係指每貫入土層多少深度之打擊數?",
     "options": [
       "15 cm",
@@ -1286,7 +1475,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1297,13 +1486,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SPT標準貫入",
+    "explanationSummary": "標準貫入先座入約15公分，N值加總後兩段各約15公分。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "標準分管取樣器在規定落錘條件下，通常記下三段各約15公分之打擊數。首段是座入以減少孔底擾動影響，第二段與第三段相加才是未修正 N 值，共約30公分，不直接等於能量修正後 N60。",
+    "optionExplanations": [
+      "15公分為一段長度，不是 N 值的計數總長。",
+      "後兩段共30公分，計入 N 值。",
+      "45公分是包含首段座入的典型總貫入。",
+      "60公分不是此標準程序的 N 值區間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "99-construction-31",
@@ -1524,7 +1740,7 @@
     "id": "99-construction-36",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "下列何種檢測屬於鋼結構接合焊道非破壞檢驗的項目?",
     "options": [
       "金相檢驗",
@@ -1544,7 +1760,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1555,13 +1771,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "焊道無損檢驗",
+    "explanationSummary": "超音波以回波異常定位內部不連續，不需切取焊道試樣。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "焊接檢測可用換能器將聲波射入鋼材，依缺陷處的反射及走時判斷位置。金相切片、彎曲或拉伸須切取或使試驗件產生永久變形，與題問的現地非破壞檢測相異。",
+    "optionExplanations": [
+      "常規金相要做切片研磨，非本題所問。",
+      "彎曲試驗需使試片彎曲變形。",
+      "抗張試驗使試片受拉至降伏或破壞。",
+      "超音波不取走材料，屬非破壞檢測。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/157"
+      }
+    ]
   },
   {
     "id": "99-construction-37",
@@ -1654,7 +1897,7 @@
     "id": "99-construction-39",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "下列何者不屬於混凝土澆置施工時,在現場進行取樣及試驗之項目?",
     "options": [
       "混凝土抗壓試體製作",
@@ -1674,7 +1917,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1685,19 +1928,46 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "新拌料現場查驗",
+    "explanationSummary": "現場抽樣可測坍度、氯離子及製作試體，配比試驗應在澆置前完成。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "商品混凝土依核定配比出貨，現場品管應抽查運到工地的新拌混凝土，確認工作度及必要的氯離子，另做供後續抗壓之試體。配比設計與必要試拌屬供料前的選材與驗證，目的和現場取樣不同。",
+    "optionExplanations": [
+      "現在製作試體、硬化後再試驗抗壓。",
+      "新拌料可按規定抽驗氯離子含量。",
+      "配比驗證是正式澆置前完成的工作。",
+      "坍度可於澆置前現場檢查。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
   },
   {
     "id": "99-construction-40",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "某種混凝土施工時,係先在製作完成的模板中置放粗粒料(必要時紮以鋼筋)並安裝灌漿管,再將水泥砂漿利用壓力灌入粗粒料孔隙間以製成混凝土。此施作為何種混凝土?",
     "options": [
       "預鑄混凝土",
@@ -1717,7 +1987,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1728,13 +1998,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預壘與預鑄的差別",
+    "explanationSummary": "先在模板內置粗骨材、後壓入漿體是預壘，而非預先製成構件。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "題目提示了三個步驟：先成形模板與粗粒料堆體，配置能送漿的管路，最後以壓力讓漿體流入顆粒間隙。施工成敗取決於孔隙能否灌滿，名稱稱預壘，區別於把已拌好的料一般澆進模板。",
+    "optionExplanations": [
+      "預鑄強調構件在施作位置以外成形，並非題述程序。",
+      "先壘粗粒料再壓漿，是預壘混凝土。",
+      "真空工法不是以壓力灌入砂漿。",
+      "填充混凝土是比較泛的用途名，非題述專名。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
   },
   {
     "id": "99-construction-41",
@@ -1783,7 +2080,7 @@
     "id": "99-construction-42",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地工與基礎",
     "question": "有關深基礎開挖產生之砂湧現象(Boiling)之敘述,下列何者錯誤?",
     "options": [
       "可能為輕微流砂現象",
@@ -1803,7 +2100,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1814,13 +2111,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開挖砂湧與底隆起",
+    "explanationSummary": "砂湧發生於上升水流使砂粒失去有效壓力，不是典型純黏土機制。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "擋土壁兩側有水頭差時，地下水往低水頭開挖區上冒。砂層較易產生上升滲流，若滲流力大到抵消土的有效重量，顆粒易流動與翻湧。黏土的開挖底面隆起或承壓水頂破，宜另依機制判斷。",
+    "optionExplanations": [
+      "可視為砂粒開始失穩的流砂現象之一。",
+      "純黏土地盤的典型底隆起與題述砂湧不同。",
+      "水頭差造成向上滲流，水砂可湧出。",
+      "開挖面下砂層是常見的砂湧條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "99-construction-43",
@@ -1870,7 +2194,7 @@
     "id": "99-construction-44",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "下列那幾種因素與冷縫(Cold joint)之形成有關?\n①後續澆置時間間隔過長 \n②混凝土泌水(Bleeding) 形成乳漿(Laitance)層 \n③於混凝土中添加減水劑 \n④水灰比過高",
     "options": [
       "①②",
@@ -1890,7 +2214,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1901,14 +2225,41 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "冷縫與乳漿",
+    "explanationSummary": "過長的接澆間隔及界面乳漿，直接使新舊層無法良好結合。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "舊層若已開始凝結，下一層難再透過適當搗實與它融合；泌水形成浮漿或乳漿時，界面還可能積聚低強度細料。逾時應依施工縫程序處理而非蓋掉弱層。高水灰比可能增加泌水，但題目的直接組合是①②。",
+    "optionExplanations": [
+      "過久已接近凝結並有乳漿弱層，兩者最直接。",
+      "減水劑不能與未處理乳漿並列為一般直接成因。",
+      "只提減水劑和水灰比，沒有直接界面條件。",
+      "高水灰比可能間接惡化泌水，但題給直接成因是乳漿界面。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
   },
   {
     "id": "99-construction-45",
@@ -2043,7 +2394,7 @@
     "id": "99-construction-48",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗與玻璃",
     "question": "有關金屬帷幕牆採用Low-E 複層玻璃之敘述,下列何者錯誤?",
     "options": [
       "具選擇性日射透過膜",
@@ -2063,7 +2414,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2074,13 +2425,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "Low-E與防火不同",
+    "explanationSummary": "Low-E 是輻射及日射控制；防火性能須有獨立認定。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "複層中空部位與低輻射膜可降低熱交換，部分鍍膜也降低日射透過。這些光熱指標測的是節能特性，無法替代耐火爐試驗或防火構造認可；普通 Low-E 玻璃並不是可直接當防火玻璃使用的產品。",
+    "optionExplanations": [
+      "有選擇性膜的系統可讓不同波段通過程度不同。",
+      "中空及低發射率表面通常改善熱阻。",
+      "某些選擇性品種可降低日射透過，程度要看產品。",
+      "單有 Low-E 及複層組成不能證明防火時效。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜窗戶 U 值與日射得熱係數",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "99-construction-49",
@@ -2129,7 +2507,7 @@
     "id": "99-construction-50",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "施工網圖之主要功用為何?",
     "options": [
       "進度管制",
@@ -2149,7 +2527,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2160,13 +2538,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工網圖的用途",
+    "explanationSummary": "施工網圖最直接用於控制工序與工期，亦可作其他管理的資料。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "先把工作與前後依存排入網狀關係，再據各工作工期計算及更新最早、最晚時點和要徑。這能看出哪個延誤會影響完工；品質、成本、安全可連結排程作整合，但不等於傳統施工網圖的首要用途。",
+    "optionExplanations": [
+      "顯示工序、餘裕與完工日，最直接是進度管制。",
+      "品質另靠品質計畫、管制標準及抽驗紀錄。",
+      "成本可與排程連結，但仍需要獨立成本資料。",
+      "安全由危害辨識與安全管理程序執行。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國政府問責署｜專案排程評估指引，要徑與餘裕",
+        "url": "https://www.gao.gov/assets/690/687052.pdf#page=89"
+      }
+    ]
   },
   {
     "id": "99-construction-51",
@@ -2301,7 +2706,7 @@
     "id": "99-construction-54",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "下列敘述何者是限制預拌混凝土輸送至工地時間之目的?",
     "options": [
       "避免降低混凝土工作性",
@@ -2321,7 +2726,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2332,19 +2737,46 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預拌運送與工作性保持",
+    "explanationSummary": "限制到場時間是讓混凝土在可接受的工作性內完成輸送與澆置。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "預拌混凝土一旦加水拌合，水化與時間、溫度造成的稠度改變會使運到現場的拌合物較難施工。運輸、卸料時間及必要的適用措施由相關規範和核定配比決定，不能靠任意加水補回流動性。",
+    "optionExplanations": [
+      "限制運輸工時可降低新拌料工作性衰減的風險。",
+      "限時不是為提高出廠坍度。",
+      "高溫常使坍度損失加速，不是目標。",
+      "不是要讓這車混凝土的體積變小。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
   },
   {
     "id": "99-construction-55",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "為防巨積混凝土因高溫致體積膨脹產生龜裂變形,下列何種作法錯誤?",
     "options": [
       "混合冰水預冷",
@@ -2364,7 +2796,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2375,13 +2807,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "巨積混凝土溫升與裂縫",
+    "explanationSummary": "增加水泥量一般使水化熱升高，反而不利控制溫度裂縫。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "巨積構件表面和核心散熱速度不同；早期升溫及後續冷卻若受拘束，會造成足以裂開混凝土的拉應力。預冷、冷卻管和低熱配比可控制熱歷程，提高一般水泥用量通常增加可釋出的水化熱。",
+    "optionExplanations": [
+      "冰水以降低新拌料初始溫度為目的。",
+      "設管可讓核心熱量受控移除。",
+      "增加水泥量通常提高水化熱，是錯誤的減熱策略。",
+      "低熱水泥有助限制水化升溫。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
   },
   {
     "id": "99-construction-56",
@@ -2651,7 +3110,7 @@
     "id": "99-construction-62",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "有關工程現場材料之品質管理,下列何者為抽樣檢查之基本要件?\n①批號規定 \n②取樣方法 \n③測試方法 \n④頻度分布圖",
     "options": [
       "①②③",
@@ -2671,7 +3130,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2682,20 +3141,47 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "材料抽樣的定義",
+    "explanationSummary": "抽驗前應先定義批、如何選試樣、如何測量與判定。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "要有代表性地判定一批材料，須先界定批號與範圍，再用適當取樣程序取得試樣，並使用事先確定的試驗方法及判定標準。頻度分布圖可整理抽驗結果，但不是未執行檢查前不可缺的一項基本要件。",
+    "optionExplanations": [
+      "批、取樣及試驗方法三項皆是抽驗基本。",
+      "缺少界定量測要代表哪一批材料。",
+      "抽驗前缺少如何選取代表性試樣。",
+      "有取樣但漏掉按何種方法進行試驗。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會｜公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
   },
   {
     "id": "99-construction-63",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "國內公共工程現行的三級品管制度中,何者為第一級之品管執行者?",
     "options": [
       "監造建築師",
@@ -2715,7 +3201,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2726,19 +3212,46 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第一級品質管制",
+    "explanationSummary": "第一級落在施工承包商，重點是自己的製程與品質自主檢查。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "承包商須建立品管組織及作業程序，對進料、工序和成品自主檢查，紀錄不合格及改善。監造所作的抽查抽驗是品質保證，第三級由工程施工查核機制運作，三者的紀錄及權責不能互相取代。",
+    "optionExplanations": [
+      "監造主要執行品質保證與抽驗。",
+      "PCM 可能協助主辦機關專案管理，但不等於承包商自主品管。",
+      "承包商是第一級施工品質管制執行者。",
+      "主辦機關負制度與監造督導，非第一級執行者。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會｜公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
   },
   {
     "id": "99-construction-64",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "下列何者屬於施工規範(Specification)之內容?\n①材料規格說明 \n②施工方法 \n③施工圖樣 \n④作業步驟及標準",
     "options": [
       "①②③",
@@ -2758,7 +3271,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2769,14 +3282,41 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "施工規範與圖說",
+    "explanationSummary": "施工規範說明材料、作法與檢驗要求；圖樣定位和表達幾何關係。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "施工規範是書面技術要求，說明用什麼材料、怎麼施工、作業及驗收按何標準。施工圖則呈現平面、標高、剖面及尺寸。實際契約兩者應合讀，但考題把哪幾項歸進規範內容，不能把施工圖樣併為定義。",
+    "optionExplanations": [
+      "含施工圖樣，漏作業步驟及標準。",
+      "含施工圖樣且欠缺材料規格。",
+      "含圖樣而沒有施工方法。",
+      "材料、施工方法、步驟及標準均屬規範文字。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會｜公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
   },
   {
     "id": "99-construction-65",
@@ -2825,7 +3365,7 @@
     "id": "99-construction-66",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "有關要徑作業之特性,下列敘述何者錯誤?",
     "options": [
       "要徑在網狀圖中為一條連續不斷的途徑",
@@ -2845,7 +3385,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2856,13 +3396,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "多要徑與零浮時",
+    "explanationSummary": "同長最長路徑可以有多條；不存在所有工程都只有一條要徑的限制。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "在無額外日期限制的標準 CPM 模型，從始到終點的最長路徑決定完工時間。兩條或多條路徑若同為最長，都可能讓延誤直接導致完工延後；此模型下要徑上的總餘裕為零，最早與最晚開始相同。",
+    "optionExplanations": [
+      "單條要徑須是依邏輯連續相接的路徑。",
+      "多條路徑可能同為最長，故只允許一條為錯。",
+      "標準模型下總餘裕零，故 ES＝LS。",
+      "在通常的無約束模型下，總餘裕為零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國政府問責署｜專案排程評估指引，要徑與餘裕",
+        "url": "https://www.gao.gov/assets/690/687052.pdf#page=89"
+      }
+    ]
   },
   {
     "id": "99-construction-67",
@@ -3083,7 +3650,7 @@
     "id": "99-construction-72",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "有關普通混凝土強度與坍度之關係,下列敘述何者正確?",
     "options": [
       "成正比",
@@ -3103,7 +3670,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3114,13 +3681,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坍度不等於抗壓",
+    "explanationSummary": "坍度反映新拌料稠度，不能單靠坍度直接推定硬化後強度。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "某一配比若只加水，坍度可能提高而強度降低，但減水劑可以不加水而改變坍度。強度還受水膠比、材料、搗實與養護決定，因此跨不同配比不能成立固定關係，兩者需用不同試驗判定。",
+    "optionExplanations": [
+      "高坍度不表示高強度。",
+      "同配比單純加水時可能呈相反影響，不是通用反比。",
+      "不存在不分配比的固定對數式。",
+      "兩者各別反映新拌和硬化後性質，沒有直接通用關係。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
   },
   {
     "id": "99-construction-73",
