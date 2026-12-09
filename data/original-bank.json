@@ -32405,5 +32405,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-205",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 205,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構與接合查驗",
+    "question": "高強度螺栓通過安裝前驗證，正式接頭採直接張力指示器（DTI）法。若干已標記完成的指示器，核准塞尺仍能插入過多有效間隙，未符合本案預拉查驗判準。應如何處理？",
+    "options": [
+      "列為未驗證合格，按核准工法處理該批並複驗",
+      "有完成標記即視為合格",
+      "以安裝前驗證取代正式接頭的測量",
+      "只按螺桿露出牙數判定"
+    ],
+    "answer": 0,
+    "solution": "直接張力指示器靠凸點在夾緊下的變形提供檢核依據。安裝前驗證只證明核准組件與工法可達要求，不能代替現場接頭結果。實際間隙數未符合該案塞尺判準，須依核准程序處理並複驗，不同組件與規格不可互套。",
+    "explanation": "直接張力指示器靠凸點在夾緊下的變形提供檢核依據。安裝前驗證只證明核准組件與工法可達要求，不能代替現場接頭結果。實際間隙數未符合該案塞尺判準，須依核准程序處理並複驗，不同組件與規格不可互套。",
+    "optionExplanations": [
+      "正確：保留不合格管制與複驗要求。",
+      "施工標記不能代替實測。",
+      "試裝與正式接頭的驗證範圍不同。",
+      "露出牙數可輔助檢查組裝，不能證明預拉力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或專案查驗。",
+    "explanationSources": [
+      {
+        "title": "RCSC：高強度螺栓直接張力指示器查驗",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a348-20w.pdf#page=83"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-206",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 206,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土品管",
+    "question": "混凝土圓柱準備做抗壓試驗。試驗機力量校驗有效，但其中一支試體的承壓端有突點且偏斜，超過核准程序允差。哪種處置合理？",
+    "options": [
+      "照常壓破，事後用較小截面修正",
+      "按核准方法處理端面並重新檢查，否則不當成正常有效試驗",
+      "將粗端朝下即可消除偏斜",
+      "在端面夾一般軟橡膠片即可視為合規"
+    ],
+    "answer": 1,
+    "solution": "圓柱抗壓試驗透過符合平整與垂直要求的端面傳入軸力。突點或偏斜會使承壓不均、產生局部集中或偏心，可能使破壞不具代表性。力量校驗無法補償端面缺陷，應採核准端部處理並確認可採信。",
+    "explanation": "圓柱抗壓試驗透過符合平整與垂直要求的端面傳入軸力。突點或偏斜會使承壓不均、產生局部集中或偏心，可能使破壞不具代表性。力量校驗無法補償端面缺陷，應採核准端部處理並確認可採信。",
+    "optionExplanations": [
+      "事後改面積無法消除當初非均勻加載。",
+      "正確：修正端面傳力情況，並再次確認試體是否適用。",
+      "翻面沒有消除突點或斜度。",
+      "任意軟片不等於核准的整平或帽蓋系統。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或專案查驗。",
+    "explanationSources": [
+      {
+        "title": "NRMCA：混凝土圓柱端部處理與帽蓋",
+        "url": "https://www.nrmca.org/wp-content/uploads/2020/04/Tip5w.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-207",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 207,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "塗裝估算",
+    "question": "鋼構塗裝面積250 m²，單道須有均勻乾膜厚160 μm。塗料體積固成分0.64，轉移效率0.80（留在鋼面的濕漆量除以取用濕漆量）。無稀釋或其他損失。約須取用多少濕漆？",
+    "options": [
+      "40.0 L",
+      "62.5 L",
+      "78.1 L",
+      "50.0 L"
+    ],
+    "answer": 2,
+    "solution": "乾膜體積為250×160×10⁻⁶＝0.040 m³，即40 L。只有留在表面的濕漆的0.64會成為乾膜，需要40/0.64＝62.5 L到達表面；取用的漆有0.80能轉移，因此需62.5/0.80＝78.125 L，不等於採購桶數。",
+    "explanation": "乾膜體積為250×160×10⁻⁶＝0.040 m³，即40 L。只有留在表面的濕漆的0.64會成為乾膜，需要40/0.64＝62.5 L到達表面；取用的漆有0.80能轉移，因此需62.5/0.80＝78.125 L，不等於採購桶數。",
+    "optionExplanations": [
+      "這是乾膜固體體積。",
+      "是留在鋼面的濕漆，未計未轉移量。",
+      "正確：依序反推體積固成分與轉移效率。",
+      "只算轉移效率，把濕漆與乾膜當成同體積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或專案查驗。",
+    "explanationSources": [
+      {
+        "title": "Hempel：塗料理論與實際用量",
+        "url": "https://www.hempel.com/en-gb/all-products/technical-calculators/consumption-of-paint"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-208",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 208,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外殼保溫施工",
+    "question": "一處牆腔施作閉孔噴塗發泡保溫。核准文件限定單道厚度及道次間條件，工班想在深角落一次噴到最終厚度而超過限制。何者適當？",
+    "options": [
+      "只要總保溫厚度達標，單道無須限制",
+      "只限制牆中央，角落可任意加厚",
+      "可用顏色相同的其他產品道次條件",
+      "遵循核准產品道次和散熱條件，查核易累積厚層的角落"
+    ],
+    "answer": 3,
+    "solution": "發泡固化會放熱，單道過厚時內部較難散熱，可能影響泡體、黏結與作業安全。角落易堆積，總厚度是完工要求，單道厚度及散熱則是施工要求。應依實際核准產品規範分道及查驗。",
+    "explanation": "發泡固化會放熱，單道過厚時內部較難散熱，可能影響泡體、黏結與作業安全。角落易堆積，總厚度是完工要求，單道厚度及散熱則是施工要求。應依實際核准產品規範分道及查驗。",
+    "optionExplanations": [
+      "只看完工厚度會遺漏固化與放熱控制。",
+      "角落也要查局部厚度。",
+      "顏色不足以辨認化學反應或施工條件。",
+      "正確：同時符合道次限制並查容易堆厚的區域。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或專案查驗。",
+    "explanationSources": [
+      {
+        "title": "BASF WALLTITE：閉孔發泡保溫施工道次",
+        "url": "https://spf-assets.basf.com/assets/files/application-guides/WALLTITE-Closed-cell-Application-Guidelines-EN.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-209",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 209,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預鑄與組裝介面",
+    "question": "兩片預鑄外牆板名義縫寬30 mm，每側板邊都可向接縫內偏8 mm，允差可同時取不利值，忽略其他誤差。收邊系統要求安裝縫至少16 mm。何者正確？",
+    "options": [
+      "最不利寬14 mm，不能保證達16 mm",
+      "最不利寬22 mm，一定符合",
+      "最不利寬30 mm，允差必互相抵銷",
+      "最不利寬46 mm，證明最低要求足夠"
+    ],
+    "answer": 0,
+    "solution": "兩側板邊同時向縫內移，各吃掉8 mm，最窄為30−8−8＝14 mm，低於規定16 mm。單片各自符合製造或安裝允差，不代表合起來介面淨空足夠；應協調名義尺寸、位置容差與安裝系統。",
+    "explanation": "兩側板邊同時向縫內移，各吃掉8 mm，最窄為30−8−8＝14 mm，低於規定16 mm。單片各自符合製造或安裝允差，不代表合起來介面淨空足夠；應協調名義尺寸、位置容差與安裝系統。",
+    "optionExplanations": [
+      "正確：不利方向各移入一次，結論為14 mm。",
+      "只扣一側誤差。",
+      "可能抵銷，也可能相加。",
+      "46 mm是向外偏移的最大值，不是最小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或專案查驗。",
+    "explanationSources": [
+      {
+        "title": "PCI：預鑄構件製造及安裝允差",
+        "url": "https://www.pci.org/HowPrecastBuilds/Tolerances"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-210",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 210,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "土方施工與檢驗",
+    "question": "試作已確認機具、土料及含水範圍，正式填方卻大幅增加單層厚度。表層檢查合格，但疑慮在本層下半部，未有局部含水異常。何者適當？",
+    "options": [
+      "表層合格即可鋪下一層",
+      "停在該層並查驗下部，必要時按核准層厚分層重做",
+      "只加一遍表面整平",
+      "把深部記入下一層驗收即可"
+    ],
+    "answer": 1,
+    "solution": "機具的壓實作用不會無限傳到深處，機具、土類和層厚要一起評估。超厚層表面合格不能證明下部達到乾密度或現場規格。覆蓋前應採能代表疑慮深度的核准檢查，按結果評估是否重做。",
+    "explanation": "機具的壓實作用不會無限傳到深處，機具、土類和層厚要一起評估。超厚層表面合格不能證明下部達到乾密度或現場規格。覆蓋前應採能代表疑慮深度的核准檢查，按結果評估是否重做。",
+    "optionExplanations": [
+      "錯把表面的合格外推到整層。",
+      "正確：核對疑慮所在深度，保留按厚度重作的選項。",
+      "表面整平無法驗證深處。",
+      "變更紀錄不會使未驗查的現況合格。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或專案查驗。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Geotechnical Aspects of Pavements，夯實施工",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/08.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-211",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 211,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土地坪",
+    "question": "室內直接澆於地基的混凝土地坪角部上翹，上層比下層乾，未見地基隆起，假設溫度梯度可忽略。哪個機制能解釋？",
+    "options": [
+      "下層先收縮較多，把板角拉向上",
+      "含水差只影響面材黏結，不會改變板形",
+      "上層乾縮較大、相對縮短，引起向上翹曲",
+      "抗壓強度合格就可排除乾燥翹曲"
+    ],
+    "answer": 2,
+    "solution": "上表面失水通常較快。若上層乾縮比底面大，頂部比底部短，厚度方向的應變差造成曲率，常在板的周邊或角落看到抬起。這不同於全厚均勻收縮或下方土層隆起，宜另查養護、接縫和支承。",
+    "explanation": "上表面失水通常較快。若上層乾縮比底面大，頂部比底部短，厚度方向的應變差造成曲率，常在板的周邊或角落看到抬起。這不同於全厚均勻收縮或下方土層隆起，宜另查養護、接縫和支承。",
+    "optionExplanations": [
+      "上層較乾，題意指上層相對縮得較多。",
+      "厚度方向的縮短差可造成彎曲。",
+      "正確：收縮差的方向和抬起一致。",
+      "強度與翹曲是不同的檢核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或專案查驗。",
+    "explanationSources": [
+      {
+        "title": "NRMCA CIP 19：混凝土地坪翹曲",
+        "url": "https://www.nrmca.org/wp-content/uploads/2021/01/19pr.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-212",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 212,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼材收料與追溯",
+    "question": "品質計畫要求承重鋼板從熔煉批號追到切割件。數片已切割且原批號未轉寫；庫內又有相同外觀、尺寸及鋼級但不同批次的鋼板，目前不能確認來源。何者適當？",
+    "options": [
+      "以任一批同鋼級材證代替",
+      "把庫內材證合併，即視為可追溯",
+      "按鋼料外觀推定批號後立即焊入",
+      "隔離切割件並查可驗證紀錄、無法對應時按不合格程序處理"
+    ],
+    "answer": 3,
+    "solution": "追溯是建立個別切割件與來源材料的連結，不只是證明工地曾收過某鋼級的材料。同尺寸同鋼級的不同熔煉批次也不能互換材證。隔離未確認品，從可核驗的排版、領料及切割紀錄查明，不能確認則按核准品管程序處理。",
+    "explanation": "追溯是建立個別切割件與來源材料的連結，不只是證明工地曾收過某鋼級的材料。同尺寸同鋼級的不同熔煉批次也不能互換材證。隔離未確認品，從可核驗的排版、領料及切割紀錄查明，不能確認則按核准品管程序處理。",
+    "optionExplanations": [
+      "鋼級相同不等於同熔煉批次。",
+      "集合所有證書不會辨認某片來源。",
+      "外觀不能確認來源，提前焊入也妨礙處理。",
+      "正確：保留追溯機會，並防止未驗料件流入施工。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或專案查驗。",
+    "explanationSources": [
+      {
+        "title": "AASHTO/NSBA：鋼橋製造QC/QA與材料溯源參考",
+        "url": "https://www.aisc.org/globalassets/nsba/aashto-nsba-collab-docs/g-4.1-2019-steel-bridge-fabrication-qc_qa-guidelines.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
   }
 ]
