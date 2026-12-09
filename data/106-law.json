@@ -762,7 +762,7 @@
     "id": "106-law-12",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共安全",
     "question": "防空避難設備應按建築面積全部附建之建築物,因建築設備或結構上之原因,所設之「固定設備」, 其所占面積不超過附建避難設備面積1/4 者免予補足,下列何者不屬免予補足面積之「固定設備」?",
     "options": [
       "蓄水池",
@@ -782,7 +782,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -793,13 +793,40 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避難設備與固定設備分類",
+    "explanationSummary": "機械停車設備不列入題述固定設備面積類別。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "考時第 142 條的指定地面下固定設備，須依條文列舉及設備位置認定。條文明文把機械停車設備占用面積與固定設備列舉分開，所以本題不是看設備是否物理固定。",
+    "optionExplanations": [
+      "蓄水池是列舉設備。",
+      "地下機械室、電氣室等屬列舉的機電空間。",
+      "機械停車設備不視為本款固定設備。",
+      "本題昇降機道對應條文所稱機道地面以下的緩衝基坑，不是指整條機道均可列入。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 142 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=142"
+      }
+    ]
   },
   {
     "id": "106-law-13",

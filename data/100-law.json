@@ -721,7 +721,7 @@
     "id": "100-law-14",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計",
     "question": "有關私設通路之敘述,下列何者錯誤?",
     "options": [
       "應與建築線相連接",
@@ -741,7 +741,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -752,13 +752,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "私設通路穿越深度",
+    "explanationSummary": "私設通路穿越同基地建築物地面層的深度上限為 15 公尺。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "第 2 條容許為連通建築線而穿越同一基地建築物地面層，但要符合穿越長度、淨寬及淨高。一般淨高至少 3 公尺且不得低於法定騎樓，和深度 15 公尺不是同一尺向。",
+    "optionExplanations": [
+      "與建築線連通是容許私設通路的前提之一。",
+      "符合條件可以穿越同基地建築物地面層。",
+      "20 公尺高估法定穿越深度上限。",
+      "正確敘述了淨高的兩項限制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 2 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=2"
+      }
+    ]
   },
   {
     "id": "100-law-15",
@@ -1602,7 +1629,7 @@
     "id": "100-law-29",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依供公眾使用建築物之相關規定,在實施都市計畫地區,集合住宅至少多少層即屬於供公眾使用建築物?",
     "options": [
       "5",
@@ -1622,7 +1649,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1633,13 +1660,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "集合住宅供公眾使用門檻",
+    "explanationSummary": "依 99 年內政部公告，六層以上集合住宅屬供公眾使用。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "建築法第 5 條先定用途範圍，內政部公告再列六層以上集合住宅。不能以 11 層消防設備或 16 層高層專章的其他門檻取代這一種認定。",
+    "optionExplanations": [
+      "五層單純集合住宅未達此規模。",
+      "第六層即達供公眾使用之集合住宅門檻。",
+      "十一層已超過，並不是最少。",
+      "十六層屬可能另觸發其他規定的規模，不是本門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第 5 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=5"
+      },
+      {
+        "title": "99 年內政部供公眾使用範圍",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/9358"
+      }
+    ]
   },
   {
     "id": "100-law-30",
@@ -1801,7 +1859,7 @@
     "id": "100-law-33",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "須向地政事務所申請之土地相關權利證明文件不包含下列何者?",
     "options": [
       "土地登記(簿)謄本",
@@ -1821,7 +1879,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1832,13 +1890,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地政與建管文件",
+    "explanationSummary": "建築基地的地籍套繪圖屬建管圖資，不是地政謄本或複丈成果。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "建照申請會同時使用地政的登記與測量資料，以及建管以地籍底圖核對建築基地及法定空地的套繪。以臺北市申請表為例，套繪圖向建管處，複丈成果則由地政事務所提供。",
+    "optionExplanations": [
+      "土地登記謄本是地政機關的登記資料。",
+      "地籍圖謄本是地政機關提供的圖籍。",
+      "地籍套繪是建管圖資，非題列地政來源。",
+      "土地複丈成果圖由辦理土地複丈的地政事務所提供。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法（建照申請）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=30"
+      },
+      {
+        "title": "臺北市政府建管申請審查表",
+        "url": "https://www.laws.taipei.gov.tw/law/File/0000368209#page=3"
+      }
+    ]
   },
   {
     "id": "100-law-34",
@@ -2723,7 +2812,7 @@
     "id": "100-law-50",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫",
     "question": "下列何者為山坡地保育區劃定之主旨?",
     "options": [
       "保育利用森林資源",
@@ -2743,7 +2832,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2754,13 +2843,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "山坡地保育區劃定",
+    "explanationSummary": "防治沖蝕、崩塌、地滑及土石流失符合山坡地保育區目的。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "區域計畫法施行細則以自然生態、景觀、地質災害防治與涵養水源為山坡地保育區的劃設考量。目的不限於特定物種或經濟林，因此要選直接涵蓋山坡地水土災害防治的敘述。",
+    "optionExplanations": [
+      "森林資源可受保護，但不是本題選項中對此區最完整的辨認。",
+      "增加林地產值不是本區主要劃定依據。",
+      "防治題列地質與水土災害直接符合條文。",
+      "動物棲息地保護可有關，但不能代替此區整體防災保育目的。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "區域計畫法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070031"
+      }
+    ]
   },
   {
     "id": "100-law-51",

@@ -374,7 +374,7 @@
     "id": "103-law-07",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "高層建築",
     "question": "依建築技術規則中有關高層建築物之規定,下列何者正確?",
     "options": [
       "高層建築物應設置二座以上特別安全梯,其排煙室得共同使用",
@@ -394,7 +394,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -405,13 +405,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防災中心與樓梯區隔",
+    "explanationSummary": "高層建築防災中心須有兩小時以上防火時效的區劃。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "防災中心用於災時指揮與控制，牆體、防火設備和樓板的區劃必須一併成立。特別安全梯的獨立排煙及地上地下梯段分隔屬另兩項避難要求；不能因同為防災用途而任意連通。",
+    "optionExplanations": [
+      "兩座特別安全梯的排煙室不得共同使用。",
+      "地上與地下梯段須依規定分隔，不能直接打通。",
+      "防災中心不應設於地下二層；其位置須依專章限制。",
+      "二小時以上防火時效對應防災中心的區劃條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 1,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（高層建築物）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "103-law-08",
@@ -1356,7 +1383,7 @@
     "id": "103-law-23",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物使用",
     "question": "建築物在何種情形下不必申請「變更使用執照」?",
     "options": [
       "變更使用類組",
@@ -1376,7 +1403,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1387,13 +1414,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分間牆與分戶牆",
+    "explanationSummary": "單純分間牆變更與分戶牆變更的使照處理不同。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "使用類組或原核定停車空間、分戶牆變更，通常應循變更使用程序或適用法定例外。只調整同戶內非防火區劃分間牆，且未影響應申請事項，本題不須變更使用執照，但仍須判斷室內裝修許可。",
+    "optionExplanations": [
+      "使用類組變更原則須提出變更使用申請。",
+      "核定汽機車停車位的變更涉及原核定停車空間。",
+      "單純分間牆不等於分戶牆，另看室內裝修。",
+      "分戶牆屬第 8 條明列項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築物使用類組及變更使用辦法第 8 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070141&flno=8"
+      }
+    ]
   },
   {
     "id": "103-law-24",

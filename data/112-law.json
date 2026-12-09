@@ -2131,7 +2131,7 @@
     "id": "112-law-30",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共安全",
     "question": "依建築技術規則規定,防空避難設備使用之樓地板面積至少達到多少平方公尺以上,僅能兼做停車空間使用?",
     "options": [
       "150",
@@ -2151,7 +2151,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -2162,13 +2162,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避難設備樓地板兼用",
+    "explanationSummary": "防空避難設備樓地板面積達 200 平方公尺，僅可兼用為停車。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "應檢查供避難設備使用之樓地板面積，不是整棟建築總樓地板。第 142 條方才判斷可否兼作其他用途；未達 200 時兼用仍受地方規定限制。",
+    "optionExplanations": [
+      "150 平方公尺未達只可兼作停車的分界。",
+      "200 平方公尺即達門檻。",
+      "300 平方公尺已受限制，但不是最小面積。",
+      "500 平方公尺也是已超過門檻的情形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 142 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=142"
+      }
+    ]
   },
   {
     "id": "112-law-31",

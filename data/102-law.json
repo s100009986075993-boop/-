@@ -471,7 +471,7 @@
     "id": "102-law-10",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物安全維護",
     "question": "為強化及維護使用安全,供公眾使用建築物之公共空間,依規定下列何者至少必須設置一處監視攝影裝置?",
     "options": [
       "安全梯間",
@@ -491,7 +491,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -502,19 +502,50 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監視攝影與照明分工",
+    "explanationSummary": "考時附表的電梯車廂內標示至少一處監視攝影裝置。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "依第 116 條之 2 附表，圓圈表示至少一處，三角形表示視使用需要。每一空間須對應指定裝置欄，不能把有照明或求救設備就判作必須錄影。",
+    "optionExplanations": [
+      "安全梯間不是題問的必設攝影選項，另有照明等規定。",
+      "公共廁所設施須分欄辨認，不能以求救配置推得強制攝影。",
+      "避難層門廳不是本題附表的必設攝影項。",
+      "電梯車廂內的監視攝影欄為必設。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 116 條之 2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=116-2"
+      },
+      {
+        "title": "內政部考時安全維護附表",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12667"
+      }
+    ]
   },
   {
     "id": "102-law-11",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "依建築技術規則建築設計施工編第四章之規定,下列何者必須設置緊急用昇降機?",
     "options": [
       "六層之建築物",
@@ -534,7 +565,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -545,13 +576,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急用昇降機層數",
+    "explanationSummary": "超過十層樓，即自十一層起適用本題緊急昇降機規則。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "建築設計施工編第 55 條以超過十層樓為一般門檻，第 106 條再規範緊急昇降機數量與構造。不能把 20 公尺或一般升降機配置的門檻當成緊急昇降機條件。",
+    "optionExplanations": [
+      "六層低於本條超過十層門檻。",
+      "20 公尺不是本條緊急昇降機的判斷數字。",
+      "十一層已超過十層，符合題問。",
+      "八層仍未觸及本條的一般樓層門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 55 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=55"
+      }
+    ]
   },
   {
     "id": "102-law-12",
@@ -600,7 +658,7 @@
     "id": "102-law-13",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火間隔",
     "question": "非防火構造物自基地境界線退縮留設之防火間隔,至少應超過多少公尺以上距離,其建築物之外牆及屋頂得不受不燃材料建造或覆蓋之限制?",
     "options": [
       "3",
@@ -620,7 +678,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -631,19 +689,46 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非防火構造外牆屋頂",
+    "explanationSummary": "非防火構造由基地境界線退縮的防火間隔須超過 6 公尺，才能適用所問例外。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "建築設計施工編第 110 條把非防火構造的外牆、屋頂不燃材料建造或覆蓋要求另規定例外。對鄰地以地界計須超過 6 公尺；同基地內兩幢間另用 12 公尺，不可混用，且本條用的是「超過」。",
+    "optionExplanations": [
+      "3 公尺不足以取得本項材料覆蓋例外。",
+      "4 公尺仍未超過所定門檻。",
+      "5 公尺也不足。",
+      "6 公尺為條文要求必須超過的門檻值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 110 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=110"
+      }
+    ]
   },
   {
     "id": "102-law-14",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計",
     "question": "依建築技術規則規定,緊急用昇降機之昇降速度每分鐘至少應大於多少公尺?",
     "options": [
       "50",
@@ -663,7 +748,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -674,13 +759,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急昇降機速度",
+    "explanationSummary": "緊急用昇降機法定速度下限為每分鐘 60 公尺。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "題目「大於」表述不夠精確，條文以「不得小於」或「以上」表示，下限數值包含 60。高層建築物尚須另檢討自避難層至最上層之到達時間，不因達 60 就免檢。",
+    "optionExplanations": [
+      "50 公尺／分低於法定速度下限。",
+      "60 公尺／分正是法定下限。",
+      "70 公尺／分較高，但不是法定最低值。",
+      "90 公尺／分不是題問的基準速度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（緊急昇降機）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "102-law-15",
@@ -991,7 +1103,7 @@
     "id": "102-law-20",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "有關建築師未經依法開業登記而擅自承攬設計業務之敘述,下列何者錯誤?",
     "options": [
       "勒令停止業務",
@@ -1011,7 +1123,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1022,13 +1134,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "擅自承攬的裁罰",
+    "explanationSummary": "建築法第 85 條所定繼續營業的有期徒刑上限是一年，不是兩年。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "題目四項用語對應建築法第 85 條對擅自承攬建築設計等業務的規範。應與建築師法第 43 條未領開業證書等情形的行政處罰區分，不能只依題目稱呼建築師就改用另一法條。",
+    "optionExplanations": [
+      "勒令停止業務是第 85 條的措施。",
+      "初次的行政罰鍰級距是 6 千至 3 萬元。",
+      "繼續營業的上限為一年，選項寫兩年錯誤。",
+      "繼續營業得處拘役或科或併科 3 萬元以下罰金。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第 85 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=85"
+      }
+    ]
   },
   {
     "id": "102-law-21",
@@ -1252,7 +1391,7 @@
     "id": "102-law-24",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計",
     "question": "住宅區內建築深度至少超過幾公尺,應檢討各樓層背面或側面之採光用窗或開口,是否在有效採光範圍內?",
     "options": [
       "5",
@@ -1272,7 +1411,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1283,13 +1422,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅區深度與採光",
+    "explanationSummary": "住宅區建築物深度超過 10 公尺，背面或側面採光窗應在有效採光範圍。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "要先確認住宅區和建築深度，再依建築設計施工編第 42 條檢討各層窗或開口；門檻是「超過」10 公尺，不能把基地寬度、窗洞大小或建築高度當成建築深度。",
+    "optionExplanations": [
+      "5 公尺不是住宅區深度的觸發值。",
+      "6 公尺可能用於永久性空地的其他檢討，不是本項建築深度。",
+      "8 公尺不是本項法定數值。",
+      "10 公尺為超過後應作指定採光檢討的門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 42 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=42"
+      }
+    ]
   },
   {
     "id": "102-law-25",

@@ -2767,7 +2767,7 @@
     "id": "105-law-42",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "下列何者不屬於建築法所稱之供公眾使用建築物?",
     "options": [
       "3樓以上的市立圖書館",
@@ -2787,7 +2787,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2798,13 +2798,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公共服務及集合住宅",
+    "explanationSummary": "五層以下單純集合住宅不屬題示的供公眾使用範圍。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "依內政部 99 年發布的範圍，列舉圖書館、大型超級市場、規模達標的農會營業場所及六層以上集合住宅等。應先找對用途門檻，不可把住宅的層數門檻套到商業場所。",
+    "optionExplanations": [
+      "市立圖書館屬列舉用途，不依五層集合住宅條件判斷。",
+      "800 平方公尺超級市場達考時的規模門檻。",
+      "單純五層以下集合住宅未達六層。",
+      "600 平方公尺農會營業所達列管尺度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第 5 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=5"
+      },
+      {
+        "title": "內政部 99 年令之供公眾使用建築物範圍",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/9358"
+      }
+    ]
   },
   {
     "id": "105-law-43",

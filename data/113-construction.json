@@ -3847,7 +3847,7 @@
     "id": "113-construction-57",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "下圖為薄層綠化屋頂女兒牆收邊、排水天溝及防水施工詳圖,試問圖中下列那一部分的做法錯誤?",
     "options": [
       "防水層施作至牆上20 cm",
@@ -3867,7 +3867,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3878,7 +3878,7 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/113-57.webp",
@@ -3890,7 +3890,34 @@
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "薄層綠屋頂排水天溝收邊",
+    "explanationSummary": "圖C應是PP透水植生布搭接，不是防水毯翻起",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "原圖取自內政部建築研究所《屋頂綠化技術手冊》圖3-1-8。對照原圖，天溝與植栽基質交界處的頂端搭接是PP透水植生布，用來隔住細粒並讓水排向天溝；抗根型防水毯在較下方的連續防水層。把可透水的隔濾層寫成防水毯，會混淆排水與防水的作用。",
+    "optionExplanations": [
+      "原手冊在女兒牆側標示防水層上翻至牆上20公分，屬此圖的收邊細部。",
+      "沖孔鋁板位於植栽層與天溝的交界處，讓水能通過。",
+      "原圖題標所指應是PP透水植生布向上搭接，不是下方抗根防水毯。",
+      "天溝內填多孔性燒結陶粒，是該手冊示例的排水構成。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 10,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所 屋頂綠化技術手冊圖3-1-8",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218796/d46e820b-9f85-44cf-be34-c1af7ed273af.pdf#page=37"
+      }
+    ]
   },
   {
     "id": "113-construction-58",

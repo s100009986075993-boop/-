@@ -3356,7 +3356,7 @@
     "id": "111-construction-51",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "下列那些最有可能是室外伸縮縫設計詳圖?",
     "options": [
       "甲乙",
@@ -3376,7 +3376,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3387,7 +3387,7 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/111-51.webp",
@@ -3399,7 +3399,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室外伸縮縫雙重排水",
+    "explanationSummary": "甲、丁接縫下方都畫有可接水的柔性垂槽",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "室外伸縮縫得讓兩側往復位移，同時要處理表面蓋板或密封失效後的雨水。看原圖，甲的牆地轉角與丁的兩側樓地面接縫下方，都有向下垂的柔性集水構造；乙與丙在這張圖沒有畫出相同的第二道集排水。",
+    "optionExplanations": [
+      "甲有集水槽，但同組的乙只顯示上部蓋縫，故整組不符。",
+      "丁有柔性集水槽，丙的牆地轉角只見蓋板、沒有第二道槽。",
+      "乙與丙各自缺少圖示的下層集水構造。",
+      "甲、丁皆能在接縫後方再承接滲入的雨水，最像室外用法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "公共工程施工講習 伸縮縫排水與防水構造",
+        "url": "https://ctrl.chcg.gov.tw/files/20211013131926866_%E9%8B%BC%E7%B5%90%E6%A7%8B%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E5%AF%A6%E5%8B%99-20180921_17_1070821_2025.pdf#page=174"
+      }
+    ]
   },
   {
     "id": "111-construction-52",
