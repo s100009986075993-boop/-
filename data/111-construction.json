@@ -1016,7 +1016,7 @@
     "id": "111-construction-18",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "綠建材:指符合生態性、再生性、環保性、健康性及高性能之建材。下列敘述何者錯誤?",
     "options": [
       "生態性:運用人工材料,無匱乏疑慮,減少對於能源、資源之使用及對地球環境影響之性能",
@@ -1036,7 +1036,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1047,13 +1047,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "生態、再生、環保與健康綠建材",
+    "explanationSummary": "生態綠建材強調可持續取得的天然材料與低人工處理。",
+    "explanationBatch": "2026-12-07-90",
+    "solution": "建研所就生態綠建材強調天然原料供應可延續，例如竹材或再生林木材，以及減少人工處理。再生項目從回收原料能否合規製成建材著眼；健康項目看甲醛與揮發性有機物逸散。題幹的「環保性」是性能概念，不是標章額外的第五類。",
+    "optionExplanations": [
+      "把天然材料改成人工材料，顛倒生態性辨別條件。",
+      "再生材料仍須符合產品性能及廢棄物使用限制。",
+      "低污染、省資源與回收再利用都是廣義環保性能。",
+      "低甲醛與低VOC逸散是健康綠建材的重要方向。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：綠建材標章四類及性質",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=115&n=861&s=3113"
+      }
+    ]
   },
   {
     "id": "111-construction-19",
@@ -2044,7 +2071,7 @@
     "id": "111-construction-37",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "下列各種基樁工法中,何者之施工機械不屬於「鑽掘式」原理?",
     "options": [
       "百利達樁(Pedestal Pile)",
@@ -2064,7 +2091,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2075,13 +2102,44 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "打入式擴底樁與鑽掘式基樁",
+    "explanationSummary": "百利達樁的典型工序以打入、夯壓形成擴底，不是鑽掘取土。",
+    "explanationBatch": "2026-12-07-90",
+    "solution": "按孔是怎麼形成來分類，不要只看成樁後是否為混凝土。百利達樁典型做法是將管打入土中，以重錘夯壓管端混凝土形成擴大樁底；全套管鑽掘、反循環及土鑽都會用鑽掘移除土體，差別主要在護壁、排碴與取土方法。",
+    "optionExplanations": [
+      "正確：以打入及夯壓成形為特徵，不是旋轉鑽掘排土。",
+      "本題所指全套管式為鑽掘樁，套管支撐孔壁。",
+      "反循環把鑽碴隨循環液經鑽管排出，仍屬鑽掘工法。",
+      "土鑽以旋轉鑽具取土，屬機械鑽掘。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Pedestal 樁原始工法與施工技術沿革",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/2475-8876.70098"
+      },
+      {
+        "title": "美國聯邦公路總署：Design and Construction of Driven Pile Foundations",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf#page=230"
+      }
+    ]
   },
   {
     "id": "111-construction-38",
@@ -2157,7 +2215,7 @@
     "id": "111-construction-39",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆與帷幕",
     "question": "下列何種帷幕外牆系統,最常搭配鷹架系統施工?",
     "options": [
       "單元式系統",
@@ -2177,7 +2235,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2188,13 +2246,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "直橫料式帷幕的現場安裝",
+    "explanationSummary": "直橫料式在工地逐件組裝，常需外側施工架提供作業面。",
+    "explanationBatch": "2026-12-07-90",
+    "solution": "直橫料式先在樓板裝固定錨件，接著現場組立直料、橫料，再裝層間板、玻璃等面材並封縫。施工人員需分層接近多個固定與接縫位置，因此是選項中最典型與鷹架配合者，但非所有工程都必須用固定外架。",
+    "optionExplanations": [
+      "單元式多由工廠組裝板片再吊裝。",
+      "格版式偏向較大型面板或框格，現場方式依框格及固定設計而異。",
+      "直橫料與面材逐件安裝，施工架可供反覆接近安裝點。",
+      "窗間牆按樓層與窗間構造區段組成，不是本題最典型方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：帷幕牆系統結構耐風設計手冊研擬，直橫料式工序",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=5bi35bmV54mG6KiI55Wr5oiQ5p6c5aCx5ZGKMTA3LjAxLjA1LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yNzYwLzE1MjE1MTY5Njh4ZDE5MzMucGRm#page=31"
+      }
+    ]
   },
   {
     "id": "111-construction-40",
@@ -3001,7 +3086,7 @@
     "id": "111-construction-54",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "景觀與鋪面",
     "question": "下列戶外停車場設置透水磚鋪面中,下列何者不是路緣石的功能?",
     "options": [
       "控制透水磚不向外側草皮區位移",
@@ -3021,7 +3106,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3032,7 +3117,7 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/111-54.webp",
@@ -3044,7 +3129,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "透水磚鋪面的路緣約束",
+    "explanationSummary": "圖中齊平的路緣石主要固定鋪面邊界，不是水密屏障。",
+    "explanationBatch": "2026-12-07-90",
+    "solution": "依原圖，路緣位於透水磚與草地之間，將鋪面邊緣固定，可對抗行車造成的側向剪移，使邊列磚不易鬆動。路緣頂與鋪面頂齊平，水量須由入滲、地面坡度與必要排水、溢流設計控制，不可仰賴齊平路緣阻絕跨界水流。",
+    "optionExplanations": [
+      "路緣提供側向約束，減少透水磚移往草皮側。",
+      "車輪煞車或轉向時有水平力；固定邊列可減少位移。",
+      "路緣分隔草皮，可延緩草皮侵入，但仍要養護。",
+      "本圖沒有專設攔水構造，齊平邊界不能阻絕漫流。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 6,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：透水鋪面、停車格與混凝土路緣",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/nup/nuplid42.pdf#page=61"
+      }
+    ]
   },
   {
     "id": "111-construction-55",
@@ -3126,7 +3238,7 @@
     "id": "111-construction-56",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆與石材",
     "question": "下列何者為建築外牆石材安裝作業之正確流程?",
     "options": [
       "放樣→牆面整理→安裝固定鐵件、石材→填、斂縫→表面清潔→完成",
@@ -3146,7 +3258,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3157,13 +3269,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆石材從整理牆面到清理成品",
+    "explanationSummary": "先修整底面與放樣，才可定位石材固定件。",
+    "explanationBatch": "2026-12-07-90",
+    "solution": "先修整基底，使基準線與完成面能落在實際施工面；按設計放樣後，才定位錨件及石材。安裝校正後處理接縫，最後清除殘料、保護成品。此處「表面清潔」指完成前的整體清潔，不代表密封膠黏結面於填縫前不必清理。",
+    "optionExplanations": [
+      "先放樣再整理，修整可能移除記號或改變定位面。",
+      "把最終清潔放在填縫前，會漏掉填縫後的成品清理。",
+      "先完成基底與定位，再固定、填縫與最終清潔。",
+      "同時顛倒基底整理與放樣，以及填縫與最終清潔。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署施工規範第04400章：石材放樣、錨碇與施工",
+        "url": "https://www.nlma.gov.tw/uploads/files/d4207845745a55fdd03610a82700d658.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "111-construction-57",
