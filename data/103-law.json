@@ -863,7 +863,7 @@
     "id": "103-law-20",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "室內裝修業在下列何種情形,當地主管建築機關可依法報請內政部廢止室內裝修業登記證?",
     "options": [
       "受停業處分累計滿三年者",
@@ -883,7 +883,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國103年考題；依考試適用條文與題設作答。現行案件另依個案適用法規判斷。",
     "image": "assets/103-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -894,13 +894,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "廢止與撤銷登記",
+    "explanationSummary": "停業累計滿三年，才符合本題列出的廢止事由。",
+    "explanationBatch": "2026-12-07-84",
+    "solution": "用考試時的第35～37條區分三套程序：第35條對從業違規按情節處分；第36條列廢止登記許可並註銷登記證的情形，其中第2款是停業累計滿三年；第37條針對原申請文件不實，法定用語是撤銷登記證。不要把停業年數和停止換發登記證的累計次數混算。",
+    "optionExplanations": [
+      "A：停業累計滿三年是第36條第2款。",
+      "B：文件不實的處理屬第37條撤銷。",
+      "C：單有可歸責的契約不履行，不是第36條所列廢止事由。",
+      "D：拒絕業務督導是第35條所列情形，不直接等同第36條廢止。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國102年版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20130301&lser=001&pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "103-law-21",

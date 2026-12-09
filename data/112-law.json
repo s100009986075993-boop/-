@@ -875,7 +875,7 @@
     "id": "112-law-16",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "室內裝修施工中變更設計,遇有下列何種情形得依「建築物室內裝修管理辦法」第 31 條規定修改竣工圖說,一次報驗?",
     "options": [
       "增設室內樓梯",
@@ -895,7 +895,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "原卷列第31條；考時適用的設計變更一次報驗實為第30條。第31條規範施工中查驗。",
     "image": "assets/112-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -906,13 +906,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工變更與一次報驗",
+    "explanationSummary": "純提升天花板耐燃等級，且未變更受保護項目，可在竣工後一次報驗。",
+    "explanationBatch": "2026-12-07-84",
+    "solution": "原卷寫第31條，但112年考時有效條文中的一次報驗例外是第30條；第31條管施工中查驗。變更設計原則先申請審核，只有未變更防火避難設施及防火區劃、也未降低材料耐燃等級或分間牆防火時效，才可備具第34條圖說於竣工後報驗。D在只改天花板耐燃等級的題設下符合，並非不必報驗。",
+    "optionExplanations": [
+      "A：增設室內樓梯不能單憑題意視為避難設施和區劃均未變更。",
+      "B：防火區劃變更直接排除適用。",
+      "C：調整避難層出口和走廊寬度涉及防火避難設施。",
+      "D：只提升天花板耐燃性而其餘條件未變，符合例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國111年版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20220609&lser=001&pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "112-law-17",
@@ -2524,7 +2551,7 @@
     "id": "112-law-44",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "依都市計畫法規定,新訂、擴大或變更都市計畫時,得先行劃定計畫地區範圍,經由該管都市計畫委員會通過後,得禁止該地區內一切建築物之新建、增建、改建,並禁止變更地形或大規模採取土石。 下列有關禁建之敘述,何者正確?",
     "options": [
       "禁建範圍及期限,由各級都委會核定。禁止期限,視計畫地區範圍之大小及舉辦事業之性質定之。 但最長不得超過1 年6 個月",
@@ -2544,7 +2571,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題；依考試適用條文與題設作答。現行案件另依個案適用法規判斷。",
     "image": "assets/112-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2555,13 +2582,44 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "禁建核定與期限",
+    "explanationSummary": "先經都委會通過，禁建範圍和期限仍須報行政院核定，最長二年。",
+    "explanationBatch": "2026-12-07-84",
+    "solution": "依112年有效的第81條，都市計畫新訂、擴大或變更時，可先劃定計畫地區，經該管都委會通過後採禁建等措施。第3項限制依範圍和事業性質訂期限，最多二年；第4項指定範圍及期限須報行政院核定。通過和核定是不同階段。",
+    "optionExplanations": [
+      "A：都委會不是最後核定機關，一年六個月也不是上限。",
+      "B：二年正確，但核定機關錯。",
+      "C：行政院正確，但所述期限不是最長。",
+      "D：行政院核定與最長二年同時正確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫法第81條：禁建範圍與期限",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=81"
+      },
+      {
+        "title": "臺北市法規查詢系統｜都市計畫法（112年考試適用版）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003591"
+      }
+    ]
   },
   {
     "id": "112-law-45",
@@ -3404,7 +3462,7 @@
     "id": "112-law-61",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈管理",
     "question": "直轄市、縣(市)政府得組設公寓大廈爭議事件調處委員會,但申請調處案件如有下列何種情形者, 應不予調處?",
     "options": [
       "區分所有權人或住戶積欠管理費事件",
@@ -3424,7 +3482,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題；依考試適用條文與題設作答。現行案件另依個案適用法規判斷。",
     "image": "assets/112-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3435,13 +3493,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地方調處的排除事由",
+    "explanationSummary": "同一案件已由法院審理中，調處委員會應不予調處。",
+    "explanationBatch": "2026-12-07-84",
+    "solution": "依112年適用的調處委員會組織準則第8條第3款，案件已進入法院審理，或已經法院和解、調解或判決確定，即屬不予調處事由。管理費、委員選任及決議執行的爭議，不因事項名稱當然排除，仍須另看是否屬公寓大廈管理爭議、是否具管轄及其他受理條件。",
+    "optionExplanations": [
+      "A：積欠管理費不是當然排除，仍須檢查管轄等條件。",
+      "B：管理委員選任爭議不是第8條第3款所指司法程序。",
+      "C：未執行大會決議不等於案件已在法院。",
+      "D：已訴請法院審理中屬第8條第3款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 7,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜公寓大廈爭議事件調處委員會組織準則第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0000141&flno=8"
+      }
+    ]
   },
   {
     "id": "112-law-62",

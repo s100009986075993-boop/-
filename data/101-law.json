@@ -1877,7 +1877,7 @@
     "id": "101-law-42",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "都市計畫經發布實施後,視實際情形,應迅行變更的情況,下列何者不包括在內?",
     "options": [
       "重大事變地區遭受損壞時",
@@ -1897,7 +1897,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國101年考題；依考試適用條文與題設作答。現行案件另依個案適用法規判斷。",
     "image": "assets/101-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1908,13 +1908,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "都市計畫迅行變更事由",
+    "explanationSummary": "人口快速移入不是第27條單列的迅行變更事由。",
+    "explanationBatch": "2026-12-07-84",
+    "solution": "第27條規範特定狀況的迅行變更，與第26條定期通盤檢討不同。101年適用條文列重大事變造成損壞、避免重大災害、國防或經濟發展需要、配合中央或地方興建重大設施。人口變化可供規劃檢討，但單憑人口快速增加，不會自動成為其中一款。",
+    "optionExplanations": [
+      "A：重大事變造成損壞屬第1款。",
+      "B：國防或經濟發展需要屬第3款，不要求同時具備。",
+      "C：人口快速移入未被單列，為本題答項。",
+      "D：配合中央、直轄市或縣市興建重大設施屬第4款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫法第27條：迅行變更",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=27"
+      },
+      {
+        "title": "臺北市法規查詢系統｜都市計畫法（101年考試適用版）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003591?date=20100519"
+      }
+    ]
   },
   {
     "id": "101-law-43",
