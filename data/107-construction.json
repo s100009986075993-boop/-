@@ -358,7 +358,7 @@
     "id": "107-construction-06",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構型式",
     "question": "下列何者不是薄殼系統?",
     "options": [
       "圖示 A",
@@ -378,7 +378,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -389,7 +389,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-06.webp",
@@ -401,7 +401,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "曲面薄殼與平板折板",
+    "explanationSummary": "平板折面不是本題採狹義分類的曲面薄殼。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "按題圖辨識，A 是帶曲率的筒形面，C 的主屋面也是筒殼，D 是圓頂曲面。B 由平板沿稜線折接，是折板系統；折板可利用幾何提高勁度，但平坦板片與曲面薄殼在本題分列。ACI 334.1 的廣義分類則可把折板納入薄殼家族，應注意題目採狹義。",
+    "optionExplanations": [
+      "A 主要屋面有一方向曲率，是筒形薄殼。",
+      "正確選項：B 是平板沿摺線組成的折板。",
+      "C 主要跨越仍由曲面筒殼表現，側部線條不把它改成折板。",
+      "D 具有連續穹頂曲面，屬薄殼的典型形體。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ACI 334.1：曲面殼與折板的廣義分類",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/334.1-22_preview.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "107-construction-07",

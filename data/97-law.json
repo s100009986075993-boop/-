@@ -437,7 +437,7 @@
     "id": "97-law-07",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "有關建築物昇降設備之管理,下列敘述何者有誤?",
     "options": [
       "管理人應定期委託領有內政部核發登記證之專業廠商負責維護保養,以保持性能正常",
@@ -457,7 +457,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -467,13 +467,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "昇降設備檢查與停止使用",
+    "explanationSummary": "逾期未申請安全檢查，不等於主管機關可直接強制拆除設備。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "建築法第 77 條之 4 要求管理人委託合格廠商維保並定期申請安全檢查；未符使用條件時有停止使用等處理。97 年題目的年度許可制度不應直接套用到現行各類設備，現行依年限及用途另有檢查頻率。",
+    "optionExplanations": [
+      "管理人須委託具資格的專業廠商維保。",
+      "安全檢查向符合中央主管機關指定資格的機構或團體辦理。",
+      "不能把法定停止使用等處理說成一逾期就可強制拆除。",
+      "本項按 97 年考時年度管理制度理解，現案另查分類期限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第 77 條之 4",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=77-4"
+      }
+    ]
   },
   {
     "id": "97-law-08",

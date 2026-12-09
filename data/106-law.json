@@ -1046,7 +1046,7 @@
     "id": "106-law-16",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築",
     "question": "依建築技術規則山坡地建築規定,若建蔽率40%,容積率120%之建築基地,如不考慮特殊需要或都市(區域)計畫法另有許可規定之情形,下列何者正確?",
     "options": [
       "地下室最大開挖率為50%",
@@ -1066,7 +1066,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1077,13 +1077,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高度公式與地下室面積",
+    "explanationSummary": "將法定容積率與建蔽率同單位相除，再乘3.6與2；題設高度上限為21.6公尺。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "依第268條，H≤(120÷40)×3.6×2＝21.6公尺。若檢核地下層樓地板面積，依第267條以Q代表法定最大建蔽率、A代表基地面積，代入Q＝0.40算得公式右側上限為0.70A，不能把兩個檢核標的混為一談。",
+    "optionExplanations": [
+      "50%不是本題第267條公式值。",
+      "60%也不是本題公式值。",
+      "依第268條計算得21.6公尺。",
+      "第268條限制以公尺表示，未直接規定本案最多5層。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第268條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=268"
+      },
+      {
+        "title": "同編第267條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=267"
+      }
+    ]
   },
   {
     "id": "106-law-17",
@@ -2163,7 +2194,7 @@
     "id": "106-law-32",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築法中有關「供公眾使用建築物」及「公有建築物」之定義,影響其後相關規定。下列敘述何者正確?",
     "options": [
       "位於都市計畫區域內且總樓地板面積達1,500 平方公尺之供公眾使用建築物,應加倍附設停車空間",
@@ -2183,7 +2214,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -2194,13 +2225,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "供公眾使用補習班",
+    "explanationSummary": "依考試時的供公眾使用範圍公告，補習班總樓地板面積達200平方公尺即屬該範圍。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "建築法第5條有供公眾使用概念，內政部公告再列各類用途判準。題目混入停車、防空避難及變更使用的其他要件；逐項確認規範對象與計量基礎，勿把公共使用與公有財產視為同義。",
+    "optionExplanations": [
+      "不能以都市計畫內任一供公眾使用建築總樓地板達1,500平方公尺作為加倍設停車的通則。",
+      "公有並不自動引出四層以上按建築面積全數附建的規則。",
+      "補習班門檻是總樓地板200平方公尺以上。",
+      "變更供公眾使用類型不能一概排除消防安全設備的檢討。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=5"
+      },
+      {
+        "title": "內政部：供公眾使用建築物之範圍公告",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/9358"
+      }
+    ]
   },
   {
     "id": "106-law-33",
@@ -2354,7 +2416,7 @@
     "id": "106-law-35",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "經劃定實施更新之地區,其土地及合法建築物所有權人得依規定自行劃定更新單元。下列何者非屬此種案件申請當地直轄市、縣(市)主管機關劃定時須辦理之事項?",
     "options": [
       "舉辦公聽會",
@@ -2374,7 +2436,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -2385,13 +2447,40 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "事業概要前期作業",
+    "explanationSummary": "自行劃定更新單元的概要階段不用先完成細部計畫及建築圖說。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "依考時都市更新條例及施行細則，前期應準備事業概要並舉辦公聽會，連同紀錄送地方主管機關。後續的都市更新事業計畫與建築設計圖說，不應誤當同一階段的必要事項。",
+    "optionExplanations": [
+      "公聽會是考時概要申請程序的一環。",
+      "事業概要是前階段送審文件。",
+      "公聽會紀錄應連同概要提交。",
+      "細部計畫及建築圖說不是題述概要申請階段的同一套文件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070010"
+      }
+    ]
   },
   {
     "id": "106-law-36",
@@ -4782,7 +4871,7 @@
     "id": "106-law-70",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "主要材料或設備規範之訂定原屬建築師接受委託之工作範圍,但下列何者卻是由機關訂定,建築師遵照辦理?",
     "options": [
       "共同投標工程",
@@ -4802,7 +4891,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4813,13 +4902,40 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "統包招標基本需求",
+    "explanationSummary": "統包由機關在招標文件中列清主要材料或設備的特殊規範，建築師據以辦理設計。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "依統包實施辦法第6條，機關仍應在招標文件訂定基本設計要求及主要材料或設備的特殊規範。統包是整合設計、施工等履約工作，不是把機關的招標需求和技術界線一起交由得標廠商自由決定。",
+    "optionExplanations": [
+      "共同投標是廠商共同參與方式，不直接觸發統包招標文件義務。",
+      "異質工程涉及審查及採購特性，不是本條列舉的統包制度。",
+      "機關依第6條在統包招標文件訂定特殊規範。",
+      "聯合承攬屬承攬安排，不能由名稱推導本項義務。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 6,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "統包實施辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030063&flno=6"
+      }
+    ]
   },
   {
     "id": "106-law-71",

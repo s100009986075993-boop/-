@@ -2213,7 +2213,7 @@
     "id": "98-construction-36",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆",
     "question": "附圖為PC 牆版開放式接頭(Open Joint)示意,下列何者非其主要構造功能?",
     "options": [
       "防潮內",
@@ -2233,7 +2233,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2244,7 +2244,7 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/98-36.webp",
@@ -2256,7 +2256,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開放式接縫的雨屏與減壓",
+    "explanationSummary": "接縫構造主要管水、排水和減壓，不是抗震構件。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "原圖外口不是全面灌滿，雨水跨過第一道線後仍可被擋折、降壓並排向室外；靠內側則另有密封線。把防水分成雨屏、排水與控制壓差，比只在最外口封成一道更易理解。本題不把它視為主要承受地震力的構件。",
+    "optionExplanations": [
+      "內側密封和外側遮雨可減少水汽與雨水進入的影響，仍可能需要另設防潮控制。",
+      "有排水路徑，使進入第一道防線的水可回到室外。",
+      "外口與接縫腔體的配置有助降低壓差推水。",
+      "正確選項：圖主旨為雨水控制，不是牆板的耐震支承。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "加拿大國家研究院：壓力平衡雨屏與雨水滲透研究",
+        "url": "https://nrc-publications.canada.ca/eng/view/ft/?id=1293b01f-f0f6-4cc5-935c-7e1c4ce0e8a3#page=2"
+      }
+    ]
   },
   {
     "id": "98-construction-37",

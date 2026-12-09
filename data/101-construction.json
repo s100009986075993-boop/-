@@ -1629,7 +1629,7 @@
     "id": "101-construction-26",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震細部",
     "question": "下圖為柱子與非結構牆體間的各種槽縫處理方式平面圖,何者對於建築物在地震時的變形能力較佳?",
     "options": [
       "圖示 A",
@@ -1649,7 +1649,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1660,7 +1660,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-26.webp",
@@ -1672,13 +1672,40 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非結構牆與柱之分離",
+    "explanationSummary": "選槽縫保留直線間隙、界面不互鎖的 A。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "原圖 A 的非結構牆端為直線，與柱間保有較完整的可變形填縫區。若像 B、C、D 以突起或近柱的硬質斷面形成限制，層間位移時可能先碰觸柱面而束制柱的變形。仍需按設計提供牆體的面外固定，不能把不接觸當成無需穩定。",
+    "optionExplanations": [
+      "正確：A 具完整分離與較大的連續可壓縮區。",
+      "凹凸交界可能在位移後碰觸，縫隙填材本身不保證分離。",
+      "與柱側的狹窄端部可能提早接觸。",
+      "凸出部分會消耗原可用分離間隙。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：非結構牆與槽縫牆耐震行為",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMTM1LzE0NDc5Mjk5MzMxLnBkZg%3D%3D#page=78"
+      }
+    ]
   },
   {
     "id": "101-construction-27",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "圖中RC 柱與鋁門窗的接合部,何者對結構產生不良影響?",
     "options": [
       "A 圖、B 圖均無",
@@ -1698,7 +1725,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1709,7 +1736,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-27.webp",
@@ -1721,7 +1748,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "門窗與柱斷面保護",
+    "explanationSummary": "採外側加厚溝槽，避免切入原柱保護層。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "圖 A 在 RC 柱的實體輪廓處形成內凹，使門窗收邊靠入原柱、保護層變薄；圖 B 將門窗嵌設所需形狀安排在原柱輪廓外側，保留柱內箍筋及混凝土區。先辨別兩圖的柱本體線，再看門窗槽，不是看窗框有無接觸外側裝修。",
+    "optionExplanations": [
+      "圖 A 縮減原柱側的保護層，不能說兩圖皆無影響。",
+      "圖 B 外側增設界面，圖示未削弱原柱斷面。",
+      "正確：就原圖可見的柱斷面變化，僅 A 較不利。",
+      "不是 B 將槽口切入原柱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：鋼筋混凝土劣化、保護層與腐蝕",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/o_gov/pw971225.pdf#page=73"
+      }
+    ]
   },
   {
     "id": "101-construction-28",
@@ -1890,7 +1944,7 @@
     "id": "101-construction-31",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "下圖中何者可為木構造中的集成材構造形狀?",
     "options": [
       "全部皆可",
@@ -1910,7 +1964,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1921,7 +1975,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-31.webp",
@@ -1933,13 +1987,40 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "集成材可組構不同幾何",
+    "explanationSummary": "圖示各形均可運用集成材構件組成。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "集成材以層板膠合，可製直、曲或變斷面構件，運用在拱、桁架、門架、網架或穹頂。F 至 H 等三維造形不表示必須把整座屋頂膠成單一塊；可按桿件受力、加工與運輸條件拆成構件，再設計節點組立。",
+    "optionExplanations": [
+      "正確：A 至 H 各類形體可以集成材構件組合，另做工程設計。",
+      "直梁與曲拱已有成熟的集成材做法，不能說全不行。",
+      "網殼穹頂也可由分段集成材構件及節點完成。",
+      "集成材不僅限平面構架，也可用於三維組構。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "APA：結構集成材技術指南與曲材用途",
+        "url": "https://www.apawood.org/engineered-wood-products/glulam/"
+      }
+    ]
   },
   {
     "id": "101-construction-32",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "構架系統",
     "question": "下圖所示之柱梁接頭處的整體結構行為屬於何種形式?",
     "options": [
       "鉸接",
@@ -1959,7 +2040,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1970,7 +2051,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-32.webp",
@@ -1982,7 +2063,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱梁隅撐與有效抗轉動",
+    "explanationSummary": "圖示三角隅撐使梁柱組合具有剛接行為。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "原圖梁柱上隅各有斜向隅撐，即使個別連接點畫成可轉動，梁、柱與斜撐組成三角形，斜撐軸力能在上隅建立抗轉動作用。題目問接頭區整體的受力行為，不是叫人只看柱腳支承符號。",
+    "optionExplanations": [
+      "只看上端小圓符號，漏算斜撐對梁柱夾角的約束。",
+      "單純簡支不具圖示斜撐形成的力偶路徑。",
+      "正確：就接頭區整體而言屬抗轉動的剛接行為。",
+      "滾支的重點是容許某方向平移，不是此處隅撐的功能。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 6,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FEMA：耐震設計概念，框架側向力傳遞",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-749-earthquake-resistant-design-concepts_112022.pdf"
+      }
+    ]
   },
   {
     "id": "101-construction-33",
@@ -2107,7 +2215,7 @@
     "id": "101-construction-35",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "預鑄外牆",
     "question": "下圖為PC 版之剖面構造詳圖,其中a 部位之螺栓用途為何?",
     "options": [
       "承受PC 版重量",
@@ -2127,7 +2235,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2138,7 +2246,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-35.webp",
@@ -2150,7 +2258,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "以螺栓校調 PC 板標高",
+    "explanationSummary": "a 位於座件處，用來調整板片高度。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "原圖 a 指向支承座內的可調螺件，旋調可以修正安裝時板片的垂直位置與接縫高低。須分開看可調件及完整承重、抗側力的連接路徑，不能僅憑有螺栓就把整個板件的重力或地震力歸給它。",
+    "optionExplanations": [
+      "整體板重需由設計的支承組件傳遞；問的是圖示 a 的調整功能。",
+      "正確：a 用於板片安裝時校正標高。",
+      "抗震需檢核整套錨固與滑移細部，並非此螺件標號的主要功能。",
+      "a 不是把兩支主體鋼骨組接起來的結構螺栓。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 6,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "PCI 研究論文：預鑄安裝時用校平螺栓調整高程（構造原理）",
+        "url": "https://www.pci.org/PCI_Docs/Papers/2002/Design-Considerations-of-Full-Depth-Precastprestressed-Concrete-Bridge-Deck-Panels.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "101-construction-36",
@@ -4753,7 +4888,7 @@
     "id": "101-construction-78",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "下列工程網圖之敘述,何者錯誤?",
     "options": [
       "全體工程之最短工期為19 日",
@@ -4773,7 +4908,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4784,7 +4919,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-78.webp",
@@ -4796,7 +4931,34 @@
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "箭線網圖正推、逆推及總浮時",
+    "explanationSummary": "H 需 4 日，最遲開始時點為 19−4＝15。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "由起點正推，A 後為 2，A→C 與 B 匯流取 max(2＋4,4)＝6，E 後 11、F 後 12；虛線使後續 G 須等兩者，故於時點 12 後再做 7 日，總工期 19。D 的總浮時是 12−2−4＝6；按本題網圖由 0 起算，H 的最遲起點是時點 15，不是時點 16；若用日曆日序描述，宜先約定第 1 日與時點 0 的關係。",
+    "optionExplanations": [
+      "控制路徑 A→C→F→虛作業→G，最短工期 19。",
+      "兩條虛線把 E 與 F 的先行條件帶到 G 的始點。",
+      "D 最早 2 可開始、其終點最晚 12，歷時 4，總浮時 6。",
+      "正確選項：H 最遲起點 15；16＋4 會到時點 20。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 12,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：公共工程施工進度管理作業參考要項",
+        "url": "https://www.pcc.gov.tw/content/index?eid=7546&lang=1&type=C"
+      }
+    ]
   },
   {
     "id": "101-construction-79",

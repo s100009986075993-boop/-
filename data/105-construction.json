@@ -1542,7 +1542,7 @@
     "id": "105-construction-25",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "以RC 結構體裝設窗框時,用密封材做為主要之防水材料,下列圖示中何者對防水較為有利?",
     "options": [
       "圖示 A",
@@ -1562,7 +1562,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1573,7 +1573,7 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/105-25.webp",
@@ -1585,7 +1585,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "窗框外側密封材的遮蔽",
+    "explanationSummary": "B 把窗框接縫收進室外凹槽後方。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "原圖 B 在室外側留下突出 RC 肩部，密封材位於肩部後方，較少直接承受風雨與曝曬。原圖 A、C 接縫位置靠前；D 雖然窗框較深，密封材仍在未受側肩遮護的直接通水位置。實際仍須確認密封材接著、伸縮和排水。",
+    "optionExplanations": [
+      "A 框口靠外側齊平，封縫正面受風雨。",
+      "正確：B 外側有 RC 遮護，密封接頭受直接雨淋較小。",
+      "C 外側封縫仍接近外牆面，室內側輪廓不能代替室外遮護。",
+      "D 窗框內移但封縫在凹口內直接暴露，無 B 所示轉折與遮護。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築物防水工項規劃、施工與維管參考事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "105-construction-26",
@@ -1727,7 +1754,7 @@
     "id": "105-construction-28",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "下列屋頂防水詳圖,何者有滲水的疑慮?",
     "options": [
       "圖示 A",
@@ -1747,7 +1774,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1758,7 +1785,7 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/105-28.webp",
@@ -1770,7 +1797,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂門檻與輕質填層",
+    "explanationSummary": "圖 B 將易吸水的輕質填層放在門框下方的防水交界。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "檢查圖 B 室外門檻的輕質混凝土區，可見防水層在下方而窗框、輕質填層及混凝土的上緣交接仍受雨水影響。若未把門檻水路連到有效上翻與連續封水，水可沿交接滲入。其餘圖型比較重點是防水膜如何上翻及被結構或座台保護。",
+    "optionExplanations": [
+      "A 的外側防水層沿門檻上翻，保留較清楚的阻水路徑。",
+      "正確：B 的輕質填層與門框交界易給水留下路徑。",
+      "C 以設備座抬高貫穿口，防水收頭沿座台上翻。",
+      "D 的磚及大梁門檻可形成較高的阻水界面，仍須以實際膜連續性檢查。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築物防水工項規劃、施工與維管參考事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "105-construction-29",
@@ -3137,7 +3191,7 @@
     "id": "105-construction-52",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "下列四圖所示,何者為混凝土澆置施工造成的冷縫缺陷?",
     "options": [
       "圖示 A",
@@ -3157,7 +3211,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3168,7 +3222,7 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/105-52.webp",
@@ -3180,7 +3234,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辨認冷縫與局部蜂窩",
+    "explanationSummary": "圖 D 的斜線為兩次未結合的澆置界面。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "先澆的料已硬化或失去可塑性，後澆材料無法與其密合，就會沿原料面留下冷縫。牆體澆置前緣若呈斜坡，縫也可能呈斜向；判別著重連續澆置界面的線索，而非看到一條斜裂紋就直接判為受力破壞。",
+    "optionExplanations": [
+      "露出粗骨材與鋼筋是局部蜂窩、充填或表層剝落圖像，並非分批料面。",
+      "密集空隙與鋼筋附近缺損不是題示的連續交界。",
+      "局部柱腳或轉角缺損不等於一整段冷縫。",
+      "正確：圖 D 顯示牆面較連續的斜向澆置邊界。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 8,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部施工查核教材：混凝土澆置冷縫",
+        "url": "https://www.moea.gov.tw/Mns/CNC/content/wHandMenuFile.ashx?file_id=12298#page=75"
+      }
+    ]
   },
   {
     "id": "105-construction-53",

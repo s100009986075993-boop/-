@@ -719,7 +719,7 @@
     "id": "105-law-12",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "某中學校區內有4 幢建築物,其防空避難室附建標準為何?",
     "options": [
       "按建築面積全部附建",
@@ -739,7 +739,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -750,13 +750,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "學校防空避難設備舊制",
+    "explanationSummary": "105年考題依核定人數每人0.75平方公尺計，不是分四幢各以建築面積折算。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "按105年考試適用的第141條，校內各幢採按核定容納人數的整體規劃。115年7月1日施行的修正已改為每人1平方公尺，原有學校修正後辦理命令所定建築或用途變更時另依過渡規定，不得把新數字回填歷屆答案。",
+    "optionExplanations": [
+      "按建築面積全附建是其他型態的計法。",
+      "建築面積半數不是學校本題計法。",
+      "符合考試當年的每人0.75平方公尺及校區整體規劃。",
+      "並未全面取消附建制度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第141條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=141"
+      },
+      {
+        "title": "國土署第141條舊規定及解釋函彙編",
+        "url": "https://www.nlma.gov.tw/uploads/files/007510e91d9efc570983499915d579fd.pdf#page=72"
+      }
+    ]
   },
   {
     "id": "105-law-13",
@@ -1233,7 +1264,7 @@
     "id": "105-law-20",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "總樓地板面積400 平方公尺之下列用途建築物,何者不是供公眾使用建築物之範圍的建築物?",
     "options": [
       "市場",
@@ -1253,7 +1284,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1264,13 +1295,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "供公眾使用用途面積分級",
+    "explanationSummary": "400 平方公尺市場未達考時 500 平方公尺門檻。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "內政部 99 年令將用途分列，不是四種場所都用同一門檻。市場採至少 500 平方公尺；餐廳、咖啡廳至少 300，補習班按至少 200 的分支。",
+    "optionExplanations": [
+      "400 小於市場的 500 平方公尺門檻。",
+      "餐廳 400 已達 300 的門檻。",
+      "咖啡廳 400 亦達該餐飲類門檻。",
+      "補習班 400 已達 200 平方公尺門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第 5 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=5"
+      },
+      {
+        "title": "內政部 99 年供公眾使用建築物範圍",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/9358"
+      }
+    ]
   },
   {
     "id": "105-law-21",

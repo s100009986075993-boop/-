@@ -3,7 +3,7 @@
     "id": "99-law-01",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建材",
     "question": "有關綠建材之敘述,下列何者錯誤?",
     "options": [
       "低甲醛、低揮發性含量的無毒建材",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -33,13 +33,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "認定不能只看水灰比",
+    "explanationSummary": "低水灰比本身不是綠建材認定條件。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "綠建材著眼於生態、健康、再生及高性能等材料特性，實際認定以類別及檢測規範為準。降低混凝土水灰比可改變強度與耐久，但不能憑單一配比就認定具綠建材資格。",
+    "optionExplanations": [
+      "低甲醛與低揮發物是健康綠建材的相關條件。",
+      "自然有機材料是生態材料可考量方向，仍須符合技術標準。",
+      "易維護且可再利用涉及環境生命週期，與再生等評估方向相關。",
+      "低水灰比著重配比性能，非綠建材的獨立辨認條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（綠建材）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署綠建材設計技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/170"
+      }
+    ]
   },
   {
     "id": "99-law-02",
@@ -160,7 +191,7 @@
     "id": "99-law-04",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫定期通盤檢討實施辦法,兒童遊樂場每處不得小於多少公頃?",
     "options": [
       "0.1",
@@ -180,7 +211,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -190,13 +221,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "兒童遊樂場最小面積",
+    "explanationSummary": "兒童遊樂場每處最小面積以 0.1 公頃為原則。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "通盤檢討辦法以鄰里配置規模檢討兒童遊樂場，而本題問單一處所的面積下限。0.1 公頃等於 1,000 平方公尺，與整體計畫的公園綠地比例是不同考點。",
+    "optionExplanations": [
+      "0.1 公頃是題示單處原則值。",
+      "0.2 公頃為二倍，並非最低。",
+      "0.5 公頃不是單處題定門檻。",
+      "0.6 公頃也不是這項設施的最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫定期通盤檢討實施辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070004"
+      }
+    ]
   },
   {
     "id": "99-law-05",
@@ -2351,7 +2409,7 @@
     "id": "99-law-41",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "下列何者屬目前綠建築標章的推動項目,但不在綠建築基準的規定中?",
     "options": [
       "建築基地綠化",
@@ -2371,7 +2429,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2381,19 +2439,46 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "標章與法定綠建築基準",
+    "explanationSummary": "建築廢棄物減量是考時標章的指標，不是本題法定基準所列的專門項目。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "綠建築標章評估有生態、節能、減廢與健康等面向；建築技術規則綠建築基準則就綠化、保水、建築節能等訂強制設計要求。須分開標章評分與法規最低標準。",
+    "optionExplanations": [
+      "基地綠化明列於綠建築基準。",
+      "基地保水有法定設計條件。",
+      "建築物節約能源亦為技術規則專列項目。",
+      "建築廢棄物減量屬標章的減廢評估面向。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（綠建築基準）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "99-law-42",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "電氣、電信、自來水、污水及消防等之許可審查,依現行建築法規應於何時辦理?",
     "options": [
       "於建造執照審查之前",
@@ -2413,7 +2498,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2423,13 +2508,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "管線設備在開工前送審",
+    "explanationSummary": "考題列的設備圖說審查，在取得建照後、申報開工以前辦理。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "建照核發是建築許可；開工前是否須附消防、用水、電氣、電信及污水等設備審查，仍須依各設備法規與地方申報程序。設備完工後的審驗不是題問的初次許可審查。",
+    "optionExplanations": [
+      "通常不是這題的建照審查前置時點。",
+      "建照審查可與部分協審流程配合，但不能概括題示審查必與建照同步。",
+      "建照取得後至申報開工前對應題目時序。",
+      "開工後的勘驗與完工審驗不能代替事前送審。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第 54 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=54"
+      }
+    ]
   },
   {
     "id": "99-law-43",
@@ -3495,7 +3607,7 @@
     "id": "99-law-61",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築容積",
     "question": "面積合計未超過法規規定基地容積之百分之十五,下列何種空間可不計入樓地板面積?\n①機電設備空間\n②安全梯梯間\n③緊急昇降機機道\n④管理委員會使用空間\n⑤直通樓梯間\n⑥特別安全梯排煙室\n⑦緊急昇降機間梯廳",
     "options": [
       "①②④⑤⑥",
@@ -3515,7 +3627,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3525,14 +3637,41 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "百分之十五的免計項目",
+    "explanationSummary": "考時題定五項是機電、安全梯、緊急昇降機機道、管委空間、特別安全梯排煙室。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "第 161、162 條要分清施工實體樓地板面積與法規可免計容積。題中是考時合計未超 15% 的群組，現行還有單一樓梯建築的 10% 分支，因此不得以舊題概括所有現案。",
+    "optionExplanations": [
+      "含一般直通樓梯，漏列緊急昇降機機道，組合錯。",
+      "①②③④⑥對應考時列舉。",
+      "一般直通樓梯及泛稱梯廳不是題面所要的列舉項，且缺機電等。",
+      "泛稱梯廳與直通樓梯均不能替代指定排煙室及安全梯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 162 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=162"
+      }
+    ]
   },
   {
     "id": "99-law-62",

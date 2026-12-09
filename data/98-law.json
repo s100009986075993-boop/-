@@ -45,7 +45,7 @@
     "id": "98-law-02",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築法第 5 條所稱供公眾使用之建築物,為供公眾工作、營業、居住、遊覽、娛樂及其他供公眾使用之建築物,在實施都市計畫地區,下列何者不屬於供公眾使用之建築物?",
     "options": [
       "總樓地板面積600 平方公尺之超級市場",
@@ -65,7 +65,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -75,13 +75,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "汽車庫供公眾使用範圍",
+    "explanationSummary": "題示 200 平方公尺汽車庫未達 300 平方公尺門檻。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "認定是否供公眾使用須對照各用途公告，不能套同一面積數值。超級市場 500 平方公尺、倉庫汽車庫 300 平方公尺、集合住宅六層，宗教用途按列舉條件。",
+    "optionExplanations": [
+      "超級市場 600 平方公尺已達門檻。",
+      "寺廟、教會等為列舉的宗教用途。",
+      "汽車庫 200 未達該項 300 平方公尺門檻。",
+      "八層集合住宅超過六層起算值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第 5 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=5"
+      },
+      {
+        "title": "內政部供公眾使用範圍函令",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/9358"
+      }
+    ]
   },
   {
     "id": "98-law-03",
@@ -225,7 +256,7 @@
     "id": "98-law-05",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計",
     "question": "依建築技術規則規定,有關扶手、欄杆之敘述,下列何者正確?",
     "options": [
       "行動不便者設施除外,樓梯高度在1 公尺以下得免裝設扶手",
@@ -245,7 +276,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -255,13 +286,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "扶手例外與欄杆高度",
+    "explanationSummary": "一般樓梯高度一公尺以下可免扶手，但無障礙設施另依專門規範。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "樓梯中間扶手、扶手量測點與陽臺欄杆高度是三套條件。規則的中間扶手有低級高且足夠級深的例外，陽臺欄杆的 1.2 公尺高標準亦有其樓層分界。",
+    "optionExplanations": [
+      "一公尺以下一般樓梯得免設，並注意無障礙例外。",
+      "即使樓梯寬達三公尺，仍須檢查級高不超過 15、級深至少 30 公分的例外。",
+      "扶手應按梯級鼻端或梯級邊緣的規定量測，不以中心作起點。",
+      "十層以上才適用題示 1.2 公尺一般高層門檻；八層不是。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 36、38 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "98-law-06",
@@ -494,7 +552,7 @@
     "id": "98-law-10",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "依建築技術規則建築設計施工編第四章之規定,10 層樓之集合住宅建築每樓層之樓地板面積未達200 平方公尺者,應至少設置幾座直通樓梯?",
     "options": [
       "1",
@@ -514,7 +572,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -524,19 +582,46 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高樓層直通樓梯座數",
+    "explanationSummary": "十層集合住宅受八層以上的樓層條件拘束，至少兩座。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "建築設計施工編第 95 條有樓層數及用途／面積的不同觸發條件。不能因單層集合住宅面積低於某個用途門檻，就免除八層以上本身的兩座要求。",
+    "optionExplanations": [
+      "一座不足以符合該樓層級距。",
+      "兩座為條文一般最低值。",
+      "三座可能因個案需要增加，不是題面法定下限。",
+      "四座也不是題問最小值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 95 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=95"
+      }
+    ]
   },
   {
     "id": "98-law-11",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "依建築技術規則建築設計施工編第93 條之規定,一般辦公大樓自樓面居室之任一點至樓梯口之步行距離不得超過50 公尺,20 層辦公大樓於頂層自居室之任一點至樓梯口之步行距離至多不得超過多少公尺?",
     "options": [
       "20",
@@ -556,7 +641,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -566,13 +651,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "十五層以上步行距離",
+    "explanationSummary": "二十層辦公樓的頂層步行距離上限為 40 公尺。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "第 93 條先區分用途的一般步行距離，再查十五層以上縮減條件。辦公用途的一般 50 公尺，在題示樓層適用 40 公尺；量測以居室任一點到直通樓梯口的實際步行路徑。",
+    "optionExplanations": [
+      "20 公尺不是此題辦公用途與樓層的上限。",
+      "30 公尺可見於其他使用條件，不應套用。",
+      "40 公尺符合十五層以上的辦公用途分支。",
+      "50 公尺為普通基準，未反映題示樓層。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 93 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=93"
+      }
+    ]
   },
   {
     "id": "98-law-12",
@@ -1171,7 +1283,7 @@
     "id": "98-law-24",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "30 層樓高之辦公大樓每樓層面積未達 3,000 平方公尺,依建築技術規則建築設計施工編第四章之規定,至少應設置幾座緊急用昇降機?",
     "options": [
       "1",
@@ -1191,7 +1303,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1201,13 +1313,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急用昇降機的樓層面積",
+    "explanationSummary": "本題以第 106 條第四章規定至少一座，不能將三十層樓的各層面積相加。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "題目指定第四章，座數以十層以上部分最大單層的樓地板面積依規定判斷。未達題定三千平方公尺增加尺度，因此至少一座；實務送件仍須併讀高層專章及個別用途等額外要求。",
+    "optionExplanations": [
+      "依題給的單層條件，選一座最低。",
+      "不能僅因三十層即將一座加倍。",
+      "不是按每十層配置一座。",
+      "也不能將總樓地板面積直接除以面積門檻求四座。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 106 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=106"
+      }
+    ]
   },
   {
     "id": "98-law-25",
@@ -1794,7 +1933,7 @@
     "id": "98-law-34",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計",
     "question": "實施容積管制地區住宅區內之集合住宅,有關建築物樓地板挑空設計,下列敘述何者錯誤?",
     "options": [
       "挑空部分每住宅單位限設一處",
@@ -1814,7 +1953,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1824,13 +1963,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅挑空面積",
+    "explanationSummary": "每處挑空 15 平方公尺是最小面積，而非上限。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "住宅挑空須分開查每住宅單位處數、每處面積、各處面積合計及樓層高度。不應把單處最低面積與全基地挑空累計上限混用。",
+    "optionExplanations": [
+      "每住宅單位限一處屬題示挑空規則。",
+      "15 平方公尺是最低，選項反轉不等號。",
+      "挑空樓層高度有六公尺上限條件。",
+      "夾層另有設置位置限制，應與挑空規則分開。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（挑空）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "98-law-35",
@@ -2491,7 +2657,7 @@
     "id": "98-law-47",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市設計",
     "question": "下列何者不屬於都市設計內容應查明之事項?",
     "options": [
       "交通運輸配置事項",
@@ -2511,7 +2677,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2521,13 +2687,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "都市設計查明範圍",
+    "explanationSummary": "價值工程並不是都市設計應查明的列舉內容。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "都市設計檢視交通、人行、開放空間、量體配置與風貌、景觀等公共空間和環境要素。價值工程主要比較工程功能與成本，雖可為另外的設計管理工具，不能代替法定都市設計事項。",
+    "optionExplanations": [
+      "交通運輸配置屬都市設計應考量範圍。",
+      "量體、高度、風格與色彩是都市設計事項。",
+      "價值工程非此列舉之法定內容。",
+      "景觀規劃屬於都市設計檢視範圍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫定期通盤檢討實施辦法（都市設計）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070004"
+      }
+    ]
   },
   {
     "id": "98-law-48",
@@ -2648,7 +2841,7 @@
     "id": "98-law-50",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築",
     "question": "山坡地建築應依順序請領那些執照(X),並應檢附那些文件(Y)?",
     "options": [
       "(X)拆除執照,建築執照(Y)拆除圖說等,建築平、立面圖等",
@@ -2668,7 +2861,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2678,19 +2871,46 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雜項及建造執照順序",
+    "explanationSummary": "原則先申請雜項執照，再申請建造執照。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "山坡地建築管理辦法第 3、4 條：先處理土地工程的雜項執照，附水土保持計畫核定或免擬具證明等；其次申請建造執照，附建築圖說。符合農舍等規定者，雜照得併同建照申請。",
+    "optionExplanations": [
+      "拆除執照僅在涉及需拆除建物時另判，非本題常規第一關。",
+      "使用執照是完工後程序，漏掉題問的雜照。",
+      "先雜照後建照是原則，文件類別亦正確。",
+      "水保核定與環評審查是相關程序，不是選項所稱兩張建築執照。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "山坡地建築管理辦法第 3、4 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070131"
+      }
+    ]
   },
   {
     "id": "98-law-51",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "非都市土地變更編定時,無須考慮下列何者?",
     "options": [
       "使用分區內各種使用地變更編定原則",
@@ -2710,7 +2930,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2720,13 +2940,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "用地編定與建築許可",
+    "explanationSummary": "變更編定本身不是建築法下建造行為的核准。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "申請使用地變更編定先查分區內能否變更、興辦事業計畫是否須核定與水保、環評等先行要件。日後申請建造、增建等仍另按建築法，選 C 不是指整個開發永久不適用建築法。",
+    "optionExplanations": [
+      "使用分區及可變更編定類別是首要條件。",
+      "目的事業主管機關核定計畫依案型可能是應具文件。",
+      "本題問編定階段，建築法建造行為的核准應在後續另查。",
+      "水保及環評若符合法定要件須辦理，不能一概排除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則（變更編定）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      }
+    ]
   },
   {
     "id": "98-law-52",

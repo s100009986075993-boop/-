@@ -3038,7 +3038,7 @@
     "id": "107-law-45",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則建築設計施工編第 141 條規定,經中央主管建築機關指定之適用地區,非供公眾使用之建築物,其層數在多少層以上者,其防空避難設備應按建築面積全部附建?",
     "options": [
       "5 層",
@@ -3058,7 +3058,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3069,13 +3069,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "指定地區非供公眾使用",
+    "explanationSummary": "指定適用地區內，非供公眾使用建築物六層以上按建築面積全部附建。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "按考試時第141條，先辨別指定適用地區，再辨別是否供公眾使用；本題非供公眾使用，六層以上按建築面積全數計。題問「多少層以上」的起算點，不是在問任一合格樓層。",
+    "optionExplanations": [
+      "五層不是全數附建的起算點。",
+      "六層即達以全建築面積計的門檻。",
+      "七層已超過門檻，但不是最早觸發。",
+      "八層也超過門檻，不能當起算層數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 5,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第141條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=141"
+      },
+      {
+        "title": "國土署第141條舊規定及解釋函彙編",
+        "url": "https://www.nlma.gov.tw/uploads/files/007510e91d9efc570983499915d579fd.pdf#page=72"
+      }
+    ]
   },
   {
     "id": "107-law-46",

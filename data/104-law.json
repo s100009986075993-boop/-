@@ -1795,7 +1795,7 @@
     "id": "104-law-27",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關防火建築物由室內經陽台再進入樓梯間的特別安全梯,自室內通往該陽台的出入口門扇,距地界大於3 m,此門扇至少應設置何種以上的防火性能?",
     "options": [
       "具有半小時以上防火時效之防火門",
@@ -1815,7 +1815,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1826,13 +1826,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內通陽臺的防火門",
+    "explanationSummary": "特別安全梯從室內通陽臺之門須一小時以上防火時效，並具半小時以上阻熱性能。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "第97條把室內到陽臺與陽臺到樓梯間分開規定。題問前一扇門，應同時檢查防火時效和阻熱性能；地界距離大於3公尺不構成此門性能的豁免。",
+    "optionExplanations": [
+      "只給半小時防火是混用後一扇門的要求。",
+      "只有一小時防火，仍欠半小時阻熱。",
+      "兩個時間要求都符合第97條。",
+      "不燃材料與符合測試的防火門並不相同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第97條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=97"
+      },
+      {
+        "title": "內政部104年特別安全梯函",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12617"
+      }
+    ]
   },
   {
     "id": "104-law-28",
@@ -1982,7 +2013,7 @@
     "id": "104-law-30",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列那些構造或設備不需具有2 小時以上的防火時效?",
     "options": [
       "防火構造建築物自頂層起算超過第四層至第十四層的各層樓地板",
@@ -2002,7 +2033,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2013,13 +2044,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火構造與設備區劃時效",
+    "explanationSummary": "高層建築燃氣設備使用單元與其他單元之區劃，該專條的最低防火時效為一小時。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "本題問哪一項不以二小時為基準。應按構件和區劃目的各自辨認：一般防火構造樓地板查層數表、地下建築管路查貫穿防火區劃、高層建築再區分防災中心和燃氣設備單元。一小時是本項專條最低值，不排除另有適用要求。",
+    "optionExplanations": [
+      "自頂層數第五至第十四層，樓地板按表為二小時。",
+      "地下建築管路與防火區劃的貫穿合成構造須維持二小時以上，不能只看孤立配件。",
+      "高層建築防災中心的區劃防火時效為二小時以上。",
+      "燃氣設備空間的題列區劃適用一小時以上，故選此項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（防火構造、地下及高層建築）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "104-law-31",
@@ -4443,7 +4501,7 @@
     "id": "104-law-66",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產",
     "question": "文化資產保存法中古蹟保存用地因古蹟之指定,致其原依法可建築之基準容積受限制部分,得等值的轉至其他地方建築使用,所稱「其他地方」,下列敘述何者錯誤?",
     "options": [
       "指同一都市土地主要計畫地區",
@@ -4463,7 +4521,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4474,13 +4532,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "古蹟容積移轉的地域",
+    "explanationSummary": "區域計畫地區的古蹟容積原則限同一直轄市或縣市內，不是跨縣市。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "考時文化資產保存法第 35 條先認定受限的基準容積可等值移轉，再限定接受地區。都市計畫主要計畫地區與區域計畫地區須分別辨認；現行法適用標的範圍已有擴充，但此題考地域限制。",
+    "optionExplanations": [
+      "同一都市主要計畫地區為一般範圍。",
+      "區域計畫地區適用同一縣市原則，選項寫不同縣市錯。",
+      "符合條件並經審議，可至同一直轄市或縣市的其他主要計畫區。",
+      "容積移轉不代表原保存用地管制可任意解除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 7,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "文化資產保存法（土地容積移轉）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170001"
+      },
+      {
+        "title": "總統府公報 100 年第 35 條修正",
+        "url": "https://www.president.gov.tw/File/Doc/c38fda16-6147-4816-b391-498d3d658949#page=13"
+      }
+    ]
   },
   {
     "id": "104-law-67",
@@ -4994,7 +5083,7 @@
     "id": "104-law-74",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產保存法",
     "question": "依據文化資產保存法,下列敘述何者錯誤?",
     "options": [
       "古蹟保存用地原依法可建築之基準容積受到限制部分,得等值移轉至其他地區建築使用,並將所有權之全部或部分贈與登記為國有、縣市或鄉鎮市有",
@@ -5014,7 +5103,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5025,19 +5114,50 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "古蹟受限容積與捐贈",
+    "explanationSummary": "104年適用舊法第35條允許受限的原基準容積等值移轉或享其他獎勵，未附一律捐贈所有權的要件。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "依104年當時的文化資產保存法，先辨認受限的是原可建築基準容積、移往其他地方須符合範圍和程序。選項把所有權贈與嫁接成法定必要條件，故錯。古蹟修復採購、修復再利用的法規調整及私產補助是當時另外規定。",
+    "optionExplanations": [
+      "等值移轉部分有依據，但不可擅自加上一律贈與所有權。",
+      "當時機關辦理相關修復或再利用採購另依中央辦法，不受政府採購法限制。",
+      "得依法全部或部分放寬指定規範；不是任意免除安全管制。",
+      "主管機關可酌予補助，不表示當然全額給付。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "文化資產保存法現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170001"
+      },
+      {
+        "title": "文化資產保存法民國100年修正版本（104年適用）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawExport/FL009589?date=20111109&type=0"
+      }
+    ]
   },
   {
     "id": "104-law-75",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國家公園",
     "question": "有關國家公園內之土地利用分區管制,下列敘述何者正確?",
     "options": [
       "一般管制區內得為纜車等機械化運輸設備之興建",
@@ -5057,7 +5177,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5068,19 +5188,50 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般管制區許可事項",
+    "explanationSummary": "一般管制區興建纜車是得申請許可的列舉事項，不是可逕施工。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "國家公園法第 14 條要分區及事項查許可；纜車等機械化運輸設備可在一般管制區走審查。史蹟、景觀與生態分區另有較嚴格限制，學術採集也須符合專門例外。",
+    "optionExplanations": [
+      "列在一般管制區得申請許可事項內。",
+      "不得把一般許可事項擴張成史蹟保存區內設置廣告的一般權利。",
+      "特別景觀區不能直接套用一般管制區的水源利用許可。",
+      "公有土地身分不是生態保護區採集標本的許可條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國家公園法",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070105&flno=14"
+      },
+      {
+        "title": "總統府國家公園法原始公報",
+        "url": "https://www.president.gov.tw/Page/294/38423"
+      }
+    ]
   },
   {
     "id": "104-law-76",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產",
     "question": "文化資產保存法中,針對維護古蹟並保全其環境,使成為古蹟保存用地或保存區,下列何者非屬主管機關所依據之相關法令?",
     "options": [
       "區域計畫法",
@@ -5100,7 +5251,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5111,19 +5262,46 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保存範圍劃定法源",
+    "explanationSummary": "古蹟保存用地及保存區的劃定並不以建築法作為題述規劃依據。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "文化資產保存法的保存分區，係運用都市計畫、區域計畫或國家公園的土地分區管制程序；建築法可另管理建築行為與安全，但不是考題所指的變更或劃定保存區的規劃法源。",
+    "optionExplanations": [
+      "區域計畫法對非都市土地保存分區有關。",
+      "國家公園法對園區內分區劃定有關。",
+      "都市計畫法提供都市保存區的程序。",
+      "建築法是建築管理規範，非題述劃定依據。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "文化資產保存法（古蹟保存範圍）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170001"
+      }
+    ]
   },
   {
     "id": "104-law-77",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產保存法",
     "question": "有關文化資產保存法內容之敘述,下列何者錯誤?",
     "options": [
       "因重大災害有辦理古蹟緊急修復之必要者,應於災後30 日內提報搶修計畫,並於災後6 個月內提出修復計畫",
@@ -5143,7 +5321,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5154,13 +5332,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "文資房屋稅與地價稅",
+    "explanationSummary": "104年適用舊法對私有歷史建築、聚落及文化景觀是得在50%內減徵，不是通通免徵。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "舊第91條把私有古蹟、遺址及其定著土地的免徵，與私有歷史建築、聚落、文化景觀的減徵分開。地方法規另定減免程序；105年全文修正後應依現行分類及條次查核，不能直接套用舊分組。",
+    "optionExplanations": [
+      "重大災害緊急修復採30日提報搶修及6個月提修復計畫。",
+      "古蹟與定著地移轉須事先通知；私有非繼承移轉有同條件優先購買。",
+      "題列刑度及金額符合104年適用的舊第94條。",
+      "舊法只允許在50%範圍內減徵，因此寫免徵錯誤。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "文化資產保存法現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170001"
+      },
+      {
+        "title": "文化資產保存法民國100年修正版本（104年適用）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawExport/FL009589?date=20111109&type=0"
+      }
+    ]
   },
   {
     "id": "104-law-78",
@@ -5209,7 +5418,7 @@
     "id": "104-law-79",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產",
     "question": "有關古蹟管理維護辦法,下列敘述何者錯誤?",
     "options": [
       "古蹟管理維護計畫除有重大事項發生應立即檢討外,每5 年應至少檢討一次",
@@ -5229,7 +5438,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5240,13 +5449,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保存計畫提報時限",
+    "explanationSummary": "古蹟指定公告後六個月內應訂管理維護計畫，不是十足一年。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "古蹟管理維護辦法把指定後提出計畫及後續定期檢討分開。初訂六個月，平時每五年至少檢討一次，有重大事項即應檢討；計畫並包含防災及定期維修。",
+    "optionExplanations": [
+      "五年為一般檢討週期，重大事件不得等待。",
+      "一年的初訂期限與六個月規定不符。",
+      "風險評估、災害預防、搶救與演練是防災實務項目。",
+      "定期維修包含相關生物危害檢測，不限清潔及表面修理。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "古蹟管理維護辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170055"
+      }
+    ]
   },
   {
     "id": "104-law-80",
