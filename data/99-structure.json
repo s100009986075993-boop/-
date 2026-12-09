@@ -719,7 +719,7 @@
     "id": "99-structure-11",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "圖中何種剛架之桿件,不會因為受到支承下陷而產生額外之應力?",
     "options": [
       "圖a",
@@ -738,7 +738,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -748,7 +748,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-11.webp",
@@ -760,7 +760,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三鉸剛架與支承沉陷",
+    "explanationSummary": "三鉸剛架可在小位移模型中藉鉸轉動容許支承位移，不生附加內力。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "圖 c 由兩個柱腳鉸及梁中鉸組成；兩個剛體可在支承沉陷時各旋轉並保持在中鉸相接。理想一階分析下，支承位移本身不造成構件額外應力，不代表原載重不會產生應力。",
+    "optionExplanations": [
+      "兩柱腳均固定，支承沉陷造成相容條件與附加彎矩。",
+      "僅釋放右柱腳轉角，整體仍有贅餘拘束。",
+      "三鉸系統為靜定，可用鉸轉動相容支承位移。",
+      "左腳固定，右側兩端鉸柱仍拘束豎向位移，並非全無附加內力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Michigan・三鉸拱結構分析",
+        "url": "https://structures1.tcaup.umich.edu/lectures/2022/Lec13/314F22_13_3H_Arches.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "99-structure-12",

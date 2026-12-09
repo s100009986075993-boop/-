@@ -67,7 +67,7 @@
     "id": "107-structure-02",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "圖示各結構物之彎矩圖中,何者錯誤?",
     "options": [
       "甲乙丙丁",
@@ -86,7 +86,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -97,7 +97,7 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/107-02.webp",
@@ -109,7 +109,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "四種錯誤彎矩圖的邊界與形狀",
+    "explanationSummary": "甲乙丙丁四圖皆不符基本平衡或邊界。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "甲右端簡支，末跨無荷載時應線性回零，不能維持正矩平台。乙右側自由端只有集中力，端點彎矩為零，水平臂應線性變化。丙有均布荷載的半段應呈拋物線。丁有集中力偶，荷載點左右的彎矩必跳變，不能連成尖而連續的折線。",
+    "optionExplanations": [
+      "四圖各包含一項足以排除的平衡或端點錯誤。",
+      "遺漏乙，自由端不能保有圖示非零彎矩。",
+      "遺漏丙，均布載重段的彎矩不是直線。",
+      "遺漏甲與丁，簡支端不能非零、集中力偶處不可連續。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW 固體力學・梁及剛架內力",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/readings/"
+      }
+    ]
   },
   {
     "id": "107-structure-03",
@@ -2116,7 +2143,7 @@
     "id": "107-structure-32",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震力學",
     "question": "耐震設計規範有關最小設計水平總橫力計算式中,結構系統地震力折減係數 Fu 值是反應圖示中那一個區段間的折減行為?",
     "options": [
       "A-B 區段",
@@ -2135,7 +2162,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2146,7 +2173,7 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/107-32.webp",
@@ -2158,7 +2185,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地震力折減係數Fu的對應區段",
+    "explanationSummary": "Fu對比完全彈性力與理想化降伏力；圖中是C到E。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "圖E對應若維持完全彈性時的力 Veu，圖C對應理想彈塑性結構的降伏力 Vy。以系統可用的非彈性變形能力，降低所需的力水準，概念為 Veu/Vy，即圖示C–E的比較。實務 Fu 依規範、週期及容許韌性求值。",
+    "optionExplanations": [
+      "A–B是最小設計力到實際起始降伏，非完全彈性需求折減。",
+      "B–C比較實際起始降伏和理想化降伏。",
+      "C–D為理想彈塑性平台，位移增加但理想力近不變。",
+      "C、E分別是理想降伏力與完全彈性力水準，符合Fu概念。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署・建築物耐震設計規範第2章",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130104-1.pdf#page=11"
+      }
+    ]
   },
   {
     "id": "107-structure-33",

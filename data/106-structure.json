@@ -1976,7 +1976,7 @@
     "id": "106-structure-30",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下圖門形構架在B 點承受一水平載重P,則下列何處有最大彎矩值?",
     "options": [
       "A 點 B C",
@@ -1995,7 +1995,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2006,7 +2006,7 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/106-30.webp",
@@ -2018,7 +2018,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不對稱支承門架的最大端彎矩",
+    "explanationSummary": "斜率撓度法所得端彎矩比，固定柱腳A最大。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "忽略軸伸長，以順時針柱弦轉角 ψ 表示水平側移，等 EI、L 下節點轉角 θB=9ψ/13、θC=3ψ/13、θD=18ψ/13。代入斜率撓度式，端彎矩的絕對值 A:B:C:D=30:21:15:0（共同因子為2EIψ/13L）。桿內無橫向分布載重，最大值必在某桿端。",
+    "optionExplanations": [
+      "A固定柱腳的彎矩絕對值30份為最大。",
+      "B梁柱剛接，但彎矩為21份。",
+      "C剛接端為15份，低於A和B。",
+      "D為鉸支承，端彎矩為零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 7,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue University・斜率撓度法剛架算例",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "106-structure-31",

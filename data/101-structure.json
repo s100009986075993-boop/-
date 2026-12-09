@@ -617,7 +617,7 @@
     "id": "101-structure-10",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震力學",
     "question": "圖示為一棟5 層樓RC 結構之標準層結構平面,則在水平地震力作用下,下列何者正確?",
     "options": [
       "此結構不會有偏心扭轉現象",
@@ -636,7 +636,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -647,7 +647,7 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/101-10.webp",
@@ -659,7 +659,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剪力牆偏心與樓板扭轉",
+    "explanationSummary": "沿Y方向看，牆集中在A側，遠側D的位移較B大是圖示意圖。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "按題目定性判讀，剛性樓板承受沿Y的水平地震作用，沿Y配置的牆主要置於A軸一側，使抗側剛度中心偏向A。樓板平移疊加扭轉後，較柔且距A側更遠的D通常比B有較大側移。對任意激振方向或質量分布不能只靠平面圖證明位移排序。",
+    "optionExplanations": [
+      "Y向剛度集中一側，有產生扭轉的可能。",
+      "再加同側牆通常使抗側剛度更偏向A，不能直接保證減少偏心。",
+      "依題圖Y向假定，遠端D比B放大位移。",
+      "題圖1與5的橫向牆接近對應，沒有足夠條件推出5一定大於1。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物耐震設計規範及解說・偏心扭轉",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "101-structure-11",
@@ -1082,7 +1109,7 @@
     "id": "101-structure-17",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下列結構中,何者為不穩定結構?",
     "options": [
       "圖示 A",
@@ -1101,7 +1128,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1112,7 +1139,7 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/101-17.webp",
@@ -1124,7 +1151,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "從鉸支承及滾支辨認機構",
+    "explanationSummary": "外反力夠多不等於穩定；D的內鉸可側移且右滾支不提供水平約束。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "圖D的柱頭是內鉸，柱腳鉸轉動時柱頭可側向移動；橫梁右滾支也容許其水平平移，故有一階機構。比較B時，B的角部是剛接，橫梁不能在柱傾斜時仍任意保持水平。",
+    "optionExplanations": [
+      "A左腳固定，單靠該支承已可限制整體剛體運動。",
+      "柱腳鉸與不同垂線上的滾支配合剛角，能限制剛體轉動。",
+      "兩腳皆為鉸，內鉸左右各自的構件及支承形成穩定幾何。",
+      "內鉸柱頭可側移且右滾支容許水平位移，屬不穩定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Michigan・三鉸拱結構分析",
+        "url": "https://structures1.tcaup.umich.edu/lectures/2022/Lec13/314F22_13_3H_Arches.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "101-structure-18",

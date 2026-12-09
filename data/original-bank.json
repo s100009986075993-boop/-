@@ -36041,5 +36041,1041 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-249",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 249,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "粒料堆置品管",
+    "question": "拌合廠同一粒料來源的出廠級配穩定，但場內由單一高落點堆成大錐，取料時下緣較粗、上方較細，料倉數次級配波動。若要切斷現場成因，何者適當？",
+    "options": [
+      "降低落料高度，分層堆置並按核准方式均勻取料",
+      "從粗粒最集中的堆腳持續進料",
+      "只增加堆高，以減少取料次數",
+      "以出廠報告取代所有料倉級配查驗"
+    ],
+    "answer": 0,
+    "solution": "單一高落點會增加粒料滾落與分離，較粗顆粒易聚於堆腳，導致進倉混合料級配時粗時細。降低落料高差、以較小分堆或分層堆置並均衡取料，可控制物理離析。仍應按計畫在適當位置查驗級配，確認改善。",
+    "explanation": "單一高落點會增加粒料滾落與分離，較粗顆粒易聚於堆腳，導致進倉混合料級配時粗時細。降低落料高差、以較小分堆或分層堆置並均衡取料，可控制物理離析。仍應按計畫在適當位置查驗級配，確認改善。",
+    "optionExplanations": [
+      "正確：同時降低落料離析與局部偏取",
+      "會持續加重進料過粗",
+      "較高落差可能提高離析風險",
+      "來源合格不保證場內進倉均勻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA — Achieving A High Level of Smoothness: Aggregate Stockpiling",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/05068/003.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-250",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 250,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋪面試驗",
+    "question": "步道完成後依體積鋪砂法估平均宏觀紋理深度。題設乾燥表面上 24.0 cm³ 的標準粒料恰填滿一直徑 200 mm 的正圓形斑塊。平均紋理深度約為多少？",
+    "options": [
+      "0.19 mm",
+      "0.76 mm",
+      "1.20 mm",
+      "7.64 mm"
+    ],
+    "answer": 1,
+    "solution": "本法以已知粒料體積除以覆蓋面積估得平均紋理深度。24.0 cm³＝24,000 mm³，斑塊半徑是 100 mm，面積 π×100²≈31,416 mm²。所得約 0.764 mm；這是宏觀紋理深度，不是單獨即可確定的濕摩擦係數。",
+    "explanation": "本法以已知粒料體積除以覆蓋面積估得平均紋理深度。24.0 cm³＝24,000 mm³，斑塊半徑是 100 mm，面積 π×100²≈31,416 mm²。所得約 0.764 mm；這是宏觀紋理深度，不是單獨即可確定的濕摩擦係數。",
+    "optionExplanations": [
+      "誤把 200 mm 的直徑當成半徑",
+      "正確：半徑換算、體積單位及圓面積皆正確",
+      "不符合已知體積與圓面積相除的結果",
+      "把深度小數點錯移一位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA InfoTechnology — Pavement Sand Patch Test",
+        "url": "https://infotechnology.fhwa.dot.gov/sand-patch-test/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-251",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 251,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外牆排水",
+    "question": "斜屋頂接到一面持續往下延伸的外牆，沿坡已有階梯泛水，但下端止於牆旁，與簷溝未形成導流。雨天水在下端被集中引到牆面。何者可直接修正這條水路？",
+    "options": [
+      "只加厚下方牆面的裝飾塗料",
+      "用密封膠封住所有泛水下緣",
+      "在泛水末端依核准細部設外撥導水片，接入適當排水路徑",
+      "改變屋面顏色以降低熱吸收"
+    ],
+    "answer": 2,
+    "solution": "階梯泛水可沿坡處理屋牆交界，卻也會把沿線屋面水集中送到末端。外撥導水片應在交界最低端把集中流轉離外牆並導向簷溝等核准排水路徑，同時與原泛水及牆面排水層的搭接保持連續。",
+    "explanation": "階梯泛水可沿坡處理屋牆交界，卻也會把沿線屋面水集中送到末端。外撥導水片應在交界最低端把集中流轉離外牆並導向簷溝等核准排水路徑，同時與原泛水及牆面排水層的搭接保持連續。",
+    "optionExplanations": [
+      "未消除牆面受集中流水沖刷",
+      "封死下緣可能阻斷既有排水",
+      "正確：直接在問題發生的匯流出口改變水路",
+      "顏色不能改善排水幾何"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Building Science Corporation — Common Flashing Details",
+        "url": "https://buildingscience.com/documents/information-sheets/common-flashing-details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-252",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 252,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構現場接合",
+    "question": "鋼構現地試裝有多個螺栓孔錯位，超出核准孔位與施工允差；現場提出用火焰擴成長孔來穿栓，但設計未同意長孔。下一步哪項適當？",
+    "options": [
+      "先穿小一號螺栓，因兩板仍有接觸",
+      "先火焰擴孔，驗收只看螺帽是否蓋住",
+      "用重擊強迫螺栓穿孔，待鎖緊再看",
+      "記錄偏差並停止該接點修改，交設計檢核核准處置後再作業"
+    ],
+    "answer": 3,
+    "solution": "孔型及尺寸是接頭設計的一部分，會影響淨截面、邊距、孔壁受力或抗滑移條件。在超出核准允差時，不能以是否裝得進螺栓當驗收標準，應先量測並提報；是否允許核准擴孔、重製或其他修正，須依設計及規格判定。",
+    "explanation": "孔型及尺寸是接頭設計的一部分，會影響淨截面、邊距、孔壁受力或抗滑移條件。在超出核准允差時，不能以是否裝得進螺栓當驗收標準，應先量測並提報；是否允許核准擴孔、重製或其他修正，須依設計及規格判定。",
+    "optionExplanations": [
+      "更換螺栓直徑會改變接頭性能",
+      "遮住孔不能復原孔型與有效邊距",
+      "強迫穿栓可損傷螺紋，且不消除錯位",
+      "正確：保留設計者對孔型、邊距與性能的受控判斷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC — General Fabrication: Correction of Fabrication Errors",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/2-general-fabrication/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-253",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 253,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土澆置",
+    "question": "原計畫一次連續澆置一段混凝土牆，但供料中斷；復供前，先澆層已經硬化到後澆材料無法與它攪合。中斷發生在設計未列施工縫的位置，澆置面暫未被覆蓋。何者適當？",
+    "options": [
+      "如實記錄位置、時間及界面狀態，依核准處置查核界面後續工法",
+      "直接連續續澆，成品一律算單次整體澆築",
+      "在表面灑水即可視為恢復凝結前狀態",
+      "把該界面正式改成伸縮縫而不需設計審查"
+    ],
+    "answer": 0,
+    "solution": "供料中斷且先澆層已無法與下一層混合，應以意外冷縫的情況處理。應讓設計或監造按位置及性能需求判定，檢核是否影響受力、止水和耐久，再依認可方式處置；冷縫不是原設計預定的施工縫，也不等於伸縮縫。",
+    "explanation": "供料中斷且先澆層已無法與下一層混合，應以意外冷縫的情況處理。應讓設計或監造按位置及性能需求判定，檢核是否影響受力、止水和耐久，再依認可方式處置；冷縫不是原設計預定的施工縫，也不等於伸縮縫。",
+    "optionExplanations": [
+      "正確：保留關鍵資訊，且不自行推定界面性能",
+      "續澆不能抹除已硬化界面",
+      "灑水不能讓混凝土回到可整體塑性結合的狀態",
+      "伸縮縫具有專門的位移及傳力設計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI — Difference Between Construction and Cold Joints",
+        "url": "https://www.concrete.org/frequentlyaskedquestions.aspx?faqid=864"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-254",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 254,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "瀝青滾壓",
+    "question": "某瀝青試鋪段在實測的中間溫度帶，鋼輪運行時鋪面側向隆起，離開該溫度帶後現象減弱。未見底層車轍，初步符合混合料容易推擠的嫩性溫區。現場宜採何種判斷？",
+    "options": [
+      "在同一容易推擠的溫區無限制增加鋼輪通過次數",
+      "依試鋪確認工作溫區、調整核准滾壓順序並重新核對密度與平整度",
+      "把所有混合料的嫩性溫區定成同一固定溫度帶",
+      "只要改在完全冷卻後滾壓，就必定達到密度"
+    ],
+    "answer": 1,
+    "solution": "混合料可能在特定溫度帶對鋼輪施壓較不穩定，反覆滾壓反會推擠變形。應把溫度及變形的位置與滾壓記錄對照，透過試鋪修訂機具或順序、避開不宜工作區間，再以實測密度和平整度驗證，而非直接照搬其他混合料的溫度。",
+    "explanation": "混合料可能在特定溫度帶對鋼輪施壓較不穩定，反覆滾壓反會推擠變形。應把溫度及變形的位置與滾壓記錄對照，透過試鋪修訂機具或順序、避開不宜工作區間，再以實測密度和平整度驗證，而非直接照搬其他混合料的溫度。",
+    "optionExplanations": [
+      "增加不合適的滾壓可能擴大表面推擠",
+      "正確：把觀測、調整與成品查驗連接起來",
+      "混合料的嫩性區間不必相同",
+      "完全冷卻後常已失去有效壓密機會"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA — Enhanced Durability of Asphalt Pavements Through Increased In-place Density, Phase 3",
+        "url": "https://www.fhwa.dot.gov/pavement/asphalt/pubs/hif20003.pdf#page=111"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-255",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 255,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "灌漿材料試驗",
+    "question": "預鑄座漿試配依核准方案分別做流錐試驗與硬化抗壓試驗。某批流錐流出時間高於規定上限，但硬化抗壓強度足夠。工班欲只用抗壓報告放行。何者合理？",
+    "options": [
+      "抗壓足夠證明流錐秒數必定合格",
+      "秒數越長必然越易填到狹窄空隙",
+      "兩者檢核不同性能，應依核准方案處理不合格流動性",
+      "流錐直接測的是結構硬化後的彈性模數"
+    ],
+    "answer": 2,
+    "solution": "流錐量測新拌灌漿材料流出的時間，用以評估施工時的流動性；硬化抗壓強度核對的是材料成形後承壓性能。灌漿須能先填滿設計空間，高強度不能補救未灌滿或拌合性能不符，應依專案程序查因、複查或處置。",
+    "explanation": "流錐量測新拌灌漿材料流出的時間，用以評估施工時的流動性；硬化抗壓強度核對的是材料成形後承壓性能。灌漿須能先填滿設計空間，高強度不能補救未灌滿或拌合性能不符，應依專案程序查因、複查或處置。",
+    "optionExplanations": [
+      "試驗結果不是可互相替代的指標",
+      "在同一試驗程序下，較長流出時間通常不是較易流動",
+      "正確：正確區分施工性和硬化性能",
+      "秒數不代表材料硬化後的彈性模數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA — Sample Construction Specifications: Grout Fluidity",
+        "url": "https://www.fhwa.dot.gov/bridge/prefab/if09010/appc1.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-256",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 256,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "機電系統查驗",
+    "question": "機電驗收要量測風管漏風，依核准試驗程序先封閉所有風口，再以校準風機維持指定壓差。過程中目視一處臨時風口封膜被壓開。對這一筆流量數據，何者正確？",
+    "options": [
+      "直接當作永久風管接縫的確切漏量",
+      "直接把讀值減半後列入報告",
+      "指定壓差穩定便可忽略臨時開口",
+      "先修正臨時封閉並重新測試，不把非預期開口流量當系統漏風"
+    ],
+    "answer": 3,
+    "solution": "定壓測試以補充流量推估被測風管邊界的漏風，前提是預定封閉的送回風口在測試期間維持封閉。若臨時封膜破開，儀器補入的流量包含由該開口流出的部分，不能單獨歸因於風管本體。須修復測試邊界後重測。",
+    "explanation": "定壓測試以補充流量推估被測風管邊界的漏風，前提是預定封閉的送回風口在測試期間維持封閉。若臨時封膜破開，儀器補入的流量包含由該開口流出的部分，不能單獨歸因於風管本體。須修復測試邊界後重測。",
+    "optionExplanations": [
+      "流量已混入臨時封膜開口",
+      "沒有現場依據可用簡單減半分離",
+      "穩定壓差不代表其中各漏點符合設定",
+      "正確：重新建立核准的邊界後才能比較驗收限值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE — Multifamily Ventilation Retrofit Strategies, Duct Leakage Testing",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/multifamily_vent_retrofit.pdf#page=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-257",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 257,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木構防潮施工",
+    "question": "交叉層積木樓板遭短暫積水，排水後板面已看似乾燥，但核准含水管控計畫指定在板縫與端面等較深受潮處額外抽測。下一道工序會加蓋低透濕層。何者合理？",
+    "options": [
+      "按計畫量測高風險部位，符合封閉條件後再覆蓋",
+      "只量板面中央一次，有一點達標就封閉",
+      "用熱風把表面短暫吹乾，不需再取讀值",
+      "立即封閉，利用封閉層使板縫更快乾"
+    ],
+    "answer": 0,
+    "solution": "木板在板縫及端面可能吸水較深，完工時若以低透濕層封住，受潮部位的乾燥會更困難。不能把表面變乾當成整個板縫都乾，應依核准含水率方法及點位量測，紀錄並確認達到覆蓋條件後施工。",
+    "explanation": "木板在板縫及端面可能吸水較深，完工時若以低透濕層封住，受潮部位的乾燥會更困難。不能把表面變乾當成整個板縫都乾，應依核准含水率方法及點位量測，紀錄並確認達到覆蓋條件後施工。",
+    "optionExplanations": [
+      "正確：保留對深部濕點的查驗證據",
+      "中央讀值不能代表積水區和端面",
+      "短時間表面乾燥不能證明內部水分已排除",
+      "低透濕層反可能妨礙剩餘水分逸散"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks — Control Layer Continuity for Mass Timber Building Enclosure Design",
+        "url": "https://www.woodworks.org/resources/control-layer-continuity-for-mass-timber-building-enclosure-design/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-258",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 258,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "瀝青熱均勻性",
+    "question": "紅外溫度軌跡反覆顯示瀝青面層在每車交替時有局部冷斑；同處的核准密度抽查亦較低，車道中段通常正常。現有資料未證明粒料級配異常。最有針對性的下一步為何？",
+    "options": [
+      "先把全車道換成較粗粒料",
+      "查運送、卸料及進料換車造成的熱離析，對照冷斑密度查驗修正成效",
+      "用整條路的平均溫度直接覆蓋冷斑紀錄",
+      "認定每一冷斑都代表下層路床失穩"
+    ],
+    "answer": 1,
+    "solution": "局部低溫和換車時間反覆對應，較符合混合料在運輸或換車供料時的溫度不均。冷區可能在有效滾壓前就失去可壓密性；應實查車廂、卸料及攤鋪供料等作業，再把溫圖與密度抽查配對驗證，不能僅用全線平均掩蓋。",
+    "explanation": "局部低溫和換車時間反覆對應，較符合混合料在運輸或換車供料時的溫度不均。冷區可能在有效滾壓前就失去可壓密性；應實查車廂、卸料及攤鋪供料等作業，再把溫圖與密度抽查配對驗證，不能僅用全線平均掩蓋。",
+    "optionExplanations": [
+      "粒料級配和溫度不均是可分開查驗的問題",
+      "正確：時間與空間的對應均納入調查及驗證",
+      "平均溫度無法呈現局部缺陷",
+      "路床不應被認定為唯一成因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Airfield Asphalt Pavement Technology Program — Asphalt Paving Handbook §10.4 Thermal Segregation",
+        "url": "https://handbook.asphaltpavement.org/section/10-4-thermal-segregation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-259",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 259,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "機電保溫施工",
+    "question": "冷送風風管設外包防潮保溫，風管本體測漏合格。啟用後，高濕吊頂內只有一小段保溫外箔被吊架切斷的位置反覆濕潤，無其他漏水來源。最有針對性的處置為何？",
+    "options": [
+      "以已通過本體漏風試驗為由，不需處置",
+      "只在內部降低風量來減少氣流",
+      "查保溫斷點與防潮外層，按核准細部恢復連續後觀察",
+      "用吸水布包在外面作永久處理"
+    ],
+    "answer": 2,
+    "solution": "冷送風風管的絕熱及其外側防潮層需保持連續。保溫不足可使外表面局部低於周圍露點，外層不連續也可能讓高濕空氣接觸較冷處形成凝結。風管測漏與保溫查驗屬不同項目，應復核破口及吊架細部並修正。",
+    "explanation": "冷送風風管的絕熱及其外側防潮層需保持連續。保溫不足可使外表面局部低於周圍露點，外層不連續也可能讓高濕空氣接觸較冷處形成凝結。風管測漏與保溫查驗屬不同項目，應復核破口及吊架細部並修正。",
+    "optionExplanations": [
+      "風管本體氣密不代表保溫外層完整",
+      "風量調整不能恢復已切斷的防潮層",
+      "正確：同時處理局部保溫與水氣接觸的可成立路徑",
+      "吸水布沒有改善凝結成因，且會保留水分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE Building Science Education — HVAC Sealed and Insulated Metal Ducts",
+        "url": "https://bsesc.energy.gov/energy-basics/hvac-sealed-and-insulated-metal-ducts"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-260",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 260,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木接合五金",
+    "question": "木次梁以經核准的金屬掛件與主梁相接。送審表指定連接用結構螺釘，現場已將同孔徑但未經認可的石膏板螺絲填足同樣孔數。未封板前應如何查驗？",
+    "options": [
+      "孔數及外徑均相同，可直接判定合格",
+      "只要再多打幾顆同款螺絲即可",
+      "從外觀挑顏色相近的螺絲，無須核銷",
+      "核對核准的緊固件與安裝程序，請設計／供應商確認更換及既有孔處置"
+    ],
+    "answer": 3,
+    "solution": "掛件的設計性能取決於核准的螺釘型式、長度、材質、剪力與錨入條件，不是由孔數或表面直徑單獨決定。若已裝錯，還需檢查重作是否影響原孔及木材完整性，應依核准處置確認，而非直接替換後遮蔽。",
+    "explanation": "掛件的設計性能取決於核准的螺釘型式、長度、材質、剪力與錨入條件，不是由孔數或表面直徑單獨決定。若已裝錯，還需檢查重作是否影響原孔及木材完整性，應依核准處置確認，而非直接替換後遮蔽。",
+    "optionExplanations": [
+      "同孔數無法證明載重與錨入性能等效",
+      "增加非認可緊固件仍不能證明等效",
+      "外觀顏色與核准規格不相干",
+      "正確：同時處理原替代問題和重作可能造成的木材狀況"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Simpson Strong-Tie — General Notes for Wood Construction Connectors",
+        "url": "https://www.strongtie.com/products/connectors/wood-construction-connectors/technical-notes/general-notes"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-261",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 261,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土驗收取樣",
+    "question": "某批預拌混凝土依核准的代表性複合取樣程序驗收。在攪拌車正常卸料且流量平穩時，施工者想以溜槽最先湧出的單一小份樣品製作整車驗收試體。何者適當？",
+    "options": [
+      "依程序避開頭尾，從中段取多部分並組成代表性試樣",
+      "只取最先湧出的部分，因最接近出廠配比",
+      "等快卸完才單獨撿取尾料，視為全車比例",
+      "混入前一車的材料，讓取樣更平均"
+    ],
+    "answer": 0,
+    "solution": "驗收試體要代表同一批卸出的混凝土。頭尾可能有局部組成或卸出狀態的偏差，題設複合程序應在中段採多部分並混合成試樣，保留批次及取樣位置等紀錄。跨車混樣則改變受驗批次，無法定位或判讀該車。",
+    "explanation": "驗收試體要代表同一批卸出的混凝土。頭尾可能有局部組成或卸出狀態的偏差，題設複合程序應在中段採多部分並混合成試樣，保留批次及取樣位置等紀錄。跨車混樣則改變受驗批次，無法定位或判讀該車。",
+    "optionExplanations": [
+      "正確：以中段複合樣代表該批次",
+      "單一頭料不能代表整車",
+      "尾料仍是單一且非指定取樣區",
+      "跨批混合會使受驗對象失真"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NRMCA Concrete in Practice 41 — Acceptance Testing of Concrete",
+        "url": "https://www.nrmca.org/wp-content/uploads/2021/01/41pr.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-262",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 262,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "透水鋪面料層",
+    "question": "工地一區透水鋪面的開級配碎石蓄水層已完成並乾燥，面積 80 m²、厚 0.25 m。題給可用孔隙率為層體積的 36%，暫不計下滲、初始積水或其它層。理論上可儲多少水？",
+    "options": [
+      "5.12 m³",
+      "7.20 m³",
+      "12.80 m³",
+      "20.00 m³"
+    ],
+    "answer": 1,
+    "solution": "蓄水容積只計入可用孔隙，不把碎石顆粒占據的體積當成可充水空間。碎石層總外形體積等於 80×0.25＝20.0 m³；乘可用孔隙率 0.36 得 7.20 m³。實際驗收還需考量污染細料、標高及排水條件，但題設已排除。",
+    "explanation": "蓄水容積只計入可用孔隙，不把碎石顆粒占據的體積當成可充水空間。碎石層總外形體積等於 80×0.25＝20.0 m³；乘可用孔隙率 0.36 得 7.20 m³。實際驗收還需考量污染細料、標高及排水條件，但題設已排除。",
+    "optionExplanations": [
+      "5.12 m³ 只相當於外形體積的 25.6%，不是題給的比例",
+      "正確：20.0 m³ 的 36% 等於 7.20 m³",
+      "這是扣除孔隙後的碎石固體占據體積",
+      "這是整層外形體積，不都是儲水空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA — Green Streets Handbook, Permeable Pavements",
+        "url": "https://www.epa.gov/sites/default/files/2021-04/documents/green_streets_design_manual_feb_2021_web_res_small_508.pdf#page=110"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-263",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 263,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "修繕工法評估",
+    "question": "地下室既有牆有季節性反覆張合的滲水裂縫。初步評估未發現須補強的證據，專案這次目標為止漏；有人建議直接套用以恢復連結為目的的剛性環氧注入工法，不查裂縫是否活躍與濕潤。何者合理？",
+    "options": [
+      "有水即可用同一種一般硬質環氧",
+      "裂縫只要不寬就不需查水源與變動",
+      "先確認原因、位移及含水狀態，依止漏目標選經核准的相容修繕系統",
+      "止漏驗收合格即可自動證明補強容量達標"
+    ],
+    "answer": 2,
+    "solution": "裂縫修繕先釐清目標與裂縫狀態。止漏需要處理水路與水壓，且系統應能面對題設的開合及含水環境；不應把用於恢復力傳遞的剛性注入當成通用止漏處方。即使成功止漏，結構性能仍是不同的查核項目。",
+    "explanation": "裂縫修繕先釐清目標與裂縫狀態。止漏需要處理水路與水壓，且系統應能面對題設的開合及含水環境；不應把用於恢復力傳遞的剛性注入當成通用止漏處方。即使成功止漏，結構性能仍是不同的查核項目。",
+    "optionExplanations": [
+      "任一硬質環氧不必在有水與變動時均適用",
+      "寬度只能描述某時刻的形狀",
+      "正確：先辨識需求與材料限制，再決定修繕方式",
+      "止漏與恢復結構容量須分開評估"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI PRC-546.3-23 — Materials Selection for Concrete Repair",
+        "url": "https://www.concrete.org/store/productdetail.aspx?Format=PROTECTED_PDF&ItemID=546323&Language=English&Units=US_AND_METRIC"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-264",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 264,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪防潮與土壤氣體",
+    "question": "新建屋按圖設土壤氣體被動排放，碎石集氣層與出屋面通氣管已成形，澆置前看到地坪下密封膜被幾支預埋套管割裂、未按圖封邊。工班主張只要排氣管裝好就不用補膜。何者適當？",
+    "options": [
+      "排氣管一定能捕捉所有氣體，不必修膜",
+      "改在膜上多穿幾孔，方便氣體直接進室內",
+      "靠完工後關上所有門窗取代膜的功能",
+      "依核准細部封妥套管周圍的破口，並保留集氣排放構造"
+    ],
+    "answer": 3,
+    "solution": "碎石層及排放管提供土壤氣體的收集、導排路徑，連續膜及其接縫和穿透封邊則限制氣體由其他途徑進入室內。兩者功能互補，排放管存在也不能推定穿孔不會漏氣。澆置前修復可確認施工連續性，完工成效仍應依計畫查驗。",
+    "explanation": "碎石層及排放管提供土壤氣體的收集、導排路徑，連續膜及其接縫和穿透封邊則限制氣體由其他途徑進入室內。兩者功能互補，排放管存在也不能推定穿孔不會漏氣。澆置前修復可確認施工連續性，完工成效仍應依計畫查驗。",
+    "optionExplanations": [
+      "導排不等於隔絕全部潛在旁通",
+      "室內進氣正好違反這套構造目的",
+      "關門窗不會補上土壤氣體的入口",
+      "正確：維持氣體控制層和既定導排兩種功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA — Radon-Resistant Construction Basics and Techniques",
+        "url": "https://www.epa.gov/radon/radon-resistant-construction-basics-and-techniques"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-239",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 239,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "靜力與水壓",
+    "question": "直立觀測窗寬 2.0 m，上緣位於靜水自由液面下 1.0 m，下緣位於 4.0 m，另一側大氣壓相同。水單位重取 10 kN/m³；淨靜水合力大小及作用深度為何？",
+    "options": [
+      "150 kN，水面下 2.80 m",
+      "150 kN，水面下 2.50 m",
+      "90 kN，水面下 3.00 m",
+      "240 kN，水面下 2.50 m"
+    ],
+    "answer": 0,
+    "solution": "以深度 z 為座標，窗上的水平線載重為 20z kN/m；積分得 20×(4²−1²)÷2＝150 kN。對自由液面取矩得 20×(4³−1³)÷3＝420 kN·m，因此作用深度為 2.80 m。亦可由均布分量與隨深度增加的三角分量分別取矩。",
+    "explanation": "以深度 z 為座標，窗上的水平線載重為 20z kN/m；積分得 20×(4²−1²)÷2＝150 kN。對自由液面取矩得 20×(4³−1³)÷3＝420 kN·m，因此作用深度為 2.80 m。亦可由均布分量與隨深度增加的三角分量分別取矩。",
+    "optionExplanations": [
+      "正確：合力及其一階力矩均吻合",
+      "2.50 m 是窗幾何中心，水壓並不均勻",
+      "90 kN 漏算上緣已有的均布分量",
+      "240 kN 把下緣最大水壓套到全窗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Statics §7.9 Fluid Statics",
+        "url": "https://engineeringstatics.org/Chapter_07-fluid-statics.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-240",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 240,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "淺基礎",
+    "question": "剛性基腳底面沿偏心方向長 3.0 m、橫向寬 2.0 m。垂直合力 400 kN 偏向右側 0.90 m。假設受壓接觸區壓力線性、地基不傳拉力，右緣最大壓力約為何？",
+    "options": [
+      "111 kPa",
+      "222 kPa",
+      "187 kPa",
+      "333 kPa"
+    ],
+    "answer": 1,
+    "solution": "偏心距 0.90 m 大於中核界線 3.0÷6＝0.50 m，故不能沿全底面套用線性壓力式。合力距右緣 1.50−0.90＝0.60 m，亦是三角壓力分布形心距高壓邊的距離，因此接觸長 1.80 m。由 400＝½×1.80×2.0×qmax 解得約 222 kPa。",
+    "explanation": "偏心距 0.90 m 大於中核界線 3.0÷6＝0.50 m，故不能沿全底面套用線性壓力式。合力距右緣 1.50−0.90＝0.60 m，亦是三角壓力分布形心距高壓邊的距離，因此接觸長 1.80 m。由 400＝½×1.80×2.0×qmax 解得約 222 kPa。",
+    "optionExplanations": [
+      "111 kPa 是受壓區平均值而非峰值",
+      "正確：滿足垂直力與偏心矩平衡",
+      "約 187 kPa 是錯用全接觸式的結果，其另一邊出現拉力",
+      "333 kPa 等於錯用 1.20 m 的接觸長度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA — Eccentricity and bearing stress distribution",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/bridge/14094/004.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-241",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 241,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構接頭",
+    "question": "兩排螺栓連接拉桿與一片節點板。試驗中螺栓未剪斷，但螺栓群連同一整塊板材被拉出，裂線在兩側順拉力方向延伸、末端有一道橫向連接裂線。失效型態為何？",
+    "options": [
+      "單一截面淨斷裂",
+      "螺栓孔壁局部承壓變形",
+      "塊狀剪斷",
+      "拉桿整體屈曲"
+    ],
+    "answer": 2,
+    "solution": "判讀重點是板材整塊拔出，破壞路徑包含順力方向的剪切段，以及連接兩側的橫向受拉段。這組剪力與拉力的共同破壞稱為塊狀剪斷；它是連接板材的極限狀態，不等同於螺栓桿剪斷或整截面的單一直線斷裂。",
+    "explanation": "判讀重點是板材整塊拔出，破壞路徑包含順力方向的剪切段，以及連接兩側的橫向受拉段。這組剪力與拉力的共同破壞稱為塊狀剪斷；它是連接板材的極限狀態，不等同於螺栓桿剪斷或整截面的單一直線斷裂。",
+    "optionExplanations": [
+      "單一橫向淨斷裂缺少兩側剪切路徑",
+      "承壓變形以孔壁擠壓及伸長為主",
+      "正確：與兩側剪切加末端受拉的完整退出路徑吻合",
+      "屈曲是以受壓失穩為主的現象"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC — Gusset Plate Design Utilizing Block-Shear Concepts",
+        "url": "https://www.aisc.org/globalassets/aisc/research-library/gusset-plate-design-utilizing-block-shear-concepts.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-242",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 242,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "構件平衡與摩擦",
+    "question": "一剛體底寬 0.80 m、重 12 kN，重心投影在底面中央。置於水平面，靜摩擦係數 0.50。高度 1.20 m 處緩慢增加水平向右推力。忽略變形，何者最先達到臨界？",
+    "options": [
+      "6.0 kN 開始滑動",
+      "6.0 kN 開始傾倒",
+      "4.0 kN 開始滑動",
+      "4.0 kN 開始傾倒"
+    ],
+    "answer": 3,
+    "solution": "若先滑動，正向力等於重量，靜摩擦上限為 0.50×12＝6.0 kN。若先傾倒，正向力移至右底角，取右角矩平衡得 P×1.20＝12×0.40，故 P＝4.0 kN。該時摩擦需求 4.0 kN 尚未超過 6.0 kN，證明先達傾倒臨界。",
+    "explanation": "若先滑動，正向力等於重量，靜摩擦上限為 0.50×12＝6.0 kN。若先傾倒，正向力移至右底角，取右角矩平衡得 P×1.20＝12×0.40，故 P＝4.0 kN。該時摩擦需求 4.0 kN 尚未超過 6.0 kN，證明先達傾倒臨界。",
+    "optionExplanations": [
+      "6.0 kN 是假設未傾倒的滑動門檻，但並非先到",
+      "傾倒門檻應對底角取矩，不是摩擦上限",
+      "4.0 kN 小於靜摩擦上限",
+      "正確：較小且與反力條件一致的門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Statics — Slipping vs. Tipping",
+        "url": "https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-243",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 243,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料與溫度",
+    "question": "兩根初始無應力的等長直桿並列，以剛性端板相連。端板只可沿桿軸方向平移且無外加軸力，兩桿 EA 相同；A、B 線膨脹係數分別為 20、10 μm/(m·K)，一起升溫 40 K。兩桿共同伸長應變與內力方向為何？",
+    "options": [
+      "600 με；A 壓、B 拉",
+      "600 με；A 拉、B 壓",
+      "800 με；兩桿皆無應力",
+      "0 με；兩桿皆受壓"
+    ],
+    "answer": 0,
+    "solution": "自由熱應變分別為 800 與 400 με。剛性端板使實際軸向應變相同，無外力則要求兩根桿的軸力相加為零。因兩桿 EA 相同，共同應變是 600 με；A 比自由狀態少伸長而受壓，B 比自由狀態多伸長而受拉。",
+    "explanation": "自由熱應變分別為 800 與 400 με。剛性端板使實際軸向應變相同，無外力則要求兩根桿的軸力相加為零。因兩桿 EA 相同，共同應變是 600 με；A 比自由狀態少伸長而受壓，B 比自由狀態多伸長而受拉。",
+    "optionExplanations": [
+      "正確：同時符合應變相容及互相平衡",
+      "把相對自由伸長的受力符號反過來",
+      "若皆為 800 με，B 有額外伸長而受拉",
+      "自由平移端板無外加軸力，不能使兩桿都受壓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare — Thermal expansion and mechanical response",
+        "url": "https://ocw.mit.edu/courses/3-012-fundamentals-of-materials-science-fall-2005/resources/lec07t_note/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-244",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 244,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "溫度作用",
+    "question": "無伸縮縫的短跨連通橋，其梁與端部構造做成整體，設計另以能側彎的樁支承橋端。溫度均勻升高時，應如何看待傳力和變形？",
+    "options": [
+      "無伸縮縫表示不需要檢核溫度",
+      "橋端位移可由樁及橋端系統的變形容納，仍須檢核循環位移內力",
+      "所有溫度變形必定由橋面板開裂承擔",
+      "樁只受純軸力，不可能彎曲"
+    ],
+    "answer": 1,
+    "solution": "把伸縮縫取消，只是改變溫度變形的容納方式，並未取消構件的自由伸縮需求。橋端連接傳遞溫度作用，整體橋端與樁可相容地變形；仍須依幾何與地基條件檢核樁側彎、橋端內力及循環需求，不能視為與熱效應無關。",
+    "explanation": "把伸縮縫取消，只是改變溫度變形的容納方式，並未取消構件的自由伸縮需求。橋端連接傳遞溫度作用，整體橋端與樁可相容地變形；仍須依幾何與地基條件檢核樁側彎、橋端內力及循環需求，不能視為與熱效應無關。",
+    "optionExplanations": [
+      "保留整體連接不會消除熱應變",
+      "正確：符合整體橋端透過次結構變形容納伸縮的概念",
+      "開裂不是刻意提供、也非必然的位移機制",
+      "樁頭水平位移會使有側向約束的樁彎曲"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA — Connection Details for PBES: Substructure Connections",
+        "url": "https://www.fhwa.dot.gov/bridge/prefab/if09010/03a.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-245",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 245,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土材料",
+    "question": "有兩道無傳力桿的鋸切混凝土鋪面接縫，骨材與斷面相同，裂縫面起伏也近似。冷卻後甲的裂縫比乙張開明顯。若僅比較粗骨材互鎖的跨縫剪力傳遞，何者合理？",
+    "options": [
+      "甲通常較有效，因裂縫空間較大",
+      "兩者通常相同，因混凝土強度相同",
+      "甲通常較弱，因相對粗糙面接觸變少",
+      "甲與乙均完全不能傳力"
+    ],
+    "answer": 2,
+    "solution": "鋸縫下自然形成的裂面可因骨材及凹凸形狀互相咬合而傳遞剪力。其他條件相同時，裂縫張開會使兩側接觸與咬合削弱，所以甲的互鎖通常較弱。題目不含傳力桿，且未指裂面完全脫離，不能把減弱推論成必然歸零。",
+    "explanation": "鋸縫下自然形成的裂面可因骨材及凹凸形狀互相咬合而傳遞剪力。其他條件相同時，裂縫張開會使兩側接觸與咬合削弱，所以甲的互鎖通常較弱。題目不含傳力桿，且未指裂面完全脫離，不能把減弱推論成必然歸零。",
+    "optionExplanations": [
+      "開口增大一般不是增加機械咬合",
+      "相同混凝土強度不能抵銷開口差異",
+      "正確：由不規則裂面的接觸機制推得",
+      "裂縫存在不代表互鎖必然完全消失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA Technical Advisory: Concrete Pavement Joints",
+        "url": "https://www.fhwa.dot.gov/pavement/ta504030.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-246",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 246,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木構材料",
+    "question": "實驗室從同一塊無節實木切取同尺寸小試體，試體軸分別平行木纖維、沿年輪徑向、沿年輪切向，含水率相同。做小應變軸向彈性試驗，如何設定材料模型？",
+    "options": [
+      "三方向必須取相同彈性模數，才符合同材質",
+      "只要密度相同，徑向與切向必定一樣",
+      "沿年輪切向與徑向都應直接視為沿木紋方向",
+      "採正交異向性，三個主方向可有不同彈性模數"
+    ],
+    "answer": 3,
+    "solution": "木材由有方向性的細胞及年輪構成。縱向與纖維長向一致，徑向由髓心朝外，弦向與年輪相切，三者材料常數可以不同。同一木塊或相同含水率只減少個體差異，不能取消方向性；建模時宜依量測或資料選方向相符的常數。",
+    "explanation": "木材由有方向性的細胞及年輪構成。縱向與纖維長向一致，徑向由髓心朝外，弦向與年輪相切，三者材料常數可以不同。同一木塊或相同含水率只減少個體差異，不能取消方向性；建模時宜依量測或資料選方向相符的常數。",
+    "optionExplanations": [
+      "材料相同不等於各方向力學性質相同",
+      "密度一致仍有年輪徑向與切向差異",
+      "徑向與切向皆橫於木紋",
+      "正確：對應木材主要材料軸之正交異向模型"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory — Directional Properties of Wood",
+        "url": "https://www.fpl.fs.usda.gov/documnts/misc/em7700_8--entire-publication.pdf#page=77"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-247",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 247,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "截面性質",
+    "question": "理想矩形截面寬 200 mm、高 300 mm。沿整段構件軸向有一個直徑 120 mm 的圓孔，圓孔中心與矩形形心重合。此空心截面對通過形心且平行於 200 mm 寬邊的面積慣性矩約為何？",
+    "options": [
+      "4.40×10⁸ mm⁴",
+      "4.50×10⁸ mm⁴",
+      "4.60×10⁸ mm⁴",
+      "2.90×10⁸ mm⁴"
+    ],
+    "answer": 0,
+    "solution": "孔與外框同心且截面仍具雙軸對稱，繞目標軸無須做平行軸換算。矩形 I＝200×300³÷12＝4.50×10⁸ mm⁴，圓孔 I＝π×120⁴÷64≈1.018×10⁷ mm⁴，應從實心外框扣除，得到 4.398×10⁸ mm⁴。",
+    "explanation": "孔與外框同心且截面仍具雙軸對稱，繞目標軸無須做平行軸換算。矩形 I＝200×300³÷12＝4.50×10⁸ mm⁴，圓孔 I＝π×120⁴÷64≈1.018×10⁷ mm⁴，應從實心外框扣除，得到 4.398×10⁸ mm⁴。",
+    "optionExplanations": [
+      "正確：同心圓孔的面積慣性矩正確扣除",
+      "只算實心矩形，忽略空孔",
+      "把孔洞的慣性矩誤加到外框",
+      "若把直徑 120 mm 當圓半徑，孔洞扣減會放大到此量級"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Statics — Moment of Inertia of Composite Shapes",
+        "url": "https://engineeringstatics.org/Chapter_10-moment-of-inertia-of-composite-shapes.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-248",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 248,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "彈塑性材料",
+    "question": "鋼試片受單軸拉力，達到總應變 0.0040、拉應力 300 MPa 後開始卸載，至外力歸零。題設卸載完全線彈性，E＝200,000 MPa，無頸縮與時間效應。卸載後的殘留應變為何？",
+    "options": [
+      "0.0015",
+      "0.0025",
+      "0.0040",
+      "0.0055"
+    ],
+    "answer": 1,
+    "solution": "卸載沿初始楊氏模數的斜率返回零應力，故恢復的彈性應變是 300÷200,000＝0.0015。拉伸時總應變 0.0040 包含彈性的可回復部分和塑性的不可回復部分，卸載後殘留 0.0040−0.0015＝0.0025。",
+    "explanation": "卸載沿初始楊氏模數的斜率返回零應力，故恢復的彈性應變是 300÷200,000＝0.0015。拉伸時總應變 0.0040 包含彈性的可回復部分和塑性的不可回復部分，卸載後殘留 0.0040−0.0015＝0.0025。",
+    "optionExplanations": [
+      "這是卸載可恢復的彈性部分",
+      "正確：符合預設卸載斜率與應變相加關係",
+      "把峰值總應變全當成塑性",
+      "將卸載恢復誤加到峰值應變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare Structural Mechanics — Fundamental Concepts in Structural Plasticity",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/30dc1a0f74debf21fb92a1df56616929_MIT2_080JF13_Lecture12.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-249",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 249,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼與混凝土合成梁",
+    "question": "兩根鋼—混凝土合成梁的斷面相同。試驗乙的剪力連接較柔，在相同小載重下量得鋼梁與混凝土板沿接面縱向的相對滑移大於甲。評估乙的彎曲撓度，何者合理？",
+    "options": [
+      "滑移越大越接近完全合成",
+      "斷面外形相同，撓度必須相同",
+      "較大接面滑移可降低合成彎曲勁度，不能一律套用完全合成",
+      "只需調降鋼材的楊氏模數即可代表接頭"
+    ],
+    "answer": 2,
+    "solution": "合成作用需靠接頭傳遞縱向剪力，使鋼梁與混凝土板共同彎曲。接面可滑移意味兩材料的縱向變形不再完全相容，所提供的合成抗彎勁度可低於完全合成模型。應採反映實際連接性能的勁度或合理驗證，而不是任意改變鋼材常數。",
+    "explanation": "合成作用需靠接頭傳遞縱向剪力，使鋼梁與混凝土板共同彎曲。接面可滑移意味兩材料的縱向變形不再完全相容，所提供的合成抗彎勁度可低於完全合成模型。應採反映實際連接性能的勁度或合理驗證，而不是任意改變鋼材常數。",
+    "optionExplanations": [
+      "滑移和完全變形相容的方向相反",
+      "同斷面仍可能有不同接面勁度",
+      "正確：辨識出部分相容與彎曲柔度的關聯",
+      "問題在介面相對變形，不是鋼材 E 改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal — Elastic Load-Deflection Behavior of Simply-Supported Composite Beams",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/282/281#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-250",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 250,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震分析",
+    "question": "三維構架模型已按實際估算位置配置樓層質量及抗側構件勁度。另做指定附加偏心的分析組合。何者正確區分模型中本有的扭轉與附加偏心？",
+    "options": [
+      "兩者都只來自混凝土收縮",
+      "附加偏心只在構造完全對稱時才可能存在",
+      "已有本有扭轉就須把指定附加偏心抵銷",
+      "本有扭轉可由質量、勁度分布自然呈現，附加偏心另用來反映估算位置等不確定性"
+    ],
+    "answer": 3,
+    "solution": "將樓層質量及各抗側線的勁度按實際分布輸入，模型即可反映已知不對稱造成的本有扭轉。附加偏心則是另一項設計考量，可涵蓋質量或勁度位置估算的不確定性；不能只因模型已有本有扭轉，就把兩者當成同一項而抵銷。",
+    "explanation": "將樓層質量及各抗側線的勁度按實際分布輸入，模型即可反映已知不對稱造成的本有扭轉。附加偏心則是另一項設計考量，可涵蓋質量或勁度位置估算的不確定性；不能只因模型已有本有扭轉，就把兩者當成同一項而抵銷。",
+    "optionExplanations": [
+      "扭轉成因不是混凝土收縮專屬",
+      "外形對稱與否並非不確定性的唯一來源",
+      "本有與附加扭轉不能任意互相抵銷",
+      "正確：符合三維模型中兩個扭轉來源的區分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST GCR 17-917-46v1 — Guidelines for Nonlinear Structural Analysis",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-46v1.pdf#page=66"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
