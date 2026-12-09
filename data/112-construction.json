@@ -52,7 +52,7 @@
     "id": "112-construction-02",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗工程",
     "question": "依據CNS2257 有關鋁窗框之規定,下列何者符合鋁擠型條之材料規格標示?",
     "options": [
       "6063-T5",
@@ -72,7 +72,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -83,13 +83,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋁擠型合金與調質",
+    "explanationSummary": "6063-T5 同時表示合金牌號與調質。",
+    "explanationBatch": "2026-12-07-94",
+    "solution": "鋁窗工程常指定6063-T5擠型。6063是6xxx系合金牌號；T5是從高溫成形冷卻後施行人工時效。其餘選項雖也表示鋁料牌號，並未指向題目所問的窗框擠型合金加調質組合。",
+    "optionExplanations": [
+      "6063是題示牌號，T5進一步確定調質狀態。",
+      "5005為另一牌號，不能視為6063-T5。",
+      "5052為另一合金，非題定窗框規格。",
+      "1100屬商用純鋁系列，與題定牌號及調質不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：施工規範第08520章鋁窗",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/1121225-29.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "112-construction-03",

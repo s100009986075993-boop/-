@@ -39192,5 +39192,329 @@
         "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09310.pdf#page=6"
       }
     ]
+  },
+  "110-construction-05": {
+    "answerIndex": 2,
+    "chapter": "建築材料",
+    "chapterDetail": "陶瓷面磚吸水率分類",
+    "explanationSummary": "110 年題所用的 II 類區間為大於3%且不超過10%。",
+    "solution": "先按考題當時的 CNS 9737:2016 判讀：II 類 E 為 3%＜E≤10%。逐一代入六個數值，只有②5%和⑥7%在區間內；⑤2%低於區間，其餘 12%、14%、18%均高於上限。這僅是吸水率分組，不能單憑 II 類認定符合戶外地坪的防滑、耐久或工程要求。",
+    "optionExplanations": [
+      "⑥7%合，④12%超過10%。",
+      "①14%和③18%都超過10%。",
+      "②5%和⑥7%都大於3%且不超過10%。",
+      "②5%合，⑤2%不超過3%。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "南科管理局：CNS 9737:2016 陶瓷面磚吸水率分類表",
+        "url": "https://www.stsp.gov.tw/attached/rule/1744004328862.pdf#page=7"
+      }
+    ],
+    "regulation": "民國110年試題，依當時適用 CNS 9737:2016 的面磚吸水率分級，不是新版產品選用判定。"
+  },
+  "110-construction-29": {
+    "answerIndex": 0,
+    "chapter": "防水工程",
+    "chapterDetail": "瀝青氈基面與屋頂防水檢查",
+    "explanationSummary": "瀝青油毛氈不是靠刻意把基面弄濕來增加黏結。",
+    "solution": "這題考需乾燥基面的黏貼型瀝青氈。基面先修整並清潔，再控制含水狀況符合底油及氈材系統要求；殘留水分可能干擾黏著，受熱時也可能鼓泡。防水完整性應在覆蓋前確認；轉角處理、搭接寬度和可否蓄水試驗須依系統與契約。不能把其他材料可能允許濕面施工的條件套回本題。",
+    "optionExplanations": [
+      "A 為錯項，刻意保持濕潤不是此黏貼型瀝青油毛氈的黏結要求。",
+      "B 題目採覆蓋前檢查防水層；實際試水方法、荷載及工序依設計。",
+      "C 圓弧或斜角能緩和直角折轉，使材料連續服貼，工法應配合細部。",
+      "D 5公分是題述的常見配置，不是所有塗膜補強材料的通用最低值。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "桃園市政府：公共建築物屋頂層片狀防水施工參考",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNjkvUmVsRmlsZS8xMDUwMS81NjQ2MzQv5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D#page=32"
+      }
+    ]
+  },
+  "110-construction-40": {
+    "answerIndex": 3,
+    "chapter": "預鑄構造",
+    "chapterDetail": "標準層柱、梁板與接頭的作業順序",
+    "explanationSummary": "按題設依⑤柱吊裝、③柱接頭灌注、②梁板吊裝、①封模、④澆置。",
+    "solution": "以題設採柱接頭無收縮材料灌注的順序為例，柱要先定位、支撐並依接合要求完成灌注與確認，後續才組裝梁板；梁板就位並檢查接點後封模，最後澆置接頭等現場部分。真正可否加載要依核准吊裝計畫、接頭型式和所需灌漿強度確認，不能只憑先後號碼。",
+    "optionExplanations": [
+      "A ③放在澆置之後，與此題先處理柱接頭的邏輯不符。",
+      "B 梁板尚未就位即封梁柱接頭，且柱接頭灌注最後。",
+      "C 接頭在梁板吊裝前封模，柱接頭灌注也被排在吊裝後。",
+      "D 符合題設：柱先定位與接合，再梁板、封模、澆置。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "內政部國土署：建築物預鑄混凝土結構施工規範（後續版本參考）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/7213"
+      }
+    ]
+  },
+  "110-construction-57": {
+    "answerIndex": 1,
+    "chapter": "木構造",
+    "chapterDetail": "合板的單板交錯鋪層",
+    "explanationSummary": "交錯木理使合板能依需求裁切，但結構主軸仍須辨識。",
+    "solution": "合板以薄木單板交錯木理膠合壓製，有助抗劈裂、減少單向尺寸變動。題中 B 是就加工方向而說，不表示板的各方向強度完全一樣；承重用途應辨識板面強軸和等級。塑合板的吸水或厚度膨脹依膠種、表面和等級而異，不能僅由木屑熱壓推出保證排序。",
+    "optionExplanations": [
+      "A 不能一律限定偶數；三層、五層等對稱交錯很常見。",
+      "B 為題定正確；可以多方向裁切，結構使用仍查性能方向。",
+      "C 粒料板與合板的實測吸水不能不分產品概括。",
+      "D 指接確有其用途，但「壓接」未指出適用接合條件，不能替代合板交錯鋪層的材料敘述。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "APA：合板交錯單板及結構性能",
+        "url": "https://www.apawood.org/engineered-wood-products/plywood-osb/plywood/"
+      }
+    ]
+  },
+  "110-construction-63": {
+    "answerIndex": 2,
+    "chapter": "鋼構造",
+    "chapterDetail": "冷軋鋼框組架與屋架堆置",
+    "explanationSummary": "一般框組架可平放；屋架按第9章採垂直排列堆放。",
+    "solution": "按國土署冷軋型鋼構造建築物施工規範第9章，堆置地面須平整，一般框組架及構材平放，但屋架應垂直排列並防止滑移、傾倒、彎扭及碰撞。選項 C 將不同構件混成一種擺法，因此是錯項。螺栓、螺絲及彎角仍須按用途和明定適用範圍查核。",
+    "optionExplanations": [
+      "A 普通與高強度螺栓都是可用型式，實際按接頭設計選擇。",
+      "B 屬題目所指修補連接的限定要求，不是所有冷軋接頭的通用配置。",
+      "C 把屋架和一般框組架都說成平放，與儲放章的區分相反。",
+      "D 是本題所列典型折彎尺度，產品實際須符合構件與加工規格。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "內政部國土署：冷軋型鋼構造建築物施工規範第9章儲放與運輸",
+        "url": "https://www.nlma.gov.tw/uploads/files/b2f747f716ced7d4ffbeb2cd2a293c47563a612b45c1c6cb1f12a1025ea0544b.pdf#page=1"
+      }
+    ],
+    "regulation": "民國110年試題；依民國97年起施行的冷軋型鋼構造建築物施工規範第9章。"
+  },
+  "110-construction-68": {
+    "answerIndex": 1,
+    "chapter": "室內裝修",
+    "chapterDetail": "環氧樹脂砂漿地坪基面與系統厚度",
+    "explanationSummary": "裂縫及凹洞的修補應依核准材料與基面條件，不能一律以水泥補平。",
+    "solution": "環氧地坪需先處理鬆動混凝土、油污及不適合的光滑表面，再依裂縫是否活動、含水和相容性，採用指定修補材料及底塗。按第09622章作法，流展型總厚度3 mm以上、厚塗乾式型5 mm以上；原卷 D 前列五層，後寫「三層」，不把這個不一致當施工依據，更正答案接受 B、D 或同選 BD，原文保留。",
+    "optionExplanations": [
+      "A 基面先去弱層與污染，並建立符合系統要求的表面狀態。",
+      "B 是更正後接受的錯項之一，水泥並非所有裂縫、凹洞與環氧系統的指定修補材料。",
+      "C 說的是本題採用的流展型三層系統及總厚度，不是所有環氧地坪。",
+      "D 依規範應理解為乾式厚塗系統的合計厚度；原題「五層」與「三層」用字不一致，也是更正後接受的錯項。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "內政部國土署：09622章環氧樹脂砂漿地坪第3節",
+        "url": "https://www.nlma.gov.tw/uploads/files/7540024cac782f2fe2a35b51bb32f166.pdf#page=6"
+      }
+    ]
+  },
+  "111-construction-01": {
+    "answerIndex": 1,
+    "chapter": "建築材料",
+    "chapterDetail": "鋁門窗表面處理及外部耐候性",
+    "explanationSummary": "在題列的一般建築外用選項中，考試選氟碳烤漆。",
+    "solution": "高耐候氟碳烤漆是建築鋁材常見外裝體系，可維持長期日照雨淋後的色澤與膜層性能。並非所有稱為氟碳的產品必然勝過每種陽極氧化；工程比較須看膜材、前處理、使用環境與耐候試驗，而不是只看名稱。",
+    "optionExplanations": [
+      "A 陽極氧化也可提供戶外保護，但題目以典型高耐候外裝塗裝取 B。",
+      "B 正確，符合題設對傳統高耐候鋁材外裝的比較。",
+      "C 一般油性漆在本題比較中不等於高耐候氟碳系統。",
+      "D 裸鋁的自然氧化膜不能等同有設計性能的外裝保護層。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "桃園市政府施工綱要規範：鋁板氟碳烤漆及其他表面處理",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=56ysMDU3MzHnq6Ag54Ok5ryG6YuB5p2%2FIFYxLjAgMjAxNzAxMTEucGRm&u=LzAwMS9VcGxvYWQvNjkvcmVsZmlsZS85OTQ2LzEwNTIvMGI4OGIyMWItODIzNS00ODhjLTkyNjctZmJlYzE5ZTg5NGEzLnBkZg%3D%3D#page=6"
+      }
+    ]
+  },
+  "111-construction-19": {
+    "answerIndex": 2,
+    "chapter": "地基與基礎",
+    "chapterDetail": "建築構造編地基調查",
+    "explanationSummary": "更正答案接受C、D或同選CD；條文深度門檻是5公尺。",
+    "solution": "依建築技術規則建築構造編第64條，四層以下、非供公眾使用且基礎開挖深度為5公尺以內，才就該款規定得引用鄰地既有可靠探勘資料。原題C寫6公尺；更正表也接受D或同選CD，未說明原因。D的600平方公尺是第3項針對建築面積的但書，讀時應連同上下文，不要把更正計分理解成刪除該條件。",
+    "optionExplanations": [
+      "A 鑽孔、圓錐貫入、探查坑等為規範列舉的方法。",
+      "B 五層以上或供公眾使用屬第64條列舉須地下探勘情形。",
+      "C 為更正表接受選項，5公尺以內才符合深度條件。",
+      "D 也是更正表接受選項；條文本身確有600平方公尺以上的但書，指建築面積而非基地面積。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "全國法規資料庫：建築技術規則建築構造編第64條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=64"
+      }
+    ],
+    "regulation": "民國111年試題，依建築技術規則建築構造編第64條所定地基調查規則。"
+  },
+  "110-construction-27": {
+    "answerIndex": 3,
+    "chapter": "外牆與帷幕",
+    "chapterDetail": "石材面板與帷幕系統",
+    "explanationSummary": "官方選「純石材帷幕牆」；石材能作面板，但不能推論整個系統皆由石材構成。",
+    "solution": "先分清分類是指整個外牆系統還是面板材質。金屬、預鑄混凝土、玻璃等帷幕皆需處理支承、固定及接縫。石材也可由金屬掛件、框架或預鑄背板承托，本題錯在「純石材」，不是說帷幕不能使用石材。",
+    "optionExplanations": [
+      "金屬面板或金屬框架是常見系統。",
+      "預鑄混凝土面板可作非承重帷幕，接頭連至主體。",
+      "玻璃是常見面材，但仍需支承系統。",
+      "石材可用作面板，不能依此稱整組為純石材系統。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "內政部建研所：帷幕牆與面板材料",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMjk3LzE0NDc5MzAxMzMxLnBkZg%3D%3D#page=8"
+      }
+    ]
+  },
+  "110-construction-30": {
+    "answerIndex": 2,
+    "chapter": "外牆與面磚",
+    "chapterDetail": "壁磚鋪貼後的兩週檢查",
+    "explanationSummary": "第09310章規定的完工檢查在鋪貼兩週後，不是兩天。",
+    "solution": "依第09310章應先處理基面吸水與接縫，在壁磚鋪貼兩週後再檢查鼓起或鬆脫。章內另列拉拔接著強度不合格的處理。鋪貼後至少48小時才可嵌縫與兩週後成品檢查是不同工序，不要互換。",
+    "optionExplanations": [
+      "打底基面清潔、濕潤或塗吸水調整材。",
+      "原有誘發縫或伸縮縫須在粉刷層對位處理。",
+      "把第3.5.2節的兩週說成兩天，是錯項。",
+      "第3.5.3節對現場拉拔試驗不合格要求拆除重做。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "國土署施工規範第09310章：壁磚鋪貼後檢查",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09310.pdf#page=9"
+      }
+    ]
+  },
+  "110-construction-31": {
+    "answerIndex": 0,
+    "chapter": "施工品管",
+    "chapterDetail": "估驗計價與性能測試",
+    "explanationSummary": "估驗計價關於進度請款，不是設備性能試驗。",
+    "solution": "依契約可在工廠、現場安裝後或竣工時進行不同的水電及消防設備查驗。設備通過驗證可作估驗付款的證據或條件，但簽認完成數量與款項不會直接驗證設備性能，因此 A 與其餘項目性質不同。",
+    "optionExplanations": [
+      "A 是核計工程款，不是量測材料或設備性能。",
+      "性能測試可比較實測與契約條件。",
+      "竣工檢驗可核對完成的設備及系統。",
+      "廠測可驗證出廠產品，不能一律免除安裝後測試。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "水利署：機電工程估驗計價規範",
+        "url": "https://www-ws.wra.gov.tw/001/Upload/433/relfile/9992/10682/836b9d26-fccc-4aa1-bc39-05c6608956bc.pdf#page=63"
+      }
+    ]
+  },
+  "111-construction-30": {
+    "answerIndex": 1,
+    "chapter": "外牆與帷幕",
+    "chapterDetail": "CNS 14280 物理性能試驗總則",
+    "explanationSummary": "水密、風壓結構與層間變位都在題引總則；隔熱另依熱工性能檢核。",
+    "solution": "題引帷幕牆與附屬門窗的總則主要考風雨及樓層相對移動。水密看滲漏，風壓結構看荷載下變形及安全，層間變位看相鄰樓層移動下的系統反應。隔熱仍是外殼設計重要項目，但須用相應熱工評估或方法。",
+    "optionExplanations": [
+      "水密是總則列舉的風雨試驗。",
+      "隔熱不在題引總則的試驗項目，為本題答案。",
+      "風壓結構測試外牆承受試驗風壓時的反應。",
+      "層間變位檢視系統耐受樓層相對移動的能力。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "內政部建研所：帷幕牆試驗與CNS 14280",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC85ODIvMTQ0NzkyOTkwNzEucGRm#page=77"
+      }
+    ]
+  },
+  "111-construction-47": {
+    "answerIndex": 3,
+    "chapter": "防水工程",
+    "chapterDetail": "地下外牆防水位置與施工順序",
+    "explanationSummary": "先施、後施外防水及內側處理各有條件，等壓層不是本題所稱地下防水作法。",
+    "solution": "先施是先在牆體外側支承面布置防水，再成形主牆；後施是牆體完成後從可到達的外側施工。內側處理是外側不易到達時的備選，要看背水壓和失效處。等壓雨屏旨在削弱地上外牆壓差驅動的風雨，不能代替地下迎水面防水。",
+    "optionExplanations": [
+      "牆體完成後難以到外側施工時，可考慮先施。",
+      "外側有足夠工作面時可待牆體完成後施工。",
+      "可依既有漏水情況安排內側修繕，不等同迎水面性能。",
+      "等壓雨屏與承受地下水壓的外牆防水不是同一機制。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "內政部建研所：地下室先施防水案例",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xODQ0LzE0NDc5MzAwNTExLnBkZg%3D%3D#page=149"
+      }
+    ]
+  },
+  "111-construction-61": {
+    "answerIndex": 1,
+    "chapter": "無障礙設計",
+    "chapterDetail": "無障礙客房地坪性能",
+    "explanationSummary": "四項中選鋪裝平順且防滑的實木地板；規範並未指定唯一材料。",
+    "solution": "無障礙規範1002.2要求客房地坪平順、防滑。整平安裝並適當收邊的實木可讓輪椅通行較順，但還須檢查表面處理與交界。材料名稱或裸露表面看似平滑均非合規證明。",
+    "optionExplanations": [
+      "長毛地毯的輪椅滾阻較高，接縫也可能阻礙。",
+      "防滑且平順的實木地板符合此組比較。",
+      "漿砌磚的縫隙、高低差與紋理可能不平順。",
+      "拋光石英磚能鋪平，但光滑表面遇水時尤其須查防滑。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "國土署：無障礙規範1002.2",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=83"
+      }
+    ],
+    "regulation": "民國111年試題；依題指無障礙設施設計規範1002.2，規範要求性能而不指定材料。"
+  },
+  "111-construction-72": {
+    "answerIndex": 2,
+    "chapter": "鋼筋混凝土",
+    "chapterDetail": "剪力箍筋方向及彎扭裂縫",
+    "explanationSummary": "典型RC梁採垂直箍筋跨過斜裂縫，不用水平縱筋取代。",
+    "solution": "一般水平RC梁會有軸力、彎矩、剪力或扭矩等截面作用。正、負彎矩可分別造成下緣、上緣受拉；剪力引起斜裂縫時，常以垂直箍筋跨裂縫。扭轉則可能使裂縫沿多個面呈螺旋形，可用閉合箍筋配合縱向抗扭筋。",
+    "optionExplanations": [
+      "四種截面作用皆可能存在，更精確稱為截面內力與內力矩。",
+      "典型RC梁的正負彎矩受拉面不同，須按分布配置縱筋。",
+      "反向剪力可改變斜裂縫方向，但常用垂直箍筋；不能改為題稱的水平縱筋。",
+      "扭轉斜裂縫可沿構件繞行，方向隨扭矩而變。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "國土署：混凝土結構設計規範第22章",
+        "url": "https://www.nlma.gov.tw/uploads/files/34f8103d5ef2b7f82dde347c52758207.pdf"
+      }
+    ]
+  },
+  "112-construction-02": {
+    "answerIndex": 0,
+    "chapter": "門窗工程",
+    "chapterDetail": "鋁擠型合金與調質",
+    "explanationSummary": "6063-T5 同時表示合金牌號與調質。",
+    "solution": "鋁窗工程常指定6063-T5擠型。6063是6xxx系合金牌號；T5是從高溫成形冷卻後施行人工時效。其餘選項雖也表示鋁料牌號，並未指向題目所問的窗框擠型合金加調質組合。",
+    "optionExplanations": [
+      "6063是題示牌號，T5進一步確定調質狀態。",
+      "5005為另一牌號，不能視為6063-T5。",
+      "5052為另一合金，非題定窗框規格。",
+      "1100屬商用純鋁系列，與題定牌號及調質不同。"
+    ],
+    "batch": "2026-12-07-94",
+    "extraSources": [
+      {
+        "title": "國土署：施工規範第08520章鋁窗",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/1121225-29.pdf#page=5"
+      }
+    ]
   }
 }

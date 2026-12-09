@@ -229,7 +229,7 @@
     "id": "110-construction-05",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "某建築師欲以六種吸水率不同的陶瓷面磚,選用於某河濱公園設計案的戶外地坪。若以 CNS 9737 「陶瓷面磚」對於吸水率的區分規定,下列組合中何者全部屬於 II 類?\n①吸水率 14% \n②吸水率 5% \n③吸水率18% \n④吸水率12% \n⑤吸水率2% \n⑥吸水率7%",
     "options": [
       "④⑥",
@@ -249,7 +249,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國110年試題，依當時適用 CNS 9737:2016 的面磚吸水率分級，不是新版產品選用判定。",
     "image": "assets/110-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -260,14 +260,41 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "陶瓷面磚吸水率分類",
+    "explanationSummary": "110 年題所用的 II 類區間為大於3%且不超過10%。",
+    "explanationBatch": "2026-12-07-94",
+    "solution": "先按考題當時的 CNS 9737:2016 判讀：II 類 E 為 3%＜E≤10%。逐一代入六個數值，只有②5%和⑥7%在區間內；⑤2%低於區間，其餘 12%、14%、18%均高於上限。這僅是吸水率分組，不能單憑 II 類認定符合戶外地坪的防滑、耐久或工程要求。",
+    "optionExplanations": [
+      "⑥7%合，④12%超過10%。",
+      "①14%和③18%都超過10%。",
+      "②5%和⑥7%都大於3%且不超過10%。",
+      "②5%合，⑤2%不超過3%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 1,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "南科管理局：CNS 9737:2016 陶瓷面磚吸水率分類表",
+        "url": "https://www.stsp.gov.tw/attached/rule/1744004328862.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "110-construction-06",
@@ -1597,7 +1624,7 @@
     "id": "110-construction-27",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆與帷幕",
     "question": "帷幕牆依使用之主要材料分類,下列何者錯誤?",
     "options": [
       "金屬帷幕牆",
@@ -1617,7 +1644,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1628,13 +1655,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "石材面板與帷幕系統",
+    "explanationSummary": "官方選「純石材帷幕牆」；石材能作面板，但不能推論整個系統皆由石材構成。",
+    "explanationBatch": "2026-12-07-94",
+    "solution": "先分清分類是指整個外牆系統還是面板材質。金屬、預鑄混凝土、玻璃等帷幕皆需處理支承、固定及接縫。石材也可由金屬掛件、框架或預鑄背板承托，本題錯在「純石材」，不是說帷幕不能使用石材。",
+    "optionExplanations": [
+      "金屬面板或金屬框架是常見系統。",
+      "預鑄混凝土面板可作非承重帷幕，接頭連至主體。",
+      "玻璃是常見面材，但仍需支承系統。",
+      "石材可用作面板，不能依此稱整組為純石材系統。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：帷幕牆與面板材料",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMjk3LzE0NDc5MzAxMzMxLnBkZg%3D%3D#page=8"
+      }
+    ]
   },
   {
     "id": "110-construction-28",
@@ -1689,7 +1743,7 @@
     "id": "110-construction-29",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "下列關於屋頂防水工程的敘述,何者錯誤?",
     "options": [
       "進行瀝青油毛氈防水工程時,為使油毛氈與屋頂面妥善黏著,宜先使屋頂混凝土面保持濕潤",
@@ -1709,7 +1763,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1720,19 +1774,46 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "瀝青氈基面與屋頂防水檢查",
+    "explanationSummary": "瀝青油毛氈不是靠刻意把基面弄濕來增加黏結。",
+    "explanationBatch": "2026-12-07-94",
+    "solution": "這題考需乾燥基面的黏貼型瀝青氈。基面先修整並清潔，再控制含水狀況符合底油及氈材系統要求；殘留水分可能干擾黏著，受熱時也可能鼓泡。防水完整性應在覆蓋前確認；轉角處理、搭接寬度和可否蓄水試驗須依系統與契約。不能把其他材料可能允許濕面施工的條件套回本題。",
+    "optionExplanations": [
+      "A 為錯項，刻意保持濕潤不是此黏貼型瀝青油毛氈的黏結要求。",
+      "B 題目採覆蓋前檢查防水層；實際試水方法、荷載及工序依設計。",
+      "C 圓弧或斜角能緩和直角折轉，使材料連續服貼，工法應配合細部。",
+      "D 5公分是題述的常見配置，不是所有塗膜補強材料的通用最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市政府：公共建築物屋頂層片狀防水施工參考",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNjkvUmVsRmlsZS8xMDUwMS81NjQ2MzQv5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D#page=32"
+      }
+    ]
   },
   {
     "id": "110-construction-30",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆與面磚",
     "question": "下列有關外牆貼面磚鋪貼施工,何者錯誤?",
     "options": [
       "打底之水泥砂漿粉刷前,應先將牆面妥善處理,再將施工面掃淨,充分保持濕潤或塗布吸水調整材",
@@ -1752,7 +1833,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1763,19 +1844,46 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "壁磚鋪貼後的兩週檢查",
+    "explanationSummary": "第09310章規定的完工檢查在鋪貼兩週後，不是兩天。",
+    "explanationBatch": "2026-12-07-94",
+    "solution": "依第09310章應先處理基面吸水與接縫，在壁磚鋪貼兩週後再檢查鼓起或鬆脫。章內另列拉拔接著強度不合格的處理。鋪貼後至少48小時才可嵌縫與兩週後成品檢查是不同工序，不要互換。",
+    "optionExplanations": [
+      "打底基面清潔、濕潤或塗吸水調整材。",
+      "原有誘發縫或伸縮縫須在粉刷層對位處理。",
+      "把第3.5.2節的兩週說成兩天，是錯項。",
+      "第3.5.3節對現場拉拔試驗不合格要求拆除重做。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署施工規範第09310章：壁磚鋪貼後檢查",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09310.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "110-construction-31",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工品管",
     "question": "下列何者不是水電、消防材料之檢測方法?",
     "options": [
       "估驗計價",
@@ -1795,7 +1903,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1806,13 +1914,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "估驗計價與性能測試",
+    "explanationSummary": "估驗計價關於進度請款，不是設備性能試驗。",
+    "explanationBatch": "2026-12-07-94",
+    "solution": "依契約可在工廠、現場安裝後或竣工時進行不同的水電及消防設備查驗。設備通過驗證可作估驗付款的證據或條件，但簽認完成數量與款項不會直接驗證設備性能，因此 A 與其餘項目性質不同。",
+    "optionExplanations": [
+      "A 是核計工程款，不是量測材料或設備性能。",
+      "性能測試可比較實測與契約條件。",
+      "竣工檢驗可核對完成的設備及系統。",
+      "廠測可驗證出廠產品，不能一律免除安裝後測試。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "水利署：機電工程估驗計價規範",
+        "url": "https://www-ws.wra.gov.tw/001/Upload/433/relfile/9992/10682/836b9d26-fccc-4aa1-bc39-05c6608956bc.pdf#page=63"
+      }
+    ]
   },
   {
     "id": "110-construction-32",
@@ -2271,7 +2406,7 @@
     "id": "110-construction-40",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "預鑄構造",
     "question": "一般集合住宅採用預鑄混凝土工法時,其施工順序何者較為合理?(以其中一層標準層的作法為例) \n①梁柱接頭封模 \n②梁與版構件吊裝 \n③柱接頭無收縮水泥灌注 \n④澆置混凝土 \n⑤柱構件吊裝",
     "options": [
       "⑤②①④③",
@@ -2291,7 +2426,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2302,14 +2437,41 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "標準層柱、梁板與接頭的作業順序",
+    "explanationSummary": "按題設依⑤柱吊裝、③柱接頭灌注、②梁板吊裝、①封模、④澆置。",
+    "explanationBatch": "2026-12-07-94",
+    "solution": "以題設採柱接頭無收縮材料灌注的順序為例，柱要先定位、支撐並依接合要求完成灌注與確認，後續才組裝梁板；梁板就位並檢查接點後封模，最後澆置接頭等現場部分。真正可否加載要依核准吊裝計畫、接頭型式和所需灌漿強度確認，不能只憑先後號碼。",
+    "optionExplanations": [
+      "A ③放在澆置之後，與此題先處理柱接頭的邏輯不符。",
+      "B 梁板尚未就位即封梁柱接頭，且柱接頭灌注最後。",
+      "C 接頭在梁板吊裝前封模，柱接頭灌注也被排在吊裝後。",
+      "D 符合題設：柱先定位與接合，再梁板、封模、澆置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築物預鑄混凝土結構施工規範（後續版本參考）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/7213"
+      }
+    ]
   },
   {
     "id": "110-construction-41",
@@ -3256,7 +3418,7 @@
     "id": "110-construction-57",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "有關木製材料之敘述,下列何者正確?",
     "options": [
       "合板是以偶數層之薄木板黏著加壓製成",
@@ -3276,7 +3438,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3287,13 +3449,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "合板的單板交錯鋪層",
+    "explanationSummary": "交錯木理使合板能依需求裁切，但結構主軸仍須辨識。",
+    "explanationBatch": "2026-12-07-94",
+    "solution": "合板以薄木單板交錯木理膠合壓製，有助抗劈裂、減少單向尺寸變動。題中 B 是就加工方向而說，不表示板的各方向強度完全一樣；承重用途應辨識板面強軸和等級。塑合板的吸水或厚度膨脹依膠種、表面和等級而異，不能僅由木屑熱壓推出保證排序。",
+    "optionExplanations": [
+      "A 不能一律限定偶數；三層、五層等對稱交錯很常見。",
+      "B 為題定正確；可以多方向裁切，結構使用仍查性能方向。",
+      "C 粒料板與合板的實測吸水不能不分產品概括。",
+      "D 指接確有其用途，但「壓接」未指出適用接合條件，不能替代合板交錯鋪層的材料敘述。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "APA：合板交錯單板及結構性能",
+        "url": "https://www.apawood.org/engineered-wood-products/plywood-osb/plywood/"
+      }
+    ]
   },
   {
     "id": "110-construction-58",
@@ -3599,7 +3788,7 @@
     "id": "110-construction-63",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "關於冷軋型鋼構造的敘述,下列何者錯誤?",
     "options": [
       "冷軋型鋼結構上的螺栓接合,除可採用普通螺栓外也可以使用高強度鋼螺栓",
@@ -3619,7 +3808,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國110年試題；依民國97年起施行的冷軋型鋼構造建築物施工規範第9章。",
     "image": "assets/110-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3630,13 +3819,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冷軋鋼框組架與屋架堆置",
+    "explanationSummary": "一般框組架可平放；屋架按第9章採垂直排列堆放。",
+    "explanationBatch": "2026-12-07-94",
+    "solution": "按國土署冷軋型鋼構造建築物施工規範第9章，堆置地面須平整，一般框組架及構材平放，但屋架應垂直排列並防止滑移、傾倒、彎扭及碰撞。選項 C 將不同構件混成一種擺法，因此是錯項。螺栓、螺絲及彎角仍須按用途和明定適用範圍查核。",
+    "optionExplanations": [
+      "A 普通與高強度螺栓都是可用型式，實際按接頭設計選擇。",
+      "B 屬題目所指修補連接的限定要求，不是所有冷軋接頭的通用配置。",
+      "C 把屋架和一般框組架都說成平放，與儲放章的區分相反。",
+      "D 是本題所列典型折彎尺度，產品實際須符合構件與加工規格。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：冷軋型鋼構造建築物施工規範第9章儲放與運輸",
+        "url": "https://www.nlma.gov.tw/uploads/files/b2f747f716ced7d4ffbeb2cd2a293c47563a612b45c1c6cb1f12a1025ea0544b.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "110-construction-64",
@@ -3895,7 +4111,7 @@
     "id": "110-construction-68",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "有關環氧樹脂砂漿地坪Expoxy 之施工方式,下列何者錯誤?",
     "options": [
       "施工前應檢查施工面至可施工狀況後,如表面仍有碎塊、油漬、瀝青、膠類等物質,必須使用電動磨石機及輪機磨除突出處及水泥鏝刀接痕,並使太過光滑細緻之區域打磨成粗糙表面",
@@ -3923,7 +4139,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第68題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3934,13 +4150,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "環氧樹脂砂漿地坪基面與系統厚度",
+    "explanationSummary": "裂縫及凹洞的修補應依核准材料與基面條件，不能一律以水泥補平。",
+    "explanationBatch": "2026-12-07-94",
+    "solution": "環氧地坪需先處理鬆動混凝土、油污及不適合的光滑表面，再依裂縫是否活動、含水和相容性，採用指定修補材料及底塗。按第09622章作法，流展型總厚度3 mm以上、厚塗乾式型5 mm以上；原卷 D 前列五層，後寫「三層」，不把這個不一致當施工依據，更正答案接受 B、D 或同選 BD，原文保留。",
+    "optionExplanations": [
+      "A 基面先去弱層與污染，並建立符合系統要求的表面狀態。",
+      "B 是更正後接受的錯項之一，水泥並非所有裂縫、凹洞與環氧系統的指定修補材料。",
+      "C 說的是本題採用的流展型三層系統及總厚度，不是所有環氧地坪。",
+      "D 依規範應理解為乾式厚塗系統的合計厚度；原題「五層」與「三層」用字不一致，也是更正後接受的錯項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 9,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：09622章環氧樹脂砂漿地坪第3節",
+        "url": "https://www.nlma.gov.tw/uploads/files/7540024cac782f2fe2a35b51bb32f166.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "110-construction-69",
