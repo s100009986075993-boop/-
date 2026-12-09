@@ -2396,7 +2396,7 @@
     "id": "97-environment-37",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水",
     "question": "關於化糞池設備,下列敘述何者錯誤?",
     "options": [
       "BOD 除去率之數值越小則表示污水處理設施其淨化水質之能力越弱",
@@ -2416,7 +2416,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2427,13 +2427,40 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "污水處理與接觸曝氣",
+    "explanationSummary": "接觸曝氣以供氧支持附著型生物膜，不是典型厭氧處理。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "接觸曝氣槽內的濾材供微生物附著，曝氣使溶氧傳入水中，生物膜利用氧分解有機物，降低出流水有機負荷。這與傳統化糞池內的缺氧、厭氧消化不同，因此 D 把兩種處理環境混淆。BOD 去除率要比較同一污染指標在進、出水的差值；原題的濃度和粒徑用語屬歷史命題語境，不是今天可通用的法定限值或分析定義。",
+    "optionExplanations": [
+      "A 在相同進、出流水量等比較條件下，BOD 去除率較低表示此項污染削減比例較小。",
+      "B 是本題的老式水質敘述，不是通用法定放流水上限；實務須看適用類別、時點與檢測方式。",
+      "C 描述的是水中未溶解懸浮固體；現行測定依指定濾材與重量法，不以題中的粒徑當通用判準。",
+      "D 為本題錯項。接觸曝氣的主要有機物去除過程為供氧下的附著生物膜反應。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "環境部：接觸氧化與曝氣水質淨化",
+        "url": "https://water.moenv.gov.tw/Public/CHT/WaterPurif/OS_treatment.aspx"
+      }
+    ]
   },
   {
     "id": "97-environment-38",
@@ -5732,7 +5759,7 @@
     "id": "99-environment-08",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內環境",
     "question": "下列何種污染物不是由居室內產生?",
     "options": [
       "揮發性有機氣體(VOC)",
@@ -5752,7 +5779,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -5763,13 +5790,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內氮氧化物來源",
+    "explanationSummary": "官方 C；若居室有燃燒源，室內亦可生成氮氧化物。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "以題目的一般居室理解，人體、材料和活動可分別提供二氧化碳、揮發性有機物及粒狀污染，氮氧化物可能由室外交通污染滲入。但 EPA 指出瓦斯爐與無排氣燃燒設備等也能在室內產生氮氧化物。原題並未明列沒有室內燃燒源，因此應區分官方計分與真實場所。",
+    "optionExplanations": [
+      "漆料及清潔用品等可釋放揮發性有機物。",
+      "人體呼吸可增加二氧化碳。",
+      "官方定此項；若實際有燃燒設備則不能排除室內來源。",
+      "衣物及人體活動可能產生棉絮或揚起粉塵。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 EPA：室內二氧化氮與燃燒來源",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/nitrogen-dioxides-impact-indoor-air-quality"
+      }
+    ]
   },
   {
     "id": "99-environment-09",
@@ -9339,7 +9393,7 @@
     "id": "100-environment-22",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與熱環境",
     "question": "辦公大樓選用下列何種空調系統,所需留設的空調設備機房面積最大?",
     "options": [
       "CAV 中央空調箱",
@@ -9359,7 +9413,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -9370,13 +9424,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "定風量設備機房配置",
+    "explanationSummary": "依題目對典型辦公大樓的比較，CAV 各層空調箱所需機房累計最多。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "先區分冷熱源主機與送風設備。典型 CAV 空調箱提供一定送風量，每層配置時要重複留設箱體、檢修與風管空間，符合官方 B 的比較意圖。實務沒有固定排序：容量、集中程度、檢修方式及是否納入外氣機房都可改變結果。",
+    "optionExplanations": [
+      "集中空調箱通常不需每層完整留設箱房。",
+      "每層重複留設設備及檢修空間，符合本題前提。",
+      "FCU 可在各空間分散裝設，未必需要每層全空氣空調箱。",
+      "小型 VRF 串接室內外機，通常不需每層大型 CAV 箱房。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：VRF 系統",
+        "url": "https://www.energy.gov/cmei/buildings/variable-refrigerant-flow-air-conditioners-and-heat-pumps"
+      }
+    ]
   },
   {
     "id": "100-environment-23",
@@ -11951,7 +12032,7 @@
     "id": "101-environment-21",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "熱舒適",
     "question": "有關室內氣候之敘述,下列何者錯誤?",
     "options": [
       "有效溫度(ET)忽略了周壁輻射之考慮",
@@ -11971,7 +12052,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -11982,13 +12063,40 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "ET、ET* 與作用溫度",
+    "explanationSummary": "ET* 的等效條件不等於一律坐著、穿 1 clo。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "解這題要分清楚早期有效溫度 ET、新有效溫度 ET* 與標準有效溫度 SET* 的不同。新有效溫度以相對濕度 50% 的等效均溫環境表達人體熱狀態，人體衣著、活動與皮膚濕潤仍影響熱平衡；不能把一組人的試驗條件當作指標的通用定義。因此依考選部更正答案選 B。",
+    "optionExplanations": [
+      "A 早期 ET 的描述主要整理空氣溫度、濕度及氣流對感受的影響，不明確納入壁面輻射。",
+      "B 為本題錯項：ET*不是特指坐姿、1 clo、無風的一個固定工況。",
+      "C 是考題採用的歷史歸屬；Bedford 的等價溫度是早期室內熱環境指標之一。",
+      "D 作用溫度合併對流與輻射的顯熱效應，若在高溫下蒸發散熱重要，不能單靠它描述舒適。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Fundamentals：Thermal Comfort，溫熱指標",
+        "url": "https://handbook.ashrae.org/handbooks/F21/SI/F21_Ch09/F21_Ch09_si.aspx"
+      }
+    ]
   },
   {
     "id": "101-environment-22",
@@ -25463,7 +25571,7 @@
     "id": "106-environment-24",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "下列有關各種過電流保護器之敘述,何者錯誤?",
     "options": [
       "無熔絲開關(NFB)的跳脫原理分為熱動跳脫式與磁動跳脫式兩種",
@@ -25483,7 +25591,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -25494,13 +25602,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "過電流保護及油斷路器",
+    "explanationSummary": "斷路器體積與裝設環境不能單憑油或空氣的名稱判定。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "傳統油斷路器採絕緣油協助滅弧，早期多油型還有槽體、油量與油相關風險須考量。空氣式同樣有不同電壓等級、滅弧形式和配置。不能照 D 將油斷路器概括為較小且多採室內裝設。設備選型要依型式、額定值及電力設備規範，本題僅考辨識。",
+    "optionExplanations": [
+      "A 熱動常對應過負載，磁動常對應短路瞬時跳脫；亦有電子式等其他實作。",
+      "B 題指傳統低壓栓形熔絲的保護用途；馬達是否另需過載保護需按實際裝置配合。",
+      "C 依題中的歷史用語，戶外熔絲鏈開關可用於分岐線過電流保護，不應把 PCB 誤讀成印刷電路板。",
+      "D 為本題錯項：不得按滅弧介質一概比較體積或指定安裝位置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ABB：開關設備史，多油型與空氣式斷路器",
+        "url": "https://library.e.abb.com/public/5c673aae46094efd9c964dcf5abc15c9/PPMV%20special%20report%20-%20FINAL_2.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "106-environment-25",
@@ -44966,7 +45101,7 @@
     "id": "113-environment-32",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與通風",
     "question": "為達到空調節約能源與室內舒適度,下列那一種節能手法錯誤?",
     "options": [
       "裝設二氧化碳濃度偵測器的目的,在掌握室內空氣品質,以便適時引入新鮮外氣",
@@ -44994,7 +45129,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第32題答B或C或BC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國113年考題，參照2023年版 EEWH-BC 表2-4.2；依更正答案表，B、C 或同選 BC 均給分。",
     "image": "assets/113-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -45005,13 +45140,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "感測器位置與 EEWH 主機容量效率",
+    "explanationSummary": "正式更正接受 B、C 或同選 BC，並非全送分。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "若控制目標是人員使用區的熱環境，溫度感測器應量到能代表該控制區的位置，而不是一律置於廠房最上方。另按當時 2023 年版 EEWH-BC 表 2-4.2，人潮可瞬間湧入的類別，其 HSCc 是 1.50 的基準；在適用公式時，是計算出的 HSC 不得超過 HSCc，並非將基準 HSCc 設為低於 1.50。考選部更正表接受 B、C 或同選 BC。",
+    "optionExplanations": [
+      "A 二氧化碳濃度可協助判斷人員活動與通風需求，但不能取代所有空氣品質量測。",
+      "B 是錯誤手法之一。感測點應代表該控制目的，不能把空間上方熱分層直接當成有人區溫度。",
+      "C 是錯誤手法之一。混淆計算結果 HSC 與表列基準 HSCc；商場等該類分區基準為 1.50。",
+      "D 適當的全熱交換器能回收排風熱量及部分水分相關能量，實際效益仍視設計與工況。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：EEWH-BC 2023 年版，表 2-4.2",
+        "url": "https://www.abri.gov.tw/News_Content.aspx?n=20916&s=322425"
+      }
+    ]
   },
   {
     "id": "113-environment-33",
@@ -46089,7 +46251,7 @@
     "id": "114-environment-08",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內環境",
     "question": "關於室內空氣污染源及其對健康的影響,下列敘述何者錯誤?",
     "options": [
       "辦公室事務機產生的空氣污染物主要為一氧化氮",
@@ -46109,7 +46271,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -46120,13 +46282,48 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "事務機排放與石棉肺",
+    "explanationSummary": "官方只計 A；原卷 D 的石棉肺與矽肺病也不能混用。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "事務機的排放應看設備及製程，部分影印機與雷射印表機可產生粒狀物，不能統稱主要為一氧化氮。原卷 D 的確寫「矽肺病」：石棉可造成肺癌和石棉肺，而矽肺病是吸入可呼吸結晶型二氧化矽粉塵所致，為另一個不正確的描述。官方只計 A，原題及計分均不改。",
+    "optionExplanations": [
+      "不能概括事務機主要排放一氧化氮，官方定此項。",
+      "部分建材、黏著劑可逸散甲醛及其他揮發性有機物。",
+      "部分生物性污染物可引起過敏、呼吸刺激或傳染。",
+      "石棉可致肺癌，但不能將石棉肺稱為矽肺病；官方並未接受 D。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 EPA：室內粒狀物來源",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/sources-indoor-particulate-matter-pm"
+      },
+      {
+        "title": "美國 OSHA：石棉與肺病",
+        "url": "https://www.osha.gov/asbestos"
+      },
+      {
+        "title": "美國 OSHA：結晶型二氧化矽與矽肺病",
+        "url": "https://www.osha.gov/silica-crystalline/background-info"
+      }
+    ]
   },
   {
     "id": "114-environment-09",

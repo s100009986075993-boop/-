@@ -32110,5 +32110,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-217",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 217,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲環境",
+    "question": "一個頸口連接封閉空腔作為理想 Helmholtz 共振吸音器。頸口面積0.0040 m²、空腔容積0.040 m³、有效頸長0.10 m，聲速343 m/s。題給 f＝c/(2π)×√〔A/(VL)〕；理想共振頻率約為何？",
+    "options": [
+      "55 Hz",
+      "17 Hz",
+      "173 Hz",
+      "343 Hz"
+    ],
+    "answer": 0,
+    "solution": "頸口空氣相當於振動質量，腔內可壓縮空氣提供回復作用。A/(VL)＝0.0040/(0.040×0.10)＝1.0 m⁻²，乘343/(2π)得到約54.6 Hz。這是理想調諧頻率，不能由它單獨判定現場吸音量或頻寬。",
+    "explanation": "頸口空氣相當於振動質量，腔內可壓縮空氣提供回復作用。A/(VL)＝0.0040/(0.040×0.10)＝1.0 m⁻²，乘343/(2π)得到約54.6 Hz。這是理想調諧頻率，不能由它單獨判定現場吸音量或頻寬。",
+    "optionExplanations": [
+      "正確：保留2π並以一致單位計算，約55 Hz。",
+      "相當於把頸口面積縮成十分之一。",
+      "相當於把有效頸長誤輸入0.010 m，使A/(VL)變為10 m⁻²。",
+      "直接把聲速當頻率，錯過波動與幾何量綱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或設計驗證。",
+    "explanationSources": [
+      {
+        "title": "BYU Acoustics Research Group：Helmholtz resonators",
+        "url": "https://acoustics.byu.edu/resonators-for-noise-control"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-218",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 218,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調與通風",
+    "question": "空調熱回收設備做示蹤氣體試驗。入口新風450 ppm、入口回排風1,450 ppm、出口送風530 ppm。題給排風轉移比 EATR＝（出口送風−入口新風）／（入口回排風−入口新風）的濃度比，結果為何？",
+    "options": [
+      "5.5%",
+      "8.0%",
+      "36.6%",
+      "92.0%"
+    ],
+    "answer": 1,
+    "solution": "先以入口新風作共同基準。送風多530−450＝80 ppm，入口回排風多1,450−450＝1,000 ppm，比值80/1,000＝8.0%。它描述該測試工況的排風轉移，不等於熱回收有效度，也不能由單一工況推論所有安裝情形。",
+    "explanation": "先以入口新風作共同基準。送風多530−450＝80 ppm，入口回排風多1,450−450＝1,000 ppm，比值80/1,000＝8.0%。它描述該測試工況的排風轉移，不等於熱回收有效度，也不能由單一工況推論所有安裝情形。",
+    "optionExplanations": [
+      "分母漏扣入口新風原本含有的示蹤背景。",
+      "正確：兩邊先扣同一背景再相除。",
+      "直接用530除以1,450，兩端均未扣背景。",
+      "簡化混合下是非轉移比例，不是排風轉移比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或設計驗證。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Air-to-Air Energy Recovery Equipment",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-219",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 219,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調風管與設備",
+    "question": "某離心送風機在試驗台接有均勻進氣，現場將彎頭直接接在入口，量測有偏流及旋流，轉速、旋向和濾網壓降均正常。如何解釋與型錄相比的風量偏低？",
+    "options": [
+      "轉速相同，因此風機壓升必與試驗台相同",
+      "應提高濾網效率來改善入口偏流",
+      "彎頭可能引發風機系統效應，應檢查入口配置與型錄測試條件",
+      "只要彎頭不漏風，差異就全由出口噪聲造成"
+    ],
+    "answer": 2,
+    "solution": "型錄性能在指定進出口條件下測得。彎頭緊靠入口會使流速偏在一側，旋流也可能直接進入葉輪。除一般局部阻力，這種實際安裝與試驗條件之差可造成系統效應。應檢查配置與適當的直管或整流選項，再量測工作點。",
+    "explanation": "型錄性能在指定進出口條件下測得。彎頭緊靠入口會使流速偏在一側，旋流也可能直接進入葉輪。除一般局部阻力，這種實際安裝與試驗條件之差可造成系統效應。應檢查配置與適當的直管或整流選項，再量測工作點。",
+    "optionExplanations": [
+      "同轉速不保證入口流場與性能相同。",
+      "濾網效率無法直接修正旋流，還可能增加阻力。",
+      "正確：把入口配置與偏流及型錄條件連起來，可進一步驗證。",
+      "不漏風未必代表流場均勻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或設計驗證。",
+    "explanationSources": [
+      {
+        "title": "AMCA International：Fan System Effect",
+        "url": "https://www.amca.org/educate/articles-and-technical-papers/amca-inmotion-articles/mitigating-system-effect-to-optimize-fan-performance-efficiency.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-220",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 220,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼氣密",
+    "question": "排屋其中一戶做風門加壓。鄰戶維持近似室外壓力，戶間隔牆也可能漏氣。若要估計受測戶對室外漏氣，而非戶間漏氣，且其他相鄰界面已處理，哪個測法合適？",
+    "options": [
+      "全數維壓風量都算對外漏氣",
+      "讓鄰戶向相反方向降壓",
+      "把全棟風量平均分到各戶",
+      "同步加壓鄰戶至近似相同的室外相對壓力"
+    ],
+    "answer": 3,
+    "solution": "單戶加壓所需維壓風量可能同時含對外與戶間漏氣。保護式風門測試讓相鄰空間接近同一壓力，降低共牆兩側壓差，對外壓差仍維持。目標壓差同步、其他邊界與儀器誤差仍須考量。",
+    "explanation": "單戶加壓所需維壓風量可能同時含對外與戶間漏氣。保護式風門測試讓相鄰空間接近同一壓力，降低共牆兩側壓差，對外壓差仍維持。目標壓差同步、其他邊界與儀器誤差仍須考量。",
+    "optionExplanations": [
+      "單戶總量可能包含戶間漏氣。",
+      "反向施壓會拉大隔牆壓差，增加非目標漏氣。",
+      "平均分攤不反映各戶不同外殼和暴露條件。",
+      "正確：隔牆近等壓，戶間漏氣的驅動力較小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或設計驗證。",
+    "explanationSources": [
+      {
+        "title": "NREL：Field Test Best Practices",
+        "url": "https://www.nrel.gov/docs/fy23osti/82173.pdf#page=27"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-221",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 221,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明與光生物量測",
+    "question": "甲、乙兩辦公照明方案的桌面水平照度與相關色溫相同。要依 CIE S 026 比較坐姿人眼位置的 melanopic EDI，不預測健康結果，哪種方式適當？",
+    "options": [
+      "在指定坐姿、眼部受光平面取得光譜再依 melanopic 權重換算",
+      "既然桌面照度和色溫相同，眼部 melanopic EDI 必然相同",
+      "用光源顯色指數直接代替",
+      "只比較燈具標稱光通量"
+    ],
+    "answer": 0,
+    "solution": "melanopic EDI 以特定光譜權重，表示產生相等 melanopic 作用量的參考日光照度。桌面水平照度的量測方向和光譜權重不同；同色溫也非同光譜。因此應指定眼部位置、視線和受光平面後取光譜。此物理量不能直接推論健康效果。",
+    "explanation": "melanopic EDI 以特定光譜權重，表示產生相等 melanopic 作用量的參考日光照度。桌面水平照度的量測方向和光譜權重不同；同色溫也非同光譜。因此應指定眼部位置、視線和受光平面後取光譜。此物理量不能直接推論健康效果。",
+    "optionExplanations": [
+      "正確：納入受光方向和正確光譜權重。",
+      "桌面與眼睛受光不同，同色溫也不保證同光譜。",
+      "顯色指數描述物體色彩呈現，不能代替眼部受光測量。",
+      "標稱光通量沒有眼部方向、位置與光譜資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或設計驗證。",
+    "explanationSources": [
+      {
+        "title": "CIE S 026：人眼 ipRGC 光反應光輻射量測",
+        "url": "https://www.cie.co.at/publications/cie-system-metrology-optical-radiation-iprgc-influenced-responses-light-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-222",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 222,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "再生能源與建築",
+    "question": "屋頂光電陣列維持相同輻照度，電池25°C時的直流最大功率為6.0 kW。最大功率係數為每升高1 K相對25°C功率減少0.40%。電池達50°C時，只採線性溫度修正，直流最大功率約為何？",
+    "options": [
+      "4.8 kW",
+      "5.4 kW",
+      "6.0 kW",
+      "6.6 kW"
+    ],
+    "answer": 1,
+    "solution": "相對參考電池溫度的差是50−25＝25 K。線性修正比例為1−0.0040×25＝0.90，直流功率為6.0×0.90＝5.4 kW。這不是直接使用戶外氣溫，也不是交流側逆變器削峰或效率。",
+    "explanation": "相對參考電池溫度的差是50−25＝25 K。線性修正比例為1−0.0040×25＝0.90，直流功率為6.0×0.90＝5.4 kW。這不是直接使用戶外氣溫，也不是交流側逆變器削峰或效率。",
+    "optionExplanations": [
+      "把50°C讀值當成相對25°C的溫升，誤減20%。",
+      "正確：適用25 K溫差與負溫度係數，功率降低10%。",
+      "沒有套用溫度係數。",
+      "把該減的10%反加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或設計驗證。",
+    "explanationSources": [
+      {
+        "title": "NREL：PVWatts 直流功率溫度修正模型",
+        "url": "https://www.nrel.gov/docs/fy20osti/75364.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-223",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 223,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築給排水",
+    "question": "大跨屋頂的虹吸式雨水排水在設計暴雨工況須建立滿管流並使用專用雨水斗。承包商擬換成相同名義口徑但更容易吸入空氣的普通重力雨水斗，不做水力驗證。何者合理？",
+    "options": [
+      "同口徑就可直接換",
+      "入氣越容易越有助滿管",
+      "不能只憑口徑判定等效，須核對入氣限制及整體水力條件",
+      "有女兒牆即能保證各種雨水斗等效"
+    ],
+    "answer": 2,
+    "solution": "虹吸式屋面排水仍由高低差驅動，但設計運轉利用管網與雨水斗抑制吸氣，形成滿管並利用可用水頭。普通雨水斗若較容易吸氣，可能使滿管工況無法建立。替代須以實際產品和整體系統重新驗證。",
+    "explanation": "虹吸式屋面排水仍由高低差驅動，但設計運轉利用管網與雨水斗抑制吸氣，形成滿管並利用可用水頭。普通雨水斗若較容易吸氣，可能使滿管工況無法建立。替代須以實際產品和整體系統重新驗證。",
+    "optionExplanations": [
+      "接口大小不等同抑氣和排水性能。",
+      "額外入氣可能干擾滿管運轉。",
+      "正確：辨認雨水斗對整個系統的作用，不以口徑為唯一判準。",
+      "女兒牆不能令普通雨水斗達到虹吸設計條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或設計驗證。",
+    "explanationSources": [
+      {
+        "title": "ASPE：A Guide to Siphonic Roof Drainage",
+        "url": "https://education.aspe.org/products/a-guide-to-siphonic-roof-drainage"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-224",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 224,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "節能與負荷管理",
+    "question": "辦公大樓有明顯室內熱容量，可在舒適及濕度限制內調整冷房。電網要求14至16時降低用電，管理者考慮事前預冷、事件時暫調高室溫設定。何者描述正確？",
+    "options": [
+      "必然降低24小時總耗電且無反彈",
+      "維持原設定必然有同一效果",
+      "不用查看事件後負荷",
+      "可能移轉部分冷房用電，仍須查看峰值、全天用電、舒適及反彈"
+    ],
+    "answer": 3,
+    "solution": "預冷使室內構件暫時蓄冷，事件期間可在舒適條件內利用熱容量並降低即時冷房需求。這是時段移轉，並非必然節能；預冷損耗、設備效率、濕度與恢復時的反彈都會影響結果。應檢查完整用電曲線及舒適條件。",
+    "explanation": "預冷使室內構件暫時蓄冷，事件期間可在舒適條件內利用熱容量並降低即時冷房需求。這是時段移轉，並非必然節能；預冷損耗、設備效率、濕度與恢復時的反彈都會影響結果。應檢查完整用電曲線及舒適條件。",
+    "optionExplanations": [
+      "時段移轉不保證總耗用下降，也可能有反彈。",
+      "維持原設定不一定能預蓄冷量或退載。",
+      "預冷時段用電可能增加，回復後負荷也重要。",
+      "正確：同時保留需求彈性的目的與完整評估條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之觀念與計算，不取代工程規範或設計驗證。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：Federal Demand Flexibility",
+        "url": "https://www.energy.gov/cmei/femp/federal-demand-flexibility"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
   }
 ];

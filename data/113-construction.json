@@ -1751,7 +1751,7 @@
     "id": "113-construction-27",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "下列工法為臺灣常見的木構造工法,對於此工法的敘述何者錯誤?",
     "options": [
       "此工法稱為框組式構造,又稱為2×4 工法",
@@ -1771,7 +1771,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1782,7 +1782,7 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/113-27.webp",
@@ -1794,7 +1794,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "北美輕木框組壁",
+    "explanationSummary": "原圖是北美 2×4 輕木框組壁。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "圖中的豎框、上下框、窗楣及木地檻可辨識輕木框組壁。平台式完成樓板平台後逐層立牆；氣球式可見跨樓層的連續長豎框。2×4 是名義英吋尺度；常見實際刨光尺寸約 1.5×3.5 英吋，即 3.8×8.9 公分。",
+    "optionExplanations": [
+      "密排豎框、上下框是典型框組壁辨識線索。",
+      "氣球式與平台式為兩種典型工法，豎框跨層方式不同。",
+      "約 3.8×8.9 公分為常見實際尺寸，和名義 2×4 要區分。",
+      "主要發展於北美，不能與日本木造軸組混淆，為本題錯項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：北美 2×4、平台式與氣球式",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=100&n=861&s=2633"
+      }
+    ]
   },
   {
     "id": "113-construction-28",
@@ -4570,7 +4597,7 @@
     "id": "113-construction-70",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "關於鋪貼牆面壁磚的敘述,下列何者錯誤?",
     "options": [
       "為確保其黏著效果,黏著後之面磚通常會於黏貼兩週後進行拉拔試驗",
@@ -4590,7 +4617,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4603,7 +4630,7 @@
     "extractionIssues": [
       "數學排版需對照附圖"
     ],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/113-70.webp",
@@ -4615,7 +4642,34 @@
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "壁磚的基面、放樣及品管",
+    "explanationSummary": "水泥砂漿打底前應保持適當濕潤，或採核准的吸水調整材。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "營建署第 09310 章第 3.1.4(4) 要求掃淨施工面並保持濕潤或塗吸水調整材，可避免多孔基面急速抽走水分。規範亦載基準線與容許差；第 3.5.2 的兩週是完工檢查時間，不應一律當成拉拔試驗的法定齡期。",
+    "optionExplanations": [
+      "試驗的齡期及頻率仍按契約或核定規範。",
+      "充分保持乾燥與應濕潤或採吸水調整材的要求相反。",
+      "第 3.2.10 規定 3 m 範圍內 ±3 mm 允差。",
+      "找中間基準線後向左右鋪貼，符合放樣要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 11,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：第 09310 章壁磚",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09310.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "113-construction-71",
