@@ -3,7 +3,7 @@
     "id": "109-law-01",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "下列何種建築物或構造不得突出於建築線之外?",
     "options": [
       "紀念性建築物",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "突出建築線之特許",
+    "explanationSummary": "單純建築物雨遮不屬第51條所列得經許可突出建築線的典型例外。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "依建築法第51條，建築物不得突出建築線。紀念性建築或公益上、短期有需要且無礙交通的建築物，須先經地方主管建築機關許可，才得例外。雨遮免計建築面積與可越過建築線是不同的法律問題，不能混用。",
+    "optionExplanations": [
+      "紀念性建築可循第51條但書申請",
+      "有公益需要且符合條件者可申請，但非直接允許",
+      "短期需要及無礙交通可申請特許",
+      "一般雨遮不是第51條的列舉特許類型"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 1,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第51條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "109-law-02",
@@ -2389,7 +2420,7 @@
     "id": "109-law-35",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "已任建築師者,遇下列何種情形,非屬中央主管機關應撤銷或廢止其建築師證書?",
     "options": [
       "受破產宣告,尚未復權",
@@ -2409,7 +2440,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2420,13 +2451,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "證書撤銷廢止",
+    "explanationSummary": "單憑題述刑度與案名，不能認為必屬業務相關且未獲緩刑的法定事由。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "以109年題意及建築師法第4條判斷。刑事事由不是任意有期徒刑滿一年即當然廢止，而須是業務相關的犯罪、判刑達一年且確定、又未受緩刑。不能從B有限事實判定完整構成；亦不表示這類犯罪在其他個案永遠與執業無關。",
+    "optionExplanations": [
+      "破產且未復權為明列事由",
+      "欠缺業務關聯及未獲緩刑等必要事實",
+      "廢止開業證書之懲戒處分是法定事由",
+      "監護或輔助宣告尚未撤銷是明列事由"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築師法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "109-law-36",
@@ -4437,7 +4495,7 @@
     "id": "109-law-65",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "關於非都市土地容許使用,下列何者正確?",
     "options": [
       "土地使用編定後,其原有使用或原有建築物不合土地使用分區規定者,該管直轄市、縣(市)政府應限期令其變更或停止使用、遷移、拆除或改建,不得為從來之使用",
@@ -4457,7 +4515,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4468,13 +4526,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "容許使用與原有使用",
+    "explanationSummary": "海域用地區位許可原則向中央主管機關申請。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "先分辨已編定地類的容許使用、未編定的暫行規則及既有不符使用。未編定而暫按林業用地管制的範圍涵蓋山坡地範圍內森林區、山坡地保育區及風景區，不包括題示特定專用區；編定後原有不符用途可依法維持從來使用至主管機關命令，且不是固有的擴建權。",
+    "optionExplanations": [
+      "政府命令變更或拆除前可為從來使用，並非一律立即停用",
+      "海域區位許可向中央主管機關申請",
+      "將風景區錯換成特定專用區，且忽略適用範圍",
+      "探採礦須依各地類附表及許可，礦業用地等也不能一概排除"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      }
+    ]
   },
   {
     "id": "109-law-66",
@@ -5144,7 +5229,7 @@
     "id": "109-law-75",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程品管",
     "question": "機關辦理工程,其委託監造者,有關監造現場人員規定,下列敘述何者錯誤?",
     "options": [
       "新臺幣5 千萬元以上未達2 億元之工程案,每標至少1 人",
@@ -5164,7 +5249,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5175,13 +5260,48 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監造人力與自辦條件",
+    "explanationSummary": "考期自辦監造仍原則比照派駐現場人員資格、人數、專職及登錄要求。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "主管機關108年修正已移除自辦監造過渡施行文字。依109年題意，委託監造5000萬元以上未達2億元至少1人，2億元以上至少2人；駐工地執行。自辦監造原則比照，特殊情形得報經上級機關同意後例外，非概括無須派人。",
+    "optionExplanations": [
+      "5000萬元至未達2億元至少1人",
+      "2億元以上至少2人",
+      "監造服務期間現場人員應在工地工作",
+      "自辦監造並非一律免指派，例外須報經同意"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "工程會110年6月3日公共工程施工品質管理作業要點",
+        "url": "https://www.pcc.gov.tw/content/index?eid=7549&lang=1&type=C"
+      },
+      {
+        "title": "工程會歷史公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
   },
   {
     "id": "109-law-76",

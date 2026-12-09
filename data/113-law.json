@@ -1203,7 +1203,7 @@
     "id": "113-law-17",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共安全檢查",
     "question": "有關建築物辦理耐震能力評估檢查之規定,下列敘述何者錯誤?",
     "options": [
       "中華民國88 年以前領得使用執照之建築物,免辦理耐震能力評估檢查",
@@ -1223,7 +1223,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1234,13 +1234,40 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "既有建築耐震申報",
+    "explanationSummary": "88年12月31日以前領得建造執照是特定對象的納入條件，不是以使用執照判定全面免辦。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "題年建築物公共安全檢查簽證及申報辦法依建造執照日期、指定用途累計面積及同一使用人或所有權人等要件判斷。較早領建照本身不代表免辦，仍須配合用途、面積及其他明文的免辦要件；選項A還把建造執照寫成使用執照。",
+    "optionExplanations": [
+      "執照種類弄錯，日期也不是全面免辦條件",
+      "G-1、G-2不在該款列舉類組，仍要留意其他適用依據",
+      "單就題示B-4面積未達1000㎡，不觸發該項；不影響其他用途累計",
+      "題年舊建照前提下，A-1達門檻且為同一權利人或使用人屬應辦對象"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築物公共安全檢查簽證及申報辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070149"
+      }
+    ]
   },
   {
     "id": "113-law-18",
@@ -1831,7 +1858,7 @@
     "id": "113-law-26",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "用語定義",
     "question": "依建築技術規則建築設計施工編用語定義之規定,有關於建築物屋面上設置附屬建築物及雜項工作物與該建築物高度計算之關係,下列敘述何者錯誤?",
     "options": [
       "於屋面上設置樓電梯間,其設計之高度及面積,與該建築物之高度計算有關",
@@ -1851,7 +1878,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1862,19 +1889,46 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂突出物與法定高度",
+    "explanationSummary": "屋面突出的管道間列在第1條第10款第4目，屬不計建築物高度的項目。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "第1條第9款引用第10款第三至第五目作為不計入高度的特殊屋頂突出物。樓梯間、昇降機間在第一目，判斷是否免計須檢查高度及水平投影面積；雨水貯留系統本體屬第三目，管道間及再生能源節能設施屬第四目。其他章節面積、結構及設備規範不能因此省略。",
+    "optionExplanations": [
+      "樓梯及昇降機間須檢查面積、高度兩條件",
+      "管道間屬明列免計高度的種類",
+      "題指設備本體，屬第三目",
+      "節能用途設施屬第四目，不是以一般樓電梯間比例判斷"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "113-law-27",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火區劃",
     "question": "依建築技術規則規定,防火構造建築物無法區劃分隔部分,以具1 小時防火時效之牆壁、防火門窗等防火設備與該處防火構造之樓板自成1 個區劃者,不受樓地板面積每1500 平方公尺作一區劃之限制, 不包括下列何種用途建築物?",
     "options": [
       "工廠類生產線部分",
@@ -1894,7 +1948,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1905,13 +1959,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特殊用途面積分隔例外",
+    "explanationSummary": "電影院美食街不等於觀眾席，不能用第79條之1觀眾席例外。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "防火構造建築物的面積區劃原則依第79條；第79條之1只在列舉或相類似用途確實無法分隔，且仍以一小時防火構造等自成一個區劃時允許例外。113年題意的戲院例外只涉及觀眾席，不因餐飲設在電影院就自動適用。",
+    "optionExplanations": [
+      "題年所列C類生產線部分可在符合條件時適用",
+      "體育館是列舉用途",
+      "美食街不是A-1觀眾席部分",
+      "零售市場是列舉用途"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署第79條之1歷年說明",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12514"
+      }
+    ]
   },
   {
     "id": "113-law-28",

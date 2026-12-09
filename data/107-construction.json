@@ -3899,7 +3899,7 @@
     "id": "107-construction-62",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "昇降設備",
     "question": "下列有關電梯車廂緊急救出口之敘述何者錯誤?",
     "options": [
       "只能由車廂內開啟不能由外部開啟",
@@ -3919,7 +3919,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3930,13 +3930,44 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急救出口判讀",
+    "explanationSummary": "由外側救援的人員也應能依設計開啟救出口",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "車廂救出口的用途是讓受訓救援人員從車頂等位置接近車廂。題目把它說成只能由車廂內開啟，和救援要從外側進入的需求矛盾。安全裝置也須避免一般乘客自行攀出或設備意外移動；實案按電梯認可資料及檢查基準確認。",
+    "optionExplanations": [
+      "把外部專業救援的開啟功能排除是錯誤",
+      "救出口可設於車廂頂部",
+      "題目按一般規定和設備類型作答",
+      "現行所引施工規格另列至少400×500毫米；不可把題述各邊不小於400毫米當成完整規格"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署昇降設備安全檢查作業程序及檢查基準",
+        "url": "https://www.nlma.gov.tw/uploads/files/633fd6fe8f9b5ee0e62d5033d4a44cce.pdf#page=6"
+      },
+      {
+        "title": "國土署施工規範第14210章：緊急救出口",
+        "url": "https://www.nlma.gov.tw/uploads/files/910528bfafb9d8e307c56ec047f09996.PDF#page=6"
+      }
+    ]
   },
   {
     "id": "107-construction-63",

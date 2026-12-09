@@ -2190,7 +2190,7 @@
     "id": "103-construction-37",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "申請綠建築標章,以達到室內光環境評估指標,下列何者錯誤?",
     "options": [
       "採用清玻璃以達玻璃對可見光的透光性",
@@ -2210,7 +2210,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2221,13 +2221,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "光環境與自然採光",
+    "explanationSummary": "高反射玻璃減少可見採光，不能作為改善光環境的通則",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "室內光環境須分開驗證採光量和眩光控制。玻璃具有較高可見光透過率可讓自然光進入；漫射或遮光配件有助改善人工照明眩光；房深與窗高影響自然採光有效區。不能用反射掉更多日光作為提高室內採光的方法。",
+    "optionExplanations": [
+      "玻璃可見透過率有助自然採光",
+      "適當格柵和漫射可控制光源眩光",
+      "減少日光進屋與本題提高採光的目的相反",
+      "採光深度要核對窗高與室內幾何"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 6,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所EEWH技術手冊目錄",
+        "url": "https://www.abri.gov.tw/News.aspx?n=20916&sms=9512"
+      }
+    ]
   },
   {
     "id": "103-construction-38",

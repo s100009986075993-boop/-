@@ -3,7 +3,7 @@
     "id": "108-law-01",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "環境影響評估",
     "question": "依開發行為應實施環境影響評估細目及範圍認定標準第26 條規定,高樓建築其高度至少多少公尺以上者應實施環境影響評估?",
     "options": [
       "60",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,40 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高樓環評門檻",
+    "explanationSummary": "第26條以120m（含）為高樓建築環評門檻。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "先辨認題目指定的是高樓環境影響評估，不是高層建築的分類，也不是消防設備或結構規範界線。第26條以高度120m以上觸發，故正好120m亦在內；不足此高度只代表本條不觸發，不排除其他環評項目。",
+    "optionExplanations": [
+      "60m非此標準第26條門檻",
+      "90m非此標準第26條門檻",
+      "120m正確，含等於",
+      "150m確已超過門檻，但不是最低數值"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "環評細目及範圍認定標準，第26條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0090012"
+      }
+    ]
   },
   {
     "id": "108-law-02",
@@ -340,7 +367,7 @@
     "id": "108-law-06",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "變更使用",
     "question": "依建築物使用類組及變更使用辦法規定,建築物申請變更使用經直轄市、縣(市)主管建築機關審查合格後須施工者,其核定施工期限,不含展期最長不得超過幾年?",
     "options": [
       "0.5 年",
@@ -360,7 +387,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -371,13 +398,40 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "須施工案件核定期限",
+    "explanationSummary": "須施工案件初次核定最長二年，不含展期。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "不須施工的變更使用案件，審查合格後可進入發照或核准變更文件流程。須施工者先發同意變更文件並核定施工期限，最長二年。核定期限與依法申請延長是兩件事，題目明示不含展期。",
+    "optionExplanations": [
+      "半年不是法定最長",
+      "一年可作核定期限但不是法定上限",
+      "一年半可作核定期限但不是法定上限",
+      "二年為原核定期限上限"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築物使用類組及變更使用辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070141"
+      }
+    ]
   },
   {
     "id": "108-law-07",
@@ -1768,7 +1822,7 @@
     "id": "108-law-26",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "依建築技術規則規定,為防止高處墜落物體發生危害,自地面高度至少多少公尺以上投下垃圾,應用垃圾導管或其他防止飛散之有效設施?",
     "options": [
       "9",
@@ -1788,7 +1842,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1799,19 +1853,46 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高處落物飛散防護",
+    "explanationSummary": "自地面高度達3m投下垃圾等，須用垃圾導管或其他有效防飛散設施。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "題目指定建築設計施工編第153條的高處飛散防護。規定以地面起算的3m為界，3m本身即包含；保護對象也不限垃圾，還涵蓋其他容易飛散的物體。其他施工職安義務仍須分別檢核。",
+    "optionExplanations": [
+      "9m已超門檻，非最低",
+      "6m已超門檻，非最低",
+      "3m為本條明定門檻",
+      "2m沒有達到本款門檻，但不能據此忽略其他安全義務"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "108-law-27",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "防煙壁,係指以不燃材料建造之垂壁,依建築技術規則規定應自天花板下垂至少多少公分以上?",
     "options": [
       "50",
@@ -1831,7 +1912,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1842,13 +1923,44 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般防煙壁下垂",
+    "explanationSummary": "第100條的一般防煙壁下垂不得少於50cm。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "防煙壁用不燃材料製成，從天花板下垂，目的是延緩煙在上方水平擴散。題問一般定義，因此以50cm為準；地下通道等專章若另規定較大尺寸，須另按專章。",
+    "optionExplanations": [
+      "50cm是一般下垂下限",
+      "45cm比一般下限少5cm",
+      "40cm比一般下限少10cm",
+      "30cm比一般下限少20cm"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "內政部防煙壁函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12623"
+      }
+    ]
   },
   {
     "id": "108-law-28",
@@ -1928,7 +2040,7 @@
     "id": "108-law-29",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "學校建築",
     "question": "建築技術規則中有關學校校舍配置之規定,下列敘述何者錯誤?",
     "options": [
       "建築物高度,不得大於2 幢建築物外牆中心線水平距離1.8 倍,但相對之外牆均無開口,或有開口但不供教學使用者,不在此限",
@@ -1948,7 +2060,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1959,19 +2071,46 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "校舍幢距與退縮",
+    "explanationSummary": "高度原則不大於兩幢外牆中心線水平距離的1.5倍，非1.8倍。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "依第133條，先以兩幢外牆中心線量水平距離，再乘1.5作高度限制；相對牆均無開口，或有開口但非教學使用，才適用題述例外。校舍退縮、騎樓和教室照明則是分別核對的要求。",
+    "optionExplanations": [
+      "例外敘述對，但高度係數應為1.5",
+      "法定騎樓再加1.5m退縮正確",
+      "臨建築線或鄰地境界線原則退3m",
+      "教室方位、適當人工照明和遮陽設備正確"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "108-law-30",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎構造",
     "question": "依建築技術規則建築構造編第 100 條規定,基樁以整支應用為原則,樁必須接合施工時,其接頭應至少不得在基礎版面下多少公尺以內,且樁接頭不得發生脫節或彎曲之現象?",
     "options": [
       "5",
@@ -1991,7 +2130,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -2002,13 +2141,40 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基樁接合位置",
+    "explanationSummary": "基礎板面下3m以內不得設置樁接頭。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "構造編第100條以整根基樁優先。若施工確須接樁，須同時避開基礎板面下3m以內，並使接頭不發生脫節或彎曲。量距基準是基礎板面，不是地面或樁尖。先確定基礎板面基準，才能對照禁設範圍。",
+    "optionExplanations": [
+      "5m並非本條明定不得設接頭的範圍",
+      "4m同樣比法定禁設範圍更深",
+      "3m為條文值",
+      "2m範圍不足，會漏掉2至3m間禁設區"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築構造編，第100條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070116"
+      }
+    ]
   },
   {
     "id": "108-law-31",
@@ -2088,7 +2254,7 @@
     "id": "108-law-32",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "容積設計",
     "question": "依建築技術規則規定,有關容積率之敘述,下列何者錯誤?",
     "options": [
       "計算容積率之基地面積包括法定騎樓面積",
@@ -2108,7 +2274,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -2119,19 +2285,46 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "陽臺與雨遮面積計算",
+    "explanationSummary": "總樓地板面積計算不能把陽臺與一般雨遮都套用2m扣除。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "依第161、162條區分容積率分子分母，再依第162條第一款判斷樓地板面積。陽臺、屋簷突出超過2m與一般雨遮、花臺突出超過1m，分別從外緣扣2m或1m確定計算線；遮陽板另看透空率與深度，不能類推。",
+    "optionExplanations": [
+      "基地面積計算包含法定騎樓",
+      "容積率之分子為容積總樓地板面積、分母為基地面積",
+      "一般雨遮是1m界線，不與陽臺一同套2m",
+      "符合透空率至少1/2及深度至多2m時適用免計條件"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "108-law-33",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "高層建築",
     "question": "依據建築技術規則之規定,高層建築物之總樓地板面積與留設空地之比,在商業區不得大於多少?",
     "options": [
       "10",
@@ -2151,7 +2344,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2162,19 +2355,50 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "總樓地板面積與留設空地比",
+    "explanationSummary": "商業區比值不得大於30，住宅區和其他使用分區為15。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "依第228條，用總樓地板面積除以留設空地面積。這是高層建築專章指標，不是以法定基地面積為分母的容積率。先判定使用分區，再選上限；30是比值，不是30%。",
+    "optionExplanations": [
+      "10不是商業區的法定上限",
+      "15是住宅區及其他使用分區的上限",
+      "20不是該條的商業區值",
+      "30是商業區上限"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署建築技術規則，第228條",
+        "url": "https://www.nlma.gov.tw/uploads/files/e56a67b8bc08a4d7ecdf436ce39ae476.pdf#page=181"
+      }
+    ]
   },
   {
     "id": "108-law-34",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙",
     "question": "某一電影院設有200 個固定座椅席位者,其輪椅觀眾席位數量不得少於多少個?",
     "options": [
       "2 個",
@@ -2194,7 +2418,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2205,19 +2429,46 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輪椅觀眾席級距",
+    "explanationSummary": "200個固定座位落在151–250級距，至少設3席。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "第167條之5以固定座椅數查表而不是乘統一百分比。200介於151和250間，對應3席；2席級距只至150，4席級距由251起算。較多輪椅席可以設置，但不是本題所問的法定最少。",
+    "optionExplanations": [
+      "2席適用51至150個固定座椅",
+      "3席正確，對應151至250",
+      "4席的相應級距為251至350",
+      "5席的相應級距為351至450"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "108-law-35",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "特定建築物",
     "question": "依據建築技術規則之規定,供商場、餐廳、市場使用之建築物,其樓地板合計面積超過多少平方公尺者,不得面向寬度10 公尺以下之道路開設,臨接道路部份之基地長度並不得小於基地周長六分之一?",
     "options": [
       "500 平方公尺",
@@ -2237,7 +2488,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2248,13 +2499,40 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "商場餐廳市場基地臨路",
+    "explanationSummary": "商場、餐廳、市場合計超過1500㎡，適用題述道路與臨接長度要求。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "特定建築物章按用途加總供商場、餐廳與市場面積，超過1500㎡時不得面向10m以下道路開設，臨接道路的基地長度亦須達基地周長1/6。不要把「超過」讀成「以上」，或把1/6套在道路寬或基地面積。",
+    "optionExplanations": [
+      "500㎡不是本條起算值",
+      "1000㎡不是本條門檻",
+      "1500㎡正確，條文以超過此值判斷",
+      "2000㎡已超過門檻，但不是法定比較基準"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "108-law-36",
@@ -2330,7 +2608,7 @@
     "id": "108-law-37",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火區劃",
     "question": "15 層防火構造建築物備有效自動滅火設備,該建築物的第12 層室內牆面及天花板(含底材)均以耐燃一級材料裝修,則該層防火區劃允許最大面積為多少平方公尺?",
     "options": [
       "400",
@@ -2350,7 +2628,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2361,19 +2639,50 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "十一層以上耐燃一級及滅火設備",
+    "explanationSummary": "第12層適用500㎡基準，自動滅火有效範圍免計一半，最大1000㎡。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "依第83條，第12層落在十一層以上；牆與天花板含底材均耐燃一級時，每區計算面積上限500㎡。題設若整區都是自動滅火設備的有效範圍，計入面積為實際面積的1/2，因此 A／2≤500，最大實際面積為1000㎡。若僅部分有效，不能把全區一律折半。",
+    "optionExplanations": [
+      "400㎡非題示組合下的最大值",
+      "500㎡是耐燃一級的未折減基準",
+      "1000㎡符合整區有效時折半的上限",
+      "2000㎡即使折半仍有1000㎡計入，超過基準"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署建築技術規則，第83條",
+        "url": "https://www.nlma.gov.tw/uploads/files/fe2cd9f42990f4057941f612be1f0f2f.pdf#page=106"
+      }
+    ]
   },
   {
     "id": "108-law-38",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "關於常時開放式之防火門採用防火捲門時,應附設防火門的門扇寬度與高度至少應為多少公分?",
     "options": [
       "寬度90 公分以上,高度180 公分以上",
@@ -2393,7 +2702,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2404,19 +2713,50 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火捲門附設防火門",
+    "explanationSummary": "附設防火門的門扇最小75cm寬、180cm高。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "依第76條，常時開放式防火門若採防火捲門，仍要附設符合尺寸要求的防火門。這兩數字指附設防火門的門扇，不是捲門寬度，也不是其他條文所規範的逃生出入口淨寬。",
+    "optionExplanations": [
+      "180cm正確但90cm不是本款最小寬",
+      "寬高都高於題問的法定最小",
+      "75cm、180cm為本款正確最小組合",
+      "寬度正確但190cm不是最低門扇高"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "內政部防火捲門附設防火門函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12484"
+      }
+    ]
   },
   {
     "id": "108-law-39",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "為保護建築物避免遭受雷擊,下列敘述何者錯誤?",
     "options": [
       "非危險物品倉庫使用的建築物高度未達20 公尺時,得免裝設避雷設備",
@@ -2436,7 +2776,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2447,19 +2787,46 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避雷設備高度與保護角",
+    "explanationSummary": "危險物品倉庫達3m即適用題示裝設門檻，不是未達6m一律免設。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "依建築設備編避雷設備規定，題年一般建築按20m門檻，危險物品倉庫用較嚴的3m門檻。富蘭克林避雷針保護角又分一般建築60度、危險物品倉庫45度，不能將用途類別互換。",
+    "optionExplanations": [
+      "本題規範一般建築由20m起適用",
+      "3至未滿6m的危險物品倉庫已達裝設條件",
+      "一般建築物採該型式時保護角不逾60度",
+      "危險物品倉庫採該型式時不逾45度"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設備編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070117"
+      }
+    ]
   },
   {
     "id": "108-law-40",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工廠類建築",
     "question": "依據建築技術規則,有關工廠類建築物之規定,下列敘述何者錯誤?",
     "options": [
       "作業廠房與其附屬空間應以具有 1 小時以上防火時效之牆壁、樓地板、防火門窗等防火設備區劃用途,並能個別通達避難層、地面或樓梯口",
@@ -2479,7 +2846,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2490,13 +2857,40 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "作業廠房淨高",
+    "explanationSummary": "工廠作業廠房淨高至少2.7m，非2.3m。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "工廠專章要求依樓層高度扣除直上層樓板厚及樑深後所得淨高判定。除高度外，作業廠房對附屬空間的區劃、陽臺面積計入與兩座樓梯口間距，也各有專章要求。",
+    "optionExplanations": [
+      "廠房與附屬空間須有一小時以上防火區劃且各可通達",
+      "工廠陽臺不適用一般不計面積的例外",
+      "把2.7m錯換成2.3m",
+      "兩座以上直通樓梯口直線距離達區劃對角線的一半"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "108-law-41",
@@ -3472,7 +3866,7 @@
     "id": "108-law-54",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "依非都市土地使用管制規則規定,區域計畫擬定機關核發開發許可後,下列何者非屬直轄市或縣(市) 政府應報經區域計畫擬定機關廢止原開發許可之情形?",
     "options": [
       "違反核定之土地使用計畫、目的事業或環境影響評估等相關法規,經該管主管機關提出要求處分並經限期改善而未改善",
@@ -3492,7 +3886,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3503,13 +3897,44 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開發許可之法定廢止",
+    "explanationSummary": "法院判決撤銷原許可是司法救濟，不是本條列舉的地方報請行政廢止事由。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "非都市土地使用管制規則第21條區分行政廢止與法院判決。地方政府報區域計畫擬定機關廢止的事由，包含違反核定計畫而限期未改善、相關主管機關廢止其事業或必要計畫，以及申請人自行申請廢止。不能因D也會導致許可失效，就把它當成同一行政程序。",
+    "optionExplanations": [
+      "違法且經限期仍未改善是列舉事由",
+      "相關基礎計畫遭廢止或失效是列舉事由",
+      "申請人自行申請廢止亦列舉",
+      "法院撤銷不是此條地方報請行政廢止的事由"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 6,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      },
+      {
+        "title": "國土署非都市土地使用管制規則第21條",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regush/7008"
+      }
+    ]
   },
   {
     "id": "108-law-55",
@@ -3663,7 +4088,7 @@
     "id": "108-law-57",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "非都市土地建蔽率及容積率之訂定,需由使用地之中央主管機關會同建築管理與地政機關辦理之規定,下列何者錯誤?",
     "options": [
       "生態保護及國土保安用地由行政院農業委員會負責訂定",
@@ -3683,7 +4108,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3694,19 +4119,46 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地類的中央目的事業主管機關",
+    "explanationSummary": "經濟部的題示管轄為鹽業、礦業和水利，不包含養殖。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "依108年版非都市土地使用管制規則第9條，應由各該中央主管機關會同建管、地政訂定未直接列明的建蔽、容積事項。養殖屬當時農委會漁業署，不能因涉及水而列入經濟部水利一組。組織改制後的現行機關名稱請另查看官方沿革。",
+    "optionExplanations": [
+      "生態保護及國土保安屬考期農委會",
+      "前列三種可歸經濟部，但養殖要分到考期漁業署",
+      "古蹟保存屬考期文化部",
+      "農牧及林業屬考期農委會"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 6,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      }
+    ]
   },
   {
     "id": "108-law-58",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "依非都市土地使用管制規則配合工廠管理輔導法規定,針對工業主管機關輔導合法經營之未登記工廠,於特定農業區以外之土地申請變更編定為丁種建築用地及適當使用地,下列敘述何者錯誤?",
     "options": [
       "須位於依工廠管理輔導法第33 條第3 項公告未達5 公頃之特定地區內已補辦臨時工廠登記之低污染事業興辦產業人,經取得中央工業主管機關核准之整體規劃興辦事業計畫文件者,始得申請",
@@ -3726,7 +4178,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3737,19 +4189,46 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "早期臨時工廠的分案變更編定",
+    "explanationSummary": "個案基地的30%隔離要求中，作綠地變更編定為國土保安用地的比例是10%，不是20%。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "依考期非都市土地使用管制規則第31條之1、之2，此題是依早期工廠管理輔導法公告、補辦臨時工廠登記的特定機制。整體規劃以至少20%土地作公共設施為規定；經主管機關審認無法整體規劃的個案則至少30%作隔離綠帶或設施，條文另規定其中10%的土地作綠地並變更編定。不要套到後來特定工廠登記的新程序。",
+    "optionExplanations": [
+      "符合考期整體規劃的適用條件",
+      "整體規劃須20%以上作公共設施",
+      "個案路徑需要審認、縣市核准及30%隔離要求",
+      "把10%的綠地要求寫成20%"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 6,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      }
+    ]
   },
   {
     "id": "108-law-59",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "依非都市土地使用管制規則規定,於非都市土地海域區海域用地設置風力發電設施,下列敘述何者正確?",
     "options": [
       "從事風力發電設施,為點狀公共設施或公用事業,係屬免申請許可之項目",
@@ -3769,7 +4248,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3780,13 +4259,40 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "海域用地區位許可",
+    "explanationSummary": "題年海域風力發電設施區位許可由中央主管機關審查並按個案核定期限。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "依非都市土地使用管制規則海域區位許可制度，風力發電設施不是免許可的點狀設施例外。申請時向中央主管機關提出；核准後按個案核定許可期間並核發證明。地方機關可被副知，不等同地方為申請、核准或必經的轉送機關。",
+    "optionExplanations": [
+      "風力發電不是該附表所列免區位許可項目",
+      "把中央核准錯成地方核准",
+      "中央申請、個案許可期間及核發證明均符合題年制度",
+      "不是先向地方目的事業主管機關申請核轉的規定"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 6,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      }
+    ]
   },
   {
     "id": "108-law-60",
@@ -5130,7 +5636,7 @@
     "id": "108-law-78",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "危老重建",
     "question": "依都市危險及老舊建築物加速重建條例相關規定,下列敘述何者錯誤?",
     "options": [
       "本條例係為因應潛在災害風險,加速都市計畫範圍內危險及老舊瀕危建築物之重建,改善居住環境,提升建築安全與國民生活品質而制定",
@@ -5150,7 +5656,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5161,13 +5667,40 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "歷史價值與適用範圍",
+    "explanationSummary": "歷史文化藝術紀念價值是由目的事業主管機關指定，不是都市計畫主管機關認定「無價值」。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "危老條例第3條除要求都市計畫範圍內及合法建築物外，須未經目的事業主管機關指定具有指定價值，且符合條文列舉的危險或老舊條件。不能把負面排除變成由都市計畫機關先作肯定無價值認定；土地合併限制和全體同意另依同法。",
+    "optionExplanations": [
+      "符合法規目的",
+      "合併鄰接基地或土地須受面積上限",
+      "主管機關、認定方式與其餘適用條件均須按第3條",
+      "起造人須擬具重建計畫並取得全體同意，另須主管機關核准計畫後依建築法令申照"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市危險及老舊建築物加速重建條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070249"
+      }
+    ]
   },
   {
     "id": "108-law-79",

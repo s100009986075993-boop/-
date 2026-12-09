@@ -3259,7 +3259,7 @@
     "id": "109-construction-55",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆品質",
     "question": "有關壁磚施工之敘述,下列何者錯誤?",
     "options": [
       "外牆鋪貼面磚時,應至少於每一樓層之接縫處,垂直部分至少於每3~4 m 處,預留一條10~20 mm 寬之面磚伸縮縫;若牆體結構已有預留伸縮縫者,面磚伸縮縫應配合其位置設置,其深度應含面磚與接著劑之厚度,伸縮縫應以彈性密封材料填充",
@@ -3279,7 +3279,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3290,13 +3290,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "抹縫後清潔",
+    "explanationSummary": "適時清除面磚上的殘漿，避免固化後難清",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "勾縫應密實且符合伸縮細節，抹縫施工後就要依材料可清潔的時段除去多餘漿料，不能一概延後等待全部硬化。清潔應用不傷勾縫與磚面的方式，避免沖刷仍未穩定的接縫；結構縫及濕區轉角按規格用相容密封材。",
+    "optionExplanations": [
+      "面磚伸縮縫須與結構縫協調並用彈性材",
+      "完全延後清洗會使殘漿硬化並難清，不是通則",
+      "潮濕轉角安排相容的彈性密封有助防水",
+      "基層既有伸縮縫需向上延續避免硬跨"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署第09310章鋪貼壁磚",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09310.pdf"
+      }
+    ]
   },
   {
     "id": "109-construction-56",
@@ -4564,7 +4591,7 @@
     "id": "109-construction-76",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構施工",
     "question": "鋼構建築中,因跨距太大,大梁與小梁接合處會讓梁產生左右彎曲或扭曲等現象,用什麼方法解決較為恰當?",
     "options": [
       "增大H 型鋼梁結構的翼板厚度",
@@ -4584,7 +4611,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4595,13 +4622,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁接頭的橫向穩定",
+    "explanationSummary": "針對題目接頭區變形，設置橫向加勁較直接",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "大梁與小梁相交處可能承受局部集中力和偏心，橫向加勁板可加強腹板、傳力並限制接點局部形變。若問題是整段梁的側向扭轉挫屈，仍須另做側向支撐或約束；加勁板本身不應當成未檢核的整跨抗側系統。",
+    "optionExplanations": [
+      "增加翼板厚度不是直接處理題示區域傳力的唯一作法",
+      "加厚整片腹板有時有助強度但不如在接點加勁直接",
+      "增加翼緣寬度影響全梁斷面，不直接建立接點局部傳力",
+      "在相交點附近橫向加勁可強化局部區域"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 10,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署鋼構施工規範銲接章",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/35001-4.pdf"
+      }
+    ]
   },
   {
     "id": "109-construction-77",

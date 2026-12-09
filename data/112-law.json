@@ -2174,7 +2174,7 @@
     "id": "112-law-31",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "既有建築改善",
     "question": "依原有合法建築物公共安全改善辦法規定,供商場使用者,直通樓梯總寬度以其直上層以上各層中任何一層之最大樓地板面積每100 平方公尺至少寬多少公分為計算值,並以避難層作分界,分別核計其直通樓梯總寬度?",
     "options": [
       "50",
@@ -2194,7 +2194,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -2205,13 +2205,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "商場直通樓梯總寬",
+    "explanationSummary": "商場適用每100㎡至少60cm的總寬計算基準。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "先以避難層作分界，分段檢核；依法取直上層以上各層中單一最大樓地板面積，不將各層加總。每100㎡對應60cm，所得是直通樓梯總寬計算值，不等於單座樓梯即得做成60cm。",
+    "optionExplanations": [
+      "50cm比法定比例少10cm",
+      "60cm是每100㎡應計的總寬基準",
+      "70cm不是條文係數",
+      "80cm並非法定計算係數"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "原有合法建築物公共安全改善辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070150"
+      }
+    ]
   },
   {
     "id": "112-law-32",
@@ -5289,7 +5316,7 @@
     "id": "112-law-73",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程品管",
     "question": "依政府採購法相關規定,監造單位及其所派駐現場人員工作重點,不包括下列何者?",
     "options": [
       "設備製造商資格之審查",
@@ -5309,7 +5336,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5320,13 +5347,44 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監造與廠商品管督察之分工",
+    "explanationSummary": "督察廠商品管人員及現場人員落實品質計畫，是營造廠專任工程人員的職務。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "監造單位在二級品保依規定檢核設備製造商資格、設定檢驗停留點與執行抽查抽驗，並依契約審核進度、估驗。D的用詞是承攬商管理自身品管與施工人員的第一級內部督察，不能把監造有整體監督責任與實際承擔D項混為一談。",
+    "optionExplanations": [
+      "設備製造商資格是監造審查範圍",
+      "監造訂停留點並簽認抽查抽驗結果",
+      "進度與估驗計價屬監造審核職能",
+      "專任工程人員督察廠商品管與施工人員，不是題問監造工作"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "工程會112年5月11日公共工程施工品質管理作業要點",
+        "url": "https://www.pcc.gov.tw/content/index?eid=9077&lang=1&type=C"
+      }
+    ]
   },
   {
     "id": "112-law-74",

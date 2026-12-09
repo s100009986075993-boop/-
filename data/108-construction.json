@@ -4298,7 +4298,7 @@
     "id": "108-construction-71",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "有關臺灣EEWH 綠建築中的生態密林設計,下列何者錯誤?",
     "options": [
       "須有喬木灌木混植",
@@ -4318,7 +4318,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4329,13 +4329,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "生態密林養護",
+    "explanationSummary": "自然化複層林不應以頻繁修剪維持整齊",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "生態密林著重多種植栽與垂直層次，喬木與灌木構成遮蔭、棲地及落葉循環。選用適生物種與適當混植配置，可減少一律整形修剪。合理的安全巡查與管理仍需進行，例如維持通行淨空，但不等於經常把密林修剪成單一高度。",
+    "optionExplanations": [
+      "喬灌結合可形成多層結構",
+      "物種多樣有助較不同棲地需求",
+      "密植有助形成林冠與層次，仍須適地適種",
+      "頻繁整形不是本指標要求"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 9,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所EEWH技術手冊目錄",
+        "url": "https://www.abri.gov.tw/News.aspx?n=20916&sms=9512"
+      }
+    ]
   },
   {
     "id": "108-construction-72",
