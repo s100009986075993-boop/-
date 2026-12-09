@@ -136,7 +136,7 @@
     "id": "104-law-03",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "用語定義",
     "question": "依據建築技術規則,有關「建築物層數」之敘述,下列何者正確?",
     "options": [
       "為基地地面以上以下所有樓層數之和",
@@ -156,7 +156,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -167,19 +167,46 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築物層數",
+    "explanationSummary": "建築物層數原則按基地地面以上樓層計。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "題問建築設計施工編第1條的法定層數，不是總樓地板面積涵蓋範圍。地下層與合法不計層數的屋突勿逕算入；建築單元地面高低不同或有夾層時應按各條件檢核，不取樓層平均。",
+    "optionExplanations": [
+      "地下樓層不納入此一一般定義",
+      "基地地面以上樓層數符合定義",
+      "各部分層數不同時不是做算術平均",
+      "屋突不是一律計入各層"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "104-law-04",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "變更使用",
     "question": "建築物申請變更使用須施工者,經直轄市、縣(市)主管建築機關審查合格後,發給同意變更文件, 並核定施工期限,不含展期,最長不得超過多久?",
     "options": [
       "6 個月",
@@ -199,7 +226,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -210,13 +237,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "須施工案件核定期限",
+    "explanationSummary": "變更使用須施工時，原核定施工期限最長二年。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "審查合格後先發同意變更文件並核定施工期限；完工後還要依法查驗。題幹已排除展期，因此以二年的原核定上限作答，而不是將展期可能性加進原期。",
+    "optionExplanations": [
+      "半年不是題問法定上限",
+      "一年不是法定上限",
+      "二年為原核定最長",
+      "三年不是這項原期限上限"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築物使用類組及變更使用辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070141"
+      }
+    ]
   },
   {
     "id": "104-law-05",
@@ -1028,7 +1082,7 @@
     "id": "104-law-17",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "用語定義",
     "question": "依建築技術規則建築設計施工編第1 條用語定義,觀眾席樓地板面積必須包括下列何者的面積?",
     "options": [
       "觀眾席縱、橫通道",
@@ -1048,7 +1102,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1059,19 +1113,46 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "觀眾席面積包含通道",
+    "explanationSummary": "觀眾席樓地板面積含席位及席位區縱橫通道。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "第1條用語定義將觀眾席內的縱橫通道計入，但將舞臺及觀眾席外兩側、後側走廊排除。辨別是席位區內通道還是區外走廊，不以是否服務觀眾一律納入。",
+    "optionExplanations": [
+      "席位區縱橫通道明列計入",
+      "舞臺明列排除",
+      "兩側外走廊不屬觀眾席樓地板面積",
+      "後側外走廊同樣排除"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "104-law-18",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火構造",
     "question": "為確定所設計之建築物使用類組是否應為防火構造,應依下列何者之規定?",
     "options": [
       "各類場所消防安全設備設置標準",
@@ -1091,7 +1172,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1102,13 +1183,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "用途與防火構造查表",
+    "explanationSummary": "判斷用途是否須採防火構造，應查建築設計施工編第69條及附表。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "用途、使用樓層及總樓地板面積可觸發防火構造。消防安全設備標準處理設備，構造編處理構材與結構技術，這些不是判斷用途是否須為防火構造的主表。",
+    "optionExplanations": [
+      "消防安全設備標準非用途的防火構造主表",
+      "設備編不是本題規定所在",
+      "構造編也不是第69條附表所在",
+      "設計施工編第69條附表才是本題依據"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "104-law-19",
@@ -1234,7 +1342,7 @@
     "id": "104-law-21",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工廠類建築",
     "question": "下列何種空間不屬於工廠類建築物之廠房附屬空間?",
     "options": [
       "守衛室",
@@ -1254,7 +1362,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1265,13 +1373,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "作業廠房和附屬空間",
+    "explanationSummary": "物料倉庫屬供儲存的作業廠房範疇，不是題示附屬空間。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "工廠專章先分直接生產、儲存、倉庫之作業空間，以及支持生產的附屬用途。辦公、守衛及員工餐廚依題年條文分類為附屬；不能把存放物料的倉庫僅因位置附在主廠房旁就視為附屬空間。",
+    "optionExplanations": [
+      "守衛室為附屬功能",
+      "物料倉庫是作業用途",
+      "辦公室屬附屬功能",
+      "員工餐廳廚房屬附屬福利用途"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "104-law-22",
@@ -1720,7 +1855,7 @@
     "id": "104-law-31",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "建築技術規則之綠建築基準不包括下列何者?\n①建築基地綠化 \n②建築基地保水 \n③建築物節約能源 \n④廢棄物處理 \n⑤綠建材 \n⑥生物多樣性",
     "options": [
       "①③",
@@ -1740,7 +1875,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1751,14 +1886,41 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "法定綠建築基準適用項",
+    "explanationSummary": "廢棄物處理和生物多樣性不屬題年設計施工編第17章五項所列基準。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "第298條列建築基地綠化、保水、節約能源、雨水或生活雜排水回收再利用及綠建材。綠建築標章評估系統的指標範圍與本章法定基準不是一張清單。",
+    "optionExplanations": [
+      "綠化與節約能源皆列入",
+      "保水已列入，所以不能和廢棄物一起選",
+      "廢棄物處理及生物多樣性皆非所列項",
+      "綠建材是明列項"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "104-law-32",
@@ -1815,7 +1977,7 @@
     "id": "104-law-33",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工廠類建築",
     "question": "依建築技術規則工廠類建築物之規定,廠房附屬空間設置面積,下列何者錯誤?",
     "options": [
       "辦公室及研究室之合計面積不得超過作業廠房面積1/5",
@@ -1835,7 +1997,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1846,19 +2008,46 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "附設員工宿舍門檻",
+    "explanationSummary": "可設單身員工宿舍的作業廠房面積門檻是300㎡，不是150㎡。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "第272條分別控制各項附屬面積占作業廠房比例。題示員工宿舍除了合計最多1/3，還須作業廠房達300㎡；150㎡是與廠房單層面積相關的不同門檻，不能互換。",
+    "optionExplanations": [
+      "辦公室及研究室合計至多1/5",
+      "1/3上限對，但廠房門檻應為300㎡",
+      "員工餐廳等福利設施合計限1/4",
+      "附屬空間總和以2/5為上限"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "104-law-34",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火間隔",
     "question": "一基地內之二幢防火構造建築物間留設 5 m 防火間隔,面臨該防火間隔同一居室外牆開口不具防火時效時,此外牆允許最大開口面積為多少?該居室分間牆壁最少應具多少防火時效?",
     "options": [
       "2 m²,一小時防火時效",
@@ -1878,7 +2067,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1889,13 +2078,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "五公尺間隔開口例外",
+    "explanationSummary": "同基地兩幢相距5m，適用例外時同一居室開口不超過3㎡，牆及樓板有半小時區劃條件。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "5m在同一基地兩幢3m以上未達6m級距。一般仍須有規定防火性能；小開口例外要求同一居室開口面積不逾3㎡，並以具半小時時效的牆及樓板分隔。不能只滿足開口面積就忽略區劃。",
+    "optionExplanations": [
+      "兩個門檻均非所問",
+      "時效正確，開口可至3㎡",
+      "開口正確，但分間牆最低半小時",
+      "3㎡與半小時條件正確"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "104-law-35",
@@ -1952,7 +2168,7 @@
     "id": "104-law-36",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地下建築",
     "question": "地下建築物供地下使用單元使用之總樓地板面積,應按每多少m2,以具有一小時以上防火時效之牆壁、防火門窗等防火設備及該處防火構造之樓地板予以區劃分隔?",
     "options": [
       "500",
@@ -1972,7 +2188,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1983,19 +2199,46 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下使用單元的面積區劃",
+    "explanationSummary": "地下使用單元達條文適用面積時，按每1000㎡作防火區劃。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "依第202條，供地下使用單元使用的總樓地板面積達1000㎡，應按每1000㎡用題示防火牆壁、防火設備及樓地板分隔。地下通道另有其專用面積規定，不可互換。",
+    "optionExplanations": [
+      "500㎡不是這項每區上限",
+      "1000㎡為第202條所列",
+      "1500㎡是地下通道等不同規定常見數字",
+      "2000㎡超過本題每區上限"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "104-law-37",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地下建築",
     "question": "有關地下建築物地下通道規定之敘述,下列何者錯誤?",
     "options": [
       "地下通道之寬度不得小於6 m",
@@ -2015,7 +2258,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2026,19 +2269,46 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下通道有高差的坡道",
+    "explanationSummary": "有高差須設防滑坡道，坡度應小於1/12，不是1/8。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "按第184條，地下通道有高差時用坡道，不設臺階。若坡度為1/10，雖小於1/8仍比1/12陡，不能合規。防煙壁等對淨高的例外也不是不限高度，突出物下端仍須達指定高度。",
+    "optionExplanations": [
+      "通道寬至少6m",
+      "1/8不是地下通道坡道的正確限值",
+      "淨高3m；特定突出物下端仍至少2.5m",
+      "通道末端未連其他通道須設對外通達出入口"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "104-law-38",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "容積管制",
     "question": "依建築技術規則建築設計施工編第九章之規定,實施容積管制地區之建築物其陽台及梯廳面積之和, 至多不超過該層樓地板面積多少%得不計入容積?",
     "options": [
       "10",
@@ -2058,7 +2328,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2069,13 +2339,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "陽臺和梯廳合併免計",
+    "explanationSummary": "同層陽臺與梯廳合計免計面積不得逾該層樓地板面積15%。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "第162條要同時檢核個別條件與合計上限。即使陽臺與梯廳各自符合其免計條件，兩項加總超出15%的部分仍須計入，不能把各自名目上限機械相加。",
+    "optionExplanations": [
+      "10%是個別面積常見界線，非合併上限",
+      "12.5%涉及不同條件，非題問合計",
+      "15%為合計上限",
+      "25%過高亦非條文"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "104-law-39",
@@ -3911,7 +4208,7 @@
     "id": "104-law-67",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "機關委託技術服務廠商評選及計費辦法所謂服務成本加公費法中,公費是指下列何者?",
     "options": [
       "廠商所得之報酬",
@@ -3931,7 +4228,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3942,13 +4239,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "服務成本加公費的公費",
+    "explanationSummary": "公費是付給廠商的報酬，不是行政規費或直接投入成本。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "技服採服務成本加公費，分開直接費、公費、營業稅等。公費是廠商報酬，應按題年辦法及契約定額處理，不能把測量鑽探或出差費支出當成它的意思。",
+    "optionExplanations": [
+      "廠商所得報酬符合定義",
+      "行政規費是另一概念",
+      "測量鑽探屬工作支出，非公費",
+      "差旅可屬直接支出，非廠商報酬本身"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 7,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託技術服務廠商評選及計費辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030077"
+      }
+    ]
   },
   {
     "id": "104-law-68",
@@ -4032,7 +4356,7 @@
     "id": "104-law-69",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "依最有利標評選辦法,評定最有利標價格納入評分時,價格所占總滿分之比率,下列何者錯誤?",
     "options": [
       "45%",
@@ -4052,7 +4376,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4063,13 +4387,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "最有利標價格比重",
+    "explanationSummary": "價格納入總評分時須在20%至50%；15%不符。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "按最有利標評選辦法，前提是把價格納入評分。價格占總滿分比例不得低於20%且不得超過50%，兩端含等於。若採其他評選或不將價格納入，另看適用條文，不套本題做法。",
+    "optionExplanations": [
+      "45%在允許區間",
+      "15%低於20%",
+      "35%在允許區間",
+      "25%在允許區間"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 7,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "最有利標評選辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030080"
+      }
+    ]
   },
   {
     "id": "104-law-70",

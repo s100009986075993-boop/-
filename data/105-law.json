@@ -3,7 +3,7 @@
     "id": "105-law-01",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築高度",
     "question": "依建築技術規則中建築物高度之規定,20 層樓之集合住宅,當昇降機設備通達屋頂平台時,其樓梯 (昇降機)間不計入高度最多不得超過多少公尺?",
     "options": [
       "3",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,19 +34,46 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "昇降機通達屋頂的屋突",
+    "explanationSummary": "題年昇降機通達屋頂時，該類屋突高度免計上限9m，另須符合面積要件。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "依第1條第9款，符合指定用途的屋突一般高度在6m內；昇降機通達屋頂時，對應的屋突高度可至9m。20層高層建築另應檢討屋突水平投影面積條件，不能只符合高度就一律免計。",
+    "optionExplanations": [
+      "3m非本項高度上限",
+      "6m是一般情境上限",
+      "題設到達屋頂，對應9m",
+      "12m超過題設高度條件"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "105-law-02",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "用語定義",
     "question": "依建築技術規則建築設計施工編第 1 條所稱無窗戶居室之定義,係指有效採光面積未達該居室樓地板面積的多少%?",
     "options": [
       "3",
@@ -66,7 +93,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,19 +104,46 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無窗戶居室採光判斷",
+    "explanationSummary": "有效採光面積未達居室樓地板面積5%，觸發無窗戶居室定義之一。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "按第1條，以有效採光而非玻璃標稱面積作分子；如居室100㎡而有效採光4㎡，4%低於5%，符合這一項。等於5%不會因採光這款而觸發，但須另看通風及避難開口條件。",
+    "optionExplanations": [
+      "3%不是法定比較值",
+      "5%為本款界線",
+      "8%不是無窗戶居室此款門檻",
+      "10%常見於其他採光通風要求，非此款"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "105-law-03",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "至少多少層以上之建築物,即應設置一座以上之昇降機(電梯)通達避難層?",
     "options": [
       "5",
@@ -109,7 +163,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -120,19 +174,46 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "六層昇降機",
+    "explanationSummary": "六層以上建築物至少設一座昇降機通達避難層。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "題年第55條以建築物層數作起算，六層本身包含。這裡問一般昇降機，不是超過十樓條件下緊急用昇降機，亦不同於高層定義。",
+    "optionExplanations": [
+      "五層未達此一明文起點",
+      "六層為規定起點",
+      "七層雖已適用，並非最低",
+      "八層亦非最低"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "105-law-04",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火設備",
     "question": "一般防火門的門扇寬度至少應在多少公分以上?",
     "options": [
       "75",
@@ -152,7 +233,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -163,13 +244,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般防火門門扇寬度",
+    "explanationSummary": "第76條一般防火門門扇至少75cm寬。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "第76條以門扇尺寸檢核，題問最小寬，不是走廊、安全梯出口或無障礙門有效淨寬。相同門如同時兼具其他功能，仍須一併滿足那些規範。門扇寬與通行淨寬應分開量測，不能把兩者視為同一數字。",
+    "optionExplanations": [
+      "75cm為一般防火門門扇最低寬",
+      "90cm大於本條最低值",
+      "100cm亦非本條最低",
+      "120cm不是此項門扇法定最低"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "105-law-05",
@@ -218,7 +326,7 @@
     "id": "105-law-06",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "6 層樓的集合住宅大樓,直通樓梯於避難層開向屋外之出入口,寬度不得小於多少(X)公尺,高度不得小於多少(Y)公尺?",
     "options": [
       "X=1.5,Y=2.1",
@@ -238,7 +346,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -249,13 +357,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避難層通往屋外尺寸",
+    "explanationSummary": "題年一般直通樓梯在避難層開向屋外的出入口至少寬1.2m、高1.8m。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "依第90條分別量寬與高，1.2m及1.8m各為最低。本題不是劇場A-1等特定類組額外要求，也不是運用後續修正所列小型建物例外。",
+    "optionExplanations": [
+      "兩數字都高於題年最低",
+      "寬度正確，高度不必達1.9m",
+      "兩數值皆非所問最低",
+      "寬1.2m及高1.8m均正確"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "105-law-07",
@@ -347,7 +482,7 @@
     "id": "105-law-09",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火間隔",
     "question": "依建築技術規則之規定,防火構造建築物自基地境界線退縮留設之防火間隔,至多未達多少公尺範圍內之外牆部分,應具有1 小時以上之防火時效?",
     "options": [
       "1",
@@ -367,7 +502,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -378,13 +513,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基地界線退縮外牆時效",
+    "explanationSummary": "基地境界線退縮未達1.5m，指定外牆須有一小時以上防火時效。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "依第110條先判斷量度基準：本題自基地界線量起，不是同基地兩幢間。未達1.5m是一小時，達1.5m未達3m則按另款半小時要求；不要以相鄰兩棟距離標準代用。",
+    "optionExplanations": [
+      "1m並非完整一小時適用範圍",
+      "未達1.5m是條文分界",
+      "2m會把部分半小時級距算成一小時",
+      "3m亦非自境界線一小時界線"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "105-law-10",
@@ -433,7 +595,7 @@
     "id": "105-law-11",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "學校建築",
     "question": "學校建築臨接道路應留設法定騎樓之道路時,教室至少應自建築線退縮多少距離?",
     "options": [
       "1.5公尺",
@@ -453,7 +615,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -464,13 +626,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "臨法定騎樓校舍退縮",
+    "explanationSummary": "自建築線退縮整段法定騎樓後，再加1.5m以上。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "第133條對臨應留設法定騎樓道路的校舍，起算於建築線，先納入騎樓地深度，再額外退1.5m。不要只看1.5m或用道路高度投影比取代。",
+    "optionExplanations": [
+      "少計騎樓的全部深度",
+      "漏了額外1.5m",
+      "騎樓地與1.5m均計入",
+      "高度投影不是題問校舍退縮辦法"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "105-law-12",
@@ -519,7 +708,7 @@
     "id": "105-law-13",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "容積管制",
     "question": "依建築技術規則建築設計施工編第九章「容積設計」之規定,每層共同使用之樓梯間、昇降機間之梯廳得不計入該層樓地板面積者,其面積最大不得超過該層樓地板之多少%?",
     "options": [
       "5",
@@ -539,7 +728,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -550,19 +739,46 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單層共用梯廳免計比例",
+    "explanationSummary": "共同使用的樓電梯梯廳，符合淨深等條件時，未超過樓層面積10%部分得免計。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "依第162條要區別共同使用梯廳的個別10%和陽臺加梯廳合併15%；梯廳淨深也有要求。題目只談單項梯廳，所以取10%。",
+    "optionExplanations": [
+      "5%不是本款梯廳上限",
+      "10%是單項上限",
+      "12.5%不是共用梯廳比例",
+      "15%是兩項合併上限"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "105-law-14",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "容積管制",
     "question": "依建築技術規則之規定,實施容積管制地區某住宅區基地臨接10 公尺道路,基地內某A 點至建築線之水平距離為 5 公尺,依規定計算其垂直建築線投影於道路之陰影面積,小於基地臨接道路長度與道路寬度乘積之半,依此條件A 點之最大高度為多少公尺?",
     "options": [
       "36",
@@ -582,7 +798,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -593,19 +809,50 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "面前道路陰影投影",
+    "explanationSummary": "陰影不超出對側道路界線時，A點最高54m。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "第164條採高：水平距離＝3.6：1。A點至建築線5m，加面前道路10m，到對側境界共15m，故 h≤3.6×15＝54m。題幹已給陰影面積未逾半數，不必再以道路寬度的一半重算水平距離。",
+    "optionExplanations": [
+      "36m只以10m路寬乘3.6，漏算基地內5m",
+      "50m不是這組幾何值",
+      "54m符合對側界線限制",
+      "60m投影超出對側界線"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署第164條投影函釋與圖例",
+        "url": "https://www.nlma.gov.tw/uploads/files/4db503fc70a52ee9809b1348299ca360.pdf#page=133"
+      }
+    ]
   },
   {
     "id": "105-law-15",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "容積管制",
     "question": "依建築技術規則建築設計施工編第九章「容積設計」第164 條之1 之規定,20 層樓集合住宅之挑空位置得設於何種空間之上方?",
     "options": [
       "臥室",
@@ -625,7 +872,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -636,13 +883,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "集合住宅挑空位置",
+    "explanationSummary": "挑空應位於客廳或客餐廳上方，本題為客廳。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "依第164條之1，挑空不因層數高就可以任選房間；一般住宅單位限一處且安排在客廳或客餐廳上方，並須符合面向開放空間、面積和挑空高度等條件。",
+    "optionExplanations": [
+      "臥室不在列舉位置",
+      "單獨廚房不屬客餐廳",
+      "客廳是明列可設位置",
+      "不是戶內任一處"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "105-law-16",
@@ -2003,7 +2277,7 @@
     "id": "105-law-36",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "容積移轉",
     "question": "依據都巿計畫容積移轉實施辦法,下列何者不屬「送出基地」?",
     "options": [
       "經主管機關認定應保存或有保存價值之建築所定著之土地",
@@ -2023,7 +2297,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2034,13 +2308,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "送出基地類型",
+    "explanationSummary": "已開闢的都市計畫公共設施用地不是題年送出基地的列舉條件。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "都市計畫容積移轉實施辦法第6條列保存建築所在土地、提供公共開放空間的可建築土地和私有公共設施保留地。已開闢的公共設施用地不能只因同樣是公共設施，就等同可用的私有保留地。",
+    "optionExplanations": [
+      "經認定應保存的建築所在土地屬列舉",
+      "為改善環境提供開放空間的可建築土地屬列舉",
+      "私有計畫公共設施保留地屬列舉",
+      "已開闢設施用地不是本項列舉"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫容積移轉實施辦法，第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070028"
+      }
+    ]
   },
   {
     "id": "105-law-37",
@@ -3608,7 +3909,7 @@
     "id": "105-law-61",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程品管",
     "question": "依公共工程施工品質管理制度三級品管制度,所謂二級係指下列何者?",
     "options": [
       "設計單位",
@@ -3628,7 +3929,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3639,13 +3940,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "二級品質保證",
+    "explanationSummary": "題示二級品質保證是主辦工程單位及所屬或委託監造的職能。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "工程會品管制度中，承攬施工廠商執行一級管制，主辦工程單位（含監造體系）執行二級品質保證，主管機關查核屬三級。從題示四角色中選主辦工程單位；不是說監造完全不做品保。",
+    "optionExplanations": [
+      "設計角色不是本題二級責任主體",
+      "主管機關查核是第三級",
+      "承包商為第一級",
+      "主辦工程單位的監造體系屬第二級"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "工程會公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
   },
   {
     "id": "105-law-62",
@@ -3930,7 +4262,7 @@
     "id": "105-law-67",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "依據最有利標評選辦法,下列何者不應屬於最有利標之評選項目及子項?",
     "options": [
       "過去履約績效",
@@ -3950,7 +4282,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3961,13 +4293,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "最有利標評選項目",
+    "explanationSummary": "員工薪資待遇不是題年辦法所列的通用評選項目或子項。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "第5條允許依採購目的選技術、品質、管理、履約績效等；財務狀況可屬管理，使用者評價可屬過去履約績效。題年考的是這一組通用例示，不否定不同年份、特定採購另有法源及客觀相關條件。",
+    "optionExplanations": [
+      "過去履約績效為列舉的評選範圍",
+      "使用者評價可作履約績效子項",
+      "財務狀況可作管理子項",
+      "員工薪資待遇非本題所列通用項"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "最有利標評選辦法，第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030080"
+      }
+    ]
   },
   {
     "id": "105-law-68",
@@ -4059,7 +4418,7 @@
     "id": "105-law-70",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程品管",
     "question": "公共工程施工品質管理制度中,施工計畫之製作是那一個單位的責任?",
     "options": [
       "設計",
@@ -4079,7 +4438,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4090,13 +4449,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "編製施工計畫",
+    "explanationSummary": "施工廠商負責編施工計畫，監造負責審查。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "施工計畫應交代人力機具、工序、工法及工地管理，由直接承攬施工者按契約提出。監造審查並追蹤執行，設計出圖與品質督導並非編製施工計畫的責任。這個區分也保留了承商對所提工法與現場安全的執行責任。",
+    "optionExplanations": [
+      "設計著重設計文件，非承攬施工計畫",
+      "監造審查計畫，而不是代寫",
+      "施工廠商編製及執行施工計畫",
+      "督導查核執行，非主要編製人"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "工程會公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
   },
   {
     "id": "105-law-71",

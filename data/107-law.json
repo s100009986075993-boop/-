@@ -120,7 +120,7 @@
     "id": "107-law-03",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙",
     "question": "無障礙室內出入口之門扇打開時,門框間之距離不得小於 X 公分,折疊門推開後扣除折疊之門扇後之距離不得小於Y 公分,下列敘述何者正確?",
     "options": [
       "X=90,Y=90",
@@ -140,7 +140,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -151,13 +151,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內門框與折疊門通行",
+    "explanationSummary": "題年門框間至少90cm；折疊門開啟扣除堆疊門扇後至少80cm。",
+    "explanationBatch": "2026-12-07-118",
+    "solution": "兩個尺寸量不同部位：普通門扇打開看門框間距，折疊門須扣去收起後所占寬度，量剩餘通行距離。以107年適用版無障礙設施設計規範為準。",
+    "optionExplanations": [
+      "門框正確，但折疊門最小通行是80cm",
+      "門框100cm及折疊90cm皆不是題問最低",
+      "90cm與80cm對應不同檢核",
+      "80cm不能拿來當一般門框間最低"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署建築物無障礙設施設計規範及歷史版本",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "107-law-04",
