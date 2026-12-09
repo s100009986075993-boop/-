@@ -177,7 +177,7 @@
     "id": "112-construction-04",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "有關木質材料,下列敘述何者正確?",
     "options": [
       "木心板為上下兩層薄木片夾住中間以實木條拼貼而成,因材料構成均勻多半用於木結構的結構部分",
@@ -197,7 +197,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -208,13 +208,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "結構集成材與木心板",
+    "explanationSummary": "集成材由多層木層板順木紋膠合，不是薄面板包夾拼木條的木心板。",
+    "explanationBatch": "2026-12-07-97",
+    "solution": "集成材以多層經分等的木層板疊合，形成可控制強度和尺寸的構材。題中厚度及片數是本題採用的說明；工程選料須核對適用標準及產品等級，不可單用兩個數字驗收。木材接頭須按位置與受力設計，木節、裂痕及蟲孔也會影響斷面或等級。",
+    "optionExplanations": [
+      "木心板有面板與木條芯，不等於多用作主要結構。",
+      "多片木層板順紋膠合是集成材的辨識重點。",
+      "接頭位置不能任意，須檢核該處內力及接合性能。",
+      "節疤、裂痕及蟲孔可能影響強度，不可忽略。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築構造編木構設計及集成材",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "112-construction-05",
@@ -1889,7 +1916,7 @@
     "id": "112-construction-30",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋面防水",
     "question": "關於屋頂採用混凝土防水施工,下列敘述何者錯誤?",
     "options": [
       "採用混凝土防水時,頂層樓板的厚度宜在15 cm 以上",
@@ -1909,7 +1936,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1920,19 +1947,46 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋面混凝土的工作性與水密",
+    "explanationSummary": "不能把約18 cm坍度視作屋面防水材料的通用條件。",
+    "explanationBatch": "2026-12-07-97",
+    "solution": "坍度是新拌混凝土的工作性指標，本身不是防水性能。配比、鋼筋密度、澆置方式及坡度都影響工作性需求，不能為增流動性任意添水。樓板與洩水坡度按結構和排水需求設計；施工接縫應清除乳沫並按契約妥善處理。",
+    "optionExplanations": [
+      "15 cm是題中工法建議，不是所有屋面通用的法規下限。",
+      "將18 cm當作通用防水坍度不妥。",
+      "洩水坡度有助減少積水，實際值按圖說。",
+      "清除乳沫並整備接縫有助新舊混凝土接續。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "高雄市政府：工程材料及斜屋頂坍度條件",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/411/relfile/74337/283655/a56e1abf-0111-4845-9be2-3d01ea2609e0.pdf#page=10"
+      }
+    ]
   },
   {
     "id": "112-construction-31",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆與帷幕",
     "question": "下列之圖例,最有可能是那一種工法?",
     "options": [
       "SSG 工法(Structural Sealant Glazing)",
@@ -1952,7 +2006,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1963,7 +2017,7 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/112-31.webp",
@@ -1975,7 +2029,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辨認SSG結構膠黏玻璃",
+    "explanationSummary": "原圖顯示玻璃背後有連續框料，未見離散點件，符合結構膠黏玻璃。",
+    "explanationBatch": "2026-12-07-97",
+    "solution": "由四片玻璃交會的圖看，橫直框材連續，玻璃面沒有突出的點式扣件。SSG利用經設計的結構性密封膠把玻璃承受的風等作用傳入框體。耐候填縫膠不能直接替代結構膠；玻璃自重支承和接縫構造需另依系統設計。",
+    "optionExplanations": [
+      "連續框邊、外側無顯著扣件，與SSG圖示吻合。",
+      "原卷未顯示MPG所需的離散金屬固定點。",
+      "DPG以局部點位固定，圖中則沿連續框邊。",
+      "縫窄不能證明是MJG，須看支承與荷重路徑。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Dow：結構膠黏玻璃工程手冊",
+        "url": "https://www.dow.com/documents/63/63-6132-01-structural-sealant-glazing-manual-asia.pdf?iframe=true#page=5"
+      }
+    ]
   },
   {
     "id": "112-construction-32",
@@ -2051,7 +2132,7 @@
     "id": "112-construction-33",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆石材",
     "question": "關於外牆石材飾面工法,下列敘述何者錯誤?",
     "options": [
       "採用乾式工法之石板通常較厚重,因此施工速度較為緩慢",
@@ -2071,7 +2152,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2082,13 +2163,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "石材乾掛與濕貼的差異",
+    "explanationSummary": "不能一律把乾掛等同較厚重、工期較久；須看面板及固定系統。",
+    "explanationBatch": "2026-12-07-97",
+    "solution": "乾掛以錨件或機械支承固定石板，省去部分濕作養護，但仍需放樣和調整接件。濕式砂漿遇水滲流可造成白華；不能只憑乾濕工法判斷性能，耐震和耐衝擊應按支承、錨件、容許變位及背襯條件檢核。",
+    "optionExplanations": [
+      "以乾掛概括較厚重、較慢，忽略系統選型。",
+      "妥善設計的機械固定及變位容許有利耐震，並非乾掛就保證安全。",
+      "水泥砂漿有水分運移時可能析出白華。",
+      "濕作背襯可提供連續支承，是題中比較脈絡，非所有系統的固定強弱排名。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築研究所：外牆濕、乾式更新構法",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38798"
+      }
+    ]
   },
   {
     "id": "112-construction-34",
@@ -2398,7 +2506,7 @@
     "id": "112-construction-39",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "有關室內裝修工程的敘述,下列何者錯誤?",
     "options": [
       "浮動地板構造常應用於機房來隔振隔音",
@@ -2418,7 +2526,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2429,19 +2537,46 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地坪與踢腳板的收頭順序",
+    "explanationSummary": "通常地坪及牆面裝修完成後才裝踢腳板收頭。",
+    "explanationBatch": "2026-12-07-97",
+    "solution": "踢腳板遮覆和保護牆地交界，常用於收整鋪面周邊縫隙。第09206章塑膠木蕊踢腳板亦要求在牆面與地坪裝修完成後施工。浮式樓板用隔振降低傳遞，高架地板則另核側向支撐；書架是否屬固定分隔或只是家具，須按實際用途判斷。",
+    "optionExplanations": [
+      "機房可利用浮式地板降低結構傳聲。",
+      "有支腳的高架地板須核對側向穩定及必要補強。",
+      "獨立書架是家具，不當然列為內裝面材；固定隔屏則須另看。",
+      "將一般踢腳板收頭工序倒置，是題問錯項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：第09206章塑膠木蕊踢腳板",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09206.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "112-construction-40",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火與裝修",
     "question": "有關室內裝修工程的敘述,下列何者錯誤?",
     "options": [
       "一般室內隔間用的磚牆雖為非結構牆,但是壁量的多寡有可能會影響建築結構體在地震時的行為, 如欲拆除既有牆面應審慎評估",
@@ -2461,7 +2596,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2472,19 +2607,50 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木框組壁岩棉與完整防火構造",
+    "explanationSummary": "岩棉可用於認可防火系統，不應認為只為隔音、與防火無關。",
+    "explanationBatch": "2026-12-07-97",
+    "solution": "木框組壁的耐火表現看覆面板、接縫、骨料、空腔填充及固定方式。國土署公布的一小時木構牆體作法包含岩棉，顯示它可以是防火相關構件，但不能由單一棉材自行認定整牆達一小時。天花板的周邊細部也須以選定的耐震系統核對。",
+    "optionExplanations": [
+      "非結構磚牆仍可能影響剛度及受力，拆除前需評估。",
+      "重物應有骨架或其他經設計的承托，不可只交由板材。",
+      "岩棉兼具隔音及減緩熱傳作用，不能說與防火無關。",
+      "相鄰兩邊固定、另兩邊浮置加間隙是可採用的耐震細部之一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：木框組壁認可防火構造",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/10908150021.pdf#page=25"
+      },
+      {
+        "title": "建築研究所：輕鋼架天花板耐震工法",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMTQ4LzE0NDc5Mjk5MzcxLnBkZg%3D%3D#page=16"
+      }
+    ]
   },
   {
     "id": "112-construction-41",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "有關室內裝修工程的敘述,下列何者錯誤?",
     "options": [
       "以木料為骨架的1 小時防火時效乾式隔間牆,其壁內填充岩棉的主要目的是減緩木料因受熱而在壁內空腔產生並蓄積可燃氣體",
@@ -2504,7 +2670,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2515,13 +2681,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "明架天花板設備的支承與防墜",
+    "explanationSummary": "不能一律只靠天花板格架承重；應核對設備重量、連接、獨立支承和防墜要求。",
+    "explanationBatch": "2026-12-07-97",
+    "solution": "主架、副架、吊線與周邊約束用途不同。燈具、出風口等設備須依系統及重量確定支承與補強，不能因格架有吊線就推論設備可僅由格架承受。牆體防火則要看包括岩棉、覆面等在內的完整認可組合。",
+    "optionExplanations": [
+      "岩棉可延緩牆腔及木骨料受熱，作用不只一種。",
+      "封板後移管可能須拆板並重整穿越路線。",
+      "整體浴室底盤架高可留設排水、洩水坡度及調平空間。",
+      "把燈具與風口一概交由格架承重，忽略防墜及依重量檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：懸吊式輕鋼架天花板耐震施工指南",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law2/0990810250-12-3.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "112-construction-42",

@@ -4655,7 +4655,7 @@
     "id": "98-environment-31",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "有關綠建築室內環境指標之敘述,下列何者錯誤?",
     "options": [
       "室內環境指標以「健康性」與「節能性」的角度來評量室內居住環境",
@@ -4675,7 +4675,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國98年考題；用當年題意區分綠建築室內環境與日常節能，不以舊選項替代現行評估手冊。",
     "image": "assets/98-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -4686,13 +4686,44 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內環境指標的評估目的",
+    "explanationSummary": "室內環境指標以健康性與環境性觀察居住品質，不是把節能列為本指標的兩大角度之一。",
+    "explanationBatch": "2026-12-07-97",
+    "solution": "先區分室內環境和日常節能兩個指標。室內環境著重隔音、採光、通風換氣及室內建材裝修等對健康與環境的影響；自然通風採光可能順帶節能，不能把節能效果換成該指標的主軸。台灣建築中心的指標說明使用健康性與環境性，也列出提高外窗氣密性及選用生態建材等作法。",
+    "optionExplanations": [
+      "把環境性換成節能性，混淆兩種指標。",
+      "通風、採光、聲環境與污染負荷皆屬所列範疇。",
+      "良好氣密性有助減少聲音由窗縫漏入，整體仍看窗及安裝的隔音性能。",
+      "生態建材是改善方向之一，實際仍須依材料性能與適用評估手冊判定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "台灣建築中心：室內環境指標",
+        "url": "https://gb.tabc.org.tw/modules/pages/indoor"
+      },
+      {
+        "title": "內政部建築研究所：技術手冊",
+        "url": "https://www.abri.gov.tw/News.aspx?n=20916&sms=9512"
+      }
+    ]
   },
   {
     "id": "98-environment-32",
@@ -17266,7 +17297,7 @@
     "id": "103-environment-21",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築給排水",
     "question": "我國一般住宅之污水處理設備採用氧化槽方式時,正確之處理順序為何?",
     "options": [
       "腐敗槽→沉澱槽→過濾槽→氧化槽",
@@ -17286,7 +17317,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國103年考題；傳統四槽型式，不代表所有現行核准處理流程。",
     "image": "assets/103-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -17297,13 +17328,48 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "傳統住宅化糞系統的氧化槽順序",
+    "explanationSummary": "就題目的四槽配置，先腐敗，再沉澱、過濾，最後氧化。",
+    "explanationBatch": "2026-12-07-97",
+    "solution": "按考題採用的傳統四槽配置，原污水先進腐敗槽作前段處理，再經沉澱分離固體；經過濾後，才進氧化槽。可用臺北市環保局的化糞池四槽示意對照槽名與先後；這不是現行所有住宅污水設備的唯一流程。不同生物處理系統可有不同的曝氣、沉澱、消毒配置，實際設計仍按核准型式及適用規範。",
+    "optionExplanations": [
+      "四階段順序符合題述傳統配置。",
+      "把過濾放在前處理之前，且倒置腐敗與沉澱。",
+      "把氧化當首道、腐敗當尾段，與題示型式相反。",
+      "漏了過濾前的沉澱次序，並將沉澱放在氧化之後。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市環保局：社區大廈環境衛生管理手冊圖2-3",
+        "url": "https://www-ws.gov.taipei/001/Upload/001/upload/public/attachment/711913512090.pdf#page=7"
+      },
+      {
+        "title": "國土管理署：建築物污水處理設施設計技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/5"
+      },
+      {
+        "title": "考選部：103年更正清冊建築環境控制，無更正",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=103170&t=A#page=4"
+      }
+    ]
   },
   {
     "id": "103-environment-22",

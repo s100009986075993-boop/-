@@ -1991,7 +1991,7 @@
     "id": "98-environment-31",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "有關綠建築室內環境指標之敘述,下列何者錯誤?",
     "options": [
       "室內環境指標以「健康性」與「節能性」的角度來評量室內居住環境",
@@ -2011,7 +2011,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國98年考題；用當年題意區分綠建築室內環境與日常節能，不以舊選項替代現行評估手冊。",
     "image": "assets/98-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2022,13 +2022,44 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內環境指標的評估目的",
+    "explanationSummary": "室內環境指標以健康性與環境性觀察居住品質，不是把節能列為本指標的兩大角度之一。",
+    "explanationBatch": "2026-12-07-97",
+    "solution": "先區分室內環境和日常節能兩個指標。室內環境著重隔音、採光、通風換氣及室內建材裝修等對健康與環境的影響；自然通風採光可能順帶節能，不能把節能效果換成該指標的主軸。台灣建築中心的指標說明使用健康性與環境性，也列出提高外窗氣密性及選用生態建材等作法。",
+    "optionExplanations": [
+      "把環境性換成節能性，混淆兩種指標。",
+      "通風、採光、聲環境與污染負荷皆屬所列範疇。",
+      "良好氣密性有助減少聲音由窗縫漏入，整體仍看窗及安裝的隔音性能。",
+      "生態建材是改善方向之一，實際仍須依材料性能與適用評估手冊判定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "台灣建築中心：室內環境指標",
+        "url": "https://gb.tabc.org.tw/modules/pages/indoor"
+      },
+      {
+        "title": "內政部建築研究所：技術手冊",
+        "url": "https://www.abri.gov.tw/News.aspx?n=20916&sms=9512"
+      }
+    ]
   },
   {
     "id": "98-environment-32",
