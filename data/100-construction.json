@@ -3,7 +3,7 @@
     "id": "100-construction-01",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "當建築工程混凝土以飛灰取代水泥摻用時,在施工上應特別注意的現象為何?",
     "options": [
       "坍度損失很快",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "飛灰取代與早期強度",
+    "explanationSummary": "以飛灰取代部分水泥時，須注意早期強度可能較慢，不能只看坍度決定拆模。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "飛灰參與膠結的反應速率常比水泥早期水化慢，較低溫或較高取代率時尤其需關注早齡期試驗。適量飛灰可能改善工作性及後期耐久，同時降低放熱，因此不是早期水化熱更高或任何飛灰都吸水很高。",
+    "optionExplanations": [
+      "飛灰摻料不一律使坍度快速損失。",
+      "常用一項效益是降低或延後早期放熱。",
+      "拆模與載入前要核對實際早期強度。",
+      "吸水性與粒形及成分有關，不是主要注意現象。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：Fly Ash in Portland Cement Concrete",
+        "url": "https://www.fhwa.dot.gov/pavement/recycling/fach03.cfm"
+      }
+    ]
   },
   {
     "id": "100-construction-02",
@@ -89,7 +116,7 @@
     "id": "100-construction-03",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "近年來有自充混凝土(SCC)的發展,此種混凝土對高樓建築最主要的功能為何?",
     "options": [
       "降低建築之施工成本",
@@ -109,7 +136,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -120,13 +147,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "自充填與密筋區施工",
+    "explanationSummary": "自充填混凝土可減少密集鋼筋處傳統振動棒難抵達造成的填充問題。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "自充填混凝土憑自重充填模板並通過鋼筋網，須同時具有流動、通過與抗離析能力。高樓常有密筋柱梁或接頭，難用普通振實方式處理；工期、安全與成本或有改善，仍取決於施工管理，不是題問最直接作用。",
+    "optionExplanations": [
+      "材料、供料與品管可能改變成本，不是主要本質。",
+      "省去部分振實工序可能縮期，但不是本題直接功能。",
+      "安全改善不是密筋題設下主要材料性能。",
+      "能在密筋區提高可填充性，最符合題旨。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：結構混凝土施工規範（含91年等版本）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
   },
   {
     "id": "100-construction-04",
@@ -365,7 +419,7 @@
     "id": "100-construction-09",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構設計",
     "question": "下列何者不屬於鋼構造設計拉力構材時應考量之事項?",
     "options": [
       "全斷面之挫屈",
@@ -385,7 +439,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -396,13 +450,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "拉力構材的極限狀態",
+    "explanationSummary": "純拉力構材主要看降伏、斷裂及連接，不以全截面挫屈支配。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "看拉桿可先查全斷面是否降伏，再考慮螺栓孔等造成的有效淨截面減少、斷裂或接頭變形與破壞。全斷面挫屈主要是壓力構材的穩定性問題；若另有反向受力，則不能僅因命名叫拉桿就免查受壓。",
+    "optionExplanations": [
+      "純拉不會像軸壓桿發生全截面挫屈，為題考非項。",
+      "全斷面降伏是典型拉力極限狀態。",
+      "淨斷面的減少影響斷裂容量。",
+      "接頭淨斷面區域的傳力及變形也需依規定檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC 360-16：鋼結構含拉力與合成構件設計",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary_march-2021.pdf"
+      }
+    ]
   },
   {
     "id": "100-construction-10",
@@ -537,7 +618,7 @@
     "id": "100-construction-13",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "健康建材",
     "question": "裝修用之夾板或木心板,其在健康建材評估上之問題點為何?",
     "options": [
       "膠合劑會釋放游離甲醛(HCHO)",
@@ -557,7 +638,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -568,13 +649,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "複合木板膠合劑與甲醛",
+    "explanationSummary": "夾板或木心板所用樹脂，可能釋出甲醛，健康評估因此要看逸散試驗。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "工程木板可透過膠黏合木片或木心，某些系統中的樹脂或殘留物可能放出甲醛。室內空氣品質需檢視特定產品的逸散等級、實際使用面積與換氣情形，而不能把材料名稱本身當作所有成品的逸散量。",
+    "optionExplanations": [
+      "甲醛是此類材料常見受控的揮發物。",
+      "二氧化碳不是題考膠合複合板的主要健康建材評估項。",
+      "耐燃是另一種性能，不是此處所問的污染物。",
+      "腐朽屬耐久與含水管理，非題設專項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 EPA：Formaldehyde Standards for Composite Wood Products",
+        "url": "https://www.epa.gov/formaldehyde/frequent-questions-consumers-about-formaldehyde-standards-composite-wood-products-act"
+      }
+    ]
   },
   {
     "id": "100-construction-14",
@@ -758,7 +866,7 @@
     "id": "100-construction-18",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構防火",
     "question": "有關鋼骨構造防火被覆之敘述,下列何者較不恰當?",
     "options": [
       "中高層建築物,柱梁的防火被覆,低樓層的噴附厚度較高樓層的噴附厚度大",
@@ -778,7 +886,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -789,13 +897,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼承板與防火組合",
+    "explanationSummary": "鋼承板不必一律噴附；是否保護須按核定樓板系統達成時效。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "判斷耐火要看樓板整體，包括混凝土覆蓋、鋼承板用途、支承及核定試驗構造。有些系統須保護下表面，某些由混凝土及組件達成時效；不能看到折板就開立一律噴附的規定。噴塗施工層數與加網仍依系統規定。",
+    "optionExplanations": [
+      "不同樓層耐火條件可能影響厚度，並非任何工程都有相同變化。",
+      "「均須」不正確，要檢視構造時效設計。",
+      "厚層可能需要分道施工避免剝離。",
+      "按核准方式加網有助維持附著及構造完整。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築技術規則建築設計施工編，防火規定",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      }
+    ]
   },
   {
     "id": "100-construction-19",
@@ -942,7 +1077,7 @@
     "id": "100-construction-22",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "石材施工",
     "question": "乾式石材構法中,石材背面以環氧樹脂貼上玻璃纖維的最主要功能在於:",
     "options": [
       "防範石材破裂時造成掉落",
@@ -962,7 +1097,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -973,19 +1108,42 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "背網與破裂後留置",
+    "explanationSummary": "石材背部以相容樹脂貼網的主要用意，在破裂後協助留住碎片。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "背網固定於石材背面，可在板材開裂時協助連結部分碎片，降低直接掉落風險。它不是石板主承重件，也不能代替機械繫件、錨定或適當板厚。須檢查背網與樹脂的黏著及與整組乾掛系統的相容性。",
+    "optionExplanations": [
+      "背網用來降低破裂後碎片掉落風險。",
+      "貼網不直接決定填縫清潔或污染。",
+      "背網薄，並非控制保溫熱橋的主要層。",
+      "白華多與水分及可溶鹽遷移相關，非背網主要目標。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "100-construction-23",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土構造",
     "question": "下列敘述何者不是鋼筋混凝土柱箍筋的主要功能?",
     "options": [
       "促進鋼筋與混凝土間握裹能力",
@@ -1005,7 +1163,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1016,13 +1174,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱箍筋與保護層",
+    "explanationSummary": "保護層要靠圖說、墊塊和實際定位保證，並非箍筋的主要功能。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "柱箍筋可圍束內部混凝土、側撐主筋並協助承剪，避免主筋受壓時局部屈曲與核心爆裂。保護層指混凝土外面到最近鋼筋外緣的距離，需以模板和定位方式維持。保護層量到箍筋不代表箍筋本身有控制距離的機理。",
+    "optionExplanations": [
+      "有效約束有助鋼筋與混凝土維持黏結。",
+      "確保厚度是定位、施工容許差與查驗工作。",
+      "圍束可降低核心側向膨脹及破壞。",
+      "箍繫筋有助限制沿柱縱向的主筋屈曲。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：結構混凝土施工規範（含91年等版本）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
   },
   {
     "id": "100-construction-24",
@@ -1077,7 +1262,7 @@
     "id": "100-construction-25",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構接合",
     "question": "有關鋼結構之構材表面處理及塗裝,下列敘述何者錯誤?",
     "options": [
       "密閉空間之內露面不塗裝",
@@ -1097,7 +1282,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1108,13 +1293,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "摩阻面塗裝的條件",
+    "explanationSummary": "摩阻接合面不應任意塗漆，使用有證明性能的系統例外。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "摩阻式接合靠螺栓預拉帶來的接觸正壓，以及符合規定的表面抗滑係數。當時規範以不施作一般塗裝為原則；若系統允許指定抗滑塗層，仍應有認證或試驗證明與設計係數，不能說摩阻面一律應塗裝。",
+    "optionExplanations": [
+      "密閉內部通常依圖面及暴露環境規定辦理。",
+      "表面處理需控制環境露點及濕度，值依工法。",
+      "普通塗料未證實抗滑能力前不可直接使用。",
+      "未處理表面有標準化鏽蝕等級供選擇表面處理。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：鋼構造建築物鋼結構施工規範，第7章",
+        "url": "https://www.nlma.gov.tw/uploads/files/043a934b67b4c20c466ce040c8f70c5a.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "100-construction-26",
@@ -1408,7 +1620,7 @@
     "id": "100-construction-32",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構結構",
     "question": "有關剛構架(rigid frame)與鋼桁架(steel truss)的敘述何者錯誤?",
     "options": [
       "剛構架的結點採用剛接(rigid joint)",
@@ -1428,7 +1640,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1439,13 +1651,36 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剛構架和桁架的主要作用",
+    "explanationSummary": "剛接構架靠彎矩與剪力共同傳力，不等同桁架主要承軸力。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "桁架若按理想鉸接、節點受載設計，桿件以軸力為主；剛構架節點拘束轉角，使桿件須同時考慮彎矩、剪力及軸力。實體焊接桁架接頭也可能有次應力，應視情況檢討，但不能因此把兩種分析模式說成相同。",
+    "optionExplanations": [
+      "剛構架接點可傳遞彎矩。",
+      "理想桁架以節點鉸接處理。",
+      "實際焊接及幾何偏心可能造成拘束變形、次應力。",
+      "把剛構架與桁架都定義為以軸力為主，錯誤。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "100-construction-33",
@@ -1500,7 +1735,7 @@
     "id": "100-construction-34",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "長跨構造",
     "question": "超大跨距空間的屋頂採用之構造及其特徵描述配對,下列何者最不恰當?",
     "options": [
       "採梁構造,應力隨跨度增加,梁斷面增加",
@@ -1520,7 +1755,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1531,13 +1766,36 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "拱高與水平推力",
+    "explanationSummary": "拱高不同，一般會改變拱腳水平推力。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "用對稱三鉸拱作示例，在相同跨距及豎向荷載下，拱頂所需水平推力約等於對應簡支梁拱頂彎矩除以拱高。拱越扁，同條件下水平推力越大；實際支承、拱軸及荷載分布仍會影響，不能一概說推力相同。",
+    "optionExplanations": [
+      "相同設計條件下，跨度大通常增加梁彎曲需求。",
+      "拱高出現在水平力平衡關係，非無影響。",
+      "張弦可藉上部構件和拉索共同傳力，兼顧構造高度。",
+      "合理預力可調整初始內力，但不是任何桁架受力皆變小。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 6,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "100-construction-35",
@@ -1825,7 +2083,7 @@
     "id": "100-construction-41",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工規劃",
     "question": "有關高層建築施工的揚重計畫,下列何者較不適當?",
     "options": [
       "起重最大構件重量需確實掌握",
@@ -1845,7 +2103,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1856,13 +2114,36 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "起重機配置與作業半徑",
+    "explanationSummary": "塔吊位置要以吊重、作業半徑、障礙與支承條件決定，不一定在基地正中央。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "起重規劃需查最重吊件、其工作半徑下的允許吊重、起落高度、障礙物及安裝拆卸路徑。使用建築物支承時，還要檢討各施工階段構造容量和爬升時的反力；基地的幾何中心不能替代這些可行性檢核。",
+    "optionExplanations": [
+      "最重構件及吊重工況是先決資料。",
+      "保留適當能力與空間有利安全，不以額定最大值任意推算。",
+      "內爬塔吊的結構反力需考量施工階段承載。",
+      "場地中心未必合理，應依實際工況佈置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 7,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "100-construction-42",
@@ -2317,7 +2598,7 @@
     "id": "100-construction-52",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "下列有關混凝土養護之敘述,何者錯誤?",
     "options": [
       "以噴水法(澆水法)進行濕治,若讓混凝土時乾時濕,反而可能產生表面裂痕",
@@ -2337,7 +2618,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -2348,13 +2629,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保濕、封膜及蒸氣養護",
+    "explanationSummary": "高壓蒸氣與一般濕治的硬化路徑不同，不能套用同一乾縮量。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "有效養護可用保濕、封膜或工廠控制溫度。蒸氣養護提高早齡期反應速率；高壓蒸氣的溫度壓力循環還會改變水化產物，乾縮結果取決配比與養護制度，不能假定與常溫供水養護相等。",
+    "optionExplanations": [
+      "時乾時濕使表面含水變化大，應避免。",
+      "適用的護膜減少水份逸失及依賴連續外加水。",
+      "蒸氣加溫可較快發展早期強度，須管理升降溫。",
+      "「相同」是缺少材料和養護條件的絕對結論。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 9,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：結構混凝土施工規範（含91年等版本）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/932"
+      }
+    ]
   },
   {
     "id": "100-construction-53",
@@ -2409,7 +2717,7 @@
     "id": "100-construction-54",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構工程",
     "question": "下列有關鋼構造建築物檢驗之敘述,何者不正確?",
     "options": [
       "非破壞檢驗可用超音波檢測法或射線檢測法進行",
@@ -2429,7 +2737,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -2440,13 +2748,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "焊接自主檢驗責任",
+    "explanationSummary": "自主檢驗由承造廠商執行；監造按契約及規範抽查或見證。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "焊接前的資材、工序及人員查驗，以廠商落實自主管理為第一層。監造應查核及追蹤，不因其監督角色就接手自主檢驗。非破壞檢驗方法及比例依契約、設計及適用規範選定，不能把所有焊道用同一檢測方案。",
+    "optionExplanations": [
+      "UT及RT皆是非破壞檢測方法。",
+      "把自主檢驗列作監造人的工作，責任歸屬錯誤。",
+      "對要求檢驗且未容許抽驗的指定焊道，按契約的全檢要求辦理。",
+      "題指特定耐震全滲透焊道，應依適用規範辦理內部檢測。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 9,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：鋼構造建築物鋼結構施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/157"
+      }
+    ]
   },
   {
     "id": "100-construction-55",
@@ -2630,7 +2965,7 @@
     "id": "100-construction-59",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "裝修工程",
     "question": "有關內裝工程之作業,何者最不適當?",
     "options": [
       "施工輕隔間時,將石膏板以襯墊從地面抬高1 公分鋪貼",
@@ -2650,7 +2985,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -2661,13 +2996,36 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "金屬欄杆扶手的伸縮",
+    "explanationSummary": "室外金屬長構件日照溫差大，不能概括不設變位細節。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "欄杆包括扶手及支架，日照溫差使金屬熱脹冷縮。長連續段若被剛性約束，應力可集中在固定件、接縫或構材。內裝的離地、周邊封縫及地板變位也各有目的，皆須依所選系統及介面使用。",
+    "optionExplanations": [
+      "石膏板下方留適當間距可減少地面受潮，數值依系統。",
+      "室外扶手需考量使用環境和長度所致伸縮，不能一律不用。",
+      "周邊彈性封縫有助減少音漏。",
+      "地板應留適當周邊伸縮；鋪設起點仍視排版與工法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 10,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "100-construction-60",
@@ -3158,7 +3516,7 @@
     "id": "100-construction-71",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水驗收",
     "question": "下列檢查設備及試驗方法,何者與防水工程最無關係?",
     "options": [
       "膜厚測定",
@@ -3178,7 +3536,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3189,19 +3547,42 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防水性能與混凝土超音波",
+    "explanationSummary": "脈波穿透混凝土是混凝土檢測，不直接評估防水層水密。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "防水查驗關心有效膜厚、搭接完整、抗穿刺或實際積水有無滲漏；方法應對應所選防水材料及構造。超音波脈波方法則常用於混凝土均勻性等評估，不能只靠波速判定外加膜層是否具有連續防水性能。",
+    "optionExplanations": [
+      "膜厚是防水塗膜的施工品質指標。",
+      "經核准的蓄水試驗能觀察實際滲漏。",
+      "穿刺抗力與膜層受施工或保護層破壞的能力有關。",
+      "脈波穿透試驗主要評估混凝土性質，最不相干。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 11,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "100-construction-72",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程排程",
     "question": "在營建管理上,作業排程後,常需作資源拉平,其意義為何?",
     "options": [
       "使施工可以使用廉價的資源",
@@ -3221,7 +3602,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3232,13 +3613,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "資源拉平與總量",
+    "explanationSummary": "資源拉平是把使用尖峰調得比較平順，不等於總用量必然下降。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "依網圖將工序在允許條件下重新排程，可減少同一日多個作業競逐同一工班、機械或材料。若要遵守量能上限，可能延後部分作業或總工期；工序本身的資源總工時不必改變。短期平均並不是把各天用量強制固定一致。",
+    "optionExplanations": [
+      "並非去換較便宜的資源。",
+      "降低高峰不等於降低全案資源總量。",
+      "調整各時段的需求以趨於平順，符合拉平概念。",
+      "不一定改變每個作業的資源需求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 11,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "GAO：Schedule Assessment Guide",
+        "url": "https://www.gao.gov/assets/gao-12-120g.pdf"
+      }
+    ]
   },
   {
     "id": "100-construction-73",
@@ -3331,7 +3739,7 @@
     "id": "100-construction-75",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購施工",
     "question": "政府將工程採購中之設計與施工、供應、安裝等,併於同一採購契約辦理招標,此種採購方式稱為下列何者?",
     "options": [
       "共同承包(JV)",
@@ -3351,7 +3759,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -3362,13 +3770,44 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "同一契約內整合設計與施工",
+    "explanationSummary": "設計、施工及設備供應安裝按題設併於同一採購契約，稱統包。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "民國100年適用第24條與現行規定同樣將工程或財物採購的設計及施工、供應、安裝或一定期間維修等併一契約招標稱統包。它和多家公司一起投標，或公司先興建再獲營運期間的契約結構不同。",
+    "optionExplanations": [
+      "共同承攬描述承辦廠商由兩家以上參與，非題問整合範圍。",
+      "總包不一定把設計納入同一契約。",
+      "BOT有營運後移轉等制度要素。",
+      "設計與施工等併一契約是統包。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 12,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "總統府：91年政府採購法修正公報",
+        "url": "https://www.president.gov.tw/Page/294/34638"
+      },
+      {
+        "title": "法務部：政府採購法第24條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=24"
+      }
+    ]
   },
   {
     "id": "100-construction-76",
@@ -3460,7 +3899,7 @@
     "id": "100-construction-78",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程排程",
     "question": "在進度管制上採用要徑法(CPM)時,有關施工要徑之敘述,下列何者正確?",
     "options": [
       "要徑最多一條",
@@ -3480,7 +3919,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -3491,13 +3930,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "要徑數目與網路邏輯",
+    "explanationSummary": "有效的基本 CPM 網圖至少有一條控制最早完工的路徑。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "在工期及相依關係確立而沒有不合理日期限制的網圖中，走到完工的最長工期路徑控制總工期。若兩條以上路徑的最長工期相同，可以同時都是要徑。實務進度約束、多里程碑與資源會影響如何解讀，但不影響本題的基本概念。",
+    "optionExplanations": [
+      "同長度之控制路徑可能有多條。",
+      "至少一條由網路長度決定完工時間。",
+      "有效的基本模型不會沒有控制路徑。",
+      "要徑數沒有五條上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 12,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "GAO：Schedule Assessment Guide",
+        "url": "https://www.gao.gov/assets/gao-12-120g.pdf"
+      }
+    ]
   },
   {
     "id": "100-construction-79",

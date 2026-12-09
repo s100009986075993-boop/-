@@ -3732,7 +3732,7 @@
     "id": "114-construction-56",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土施工",
     "question": "針對受拉竹節鋼筋伸展所需的標準彎鉤形式與尺度進行檢討(詳下圖)。下列何者不符合「建築物混凝土結構設計規範」中有關D(最小彎曲內直徑)與L(直線延伸長度)之規定?",
     "options": [
       "L1 =266.4 mm",
@@ -3752,7 +3752,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3765,7 +3765,7 @@
     "extractionIssues": [
       "數學排版需對照附圖"
     ],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/114-56.webp",
@@ -3777,7 +3777,34 @@
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "受拉竹節鋼筋標準彎鉤",
+    "explanationSummary": "先由圖判讀 90°／180°，再依號數選最小彎曲內直徑。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "依 113 年 1 月 1 日生效之《建築物混凝土結構設計規範》表 25.3.1，#7（圖左 90°）的最小彎曲內直徑為 6db，端部直線延伸為 12db；#9（圖右 180°）的最小彎曲內直徑為 8db，端部直線延伸為 4db 且不小於 6.5 cm。先將 2.22、2.87 cm 化為 22.2、28.7 mm，再依表算得第 2 支內徑至少 229.6 mm，故 172.2 mm 不足。",
+    "optionExplanations": [
+      "左圖 L1＝12×22.2＝266.4 mm，符合。",
+      "右圖 L2＝4×28.7＝114.8 mm，亦大於 65 mm，符合。",
+      "左圖 D1＝6×22.2＝133.2 mm，符合。",
+      "右圖 D2 應為 8×28.7＝229.6 mm；172.2 mm 只乘了 6。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 9,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範，表 25.3.1",
+        "url": "https://www.nlma.gov.tw/uploads/files/011d9249cac7d6c5547786aa348e352a.pdf#page=444"
+      }
+    ]
   },
   {
     "id": "114-construction-57",

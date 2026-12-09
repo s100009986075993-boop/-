@@ -3,7 +3,7 @@
     "id": "108-construction-01",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工地安全",
     "question": "依據營造安全衛生設施標準,採取適當墜落災害防止設施的作業高度是幾公尺?",
     "options": [
       "1.5",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "墜落防護高度門檻",
+    "explanationSummary": "第 19 條針對有墜落危險的列舉場所作業，以二公尺以上為門檻。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "依考年適用《營造安全衛生設施標準》第 19 條，在條文所列的高處作業，有墜落危險之虞時，高度達二公尺即須設適當防護。現行條文仍為二公尺以上。這不表示未達二公尺的一切作業均不需風險評估或其他防護。",
+    "optionExplanations": [
+      "1.5 公尺不是本條所問的高度門檻；實際有危險仍需管理。",
+      "2.0 公尺即達條文「二公尺以上」。",
+      "2.5 公尺已涵蓋於二公尺以上，不是起算值。",
+      "3.0 公尺亦已涵蓋於要求內，不能等到三公尺才作防護。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：營造安全衛生設施標準第 19 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060014&flno=19"
+      }
+    ]
   },
   {
     "id": "108-construction-02",
@@ -202,7 +229,7 @@
     "id": "108-construction-05",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火構造",
     "question": "有關防火門窗之規定,下列何者錯誤?",
     "options": [
       "防火門窗周邊15 公分範圍內之牆壁應以不燃材料建造",
@@ -222,7 +249,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -233,13 +260,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火門一般門扇尺寸",
+    "explanationSummary": "第 76 條的一般門扇最低尺寸是 75×180 公分，不是 90×190 公分。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "考年及現行建築設計施工編第 76 條分別規定周邊不燃、門扇最低寬高及常閉／常開之要求。一般尺寸為寬至少 75、高至少 180 公分；安全梯、無障礙等個別出入口仍須依各特別規定，不得用此一般底線取代場所專屬設計。",
+    "optionExplanations": [
+      "周邊 15 公分範圍內牆壁須以不燃材料建造，符合第 1 款。",
+      "90×190 公分不是第 2 款的一般門扇下限。",
+      "禁止裝門止是常時關閉式的要求。",
+      "以防火捲門作常開式防火門時，附設門扇最低為 75×180 公分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：建築技術規則建築設計施工編第 76 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=76"
+      }
+    ]
   },
   {
     "id": "108-construction-06",
@@ -3141,7 +3195,7 @@
     "id": "108-construction-55",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "依據建築物無障礙設施設計規範,無障礙設施輪椅觀眾席位前之地面有高差差者應設置欄杆,其欄杆高度A 為多少公分?",
     "options": [
       "70",
@@ -3161,7 +3215,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3172,7 +3226,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-55.webp",
@@ -3184,7 +3238,38 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輪椅觀眾席前方欄杆",
+    "explanationSummary": "輪椅觀眾席前地面有高差，題圖所問防護設施高度為 75 公分。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "依 108 年已施行的無障礙設施設計規範 704.5，席位前地面有高差時須設邊緣防護及高度 75 公分之防護設施，並按規範圖檢視構造。此為輪椅觀眾席前的局部防護，不能用作一般走廊外緣欄杆最低高度。",
+    "optionExplanations": [
+      "70 公分低於 704.5 所示防護高度。",
+      "75 公分為題圖 A 的高度。",
+      "80 公分非本條特定設施的規定值。",
+      "90 公分亦不是輪椅席前高差防護的本題尺寸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，104 年施行版",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範後續版本與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "108-construction-56",
@@ -4581,7 +4666,7 @@
     "id": "108-construction-80",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程管理",
     "question": "政府採購法所謂查核金額是指工程及財物採購為新臺幣:",
     "options": [
       "1000 萬元",
@@ -4601,7 +4686,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4612,12 +4697,43 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "採購查核金額",
+    "explanationSummary": "工程及財物採購查核金額皆為新臺幣 5,000 萬元。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "108 年適用工程會依《政府採購法》第 12 條第 3 項公告，工程及財物採購為 5,000 萬元，勞務則為 1,000 萬元。112 年起生效的修正仍維持此查核金額；其與公告金額、中央機關小額採購金額是不同級距，不應互用。",
+    "optionExplanations": [
+      "1,000 萬元是勞務採購的查核金額。",
+      "2,000 萬元不是這個分類的公告查核門檻。",
+      "5,000 萬元同時適用工程採購和財物採購。",
+      "1 億元不是所問的查核門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 9,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：原公告查核金額",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=BC4D19EA6E561641"
+      },
+      {
+        "title": "行政院公報：112 年生效之查核金額公告",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg028245/ch06/type1/gov51/num20/Eg.htm"
+      }
+    ]
   }
 ]

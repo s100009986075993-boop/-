@@ -4480,7 +4480,7 @@
     "id": "112-construction-69",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防安全設備",
     "question": "某建築師欲針對一棟地上六層、地下一層之綜合醫院的各個樓層,進行防煙壁與排煙口設置之檢討, 若依據各類場所消防安全設備設置標準,則下列各種設計策略中,何者合乎規定?",
     "options": [
       "利用耐燃石膏板作為防煙壁",
@@ -4500,7 +4500,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4511,13 +4511,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "排煙區劃與防煙壁",
+    "explanationSummary": "防煙壁一般自天花板下垂至少 50 公分，地下建築物的地下通道另為 80 公分。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "依《各類場所消防安全設備設置標準》第 188 條，防煙壁須以不燃材料建造，一般自天花板下垂至少 50 公分。題設是地下樓層停車場，不能僅因位置在地下就套用地下建築物之地下通道的 80 公分例外；符合不燃等其餘條件時，固定壁下垂 60 公分可符合尺寸要求。考題問四項何者合規，不代表只憑高度就能完成整體排煙審查。",
+    "optionExplanations": [
+      "只說石膏板有耐燃性，不能證明防煙壁構造達到法條的不燃要求。",
+      "醫院不會僅憑內裝耐燃一級，便自動免每 500 平方公尺之防煙壁區劃。",
+      "與煙接觸部位須是不燃材料，條文不是只要求耐燃二級。",
+      "題示停車場 60 公分已達一般 50 公分門檻，而且不把停車場混同地下通道。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 9,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：各類場所消防安全設備設置標準第 188 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=188"
+      }
+    ]
   },
   {
     "id": "112-construction-70",
