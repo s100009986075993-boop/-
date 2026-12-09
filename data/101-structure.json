@@ -1460,13 +1460,13 @@
     "id": "101-structure-24",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "圖示系統之固端彎矩M 為: P M L 3PL 3PL 3PL 3PL",
+    "chapter": "梁的內力分析",
+    "question": "圖示系統之固端彎矩 M 為：",
     "options": [
-      "3PL 8",
-      "3PL 16",
-      "3PL 32",
-      "3PL 64"
+      "3PL/8",
+      "3PL/16",
+      "3PL/32",
+      "3PL/64"
     ],
     "answer": 1,
     "acceptedAnswers": [
@@ -1479,7 +1479,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1490,7 +1490,7 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/101-24.webp",
@@ -1502,7 +1502,35 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "跨中集中力與撐桿懸臂",
+    "explanationSummary": "釋放右支點寫零撓度條件，求出反力5P/16，再取矩得3PL/16。",
+    "explanationBatch": "2026-12-07-91",
+    "solution": "以跨長L、等EI，小變形且右滾支承不沉陷為模型。釋放右支點後，跨中向下P使自由端下撓5PL³/(48EI)，而右端向上冗力R使自由端上撓RL³/(3EI)。令兩者等量，得R＝5P/16。對左端取矩，抵銷P×L/2中被R×L分擔的部分，固定端反力矩依題示逆時針，大小3PL/16。",
+    "optionExplanations": [
+      "3PL/8不是右端零撓度時的解；也不能把均布荷載公式套給跨中集中力。",
+      "正確：PL/2−(5P/16)×L＝3PL/16。",
+      "3PL/32少了一半；P的力臂已在PL/2算入，不能再除以二。",
+      "3PL/64也偏小，右端反力不能拿來取代固定端反力矩。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 6,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "印度理工學院 NPTEL：力法與撐桿懸臂梁",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-5/Lecture-3/5.3_6.html"
+      }
+    ]
   },
   {
     "id": "101-structure-25",

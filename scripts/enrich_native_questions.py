@@ -3,6 +3,13 @@ from pathlib import Path
 import json,re,fitz
 ROOT=Path(__file__).resolve().parents[1]
 FIXES={
+ # .91: equations and figure labels verified against the unchanged official diagrams.
+ '99-structure-06':{'question':'圖示系統之彈簧勁度為 K＝2EI/L³，則 B 點下陷量為：','options':['wL⁴/(8EI)','wL⁴/(6EI)','wL⁴/(4EI)','wL⁴/(2EI)']},
+ '100-structure-03':{'options':['不穩定','靜定','1次靜不定','2次靜不定']},
+ '100-structure-27':{'options':['3','4','5','6']},
+ '100-structure-31':{'options':['a、c','b、d','a、b','b、c']},
+ '101-structure-24':{'question':'圖示系統之固端彎矩 M 為：','options':['3PL/8','3PL/16','3PL/32','3PL/64']},
+ '103-structure-28':{'question':'下圖構架各桿件之 EI 相同，若於節點 b 處施加一力矩 M，則 ab 桿件的 b 端彎矩為：','options':['M/9','M/7','M/5','M/3']},
  # These two official items were visually/textually checked; only the automatic math flag was false.
  '114-construction-40':{},
  '114-construction-79':{},

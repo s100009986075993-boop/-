@@ -3,7 +3,7 @@
     "id": "108-structure-01",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "如圖所示的剛構架,AB 及 BC 之材質與斷面均相同,A 點承受一垂直力 P 之作用,下列有關A 點處之水平位移ΔAH 及垂直位移ΔAV 之敘述,何者正確?",
     "options": [
       "ΔAH=0,ΔAV=0",
@@ -22,7 +22,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -33,7 +33,7 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/108-01.webp",
@@ -45,7 +45,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "L形懸臂端點的水平與垂直位移",
+    "explanationSummary": "垂直荷重有偏心，使柱產生水平側移；端點垂直下陷則更大。",
+    "explanationBatch": "2026-12-07-91",
+    "solution": "荷重使直柱BC承受常彎矩PL，柱頂水平位移的量值PL³/(2EI)，且小變形下同時是A點的水平位移。柱頂轉角PL²/EI透過水平臂L造成垂直下移PL³/EI，另有水平臂自身撓度PL³/(3EI)。不計軸變形合計4PL³/(3EI)；若計柱壓縮再加PL/(EA)，大小關係不變。",
+    "optionExplanations": [
+      "自由端沒有位移約束，而且柱、梁都變形。",
+      "荷重相對直柱偏心L，產生彎矩及側移。",
+      "PL³/(2EI)小於4PL³/(3EI)，與圖示受力符合。",
+      "不能只看柱頂平移而漏算轉角造成的下陷及梁自身撓度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT Structural Mechanics：虛功及懸臂位移",
+        "url": "https://live.ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/eec547b7a855e39415afcee080bc1a6d_unit21.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "108-structure-02",

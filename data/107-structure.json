@@ -1023,7 +1023,7 @@
     "id": "107-structure-17",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地震工程",
     "question": "一高樓結構採具剪力牆之二元系統,其平面如圖所示。樓層之剛心最有可能在何處?",
     "options": [
       "A處",
@@ -1042,7 +1042,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1053,7 +1053,7 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/107-17.webp",
@@ -1065,7 +1065,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓板剛心與各方向抗側剛度",
+    "explanationSummary": "剛心不是質量中心或單片牆的位置；要比較兩主軸抗側構件的剛度分布。",
+    "explanationBatch": "2026-12-07-91",
+    "solution": "將樓板近似剛性。水平向力的抗力主要來自同向牆及構架，其剛度分布決定剛心的另一座標；垂直於圖面水平軸的平面向力亦用另一方向的牆及構架判斷。按本圖北側橫牆、中央折牆與右側縱牆的分布，剛心會相對質量中心偏向右上方一帶，四選項B最合理。題圖無各牆截面、層高與構架剛度，不能求精確座標。",
+    "optionExplanations": [
+      "A較近圖上側局部橫牆，忽略右側縱向牆及中央抗側構件的共同作用。",
+      "正確：B位於兩方向抗側剛度分布所約束的中央偏右區域。",
+      "C鄰近中央局部牆段，但不能把靠近單一牆簇等同整層剛心。",
+      "D落在右下端局部強牆附近；圖上側與中央牆仍會拉回整體剛心。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NEHRP：剛性樓板的剛心、抗側構件與扭轉",
+        "url": "https://nehrpsearch.nist.gov/static/files/NSF/PB90208638.pdf#page=78"
+      }
+    ]
   },
   {
     "id": "107-structure-18",
