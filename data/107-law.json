@@ -1390,7 +1390,7 @@
     "id": "107-law-21",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙",
     "question": "無障礙通路有關出入口之敘述,下列何者錯誤?",
     "options": [
       "其適用範圍不包括無障礙通路上之驗(收)票口",
@@ -1410,7 +1410,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1421,13 +1421,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "驗票口及門兩側平整",
+    "explanationSummary": "無障礙通路上的驗票或收票口亦受出入口規定。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "題年無障礙規範第205節不只適用門扇，也處理通路上的驗票口。門兩側一定範圍須平整，普通室內門框及折疊門剩餘通行寬度採不同計量方法。",
+    "optionExplanations": [
+      "錯排除驗或收票口",
+      "兩側120cm平整防滑且坡度不逾1/50",
+      "普通室內門框間最小90cm",
+      "折疊門扣除折疊門扇後最小80cm"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署無障礙設施設計規範及歷史版本",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "107-law-22",
@@ -2428,7 +2459,7 @@
     "id": "107-law-38",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "有關緊急進口構造之敘述,下列何者錯誤?",
     "options": [
       "進口之間隔不得大於40 公尺",
@@ -2448,7 +2479,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2459,19 +2490,46 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急進口外部陽臺尺寸",
+    "explanationSummary": "進口外陽臺的長度不是3m，而是至少4m。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "依第109條，緊急進口需能供消防救援由外部進入，並分別檢核外部可達性、開口尺寸及陽臺。題示陽臺寬1m正確，但長度至少4m，不是3m。",
+    "optionExplanations": [
+      "進口間距不得大於40m",
+      "陽臺寬1m正確，但長至少4m，不是3m",
+      "寬75cm、高120cm及下端80cm為題示門檻",
+      "設在臨道路或4m以上通路的各層外牆"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 5,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "107-law-39",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地下建築",
     "question": "地下建築物,應依場所特性及環境狀況,每多少平方公尺範圍內配置適當之泡沫、乾粉或二氧化碳滅火器一具?",
     "options": [
       "50 平方公尺",
@@ -2491,7 +2549,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2502,13 +2560,40 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下建築滅火器密度",
+    "explanationSummary": "題年地下建築專章按每100㎡配置適當滅火器一具。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "依地下建築物消防設備章，應先看場所用途與環境以選擇滅火器種類，再查每100㎡的配置範圍。不是把不同樓層或被分隔的空間任意合計，個案仍須依實際配置和其他消防條件檢核。",
+    "optionExplanations": [
+      "50㎡不是題示密度規定",
+      "100㎡為題年條文值",
+      "150㎡大於本題的配置範圍",
+      "200㎡同樣逾題示範圍"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 5,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "107-law-40",
@@ -4942,7 +5027,7 @@
     "id": "107-law-76",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙",
     "question": "有關無障礙設施「輪椅觀眾席位」規定下列何者錯誤?",
     "options": [
       "單一個輪椅觀眾席,可僅由後方或單側進入該席",
@@ -4962,7 +5047,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4973,13 +5058,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三個以上輪椅席的到達方向",
+    "explanationSummary": "三個輪椅席並排已須能由前後或左右兩側進入，不得僅有單側。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "題年輪椅觀眾席配置以三個以上並排為雙向可達的分界，而不是四個才起算。這題談進入方向，與單席或相鄰座席的寬深數字是不同檢核。",
+    "optionExplanations": [
+      "單席不觸發三個並排門檻",
+      "兩席仍未達門檻",
+      "三個已須可由前後或左右兩側進入",
+      "四個當然也適用上述兩側要求"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署無障礙規範輪椅觀眾席舊條文對照",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/10708205503-2.pdf#page=60"
+      }
+    ]
   },
   {
     "id": "107-law-77",

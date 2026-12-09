@@ -3,7 +3,7 @@
     "id": "100-law-01",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "將建築物之基礎、樑柱、承重牆壁、樓地板、屋架或屋頂、其中任何一種有過半之修理或變更者, 屬於下列何者之建造行為?",
     "options": [
       "重建",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,19 +34,46 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "修建的法定定義",
+    "explanationSummary": "題示主要構造的任一類過半修理或變更，屬修建。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "建築法第9條以「各列主要構造種類中任何一種有過半修理或變更」區分修建。不是所有種類要同時過半，也不宜只以工程叫法「整修」判斷。",
+    "optionExplanations": [
+      "重建不是本條建造的這項定義",
+      "改建指部分拆除後在原基地改造且不增高不擴大",
+      "題示主要構造一類過半者就是修建",
+      "再建不是題問建造類型"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "100-law-02",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "依建築物室內裝修管理辦法,下列何者不屬於室內裝修認定之範圍?",
     "options": [
       "固著於建築物構造體之天花板裝修施工",
@@ -66,7 +93,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,13 +104,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "固定隔屏與活動隔屏",
+    "explanationSummary": "活動隔屏擺設不屬室內裝修辦法的室內裝修列舉。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "第3條要看是否固著及有無變動分間。固定於構造體的天花板、固定且高度超過1.2m的隔屏與分間牆變更，均非單純擺設；活動隔屏則為明文排除。",
+    "optionExplanations": [
+      "固著天花板屬室內裝修",
+      "固定且逾1.2m的隔屏屬室內裝修",
+      "分間牆變更明列",
+      "活動隔屏擺設是法定排除"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築物室內裝修管理辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "100-law-03",
@@ -566,7 +620,7 @@
     "id": "100-law-13",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火間隔",
     "question": "依建築技術規則建築設計施工編第 4 章之規定,同一基地內兩幢建築物至少間隔多少公尺,外牆及開口得不具防火時效?",
     "options": [
       "1.5",
@@ -586,7 +640,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -597,13 +651,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "同基地兩幢六公尺分界",
+    "explanationSummary": "同基地兩幢之間達6m，走出第110條3m至未達6m的防火間隔帶。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "在本題假設下，同基地兩幢未達3m採較嚴的外牆與開口防火時效，3m以上未達6m仍須符合半小時等要求。6m是走出該防火間隔等級的門檻，不代表不再受其他材料或構造規定。",
+    "optionExplanations": [
+      "1.5m未達3m仍受最嚴級距",
+      "3m進入下一段，並非不受規範",
+      "4.5m仍位於未達6m的級距",
+      "6m達題示分界"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "100-law-14",
@@ -963,7 +1044,7 @@
     "id": "100-law-20",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地下建築",
     "question": "依建築技術規則建築設計施工編第11 章「地下建築物」之規定,供地下使用單元使用之總樓地板面積最大每多少平方公尺必須要有一區劃分隔?",
     "options": [
       "1000",
@@ -983,7 +1064,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -994,19 +1075,46 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下使用單元防火區劃面積",
+    "explanationSummary": "地下使用單元達法定起算面積時，每一區至多1000㎡。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "第202條依地下使用單元總樓地板面積判斷，達1000㎡時按每1000㎡使用達指定時效的牆、防火設備與樓板區劃。不要套用一般防火區劃或地下通道另定規則。",
+    "optionExplanations": [
+      "1000㎡符合地下使用單元規定",
+      "1500㎡不是地下使用單元之上限",
+      "2000㎡超過規定",
+      "3000㎡亦超過規定"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "100-law-21",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築",
     "question": "山坡地建築之基地得配置建築物之最大坡度為多少%(特許事項除外)?",
     "options": [
       "25",
@@ -1026,7 +1134,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1037,19 +1145,46 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "可配置建築物最大坡度",
+    "explanationSummary": "按題年山坡地專章，坵塊平均坡度一般不得超過30%。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "第262條將地形切成坵塊並按平均坡度檢視。坡度超過30%至55%雖可能作法定空地或開放空間，不可按一般情形配置建築物。未超過30%也仍須檢查其他不得開發條件。",
+    "optionExplanations": [
+      "25%不是法定上限",
+      "30%為題示一般門檻",
+      "35%超過一般可配置上限",
+      "40%同樣超過上限"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "100-law-22",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "高層建築",
     "question": "依建築技術規則建築設計施工編第12 章「高層建築物」之規定,在住宅區之高層建築物總樓地板面積不得大於其留設之空地的多少倍?",
     "options": [
       "6",
@@ -1069,7 +1204,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1080,13 +1215,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅區留設空地比",
+    "explanationSummary": "住宅區高層建築總樓地板面積至多為留設空地15倍。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "第228條以總樓地板面積除以留設空地，住宅區與其他使用區上限15，商業區規定另為30。這個比並非法定基地面積為分母的容積率。",
+    "optionExplanations": [
+      "6不是章節所定上限",
+      "10不是章節所定上限",
+      "15為住宅區上限",
+      "20超過住宅區上限"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "100-law-23",
@@ -1636,7 +1798,7 @@
     "id": "100-law-35",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法第39 條之規定,起造人應依照核定工程圖樣及說明書施工,如於興工前或施工中變更設計時,仍應依照建築法辦理變更設計,惟變更建築物何者得於竣工後,備具竣工平面圖、立面圖一次報驗?",
     "options": [
       "主要構造或位置",
@@ -1656,7 +1818,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1667,19 +1829,46 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "得於竣工一次報驗的變更",
+    "explanationSummary": "在不變更主要構造位置等法定條件下，外牆外飾材料才是題示可一次報驗項。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "第39條原則施工依核定圖樣；法定例外是不變更主要構造或位置，不增加高度或面積，不變更設備內容或位置，始可備竣工平立面圖一次報驗。外飾材料仍須符消防、防火及其他規則，不是各種立面變更都可延後。",
+    "optionExplanations": [
+      "主要構造或位置變更不符",
+      "樓層高度改變不能概括視為例外",
+      "設備內容變更不符",
+      "外飾材料單純變更在題示條件得一次報驗"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "100-law-36",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "用語定義",
     "question": "建築物的居室應該設置採光或開口及通風以利健康,但建築技術規則內所謂的居室是指:",
     "options": [
       "門廳走廊",
@@ -1699,7 +1888,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1710,13 +1899,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "廚房是否為居室",
+    "explanationSummary": "廚房供烹飪，屬建築技術規則的居室。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "第1條居室依用途判斷，供居住、工作、集會、娛樂或烹飪等空間可列入；門廳、走廊、廁所、浴室、車庫等有明文排除。居室分類是後續採光、通風檢討的起點。",
+    "optionExplanations": [
+      "門廳及走廊明列不視為居室",
+      "廁所及浴室亦排除",
+      "車庫不視為居室",
+      "供烹飪的廚房是居室"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "100-law-37",
@@ -2711,7 +2927,7 @@
     "id": "100-law-55",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程契約",
     "question": "根據業主與營造廠的合約,有責任支付下包工程款的單位為:",
     "options": [
       "營造廠",
@@ -2731,7 +2947,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2742,13 +2958,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分包工程款支付人",
+    "explanationSummary": "一般分包契約由營造廠與分包商訂立，營造廠應向下包支付工程款。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "業主依主承攬契約向營造廠給付，營造廠依分包契約對其分包商付款。即使業主知道分包關係，也不會因此自動成為分包價款債務人；另有法定或特約直接支付安排者，應另行核對。",
+    "optionExplanations": [
+      "營造廠為分包契約相對人",
+      "業主屬主契約而非一般分包契約付款人",
+      "建築師的設計監造不構成支付責任",
+      "專案管理協調不構成付款義務"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 6,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "100-law-56",
@@ -4030,7 +4273,7 @@
     "id": "100-law-77",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程品管",
     "question": "公共工程施工品質管理制度中「確保工程的施工成果能符合設計及規範之品質目標」,是那一級的責任?",
     "options": [
       "一",
@@ -4050,7 +4293,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4061,13 +4304,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工程品質保證層級",
+    "explanationSummary": "主辦工程單位及監造確保成果符合設計與規範，屬第二級品質保證。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "三級品管按職責分級：施工廠商直接管制及自檢，主辦機關和監造查驗、審查與驗證施工成果，外部機關辦工程施工查核。題問的是第二層品質保證目的。",
+    "optionExplanations": [
+      "一級以施工廠商直接自檢為主",
+      "二級品保屬題示職責",
+      "三級以施工查核為主",
+      "制度無第四級"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 8,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "公共工程委員會公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
   },
   {
     "id": "100-law-78",
