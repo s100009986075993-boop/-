@@ -1101,7 +1101,7 @@
     "id": "108-construction-21",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構施工",
     "question": "下圖木構造缺口對接作法為何種對接?",
     "options": [
       "踏步對接",
@@ -1121,7 +1121,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1132,7 +1132,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-21.webp",
@@ -1144,7 +1144,30 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "追掛對接識圖",
+    "explanationSummary": "圖中兩端交錯加工、有相互扣合的掛口，輔以圖面辨認為追掛。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "看的是兩段木料沿同一軸線延長的接頭，而非用一根木料插入另一根的直角榫。圖中上下件均有互補的高低段、局部扣合處，辨識重點不是單一斜切面，而是順著構件長向相互搭掛的缺口。",
+    "optionExplanations": [
+      "不能只因有高低面就選踏步；原圖另有互扣構形。",
+      "不是一條單純直槽的插合。",
+      "不是以單一斜口接觸兩段木料。",
+      "互補缺口形成沿長向的追掛對接。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "108-construction-22",
@@ -1199,7 +1222,7 @@
     "id": "108-construction-23",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨鋼筋混凝土",
     "question": "有關鋼骨鋼筋混凝土構造(SRC)之敘述,下列何者錯誤?",
     "options": [
       "SRC 構造的RC 部分使其不必像鋼骨構造須另外施作防火披覆",
@@ -1219,7 +1242,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1230,7 +1253,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-23.webp",
@@ -1242,7 +1265,30 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "組合構材的韌性",
+    "explanationSummary": "加入鋼骨不能推論 SRC 的韌性必然比 RC 差。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "SRC 是鋼骨、鋼筋與混凝土共同工作的組合構造。混凝土圍覆可保護鋼骨並參與承載；同等比較下加入混凝土通常有助提高截面勁度，加入鋼骨也可提供塑性變形能力。實際韌性、防火及變形仍取決於斷面、配筋拘束、接合及設計，不能把題項當任何配置的絕對比較。",
+    "optionExplanations": [
+      "RC圍覆可提供防火保護，實案仍需核對時效。",
+      "共同工作時混凝土可增加抵抗變形能力，應按實際斷面判斷。",
+      "韌性不能因多了鋼骨就被判為較差，選 C。",
+      "相同受力及邊界條件下，較大勁度通常降低變形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "108-construction-24",
@@ -1524,7 +1570,7 @@
     "id": "108-construction-28",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆",
     "question": "下圖之金屬帷幕牆系統大樣圖屬於何種系統?",
     "options": [
       "直橫料系統",
@@ -1544,7 +1590,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1555,7 +1601,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-28.webp",
@@ -1567,7 +1613,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "直橫料與單元式識圖",
+    "explanationSummary": "圖中兩側玻璃共用中間組立的鋁擠型直料，對應直橫料系統。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "直橫料系統先組立獨立直料及橫料，再逐格安裝玻璃。圖中玻璃在共享骨架兩側入槽；單元式通常是預組面板到場吊掛，接縫可見相鄰單元各自的互接邊框。用共用骨架或雙側模組框的線索，比只認鋁擠型更可靠。",
+    "optionExplanations": [
+      "共用中間構件的原卷剖面符合直橫料。",
+      "單元式應找整塊模組及相鄰框的互接。",
+      "圖中不是以格板作主要構成辨識。",
+      "窗間牆系統重點是樓層間的配置，不是圖示共用中間直料的名稱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國國家公園管理局：Historic Properties Treatment Guidelines，帷幕牆構成",
+        "url": "https://www.wbdg.org/FFC/NPS/nps_standards-treatment-guidelines-historic-properties_2017.pdf#page=26"
+      }
+    ]
   },
   {
     "id": "108-construction-29",
@@ -2088,7 +2161,7 @@
     "id": "108-construction-39",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震補強",
     "question": "有關鋼構造耐震補強策略之敘述,下列何者錯誤?",
     "options": [
       "接頭修改:接頭補強是增加接頭的容量使能承受非彈性變形需求的方法,基本上無法降低結構物在地震力作用下產生的需求,因此接頭補強常需配合其他補強策略",
@@ -2108,7 +2181,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2119,13 +2192,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "質量、週期及位移反應",
+    "explanationSummary": "增重可改變週期，但不保證降低變形或損傷。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "在勁度 k 不變的簡化模型下，增質量使 T＝2π√(m/k) 延長，也改變慣性需求。加速度及位移反應如何變化，要看反應譜、阻尼、模態及原系統的位置，不能只憑週期增加作單向結論。補強要區分降低需求與增加容量。",
+    "optionExplanations": [
+      "接頭補強常著重提高局部容量，需要配合整體評估。",
+      "減不規則性應重新檢查整體受力與弱點轉移。",
+      "加消能裝置著重提高耗能，設計得當可降低位移需求。",
+      "把質量增加直接推成一定減少變形與損壞，沒有足夠前提。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FEMA P-749：Earthquake-Resistant Design Concepts",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_earthquake-resistant-design-concepts_p-749.pdf"
+      }
+    ]
   },
   {
     "id": "108-construction-40",
@@ -2801,7 +2901,7 @@
     "id": "108-construction-51",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地坪施工",
     "question": "施作戶外走廊磨石子地磚工法,標準的灰漿厚度是3 公分,但現場施作往往超超過3 公分的主因為何?",
     "options": [
       "需要考慮洩水坡度",
@@ -2821,7 +2921,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2832,7 +2932,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-51.webp",
@@ -2844,7 +2944,30 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "面層排水坡與灰漿厚度",
+    "explanationSummary": "走廊完成面需洩水，若結構面沒有同坡，找坡會使灰漿厚度變化。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "題圖區分結構樓板與地磚完成面。為了讓水流向戶外排水點，需要預先控制靠門和外端的高程。若結構板標高固定而面層做坡，砂漿厚度便可能在某些位置超過圖示基準厚度。數值係讀題非通用施工或最低厚度。",
+    "optionExplanations": [
+      "完成面的洩水坡會影響各處面層打底厚度。",
+      "基層不平可能另有局部影響，但不是圖示主因。",
+      "題目沒有說3公分施工不可能。",
+      "厚度調整是為完成面高程及排水，非預留灰漿熱脹冷縮的空間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 6,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "108-construction-52",
@@ -3137,7 +3260,7 @@
     "id": "108-construction-57",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構施工",
     "question": "鋼構造樓板柱梁接合詳圖中,A 構件名稱為何?",
     "options": [
       "鋼浪板",
@@ -3157,7 +3280,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3168,7 +3291,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-57.webp",
@@ -3180,7 +3303,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剪力接合板識圖",
+    "explanationSummary": "圖 A 指向鋼梁腹板旁的矩形帶螺栓鋼板，功能為剪力接合。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "看荷重傳遞可辨認構件。梁腹板透過圖上的螺栓群把梁端剪力傳給接合板，再由接合板接至柱；鋼浪板在樓板下，柱內水平連續板及圖示背襯板作用也不同。名稱以構件的傳力角色辨識，不只看外觀是鋼板。",
+    "optionExplanations": [
+      "鋼浪板位在上方樓板層。",
+      "僅說螺栓鋼板沒有指出特定構件功能。",
+      "腹板旁的接合板承接梁端剪力，為圖示所指。",
+      "加勁構件主要補強局部板件，非圖所示接頭傳剪件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC Engineering Journal：Design of Single Plate Shear Connections",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/513/512/512#page=1"
+      }
+    ]
   },
   {
     "id": "108-construction-58",
@@ -3229,7 +3379,7 @@
     "id": "108-construction-59",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚構造",
     "question": "磚構造無法形成下列何種系統?",
     "options": [
       "殼",
@@ -3249,7 +3399,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3260,19 +3410,42 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "砌體受壓與抗彎框架",
+    "explanationSummary": "普通磚砌體可用於牆、殼和部分基礎，但不是典型的剛接梁柱抗彎框架。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "磚砌體在受壓較能發揮，故可形成砌牆，亦可按壓力路徑形成拱殼或部分傳統基礎。典型梁柱抗彎框架需透過構件與節點可靠傳遞彎矩及拉力，普通未配筋磚砌不具這種典型機制。這不排除專門設計的配筋砌體或混合構造。",
+    "optionExplanations": [
+      "可藉適當幾何形成以壓力為主的拱殼。",
+      "牆是常見砌體形式。",
+      "普通磚砌不適合充當典型剛接框架，為本題答案。",
+      "部分傳統基礎曾用砌體，實際仍要看底層地盤與抵抗條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "108-construction-60",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆工程",
     "question": "帷幕牆施工項目不包括下列何者?",
     "options": [
       "構件製作",
@@ -3292,7 +3465,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3303,19 +3476,46 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "帷幕牆施工與介面分工",
+    "explanationSummary": "製作、運存與吊裝屬帷幕牆工序；結構防火被覆並非此基本工序。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "帷幕牆工程包含零件或單元製作、工地運輸及妥善存放、吊掛定位與固定。防火被覆通常屬主結構耐火保護工項。帷幕牆和樓板邊的防火填塞仍需協調，但不能把防火區劃界面與主結構防火被覆混為同一工序。",
+    "optionExplanations": [
+      "加工型材及組件屬帷幕牆施工的供製。",
+      "主結構防火被覆不是題中帷幕牆的基本工序。",
+      "運輸存放為保護零件、玻璃與完成面。",
+      "吊裝及組立是現場安裝主工序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國國家公園管理局：Historic Properties Treatment Guidelines，帷幕牆構成",
+        "url": "https://www.wbdg.org/FFC/NPS/nps_standards-treatment-guidelines-historic-properties_2017.pdf#page=26"
+      }
+    ]
   },
   {
     "id": "108-construction-61",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "玻璃外牆",
     "question": "有關建築物外牆之敘述,下列何者正確?",
     "options": [
       "外牆面SSG 架構工法主要是強調玻璃立面,利用結構用膠,結合玻璃與內支撐",
@@ -3335,7 +3535,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3346,13 +3546,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SSG與點支承玻璃",
+    "explanationSummary": "SSG靠經設計的結構膠黏結玻璃與支承，DPG以點狀五金支承為特徵。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "結構矽膠玻璃系統把設計所需的作用力經結構膠縫傳至支承，須符合材質相容、黏著、尺寸與施工品管；點支承玻璃則透過離散五金點傳力。欄杆牆仍須抵抗側向作用，RC開口也不能因有窗框就省略必要補強。",
+    "optionExplanations": [
+      "結構膠傳力是SSG的重要作用及辨識特色。",
+      "DPG的特徵為離散點固定，不是周邊框固定開口。",
+      "欄杆牆仍要考慮側向作用與固定，非無承載。",
+      "普通窗框不替代RC開口必要補強。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Dow：Asia Structural Sealant Glazing Manual",
+        "url": "https://www.dow.com/documents/63/63-6132-01-structural-sealant-glazing-manual-asia.pdf"
+      }
+    ]
   },
   {
     "id": "108-construction-62",
@@ -3623,7 +3850,7 @@
     "id": "108-construction-67",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "裝修數量",
     "question": "在裝修工地現場常用到之夾板,通常以「分」為單位叫料;6 分一般是指何種尺寸的夾板?",
     "options": [
       "1.8 公分厚",
@@ -3643,7 +3870,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3654,13 +3881,36 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "夾板厚度的台制行話",
+    "explanationSummary": "工地口語的六分夾板指約18 mm厚，不是在說板片長寬。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "常用夾板以「分」稱呼厚度，一分約3 mm，六分約18 mm＝1.8 cm，對應題意 A。這是台制換算與現場口語，實際採購還應核對板材製造的標稱厚度、容許差及材質等級，不把行話當精確量測值。",
+    "optionExplanations": [
+      "六分約18 mm，換算為1.8 cm。",
+      "180 cm是板長候選，不是厚度。",
+      "90 cm為寬度尺度，非六分叫料。",
+      "60 cm正方指外形尺寸，非厚度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "108-construction-68",
@@ -3871,7 +4121,7 @@
     "id": "108-construction-72",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基地工程",
     "question": "有關基地保水設計,下列敘述何者正確?",
     "options": [
       "在山坡地以及地盤滑動危險區,保水設計應盡量使用滲透管溝、滲透水池",
@@ -3891,7 +4141,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3902,13 +4152,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "土層、位置及保水工法",
+    "explanationSummary": "直接滲透要看調查到的土質與入滲條件，危險區及構造物旁不可只求多滲。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "直接滲透利用地表及原土孔隙，透水條件合適的砂質或部分粉土可供檢討，不能只憑土名認定合格。滲透陰井是井體輔助入滲；高風險坡地或構造物鄰近需防止入滲造成土壤流失及穩定問題，並按適用年代的基地保水規範辦理。",
+    "optionExplanations": [
+      "坡地及滑動風險區應優先保護穩定性，非應盡量設特殊滲透。",
+      "在四個選項中符合直接滲透的適用條件，但仍須看實測或分類。",
+      "陰井是井體，不是一般水平滲透構造。",
+      "擋土牆或重要建物附近應考量安全距離。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 9,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築基地保水設計技術規範及沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/961"
+      }
+    ]
   },
   {
     "id": "108-construction-73",
