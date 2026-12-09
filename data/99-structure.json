@@ -198,7 +198,7 @@
     "id": "99-structure-04",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "圖示之結構何者為不穩定?",
     "options": [
       "圖示 A",
@@ -217,7 +217,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -227,7 +227,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-04.webp",
@@ -239,7 +239,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三個鉸點共線的機構",
+    "explanationSummary": "圖C兩塊三角組合經同一直線上的三個鉸點相連，不能只用反力數量判斷穩定。",
+    "explanationBatch": "2026-12-07-95",
+    "solution": "把圖C分成中鉸左右的兩部分；每一部分內部有三角化，但兩個支承鉸與中央內鉸共線。外部反力雖多，理想線性模型中仍存在中心鉸的瞬時垂直運動機制，不具一階穩定性。應同時看構件幾何、支承作用線和內鉸，而不是只數未知數。",
+    "optionExplanations": [
+      "A 剛接上部及兩斜構件使支承作用具有效的幾何約束。",
+      "B 支承及內鉸分布使各梁段的剛體位移受限制。",
+      "C 左右三角部分只在共線中鉸相接，一階可成機構。",
+      "D 左固定端穩定左柱，右折形剛件由上鉸及右滾支限制運動。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue University Structural Analysis：Force Method",
+        "url": "https://engineering.purdue.edu/~aprakas/CE474/CE474-Ch3-ForceMethod.pdf"
+      }
+    ]
   },
   {
     "id": "99-structure-05",

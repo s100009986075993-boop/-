@@ -1353,7 +1353,7 @@
     "id": "103-structure-21",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下列結構中,何者為靜不定結構?",
     "options": [
       "圖示 A",
@@ -1372,7 +1372,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1383,7 +1383,7 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/103-21.webp",
@@ -1395,7 +1395,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "支承未知反力及內鉸釋放",
+    "explanationSummary": "圖C兩外鉸、無內鉸，四個反力減掉三個平衡條件為一次靜不定。",
+    "explanationBatch": "2026-12-07-95",
+    "solution": "平面鉸有兩分量、滾支一分量、固定三分量。除了整體的三式平衡，內鉸可以切開求子構件的平衡。圖C轉角剛接，兩外鉸位置能維持穩定，反力四分量卻只有三條獨立平衡式，故為一次靜不定。",
+    "optionExplanations": [
+      "A鉸加滾共三分量，靜定。",
+      "B多一個外反力但有不共線內鉸提供獨立條件。",
+      "C兩外鉸、無內鉸，超過整體式一個未知量。",
+      "D固定加滾共四分量，另有內鉸補獨立平衡條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 5,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT Solid Mechanics：靜力平衡及構件內力",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/readings/"
+      }
+    ]
   },
   {
     "id": "103-structure-22",

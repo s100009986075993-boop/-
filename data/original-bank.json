@@ -32701,5 +32701,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-221",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 221,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震與平面內傳力",
+    "question": "剛性樓板三道平行抗側線位於x＝−4、0、＋4 m，沿y線彈性剛度各為30,000、40,000、30,000 kN/m。受＋y方向100 kN作用於x＝＋2 m。忽略其他抗側及抗扭來源，左、中、右抗側線的−y反力大小為何？",
+    "options": [
+      "5、40、55 kN",
+      "30、40、30 kN",
+      "55、40、5 kN",
+      "0、50、50 kN"
+    ],
+    "answer": 0,
+    "solution": "對稱三線的剛心在x＝0，平移分力為30、40、30 kN。偏心力矩100×2＝200 kN·m，由相距8 m的外兩線分力等量增減各25 kN。偏心所在右線多承25，左線少承25，中線仍40，故為5、40、55。",
+    "explanation": "對稱三線的剛心在x＝0，平移分力為30、40、30 kN。偏心力矩100×2＝200 kN·m，由相距8 m的外兩線分力等量增減各25 kN。偏心所在右線多承25，左線少承25，中線仍40，故為5、40、55。",
+    "optionExplanations": [
+      "正確：滿足合力100 kN、合力矩200 kN·m及變形相容。",
+      "這只有平移分量，沒有抗扭。",
+      "將偏心同側反而卸載，扭矩方向相反。",
+      "雖滿足合力與力矩，與已知剛度及剛性樓板變形不相容。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之理想化觀念與計算，不取代工程規範。",
+    "explanationSources": [
+      {
+        "title": "FEMA NEHRP P-1050-2：剛性樓板扭轉",
+        "url": "https://www.fema.gov/sites/default/files/2020-07/fema_earthquakes_2015-nehrp-provisions-volume-ii--part-3-resource-papers-p-1050-2.pdf#page=36"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-222",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 222,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預力混凝土",
+    "question": "未裂彈性預力梁斷面 A＝0.12 m²，上下截面模數都為0.012 m³。有效預力600 kN作用於形心下0.040 m，另有36 kN·m正彎矩。壓應力為負，忽略其他作用；上、下緣正應力為何？",
+    "options": [
+      "−10、0 MPa",
+      "−6、−4 MPa",
+      "−4、−6 MPa",
+      "−8、−2 MPa"
+    ],
+    "answer": 1,
+    "solution": "平均預壓為−5 MPa，形心下偏心預力使上緣增加2 MPa拉應力、下緣多2 MPa壓應力。外部正彎矩使上緣再減3 MPa、下緣再加3 MPa。故上緣−5＋2−3＝−6 MPa，下緣−5−2＋3＝−4 MPa。",
+    "explanation": "平均預壓為−5 MPa，形心下偏心預力使上緣增加2 MPa拉應力、下緣多2 MPa壓應力。外部正彎矩使上緣再減3 MPa、下緣再加3 MPa。故上緣−5＋2−3＝−6 MPa，下緣−5−2＋3＝−4 MPa。",
+    "optionExplanations": [
+      "誤將偏心預力及外彎矩當同方向。",
+      "正確：正確疊加平均預壓和兩個方向相反的應力梯度。",
+      "調換上下緣，與淨正彎矩不符。",
+      "漏掉偏心預力的彎曲應力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之理想化觀念與計算，不取代工程規範。",
+    "explanationSources": [
+      {
+        "title": "FHWA：預力梁使用階段應力",
+        "url": "https://www.fhwa.dot.gov/bridge/lrfd/pscus056.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-223",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 223,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構分析",
+    "question": "支承條件不變的小變形線彈性保守構架，只在A點施加20 kN向下載重，B點向下位移1.6 mm。撤去A力改在B點向下施加50 kN，A點豎向位移為何？",
+    "options": [
+      "向上4.0 mm",
+      "向下1.6 mm",
+      "向下4.0 mm",
+      "向下0.64 mm"
+    ],
+    "answer": 2,
+    "solution": "Maxwell–Betti互等定理給出交換施力點與量測點後相等的交互柔度。以向下為正，柔度1.6/20＝0.08 mm/kN，因此第二工況位移50×0.08＝4.0 mm，方向向下。亦可反算兩工況的互等功20×4.0＝50×1.6。",
+    "explanation": "Maxwell–Betti互等定理給出交換施力點與量測點後相等的交互柔度。以向下為正，柔度1.6/20＝0.08 mm/kN，因此第二工況位移50×0.08＝4.0 mm，方向向下。亦可反算兩工況的互等功20×4.0＝50×1.6。",
+    "optionExplanations": [
+      "交換點位不使交互柔度變負。",
+      "只有相同荷載量才對應相同交互位移。",
+      "正確：先求每單位荷載柔度，再乘較大的50 kN。",
+      "把荷載比倒用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之理想化觀念與計算，不取代工程規範。",
+    "explanationSources": [
+      {
+        "title": "Purdue University：互等定理",
+        "url": "https://engineering.purdue.edu/~aprakas/CE474/CE474-Ch3-ForceMethod.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-224",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 224,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼結構",
+    "question": "開口工字鋼梁承受偏心扭矩，端部接合限制翼板沿梁軸的翹曲位移。採線彈性薄壁構件模型。若只分析可自由翹曲的聖維南扭轉，仍遺漏何種效應？",
+    "options": [
+      "只有溫度升高",
+      "拘束翹曲永遠不會產生正應力",
+      "端部拘束使扭轉內力消失",
+      "拘束翹曲可能產生梁軸方向附加正應力，應檢查端部傳力"
+    ],
+    "answer": 3,
+    "solution": "開口斷面扭轉時，各點沿軸線的翹曲位移幅度與方向可不同。接合限制該位移時會產生附加縱向正應力，也可能伴隨翹曲剪應力。只看自由扭轉常數會遺漏拘束扭轉與端部傳力。",
+    "explanation": "開口斷面扭轉時，各點沿軸線的翹曲位移幅度與方向可不同。接合限制該位移時會產生附加縱向正應力，也可能伴隨翹曲剪應力。只看自由扭轉常數會遺漏拘束扭轉與端部傳力。",
+    "optionExplanations": [
+      "題設未施加溫度荷載，這是位移拘束。",
+      "開口斷面受拘束時不能排除縱向正應力。",
+      "約束改變內力與位移，不取消外加扭矩。",
+      "正確：能辨認自由翹曲模型未計的附加應力與端部需求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之理想化觀念與計算，不取代工程規範。",
+    "explanationSources": [
+      {
+        "title": "AISC：Torsional Behavior of Open and Closed Girders",
+        "url": "https://www.aisc.org/media/kzzhsbus/b913_sbdh_chapter13.pdf#page=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-225",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 225,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋混凝土",
+    "question": "兩段混凝土間有核准粗糙接面，跨縫鋼筋垂直接面且兩側充分錨定。在開裂界面剪力摩擦模型中，忽略另加法向力。接面相對剪移時，鋼筋的主要作用之一為何？",
+    "options": [
+      "粗糙面滑移伴隨開張趨勢，跨縫鋼筋受拉提供夾緊",
+      "磨光接面才能增加夾緊作用",
+      "跨縫筋只抗彎，對界面傳剪無作用",
+      "只有鋼筋在縫口承壓，與錨定及開合無關"
+    ],
+    "answer": 0,
+    "solution": "粗糙接面的相對滑移伴隨分離趨勢，使跨接鋼筋伸長受拉。兩側錨定讓拉力轉成有效法向夾緊，接觸界面藉此提供切向阻抗。實際接面可有其他併存機制，但不能將所有剪力歸為鋼筋直接受剪。",
+    "explanation": "粗糙接面的相對滑移伴隨分離趨勢，使跨接鋼筋伸長受拉。兩側錨定讓拉力轉成有效法向夾緊，接觸界面藉此提供切向阻抗。實際接面可有其他併存機制，但不能將所有剪力歸為鋼筋直接受剪。",
+    "optionExplanations": [
+      "正確：連結了剪移、接面開張、鋼筋受拉與夾緊。",
+      "磨光不支持題中粗糙面咬合作用。",
+      "本模型中跨縫筋透過夾緊傳剪。",
+      "遺漏錨定及開張機制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之理想化觀念與計算，不取代工程規範。",
+    "explanationSources": [
+      {
+        "title": "ACI Structural Journal：Enhanced Contact Model for Shear Friction",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=668&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-226",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 226,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "高層建築結構",
+    "question": "混凝土高層外圍柱和核心牆連到同一樓板，基礎下沉近似一致。隔間及外裝安裝後，分階分析顯示外柱仍將比核心牆多縮短。何者合理？",
+    "options": [
+      "無差異沉陷即可排除標高差",
+      "差異縮短會改變樓板兩側相對標高，須看梁板、隔間和外裝介面",
+      "只看核心總縮短即可",
+      "徐變收縮必使兩側完全相同"
+    ],
+    "answer": 1,
+    "solution": "柱、牆截面、載重歷程、應力及材料齡期可不同，造成荷載作用下和長期徐變收縮的差異。應依施工分階計入安裝後新增的相對縮短，查樓板坡度、相容變形內力及建築介面的位移需求。",
+    "explanation": "柱、牆截面、載重歷程、應力及材料齡期可不同，造成荷載作用下和長期徐變收縮的差異。應依施工分階計入安裝後新增的相對縮短，查樓板坡度、相容變形內力及建築介面的位移需求。",
+    "optionExplanations": [
+      "上部構件差異縮短也可造成標高差。",
+      "正確：同時處理相對標高與安裝後影響。",
+      "只算其中一側無法得出相對值。",
+      "徐變收縮取決於構件及歷程，未必相等。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之理想化觀念與計算，不取代工程規範。",
+    "explanationSources": [
+      {
+        "title": "CTBUH：The Star City差異縮短案例",
+        "url": "https://global.ctbuh.org/resources/papers/download/1169-structural-design-of-the-tallest-concrete-tower-in-korea-the-star-city.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-227",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 227,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構穩定",
+    "question": "受壓鋼柱兩端在側向均被支承，沒有相對側移；中段因初彎及側向作用偏離兩端弦線。若看軸壓對柱中段彎矩的二階效應，何者正確？",
+    "options": [
+      "兩端不側移就表示中段不彎曲",
+      "只乘層間側移，局部附加彎矩必為零",
+      "即使無端點側移，中段對弦線的偏距也會使軸壓產生局部P－δ彎矩",
+      "P－δ只發生在純拉桿"
+    ],
+    "answer": 2,
+    "solution": "整體P－Δ用構架側移理解；局部P－δ考慮截面相對兩端弦線的變位。題中端點側移雖為零，局部壓力線到彎曲截面仍有偏距，因而有附加彎矩。不可用零層間側移省略構件穩定檢核。",
+    "explanation": "整體P－Δ用構架側移理解；局部P－δ考慮截面相對兩端弦線的變位。題中端點側移雖為零，局部壓力線到彎曲截面仍有偏距，因而有附加彎矩。不可用零層間側移省略構件穩定檢核。",
+    "optionExplanations": [
+      "把端點位置條件誤認成全長變位。",
+      "算的是整體項，漏掉局部彎曲。",
+      "正確：區分了整體側移與局部構件撓度。",
+      "受壓彎曲正是局部二階效應的典型情況。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之理想化觀念與計算，不取代工程規範。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal：P–Δ and P–δ",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/1209/1208/1208#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-228",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 228,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木結構與接合",
+    "question": "膠合木接頭用一排沿受力方向的承壓螺栓傳軸力。已核對個別材料強度，設計者擬直接以單支設計容量乘支數，未檢視同列荷載分配。何者合理？",
+    "options": [
+      "同尺寸一定均分，皆可直接相加",
+      "多支螺栓不會增加容量，只算一支",
+      "材料與側板剛度不影響各支受力",
+      "須檢視群效應及其他接頭極限狀態，不可無條件假定均分"
+    ],
+    "answer": 3,
+    "solution": "木材、側板及緊固件均會變形；沿受力方向一列螺栓的滑移與傳力可能隨位置不同。適用木構設計方法可用群效應係數等方式反映。即使已知單件容量，仍需按排列、間距及各構件特性評估整體。",
+    "explanation": "木材、側板及緊固件均會變形；沿受力方向一列螺栓的滑移與傳力可能隨位置不同。適用木構設計方法可用群效應係數等方式反映。即使已知單件容量，仍需按排列、間距及各構件特性評估整體。",
+    "optionExplanations": [
+      "同尺寸不保證各支荷載相同。",
+      "考慮群效應不等於其他緊固件完全不承力。",
+      "各構件相對剛度及配置會影響受力分配。",
+      "正確：以接頭群荷載與其他可能失效狀態評估總容量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下之理想化觀念與計算，不取代工程規範。",
+    "explanationSources": [
+      {
+        "title": "American Wood Council：多個緊固件的容量",
+        "url": "https://awc.org/faq/if-multiple-connectors-are-used-are-their-capacities-additive/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
   }
 ]

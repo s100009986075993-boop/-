@@ -1131,7 +1131,7 @@
     "id": "113-structure-18",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "格子梁系統中,兩直交梁的斷面相同且端點支承亦相同。若直向與橫向的跨距比為1:2,則直向梁與橫向梁的勁度比為何?",
     "options": [
       "1:2",
@@ -1154,7 +1154,7 @@
     ],
     "allAward": false,
     "explanation": "第18題答B或D者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1165,13 +1165,40 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "格子梁平移與轉動勁度的辨別",
+    "explanationSummary": "題幹未說明所指勁度，官方更正接受單選B或D，不接受兩項一起選。",
+    "explanationBatch": "2026-12-07-95",
+    "solution": "兩梁EI及端條件相同、跨距比1:2。若比較端轉動勁度（例如固定遠端時4EI/L），比值為2:1；若比較相同拘束及載重位置下的橫向力對位移勁度（比例為EI/L³），比值為8:1。兩量單位不同，不能在題幹未說明自由度時強行只選一種定義。",
+    "optionExplanations": [
+      "A 把短跨轉動勁度與長跨相對關係反過來。",
+      "B 依EI/L的轉動勁度比較可得2:1，官方接受。",
+      "C 把短跨橫向位移勁度與長跨相比的比例顛倒。",
+      "D 依EI/L³的位移勁度比較可得8:1，官方接受。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國立陽明交通大學開放課程：梁元素彎曲勁度及位移",
+        "url": "https://video.ocw.nycu.edu.tw/pub/ifem051/ifem051_w10.pdf#page=31"
+      }
+    ]
   },
   {
     "id": "113-structure-19",
