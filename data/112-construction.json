@@ -3162,7 +3162,7 @@
     "id": "112-construction-57",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造防火施工",
     "question": "有一棟三層樓木造建築物欲使用花旗松作為樑柱結構材料,並利用燃燒炭化深度來設計樑柱結構在火害時所需的斷面。已知花旗松在火災燃燒時的炭化速率為0.67 mm/min,樑柱結構所需要的燃燒炭化深度為何?",
     "options": [
       "20.1 mm",
@@ -3182,7 +3182,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3193,13 +3193,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "花旗松梁柱炭化深度",
+    "explanationSummary": "按命題採用的一小時耐火條件，炭化深度為0.67×60＝40.2 mm。",
+    "explanationBatch": "2026-12-07-85",
+    "solution": "題目依三層防火構造梁柱的時效解讀。當建築依法應為或已選為防火構造時，設計施工編第70條的梁、柱從頂層起不超過四層須具一小時；照題給速率乘60分鐘得炭化深度。三層這個條件本身不代表任何建築一律要做防火構造；40.2 mm亦非剩餘斷面承載力。",
+    "optionExplanations": [
+      "A：20.1 mm代表30分鐘，不是本題取用時效。",
+      "B：40.2 mm符合一小時乘題給炭化速率。",
+      "C：60.3 mm是用90分鐘換算。",
+      "D：80.4 mm是用120分鐘換算。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 7,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第70條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=70"
+      }
+    ]
   },
   {
     "id": "112-construction-58",

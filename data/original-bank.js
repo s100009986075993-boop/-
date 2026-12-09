@@ -29742,5 +29742,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。請以所附官方條文及其適用版本為準。"
+  },
+  {
+    "id": "original-environment-201",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 201,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築音環境",
+    "question": "兩款警示揚聲器的總聲功率相同。在可視為自由場的同一距離及評估方向，甲指向因子Q＝1，乙為4，兩者近似點聲源。只問該點直達聲，題設聲壓平方與Q成正比。乙較甲的音壓級改變多少？",
+    "options": [
+      "約增加6 dB",
+      "約增加12 dB",
+      "不變",
+      "約降低6 dB"
+    ],
+    "answer": 0,
+    "solution": "兩款的聲功率和距離相同，差異只來自該方向的Q。聲壓平方比為4，所以音壓級差為10log₁₀(4)≈6.02 dB。也可先求聲壓幅值比√4＝2，再用20log₁₀(2)得到同樣結果；乙的總聲功率並未因此增加。",
+    "explanation": "兩款的聲功率和距離相同，差異只來自該方向的Q。聲壓平方比為4，所以音壓級差為10log₁₀(4)≈6.02 dB。也可先求聲壓幅值比√4＝2，再用20log₁₀(2)得到同樣結果；乙的總聲功率並未因此增加。",
+    "optionExplanations": [
+      "正確：把指向因子比當聲壓平方比，換算正確。",
+      "把4誤當聲壓幅值比才會得到約12 dB。",
+      "總聲功率相同但分布可不同。",
+      "乙在該方向音級較大，不是負差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設採用的環境控制原理，非工程規範或法定值。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜聲源的指向因子與聲壓",
+        "url": "https://handbook.ashrae.org/handbooks/F17/SI/F17_Ch08/f17_ch08_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念參考。"
+  },
+  {
+    "id": "original-environment-202",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 202,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與泵浦系統",
+    "question": "給水泵把水送至另一開口水槽，兩水面高差固定15 m。原流量下，沿程與局部摩擦合為8 m水頭。現將流量減半，管網摩擦損失與流量的平方成正比。新流量下系統需要的總揚程是多少？",
+    "options": [
+      "5.75 m",
+      "17 m",
+      "19 m",
+      "23 m"
+    ],
+    "answer": 1,
+    "solution": "固定水位高差形成靜揚程15 m，不因流量減少而縮小。會隨流量變的是8 m摩擦損失，流量減半後為8×(1/2)²＝2 m，新總揚程為17 m。這是系統需求，實際工作點仍須與泵在該轉速的性能曲線對照。",
+    "explanation": "固定水位高差形成靜揚程15 m，不因流量減少而縮小。會隨流量變的是8 m摩擦損失，流量減半後為8×(1/2)²＝2 m，新總揚程為17 m。這是系統需求，實際工作點仍須與泵在該轉速的性能曲線對照。",
+    "optionExplanations": [
+      "不應把含靜揚程的23 m全部乘1/4。",
+      "正確：15 m靜揚程加2 m新摩擦水頭。",
+      "把流量減半誤當摩擦水頭只減半。",
+      "23 m是原流量的系統總水頭。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設採用的環境控制原理，非工程規範或法定值。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜泵浦系統靜水頭與動水頭",
+        "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf#page=110"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念參考。"
+  },
+  {
+    "id": "original-environment-203",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 203,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給排水與節水估算",
+    "question": "校園洗手槽更新起泡器前的流量是5.0 L/min，更新後為3.5 L/min。每日使用240次、每次出水20秒，使用次數與時間不變。每學期125個使用日，不計其他用水，估計一學期省下多少水？",
+    "options": [
+      "1.50 m³",
+      "60.0 m³",
+      "15.0 m³",
+      "35.0 m³"
+    ],
+    "answer": 2,
+    "solution": "流量差為1.5 L/min。每次20秒是1/3分鐘，每次少0.50 L；每天240次省120 L，125天共15,000 L即15.0 m³。這種估算依賴兩種情境的出水時間與頻率相同，若使用者是用水裝滿固定容器，就不能照此計。",
+    "explanation": "流量差為1.5 L/min。每次20秒是1/3分鐘，每次少0.50 L；每天240次省120 L，125天共15,000 L即15.0 m³。這種估算依賴兩種情境的出水時間與頻率相同，若使用者是用水裝滿固定容器，就不能照此計。",
+    "optionExplanations": [
+      "15,000 L等於15 m³，而非1.50 m³。",
+      "沒有按20秒換算出正確的單次差量。",
+      "正確：單次水量按每日及學期放大，單位一致。",
+      "35 m³是改裝後的用量，不是節水量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設採用的環境控制原理，非工程規範或法定值。",
+    "explanationSources": [
+      {
+        "title": "美國環保署 WaterSense｜洗手槽節水估算",
+        "url": "https://www.epa.gov/system/files/documents/2023-06/ws-commercial-watersense-at-work_Section_3.3_Faucets.pdf#page=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念參考。"
+  },
+  {
+    "id": "original-environment-204",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 204,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築音環境",
+    "question": "小型演奏廳某座位的脈衝響應以直達聲抵達為零時刻。指定頻帶的0–80 ms積分聲能為8單位，80 ms後為4單位。若音樂清晰度C80＝10log₁₀(早期能量/晚期能量)，結果是多少？",
+    "options": [
+      "−3.0 dB",
+      "＋6.0 dB",
+      "＋0.67 dB",
+      "＋3.0 dB"
+    ],
+    "answer": 3,
+    "solution": "早期聲能與晚期聲能的比為8:4＝2:1，所以C80＝10log₁₀(2)約為＋3.01 dB。正值表示該測點、該頻帶的早期能量較強，不是以總能量作分母的比例，也不能直接當成語音可懂度。",
+    "explanation": "早期聲能與晚期聲能的比為8:4＝2:1，所以C80＝10log₁₀(2)約為＋3.01 dB。正值表示該測點、該頻帶的早期能量較強，不是以總能量作分母的比例，也不能直接當成語音可懂度。",
+    "optionExplanations": [
+      "分子分母顛倒，符號相反。",
+      "把能量比2誤用20倍對數。",
+      "0.67是早期佔總量的比例，不是本題的分貝。",
+      "正確：早晚能量比為2，代入得到約＋3 dB。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設採用的環境控制原理，非工程規範或法定值。",
+    "explanationSources": [
+      {
+        "title": "Stettner 與 Greenberg｜早晚聲能與 C80 評估",
+        "url": "https://www.cs.princeton.edu/courses/archive/spring01/cs598b/papers/stettner89.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念參考。"
+  },
+  {
+    "id": "original-environment-205",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 205,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "雨水管理與綠屋頂",
+    "question": "同一處薄層綠屋頂遇到兩場雨量相近的小雨。案例甲之前連晴，介質含水低；案例乙之前剛下過雨，介質接近飽和。排水構造正常，若只比較新增雨水的可用儲存空間，何者合理？",
+    "options": [
+      "乙通常較少，不能沿用甲的滯留量預測",
+      "乙接近飽和，所以可儲水空間更多",
+      "雨量總量相同，事件出流量必完全相同",
+      "面積不變，新增儲水不受降雨前狀態影響"
+    ],
+    "answer": 0,
+    "solution": "同一構造的最大含水能力近似不變，但降雨前已經佔用的部分不同。較乾的介質能先儲留一部分雨量，接近飽和時可再容納的空間較少，更多水可能轉為排水。尖峰延滯時間和整場水量滯留是不同量，不能只用一個固定比例概括。",
+    "explanation": "同一構造的最大含水能力近似不變，但降雨前已經佔用的部分不同。較乾的介質能先儲留一部分雨量，接近飽和時可再容納的空間較少，更多水可能轉為排水。尖峰延滯時間和整場水量滯留是不同量，不能只用一個固定比例概括。",
+    "optionExplanations": [
+      "正確：按降雨前含水狀態判斷可新增容量。",
+      "接近飽和通常剩餘儲存更少。",
+      "初始儲水不同，即使雨量相同也可能有不同出流。",
+      "還要看介質及初始含水率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設採用的環境控制原理，非工程規範或法定值。",
+    "explanationSources": [
+      {
+        "title": "美國環保署｜綠屋頂降雨前乾燥時段與保水",
+        "url": "https://www.epa.gov/sites/default/files/2018-09/documents/greenroofs_casestudy_kansascity.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念參考。"
+  },
+  {
+    "id": "original-environment-206",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 206,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與濕氣控制",
+    "question": "外牆組件在冷季需要降低室內水蒸氣往較冷的層間擴散，某些暖濕時段牆內又可能暫存水分，需要保有向室內乾燥的能力。排雨層和氣密層已獨立驗證。若評估室內側的可變透濕膜，何者正確？",
+    "options": [
+      "膜材可主動逆壓差抽水",
+      "某些類型低濕時較抑制擴散、高濕時可增加透濕，但仍須按整體組件和氣候驗算",
+      "可變透濕表示不得設連續氣密層",
+      "無論氣候或放置位置，裝此材料即不再結露"
+    ],
+    "answer": 1,
+    "solution": "可變透濕膜改變水蒸氣通過的難易，不會主動抽水。某些類型的低濕環境透濕度較低，高濕時提高，可能提供乾燥路徑；乾燥仍取決於水蒸氣壓差及整體構造。膜材不能代替阻雨、排水或氣密層的構造功能。",
+    "explanation": "可變透濕膜改變水蒸氣通過的難易，不會主動抽水。某些類型的低濕環境透濕度較低，高濕時提高，可能提供乾燥路徑；乾燥仍取決於水蒸氣壓差及整體構造。膜材不能代替阻雨、排水或氣密層的構造功能。",
+    "optionExplanations": [
+      "膜只調節擴散阻力，沒有逆壓差抽水功能。",
+      "正確：兼顧材料特性與實際牆體條件。",
+      "透濕與漏風是不同機制。",
+      "其他材料、層序和氣候仍可影響結露。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設採用的環境控制原理，非工程規範或法定值。",
+    "explanationSources": [
+      {
+        "title": "Building Science Corporation｜牆體水蒸氣控制及可變透濕",
+        "url": "https://buildingscience.com/documents/building-science-insights-newsletters/bsi-120-understanding-walls"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念參考。"
+  },
+  {
+    "id": "original-environment-207",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 207,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日光與屋頂開口",
+    "question": "北半球的大跨工作室擬採鋸齒屋頂。分析顯示重點使用季節北向垂直面幾乎無直射，西向則有強烈午後直射。希望取得較均勻天光並抑制眩光，何者應優先試算？",
+    "options": [
+      "以西向面取得更多午後直射，必能使採光更均勻",
+      "無須檢討朝向，增加開口就能控制眩光",
+      "採北向垂直採光面，並檢查反射面、遮陽及照度分布",
+      "只提高透明材料的導熱率，便能減少直射眩光"
+    ],
+    "answer": 2,
+    "solution": "題設已比較兩個朝向的太陽路徑。北向面較可能讓天空光成為主要來源，減少西向午後直射造成的亮斑。採光面朝北仍不等於全年無直射，須用實際緯度、季節、外部遮蔽、室內反射和視線確認效果。",
+    "explanation": "題設已比較兩個朝向的太陽路徑。北向面較可能讓天空光成為主要來源，減少西向午後直射造成的亮斑。採光面朝北仍不等於全年無直射，須用實際緯度、季節、外部遮蔽、室內反射和視線確認效果。",
+    "optionExplanations": [
+      "午後集中直射提高亮斑風險，不能保證均勻。",
+      "尺寸不能代替朝向與眩光評估。",
+      "正確：依太陽路徑減少直射，並保留室內驗證。",
+      "導熱率不決定直射方向或亮源位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設採用的環境控制原理，非工程規範或法定值。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜高效能學校設計手冊：鋸齒採光",
+        "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=108"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念參考。"
+  },
+  {
+    "id": "original-environment-208",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 208,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調水資源與再利用",
+    "question": "一間辦公樓夏季有空調箱冷凝水，水冷主機同期需要冷卻塔補水。團隊打算在獨立於飲用水管的前提下，評估收集再利用。何者最合理？",
+    "options": [
+      "冷凝水必然可以直接飲用",
+      "有冷凝水後即可永久停止冷卻塔排污",
+      "冷凝水只在暖房旺季多，與夏季冷卻需求無法重疊",
+      "核對供需時段、管路與水質管理後，作為部分冷卻塔補水來源"
+    ],
+    "answer": 3,
+    "solution": "空氣在盤管達到足以凝結的溫度時會產生冷凝水，冷房季與需補水時段可能重合。冷凝水能作替代補水候選，但品質受盤管、集水、管路及儲存影響。先驗證水量、適用性、隔離及持續的水質控制，不能假設全天候取代所有補水。",
+    "explanation": "空氣在盤管達到足以凝結的溫度時會產生冷凝水，冷房季與需補水時段可能重合。冷凝水能作替代補水候選，但品質受盤管、集水、管路及儲存影響。先驗證水量、適用性、隔離及持續的水質控制，不能假設全天候取代所有補水。",
+    "optionExplanations": [
+      "冷凝水並非當然可飲用。",
+      "補水來源變動不能代替衛生及濃度管理。",
+      "冷房除濕亦會產生冷凝水。",
+      "正確：評估需求和水質並維持系統分隔。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設採用的環境控制原理，非工程規範或法定值。",
+    "explanationSources": [
+      {
+        "title": "美國環保署 WaterSense｜冷卻塔替代補水來源",
+        "url": "https://www.epa.gov/sites/default/files/2017-12/documents/ws-commercialbuildings-waterscore-mechanical-systems-guide.pdf#page=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念參考。"
   }
 ];

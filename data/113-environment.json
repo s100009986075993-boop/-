@@ -1369,13 +1369,13 @@
     "id": "113-environment-21",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
-    "question": "室溫26°C無風房間內,有數塊相同尺寸(30 cm 長×30 cm 高×5 cm 厚)但不同材質的板材, 板材表面溫度均為26°C,以手掌碰觸其表面,下列敘述何者正確?",
+    "chapter": "熱環境",
+    "question": "室溫26°C無風房間內，有數塊相同尺寸（30 cm長×30 cm高×5 cm厚）但不同材質的板材，板材表面溫度均為26°C，以手掌碰觸其表面，下列敘述何者正確？",
     "options": [
-      "材質比重越高,其表面的手感越熱",
-      "材質比熱越高,其表面的手感越冷",
-      "材質熱輻射係數越高,其表面的手感越熱",
-      "材質熱傳導係數越高,其表面溫度的手感越冷"
+      "材質比重越高，其表面的手感越熱",
+      "材質比熱越高，其表面的手感越冷",
+      "材質熱輻射係數越高，其表面的手感越熱",
+      "材質熱傳導係數越高，其表面溫度的手感越冷"
     ],
     "answer": 3,
     "acceptedAnswers": [
@@ -1389,7 +1389,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1398,11 +1398,9 @@
     "originalAnswer": "D",
     "questionNo": 21,
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 21 題",
-    "textStatus": "needs-review",
-    "extractionIssues": [
-      "數學排版需對照附圖"
-    ],
-    "explanationStatus": "pending",
+    "textStatus": "native",
+    "extractionIssues": [],
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/113-21.webp",
@@ -1414,7 +1412,35 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "接觸熱流與熱感",
+    "explanationSummary": "相同板面溫度下，接觸手感會因材料帶走熱量的速度而異。",
+    "explanationBatch": "2026-12-07-85",
+    "solution": "若手掌比26°C板面暖，碰觸後手的熱會流向板材。考題用熱傳導係數區分初步傾向，在其他條件相近時，k越高越容易把接觸處的熱傳到材料內部，容易感到冷，因此官方取D。不同材料真正的瞬態手感還與熱滲透率√(kρc)、接觸情況和時間有關，不可只按一個物性對所有材料排序。",
+    "optionExplanations": [
+      "A：比重較大不能單獨推出變暖，還要看其他物性與熱流方向。",
+      "B：比熱是綜合熱物性的一部分，題設不能只靠比熱保證排序。",
+      "C：手與板直接貼合，重點是接觸傳熱，不是用輻射係數判斷。",
+      "D：依題目著重的導熱因素，在其他條件相近時較易帶走手部熱量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NASA-STD-3001｜表面接觸與材料熱滲透率",
+        "url": "https://www.nasa.gov/wp-content/uploads/2025/05/nasa-std-3001-vol-2.pdf#page=174"
+      }
+    ]
   },
   {
     "id": "113-environment-22",

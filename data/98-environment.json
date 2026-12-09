@@ -3,7 +3,7 @@
     "id": "98-environment-01",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市微氣候",
     "question": "有關都市氣候之敘述,下列何者錯誤?",
     "options": [
       "密集的街道和建物多半是熱容量大的建材所構成,造成熱量不易消散",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "都市熱島與雨水排放",
+    "explanationSummary": "改善排水不等於降低都市熱島；植栽與可蒸發水分才直接影響蒸散。",
+    "explanationBatch": "2026-12-07-85",
+    "solution": "都市熱島跟鋪面、建材蓄熱、綠地與水分減少，以及交通或空調等人為排熱都有關。防淹需要妥善排水，但若只把雨水快速外排，不能因此推論能避免都市升溫；保水、植栽遮蔭與蒸散則有直接關聯。本題官方選B。原卷D的「只」屬簡化用語，建物白天也會散熱，重點是夜間仍可能釋放白天蓄熱。",
+    "optionExplanations": [
+      "A：高熱容量與密集街廓可延緩蓄熱釋放。",
+      "B：良好排水對防淹有用，但並非避免都市高溫的充分條件。",
+      "C：不透水鋪面讓地面難以儲水供蒸發，減少蒸散冷卻。",
+      "D：夜間蓄熱釋出是熱島的一項機制，並非只有夜間才散熱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國環保署｜都市熱島的成因",
+        "url": "https://www.epa.gov/heatislands/what-are-heat-islands"
+      }
+    ]
   },
   {
     "id": "98-environment-02",
@@ -964,7 +991,7 @@
     "id": "98-environment-16",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空氣調節",
     "question": "根據熱搬運媒體的分類,下列何種方式的空調系統最節省空間,又可維持室內空氣新鮮?",
     "options": [
       "全空氣",
@@ -988,7 +1015,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第16題答B或C者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -999,13 +1026,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "送新風與輸送冷量分工",
+    "explanationSummary": "官方更正為單選B或單選C均給分；兩者供新風的做法不同。",
+    "explanationBatch": "2026-12-07-85",
+    "solution": "水－空氣系統可用水承擔部分室內熱負荷，並用一次風送入外氣，因此可以縮小送風需求。冷媒系統則以冷媒管輸送冷量、風管需求可較小，但冷媒管不帶外氣；要維持新鮮空氣，仍要有獨立的新風做法。官方更正接受單選B或單選C，不把B與C一起勾選當成同一個答案。",
+    "optionExplanations": [
+      "A：全空氣系統可送外氣，但用空氣同時搬運熱量，風管通常占較多空間。",
+      "B：水搬運一部分熱量，空氣供新風，符合題意。",
+      "C：冷媒管節省部分風管空間，可搭配獨立新風；單選C在更正表亦給分。",
+      "D：全水末端本身不送外氣，不能只靠水路達成新風要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook｜獨立外氣系統與末端冷卻方式",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch51/S24_Ch51_si.aspx"
+      }
+    ]
   },
   {
     "id": "98-environment-17",

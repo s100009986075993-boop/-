@@ -36175,5 +36175,229 @@
       }
     ],
     "regulation": "民國112年考題；依考試適用條文與題設作答。現行案件另依個案適用法規判斷。"
+  },
+  "98-environment-01": {
+    "answerIndex": 1,
+    "chapter": "都市微氣候",
+    "chapterDetail": "都市熱島與雨水排放",
+    "explanationSummary": "改善排水不等於降低都市熱島；植栽與可蒸發水分才直接影響蒸散。",
+    "solution": "都市熱島跟鋪面、建材蓄熱、綠地與水分減少，以及交通或空調等人為排熱都有關。防淹需要妥善排水，但若只把雨水快速外排，不能因此推論能避免都市升溫；保水、植栽遮蔭與蒸散則有直接關聯。本題官方選B。原卷D的「只」屬簡化用語，建物白天也會散熱，重點是夜間仍可能釋放白天蓄熱。",
+    "optionExplanations": [
+      "A：高熱容量與密集街廓可延緩蓄熱釋放。",
+      "B：良好排水對防淹有用，但並非避免都市高溫的充分條件。",
+      "C：不透水鋪面讓地面難以儲水供蒸發，減少蒸散冷卻。",
+      "D：夜間蓄熱釋出是熱島的一項機制，並非只有夜間才散熱。"
+    ],
+    "batch": "2026-12-07-85",
+    "extraSources": [
+      {
+        "title": "美國環保署｜都市熱島的成因",
+        "url": "https://www.epa.gov/heatislands/what-are-heat-islands"
+      }
+    ]
+  },
+  "98-environment-16": {
+    "answerIndex": 1,
+    "chapter": "空氣調節",
+    "chapterDetail": "送新風與輸送冷量分工",
+    "explanationSummary": "官方更正為單選B或單選C均給分；兩者供新風的做法不同。",
+    "solution": "水－空氣系統可用水承擔部分室內熱負荷，並用一次風送入外氣，因此可以縮小送風需求。冷媒系統則以冷媒管輸送冷量、風管需求可較小，但冷媒管不帶外氣；要維持新鮮空氣，仍要有獨立的新風做法。官方更正接受單選B或單選C，不把B與C一起勾選當成同一個答案。",
+    "optionExplanations": [
+      "A：全空氣系統可送外氣，但用空氣同時搬運熱量，風管通常占較多空間。",
+      "B：水搬運一部分熱量，空氣供新風，符合題意。",
+      "C：冷媒管節省部分風管空間，可搭配獨立新風；單選C在更正表亦給分。",
+      "D：全水末端本身不送外氣，不能只靠水路達成新風要求。"
+    ],
+    "batch": "2026-12-07-85",
+    "extraSources": [
+      {
+        "title": "ASHRAE Handbook｜獨立外氣系統與末端冷卻方式",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch51/S24_Ch51_si.aspx"
+      }
+    ]
+  },
+  "104-environment-28": {
+    "answerIndex": 0,
+    "chapter": "建築節能",
+    "chapterDetail": "量體朝向與日射",
+    "explanationSummary": "依更正表選A、選B或同時選AB都給分。",
+    "solution": "圖中上方為北，A和B的主立面偏南北向，東西面相對短；C、D的長面偏東西向，較容易承受早晚較低角度的日射。A、B主要差在較寬的一面朝南或朝北，題目沒有足夠的窗位與逐時日射資料唯一排序；考選部更正接受A、B或AB。真實負荷還要算開口在哪一面、遮陽條件及逐時熱得。",
+    "optionExplanations": [
+      "A：長面大致朝南北；較長的南向面可依日照角度配置遮陽，官方接受。",
+      "B：同樣減少東西向長面，而且較寬的一面朝北，官方也接受。",
+      "C：較長的面近西向，不是更正表的給分選項。",
+      "D：較長的面近東向，也不是更正表的給分選項。"
+    ],
+    "batch": "2026-12-07-85",
+    "extraSources": [
+      {
+        "title": "美國能源部／NREL｜建築設計、朝向與遮陽圖解",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/commercial_initiative/sustainable_guide_ch4.pdf#page=10"
+      }
+    ]
+  },
+  "105-environment-03": {
+    "answerIndex": 2,
+    "chapter": "建築節能",
+    "chapterDetail": "高角度日射的遮陽判讀",
+    "explanationSummary": "圖③水平加兩側遮板優於①水平板，再來②側板、④無遮陽。",
+    "solution": "先辨認圖①為水平遮陽、②為兩側垂直板、③兼具水平與垂直遮板，④無遮陽。依原圖考查的南向正午、高角度入射條件，水平上遮板較能攔截從上方來的直射日光，側板主要擋斜側方向；相同伸出深度時，圖③兼顧兩方向，官方排序③＞①＞②＞④。實際設計還要用基地緯度、日期與窗前遮蔽物算入射方向。",
+    "optionExplanations": [
+      "A：把側板放在水平板前，忽略本題正午日射方向。",
+      "B：最高應為同具上板和側板的③，不是①。",
+      "C：先組合遮陽，再水平、垂直、無遮陽。",
+      "D：側板並非這個正午假設下最優。"
+    ],
+    "batch": "2026-12-07-85",
+    "extraSources": [
+      {
+        "title": "美國能源部／NREL｜建築設計、朝向與遮陽圖解",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/commercial_initiative/sustainable_guide_ch4.pdf#page=10"
+      }
+    ]
+  },
+  "113-environment-21": {
+    "answerIndex": 3,
+    "chapter": "熱環境",
+    "chapterDetail": "接觸熱流與熱感",
+    "explanationSummary": "相同板面溫度下，接觸手感會因材料帶走熱量的速度而異。",
+    "solution": "若手掌比26°C板面暖，碰觸後手的熱會流向板材。考題用熱傳導係數區分初步傾向，在其他條件相近時，k越高越容易把接觸處的熱傳到材料內部，容易感到冷，因此官方取D。不同材料真正的瞬態手感還與熱滲透率√(kρc)、接觸情況和時間有關，不可只按一個物性對所有材料排序。",
+    "optionExplanations": [
+      "A：比重較大不能單獨推出變暖，還要看其他物性與熱流方向。",
+      "B：比熱是綜合熱物性的一部分，題設不能只靠比熱保證排序。",
+      "C：手與板直接貼合，重點是接觸傳熱，不是用輻射係數判斷。",
+      "D：依題目著重的導熱因素，在其他條件相近時較易帶走手部熱量。"
+    ],
+    "batch": "2026-12-07-85",
+    "extraSources": [
+      {
+        "title": "NASA-STD-3001｜表面接觸與材料熱滲透率",
+        "url": "https://www.nasa.gov/wp-content/uploads/2025/05/nasa-std-3001-vol-2.pdf#page=174"
+      }
+    ]
+  },
+  "97-environment-30": {
+    "answerIndex": 0,
+    "chapter": "建築聲學",
+    "chapterDetail": "分貝公式與參考量",
+    "explanationSummary": "聲壓振幅比要乘20；原卷D的參考聲功率單位另有誤。",
+    "solution": "官方選A：對有效聲壓比應用20 log₁₀(p/p₀)，等價於10 log₁₀(p²/p₀²)，空氣中的參考聲壓為20 µPa。聲強、聲功率和能量密度都是以相應物理量的比取10 log₁₀。原卷D把參考聲功率單位列成W/m²，實際上應是W；此印列問題不改動考選部公布的給分選項。",
+    "optionExplanations": [
+      "A：直接對振幅比乘10，少了平方帶來的倍數。",
+      "B：聲強是單位面積聲功率，參考10⁻¹² W/m²。",
+      "C：聲能密度是能量除體積，量綱J/m³，對能量密度比以10取對數。",
+      "D：聲功率級的公式形式可用10對數，但原卷所列W/m²是聲強單位，參考聲功率為10⁻¹² W。"
+    ],
+    "batch": "2026-12-07-85",
+    "extraSources": [
+      {
+        "title": "University of Illinois｜聲強級與聲壓級",
+        "url": "https://jontalle.web.engr.illinois.edu/uploads/473.F18/Lectures/Chapter_5c.pdf#page=8"
+      },
+      {
+        "title": "美國聲學學會｜分貝與聲壓",
+        "url": "https://acousticalsociety.org/wp-content/uploads/2020/07/Classroom-Acoustics.pdf#page=11"
+      }
+    ]
+  },
+  "97-environment-15": {
+    "answerIndex": 0,
+    "chapter": "空調設計",
+    "chapterDetail": "冷凍噸容量初估",
+    "explanationSummary": "按舊題辦公空間的粗估尺度，1,000坪約需150 USRT，是最接近的選項。",
+    "solution": "這題在考估算量級。考選部101年同科第31題也以開窗率50%的普通辦公室舉例，採7～8坪/USRT；交叉檢核時，1,000÷8到1,000÷7約為125～143 USRT，四個選項以150最接近。不能把這個題庫尺度當作設計標準；實際容量還要看空調面積、外殼、日射、內部及外氣尖峰負荷。",
+    "optionExplanations": [
+      "A：150 USRT和同類歷屆題的估算量級最接近。",
+      "B：相當於4坪/USRT，按題設估算偏大。",
+      "C：相當於10坪/USRT，與估算區間較遠。",
+      "D：約2.86坪/USRT，負荷密度在四選項中最大。"
+    ],
+    "batch": "2026-12-07-85",
+    "extraSources": [
+      {
+        "title": "考選部｜101年環控第31題：辦公空調估算尺度",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=801&code=101180&q=1&s=0104&t=Q#page=4"
+      }
+    ]
+  },
+  "110-construction-35": {
+    "answerIndex": 0,
+    "chapter": "鋼構與施工載重",
+    "chapterDetail": "架空吊車的剎車力與擺動側力",
+    "explanationSummary": "沿軌道方向的剎車力取各剎止車輪載重15%，不是10%。",
+    "solution": "110年適用的建築技術規則建築構造編第24條，將不同方向與來源的作用分列。沿軌道的剎車力為各剎止車輪載重15%；每側車道梁的擺動側力取吊車車輪重10%，均作用在軌頂。斜向牽引須另核計；題設吊車地震力按吊車自身重量。勿把第23條垂直衝擊加成當成橫力。",
+    "optionExplanations": [
+      "A：位置在軌頂正確，剎車力比例應為15%。",
+      "B：每側車道梁的擺動側力按10%。",
+      "C：斜向牽引需另核計受力構材。",
+      "D：第24條的吊車地震力按吊車重量核計。"
+    ],
+    "batch": "2026-12-07-85",
+    "extraSources": [
+      {
+        "title": "全國法規資料庫｜建築技術規則建築構造編第24條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=24"
+      }
+    ]
+  },
+  "110-construction-50": {
+    "answerIndex": 2,
+    "chapter": "鋼構防火施工",
+    "chapterDetail": "鋼構件的耐火被覆",
+    "explanationSummary": "包板、噴覆及適用防火漆是常見作法，普通玻璃纖維用樹脂黏著不等同耐火系統。",
+    "solution": "防火被覆是為了延緩鋼材升溫，避免火災時承載能力過早下降。包板、噴覆與膨脹型塗料的施作方法不同，均須按認可或試驗條件核對鋼件斷面、厚度及防火時效。選C不是說玻璃纖維不能成為任何專用產品的一部分，而是所述普通材料作法不能代替經驗證的耐火被覆。",
+    "optionExplanations": [
+      "A：經確認適用的矽酸鈣板可沿構件包覆隔熱。",
+      "B：水泥系噴覆為常見的被覆方法。",
+      "C：一般纖維以樹脂黏著，未指出經驗證的耐火系統。",
+      "D：認可的防火塗層應達試驗要求的乾膜厚度及時效。"
+    ],
+    "batch": "2026-12-07-85",
+    "extraSources": [
+      {
+        "title": "內政部建築研究所｜鋼構耐火材料與防火塗料",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=100&n=861&s=2596"
+      }
+    ]
+  },
+  "110-construction-52": {
+    "answerIndex": 2,
+    "chapter": "基地保水施工",
+    "chapterDetail": "乾砌透水鋪面的計入厚度",
+    "explanationSummary": "按孔隙率0.05計算一般透水鋪面基層時，計入厚度上限25公分。",
+    "solution": "原圖由上而下可辨認連鎖磚、墊砂層和級配層。題設是由乾砌縫讓水下滲、靠透水基層貯留的鋪面。按指定的保水算法，基層以可計入體積乘0.05，厚度計至0.25 m。實體若因承載或排水需要加厚，不代表超過上限的體積都能計入這一項保水量。",
+    "optionExplanations": [
+      "A：15公分可為實際厚度，但不是上限。",
+      "B：20公分低於可計入上限。",
+      "C：25公分就是基層計算上限0.25 m。",
+      "D：30公分比上限多5公分，超出部分不能按題設公式加計。"
+    ],
+    "batch": "2026-12-07-85",
+    "extraSources": [
+      {
+        "title": "行政院公報｜108年建築基地保水設計技術規範",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg025240/ch02/type1/gov10/num1/images/Eg03.pdf#page=7"
+      }
+    ]
+  },
+  "112-construction-57": {
+    "answerIndex": 1,
+    "chapter": "木構造防火施工",
+    "chapterDetail": "花旗松梁柱炭化深度",
+    "explanationSummary": "按命題採用的一小時耐火條件，炭化深度為0.67×60＝40.2 mm。",
+    "solution": "題目依三層防火構造梁柱的時效解讀。當建築依法應為或已選為防火構造時，設計施工編第70條的梁、柱從頂層起不超過四層須具一小時；照題給速率乘60分鐘得炭化深度。三層這個條件本身不代表任何建築一律要做防火構造；40.2 mm亦非剩餘斷面承載力。",
+    "optionExplanations": [
+      "A：20.1 mm代表30分鐘，不是本題取用時效。",
+      "B：40.2 mm符合一小時乘題給炭化速率。",
+      "C：60.3 mm是用90分鐘換算。",
+      "D：80.4 mm是用120分鐘換算。"
+    ],
+    "batch": "2026-12-07-85",
+    "extraSources": [
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第70條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=70"
+      }
+    ]
   }
 }
