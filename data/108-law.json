@@ -2791,7 +2791,7 @@
     "id": "108-law-47",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "有關權利變換計畫之敘述,下列何者錯誤?",
     "options": [
       "得與都市更新事業計畫一併擬訂報核",
@@ -2811,7 +2811,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；以詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2822,13 +2822,44 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "權利異議與執行是否停止",
+    "explanationSummary": "權利價值異議不自動停止都更，非經核准不得停止。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "108 年 1 月版《都市更新條例》允許必要時權變與事業計畫併報，地政測量釐正圖冊可簡化，亦可由實施者名義申請建照。第 53 條下，即便異議或行政救濟進行中，實施者非經主管機關核准不得停止，現行原則亦同。",
+    "optionExplanations": [
+      "必要時可以一起擬訂報核。",
+      "屬圖冊測量釐正的簡化事項。",
+      "把法定不停止原則倒置，故選此。",
+      "實施者名義可申請建造執照。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例現行法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      },
+      {
+        "title": "108 年施行版都市更新條例",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20190130"
+      }
+    ]
   },
   {
     "id": "108-law-48",
@@ -2920,7 +2951,7 @@
     "id": "108-law-50",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "權利變換範圍內應行拆除遷移之土地改良物,由實施者公告之,並通知其所有權人、管理人或使用人,限期多少日內自行拆除或遷移?",
     "options": [
       "10",
@@ -2940,7 +2971,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；以詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2951,13 +2982,44 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "新版權利變換中的自行拆遷",
+    "explanationSummary": "自行拆遷維持 30 日，勿混為機關代拆的作業期限。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "108 年 1 月版《都市更新條例》第 57 條及現行同條均限 30 日自行拆除或遷移。舊式題文用「由實施者公告」；108 年版條文精確分工是實施者依主管機關公告的權利變換計畫通知，且逾期不是直接跳過協調。",
+    "optionExplanations": [
+      "10 日不是自行拆遷法定期。",
+      "30 日符合本題。",
+      "60 日不是法定自行期限。",
+      "120 日也不是，無法以後續程序反推。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例現行法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      },
+      {
+        "title": "108 年施行版都市更新條例",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20190130"
+      }
+    ]
   },
   {
     "id": "108-law-51",
@@ -3842,7 +3904,7 @@
     "id": "108-law-65",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依政府採購法辦理之營繕工程,不得交由評鑑為第幾級之綜合營造業或專業營造業承攬?",
     "options": [
       "第三級",
@@ -3862,7 +3924,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；以詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3873,13 +3935,44 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "政府營繕工程評鑑級別",
+    "explanationSummary": "政府採購營繕工程不得由評鑑第三級的綜合或專業營造業承攬。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "108 年及現行《營造業法》第 44 條第 2 項精確排除評鑑第三級。有無評鑑及投標文件還有個案資格問題，不表示所有不屬第三級者必然取得承攬資格。",
+    "optionExplanations": [
+      "第三級是本項排除的級別。",
+      "把第二級一併排除超過法條。",
+      "第二級不是該項禁止的對象。",
+      "第一級亦非。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      },
+      {
+        "title": "總統府公報營造業法制定全文",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      }
+    ]
   },
   {
     "id": "108-law-66",

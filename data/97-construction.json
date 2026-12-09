@@ -186,7 +186,7 @@
     "id": "97-construction-04",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "在一塊RC 樓版之底部發現中央區域有與樓版短邊平行之多條裂紋,下列何者為最可能形成此裂紋之原因?",
     "options": [
       "樓版上層長向鋼筋量不足",
@@ -206,7 +206,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -217,13 +217,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "板底裂紋與主筋方向",
+    "explanationSummary": "題設在板底中央、裂紋平行短邊，故應先檢討板底長向配筋。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "板底在跨中正彎矩的典型情況下為受拉面。若裂縫平行短邊，垂直跨過裂縫的鋼筋應沿長向配置，從裂縫方向反推所缺的抗拉方向。實際板可能有雙向作用，仍須核對支承及荷載，不以單一裂紋確診。",
+    "optionExplanations": [
+      "上層筋不是題設板底受拉面主要配筋。",
+      "短向上層筋同時錯了面與方向。",
+      "下層且長向，配筋越過平行短邊的裂縫。",
+      "短向筋與裂縫大致平行，不能直接控制該裂縫張開。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物混凝土結構設計規範，第25章",
+        "url": "https://www.nlma.gov.tw/uploads/files/011d9249cac7d6c5547786aa348e352a.pdf#page=442"
+      }
+    ]
   },
   {
     "id": "97-construction-05",
@@ -1031,7 +1058,7 @@
     "id": "97-construction-18",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "鋼骨鋼筋混凝土構造施工時,需注意主筋與鋼骨之淨間距,當主筋與鋼骨板面平行時,試問下列何者是正確的淨間距?",
     "options": [
       "淨間距15 mm 以上,且不得小於粗骨材粒徑1.25 倍",
@@ -1051,7 +1078,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1062,13 +1089,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SRC鋼骨與主筋平行淨距",
+    "explanationSummary": "最低25 mm 且不小於粗骨材最大粒徑1.25倍，取兩者較大。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "平行於鋼骨板面的主筋，須保留通路讓混凝土粒料通過並完全包裹鋼筋。規範檢核是25 mm 與1.25倍粗粒料最大粒徑的較大值；若粒徑20 mm，兩項剛好都是25 mm，粒徑變大時第二項可能控制。",
+    "optionExplanations": [
+      "雖用1.25倍，但15 mm 的絕對下限不足。",
+      "20 mm 和1.20倍均低於本題指定的限制。",
+      "絕對值和粗粒料倍率都正確。",
+      "30 mm、1.50倍可比最低要求大，但不是題問的規範最小值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼骨鋼筋混凝土構造施工規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/75c5b25e4b4075d353c5c5f5b59f674a.pdf#page=15"
+      }
+    ]
   },
   {
     "id": "97-construction-19",
@@ -2371,7 +2425,7 @@
     "id": "97-construction-42",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "裝修工程",
     "question": "室內採用長條實木板裝修混凝土樓版面時,使用材料①木板條 ②木角材 ③木夾板 ④防潮塑膠布,四者由上而下的順序下列何者正確?",
     "options": [
       "①②③④",
@@ -2391,7 +2445,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2402,13 +2456,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "實木地坪由上而下",
+    "explanationSummary": "可見實木板條以下依序是夾板基面、木角材與基層防潮膜。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "題目要求由上往下，與施工逐層從下開始相反。上層實木板是完成面，木夾板作連續釘著基底，木角材整平並承托夾板，防潮塑膠布設在靠混凝土處以減少由基層向上輸送的水汽。",
+    "optionExplanations": [
+      "角材放在夾板上，不能提供題設的連續基底。",
+      "①木板條、③木夾板、②木角材、④防潮塑膠布。",
+      "防潮膜不應在架高角材上方才遮斷基層濕氣。",
+      "把防潮布直接放在上面，並不符合由基層阻隔的層次。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA 林產研究所｜Wood Handbook",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/fpl_gtr282.pdf"
+      }
+    ]
   },
   {
     "id": "97-construction-43",
@@ -2679,7 +2760,7 @@
     "id": "97-construction-48",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "近年來國內較常用冷軋型鋼構造建築物,惟其應考量接合構材及連結物之強度。試問下列何種接合方式較不適合冷軋型鋼構造的接合?",
     "options": [
       "鉚釘接",
@@ -2699,7 +2780,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2710,13 +2791,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冷軋型鋼的接合工法",
+    "explanationSummary": "在常見冷軋薄壁型鋼構架中，鉚釘不是題目所採的三類主要接法。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "薄壁構件設計上常視鋼板厚度、接合受力及雙面可達性，選用螺絲、自有規定的螺栓或合格銲接。某些產品可用特定鉚釘，但不能因可製造就當成題目的典型主接合形式，更不能用一般鉚釘替代已驗證接合。",
+    "optionExplanations": [
+      "鉚釘不是題中這類建築冷軋型鋼接合首選。",
+      "合格銲接程序在適當鋼片厚度與構件可使用。",
+      "螺栓可依板件承壓、剪力及接合細部設計。",
+      "自攻等各類螺絲常見於冷軋薄壁鋼構。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜冷軋型鋼構造建築物施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/7173"
+      }
+    ]
   },
   {
     "id": "97-construction-49",
@@ -3314,7 +3422,7 @@
     "id": "97-construction-59",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "某高層鋼構工程之鋼梁,擬進行防火被覆,在縮短工期及減少公害污染的雙重考量下,最適合採用何種防火建材進行施作?",
     "options": [
       "以輕量混凝土進行「澆置覆蓋」",
@@ -3334,7 +3442,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3345,13 +3453,36 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "乾式鋼梁防火包覆",
+    "explanationSummary": "題目同時考慮縮短現場工期與減少噴揚污染，選乾式成型防火板。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "工廠成形防火板到場依系統裝成箱式，可不必等待厚濕作材料凝結養護，也減少濕噴作業的散逸。防火時效仍取決於認可的板種、厚度、接縫固定及維護，不能把任意矽酸鈣板當等效防火包覆。",
+    "optionExplanations": [
+      "混凝土澆置需模板等濕作及養護。",
+      "噴著施工可快速，但題設還要減少噴霧與粉塵。",
+      "工廠成型板乾式安裝兼顧題目的兩個目標。",
+      "空心磚砌疊工序較慢且要配合濕作。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "97-construction-60",
@@ -3670,7 +3801,7 @@
     "id": "97-construction-66",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗與玻璃",
     "question": "下列那一項試驗,不適用於鋁門窗品質的檢驗?",
     "options": [
       "耐衝擊試驗",
@@ -3690,7 +3821,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3701,13 +3832,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般鋁門窗性能試驗",
+    "explanationSummary": "氣密、水密、抗風壓是一般門窗的三項，耐衝擊非題設常規。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "門窗常規性能用風壓下的變形、漏氣量與淋水試驗等評估。玻璃安全或特定耐風飛散物等用途可另指定衝擊試驗，但不能因特殊產品要做此試驗，就把它當成題目通常三項之一。",
+    "optionExplanations": [
+      "耐衝擊是另有需求時的試驗，不是題列一般性能三項。",
+      "風力或抗風壓試驗查構架及構件在差壓下的表現。",
+      "氣密試驗查空氣滲漏。",
+      "水密試驗查雨水在指定壓差下是否滲入。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 7,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋁窗施工綱要規範 08520",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/1121225-29.pdf"
+      }
+    ]
   },
   {
     "id": "97-construction-67",
@@ -4278,7 +4436,7 @@
     "id": "97-construction-77",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "有關公共工程施工品質管理制度,下列陳述何者不正確?",
     "options": [
       "主管機關及行政院公共工程委員會負責品質評鑑",
@@ -4298,7 +4456,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4309,19 +4467,46 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "品質管制、保證及查核",
+    "explanationSummary": "建築師作監造的主要層級是品質保證，不是代工程會執行第三級評鑑。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "承包商的品質管制、自主檢查是第一級；主辦工程單位及受託監造建立品質保證，是第二級；第三級由有權機關與查核組織查驗執行成效。建築師可能被聘為個別查核委員，但題目不能把其監造身分一律置於第三級。",
+    "optionExplanations": [
+      "有權的工程主管機關等負責相應查核。",
+      "主辦機關建立品質保證，監造於契約下執行。",
+      "承商負自己的施工品質管制。",
+      "建築師的通常監造工作不是協助工程會行使第三級評鑑。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 8,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會｜公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
   },
   {
     "id": "97-construction-78",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "有關統包工程,下列陳述何者不正確?",
     "options": [
       "結合設計與施工的團隊,可減少介面協調困難",
@@ -4341,7 +4526,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4352,13 +4537,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "統包不等同緊急搶修",
+    "explanationSummary": "統包整合設計與施工，但不是因工程緊急就適合採統包。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "統包用一個契約取得需要的設計與施工，可能減少界面，但機關仍應預先陳明性能及驗收需求，廠商也要承擔合理設計及施工風險。緊急搶修的目標、時點和採購程序各有規定，急迫性本身不能推出最適合統包。",
+    "optionExplanations": [
+      "整合可降低設計施工間的界面困難。",
+      "機關需將功能性需求交代清楚，不能簡化成不出規格。",
+      "需求不清或設計不確定，可能增加廠商承擔的成本和風險。",
+      "把緊急搶修常態視為統包最佳場景，並無通則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 8,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第24條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=24"
+      }
+    ]
   },
   {
     "id": "97-construction-79",

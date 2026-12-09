@@ -3617,13 +3617,13 @@
     "id": "107-construction-60",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "鋼構在梁柱接合的方式與施工,常用鉸接或剛接來表示,下列符號何者為剛接合的表現方式?",
     "options": [
-      "梁",
-      "梁",
-      "梁",
-      "梁"
+      "圖示 A",
+      "圖示 B",
+      "圖示 C",
+      "圖示 D"
     ],
     "answer": 1,
     "acceptedAnswers": [
@@ -3637,7 +3637,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3648,13 +3648,47 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
-    "diagrams": [],
+    "explanationStatus": "draft",
+    "diagrams": [
+      {
+        "src": "assets/native-construction/107-60.webp",
+        "alt": "第60題原卷：A 至 D 的梁柱接合符號",
+        "kind": "question-supplement"
+      }
+    ],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "梁柱接合示意符號",
+    "explanationSummary": "在原卷四圖中，梁兩側以實心三角畫成轉角拘束者為 B。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "題圖用理想力學符號區分轉動是否釋放。B 在交點上下以實心三角表示梁端被拘束，可傳剪力也傳彎矩；圓形符號則用來表示可轉動支承或鉸接。這一判讀以原卷四圖及其符號為準，不代表所有施工圖均採同一標記。",
+    "optionExplanations": [
+      "圓接點在梁柱間是讓梁端可轉的鉸接表示。",
+      "實心三角標在梁柱交會位置，符合題圖的剛接。",
+      "空心圓並不表示固定轉角。",
+      "交點兩側留空的符號沒有題圖 B 的剛接拘束。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜鋼結構容許應力設計法：接合",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/803495-10.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "107-construction-61",

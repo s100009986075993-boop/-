@@ -1056,7 +1056,7 @@
     "id": "107-law-18",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法規定,下列何者應於工地現場依其專長技能及作業規範進行施工操作或品質控管?",
     "options": [
       "工地主任",
@@ -1076,7 +1076,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；以詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1087,13 +1087,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工地技術士的法定任務",
+    "explanationSummary": "營造技術士依法按其專長及規範在現場操作或管控品質。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "107 年及現行《營造業法》第 29 條直接描述技術士依其專長技能及作業規範在工地施工操作或品質控管。第 32 條工地主任管理施工，第 35 條專任工程人員督察及處理技術事項，不可混為同一專業角色。",
+    "optionExplanations": [
+      "工地主任是現場執行管理角色，並非本題所指技能職責。",
+      "專任工程人員著重技術督察與法定簽認事項。",
+      "技術士正是第 29 條稱述的現場角色。",
+      "監造人履行監造職責，不是承造廠商的技術士。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      },
+      {
+        "title": "總統府公報營造業法制定全文",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      }
+    ]
   },
   {
     "id": "107-law-19",
@@ -1681,7 +1712,7 @@
     "id": "107-law-29",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "權利變換前各宗土地、更新後建築物及其土地應有部分及權利變換範圍內其他土地於評價基準日之權利價值,實施者應委託幾家以上專業估價者查估?又查估後由何者評定之?",
     "options": [
       "3 家;實施者評定",
@@ -1701,7 +1732,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；以詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1712,13 +1743,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "權利價值查估與評定",
+    "explanationSummary": "由實施者委託至少 3 家專業估價者查估，再由實施者評定。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "107 年適用舊《都市更新權利變換實施辦法》第 6 條，三家以上專業估價是最低件數，主管機關的審議核定不等於受託查估後的評定。現行《都市更新條例》第 50 條仍規定三家以上，並加入實施者與土地所有權人共同指定等保障程序。",
+    "optionExplanations": [
+      "家數與評定者皆正確。",
+      "家數對，但混淆主管機關審議與實施者評定。",
+      "實施者對，但最低不是五家。",
+      "家數及評定者都錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例第 50 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=50"
+      },
+      {
+        "title": "103 年權利變換實施辦法",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003613?date=20140116"
+      }
+    ]
   },
   {
     "id": "107-law-30",

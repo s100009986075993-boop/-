@@ -1389,13 +1389,13 @@
     "id": "104-construction-27",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
-    "question": "以實木板條作為臥室地板工程,下列材料正確的施工順序為何?\n①木夾板 \n①木角料 \n①實木板條 \n①防潮布",
+    "chapter": "裝修工程",
+    "question": "以實木板條作為臥室地板工程,下列材料正確的施工順序為何?\n①木夾板 \n②木角料 \n③實木板條 \n④防潮布",
     "options": [
-      "①①①①",
-      "①①①①",
-      "①①①①",
-      "①①①①"
+      "①②③④",
+      "④②①③",
+      "④③②①",
+      "②①④③"
     ],
     "answer": 1,
     "acceptedAnswers": [
@@ -1409,7 +1409,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1420,14 +1420,37 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "實木地坪自下而上",
+    "explanationSummary": "防潮布在最下、接著木角料與木夾板，最上才是可見的實木板條。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "從樓地板基層向上追蹤各層作用：防潮布先避免基層濕氣到達木部，木角料架高並整平，夾板把角料上方連成連續的釘著基面，板條是室內最後的面層。施工順序之所以為④②①③，是依下方各層先提供後續施工條件。",
+    "optionExplanations": [
+      "以夾板先鋪而防潮布最後，位置相反。",
+      "先防潮、再支承、再底板、最後完成面。",
+      "把成品板條擺在夾板與角料以下。",
+      "防潮布套在底板與完成面間，無法合理保護下方木角料。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "104-construction-28",
@@ -2101,13 +2124,13 @@
     "id": "104-construction-41",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
-    "question": "有關填縫材之設計與施工,下列敘述何者錯誤?\n①防水填縫材於施工面受潮時仍可施作 \n①填縫時伸縮縫應處於正常的狀況下,避免於收縮或膨脹時施工 \n①除施工說明書或圖樣有更嚴格的規定,其餘均依照使用廠牌之技術資料施工 \n①填縫劑之深度通常大於寬度",
+    "chapter": "防水與外牆",
+    "question": "有關填縫材之設計與施工,下列敘述何者錯誤?\n①防水填縫材於施工面受潮時仍可施作 \n②填縫時伸縮縫應處於正常的狀況下,避免於收縮或膨脹時施工 \n③除施工說明書或圖樣有更嚴格的規定,其餘均依照使用廠牌之技術資料施工 \n④填縫劑之深度通常大於寬度",
     "options": [
-      "①①",
-      "①①",
-      "①①",
-      "①①"
+      "②③",
+      "②①",
+      "④①",
+      "④③"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -2121,7 +2144,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2132,14 +2155,41 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "密封材底面與形狀",
+    "explanationSummary": "題目找兩個錯項：潮濕施工不是常規，密封膠深度也非通常大於寬度。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "施工面先按指定系統確認乾燥、清潔與底劑；對濕面可用的特定材料不能當預設。動態伸縮縫以背襯控制深度和避免三面黏結，深度通常不大於寬度。施工時並應考量縫處於平常變位範圍與核准規格，所以錯的是④①。",
+    "optionExplanations": [
+      "②③是在適當縫寬及核准產品規格下施工。",
+      "②通常為正確施工觀念，與①不成兩錯。",
+      "④深大於寬和①受潮仍作，均不符合一般條件。",
+      "③通常正確，④雖錯仍非完整組合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜預鑄構材密封防水施工",
+        "url": "https://www.nlma.gov.tw/uploads/files/914c0c67b953aa95317ea2042530053a.pdf#page=94"
+      }
+    ]
   },
   {
     "id": "104-construction-42",
@@ -3101,13 +3151,13 @@
     "id": "104-construction-61",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
-    "question": "下列何者為預貼面磚預鑄混凝土牆版之正確製作順序?\n①鋼筋加工組立、預埋件埋設 \n①組模、面磚舖設 \n①工廠養護、脫模 \n①混凝土澆置、整平",
+    "chapter": "混凝土",
+    "question": "下列何者為預貼面磚預鑄混凝土牆版之正確製作順序?\n①鋼筋加工組立、預埋件埋設 \n②組模、面磚舖設 \n③工廠養護、脫模 \n④混凝土澆置、整平",
     "options": [
-      "①①①①",
-      "①①①①",
-      "①①①①",
-      "①①①①"
+      "①②③④",
+      "②③④①",
+      "②①④③",
+      "③④①②"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -3121,7 +3171,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3132,14 +3182,41 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "預貼面磚預鑄版順序",
+    "explanationSummary": "在工廠先組模與鋪面磚，再裝筋與預埋，澆置整平後才養護脫模。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "預貼面磚由面磚置於模底預定位置形成飾面，組模定形後再放進已製作的鋼筋與預埋物。澆置讓混凝土接合面磚背側，完成整平且養護至條件達標後才脫模。場外鋼筋可提前加工，但不改變入模後這組作業的依賴關係。",
+    "optionExplanations": [
+      "還沒組模就做完入模裝筋，還把澆置放在養護後。",
+      "養護脫模排在澆置以前，次序不可能。",
+      "②組模貼磚→①配筋預埋→④澆置整平→③養護脫模。",
+      "以養護脫模起頭，和實際程序衝突。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 10,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜建築物預鑄混凝土結構施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/7213"
+      }
+    ]
   },
   {
     "id": "104-construction-62",
