@@ -30037,5 +30037,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念參考。"
+  },
+  {
+    "id": "original-construction-189",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 189,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工",
+    "question": "暴露混凝土使用核准的引氣配比，查驗計畫規定在運輸車卸料端及泵管出口取樣。穩定輸送期間，卸料端含氣量反覆合格，出口卻偏低，且管路有一段長而陡的下行段。何者為有針對性的下一步？",
+    "options": [
+      "核對兩端取樣與儀器，檢查下行管路流況，依核准做法改善後複測",
+      "只看卸料端，將出口偏低一律判定為故障",
+      "每車不分情況加倍引氣劑",
+      "只提高坍度至順暢，出口含氣量免再驗"
+    ],
+    "answer": 0,
+    "solution": "同批混凝土兩端的代表樣反覆有落差，先排除取樣、時間和儀器差異，再追查輸送過程。陡降段可能使料流不連續、壓力變動，後續輸送或撞擊可能使空氣逸失。按核准程序改善流況並複測兩端，可判斷損失是否改善，不能僅靠一次讀值擅改配比。",
+    "explanation": "同批混凝土兩端的代表樣反覆有落差，先排除取樣、時間和儀器差異，再追查輸送過程。陡降段可能使料流不連續、壓力變動，後續輸送或撞擊可能使空氣逸失。按核准程序改善流況並複測兩端，可判斷損失是否改善，不能僅靠一次讀值擅改配比。",
+    "optionExplanations": [
+      "正確：成對複測可驗證落差是否與輸送有關。",
+      "卸料合格不能證明出口也合格。",
+      "加倍會擅改整車配比，不能回應不同路況。",
+      "坍度和含氣量是不同指標。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NRMCA CIP 21｜泵送混凝土含氣量損失",
+        "url": "https://www.nrmca.org/wp-content/uploads/2021/01/21pr.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-190",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 190,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "道路與鋪面",
+    "question": "瀝青加鋪的黏層核准殘留瀝青用量為0.24 L/m²。噴灑材料為未稀釋乳化瀝青，每噴1 L最終留下0.60 L殘留瀝青。面積2,400 m²，忽略損耗，應噴灑多少乳化瀝青？",
+    "options": [
+      "345.6 L",
+      "960 L",
+      "576 L",
+      "1,440 L"
+    ],
+    "answer": 1,
+    "solution": "每平方米實際噴量q只會留下60%作殘留量，所以0.60q＝0.24，噴量是0.40 L/m²。乘2,400 m²得960 L。反算960×0.60＝576 L，恰等於0.24×2,400的目標。題設給的是體積殘留比例，不須再假定材料密度。",
+    "explanation": "每平方米實際噴量q只會留下60%作殘留量，所以0.60q＝0.24，噴量是0.40 L/m²。乘2,400 m²得960 L。反算960×0.60＝576 L，恰等於0.24×2,400的目標。題設給的是體積殘留比例，不須再假定材料密度。",
+    "optionExplanations": [
+      "把殘留量乘0.60是倒算方向用錯。",
+      "正確：噴960 L後剛好留下576 L。",
+      "576 L是殘留量，不是噴量。",
+      "1,440 L將剩864 L，即0.36 L/m²。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國聯邦公路總署｜瀝青黏層與殘留用量",
+        "url": "https://www.fhwa.dot.gov/pavement/asphalt/pubs/hif16017.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-191",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 191,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土修補",
+    "question": "落鎚式設備去除劣化混凝土後，肉眼見基面粗糙乾淨；但代表性拉拔斷面出現在原混凝土淺層，界面未剝開，且同深度可見連續微裂。下一步何者最合理？",
+    "options": [
+      "直接提高補材強度並覆蓋",
+      "記成新舊界面剝離，不再查基底",
+      "將淺層受損視為疑因，依核准工法清除弱層並重新查驗",
+      "將拉拔結果改列成補材抗壓強度"
+    ],
+    "answer": 2,
+    "solution": "拉拔荷重由補材、界面傳入既有基底；斷裂在原混凝土淺層，不是新舊界面破壞。高衝擊清除可能在外觀乾淨的基面下留下微裂弱層，補材即使黏著良好，也會把弱層拉起。依核准修補工法處理至健全部位，再重查基面及試作。",
+    "explanation": "拉拔荷重由補材、界面傳入既有基底；斷裂在原混凝土淺層，不是新舊界面破壞。高衝擊清除可能在外觀乾淨的基面下留下微裂弱層，補材即使黏著良好，也會把弱層拉起。依核准修補工法處理至健全部位，再重查基面及試作。",
+    "optionExplanations": [
+      "提高補材強度不能修復舊基底微裂。",
+      "破面仍在舊混凝土，不能記成界面剝離。",
+      "正確：兼顧破面與微裂證據，且保留重驗。",
+      "拉拔施加張力，並非抗壓試驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國混凝土學會 ACI 364.7T｜修補前微裂弱層的評估",
+        "url": "https://www.concrete.org/store/productdetail.aspx?Format=PROTECTED_PDF&ItemID=364721&Language=English&Units=US_AND_METRIC"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-192",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 192,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內裝修",
+    "question": "會議廳石膏板牆要做半光漆，靠窗有斜射光。專案核准Level 5傳統工法，未批准可替代的專用厚膜底漆。接縫與釘頭已妥善整理，接下來應如何施工？",
+    "options": [
+      "把接縫磨到低於紙面",
+      "只逐點補釘頭，再刷普通底漆",
+      "先做半光面漆，再局部薄批可見接縫",
+      "在整片表面薄批，再依核准系統做底漆與面漆"
+    ],
+    "answer": 3,
+    "solution": "斜射光容易凸顯細微表面差異，半光漆也容易暴露接縫。板面紙與接縫材的紋理及吸收性不同；傳統Level 5在接縫處理後做全幅薄批，再依系統上底漆及面漆。題設未核准專用替代品，不能用額外普通底漆取代薄批。",
+    "explanation": "斜射光容易凸顯細微表面差異，半光漆也容易暴露接縫。板面紙與接縫材的紋理及吸收性不同；傳統Level 5在接縫處理後做全幅薄批，再依系統上底漆及面漆。題設未核准專用替代品，不能用額外普通底漆取代薄批。",
+    "optionExplanations": [
+      "過度磨低接縫會加劇不平整。",
+      "只補釘頭未處理板面整體差異。",
+      "後補破壞工序，局部薄批也不是全幅。",
+      "正確：全幅薄批能降低紋理及吸收差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "USG｜石膏板Level 5與斜射光",
+        "url": "https://assemblies-tools.usg.com/content/usgcom/en/products/walls/drywall/primers/sheetrock-tuff-hide-primer-surfacer.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-193",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 193,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工管理",
+    "question": "立面工程第0天開工，甲為外牆骨架，工期10天。乙為面板安裝，工期6天，必須等甲開工至少3天，且第一區查驗合格才可開工。第一區第5天合格，其後無其他工作面限制。乙最早何時開工，整體最早何時完工？",
+    "options": [
+      "乙第5天、整體第11天",
+      "乙第3天、整體第10天",
+      "乙第5天、整體第10天",
+      "乙第10天、整體第16天"
+    ],
+    "answer": 0,
+    "solution": "以經過天數計，甲的開始關係給出第3天，查驗則直到第5天才滿足，乙要取兩者較晚值，從第5天起算，6天後是第11天。甲第10天完成，兩者都完成才算整體完工，因此是第11天而不是只看甲的完工。",
+    "explanation": "以經過天數計，甲的開始關係給出第3天，查驗則直到第5天才滿足，乙要取兩者較晚值，從第5天起算，6天後是第11天。甲第10天完成，兩者都完成才算整體完工，因此是第11天而不是只看甲的完工。",
+    "optionExplanations": [
+      "正確：正確取兩項開工條件及兩項完成時間中的較晚者。",
+      "漏掉第5天查驗條件。",
+      "到第10天乙只經過5天。",
+      "把分區查驗誤解成須等甲全完工。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國政府問責署｜排程活動關係與工期評估",
+        "url": "https://www.gao.gov/assets/gao-16-89g.pdf#page=47"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-194",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 194,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工安全與衛生",
+    "question": "室內混凝土濕式切割後地面留下含矽粉漿渣，部分已乾。核准的防護計畫允許濕式收集及適用該粉塵的HEPA吸塵。為減少再揚塵，何者適當？",
+    "options": [
+      "讓地面乾透後用掃帚乾掃",
+      "及時濕式收集，已乾處依計畫用適用的HEPA等抑塵方式清理",
+      "用壓縮空氣吹到室外再收集",
+      "把乾粉掃到低處、先用紙板覆蓋"
+    ],
+    "answer": 1,
+    "solution": "切割時供水可以抑塵，但不會消除漿渣中的結晶型二氧化矽。乾掉後用掃把或氣流擾動仍會讓細粒重新進入空氣。依核准計畫採濕式收集或適用的HEPA方式，並按規定收集、清理及處置；國外資料在此只作防護原理參考。",
+    "explanation": "切割時供水可以抑塵，但不會消除漿渣中的結晶型二氧化矽。乾掉後用掃把或氣流擾動仍會讓細粒重新進入空氣。依核准計畫採濕式收集或適用的HEPA方式，並按規定收集、清理及處置；國外資料在此只作防護原理參考。",
+    "optionExplanations": [
+      "乾掃會使沉積的粉塵再次揚起。",
+      "正確：兼顧未乾漿渣及已乾粉塵，不把污染吹散。",
+      "往外吹不是有效捕集。",
+      "乾掃與日後移動覆蓋物仍有揚塵可能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國OSHA 1926.1153(f)｜施工粉塵清理原則",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1153"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-195",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 195,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼構與防火",
+    "question": "一批鋼柱的核准防火系統包含指定底漆、膨脹型塗層及面漆。現場發現鋼柱已用另一種環氧底漆，缺少相容與核准文件。膨脹型塗層還沒施工，何者適當？",
+    "options": [
+      "同為環氧底漆即可施工",
+      "提高面漆厚度補足底漆差異",
+      "暫停該批，查證相容與核准範圍，必要時依核准工法整治或取得核准替代",
+      "只要防火塗層乾膜厚度合格即可忽略底漆"
+    ],
+    "answer": 2,
+    "solution": "膨脹型防火塗裝依核准的多層系統工作；底漆是鋼材與防火塗層的界面，通用樹脂相同不保證黏結及適用條件一致。施工前應查核已核准設計及製造商允許範圍，不符合便按核准程序改善，不能用增加面漆或單一厚度數據補證。",
+    "explanation": "膨脹型防火塗裝依核准的多層系統工作；底漆是鋼材與防火塗層的界面，通用樹脂相同不保證黏結及適用條件一致。施工前應查核已核准設計及製造商允許範圍，不符合便按核准程序改善，不能用增加面漆或單一厚度數據補證。",
+    "optionExplanations": [
+      "樹脂名稱不能取代系統核准條件。",
+      "面漆加厚無法修正底層相容性。",
+      "正確：能在覆蓋前排除文件及相容性缺口。",
+      "乾膜厚度不驗證多層材料相容。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Sherwin-Williams FIRETEX｜膨脹型防火塗裝之相容底漆",
+        "url": "https://industrial.sherwin-williams.com/na/us/en/protective-marine/media-center/articles/what-is-intumescent-coating.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-construction-196",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 196,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "修繕與污染防護",
+    "question": "有人居住的舊公寓一處室內已驗出含鉛漆，改修會擾動漆膜。核准計畫要求遮隔、收集粉屑與清潔查驗，住戶廊道不是工區。怎麼安排較能避免污染帶到廊道？",
+    "options": [
+      "先將粉屑掃到廊道一處，再封施工門",
+      "只有工人戴防護具即可，工具可直接帶出",
+      "拆完就開放通行，隔天才清潔查驗",
+      "擾動前設好遮隔和進出控制，收集、清潔並按規定查驗後再移交"
+    ],
+    "answer": 3,
+    "solution": "漆屑和粉塵可附著在鞋底、工具或廢料上移出工區。只保護作業者的呼吸不會保護鄰區住戶免於接觸落塵。先把污染範圍隔開，再控制出入及帶出物，並在交還場所前完成收集、清理和查驗，才不會單憑肉眼無漆塊便認為安全。",
+    "explanation": "漆屑和粉塵可附著在鞋底、工具或廢料上移出工區。只保護作業者的呼吸不會保護鄰區住戶免於接觸落塵。先把污染範圍隔開，再控制出入及帶出物，並在交還場所前完成收集、清理和查驗，才不會單憑肉眼無漆塊便認為安全。",
+    "optionExplanations": [
+      "掃到非工區已經讓污染越界。",
+      "個人防護不會阻止鞋、工具與廢料帶出粉塵。",
+      "查驗前開放有接觸和帶出污染風險。",
+      "正確：事前、作業中及交付前均維持控制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "美國環保署｜含鉛塗料改修施工防護",
+        "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program-work-practices"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

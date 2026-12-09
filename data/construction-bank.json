@@ -53082,7 +53082,7 @@
     "id": "111-construction-03",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築外牆",
     "question": "有關建築外牆採光規定,下列敘述何者錯誤?",
     "options": [
       "建築物外牆依規定留設之採光用窗或開口應在有效採光範圍內",
@@ -53102,7 +53102,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國111年考題，依建築技術規則建築設計施工編第42條判讀。",
     "image": "assets/111-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -53113,13 +53113,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "有效採光面積及天窗",
+    "explanationSummary": "天窗有效採光面積按開口採光面積的3倍計，不是6倍。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "依建築技術規則建築設計施工編第42條，先確認外牆開口在有效採光範圍，再按開口和遮蔽物情形折算。外牆面向道路或深度至少6公尺的永久性空地有免退縮規定；天窗採光則按三倍計，符合條件的外挑陽臺或外廊按七成計。本題考的是法定折算面積，不是照度會直接放大三倍。",
+    "optionExplanations": [
+      "A：留設的窗或開口須符合有效採光範圍。",
+      "B：臨道路或符合深度的永久性空地有題述例外。",
+      "C：天窗係數是3，不是6。",
+      "D：符合條件的陽臺或外廊遮擋，採光面積按70%折計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 1,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第42條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=42"
+      }
+    ]
   },
   {
     "id": "111-construction-04",
@@ -53195,7 +53222,7 @@
     "id": "111-construction-05",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "有關防水之敘述,下列何者正確?",
     "options": [
       "屋簷的滴水槽設計是利用毛細管現象之防水原理",
@@ -53215,7 +53242,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -53226,13 +53253,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混凝土續接處的止水帶",
+    "explanationSummary": "先後澆置的施工接縫，宜依水密需求設計止水帶。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "施工縫是分次澆置的交界，水可能沿接縫滲入。依水利署施工規範第03150章，止水帶可用於施工縫或伸縮縫，澆置時應維持定位及與兩側混凝土密合。屋簷滴水槽則是把沿面水流切斷；等壓空腔是降低外部雨水受壓進入的驅動力，不能只看某項材料氣密性。",
+    "optionExplanations": [
+      "A：滴水槽是阻止水膜順著底面回流，不是利用毛細上升擋水。",
+      "B：等壓須看壓差管理與排水構造，不由單一材料氣密性決定。",
+      "C：止水帶是可用在分段澆置接縫的防滲構件。",
+      "D：雨雪天能不能施工取決於系統、基層及規範，不能一概准作。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 1,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部水利署｜施工規範第03150章混凝土附屬品：止水帶",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=12006&sms=9191"
+      }
+    ]
   },
   {
     "id": "111-construction-06",
@@ -53811,7 +53865,7 @@
     "id": "111-construction-16",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "在一般混凝土施工時,水灰比與混凝土的強度及乾縮度之關聯,下列敘述何者正確?",
     "options": [
       "水灰比越大其強度越大、乾縮度越大",
@@ -53831,7 +53885,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -53842,13 +53896,44 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水灰比、強度與乾燥收縮",
+    "explanationSummary": "同一配比基礎只增拌合水時，強度傾向降低，乾燥收縮通常增大。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "本題將水灰比升高理解為水泥用量等條件相近，只增加拌合水。在同材料與養護下，多餘拌合水會增加硬化後的孔隙傾向，強度通常較低；在此比較下，乾燥時失水及漿體收縮也可能較大。若改變水泥、膠材或骨材比例，水灰比不等於總含水量，不能單靠它預測乾燥收縮。",
+    "optionExplanations": [
+      "A：多水時強度提高並非此比較的趨勢。",
+      "B：強度降低方向正確，但一般加水型比較不預期乾縮降低。",
+      "C：強度和收縮兩個趨勢都倒置。",
+      "D：兩個趨勢符合題設常用假定，不能外推到任意配比。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國混凝土學會｜水膠比、孔隙與收縮",
+        "url": "https://www.concrete.org/frequentlyaskedquestions.aspx?faqid=760"
+      },
+      {
+        "title": "美國混凝土學會｜乾燥收縮與總拌合水量的區別",
+        "url": "https://www.concrete.org/frequentlyaskedquestions.aspx?faqid=852"
+      }
+    ]
   },
   {
     "id": "111-construction-17",
@@ -54259,7 +54344,7 @@
     "id": "111-construction-26",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "有關木構造之敘述,下列何者正確?",
     "options": [
       "獨立木柱的柱腳為了防止雨淋積水而腐爛,會用墩柱或是金屬柱腳來抬高柱腳使其不積水",
@@ -54279,7 +54364,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -54290,13 +54375,44 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "獨立木柱柱腳與耐久",
+    "explanationSummary": "將木柱腳離開可能積水的表面，有助減少木端受潮腐朽。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "木柱端部可從接觸的積水吸水；墩柱或適當設計的金屬柱腳可讓木端與積水表面分離，並保留排水乾燥的條件。柱腳仍需滿足傳力及耐久細節，不能把防積水當作唯一設計。輕木構造是否隔熱由完整外殼判斷，傳統木架分類則須與現代構件用語分開。",
+    "optionExplanations": [
+      "A：抬高柱腳是切斷積水接觸並便於乾燥的做法。",
+      "B：木材不是完整的外殼隔熱層；不能一概不設隔熱。",
+      "C：描述貫通多層的是通柱，不是管柱。",
+      "D：典型傳統木構架有抬梁、穿斗等，選項的分類不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林產研究實驗室｜木端吸水與構造防腐",
+        "url": "https://research.fs.usda.gov/treesearch/41469"
+      },
+      {
+        "title": "全國法規資料庫｜建築構造編第176條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=176"
+      }
+    ]
   },
   {
     "id": "111-construction-27",
@@ -55212,7 +55328,7 @@
     "id": "111-construction-43",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "既有建築耐震補強",
     "question": "有關RC 構造耐震補強工法之敘述,下列何者錯誤?",
     "options": [
       "翼牆補強工法:翼牆補強是在原有的柱子旁增設鋼筋混凝土的牆面,以提升現有柱子的整體耐震能力。翼牆補強具有方向性,設計與建造時應將牆設置在耐震能力不足的方向,提高該方向的耐震強度",
@@ -55232,7 +55348,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -55243,19 +55359,50 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "斜撐、翼牆與剪力牆的方向",
+    "explanationSummary": "鋼框架斜撐有作用方向，不能只按使用空間任意配置。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "斜撐以桿件軸力傳遞所在框架平面內的水平作用。應先依耐震評估找出不足方向，再決定新增斜撐的位置及連接，並檢核既有構架、平面扭轉及基礎的力流。翼牆和剪力牆也有方向性；四周擴柱則可同時加強柱的兩主軸方向。",
+    "optionExplanations": [
+      "A：柱旁RC翼牆主要補強牆平面方向。",
+      "B：四周擴柱可增加兩主軸斷面，仍須新舊構件共同工作。",
+      "C：新增RC剪力牆可改善牆平面方向抗側力。",
+      "D：斜撐不能脫離框架方向任意放置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜RC既有建築耐震補強技術",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39387"
+      },
+      {
+        "title": "國家地震工程研究中心｜既有結構耐震補強手法",
+        "url": "https://www.ncree.org/files/publications/10000805.pdf#page=14"
+      }
+    ]
   },
   {
     "id": "111-construction-44",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌磚工程",
     "question": "清水砌磚工法中勾縫之目的為何?\n①黏著 \n②防水 \n③美觀 \n④抑制白華",
     "options": [
       "①③",
@@ -55275,7 +55422,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -55286,14 +55433,41 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "清水磚牆勾縫用途",
+    "explanationSummary": "勾縫主要改善外露灰縫的防雨及外觀，選②③。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "清水磚牆讓磚面及灰縫直接外露。勾縫讓灰縫外口密實平整，降低雨水沿鬆散縫隙滲入，也使灰縫形狀、寬窄與外觀較一致。磚塊接合主要靠砌築時的砂漿，白華另受水源、可溶鹽與蒸發影響，不能視為勾縫可一項解決。",
+    "optionExplanations": [
+      "A：美觀相符，但黏著是砌築砂漿的主要功能。",
+      "B：防水相符，但防止白華不是原題所指直接主要目的。",
+      "C：只有美觀相符，漏掉外露灰縫的防雨效果。",
+      "D：同時列出防雨與美觀。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署｜磚構造施工規範第7.6節：清水紅磚牆體",
+        "url": "https://www.nlma.gov.tw/uploads/files/21f35e1b0052a5fa64a7d0d7fd09a73f.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "111-construction-45",
@@ -55498,7 +55672,7 @@
     "id": "111-construction-49",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "進行室內裝修時,下列何種工法其目的與隔音性能無關?",
     "options": [
       "隔間牆設置高度至上層樓地板",
@@ -55518,7 +55692,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -55529,13 +55703,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "隔音措施與排水水封",
+    "explanationSummary": "存水彎的主要目的為水封防臭，不是室內隔音。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "隔間牆收至上層樓板並封閉縫隙，可減少聲音繞越天花；高架地板若用適當彈性材料分隔振動，可改善撞擊聲傳遞；玻璃的隔音表現還要看重量、空氣層、密合及頻率。排水存水彎則主要利用水封阻止排水管臭氣與病媒回流，和這些隔音措施的目的不同。",
+    "optionExplanations": [
+      "A：阻斷聲音經共同天花板空間繞傳。",
+      "B：適當彈性層可隔開固體振動，須依整體構造評估。",
+      "C：雙層玻璃為可能的隔音構造，但效果依搭配而定。",
+      "D：存水彎屬排水水封，不是題意所指隔音措施。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜下水道用戶排水設備標準第2條，存水彎定義",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070066&flno=2"
+      }
+    ]
   },
   {
     "id": "111-construction-50",
@@ -55934,7 +56135,7 @@
     "id": "111-construction-57",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆施工與檢查",
     "question": "近來外牆飾材傷人意外頻傳,有關外牆飾材及檢驗法之敘述,下列何者正確?",
     "options": [
       "建築法規定帷幕牆、瓷磚或其他外牆飾材剝落,只能罰鍰及限期改善,無法停水停電甚至強制拆除",
@@ -55954,7 +56155,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -55965,13 +56166,44 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "磁磚劣化徵象和檢測",
+    "explanationSummary": "白華、龜裂、鼓脹都是外牆劣化徵象，須複查是否存在脫黏。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "建研所將白華、龜裂、鼓脹列為常見外牆磁磚病徵，但看見白華不等於瓷磚必然剝落。紅外熱顯像利用表面熱反應的差異作篩查，受天候與材料限制；拉拔直接加載貼著系統，通常測得組合接著強度，且可在試點造成局部破壞。",
+    "optionExplanations": [
+      "A：符合建築法第91條要件時，必要時可停止供水供電或強制拆除，不限罰鍰。",
+      "B：三項都是需注意的外牆劣化現象。",
+      "C：受日照、風等條件影響，熱像不保證全數檢出。",
+      "D：拉拔通常屬局部破壞性接著測試，非無損的磁磚本材抗拉測試。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜立面更新健診及外牆磁磚檢測方法",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38944"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第91條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=91"
+      }
+    ]
   },
   {
     "id": "111-construction-58",
@@ -56456,7 +56688,7 @@
     "id": "111-construction-66",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "天花板工程",
     "question": "有關暗架天花板相關施工要求,下列何者不符合規範?",
     "options": [
       "吊架及壁條安裝前,應先完成牆面粉刷、窗簾盒製作及天花板內水電空調消防管線等所有設備之安裝與檢驗",
@@ -56476,7 +56708,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "按題目對應的施工規範作答，工程仍須依核定設備與支吊圖說。",
     "image": "assets/111-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -56487,13 +56719,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "暗架吊筋與管線衝突",
+    "explanationSummary": "吊筋不能掛在水電、空調或消防管線或其支架。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "國土署第09546章施工規範把機電管線先行檢查和天花支吊分開。吊筋要依核可製造圖將荷重傳回結構，碰到管線時應協調符合規範的支吊位置，不能借用管線或支架。選項的牆邊15 cm和每房維修口屬此章的施工要求，並不取代個案核定圖說或產品要求。",
+    "optionExplanations": [
+      "A：吊架安裝前完成相關牆面及上方設備安裝與檢驗。",
+      "B：本章規範主架方向端部吊筋在牆面15 cm內。",
+      "C：管線與天花吊筋互不代替支承，選項不合規範。",
+      "D：需操作維修的設備下方應留可及的維修口。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署｜防火礦纖天花板施工規範第09546章",
+        "url": "https://www.nlma.gov.tw/uploads/files/ca55d249ec8ea8231815b35a778227eb.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "111-construction-67",
@@ -56569,7 +56828,7 @@
     "id": "111-construction-68",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "機電施工",
     "question": "下列那幾種管線適合配置在同一管道間中?\n①強電 \n②給水 \n③排水 \n④消防 \n⑤弱電",
     "options": [
       "①②③",
@@ -56589,7 +56848,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "民國111年考題，依建築技術規則建築設備編第2條之1判讀。",
     "image": "assets/111-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -56600,14 +56859,41 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "共用管道間的水電分隔",
+    "explanationSummary": "給水、排水、消防水管為本題可同類配置的一組。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "建築設備編第2條之1規定，電氣管道若與其他設備合併設在管道間，仍須和給排水、消防水管等分隔。四個選項中只有②給水、③排水、④消防均為本題討論的水系管線，因此選D。合用管道間不等於可省略各系統檢修空間、識別與貫穿處防火等其他要求。",
+    "optionExplanations": [
+      "A：把強電與給排水混列，須作分隔。",
+      "B：含強電與消防水管，兩者不能不分隔。",
+      "C：強電與排水、消防水管共置時也須分隔。",
+      "D：三者都是水系管線，沒有這組水電互相分隔的問題。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設備編第2條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=2-1"
+      }
+    ]
   },
   {
     "id": "111-construction-69",
@@ -56683,7 +56969,7 @@
     "id": "111-construction-70",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "永續施工與設計",
     "question": "有關永續生態建築手法,下列敘述何者錯誤?",
     "options": [
       "於基地地面增加綠化及透水鋪面面積,增加基地保水量,可改善都市熱島效應",
@@ -56703,7 +56989,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -56714,13 +57000,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開窗與冷房負荷取捨",
+    "explanationSummary": "四面大量開窗不一定省電，日射熱增量可能抵銷採光及通風收益。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "植栽和透水面有助保水與蒸散；適當的綠屋頂可改善屋面熱環境；雨水回用可替代部分自來水。窗戶同時影響照明、換氣、日射和冷房，在日射強的面向若大量開窗又缺乏有效遮陽，冷房負荷會增加，因此不能一概說四面開大窗節能。",
+    "optionExplanations": [
+      "A：綠化、透水可減少逕流並改善局部熱環境。",
+      "B：覆土、遮蔭及蒸散可降低屋面傳熱，效果依系統。",
+      "C：適當處理後回用雨水可替代部分非飲用用水。",
+      "D：須一併評估方向、遮陽、玻璃性能及運轉，不是越大越省。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜建築節能減碳策略與成本研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38960"
+      }
+    ]
   },
   {
     "id": "111-construction-71",
@@ -57463,7 +57776,7 @@
     "id": "112-construction-05",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "SRC施工",
     "question": "SRC 矩形柱,若主筋間距過大時須加配軸向輔助筋,下列敘述何者錯誤?",
     "options": [
       "軸向輔助筋須為D13 以上",
@@ -57483,7 +57796,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -57494,19 +57807,46 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "矩形柱的軸向輔助筋",
+    "explanationSummary": "D13以上的輔助筋可不錨定，且不計入柱強度。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "按SRC施工規範第4.3.1節解說與圖C4.3.4，矩形柱主筋間距大於300 mm時，須加配D13以上的軸向輔助筋。輔助筋滿足配置需求，但不同於承擔設計內力的主筋；它可不錨定，也不計入柱強度，不能因已配置輔助筋便減少設計所需主筋。",
+    "optionExplanations": [
+      "A：題述輔助筋的規格下限為D13。",
+      "B：可不錨定，把它寫成必須錨定錯誤。",
+      "C：強度計算不能把輔助筋當作主筋。",
+      "D：主筋間距大於300 mm為題考條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署｜鋼骨鋼筋混凝土構造施工規範第4.3.1節解說與圖C4.3.4",
+        "url": "https://www.nlma.gov.tw/uploads/files/75c5b25e4b4075d353c5c5f5b59f674a.pdf#page=12"
+      }
+    ]
   },
   {
     "id": "112-construction-06",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土施工",
     "question": "有關鋼筋混凝土外牆設計及施工規範,下列敘述何者錯誤?",
     "options": [
       "牆內若有門窗開孔者,開孔之四周須加置不少於2 根D16 之鋼筋",
@@ -57526,7 +57866,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -57537,13 +57877,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非承重牆厚度與門窗開孔",
+    "explanationSummary": "考時非承重牆絕對厚度下限10 cm，不是7 cm。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "112年考時使用的混凝土結構設計規範第7.7節，非承重牆取10 cm和側向支承構材間最小距離除以30的較大值。門窗開孔周圍的附加筋、牆筋間距和孔角外延伸則看第7.4節；新版自113年起施行，不用現行版本反推原卷選項。",
+    "optionExplanations": [
+      "A：考時第7.4節開孔周邊不少於2根D16。",
+      "B：距離除以30正確，絕對下限應為10 cm。",
+      "C：間距同時不得大於三倍牆厚及45 cm，取小值。",
+      "D：孔角外至少60 cm且不小於伸展長度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署｜混凝土結構設計規範版本索引（110年版第7.4、7.7節）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "112-construction-07",
@@ -59323,7 +59690,7 @@
     "id": "112-construction-36",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎與基樁施工",
     "question": "關於場鑄混凝土樁,下列敘述何者錯誤?",
     "options": [
       "場鑄混凝土樁之混凝土規定抗壓強度不得小於210 kgf/cm²",
@@ -59343,7 +59710,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -59354,13 +59721,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "場鑄樁最低配筋與水中灌置",
+    "explanationSummary": "考時版場鑄樁主筋至少6支，不是9支。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "依112年考試仍有效的建築物基礎構造設計規範第5.6.3節，場鑄樁混凝土規定抗壓強度至少210 kgf/cm²；在水或泥水中澆置另加35 kgf/cm²。主筋至少6支、每支至少19 mm，總面積至少樁斷面千分之五，淨保護層至少7.5 cm。112年發布的新版自113年起才生效。",
+    "optionExplanations": [
+      "A：210 kgf/cm²是考年版的最低規定抗壓強度。",
+      "B：水中或泥水中灌置須按題考條文提高35 kgf/cm²。",
+      "C：直徑、總面積所述正確，但不是至少9支。",
+      "D：淨保護層下限為7.5 cm。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署｜考時建築物基礎構造設計規範第5.6.3節",
+        "url": "https://www.nlma.gov.tw/uploads/files/eae780dc06eb6f461525004a032b5401.pdf#page=128"
+      }
+    ]
   },
   {
     "id": "112-construction-37",
@@ -59904,7 +60298,7 @@
     "id": "112-construction-47",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造施工",
     "question": "木構造框組壁式工法之設計原則,下列何種做法較不恰當?",
     "options": [
       "構框組壁式2×4 工法之最小間柱斷面為38 mm×89 mm,牆間柱之中心距不得超過455 mm",
@@ -59924,7 +60318,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -59935,13 +60329,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "間柱與耐火牆組合",
+    "explanationSummary": "單一15 mm結構用合板或OSB不能認定整面牆具一小時防火時效。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "考時木構造技術規範第9.3.1節及解說，就框組壁列出間柱斷面及間距、可用岩棉等構造條件。牆體的防火時效仍須依完整組合判定，包括骨架、耐火被覆、固定和接縫，不能把為構造作用配置的覆面板厚度當成唯一的耐火依據。",
+    "optionExplanations": [
+      "A：2×4為38×89 mm、中心距不超過455 mm，符合考時解說。",
+      "B：2×6為38×140 mm、中心距不超過610 mm，符合考時解說。",
+      "C：所列厚度及密度的岩棉是解說中的填充作法。",
+      "D：沒交代完整構法，不能只靠合板或OSB厚度定一小時。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署｜木構造設計及施工技術規範第9.3.1節及解說",
+        "url": "https://www.nlma.gov.tw/uploads/files/2cb156590aa9f522cd30630f578f1cf8.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "112-construction-48",
@@ -60173,7 +60594,7 @@
     "id": "112-construction-52",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "既有建築耐震補強",
     "question": "既有房屋結構進行結構耐震補強時,下列何者並非有效補強工法?",
     "options": [
       "擴增鋼筋混凝土柱尺寸",
@@ -60193,7 +60614,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -60204,13 +60625,44 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "新增隔間與設計補強",
+    "explanationSummary": "單靠加砌無開口普通磚牆，不能直接視為已完成有效的耐震補強。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "耐震補強須以評估及設計確認新增部位能把力傳到既有構架與基礎。適當擴柱、增設RC翼牆或鋼框架斜撐都可改善耐震能力；普通磚牆雖會改變勁度與力流，未檢核便加砌可能造成剛度不均、脆性或短柱問題。這與經設計的加強磚造補強不是同一回事。",
+    "optionExplanations": [
+      "A：擴柱在新舊構材能共同受力時可改善柱性能。",
+      "B：RC翼牆可在設計不足方向強化抗側能力。",
+      "C：只增加未檢核的普通磚牆不等同可靠耐震補強。",
+      "D：框架所在方向可由適當設計的斜撐補足抗側能力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜RC既有建築耐震補強技術",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39387"
+      },
+      {
+        "title": "國家地震工程研究中心｜既有結構耐震補強手法",
+        "url": "https://www.ncree.org/files/publications/10000805.pdf#page=14"
+      }
+    ]
   },
   {
     "id": "112-construction-53",
