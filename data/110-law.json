@@ -541,7 +541,7 @@
     "id": "110-law-11",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物廣告管理",
     "question": "依招牌廣告及樹立廣告管理辦法規定,下列何者得免申請雜項執照?",
     "options": [
       "設置於地面之樹立廣告高度7 公尺",
@@ -561,7 +561,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -572,13 +572,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雜項執照免辦尺寸",
+    "explanationSummary": "側懸式招牌縱長不超過 6 公尺可免申請雜項執照。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "110 年及現行《招牌廣告及樹立廣告管理辦法》第 3 條：應分別核對正面式縱長 2 公尺、側懸縱長 6 公尺、地面樹立高度 6 公尺及屋頂樹立高度 3 公尺。各門檻均為未超過；免雜項執照仍須檢查其他設置許可。",
+    "optionExplanations": [
+      "地面樹立 7 公尺超過 6 公尺。",
+      "屋頂樹立 4 公尺超過 3 公尺。",
+      "正面式 3 公尺超過 2 公尺。",
+      "側懸式 5 公尺在 6 公尺以下。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "招牌廣告及樹立廣告管理辦法第 3 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070140&flno=3"
+      }
+    ]
   },
   {
     "id": "110-law-12",
@@ -2200,7 +2227,7 @@
     "id": "110-law-38",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙建築物",
     "question": "依建築技術規則規定,下列新建建築物,何者得免設置無障礙樓梯?",
     "options": [
       "3 層鄉公所",
@@ -2220,7 +2247,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2231,13 +2258,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "獨棟住宅的免設範圍",
+    "explanationSummary": "符合單一住宅單位及第二層以上僅住宅者得免無障礙樓梯。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "110 年及現行《建築技術規則》設計施工編第 167 條，獨棟或連棟自地面至最上層均為同一住宅且第二層以上只供住宅者可按例外；這並非整棟免檢，地面層原則仍應設無障礙通路。",
+    "optionExplanations": [
+      "鄉公所非單一住宅，不能援此例外。",
+      "題述條件與住宅例外逐一吻合。",
+      "銀行不是住宅用途。",
+      "集合住宅不能因六層或以住宅使用，就把公共樓梯當作單一住宅例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "110-law-39",
@@ -3592,7 +3646,7 @@
     "id": "110-law-59",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法規之規定,應置工地主任之工程金額或規模之敘述,下列何者錯誤?",
     "options": [
       "承攬金額新臺幣5 千萬元以上之工程",
@@ -3612,7 +3666,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3623,13 +3677,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "應置工地主任之門檻",
+    "explanationSummary": "地下室開挖門檻是 10 公尺，不是 5 公尺。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "110 年及現行《營造業法》施行細則第 18 條以任一項為門檻：承攬金額 5,000 萬元、建築物高度 36 公尺、地下室開挖 10 公尺、橋梁柱跨距 25 公尺，均含等於門檻。",
+    "optionExplanations": [
+      "承攬金額 5,000 萬元以上符合。",
+      "建築物高度 36 公尺以上符合。",
+      "地下室開挖 5 公尺錯，應為 10 公尺。",
+      "橋梁柱跨距 25 公尺以上符合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "營造業法施行細則第 18 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070111&flno=18"
+      }
+    ]
   },
   {
     "id": "110-law-60",
@@ -4127,7 +4208,7 @@
     "id": "110-law-67",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "建築物無障礙設施設計規範有關廁所盥洗室之馬桶及扶手規定,下列敘述何者錯誤?",
     "options": [
       "馬桶至少有一側邊之淨空間不得小於70 公分",
@@ -4147,7 +4228,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4158,19 +4239,54 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙馬桶側牆及淨空",
+    "explanationSummary": "側牆裝扶手時，馬桶中心線距側牆最多 60 公分。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "110 年適用 108 年生效、109 年勘誤的《建築物無障礙設施設計規範》。第 505.2 點的側牆距離上限 60 公分與側邊、前緣淨空各至少 70 公分，是三個不同位置的檢核。另至少一側須為可固定的掀起式扶手。",
+    "optionExplanations": [
+      "至少有一側邊淨空不得小於 70 公分。",
+      "誤將淨空下限 70 公分放到側牆距離上限。",
+      "馬桶前緣淨空至少 70 公分。",
+      "至少一側掀起式扶手可固定符合規範。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "國土署 108 年 7 月生效《建築物無障礙設施設計規範》",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf"
+      },
+      {
+        "title": "國土署無障礙規範與勘誤沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      }
+    ]
   },
   {
     "id": "110-law-68",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "無障礙昇降設備之昇降機門規定,下列敘述何者正確?",
     "options": [
       "昇降機門應水平方向開啟,應為手動開關方式",
@@ -4190,7 +4306,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4201,13 +4317,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "昇降機門及地板接縫",
+    "explanationSummary": "昇降機地板交接水平間隙最多 3.2 公分。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "110 年適用的規範第 405 節：門水平自動開關、受阻應停止並重新開啟，開門後保持完全開啟至少 10 秒。第 405.3 點另要求兩側地板平整，水平間隙不得大於 3.2 公分。要分清等待時間、垂直高差、水平縫隙。",
+    "optionExplanations": [
+      "水平開啟對，但不能改為手動方式。",
+      "應有受阻時停止並重新開啟的裝置。",
+      "3 秒並非規範保持完全開啟的最低值。",
+      "3.2 公分是水平間隙上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "108 生效無障礙設施設計規範第 405 節",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf"
+      }
+    ]
   },
   {
     "id": "110-law-69",
@@ -4342,7 +4489,7 @@
     "id": "110-law-72",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範設置室內通路,通路走廊如有開門,則扣除門扇開啟之空間後,其寬度至少不得小於多少公分?",
     "options": [
       "90",
@@ -4362,7 +4509,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4373,13 +4520,48 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "走廊扣除門扇後的淨寬",
+    "explanationSummary": "門片開啟占用的範圍扣除後，仍須保有至少 120 公分。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "110 年採 108 生效的規範第 204.2.2 點。不是只測兩側牆面間距：向走廊開門時，門扇開啟後占用通行帶，剩餘淨寬仍應達 120 公分。",
+    "optionExplanations": [
+      "90 公分不是本題走廊的最小淨寬。",
+      "100 公分仍差 20 公分。",
+      "120 公分是規範扣除開門空間後的最低值。",
+      "135 公分可能可施工，但不是法定最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "國土署 108 年 7 月生效《建築物無障礙設施設計規範》",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf"
+      },
+      {
+        "title": "國土署無障礙規範與勘誤沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      }
+    ]
   },
   {
     "id": "110-law-73",

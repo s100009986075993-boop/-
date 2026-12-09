@@ -4291,7 +4291,7 @@
     "id": "106-construction-75",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆工程",
     "question": "大面積單元式帷幕牆之風雨試驗,其試體之寬度不得少於幾個標準單元(構件)?",
     "options": [
       "1",
@@ -4311,7 +4311,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4322,13 +4322,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單元式風雨試驗試體寬度",
+    "explanationSummary": "一般大面積單元式帷幕牆的試體至少含 3 個標準單元。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "內政部建築研究所引考期相關帷幕牆試驗規定，帷幕牆或預組式外牆試體寬度不得少於 3 個標準單元，包含兩側繫件與支撐，並呈現至少一處完整的關鍵接縫或構件。這樣可以檢查相鄰單元、接縫和支承的共同作用；試體高度、特殊轉角及其他條件仍以該案試驗規格辦理。",
+    "optionExplanations": [
+      "一個單元不能滿足最小三單元的寬度要求。",
+      "兩個單元即使已有一條接縫，仍低於題考最低寬度。",
+      "三個標準單元是此試體寬度下限。",
+      "六個單元可能依特定契約要求採用，但非本題最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：帷幕牆動態水密試驗校正方法之驗證，三標準單元",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMDI2LzE0NDc5Mjk5MTExLnBkZg%3D%3D#page=25"
+      }
+    ]
   },
   {
     "id": "106-construction-76",
