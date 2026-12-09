@@ -353,7 +353,7 @@
     "id": "111-construction-06",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "屋頂上往往設有眾多的建築設備和管線,下列四張照片中,何者較能維持屋頂防水層的完整性?",
     "options": [
       "甲乙",
@@ -373,7 +373,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -384,7 +384,7 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/111-06.webp",
@@ -396,7 +396,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂設備基座及穿透點",
+    "explanationSummary": "依原題照片，甲、丙較可把防水接點集中處理；照片本身不能證明已完全止水。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "判斷重點是基座、管線與屋面防水的界面。甲的管件集中在靠牆的基座位置，丙用有高度的基座整理管線。相較乙沿屋面成排固定點及丁低處管線直接穿越屋面，甲、丙較有利維持屋面層連續、集中收頭。實際須再檢查上翻連續性與穿透處密封。",
+    "optionExplanations": [
+      "甲可取，但乙沿線多個低位支架會增加界面。",
+      "甲與丙較能集中處理管線或基座接點。",
+      "丙可取，但乙不是題圖較佳範例。",
+      "丙可取；丁低位管件進出屋面增加穿透細節。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 1,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "環境部：公共工程施工注意要點，支架座與防水",
+        "url": "https://www.moenv.gov.tw/DisplayFile.aspx?FileID=981D621528AA8523&P=225ec68b-ff5d-4f5b-bd0a-6cae5c419a2d#page=57"
+      }
+    ]
   },
   {
     "id": "111-construction-07",
@@ -2544,7 +2571,7 @@
     "id": "111-construction-40",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆裝修",
     "question": "下圖之外牆磁磚張貼工法為下列何者?",
     "options": [
       "壓貼工法",
@@ -2564,7 +2591,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2575,7 +2602,7 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/111-40.webp",
@@ -2587,7 +2614,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "改良式壓貼磁磚",
+    "explanationSummary": "牆面和磁磚背面都上貼合灰漿，是辨識改良式壓貼的線索。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "原卷標出牆面中層粉刷以外的灰漿與磁磚背面灰漿；兩面均塗貼合料，再趁未硬化壓貼，對應建研所試驗所示改良式壓貼。題圖厚度用於辨識這個做法，不代表任何產品都適用同一施工厚度。",
+    "optionExplanations": [
+      "一般壓貼側重基面塗漿，不是題圖所畫雙面塗漿。",
+      "原圖基面與磚背分別畫出貼合層，吻合改良式壓貼。",
+      "密貼不是本圖以雙面獨立灰漿層特徵指出的工法。",
+      "軟底直貼直接在未硬化的底層貼磚；本圖另外標示貼合料。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築研究所：外牆瓷磚背溝形狀與尺寸對抗拉接著強度之影響，圖3-3",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=140247"
+      }
+    ]
   },
   {
     "id": "111-construction-41",
@@ -2921,7 +2975,7 @@
     "id": "111-construction-46",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工與安全",
     "question": "依據CNS12642 公共兒童遊戲場設備適用範圍之規定,其使用者年齡範圍為:",
     "options": [
       "3~14 歲",
@@ -2941,7 +2995,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2952,13 +3006,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公共兒童遊戲場設備的適用年齡",
+    "explanationSummary": "本題引用的 CNS 12642 適用年齡為 2 至 12 歲。",
+    "explanationBatch": "2026-12-07-101",
+    "solution": "依標準檢驗局對題引 CNS 12642 的說明，對象是公共兒童遊戲場的固定式無動力遊樂設備，使用年齡範圍為 2 至 12 歲。這是題引標準的整體涵蓋區間，不是說每件遊具都適合整個區間；個別遊具仍需查看設計年齡與標示。",
+    "optionExplanations": [
+      "3 至 14 歲的兩個端點皆不符。",
+      "保留 2 歲起點，但 14 歲超出範圍。",
+      "3 與 13 歲都不是題引標準的端點。",
+      "2 至 12 歲才是所問的整體範圍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部標準檢驗局：兒童遊戲場設施安全管理規範與消費者保護法",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Attachment/f1545265114428.pdf#page=31"
+      }
+    ]
   },
   {
     "id": "111-construction-47",
