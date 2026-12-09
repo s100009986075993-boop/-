@@ -352,7 +352,7 @@
     "id": "98-law-08",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共安全",
     "question": "依建築技術規則建築設計施工編第六章之規定,6 層樓高之學校建築之防空避難設備應為何?",
     "options": [
       "按建築面積全部附建",
@@ -372,7 +372,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -382,19 +382,50 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "校舍附建避難設備面積",
+    "explanationSummary": "98 年考時學校按核定容納人數，每人 0.75 平方公尺。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "校舍是第 141 條依核定人數整體規劃的用途，題目的六層不是將校舍改按全部建築面積的條件。115 年 7 月 1 日起每人標準改為 1 平方公尺，歷屆題仍以考時舊值作答。",
+    "optionExplanations": [
+      "學校應依核定人數分支，不直接採建築面積。",
+      "1.25 不是考時校舍每人面積。",
+      "0.75 是當時依核定人數計的標準。",
+      "用途特殊不代表免設，仍依適用地區及附建規則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 141 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=141"
+      },
+      {
+        "title": "國土署第 141 條原文（含校舍每人 0.75）",
+        "url": "https://www.nlma.gov.tw/uploads/files/007510e91d9efc570983499915d579fd.pdf#page=72"
+      }
+    ]
   },
   {
     "id": "98-law-09",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共安全",
     "question": "依建築技術規則建築設計施工編第六章之規定,供防空避難時使用之樓層達多少平方公尺以上就僅能兼作停車空間使用為限?",
     "options": [
       "50",
@@ -414,7 +445,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -424,13 +455,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避難設備兼用限制",
+    "explanationSummary": "供避難設備使用的樓地板面積達 200 平方公尺，即限兼作停車。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "第 142 條按避難用途的樓地板面積切分兼用管理：達到 200 平方公尺者只可兼作停車；未達者其他兼作限制另由地方政府定之，並非無限制開放。",
+    "optionExplanations": [
+      "50 平方公尺未達這一限制的起點。",
+      "100 平方公尺不是本題門檻。",
+      "150 平方公尺尚未達 200。",
+      "200 平方公尺含等於，觸發題述兼作限制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 142 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=142"
+      }
+    ]
   },
   {
     "id": "98-law-10",
@@ -646,7 +704,7 @@
     "id": "98-law-15",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計",
     "question": "依建築技術規則建築設計施工編第59 條之規定,停車需求計算之總樓地板面積不包括下列何空間?",
     "options": [
       "直通樓梯",
@@ -666,7 +724,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -676,13 +734,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "停車需求計算基礎",
+    "explanationSummary": "用來算應設車位數的總樓地板面積，應排除機械房。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "建築設計施工編第 59 條的面積是停車需求專用計算基礎，需按條文排除指定設備空間。不可把其他章節是否計容積和第 59 條停車需求面積混用。",
+    "optionExplanations": [
+      "直通樓梯不是本題選項中第 59 條明列排除的空間。",
+      "電梯廳不等同機械房，不能套用後者排除。",
+      "地下室應看具體使用，不是全部一律排除。",
+      "機械房為題問可自停車需求計算基礎扣除者。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 59 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=59"
+      }
+    ]
   },
   {
     "id": "98-law-16",
@@ -1066,7 +1151,7 @@
     "id": "98-law-25",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築",
     "question": "山坡地建築平均坡度計算係在不小於一千二百分之一實測地形圖上區劃正方格坵塊計算,坵塊之每邊長最大值為多少公尺?",
     "options": [
       "20",
@@ -1086,7 +1171,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1096,19 +1181,46 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坵塊取樣大小",
+    "explanationSummary": "實測地形圖的正方格坵塊每邊不得超過 25 公尺。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "坡度計算同時有地形圖比例及格邊實際長度兩種條件。題問每一方格代表的地面邊長上限，並非圖紙上的長度，也不是純粹用坡地自然起迄點算單一坡線。",
+    "optionExplanations": [
+      "20 公尺未超上限但不是最大值。",
+      "25 公尺是法定格邊長上限。",
+      "30 公尺超過規定的格邊長。",
+      "50 公尺也不合此方格尺度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 262 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=262"
+      }
+    ]
   },
   {
     "id": "98-law-26",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計",
     "question": "依建築技術規則建築設計施工編第60 條之規定,每輛停車空間換算容積之樓地板面積最大不得超過多少平方公尺?",
     "options": [
       "20",
@@ -1128,7 +1240,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1138,13 +1250,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "停車容積換算上限",
+    "explanationSummary": "實施容積管制地區，一般每輛停車空間換算面積上限為 40 平方公尺。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "第 60 條的數字是容積換算所採樓地板面積，非單一車格實際尺寸；條文並排除機械式停車空間。須按停車空間型式與容積管制適用性使用。",
+    "optionExplanations": [
+      "20 可低於上限，但不是條文最大值。",
+      "30 亦非第 60 條明定上限。",
+      "40 平方公尺為題定上限。",
+      "60 超過允許換算的上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 60 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=60"
+      }
+    ]
   },
   {
     "id": "98-law-27",
@@ -1776,7 +1915,7 @@
     "id": "98-law-39",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "都市更新基金可以補助下列何種方式之更新規劃設計及實施經費?",
     "options": [
       "重建與整建",
@@ -1796,7 +1935,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1806,13 +1945,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "整建維護基金用途",
+    "explanationSummary": "都市更新基金可補助整建與維護的規劃設計及實施。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "基金有多項不同用途，包含受託研究、規劃與資金等。題目考「規劃設計及實施經費之補助」這個組合，中央基金辦法直接列整建或維護，不是所有含重建的支出都不能動用基金。",
+    "optionExplanations": [
+      "重建另有其他運用方式，不屬本條補助組合。",
+      "修繕可能是整建工作內容，並非與整建並列的法定方式。",
+      "修繕不能取代條文明列的整建。",
+      "兩項均符合基金該款補助對象。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央都市更新基金收支保管及運用辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070189"
+      }
+    ]
   },
   {
     "id": "98-law-40",

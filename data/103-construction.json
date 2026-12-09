@@ -2781,7 +2781,7 @@
     "id": "103-construction-47",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "鋼筋混凝土梁之主鋼筋須彎摺成L 形後,埋植於邊柱下列那個位置較適當?",
     "options": [
       "超過柱中心線的位置",
@@ -2801,7 +2801,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2812,13 +2812,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "邊柱梁筋彎鉤錨定",
+    "explanationSummary": "梁筋伸進柱核心，彎鉤位置要越過柱中心線",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "外側梁柱接頭沒有另一側梁可讓主筋繼續通過，須在柱核心內妥善錨定。工程會查核基準把梁筋錨定彎曲位置越過柱中心線列為檢查項目。這只判斷彎曲位置；是否具有完整拉力錨定仍須核對發展長度、彎鉤構造及接頭圍束。",
+    "optionExplanations": [
+      "彎曲位置超過柱中心線，符合題目所考的接頭細部。",
+      "只到中心線仍未越過，不能以柱心作為彎鉤位置的終點。",
+      "若彎鉤在到達柱心前就彎折，錨定利用的柱核心較不足。",
+      "錨定位置有明確要求，不可任意與其他鋼筋換位。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "公共工程委員會 工程施工查核作業參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2588&type=C"
+      }
+    ]
   },
   {
     "id": "103-construction-48",

@@ -1999,7 +1999,7 @@
     "id": "114-law-28",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共安全",
     "question": "依建築技術規則規定,供學校使用之建築物,按其主管機關核定計畫容納使用人數至少每人多少平方公尺計算,整體規劃附建防空避難設備?",
     "options": [
       "0.5",
@@ -2019,7 +2019,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -2030,13 +2030,44 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "學校避難設備時點辨認",
+    "explanationSummary": "114 年考時學校附建按核定容納人數每人 0.75 平方公尺。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "第 141 條以主管機關核定的計畫容納使用人數為基礎，按適用版本乘以每人面積。115 年 2 月 23 日修正條文自 115 年 7 月 1 日施行，才把此值提高到每人 1 平方公尺。",
+    "optionExplanations": [
+      "0.5 低於 114 年考時規定。",
+      "0.75 是考試年度適用的最低面積。",
+      "0.85 不是考時或現行的標準。",
+      "1.0 為 115 年修正施行的新值，不適用 114 年試題。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 141 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=141"
+      },
+      {
+        "title": "國土署第 141 條原文（含校舍每人 0.75）",
+        "url": "https://www.nlma.gov.tw/uploads/files/007510e91d9efc570983499915d579fd.pdf#page=72"
+      }
+    ]
   },
   {
     "id": "114-law-29",

@@ -3811,7 +3811,7 @@
     "id": "105-construction-63",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "下列何者不是電扶梯常用的踏階寬度?",
     "options": [
       "600 mm",
@@ -3831,7 +3831,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3842,13 +3842,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "電扶梯踏階與機體寬度",
+    "explanationSummary": "600、800、1,000毫米是常見商用踏階尺寸",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "題目問的是乘客踩踏的梯級有效寬，不是扶手間距、桁架總寬或結構開口寬。常見商用機型有600、800、1,000毫米標準踏階，1,200毫米不是本題常用序列的一項。設備放樣不可直接把踏階寬當預留洞口寬。",
+    "optionExplanations": [
+      "600毫米是常見較窄的商用踏階。",
+      "800毫米是一般商用機型的中間尺寸。",
+      "1,000毫米是常見較寬的標準踏階。",
+      "1,200毫米超出這一系列的三種常用標準梯級；非指無任何其他特規。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 9,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "通力台灣 TravelMaster 110 規格",
+        "url": "https://www.kone.tw/new-buildings/escalators-and-moving-walkways/travelmaster-110.aspx"
+      }
+    ]
   },
   {
     "id": "105-construction-64",
@@ -4125,7 +4152,7 @@
     "id": "105-construction-68",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "給水管路全部或部分完成後,應加水壓試驗,其試驗壓力及時間,下列何者較正確?",
     "options": [
       "試驗壓力不得小於 5 kg/cm²;或該管路通水後所需承受最高水壓的 1.2 倍,並須保持 30 分鐘無滲漏現象,始為合格",
@@ -4145,7 +4172,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4156,13 +4183,44 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "給水管耐壓試驗的舊制口徑",
+    "explanationSummary": "考時第28條以10公斤力每平方公分或1.5倍、60分鐘為辨識點",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "這是民國105年考題。考期建築設備編第28條載明給水管路的水壓試驗基準是10公斤力每平方公分或通水最高水壓的1.5倍，並保持60分鐘無滲漏。現行第28條已改為依給水排水設備設計技術規範進行耐壓試驗，不能把考時原句當作現行條文。",
+    "optionExplanations": [
+      "5的絕對壓力、1.2倍及30分鐘都與題考條文不符。",
+      "10、1.5倍及60分鐘，符合考期規定的三項辨識點。",
+      "雖有10，但倍數與時間均被改低。",
+      "60分鐘正確，但5和1.2倍不是本題的舊制壓力條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 10,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所 給排水條文修正對照：舊第28條",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMjQyLzE0NDc5Mjk5NDYxLnBkZg%3D%3D#page=39"
+      },
+      {
+        "title": "全國法規資料庫 現行建築設備編第28條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=28"
+      }
+    ]
   },
   {
     "id": "105-construction-69",

@@ -1878,7 +1878,7 @@
     "id": "107-law-28",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域建築",
     "question": "依實施區域計畫地區建築管理辦法規定,實施區域計畫範圍之活動斷層線通過地區,其建築管制規定,下列敘述何者正確?",
     "options": [
       "內政部得劃定活動斷層線通過範圍予以公告及管制",
@@ -1898,7 +1898,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1909,13 +1909,40 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "活動斷層公告區管制",
+    "explanationSummary": "得供建築的土地在公告區內限自用農舍或自用住宅。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "實施區域計畫地區建築管理辦法第 4 條之 1 由當地縣市政府劃定公告，公告區內不得興建公有建築物，可供建築者須同時符合用途、兩層及簷高 7 公尺限制。不能逕用一般農舍三層規定。",
+    "optionExplanations": [
+      "公告劃定依本辦法屬當地縣市政府權責。",
+      "法文不設「縣市審查許可即可興建公有建築」的例外。",
+      "用途限定正符條文，並須另檢討樓層簷高。",
+      "活動斷層公告區的農舍上限為兩層。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "實施區域計畫地區建築管理辦法第 4 條之 1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070123&flno=4-1"
+      }
+    ]
   },
   {
     "id": "107-law-29",
@@ -3498,7 +3525,7 @@
     "id": "107-law-53",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "依據建築技術規則有關建築物避雷設備之規定,下列何者正確?",
     "options": [
       "建築物高度在18 公尺者,應設置避雷設備",
@@ -3518,7 +3545,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3529,13 +3556,40 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避雷用途與材料門檻",
+    "explanationSummary": "可燃性氣體倉庫不因只有 4 公尺高而免設避雷設備。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "建築設備編的高度條件與用途條件可分別觸發。一般建築物高度 20 公尺以上即應設置；危險物品倉庫另列。材料選擇須區分受雷部針體的直徑與引下銅導線的斷面積。",
+    "optionExplanations": [
+      "18 公尺未達一般高度門檻，不足以單獨判定必設。",
+      "可燃性氣體倉庫符合另列的用途條件。",
+      "30 公尺以下使用銅導線的規格為至少 30 平方公厘，20 不足。",
+      "受雷部銅棒直徑至少 12 公厘，10 不足。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 6,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設備編（避雷設備）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070117"
+      }
+    ]
   },
   {
     "id": "107-law-54",

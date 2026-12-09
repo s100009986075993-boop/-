@@ -1369,7 +1369,7 @@
     "id": "99-law-27",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "以都市更新地區內之土地為信託財產,訂定以委託人為受益人之信託契約者,不課徵:",
     "options": [
       "地價稅",
@@ -1389,7 +1389,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1399,13 +1399,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "自益信託稅負",
+    "explanationSummary": "更新地區內土地成立自益信託，不課徵贈與稅。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "條例著眼於委託人仍為信託受益人，故訂立該自益信託契約不課贈與稅；與因信託關係移轉所有權的土地增值稅條款不同。地價稅及其他稅目仍要看各自規定。",
+    "optionExplanations": [
+      "地價稅有另定負擔與計算規則，不是本題不課徵之稅目。",
+      "契稅不是題示自益契約直接適用的稅別。",
+      "贈與稅符合條例明文。",
+      "營利事業所得稅與投資抵減等條件是不同制度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "99-law-28",
@@ -1751,7 +1778,7 @@
     "id": "99-law-33",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火間隔",
     "question": "依建築技術規則建築設計施工編之規定,建築物與鄰地相接自基地境界線至少退縮多少公尺時,外牆及開口得不具防火時效?",
     "options": [
       "0",
@@ -1771,7 +1798,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1781,13 +1808,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "與鄰地相接的牆及開口",
+    "explanationSummary": "以基地境界線起算，三公尺為題示外牆防火性能的分界。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "建築設計施工編第 110 條規範從地界退縮時不同區間的外牆與開口。達三公尺是本題外牆及開口的判斷值；同基地兩幢建築物的間距，或非防火構造的材料覆蓋要求，是不同分支。",
+    "optionExplanations": [
+      "未退縮不能取得題示免防火時效條件。",
+      "1.5 公尺進入另一防火時效級距，仍有要求。",
+      "3 公尺為此一性能要求的區間上界。",
+      "6 公尺會混入兩幢間隔或他項材料條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 110 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=110"
+      }
+    ]
   },
   {
     "id": "99-law-34",
@@ -1977,7 +2031,7 @@
     "id": "99-law-37",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫法徵收或區段徵收之公共設施保留地,有關其地價及地上建築改良物補償之敘述,下列何者錯誤?",
     "options": [
       "以徵收當期毗鄰非公共設施保留地之平均公告土地現值為準",
@@ -1997,7 +2051,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2007,13 +2061,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保留地與改良物補償",
+    "explanationSummary": "建築改良物補償以重建價格，不是以現值為準。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "考題依當時都市計畫法的公共設施保留地條文，應區分土地地價與建物改良物補償。該題考時土地採毗鄰非保留地的公告現值與法定加成，現行土地徵收條例採平均市價，不能拿舊題地價做現案計算。",
+    "optionExplanations": [
+      "反映考時土地補償原則，不是建物標準。",
+      "考時地價規則設必要加成的機制。",
+      "改良物應依重建價格，故以估算現值為錯。",
+      "考時加成標準由地價評議委員會評議。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+      },
+      {
+        "title": "土地徵收條例現行市價補償",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060058"
+      }
+    ]
   },
   {
     "id": "99-law-38",
@@ -2257,7 +2342,7 @@
     "id": "99-law-43",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計",
     "question": "依建築技術規則,有關「夾層」之敘述,下列何者錯誤?",
     "options": [
       "夾層為夾於樓地板與天花板間之樓層",
@@ -2277,7 +2362,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2287,13 +2372,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "夾層是否另計層數",
+    "explanationSummary": "夾層不能不看面積一律認成另一樓層。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "建築設計施工編第 1 條以同層所有夾層面積合計判斷；超過該層樓地板面積三分之一，或超過 100 平方公尺，任一成立視為另一樓層。這是層數定義，不等同容積免計。",
+    "optionExplanations": [
+      "描述夾層在該層樓地板與天花板間的位置。",
+      "「無論大小」錯，須判斷兩項門檻。",
+      "超過該層三分之一即觸發。",
+      "超過 100 平方公尺亦可獨立觸發。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 1 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "99-law-44",
@@ -2452,7 +2564,7 @@
     "id": "99-law-47",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計",
     "question": "非平屋頂建築物可不計入建築物高度之最大屋頂斜率為何?",
     "options": [
       "1/2",
@@ -2472,7 +2584,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2482,13 +2594,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非平屋頂斜率",
+    "explanationSummary": "非平屋頂免計建築物高度的通常斜率門檻為二分之一。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "建築設計施工編第 1 條用屋頂垂直高度除以水平距離計坡，斜率在二分之一以下屬題問門檻；超過者當依該款另行申請中央主管建築機關核可。不是用角度的正弦，亦非一律忽略屋頂高度。",
+    "optionExplanations": [
+      "二分之一是一般規定上限且含等於。",
+      "三分之一較緩，並非最大允許值。",
+      "四分之一同樣不是題問上限。",
+      "五分之一亦較緩，不是法定最大。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 1 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "99-law-48",
@@ -2759,7 +2898,7 @@
     "id": "99-law-53",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計",
     "question": "樓梯及平臺寬度二側各多少範圍內得設置扶手或高度五十公分以下供行動不便者使用之昇降軌道?",
     "options": [
       "5 公分",
@@ -2779,7 +2918,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2789,13 +2928,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓梯突出物限制",
+    "explanationSummary": "樓梯與平台兩側各有 10 公分可設扶手或符合高度的升降軌道。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "建築設計施工編對兩側突出物另作容許，目的在讓扶手及低軌道可配置，同時仍要求樓梯與平台最小淨寬 75 公分。題目也另給軌道高度上限 50 公分，不要和每側水平寬度混用。",
+    "optionExplanations": [
+      "5 公分比條文容許的每側範圍小。",
+      "7.5 公分不是法定數值，也不可與 75 公分淨寬混讀。",
+      "10 公分為每一側的水平容許範圍。",
+      "12.5 公分超過條文容許。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（樓梯）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "99-law-54",
@@ -3248,7 +3414,7 @@
     "id": "99-law-62",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物使用",
     "question": "下列何種建築物之部分變更,不須申請變更使用執照?",
     "options": [
       "停車空間之機車位",
@@ -3268,7 +3434,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3278,13 +3444,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "使照變更與裝修",
+    "explanationSummary": "單純調整非防火區劃的分間牆，本題不必變更使用執照。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "建築物使用類組及變更使用辦法第 8 條列停車、外牆及防火避難設施等變更。一般同一使用單元內分間牆的調整與這些項目不同；若同時影響防火區劃、主要構造或用途，須重新判斷。",
+    "optionExplanations": [
+      "機車位涉及原核定停車空間。",
+      "外牆變更是列舉事項，亦應查適用例外。",
+      "單純分間牆是正解，但可能要辦室內裝修。",
+      "緊急照明為避難安全相關設施，不按一般分間牆處理。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築物使用類組及變更使用辦法第 8 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070141&flno=8"
+      }
+    ]
   },
   {
     "id": "99-law-63",

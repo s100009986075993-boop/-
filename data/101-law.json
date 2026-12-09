@@ -1954,7 +1954,7 @@
     "id": "101-law-36",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築",
     "question": "山坡地之建築許可高度,除另有規定外,依何種方式計算?",
     "options": [
       "依法定容積率與法定建蔽率之比",
@@ -1974,7 +1974,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1985,13 +1985,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築高度一般公式",
+    "explanationSummary": "山坡地基準公式採法定容積率除以法定建蔽率。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "建築設計施工編山坡地專章以容積率與建蔽率之比取得相當樓層數，再乘法定的 3.6 公尺及二倍因子檢討高度；不能套入設計方案的實際低建蔽率擴大高度。若另有適用規定仍依其規定。",
+    "optionExplanations": [
+      "依法定容積率與法定建蔽率進入公式。",
+      "道路寬度和退縮可能另有限制，但不是這題一般公式。",
+      "地耐力用於基礎與地質檢討，不是法定高度公式。",
+      "設計值不能替代法定比率。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（山坡地高度）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "101-law-37",

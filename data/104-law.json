@@ -684,7 +684,7 @@
     "id": "104-law-11",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "按都市計畫定期通盤檢討實施辦法,變更土地使用分區規模達一公頃以上之地區,應劃設至少不低於該等地區總面積多少%之公園、綠地、廣場、體育場、兒童遊樂用地?",
     "options": [
       "8",
@@ -704,7 +704,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -715,13 +715,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分區變更公共開放用地比例",
+    "explanationSummary": "達一公頃的指定變更地區，法定留設比例至少 10%。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "都市計畫定期通盤檢討實施辦法要求一定規模的分區變更，劃設公園、體育場所、綠地、廣場及兒童遊樂場等用地並以整體開發興闢。本題百分比是該地區總面積的最低配置，並非每項都須各達 10%。",
+    "optionExplanations": [
+      "8% 不足最低比例。",
+      "10% 為題列用地的合計最低比例。",
+      "12% 可高於門檻，但不是規定的最低。",
+      "15% 也不是題述指定地區的最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫定期通盤檢討實施辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070004"
+      }
+    ]
   },
   {
     "id": "104-law-12",
@@ -1698,7 +1725,7 @@
     "id": "104-law-26",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "建築物在第十一層以上的樓層,各層的樓地板面積至少達到多少m2 以上時即應設置自動撒水設備?",
     "options": [
       "100",
@@ -1718,7 +1745,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1729,13 +1756,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "11 層以上撒水設備",
+    "explanationSummary": "自第 11 層起，單層樓地板面積 100 平方公尺以上即達題定設置門檻。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "本題以各層面積個別查檢，題問第 11 層及以上的自動撒水條件。查其他用途、地下層或樓層級距時，可能適用不同門檻，不能直接套用本題。",
+    "optionExplanations": [
+      "100 平方公尺為本項規定最低且含等於。",
+      "200 平方公尺已越過起算點。",
+      "300 平方公尺不是這一高樓層分支的標準。",
+      "500 平方公尺並非本題所列高樓層門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "各類場所消防安全設備設置標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      }
+    ]
   },
   {
     "id": "104-law-27",
@@ -1854,7 +1908,7 @@
     "id": "104-law-29",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "實施都市計畫地區之建築物,下列何者非屬於供公眾使用之建築物?",
     "options": [
       "銀行",
@@ -1874,7 +1928,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1885,13 +1939,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "供公眾使用的類別門檻",
+    "explanationSummary": "同為住宅用途，五層集合住宅未達考時規定的六層門檻。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "考時內政部依建築法第 5 條發布範圍，依用途分類，也有面積或層數條件。應分開判斷倉庫、補習班和集合住宅，混合用途的個案另按各用途檢討。",
+    "optionExplanations": [
+      "銀行屬列舉的用途。",
+      "題給倉庫 300 平方公尺達考時管理門檻。",
+      "補習班 200 平方公尺達考時列管門檻。",
+      "五層單純集合住宅不足六層。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第 5 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=5"
+      },
+      {
+        "title": "內政部 99 年令之供公眾使用建築物範圍",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/9358"
+      }
+    ]
   },
   {
     "id": "104-law-30",
@@ -2951,7 +3036,7 @@
     "id": "104-law-46",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "依非都市土地使用管制規則規定,使用地申請變更編定,下列何者錯誤?",
     "options": [
       "農業主管機關專案輔導之農業計畫所需使用地,得申請變更為特定目的事業用地",
@@ -2971,7 +3056,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2982,13 +3067,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工業利用與用地類別",
+    "explanationSummary": "題述准供工業使用的條例分支是丁種建築用地，不是丙種。",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "考時非都市土地使用管制規則允許多種有條件的變更。山坡地保育區土地並不因廠登或區名就變成丙種工廠；符合題示工業主管審認等條件之相關用地應看丁種工業性質分支。",
+    "optionExplanations": [
+      "農業主管機關專案輔導所需用地可依規定申請特定目的事業用地。",
+      "特定農業區內依法作道路，可依特別規定變更交通用地。",
+      "核准設廠範圍內的特定夾雜土地依法可合併供工業使用並變更為丁種。",
+      "工業性質對應丁種，不是丙種；仍須查原用地與主管機關條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      }
+    ]
   },
   {
     "id": "104-law-47",

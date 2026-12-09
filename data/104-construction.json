@@ -1952,7 +1952,7 @@
     "id": "104-construction-34",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "有關地基調查,下列敘述何者最不適當?",
     "options": [
       "地基調查得依據建築計畫作業階段分期實施",
@@ -1972,7 +1972,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1983,13 +1983,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地基調查點數與災害檢核",
+    "explanationSummary": "每八百平方公尺且只要一點，並非調查點數規則",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "構造編第65條將基地面積與基礎涵蓋面積分別列作調查點數的依據，並有同一基地至少兩點的底線；不能用題列八百平方公尺一點、全基地一點取代。另須依第64條按地形、樓層和地質危害決定增加的內容，不宜把所有砂土都視為必然液化。",
+    "optionExplanations": [
+      "依建築計畫作業階段分期調查，能先建立地層模型再補重點。",
+      "題述密度與最低點數均不符第65條：基本口徑每600平方公尺基地或每300平方公尺基礎涵蓋面積設一點，至少二點。",
+      "谷地堆積地形應評估地下水文、山洪或土石流的影響。",
+      "五層以上又位於有液化之虞的砂土層，應按第64條檢討液化潛能。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署 建築技術規則建築構造編第64、65條",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "104-construction-35",
@@ -2157,7 +2184,7 @@
     "id": "104-construction-38",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築防火",
     "question": "下列何者屬於被動式(Passive System)防火對策?",
     "options": [
       "以防火區劃限制火災規模",
@@ -2177,7 +2204,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2188,19 +2215,46 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "被動區劃與主動設備",
+    "explanationSummary": "防火區劃利用構造本身限制火煙延燒",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "防火牆、樓板及開口保護把建築分隔，靠構造阻隔來限制火煙蔓延，符合被動式防火的典型機制。自動撒水、火警感知涉及啟動設備；避難標示的主要作用是指引疏散方向，和題目所問的構造性限縮火災規模不同。",
+    "optionExplanations": [
+      "區劃靠具防火性能的分隔與開口保護，無須靠持續供水抑火。",
+      "撒水設備啟動灑水控火，是主動式設備。",
+      "感知器偵測火煙並啟動告警，並不以構造阻隔。",
+      "指示標示協助疏散，即使是靜態標牌也不承擔防火分隔功能。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所 被動式及主動式火災控制研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39191"
+      }
+    ]
   },
   {
     "id": "104-construction-39",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工品質",
     "question": "有關日常災害與材料構造,下列敘述何者最不適當?",
     "options": [
       "樓版有75 mm 以下的高差極易絆倒,宜改以短斜面連接",
@@ -2220,7 +2274,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2231,13 +2285,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆磁磚剝落成因",
+    "explanationSummary": "接著材重要，但磁磚背溝、吸水率與翹曲也影響",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "外牆磁磚是由磁磚、接著層和基底構成的系統。背溝影響機械咬合，吸水率影響水分遷移，翹曲會降低有效接觸；所以不能只歸責後方接著材。其餘敘述反映絆倒、跌倒或撞擊風險的設計考量，所列經驗尺度不能取代實際規範。",
+    "optionExplanations": [
+      "低而不明顯的高差也會絆腳；若以斜面過渡，仍要核對無障礙及止滑。",
+      "踏面、級高和坡度共同影響步態；實作須按用途查法定尺寸。",
+      "安全玻璃可降低破裂後銳片傷人，但仍應配合醒目標示與用途要求。",
+      "磁磚自身材料與幾何也影響黏著與應力，題述「無關」不成立。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所 建築立面更新健診與評估",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38944"
+      }
+    ]
   },
   {
     "id": "104-construction-40",
@@ -2633,7 +2714,7 @@
     "id": "104-construction-48",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "模板工程",
     "question": "混凝土構造,地上樓層模板之組模順序,下列何者正確?",
     "options": [
       "版-柱-梁",
@@ -2653,7 +2734,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2664,19 +2745,46 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱、梁、版的典型組模順序",
+    "explanationSummary": "一般傳統組模先做柱，再由梁承接樓版界面",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "題目比較一般地上樓層的傳統散組模板。柱模先定位豎向構件，梁底及側模再確立梁位、標高與版邊關係，最後接上版面模板。這是典型組立邏輯，不代表飛模、整合模板或特殊工法也必須逐項按同樣順序拆分。",
+    "optionExplanations": [
+      "先組版面會缺少柱、梁位置與版邊基準，不是題設一般順序。",
+      "梁雖屬水平界面基準，但不是在柱先定位之前施工。",
+      "柱、梁、版符合先建立豎向位置、再形成水平組模界面的順序。",
+      "先柱正確，但後續通常先定梁模再銜接版模。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所 集合住宅施工自動化個案研究",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC80NjgvMTQ0NzkyOTgwNTEucGRm#page=15"
+      }
+    ]
   },
   {
     "id": "104-construction-49",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築防火",
     "question": "有關鋼材防火的敘述,下列何者錯誤?",
     "options": [
       "鋼材在連續高溫的燃燒下,降伏應力會產生急遽減低現象,800°~1200°C 時鋼材將會因軟化而倒塌",
@@ -2696,7 +2804,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2707,13 +2815,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼構防火被覆與石綿",
+    "explanationSummary": "噴附被覆可以採用，但不等於可採用石綿",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "裸露鋼材升溫會失去強度與勁度。防火板、合格噴附材、防火塗料及混凝土包覆，可依受熱條件與核定工法使鋼材升溫較慢。題目把危害健康且受管理的石綿當作通常可採的噴覆材料，不能成立；既有疑似含石綿材料也不宜自行擾動。",
+    "optionExplanations": [
+      "高溫會降低鋼材降伏強度並可能造成失穩；敘述中的溫度不是每棟倒塌的固定點。",
+      "合法的噴附工法不表示可選石綿，應選符合認可的材料系統。",
+      "經認可的防火塗料可兼顧外觀，但通常漆不能當防火被覆。",
+      "混凝土包覆可作為隔熱保護的一種，時效仍須依系統評定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "環境部 石綿的用途管理",
+        "url": "https://topic.moenv.gov.tw/asbestos/np-121-4.html"
+      }
+    ]
   },
   {
     "id": "104-construction-50",

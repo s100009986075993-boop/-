@@ -4891,7 +4891,7 @@
     "id": "106-construction-80",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "依據公共工程施工品質管理作業要點規定,監造人員需全程在場監造之時機為:",
     "options": [
       "鋼筋綁紮期間",
@@ -4911,7 +4911,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4922,12 +4922,39 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公共工程混凝土澆置全程監造",
+    "explanationSummary": "混凝土澆置是關鍵停留點，不是抽看一次即可",
+    "explanationBatch": "2026-12-07-121",
+    "solution": "工程會95年函釋說明，混凝土澆置與其他重要施工檢驗停留點或隱蔽工項攸關品質及安全，監造人員應全程在場監督。因為配送、澆置、震實和完成後隱蔽會連續進行，不能等硬化才補看。其餘工項仍須依契約及核定監造計畫查驗。",
+    "optionExplanations": [
+      "鋼筋是隱蔽工項，需按停留點查驗；本題明指所列中應全程在場的澆置作業。",
+      "混凝土澆置在工程會函釋中特別點名，須全程現場監督檢查。",
+      "放樣需複核位置和標高，不能因此一律推成全程駐場要求。",
+      "裝修依工項及計畫設查驗點，不是本題函釋指名的全程澆置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會95年2月15日全程監造函釋",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=09BE9D130BF1C0FE"
+      }
+    ]
   }
 ]
