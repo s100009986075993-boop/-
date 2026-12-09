@@ -88,7 +88,7 @@
     "id": "111-law-02",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用管制",
     "question": "依非都市土地使用管制規則規定,有關非都市土地之各種建築用地,其建蔽率及容積率,下列敘述何者正確?",
     "options": [
       "丙種建築用地..建蔽率40%;容積率160%",
@@ -108,7 +108,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -119,13 +119,44 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般建蔽率及容積率",
+    "explanationSummary": "甲種與乙種一般是建蔽 60%、容積 240%。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "111 年與現行非都市土地使用管制規則第 9 條，甲乙相同；丙種及交通、遊憩、殯葬用地一般為 40%／120%，特定目的事業一般為 60%／180%。個案仍需查地方調降或專案例外。",
+    "optionExplanations": [
+      "丙種容積率 120%，非 160%。",
+      "甲乙的兩個一般比率均對。",
+      "三種容積率一般 120%，非 140%。",
+      "特定目的事業容積率一般 180%，非 160%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 1,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第 9 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=9"
+      },
+      {
+        "title": "國土署管制規則及歷史沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regush/7008"
+      }
+    ]
   },
   {
     "id": "111-law-03",
@@ -619,7 +650,7 @@
     "id": "111-law-11",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產保存法",
     "question": "依文化資產保存法有關營建工程或其他開發行為的規定,下列敘述何者錯誤?",
     "options": [
       "營建工程或其他開發行為進行中,發見具古蹟、歷史建築價值之建造物,應即停止工程或開發行為之進行,並報主管機關處理",
@@ -639,7 +670,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -650,13 +681,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "發見文資停工",
+    "explanationSummary": "停工通報後，由文資主管機關審議是否復工。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "考期及現行第 33 條規定發見題示有保存價值建造物即停工通報，文資主管機關審議通過後才能續作；第 34 條處理開發對既有文資的影響。",
+    "optionExplanations": [
+      "發見有價值建物應即停工通報。",
+      "不得破壞保護標的、遮蔽外貌或堵住觀覽通道。",
+      "建築主管機關並不是本條文資審議的主管機關。",
+      "須辦都市設計審議時會同文資主管機關審查影響。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：文化資產保存法第 23、33、34 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170001"
+      }
+    ]
   },
   {
     "id": "111-law-12",
@@ -2482,7 +2540,7 @@
     "id": "111-law-41",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,有關工廠類建築物之裝卸位,下列敘述何者錯誤?",
     "options": [
       "作業廠房樓地板面積1,500 平方公尺以上者,應設一處裝卸位",
@@ -2502,7 +2560,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2513,19 +2571,46 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工廠裝卸位",
+    "explanationSummary": "超過基本 1,500 m² 的部分每增加 4,000 m² 加一處，不是 5,000 m²。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "考期與現行建築設計施工編第 278 條相同：先看是否達基本門檻，再把超出的作業廠房樓地板面積用法定增額計算。尺寸另查第二項，不用一般平面車位尺寸。",
+    "optionExplanations": [
+      "作業廠房樓地板面積達 1,500 m² 應有一處。",
+      "增設級距應為 4,000 m²，故為錯項。",
+      "每處長及寬分別至少 13 m、4 m。",
+      "每處淨高至少 4.2 m。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 6,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：裝卸位第 278 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=278"
+      }
+    ]
   },
   {
     "id": "111-law-42",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,有關老人住宅服務空間之設置面積,下列敘述何者錯誤?",
     "options": [
       "浴室含廁所者,每一處之樓地板面積應為4 平方公尺以上",
@@ -2545,7 +2630,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2556,13 +2641,44 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "老人住宅交誼室",
+    "explanationSummary": "僅知 10 戶未達戶數觸發條件；另一途徑是服務老人逾 20 人。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "考期與現行建築設計施工編第 295 條：居住單元超過 14 戶，或受服務老人超過 20 人，即應設交誼室；至少一處須達 40 m² 並附廁所。「或」不是兩條件必須都達成。",
+    "optionExplanations": [
+      "含廁所浴室每處至少 4 m²。",
+      "公共服務空間合計至少按每人 2 m²。",
+      "10 戶不構成戶數門檻，也不能只依戶數推定人數已超過 20。",
+      "服務老人逾 20 人獨立構成設置義務。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 6,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：考期前老人住宅條文",
+        "url": "https://www.ncpd.gov.tw/df_ufiles/h/%E5%BB%BA%E7%AF%89%E6%8A%80%E8%A1%93%E8%A6%8F%E5%89%87%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E5%B7%A5%E7%B7%A8.pdf#page=92"
+      },
+      {
+        "title": "全國法規：老人住宅第 295 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=295"
+      }
+    ]
   },
   {
     "id": "111-law-43",
@@ -4516,7 +4632,7 @@
     "id": "111-law-71",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範有關室外通路之規定,下列敘述何者錯誤?",
     "options": [
       "室外通路寬度不得小於130 公分;但適用獨棟或連棟建築物時,其通路寬度不得小於90 公分",
@@ -4536,7 +4652,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4547,13 +4663,44 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室外通路突出物的防護",
+    "explanationSummary": "必要突出物應設防護設施，不能只用警示字樣代替。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "111 年適用 108 年生效版無障礙規範第 203.2.6 點，必要突出物應依規定設可提醒視障者的防護設施。新版用語不同於舊規範的警示或防撞說法；本題重點在提醒且保護前進動線的具體設施。",
+    "optionExplanations": [
+      "一般通路 130 公分，適用獨棟連棟特別條件者 90 公分，正確。",
+      "排水洩水坡度 1/100 至 1/50 符合。",
+      "至少一方向開口不大於 1.3 公分為此版規則。",
+      "本版要求防護設施，不能縮寫成一律只設警示設施，故錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 9,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "108 年生效版建築物無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf"
+      }
+    ]
   },
   {
     "id": "111-law-72",
@@ -4637,7 +4784,7 @@
     "id": "111-law-73",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範有關無障礙昇降設備之規定,下列敘述何者錯誤?",
     "options": [
       "主要入口樓層之昇降機應設置無障礙標誌",
@@ -4657,7 +4804,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4668,13 +4815,44 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "昇降機標誌與等候淨空",
+    "explanationSummary": "昇降機無障礙標誌下緣應為 190 至 220 公分。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "111 年適用 108 生效版規範第 403、404 節：主要入口樓層設標誌，走廊與門向平行另作垂直標誌；等候淨空無高差、直徑至少 150 公分且坡度至多 1/50。標誌高度和候梯空間是不同檢查點。",
+    "optionExplanations": [
+      "主要入口樓層的昇降機設無障礙標誌正確。",
+      "180 至 210 寫錯，應為 190 至 220。",
+      "門向與走道平行時，另設垂直標誌以供沿走道辨識。",
+      "150 公分、1/50 及無高差均符合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 10,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "國土署 108 生效無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf"
+      }
+    ]
   },
   {
     "id": "111-law-74",

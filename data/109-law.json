@@ -387,7 +387,7 @@
     "id": "109-law-07",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙建築物",
     "question": "依建築技術規則建築設計施工編之規定,為便利行動不便者進出及使用建築物,新建或增建建築物, 應依規定設置無障礙設施。下列敘述何者錯誤?",
     "options": [
       "獨棟或連棟建築物,該棟自地面層至最上層非屬同一住宅單位且第二層以上非供住宅使用者,不在此限",
@@ -407,7 +407,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -418,13 +418,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單一住宅與免設條件",
+    "explanationSummary": "獨棟或連棟須是同一住宅單位且第二層以上僅供住宅，不能把兩個條件反說。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "109 年及現行設計施工編第 167 條規範新建、增建。第 1 項第 1 款有同一住宅單位與住宅用途兩個要件；第 2、3 款另有住宅約定專用及非公共小基地等例外。符合第 1 項者地面層仍應按第 2 項檢討無障礙通路。",
+    "optionExplanations": [
+      "兩個要件都被反寫，故錯。",
+      "住宅公寓大廈的專有部分列於例外。",
+      "住宅公寓大廈的約定專用部分也列於例外。",
+      "非公共建築的小基地或各層小面積例外無誤。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 1,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "109-law-08",
@@ -771,7 +798,7 @@
     "id": "109-law-14",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範,無障礙通路之室外通路淨高度(X)及室內通路走廊淨高度(Y)應各不得小於多少公分?",
     "options": [
       "X=200,Y=190",
@@ -791,7 +818,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -802,19 +829,50 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內外通路淨高",
+    "explanationSummary": "室外通路至少 200 公分，室內走廊至少 190 公分。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "109 年適用的 108 生效（109 勘誤）規範第 203.2.6、204.2.3 點，分別查室外及室內通路的全段淨高度。淨高應扣掉上方突出物占用，不只是樓層名義高度。",
+    "optionExplanations": [
+      "室外 200 及室內 190 均符合。",
+      "室外對，室內 180 不足。",
+      "室外 190 不足，室內 200 不是本規定的最低值。",
+      "室內數字對，室外不足。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "108 年生效版建築物無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf"
+      }
+    ]
   },
   {
     "id": "109-law-15",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產保存法",
     "question": "依文化資產保存法及古蹟土地容積移轉辦法規定,下列敘述何者錯誤?",
     "options": [
       "實施容積率管制地區內之私有土地,經指定為古蹟,原依法可建築之基準容積受到限制部分,土地所有權人得依本辦法申請移轉至其他地區建築使用",
@@ -834,7 +892,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -845,13 +903,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "容積移轉地域",
+    "explanationSummary": "舊制特殊跨計畫區仍限同一直轄市或縣市。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "考期舊辦法以同一都市主要計畫或區域計畫地區為原則，符合特殊情形經審查始可跨計畫區，仍不得跨不同直轄市、縣市。114 年更名修正後，實務應另查新制。",
+    "optionExplanations": [
+      "指定使私地原可建容積受限，地主可依辦法申請。",
+      "基準容積等於法定容積率上限乘土地面積。",
+      "舊制不准跨不同直轄市、縣市。",
+      "列舉類型得酌增，舊制上限 50%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "彰化縣政府：考期古蹟土地容積移轉辦法",
+        "url": "https://urbanmap.chcg.gov.tw/public/content/Laws/all/13%E5%8F%A4%E8%B9%9F%E5%9C%9F%E5%9C%B0%E5%AE%B9%E7%A9%8D%E7%A7%BB%E8%BD%89%E8%BE%A6%E6%B3%95.pdf"
+      },
+      {
+        "title": "全國法規：現行古蹟歷史建築紀念建築土地容積移轉辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070029"
+      }
+    ]
   },
   {
     "id": "109-law-16",
@@ -2263,7 +2352,7 @@
     "id": "109-law-40",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築管理",
     "question": "建築技術規則對於山坡地建築的平均坡度規定,下列何者錯誤?",
     "options": [
       "指在比例尺不小於1/1200 實測地形圖上得出之坡度值",
@@ -2283,7 +2372,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2294,13 +2383,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "等高線交點與平均坡度",
+    "explanationSummary": "固定坵塊邊長及等高線間距時，交點愈多表示平均坡度愈大。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "109 年與現行設計施工編第 261 條先在實測地形圖上畫坵塊並數交點，平均坡度公式隨交點數及等高線間距增加而增大；比較時須維持坵塊邊長和間距相同。",
+    "optionExplanations": [
+      "實測地形圖比例尺不得小於 1/1,200。",
+      "方格每邊長不大於 25 公尺。",
+      "四邊交點合計註於格內符合程序。",
+      "交點多表示坡度較大，非較小。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 261 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=261"
+      }
+    ]
   },
   {
     "id": "109-law-41",
@@ -3656,7 +3772,7 @@
     "id": "109-law-66",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地保育利用",
     "question": "關於山坡地保育利用條例,下列何者正確?",
     "options": [
       "山坡地供農業使用者,應由縣(市)主管機關辦理土地可利用限度分類查定作業",
@@ -3676,7 +3792,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3687,13 +3803,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "條例的山坡地範圍",
+    "explanationSummary": "試驗用林地排除於條例所稱的山坡地範圍。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "109 年適用山坡地保育利用條例第 3、12、16 條。第 3 條排除國有林事業區、試驗用林地和保安林；第 16 條規定中央或直轄市查定。112 年後原農委會權責移農業部，基本區分未變。",
+    "optionExplanations": [
+      "一般縣市職權不等於第 16 條中央或直轄市查定。",
+      "宜農牧地仍需水土保持。",
+      "遊憩開發並無一般免除。",
+      "試驗用林地是明列排除項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "山坡地保育利用條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0110006"
+      },
+      {
+        "title": "組改及條文沿革",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL014497"
+      }
+    ]
   },
   {
     "id": "109-law-67",

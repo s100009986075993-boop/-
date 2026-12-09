@@ -3144,7 +3144,7 @@
     "id": "112-construction-48",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆",
     "question": "下列關於帷幕牆的描述,何者有錯誤?",
     "options": [
       "地震發生時,為了維持帷幕牆不受地震破壞,必須將帷幕牆上下端均固定在結構體上,並且避免帷幕牆有平移或轉動等現象發生",
@@ -3164,7 +3164,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3175,13 +3175,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "位移與防水機制",
+    "explanationSummary": "帷幕牆應容許結構相對位移，不可上下固死",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "地震使鄰層產生相對位移，帷幕牆細部須設計能容納變形的支承和接縫，避免面板或玻璃被硬擠壓。與防水有關的開放接頭可用等壓和排水，填縫接頭要維護密封性能；即使開放式也須定期檢查，並非完全無須維護。",
+    "optionExplanations": [
+      "不留平移轉動容許量會把結構變形強迫傳給面材",
+      "等壓減少進水驅動力，排水和定期巡查仍必要",
+      "填縫失效須保養更換",
+      "可按主要面板及構架材料辨識類別"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物耐震設計規範及解說",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "112-construction-49",

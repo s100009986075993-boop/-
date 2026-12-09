@@ -1646,7 +1646,7 @@
     "id": "106-law-33",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產保存法",
     "question": "有關古蹟土地容積移轉辦法之條文敘述,下列何者錯誤?",
     "options": [
       "接受基地之可移入容積,以不超過該土地基準容積之百分之四十為原則,條件允許最高得至百分之六十",
@@ -1666,7 +1666,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1677,13 +1677,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "古蹟容積移入上限",
+    "explanationSummary": "考期一般上限 40%、例外 50%，不是 60%。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "考期舊辦法第 7、8 條：先辨認接受基地上限，再把送出量按申請當期公告土地現值的比值換算。114 年 1 月已更名並修正，現行申請應另查新制。",
+    "optionExplanations": [
+      "特例上限是 50%，非 60%。",
+      "以送出基地毗鄰可建築地平均公告土地現值除以接受基地公告土地現值。",
+      "送出可分次，限額內也可分次自不同基地移入。",
+      "其他土地使用分區及建築法規仍適用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "彰化縣政府：考期古蹟土地容積移轉辦法",
+        "url": "https://urbanmap.chcg.gov.tw/public/content/Laws/all/13%E5%8F%A4%E8%B9%9F%E5%9C%9F%E5%9C%B0%E5%AE%B9%E7%A9%8D%E7%A7%BB%E8%BD%89%E8%BE%A6%E6%B3%95.pdf"
+      },
+      {
+        "title": "全國法規：現行古蹟歷史建築紀念建築土地容積移轉辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070029"
+      }
+    ]
   },
   {
     "id": "106-law-34",

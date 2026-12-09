@@ -3322,7 +3322,7 @@
     "id": "109-construction-57",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材防蝕",
     "question": "鋼結構之塗裝目的為避免腐蝕造成鋼構件使用週期縮短。有關其防腐蝕方法,下列何者錯誤?",
     "options": [
       "使用耐蝕鋼材",
@@ -3342,7 +3342,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3353,13 +3353,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防水與防腐塗裝差異",
+    "explanationSummary": "一般防水塗料不能自行當鋼構防蝕塗層",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "防蝕系統可由耐蝕鋼、隔絕環境的防蝕塗層或特定情況的電化學防護形成。塗裝得看前處理、底中面漆、膜厚與暴露條件，單寫使用防水漆不足以說明附著、隔離氯鹽或所需耐久性能。核可防蝕塗料也能有阻水性，兩者不是依名稱等同。",
+    "optionExplanations": [
+      "耐蝕鋼可在適用環境延緩腐蝕",
+      "隔絕水氧或腐蝕介質是常見防護機理",
+      "特定水下與埋地條件可用電化學保護",
+      "一般防水漆不必然有防腐規格"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署第05122章鋼構造",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/05122.pdf"
+      }
+    ]
   },
   {
     "id": "109-construction-58",
@@ -3970,7 +3997,7 @@
     "id": "109-construction-67",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "工地經常出問題,下列那一項不是建築師的設計責任?\n①RC 牆開口施工尺寸太小,窗戶安裝有問題 \n②模板支撐不足,產生爆漿 \n③不同工項施工順序錯亂,影響工期 \n④廁所地坪洩水坡度不足,與施工圖不符,地面排水不良 \n⑤隔間牆施作位置有誤差,固定設備無法安裝",
     "options": [
       "僅①②③",
@@ -3990,7 +4017,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4001,14 +4028,41 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "設計與現場執行責任",
+    "explanationSummary": "題設五項是施工結果、臨時支撐或工序管理問題",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "分責任先比對核定圖說：現場開口、地坪坡度和隔間若與圖不符，屬按圖施工與品質管理；模板作業及工序更是承商執行重點。若設計圖本身尺寸衝突或不能施作，仍要回頭檢視設計責任，本題沒有設定這種前提。",
+    "optionExplanations": [
+      "漏掉④和⑤等現場缺失",
+      "漏掉明示與施工圖不符的④",
+      "題示五件事均屬本題所述的施工責任",
+      "未納入開口與隔牆實作尺寸偏差"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《營造業法》第32、35條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "109-construction-68",
@@ -4643,7 +4697,7 @@
     "id": "109-construction-79",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "統包工程的發包文件可以分階段製作及發包。下列發包文件中,何者先行製作,對掌控施工工期最有助益?",
     "options": [
       "外牆工程",
@@ -4663,7 +4717,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4674,13 +4728,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "統包先行包",
+    "explanationSummary": "先掌握基礎包可減少開工後主要工序等待",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "統包可依先後分包件，不表示能跳過發包或建管程序。基礎承接柱網、上部載重、地質及後續地下結構，是施工的早期先決條件；及早完成可釐清其他包件界面。土方雖早施工，其開挖底標高、支承和範圍往往受基礎配置制約。",
+    "optionExplanations": [
+      "外牆通常在主結構成形後安裝",
+      "基礎是上部施工與開挖條件的先導",
+      "土方施作早但需先釐清基礎條件",
+      "機電有預留界面，不是此題早期的主要控制包"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 10,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《統包實施辦法》",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030063"
+      }
+    ]
   },
   {
     "id": "109-construction-80",

@@ -1143,7 +1143,7 @@
     "id": "114-law-16",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物公共安全",
     "question": "下列何者非建築物公共安全檢查簽證及申報辦法規定 H-2 組集合住宅防火避難設施及設備安全標準檢查之簽證項目?",
     "options": [
       "直通樓梯",
@@ -1163,7 +1163,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1174,19 +1174,50 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "集合住宅 H-2 標準檢查項目",
+    "explanationSummary": "內部裝修材料不屬 H-2 集合住宅六項列檢。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "114 年依《建築物公共安全檢查簽證及申報辦法》附表二備註。三個避難項目為直通樓梯、安全梯、避難層出入口，三個設備項目為昇降、避雷、緊急供電。未列入此一申報清單不代表免受裝修法規規範。",
+    "optionExplanations": [
+      "直通樓梯屬列檢避難項目。",
+      "內部裝修材料不在這個 H-2 專用清單，故選此。",
+      "昇降設備是列檢設備。",
+      "緊急供電系統亦為列檢設備。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築物公共安全檢查簽證及申報辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070149"
+      },
+      {
+        "title": "國土署集合住宅 H-2 附表二簽證項目函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/16047"
+      }
+    ]
   },
   {
     "id": "114-law-17",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物公共安全",
     "question": "依建築物公共安全檢查簽證及申報辦法規定,專業機構指派所屬檢查員辦理耐震能力評估檢查作業, 下列敘述何者錯誤?",
     "options": [
       "經初步評估判定結果為尚無疑慮者,得免進行詳細評估",
@@ -1206,7 +1237,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1217,13 +1248,44 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震初步評估結果的處理",
+    "explanationSummary": "公共意外責任保險不能取代有疑慮建物的詳細耐震評估。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "114 年及現行《建築物公共安全檢查簽證及申報辦法》第 10 條分「尚無疑慮、有疑慮、確有疑慮」。有疑慮應辦詳評；確有疑慮且未直接補強或拆除，也要詳評。不能以一張保險證明視為完成耐震確認。",
+    "optionExplanations": [
+      "尚無疑慮依法得免詳細評估。",
+      "判定有疑慮依法辦詳評。",
+      "投保並非這項免詳評事由，故錯。",
+      "確有疑慮且未直接補強或拆除，仍要詳評。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築物公共安全檢查簽證及申報辦法第 10 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070149&flno=10"
+      },
+      {
+        "title": "國土署歷史沿革及現行全文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/1141"
+      }
+    ]
   },
   {
     "id": "114-law-18",
@@ -1669,7 +1731,7 @@
     "id": "114-law-26",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,供車庫使用之特定建築物,利用汽車昇降機設備者,應按車庫樓地板面積至多每多少平方公尺以內為一單位裝置昇降機一台?",
     "options": [
       "1000",
@@ -1689,7 +1751,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1700,13 +1762,44 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "汽車昇降機",
+    "explanationSummary": "利用汽車昇降設備時，車庫樓地板面積至多每 1,200 m² 一台。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "考期及現行建築設計施工編第 138 條第 3 款以車庫樓地板面積分單位，不以車位數或整棟各用途樓地板面積替代；題目問法定每台最高面積。",
+    "optionExplanations": [
+      "1,000 m² 較嚴，但非法定所問上限。",
+      "1,200 m² 為一台的法定計量單位上限。",
+      "1,500 m² 超過一台可以涵蓋的上限。",
+      "2,000 m² 亦超過一台法定上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：考期前法規彙編第 138 條",
+        "url": "https://www.nlma.gov.tw/uploads/files/fe2cd9f42990f4057941f612be1f0f2f.pdf#page=148"
+      },
+      {
+        "title": "全國法規：建築技術規則第 138 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=138"
+      }
+    ]
   },
   {
     "id": "114-law-27",
@@ -2266,7 +2359,7 @@
     "id": "114-law-35",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,工廠建築之廠房附屬空間設置面積應符合相關規定,下列何者正確?",
     "options": [
       "辦公室(含守衛室、接待室及會議室)及研究室之合計面積不得超過作業廠房面積四分之一",
@@ -2286,7 +2379,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2297,13 +2390,44 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "廠房附屬空間",
+    "explanationSummary": "作業廠房面積至少 300 m²，單身宿舍合計至多為作業廠房的三分之一。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "考期與現行建築設計施工編第 272 條要分別檢討個別用途上限和附屬空間合計上限。各項的分母都是作業廠房面積，不能替換成含附屬設施的整體樓地板。",
+    "optionExplanations": [
+      "辦公及研究合計上限是五分之一。",
+      "題示起算面積和三分之一上限皆正確。",
+      "餐廳及勞工福利設施的合計上限為四分之一。",
+      "五分之二比例正確，但分母應為作業廠房面積。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：工廠附屬空間第 272 條",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg016093/ch02/type1/gov10/num2/OEg.pdf#page=4"
+      },
+      {
+        "title": "全國法規：建築技術規則第 272 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=272"
+      }
+    ]
   },
   {
     "id": "114-law-36",
@@ -2427,7 +2551,7 @@
     "id": "114-law-38",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,有關建築耐風設計,除依建築物耐風設計規範及解說規定外,下列敘述何者錯誤?",
     "options": [
       "各種地況下,風速呈現隨距地面高度增加而遞增之垂直分布",
@@ -2447,7 +2571,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2458,13 +2582,44 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基本設計風速的基準高度",
+    "explanationSummary": "基本設計風速採開闊地況離地 10 公尺，不是離地 5 公尺。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "114 年及現行構造編耐風設計規定，基本設計風速以平坦開闊地、離地 10 公尺、50 年回歸期、10 分鐘平均為基準。各位置的風速受高度與地況影響；柔性建物的風致反應須考慮動力特性。",
+    "optionExplanations": [
+      "法規用隨高度遞增的平均風速垂直分布。",
+      "回歸期與平均時間對，離地高度須為 10 公尺，故錯。",
+      "按建築重要性調整的用途係數與基準回歸概念符合規定。",
+      "柔性建物的陣風反應確應考慮動力特性。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則構造編耐風設計",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070116"
+      },
+      {
+        "title": "國土署建築物耐風設計規範及解說",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/166"
+      }
+    ]
   },
   {
     "id": "114-law-39",
@@ -3584,7 +3739,7 @@
     "id": "114-law-55",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國家公園法",
     "question": "依國家公園法規定,下列何種行為須經國家公園管理處許可,方可為之?",
     "options": [
       "焚燬草木或引火整地",
@@ -3604,7 +3759,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3615,19 +3770,46 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "禁止事項與許可事項",
+    "explanationSummary": "一般管制區或遊憩區的放牧，是管理處許可事項之一。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "114 年及現行《國家公園法》區分第 13 條禁止行為與第 14 條分區許可事項。放牧在一般管制區或遊憩區須經管理處許可；不可把這條許可跨用到保護更嚴格的分區。",
+    "optionExplanations": [
+      "焚燬或引火整地屬第 13 條禁止事項。",
+      "放牧牲畜在第 14 條列為許可事項。",
+      "加刻文字或圖形屬禁止行為，不是一般許可項目。",
+      "任意拋棄廢物亦是禁止行為。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國家公園法第 13、14 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070105"
+      }
+    ]
   },
   {
     "id": "114-law-56",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地開發審議",
     "question": "依非都市土地開發審議作業規範規定,申請非都市土地開發,於基地內劃設必要之保育區,保育區面積至少應有多少比率維持原始之地形地貌,不得開發?",
     "options": [
       "50%",
@@ -3647,7 +3829,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3658,13 +3840,44 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保育區維持原貌比例",
+    "explanationSummary": "至少保育區面積的 70% 維持原始地形地貌。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "114 年及現行非都市土地開發審議作業規範總編第 17 點，先從基地依法劃必要保育區，再保留該保育區至少 70% 原地貌；分母不是總基地。其餘區域仍應符合個案開發審議條件。",
+    "optionExplanations": [
+      "50% 低於最低要求。",
+      "60% 也低於最低要求。",
+      "70% 是保育區維持原地貌下限。",
+      "80% 可以超過要求，但不是最低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署非都市土地開發審議作業規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regush/10"
+      },
+      {
+        "title": "非都市土地使用管制規則授權體系",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      }
+    ]
   },
   {
     "id": "114-law-57",

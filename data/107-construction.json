@@ -3574,7 +3574,7 @@
     "id": "107-construction-59",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌體構造",
     "question": "現代建築中雖將磚視為非建築構造來使用,但為了使其仍有一定的強度束制,於磚的中間常用何者予以加固?",
     "options": [
       "FRP",
@@ -3594,7 +3594,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3605,13 +3605,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "磚牆補強",
+    "explanationSummary": "磚牆可透過鋼筋加固並可靠錨定",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "傳統少筋砌體受拉及面外彎曲能力有限，配筋可讓裂後拉力有傳遞路徑。鋼筋需按砌體類型放在灰縫或孔洞內並有適當錨定、灌漿與支承，不是把任意鋼材塞入就有效。非承重牆也要確認與主結構的相容及面外安全。",
+    "optionExplanations": [
+      "FRP可作專案補強，但非本題慣用的砌體內補強",
+      "保麗龍不提供這類抗拉束制",
+      "H型鋼可作外框等構架，不是一般磚縫或壁體內的細部",
+      "鋼筋配合灰縫或灌漿及錨定可增強砌體"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築技術規則建築構造編砌體規定",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "107-construction-60",
@@ -4033,7 +4060,7 @@
     "id": "107-construction-67",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木作材料",
     "question": "俗稱4 尺8 尺夾板尺寸規格為下列何者?",
     "options": [
       "60 cm×150 cm",
@@ -4053,7 +4080,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4064,13 +4091,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "夾板常用模矩",
+    "explanationSummary": "市售四尺八尺約等於120×240厘米",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "本題問「俗稱」而非精密換算。市售四尺八尺夾板以每尺約30厘米粗估，為120×240厘米；依不同產品可能標1200×2400、1220×2440等名義尺寸。設計排版可用常用模矩，採購與下料仍以實際規格和公差為準。",
+    "optionExplanations": [
+      "約二尺五尺",
+      "約三尺六尺",
+      "以約30厘米換算正好四尺八尺",
+      "約五尺十尺，大於題目指定"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 9,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署木構造設計及施工技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/960"
+      }
+    ]
   },
   {
     "id": "107-construction-68",
@@ -4415,7 +4469,7 @@
     "id": "107-construction-74",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地坪工程",
     "question": "磨石子地磚工法比現場磨石子工法普及的原因,不包含下列何種特質?",
     "options": [
       "工廠預製,施工迅速",
@@ -4435,7 +4489,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4446,13 +4500,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預鑄磨石子地磚",
+    "explanationSummary": "磨石子的骨材粒徑不能無限放大",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "預製磚可把拌料、成形、磨光與檢查移到工廠，讓現場主要進行鋪設並減少拌磨污水與粉塵。磨石子骨材仍需選擇適當級配與最大粒徑，配合磚厚、飾面厚和施作方式；若顆粒過大容易露骨不均或造成強度及加工問題。",
+    "optionExplanations": [
+      "預製可減少現場等待及研磨工序",
+      "常規鋪磚較容易安排工班",
+      "移轉拌磨可減少現場污染",
+      "骨材粒徑受板厚、施工與成品要求限制"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 10,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會建築工程施工查核作業參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2518&type=C"
+      }
+    ]
   },
   {
     "id": "107-construction-75",
@@ -4577,7 +4658,7 @@
     "id": "107-construction-77",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "有關地基調查事項,下列敘述何者錯誤?",
     "options": [
       "五層以上或供公眾使用建築物之地基調查,應進行地下探勘",
@@ -4597,7 +4678,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4608,19 +4689,46 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地基調查點數",
+    "explanationSummary": "每300平方公尺是基礎涵蓋面積，不是基地面積",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "依構造編地基調查規定，須區分基地面積每600平方公尺與基礎涵蓋面積每300平方公尺的基準，同一基地原則上不得少於兩調查點。深基礎探勘還須延伸至樁端以下以了解持力層，不可只鑽到樁底。條件特殊時按當年適用條文及專業評估。",
+    "optionExplanations": [
+      "五層以上或公眾使用者須有足夠地下探勘",
+      "把基礎涵蓋面積標準誤作基地面積",
+      "樁端下仍須探查，題列深度為考期準則",
+      "同一基地不得以單一點代替法定最低點數"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 10,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《建築技術規則》建築構造編第65至66條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070116"
+      }
+    ]
   },
   {
     "id": "107-construction-78",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "有關避免施工鄰損爭議之敘述,下列何者錯誤?",
     "options": [
       "施工前應做好鄰房鑑定,若遇軟弱地層應於開挖前進行基地內地盤改良",
@@ -4640,7 +4748,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4651,13 +4759,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鄰損鑑定與監測",
+    "explanationSummary": "角變量的警戒數字不能獨自判定鄰損責任",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "傾度盤及沉陷點用來看施工前後變化，警戒值依結構、既有裂縫、工法與監測計畫訂定。即使單一角變量達到某數字，也不等於自動判定鄰損或責任歸屬，尚要比對現況鑑定、時間序列和施工關聯。保險是風險移轉，不能替代保護。",
+    "optionExplanations": [
+      "施工前建立鄰房現況基線及評估地盤改善",
+      "投保轉移部分財務風險但不消除損害",
+      "把1/200當統一的鄰損判定標準不妥",
+      "托基可按專業設計支承鄰接構造"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 10,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "107-construction-79",
