@@ -1033,7 +1033,7 @@
     "id": "110-law-19",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "有關建築師開業之敘述,下列何者錯誤?",
     "options": [
       "建築師開業,應設立建築師事務所執行業務,或由二個以上建築師組織聯合建築師事務所共同執行業務",
@@ -1053,7 +1053,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國110年考題與考選部最終答案；法條核對至民國115年12月9日。",
     "image": "assets/110-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1064,13 +1064,56 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開業登記與續證研習",
+    "explanationSummary": "領有建築師證書不等於已開業；換發開業證書須檢具認可研習證明。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "判斷關鍵是把資格、開業和續證分開。依第6條，建築師應設立事務所或聯合事務所並辦理開業登記；第9條之1明定換發時需檢具原開業證書及認可機構出具的研習證明。第54條允許外國人應試，執行業務仍須許可；第22條要求事前書面約定工作範圍和酬金。題問錯誤，選否定研習門檻的敘述。",
+    "optionExplanations": [
+      "個人或聯合事務所均為第6條容許方式，仍須登記。",
+      "得應試並依規定申請；不是持證便能直接開業，執業尚須內政部許可。",
+      "續證須檢具研習證明，故「不受限制」錯誤。",
+      "工作範圍及酬金是事前書面契約應約定的事項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6&pcode=D0070112"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第9-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=9-1&pcode=D0070112"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第22條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=D0070112"
+      },
+      {
+        "title": "全國法規資料庫：建築師法第54條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=54&pcode=D0070112"
+      },
+      {
+        "title": "考選部：110年最終答案更正清冊，營建法規第1801科",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110180&t=A#page=1"
+      }
+    ]
   },
   {
     "id": "110-law-20",
@@ -1119,7 +1162,7 @@
     "id": "110-law-21",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,地下建築物供地下通道使用之總樓地板面積,至多應按每多少平方公尺以具有一小時以上防火時效之牆壁、防火門窗等防火設備及防火構造之樓地板予以區劃分隔?",
     "options": [
       "1000",
@@ -1139,7 +1182,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國110年考題與考選部最終答案；法條核對至民國115年12月9日。",
     "image": "assets/110-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1150,13 +1193,48 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下通道防火區劃",
+    "explanationSummary": "地下建築物的地下通道按每1,500 m²以至少一小時防火構造、設備區劃。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "第202條把地下使用單元與供地下通道使用的部分分開。地下通道達1,500 m²時按每1,500 m²區劃，且每一區劃內另須有地下通道直通樓梯。本題是通道的防火區劃，不是排煙區分隔，也不是拿整棟地下各用途相加。",
+    "optionExplanations": [
+      "1,000 m²不是第202條通道的防火區劃間距。",
+      "符合第202條；每區並有地下通道直通樓梯。",
+      "2,000 m²超過本條的每區基準。",
+      "3,000 m²不是單一地下通道防火區劃的基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第202條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=202&pcode=D0070115"
+      },
+      {
+        "title": "考選部：110年最終答案更正清冊，營建法規第1801科",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110180&t=A#page=1"
+      },
+      {
+        "title": "全國法規資料庫：民國110年10月7日版建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20211007&lser=001&pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "110-law-22",
@@ -1205,7 +1283,7 @@
     "id": "110-law-23",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "防火構造建築物內之挑空部分,應以一小時以上防火時效之牆壁、防火門窗等防火設備與該處防火構造之樓地板形成區劃分隔,下列何者得不受限制?",
     "options": [
       "連跨樓層數在4 層以下,且樓地板面積在1500 平方公尺以下之挑空",
@@ -1225,7 +1303,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國110年考題與考選部最終答案；法條核對至民國115年12月9日。",
     "image": "assets/110-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1236,19 +1314,54 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "挑空的防火區劃例外",
+    "explanationSummary": "挑空區劃有層數和面積兩個門檻，連跨至多3層且樓地板面積至多1,500 m²。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "依第79條之2，防火構造建築物的挑空原則上要用至少一小時的防火區劃與其他部分分隔。題目四個選項都在比較數值，應用第2項第2款，須同時滿足層數與面積，不是滿足其一即可。另有避難層連接直上或直下層且裝修符合規定的例外，不能在題目沒有條件時替代本款。",
+    "optionExplanations": [
+      "面積合格但容許連跨4層，超過3層。",
+      "4層及2,000 m²均超過本款上限。",
+      "3層及1,500 m²同時合乎本款的上限。",
+      "層數合格，但2,000 m²超過面積限制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第79-2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=79-2&pcode=D0070115"
+      },
+      {
+        "title": "考選部：110年最終答案更正清冊，營建法規第1801科",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110180&t=A#page=1"
+      },
+      {
+        "title": "全國法規資料庫：民國110年10月7日版建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20211007&lser=001&pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "110-law-24",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "某十層樓高防火構造建築物總樓地板面積 5000 平方公尺,應按每多少平方公尺,以具有一小時以上防火時效之牆壁、防火門窗等防火設備與該處防火構造之樓地板區劃分隔?",
     "options": [
       "1000",
@@ -1268,7 +1381,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國110年考題與考選部最終答案；法條核對至民國115年12月9日。",
     "image": "assets/110-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1279,13 +1392,48 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火構造一般面積區劃",
+    "explanationSummary": "未給有效自動滅火設備的條件，一般防火構造按每1,500 m²區劃。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "先看總樓地板面積是否達第79條門檻，5,000 m²已達1,500 m²。再用該條的一般區劃基準，每1,500 m²設具有一小時以上防火時效的區隔，防火設備另須有一小時以上阻熱性。題目沒有給有效自動滅火設備的涵蓋條件，不能先將樓地板面積減半，也不可直接按十層的平均面積代替區劃檢討。",
+    "optionExplanations": [
+      "一般條文的基準並非每1,000 m²。",
+      "符合第79條的一般區劃基準。",
+      "2,000 m²超過未適用減計時的區劃基準。",
+      "2,500 m²是5,000 m²的一半，此題沒有適用減計的題設。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第79條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=79&pcode=D0070115"
+      },
+      {
+        "title": "考選部：110年最終答案更正清冊，營建法規第1801科",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110180&t=A#page=1"
+      },
+      {
+        "title": "全國法規資料庫：民國110年10月7日版建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20211007&lser=001&pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "110-law-25",
@@ -1377,7 +1525,7 @@
     "id": "110-law-27",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築",
     "question": "依山坡地建築管理辦法規定,山坡地應於雜項工程完成查驗合格後,領得雜項工程使用執照,始得申請那種執照?",
     "options": [
       "變更執照",
@@ -1397,7 +1545,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國110年考題與考選部最終答案；法條核對至民國115年12月9日。",
     "image": "assets/110-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1408,13 +1556,48 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雜項工程查驗後的請照順序",
+    "explanationSummary": "原則上完工查驗並取得雜項工程使用執照，下一步才申請建造執照。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "第3條規定原則上先申請雜項執照，再申請建造執照。依第9條，先把雜項工程完成、查驗合格並領得該工程的使用執照，接下來才申請建造執照。應區分雜項工程使用執照與最後申請的建築物使用執照；如經法定程序准許併同申請，另有免檢附前者的規定。",
+    "optionExplanations": [
+      "題問的是後續新建請照，並非變更。",
+      "拆除執照不是這個山坡地新建流程的下一步。",
+      "是第9條所定取得雜項工程使用執照後申請的執照。",
+      "雜項工程使用執照是題中已取得的文件；建築物使用執照則在建造後另辦。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：山坡地建築管理辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=D0070131"
+      },
+      {
+        "title": "全國法規資料庫：山坡地建築管理辦法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=9&pcode=D0070131"
+      },
+      {
+        "title": "考選部：110年最終答案更正清冊，營建法規第1801科",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110180&t=A#page=1"
+      }
+    ]
   },
   {
     "id": "110-law-28",
@@ -1666,7 +1849,7 @@
     "id": "110-law-33",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築基準",
     "question": "依綠建築基準,建築物雨水或生活雜排水回收再利用之適用範圍,為總樓地板面積達多少平方公尺以上之新建建築物,但衛生醫療類(F-1 組)或經中央主管建築機關認可之建築物,不在此限?",
     "options": [
       "5000",
@@ -1686,7 +1869,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國110年考題與考選部最終答案；法條核對至民國115年12月9日。",
     "image": "assets/110-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1697,13 +1880,48 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雨水與生活雜排水再利用適用範圍",
+    "explanationSummary": "新建建築物以總樓地板面積達10,000 m²為基準，另看F-1組及主管機關認可例外。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "第298條第4款管的是雨水或生活雜排水回收再利用。先確認新建，再檢核總樓地板面積，達10,000 m²即進入判斷範圍，等於門檻也算；衛生醫療類F-1及中央主管建築機關認可者除外。不要把基地面積、基地保水或滯洪所用的門檻代進來。",
+    "optionExplanations": [
+      "5,000 m²未達本款門檻。",
+      "6,000 m²未達本款門檻。",
+      "8,000 m²未達本款門檻。",
+      "新建總樓地板面積達10,000 m²且未屬例外時適用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第298條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=298&pcode=D0070115"
+      },
+      {
+        "title": "考選部：110年最終答案更正清冊，營建法規第1801科",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110180&t=A#page=1"
+      },
+      {
+        "title": "全國法規資料庫：民國110年10月7日版建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20211007&lser=001&pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "110-law-34",
@@ -1826,7 +2044,7 @@
     "id": "110-law-36",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築基準",
     "question": "依建築技術規則規定,建築基地因設置雨水貯留利用系統及生活雜排水回收再利用系統,所增加之設備空間,於樓地板面積容積一定比例以內者,得不計入容積樓地板面積及不計入機電設備面積,其最高比例為何?",
     "options": [
       "千分之五",
@@ -1846,7 +2064,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國110年考題與考選部最終答案；法條核對至民國115年12月9日。",
     "image": "assets/110-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1857,19 +2075,54 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "回收水系統增加設備空間的面積減計",
+    "explanationSummary": "因兩套回收水系統增加的合規設備空間，按第300條的千分之五上限檢討。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "第300條第1款只針對設置指定水系統而增加的設備空間，依該款所定樓地板面積容積千分之五以內，得不計入容積樓地板面積與機電設備面積。千分之五是0.5%，不是5%。本題問的是面積減計，與系統利用率或屋頂突出物的高度檢討不同。",
+    "optionExplanations": [
+      "千分之五等於0.5%，是本款上限。",
+      "千分之十等於1%，超過上限一倍。",
+      "千分之二十等於2%，不是本款的減計比率。",
+      "千分之五十等於5%，把千分與百分混淆。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第300條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=300&pcode=D0070115"
+      },
+      {
+        "title": "考選部：110年最終答案更正清冊，營建法規第1801科",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110180&t=A#page=1"
+      },
+      {
+        "title": "全國法規資料庫：民國110年10月7日版建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20211007&lser=001&pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "110-law-37",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築基準",
     "question": "綠建築中所稱平均熱傳透率,是指當室內外溫差在絕對溫度多少度時,建築物外殼單位面積在單位時間內之平均傳透熱量?",
     "options": [
       "1",
@@ -1889,7 +2142,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國110年考題與考選部最終答案；法條核對至民國115年12月9日。",
     "image": "assets/110-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1900,13 +2153,48 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "平均熱傳透率的單位溫差",
+    "explanationSummary": "每平方公尺每單位時間的平均傳熱以1 K溫差為基準。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "第299條第7款的平均熱傳透率以單位面積和單位溫差正規化，常用單位W/(m²·K)。用簡化式q/A＝UΔT來記；當ΔT＝1 K時，熱流密度數值就等於U。這是兩側的溫差，不是指任一側的絕對溫度只有1 K。",
+    "optionExplanations": [
+      "1 K為定義所用的單位溫差。",
+      "2 K下的傳熱量須除2才換回同一傳透率。",
+      "3 K是某一驗算條件，並非定義的基準溫差。",
+      "5 K下熱流密度為5U，不能直接當作U。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築設計施工編第299條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=299&pcode=D0070115"
+      },
+      {
+        "title": "考選部：110年最終答案更正清冊，營建法規第1801科",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110180&t=A#page=1"
+      },
+      {
+        "title": "全國法規資料庫：民國110年10月7日版建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20211007&lser=001&pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "110-law-38",
@@ -2511,7 +2799,7 @@
     "id": "110-law-47",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫",
     "question": "依國土計畫法規定,下列敘述何者正確?",
     "options": [
       "中央主管機關應於本法施行後2 年內,公告實施全國國土計畫",
@@ -2531,7 +2819,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國110年考題與考選部最終答案；法條核對至民國115年12月9日。考試適用109年修法之第45條；現行自114年修法後，第三段改為10年。",
     "image": "assets/110-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2542,13 +2830,48 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "全國計畫、地方計畫及分區圖公告順序",
+    "explanationSummary": "110年考試適用的第45條依序為2年、3年、4年；114年修法把最後一段改為10年。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "按109年4月21日公布施行的版本，中央自本法施行起算，應於2年內公告全國國土計畫；地方計畫於全國計畫公告實施後3年內公告；國土功能分區圖當時於地方計畫公告實施後4年內公告。114年現行第45條將第三段改為10年，第一、二段不變。分區圖公告後停止適用的是區域計畫法。",
+    "optionExplanations": [
+      "中央的全國計畫從本法施行日起算兩年，考試時與現行皆同。",
+      "地方計畫以全國計畫公告實施起算3年，不是4年。",
+      "當時分區圖為地方計畫公告實施後4年；現行10年，兩者皆非3年。",
+      "第45條未讓都市計畫法及國家公園法一併失效。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：現行國土計畫法第45條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=45"
+      },
+      {
+        "title": "行政院公報：109年版本國土計畫法修正條文",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg026075/ch09/type10/gov80/num39/Eg.htm"
+      },
+      {
+        "title": "考選部：110年最終答案更正清冊，營建法規第1801科",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110180&t=A#page=1"
+      }
+    ]
   },
   {
     "id": "110-law-48",
@@ -2597,7 +2920,7 @@
     "id": "110-law-49",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫",
     "question": "依國土計畫法規定,中央主管機關應設置國土永續發展基金,下列何者非屬基金來源?",
     "options": [
       "使用許可案件所收取之影響費",
@@ -2617,7 +2940,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國110年考題與考選部最終答案；法條核對至民國115年12月9日。",
     "image": "assets/110-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2628,19 +2951,54 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "國土永續發展基金的來源",
+    "explanationSummary": "中央國土永續發展基金列的是國土保育費，不是地方就使用許可收取的影響費。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "依第44條，國土保育費、政府循預算程序撥款、罰鍰一定比率提撥及民間捐贈等，皆在中央基金的來源清單內。第28條的影響費是另一項費用，可另成立地方管理的基金。分辨時看名稱、管理機關和條文列舉，不因兩費都與使用許可有關而合併。",
+    "optionExplanations": [
+      "影響費與中央基金所列國土保育費不同，故為本題所問。",
+      "政府循預算程序的撥款列在第44條。",
+      "一定比率的罰鍰提撥為明文來源，不是全部罰鍰。",
+      "民間捐贈也是法定列舉來源。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：國土計畫法第44條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=44"
+      },
+      {
+        "title": "臺北市政府：109年版國土計畫法",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      },
+      {
+        "title": "考選部：110年最終答案更正清冊，營建法規第1801科",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110180&t=A#page=1"
+      }
+    ]
   },
   {
     "id": "110-law-50",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫",
     "question": "國土計畫法用詞定義,下列敘述何者正確?",
     "options": [
       "全國國土計畫:指以全國國土為範圍,所訂定目標性、政策性及整體性之國土計畫",
@@ -2660,7 +3018,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國110年考題與考選部最終答案；法條核對至民國115年12月9日。",
     "image": "assets/110-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2671,13 +3029,48 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "國土計畫與區域的法定定義",
+    "explanationSummary": "全國國土計畫以全國國土為範圍，具有目標性、政策性、整體性。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "依第3條分別核對四個用詞。全國計畫範圍為全國國土；地方國土計畫包含行政轄區及海域管轄範圍；都會區域可由一個以上中心都市及高度關聯的地方共同組成；特定區域由中央主管機關指定。此題辨別的是法定定義，而非區域劃設的實際優劣。",
+    "optionExplanations": [
+      "符合第3條第2款的範圍及三項性質。",
+      "地方計畫同時含海域管轄範圍，非僅行政轄區陸域。",
+      "門檻為一個以上中心都市，無須兩個。",
+      "指定者仍是中央主管機關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：國土計畫法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070230&flno=3"
+      },
+      {
+        "title": "臺北市政府：109年版國土計畫法",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      },
+      {
+        "title": "考選部：110年最終答案更正清冊，營建法規第1801科",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110180&t=A#page=1"
+      }
+    ]
   },
   {
     "id": "110-law-51",
@@ -3376,7 +3769,7 @@
     "id": "110-law-63",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "最有利標採購之評選委員會委員名單之公布與否,下列敘述何者正確?",
     "options": [
       "於開始評選前應絕對保密",
@@ -3396,7 +3789,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國110年考題與考選部最終答案；法條核對至民國115年12月9日。",
     "image": "assets/110-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3407,19 +3800,54 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "評選委員名單之公開與保密",
+    "explanationSummary": "評選委員會成立後原則即公開名單，個案得例外；公開前或未公開案件仍有保密要求。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "《採購評選委員會組織準則》第6條規定，成立後或委員變更補充時原則公開於指定資訊網站。機關衡酌個案特性及需要得不公開；公開的案件在公開前保密，未公開的案件在開始評選前保密。不能用個案的保密程序概括全部採購案。",
+    "optionExplanations": [
+      "一律保密到開始評選忽略公開原則。",
+      "成立後即公開為原則，個案得不公開。",
+      "變更或補充原則也公開，但不是排除一切例外。",
+      "決定公開不等於已公開，公開前仍要保密。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：採購評選委員會組織準則第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030103&flno=6"
+      },
+      {
+        "title": "臺北市政府：109年採購評選補充規定",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawExport/FL079459?date=20201217&type=0#page=1"
+      },
+      {
+        "title": "考選部：110年最終答案更正清冊，營建法規第1801科",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110180&t=A#page=1"
+      }
+    ]
   },
   {
     "id": "110-law-64",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "依建築物工程技術服務建造費用百分比法計費者,除機關已視個案特性及實際需要調整外,其服務費用包括規劃、設計及監造三項,原則上各占百分之多少?",
     "options": [
       "規劃:設計:監造 = 5%:55%:40%",
@@ -3439,7 +3867,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國110年考題與考選部最終答案；法條核對至民國115年12月9日。",
     "image": "assets/110-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3450,19 +3878,54 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "技術服務費之規劃、設計、監造分配",
+    "explanationSummary": "附表一的原則分配是規劃10%、設計45%、監造45%。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "依《機關委託技術服務廠商評選及計費辦法》附表一附註，三者是技術服務費之內部分配。先以適用方式算整體服務費，再分配規劃、設計、監造，不可把這三個百分比直接乘上建造費。題設排除個案另行調整，例如服務費100萬元，原則分為10、45、45萬元。",
+    "optionExplanations": [
+      "規劃5%、設計55%、監造40%不是附表原則。",
+      "三項依10：45：45分配。",
+      "規劃不是零配置，監造也不是55%。",
+      "規劃比例雖對，設計與監造原則均為45%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：技術服務評選及計費辦法及附表",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030077"
+      },
+      {
+        "title": "臺中市潭子區公所：109年版附表一",
+        "url": "https://www.tanzi.taichung.gov.tw/media/627818/%E6%A9%9F%E9%97%9C%E5%A7%94%E8%A8%97%E6%8A%80%E8%A1%93%E6%9C%8D%E5%8B%99%E5%BB%A0%E5%95%86%E8%A9%95%E9%81%B8%E5%8F%8A%E8%A8%88%E8%B2%BB%E8%BE%A6%E6%B3%951090909.pdf#page=21"
+      },
+      {
+        "title": "考選部：110年最終答案更正清冊，營建法規第1801科",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110180&t=A#page=1"
+      }
+    ]
   },
   {
     "id": "110-law-65",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "依機關委託技術服務廠商評選及計費辦法規定,機關辦理新建建築物規劃、設計之技術服務採購,其採購金額最低為新臺幣多少以上應辦理競圖?",
     "options": [
       "300 萬元",
@@ -3482,7 +3945,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國110年考題與考選部最終答案；法條核對至民國115年12月9日。",
     "image": "assets/110-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3493,13 +3956,48 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "新建建築規劃設計的競圖門檻",
+    "explanationSummary": "新建建築技術服務採購達500萬元且含規劃及設計，達應辦競圖門檻。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "第19條的門檻看的是技術服務費的採購金額，不是工程總造價；對象為新建建築物，服務項目須含規劃及設計。自500萬元起應要求服務建議書及構想圖說並辦理競圖。未達500萬元非本項強制適用，但仍可依同條規定選擇競圖。",
+    "optionExplanations": [
+      "300萬元未達強制門檻，得視案件選採。",
+      "等於500萬元即已達「以上」的門檻。",
+      "600萬元會適用，但並非開始適用的最低額。",
+      "1,000萬元會適用，並非強制競圖起點。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：技術服務評選及計費辦法第19條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030077&flno=19"
+      },
+      {
+        "title": "臺中市潭子區公所：109年版計費辦法",
+        "url": "https://www.tanzi.taichung.gov.tw/media/627818/%E6%A9%9F%E9%97%9C%E5%A7%94%E8%A8%97%E6%8A%80%E8%A1%93%E6%9C%8D%E5%8B%99%E5%BB%A0%E5%95%86%E8%A9%95%E9%81%B8%E5%8F%8A%E8%A8%88%E8%B2%BB%E8%BE%A6%E6%B3%951090909.pdf"
+      },
+      {
+        "title": "考選部：110年最終答案更正清冊，營建法規第1801科",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110180&t=A#page=1"
+      }
+    ]
   },
   {
     "id": "110-law-66",

@@ -448,7 +448,7 @@
     "id": "111-law-09",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "住宅法規",
     "question": "依住宅性能評估實施辦法規定,新建住宅性能評估之性能類別中,除下列那一項得單獨申請評估外, 應一併申請評估?",
     "options": [
       "防火安全",
@@ -468,7 +468,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國111年考題與考選部最終答案；法條核對至民國115年12月9日。",
     "image": "assets/111-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -479,19 +479,46 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "新建住宅性能評估的單項例外",
+    "explanationSummary": "新建住宅性能評估原則一併申請，結構安全可單獨申請。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "《住宅性能評估實施辦法》第3條列出性能類別，第4條則規定新建與既有住宅的申請方式。新建住宅要一併申請，結構安全評估為得單獨申請的例外。既有住宅可依需求選擇類別，不可將其彈性挪給本題的新建住宅。",
+    "optionExplanations": [
+      "防火安全雖是評估類別，非新建可單項的例外。",
+      "結構安全可單獨評估，符合第4條。",
+      "無障礙環境是評估類別，不在新建單項例外內。",
+      "節能省水是評估類別，不是本題可單獨申請的類別。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：住宅性能評估實施辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070207&flno=4"
+      }
+    ]
   },
   {
     "id": "111-law-10",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "危老重建",
     "question": "依都市危險及老舊建築物加速重建條例施行細則規定,下列何者非屬直轄市、縣(市)主管機關認定建築物興建完工日之文件?",
     "options": [
       "建物所有權第一次登記謄本",
@@ -511,7 +538,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國111年考題與考選部最終答案；法條核對至民國115年12月9日。",
     "image": "assets/111-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -522,13 +549,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "危老建物完工日期的證明",
+    "explanationSummary": "地籍圖謄本顯示土地界址，不是認定建物完工日期的法定證明。",
+    "explanationBatch": "2026-12-07-96",
+    "solution": "依危老重建條例施行細則第2條，屋齡優先按使用執照核發日起算。無使用執照時，由地方主管機關依列舉證據認定完工日，包括建物第一次登記謄本、合法建築物證明及房屋稅籍等。地籍圖主要反映土地的位置或界址，不等於建物何時完工。",
+    "optionExplanations": [
+      "建物所有權第一次登記謄本明列於條文。",
+      "由地方主管機關認定的合法建物證明屬可採證據。",
+      "房屋稅籍資料為列舉證據，仍須由主管機關認定。",
+      "地籍圖謄本未列在本條完工證據中。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市危險及老舊建築物加速重建條例施行細則第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070256&flno=2"
+      }
+    ]
   },
   {
     "id": "111-law-11",
