@@ -2465,7 +2465,7 @@
     "id": "112-law-42",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則之規定,山坡地設計時計算平均坡度之正方格坵塊,其每邊長至多不大於多少公尺?",
     "options": [
       "20",
@@ -2485,7 +2485,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國112年考題與官方最終答案；法條於民國115年12月9日核對。",
     "image": "assets/112-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2496,13 +2496,44 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "山坡地平均坡度與方格邊長",
+    "explanationSummary": "正方格坵塊每邊上限是25公尺；這不是圖面比例尺，也不是坡度百分比。",
+    "explanationBatch": "2026-12-07-88",
+    "solution": "依建築設計施工編第261條第1款，在合規的實測地形圖上，按地形或地勢選定方格邊長，再按坵塊計算平均坡度。法條限制的是每一正方格邊長，不得超過25公尺；本題問容許的上限，不是任一具體基地應選的尺寸。",
+    "optionExplanations": [
+      "20公尺可作較小網格，但不是條文的最大邊長。",
+      "25公尺是最大值，恰為25公尺沒有超過限制。",
+      "30公尺比法定上限多5公尺。",
+      "35公尺比法定上限多10公尺。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第261條｜全國法規資料庫",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=261"
+      },
+      {
+        "title": "國土署：山坡地條文及方格圖",
+        "url": "https://www.nlma.gov.tw/uploads/files/e56a67b8bc08a4d7ecdf436ce39ae476.pdf#page=187"
+      }
+    ]
   },
   {
     "id": "112-law-43",
