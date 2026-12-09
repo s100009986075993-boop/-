@@ -3,13 +3,13 @@
     "id": "98-structure-01",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "簡支梁變形如圖所示,梁左端承受單位彎矩,右端承受彎矩Mb,且梁之左右兩端轉角θa、θb大小相等 ,則轉角θa應為: L",
+    "chapter": "結構力學",
+    "question": "簡支梁變形如圖所示，梁左端承受單位彎矩，右端承受彎矩 M_b，且梁之左右兩端轉角 θ_a、θ_b 大小相等，則轉角 θ_a 應為：",
     "options": [
-      "L M EI 1 b L",
-      "L θ E,I,L b 2EI L",
-      "L θ a 4EI L",
-      "L 6EI"
+      "L/EI",
+      "L/(2EI)",
+      "L/(4EI)",
+      "L/(6EI)"
     ],
     "answer": 3,
     "acceptedAnswers": [
@@ -22,7 +22,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -33,7 +33,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-01.webp",
@@ -45,7 +45,35 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "簡支梁端矩與轉角同向",
+    "explanationSummary": "原圖兩端切線同為順時針，等轉角條件得到 M_b＝1、θ_a＝L/(6EI)。",
+    "explanationBatch": "2026-12-07-87",
+    "solution": "取順時針端矩及轉角為正。兩支承無相對沉陷，且無跨間荷重，端矩關係為 M_a＝(2EI/L)(2θ_a＋θ_b)、M_b＝(2EI/L)(θ_a＋2θ_b)。原圖兩端切線同向傾斜，故 θ_b＝θ_a。代入 M_a＝1 得 θ_a＝L/(6EI)，同時 M_b＝1。不要把兩個支座旁都標正角度大小，誤讀為帶符號的轉角相反。",
+    "optionExplanations": [
+      "代回端矩關係，左端將是 6 個單位，不是 1。",
+      "這會算得左端矩 3；常見誤讀是把兩端轉角當成等值反向。",
+      "這會算得左端矩 1.5；相當於漏計另一端的同向轉角項。",
+      "代回得到左端矩 1，與題設及變形圖相符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue 結構分析：傾角變位法與剛架範例",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf"
+      }
+    ]
   },
   {
     "id": "98-structure-02",

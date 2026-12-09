@@ -291,7 +291,7 @@
     "id": "101-structure-06",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜定桁架",
     "question": "如圖之桁架,若僅施加集中載重在節點上,則何桿件為恆零桿件(constant-zero-force member)?",
     "options": [
       "桿件a",
@@ -310,7 +310,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -321,7 +321,7 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/101-06.webp",
@@ -333,7 +333,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "恆零桿的位移相容",
+    "explanationSummary": "兩端均被鉸支固定位置的桿件 c，不因節點集中載重而改變長度。",
+    "explanationBatch": "2026-12-07-87",
+    "solution": "恆零桿指在符合題設的任意節點集中載重下，軸力都維持零，不是只對某一種載重為零。圖中 c 兩端同為不移動的鉸支點，故兩端相對軸向位移 ΔL＝0。理想線彈性桁架中，排除支承沉陷、溫度變形和初始應變，N＝EAΔL/L＝0。a、b 端點並非同樣均受位置約束，改變載重位置與方向可使之產生軸力。",
+    "optionExplanations": [
+      "a 的端點並非兩端固定位置，某些節點作用力可使它有軸力。",
+      "b 可能在特定載重下為零，但不保證對所有載重為零。",
+      "正確：兩端位置固定，無外加初始應變時長度不變。",
+      "c 已由相容條件證得恆為零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Felix Udoeyo《Structural Analysis》：平面桁架內力",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.05%3A_Internal_Forces_in_Plane_Trusses"
+      }
+    ]
   },
   {
     "id": "101-structure-07",

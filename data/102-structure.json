@@ -1787,7 +1787,7 @@
     "id": "102-structure-28",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜定構架",
     "question": "ABC 構架在C 點承受外力P = 20 kN 作用,以DE 二力桿支承如圖所示,各桿件之EI 及AE 均相同, 不考慮剪力影響,則A 點之水平反力為多少kN?",
     "options": [
       "0",
@@ -1806,7 +1806,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1817,7 +1817,7 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/102-28.webp",
@@ -1829,7 +1829,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "整體水平反力",
+    "explanationSummary": "把 DE 二力桿和剛架一起取自由體，DE 的作用屬內力。",
+    "explanationBatch": "2026-12-07-87",
+    "solution": "整體自由體包含 ABC 及連接 D、E 的二力桿。D、E 接頭對相鄰構件的作用與反作用在整體平衡中抵消；DE 就算有斜向軸力，也不是外加水平力。整體外力中只有 A 支承反力可能有水平分量，P＝20 kN 完全鉛直，故 ΣFx＝Ax＝0。EI、EA 及剪力變形條件不影響這項整體平衡。",
+    "optionExplanations": [
+      "正確：整體無其他外加水平分量，Ax＝0。",
+      "5 kN 無法由整體水平平衡成立。",
+      "不能把 20 kN 當成要分配到水平反力。",
+      "20 kN 是鉛直荷載，不可直接視為 Ax。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 6,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Temple University Press《Structural Analysis》：靜力平衡與支承反力",
+        "url": "https://temple.manifoldapp.org/projects/structural-analysis"
+      }
+    ]
   },
   {
     "id": "102-structure-29",

@@ -2554,7 +2554,7 @@
     "id": "107-structure-40",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "如圖所示之4 個結構,柱的材料相同,梁為剛體。若欲使4 個結構的頂部均產生1 單位水平位移時,則何者所需施加之外力最大?",
     "options": [
       "Pa",
@@ -2573,7 +2573,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2584,7 +2584,7 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/107-40.webp",
@@ -2596,6 +2596,33 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剛梁門架的側向剛度",
+    "explanationSummary": "相同頂移時比較柱抗彎剛度除以柱高三次方，圖 (b) 所需外力最大。",
+    "explanationBatch": "2026-12-07-87",
+    "solution": "採本題單層剪力架的線彈性模型：略去柱軸向變形，剛梁使兩個柱頂共同平移且不轉動，單柱側向剛度為 12EI/h³，兩柱相加。以 (a) 為 1，四架的剛度比是 1、2、(3/4.5)³＝8/27、2(3/4.5)³＝16/27。相同指定頂移下 P＝kΔ，因此不必比較圖上的梁跨或集中質量。",
+    "optionExplanations": [
+      "(a) 與 (b) 柱高相同，但柱的 EI 只有 (b) 的一半。",
+      "(b) 同時具有較矮的柱與較大的 EI，剛度比 2 最大。",
+      "(c) 的柱與 (a) 同 EI，但長度增加至 1.5 倍，剛度僅為 (a) 的 8/27。",
+      "(d) 雖提高 EI，柱高的三次方影響使剛度仍僅為 (a) 的 16/27。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue 結構分析：傾角變位法與剛架範例",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf"
+      }
+    ]
   }
 ]

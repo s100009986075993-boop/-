@@ -36742,5 +36742,325 @@
         "url": "https://www.ncree.org/files/publications/10000805.pdf#page=14"
       }
     ]
+  },
+  "97-structure-18": {
+    "answerIndex": 0,
+    "chapter": "結構位移",
+    "chapterDetail": "剛架水平位移",
+    "explanationSummary": "C 與 B 的水平位移相同，等於豎向懸臂 AB 端點受橫力的撓度。",
+    "solution": "水平力 P 沿水平桿 BC 的軸線，BC 傳給 B 的是水平力 P，對 B 不生力矩。忽略 BC 軸向變形，B、C 水平位移相同；B 的轉角使水平桿端在一階分析中產生垂直位移，不另加水平位移。AB 長 L、EI 恆定，由懸臂端集中力公式得 δCx＝δBx＝PL³/(3EI)，方向向右。",
+    "optionExplanations": [
+      "正確：取真正受橫向力而彎曲的 AB，長度是 L。",
+      "將軸向不伸長誤作全體不能水平移動；BC 可隨 B 平移。",
+      "把長 2L 的 BC 當成受橫力彎曲的懸臂。",
+      "把兩根桿當作受橫力且撓度相減，方向也不符合水平力 P。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "Felix Udoeyo《Structural Analysis》：結構位移與功－能法",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.08%3A_Deflections_of_Structures-_Work-Energy_Methods"
+      }
+    ]
+  },
+  "99-structure-08": {
+    "answerIndex": 3,
+    "chapter": "靜定桁架",
+    "chapterDetail": "零力桿判讀",
+    "explanationSummary": "先找三個無外力且兩桿共線的節點，再用支承力核對沒有第四根。",
+    "solution": "圖中上弦中央、下弦第一及第三個內節點各有兩支共線水平桿與一支非共線直桿，這三支直桿都因垂直平衡為零。設每格寬 a、桁架高 h、P 向右，右支承垂直反力 V＝Ph/(4a)，左支承垂直反力為 −V。由端節點往內平衡，四根斜桿的垂直分量大小皆為 V，均不為零；上弦兩段均受壓 P/2，下弦左兩段受拉 3P/4、右兩段受拉 P/4。因此恰有 3 根。",
+    "optionExplanations": [
+      "漏查三個滿足兩桿共線條件的無外力節點。",
+      "只找出其中一根非共線直桿。",
+      "即使已找到兩根，下弦另一個相同型態的內節點也要檢查。",
+      "正確：三個零力直桿，其他斜桿及弦桿不為零。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "Felix Udoeyo《Structural Analysis》：平面桁架內力",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.05%3A_Internal_Forces_in_Plane_Trusses"
+      }
+    ]
+  },
+  "101-structure-06": {
+    "answerIndex": 2,
+    "chapter": "靜定桁架",
+    "chapterDetail": "恆零桿的位移相容",
+    "explanationSummary": "兩端均被鉸支固定位置的桿件 c，不因節點集中載重而改變長度。",
+    "solution": "恆零桿指在符合題設的任意節點集中載重下，軸力都維持零，不是只對某一種載重為零。圖中 c 兩端同為不移動的鉸支點，故兩端相對軸向位移 ΔL＝0。理想線彈性桁架中，排除支承沉陷、溫度變形和初始應變，N＝EAΔL/L＝0。a、b 端點並非同樣均受位置約束，改變載重位置與方向可使之產生軸力。",
+    "optionExplanations": [
+      "a 的端點並非兩端固定位置，某些節點作用力可使它有軸力。",
+      "b 可能在特定載重下為零，但不保證對所有載重為零。",
+      "正確：兩端位置固定，無外加初始應變時長度不變。",
+      "c 已由相容條件證得恆為零。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "Felix Udoeyo《Structural Analysis》：平面桁架內力",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.05%3A_Internal_Forces_in_Plane_Trusses"
+      }
+    ]
+  },
+  "102-structure-28": {
+    "answerIndex": 0,
+    "chapter": "靜定構架",
+    "chapterDetail": "整體水平反力",
+    "explanationSummary": "把 DE 二力桿和剛架一起取自由體，DE 的作用屬內力。",
+    "solution": "整體自由體包含 ABC 及連接 D、E 的二力桿。D、E 接頭對相鄰構件的作用與反作用在整體平衡中抵消；DE 就算有斜向軸力，也不是外加水平力。整體外力中只有 A 支承反力可能有水平分量，P＝20 kN 完全鉛直，故 ΣFx＝Ax＝0。EI、EA 及剪力變形條件不影響這項整體平衡。",
+    "optionExplanations": [
+      "正確：整體無其他外加水平分量，Ax＝0。",
+      "5 kN 無法由整體水平平衡成立。",
+      "不能把 20 kN 當成要分配到水平反力。",
+      "20 kN 是鉛直荷載，不可直接視為 Ax。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "Temple University Press《Structural Analysis》：靜力平衡與支承反力",
+        "url": "https://temple.manifoldapp.org/projects/structural-analysis"
+      }
+    ]
+  },
+  "105-structure-27": {
+    "answerIndex": 2,
+    "chapter": "超靜定梁",
+    "chapterDetail": "固端釋放與傳遞彎矩",
+    "explanationSummary": "釋放右端 M₂，等截面梁在左固定端承受按圖示方向傳遞的 M₂/2。",
+    "solution": "先用雙固端梁的固端彎矩 M₁、M₂，再在右端施加反向釋放力矩抵銷其固端彎矩，使右鉸端彎矩變成零。等截面、遠端固定時，傳遞係數是 1/2；按題圖的彎矩方向以大小表示，左端增量是 M₂/2，故 M＝M₁＋M₂/2。以全跨均布載重驗算：wL²/12＋wL²/24＝wL²/8。若改用一致順逆時針正號，須先換算符號，不能把「相加」當成通則。",
+    "optionExplanations": [
+      "漏掉傳遞係數，把右端釋放量全數傳到左端。",
+      "傳遞的是右端釋放量，不是把左端原 M₁ 折半。",
+      "正確：左端原彎矩保留，再疊加傳遞的一半。",
+      "兩端原彎矩不能都折半，左端沒有釋放。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "Temple University Press《Structural Analysis》：彎矩分配及傳遞係數",
+        "url": "https://temple.manifoldapp.org/read/structural-analysis/section/978a8c3e-7795-4a58-b1b1-eab500f34ed5"
+      }
+    ]
+  },
+  "106-structure-37": {
+    "answerIndex": 0,
+    "chapter": "連續梁與 RC",
+    "chapterDetail": "跨中正彎矩與下層鋼筋",
+    "explanationSummary": "端跨中 a 的正彎矩大於內跨中 c；支承 b、d 為負彎矩區。",
+    "solution": "支承是鉸支不等於連續梁在支承處設內鉸。令各跨長 L、等 EI、均布載重 w，兩端彎矩零；由對稱及三彎矩方程，內支承彎矩 M₁＝M₃＝−3wL²/28，中央 M₂＝−wL²/14（4M₁＋M₂＝−wL²/2、2M₁＋4M₂＝−wL²/2）。跨中等於簡支均布彎矩 wL²/8 加跨兩端彎矩平均，得 a＝wL²/14、c＝wL²/28；a 下緣所受拉彎需求較大。實際配筋仍須查驗最低鋼筋量、載重組合與細部規定。",
+    "optionExplanations": [
+      "正確：端跨中正彎矩是內跨中的兩倍。",
+      "b 內支承有負彎矩，彎曲受拉側主要在上緣。",
+      "c 雖在正彎矩區，彎矩較 a 小。",
+      "d 內支承亦為負彎矩區，不是下層彎曲配筋最大處。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "Purdue University：斜率撓度法與三彎矩方程",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/engineeringexperv00000i00108_slopedeflection.pdf#page=39"
+      }
+    ]
+  },
+  "114-structure-19": {
+    "answerIndex": 2,
+    "chapter": "靜定桁架",
+    "chapterDetail": "節點法與拉壓判定",
+    "explanationSummary": "先解 B 節點兩斜桿，再由 C 水平平衡求 AC 受壓 800 N。",
+    "solution": "假設 B 端桿力均為拉力，BA、BC 的方向分量為 (−0.6,0.8)、(1/√2,1/√2)。兩個平衡式為 −0.6F_AB＋F_BC/√2＝500、0.8F_AB＋F_BC/√2＝1200，相減得 F_AB＝500 N，再得 F_BC＝800√2 N，皆為拉力。C 支承無水平反力，BC 在 C 的水平分量向左 800 N，因此 AC 必須推 C 向右，受壓 800 N。C_y＝800 N，整體鉛直平衡得 A_y＝400 N 向上。",
+    "optionExplanations": [
+      "AB 是受拉，但數值為 500 N。",
+      "BC 是受拉，但其全桿軸力約 1,131 N。",
+      "正確：C 點須由 AC 提供向右的 800 N，AC 受壓。",
+      "A_y＝1200−800＝400 N，方向向上。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "Felix Udoeyo《Structural Analysis》：平面桁架內力",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.05%3A_Internal_Forces_in_Plane_Trusses"
+      }
+    ]
+  },
+  "114-structure-27": {
+    "answerIndex": 2,
+    "chapter": "靜定構架",
+    "chapterDetail": "三鉸剛架反力",
+    "explanationSummary": "先用全架求 18 kN 垂直反力，再用內鉸的零彎矩求水平反力 9 kN。",
+    "solution": "全跨水平長 6 m，均布荷載 6 kN/m，合力 36 kN，對稱得 A_y＝E_y＝18 kN 向上。切取左半架，對高於 A 3 m 的內鉸 C 取矩：A_y 的力臂 3 m，左半向下合力 18 kN 的力臂 1.5 m，故 −54＋27＋3A_x＝0，得 A_x＝9 kN 向右；全架無水平外載，E_x＝9 kN 向左。內鉸不傳力矩，但可以傳力。",
+    "optionExplanations": [
+      "3 是幾何尺寸，不是支承垂直反力；水平反力也不為零。",
+      "垂直反力正確，若水平反力為零，左半架對 C 的力矩不平衡。",
+      "正確：兩個垂直反力各 18 kN，水平反力各 9 kN 向內。",
+      "水平反力若為 18 kN，左半架對 C 仍有未平衡的力矩。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "Temple University Press《Structural Analysis》：三鉸結構與平衡",
+        "url": "https://temple.manifoldapp.org/projects/structural-analysis"
+      }
+    ]
+  },
+  "97-structure-07": {
+    "answerIndex": 1,
+    "chapter": "鋼筋混凝土",
+    "chapterDetail": "純彎曲、中立軸與裂縫",
+    "explanationSummary": "按原圖的彎矩方向，上緣受拉、下緣受壓，中立軸的彎曲正應力為零。",
+    "solution": "純彎曲下，依平截面假設，縱向應變隨離中立軸的距離線性變化，中立軸上為零；未開裂的線彈性分析中，彎曲正應力也在該處為零。依圖中外加端矩，梁上側纖維伸長、下側縮短，混凝土拉區達開裂條件時可開裂。開裂之後中立軸位置可能改變，但不會變成最大彎曲正應力的位置。",
+    "optionExplanations": [
+      "圖示上側為拉區，混凝土拉應力達開裂條件可出現裂縫。",
+      "中立軸處不是最大，而是彎曲正應力為零，故本項錯。",
+      "依圖示彎矩方向，中立軸上側伸長而受拉。",
+      "依同一方向，中立軸下側縮短而受壓。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "MIT Mechanics and Materials I：純彎曲與中立軸",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/1340543ced026dab5c8444a53fe92153_lec20.pdf"
+      }
+    ]
+  },
+  "98-structure-01": {
+    "answerIndex": 3,
+    "chapter": "結構力學",
+    "chapterDetail": "簡支梁端矩與轉角同向",
+    "explanationSummary": "原圖兩端切線同為順時針，等轉角條件得到 M_b＝1、θ_a＝L/(6EI)。",
+    "solution": "取順時針端矩及轉角為正。兩支承無相對沉陷，且無跨間荷重，端矩關係為 M_a＝(2EI/L)(2θ_a＋θ_b)、M_b＝(2EI/L)(θ_a＋2θ_b)。原圖兩端切線同向傾斜，故 θ_b＝θ_a。代入 M_a＝1 得 θ_a＝L/(6EI)，同時 M_b＝1。不要把兩個支座旁都標正角度大小，誤讀為帶符號的轉角相反。",
+    "optionExplanations": [
+      "代回端矩關係，左端將是 6 個單位，不是 1。",
+      "這會算得左端矩 3；常見誤讀是把兩端轉角當成等值反向。",
+      "這會算得左端矩 1.5；相當於漏計另一端的同向轉角項。",
+      "代回得到左端矩 1，與題設及變形圖相符。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "Purdue 結構分析：傾角變位法與剛架範例",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf"
+      }
+    ]
+  },
+  "100-structure-22": {
+    "answerIndex": 0,
+    "chapter": "結構力學",
+    "chapterDetail": "固定柱腳門形剛架側移彎矩",
+    "explanationSummary": "兩柱固定端彎矩量值為 2PL/7，大於柱頂的 3PL/14，所列位置以 A 最大。",
+    "solution": "採線彈性、忽略軸向變形的平面框架模型。令共同頂移為 Δ，剛節同轉角 θ，無跨間荷重。設 δ＝Δ/L，B（或 C）的節點彎矩平衡為 (4＋6)θ＝6δ，得 θ＝3δ/5；兩柱各承擔 P/2。按傾角變位式，柱腳、柱頂端矩量值比為 (6δ－2θ):(6δ－4θ)＝4:3；柱為雙曲率，兩端端矩量值和為 (P/2)L，故分別為 2PL/7 與 3PL/14。梁與柱跨內彎矩均線性。",
+    "optionExplanations": [
+      "固定柱腳 A 為 2PL/7，為所列位置中最大。",
+      "B 柱頂端矩為 3PL/14，低於 A。",
+      "AB 兩端截面的彎矩異號，中點量值僅 PL/28。",
+      "BC 跨中彎矩為零，因兩端截面彎矩等大異號且跨內無荷重。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "Purdue 結構分析：傾角變位法與剛架範例",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf"
+      }
+    ]
+  },
+  "105-structure-12": {
+    "answerIndex": 2,
+    "chapter": "結構力學",
+    "chapterDetail": "簡支梁等值反向端轉角",
+    "explanationSummary": "由下凹變形判別左右端轉角方向相反；右端力矩為 −1，即逆時針。",
+    "solution": "依圖左端切線順時針、右端逆時針，故取順時針為正時，θ_a＝L/(2EI)、θ_b＝−L/(2EI)。無跨間荷重及支承沉陷時，M_b＝(2EI/L)(θ_a＋2θ_b)＝−1。回代 M_a＝(2EI/L)(2θ_a＋θ_b)＝＋1，與圖中左端單位矩相符；這是一組大小相等、方向相反的外加端矩。",
+    "optionExplanations": [
+      "零矩代表右端無外加端矩，不能符合圖示兩端等值反向的轉角。",
+      "大小雖對，但＋1 是順時針，與原圖右端實際力矩反向。",
+      "−1 代表逆時針，與端矩關係式及左端單位矩均相符。",
+      "＋2 的方向與大小均不符，且不能滿足圖示的等值反向轉角。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "Purdue 結構分析：傾角變位法與剛架範例",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf"
+      }
+    ]
+  },
+  "105-structure-14": {
+    "answerIndex": 2,
+    "chapter": "結構力學",
+    "chapterDetail": "雙懸臂交叉連桿的靜不定度",
+    "explanationSummary": "圖中兩根不共線鉸接連桿各增加一個獨立的未知軸力，故為二次靜不定。",
+    "solution": "把兩根無桿間荷重的鉸接連桿視為二力桿。在未連接時，左右兩根懸臂各有一固定端、各有三個可由三個平衡方程求得的反力，且各自穩定。接上圖中的兩根交叉連桿後，沿兩根桿軸各增一個未知力；兩根梁仍只有合計六個剛體平衡式，故 8－6＝2，需由各連桿方向的位移相容補足。圖中交叉處沒有另畫鉸接節點。",
+    "optionExplanations": [
+      "只看未接連桿的兩個懸臂才是靜定，不能把兩根連桿省略。",
+      "相當於只計入一根二力桿，而圖中有兩根。",
+      "兩根不平行的二力桿提供兩個獨立未知軸力，故為二次靜不定。",
+      "連桿兩端為鉸，不會額外傳遞第三個獨立的端彎矩。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "MIT Solid Mechanics：靜力平衡與構件內力（第 2、3 章）",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/readings/"
+      }
+    ]
+  },
+  "106-structure-32": {
+    "answerIndex": 1,
+    "chapter": "結構力學",
+    "chapterDetail": "遠端固定與鉸支桿件的力矩分配",
+    "explanationSummary": "B 點力矩分給 BC 的比率為 3/7；以 4 m 桿長換算剪力，為 3/7 tf。",
+    "solution": "按本題常用的一階框架假設忽略桿件軸向伸縮，A 固定、C 鉸支承且 AB、BC 互相垂直，故 B 無節點平移。B 端轉動剛度分別為 BA＝4EI/4、BC＝3EI/4；BC 取得外加節點矩的 3/7，B 端彎矩量值為 12/7 tf·m。C 端為鉸，端矩為 0；BC 無跨間載重，剪力量值等於端彎矩差除以 4 m。",
+    "optionExplanations": [
+      "1 tf 相當於整個 4 tf·m 都由 BC 承擔，忽略 BA 也提供轉動剛度。",
+      "BC 承擔 4×3/7 tf·m，再除以 4 m，為 3/7 tf。",
+      "3 只取到鉸端桿的剛度係數，尚未按兩桿剛度總和分配。",
+      "3/14 tf 等於再錯除以 2；剪力須由全段彎矩差除以桿長，不能只取一半。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "Purdue 結構分析：傾角變位法與剛架範例",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf"
+      }
+    ]
+  },
+  "107-structure-40": {
+    "answerIndex": 1,
+    "chapter": "結構力學",
+    "chapterDetail": "剛梁門架的側向剛度",
+    "explanationSummary": "相同頂移時比較柱抗彎剛度除以柱高三次方，圖 (b) 所需外力最大。",
+    "solution": "採本題單層剪力架的線彈性模型：略去柱軸向變形，剛梁使兩個柱頂共同平移且不轉動，單柱側向剛度為 12EI/h³，兩柱相加。以 (a) 為 1，四架的剛度比是 1、2、(3/4.5)³＝8/27、2(3/4.5)³＝16/27。相同指定頂移下 P＝kΔ，因此不必比較圖上的梁跨或集中質量。",
+    "optionExplanations": [
+      "(a) 與 (b) 柱高相同，但柱的 EI 只有 (b) 的一半。",
+      "(b) 同時具有較矮的柱與較大的 EI，剛度比 2 最大。",
+      "(c) 的柱與 (a) 同 EI，但長度增加至 1.5 倍，剛度僅為 (a) 的 8/27。",
+      "(d) 雖提高 EI，柱高的三次方影響使剛度仍僅為 (a) 的 16/27。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "Purdue 結構分析：傾角變位法與剛架範例",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf"
+      }
+    ]
+  },
+  "108-structure-18": {
+    "answerIndex": 2,
+    "chapter": "地震與振動",
+    "chapterDetail": "剛梁門架的單自由度振動週期",
+    "explanationSummary": "按 T＝2π√(m/k) 比較，完整順序是丁＞乙＞甲＞丙，故 C 正確。",
+    "solution": "採單層剪力架模型，每柱側向剛度為 12EI/H³。以甲的質量 M、剛度 k 為基準，乙為 2M、k；丙為 M、2k；丁為 M、k/(1.5³)。以甲的週期為 1，四者的週期比依次為 1、√2、1/√2、1.5^(3/2)，故丁最長、丙最短。比較週期時不能只比較質量，也不能把柱高的一次比當成剛度比。",
+    "optionExplanations": [
+      "乙與甲剛度相同但質量較大，乙應大於甲。",
+      "丙與乙不是同週期；兩者分別為甲的 1/√2 與 √2。",
+      "丁柱最高、剛度最低；甲與丙同質量，甲的剛度較低，所以丁＞甲＞丙。",
+      "丙的週期最短，乙的週期比甲長，所列順序不符。"
+    ],
+    "batch": "2026-12-07-87",
+    "extraSources": [
+      {
+        "title": "MIT Structural Mechanics：單自由度彈簧質量自由振動",
+        "url": "https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/609687cf29516e13e864ff310af328a7_unit20.pdf#page=3"
+      }
+    ]
   }
 }
