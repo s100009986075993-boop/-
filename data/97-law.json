@@ -1431,7 +1431,7 @@
     "id": "97-law-22",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "建築技術規則有關「常時關閉式之防火門」之規定,下列敘述何者正確?",
     "options": [
       "防火門窗周邊五公分範圍內之牆壁應以不燃材料建造",
@@ -1451,7 +1451,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1461,13 +1461,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "常閉防火門門扇寬度",
+    "explanationSummary": "第76條規定的是門扇寬至少75公分，不能把門扇尺寸當成任何用途的門框淨寬。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "題目列四種不同檢核：門窗周邊不燃牆、門扇尺寸、常閉單扇面積及開啟方向。先找各款門檻；特殊場所的通行淨寬如另有要求，該要求仍須相符。",
+    "optionExplanations": [
+      "周邊以15公分範圍檢核，不是5公分。",
+      "門扇一般最低寬度為75公分。",
+      "常時關閉單扇面積上限為3平方公尺，不是4。",
+      "避難方向的例外按住宅及條列用途等條件，並非所有非供公眾使用建築物。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第76條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=76"
+      }
+    ]
   },
   {
     "id": "97-law-23",
@@ -1569,7 +1596,7 @@
     "id": "97-law-25",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "以下敘述何者為誤?",
     "options": [
       "停車空間之樓層淨高,不得小於2.1 公尺",
@@ -1589,7 +1616,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1599,13 +1626,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "停車車道與淨高",
+    "explanationSummary": "一般單車道至少3.5公尺、雙車道至少5.5公尺；3及6不是法定這組下限。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "依第61條，單、雙車道寬度與坡度、內側曲線半徑應分開檢核；第62條另定停車空間樓層淨高。題問錯誤敘述，不能因6公尺的雙車道本身合法，就把整句當成正確法定標準。",
+    "optionExplanations": [
+      "停車空間樓層淨高至少2.1公尺。",
+      "單車道3與雙車道6並非第61條規定的最低值。",
+      "車道坡度不得超過1比6。",
+      "車道內側曲線半徑至少5公尺。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第61條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=61"
+      },
+      {
+        "title": "同編第62條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=62"
+      }
+    ]
   },
   {
     "id": "97-law-26",
@@ -2619,7 +2677,7 @@
     "id": "97-law-41",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈管理條例",
     "question": "公寓大廈之防空避難室兼作停車使用者,得依法作下列使用:",
     "options": [
       "供公共收費停車使用",
@@ -2639,7 +2697,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2649,13 +2707,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避難設備兼作收費停車",
+    "explanationSummary": "原核准兼作停車空間的防空避難設備，可以依法申辦公共收費停車使用。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "第16條第2項先規定共用通路、避難設備等不得妨礙出入或任意營業，再就原核准使用及兼作停車規定例外。應確認原使用執照的核准用途，並另符合停車與公寓大廈相關程序，並非自動取得營業資格。",
+    "optionExplanations": [
+      "符合法定兼作停車的條件與程序時，可作公共收費停車。",
+      "法條並未規定只能由區分所有權人使用。",
+      "兼作停車不等於可以改作產權區隔。",
+      "「不得收費」忽略本條明定的條件式例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "公寓大廈管理條例第16條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=16"
+      },
+      {
+        "title": "內政部營建署相關函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/11806"
+      }
+    ]
   },
   {
     "id": "97-law-42",
@@ -3947,7 +4036,7 @@
     "id": "97-law-63",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "特別安全梯之規定,下列何者為正確?",
     "options": [
       "開向樓梯間之管道間維修門,並具1 小時以上之防火時效",
@@ -3967,7 +4056,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3977,13 +4066,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特別安全梯構造",
+    "explanationSummary": "特別安全梯樓梯間及排煙室的天花板及牆面應用耐燃一級裝修材料。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "第97條逐項管理避難動線：樓梯間不得開管道間維修孔，梯間與排煙室或陽臺之間的窗為固定窗，避難層梯間出口設一小時防火門。材料等級與門、窗的個別規定都要分開判斷。",
+    "optionExplanations": [
+      "維修孔或門不得開向梯間，不能靠提高防火時效代替禁止。",
+      "梯間與陽臺之間應為固定窗，外推窗不符。",
+      "避難層出入口的規定為一小時，不是二小時。",
+      "天花板與牆面裝修耐燃一級符合規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 7,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第97條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=97"
+      }
+    ]
   },
   {
     "id": "97-law-64",
@@ -4132,7 +4248,7 @@
     "id": "97-law-66",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "按都市計畫容積移轉實施辦法之規定,下列敘述何者錯誤?",
     "options": [
       "本辦法之適用地區,僅限於實施容積率管制之都市計畫地區",
@@ -4152,7 +4268,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4162,13 +4278,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "都市容積移轉一般比例",
+    "explanationSummary": "接受基地可移入容積的通常原則是基準容積30%，40%是指定情形得酌增的上限。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "依都市計畫容積移轉實施辦法第8條，先查普通上限，再判斷是否位在整體開發、都市更新、面臨永久性空地等得酌增的範圍。移轉許可亦不會排除其他土地使用或建築法令。",
+    "optionExplanations": [
+      "實施容積管制的都市計畫地區是辦法適用範圍。",
+      "接受基地申請建築仍須符合其他土地使用分區及建築法規。",
+      "把得酌增至的40%錯作一般原則。",
+      "原則移往同一主要計畫地區內其他可建築用地。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 7,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫容積移轉實施辦法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070028&flno=8"
+      }
+    ]
   },
   {
     "id": "97-law-67",
@@ -4658,7 +4801,7 @@
     "id": "97-law-74",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "按非都市土地開發審議作業規範規定,住宅社區居住人口之核算方式,以每人多少平方公尺的住宅樓地板面積標準計算?",
     "options": [
       "三十",
@@ -4678,7 +4821,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4688,13 +4831,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅社區計畫人口",
+    "explanationSummary": "住宅社區專編按每人30平方公尺住宅樓地板面積核算居住人口。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "此為開發審議中估算設計人口的比例，不是法定最小住宅單元，也不是公共設施每人面積。計畫住宅樓地板面積可除以30估算規劃人口，公共設施另按其項目校核。",
+    "optionExplanations": [
+      "30平方公尺是住宅社區專編核算基準。",
+      "32平方公尺不是本項規範值。",
+      "36平方公尺不是本題的審議基準。",
+      "40平方公尺會低估同面積計畫人口。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 8,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      },
+      {
+        "title": "內政部非都市土地開發審議作業規範住宅社區專編",
+        "url": "https://www.nps.gov.tw/ch/titlelist/reginquiry/2928"
+      }
+    ]
   },
   {
     "id": "97-law-75",
@@ -4769,7 +4943,7 @@
     "id": "97-law-76",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列那一種場所應設置屋頂避難平台?",
     "options": [
       "樓高十五層的國際觀光旅館",
@@ -4789,7 +4963,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4799,13 +4973,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂避難平臺用途門檻",
+    "explanationSummary": "視聽歌唱場所屬B-1，設於五層以上時符合第99條的屋頂避難平臺要件。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "問題不是單以建築物總層數或總容納人數判定。先確認供指定使用的樓層已達五層，再查用途是否為A-1、B-1、B-2；視聽歌唱用途符合，其他選項不能只從所列條件推出。",
+    "optionExplanations": [
+      "國際觀光旅館的樓高條件本身不等於第99條指定用途。",
+      "補習班容納200人不是該條設置條件。",
+      "五層以上的B-1視聽歌唱場所符合。",
+      "保齡球館不是該條列舉用途。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 8,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第99條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=99"
+      }
+    ]
   },
   {
     "id": "97-law-77",

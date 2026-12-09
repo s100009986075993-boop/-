@@ -1278,7 +1278,7 @@
     "id": "98-construction-21",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆防水",
     "question": "如圖所示之雙層外牆構造剖面圖,請問遮斷雨水處理最適宜作在那一層?",
     "options": [
       "A 層",
@@ -1298,7 +1298,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1309,7 +1309,7 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/98-21.webp",
@@ -1321,7 +1321,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙層外牆雨屏位置",
+    "explanationSummary": "圖中的 A 是最靠室外的第一道遮雨層。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "題圖從室外依序為 A 外皮、B 空腔、C 保溫棉及 D 內側。先讓外皮擋掉大部分風雨，少量穿過的水再由通風排水腔及後方的控制層處理。若把遮斷雨水的位置移到靠室內，空腔和保溫材料已可能先受潮。",
+    "optionExplanations": [
+      "正確：A 是直接面向室外的雨屏層。",
+      "空腔主要收排進水或降低壓差，不是第一道遮雨外皮。",
+      "保溫棉主要控制熱流，不是外側遮雨層。",
+      "內側層位於控制水路的後端，不宜成為第一道防雨線。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "加拿大國家研究院：壓力平衡雨屏與雨水滲透",
+        "url": "https://nrc-publications.canada.ca/eng/view/ft/?id=1293b01f-f0f6-4cc5-935c-7e1c4ce0e8a3#page=2"
+      }
+    ]
   },
   {
     "id": "98-construction-22",
@@ -3604,12 +3631,12 @@
     "id": "98-construction-58",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構接合",
     "question": "抗滑接合型高拉力螺栓鎖緊之鋼版接觸面,不可存有任何雜物與油污、油漆等,其主要目的為何?",
     "options": [
       "提供光滑的接觸面以利接合",
       "確保鋼版接觸面的摩擦係數",
-      "避免產生間隙導致〔原字見附圖〕蝕",
+      "避免產生間隙導致銹蝕",
       "避免影響螺栓的剪力強度"
     ],
     "answer": 1,
@@ -3624,7 +3651,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3633,12 +3660,9 @@
     "originalAnswer": "B",
     "questionNo": 58,
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 58 題",
-    "textStatus": "needs-review",
-    "extractionIssues": [
-      "公式或特殊字元需對照附圖",
-      "數學排版需對照附圖"
-    ],
-    "explanationStatus": "pending",
+    "textStatus": "native",
+    "extractionIssues": [],
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/98-58.webp",
@@ -3650,7 +3674,35 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "滑阻接合面與摩擦",
+    "explanationSummary": "清潔接觸面是為控制滑阻，不是使面更光滑。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "抗滑接合仰賴螺栓預拉力把板件夾緊，再由接觸面摩擦抵抗相對滑移。油污、未經認可的油漆或異物會使表面滑阻不可預測，故須按設計與認可表面條件除污。某些經試驗核准的塗層是不同情況，不能一概禁止所有塗層。",
+    "optionExplanations": [
+      "要求的是認可的摩擦性能，不是愈光滑愈好。",
+      "正確：控制接合面的摩擦係數及實際抗滑能力。",
+      "鏽蝕也需管理，但不是此題要求清理的主要受力目的。",
+      "面間抗滑和螺栓桿身的剪力強度是不同檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：第 05122 章鋼構造，3.2 接觸面與高強度螺栓",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/05122.pdf#page=24"
+      }
+    ]
   },
   {
     "id": "98-construction-59",

@@ -690,7 +690,7 @@
     "id": "98-law-12",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "防火構造建築物自基地境界線退縮 2 公尺之防火間隔時,有關其外牆之防火性能,下列敘述何者正確?",
     "options": [
       "外牆及開口門窗均具有1 小時防火時效",
@@ -710,7 +710,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -720,13 +720,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基地境界退縮2公尺",
+    "explanationSummary": "退縮2公尺落在1.5以上未達3公尺級距；一般外牆與開口均須半小時以上。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "依第110條，先辨別是自基地境界退縮，而非同基地兩幢之間。2公尺屬半小時外牆並在開口裝同等以上防火設備的級距；題幹未給同一居室小開口及防火區劃等可豁免條件，故採一般要求。",
+    "optionExplanations": [
+      "一小時是更近退縮級距的基準，非此題最低值。",
+      "不能把此級距的外牆最低值定為一小時。",
+      "外牆及一般開口同為半小時以上。",
+      "有明文的開口性能規定，並非開口一律免設。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第110條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=110"
+      }
+    ]
   },
   {
     "id": "98-law-13",
@@ -954,7 +981,7 @@
     "id": "98-law-17",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關建築技術規則「常時關閉式之防火門」之規定,下列敘述何者正確?",
     "options": [
       "防火門窗周邊5 公分範圍內之牆壁應以不燃材料建造",
@@ -974,7 +1001,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -984,13 +1011,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火門一般最低尺寸",
+    "explanationSummary": "第76條一般防火門的門扇至少寬75公分、高180公分。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "兩個尺寸必須同時達標；常時關閉式仍須符合免鑰匙開啟、自動關閉等條件。先分清一般門扇尺寸，以及常閉式特有的面積上限，再比對選項。",
+    "optionExplanations": [
+      "周邊不燃牆範圍是15公分，不是5公分。",
+      "75公分寬、180公分高均符合一般門扇下限。",
+      "並非所有非供公眾使用建物都免朝避難方向開。",
+      "常閉單扇面積上限是3平方公尺。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第76條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=76"
+      }
+    ]
   },
   {
     "id": "98-law-18",
@@ -1080,7 +1134,7 @@
     "id": "98-law-20",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "都市計畫區域內且建築基地達1,500 平方公尺之何類型建築物,應按規定加倍附設停車空間?",
     "options": [
       "集合住宅",
@@ -1100,7 +1154,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1110,19 +1164,46 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "停車空間加倍的用途分類",
+    "explanationSummary": "第59條把殯儀館列入第三類；加倍條款還要核對都市計畫內、基地規模及當時適用的公有等要件。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "1,500平方公尺指建築基地，不是總樓地板面積。第59條表內第一、第三類為加倍規則所指的用途類別；本題四項只有殯儀館落在其中。不可脫離公有或依法核准例外等適用條件，宣稱任何同類建築都必然加倍。",
+    "optionExplanations": [
+      "集合住宅屬第二類。",
+      "學校屬第四類。",
+      "車輛修配保管屬第四類。",
+      "殯儀館屬第三類，符合題問的用途分類。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第59條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=59"
+      }
+    ]
   },
   {
     "id": "98-law-21",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關非防火構造建築物之防火區劃之敘述,下列何者正確?",
     "options": [
       "主要構造為不燃材料者免區劃",
@@ -1142,7 +1223,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1152,13 +1233,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非防火構造的區劃",
+    "explanationSummary": "非防火構造不等於免防火區劃；其法定防火開口設備須檢核防火時效及阻熱性。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "第80條處理主要構造為不燃材料的非防火構造建築，第81條處理主要構造木造等可燃材料；兩者面積門檻不同。辨認題目所指的區劃牆防火開口，不可將設備的阻熱與防火兩項檢核合併省去。",
+    "optionExplanations": [
+      "不燃材料建造者仍有第80條的區劃。",
+      "1,000平方公尺是第80條不燃材料型態的值，非第81條木造等可燃型態。",
+      "並非各區劃僅半小時；第80、81條列有一小時。",
+      "第80條的防火設備具防火時效，且另有阻熱性規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第80條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=80"
+      },
+      {
+        "title": "同編第81條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=81"
+      }
+    ]
   },
   {
     "id": "98-law-22",
@@ -1241,7 +1353,7 @@
     "id": "98-law-23",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列何者未具有1 小時以上防火時效之牆壁構造?",
     "options": [
       "無筋混凝土造厚度8 公分",
@@ -1261,7 +1373,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1271,13 +1383,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一小時耐火牆例示構造",
+    "explanationSummary": "第73條表列鋼筋混凝土牆厚至少7公分；5公分不能單憑該組材料厚度認定。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "四組構造逐一套用相應款目：混凝土或磚、石類牆看整體厚度，鋼骨覆材則看單面厚度與材料。若另有經主管機關認可的同等性能，須另有憑據，不是本題的列舉條件。",
+    "optionExplanations": [
+      "無筋混凝土8公分已達7公分。",
+      "鋼筋混凝土5公分未達7公分。",
+      "鋼骨雙面各覆空心磚5公分已達單面4公分。",
+      "水泥空心磚8公分已達7公分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第73條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=73"
+      }
+    ]
   },
   {
     "id": "98-law-24",
@@ -2086,7 +2225,7 @@
     "id": "98-law-37",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關容積管制之敘述,下列何者錯誤?",
     "options": [
       "容積率係指基地內建築物總樓地板面積與基地面積之比。基地面積計算包括法定騎樓面積",
@@ -2106,7 +2245,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2116,13 +2255,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "容積管制與基地內通路",
+    "explanationSummary": "第163條允許題述基地內通路計入法定空地，選項把「得」寫成「不得」。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "區分基地面積、容積總樓地板面積與法定空地；本題所說的各幢間或建築物至建築線的基地通路，條文容許計入法定空地，但通路仍要滿足寬度等規定。免計容積空間則不可省略各自條件及上限。",
+    "optionExplanations": [
+      "條文以容積樓地板面積相對基地面積表達容積率，基地面積含法定騎樓地。",
+      "藉由容積管制控制開發強度與人口密度是都市計畫目的之一。",
+      "基地內通路依法得計入，並非不得。",
+      "所舉空間屬有條件免計的類別，不是無條件全部免計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第163條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=163"
+      }
+    ]
   },
   {
     "id": "98-law-38",
@@ -4231,7 +4397,7 @@
     "id": "98-law-73",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法之相關規定,機關得於招標文件中規定投標廠商繳納押標金不予發還之情形,下列何者錯誤?",
     "options": [
       "廠商之標價偏低,未於機關通知期限內提出合理之說明者",
@@ -4251,7 +4417,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4261,13 +4427,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "押標金不發還與低價",
+    "explanationSummary": "低標未依通知提出合理說明，不等於第31條所定的押標金沒收事由。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "按題年規定區分低價處理與押標金。低價可走說明、擔保或不決標程序，不會僅因未說明而直接沒收。押標金轉為保證金屬不另行發還、改列履約擔保，與違規不發還的效果不能混同。",
+    "optionExplanations": [
+      "價格偏低未說明，不因該事由當然沒收押標金。",
+      "依法或招標條件以押標金轉保證金，是轉作擔保，不再原款返還。",
+      "開標後應得標者不接受決標或拒簽約，是不發還的典型事由。",
+      "冒用他人名義或證件投標，亦屬不發還事由。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第31條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=31"
+      }
+    ]
   },
   {
     "id": "98-law-74",

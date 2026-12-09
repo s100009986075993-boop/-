@@ -77,6 +77,8 @@ FIXES.update({'109-construction-63': {'question': '長 3 m、寬 27 cm、厚 3 c
 
 # .109: options and circled references visually matched to the unchanged examination originals.
 FIXES.update(json.loads((ROOT/'data/transcription-repairs-20261207-109.json').read_text()))
+# .124: exact option text checked against official MOEX construction PDF page 7 and law PDF page 2.
+FIXES.update(json.loads((ROOT/'data/transcription-repairs-20261207-124.json').read_text()))
 
 curated=json.loads((ROOT/'data/curated-explanations.json').read_text());summary={}
 for slug,var in [('structure','officialBank'),('environment','environmentBank'),('law','lawBank'),('construction','constructionBank')]:

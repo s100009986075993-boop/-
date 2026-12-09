@@ -262,7 +262,7 @@
     "id": "109-construction-05",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "下圖有關RC 柱(高度3 公尺)的軸壓力破壞過程,下列敘述何者錯誤?",
     "options": [
       "軸壓力到達P1 時,會開始產生45 度斜向裂縫",
@@ -282,7 +282,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -293,7 +293,7 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/109-05.webp",
@@ -305,7 +305,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "讀柱軸壓曲線與破壞階段",
+    "explanationSummary": "題圖 P₁ 是上升段，不能指為必然出現 45° 剪裂。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "先讀座標，縱軸為壓力、橫軸為縮短，P₂ 是峰值，P₃ 已進入峰後軟化。軸壓早期以軸向受壓及局部沿柱向裂縫為主，不能在 P₁ 一概判成 45° 剪裂；接近峰值與峰後可出現嚴重裂縫、側向膨脹、剝落及鋼筋挫屈。",
+    "optionExplanations": [
+      "正確選項：P₁ 位於上升段，不能推出 45° 斜裂是起始破壞。",
+      "P₂ 在峰值，材料損傷與側脹比早期明顯。",
+      "圖上 P₂ 橫座標較大，代表軸向縮短增加。",
+      "P₃ 位於峰後，保護層破壞後主筋可能挫屈。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與解說",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "109-construction-06",
@@ -3022,7 +3049,7 @@
     "id": "109-construction-48",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋面收邊",
     "question": "下列屋頂扶手欄杆施工細部,何者較能防止金屬欄杆銹蝕後導致外牆髒污?",
     "options": [
       "圖示 A",
@@ -3042,7 +3069,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3053,7 +3080,7 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/109-48.webp",
@@ -3065,7 +3092,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "將金屬鏽水導往女兒牆內側",
+    "explanationSummary": "圖 C 欄杆設於內側，壓頂也朝屋面找坡。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "屋頂欄杆若在牆頂或牆外鏽蝕，雨水可挾帶鏽水直流外牆並留下痕跡。C 把金屬欄杆的支承布置於內側，壓頂外高內低，屋頂排水可在內側處理；不是靠讓外牆塗料吸收鏽水。",
+    "optionExplanations": [
+      "A 欄杆靠外側，污染水容易接觸外牆。",
+      "B 柱腳位於牆頂，仍可能往外側流。",
+      "正確：內側支承和朝內坡度共同把水留在屋面側。",
+      "D 有蓋件，但欄杆仍在頂部，未像 C 改變主要水路。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築全生命週期防水工項參考事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "109-construction-49",

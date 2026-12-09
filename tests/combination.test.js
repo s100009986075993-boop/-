@@ -88,3 +88,30 @@ test('105年施工第71與72題選項圈號符合原卷且保留A單一官方答
   }
  }
 });
+
+test('兩道鋼構原卷選項不混入圖示標籤或缺字，且官方給分不變',()=>{
+ const client=vm.runInNewContext(fs.readFileSync('data/construction-bank.js','utf8')+';constructionBank');
+ const merged=require('../data/construction-bank.json');
+ const cases=[
+  ['98-construction-58',['提供光滑的接觸面以利接合','確保鋼版接觸面的摩擦係數','避免產生間隙導致銹蝕','避免影響螺栓的剪力強度'],1],
+  ['107-construction-52',['預力螺栓','預力鋼鍵','剪力釘','火藥植筋'],2],
+ ];
+ for (const [id,options,answer] of cases) {
+  const annual=require(`../data/${id.split('-')[0]}-construction.json`);
+  for (const bank of [annual,merged,client]) {
+   const row=bank.find(q=>q.id===id);assert.deepEqual(Array.from(row.options),options,id);
+   assert.equal(row.answer,answer,id);assert.deepEqual(Array.from(row.acceptedAnswers),[answer],id);
+   assert.equal(row.textStatus,'native',id);assert.ok(row.diagrams.length,id);
+  }
+ }
+});
+
+test('102年法規第9題堆疊分數轉為可讀選項，不改官方答案',()=>{
+ const id='102-law-09';
+ const client=vm.runInNewContext(fs.readFileSync('data/law-bank.js','utf8')+';lawBank');
+ for (const bank of [require('../data/102-law.json'),require('../data/law-bank.json'),client]) {
+  const q=bank.find(x=>x.id===id);
+  assert.deepEqual(Array.from(q.options),['1/6','1/8','1/10','1/12']);
+  assert.equal(q.answer,2);assert.deepEqual(Array.from(q.acceptedAnswers),[2]);
+ }
+});

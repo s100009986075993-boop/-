@@ -3203,7 +3203,7 @@
     "id": "107-construction-50",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆防水",
     "question": "下列何種外牆窗台之作法較為妥善?",
     "options": [
       "圖示 A",
@@ -3223,7 +3223,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3234,7 +3234,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-50.webp",
@@ -3246,7 +3246,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辨認外窗臺有效外坡",
+    "explanationSummary": "原圖 D 把窗框外的雨水順暢引向室外。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "比較窗框下方和窗臺外端的關係，D 由外側接點直接向外下斜，中間不形成局部起脊或積水。窗臺排水、接縫防水和外端滴水應成為連續細部；不能光看石材表面有局部斜線就判定水路完整。",
+    "optionExplanations": [
+      "A 窗臺外段較水平，無清楚的出水走向。",
+      "B 外側有較高的折點，可能在窗框前留水。",
+      "C 外段先上拱再落，不能自窗框一路向外排。",
+      "正確：D 的下斜方向與室外排水方向一致。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 6,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築全生命週期防水工項參考事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "107-construction-51",
@@ -3328,13 +3355,13 @@
     "id": "107-construction-52",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨構造",
     "question": "鋼構造樓板剖面詳圖中,A 構件名稱為何?",
     "options": [
-      "預力螺栓 A構件名稱__?",
-      "預力鋼鍵配筋(點焊鋼絲網)",
+      "預力螺栓",
+      "預力鋼鍵",
       "剪力釘",
-      "火藥植筋鋼承板鋼樑封口鋼構造樓板剖面詳圖"
+      "火藥植筋"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -3348,7 +3375,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3359,7 +3386,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-52.webp",
@@ -3371,7 +3398,35 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "合成梁剪力釘識圖",
+    "explanationSummary": "圖 A 是鋼梁與混凝土樓版間的剪力釘。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "圖中的鋼承板跨過梁上翼，A 指向埋入混凝土的有頭直立短件。合成梁利用這類剪力連接件將鋼梁和混凝土界面的縱向剪力傳給對方、抑制相對滑移，與用張力鎖合鋼板的螺栓不同。",
+    "optionExplanations": [
+      "圖 A 不是靠螺帽建立鋼板接合面的預拉力。",
+      "鋼鍵須沿預力方向張拉，與這個直立連接件不同。",
+      "正確：剪力釘連接鋼梁與混凝土樓版，使兩者共同受力。",
+      "圖中不是以火藥將鋼筋植入既有底材的施工方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部鋼結構極限設計法規範及解說，合成構材剪力連接",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/279356/e0f7f0b6-db90-4767-8753-0c663043eed8.pdf#page=249"
+      }
+    ]
   },
   {
     "id": "107-construction-53",

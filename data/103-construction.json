@@ -1391,7 +1391,7 @@
     "id": "103-construction-23",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "RC 柱主筋續接時,下列何者為適當接合點範圍?",
     "options": [
       "①②",
@@ -1411,7 +1411,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1422,7 +1422,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-23.webp",
@@ -1435,7 +1435,34 @@
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "柱主筋續接的中央區",
+    "explanationSummary": "柱淨高中間一半對應②、③。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "沿圖柱淨高 H 的四分點判讀，②、③合起來介於 H/4 與 3H/4。靠兩端的①及④較接近梁柱結點與可能的非彈性變形集中區，不能只因施工方便便選為題示適當續接位置。實際續接種類和限制應另依設計條件核對。",
+    "optionExplanations": [
+      "含有靠近上柱端的①。",
+      "含有靠近下柱端的④。",
+      "正確：②③組成柱淨高中央二分之一。",
+      "①④正是柱兩端的區段。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "103-construction-24",
@@ -2195,7 +2222,7 @@
     "id": "103-construction-36",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "機電細部",
     "question": "有關伸縮縫下方之設備管線,下列作法何者錯誤?",
     "options": [
       "圖示 A",
@@ -2215,7 +2242,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2226,7 +2253,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-36.webp",
@@ -2238,7 +2265,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "從圖辨認跨縫的可變形段",
+    "explanationSummary": "圖 C 的配管剛性跨越伸縮縫。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "有伸縮或耐震縫時，兩側結構不能假定一起移動。對照原圖，A、B、D 的接線或過渡部有柔性、可撓或預留長度的做法；C 的幹管直接由兩側吊掛並跨縫、看不到位移接頭，易把接縫相對移動傳給管路。",
+    "optionExplanations": [
+      "A 有可撓金屬管段以處理相對位移。",
+      "B 圖示可撓式法蘭金屬接頭，仍須核對行程與方向。",
+      "正確選項：跨縫的幹管沒有圖示可變形措施。",
+      "D 採有預留變形空間的電纜轉接，不是剛性直跨。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 6,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FEMA P-749：跨耐震縫設備管線位移相容",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-749-earthquake-resistant-design-concepts_112022.pdf#page=140"
+      }
+    ]
   },
   {
     "id": "103-construction-37",
@@ -2714,7 +2768,7 @@
     "id": "103-construction-45",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "樓梯細部",
     "question": "下列樓梯平面,以安全與扶手平順的考量,何者較佳?",
     "options": [
       "①④",
@@ -2734,7 +2788,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2745,7 +2799,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-45.webp",
@@ -2758,7 +2812,34 @@
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "平臺與扶手轉折",
+    "explanationSummary": "依題圖選②③，避免把轉折踏級當成平臺。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "轉向部位若有正常平臺，使用者可先站穩再改變方向，扶手也容易接成連續線。對照四圖，②、③較有清楚的轉向區；①、④的轉彎位置或踏級安排使扶手高程與步行轉折較不平順，尤以④的扇形踏階最明顯。",
+    "optionExplanations": [
+      "①或④均不是本題較佳的轉折組合。",
+      "正確：②③的轉向與扶手延續較符合題意。",
+      "④扇形階內側踏面較窄，不宜當作平穩平臺。",
+      "③可選，但①不是題示較佳的轉向作法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，第 305 節",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1070820550.pdf#page=41"
+      }
+    ]
   },
   {
     "id": "103-construction-46",

@@ -5003,7 +5003,7 @@
     "id": "99-construction-77",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "石材工程",
     "question": "室外階梯以石材鋪面,下列何者為最適構法?",
     "options": [
       "圖示 A",
@@ -5023,7 +5023,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5034,7 +5034,7 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/99-77.webp",
@@ -5046,7 +5046,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室外石階踏面與立板搭接",
+    "explanationSummary": "圖 C 先以踏面遮住立板上端、下端收於下一踏面旁。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "石材鋪在室外階梯時，要順著雨水向下層移動的方向安排板件搭接。C 的上水平踏面蓋住立面板頂端，立板下端收在下一踏面端外側，且背面有題設砂漿承托。若把水易進入的縫置於上緣或讓下層水平石板伸到立板下，水路較不利。",
+    "optionExplanations": [
+      "A 的立板上端露在踏面端頭外側，接縫較直接受水。",
+      "B 的下端較合理，但上端仍未由上踏面包覆。",
+      "正確：C 的上端受踏面遮護，下端與下一踏面旁接。",
+      "D 雖由上踏面遮護，立板下端卻疊在下踏面上，接縫不如 C。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 8,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築全生命週期防水工項參考事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "99-construction-78",

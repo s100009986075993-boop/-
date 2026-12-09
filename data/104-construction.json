@@ -845,7 +845,7 @@
     "id": "104-construction-16",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構耐震",
     "question": "強震來襲時,下列高層公寓建築平面圖中,何處樓版位置最容易受地震力破壞?",
     "options": [
       "圖中標示A 處樓版",
@@ -865,7 +865,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -876,7 +876,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-16.webp",
@@ -888,7 +888,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓板橫隔板在開口間的窄頸",
+    "explanationSummary": "B 位於核心開口之間的樓板窄區。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "地震下樓板要在平面內匯集、傳遞慣性力。原圖 B 被數個豎向空間和牆體切割，相鄰大樓板之間僅剩狹窄連續段，有較大應力集中或力流改變的可能。比較的是平面內的力傳遞路徑，不只是哪一跨樓板面積最大。",
+    "optionExplanations": [
+      "A 區樓板較規整，不在多開口之間的主要窄頸。",
+      "正確：B 的平面連續寬度被核心開口壓縮。",
+      "C 區附近雖有空間變化，但不像 B 被開口從多側夾住。",
+      "D 面積較整，並不是圖示最明顯的受力傳遞窄頸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築研究所：建築平面與抗側力配置",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=true&key=116&n=861&s=3120"
+      }
+    ]
   },
   {
     "id": "104-construction-17",
@@ -2563,7 +2590,7 @@
     "id": "104-construction-44",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "在靠近構造基礎旁埋設地下管線如圖示,何者埋設位置為正確?",
     "options": [
       "B",
@@ -2583,7 +2610,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2594,7 +2621,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-44.webp",
@@ -2606,7 +2633,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "管溝避開基礎支承影響區",
+    "explanationSummary": "題圖選管位 A，即作答選項 C。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "埋管不只看管中心離基礎有多遠，還須讓開挖整個管溝不削弱基礎下的承載土體。圖以基礎邊起向下斜線畫出影響範圍，比較同深度管位，A 在最外一側而較有利。斜線是題圖的判讀方式，不能當成所有土質的通用開挖許可。",
+    "optionExplanations": [
+      "圖中 B 已靠近基礎邊起的外側影響線。",
+      "圖中 D 在基礎下方，不是避開受力區。",
+      "正確：圖中 A 在同深度下離基礎支承面最遠。",
+      "圖中 C 在基礎邊下方附近，建管溝較易擾動土體。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ICC：沿基腳敷管的支承面與 45 度影響區示意",
+        "url": "https://www.iccsafe.org/wp-content/uploads/pmgcac/05APR2023-PMGCAC-Working-Document-for-2023-2026-Cycle.pdf#page=14"
+      }
+    ]
   },
   {
     "id": "104-construction-45",
@@ -3028,7 +3082,7 @@
     "id": "104-construction-52",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "RC 構造的柱筋採用續接器時,下列何者正確?",
     "options": [
       "圖示 A",
@@ -3048,7 +3102,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3059,7 +3113,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-52.webp",
@@ -3071,7 +3125,34 @@
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱續接器的位置及錯開",
+    "explanationSummary": "選圖 A：兩個續接點都在柱中段，且不同高。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "原圖柱淨高 H 被分成兩端各 H/4 與中央 H/2。避免把續接集中到梁柱交接處或同截面；比較四圖中黑色續接位置，兩個均在中段且高程錯開者為 A。實際能否置在某區須看續接器等級及當期規範。",
+    "optionExplanations": [
+      "正確：A 兩個續接點均在中央且不同高。",
+      "B 至少一點落入上部柱端區。",
+      "C 有續接靠近下部接點及柱端。",
+      "D 雖有中段一點，另一點仍在下部柱端。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 9,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "104-construction-53",

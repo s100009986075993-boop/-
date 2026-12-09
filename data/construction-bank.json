@@ -6431,7 +6431,7 @@
     "id": "98-construction-21",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆防水",
     "question": "如圖所示之雙層外牆構造剖面圖,請問遮斷雨水處理最適宜作在那一層?",
     "options": [
       "A 層",
@@ -6451,7 +6451,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -6462,7 +6462,7 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/98-21.webp",
@@ -6474,7 +6474,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙層外牆雨屏位置",
+    "explanationSummary": "圖中的 A 是最靠室外的第一道遮雨層。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "題圖從室外依序為 A 外皮、B 空腔、C 保溫棉及 D 內側。先讓外皮擋掉大部分風雨，少量穿過的水再由通風排水腔及後方的控制層處理。若把遮斷雨水的位置移到靠室內，空腔和保溫材料已可能先受潮。",
+    "optionExplanations": [
+      "正確：A 是直接面向室外的雨屏層。",
+      "空腔主要收排進水或降低壓差，不是第一道遮雨外皮。",
+      "保溫棉主要控制熱流，不是外側遮雨層。",
+      "內側層位於控制水路的後端，不宜成為第一道防雨線。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "加拿大國家研究院：壓力平衡雨屏與雨水滲透",
+        "url": "https://nrc-publications.canada.ca/eng/view/ft/?id=1293b01f-f0f6-4cc5-935c-7e1c4ce0e8a3#page=2"
+      }
+    ]
   },
   {
     "id": "98-construction-22",
@@ -8757,12 +8784,12 @@
     "id": "98-construction-58",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構接合",
     "question": "抗滑接合型高拉力螺栓鎖緊之鋼版接觸面,不可存有任何雜物與油污、油漆等,其主要目的為何?",
     "options": [
       "提供光滑的接觸面以利接合",
       "確保鋼版接觸面的摩擦係數",
-      "避免產生間隙導致〔原字見附圖〕蝕",
+      "避免產生間隙導致銹蝕",
       "避免影響螺栓的剪力強度"
     ],
     "answer": 1,
@@ -8777,7 +8804,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -8786,12 +8813,9 @@
     "originalAnswer": "B",
     "questionNo": 58,
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 58 題",
-    "textStatus": "needs-review",
-    "extractionIssues": [
-      "公式或特殊字元需對照附圖",
-      "數學排版需對照附圖"
-    ],
-    "explanationStatus": "pending",
+    "textStatus": "native",
+    "extractionIssues": [],
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/98-58.webp",
@@ -8803,7 +8827,35 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "滑阻接合面與摩擦",
+    "explanationSummary": "清潔接觸面是為控制滑阻，不是使面更光滑。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "抗滑接合仰賴螺栓預拉力把板件夾緊，再由接觸面摩擦抵抗相對滑移。油污、未經認可的油漆或異物會使表面滑阻不可預測，故須按設計與認可表面條件除污。某些經試驗核准的塗層是不同情況，不能一概禁止所有塗層。",
+    "optionExplanations": [
+      "要求的是認可的摩擦性能，不是愈光滑愈好。",
+      "正確：控制接合面的摩擦係數及實際抗滑能力。",
+      "鏽蝕也需管理，但不是此題要求清理的主要受力目的。",
+      "面間抗滑和螺栓桿身的剪力強度是不同檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：第 05122 章鋼構造，3.2 接觸面與高強度螺栓",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/05122.pdf#page=24"
+      }
+    ]
   },
   {
     "id": "98-construction-59",
@@ -15251,7 +15303,7 @@
     "id": "99-construction-77",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "石材工程",
     "question": "室外階梯以石材鋪面,下列何者為最適構法?",
     "options": [
       "圖示 A",
@@ -15271,7 +15323,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -15282,7 +15334,7 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/99-77.webp",
@@ -15294,7 +15346,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室外石階踏面與立板搭接",
+    "explanationSummary": "圖 C 先以踏面遮住立板上端、下端收於下一踏面旁。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "石材鋪在室外階梯時，要順著雨水向下層移動的方向安排板件搭接。C 的上水平踏面蓋住立面板頂端，立板下端收在下一踏面端外側，且背面有題設砂漿承托。若把水易進入的縫置於上緣或讓下層水平石板伸到立板下，水路較不利。",
+    "optionExplanations": [
+      "A 的立板上端露在踏面端頭外側，接縫較直接受水。",
+      "B 的下端較合理，但上端仍未由上踏面包覆。",
+      "正確：C 的上端受踏面遮護，下端與下一踏面旁接。",
+      "D 雖由上踏面遮護，立板下端卻疊在下踏面上，接縫不如 C。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 8,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築全生命週期防水工項參考事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "99-construction-78",
@@ -16699,7 +16778,7 @@
     "id": "100-construction-19",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆防水",
     "question": "下列何者為外牆窗台較正確的作法?",
     "options": [
       "圖示 A",
@@ -16719,7 +16798,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -16730,7 +16809,7 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/100-19.webp",
@@ -16742,7 +16821,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外窗臺向外排水",
+    "explanationSummary": "圖 D 由窗框下方向室外側連續找坡。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "原圖左室內、右室外。窗臺受雨後宜沿明確外坡排離窗框，並在外端按細部避免水沿底面回流。D 由窗框外側接點往右迅速下坡，中間沒有 B、C 所見外側局部高起的阻水折線。",
+    "optionExplanations": [
+      "A 面層接近水平，出水方向不易形成。",
+      "B 外段局部隆起，窗框前方水路不如 D 連續。",
+      "C 外側同樣有較高轉折，可能在框前累積水。",
+      "正確：D 的坡面把水從外框方向導到室外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築全生命週期防水工項參考事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "100-construction-20",
@@ -21511,7 +21617,7 @@
     "id": "101-construction-16",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構型式",
     "question": "照片中所示之屋頂構造屬於何種構造形式?",
     "options": [
       "框架構造",
@@ -21531,7 +21637,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -21542,7 +21648,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-16.webp",
@@ -21554,7 +21660,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "照片辨識拱構造",
+    "explanationSummary": "主承重線是照片中一列列跨越空間的拱。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "照片可見從兩側支承上升、跨過中央再回到另一側的主曲線，以及沿長向串接各拱的次構件。題目依這種反覆配置的拱判讀，不應僅因整體屋面呈曲形，就假定由一片連續薄殼本身承重。",
+    "optionExplanations": [
+      "普通梁柱框架不以照片所見的拱形受力線跨越中央。",
+      "正確：由多榀拱配合次構件支持屋面。",
+      "薄殼強調連續曲面傳力，照片識別重點為離散的主要拱線。",
+      "照片未以多層三角網格的空間桁架特徵為主。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ACI 334.1：薄殼型式及定義",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/334.1-22_preview.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "101-construction-17",
@@ -26569,7 +26702,7 @@
     "id": "102-construction-15",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎構造",
     "question": "懸臂式擋土牆抗拉鋼筋的配置位置下列何者正確?",
     "options": [
       "①",
@@ -26589,7 +26722,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -26600,7 +26733,7 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/102-15.webp",
@@ -26613,7 +26746,34 @@
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "懸臂擋土牆主筋受拉面",
+    "explanationSummary": "牆身靠填土側；前趾下層、後踵上層。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "圖中填土在右側，側向土壓推牆向左，牆身底部的主要抗拉鋼筋靠牆背填土側。前趾在題圖承受地基淨向上反力，根部下側受拉；後踵承受上覆土等淨向下作用，根部上側受拉。依位置選①，實案仍應按荷載組合驗算。",
+    "optionExplanations": [
+      "正確：牆背及底版兩側鋼筋各在題示主要受拉面。",
+      "牆身方向雖近似，底版頂筋偏向前趾而非延入後踵，非①的組合。",
+      "牆身鋼筋畫在前側，與土壓使牆根背側受拉不同。",
+      "牆身畫在非填土側，底版鋼筋組合也不是①。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物基礎構造設計規範",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029115/ch02/type2/gov10/num4/images/BB.pdf"
+      }
+    ]
   },
   {
     "id": "102-construction-16",
@@ -32033,7 +32193,7 @@
     "id": "103-construction-23",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "RC 柱主筋續接時,下列何者為適當接合點範圍?",
     "options": [
       "①②",
@@ -32053,7 +32213,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -32064,7 +32224,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-23.webp",
@@ -32077,7 +32237,34 @@
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "柱主筋續接的中央區",
+    "explanationSummary": "柱淨高中間一半對應②、③。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "沿圖柱淨高 H 的四分點判讀，②、③合起來介於 H/4 與 3H/4。靠兩端的①及④較接近梁柱結點與可能的非彈性變形集中區，不能只因施工方便便選為題示適當續接位置。實際續接種類和限制應另依設計條件核對。",
+    "optionExplanations": [
+      "含有靠近上柱端的①。",
+      "含有靠近下柱端的④。",
+      "正確：②③組成柱淨高中央二分之一。",
+      "①④正是柱兩端的區段。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "103-construction-24",
@@ -32837,7 +33024,7 @@
     "id": "103-construction-36",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "機電細部",
     "question": "有關伸縮縫下方之設備管線,下列作法何者錯誤?",
     "options": [
       "圖示 A",
@@ -32857,7 +33044,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -32868,7 +33055,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-36.webp",
@@ -32880,7 +33067,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "從圖辨認跨縫的可變形段",
+    "explanationSummary": "圖 C 的配管剛性跨越伸縮縫。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "有伸縮或耐震縫時，兩側結構不能假定一起移動。對照原圖，A、B、D 的接線或過渡部有柔性、可撓或預留長度的做法；C 的幹管直接由兩側吊掛並跨縫、看不到位移接頭，易把接縫相對移動傳給管路。",
+    "optionExplanations": [
+      "A 有可撓金屬管段以處理相對位移。",
+      "B 圖示可撓式法蘭金屬接頭，仍須核對行程與方向。",
+      "正確選項：跨縫的幹管沒有圖示可變形措施。",
+      "D 採有預留變形空間的電纜轉接，不是剛性直跨。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 6,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FEMA P-749：跨耐震縫設備管線位移相容",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-749-earthquake-resistant-design-concepts_112022.pdf#page=140"
+      }
+    ]
   },
   {
     "id": "103-construction-37",
@@ -33356,7 +33570,7 @@
     "id": "103-construction-45",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "樓梯細部",
     "question": "下列樓梯平面,以安全與扶手平順的考量,何者較佳?",
     "options": [
       "①④",
@@ -33376,7 +33590,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -33387,7 +33601,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-45.webp",
@@ -33400,7 +33614,34 @@
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "平臺與扶手轉折",
+    "explanationSummary": "依題圖選②③，避免把轉折踏級當成平臺。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "轉向部位若有正常平臺，使用者可先站穩再改變方向，扶手也容易接成連續線。對照四圖，②、③較有清楚的轉向區；①、④的轉彎位置或踏級安排使扶手高程與步行轉折較不平順，尤以④的扇形踏階最明顯。",
+    "optionExplanations": [
+      "①或④均不是本題較佳的轉折組合。",
+      "正確：②③的轉向與扶手延續較符合題意。",
+      "④扇形階內側踏面較窄，不宜當作平穩平臺。",
+      "③可選，但①不是題示較佳的轉向作法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，第 305 節",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1070820550.pdf#page=41"
+      }
+    ]
   },
   {
     "id": "103-construction-46",
@@ -36493,7 +36734,7 @@
     "id": "104-construction-16",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構耐震",
     "question": "強震來襲時,下列高層公寓建築平面圖中,何處樓版位置最容易受地震力破壞?",
     "options": [
       "圖中標示A 處樓版",
@@ -36513,7 +36754,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -36524,7 +36765,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-16.webp",
@@ -36536,7 +36777,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓板橫隔板在開口間的窄頸",
+    "explanationSummary": "B 位於核心開口之間的樓板窄區。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "地震下樓板要在平面內匯集、傳遞慣性力。原圖 B 被數個豎向空間和牆體切割，相鄰大樓板之間僅剩狹窄連續段，有較大應力集中或力流改變的可能。比較的是平面內的力傳遞路徑，不只是哪一跨樓板面積最大。",
+    "optionExplanations": [
+      "A 區樓板較規整，不在多開口之間的主要窄頸。",
+      "正確：B 的平面連續寬度被核心開口壓縮。",
+      "C 區附近雖有空間變化，但不像 B 被開口從多側夾住。",
+      "D 面積較整，並不是圖示最明顯的受力傳遞窄頸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築研究所：建築平面與抗側力配置",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=true&key=116&n=861&s=3120"
+      }
+    ]
   },
   {
     "id": "104-construction-17",
@@ -38211,7 +38479,7 @@
     "id": "104-construction-44",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "在靠近構造基礎旁埋設地下管線如圖示,何者埋設位置為正確?",
     "options": [
       "B",
@@ -38231,7 +38499,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -38242,7 +38510,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-44.webp",
@@ -38254,7 +38522,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "管溝避開基礎支承影響區",
+    "explanationSummary": "題圖選管位 A，即作答選項 C。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "埋管不只看管中心離基礎有多遠，還須讓開挖整個管溝不削弱基礎下的承載土體。圖以基礎邊起向下斜線畫出影響範圍，比較同深度管位，A 在最外一側而較有利。斜線是題圖的判讀方式，不能當成所有土質的通用開挖許可。",
+    "optionExplanations": [
+      "圖中 B 已靠近基礎邊起的外側影響線。",
+      "圖中 D 在基礎下方，不是避開受力區。",
+      "正確：圖中 A 在同深度下離基礎支承面最遠。",
+      "圖中 C 在基礎邊下方附近，建管溝較易擾動土體。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ICC：沿基腳敷管的支承面與 45 度影響區示意",
+        "url": "https://www.iccsafe.org/wp-content/uploads/pmgcac/05APR2023-PMGCAC-Working-Document-for-2023-2026-Cycle.pdf#page=14"
+      }
+    ]
   },
   {
     "id": "104-construction-45",
@@ -38676,7 +38971,7 @@
     "id": "104-construction-52",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "RC 構造的柱筋採用續接器時,下列何者正確?",
     "options": [
       "圖示 A",
@@ -38696,7 +38991,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -38707,7 +39002,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-52.webp",
@@ -38719,7 +39014,34 @@
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱續接器的位置及錯開",
+    "explanationSummary": "選圖 A：兩個續接點都在柱中段，且不同高。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "原圖柱淨高 H 被分成兩端各 H/4 與中央 H/2。避免把續接集中到梁柱交接處或同截面；比較四圖中黑色續接位置，兩個均在中段且高程錯開者為 A。實際能否置在某區須看續接器等級及當期規範。",
+    "optionExplanations": [
+      "正確：A 兩個續接點均在中央且不同高。",
+      "B 至少一點落入上部柱端區。",
+      "C 有續接靠近下部接點及柱端。",
+      "D 雖有中段一點，另一點仍在下部柱端。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 9,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "104-construction-53",
@@ -42338,7 +42660,7 @@
     "id": "105-construction-29",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "為增加梁下空間,下列縮減結構梁深方式,何者較為正確?",
     "options": [
       "圖示 A",
@@ -42358,7 +42680,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -42369,7 +42691,7 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/105-29.webp",
@@ -42381,7 +42703,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁端保深與梁底斜向過渡",
+    "explanationSummary": "圖 D 在跨中抬高梁底，保留梁端並平順過渡。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "依題圖為連續柱梁構架，須保留主梁柱端的耐力與接合空間，又希望跨中下方有淨空。D 的跨中梁底抬高、梁端仍較深，並以斜段連接；相較突變台階，較有利於鋼筋及內力的連續。實案跨中彎矩、變形和斜段仍須驗算，不能憑圖減薄。",
+    "optionExplanations": [
+      "把跨中做深、梁端較淺，不達題圖要求的跨中淨空方向。",
+      "有斜段但跨中仍較深，過渡方向不符。",
+      "保留梁端但以直角突變中斷，不如 D 平順。",
+      "正確：梁端較深，梁底於中央抬高且斜向連接。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "105-construction-30",
@@ -43323,7 +43672,7 @@
     "id": "105-construction-46",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌磚施工",
     "question": "在合歡山寒冷地區建一棟二層樓遊客中心,外牆採清水磚造,下列圖示砌磚灰縫何者正確?",
     "options": [
       "圖示 A",
@@ -43343,7 +43692,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -43354,7 +43703,7 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/105-46.webp",
@@ -43366,7 +43715,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "寒冷地區外露灰縫排水",
+    "explanationSummary": "圖 C 的內凹工具縫將砂漿壓實。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "清水磚外牆的灰縫直接迎風雨。以圓形或對應工具將灰縫適時壓成內凹，可使磚與填縫砂漿接觸緊密，降低雨水滲入及凍融破壞風險。對照圖形，C 是內凹工具縫，不是把縫整段刮深成矩形凹槽。",
+    "optionExplanations": [
+      "A 為退縮槽形，露出下磚上緣，容易留水。",
+      "B 的外凸輪廓不是本題所採用的內凹壓實做法。",
+      "正確：C 為內凹、壓實的灰縫形式。",
+      "D 的斜面下緣後退，會留下雨水可停留的磚面邊緣。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Brick Industry Association：防止滲雨的砌磚施工與內凹灰縫",
+        "url": "https://www.gobrick.com/media/file/7b-water-penetration-resistance-construction-and-workmanship.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "105-construction-47",
@@ -47266,7 +47642,7 @@
     "id": "106-construction-26",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "機電與結構",
     "question": "跨距6米長的RC構造梁，梁深60公分，有兩支直徑12公分的管線須穿過此梁，下列何者較恰當（圖中單位為公分）？",
     "options": [
       "圖示 A",
@@ -47286,7 +47662,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -47297,7 +47673,7 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/106-26.webp",
@@ -47310,7 +47686,34 @@
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "從圖比較梁孔和柱邊距離",
+    "explanationSummary": "選 C：柱側 120 cm、孔同排居中且彼此有間距。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "梁深 60 cm，C 的第一孔離柱面約 120 cm（兩倍梁深），兩孔在梁腹中線同一水平帶，且淨距 36 cm，避免兩孔在同一橫斷面疊放。這是考圖的相對判斷，實際孔位置須由結構設計核准，不能依題圖在既有梁自行鑽孔。",
+    "optionExplanations": [
+      "A 單排居中但第一孔距柱僅 60 cm，過近梁端。",
+      "B 也靠梁端且上下疊孔，削弱同一截面。",
+      "正確：兼顧距柱面、水平位置與兩孔淨距。",
+      "D 雖遠離柱面但在同一橫斷面上下設兩孔。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "高雄市政府公開教材：RC 梁穿孔原則",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/411/relfile/74337/283655/30436d30-575b-44f1-9d2c-e67111dce8c7.pdf#page=72"
+      }
+    ]
   },
   {
     "id": "106-construction-27",
@@ -47758,7 +48161,7 @@
     "id": "106-construction-34",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "SRC 細部",
     "question": "如圖示,有關SRC 構造之柱構材斷面鋼筋主筋的配置方式,何者正確?",
     "options": [
       "圖示 A",
@@ -47778,7 +48181,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -47789,7 +48192,7 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/106-34.webp",
@@ -47801,7 +48204,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱主筋配置與鋼骨避讓",
+    "explanationSummary": "B 在截面外周角部配置主筋，保留灌置空間。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "題圖鋼骨翼板向四周伸出。主筋分群集於外周角區，可避開鋼骨翼板端部、保留鋼骨與鋼筋間的淨距，同時仍由外周箍筋圍束。不要單看個別主筋間距是否均勻，還要核對鋼骨干涉與混凝土能否流過。",
+    "optionExplanations": [
+      "A 於翼板端相對位置排列多支筋，留給骨材通過的空間較緊。",
+      "正確：角區布置降低與翼板正對的擁擠。",
+      "C 在鋼骨腹部周圍擁擠集中，安裝與灌置較不利。",
+      "D 在翼板中線方向束置，仍與伸出的翼板區競爭空間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：鋼骨鋼筋混凝土構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/977"
+      }
+    ]
   },
   {
     "id": "106-construction-35",
@@ -48488,7 +48918,7 @@
     "id": "106-construction-46",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構接合",
     "question": "鋼骨以螺栓接合時,其螺栓群之鎖緊順序何者正確?",
     "options": [
       "3-2-1",
@@ -48508,7 +48938,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -48519,7 +48949,7 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/106-46.webp",
@@ -48531,7 +48961,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "螺栓群由接合中心往外鎖",
+    "explanationSummary": "題圖由 1 往 2，再往 3 逐步擴展。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "C.L. 是題圖接合中心線，兩側最靠內一列標 1，向外依序 2、3。先讓較剛的內側區貼合，再向自由邊逐列完成，可避免先鎖邊緣而把間隙困在中心。實案仍須按核准程序先密貼、再完成所需預拉。",
+    "optionExplanations": [
+      "3→2→1 是先鎖自由邊，方向相反。",
+      "正確：由最靠中心的 1，依序擴到 2、3。",
+      "先 3 再回 1 不是系統性由內向外。",
+      "先 1 卻跳至外側 3，未依圖逐列擴展。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "RCSC 高強度螺栓接合規範：按接合較剛部位向外密貼",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a348-20w.pdf#page=76"
+      }
+    ]
   },
   {
     "id": "106-construction-47",
@@ -49137,7 +49594,7 @@
     "id": "106-construction-56",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "下列鋼筋混凝土柱筋搭接位置示意圖何者正確?",
     "options": [
       "柱主筋",
@@ -49157,7 +49614,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -49168,7 +49625,7 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/106-56.webp",
@@ -49180,7 +49637,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱搭接位置圖解",
+    "explanationSummary": "原圖 B 將兩支柱主筋接頭置在中段而非柱端。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "圖以柱高 L 的中央 L/2 與兩端各 L/4 為判讀框架。比較搭接線的位置，B 的接頭遠離上下梁柱交接，保留較完整的柱端鋼筋與圍束段。實構造搭接需按受力、接頭長度、圍束與錯開規定，不把圖示取代施工圖。",
+    "optionExplanations": [
+      "A 的接頭接近柱端區，不是圖示中央段組合。",
+      "正確：B 標示的兩支筋搭接均安排在柱中段。",
+      "C 有接點配置近端部，未符合題圖重點。",
+      "D 有搭接線進入其中一端的高應力段。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 6,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "106-construction-57",
@@ -53852,7 +54336,7 @@
     "id": "107-construction-50",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆防水",
     "question": "下列何種外牆窗台之作法較為妥善?",
     "options": [
       "圖示 A",
@@ -53872,7 +54356,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -53883,7 +54367,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-50.webp",
@@ -53895,7 +54379,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辨認外窗臺有效外坡",
+    "explanationSummary": "原圖 D 把窗框外的雨水順暢引向室外。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "比較窗框下方和窗臺外端的關係，D 由外側接點直接向外下斜，中間不形成局部起脊或積水。窗臺排水、接縫防水和外端滴水應成為連續細部；不能光看石材表面有局部斜線就判定水路完整。",
+    "optionExplanations": [
+      "A 窗臺外段較水平，無清楚的出水走向。",
+      "B 外側有較高的折點，可能在窗框前留水。",
+      "C 外段先上拱再落，不能自窗框一路向外排。",
+      "正確：D 的下斜方向與室外排水方向一致。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 6,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築全生命週期防水工項參考事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "107-construction-51",
@@ -53977,13 +54488,13 @@
     "id": "107-construction-52",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨構造",
     "question": "鋼構造樓板剖面詳圖中,A 構件名稱為何?",
     "options": [
-      "預力螺栓 A構件名稱__?",
-      "預力鋼鍵配筋(點焊鋼絲網)",
+      "預力螺栓",
+      "預力鋼鍵",
       "剪力釘",
-      "火藥植筋鋼承板鋼樑封口鋼構造樓板剖面詳圖"
+      "火藥植筋"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -53997,7 +54508,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -54008,7 +54519,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-52.webp",
@@ -54020,7 +54531,35 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "合成梁剪力釘識圖",
+    "explanationSummary": "圖 A 是鋼梁與混凝土樓版間的剪力釘。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "圖中的鋼承板跨過梁上翼，A 指向埋入混凝土的有頭直立短件。合成梁利用這類剪力連接件將鋼梁和混凝土界面的縱向剪力傳給對方、抑制相對滑移，與用張力鎖合鋼板的螺栓不同。",
+    "optionExplanations": [
+      "圖 A 不是靠螺帽建立鋼板接合面的預拉力。",
+      "鋼鍵須沿預力方向張拉，與這個直立連接件不同。",
+      "正確：剪力釘連接鋼梁與混凝土樓版，使兩者共同受力。",
+      "圖中不是以火藥將鋼筋植入既有底材的施工方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部鋼結構極限設計法規範及解說，合成構材剪力連接",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/279356/e0f7f0b6-db90-4767-8753-0c663043eed8.pdf#page=249"
+      }
+    ]
   },
   {
     "id": "107-construction-53",
@@ -57228,7 +57767,7 @@
     "id": "108-construction-22",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構銲接",
     "question": "依據下圖銲接實況,下列何者為正確的表示方法?",
     "options": [
       "圖示 A",
@@ -57248,7 +57787,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -57259,7 +57798,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-22.webp",
@@ -57271,7 +57810,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙面並列間斷角銲標註",
+    "explanationSummary": "兩側各有相對段落，每段 50、節距 150。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "實況圖兩側角銲位置相對，不是交錯，且每段 50 的銲道按中心節距 150 反覆。角銲符號是有直角腳的三角符號；雙側均有銲時參考線兩側均標，圖 A 同時符合並列的雙角銲符號方向及尺寸。",
+    "optionExplanations": [
+      "A 使用符合圖例方向的雙面角銲，並標 50–150。",
+      "B 把角銲符號方向反置，並非題圖對應的標法。",
+      "C 的對稱斜面不是本題的直角角銲三角符號。",
+      "D 的符號形狀和標示側別未同時對應雙面角銲。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國海軍工程教材：角銲及施工圖符號",
+        "url": "https://media.defense.gov/2014/Jun/20/2002655935/-1/-1/1/140620-N-ZZ182-6575.pdf#page=87"
+      }
+    ]
   },
   {
     "id": "108-construction-23",
@@ -59206,7 +59772,7 @@
     "id": "108-construction-53",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙",
     "question": "有關無障礙樓梯於平臺靠牆側設置單道扶手,下列圖示何者正確?",
     "options": [
       "圖示 A",
@@ -59226,7 +59792,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -59237,7 +59803,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-53.webp",
@@ -59249,7 +59815,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓梯扶手下端水平延伸",
+    "explanationSummary": "圖 C 隨坡至底端，再轉為水平延伸。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "樓梯靠牆側的扶手要在使用者踏至平臺時仍有可握持的段落。無障礙設施設計規範第 305 節要求兩端水平延伸至少 30 公分，端部並須按規定避免突出絆撞；原圖只有 C 在底端有相符的水平段。",
+    "optionExplanations": [
+      "A 扶手提前在坡段末前中止，沒有水平段。",
+      "B 保持斜率直到端點，不能替代水平延伸。",
+      "正確：底端轉成水平並持續一段。",
+      "垂直下收可為端頭形態之一，但沒有先做題問的水平延伸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，第 305 節",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1070820550.pdf#page=41"
+      }
+    ]
   },
   {
     "id": "108-construction-54",
@@ -61274,7 +61867,7 @@
     "id": "109-construction-05",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "下圖有關RC 柱(高度3 公尺)的軸壓力破壞過程,下列敘述何者錯誤?",
     "options": [
       "軸壓力到達P1 時,會開始產生45 度斜向裂縫",
@@ -61294,7 +61887,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -61305,7 +61898,7 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/109-05.webp",
@@ -61317,7 +61910,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "讀柱軸壓曲線與破壞階段",
+    "explanationSummary": "題圖 P₁ 是上升段，不能指為必然出現 45° 剪裂。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "先讀座標，縱軸為壓力、橫軸為縮短，P₂ 是峰值，P₃ 已進入峰後軟化。軸壓早期以軸向受壓及局部沿柱向裂縫為主，不能在 P₁ 一概判成 45° 剪裂；接近峰值與峰後可出現嚴重裂縫、側向膨脹、剝落及鋼筋挫屈。",
+    "optionExplanations": [
+      "正確選項：P₁ 位於上升段，不能推出 45° 斜裂是起始破壞。",
+      "P₂ 在峰值，材料損傷與側脹比早期明顯。",
+      "圖上 P₂ 橫座標較大，代表軸向縮短增加。",
+      "P₃ 位於峰後，保護層破壞後主筋可能挫屈。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與解說",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "109-construction-06",
@@ -64034,7 +64654,7 @@
     "id": "109-construction-48",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋面收邊",
     "question": "下列屋頂扶手欄杆施工細部,何者較能防止金屬欄杆銹蝕後導致外牆髒污?",
     "options": [
       "圖示 A",
@@ -64054,7 +64674,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -64065,7 +64685,7 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/109-48.webp",
@@ -64077,7 +64697,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "將金屬鏽水導往女兒牆內側",
+    "explanationSummary": "圖 C 欄杆設於內側，壓頂也朝屋面找坡。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "屋頂欄杆若在牆頂或牆外鏽蝕，雨水可挾帶鏽水直流外牆並留下痕跡。C 把金屬欄杆的支承布置於內側，壓頂外高內低，屋頂排水可在內側處理；不是靠讓外牆塗料吸收鏽水。",
+    "optionExplanations": [
+      "A 欄杆靠外側，污染水容易接觸外牆。",
+      "B 柱腳位於牆頂，仍可能往外側流。",
+      "正確：內側支承和朝內坡度共同把水留在屋面側。",
+      "D 有蓋件，但欄杆仍在頂部，未像 C 改變主要水路。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築全生命週期防水工項參考事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "109-construction-49",
@@ -78582,7 +79229,7 @@
     "id": "112-construction-26",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "傳統木構造",
     "question": "日式木造建築中,此種榫接形式通常須由側面擊入兩支水平木栓,其主要作用為何?",
     "options": [
       "防止榫接部位受垂直剪力作用而脫榫",
@@ -78602,7 +79249,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -78613,7 +79260,7 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/112-26.webp",
@@ -78625,7 +79272,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水平木栓的接頭鎖定",
+    "explanationSummary": "圖示木栓的主要目的是阻止上下相對移動後脫榫。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "兩段木材以加工出的接觸面搭合，側面打入的木栓橫貫榫接區，形成機械鎖定。題目針對這一構造問垂直剪力導致的脫榫，並非說木栓可單獨取代整個木構接頭的彎矩、軸力或側剪設計。",
+    "optionExplanations": [
+      "正確：有橫向栓鎖後，上下受剪較不容易錯移而脫榫。",
+      "整個榫接的彎矩容量不由小木栓單獨提供。",
+      "雖然木栓方向為水平，不表示其主要作用是抵抗水平剪力。",
+      "可能有其他方向的約束，但題圖問主要的垂直剪力防脫。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林產品實驗室《木材手冊》：木材接合件與荷重傳遞",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr190/chapter_08.pdf"
+      }
+    ]
   },
   {
     "id": "112-construction-27",

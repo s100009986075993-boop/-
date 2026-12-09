@@ -73557,5 +73557,1506 @@
       }
     ],
     "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "98-construction-58": {
+    "answerIndex": 1,
+    "chapter": "鋼構接合",
+    "chapterDetail": "滑阻接合面與摩擦",
+    "explanationSummary": "清潔接觸面是為控制滑阻，不是使面更光滑。",
+    "solution": "抗滑接合仰賴螺栓預拉力把板件夾緊，再由接觸面摩擦抵抗相對滑移。油污、未經認可的油漆或異物會使表面滑阻不可預測，故須按設計與認可表面條件除污。某些經試驗核准的塗層是不同情況，不能一概禁止所有塗層。",
+    "optionExplanations": [
+      "要求的是認可的摩擦性能，不是愈光滑愈好。",
+      "正確：控制接合面的摩擦係數及實際抗滑能力。",
+      "鏽蝕也需管理，但不是此題要求清理的主要受力目的。",
+      "面間抗滑和螺栓桿身的剪力強度是不同檢核。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "國土管理署：第 05122 章鋼構造，3.2 接觸面與高強度螺栓",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/05122.pdf#page=24"
+      }
+    ]
+  },
+  "107-construction-52": {
+    "answerIndex": 2,
+    "chapter": "鋼骨構造",
+    "chapterDetail": "合成梁剪力釘識圖",
+    "explanationSummary": "圖 A 是鋼梁與混凝土樓版間的剪力釘。",
+    "solution": "圖中的鋼承板跨過梁上翼，A 指向埋入混凝土的有頭直立短件。合成梁利用這類剪力連接件將鋼梁和混凝土界面的縱向剪力傳給對方、抑制相對滑移，與用張力鎖合鋼板的螺栓不同。",
+    "optionExplanations": [
+      "圖 A 不是靠螺帽建立鋼板接合面的預拉力。",
+      "鋼鍵須沿預力方向張拉，與這個直立連接件不同。",
+      "正確：剪力釘連接鋼梁與混凝土樓版，使兩者共同受力。",
+      "圖中不是以火藥將鋼筋植入既有底材的施工方式。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "內政部鋼結構極限設計法規範及解說，合成構材剪力連接",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/279356/e0f7f0b6-db90-4767-8753-0c663043eed8.pdf#page=249"
+      }
+    ]
+  },
+  "98-construction-21": {
+    "answerIndex": 0,
+    "chapter": "外牆防水",
+    "chapterDetail": "雙層外牆雨屏位置",
+    "explanationSummary": "圖中的 A 是最靠室外的第一道遮雨層。",
+    "solution": "題圖從室外依序為 A 外皮、B 空腔、C 保溫棉及 D 內側。先讓外皮擋掉大部分風雨，少量穿過的水再由通風排水腔及後方的控制層處理。若把遮斷雨水的位置移到靠室內，空腔和保溫材料已可能先受潮。",
+    "optionExplanations": [
+      "正確：A 是直接面向室外的雨屏層。",
+      "空腔主要收排進水或降低壓差，不是第一道遮雨外皮。",
+      "保溫棉主要控制熱流，不是外側遮雨層。",
+      "內側層位於控制水路的後端，不宜成為第一道防雨線。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "加拿大國家研究院：壓力平衡雨屏與雨水滲透",
+        "url": "https://nrc-publications.canada.ca/eng/view/ft/?id=1293b01f-f0f6-4cc5-935c-7e1c4ce0e8a3#page=2"
+      }
+    ]
+  },
+  "100-construction-19": {
+    "answerIndex": 3,
+    "chapter": "外牆防水",
+    "chapterDetail": "外窗臺向外排水",
+    "explanationSummary": "圖 D 由窗框下方向室外側連續找坡。",
+    "solution": "原圖左室內、右室外。窗臺受雨後宜沿明確外坡排離窗框，並在外端按細部避免水沿底面回流。D 由窗框外側接點往右迅速下坡，中間沒有 B、C 所見外側局部高起的阻水折線。",
+    "optionExplanations": [
+      "A 面層接近水平，出水方向不易形成。",
+      "B 外段局部隆起，窗框前方水路不如 D 連續。",
+      "C 外側同樣有較高轉折，可能在框前累積水。",
+      "正確：D 的坡面把水從外框方向導到室外。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "內政部：公有建築全生命週期防水工項參考事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
+  },
+  "101-construction-16": {
+    "answerIndex": 1,
+    "chapter": "結構型式",
+    "chapterDetail": "照片辨識拱構造",
+    "explanationSummary": "主承重線是照片中一列列跨越空間的拱。",
+    "solution": "照片可見從兩側支承上升、跨過中央再回到另一側的主曲線，以及沿長向串接各拱的次構件。題目依這種反覆配置的拱判讀，不應僅因整體屋面呈曲形，就假定由一片連續薄殼本身承重。",
+    "optionExplanations": [
+      "普通梁柱框架不以照片所見的拱形受力線跨越中央。",
+      "正確：由多榀拱配合次構件支持屋面。",
+      "薄殼強調連續曲面傳力，照片識別重點為離散的主要拱線。",
+      "照片未以多層三角網格的空間桁架特徵為主。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "ACI 334.1：薄殼型式及定義",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/334.1-22_preview.pdf#page=3"
+      }
+    ]
+  },
+  "102-construction-15": {
+    "answerIndex": 0,
+    "chapter": "基礎構造",
+    "chapterDetail": "懸臂擋土牆主筋受拉面",
+    "explanationSummary": "牆身靠填土側；前趾下層、後踵上層。",
+    "solution": "圖中填土在右側，側向土壓推牆向左，牆身底部的主要抗拉鋼筋靠牆背填土側。前趾在題圖承受地基淨向上反力，根部下側受拉；後踵承受上覆土等淨向下作用，根部上側受拉。依位置選①，實案仍應按荷載組合驗算。",
+    "optionExplanations": [
+      "正確：牆背及底版兩側鋼筋各在題示主要受拉面。",
+      "牆身方向雖近似，底版頂筋偏向前趾而非延入後踵，非①的組合。",
+      "牆身鋼筋畫在前側，與土壓使牆根背側受拉不同。",
+      "牆身畫在非填土側，底版鋼筋組合也不是①。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "國土管理署：建築物基礎構造設計規範",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029115/ch02/type2/gov10/num4/images/BB.pdf"
+      }
+    ]
+  },
+  "103-construction-23": {
+    "answerIndex": 2,
+    "chapter": "鋼筋混凝土",
+    "chapterDetail": "柱主筋續接的中央區",
+    "explanationSummary": "柱淨高中間一半對應②、③。",
+    "solution": "沿圖柱淨高 H 的四分點判讀，②、③合起來介於 H/4 與 3H/4。靠兩端的①及④較接近梁柱結點與可能的非彈性變形集中區，不能只因施工方便便選為題示適當續接位置。實際續接種類和限制應另依設計條件核對。",
+    "optionExplanations": [
+      "含有靠近上柱端的①。",
+      "含有靠近下柱端的④。",
+      "正確：②③組成柱淨高中央二分之一。",
+      "①④正是柱兩端的區段。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
+  },
+  "103-construction-36": {
+    "answerIndex": 2,
+    "chapter": "機電細部",
+    "chapterDetail": "從圖辨認跨縫的可變形段",
+    "explanationSummary": "圖 C 的配管剛性跨越伸縮縫。",
+    "solution": "有伸縮或耐震縫時，兩側結構不能假定一起移動。對照原圖，A、B、D 的接線或過渡部有柔性、可撓或預留長度的做法；C 的幹管直接由兩側吊掛並跨縫、看不到位移接頭，易把接縫相對移動傳給管路。",
+    "optionExplanations": [
+      "A 有可撓金屬管段以處理相對位移。",
+      "B 圖示可撓式法蘭金屬接頭，仍須核對行程與方向。",
+      "正確選項：跨縫的幹管沒有圖示可變形措施。",
+      "D 採有預留變形空間的電纜轉接，不是剛性直跨。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "FEMA P-749：跨耐震縫設備管線位移相容",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-749-earthquake-resistant-design-concepts_112022.pdf#page=140"
+      }
+    ]
+  },
+  "103-construction-45": {
+    "answerIndex": 1,
+    "chapter": "樓梯細部",
+    "chapterDetail": "平臺與扶手轉折",
+    "explanationSummary": "依題圖選②③，避免把轉折踏級當成平臺。",
+    "solution": "轉向部位若有正常平臺，使用者可先站穩再改變方向，扶手也容易接成連續線。對照四圖，②、③較有清楚的轉向區；①、④的轉彎位置或踏級安排使扶手高程與步行轉折較不平順，尤以④的扇形踏階最明顯。",
+    "optionExplanations": [
+      "①或④均不是本題較佳的轉折組合。",
+      "正確：②③的轉向與扶手延續較符合題意。",
+      "④扇形階內側踏面較窄，不宜當作平穩平臺。",
+      "③可選，但①不是題示較佳的轉向作法。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，第 305 節",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1070820550.pdf#page=41"
+      }
+    ]
+  },
+  "104-construction-16": {
+    "answerIndex": 1,
+    "chapter": "結構耐震",
+    "chapterDetail": "樓板橫隔板在開口間的窄頸",
+    "explanationSummary": "B 位於核心開口之間的樓板窄區。",
+    "solution": "地震下樓板要在平面內匯集、傳遞慣性力。原圖 B 被數個豎向空間和牆體切割，相鄰大樓板之間僅剩狹窄連續段，有較大應力集中或力流改變的可能。比較的是平面內的力傳遞路徑，不只是哪一跨樓板面積最大。",
+    "optionExplanations": [
+      "A 區樓板較規整，不在多開口之間的主要窄頸。",
+      "正確：B 的平面連續寬度被核心開口壓縮。",
+      "C 區附近雖有空間變化，但不像 B 被開口從多側夾住。",
+      "D 面積較整，並不是圖示最明顯的受力傳遞窄頸。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築研究所：建築平面與抗側力配置",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=true&key=116&n=861&s=3120"
+      }
+    ]
+  },
+  "106-construction-26": {
+    "answerIndex": 2,
+    "chapter": "機電與結構",
+    "chapterDetail": "從圖比較梁孔和柱邊距離",
+    "explanationSummary": "選 C：柱側 120 cm、孔同排居中且彼此有間距。",
+    "solution": "梁深 60 cm，C 的第一孔離柱面約 120 cm（兩倍梁深），兩孔在梁腹中線同一水平帶，且淨距 36 cm，避免兩孔在同一橫斷面疊放。這是考圖的相對判斷，實際孔位置須由結構設計核准，不能依題圖在既有梁自行鑽孔。",
+    "optionExplanations": [
+      "A 單排居中但第一孔距柱僅 60 cm，過近梁端。",
+      "B 也靠梁端且上下疊孔，削弱同一截面。",
+      "正確：兼顧距柱面、水平位置與兩孔淨距。",
+      "D 雖遠離柱面但在同一橫斷面上下設兩孔。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "高雄市政府公開教材：RC 梁穿孔原則",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/411/relfile/74337/283655/30436d30-575b-44f1-9d2c-e67111dce8c7.pdf#page=72"
+      }
+    ]
+  },
+  "106-construction-34": {
+    "answerIndex": 1,
+    "chapter": "SRC 細部",
+    "chapterDetail": "柱主筋配置與鋼骨避讓",
+    "explanationSummary": "B 在截面外周角部配置主筋，保留灌置空間。",
+    "solution": "題圖鋼骨翼板向四周伸出。主筋分群集於外周角區，可避開鋼骨翼板端部、保留鋼骨與鋼筋間的淨距，同時仍由外周箍筋圍束。不要單看個別主筋間距是否均勻，還要核對鋼骨干涉與混凝土能否流過。",
+    "optionExplanations": [
+      "A 於翼板端相對位置排列多支筋，留給骨材通過的空間較緊。",
+      "正確：角區布置降低與翼板正對的擁擠。",
+      "C 在鋼骨腹部周圍擁擠集中，安裝與灌置較不利。",
+      "D 在翼板中線方向束置，仍與伸出的翼板區競爭空間。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "國土管理署：鋼骨鋼筋混凝土構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/977"
+      }
+    ]
+  },
+  "108-construction-53": {
+    "answerIndex": 2,
+    "chapter": "無障礙",
+    "chapterDetail": "樓梯扶手下端水平延伸",
+    "explanationSummary": "圖 C 隨坡至底端，再轉為水平延伸。",
+    "solution": "樓梯靠牆側的扶手要在使用者踏至平臺時仍有可握持的段落。無障礙設施設計規範第 305 節要求兩端水平延伸至少 30 公分，端部並須按規定避免突出絆撞；原圖只有 C 在底端有相符的水平段。",
+    "optionExplanations": [
+      "A 扶手提前在坡段末前中止，沒有水平段。",
+      "B 保持斜率直到端點，不能替代水平延伸。",
+      "正確：底端轉成水平並持續一段。",
+      "垂直下收可為端頭形態之一，但沒有先做題問的水平延伸。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，第 305 節",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1070820550.pdf#page=41"
+      }
+    ]
+  },
+  "99-construction-77": {
+    "answerIndex": 2,
+    "chapter": "石材工程",
+    "chapterDetail": "室外石階踏面與立板搭接",
+    "explanationSummary": "圖 C 先以踏面遮住立板上端、下端收於下一踏面旁。",
+    "solution": "石材鋪在室外階梯時，要順著雨水向下層移動的方向安排板件搭接。C 的上水平踏面蓋住立面板頂端，立板下端收在下一踏面端外側，且背面有題設砂漿承托。若把水易進入的縫置於上緣或讓下層水平石板伸到立板下，水路較不利。",
+    "optionExplanations": [
+      "A 的立板上端露在踏面端頭外側，接縫較直接受水。",
+      "B 的下端較合理，但上端仍未由上踏面包覆。",
+      "正確：C 的上端受踏面遮護，下端與下一踏面旁接。",
+      "D 雖由上踏面遮護，立板下端卻疊在下踏面上，接縫不如 C。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "內政部：公有建築全生命週期防水工項參考事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
+  },
+  "104-construction-44": {
+    "answerIndex": 2,
+    "chapter": "基礎工程",
+    "chapterDetail": "管溝避開基礎支承影響區",
+    "explanationSummary": "題圖選管位 A，即作答選項 C。",
+    "solution": "埋管不只看管中心離基礎有多遠，還須讓開挖整個管溝不削弱基礎下的承載土體。圖以基礎邊起向下斜線畫出影響範圍，比較同深度管位，A 在最外一側而較有利。斜線是題圖的判讀方式，不能當成所有土質的通用開挖許可。",
+    "optionExplanations": [
+      "圖中 B 已靠近基礎邊起的外側影響線。",
+      "圖中 D 在基礎下方，不是避開受力區。",
+      "正確：圖中 A 在同深度下離基礎支承面最遠。",
+      "圖中 C 在基礎邊下方附近，建管溝較易擾動土體。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "ICC：沿基腳敷管的支承面與 45 度影響區示意",
+        "url": "https://www.iccsafe.org/wp-content/uploads/pmgcac/05APR2023-PMGCAC-Working-Document-for-2023-2026-Cycle.pdf#page=14"
+      }
+    ]
+  },
+  "104-construction-52": {
+    "answerIndex": 0,
+    "chapter": "鋼筋混凝土",
+    "chapterDetail": "柱續接器的位置及錯開",
+    "explanationSummary": "選圖 A：兩個續接點都在柱中段，且不同高。",
+    "solution": "原圖柱淨高 H 被分成兩端各 H/4 與中央 H/2。避免把續接集中到梁柱交接處或同截面；比較四圖中黑色續接位置，兩個均在中段且高程錯開者為 A。實際能否置在某區須看續接器等級及當期規範。",
+    "optionExplanations": [
+      "正確：A 兩個續接點均在中央且不同高。",
+      "B 至少一點落入上部柱端區。",
+      "C 有續接靠近下部接點及柱端。",
+      "D 雖有中段一點，另一點仍在下部柱端。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
+  },
+  "105-construction-29": {
+    "answerIndex": 3,
+    "chapter": "鋼筋混凝土",
+    "chapterDetail": "梁端保深與梁底斜向過渡",
+    "explanationSummary": "圖 D 在跨中抬高梁底，保留梁端並平順過渡。",
+    "solution": "依題圖為連續柱梁構架，須保留主梁柱端的耐力與接合空間，又希望跨中下方有淨空。D 的跨中梁底抬高、梁端仍較深，並以斜段連接；相較突變台階，較有利於鋼筋及內力的連續。實案跨中彎矩、變形和斜段仍須驗算，不能憑圖減薄。",
+    "optionExplanations": [
+      "把跨中做深、梁端較淺，不達題圖要求的跨中淨空方向。",
+      "有斜段但跨中仍較深，過渡方向不符。",
+      "保留梁端但以直角突變中斷，不如 D 平順。",
+      "正確：梁端較深，梁底於中央抬高且斜向連接。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
+  },
+  "106-construction-46": {
+    "answerIndex": 1,
+    "chapter": "鋼構接合",
+    "chapterDetail": "螺栓群由接合中心往外鎖",
+    "explanationSummary": "題圖由 1 往 2，再往 3 逐步擴展。",
+    "solution": "C.L. 是題圖接合中心線，兩側最靠內一列標 1，向外依序 2、3。先讓較剛的內側區貼合，再向自由邊逐列完成，可避免先鎖邊緣而把間隙困在中心。實案仍須按核准程序先密貼、再完成所需預拉。",
+    "optionExplanations": [
+      "3→2→1 是先鎖自由邊，方向相反。",
+      "正確：由最靠中心的 1，依序擴到 2、3。",
+      "先 3 再回 1 不是系統性由內向外。",
+      "先 1 卻跳至外側 3，未依圖逐列擴展。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "RCSC 高強度螺栓接合規範：按接合較剛部位向外密貼",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a348-20w.pdf#page=76"
+      }
+    ]
+  },
+  "106-construction-56": {
+    "answerIndex": 1,
+    "chapter": "鋼筋混凝土",
+    "chapterDetail": "柱搭接位置圖解",
+    "explanationSummary": "原圖 B 將兩支柱主筋接頭置在中段而非柱端。",
+    "solution": "圖以柱高 L 的中央 L/2 與兩端各 L/4 為判讀框架。比較搭接線的位置，B 的接頭遠離上下梁柱交接，保留較完整的柱端鋼筋與圍束段。實構造搭接需按受力、接頭長度、圍束與錯開規定，不把圖示取代施工圖。",
+    "optionExplanations": [
+      "A 的接頭接近柱端區，不是圖示中央段組合。",
+      "正確：B 標示的兩支筋搭接均安排在柱中段。",
+      "C 有接點配置近端部，未符合題圖重點。",
+      "D 有搭接線進入其中一端的高應力段。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
+  },
+  "107-construction-50": {
+    "answerIndex": 3,
+    "chapter": "外牆防水",
+    "chapterDetail": "辨認外窗臺有效外坡",
+    "explanationSummary": "原圖 D 把窗框外的雨水順暢引向室外。",
+    "solution": "比較窗框下方和窗臺外端的關係，D 由外側接點直接向外下斜，中間不形成局部起脊或積水。窗臺排水、接縫防水和外端滴水應成為連續細部；不能光看石材表面有局部斜線就判定水路完整。",
+    "optionExplanations": [
+      "A 窗臺外段較水平，無清楚的出水走向。",
+      "B 外側有較高的折點，可能在窗框前留水。",
+      "C 外段先上拱再落，不能自窗框一路向外排。",
+      "正確：D 的下斜方向與室外排水方向一致。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "內政部：公有建築全生命週期防水工項參考事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
+  },
+  "108-construction-22": {
+    "answerIndex": 0,
+    "chapter": "鋼構銲接",
+    "chapterDetail": "雙面並列間斷角銲標註",
+    "explanationSummary": "兩側各有相對段落，每段 50、節距 150。",
+    "solution": "實況圖兩側角銲位置相對，不是交錯，且每段 50 的銲道按中心節距 150 反覆。角銲符號是有直角腳的三角符號；雙側均有銲時參考線兩側均標，圖 A 同時符合並列的雙角銲符號方向及尺寸。",
+    "optionExplanations": [
+      "A 使用符合圖例方向的雙面角銲，並標 50–150。",
+      "B 把角銲符號方向反置，並非題圖對應的標法。",
+      "C 的對稱斜面不是本題的直角角銲三角符號。",
+      "D 的符號形狀和標示側別未同時對應雙面角銲。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "美國海軍工程教材：角銲及施工圖符號",
+        "url": "https://media.defense.gov/2014/Jun/20/2002655935/-1/-1/1/140620-N-ZZ182-6575.pdf#page=87"
+      }
+    ]
+  },
+  "109-construction-05": {
+    "answerIndex": 0,
+    "chapter": "鋼筋混凝土",
+    "chapterDetail": "讀柱軸壓曲線與破壞階段",
+    "explanationSummary": "題圖 P₁ 是上升段，不能指為必然出現 45° 剪裂。",
+    "solution": "先讀座標，縱軸為壓力、橫軸為縮短，P₂ 是峰值，P₃ 已進入峰後軟化。軸壓早期以軸向受壓及局部沿柱向裂縫為主，不能在 P₁ 一概判成 45° 剪裂；接近峰值與峰後可出現嚴重裂縫、側向膨脹、剝落及鋼筋挫屈。",
+    "optionExplanations": [
+      "正確選項：P₁ 位於上升段，不能推出 45° 斜裂是起始破壞。",
+      "P₂ 在峰值，材料損傷與側脹比早期明顯。",
+      "圖上 P₂ 橫座標較大，代表軸向縮短增加。",
+      "P₃ 位於峰後，保護層破壞後主筋可能挫屈。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與解說",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
+  },
+  "109-construction-48": {
+    "answerIndex": 2,
+    "chapter": "屋面收邊",
+    "chapterDetail": "將金屬鏽水導往女兒牆內側",
+    "explanationSummary": "圖 C 欄杆設於內側，壓頂也朝屋面找坡。",
+    "solution": "屋頂欄杆若在牆頂或牆外鏽蝕，雨水可挾帶鏽水直流外牆並留下痕跡。C 把金屬欄杆的支承布置於內側，壓頂外高內低，屋頂排水可在內側處理；不是靠讓外牆塗料吸收鏽水。",
+    "optionExplanations": [
+      "A 欄杆靠外側，污染水容易接觸外牆。",
+      "B 柱腳位於牆頂，仍可能往外側流。",
+      "正確：內側支承和朝內坡度共同把水留在屋面側。",
+      "D 有蓋件，但欄杆仍在頂部，未像 C 改變主要水路。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "內政部：公有建築全生命週期防水工項參考事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
+  },
+  "112-construction-26": {
+    "answerIndex": 0,
+    "chapter": "傳統木構造",
+    "chapterDetail": "水平木栓的接頭鎖定",
+    "explanationSummary": "圖示木栓的主要目的是阻止上下相對移動後脫榫。",
+    "solution": "兩段木材以加工出的接觸面搭合，側面打入的木栓橫貫榫接區，形成機械鎖定。題目針對這一構造問垂直剪力導致的脫榫，並非說木栓可單獨取代整個木構接頭的彎矩、軸力或側剪設計。",
+    "optionExplanations": [
+      "正確：有橫向栓鎖後，上下受剪較不容易錯移而脫榫。",
+      "整個榫接的彎矩容量不由小木栓單獨提供。",
+      "雖然木栓方向為水平，不表示其主要作用是抵抗水平剪力。",
+      "可能有其他方向的約束，但題圖問主要的垂直剪力防脫。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "美國林產品實驗室《木材手冊》：木材接合件與荷重傳遞",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr190/chapter_08.pdf"
+      }
+    ]
+  },
+  "105-construction-46": {
+    "answerIndex": 2,
+    "chapter": "砌磚施工",
+    "chapterDetail": "寒冷地區外露灰縫排水",
+    "explanationSummary": "圖 C 的內凹工具縫將砂漿壓實。",
+    "solution": "清水磚外牆的灰縫直接迎風雨。以圓形或對應工具將灰縫適時壓成內凹，可使磚與填縫砂漿接觸緊密，降低雨水滲入及凍融破壞風險。對照圖形，C 是內凹工具縫，不是把縫整段刮深成矩形凹槽。",
+    "optionExplanations": [
+      "A 為退縮槽形，露出下磚上緣，容易留水。",
+      "B 的外凸輪廓不是本題所採用的內凹壓實做法。",
+      "正確：C 為內凹、壓實的灰縫形式。",
+      "D 的斜面下緣後退，會留下雨水可停留的磚面邊緣。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "Brick Industry Association：防止滲雨的砌磚施工與內凹灰縫",
+        "url": "https://www.gobrick.com/media/file/7b-water-penetration-resistance-construction-and-workmanship.pdf#page=7"
+      }
+    ]
+  },
+  "97-law-22": {
+    "answerIndex": 1,
+    "chapter": "建築技術規則",
+    "chapterDetail": "常閉防火門門扇寬度",
+    "explanationSummary": "第76條規定的是門扇寬至少75公分，不能把門扇尺寸當成任何用途的門框淨寬。",
+    "solution": "題目列四種不同檢核：門窗周邊不燃牆、門扇尺寸、常閉單扇面積及開啟方向。先找各款門檻；特殊場所的通行淨寬如另有要求，該要求仍須相符。",
+    "optionExplanations": [
+      "周邊以15公分範圍檢核，不是5公分。",
+      "門扇一般最低寬度為75公分。",
+      "常時關閉單扇面積上限為3平方公尺，不是4。",
+      "避難方向的例外按住宅及條列用途等條件，並非所有非供公眾使用建築物。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第76條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=76"
+      }
+    ],
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "98-law-17": {
+    "answerIndex": 1,
+    "chapter": "建築技術規則",
+    "chapterDetail": "防火門一般最低尺寸",
+    "explanationSummary": "第76條一般防火門的門扇至少寬75公分、高180公分。",
+    "solution": "兩個尺寸必須同時達標；常時關閉式仍須符合免鑰匙開啟、自動關閉等條件。先分清一般門扇尺寸，以及常閉式特有的面積上限，再比對選項。",
+    "optionExplanations": [
+      "周邊不燃牆範圍是15公分，不是5公分。",
+      "75公分寬、180公分高均符合一般門扇下限。",
+      "並非所有非供公眾使用建物都免朝避難方向開。",
+      "常閉單扇面積上限是3平方公尺。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第76條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=76"
+      }
+    ],
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "98-law-20": {
+    "answerIndex": 3,
+    "chapter": "建築技術規則",
+    "chapterDetail": "停車空間加倍的用途分類",
+    "explanationSummary": "第59條把殯儀館列入第三類；加倍條款還要核對都市計畫內、基地規模及當時適用的公有等要件。",
+    "solution": "1,500平方公尺指建築基地，不是總樓地板面積。第59條表內第一、第三類為加倍規則所指的用途類別；本題四項只有殯儀館落在其中。不可脫離公有或依法核准例外等適用條件，宣稱任何同類建築都必然加倍。",
+    "optionExplanations": [
+      "集合住宅屬第二類。",
+      "學校屬第四類。",
+      "車輛修配保管屬第四類。",
+      "殯儀館屬第三類，符合題問的用途分類。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第59條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=59"
+      }
+    ],
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "100-law-07": {
+    "answerIndex": 0,
+    "chapter": "建築技術規則",
+    "chapterDetail": "特別安全梯兩道門性能",
+    "explanationSummary": "先遇到的一道門須1小時防火及半小時阻熱；再進樓梯間的一道門須半小時防火。",
+    "solution": "第97條在特別安全梯的構造款下分開列出兩個出入口。讀圖時按避難順序畫室內→排煙室→樓梯間；防火時效與阻熱性是不同檢核，不能互換，也不能任意把阻熱移到第二扇門。",
+    "optionExplanations": [
+      "第一門1小時防火並半小時阻熱、第二門至少半小時防火。",
+      "第一門的半小時防火不足，且第二門並非題列的1小時最低。",
+      "第一門還缺半小時阻熱。",
+      "先後性能顛倒，第一門不符規定。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第97條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=97"
+      }
+    ],
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "100-law-08": {
+    "answerIndex": 0,
+    "chapter": "建築技術規則",
+    "chapterDetail": "防火構造屋頂時效",
+    "explanationSummary": "第70條表列防火構造的屋頂最低防火時效為0.5小時。",
+    "solution": "先找構件欄的「屋頂」，而不是拿頂層樓地板或承重構件的時效替代。屋頂突出物、特殊屋頂或特別用途如另有條件，需分別依法確認。",
+    "optionExplanations": [
+      "半小時正是表列的屋頂最低值。",
+      "1小時不是一般屋頂表列下限。",
+      "1.5小時不是題問的下限。",
+      "2小時不能從其他主要構件橫移到屋頂。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第70條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=70"
+      }
+    ],
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "99-law-35": {
+    "answerIndex": 0,
+    "chapter": "建築技術規則",
+    "chapterDetail": "三小時防火時效的樑",
+    "explanationSummary": "第71條三小時樑的例示構造包含鋼骨鋼筋混凝土造。",
+    "solution": "比對時先選樑條款，不要誤套柱的保護層。條文另列包覆鋼骨的材料與厚度；一般磚石包覆至少9公分，鐵絲網水泥粉刷至少8公分，輕骨材也各有獨立下限。",
+    "optionExplanations": [
+      "鋼骨鋼筋混凝土樑為條文所列。",
+      "鋼骨混凝土保護層5公分不是本條三小時樑的例示。",
+      "砌磚包覆7公分未達法定的該組合門檻。",
+      "鐵絲網水泥粉刷5公分未達三小時的表列厚度。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第71條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=71"
+      }
+    ],
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "102-law-09": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "走廊高低差與坡度",
+    "explanationSummary": "走廊地板有高低時，第92條規定坡度不超過1/10，並不得設臺階。",
+    "solution": "坡度是垂直高差除以水平長度。以1公尺水平長度而言，本條上限相當於10公分高差。這是走廊高差題，若同一路徑另屬無障礙通路，仍須遵守其適用要求。",
+    "optionExplanations": [
+      "1/6更陡，不能作本條上限。",
+      "1/8也陡於1/10。",
+      "1/10是第92條規定。",
+      "1/12較緩，但不是第92條所問的最大值。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第92條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=92"
+      }
+    ],
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "102-law-12": {
+    "answerIndex": 2,
+    "chapter": "建築法",
+    "chapterDetail": "必須勘驗部分的申報人",
+    "explanationSummary": "建築法第56條指定承造人會同監造人按時申報，之後方得繼續施工。",
+    "solution": "主管機關於核定計畫時指定需勘驗的部分；法律把申報角色寫作「承造人會同監造人」。主管建築機關仍得隨時勘驗，地方建管規則可再訂申報項目、方式及各角色配合事項。",
+    "optionExplanations": [
+      "雖有同兩個角色，卻將法條主體與會同角色顛倒。",
+      "會同者應為監造人，不是起造人。",
+      "承造人會同監造人，順序與角色均符。",
+      "不是起造人主辦並會同承造人。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築法第56條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=56"
+      }
+    ],
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "103-law-29": {
+    "answerIndex": 2,
+    "chapter": "建築法",
+    "chapterDetail": "畸零基地調處與徵收補償",
+    "explanationSummary": "第45條的徵收補償中，土地取市價，建築物取重建價格；不能一律按當期公告現值補償土地。",
+    "solution": "依第44至46條，先看是否須協議調整或合併；協議不成可申請調處，調處不成得在法定範圍內預繳價款申請徵收、出售。第45條另有範圍內公有土地讓售的公告現值規則，勿與徵收補償混淆。",
+    "optionExplanations": [
+      "不足所定最小寬深的基地，原則須先調整或合併至符合規定。",
+      "協議不成可申請調處；再不成時可依法定程序申請徵收出售。",
+      "建物重建價格正確，但土地徵收補償應採市價。",
+      "面積狹小或地界曲折是第46條所稱的情形。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築法第45條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=45"
+      }
+    ],
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "97-law-41": {
+    "answerIndex": 0,
+    "chapter": "公寓大廈管理條例",
+    "chapterDetail": "避難設備兼作收費停車",
+    "explanationSummary": "原核准兼作停車空間的防空避難設備，可以依法申辦公共收費停車使用。",
+    "solution": "第16條第2項先規定共用通路、避難設備等不得妨礙出入或任意營業，再就原核准使用及兼作停車規定例外。應確認原使用執照的核准用途，並另符合停車與公寓大廈相關程序，並非自動取得營業資格。",
+    "optionExplanations": [
+      "符合法定兼作停車的條件與程序時，可作公共收費停車。",
+      "法條並未規定只能由區分所有權人使用。",
+      "兼作停車不等於可以改作產權區隔。",
+      "「不得收費」忽略本條明定的條件式例外。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "公寓大廈管理條例第16條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=16"
+      },
+      {
+        "title": "內政部營建署相關函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/11806"
+      }
+    ],
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "97-law-74": {
+    "answerIndex": 0,
+    "chapter": "非都市土地",
+    "chapterDetail": "住宅社區計畫人口",
+    "explanationSummary": "住宅社區專編按每人30平方公尺住宅樓地板面積核算居住人口。",
+    "solution": "此為開發審議中估算設計人口的比例，不是法定最小住宅單元，也不是公共設施每人面積。計畫住宅樓地板面積可除以30估算規劃人口，公共設施另按其項目校核。",
+    "optionExplanations": [
+      "30平方公尺是住宅社區專編核算基準。",
+      "32平方公尺不是本項規範值。",
+      "36平方公尺不是本題的審議基準。",
+      "40平方公尺會低估同面積計畫人口。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      },
+      {
+        "title": "內政部非都市土地開發審議作業規範住宅社區專編",
+        "url": "https://www.nps.gov.tw/ch/titlelist/reginquiry/2928"
+      }
+    ],
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "99-law-38": {
+    "answerIndex": 1,
+    "chapter": "都市計畫法",
+    "chapterDetail": "民間舉辦新市區建設書件",
+    "explanationSummary": "第61條要求細部計畫及圖說，不是主要計畫及圖說；四項應附文件為①②③⑤。",
+    "solution": "比對第61條：土地面積及權利證明、細部計畫及其圖說、公共設施計畫、建築物配置圖、工程進度及竣工期限、財務計畫。題列④把計畫層級換成「主要」，為唯一不符的子項。",
+    "optionExplanations": [
+      "含誤列的主要計畫，也漏掉公共設施計畫。",
+      "含公共設施、財務、權利證明、工期四項，不含誤列的④。",
+      "把主要計畫列入，漏掉財務計畫。",
+      "亦誤列主要計畫並漏掉工程進度及竣工期限。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "都市計畫法第61條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=61"
+      }
+    ],
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "99-law-58": {
+    "answerIndex": 3,
+    "chapter": "建築技術規則",
+    "chapterDetail": "跨分區配置的排除",
+    "explanationSummary": "第165條跨分區配置規則明文排除都市計畫法第32條所稱特定專用區。",
+    "solution": "基地跨越適用的兩個以上使用分區時，得依第165條配置空地與樓地板面積；但應保留的空地面積仍須各分區分別計算，不能理解成容積與使用管制全免。其他使用區及特定專用區另被排除。",
+    "optionExplanations": [
+      "住宅區不是本題明文排除的特定專用區類型。",
+      "商業區不是該第二項列舉排除的選項。",
+      "工業區同樣不是本題列舉的排除類型，仍須看各分區用途要求。",
+      "特定專用區是第165條第2項明文排除者。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第165條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=165"
+      }
+    ],
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "101-law-62": {
+    "answerIndex": 2,
+    "chapter": "政府採購法",
+    "chapterDetail": "工程部分驗收的事由",
+    "explanationSummary": "部分驗收是處理先行使用必要或已履約部分有減損滅失風險，不是為了趕預算。",
+    "solution": "採購法第71條容許部分驗收，施行細則第99條列明先行使用或有減損滅失之虞時的做法，並容許依該部分付款、起算保固。取得相關使用執照本身不是第99條獨立事由，但與合法先行使用的可行性相關。",
+    "optionExplanations": [
+      "已履約部分有減損滅失風險，是第99條所列事由。",
+      "有部分先行使用必要，也是法定事由。",
+      "加速執行列管預算不能當作部分驗收理由。",
+      "使用執照可作先行使用的合法性檢查，不是用預算取代驗收條件。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "政府採購法施行細則第99條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030058&flno=99"
+      }
+    ],
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "101-law-66": {
+    "answerIndex": 3,
+    "chapter": "公共工程採購",
+    "chapterDetail": "施工綱要規範章碼03",
+    "explanationSummary": "施工綱要規範的03大類是混凝土；鋼筋作為混凝土構件工項可另有同大類章碼。",
+    "solution": "章碼前兩位先辨認工作大類，再讀細章。例如工程會以03050指混凝土基本材料及施工一般要求。不能把同大類內的某項材料當作整個兩位數分類。",
+    "optionExplanations": [
+      "鋼筋有個別章次，不能代表全部03大類。",
+      "圬工另屬04類。",
+      "金屬另屬05類。",
+      "03是混凝土及其相關工項的分類。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "工程會工程品質管理：第03050章例",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5LiJ56ugLeWFrOWFseW3peeoi%2BWxpee0hOeuoeeQhl8xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9kN2U4NDhmZS05Yzg2LTRkZWUtOTIxNC1lOTkxN2Y0MzQ5ZTAucGRm#page=52"
+      }
+    ],
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "102-law-74": {
+    "answerIndex": 1,
+    "chapter": "政府採購法",
+    "chapterDetail": "限制性招標追加工程",
+    "explanationSummary": "依第22條第1項第6款，符合其他要件時追加金額上限為原主契約50%，不是30%。",
+    "solution": "追加不是只看百分比。須檢視原招標目的、不可預見的追加必要、另辦的重大不便及技術或經濟困難，以及非洽原廠商不能達契約目的等。題考法定要件，30%不是法條寫定的上限。",
+    "optionExplanations": [
+      "設計競賽公開客觀評選，是第22條所列情形。",
+      "將第6款法定50%門檻寫成30%，為本題錯項。",
+      "無投標或無合格標且原招標內容無重大改變，可依相應款別。",
+      "不可預見緊急事故而通常程序不及辦理且確有必要，是列舉事由。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "政府採購法第22條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=22"
+      }
+    ],
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "106-law-69": {
+    "answerIndex": 1,
+    "chapter": "無障礙",
+    "chapterDetail": "集合住宅250席無障礙車位",
+    "explanationSummary": "106年考題採基本1席，超過50席的200席每100席增1，合計3席。",
+    "solution": "歷史適用標準為住宅或集合住宅50席內先設1席，超過部分每增加100席及其餘數增1。計算是1＋⌈(250－50)÷100⌉＝3，且是含於法定停車位，不是另外加3。現行條文仍應查當次公布的類型、級距及例外。",
+    "optionExplanations": [
+      "1席只涵蓋首50席。",
+      "1席加上2席，合計3。",
+      "超過50席部分恰好200，沒有須多進位的餘數。",
+      "不能用其他用途的比率計算集合住宅。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第167條之6",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167-6"
+      },
+      {
+        "title": "內政部103年函：住宅停車位數",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12909"
+      }
+    ],
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "98-law-73": {
+    "answerIndex": 0,
+    "chapter": "政府採購法",
+    "chapterDetail": "押標金不發還與低價",
+    "explanationSummary": "低標未依通知提出合理說明，不等於第31條所定的押標金沒收事由。",
+    "solution": "按題年規定區分低價處理與押標金。低價可走說明、擔保或不決標程序，不會僅因未說明而直接沒收。押標金轉為保證金屬不另行發還、改列履約擔保，與違規不發還的效果不能混同。",
+    "optionExplanations": [
+      "價格偏低未說明，不因該事由當然沒收押標金。",
+      "依法或招標條件以押標金轉保證金，是轉作擔保，不再原款返還。",
+      "開標後應得標者不接受決標或拒簽約，是不發還的典型事由。",
+      "冒用他人名義或證件投標，亦屬不發還事由。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "政府採購法第31條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=31"
+      }
+    ],
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "97-law-25": {
+    "answerIndex": 1,
+    "chapter": "建築技術規則",
+    "chapterDetail": "停車車道與淨高",
+    "explanationSummary": "一般單車道至少3.5公尺、雙車道至少5.5公尺；3及6不是法定這組下限。",
+    "solution": "依第61條，單、雙車道寬度與坡度、內側曲線半徑應分開檢核；第62條另定停車空間樓層淨高。題問錯誤敘述，不能因6公尺的雙車道本身合法，就把整句當成正確法定標準。",
+    "optionExplanations": [
+      "停車空間樓層淨高至少2.1公尺。",
+      "單車道3與雙車道6並非第61條規定的最低值。",
+      "車道坡度不得超過1比6。",
+      "車道內側曲線半徑至少5公尺。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第61條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=61"
+      },
+      {
+        "title": "同編第62條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=62"
+      }
+    ],
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "97-law-63": {
+    "answerIndex": 3,
+    "chapter": "建築技術規則",
+    "chapterDetail": "特別安全梯構造",
+    "explanationSummary": "特別安全梯樓梯間及排煙室的天花板及牆面應用耐燃一級裝修材料。",
+    "solution": "第97條逐項管理避難動線：樓梯間不得開管道間維修孔，梯間與排煙室或陽臺之間的窗為固定窗，避難層梯間出口設一小時防火門。材料等級與門、窗的個別規定都要分開判斷。",
+    "optionExplanations": [
+      "維修孔或門不得開向梯間，不能靠提高防火時效代替禁止。",
+      "梯間與陽臺之間應為固定窗，外推窗不符。",
+      "避難層出入口的規定為一小時，不是二小時。",
+      "天花板與牆面裝修耐燃一級符合規定。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第97條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=97"
+      }
+    ],
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "97-law-66": {
+    "answerIndex": 2,
+    "chapter": "都市計畫",
+    "chapterDetail": "都市容積移轉一般比例",
+    "explanationSummary": "接受基地可移入容積的通常原則是基準容積30%，40%是指定情形得酌增的上限。",
+    "solution": "依都市計畫容積移轉實施辦法第8條，先查普通上限，再判斷是否位在整體開發、都市更新、面臨永久性空地等得酌增的範圍。移轉許可亦不會排除其他土地使用或建築法令。",
+    "optionExplanations": [
+      "實施容積管制的都市計畫地區是辦法適用範圍。",
+      "接受基地申請建築仍須符合其他土地使用分區及建築法規。",
+      "把得酌增至的40%錯作一般原則。",
+      "原則移往同一主要計畫地區內其他可建築用地。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "都市計畫容積移轉實施辦法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070028&flno=8"
+      }
+    ],
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "97-law-76": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "屋頂避難平臺用途門檻",
+    "explanationSummary": "視聽歌唱場所屬B-1，設於五層以上時符合第99條的屋頂避難平臺要件。",
+    "solution": "問題不是單以建築物總層數或總容納人數判定。先確認供指定使用的樓層已達五層，再查用途是否為A-1、B-1、B-2；視聽歌唱用途符合，其他選項不能只從所列條件推出。",
+    "optionExplanations": [
+      "國際觀光旅館的樓高條件本身不等於第99條指定用途。",
+      "補習班容納200人不是該條設置條件。",
+      "五層以上的B-1視聽歌唱場所符合。",
+      "保齡球館不是該條列舉用途。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第99條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=99"
+      }
+    ],
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "98-law-12": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "基地境界退縮2公尺",
+    "explanationSummary": "退縮2公尺落在1.5以上未達3公尺級距；一般外牆與開口均須半小時以上。",
+    "solution": "依第110條，先辨別是自基地境界退縮，而非同基地兩幢之間。2公尺屬半小時外牆並在開口裝同等以上防火設備的級距；題幹未給同一居室小開口及防火區劃等可豁免條件，故採一般要求。",
+    "optionExplanations": [
+      "一小時是更近退縮級距的基準，非此題最低值。",
+      "不能把此級距的外牆最低值定為一小時。",
+      "外牆及一般開口同為半小時以上。",
+      "有明文的開口性能規定，並非開口一律免設。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第110條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=110"
+      }
+    ],
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "98-law-21": {
+    "answerIndex": 3,
+    "chapter": "建築技術規則",
+    "chapterDetail": "非防火構造的區劃",
+    "explanationSummary": "非防火構造不等於免防火區劃；其法定防火開口設備須檢核防火時效及阻熱性。",
+    "solution": "第80條處理主要構造為不燃材料的非防火構造建築，第81條處理主要構造木造等可燃材料；兩者面積門檻不同。辨認題目所指的區劃牆防火開口，不可將設備的阻熱與防火兩項檢核合併省去。",
+    "optionExplanations": [
+      "不燃材料建造者仍有第80條的區劃。",
+      "1,000平方公尺是第80條不燃材料型態的值，非第81條木造等可燃型態。",
+      "並非各區劃僅半小時；第80、81條列有一小時。",
+      "第80條的防火設備具防火時效，且另有阻熱性規定。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第80條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=80"
+      },
+      {
+        "title": "同編第81條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=81"
+      }
+    ],
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "98-law-23": {
+    "answerIndex": 1,
+    "chapter": "建築技術規則",
+    "chapterDetail": "一小時耐火牆例示構造",
+    "explanationSummary": "第73條表列鋼筋混凝土牆厚至少7公分；5公分不能單憑該組材料厚度認定。",
+    "solution": "四組構造逐一套用相應款目：混凝土或磚、石類牆看整體厚度，鋼骨覆材則看單面厚度與材料。若另有經主管機關認可的同等性能，須另有憑據，不是本題的列舉條件。",
+    "optionExplanations": [
+      "無筋混凝土8公分已達7公分。",
+      "鋼筋混凝土5公分未達7公分。",
+      "鋼骨雙面各覆空心磚5公分已達單面4公分。",
+      "水泥空心磚8公分已達7公分。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第73條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=73"
+      }
+    ],
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "98-law-37": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "容積管制與基地內通路",
+    "explanationSummary": "第163條允許題述基地內通路計入法定空地，選項把「得」寫成「不得」。",
+    "solution": "區分基地面積、容積總樓地板面積與法定空地；本題所說的各幢間或建築物至建築線的基地通路，條文容許計入法定空地，但通路仍要滿足寬度等規定。免計容積空間則不可省略各自條件及上限。",
+    "optionExplanations": [
+      "條文以容積樓地板面積相對基地面積表達容積率，基地面積含法定騎樓地。",
+      "藉由容積管制控制開發強度與人口密度是都市計畫目的之一。",
+      "基地內通路依法得計入，並非不得。",
+      "所舉空間屬有條件免計的類別，不是無條件全部免計。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第163條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=163"
+      }
+    ],
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "99-law-24": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "20層校舍步行距離",
+    "explanationSummary": "一般大學教學使用按其他用途50公尺，至15層以上縮為40公尺。",
+    "solution": "第93條先依用途選起始距離，教學使用不在一般30公尺的指定用途清單；20層再適用十五層以上減為40公尺的規則。依題設通常教學及實驗大樓判定，若另有其他類組或非防火、不燃條件不符，須專案查其限制。",
+    "optionExplanations": [
+      "20公尺是部分原限30公尺用途於高樓層的調整值。",
+      "30公尺不是本題通常構造與用途的頂樓值。",
+      "50公尺按15層以上規則減為40公尺。",
+      "50公尺是該類通常基準，未考慮第20層。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第93條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=93"
+      }
+    ],
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "99-law-31": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "集合住宅的垂直防火區劃",
+    "explanationSummary": "依防火構造建築的垂直區劃規定，安全梯、昇降機及貫穿樓板的管道間是本題正確組合。",
+    "solution": "題列①②④與垂直延燒的隔絕相符。現行條文區分昇降機道與前方昇降機間是否併同區劃，並有不同門件要求；機械設備間仍可能依設備種類或其他規定區劃，但不因本題一般稱呼就列入這個組合。",
+    "optionExplanations": [
+      "納入一般機械設備間，漏掉垂直管道間。",
+      "漏掉昇降機項目，並加入本題不選的機械設備間。",
+      "含安全梯、昇降機與垂直管道間。",
+      "漏掉安全梯，並誤把一般機械設備間當此類的一律要求。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第79條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=79-2"
+      }
+    ],
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "99-law-51": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "山坡基地地面認定",
+    "explanationSummary": "基地地面接觸高低差超過3公尺時，以每相差3公尺的水平面認定相應部分。",
+    "solution": "第1條基地地面定義先以整地完竣後外牆接觸的基準認定；超過3公尺高差，再依每3公尺分段。此為建築高度與層數認定的基準，不是說所有坡地以原道路標高或等高線間距取代。",
+    "optionExplanations": [
+      "1公尺不是本項分段標準。",
+      "2公尺也不是此處法定高差間隔。",
+      "3公尺是條文所定判定值。",
+      "4公尺不是分段值。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      },
+      {
+        "title": "內政部函：基地地面認定",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/11453"
+      }
+    ],
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "100-law-10": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "突出建築線的例外類型",
+    "explanationSummary": "第9條列紀念性、特定公共用途或臨時性等例外，地下室不是當然可突出建築線的類型。",
+    "solution": "先確認構造是否屬第9條列舉例外，再查主管機關許可及其條件。地下室在地下並不消除地界、建築線或道路範圍的土地管制；不能只因地面不見其構造就視為可突出。",
+    "optionExplanations": [
+      "紀念碑是紀念性建築物的例示。",
+      "符合短期有需要、無礙交通等條件的牌樓屬例示。",
+      "地下室不是第9條的列舉例外。",
+      "架空走廊得依規定辦理，構造另受第10條限制。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=9"
+      },
+      {
+        "title": "國土署彙編建築線例示",
+        "url": "https://www.nlma.gov.tw/uploads/files/3ff6b74a98f6df6d0256c368e75d09f4.pdf#page=14"
+      }
+    ],
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "100-law-11": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "地下建築物裝修級別",
+    "explanationSummary": "按題設300平方公尺以上區劃的通常要求，地下建築物的居室裝修須耐燃一級，二級不足。",
+    "solution": "第88條裝修表要分用途、空間和區劃面積。地下建築物較大的區劃採耐燃一級；同表另有自動滅火設備等註記，不在題設時不任意推定。歌劇院居室、走廊與用途特別空間也不可用同一個級別代替。",
+    "optionExplanations": [
+      "公共集會用途的居室通常為耐燃三級以上，不是拿走廊級別套用。",
+      "無窗戶居室採耐燃二級以上。",
+      "地下建築物題列區劃按通常條件須耐燃一級。",
+      "使用燃燒設備房間在該表適用範圍內要求耐燃二級以上。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第88條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=88"
+      }
+    ],
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "100-law-15": {
+    "answerIndex": 1,
+    "chapter": "建築技術規則",
+    "chapterDetail": "教室自成防火區劃",
+    "explanationSummary": "教室若符合第79條之1，得自成防火區劃、不受普通分隔面積限制；並非完全不必區劃。",
+    "solution": "第79條之1允許列舉用途無法分隔的部分，以規定時效的牆、門窗及樓地板圍成單一區劃。教室列在例外內；其他選項的旅館、醫院及百貨名稱本身不是這項例外。",
+    "optionExplanations": [
+      "旅館不是本條所問列舉用途。",
+      "符合條件的教室可自成一區劃。",
+      "醫院不是以整院用途名稱取得本例外。",
+      "百貨商場不是本條所列的教室、零售市場等同一適用概念。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第79條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=79-1"
+      }
+    ],
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "100-law-24": {
+    "answerIndex": 3,
+    "chapter": "建築技術規則",
+    "chapterDetail": "架空走廊側牆材料",
+    "explanationSummary": "架空走廊側牆不得以玻璃等易破損材料裝修；沒有全用玻璃的要求。",
+    "solution": "第10條區分構造種類、側牆最低高度、穿越道路垂直淨距及支柱不妨礙交通。重點是道路上方的安全與構造保護，通透視線並非法定要求。",
+    "optionExplanations": [
+      "廊身兩側牆壁須至少1.5公尺。",
+      "須採防火構造或不燃材料。",
+      "穿越道路的垂直淨距須至少4.6公尺。",
+      "側牆反而不得使用玻璃等易破損材料。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=10"
+      }
+    ],
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "100-law-34": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "緊急進口適用樓層",
+    "explanationSummary": "四面臨道路且不具合格外牆開口，依題設可擇一臨道路外牆於二至十層設置。",
+    "solution": "第108條先定樓層範圍及合格開口例外，第109條再定進口設於臨道路或符合寬度之通路外牆與配置間隔。題目問樓層與可布置的立面；選定立面後仍須檢查間隔、尺寸等，不代表整棟只設一個。",
+    "optionExplanations": [
+      "二至十層對，但不是每一臨道立面都因四面臨道而一律必設。",
+      "36公尺不是此條所用樓層界線。",
+      "適用二至十層，臨道路外牆可按條件擇設。",
+      "50公尺不是第108條門檻。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第108條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=108"
+      },
+      {
+        "title": "同編第109條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=109"
+      }
+    ],
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "101-law-14": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "通達屋頂避難平臺的安全梯",
+    "explanationSummary": "五層以上樓層供A-1、B-1、B-2使用時，屋頂避難平臺應有戶外或特別安全梯通達。",
+    "solution": "第99條採樓層與用途雙重條件，並明定到達平臺的梯種。不要與第96條就高樓層或地下樓層判斷應設何種安全梯的規定混成一道門檻。",
+    "optionExplanations": [
+      "不是任何地面以上安全梯一律須接平臺。",
+      "十五層、地下三層屬辨認安全梯類型的其他規定，不是本題第99條條件。",
+      "所列用途及戶外、特別安全梯符合第99條。",
+      "規定並未取消。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第99條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=99"
+      }
+    ],
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "101-law-16": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "非居室仍可能計入容積",
+    "explanationSummary": "浴廁、儲藏不因屬非居室就免計容積；免計須有第162條等特定依據。",
+    "solution": "先判斷是否為樓地板面積，再核對是否符合專章免計項目、用途及面積上限。共同梯廳、合規機電空間和緊急昇降機道可按各款處理；非居室是一種使用概念，不是一般免計條文。",
+    "optionExplanations": [
+      "共同梯廳於法定條件及上限內有免計途徑。",
+      "符合定義及上限的機電空間得依專條免計，專用部分等例外另核。",
+      "浴廁、儲藏不能以非居室為由一般免計。",
+      "緊急昇降機道屬條文所列的合規免計項目。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第162條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=162"
+      }
+    ],
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "101-law-34": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "總樓地板面積與陽臺",
+    "explanationSummary": "第1條容許符合條件的陽臺面積不計，不能同樣排除地下室、屋突或電梯廳。",
+    "solution": "分清一般總樓地板面積與容積總樓地板面積。第1條樓地板面積定義連動不計建築面積的構件；合規陽臺可排除，但「陽臺全免」不對。梯廳或特定屋突是否得免計容積，應另按第162條而非本題的第1條。",
+    "optionExplanations": [
+      "地下層一併計入一般總樓地板面積。",
+      "屋頂突出物列入第1條總樓地板面積的合計。",
+      "陽臺在符合第1條所列不計部分的條件時得排除。",
+      "電梯廳不能用可能免計容積的規定推論一般樓地板面積一律免列。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ],
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "101-law-37": {
+    "answerIndex": 3,
+    "chapter": "建築技術規則",
+    "chapterDetail": "消防救災專用進入設施",
+    "explanationSummary": "緊急昇降機及緊急進口是本題針對消防救災人員進入的兩項設施。",
+    "solution": "依第106至109條區分消防進入、移動所需的設備與安全梯所處理的垂直避難路徑。梯間在實務上也能協助救災，但題問的是制度設計上直接列為消防救災進入的設施。",
+    "optionExplanations": [
+      "①②都是安全梯，沒有題列救災進入設備。",
+      "選了緊急昇降機但漏緊急進口，特別安全梯不能替代。",
+      "同樣漏掉緊急進口，並誤納戶外梯。",
+      "③緊急昇降機、④緊急進口是正確組合。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第108條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=108"
+      },
+      {
+        "title": "同編第109條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=109"
+      }
+    ],
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "102-law-02": {
+    "answerIndex": 3,
+    "chapter": "建築技術規則",
+    "chapterDetail": "戶外安全梯室外連接例外",
+    "explanationSummary": "第97條明定以室外走廊連接安全梯時，其戶外安全梯出入口得免設防火門。",
+    "solution": "本題辨認一般門的條件與法定例外：一般戶外梯出入口需一小時防火及半小時阻熱；特別安全梯從室內入排煙室的門同樣有兩項要求，排煙室入梯間則為半小時防火。",
+    "optionExplanations": [
+      "普通情況的戶外安全梯門符合題列兩項要求。",
+      "特別安全梯前一道門符合。",
+      "從排煙室進梯間的後一道門至少半小時防火。",
+      "室外走廊連接屬得免裝的例外，寫必須裝設錯誤。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第97條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=97"
+      }
+    ],
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "99-law-70": {
+    "answerIndex": 3,
+    "chapter": "建築技術規則",
+    "chapterDetail": "步行距離按實際路徑量測",
+    "explanationSummary": "步行距離與兩座樓梯的重複路徑，均沿隔間後可行動線量測。",
+    "solution": "依第93條，自居室任一點至樓梯口，以人能走的路徑累計；第95條的重複路徑是兩條避難路線尚未分岔時的共同段，須另外核對不超過最大容許步行距離的一半。不是把去回路線相加。",
+    "optionExplanations": [
+      "直線可能穿越隔間，不能代表實際可走距離。",
+      "不以往返計算。",
+      "沒有「折衷距離」的替代標準。",
+      "沿隔間後真正可走的路徑，符合條文。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第93條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=93"
+      },
+      {
+        "title": "同編第95條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=95"
+      }
+    ],
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "102-law-01": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "十一層以上防火區劃",
+    "explanationSummary": "十一層以上內牆和天花板等均用耐燃一級時，通常上限500平方公尺，非一律1,000平方公尺。",
+    "solution": "第83條先定十一層以上之區劃面積分級；符合自動滅火設備條件時，才得將有效範圍的面積按規定減計。題干未給此條件，不能直接把500平方公尺翻倍。其他選項各屬不同條文，不能共用面積門檻。",
+    "optionExplanations": [
+      "三層以下且1,500平方公尺以下的連跨挑空，符合第79條之2例外的規模條件。",
+      "無法分隔的工廠生產線依法自成防火區劃，可免一般再分隔。",
+      "僅以內裝耐燃一級不足以採1,000平方公尺。",
+      "主要構造不燃的非防火構造依第80條每1,000平方公尺區劃。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第83條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=83"
+      }
+    ],
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "102-law-18": {
+    "answerIndex": 1,
+    "chapter": "建築技術規則",
+    "chapterDetail": "挑空垂直區劃的阻熱",
+    "explanationSummary": "一般挑空垂直區劃防火設備須具規定防火時效，但沒有像面積區劃一樣一律另定阻熱。",
+    "solution": "第79條的面積區劃與第79條之2的垂直區劃不同。內政部94年函亦指出，後者要視位置和另行規定而定；安全梯仍須按第97條檢核。故題問不須阻熱的常態組合是挑空垂直區劃。",
+    "optionExplanations": [
+      "面積區劃防火設備另有阻熱規定。",
+      "題列挑空垂直區劃的捲門，該條無一般阻熱要求。",
+      "室內進特別安全梯排煙室之門另須半小時以上阻熱。",
+      "安全梯的題列進入口門按第97條檢核阻熱。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第79條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=79-2"
+      },
+      {
+        "title": "內政部94年函：垂直防火區劃防火設備",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12520"
+      }
+    ],
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "102-law-51": {
+    "answerIndex": 0,
+    "chapter": "營造業法",
+    "chapterDetail": "營造業資本額的102年舊制",
+    "explanationSummary": "102年甲等綜合營造資本額下限是2,250萬元，不是3,600萬元。",
+    "solution": "依考試當時營造業法施行細則第4、6條，甲、乙、丙下限依序為2,250萬、1,000萬、300萬元，土木包工業80萬元。107年修正後甲等未變，乙、丙及土木包工業分別為1,200萬、360萬及100萬元，不可回填舊題。",
+    "optionExplanations": [
+      "甲等2,250萬元，不是3,600萬元。",
+      "乙等1,000萬元在102年為正確。",
+      "丙等300萬元在102年為正確。",
+      "土木包工業80萬元在102年為正確。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "營造業法施行細則第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070111&flno=4"
+      },
+      {
+        "title": "臺北市建管處收錄107年修正前施行細則",
+        "url": "https://www.dbaweb.tcg.gov.tw/TempRules/rules/front/Rule_show.aspx?entry=355"
+      }
+    ],
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "103-law-02": {
+    "answerIndex": 1,
+    "chapter": "建築技術規則",
+    "chapterDetail": "室外走廊欄桿防穿越與攀爬",
+    "explanationSummary": "第38條涵蓋B-2商場百貨、D-3國小、H-2住宅及G-2辦公，組合為①②③⑤。",
+    "solution": "題問的是列舉用途的欄桿開口和水平橫條，不是欄桿高度，也不是「所有有兒童可能出入」的概括判斷。先把名稱換成用途類組，再從第38條列舉用途選出。",
+    "optionExplanations": [
+      "含旅館④，不含屬列舉的辦公⑤。",
+      "商場、國小、住宅與辦公均屬列舉。",
+      "旅館④及醫療照護⑥不是所問列舉組別。",
+      "含④和⑥，且漏掉商場及住宅。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第38條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=38"
+      }
+    ],
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "105-law-05": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "包廂分間牆與區劃牆",
+    "explanationSummary": "通常KTV包廂分間牆在同一防火區劃內以不燃材料建造，並非一律要求一小時防火時效。",
+    "solution": "依第86條，各防火區劃內的B-1分間牆與形成防火區劃的牆應分開判斷。包廂牆若因其他設計條件另成區劃，仍須達該區劃要求。高層防災中心依法採二小時以上區劃，並非僅一小時。",
+    "optionExplanations": [
+      "集合住宅分戶牆依法至少一小時。",
+      "B-3廚房分隔依法至少一小時。",
+      "B-1包廂的一般內部分間牆要求不燃材料，非一律一小時。",
+      "高層防災中心須達二小時，當然不是可低於一小時的項目。"
+    ],
+    "batch": "2026-12-07-124",
+    "extraSources": [
+      {
+        "title": "建築技術規則建築設計施工編第86條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=86"
+      },
+      {
+        "title": "同編第259條防災中心",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=259"
+      }
+    ],
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。"
   }
 }

@@ -941,7 +941,7 @@
     "id": "102-construction-15",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎構造",
     "question": "懸臂式擋土牆抗拉鋼筋的配置位置下列何者正確?",
     "options": [
       "①",
@@ -961,7 +961,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -972,7 +972,7 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/102-15.webp",
@@ -985,7 +985,34 @@
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "懸臂擋土牆主筋受拉面",
+    "explanationSummary": "牆身靠填土側；前趾下層、後踵上層。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "圖中填土在右側，側向土壓推牆向左，牆身底部的主要抗拉鋼筋靠牆背填土側。前趾在題圖承受地基淨向上反力，根部下側受拉；後踵承受上覆土等淨向下作用，根部上側受拉。依位置選①，實案仍應按荷載組合驗算。",
+    "optionExplanations": [
+      "正確：牆背及底版兩側鋼筋各在題示主要受拉面。",
+      "牆身方向雖近似，底版頂筋偏向前趾而非延入後踵，非①的組合。",
+      "牆身鋼筋畫在前側，與土壓使牆根背側受拉不同。",
+      "牆身畫在非填土側，底版鋼筋組合也不是①。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物基礎構造設計規範",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029115/ch02/type2/gov10/num4/images/BB.pdf"
+      }
+    ]
   },
   {
     "id": "102-construction-16",

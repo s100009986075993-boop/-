@@ -283,7 +283,7 @@
     "id": "105-law-05",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列何種牆壁不需具1 小時以上防火時效?",
     "options": [
       "集合住宅之分戶牆",
@@ -303,7 +303,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -314,13 +314,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "包廂分間牆與區劃牆",
+    "explanationSummary": "通常KTV包廂分間牆在同一防火區劃內以不燃材料建造，並非一律要求一小時防火時效。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "依第86條，各防火區劃內的B-1分間牆與形成防火區劃的牆應分開判斷。包廂牆若因其他設計條件另成區劃，仍須達該區劃要求。高層防災中心依法採二小時以上區劃，並非僅一小時。",
+    "optionExplanations": [
+      "集合住宅分戶牆依法至少一小時。",
+      "B-3廚房分隔依法至少一小時。",
+      "B-1包廂的一般內部分間牆要求不燃材料，非一律一小時。",
+      "高層防災中心須達二小時，當然不是可低於一小時的項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第86條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=86"
+      },
+      {
+        "title": "同編第259條防災中心",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=259"
+      }
+    ]
   },
   {
     "id": "105-law-06",
