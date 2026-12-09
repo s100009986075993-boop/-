@@ -3,7 +3,7 @@
     "id": "100-structure-01",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "下列四種壁式結構系統之平面配置,耐震性最佳者為:",
     "options": [
       "圖示 A",
@@ -22,7 +22,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -33,7 +33,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-01.webp",
@@ -45,7 +45,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "壁式系統雙向周邊布置",
+    "explanationSummary": "兩主方向有抗側牆，合理分散還有利抗扭。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "只就題圖四案比較，B 的兩主方向都有牆，且分布於外周不同位置，不把抗側系統全放在中央或一側。同方向的牆彼此合理分開，可提高平面轉動時的抗扭力臂。此為定性比較，真正的耐震能力仍然要查牆的長度、厚度、連接、垂直連續性及質量偏心。",
+    "optionExplanations": [
+      "牆大致平行，另一主方向缺少對應牆。",
+      "兼有兩向牆體，分置外周有利抗側及抗扭。",
+      "中央十字牆有雙向能力，但構件集中，抗扭力臂短。",
+      "橫向牆集中同側，可能造成配置偏心。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜建築物耐震設計規範及解說，第2章",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "100-structure-02",
@@ -2012,7 +2039,7 @@
     "id": "100-structure-30",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "如圖所示之平面構架承受水平集中載重作用,若將彎矩圖繪於張力側,應為下列何者?",
     "options": [
       "圖示 A",
@@ -2031,7 +2058,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2042,7 +2069,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-30.webp",
@@ -2054,7 +2081,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "頂梁鉸接與固定柱腳",
+    "explanationSummary": "不受橫向荷重的兩端鉸接梁只傳軸力；柱端彎矩從頂零值線性增至柱腳。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "梁跨沒有橫向荷重，且兩端皆為鉸接，所以水平梁是二力構材，只傳軸力而不承彎矩。水平力使柱頭向右，固定柱腳提供反力矩。柱身無分布側載，因此剪力沿高固定，彎矩由柱頂零值往柱腳線性增大，張力在柱身左側。",
+    "optionExplanations": [
+      "梁無彎矩，兩柱符合頂鉸零、固定腳非零與正確張力側。",
+      "梁端與柱頂畫出彎矩，違反頂鉸條件。",
+      "頂鉸非零不對，且固定端張力側與向右推的方向相反。",
+      "把固定柱腳畫成零、柱頂鉸畫成非零，和邊界相反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 7,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：剛架平衡、端部條件與變形",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "100-structure-31",

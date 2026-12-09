@@ -766,7 +766,7 @@
     "id": "99-structure-12",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "圖示為一平面構架承受水平集中載重時之彎矩圖,若此彎矩圖係繪於張力側,則原平面構架應為下列何者?",
     "options": [
       "圖示 A",
@@ -785,7 +785,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -795,7 +795,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-12.webp",
@@ -807,7 +807,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "從拉側彎矩圖辨認剛架",
+    "explanationSummary": "張力側、支承彎矩及柱中零點都要核對，不能只認選項中的鉸。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "圖示柱底左側受拉、柱頂右側受拉，符合向右側移。柱腳與梁柱角都有非零彎矩，不能是鉸接。D 的柱中鉸正好落在零彎矩位置，且所列答案中只有 D 的支承與荷重方向均符合。一般而言，連續構架也可有反曲零點，不能只因彎矩回零就判定實際存在內鉸。",
+    "optionExplanations": [
+      "固定柱腳和剛接端可傳彎矩，但荷重向左，與圖示張力方向不合。",
+      "柱頂為鉸且梁無橫向荷重，梁跨彎矩應為零。",
+      "一邊柱腳為鉸，但題圖兩個柱腳均有非零彎矩。",
+      "柱中鉸對應零彎矩，固定柱腳和梁柱角可以傳彎矩，方向也相符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：剛架平衡、端部條件與變形",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "99-structure-13",

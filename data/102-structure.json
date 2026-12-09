@@ -1496,7 +1496,7 @@
     "id": "102-structure-23",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "若剪力圖以順時針為正,彎矩圖繪於壓力側,則下列何者為附圖所示梁之正確剪力圖或彎矩圖?",
     "options": [
       "剪力圖 d a b c",
@@ -1515,7 +1515,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1526,7 +1526,7 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/102-23.webp",
@@ -1538,7 +1538,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "內鉸複合梁剪力與彎矩",
+    "explanationSummary": "內鉸傳剪力但不傳彎矩，向下均布載重使剪力線性下降。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "分離 cd：均布荷重 w 覆蓋 L，兩端反力各為 wL/2。cd 剪力由 c 右側的 +wL/2 降到 d 左側的 −wL/2；c 無向外施加的集中力，故剪力圖跨 c 連續。bc 為 +wL/2，ab 為 P＋wL/2，於 b 向下跳 P。若按題意將彎矩繪於壓力側，ac 為負彎而畫在下側，cd 為正彎而畫在上側，且 c、d 回零。",
+    "optionExplanations": [
+      "b 處向下跳、c 處連續、cd 為斜下降，均符合平衡。",
+      "cd 的均載向下，剪力應向右下降，不會上升。",
+      "應畫在壓力側，這一圖把 ac 與 cd 都放反了。",
+      "在內鉸 c 和支承 d 畫出非零彎矩，不符合支承邊界。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：剛架平衡、端部條件與變形",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "102-structure-24",

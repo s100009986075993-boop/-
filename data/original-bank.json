@@ -33959,5 +33959,375 @@
       }
     ],
     "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-229",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 229,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構分析",
+    "question": "線彈性梁 A 至 B 長 3.0 m，彈性曲率 M/EI 全段同號，從 A 的 0.0040 m⁻¹ 線性降到 B 的 0。依彎矩面積第二定理，B 點相對於 A 點切線的垂直偏差大小為何？",
+    "options": [
+      "12 mm",
+      "6 mm",
+      "18 mm",
+      "3 mm"
+    ],
+    "answer": 0,
+    "solution": "B 點相對 A 切線的偏差為 A 至 B 曲率圖形對 B 的面積一次矩。三角形面積為 3.0×0.0040/2＝0.006；形心由大端 A 量 1.0 m，所以距 B 為 2.0 m。乘得 0.012 m，即 12 mm。曲率圖面積本身代表切線轉角差，不能直接當成長度。",
+    "explanation": "B 點相對 A 切線的偏差為 A 至 B 曲率圖形對 B 的面積一次矩。三角形面積為 3.0×0.0040/2＝0.006；形心由大端 A 量 1.0 m，所以距 B 為 2.0 m。乘得 0.012 m，即 12 mm。曲率圖面積本身代表切線轉角差，不能直接當成長度。",
+    "optionExplanations": [
+      "正確：以指定 B 點求曲率圖形面積的一次矩。",
+      "誤用 A 到形心的 1.0 m 為力臂。",
+      "將整個 3.0 m 當成形心到 B 的距離。",
+      "把三角形面積再減半，且誤從 A 量力臂，就會得到這個值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "學習用的概念或題設模型，不取代個案適用的設計規範。",
+    "explanationSources": [
+      {
+        "title": "Purdue CE474｜Moment Area Method",
+        "url": "https://engineering.purdue.edu/~aprakas/CE474/CE474-Ch1-IntroReview.pdf#page=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-230",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 230,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "塑性分析",
+    "question": "跨度 6.0 m、兩端完全固定的理想鋼梁只受跨中向下集中力 P。兩端可發展的負塑性彎矩大小各為 60 kN·m，跨中正塑性彎矩為 90 kN·m，其餘斷面有足夠能力。只考慮形成兩端與跨中三塑鉸的機構，忽略失穩、剪力破壞和應變硬化。其極限載重為何？",
+    "options": [
+      "80 kN",
+      "100 kN",
+      "120 kN",
+      "60 kN"
+    ],
+    "answer": 1,
+    "solution": "設跨中虛位移 δ。兩半梁各長 3 m，兩端塑鉸轉角各 δ/3，跨中兩側相對轉角為 2δ/3。內虛功為 60δ/3＋60δ/3＋90×2δ/3＝100δ；外虛功為 Pδ，得 P＝100 kN。另以兩端均達 −60 kN·m 時的跨中彎矩 6P/4−60＝90 複核。",
+    "explanation": "設跨中虛位移 δ。兩半梁各長 3 m，兩端塑鉸轉角各 δ/3，跨中兩側相對轉角為 2δ/3。內虛功為 60δ/3＋60δ/3＋90×2δ/3＝100δ；外虛功為 Pδ，得 P＝100 kN。另以兩端均達 −60 kN·m 時的跨中彎矩 6P/4−60＝90 複核。",
+    "optionExplanations": [
+      "80 kN 時兩端先達 60 kN·m，跨中尚未達 90。",
+      "正確：各塑鉸依轉角與自身塑性抵抗力計入。",
+      "相當於把端部塑性抵抗力也設定成 90 kN·m。",
+      "只算跨中鉸的虛功，漏掉兩個固定端的塑鉸虛功。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "學習用的概念或題設模型，不取代個案適用的設計規範。",
+    "explanationSources": [
+      {
+        "title": "NPTEL｜Plastic Analysis: Kinematic Method",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105105104/pdf/m2l3.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-231",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 231,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構動力學",
+    "question": "兩層建物簡化為兩個集中質量，依序 200 t 和 300 t。某振型兩分量為 1.0 和 0.5，地震基底平移的影響向量兩分量均為 1。已知有效模態質量為〔Σ(mφ)〕²／Σ(mφ²)，約占總質量多少？",
+    "options": [
+      "55%",
+      "70%",
+      "89%",
+      "100%"
+    ],
+    "answer": 2,
+    "solution": "兩層的 mφ 相加為 200×1＋300×0.5＝350 t；mφ² 相加為 200×1²＋300×0.5²＝275 t。有效模態質量為 350²/275≈445.45 t，除總質量 500 t 後約 89.1%。振型任意縮放時，分子與分母同比縮放，最終比例不變。",
+    "explanation": "兩層的 mφ 相加為 200×1＋300×0.5＝350 t；mφ² 相加為 200×1²＋300×0.5²＝275 t。有效模態質量為 350²/275≈445.45 t，除總質量 500 t 後約 89.1%。振型任意縮放時，分子與分母同比縮放，最終比例不變。",
+    "optionExplanations": [
+      "只除了一般化模態質量 275 t，沒納入輸入的耦合。",
+      "只除 350 t，沒按公式平方及除一般化模態質量。",
+      "正確：正確區分一般化模態質量、有效模態質量與總質量。",
+      "同方向平移不表示這一振型獨占所有有效質量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "學習用的概念或題設模型，不取代個案適用的設計規範。",
+    "explanationSources": [
+      {
+        "title": "University of Illinois Shi Lab｜Modal Earthquake Response",
+        "url": "https://www.shitaoshi.web.illinois.edu/bootcamp/csa/09-modal-earthquake-response.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-232",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 232,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "隔震與耐震",
+    "question": "某單曲面滑動隔震支承採小位移、忽略摩擦的重力回復模型。滑動面有效曲率半徑 R＝2.00 m，g＝9.81 m/s²，題設 k＝W/R、m＝W/g。無阻尼週期約為何？",
+    "options": [
+      "0.45 s",
+      "1.42 s",
+      "5.67 s",
+      "2.84 s"
+    ],
+    "answer": 3,
+    "solution": "由角頻率 ω＝√(k/m) 得 ω＝√(g/R)，荷重 W 消去。週期 T＝2π√(R/g)＝2π√(2.00/9.81)≈2.84 秒。這只是曲面重力回復的小位移理想值，不能替代含摩擦和構造細節的完整分析。",
+    "explanation": "由角頻率 ω＝√(k/m) 得 ω＝√(g/R)，荷重 W 消去。週期 T＝2π√(R/g)＝2π√(2.00/9.81)≈2.84 秒。這只是曲面重力回復的小位移理想值，不能替代含摩擦和構造細節的完整分析。",
+    "optionExplanations": [
+      "約為 √(R/g)，遺漏了 2π。",
+      "誤用 π 而非 2π，約是半個週期。",
+      "約為兩個週期，不是一次完整振盪。",
+      "正確：由 k/m 得角頻率後，再正確換算成週期。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "學習用的概念或題設模型，不取代個案適用的設計規範。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley OpenSees｜Single Friction Pendulum Bearing Element",
+        "url": "https://opensees.berkeley.edu/wiki/index.php/Single_Friction_Pendulum_Bearing_Element"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-233",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 233,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預力混凝土",
+    "question": "先拉式預鑄梁靠近端部的一處斷面須承受重要彎矩。已核對放張後有效預力能在該處傳入混凝土，是否足以證明在名義抗彎強度下所需的鋼絞線拉應力也能達成？",
+    "options": [
+      "須分開檢核傳遞長度與發展長度",
+      "傳遞長度足夠必保證所有載重下的鋼絞線應力",
+      "發展長度只適用有後拉端錨的構件",
+      "核算混凝土面積即可替代握裹查驗"
+    ],
+    "answer": 0,
+    "solution": "先拉鋼絞線在放張後靠握裹將預壓逐段傳到混凝土，達到有效預力所需的是傳遞長度。強度載重下鋼材可能須發展高於有效預力狀態的拉應力，這涉及另一項發展長度要求。端部附近即使已有預壓，仍須另查抗彎工況需要的鋼絞線應力能否發展。",
+    "explanation": "先拉鋼絞線在放張後靠握裹將預壓逐段傳到混凝土，達到有效預力所需的是傳遞長度。強度載重下鋼材可能須發展高於有效預力狀態的拉應力，這涉及另一項發展長度要求。端部附近即使已有預壓，仍須另查抗彎工況需要的鋼絞線應力能否發展。",
+    "optionExplanations": [
+      "正確：分清兩種應力狀態及對應的握裹檢核。",
+      "把能傳入有效預力等同能發展任何後續拉力。",
+      "先拉式鋼絞線也須靠握裹發展抗彎所需應力。",
+      "混凝土截面面積不能證明鋼絞線端部握裹足夠。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "學習用的概念或題設模型，不取代個案適用的設計規範。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Transfer and Development Length of Prestressing Strands",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/19018/19018.pdf#page=30"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-234",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 234,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木結構服務性",
+    "question": "室內閱覽室的膠合木梁承受長期固定書架與裝修的重力，也有人員短時間進出的活載。瞬時撓度已合格，下一步評估多年使用下的下撓，哪項合理？",
+    "options": [
+      "把每個短期荷載都假定持續多年",
+      "對持續作用另評估徐變，分開處理短期增量與使用環境",
+      "瞬時撓度合格就不會再增加",
+      "徐變只與梁的自重有關"
+    ],
+    "answer": 1,
+    "solution": "木構件在持續作用下有超出即時彈性反應的徐變變形，程度也受使用環境影響。應按實際持續時間區分長期重力及短時間荷載，再依適用方法整合長期及瞬時撓度。書架固定重量通常是持續作用的一部分，不能把每一個短期人員增量都假定維持多年。",
+    "explanation": "木構件在持續作用下有超出即時彈性反應的徐變變形，程度也受使用環境影響。應按實際持續時間區分長期重力及短時間荷載，再依適用方法整合長期及瞬時撓度。書架固定重量通常是持續作用的一部分，不能把每一個短期人員增量都假定維持多年。",
+    "optionExplanations": [
+      "忽略長期重力與短期人員作用的持續時間差異。",
+      "正確：將作用持續時間與環境一併納入撓度檢核。",
+      "瞬時撓度不包含後續時間依存變形。",
+      "徐變不限於梁自重，也受其他持續作用影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "學習用的概念或題設模型，不取代個案適用的設計規範。",
+    "explanationSources": [
+      {
+        "title": "American Wood Council｜What is creep and how can I address it?",
+        "url": "https://awc.org/faq/what-is-creep-and-how-can-i-address-it/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-235",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 235,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤力學與穩定",
+    "question": "低滲透性飽和黏土上的填土將快速施作。調查顯示施工期超額孔隙水壓來不及消散，但完工後可能排水。比較短期與長期邊坡穩定時，何者較合理？",
+    "options": [
+      "土名相同，長短期都套用同一排水條件",
+      "短期完全排水，長期反而完全不排水",
+      "短期可按不排水條件，長期按適當的排水、孔壓與有效應力條件",
+      "短期不排水穩定就能證明長期一定更安全"
+    ],
+    "answer": 2,
+    "solution": "快速填築時超額孔隙水壓可能保留，施工期可用對應的不排水強度方法。長期壓力狀態取決於排水與地下水，應使用適當的孔水壓、有效應力與強度參數另查。分階段檢核是為了配合各自的加載與排水狀態，不能預設哪個時段一定較安全。",
+    "explanation": "快速填築時超額孔隙水壓可能保留，施工期可用對應的不排水強度方法。長期壓力狀態取決於排水與地下水，應使用適當的孔水壓、有效應力與強度參數另查。分階段檢核是為了配合各自的加載與排水狀態，不能預設哪個時段一定較安全。",
+    "optionExplanations": [
+      "同一土壤在不同加載尺度可能有不同排水及強度條件。",
+      "顛倒題示短期與長期的排水特性。",
+      "正確：依孔壓消散及強度適用性分別檢核。",
+      "沒有核對長期地下水、孔壓及有效應力，不能保證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "學習用的概念或題設模型，不取代個案適用的設計規範。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-1902｜Slope Stability",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-1902.pdf?ver=2014-05-07-083439-823#page=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-236",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 236,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構穩定分析",
+    "question": "理想、無初始彎曲的鋼構架在線彈性特徵值挫屈分析中，第一特徵值荷重倍數大於 1。若要判斷實際設計載重下的穩定是否符合，何者合理？",
+    "options": [
+      "倍數大於 1 即已涵蓋初始不整、殘餘應力及降伏",
+      "第一模態未呈現局部彎曲，所有構件皆可免查失穩",
+      "特徵值與邊界假定及荷重型態無關",
+      "可辨認理想模型的失穩模式，但仍須依適用方法納入初始不整、實際勁度和強度"
+    ],
+    "answer": 3,
+    "solution": "線彈性特徵值描述指定幾何、邊界及比例加載下的理想分岔點，可用於辨認失穩形態或方案比較。初始不整、殘餘應力、降伏及接合勁度不一定反映在此模型，且可能降低實際抗力，仍須另依適用穩定設計方法查構架及構件。",
+    "explanation": "線彈性特徵值描述指定幾何、邊界及比例加載下的理想分岔點，可用於辨認失穩形態或方案比較。初始不整、殘餘應力、降伏及接合勁度不一定反映在此模型，且可能降低實際抗力，仍須另依適用穩定設計方法查構架及構件。",
+    "optionExplanations": [
+      "大於 1 只在指定理想模型及荷重下成立。",
+      "單一模態不能排除其他失效或未建模的不整。",
+      "改變支承或荷重分布會改變特徵值。",
+      "正確：恰當解讀特徵值，也保留實際條件與強度的檢核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "學習用的概念或題設模型，不取代個案適用的設計規範。",
+    "explanationSources": [
+      {
+        "title": "AISC｜Virtual Lab for Learning Structural Stability",
+        "url": "https://www.aisc.org/university-programs/educators/teaching-aids/ta-stability-using-computer-software-as-a-virtual-lab-for-learning-structural-stability/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-237",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 237,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震構架配置",
+    "question": "一棟改造建築在某地震方向的某層，其小變形初始側向勁度明顯低於上層，但核算樓層側向強度沒有相同程度降低。不問特定規範百分比。何者是正確的概念辨識？",
+    "options": [
+      "首先查軟層；弱層須另按側向強度查",
+      "只要變形易集中，就已證明側向強度不足",
+      "側向勁度和強度必成正比，只能同時軟又弱",
+      "軟層按構件重量定義，與勁度無關"
+    ],
+    "answer": 0,
+    "solution": "軟層關注樓層在該方向的側向勁度，會影響層間位移分布。弱層關注的是樓層可發展的側向強度。偏低勁度和偏低強度可能並存，但不等價。因此題述應先查軟層，再另查側向承載與適用的弱層門檻。",
+    "explanation": "軟層關注樓層在該方向的側向勁度，會影響層間位移分布。弱層關注的是樓層可發展的側向強度。偏低勁度和偏低強度可能並存，但不等價。因此題述應先查軟層，再另查側向承載與適用的弱層門檻。",
+    "optionExplanations": [
+      "正確：分開初始彈性勁度與側向承載力。",
+      "較大變形不代表側向強度必低。",
+      "兩者會受構架、材料和接頭配置影響，未必同時改變。",
+      "層重不能取代樓層勁度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "學習用的概念或題設模型，不取代個案適用的設計規範。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-749｜Earthquake-Resistant Design Concepts",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-749-earthquake-resistant-design-concepts_112022.pdf#page=172"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-structure-238",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 238,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構中空斷面接合",
+    "question": "矩形中空鋼柱正面以橫向接板引入垂直於管壁的拉力。銲縫已合格，但接板比柱正面窄，力落在兩側壁之間，試驗中正面局部向外鼓曲。還應檢核什麼？",
+    "options": [
+      "銲縫足夠就不必再查中空柱壁",
+      "查管壁面板局部面外彎曲塑化等接合極限狀態",
+      "只查整根柱的歐拉挫屈",
+      "直接以全柱毛截面平均軸向應力取代管壁局部檢查"
+    ],
+    "answer": 1,
+    "solution": "接板將拉力傳入柱壁，受力面像薄板一樣把力向兩側管壁分散，可能先發生局部面外彎曲、塑化。銲道是另一傳力環節；其強度合格不表示受力母材也合格。應以適用該幾何的接合檢核，辨別面板塑化和其他可能控制的局部破壞。",
+    "explanation": "接板將拉力傳入柱壁，受力面像薄板一樣把力向兩側管壁分散，可能先發生局部面外彎曲、塑化。銲道是另一傳力環節；其強度合格不表示受力母材也合格。應以適用該幾何的接合檢核，辨別面板塑化和其他可能控制的局部破壞。",
+    "optionExplanations": [
+      "只查銲道，忽略後續的母材傳力路徑。",
+      "正確：由外鼓與荷載位置辨認局部面板塑化風險。",
+      "整體柱挫屈無法描述接板直接受力處的局部外鼓。",
+      "全柱平均應力會漏掉受力面特定位置的面外彎曲。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "學習用的概念或題設模型，不取代個案適用的設計規範。",
+    "explanationSources": [
+      {
+        "title": "Steel Tube Institute｜Transverse Plate-to-Square/Rectangular HSS Connections",
+        "url": "https://steeltubeinstitute.org/resources/transverse-plate-to-squarerectangular-hss-connections/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。"
   }
 ]

@@ -593,7 +593,7 @@
     "id": "98-structure-09",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "有一鋼筋混凝土剛構架,在如圖所示的水平力作用下,可能發生於柱之裂縫模式為何?",
     "options": [
       "①① ",
@@ -612,7 +612,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -623,7 +623,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-09.webp",
@@ -635,7 +635,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "側移柱彎曲與剪力裂縫",
+    "explanationSummary": "柱腳與柱頭的彎曲受拉側不同，斜剪裂縫走向另由主拉應力判讀。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "水平力向右，雙柱腳固定、柱頭剛接。依題圖一階彎矩方向，柱腳左側、柱頭右側受拉，彎曲裂縫如①；再看剪力，頂面向右的純剪示意使主拉約沿左下至右上，裂縫線則約由左上往右下，符合③。實際斜裂縫的角度還受軸力、彎矩與細部影響。",
+    "optionExplanations": [
+      "①與兩端張力側相符，③符合斜裂縫方向。",
+      "②及④的走向都不對。",
+      "斜裂縫③合理，但②對調了柱頭柱腳的受拉側。",
+      "①合理，但④畫反了剪力裂縫的斜率。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "98-structure-10",
@@ -1480,7 +1507,7 @@
     "id": "98-structure-22",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "圖示之剛構架承受垂直均佈載重,若將其彎矩圖繪於張力側,則應為下列何者?",
     "options": [
       "圖示 A",
@@ -1499,7 +1526,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1510,7 +1537,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-22.webp",
@@ -1522,7 +1549,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "均布載重三鉸剛架",
+    "explanationSummary": "內鉸及兩柱腳的彎矩為零；梁的兩半為拋物線、柱為直線。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "載重與構架均對稱，因此梁中內鉸的豎向傳力為零。由中鉸沿任一半梁向外量 x，均布荷重 w 所生的彎矩量值為 wx²/2，梁頂受拉。左右柱各有對應水平反力，柱身沒有分布側向荷重，彎矩由鉸腳零值線性增至柱頂，張力側在外。符合 C。",
+    "optionExplanations": [
+      "跨中非零且畫成梁下側受拉，忽略了中鉸與剛接角。",
+      "中鉸附近畫成梁下側受拉，而且鉸的位置沒有回零。",
+      "正確畫出兩段拋物線、柱三角形以及三處鉸回零。",
+      "梁受均布荷重不會畫成直線，柱腳鉸也不能有非零彎矩。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：剛架平衡、端部條件與變形",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "98-structure-23",
