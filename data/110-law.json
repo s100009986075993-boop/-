@@ -361,7 +361,7 @@
     "id": "110-law-06",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程品管",
     "question": "依公共工程施工品質管理作業要點規定,監造單位派駐現場人員之工作,不包括下列何者?",
     "options": [
       "抽驗材料設備",
@@ -381,7 +381,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -392,13 +392,48 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工自主檢查的責任",
+    "explanationSummary": "自主檢查屬承包施工廠商的第一層級品管，不屬監造職能。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "施工廠商依品質計畫辦理自主檢查；監造依監造計畫辦理材料設備抽驗及施工抽查，並對施工廠商的品質措施確認。選項C的訂定監造計畫是監造單位的職責，題目按層級分工判斷，不意味每一派駐人員皆須獨立訂定。",
+    "optionExplanations": [
+      "材料設備抽驗是監造二級品保",
+      "施工抽查是監造二級品保",
+      "監造計畫由監造單位辦理，不是施工自主檢查",
+      "施工自主檢查由廠商執行，故為所問"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 1,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "工程會110年6月3日公共工程施工品質管理作業要點",
+        "url": "https://www.pcc.gov.tw/content/index?eid=7549&lang=1&type=C"
+      },
+      {
+        "title": "工程會歷史公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
   },
   {
     "id": "110-law-07",
@@ -3796,7 +3831,7 @@
     "id": "110-law-53",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "依非都市土地使用管制規則規定,已依開發許可變更為丙種建築用地之土地,下列對於其使用管制及建築開發的敘述,何者正確?",
     "options": [
       "可以直接作為市場用地使用",
@@ -3816,7 +3851,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3827,13 +3862,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "核定計畫與開發許可",
+    "explanationSummary": "對原核定土地使用計畫限期改善仍不改，依法應報請廢止。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "非都市土地按核准開發計畫管制，編定為丙種建築用地不表示可任選附表他項或自行變更主要設施。對違反核定計畫且經主管機關要求處分、限期未改善者，地方政府應報區域計畫擬定機關廢止。鄉鎮公所的巡查、通報與地方政府的法定管制權須區別。",
+    "optionExplanations": [
+      "不得僅因已是丙建即逕辦作市場",
+      "變更重要設施須依開發計畫變更程序",
+      "符合第21條的廢止要件和報請分工",
+      "管制權歸直轄市、縣市政府，公所不取代該權限"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      },
+      {
+        "title": "國土署非都市土地使用管制規則第21條",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regush/7008"
+      }
+    ]
   },
   {
     "id": "110-law-54",
@@ -4273,7 +4339,7 @@
     "id": "110-law-60",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業",
     "question": "依優良營造業複評及獎勵辦法規定,不得複評為優良營造業者不包含下列何者?",
     "options": [
       "違反建築法受處分者",
@@ -4293,7 +4359,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4304,13 +4370,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "優良複評消極資格",
+    "explanationSummary": "公平交易法受處分不在本題所問的三項列舉內。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "優良營造業複評及獎勵辦法把違反建築法、都市計畫法或區域計畫法受處分列為不得複評事由。本題只是問公平交易法是不是這三項之一，不能因此推論違反公平交易法在所有政府採購或其他資格審查一定無影響。",
+    "optionExplanations": [
+      "建築法受處分明列",
+      "公平交易法不在題問的這組列舉",
+      "都市計畫法受處分明列",
+      "區域計畫法受處分明列"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "優良營造業複評及獎勵辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070160"
+      }
+    ]
   },
   {
     "id": "110-law-61",

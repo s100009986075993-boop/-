@@ -3909,7 +3909,7 @@
     "id": "106-construction-65",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "天花與冷凝",
     "question": "下列何種天花構造,較有可能因環境溫濕度關係,導致結露、滴水?",
     "options": [
       "明架礦纖吸音板天花",
@@ -3929,7 +3929,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3940,13 +3940,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "金屬天花結露滴水",
+    "explanationSummary": "金屬板冷面若低於露點易成可見水滴",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "空氣接觸溫度低於露點的表面時會結露。金屬天花導熱快、表面幾乎不吸水，若背面受冷，凝水在光滑面上積聚成滴的可能性較高。凝露仍取決於實際溫濕、熱橋及通風，各種板材也都可能在不良環境出現潮害。",
+    "optionExplanations": [
+      "礦纖孔隙可暫緩形成明顯水滴但仍可能受潮",
+      "矽酸鈣板亦可受潮，並非金屬冷面那種立即積滴",
+      "石膏板可能吸水或變形；不能當作防潮處理",
+      "金屬冷面導熱快且不吸水，有利水滴聚集"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 7,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部保溫及水氣控制",
+        "url": "https://www.energy.gov/energysaver/insulation-materials"
+      }
+    ]
   },
   {
     "id": "106-construction-66",

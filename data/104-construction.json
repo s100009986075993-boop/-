@@ -280,7 +280,7 @@
     "id": "104-construction-06",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆施工",
     "question": "採用化學摻料做為瓷磚貼著材時,拉拔試驗須證明其黏著力不小於多少kgf/cm²?",
     "options": [
       "6",
@@ -300,7 +300,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -311,13 +311,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "面磚接著拉拔試驗",
+    "explanationSummary": "依本題施工章規定下限為10 kgf/cm²",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "國土署第09310章對面磚用化學摻料接著材，規定以相應試驗驗證接著強度不得小於10 kgf/cm²，約0.98 MPa。先分清題目問合格下限還是較嚴契約值，工地拉拔位置、受力面積及試件判定另依適用章節。",
+    "optionExplanations": [
+      "6低於該規定下限",
+      "8也不能達到10",
+      "10是本題與所引章節的下限",
+      "12雖高於下限但不是所問最小值"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署第09310章鋪貼壁磚",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09310.pdf"
+      }
+    ]
   },
   {
     "id": "104-construction-07",
@@ -3071,7 +3098,7 @@
     "id": "104-construction-56",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼作工程",
     "question": "厚度1.6 mm 鋼版對接時,銲道槽口應為何型?",
     "options": [
       "I 型",
@@ -3091,7 +3118,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3102,13 +3129,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "薄鋼板對接銲",
+    "explanationSummary": "1.6毫米薄板對接通常採I形方邊接頭",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "I型是兩片薄板方邊對接，不另開V、U或雙V坡口；對題示薄板比較容易控制熔透及變形。厚板有時要開槽，以減少焊材量或改善熔合。實際是否留根隙、採背襯和熱輸入均依合格銲接程序，而非只靠厚度口訣。",
+    "optionExplanations": [
+      "方邊I型適合本題很薄的對接鋼板",
+      "開單V通常用於有坡口需求的較厚板",
+      "U槽加工複雜且非此薄板要求",
+      "X型為雙面開坡口，薄板沒有此需求"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 10,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署鋼構施工規範銲接章",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/35001-4.pdf"
+      }
+    ]
   },
   {
     "id": "104-construction-57",

@@ -350,7 +350,7 @@
     "id": "111-law-06",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程契約",
     "question": "依工程採購契約範本規定,下列何種情形,機關不得暫停給付估驗計價款?",
     "options": [
       "履約有瑕疵經書面通知改正而逾期未改正者",
@@ -370,7 +370,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -381,19 +381,50 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "暫停估驗付款",
+    "explanationSummary": "進度因不可歸責於廠商的事由落後，不能只憑落後10%依該款暫停付款。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "題問工程採購契約範本，進度落後款不只看百分比，尚須有可歸責於廠商的事由及契約所定通知改善要件。其餘各選項均為廠商有瑕疵或未履行義務，並經依程序通知而沒有改正；個案應另查契約訂定的具體數值。",
+    "optionExplanations": [
+      "書面通知仍逾期不改瑕疵，可依該款暫停",
+      "落後若不可歸責廠商，不構成該款停付要件",
+      "應辦事項經通知仍不履行，屬列舉事由",
+      "不適任人員經通知仍不更換，屬列舉事由"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 1,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "公共工程委員會工程採購契約範本（110年修正對照表）",
+        "url": "https://www.pcc.gov.tw/content/Download.ashx?icon=.pdf&n=MTEwLjAyLjE35bel56iL5o6h6LO85aWR57SE56%2BE5pys5L%2Bu5q2j5bCN54Wn6KGoLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8zZjcwZjA2Yy1lZDk3LTQwZjUtYWJjMy1jMjUyNjFiYTU1YTAucGRm#page=1"
+      }
+    ]
   },
   {
     "id": "111-law-07",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程品管",
     "question": "依公共工程施工品質管理作業要點規定,公共工程施工品質管理制度中,施工圖(shop drawing)之製作是那一個單位的責任?",
     "options": [
       "設計人",
@@ -413,7 +444,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -424,13 +455,48 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工圖由誰製作",
+    "explanationSummary": "承攬施工廠商製作並提送施工圖，監造負責審查。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "施工圖是把設計圖說具體轉為現場施作安排，包括工序、尺寸或介面協調；不能以施工圖擅改契約設計。公共工程三級品管中，廠商執行施工及自主品管，監造審查圖說並辦理抽查，機關辦理管理或督導。",
+    "optionExplanations": [
+      "設計方出設計圖及規範，不是題問施工圖製作者",
+      "監造審查而非替施工廠商製作",
+      "施工廠商製作施工圖並依程序提送",
+      "起造人辦理發包、管理等，不承作施工圖"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 1,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "工程會110年6月3日公共工程施工品質管理作業要點",
+        "url": "https://www.pcc.gov.tw/content/index?eid=7549&lang=1&type=C"
+      },
+      {
+        "title": "工程會歷史公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
   },
   {
     "id": "111-law-08",
@@ -2219,7 +2285,7 @@
     "id": "111-law-33",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "依建築技術規則有關防火間隔規定,防火構造建築物,除基地鄰接寬度6 公尺以上之道路或深度6 公尺以上之永久性空地側外,下列敘述何者錯誤?",
     "options": [
       "建築物自基地境界線退縮留設之防火間隔未達1.5 公尺範圍內之外牆部分,應具有1 小時以上防火時效",
@@ -2239,7 +2305,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2250,19 +2316,50 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火間隔與外牆時效",
+    "explanationSummary": "同一基地兩幢間距不足3m，外牆須有一小時以上防火時效。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "第110條應先分清量的是基地界線退縮還是同基地兩幢間隔。前者未達1.5m要1小時，1.5m以上未達3m要半小時；後者未達3m要1小時，3m以上未達6m方為半小時。小面積開口的豁免需同時符合條文所列區劃條件。",
+    "optionExplanations": [
+      "基地界線退縮不足1.5m屬一小時等級",
+      "基地界線退縮1.5m至不足3m為半小時",
+      "同一居室開口不超過3㎡且有指定的半小時區劃可例外",
+      "這是同一基地兩幢未達3m，不能使用半小時規定"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署第110條函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12662"
+      }
+    ]
   },
   {
     "id": "111-law-34",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "依建築技術規則規定,有關建築物安全梯或特別安全梯之設置,下列敘述何者錯誤?",
     "options": [
       "安全梯之樓梯間於避難層之出入口,應裝設具1 小時防火時效之防火門",
@@ -2282,7 +2379,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2293,13 +2390,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "安全梯出入口獨立",
+    "explanationSummary": "不得借用其他特別安全梯的排煙室或陽臺進入特別安全梯。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "第97條與第97條之1分別管入口及梯間設置。特別安全梯本身可由其所屬陽臺或排煙室進入，但不得經由另一座特別安全梯的陽臺或排煙室。這是維持兩條避難路徑獨立的條件，與安全梯的一般採光開口距離不同。",
+    "optionExplanations": [
+      "避難層梯間出入口的防火門須具一小時防火時效",
+      "把不得共借寫成可以共借，錯誤",
+      "每棟至少有一座安全梯各層只一處入口且不直通居室",
+      "題示向外採光開口與同棟其他開口間距至少90cm"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "111-law-35",
@@ -4672,7 +4796,7 @@
     "id": "111-law-68",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共採購",
     "question": "依政府採購法規定,下列何者為廠商得向採購申訴審議委員會申訴之採購金額最低門檻?",
     "options": [
       "公告金額十分之一以上",
@@ -4692,7 +4816,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4703,13 +4827,44 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "申訴金額一般門檻與例外",
+    "explanationSummary": "官方答案D指法定例外可不受金額限制，一般申訴則以公告金額為門檻。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "政府採購法第76條第1項對一般招標、審標、決標爭議原則要求公告金額以上；第4項不予發還或追繳押標金爭議不受此限。第102條停權程序另有不論金額的申訴規定。題問可能申訴的最低門檻所以D；不是所有採購爭議都可不問金額申訴。",
+    "optionExplanations": [
+      "十分之一不是法定申訴門檻",
+      "公告金額是一般門檻，但存在例外",
+      "查核金額關涉監辦等而非一般申訴金額",
+      "法定例外不受金額限制，並非全面無限制"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 9,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第76、102條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "採購申訴審議規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030097"
+      }
+    ]
   },
   {
     "id": "111-law-69",

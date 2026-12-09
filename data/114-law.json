@@ -1516,7 +1516,7 @@
     "id": "114-law-21",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "用語定義",
     "question": "建築技術規則所稱建築物高度,指自基地地面計量至建築物最高部分之垂直高度,但部分項目得免計入。有關不計入建築物高度之項目,下列敘述何者錯誤?",
     "options": [
       "女兒牆高度1.5 公尺",
@@ -1536,7 +1536,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1547,19 +1547,46 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築物高度免計項目",
+    "explanationSummary": "水箱水塔設於一般屋突上合計須不逾6m；9m例外另有昇降機通達屋頂的前提。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "按第1條第9、10款，水箱水塔在一般屋突上合計6m以內、在有昇降機通達屋頂的屋突適用9m條件，或直接設在屋頂面上不逾2.5m，才分別適用免計規定。選項B沒寫9m所需條件；不能直接把9m套用所有屋突。",
+    "optionExplanations": [
+      "女兒牆1.5m屬上限內",
+      "合計9m未說明昇降機到屋頂，不足以判定可免計",
+      "非平屋頂斜率1/3不超過1/2",
+      "再生能源節能設施列屬第十款第四目，不以題示4.5m改變類別"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "114-law-22",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "居室採光",
     "question": "依建築技術規則規定,建築物之居室應設置採光用窗或開口,其採光面積或有效採光面積規定,下列何者錯誤?",
     "options": [
       "養老院之居室不得小於樓地板面積八分之一",
@@ -1579,7 +1606,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1590,19 +1617,50 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "低窗臺不計採光",
+    "explanationSummary": "距地板面75cm範圍內不計採光，非85cm。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "室內有效採光並不是把所有玻璃面積直接相加；第41條先扣除低於題年採光計算線的部分，再按用途檢核採光面積。養老院和學校教室的面積分別是八分之一和五分之一，天窗則按第42條的有效面積倍數判定。",
+    "optionExplanations": [
+      "養老院題示至少樓地板面積1/8",
+      "學校教室題示至少樓地板面積1/5",
+      "天窗有效面積按採光面積三倍",
+      "法定剔除範圍是地板面起75cm，不是85cm"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署第41、42條採光圖例改正函",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/14046"
+      }
+    ]
   },
   {
     "id": "114-law-23",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火構造",
     "question": "依建築技術規則規定,下列何者不屬於應為防火構造建築物之範圍?",
     "options": [
       "建築物為1 層樓,總樓地板面積為1500 平方公尺的倉庫",
@@ -1622,7 +1680,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1633,19 +1691,50 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "用途樓層與面積觸發",
+    "explanationSummary": "題示2層且總面積250㎡的住宅不因這兩項條件成為須採防火構造的建築物。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "第69條應查用途列、所在樓層、總面積及特例，而非單用總樓地板面積判斷。1層倉庫達1500㎡仍因總面積觸發；本題令三層社區活動中心、四層百貨商場按指定用途所在樓層及表列門檻處理，不能套用二層住宅的規則。",
+    "optionExplanations": [
+      "倉庫達題年C類1500㎡面積門檻",
+      "活動中心依附表公共集會相關用途和三層條件檢核",
+      "兩層250㎡一般住宅不屬題問的附表適用情形",
+      "四層3000㎡百貨商場符合題示附表範圍"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署第69條附表",
+        "url": "https://www.nlma.gov.tw/uploads/files/b900e8541e7bf949c03f44d1fa2add27.pdf#page=97"
+      }
+    ]
   },
   {
     "id": "114-law-24",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "排煙設備",
     "question": "依建築技術規則有關排煙設備構造之規定,下列敘述何者錯誤?",
     "options": [
       "防煙壁每一區劃面積得為1500 平方公尺",
@@ -1665,7 +1754,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1676,19 +1765,46 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防煙區劃與排煙口",
+    "explanationSummary": "題問第100條防煙設備，不能採1500㎡作為單一防煙區劃。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "設計施工編第100條在每層樓地板面積500㎡以內得以防煙壁區劃，並要求區內任一點至排煙口水平距離不逾45m，排煙口開口達防煙區劃樓地板面積2%。這不是第79條的1500㎡防火區劃數字，其他消防設備規定仍須另行核對。",
+    "optionExplanations": [
+      "1500㎡是常見的防火區劃數字，不能直接當本條防煙區劃",
+      "45m為本條水平距離上限",
+      "2%是本條排煙口開口面積下限",
+      "天花板是條文允許位置之一"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "114-law-25",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "依建築技術規則有關建築物於避難層開向屋外出入口之規定,下列何者錯誤?",
     "options": [
       "A-1 類組建築物每處入口寬度及高度均不得小於1.8 公尺",
@@ -1708,7 +1824,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1719,13 +1835,40 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避難層出入口尺寸",
+    "explanationSummary": "題年A-1類組各該出入口至少寬2m、高1.8m，不能寬高都只取1.8m。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "分辨第90條的一般直通樓梯避難層出口，以及第90條之1對特定類組再加的規定。A-1對公眾出口需外開；其單處寬、高分別檢核2m和1.8m，不能拿一般出口1.2m或其他用途尺寸代替。",
+    "optionExplanations": [
+      "寬度至少2m，高1.8m之半句才對",
+      "A-1避難層公眾使用之出口須外開",
+      "一般須不同方向二處入口的規定，有直通樓梯出口直接開向道路等例外",
+      "一般直通樓梯避難層開向屋外的出口寬度原則至少1.2m"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "114-law-26",
@@ -2652,7 +2795,7 @@
     "id": "114-law-39",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "依建築技術規則規定,下列有關電氣設備之敘述,何者錯誤?",
     "options": [
       "電氣設備配電場所應設置於地面或地面以上樓層。如有困難必須設置於地下樓層時,僅能設於地下一層",
@@ -2672,7 +2815,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2683,19 +2826,46 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急供電機房通風",
+    "explanationSummary": "緊急供電採蓄電池，蓄電池室須設適當排氣裝置。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "建築設備編分別檢核發電機、蓄電池。發電機室有進排氣開孔與維修進出要求；蓄電池室應有排氣裝置，不能將進氣當作條文明定的重點。配電場所標高、防洪及合用管道間分隔屬其他設備條件。",
+    "optionExplanations": [
+      "配電原則在地面層或以上，確有困難才可設地下一層",
+      "設地下要有防擋水，地面開口全高於洪水位時例外",
+      "管道間可有條件合用，所列電氣與水氣管仍需分隔",
+      "將排氣誤寫成進氣，故為錯誤"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設備編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070117"
+      }
+    ]
   },
   {
     "id": "114-law-40",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地下建築",
     "question": "依建築技術規則地下建築物之規定,供地下使用單元使用之總樓地板面積為 3500 平方公尺時,最多應按每多少平方公尺,以具有1 小時以上防火時效之牆壁、防火門窗等防火設備及該處防火構造之樓地板予以區劃分隔?",
     "options": [
       "500",
@@ -2715,7 +2885,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2726,13 +2896,44 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下使用單元防火分隔",
+    "explanationSummary": "地下使用單元總面積3500㎡，每一防火區劃不得大於1000㎡。",
+    "explanationBatch": "2026-12-07-116",
+    "solution": "第202條以地下使用單元使用總樓地板面積達1000㎡觸發，並按每1000㎡設區劃。3500㎡至少需四個符合要求的區劃；三區最多3000㎡裝不下。題示一小時牆壁、防火設備及防火構造樓地板是同一套分隔要求。",
+    "optionExplanations": [
+      "可劃到500㎡但不是法定最大",
+      "1000㎡是第202條上限",
+      "2000㎡超過規定",
+      "3000㎡也超過每一區上限"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署建築設計施工編第202條",
+        "url": "https://www.nlma.gov.tw/uploads/files/e56a67b8bc08a4d7ecdf436ce39ae476.pdf#page=174"
+      }
+    ]
   },
   {
     "id": "114-law-41",
