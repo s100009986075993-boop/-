@@ -1166,7 +1166,7 @@
     "id": "108-structure-18",
     "year": 108,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地震與振動",
     "question": "如圖所示的四組結構,梁皆為剛體,且質量皆集中於梁時,其基本振動週期之比較,下列何者正確?",
     "options": [
       "丁>甲>乙",
@@ -1185,7 +1185,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1196,7 +1196,7 @@
     "originalQuestionLabel": "108 年建築結構｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/108-18.webp",
@@ -1208,7 +1208,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剛梁門架的單自由度振動週期",
+    "explanationSummary": "按 T＝2π√(m/k) 比較，完整順序是丁＞乙＞甲＞丙，故 C 正確。",
+    "explanationBatch": "2026-12-07-87",
+    "solution": "採單層剪力架模型，每柱側向剛度為 12EI/H³。以甲的質量 M、剛度 k 為基準，乙為 2M、k；丙為 M、2k；丁為 M、k/(1.5³)。以甲的週期為 1，四者的週期比依次為 1、√2、1/√2、1.5^(3/2)，故丁最長、丙最短。比較週期時不能只比較質量，也不能把柱高的一次比當成剛度比。",
+    "optionExplanations": [
+      "乙與甲剛度相同但質量較大，乙應大於甲。",
+      "丙與乙不是同週期；兩者分別為甲的 1/√2 與 √2。",
+      "丁柱最高、剛度最低；甲與丙同質量，甲的剛度較低，所以丁＞甲＞丙。",
+      "丙的週期最短，乙的週期比甲長，所列順序不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築結構原題",
+        "url": "assets/108-structure/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT Structural Mechanics：單自由度彈簧質量自由振動",
+        "url": "https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/609687cf29516e13e864ff310af328a7_unit20.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "108-structure-19",

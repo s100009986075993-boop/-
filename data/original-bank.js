@@ -30334,5 +30334,301 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-205",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 205,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料力學",
+    "question": "鋼板試驗在同一位置貼矩形應變花，三片沿 x 向、由 x 向逆時針 45°、沿 y 向，讀值依序為 500、400、−100 με。求最大面內主應變約為何？",
+    "options": [
+      "561 με",
+      "500 με",
+      "361 με",
+      "761 με"
+    ],
+    "answer": 0,
+    "solution": "平均正應變為〔500＋(−100)〕/2＝200 με。45° 的應變等於平均值加工程剪應變一半，因此工程剪應變為 2×(400−200)＝400 με。應變莫耳圓半徑為 √〔300²＋200²〕≈360.6 με，最大面內主應變為 200＋360.6≈561 με。本題只依幾何轉換，不需要彈性模數或泊松比。",
+    "explanation": "平均正應變為〔500＋(−100)〕/2＝200 με。45° 的應變等於平均值加工程剪應變一半，因此工程剪應變為 2×(400−200)＝400 με。應變莫耳圓半徑為 √〔300²＋200²〕≈360.6 με，最大面內主應變為 200＋360.6≈561 με。本題只依幾何轉換，不需要彈性模數或泊松比。",
+    "optionExplanations": [
+      "正確：同時納入平均正應變及正確的剪應變圓半徑。",
+      "500 是 x 向測值；工程剪應變不為零，x 並非主方向。",
+      "約 361 只有圓半徑，少了圓心的 200。",
+      "把 45° 量得的 400 當成莫耳圓圓心再加半徑；正確圓心是 200。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW 3.11：Mechanics of Materials, Experimental Solutions（strain rosette）",
+        "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/9cb0de418008f7516c08a7df6b91bb5c_MIT3_11F99_expt.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-206",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 206,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤力學與基礎",
+    "question": "開挖底下有均質飽和砂，估算局部向上滲流的水頭差為 1.20 m，沿鉛直滲流長度為 1.50 m。取飽和砂單位重 19.8 kN/m³、水單位重 9.8 kN/m³。不計覆載及額外抗力，以同一局部一維模型算「臨界梯度除以實際梯度」，約為何？",
+    "options": [
+      "0.78",
+      "1.28",
+      "1.02",
+      "2.53"
+    ],
+    "answer": 1,
+    "solution": "實際梯度 i＝1.20/1.50＝0.80。砂的浮單位重為 19.8−9.8＝10.0 kN/m³。臨界時向上滲流力每單位體積 iγw 抵銷浮重量，故 ic＝10.0/9.8≈1.02。依題定指標 ic/i≈1.28；也可算 10.0/(0.80×9.8)。這是局部簡化比較，不是實際開挖整體穩定的合格結論。",
+    "explanation": "實際梯度 i＝1.20/1.50＝0.80。砂的浮單位重為 19.8−9.8＝10.0 kN/m³。臨界時向上滲流力每單位體積 iγw 抵銷浮重量，故 ic＝10.0/9.8≈1.02。依題定指標 ic/i≈1.28；也可算 10.0/(0.80×9.8)。這是局部簡化比較，不是實際開挖整體穩定的合格結論。",
+    "optionExplanations": [
+      "是 i/ic 的近似值，把題目指定的比值倒過來。",
+      "正確：以浮重量除以實際向上滲流力密度，與 ic/i 相同。",
+      "只是臨界梯度，尚未除以實際梯度。",
+      "用飽和單位重代替浮單位重，沒有扣除靜水浮力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2502：Flood Walls and Other Hydraulic Retaining Walls，Exit Gradient",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Users/182/86/2486/EM%201110-2-2502.pdf#page=183"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-207",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 207,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼結構",
+    "question": "一細長鋼柱中點接到一支可延伸的水平側撐。試算已確認側撐桿件及其接頭的強度足夠，但承接側撐的主支承相當柔軟，連接點會隨側撐受力產生位移。若原挫屈模型將柱中點當成不動側支點，哪項判讀合理？",
+    "options": [
+      "強度足夠就可直接認定中點不動",
+      "只要畫上側撐符號，所有方向無支撐長度都減半",
+      "應核對從柱到主支承整條路徑的側向勁度，不能先把中點當完全拘束",
+      "主支承越柔，通常越能阻止柱中點側移"
+    ],
+    "answer": 2,
+    "solution": "有效側撐須能把柱的側向約束力傳到穩定支承，同時限制位移。桿件與接頭不破壞只是強度條件；若承接側撐的構架柔軟，約束點仍會明顯移動，理想不動支點模型就可能高估挫屈能力。應在相關方向檢討側撐本身、接頭與依附結構的完整勁度。",
+    "explanation": "有效側撐須能把柱的側向約束力傳到穩定支承，同時限制位移。桿件與接頭不破壞只是強度條件；若承接側撐的構架柔軟，約束點仍會明顯移動，理想不動支點模型就可能高估挫屈能力。應在相關方向檢討側撐本身、接頭與依附結構的完整勁度。",
+    "optionExplanations": [
+      "不破壞並不等於位移很小，缺了勁度檢核。",
+      "單向側撐不自動約束正交方向，且尚未證明任何方向完全不動。",
+      "正確：評估全部構件和支承的有效勁度，才能判斷原模型的邊界條件是否合適。",
+      "相同作用下主支承越柔越易位移，不能提高對柱的約束。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 360-16 Appendix 6，Column Bracing",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary_june-2019_linked.pdf#page=296"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-208",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 208,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "既有建築補強",
+    "question": "既有混凝土梁以外貼 CFRP 板加強正彎矩。一道彎剪裂縫附近出現板材連著一層薄混凝土逐步剝離，板材的纖維仍完整。就主要傳力失效機制，何者最合理？",
+    "options": [
+      "已證明 CFRP 纖維達到其極限拉應變",
+      "是梁支座承壓破壞，與貼板拉力無關",
+      "只要 CFRP 完整，設計拉力仍能無損傳入混凝土",
+      "可能發生中間裂縫誘發的脫黏，限制板材可發展的有效拉力"
+    ],
+    "answer": 3,
+    "solution": "外貼補強借助黏結和近表層混凝土，把板材的拉力逐段傳進原構件。彎剪裂縫附近的局部變形不連續可集中界面應力，脫黏有可能從中間裂縫向外發展，且剝離面可穿入淺層混凝土。板材本體還未拉斷，並不代表它仍能發展設計取用的拉力；應把脫黏與纖維破裂分開辨認。",
+    "explanation": "外貼補強借助黏結和近表層混凝土，把板材的拉力逐段傳進原構件。彎剪裂縫附近的局部變形不連續可集中界面應力，脫黏有可能從中間裂縫向外發展，且剝離面可穿入淺層混凝土。板材本體還未拉斷，並不代表它仍能發展設計取用的拉力；應把脫黏與纖維破裂分開辨認。",
+    "optionExplanations": [
+      "題目說纖維完整，不能把觀察到的失效直接判成纖維達極限拉應變。",
+      "破面與來源裂縫在貼板區，並無支座混凝土受壓壓碎的資訊。",
+      "脫黏會中斷已剝離區的有效黏結傳力，即使纖維完整也有影響。",
+      "正確：符合裂縫位置、淺層剝離及纖維未斷等三項觀察。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ACI：Experimental Study of Intermediate Crack Debonding in Fiber-Reinforced Polymer Strengthened Beams",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?ID=19067&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-209",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 209,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震設計",
+    "question": "一棟隔震建築的上部構架檢算顯示樓層變形小；但同一根設備管線從固定於地面的外部管溝跨入會隨隔震層移動的上部結構。隔離間隙足夠，未做這段管線的位移驗算。何者合理？",
+    "options": [
+      "依隔震介面兩側的設計相對位移，校核管線、接頭及支架的位移吸收能力",
+      "直接使用上部構架任一層的層間位移作為管線唯一需求",
+      "間隙足夠即表示所有跨越管線都能自由變形",
+      "在介面兩側增設完全剛性錨固，使管線不用承受相對位移"
+    ],
+    "answer": 0,
+    "solution": "固定於地面的管溝與隔震上部結構取的是不同的運動基準。即使上部各樓層近似一起平移、層間變形很小，介面兩側仍可能發生顯著位移差。跨越管線的柔性接頭、可變形路徑和支承安排都要依此驗證；隔震間隙只證明空間條件，並未證明跨接物可以相容變形。",
+    "explanation": "固定於地面的管溝與隔震上部結構取的是不同的運動基準。即使上部各樓層近似一起平移、層間變形很小，介面兩側仍可能發生顯著位移差。跨越管線的柔性接頭、可變形路徑和支承安排都要依此驗證；隔震間隙只證明空間條件，並未證明跨接物可以相容變形。",
+    "optionExplanations": [
+      "正確：直接對應管線兩端夾點的不同運動與跨介面的需求。",
+      "上部同一結構內的層間位移不等於相對地面的隔震位移。",
+      "間隙足夠只涉及淨空，管線仍可能被拉伸、彎曲或卡住。",
+      "兩端剛性錨住不能消除原有位移差，只可能把需求強迫施加給管段與接頭。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-749：Earthquake-Resistant Design Concepts，Seismic Isolation",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-749-earthquake-resistant-design-concepts_112022.pdf#page=150"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-210",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 210,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼結構",
+    "question": "某薄鋼板剪力牆用邊界柱梁錨住板帶。試驗在側力尚能繼續增加時，已看見板面先出現面外波形；應變資料顯示之後沿一條斜向有顯著拉應變。哪項機制最能解釋板面仍能傳遞剪力？",
+    "options": [
+      "板面須維持各方向都不挫屈，觀察到波形代表抗剪一定已歸零",
+      "薄板可在剪切挫屈後形成受邊界錨住的斜向張力場",
+      "薄板轉為純斜向壓桿，斜向拉應變可忽略",
+      "邊界構件只承重力，因而不能與板之抗剪互相作用"
+    ],
+    "answer": 1,
+    "solution": "薄板在剪切作用下有斜向主壓與主拉。較薄的板可能先因主壓出現面外挫屈，但若邊界構材能將板帶錨住，面內斜向拉力仍能發展成張力場，持續傳遞部分側力。這種挫屈後承載依賴板及邊界的互制，不可只看面外波形就判定抗剪歸零，也不可忽略邊界需求。",
+    "explanation": "薄板在剪切作用下有斜向主壓與主拉。較薄的板可能先因主壓出現面外挫屈，但若邊界構材能將板帶錨住，面內斜向拉力仍能發展成張力場，持續傳遞部分側力。這種挫屈後承載依賴板及邊界的互制，不可只看面外波形就判定抗剪歸零，也不可忽略邊界需求。",
+    "optionExplanations": [
+      "把彈性挫屈起始誤當作所有後挫屈承載立即消失。",
+      "正確：與斜向拉應變及可錨定的邊界條件相符。",
+      "斜壓較易因薄板挫屈失去等同的傳力能力，不能解釋量到的顯著拉應變。",
+      "張力場需由邊界錨定並與邊界平衡，會對邊界產生結構需求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ANSI/AISC 341-22 Commentary，Special Plate Shear Walls",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a341-22w.pdf#page=407"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-211",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 211,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構系統",
+    "question": "在建築健全性分析的假設案例中，移除中間支承後，鄰跨梁可大幅下垂，原有抗彎機制逐漸衰減。設計者想認列梁帶於大變形階段的懸鏈拉力作用。哪項是必要的力學條件？",
+    "options": [
+      "端部軸向位移完全自由，不應傳回任何水平力",
+      "只確認梁的純彎承載力，不須檢查接頭轉角或軸力",
+      "須有能承受拉力及相容轉角的連續路徑，且兩端有可把水平拉力傳回穩定結構的約束",
+      "只要梁有自重，無論接頭是否斷開仍能靠懸鏈作用承載"
+    ],
+    "answer": 2,
+    "solution": "梁帶下垂後，若能維持軸向拉力，兩側斜向張力的垂直分量可支撐重力；其水平分量則要由端部及鄰接構架平衡。要把這種大變形承載列入分析，須驗證梁帶與接頭的拉力路徑、轉動能力及端部約束，不能從未受拉的純彎性能或用單一構件的極限強度直接推定。",
+    "explanation": "梁帶下垂後，若能維持軸向拉力，兩側斜向張力的垂直分量可支撐重力；其水平分量則要由端部及鄰接構架平衡。要把這種大變形承載列入分析，須驗證梁帶與接頭的拉力路徑、轉動能力及端部約束，不能從未受拉的純彎性能或用單一構件的極限強度直接推定。",
+    "optionExplanations": [
+      "端部軸向完全自由便缺乏供水平拉力平衡的約束。",
+      "大轉動及拉力可能控制接頭，純彎容量不足以證成懸鏈行為。",
+      "正確：同時符合內部拉力連續、相容的大變形與兩端水平力平衡。",
+      "斷開的接頭會破壞拉力路徑，自重只增加重力需求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "NIST：Performance of Steel Moment Connections under a Column Removal Scenario. I: Experiments",
+        "url": "https://www.nist.gov/publications/performance-steel-moment-connections-under-column-removal-scenario-i-experiments"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-212",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 212,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋混凝土",
+    "question": "一座室內鋼筋混凝土樓板與下凸梁整體澆置。在跨中正彎矩區，準備以 T 形截面理想化。有人欲將同一樓層整片板寬都按梁腹板上方的峰值壓應力計入。何者是使用有效翼板寬的合理力學說明？",
+    "options": [
+      "因正彎矩時板上緣一定全受拉，翼板只能計入下緣混凝土",
+      "同一樓層連成一體，沿橫向板寬的縱向壓應力就必然處處相同",
+      "有效寬只取決於混凝土強度，覆板幾何與梁跨度無關",
+      "有效寬用等效的有限寬度代表實際橫向不均的縱向壓應力分布"
+    ],
+    "answer": 3,
+    "solution": "跨中正彎區的整體澆置板可作為梁上方的受壓翼，但梁腹與寬翼之間要沿翼板傳遞剪力，離腹板較遠處的縱向應力未必與近腹板處相同。有效翼板寬用較有限的等效區域代表這種非均勻參與，避免把整片板都用同一峰值計入；實際設計值仍依採用規範與構造條件判定。",
+    "explanation": "跨中正彎區的整體澆置板可作為梁上方的受壓翼，但梁腹與寬翼之間要沿翼板傳遞剪力，離腹板較遠處的縱向應力未必與近腹板處相同。有效翼板寬用較有限的等效區域代表這種非均勻參與，避免把整片板都用同一峰值計入；實際設計值仍依採用規範與構造條件判定。",
+    "optionExplanations": [
+      "正彎矩的典型梁上緣受壓，不是題敘的全受拉。",
+      "整體澆置提供連接，並不能使寬翼橫向每點的軸向應力完全相同。",
+      "有效寬方法會考慮截面或跨距等幾何，不能只看材料強度。",
+      "正確：正確解釋均勻等效寬與實際不均勻壓應力分布的關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "ACI：Effective Flange Width Formulas for T-Beams",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=1734&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ];

@@ -39,6 +39,23 @@ FIXES={
  '97-structure-30':{'question':'若有一支木梁受力分析得知其最大彎矩 Mmax＝4 t·m，而木結構材料之最大容許彎應力 σw＝75 t/m²，在設計木梁斷面時，選用梁寬為50 cm，試問梁之深度至少為何？','options':['50 cm','60 cm','70 cm','80 cm'],'diagrams':[]},
  '97-structure-38':{'question':'有一獨立方型基腳，如右圖所示，當其軸心承受軸向載重45 t，基腳自重12.5 t，而土壤之重為5 t，若基地容許地耐力 qa＝10 t/m²，則方型基腳之尺寸至少應為？','options':['1.5 m × 1.5 m','2.0 m × 2.0 m','2.5 m × 2.5 m','2.2 m × 2.2 m']},
 }
+FIXES.update({
+ '97-structure-18':{'options': ['水平變位為 PL³/(3EI)，向右', '水平變位為零', '水平變位為 P(2L)³/(3EI)，向右', '水平變位為 P(2L)³/(3EI) − PL³/(3EI)，向左']},
+ '99-structure-08':{'options': ['0', '1', '2', '3']},
+ '105-structure-27':{'question': '已知圖示系統之固端彎矩值分別為 M₁ 及 M₂，若其一端由固端改為鉸支承如下圖示，則新系統之固端彎矩 M 為：', 'options': ['M₁＋M₂', 'M₁/2＋M₂', 'M₁＋M₂/2', 'M₁/2＋M₂/2']},
+ '106-structure-37':{'options': ['a 點', 'b 點', 'c 點', 'd 點']},
+ '114-structure-19':{'options': ['F_AB＝450 N（拉）', 'F_BC＝1000 N（拉）', 'F_AC＝800 N（壓）', 'A_y＝300 N（向上）']},
+ '114-structure-27':{'options': ['Aₓ＝0，Aᵧ＝3 kN 向上；Eₓ＝0，Eᵧ＝3 kN 向上', 'Aₓ＝0，Aᵧ＝18 kN 向上；Eₓ＝0，Eᵧ＝18 kN 向上', 'Aₓ＝9 kN 向右，Aᵧ＝18 kN 向上；Eₓ＝9 kN 向左，Eᵧ＝18 kN 向上', 'Aₓ＝18 kN 向右，Aᵧ＝18 kN 向上；Eₓ＝18 kN 向左，Eᵧ＝18 kN 向上']},
+})
+
+FIXES.update({
+ '97-structure-07':{'options': ['梁之上側若受彎超過材料容許拉應力會因而產生裂縫', '梁之斷面之中立軸位置承受之彎曲應力為最大值', '梁之斷面中立軸以上部位受到拉應力作用', '梁之斷面中立軸以下部位受到壓應力作用'], 'diagrams': [{'src': 'assets/native-structure/97-07.webp', 'alt': '第7題：梁兩端純彎矩方向、長度與剖面中立軸', 'kind': 'question-supplement'}]},
+ '98-structure-01':{'question': '簡支梁變形如圖所示，梁左端承受單位彎矩，右端承受彎矩 M_b，且梁之左右兩端轉角 θ_a、θ_b 大小相等，則轉角 θ_a 應為：', 'options': ['L/EI', 'L/(2EI)', 'L/(4EI)', 'L/(6EI)']},
+ '100-structure-22':{'options': ['A 點', 'B 點', 'AB 桿件中點', 'BC 桿件中點']},
+ '105-structure-12':{'question': '簡支梁兩端承受力矩作用後變形如下圖所示，若梁左右兩端轉角 θ_a、θ_b 皆為 L/(2EI)，則梁右端力矩 M_b 為：（假定力矩方向順時針為正）'},
+ '106-structure-32':{'options': ['1', '3/7', '3', '3/14']},
+})
+
 COMBINATION_FIXES=json.loads((ROOT/'data/combination-transcription-fixes.json').read_text())
 GRAPHIC_FIXES=json.loads((ROOT/'data/combination-graphic-fixes.json').read_text())
 FIXES.update({qid:{k:fix[k] for k in ['question','options'] if k in fix} for qid,fix in {**COMBINATION_FIXES,**GRAPHIC_FIXES}.items()})

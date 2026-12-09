@@ -349,9 +349,9 @@
     "chapter": "鋼筋混凝土",
     "question": "兩端受到純彎矩作用之鋼筋混凝土梁,下列有關此梁結構行為之敘述,何者不正確?",
     "options": [
-      "梁之上側若受彎超過材料容許拉應力會因而產生裂縫中立軸",
-      "梁之斷面之中立軸位置承受之彎曲應力為最大值 M M 梁剖面",
-      "M L M 梁剖面梁之斷面中立軸以上部位受到拉應力作用",
+      "梁之上側若受彎超過材料容許拉應力會因而產生裂縫",
+      "梁之斷面之中立軸位置承受之彎曲應力為最大值",
+      "梁之斷面中立軸以上部位受到拉應力作用",
       "梁之斷面中立軸以下部位受到壓應力作用"
     ],
     "answer": 1,
@@ -359,7 +359,7 @@
       1
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-07.png",
     "sourcePage": 2,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -368,13 +368,47 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
-    "diagrams": [],
+    "explanationStatus": "draft",
+    "diagrams": [
+      {
+        "src": "assets/native-structure/97-07.webp",
+        "alt": "第7題：梁兩端純彎矩方向、長度與剖面中立軸",
+        "kind": "question-supplement"
+      }
+    ],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "純彎曲、中立軸與裂縫",
+    "explanationSummary": "按原圖的彎矩方向，上緣受拉、下緣受壓，中立軸的彎曲正應力為零。",
+    "explanationBatch": "2026-12-07-87",
+    "solution": "純彎曲下，依平截面假設，縱向應變隨離中立軸的距離線性變化，中立軸上為零；未開裂的線彈性分析中，彎曲正應力也在該處為零。依圖中外加端矩，梁上側纖維伸長、下側縮短，混凝土拉區達開裂條件時可開裂。開裂之後中立軸位置可能改變，但不會變成最大彎曲正應力的位置。",
+    "optionExplanations": [
+      "圖示上側為拉區，混凝土拉應力達開裂條件可出現裂縫。",
+      "中立軸處不是最大，而是彎曲正應力為零，故本項錯。",
+      "依圖示彎矩方向，中立軸上側伸長而受拉。",
+      "依同一方向，中立軸下側縮短而受壓。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT Mechanics and Materials I：純彎曲與中立軸",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/1340543ced026dab5c8444a53fe92153_lec20.pdf"
+      }
+    ]
   },
   {
     "id": "97-structure-08",
@@ -942,31 +976,29 @@
     "id": "97-structure-18",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "結構力學",
+    "chapter": "結構位移",
     "question": "右圖結構,斷面EI 為常數。在忽略構材之軸向變形下,下列有關C 點的敘述何者正確?",
     "options": [
-      "PL3 水平變位為3EI,向右 B C P",
-      "水平變位為零 L P(2L)3 A",
-      "P 2L 水平變位為 3EI ,向右 2L P(2L)3 PL3",
-      "P 2L −PL 水平變位為 3EI 3EI ,向左"
+      "水平變位為 PL³/(3EI)，向右",
+      "水平變位為零",
+      "水平變位為 P(2L)³/(3EI)，向右",
+      "水平變位為 P(2L)³/(3EI) − PL³/(3EI)，向左"
     ],
     "answer": 0,
     "acceptedAnswers": [
       0
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-18.png",
     "sourcePage": 3,
     "sourcePdf": "assets/97-structure/questions.pdf",
     "answerSource": "assets/97-structure/corrected-answers.pdf",
     "questionNo": 18,
     "originalQuestionLabel": "97 年建築結構｜測驗第 18 題",
-    "textStatus": "needs-review",
-    "extractionIssues": [
-      "數學排版需對照附圖"
-    ],
-    "explanationStatus": "pending",
+    "textStatus": "native",
+    "extractionIssues": [],
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/97-18.webp",
@@ -978,7 +1010,35 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "剛架水平位移",
+    "explanationSummary": "C 與 B 的水平位移相同，等於豎向懸臂 AB 端點受橫力的撓度。",
+    "explanationBatch": "2026-12-07-87",
+    "solution": "水平力 P 沿水平桿 BC 的軸線，BC 傳給 B 的是水平力 P，對 B 不生力矩。忽略 BC 軸向變形，B、C 水平位移相同；B 的轉角使水平桿端在一階分析中產生垂直位移，不另加水平位移。AB 長 L、EI 恆定，由懸臂端集中力公式得 δCx＝δBx＝PL³/(3EI)，方向向右。",
+    "optionExplanations": [
+      "正確：取真正受橫向力而彎曲的 AB，長度是 L。",
+      "將軸向不伸長誤作全體不能水平移動；BC 可隨 B 平移。",
+      "把長 2L 的 BC 當成受橫力彎曲的懸臂。",
+      "把兩根桿當作受橫力且撓度相減，方向也不符合水平力 P。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Felix Udoeyo《Structural Analysis》：結構位移與功－能法",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.08%3A_Deflections_of_Structures-_Work-Energy_Methods"
+      }
+    ]
   },
   {
     "id": "97-structure-19",

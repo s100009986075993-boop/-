@@ -2099,13 +2099,13 @@
     "id": "106-structure-32",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下圖之構架在B 點受4 tf-m 力矩作用,令材料性質EI 為常數,則BC 桿件所受之剪力為多少tf?",
     "options": [
-      "1 4 tf-m C 3",
-      "3 B 7",
-      "3 3",
-      "3 4m 14 A 4m"
+      "1",
+      "3/7",
+      "3",
+      "3/14"
     ],
     "answer": 1,
     "acceptedAnswers": [
@@ -2118,7 +2118,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2129,7 +2129,7 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/106-32.webp",
@@ -2141,7 +2141,35 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "遠端固定與鉸支桿件的力矩分配",
+    "explanationSummary": "B 點力矩分給 BC 的比率為 3/7；以 4 m 桿長換算剪力，為 3/7 tf。",
+    "explanationBatch": "2026-12-07-87",
+    "solution": "按本題常用的一階框架假設忽略桿件軸向伸縮，A 固定、C 鉸支承且 AB、BC 互相垂直，故 B 無節點平移。B 端轉動剛度分別為 BA＝4EI/4、BC＝3EI/4；BC 取得外加節點矩的 3/7，B 端彎矩量值為 12/7 tf·m。C 端為鉸，端矩為 0；BC 無跨間載重，剪力量值等於端彎矩差除以 4 m。",
+    "optionExplanations": [
+      "1 tf 相當於整個 4 tf·m 都由 BC 承擔，忽略 BA 也提供轉動剛度。",
+      "BC 承擔 4×3/7 tf·m，再除以 4 m，為 3/7 tf。",
+      "3 只取到鉸端桿的剛度係數，尚未按兩桿剛度總和分配。",
+      "3/14 tf 等於再錯除以 2；剪力須由全段彎矩差除以桿長，不能只取一半。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 7,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue 結構分析：傾角變位法與剛架範例",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf"
+      }
+    ]
   },
   {
     "id": "106-structure-33",
@@ -2417,12 +2445,12 @@
     "id": "106-structure-37",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "連續梁與 RC",
     "question": "某等跨距的四跨RC 連續小梁受垂直向下之相同均佈載重作用,如圖所示。各支承均為鉸支承,則a、 b、c、d 各點中,何處的下層所需縱向鋼筋量最大?",
     "options": [
       "a 點",
       "b 點",
-      "c 點 a b c d",
+      "c 點",
       "d 點"
     ],
     "answer": 0,
@@ -2436,7 +2464,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2447,7 +2475,7 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/106-37.webp",
@@ -2459,7 +2487,35 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "跨中正彎矩與下層鋼筋",
+    "explanationSummary": "端跨中 a 的正彎矩大於內跨中 c；支承 b、d 為負彎矩區。",
+    "explanationBatch": "2026-12-07-87",
+    "solution": "支承是鉸支不等於連續梁在支承處設內鉸。令各跨長 L、等 EI、均布載重 w，兩端彎矩零；由對稱及三彎矩方程，內支承彎矩 M₁＝M₃＝−3wL²/28，中央 M₂＝−wL²/14（4M₁＋M₂＝−wL²/2、2M₁＋4M₂＝−wL²/2）。跨中等於簡支均布彎矩 wL²/8 加跨兩端彎矩平均，得 a＝wL²/14、c＝wL²/28；a 下緣所受拉彎需求較大。實際配筋仍須查驗最低鋼筋量、載重組合與細部規定。",
+    "optionExplanations": [
+      "正確：端跨中正彎矩是內跨中的兩倍。",
+      "b 內支承有負彎矩，彎曲受拉側主要在上緣。",
+      "c 雖在正彎矩區，彎矩較 a 小。",
+      "d 內支承亦為負彎矩區，不是下層彎曲配筋最大處。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue University：斜率撓度法與三彎矩方程",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/engineeringexperv00000i00108_slopedeflection.pdf#page=39"
+      }
+    ]
   },
   {
     "id": "106-structure-38",

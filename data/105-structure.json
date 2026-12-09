@@ -706,8 +706,8 @@
     "id": "105-structure-12",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "L 簡支梁兩端承受力矩作用後變形如下圖所示,若梁左右兩端轉角θa、θb 皆為 ,則梁右端力矩Mb 2EI 為:(假定力矩方向順時針為正) 1 Mb EI θa θb L",
+    "chapter": "結構力學",
+    "question": "簡支梁兩端承受力矩作用後變形如下圖所示，若梁左右兩端轉角 θ_a、θ_b 皆為 L/(2EI)，則梁右端力矩 M_b 為：（假定力矩方向順時針為正）",
     "options": [
       "0",
       "1",
@@ -725,7 +725,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -736,7 +736,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-12.webp",
@@ -748,7 +748,35 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "簡支梁等值反向端轉角",
+    "explanationSummary": "由下凹變形判別左右端轉角方向相反；右端力矩為 −1，即逆時針。",
+    "explanationBatch": "2026-12-07-87",
+    "solution": "依圖左端切線順時針、右端逆時針，故取順時針為正時，θ_a＝L/(2EI)、θ_b＝−L/(2EI)。無跨間荷重及支承沉陷時，M_b＝(2EI/L)(θ_a＋2θ_b)＝−1。回代 M_a＝(2EI/L)(2θ_a＋θ_b)＝＋1，與圖中左端單位矩相符；這是一組大小相等、方向相反的外加端矩。",
+    "optionExplanations": [
+      "零矩代表右端無外加端矩，不能符合圖示兩端等值反向的轉角。",
+      "大小雖對，但＋1 是順時針，與原圖右端實際力矩反向。",
+      "−1 代表逆時針，與端矩關係式及左端單位矩均相符。",
+      "＋2 的方向與大小均不符，且不能滿足圖示的等值反向轉角。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue 結構分析：傾角變位法與剛架範例",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf"
+      }
+    ]
   },
   {
     "id": "105-structure-13",
@@ -818,7 +846,7 @@
     "id": "105-structure-14",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "二懸臂梁在同一平面上,於自由端以連桿連接成鉸點之系統,則此結構之穩定與靜不定性質為何?",
     "options": [
       "靜定",
@@ -837,7 +865,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -848,7 +876,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-14.webp",
@@ -860,7 +888,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙懸臂交叉連桿的靜不定度",
+    "explanationSummary": "圖中兩根不共線鉸接連桿各增加一個獨立的未知軸力，故為二次靜不定。",
+    "explanationBatch": "2026-12-07-87",
+    "solution": "把兩根無桿間荷重的鉸接連桿視為二力桿。在未連接時，左右兩根懸臂各有一固定端、各有三個可由三個平衡方程求得的反力，且各自穩定。接上圖中的兩根交叉連桿後，沿兩根桿軸各增一個未知力；兩根梁仍只有合計六個剛體平衡式，故 8－6＝2，需由各連桿方向的位移相容補足。圖中交叉處沒有另畫鉸接節點。",
+    "optionExplanations": [
+      "只看未接連桿的兩個懸臂才是靜定，不能把兩根連桿省略。",
+      "相當於只計入一根二力桿，而圖中有兩根。",
+      "兩根不平行的二力桿提供兩個獨立未知軸力，故為二次靜不定。",
+      "連桿兩端為鉸，不會額外傳遞第三個獨立的端彎矩。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT Solid Mechanics：靜力平衡與構件內力（第 2、3 章）",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/readings/"
+      }
+    ]
   },
   {
     "id": "105-structure-15",
@@ -1673,13 +1728,13 @@
     "id": "105-structure-27",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "已知圖示系統之固端彎矩值分別為M1 及M2, W M1 M2 L 若其一端由固端改為鉸支承如下圖示,則新系統之固端彎矩M 為: W M L M M M M",
+    "chapter": "超靜定梁",
+    "question": "已知圖示系統之固端彎矩值分別為 M₁ 及 M₂，若其一端由固端改為鉸支承如下圖示，則新系統之固端彎矩 M 為：",
     "options": [
-      "M 1+M2",
-      "M1 +M2 2",
-      "M2 M1 + 2",
-      "M1 M2 + 2 2"
+      "M₁＋M₂",
+      "M₁/2＋M₂",
+      "M₁＋M₂/2",
+      "M₁/2＋M₂/2"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -1692,7 +1747,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1703,7 +1758,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-27.webp",
@@ -1715,7 +1770,35 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "固端釋放與傳遞彎矩",
+    "explanationSummary": "釋放右端 M₂，等截面梁在左固定端承受按圖示方向傳遞的 M₂/2。",
+    "explanationBatch": "2026-12-07-87",
+    "solution": "先用雙固端梁的固端彎矩 M₁、M₂，再在右端施加反向釋放力矩抵銷其固端彎矩，使右鉸端彎矩變成零。等截面、遠端固定時，傳遞係數是 1/2；按題圖的彎矩方向以大小表示，左端增量是 M₂/2，故 M＝M₁＋M₂/2。以全跨均布載重驗算：wL²/12＋wL²/24＝wL²/8。若改用一致順逆時針正號，須先換算符號，不能把「相加」當成通則。",
+    "optionExplanations": [
+      "漏掉傳遞係數，把右端釋放量全數傳到左端。",
+      "傳遞的是右端釋放量，不是把左端原 M₁ 折半。",
+      "正確：左端原彎矩保留，再疊加傳遞的一半。",
+      "兩端原彎矩不能都折半，左端沒有釋放。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 6,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Temple University Press《Structural Analysis》：彎矩分配及傳遞係數",
+        "url": "https://temple.manifoldapp.org/read/structural-analysis/section/978a8c3e-7795-4a58-b1b1-eab500f34ed5"
+      }
+    ]
   },
   {
     "id": "105-structure-28",

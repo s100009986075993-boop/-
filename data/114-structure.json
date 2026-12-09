@@ -1268,13 +1268,13 @@
     "id": "114-structure-19",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜定桁架",
     "question": "圖示B 點受力的桁架結構,下列構件內力與支承反力的大小與方向的敘述何者正確?",
     "options": [
-      "FAB=450 N(拉)",
-      "FBC=1000 N(拉)",
-      "FAC=800 N(壓)",
-      "Ay=300 N(向上)"
+      "F_AB＝450 N（拉）",
+      "F_BC＝1000 N（拉）",
+      "F_AC＝800 N（壓）",
+      "A_y＝300 N（向上）"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -1287,7 +1287,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1296,11 +1296,9 @@
     "originalAnswer": "C",
     "questionNo": 19,
     "originalQuestionLabel": "114 年建築結構｜測驗第 19 題",
-    "textStatus": "needs-review",
-    "extractionIssues": [
-      "數學排版需對照附圖"
-    ],
-    "explanationStatus": "pending",
+    "textStatus": "native",
+    "extractionIssues": [],
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-19.webp",
@@ -1312,7 +1310,35 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "節點法與拉壓判定",
+    "explanationSummary": "先解 B 節點兩斜桿，再由 C 水平平衡求 AC 受壓 800 N。",
+    "explanationBatch": "2026-12-07-87",
+    "solution": "假設 B 端桿力均為拉力，BA、BC 的方向分量為 (−0.6,0.8)、(1/√2,1/√2)。兩個平衡式為 −0.6F_AB＋F_BC/√2＝500、0.8F_AB＋F_BC/√2＝1200，相減得 F_AB＝500 N，再得 F_BC＝800√2 N，皆為拉力。C 支承無水平反力，BC 在 C 的水平分量向左 800 N，因此 AC 必須推 C 向右，受壓 800 N。C_y＝800 N，整體鉛直平衡得 A_y＝400 N 向上。",
+    "optionExplanations": [
+      "AB 是受拉，但數值為 500 N。",
+      "BC 是受拉，但其全桿軸力約 1,131 N。",
+      "正確：C 點須由 AC 提供向右的 800 N，AC 受壓。",
+      "A_y＝1200−800＝400 N，方向向上。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Felix Udoeyo《Structural Analysis》：平面桁架內力",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.05%3A_Internal_Forces_in_Plane_Trusses"
+      }
+    ]
   },
   {
     "id": "114-structure-20",
@@ -1741,13 +1767,13 @@
     "id": "114-structure-27",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜定構架",
     "question": "如圖所示的三鉸式剛架,A、E 為鉸支承,C 為鉸接,B、D 為剛接。則有關A 點之水平反力 Ax、垂直反力Ay 以及 E 點之水平反力Ex、垂直反力Ey 之敘述,何者正確?",
     "options": [
-      "圖示 A",
-      "圖示 B",
-      "圖示 C",
-      "圖示 D"
+      "Aₓ＝0，Aᵧ＝3 kN 向上；Eₓ＝0，Eᵧ＝3 kN 向上",
+      "Aₓ＝0，Aᵧ＝18 kN 向上；Eₓ＝0，Eᵧ＝18 kN 向上",
+      "Aₓ＝9 kN 向右，Aᵧ＝18 kN 向上；Eₓ＝9 kN 向左，Eᵧ＝18 kN 向上",
+      "Aₓ＝18 kN 向右，Aᵧ＝18 kN 向上；Eₓ＝18 kN 向左，Eᵧ＝18 kN 向上"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -1760,7 +1786,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1769,11 +1795,9 @@
     "originalAnswer": "C",
     "questionNo": 27,
     "originalQuestionLabel": "114 年建築結構｜測驗第 27 題",
-    "textStatus": "needs-review",
-    "extractionIssues": [
-      "數學排版需對照附圖"
-    ],
-    "explanationStatus": "pending",
+    "textStatus": "native",
+    "extractionIssues": [],
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-27.webp",
@@ -1785,7 +1809,35 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "三鉸剛架反力",
+    "explanationSummary": "先用全架求 18 kN 垂直反力，再用內鉸的零彎矩求水平反力 9 kN。",
+    "explanationBatch": "2026-12-07-87",
+    "solution": "全跨水平長 6 m，均布荷載 6 kN/m，合力 36 kN，對稱得 A_y＝E_y＝18 kN 向上。切取左半架，對高於 A 3 m 的內鉸 C 取矩：A_y 的力臂 3 m，左半向下合力 18 kN 的力臂 1.5 m，故 −54＋27＋3A_x＝0，得 A_x＝9 kN 向右；全架無水平外載，E_x＝9 kN 向左。內鉸不傳力矩，但可以傳力。",
+    "optionExplanations": [
+      "3 是幾何尺寸，不是支承垂直反力；水平反力也不為零。",
+      "垂直反力正確，若水平反力為零，左半架對 C 的力矩不平衡。",
+      "正確：兩個垂直反力各 18 kN，水平反力各 9 kN 向內。",
+      "水平反力若為 18 kN，左半架對 C 仍有未平衡的力矩。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Temple University Press《Structural Analysis》：三鉸結構與平衡",
+        "url": "https://temple.manifoldapp.org/projects/structural-analysis"
+      }
+    ]
   },
   {
     "id": "114-structure-28",

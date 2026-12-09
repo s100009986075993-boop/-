@@ -1391,13 +1391,13 @@
     "id": "100-structure-22",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "如圖所示之門形構架(Portal Frame),各桿件有相同之E、I、L 值。如B 點承受一向右水平載重P ,則下列何處有最大的彎矩值?",
     "options": [
-      "E,I,L A點",
-      "B點 E,I,L E,I,L",
-      "AB桿件中點",
-      "BC桿件中點 A D"
+      "A 點",
+      "B 點",
+      "AB 桿件中點",
+      "BC 桿件中點"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -1410,7 +1410,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1421,7 +1421,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-22.webp",
@@ -1433,7 +1433,35 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "固定柱腳門形剛架側移彎矩",
+    "explanationSummary": "兩柱固定端彎矩量值為 2PL/7，大於柱頂的 3PL/14，所列位置以 A 最大。",
+    "explanationBatch": "2026-12-07-87",
+    "solution": "採線彈性、忽略軸向變形的平面框架模型。令共同頂移為 Δ，剛節同轉角 θ，無跨間荷重。設 δ＝Δ/L，B（或 C）的節點彎矩平衡為 (4＋6)θ＝6δ，得 θ＝3δ/5；兩柱各承擔 P/2。按傾角變位式，柱腳、柱頂端矩量值比為 (6δ－2θ):(6δ－4θ)＝4:3；柱為雙曲率，兩端端矩量值和為 (P/2)L，故分別為 2PL/7 與 3PL/14。梁與柱跨內彎矩均線性。",
+    "optionExplanations": [
+      "固定柱腳 A 為 2PL/7，為所列位置中最大。",
+      "B 柱頂端矩為 3PL/14，低於 A。",
+      "AB 兩端截面的彎矩異號，中點量值僅 PL/28。",
+      "BC 跨中彎矩為零，因兩端截面彎矩等大異號且跨內無荷重。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue 結構分析：傾角變位法與剛架範例",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf"
+      }
+    ]
   },
   {
     "id": "100-structure-23",
