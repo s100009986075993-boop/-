@@ -192,7 +192,7 @@
     "id": "109-construction-04",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋頂施工",
     "question": "屋頂薄層綠化可有效降低屋頂層的熱負荷,下列那一項不是減少熱負荷的主因?",
     "options": [
       "植物及土壤水分蒸發",
@@ -212,7 +212,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -223,13 +223,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "綠屋頂降熱機制",
+    "explanationSummary": "蒸散、遮蔽及綠化組構的熱阻，比容器塑膠更關鍵。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "植被遮蔽屋面，水分蒸散使部分顯熱轉成潛熱，適當空氣層或介質也可調節熱流。介質性能受厚度和含水率影響；薄塑膠容器主要是承載或定位，不是主導隔熱的材料。",
+    "optionExplanations": [
+      "蒸發與植被蒸散可帶走熱量。",
+      "適當空氣層可改變熱阻或散熱。",
+      "介質可增熱傳路徑，但熱性不是固定。",
+      "塑膠盤主要承載組裝，並非降熱主因。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國環保署・綠屋頂降熱",
+        "url": "https://www.epa.gov/heatislands/using-green-roofs-reduce-heat-islands"
+      }
+    ]
   },
   {
     "id": "109-construction-05",
@@ -1750,7 +1777,7 @@
     "id": "109-construction-31",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆工程",
     "question": "有關金屬帷幕牆施工規範之敘述,下列何者錯誤?",
     "options": [
       "金屬帷幕牆穿孔或截斷工作,可於防銹處理後並組成完成時再進行處理",
@@ -1770,7 +1797,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1781,13 +1808,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "帷幕牆金屬加工與防蝕順序",
+    "explanationSummary": "穿孔及截切通常應在防蝕處理前完成。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "先加工再做完整表面防蝕，可讓切邊和孔緣一同獲得保護。若因調整需後加工，須按核可程序補作防蝕，而非任意切穿原保護層。幕牆也要設排水，並按合約保護表面與考量清洗設備接觸。",
+    "optionExplanations": [
+      "完成防蝕後再任意開孔截斷，切緣會露出基材。",
+      "排水可排掉進入等壓腔或接縫的水。",
+      "按題引規範施作焊道並修整，後續補做規定表面處理。",
+      "題示系統須驗證外牆能抵抗清洗設備規定的接觸作用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署08910金屬帷幕牆施工規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/6d8632d78726f5eb4369b26c7cfae72d.pdf"
+      }
+    ]
   },
   {
     "id": "109-construction-32",
@@ -1863,7 +1917,7 @@
     "id": "109-construction-33",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "裝修工程",
     "question": "有關裝修之敘述,下列何者正確?",
     "options": [
       "地板磁磚張貼只有硬底工法",
@@ -1883,7 +1937,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1894,13 +1948,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "塗裝道數、設備懸吊及面磚分類",
+    "explanationSummary": "陶質、石質及磁質面磚按吸水率特徵區分。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "面磚分類應看吸水率與所採標準版本。塗裝的一底二度是底塗和兩道規定塗布的工序，不表示把牆分上下區。天花內的機電設備應有經核可的獨立支承，不能直接把重量交給輕鋼架。",
+    "optionExplanations": [
+      "地磚施工並非只有硬底一種工法。",
+      "二度是道數而非切分區域。",
+      "天花面材支架通常不是設備承重系統。",
+      "吸水率反映面磚燒結緻密程度，是這組材料分類的依據。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部標準檢驗局・陶瓷面磚吸水率",
+        "url": "https://fsms.bsmi.gov.tw/cat/epaper/0302.html"
+      }
+    ]
   },
   {
     "id": "109-construction-34",
@@ -2132,7 +2213,7 @@
     "id": "109-construction-38",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆裝修",
     "question": "外牆塗料經常無法平整,下列那一項方法無法改善視覺上的不平整感受?",
     "options": [
       "增加外牆灌漿的精密度",
@@ -2152,7 +2233,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2163,13 +2244,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆塗料光澤與平整感",
+    "explanationSummary": "提高光澤會讓反光變形更顯眼，不能遮掩不平。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "基層起伏會改變入射光與反射方向，高光澤面在側光下容易把微小波浪顯出。施工可先改善結構面、整平打底；合宜紋理可分散反光，但不能當作對基面不良的結構修復。",
+    "optionExplanations": [
+      "提高結構面施工精度可從源頭減少表面起伏。",
+      "整平打底能讓完成面更平順。",
+      "合理的表面紋理能降低細小不平的可見性。",
+      "增加反光會強化亮暗變化，無法改善本題視覺問題。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Sherwin-Williams・塗料光澤和平整感技術指南",
+        "url": "https://www.sherwin-williams.com/painting-contractors/business-builders/styles-and-techniques/sw-art-gloss-sheen-differences"
+      }
+    ]
   },
   {
     "id": "109-construction-39",
@@ -3032,7 +3140,7 @@
     "id": "109-construction-56",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "牆體工程",
     "question": "有關牆壁及其開口之施工等敘述,下列何者正確?",
     "options": [
       "燃氣管材得與給水管一起埋設於牆體中",
@@ -3052,7 +3160,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3063,13 +3171,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "玻璃磚採光牆與外載",
+    "explanationSummary": "普通玻璃磚隔牆不承擔樓層或屋頂荷重。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "玻璃磚牆可提供採光或分隔；仍要支承牆的自重並抵抗規定側向作用，但不能當作主體承重牆使用。窗隔音與玻璃厚度等條件相關，RC開口也須按規範檢核及補強。",
+    "optionExplanations": [
+      "燃氣管有獨立安全及敷設要求，不能用這句話概括允許與給水管共埋。",
+      "在其他條件相同下，玻璃的面質量及厚度會影響聲學性能。",
+      "普通玻璃磚可採光分隔，但不支承其他構件的樓層荷載。",
+      "RC牆開口角隅不可一概省略規定的補強。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署・建築技術規則非承重玻璃磚規定",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      },
+      {
+        "title": "法務部・建築構造編及牆開口補強",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070116"
+      }
+    ]
   },
   {
     "id": "109-construction-57",
@@ -3582,7 +3721,7 @@
     "id": "109-construction-65",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "有關建造執照圖說中之建築面積計算方式,下列敘述何者最為正確?",
     "options": [
       "計算至建築物外牆外緣",
@@ -3602,7 +3741,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3613,13 +3752,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築面積的投影基準線",
+    "explanationSummary": "原則算到外牆中心線，柱代替外牆時看相應柱中心線。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "依《建築技術規則》設計施工編第1條第3款，建築面積取外牆中心或其代替柱中心線以內的最大水平投影。計算陽臺、雨遮或遮陽板等須另查同條的加減與例外，不能把本題簡答套成所有細節。",
+    "optionExplanations": [
+      "一般基準是中心線，不是全面採外緣。",
+      "外牆中心線符合第1條第3款的一般原則。",
+      "內緣不符，柱代替外牆時也不是一概排除。",
+      "地方審查不能取代中央規則的定義及適用例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部《建築技術規則》建築設計施工編第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "109-construction-66",
@@ -3869,7 +4035,7 @@
     "id": "109-construction-71",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "有關防災之敘述,下列何者正確?",
     "options": [
       "特別安全梯為自室內經由陽台或排煙室始得進入梯間之安全梯",
@@ -3889,7 +4055,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3900,13 +4066,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特別安全梯的過渡空間",
+    "explanationSummary": "由室內先經陽臺或排煙室，再進入梯間。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "《建築技術規則》設計施工編第97條規定陽臺／排煙室與梯間的防火門等要求，重點是以過渡空間限制煙火直接進入逃生梯。高層定義見第227條；防火時效須依構造及條文，不由材料厚度的單一口訣決定。",
+    "optionExplanations": [
+      "陽臺或排煙室正是特別安全梯的過渡空間。",
+      "法定高層門檻為50公尺或16層以上，不是60公尺或20層。",
+      "一般RC樓板不能因厚5公分自動認定具1小時防火時效。",
+      "室內消防栓是滅火設備，不是警報設備。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 10,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部・第97條安全梯構造",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=97"
+      },
+      {
+        "title": "法務部・第227條高層建築物",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=227"
+      }
+    ]
   },
   {
     "id": "109-construction-72",
@@ -4050,7 +4247,7 @@
     "id": "109-construction-75",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程管理",
     "question": "有關工期之計算,下列敘述何者錯誤?",
     "options": [
       "工作天數係指扣除國定例假日或其他休息日後,真正能施工作業的天數",
@@ -4070,7 +4267,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4081,13 +4278,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工期算法與材料機具調度",
+    "explanationSummary": "廠商自己調度失當，並非當然可以據以延長工期。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "工作天、日曆天、固定完工日期要先看契約。日曆天通常納入假日，工作天排除契約規定休息日；固定日期完工以契約截止日為基準。展延須有條款或法規依據，例如非可歸責廠商且切實影響履約進度，不能只說材料或機具未調到。",
+    "optionExplanations": [
+      "工作天排除約定的不工作日。",
+      "日曆天通常連續計算，包含例假及國定假日。",
+      "限期完工以契約所定最後日期為基準。",
+      "一般自備材料機具的調度問題由廠商管理，不能本身當充分展延理由。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 10,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部・營繕工程承攬契約應記載事項實施辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070122"
+      },
+      {
+        "title": "水利署・工程工期核算注意事項",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9333&s=10148&sms=9191"
+      }
+    ]
   },
   {
     "id": "109-construction-76",
@@ -4206,7 +4434,7 @@
     "id": "109-construction-78",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "衛浴工程",
     "question": "有關衛浴施工之敘述,下列何者錯誤?",
     "options": [
       "整體衛浴為乾式施工,工地環境容易維持整潔",
@@ -4226,7 +4454,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4237,13 +4465,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "整體衛浴與同層排水",
+    "explanationSummary": "整體及傳統衛浴均非一概必須跨戶排水。",
+    "explanationBatch": "2026-12-07-102",
+    "solution": "整體衛浴多以工廠製做模組後在現場乾式組裝，傳統作法仰賴較多工種及介面。排水可依類型設計同層支管，避免部分支管進入樓下專有空間；臺灣112年施行的同層排水相關規定也明確提供此路徑。仍須設計公共立管，並非所有管道都不得穿樓板。",
+    "optionExplanations": [
+      "預製模組現場多為乾式組裝，較少濕作業。",
+      "工廠製作底盤、牆板等組件後再運到現場組裝。",
+      "傳統作法常須協調泥作、防水及設備等工序。",
+      "選項將兩種衛浴都一律視為跨戶配管，過度推論。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 10,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所・整體衛浴與同層排水",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=103&n=861&s=2760"
+      },
+      {
+        "title": "建研所・建築物同層排水系統設計指引",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=862&s=315223&sms=9511"
+      }
+    ]
   },
   {
     "id": "109-construction-79",
