@@ -1728,7 +1728,7 @@
     "id": "113-law-28",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "某建築物屬H-1 組之產後護理機構,除避難層外各樓層應以具1 小時以上防火時效之牆壁及防火設備分隔為 2 個以上之區劃,前述區劃之樓地板面積至少不得小於同樓層另一區劃之樓地板面積比例為多少?",
     "options": [
       "1/2",
@@ -1748,7 +1748,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國113年考題與官方最終答案；法條於民國115年12月9日核對。",
     "image": "assets/113-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1759,13 +1759,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "產後護理機構水平防火區劃面積",
+    "explanationSummary": "非避難層依第99條之1作水平區劃；一區劃至少為同層另一區劃的三分之一。",
+    "explanationBatch": "2026-12-07-88",
+    "solution": "題設是第99條之1明列的 H-1 產後護理機構。除避難層外，依規定以達防火時效的牆壁及防火設備分成至少兩區，並依條文要求安排通達安全梯。題問比例的分母是同層另一區劃而非整層總面積；例如另一區為300 m²，這一區至少100 m²。",
+    "optionExplanations": [
+      "二分之一可滿足比例，但不是法定最低值。",
+      "三分之一是下限，分母是同層另一區劃。",
+      "四分之一不是兩區之比的下限；若只有兩區，小區占合計四分之一，才等於大區的三分之一。",
+      "五分之一低於法定最低區劃面積比。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第99之1條｜全國法規資料庫",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=99-1"
+      },
+      {
+        "title": "行政院公報：第99條之1規定",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg020225/ch02/type1/gov10/num1/Eg.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "113-law-29",
@@ -1900,7 +1931,7 @@
     "id": "113-law-32",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,政府機關及公私團體辦公廳,總樓地板面積至少超過多少平方公尺屬特定建築物?",
     "options": [
       "300",
@@ -1920,7 +1951,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "依民國113年考題與官方最終答案；法條於民國115年12月9日核對。",
     "image": "assets/113-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1931,13 +1962,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "機關及團體辦公廳的特定建築物門檻",
+    "explanationSummary": "政府機關及公私團體辦公廳總樓地板面積須超過 1,000 m²，才落入本款。",
+    "explanationBatch": "2026-12-07-88",
+    "solution": "第117條第11款同時規範用途與規模：對象是政府機關及公私團體辦公廳，規模看總樓地板面積，且條件是超過1,000 m²，並非達到。恰好1,000 m²不因本款成為特定建築物，1,001 m²才跨過門檻；仍應另查是否符合其他款。",
+    "optionExplanations": [
+      "300 m²不是門檻，也不能以單層面積替代總面積。",
+      "500 m²不是本款法定規模。",
+      "1,000 m²是界線，條件是超過、不包含等於。",
+      "3,000 m²已超過門檻，但不是開始適用的界線。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第117條｜全國法規資料庫",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=117"
+      },
+      {
+        "title": "國土署：建築設計施工編第117條",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      }
+    ]
   },
   {
     "id": "113-law-33",
