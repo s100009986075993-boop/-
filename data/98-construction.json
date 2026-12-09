@@ -491,7 +491,7 @@
     "id": "98-construction-09",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與外牆",
     "question": "在檢討用於建築表面的防水材料,下列敘述何者最不恰當?",
     "options": [
       "當材料具有完全的透水抵抗時,則能否形成連續性的層膜已非重要考量因素",
@@ -511,7 +511,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -522,13 +522,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防水層連續性",
+    "explanationSummary": "防水材料本身不透水，仍要讓接縫、貫穿及收頭連成完整系統。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "滲水會利用最脆弱路徑，例如搭接空隙、針孔、牆地轉角或排水口周邊。試片材質再不透水，施工後若膜不連續就會漏。抗風剝離、黏結與耐候則是另外要驗證的系統性能。",
+    "optionExplanations": [
+      "把材質不透當成可忽略膜的連續性，為明確錯誤。",
+      "可用合適的水密檢驗發現膜孔洞或漏水路徑。",
+      "黏結不足常易讓外露膜鼓起或剝離。",
+      "可用耐候及熱老化試驗了解材料劣化。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜第07505章屋頂防水層",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/1121225-17.pdf"
+      }
+    ]
   },
   {
     "id": "98-construction-10",
@@ -620,7 +647,7 @@
     "id": "98-construction-12",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與外牆",
     "question": "防水材料分為液態塗布式及固態舖貼式二種,下列敘述何者錯誤?",
     "options": [
       "水性樹脂砂漿為液態塗布式",
@@ -640,7 +667,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -651,13 +678,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "液態成膜與卷材",
+    "explanationSummary": "傳統 PU 彈性膜在現場液態塗佈再硬化，不是直接舖貼的卷材。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "考題用施工時的形態分類。塗料在現場拌合或由容器取出後刷、滾或刮塗，再形成連續膜；瀝青油毛氈、防水毯等本身預製成片，按搭接敷設。成品都呈固體，不會使兩種施作分類相同。",
+    "optionExplanations": [
+      "水性樹脂砂漿可塗抹成層。",
+      "題述 PU 彈性膜屬現地塗布成膜。",
+      "橡膠化瀝青防水毯是舖貼類。",
+      "瀝青油毛氈按卷材舖設。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜第07505章屋頂防水層",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/1121225-17.pdf"
+      }
+    ]
   },
   {
     "id": "98-construction-13",
@@ -1149,7 +1203,7 @@
     "id": "98-construction-24",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "下列何者為平台式(Platform Frame)2× 4 木構造之牆壁與樓版構法?",
     "options": [
       "上下樓層之牆壁被樓版分成兩片",
@@ -1169,7 +1223,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1180,13 +1234,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "平台式木構造",
+    "explanationSummary": "一層樓板形成下一層施工平台，因此上下牆柱在樓板處分開。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "平台式輕型木構造逐層立牆與鋪樓板，本層牆頂承上方樓板，樓板裝成平台後再於其上立下一層牆。因此上下牆柱不一根跨越數層；全高牆柱連續跨層再掛接樓板則較接近氣球式。",
+    "optionExplanations": [
+      "牆在各層樓板處中斷，符合逐層作業。",
+      "沒有描述以各層樓板切斷牆柱的關鍵。",
+      "連續牆跨多層，與平台式不同。",
+      "先有連續牆柱再擱置樓擱柵，不是平台式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築技術規則建築構造編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "98-construction-25",
@@ -2507,7 +2588,7 @@
     "id": "98-construction-55",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "以取代水泥方式摻用飛灰的普通混凝土施工,下列敘述何者正確?",
     "options": [
       "坍度損失很快,應加速施工",
@@ -2527,7 +2608,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2538,19 +2619,46 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "飛灰與早期強度",
+    "explanationSummary": "普通飛灰取代部分水泥可使早期強度較低，拆模需以實測強度為準。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "部分波特蘭水泥被飛灰取代後，早期可反應的水泥比例下降，火山灰反應的強度貢獻通常較晚。因此不可只照普通水泥習慣決定早拆模；溫度、取代率和養護都會影響何時達到所需強度。",
+    "optionExplanations": [
+      "坍度保持與細料、用水及環境有關，不必然迅速損失。",
+      "適當飛灰取代通常有利減少早期溫升。",
+      "早期強度較低是應核對拆模時點的理由。",
+      "飛灰並非因必然高吸水而需要特殊養護。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "98-construction-56",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "鋼構造建築物的長跨度大梁之預拱量,如設計圖未說明,預拱量一般如何估計?",
     "options": [
       "抵銷靜載重引起之撓度",
@@ -2570,7 +2678,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2581,13 +2689,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預拱和荷重階段",
+    "explanationSummary": "長跨梁常以補償預期的永久荷重撓度作初步預拱估算。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "工廠預製時給梁一個向上初始線形，待梁及樓板等自重作用，向下撓度可降低這個初始高差。預拱不是提高 EI 或消除日後活載變化；題問的是未提供數值時的一般估算，工程須由設計確認。",
+    "optionExplanations": [
+      "持續存在的靜載撓度是一般預拱補償的基準。",
+      "活載會變動，計入所有活載可能讓無活載時反拱過大。",
+      "只補活載會漏掉已存在的永久撓度。",
+      "地震為短時作用，不是製作常態預拱的基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/157"
+      }
+    ]
   },
   {
     "id": "98-construction-57",
@@ -3084,7 +3219,7 @@
     "id": "98-construction-67",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "下列那一種鋼結構之接合方式因檢驗困難且品質比較不穩定,在國內已逐漸減少使用?",
     "options": [
       "螺栓接合",
@@ -3104,7 +3239,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3115,13 +3250,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鉚接與現代施工",
+    "explanationSummary": "傳統鋼結構熱鉚接較難品管，現場多改用高強度螺栓或經核准銲接。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "熱鉚需要使鉚釘加熱、迅速插入並成形，品質與溫度、操作時間和工具均有關，事後不易從外觀充分判定接合狀態。高強度螺栓有成熟的材料、施拴及查核方法，因此題中的逐漸少用指鉚釘。",
+    "optionExplanations": [
+      "普通螺栓可適用合格之非摩擦型應用。",
+      "對依程序的銲接有外觀及各種非破壞檢查。",
+      "高強度螺栓有預拉確認及不同施工方法。",
+      "鉚釘施工及查核條件較難，符合題意。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/157"
+      }
+    ]
   },
   {
     "id": "98-construction-68",
@@ -3267,7 +3429,7 @@
     "id": "98-construction-70",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "下列何者為「價值工程」之解釋?",
     "options": [
       "價值工程為建築物價值評估的工作",
@@ -3287,7 +3449,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3298,13 +3460,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "價值工程與方案功能",
+    "explanationSummary": "價值工程先定義功能，再比較能維持必要性能的替案與成本。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "跨專業團隊提出可實現同一必要功能的選擇，並用成本、可靠性、耐久與施工性評估。可在同功能下降低生命週期成本，也可在成本相近時改善效果，不是單純算造價或壓低材料單價。",
+    "optionExplanations": [
+      "物業價值評估不是功能與替案改善流程。",
+      "只估成本少了功能分析及比較。",
+      "以替代方案達成適當成本與品質，符合考題。",
+      "並不是設計者評量自己的能力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA｜價值工程的功能分析及替案",
+        "url": "https://www.fhwa.dot.gov/ve/veproc.cfm"
+      }
+    ]
   },
   {
     "id": "98-construction-71",
@@ -3353,7 +3542,7 @@
     "id": "98-construction-72",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "鋼筋混凝土梁如有直徑10cm 設備配管貫穿時,有關孔道之施作,下列敘述何者不適當?",
     "options": [
       "預留套管,其材料之選擇,視其裝置場所,適用目的而定",
@@ -3373,7 +3562,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3384,13 +3573,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樑內套管與補強",
+    "explanationSummary": "未在設計和施工詳圖確認前，不可直接在已成形的 RC 梁鑽孔。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "大口徑貫穿梁可能截斷主筋或箍筋，也會降低腹部有效剪力面積。應先協調設備路徑，核可位置和補強後，再按圖設套管並確保保護層；若遇既有梁才考慮鑽孔，應另行安全評估和批准。",
+    "optionExplanations": [
+      "套管材質應配合使用環境與設備需求。",
+      "套管與鋼筋之間仍需維持設計要求的保護層與淨距。",
+      "未交代設計核准，直接在指定處鑽孔可能破壞承載。",
+      "預作施工詳圖讓設計者能檢核及補強。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130219-1.pdf"
+      }
+    ]
   },
   {
     "id": "98-construction-73",
@@ -3494,7 +3710,7 @@
     "id": "98-construction-75",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "依「鋼構造建築物施工規範」規定,承造人於鋼構造建築物工程施工前,必須提出施工計畫書,下列何種計畫非屬施工計畫書的範圍?",
     "options": [
       "製造計畫",
@@ -3514,7 +3730,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3525,13 +3741,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工計畫應有內容",
+    "explanationSummary": "施工前要規劃製造、品管與安裝；日後維修不是本題的施工計畫範圍。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "鋼構工程從工廠製造、檢驗、搬運至工地組裝皆需預先規劃，確保臨時支撐與接合按意圖完成。維護計畫可作竣工後或營運另項文件，不等同選項中的開工前施工內容。",
+    "optionExplanations": [
+      "製造方式及順序屬施工計畫。",
+      "品管與必要的檢查方法屬施工計畫。",
+      "吊裝、臨時支撐及接合順序屬安裝計畫。",
+      "維修旨在完工後保持性能，非題問範圍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/157"
+      }
+    ]
   },
   {
     "id": "98-construction-76",
@@ -3650,7 +3893,7 @@
     "id": "98-construction-78",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "下列何者不屬於鋼構施工時之安裝精度管理項目?",
     "options": [
       "柱垂直計測及核正",
@@ -3670,7 +3913,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3681,19 +3924,46 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼骨組立精度",
+    "explanationSummary": "鋼骨組立時優先量測柱位與柱、梁的幾何，完工樓版另按樓版規格。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "定位偏差會使梁柱接合孔位錯開，須在永久接合及相應施工階段查量柱軸線、柱垂直度與梁水平度。樓版面水平度也屬工程品質項目，但要區分是鋼構件組立精度，或後續樓版鋪設完成面之許可差。",
+    "optionExplanations": [
+      "柱節傾斜許可差是鋼柱組立的典型檢查。",
+      "梁水平度屬鋼梁就位與組裝的直接指標。",
+      "確定柱中心線及柱位是鋼骨定位查驗。",
+      "樓版完成面另做水平度查驗，不是題問鋼骨組立項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜第05122章鋼構造安裝精度",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/05122.pdf#page=26"
+      }
+    ]
   },
   {
     "id": "98-construction-79",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "正確的混凝土養護為達到設計品質的必要手段,有關混凝土養護,下列敘述何者錯誤?",
     "options": [
       "確保混凝土水化硬固期間有充分水分供應",
@@ -3713,7 +3983,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3724,19 +3994,46 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "低水灰比養護",
+    "explanationSummary": "低水灰比泌水較少不代表可以早停養護，早期失水反而需留意。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "混凝土養護旨在保水、控溫並使水化持續。低水灰比拌合物未必有充足表面水，須按核准方式與時間保養，避免早期乾燥與裂縫；普通混凝土七日是題目的一般說法，現行需依材料、環境及契約規定。",
+    "optionExplanations": [
+      "保有水分可讓水化及硬化順利。",
+      "遮蔽強風與烈日可抑制表面水流失。",
+      "普通養護期常以七日為基準，不同配比可有專門規定。",
+      "用少量泌水推論縮短養護沒有根據。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "98-construction-80",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "有關施工計畫,下列敘述何者最不適當?",
     "options": [
       "施工計畫書是由承包商就該工程實際施工內容具體做成之書圖",
@@ -3756,7 +4053,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3767,12 +4064,39 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工邏輯網圖與橫桿圖",
+    "explanationSummary": "介面多時網狀圖較能追蹤前後關係與要徑，橫桿圖宜作呈報。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "單靠橫桿圖容易看日期和每項持續多久，但若前項落後，不一定能由單一橫桿查知哪些後續受影響。施工網圖顯示依存關係、餘裕及要徑，遇不同工種交錯時較容易更新和擬定調整方式。",
+    "optionExplanations": [
+      "承包商要依實際工程擬施工圖表及程序。",
+      "地基具有不確定性，應留適當工期裕量。",
+      "工種交錯與介面限制確實使裝修趕工較複雜。",
+      "多工種協調不能以日期條取代依存網路，該選項顛倒兩者長處。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國政府問責署｜專案排程評估指南",
+        "url": "https://www.gao.gov/assets/690/687052.pdf"
+      }
+    ]
   }
 ]

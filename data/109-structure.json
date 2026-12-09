@@ -1219,7 +1219,7 @@
     "id": "109-structure-19",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土結構",
     "question": "對鋼筋混凝土耐震柱的繫筋配置而言,下列何者為較適當的配置方式?",
     "options": [
       "a",
@@ -1238,7 +1238,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1249,7 +1249,7 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/109-19.webp",
@@ -1261,7 +1261,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震柱繫筋彎鉤",
+    "explanationSummary": "繫筋須直接鉤住縱向主筋，並讓相鄰鉤端配置適度交錯。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "繫筋用來對核心混凝土提供圍束並側向拘束縱筋，關鍵是各繫筋端鉤對準周邊縱向鋼筋並在角端轉向核心，不能只看格柵數量。依當時耐震細則，同一主筋相鄰繫筋上的 90° 與 135° 端應交替。圖 a 的鉤住位置、交錯與分布較合宜。",
+    "optionExplanations": [
+      "周邊縱筋有繫筋支承，鉤端配置較為分散交錯。",
+      "彎鉤聚在鄰近框角位置，不能等同 a 的有效分布。",
+      "多處端部的勾向及配置不如 a，有錨定與核心約束疑慮。",
+      "繫筋道數及周邊縱筋側向支承點少於 a。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部｜當時結構混凝土設計規範第15章耐震細則",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1000801914-15.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "109-structure-20",

@@ -2245,7 +2245,7 @@
     "id": "106-construction-38",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚構造",
     "question": "依建築技術規則規定,有一平房磚造建築物,結構牆長度為8 公尺,其牆身之厚度不得小於多少公分?",
     "options": [
       "20",
@@ -2265,7 +2265,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2276,13 +2276,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "平房磚造結構牆厚度",
+    "explanationSummary": "平房、牆長超過 5 m 且不超過 10 m，最小牆厚為 29.5 公分，不含粉刷。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "《建築物磚構造設計及施工規範》4.2.1 表 4-1 按樓層與牆身長度查厚度。題設 8 m 屬 5 m 以上、10 m 以下的欄位，讀平房列得 29.5 公分；與二層以上同級距 40 公分不同。表列牆厚不含粉刷，有槽溝還要依條文以有效厚度檢討。",
+    "optionExplanations": [
+      "20 公分是平房牆身在 5 m 以下欄的下限。",
+      "平房牆身 8 m，查表得 29.5 公分。",
+      "40 公分屬二層以上且同牆長級距的值。",
+      "45 公分不是本題平房與牆長所對應的表列下限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物磚構造設計及施工規範 4.2.1，表 4-1",
+        "url": "https://www.nlma.gov.tw/uploads/files/a330f948adae03e3425ebb1a129ddb65.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "106-construction-39",

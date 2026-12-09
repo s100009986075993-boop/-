@@ -40185,5 +40185,1115 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-251",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 251,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "黏土壓密路徑",
+    "question": "一層超壓密黏土在代表深度的初始有效應力為100 kPa，預壓密應力150 kPa，完成載重壓密後為200 kPa。以 e–log₁₀σ′ 模型，回脹再壓縮指數 Cr＝0.05、原始壓縮指數 Cc＝0.30。只求孔隙比減少量。",
+    "options": [
+      "約 0.0463",
+      "約 0.0151",
+      "約 0.0903",
+      "約 0.0591"
+    ],
+    "answer": 0,
+    "solution": "路徑先由100至150 kPa，沿較平緩的再壓縮斜率；再由150至200 kPa，改走較陡的原始壓縮線。孔隙比減少量為 0.05log₁₀(150/100)＋0.30log₁₀(200/150)≈0.0463，轉折由預壓密應力決定。",
+    "explanation": "路徑先由100至150 kPa，沿較平緩的再壓縮斜率；再由150至200 kPa，改走較陡的原始壓縮線。孔隙比減少量為 0.05log₁₀(150/100)＋0.30log₁₀(200/150)≈0.0463，轉折由預壓密應力決定。",
+    "optionExplanations": [
+      "正確：依轉折應力分段加總兩項",
+      "錯把整段都用 Cr",
+      "錯把整段都用 Cc",
+      "交換前後兩段應使用的斜率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC 6 — Shallow Foundations, Recompression and Virgin Compression",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/010943.pdf#page=87"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-252",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 252,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋混凝土應變相容",
+    "question": "矩形鋼筋混凝土梁在名義彎曲強度時採平截面模型。壓緣應變大小0.0030，中性軸深度從受壓面量為150 mm；拉筋形心距受壓面450 mm。只求拉筋應變大小，何者正確？",
+    "options": [
+      "0.0015",
+      "0.0060",
+      "0.0090",
+      "0.0120"
+    ],
+    "answer": 1,
+    "solution": "平截面下，截面正應變沿高度線性變化，中性軸應變為零。拉筋到中性軸的距離是450−150＝300 mm，為中性軸至壓緣距離的兩倍，因此拉筋應變大小是 0.0030×300/150＝0.0060，拉壓方向相反。",
+    "explanation": "平截面下，截面正應變沿高度線性變化，中性軸應變為零。拉筋到中性軸的距離是450−150＝300 mm，為中性軸至壓緣距離的兩倍，因此拉筋應變大小是 0.0030×300/150＝0.0060，拉壓方向相反。",
+    "optionExplanations": [
+      "將所需的距離比顛倒",
+      "正確：從零應變位置計起，比例與符號均合理",
+      "用壓緣到拉筋的總深代替拉筋距中性軸的距離",
+      "在題給線性梯度下將應變放大過頭"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA — Comprehensive Design Example, Flexural Strain Compatibility",
+        "url": "https://www.fhwa.dot.gov/bridge/lrfd/pscus056.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-253",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 253,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構模態阻尼",
+    "question": "結構採 Rayleigh 阻尼矩陣 C＝αM＋βK。已知 α＝0.16 s⁻¹、β＝0.0060 s，某振態的圓頻率 ω＝4.0 rad/s。題給該振態阻尼比 ζ＝(α/ω＋βω)/2，結果為何？",
+    "options": [
+      "2.4%",
+      "6.4%",
+      "3.2%",
+      "4.0%"
+    ],
+    "answer": 2,
+    "solution": "質量比例項對該振態為 0.16/4.0＝0.040，勁度比例項為 0.0060×4.0＝0.024。兩者相加後尚須除以2，得 0.032，即3.2%。係數不是同一個單位，不能直接相加當阻尼比。",
+    "explanation": "質量比例項對該振態為 0.16/4.0＝0.040，勁度比例項為 0.0060×4.0＝0.024。兩者相加後尚須除以2，得 0.032，即3.2%。係數不是同一個單位，不能直接相加當阻尼比。",
+    "optionExplanations": [
+      "只算 βω 而且未做公式除二",
+      "漏除二",
+      "正確：項次、圓頻率及百分比換算正確",
+      "只算 α/ω 而且未做公式除二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW — Rayleigh Damping to Model Modal Damping Ratios",
+        "url": "https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/resources/response-to-initial-conditions-and-the-use-of-rayleigh-damping-to-model-modal-damping-ratios/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-254",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 254,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "組合壓桿",
+    "question": "兩根單角鋼組成受壓構件，中間以間隔連接件相連。整根構件的端部及整體穩定已檢核，但兩道中間接件間的一根角鋼實測先彎出。何者合理？",
+    "options": [
+      "端部相連即足以排除個別角鋼受壓挫屈",
+      "只比較全長組合截面的毛斷面積即可",
+      "變形證明鋼材必定已在純拉下斷裂",
+      "仍須檢討個別角鋼在相鄰連接件間的挫屈及連接條件"
+    ],
+    "answer": 3,
+    "solution": "組合壓桿可同時有整體不穩定，以及其中單一構件在相鄰連接件間變形失穩。連接間距及其能否拘束相對變形會影響組合作用；整體檢核並不能自動排除一支角鋼在其局部未拘束區段挫屈。",
+    "explanation": "組合壓桿可同時有整體不穩定，以及其中單一構件在相鄰連接件間變形失穩。連接間距及其能否拘束相對變形會影響組合作用；整體檢核並不能自動排除一支角鋼在其局部未拘束區段挫屈。",
+    "optionExplanations": [
+      "端部連接不會在全長連續拘束個別桿件",
+      "截面面積未反映個別未拘束長度",
+      "題設是受壓及局部側彎",
+      "正確：識別個別構件挫屈與整體挫屈的區別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 360 Commentary §E6 — Built-Up Members",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary.pdf#page=373"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-255",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 255,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤結構互制",
+    "question": "兩個地震分析模型的上部構架與質量相同；第一個假設基礎完全固定，第二個在線彈性地基上容許基礎側向平移和轉動。在實際反應譜頻帶未知時，哪項判斷較妥當？",
+    "options": [
+      "地基柔度可使整體週期延長，但設計加速度或位移不一定都下降",
+      "週期一定縮短且所有地震反應都下降",
+      "基礎轉動與上部構架的整體位移無關",
+      "有地基柔度代表地震分析可忽略上部構架質量"
+    ],
+    "answer": 0,
+    "solution": "柔性地基納入額外平移、轉動變形，通常使整體更柔，週期可相對於固定基礎估算延長。反應需求如何改變，仍取決於反應譜形狀、阻尼、土壤及構架參數；不能由週期延長直接推出每一項力與位移需求均下降。",
+    "explanation": "柔性地基納入額外平移、轉動變形，通常使整體更柔，週期可相對於固定基礎估算延長。反應需求如何改變，仍取決於反應譜形狀、阻尼、土壤及構架參數；不能由週期延長直接推出每一項力與位移需求均下降。",
+    "optionExplanations": [
+      "正確：區別勁度、週期與譜需求三件事",
+      "新增地基柔度通常非縮短週期的原因",
+      "基礎轉動可在上部高度產生額外位移",
+      "上部質量仍參與慣性反應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST — Soil-Structure Interaction for Building Structures",
+        "url": "https://www.nist.gov/publications/soil-structure-interaction-building-structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-256",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 256,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木構緊固件破壞",
+    "question": "木覆板用帶頭螺絲連接到木骨架。面外吸力試驗中螺絲桿仍在骨架內，覆板卻從螺頭周圍破穿並脫離。下列哪項最貼近觀察的主控破壞？",
+    "options": [
+      "螺紋自骨架退出",
+      "頭部拉穿覆板",
+      "螺絲桿面內單剪斷裂",
+      "骨架整根受壓挫屈"
+    ],
+    "answer": 1,
+    "solution": "覆板受面外力時，螺絲接點具有不同可失效位置。骨架側螺紋拔出指螺絲離開底材；題設螺絲仍錨在骨架，是覆板在頭部周圍受局部拉穿而脫離，應檢核頭部、覆板種類厚度與有效承壓等連接性能。",
+    "explanation": "覆板受面外力時，螺絲接點具有不同可失效位置。骨架側螺紋拔出指螺絲離開底材；題設螺絲仍錨在骨架，是覆板在頭部周圍受局部拉穿而脫離，應檢核頭部、覆板種類厚度與有效承壓等連接性能。",
+    "optionExplanations": [
+      "螺絲仍留在骨架，不符螺紋退出",
+      "正確：局部破穿的部位及外力方向均吻合",
+      "題設無桿剪斷且外力主要為面外",
+      "不符合構件整體壓縮失穩跡象"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AWC — Connection Calculator and Fastener Head Pull-Through",
+        "url": "https://awc.org/about/press/awc-releases-updates-to-connection-calculator/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-257",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 257,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構節點板有效寬",
+    "question": "節點板上的受力螺栓群沿受力方向從起始到指定控制截面長120 mm。兩條初始外側作用線相距80 mm，題設沿板面往兩側各以30°向外擴散；兩擴散線仍在板寬內。指定截面的 Whitmore 有效寬約為何？",
+    "options": [
+      "149 mm",
+      "160 mm",
+      "219 mm",
+      "320 mm"
+    ],
+    "answer": 2,
+    "solution": "每一側的橫向增量為 120tan30°≈69.28 mm，兩側均須計入。原來的80 mm 加兩倍69.28 mm，得到約218.56 mm。這只是給定幾何下的有效寬，實際尚須檢核板界截斷、其他斷面及各極限狀態。",
+    "explanation": "每一側的橫向增量為 120tan30°≈69.28 mm，兩側均須計入。原來的80 mm 加兩倍69.28 mm，得到約218.56 mm。這只是給定幾何下的有效寬，實際尚須檢核板界截斷、其他斷面及各極限狀態。",
+    "optionExplanations": [
+      "只納入單側的增寬",
+      "只倍增起始寬，並未用擴散線計算",
+      "正確：兩側各擴散，且以80 mm為起始寬",
+      "把題設的30°錯當45°會高估"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC — Engineering FAQ 5 Connections, Whitmore Section",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/5-connections/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-258",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 258,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁與塑性容量",
+    "question": "一座鋼梁連續構架的簡化極限分析採塑性鉸，但同一控制截面的翼板和腹板可能先局部挫屈，無載重試驗資料可證明足夠轉動能力。哪項判斷合理？",
+    "options": [
+      "局部挫屈只改變外觀，不必管",
+      "只要鋼材證明達降伏即能無限轉動",
+      "塑鉸推導只看結構有沒有靜定，不必看斷面",
+      "應確認局部穩定與可塑性轉動能力，不能只按理想全塑矩推估機構"
+    ],
+    "answer": 3,
+    "solution": "塑性機構分析不只是假定某處達到一個彎矩值，還需要該處有足夠的非彈性轉動，才能讓其他位置陸續形成塑鉸。若局部板件先失穩，容量可能下降且轉角不足，須以適用斷面分類、構造與分析確認假定。",
+    "explanation": "塑性機構分析不只是假定某處達到一個彎矩值，還需要該處有足夠的非彈性轉動，才能讓其他位置陸續形成塑鉸。若局部板件先失穩，容量可能下降且轉角不足，須以適用斷面分類、構造與分析確認假定。",
+    "optionExplanations": [
+      "板件挫屈可能改變容量和延性",
+      "材料強度不等於構件可用塑性轉角",
+      "不論靜定與否，梁的局部穩定仍會影響塑性容量",
+      "正確：掌握塑鉸形成和轉動需求的區別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 360 Commentary — Plastic Hinge Rotation and Cross-Section Compactness",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary.pdf#page=571"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-259",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 259,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎應力擴散",
+    "question": "矩形基腳底面長4.0 m、寬2.0 m，淨均布壓力150 kPa。採簡化 2垂直：1水平 擴散法，距基腳底2.0 m 深處以擴散面積平均，不計其他荷重。額外垂直應力為何？",
+    "options": [
+      "50 kPa",
+      "37.5 kPa",
+      "75 kPa",
+      "150 kPa"
+    ],
+    "answer": 0,
+    "solution": "淨載重等於 150×4×2＝1,200 kN。1水平對2垂直表示在深2 m處，各側外擴1 m，故計算面積為(4＋2)×(2＋2)＝24 m²。用總載重除以此面積得50 kPa；這是此簡化法的估計值，不是精確點應力。",
+    "explanation": "淨載重等於 150×4×2＝1,200 kN。1水平對2垂直表示在深2 m處，各側外擴1 m，故計算面積為(4＋2)×(2＋2)＝24 m²。用總載重除以此面積得50 kPa；這是此簡化法的估計值，不是精確點應力。",
+    "optionExplanations": [
+      "正確：系統的載重與擴散面積均符合",
+      "以相同擴散率誤簡化為固定四倍面積",
+      "把擴散面積低估到16 m²",
+      "忽略壓力隨有效傳力面積擴大而降低"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6 — Shallow Foundations: 2-to-1 Stress Distribution",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/010943.pdf#page=84"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-260",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 260,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "等效阻尼估算",
+    "question": "一構件穩定循環的力－位移遲滯圈面積為 4.8 kN·m，最大位移0.060 m對應的力幅為 200 kN。題設取基準能量 Eₛ＝½×力幅×位移幅，等效黏滯阻尼比＝圈面積/(4πEₛ)。阻尼比約為何？",
+    "options": [
+      "3.2%",
+      "6.4%",
+      "12.7%",
+      "80.0%"
+    ],
+    "answer": 1,
+    "solution": "遲滯圈面積是每循環耗散能量。先以等效割線勁度的三角形面積求基準儲能 Eₛ＝200×0.060÷2＝6.0 kN·m；再按題定比值算 4.8÷(4π×6.0)≈0.06366。此數字屬題設循環振幅，不能當所有振幅的固定材料常數。",
+    "explanation": "遲滯圈面積是每循環耗散能量。先以等效割線勁度的三角形面積求基準儲能 Eₛ＝200×0.060÷2＝6.0 kN·m；再按題定比值算 4.8÷(4π×6.0)≈0.06366。此數字屬題設循環振幅，不能當所有振幅的固定材料常數。",
+    "optionExplanations": [
+      "未把力與位移乘積除二求儲能",
+      "正確：儲能與4π換算皆正確",
+      "把分母中的4π錯換成2π",
+      "只比耗能與基準儲能而漏4π"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA 355F — Equivalent Viscous Damping from Hysteretic Loop Area",
+        "url": "https://nehrp.nist.gov/pdf/fema355f.pdf#page=78"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-261",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 261,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "分段桿扭轉",
+    "question": "同軸圓形構件 A–B–C，A固定，AB長1 m、BC長2 m，兩段均為線彈性且GJ＝400 kN·m²。從同一方向看，在C施加＋6 kN·m，在B施加−10 kN·m。定義正內扭矩使往C方向轉角增加，C對A的轉角為何？",
+    "options": [
+      "−0.040 rad",
+      "＋0.040 rad",
+      "＋0.020 rad",
+      "＋0.030 rad"
+    ],
+    "answer": 2,
+    "solution": "沿構件向右切割，內扭矩取截面右方外加扭矩的代數和。AB的值為6−10＝−4，BC為＋6 kN·m。轉角逐段加總 TL/GJ，所以 −4×1/400＋6×2/400＝＋0.020 rad。題設兩段扭向不同，不能加絕對值。",
+    "explanation": "沿構件向右切割，內扭矩取截面右方外加扭矩的代數和。AB的值為6−10＝−4，BC為＋6 kN·m。轉角逐段加總 TL/GJ，所以 −4×1/400＋6×2/400＝＋0.020 rad。題設兩段扭向不同，不能加絕對值。",
+    "optionExplanations": [
+      "未依截面右方的代數和判扭向",
+      "把兩段相反變形的絕對值相加",
+      "正確：兩段角變位依符號、長度及GJ合成",
+      "只保留BC段的轉角"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW — Torsion of Circular Shafts and Twist Angles",
+        "url": "https://ocw.mit.edu/courses/16-01-unified-engineering-i-ii-iii-iv-fall-2005/resources/m11_ps04_sol/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-262",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 262,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋混凝土裂縫間拉力",
+    "question": "一根配筋混凝土梁在使用載重下開裂。沿拉筋量得裂縫處鋼筋應變較高、相鄰裂縫之間較低，鋼筋與混凝土黏結良好。哪種機制最符合讀值？",
+    "options": [
+      "裂縫處混凝土比完整處承受更多拉力",
+      "表示鋼筋在每一道裂縫都已斷裂",
+      "使用載重下整段混凝土只能承壓，不能傳遞任何拉力",
+      "鋼筋透過黏結把部分拉力傳給裂縫之間仍完整的混凝土"
+    ],
+    "answer": 3,
+    "solution": "在裂縫面，混凝土跨縫傳遞的拉力可很小，較多由鋼筋承受。走向兩裂縫之間時，黏結讓部分拉力轉回混凝土，鋼筋應變隨之降低。這個拉伸勁化效應會影響裂縫寬度及使用載重下的平均剛度。",
+    "explanation": "在裂縫面，混凝土跨縫傳遞的拉力可很小，較多由鋼筋承受。走向兩裂縫之間時，黏結讓部分拉力轉回混凝土，鋼筋應變隨之降低。這個拉伸勁化效應會影響裂縫寬度及使用載重下的平均剛度。",
+    "optionExplanations": [
+      "裂縫面恰是混凝土拉力降低的區域",
+      "題設未提供斷筋跡象，應變差符合黏結傳力",
+      "把裂縫截面的假設誤套給裂縫間",
+      "正確：能直接解釋兩測點的應變差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI — Calculation of the Effective Section of Cracked Concrete Beams",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=51734832&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-263",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 263,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "擋土構造被動土壓",
+    "question": "一擋土牆前方有土體可提供部分反力，但敏感的鄰近管線限制牆向前土移動，允許位移擬小於動員完整被動土壓所需量。下列哪項較合理？",
+    "options": [
+      "須依可動員的位移或保守條件檢核，不能僅因前方有土就計滿被動土壓",
+      "前方有土便不需任何相對位移即可一律取最大值",
+      "主動土壓、靜止土壓與被動土壓本來都相同",
+      "被動土壓只在牆完全離開前方土體時發生"
+    ],
+    "answer": 0,
+    "solution": "牆向前方土體變位會逐漸動員被動反力，達到完整被動狀態需要足夠的相對位移。題設允許位移有限，實際可動員量可能低於完整被動值，故需按設計條件檢核位移相容及可用抗力。",
+    "explanation": "牆向前方土體變位會逐漸動員被動反力，達到完整被動狀態需要足夠的相對位移。題設允許位移有限，實際可動員量可能低於完整被動值，故需按設計條件檢核位移相容及可用抗力。",
+    "optionExplanations": [
+      "正確：反力上限須有足夠相對位移才能採計",
+      "土體存在不等於被動狀態已完全動員",
+      "各狀態反映不同變形及應力條件",
+      "牆離開土體不能藉壓入而發揮被動作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA NHI — Soils and Foundations, Wall Movement and Earth Pressure",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf#page=300"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-264",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 264,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木構橫隔板撓度",
+    "question": "長跨木屋頂橫隔板用周邊弦材與釘合覆板傳遞平面內側力。試驗發現中部平面內位移明顯高於單用弦材軸向變形估算。保有適當連續荷重路徑時，何者仍需加入撓度模型？",
+    "options": [
+      "只需把弦材的重量重算一次",
+      "面板剪變形、釘接滑移與弦材續接滑移等附加變形",
+      "只需把木材熱膨脹係數調高",
+      "僅靠柱下土壤強度即可推得該位移"
+    ],
+    "answer": 1,
+    "solution": "作水平深梁類比時，弦材承擔平面內彎曲的拉壓，但覆板承剪，緊固件與弦材續接也可滑移。剛度與連接柔度共同影響服務位移；要比對試驗，不能只估弦材軸向伸縮而漏掉相關面板與接頭效應。",
+    "explanation": "作水平深梁類比時，弦材承擔平面內彎曲的拉壓，但覆板承剪，緊固件與弦材續接也可滑移。剛度與連接柔度共同影響服務位移；要比對試驗，不能只估弦材軸向伸縮而漏掉相關面板與接頭效應。",
+    "optionExplanations": [
+      "重量不會補入漏掉的接頭及板變形",
+      "正確：辨識多種平面內彈性及接頭變形來源",
+      "題設差異來自結構傳力，不是熱伸縮",
+      "土壤強度與指定橫隔板的相對變形不是同一資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AWC SDPWS 2021 Commentary — Diaphragm Deformation §C4.2.3",
+        "url": "https://awc.org/wp-content/uploads/2021/12/AWC_SDPWS2021_withCommentary_20211108_AWCWebsite_Commentary.pdf#page=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-265",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 265,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "合成柱力流",
+    "question": "鋼管混凝土合成柱的某層梁接合先將新增軸力分量全部引入外鋼管；分析則預定在更下方截面讓填充混凝土分擔一部分。控制區應另查哪一件事？",
+    "options": [
+      "只要兩種材料緊貼，任何力分配都會瞬間完成",
+      "只驗證梁自身的彎矩能力",
+      "在力引入區用有足夠傳力能力的機制將必要分量由鋼管送入核心",
+      "把鋼材與混凝土名義強度相加就完成接頭檢核"
+    ],
+    "answer": 2,
+    "solution": "當外力先進入鋼管，填充混凝土不會在那個接合面憑斷面強度的相加自動取得相應分量。應檢核合適的傳力長度及界面、剪力接件或直接承壓等經設計的傳力機制，以建立分析採用的兩材料力分配。",
+    "explanation": "當外力先進入鋼管，填充混凝土不會在那個接合面憑斷面強度的相加自動取得相應分量。應檢核合適的傳力長度及界面、剪力接件或直接承壓等經設計的傳力機制，以建立分析採用的兩材料力分配。",
+    "optionExplanations": [
+      "須查可實現的界面力流，幾何接觸不能保證",
+      "梁自身彎矩不會證明柱內部的材料間傳力",
+      "正確：可使引入方式與後續合成截面假定一致",
+      "構件整體容量加總不能替代荷重引入檢核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC 360 Commentary — Load Transfer in Filled Composite Members",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary.pdf#page=459"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-266",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 266,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁承座壓縮",
+    "question": "木梁末端以底面落在窄承座上，木紋大致沿梁長。支座附近首先見底面纖維被局部壓出凹痕，梁跨中彎矩與支點剪力檢核均有餘裕，未見裂縫。最相符的局部機制為何？",
+    "options": [
+      "順紋方向的軸壓挫屈",
+      "鋼接件的塊狀剪斷",
+      "木梁主要受純扭轉",
+      "垂直木紋壓縮的支承承壓變形"
+    ],
+    "answer": 3,
+    "solution": "支座向上的反力經位置有限的梁底面傳入，與沿梁長的木紋約成垂直方向。局部承壓可先使纖維被壓入並造成沉陷，未必等到整根梁的彎曲或剪力容量用盡；應獨立檢核實際承壓面積與木材方向性。",
+    "explanation": "支座向上的反力經位置有限的梁底面傳入，與沿梁長的木紋約成垂直方向。局部承壓可先使纖維被壓入並造成沉陷，未必等到整根梁的彎曲或剪力容量用盡；應獨立檢核實際承壓面積與木材方向性。",
+    "optionExplanations": [
+      "不是整根梁沿木紋受壓彎曲失穩",
+      "凹痕在木材支承面，未見鋼板退出",
+      "題述為支座反力產生的局部壓入",
+      "正確：符合應力方向及外觀證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AWC NDS Commentary — Compression Perpendicular to Grain",
+        "url": "https://awc.org/wp-content/uploads/2021/10/AWC_NDS2018-withCommentary_20200827_AWCWebsite_Commentary.pdf#page=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-267",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 267,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "後拉預力摩擦損失",
+    "question": "一錨端張拉的後拉鋼腱端力為1,000 kN。距張拉端20 m，沿線兩次改向角分別為＋0.20及−0.20 rad；取摩擦係數μ＝0.20、孔道偏差係數k＝0.0010/m。題設 P＝P₀exp[−(μθ＋kx)]，θ為各轉角大小總和，不計其他損失。該處力約為何？",
+    "options": [
+      "905 kN",
+      "980 kN",
+      "923 kN",
+      "820 kN"
+    ],
+    "answer": 0,
+    "solution": "兩次轉角方向相反但摩擦效應不會抵銷，總角度大小為0.40 rad。指數內的正損失量為0.20×0.40＋0.0010×20＝0.10。代入得1,000e⁻⁰·¹≈904.84 kN。這只反映題設摩擦和孔道偏差，不含錨定回縮等其他效應。",
+    "explanation": "兩次轉角方向相反但摩擦效應不會抵銷，總角度大小為0.40 rad。指數內的正損失量為0.20×0.40＋0.0010×20＝0.10。代入得1,000e⁻⁰·¹≈904.84 kN。這只反映題設摩擦和孔道偏差，不含錨定回縮等其他效應。",
+    "optionExplanations": [
+      "正確：總轉角採絕對值並加上 kx，得到約905 kN",
+      "用轉角代數和把角度摩擦誤抵銷",
+      "只算角度摩擦而漏掉孔道偏差",
+      "將同一個損失指數重複加計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA — Manual for Refined Analysis, Post-Tensioning Friction Losses",
+        "url": "https://www.fhwa.dot.gov/bridge/pubs/hif18046.pdf#page=597"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-268",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 268,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "三維力矩",
+    "question": "一遮陽構件的理想支座原點 O 至受力點向量 r＝(2,1,3) m，集中力 F＝(4,−2,5) kN。以右手定則為正，只求繞過 O 的 z 軸之有號力矩，是多少？",
+    "options": [
+      "＋8 kN·m",
+      "−8 kN·m",
+      "＋11 kN·m",
+      "−11 kN·m"
+    ],
+    "answer": 1,
+    "solution": "繞指定軸的力矩是 r×F 在該軸的投影。z 分量取 xFᵧ−yFₓ，代入 2×(−2)−1×4＝−8 kN·m。z 方向的力與 z 軸平行，在這一軸的力矩分量為零，但仍可能產生別軸力矩。",
+    "explanation": "繞指定軸的力矩是 r×F 在該軸的投影。z 分量取 xFᵧ−yFₓ，代入 2×(−2)−1×4＝−8 kN·m。z 方向的力與 z 軸平行，在這一軸的力矩分量為零，但仍可能產生別軸力矩。",
+    "optionExplanations": [
+      "使用相反叉積順序導致符號顛倒",
+      "正確：以正確水平力臂、右手符號計算",
+      "11 kN·m 是叉積的 x 分量",
+      "把不相關的 x 分量連同符號錯當目標值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Engineering Statics — Moments in Three Dimensions",
+        "url": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-269",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 269,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "簡支梁剪力影響線",
+    "question": "一跨度10 m的簡支梁，固定檢查距左端4 m的截面。定義該截面剪力讀值＝截面左方外力豎向代數和（向上正）。單位向下載重緊貼截面左方時的影響線縱座標，和緊貼右方時的縱座標，依序何者正確？",
+    "options": [
+      "−0.60、＋0.40",
+      "＋0.60、−0.40",
+      "−0.40、＋0.60",
+      "＋0.60、＋0.60"
+    ],
+    "answer": 2,
+    "solution": "單位載重兩位置無限接近時，左支承反力都趨於(10−4)/10＝0.60。當荷重在截面左側，左側代數和還要扣除1，得−0.40；在截面右側左段沒有這項荷重，得＋0.60。因此影響線跨過該截面會跳升1。",
+    "explanation": "單位載重兩位置無限接近時，左支承反力都趨於(10−4)/10＝0.60。當荷重在截面左側，左側代數和還要扣除1，得−0.40；在截面右側左段沒有這項荷重，得＋0.60。因此影響線跨過該截面會跳升1。",
+    "optionExplanations": [
+      "反力比與位置選擇相反",
+      "交換兩端趨近方向",
+      "正確：使用相同反力，依載重是否在截面左段決定扣除",
+      "漏掉載重位於左側時的垂直力項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "F. Udoeyo — Structural Analysis §1.9, Influence Lines of Statically Determinate Structures",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.09%3A_Influence_Lines_for_Statically_Determinate_Structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-270",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 270,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "Winkler 基礎模型",
+    "question": "顧問從小型載重板試驗得到反力係數 k，想把同一數值不加調整地套到坐在同一土層、尺度及剛性相差甚大的整片筏基。何者合理？",
+    "options": [
+      "同一土層的 k 就是唯一土壤材料常數",
+      "只要地層名稱不變，k 自動適用所有筏基",
+      "把 k 當成土壤楊氏模數即可",
+      "k 是壓力與沉陷比的模型參數，尺度及剛性等條件不同時應重新驗證或修正"
+    ],
+    "answer": 3,
+    "solution": "Winkler 模型以 q＝kδ 連結接觸壓力和局部沉陷，k 的單位是壓力除以長度。其校準值會受板尺寸、剛性及測試條件影響，不像可直接由小板無條件轉用的材料常數。整片筏基宜按適用條件重新驗證或選模型。",
+    "explanation": "Winkler 模型以 q＝kδ 連結接觸壓力和局部沉陷，k 的單位是壓力除以長度。其校準值會受板尺寸、剛性及測試條件影響，不像可直接由小板無條件轉用的材料常數。整片筏基宜按適用條件重新驗證或選模型。",
+    "optionExplanations": [
+      "反力係數並非唯一的基本本構性質",
+      "同土名也可能有板寬或變形場差異",
+      "楊氏模數單位是應力，和 k 不同",
+      "正確：正確辨識模型與試驗的尺度限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA — Geotechnical Site Characterization, Coefficient of Subgrade Reaction",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi16072.pdf#page=355"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-271",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 271,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋混凝土初裂彎矩",
+    "question": "一無預壓的矩形混凝土梁，在首次彎曲開裂前採未裂毛截面，形心軸慣性矩 I_g＝1.08×10⁹ mm⁴、受拉邊距形心 y_t＝180 mm。題取彎曲抗拉強度 f_r＝3.0 MPa；按線彈性邊緣應力估初裂彎矩，約為何？",
+    "options": [
+      "18 kN·m",
+      "6 kN·m",
+      "54 kN·m",
+      "180 kN·m"
+    ],
+    "answer": 0,
+    "solution": "受拉緣應力到 f_r 時首次達題設開裂門檻。將 f_r＝M_cr y_t/I_g 移項，得 M_cr＝3.0×1.08×10⁹/180＝1.8×10⁷ N·mm＝18 kN·m。這是初裂點而非鋼筋降伏或極限抗彎容量。",
+    "explanation": "受拉緣應力到 f_r 時首次達題設開裂門檻。將 f_r＝M_cr y_t/I_g 移項，得 M_cr＝3.0×1.08×10⁹/180＝1.8×10⁷ N·mm＝18 kN·m。這是初裂點而非鋼筋降伏或極限抗彎容量。",
+    "optionExplanations": [
+      "正確：以未開裂截面模數乘 f_r 且單位正確",
+      "只算截面模數的數值量級，漏乘 3.0 MPa",
+      "把 f_r 多乘一次約放大三倍",
+      "N·mm 換到 kN·m 時錯移一位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI 439.6R-19 — Calculating Gross Section Inertia and Cracking Moment",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/439.6R-19_preview.pdf#page=46"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-272",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 272,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼板梁端板區",
+    "question": "一大跨鋼板梁的腹板內側板區，可在彈性剪力挫屈後藉對角拉力場發揮承載。端部板區的邊界構件尚未證明可提供等效的拉力場錨固。何者合理？",
+    "options": [
+      "所有板區都可沿用同一後挫屈剪力容量",
+      "端部板區需獨立檢核邊界及規定適用性，不能直接套內側板區拉力場",
+      "端部的對角拉力無須平衡",
+      "鋼腹板越薄，端部便一定越能錨固"
+    ],
+    "answer": 1,
+    "solution": "挫屈後的對角拉力場不是孤立存在，必須由周邊翼板、加勁件與相鄰構造平衡。內側板區的邊界條件不必然能在端部重現，故應查明端部細部及可用模型，不應直接轉用內板區的後挫屈能力。",
+    "explanation": "挫屈後的對角拉力場不是孤立存在，必須由周邊翼板、加勁件與相鄰構造平衡。內側板區的邊界條件不必然能在端部重現，故應查明端部細部及可用模型，不應直接轉用內板區的後挫屈能力。",
+    "optionExplanations": [
+      "內、端板區的邊界與受力假設不一定相同",
+      "正確：按拉力是否有可成立的錨固路徑檢核",
+      "拉力場也須滿足平衡",
+      "板厚變小並不自動提高端部約束"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA — LRFD Steel Girder Design Example, End Panels",
+        "url": "https://www.fhwa.dot.gov/bridge/lrfd/fhwanhi04041_steel.pdf#page=155"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-273",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 273,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙自由度振動",
+    "question": "一平面剪力型兩層模型，兩層集中質量皆10,000 kg，兩層勁度皆100,000 N/m。忽略阻尼，K＝100,000×[2,−1；−1,1] N/m，M為10,000 kg乘單位矩陣。較低的固有圓頻率約為何？",
+    "options": [
+      "0.62 rad/s",
+      "3.16 rad/s",
+      "1.95 rad/s",
+      "5.12 rad/s"
+    ],
+    "answer": 2,
+    "solution": "令 λ＝ω²/10；特徵方程是(2−λ)(1−λ)−1＝0，根為(3±√5)/2。低根約0.382，故 ω＝√(10×0.382)≈1.95 rad/s。須用低根而非任意將一層的勁度及質量直接代成單自由度。",
+    "explanation": "令 λ＝ω²/10；特徵方程是(2−λ)(1−λ)−1＝0，根為(3±√5)/2。低根約0.382，故 ω＝√(10×0.382)≈1.95 rad/s。須用低根而非任意將一層的勁度及質量直接代成單自由度。",
+    "optionExplanations": [
+      "無量綱低根的平方根，尚漏規模因子",
+      "用單一樓層 k/m，忽略兩層耦合",
+      "正確：由兩層特徵方程的低根開方",
+      "是較高的振態圓頻率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW — Finding Mode Shapes of the 2 DOF System",
+        "url": "https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/resources/finding-the-modes-shapes-of-the-2-dof-system/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-274",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 274,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "雙軸彎曲正應力",
+    "question": "均質線彈性角形構件已選一對互相垂直的截面主軸，截面某處只有繞兩軸的彎矩、沒有軸力。題設求同一點的正應力，不考慮局部集中。何者正確？",
+    "options": [
+      "把兩彎矩的純量大小相加後任選一主軸計算",
+      "兩軸垂直，所以該點兩項正應力要以平方和開根號合成",
+      "若其中一項是壓力，另一個彎矩可直接忽略",
+      "兩個彎矩各按其主軸截面性質求同點正應力，再依拉壓符號代數相加"
+    ],
+    "answer": 3,
+    "solution": "選截面主軸使慣性積為零，線彈性下可分別計算繞兩軸彎曲。雖然彎矩的向量軸線不同，兩者在同一點產生的正應力方向皆沿構件縱軸，故是同一個應力分量的拉壓代數相加，不是互相垂直的應力。",
+    "explanation": "選截面主軸使慣性積為零，線彈性下可分別計算繞兩軸彎曲。雖然彎矩的向量軸線不同，兩者在同一點產生的正應力方向皆沿構件縱軸，故是同一個應力分量的拉壓代數相加，不是互相垂直的應力。",
+    "optionExplanations": [
+      "軸向應力還須考量各軸的慣性矩與點位力臂",
+      "彎矩軸互相垂直不代表正應力方向互相垂直",
+      "一拉一壓時可以部分抵銷，不可略過",
+      "正確：正確使用主軸與線彈性疊加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW Structural Mechanics Unit 14 — Behavior of General Beams",
+        "url": "https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/resources/unit14/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-275",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 275,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁彎矩梯度",
+    "question": "一雙對稱鋼梁的指定未側撐段，最大彎矩絕對值為100 kN·m；四分之一、跨中、四分之三位置的彎矩絕對值依序為50、100、50 kN·m。按題給 C_b＝12.5M_max/(2.5M_max＋3M_A＋4M_B＋3M_C)，約為何？",
+    "options": [
+      "1.32",
+      "1.00",
+      "1.47",
+      "2.00"
+    ],
+    "answer": 0,
+    "solution": "最大彎矩及三點的絕對值依各自係數代入。分子12.5×100＝1,250；分母是250＋150＋400＋150＝950，商約1.32。這是題給的彎矩梯度修正，不表示已核對鋼梁所有極限狀態或一定可超過全塑矩。",
+    "explanation": "最大彎矩及三點的絕對值依各自係數代入。分子12.5×100＝1,250；分母是250＋150＋400＋150＝950，商約1.32。這是題給的彎矩梯度修正，不表示已核對鋼梁所有極限狀態或一定可超過全塑矩。",
+    "optionExplanations": [
+      "正確：分子、四項分母與相除皆正確",
+      "把不均勻梯度誤當各點均為最大值的情況",
+      "低估兩個四分點的彎矩貢獻，會高估修正值",
+      "局部彎矩只有最大值一半不等於取倒數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC — Structural Stability Learning Module 5, Lateral-Torsional Buckling with Moment Gradient",
+        "url": "https://www.aisc.org/university-programs/educators/teaching-aids/ta-stability-using-computer-software-as-a-virtual-lab-for-learning-structural-stability/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-276",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 276,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "不均勻屋面活載",
+    "question": "一低屋面緊鄰較高的牆面，在會降雪的地區，風況及幾何使雪可能在低屋面貼牆處局部堆積。不問法定係數。最適當的荷重判讀為何？",
+    "options": [
+      "只要全屋面平均雪深不高，就可一律忽略局部加載",
+      "檢查貼牆雪漂造成的不均布及局部荷重，不能只看全屋面的平均值",
+      "雪漂是屋面排水滲漏，與構架受力無關",
+      "滯積雪的荷重一定由上方高屋面自行承受"
+    ],
+    "answer": 1,
+    "solution": "風可把雪由一區運送到有屋高突變的低側，形成局部雪堆。即使全屋面的平均荷重不特別高，堆積帶的梁、板及支座仍可能承受較大局部力，應依適用的荷重規定檢查相對應的分布與組合。",
+    "explanation": "風可把雪由一區運送到有屋高突變的低側，形成局部雪堆。即使全屋面的平均荷重不特別高，堆積帶的梁、板及支座仍可能承受較大局部力，應依適用的荷重規定檢查相對應的分布與組合。",
+    "optionExplanations": [
+      "平均會掩蓋不均布峰值",
+      "正確：同時指出局部荷重與幾何作用",
+      "雪漂是積雪分布，不是防水滲漏",
+      "承受堆載的是雪實際積聚的低屋面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA P-957 — Snow Load Safety Guide: Drifting Snow",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema957_snowload_guide.pdf#page=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-277",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 277,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震變形相容",
+    "question": "多層構架的抗側作用主要由剪力牆承擔，內部重力柱未被納入指定抗側系統，但與同高樓板相連。地震下樓板仍有顯著層間位移。對重力柱與接合的檢核何者合理？",
+    "options": [
+      "沒有分配設計地震剪力即代表柱端不會位移",
+      "只核設計重力強度，再大的側移都無關",
+      "仍應確認可隨預期變形維持承重與接合性能",
+      "只要剪力牆足夠強，任何柱的側移承載都不必查"
+    ],
+    "answer": 2,
+    "solution": "重力構件的模型分類不會把它從實體樓層位移中解耦。連著樓板的柱與接合，在地震時仍可能因層間位移產生附加彎矩、剪力或端部轉角；應檢核在指定變形下是否可維持重力傳力，而非僅按理想鉸接或無側力假定跳過。",
+    "explanation": "重力構件的模型分類不會把它從實體樓層位移中解耦。連著樓板的柱與接合，在地震時仍可能因層間位移產生附加彎矩、剪力或端部轉角；應檢核在指定變形下是否可維持重力傳力，而非僅按理想鉸接或無側力假定跳過。",
+    "optionExplanations": [
+      "模型未分配側剪力不代表物理上完全無變形",
+      "強度與變形相容需合併理解",
+      "正確：回答重力構件仍隨樓層動作的情況",
+      "牆的強度不保證非抗側構件的重力承載相容性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FEMA 2020 NEHRP Provisions — Gravity Load-Resisting Systems and Deformation Compatibility",
+        "url": "https://www.fema.gov/sites/default/files/2020-10/fema_2020-nehrp-provisions_part-1-and-part-2.pdf#page=184"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-278",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 278,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地工有效應力",
+    "question": "平坦地盤無上載，地下水位深2.0 m。其上土單位重18 kN/m³，其下飽和土單位重20 kN/m³。水單位重10 kN/m³，地下水位以下靜水，忽略上方毛細作用。深5.0 m的垂直有效應力為何？",
+    "options": [
+      "30 kPa",
+      "50 kPa",
+      "96 kPa",
+      "66 kPa"
+    ],
+    "answer": 3,
+    "solution": "深5 m處的垂直總應力是2×18＋3×20＝96 kPa；位於水位下3 m，孔隙水壓為3×10＝30 kPa。有效應力是96−30＝66 kPa，也可用水上土重36加水下浮重3×(20−10)得到同一值。",
+    "explanation": "深5 m處的垂直總應力是2×18＋3×20＝96 kPa；位於水位下3 m，孔隙水壓為3×10＝30 kPa。有效應力是96−30＝66 kPa，也可用水上土重36加水下浮重3×(20−10)得到同一值。",
+    "optionExplanations": [
+      "只算孔隙水壓，或漏計水上土重",
+      "不符合水上及水下的分段土重",
+      "是總應力而非有效應力",
+      "正確：以總應力減水壓、或分層採浮重皆一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA — Soils and Foundations Reference Manual, Effective Stress",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf#page=76"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-279",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 279,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "壓拉桿節點區",
+    "question": "一處鋼筋混凝土托座採壓拉桿模型。某節點只連接兩條混凝土壓桿與一條鋼筋拉桿；拉桿在此節點須傳遞拉力。它的分類與對應查核為何？",
+    "options": [
+      "CCT，查節點區承壓與拉桿錨定",
+      "CCC，不查拉桿錨定",
+      "CTT，因混凝土壓桿有兩條",
+      "TTT，因鋼筋強度高於混凝土"
+    ],
+    "answer": 0,
+    "solution": "節點分類取決於進入節點的力流型態，不取決於材質的名義強度。兩條壓桿與一條拉桿形成兩壓一拉的 CCT 節點；除節點區壓應力要在容量內，拉筋還要能在指定區內發展該拉力，才能建立模型的平衡。",
+    "explanation": "節點分類取決於進入節點的力流型態，不取決於材質的名義強度。兩條壓桿與一條拉桿形成兩壓一拉的 CCT 節點；除節點區壓應力要在容量內，拉筋還要能在指定區內發展該拉力，才能建立模型的平衡。",
+    "optionExplanations": [
+      "正確：C、T 的數量和兩類查驗均正確",
+      "把有一條拉桿的節點誤作全壓",
+      "CTT 代表一壓兩拉，數目相反",
+      "材料強度大小不改變題設各桿受力符號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA — Strut-and-Tie Modeling for Concrete Structures, Nodal Strength Checks",
+        "url": "https://www.fhwa.dot.gov/bridge/concrete/nhi17071.pdf#page=41"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-280",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 280,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板振動峰值",
+    "question": "兩個樓板方案在某測點均呈單一近似正弦穩態振動，位移峰值同為0.20 mm。甲頻率4 Hz，乙頻率8 Hz。只比此模型的加速度峰值，乙與甲相比為何？",
+    "options": [
+      "2 倍",
+      "4 倍",
+      "相同",
+      "1/4 倍"
+    ],
+    "answer": 1,
+    "solution": "將正弦位移對時間微分兩次，加速度峰值等於位移峰值乘以(2πf)²。在位移峰值一致時，頻率翻倍會使加速度峰值成為四倍；因此僅比較毫米數不能單獨反映振動加速度。實際舒適評估還要依用途與頻帶判斷。",
+    "explanation": "將正弦位移對時間微分兩次，加速度峰值等於位移峰值乘以(2πf)²。在位移峰值一致時，頻率翻倍會使加速度峰值成為四倍；因此僅比較毫米數不能單獨反映振動加速度。實際舒適評估還要依用途與頻帶判斷。",
+    "optionExplanations": [
+      "一階微分的速度幅值才只隨頻率一次方變化",
+      "正確：二階微分帶來頻率平方比",
+      "位移幅值相同不表示時間變化速度相同",
+      "誤把頻率增高造成的加速度變化取倒數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC — Facts for Steel Buildings: Floor Vibrations, Acceleration and Harmonics",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/facts-for-steel-buildings-5-vibrations.pdf#page=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
