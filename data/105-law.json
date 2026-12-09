@@ -734,7 +734,7 @@
     "id": "105-law-18",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築法之適用範圍不包括下列何者?",
     "options": [
       "實施都市計畫地區",
@@ -754,7 +754,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/105-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -765,13 +765,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築法的地域及建物適用範圍",
+    "explanationSummary": "條文用「區域計畫」，沒有「實施綜合計畫地區」這項。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國105年考題，依建築法第3條。第1項列實施都市計畫地區、實施區域計畫地區及經內政部指定地區；第2項把本法對供公眾使用及公有建築物之建造與使用的規定，延伸至前列以外地區。因此選項唯一誤列「綜合計畫」者是 B。現行條文這兩項用語仍同；個案管理程序另外查適用的土地計畫與建築管理辦法。",
+    "optionExplanations": [
+      "都市計畫地區是第1項第1款。",
+      "這不是法列地區，正確名稱是實施區域計畫地區。",
+      "經內政部指定地區是第1項第3款。",
+      "這是第2項的建物類型延伸，雖非地域名稱仍在適用範圍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=3"
+      }
+    ]
   },
   {
     "id": "105-law-19",
@@ -937,7 +964,7 @@
     "id": "105-law-22",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法第13 條之規定,建築物中部分專業工程之設計與監造,應由承辦建築師交由依法登記開業之專業工業技師負責辦理,下列何者正確?",
     "options": [
       "景觀照明與水土保持工程",
@@ -957,7 +984,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國105年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -968,13 +995,48 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "專業設備工程委由技師辦理",
+    "explanationSummary": "考的是同一選項的兩個項目都成立，電力及中央空調皆是明確設備例。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國105年考題，建築法第13條由建築師原則負責設計與監造，但結構與設備等專業工程，除五層以下且非供公眾使用者外，應交依法登記開業專業工業技師辦理，建築師負連帶責任。第10條將敷設於建築物的電力、空氣調節列為設備；主管機關對電力與中央系統空調的既有解釋亦確認其適用。不要把給技師簽證的範圍擴大成一切景觀、植栽、視聽或水保項目一律適用第13條。",
+    "optionExplanations": [
+      "不能用第13條把景觀照明和水土保持視為這組必由該條專業工業技師辦理的項目；水保另有專法。",
+      "電力與中央空調皆是明列的建築物設備，亦有主管機關解釋。",
+      "結構是明列項目，但不能由此推論該組另一項的音響設備必同樣交辦。",
+      "消防是法列設備類型，但庭園植栽並非同一法定專業設備項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第10、13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      },
+      {
+        "title": "國土管理署｜電力設備圖說專業簽證解釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/9668"
+      },
+      {
+        "title": "國土管理署｜中央空調專業簽證解釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/9670"
+      }
+    ]
   },
   {
     "id": "105-law-23",

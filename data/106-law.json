@@ -2567,7 +2567,7 @@
     "id": "106-law-51",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈管理條例",
     "question": "依公寓大廈管理條例,下列何項非為管理委員會之職務?",
     "options": [
       "指派管理服務人員辦理管理維護事務",
@@ -2587,7 +2587,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/106-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2598,13 +2598,40 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "管委會的法定職務與專業服務",
+    "explanationSummary": "法定用語是委任、僱傭及監督管理服務人；不是將「指派人員辦理」列作獨立職務。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國106年考題，公寓大廈管理條例第36條第1款是執行區權會決議，第7款是收益、公共基金及其他經費的收支、保管及運用，第9款是管理服務人的委任、僱傭及監督。A 說的是指派服務人員辦理管理維護，並非第36條列舉的管委會職務用語；判斷此題要區分委託、僱用與監督的權責與實際執行事務，而非宣稱管委會不能分派任何工作。現行上述款次未變。",
+    "optionExplanations": [
+      "不是第36條列舉的管委會職務方式。",
+      "第1款規定執行區權會決議。",
+      "第7款規定收益、基金及其他經費的收支等。",
+      "第9款明列委任、僱傭及監督管理服務人。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜公寓大廈管理條例第36條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=36"
+      }
+    ]
   },
   {
     "id": "106-law-52",
@@ -3005,7 +3032,7 @@
     "id": "106-law-59",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法規定,政府機關辦理招標,有關繳納押標金之敘述,下列何者正確?",
     "options": [
       "以議價方式辦理採購,應繳押標金",
@@ -3025,7 +3052,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/106-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3036,19 +3063,50 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "投標押標金的例外",
+    "explanationSummary": "勞務採購「得」免收，屬例外而非每案必收或必免。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國106年考題，以當年政府採購法第30條考收取押標金的例外。原則上招標文件規定投標廠商繳納押標金，但勞務採購以免收為原則，法定情形得免收；以議價方式辦理也是得免的類型，未達公告金額案件亦非一律需收。押標金是投標階段的擔保，不能概括延至得標後再補。修法後讀現行第30條也須區分例外，不能把免收寫成所有案一律免。",
+    "optionExplanations": [
+      "以議價方式辦理是可免收的情形，不是必繳。",
+      "勞務採購可免收，符合條文。",
+      "原則不等於例外不存在；未達公告金額等情形可依法免。",
+      "押標金是投標階段擔保，不能一概延後到得標後才繳。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會｜政府採購法歷史版",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第30條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=30"
+      }
+    ]
   },
   {
     "id": "106-law-60",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "押標金及保證金除由廠商以現金、金融機構簽發之本票或支票外,下列何者不是政府採購法規定允許的保證?",
     "options": [
       "郵政匯票",
@@ -3068,7 +3126,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/106-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3079,19 +3137,50 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "押標金及保證金的合格憑證",
+    "explanationSummary": "公司自行簽發的普通支票，不等於金融機構簽發的支票或保付支票。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國106年考題，政府採購法第30條列投標押標金與保證金的可接受工具，包括郵政匯票、銀行書面連帶保證及保險公司連帶保證保險單。普通公司支票不是法律列出的金融機構簽發支票，也不是經保付的支票，所以選 B。其餘方式仍須符合招標文件與擔保作業程序。現行第30條對本題四項的結論相同。",
+    "optionExplanations": [
+      "郵政匯票是法列票據。",
+      "一般公司自行開立的普通支票不是法列方式。",
+      "法條允許取具保險公司連帶保證保險單。",
+      "法條允許取具銀行書面連帶保證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會｜政府採購法歷史版",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第30條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=30"
+      }
+    ]
   },
   {
     "id": "106-law-61",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關政府採購法及其施行細則之規定,下列敘述何者錯誤?",
     "options": [
       "投標文件置於不透明之信封或容器內,並以漿糊、膠水、膠帶、釘書針、繩索或其他類似材料封裝",
@@ -3111,7 +3200,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/106-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3122,19 +3211,50 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "書面密封、投標送達及一標原則",
+    "explanationSummary": "投標文件可依法郵遞或專人送達，並非一律只能投政府郵政信箱。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國106年考題，採購法第33條是投標送達母法，施行細則第29條把密封方式具體化為不透明容器、外標廠商名稱地址及封裝；施行細則第33條另定同一廠商就同一採購原則一標。D 把選擇適當的送達場所誤作一律唯一郵政信箱，與母法的郵遞、專人送達及指定地點選項不符。採購法第33條另有招標文件明訂時的電子遞送機制，不影響本題對書面投標選項的辨識。",
+    "optionExplanations": [
+      "符合施行細則所定書面密封方式。",
+      "符合投標信封或容器外的註記要求。",
+      "符合施行細則對同一廠商同一採購一標的原則。",
+      "機關或其指定場所可收件，沒有全案只能用郵政信箱的要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第33條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=33"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法施行細則第29、33條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030058"
+      }
+    ]
   },
   {
     "id": "106-law-62",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關政府採購法及相關規定中,對於決標方式之敘述,下列何者錯誤?",
     "options": [
       "訂定底價,在底價內之最低標",
@@ -3154,7 +3274,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國106年歷屆題；答案按當年度適用條文與考選部最終答案。",
     "image": "assets/106-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3165,13 +3285,40 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "最低標、最有利標與複數決標",
+    "explanationSummary": "分列價格不表示有多個得標結果；複數決標須保留項目或數量的選擇組合。",
+    "explanationBatch": "2026-12-07-100",
+    "solution": "民國106年考題，採購法第52條規定決標原則依招標文件載明。有底價最低標看底價；無底價最低標按規定看預算並須符合標價合理等要件；最有利標不是單看價格。複數決標是機關於招標規則保留採購項目或數量的組合權利，分項報價但不分項決標本身不能證明就是複數決標，故按考題選 D。現行條文同樣保留項目或數量選擇；不能反推複數決標永遠只能依項目分標，亦可依數量。",
+    "optionExplanations": [
+      "是有底價最低標的核心，仍須合於招標文件。",
+      "預算範圍是無底價最低標的條件之一，法律另要求標價合理。",
+      "最有利標依法按招標文件所定方法評出。",
+      "僅分項報價而不分項決標，不能由此認定複數決標，還要有項目或數量組合的規則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第52條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=52"
+      }
+    ]
   },
   {
     "id": "106-law-63",
