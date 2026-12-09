@@ -1594,13 +1594,13 @@
     "id": "114-structure-24",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下圖框架之A 點彎矩為何?",
     "options": [
-      "1 2 PL− qL 2",
-      "1 2 PL− qL 4",
-      "1 2 PL+ qL 4",
-      "1 2 PL+ qL 6"
+      "PL−qL²/2",
+      "PL−qL²/4",
+      "PL＋qL²/4",
+      "PL＋qL²/6"
     ],
     "answer": 3,
     "acceptedAnswers": [
@@ -1613,7 +1613,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1622,11 +1622,9 @@
     "originalAnswer": "D",
     "questionNo": 24,
     "originalQuestionLabel": "114 年建築結構｜測驗第 24 題",
-    "textStatus": "needs-review",
-    "extractionIssues": [
-      "數學排版需對照附圖"
-    ],
-    "explanationStatus": "pending",
+    "textStatus": "native",
+    "extractionIssues": [],
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-24.webp",
@@ -1638,7 +1636,35 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "三角載重合力與固定端反力矩",
+    "explanationSummary": "力矩幅值PL＋qL²/6，固定端反力矩逆時針。",
+    "explanationBatch": "2026-12-07-95",
+    "solution": "對A取矩。BC的三角分布載重合力qL/2，從強端B向右量L/3。D的豎向集中力P與A的水平距離L，不受D較低高度影響。兩力矩都是順時針，固定端以逆時針反力矩平衡，量值PL＋(qL/2)(L/3)。",
+    "optionExplanations": [
+      "兩力矩方向相同，不可相減。",
+      "同時誤用跨中力臂及相減。",
+      "相加方向正確，但把三角載重形心錯放在L/2。",
+      "合力取面積，力臂為L/3，與PL相加。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT Solid Mechanics：靜力平衡及構件內力",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/readings/"
+      }
+    ]
   },
   {
     "id": "114-structure-25",

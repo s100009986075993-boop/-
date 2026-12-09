@@ -775,28 +775,26 @@
     "chapter": "結構力學",
     "question": "一桁架受力如右圖所示,試問下列有關桁架的敘述何者正確?",
     "options": [
-      "3300KkNN D 點有垂直向上反力30kN",
-      "桁架除了BC 桿件受力外,其餘桿件均不受力 4400KkNN A B",
-      "A B AC 桿為承受拉力之桿件 3m",
-      "3m BD 為承受壓力之桿件 C D 4m π2EI"
+      "D 點有垂直向上反力 30 kN",
+      "桁架除了 BC 桿件受力外，其餘桿件均不受力",
+      "AC 桿為承受拉力之桿件",
+      "BD 為承受壓力之桿件"
     ],
     "answer": 1,
     "acceptedAnswers": [
       1
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-14.png",
     "sourcePage": 2,
     "sourcePdf": "assets/97-structure/questions.pdf",
     "answerSource": "assets/97-structure/corrected-answers.pdf",
     "questionNo": 14,
     "originalQuestionLabel": "97 年建築結構｜測驗第 14 題",
-    "textStatus": "needs-review",
-    "extractionIssues": [
-      "數學排版需對照附圖"
-    ],
-    "explanationStatus": "pending",
+    "textStatus": "native",
+    "extractionIssues": [],
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/97-14.webp",
@@ -808,7 +806,35 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "共線外力與零力桿",
+    "explanationSummary": "外力合力沿BC，只有BC受50 kN壓力。",
+    "explanationBatch": "2026-12-07-95",
+    "solution": "對C取矩，B點30 kN向下與40 kN向左的力矩量值各為30×4＝40×3＝120 kN·m，方向相反，故D的垂直反力為零。A無外力且只有兩根非共線桿，AB、AC均無力；D亦無反力，BD、CD為零。B的外力合力為50 kN、指向C，BC受壓抵抗合力。",
+    "optionExplanations": [
+      "D反力由矩平衡得零。",
+      "其餘四桿由A、D節點判零。",
+      "AC是零力桿。",
+      "BD無支承反力，故無壓力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT：桁架靜力、節點平衡",
+        "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/3727c43985b09ce1601dc18850441542_05_trusses.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "97-structure-15",
@@ -1157,17 +1183,17 @@
     "chapter": "結構力學",
     "question": "下圖所示之剛架結構,各桿件之EI 值皆相等。當剛架溫度改變時,何者會產生桿件內部應力?",
     "options": [
-      "鉸接",
+      "圖示 A",
       "圖示 B",
       "圖示 C",
-      "鉸接"
+      "圖示 D"
     ],
     "answer": 1,
     "acceptedAnswers": [
       1
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-21.png",
     "sourcePage": 3,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1176,7 +1202,7 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/97-21.webp",
@@ -1188,7 +1214,35 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "均勻溫變與剛架拘束",
+    "explanationSummary": "雙鉸柱腳又無跨中鉸的圖B不能自由熱伸縮。",
+    "explanationBatch": "2026-12-07-95",
+    "solution": "以均勻溫變、無溫度梯度及無支承摩擦的理想模型，B兩腳鉸可轉而不能平移，梁柱角隅又是剛接，無法自由改變兩腳間距，因此產生溫度內力。A跨中鉸讓兩個半框相對轉動；C、D因構造釋放及滾支可容納需要的位移。",
+    "optionExplanations": [
+      "A跨中鉸可容納半框相對轉動。",
+      "B缺少跨中鉸及水平滾支，溫變受拘束。",
+      "C的右滾支可容納水平差。",
+      "D含內鉸以及圖示滾支，未構成B的拘束。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT Solid Mechanics：靜力平衡及構件內力",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/readings/"
+      }
+    ]
   },
   {
     "id": "97-structure-22",
@@ -1302,7 +1356,7 @@
     "id": "97-structure-24",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "結構力學",
+    "chapter": "材料力學",
     "question": "右圖所示,斜線部分對中立軸之面積一次矩值為何(cm 3)?",
     "options": [
       "0 4 cm",
@@ -1315,7 +1369,7 @@
       2
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-24.png",
     "sourcePage": 3,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1324,7 +1378,7 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/97-24.webp",
@@ -1336,7 +1390,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剪應力公式中的面積一次矩",
+    "explanationSummary": "斜線區 A＝8 cm²，形心距中立軸3 cm，Q的大小為24 cm³。",
+    "explanationBatch": "2026-12-07-95",
+    "solution": "取圖上中立軸下方最底部的4×2 cm矩形，不取整個斷面。其形心在底邊向上1 cm，中立軸在底邊向上4 cm，因此形心與軸相距3 cm。面積一次矩大小Q＝A×距離＝8×3＝24 cm³。若坐標向上為正，帶符號的一次矩為負，原題選項是問大小。",
+    "optionExplanations": [
+      "A 是整個對稱斷面對中立軸的一次矩，不是斜線區。",
+      "B 未用足斜線面積與正確形心距離。",
+      "C 4×2×3＝24 cm³。",
+      "D 不是圖示斜線矩形的面積乘形心距。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國立陽明交通大學開放課程：梁元素彎曲勁度及位移",
+        "url": "https://video.ocw.nycu.edu.tw/pub/ifem051/ifem051_w10.pdf#page=31"
+      }
+    ]
   },
   {
     "id": "97-structure-25",
@@ -1377,7 +1458,7 @@
     "id": "97-structure-26",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "結構力學",
+    "chapter": "結構分析",
     "question": "圖示構架,如右邊支承端下陷,何者不會產生桿件內部應力?",
     "options": [
       "圖示 A",
@@ -1390,7 +1471,7 @@
       3
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-26.png",
     "sourcePage": 3,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1399,7 +1480,7 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/97-26.webp",
@@ -1411,7 +1492,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "支承下陷與鉸接釋放",
+    "explanationSummary": "兩端鉸接的橫梁可隨右支承微量下陷而轉動，不必因位移產生一次近似的內力。",
+    "explanationBatch": "2026-12-07-95",
+    "solution": "本題只考微小支承位移、無外加荷載的理想化構架。圖D梁兩端都有鉸，右柱隨底端下陷而平移，橫梁可把高差容納成轉角；忽略高差造成的二階長度改變，梁不需彎曲，左右柱也不必為位移相容而產生內力。其他圖至少保留一個剛接或固定對轉動的拘束。",
+    "optionExplanations": [
+      "A 兩柱柱腳固定，梁柱剛接，差異下陷受拘束。",
+      "B 右柱腳一個鉸不足以釋放梁柱剛接引起的彎曲。",
+      "C 右上鉸釋放該端彎矩，左端仍剛接，不能讓梁自由改變弦線角度。",
+      "D 兩個梁端鉸可容納這一階轉角。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue University Structural Analysis：Force Method",
+        "url": "https://engineering.purdue.edu/~aprakas/CE474/CE474-Ch3-ForceMethod.pdf"
+      }
+    ]
   },
   {
     "id": "97-structure-27",

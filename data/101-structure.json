@@ -1284,7 +1284,7 @@
     "id": "101-structure-21",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下列結構中,何者為不穩定結構?",
     "options": [
       "圖示 A",
@@ -1303,7 +1303,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1314,7 +1314,7 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/101-21.webp",
@@ -1326,7 +1326,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "缺少三角化的桁架格",
+    "explanationSummary": "圖B仍有一個未加斜桿的四邊格，所以局部可成機構。",
+    "explanationBatch": "2026-12-07-95",
+    "solution": "B的左格雖交叉加撐，但相鄰的未三角化四邊格可以剪式變形；將斜撐集中在別格不會補回欠缺的約束。鉸與滾支承提供外部約束，但內部還要逐格識別三角傳力路徑。",
+    "optionExplanations": [
+      "A的主要格與懸伸格具三角路徑。",
+      "B局部未加斜撐，會形成可剪式變形的格間。",
+      "C兩內格均有交叉斜撐。",
+      "D一格交叉撐，一格單斜撐，皆已三角化。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 6,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT：桁架靜力、節點平衡",
+        "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/3727c43985b09ce1601dc18850441542_05_trusses.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "101-structure-22",
