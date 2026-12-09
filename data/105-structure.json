@@ -3,7 +3,7 @@
     "id": "105-structure-01",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "圖示結構之穩定與靜不定性質為何?",
     "options": [
       "不穩定",
@@ -22,7 +22,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -33,7 +33,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-01.webp",
@@ -45,7 +45,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "固定端、滾支承及內鉸的靜不定次數",
+    "explanationSummary": "外反力有 6 個，內鉸提供額外的獨立平衡關係，故二次靜不定。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "圖上有三個滾支承，各一個豎向反力；右端固定提供兩方向反力及一個反力矩，所以外未知量總數為 6。黑點是內鉸：傳軸力、剪力但不傳彎矩。把梁在內鉸切為兩段，未知數為 6 個外反力加 2 個內鉸力，兩個自由體共可用 6 個獨立平衡式，因此 8−6＝2 次靜不定。固定端限制剛體運動，左段亦有不同位置的豎向支承抵抗繞鉸點轉動，結構是穩定的。",
+    "optionExplanations": [
+      "固定端與左段多個異位置豎向支承不會構成剛體機構。",
+      "未知數比平衡關係多兩個，不是靜定。",
+      "若錯數其中一個滾支承，才可能算成一次。",
+      "外部 6、內鉸力 2、平衡式 6，正好二次。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：剛架平衡、端部條件與變形",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "105-structure-02",

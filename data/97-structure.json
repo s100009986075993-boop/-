@@ -265,7 +265,7 @@
       0
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-05.png",
     "sourcePage": 2,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -274,7 +274,7 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/97-05.webp",
@@ -286,7 +286,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁柱接頭剪力與主拉應力",
+    "explanationSummary": "裂縫線約垂直於斜向主拉應力，不是沿著拉力方向。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "圖 A 的頂邊剪力向左、底邊向右，另兩側切向剪力配合使接頭向左傾。在純剪示意模型中，主壓沿左下至右上，主拉沿左上至右下；裂縫張開沿主拉，裂縫線本身則約沿左下至右上。實際裂縫還受軸力、箍筋與接頭細部影響。",
+    "optionExplanations": [
+      "邊緣剪力、剪切變形及裂縫走向相符。",
+      "頂底剪力與 A 相同，但斜裂縫方向畫反。",
+      "頂底剪力反向，主拉和主壓方向也應翻轉，不能沿用 A 的裂縫方向。",
+      "角部斜箭頭不是 A 所示的成對切向剪力，不能只看斜線就認定正確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "97-structure-06",
@@ -975,7 +1002,7 @@
       1
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-17.png",
     "sourcePage": 3,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -984,7 +1011,7 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/97-17.webp",
@@ -996,7 +1023,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三鉸剛架受水平力",
+    "explanationSummary": "兩柱腳 a、e 與梁中內鉸 c 都是零彎矩；各無分布荷重段為直線。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "分別對內鉸 c 取矩並用全架平衡，得兩柱腳水平反力各向左 P/2，左豎向反力向下 P/2、右向上 P/2。柱身無分布載重，彎矩由鉸腳的零線性變化到柱頂；梁的兩半由 c 的零往剛接角部亦為直線。按張力側繪圖，梁左段在梁下、右段在梁上，對應 B。",
+    "optionExplanations": [
+      "梁中 c 畫成非零彎矩，不符合內鉸。",
+      "三處鉸均回零，各段的形狀和張力側均符合平衡。",
+      "梁左右兩段張力側均畫反了。",
+      "雖畫對梁兩半，左柱頂的張力側卻畫反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：剛架平衡、端部條件與變形",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "97-structure-18",
@@ -1538,7 +1592,7 @@
       2
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-27.png",
     "sourcePage": 4,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1547,7 +1601,7 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/97-27.webp",
@@ -1559,7 +1613,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剛架側移塑性機構",
+    "explanationSummary": "固定柱腳、梁柱等塑性彎矩時，圖示側移機構有四個塑鉸。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "在題設等截面、等塑性抗彎強度的理想模型，純水平力使單跨固定腳剛架側移。兩柱各在上、下端形成塑鉸，頂梁可隨兩柱側移。以柱高 h、小轉角 θ，比較水平力外功 Phθ 與四塑鉸內功 4Mpθ，即得到這個側移機構。柱身沒有橫向分布力，段內彎矩為線性，等強度截面不會無故由柱中先達塑性彎矩。",
+    "optionExplanations": [
+      "少了左柱腳塑鉸，無法形成所示的完整側移機構。",
+      "下方兩鉸設於柱中，與等強度柱的線性彎矩控制位置不符。",
+      "兩柱上下端共四鉸，可形成水平側移。",
+      "柱中鉸位置不符，另增無跨中載重的梁中鉸也不屬此題側移機構。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NPTEL｜Plastic Analysis: Kinematic Method",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105105104/pdf/m2l3.pdf#page=10"
+      }
+    ]
   },
   {
     "id": "97-structure-28",

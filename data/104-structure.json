@@ -3,7 +3,7 @@
     "id": "104-structure-01",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "在鋼筋混凝土剛構架結構中,若上下樓層之垂直構件錯位,以圖中之AB、BC、CD 構件為例,相較於垂直構件無錯位之狀況,在垂直載重下可能產生之構件應力變化,下列何者正確?",
     "options": [
       "AB 柱之軸力增加,但彎矩無明顯變化",
@@ -22,7 +22,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -33,7 +33,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-01.webp",
@@ -45,7 +45,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "上、下柱錯位的重力傳遞",
+    "explanationSummary": "上柱不再直接落在下柱軸線，轉承梁須接力，下柱 CD 可能增加彎矩。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "沿 A→B→C→D 追蹤重力。AB 柱的豎向力在 B 放到 BC 轉承梁上，B 與下柱 C 有水平偏心 e。單看這段傳力，相對 C 會有偏心彎矩尺度 N·e，並增加 BC 的剪力與彎矩需求；剛接可把部分彎矩帶入 CD，實際端矩大小由整體剛度分配。題圖是在同一平面內錯位，不能把面內彎矩當作梁軸扭矩。",
+    "optionExplanations": [
+      "AB 的軸力未必增加，移動的是下方的傳力位置。",
+      "圖示效應在框架平面內，不必然使 BC 增加繞梁軸扭矩。",
+      "轉承梁端的平面內彎矩可經 C 剛接轉入 CD。",
+      "上柱載重改由 BC 傳遞，因此其剪力與彎矩並非不變。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：剛架平衡、端部條件與變形",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "104-structure-02",
@@ -399,7 +426,7 @@
     "id": "104-structure-08",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "我國古蹟木構造建築之樑柱卯榫接頭,如下圖所示,在承受外力P 作用時,其產生之彎矩M 與桿件相對旋轉角θ 之間的關係,較類似下列那一個選項?",
     "options": [
       "圖示 A",
@@ -418,7 +445,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -429,7 +456,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-08.webp",
@@ -441,7 +468,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木卯榫接頭的非線性轉動",
+    "explanationSummary": "接頭先增強抗矩，達峰後因榫木局部損傷或滑移緩降，仍可能保留抗矩。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "把圖中的榫頭與榫眼視作可轉動的半剛性接頭。轉角增大時，互相接觸的木材逐步嵌壓，彎矩先上升；到較大轉角，局部嵌壓、滑移或拔榫增加，使接頭剛度與可承抗矩降低，但仍可因接觸或摩擦有殘餘承載。四圖中 D 表示到峰後緩降而不是立即失效，符合題設典型曲線；不同榫型、含水率及加載方式，實測曲線不一定相同。",
+    "optionExplanations": [
+      "全程等斜率只適用小變形近似，沒有表達木材局部嵌壓與滑移。",
+      "後段仍上升，沒有畫出峰後承載軟化。",
+      "峰後下降較急，不如 D 能表達逐步損傷且有明顯殘餘承載。",
+      "先增至峰值，之後緩降仍有抗矩，最符合本題典型比較。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "農業部林業試驗所｜傳統建築木卯榫接合之力學性質試驗",
+        "url": "https://www.tfri.gov.tw/en/News_Content2.aspx?n=7589&s=14919"
+      }
+    ]
   },
   {
     "id": "104-structure-09",
@@ -935,7 +989,7 @@
     "id": "104-structure-16",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "圖示虛線為建築物受地震側力之力與位移之非線性曲線,而OCE 則為規範理想化之彈塑性系統。我國耐震設計的基本原則係考量三種地震水準,分別為中小度地震、設計地震與最大考量地震,約略位於彈塑性系統之A 點、D 點與E 點,則建築物實際進行結構設計時,其最小設計水平總橫力大小約位於圖示彈塑性系統內的那個區間?",
     "options": [
       "約在A 點~B 點之間的範圍",
@@ -954,7 +1008,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -965,7 +1019,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-16.webp",
@@ -977,7 +1031,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設計基底剪力與理想化能力曲線",
+    "explanationSummary": "題圖最小設計水平總橫力對應初始彈性段，不是降伏平台的承載力。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "圖的縱軸是地震側力，橫軸是位移。A、D、E 是不同地震水準在能力曲線上的示意反應位置；V 則是依規範折減和最低要求取得、用來設計的名義水平總橫力，不等於 D 或 E 反應點的承載力。實際結構初始降伏強度通常高於名義設計力，C 表達理想化彈塑性轉折；故設計力在本示意圖中約落於彈性斜線 A 到 B 之間。此區間是本題圖解，個案數值應依適用版本規範計算。",
+    "optionExplanations": [
+      "位於初始彈性段、早於圖示理想化降伏，符合本題。",
+      "C 接近理想化降伏承載，不是名義設計 V。",
+      "D 描述設計地震位移反應，不能把這個反應點當設計力。",
+      "E 是最大考量地震下對應的終點，不是最小設計力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜建築物耐震設計規範及解說，第2章",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "104-structure-17",

@@ -67,7 +67,7 @@
     "id": "101-structure-02",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "如圖的三種結構有相同的桿件和載重方式,三者能承受最大載重大小的次序是: P P P 圖a 圖b 圖c",
     "options": [
       "a > b > c",
@@ -86,7 +86,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -97,7 +97,7 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/101-02.webp",
@@ -109,7 +109,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "簡支、撐持懸臂與固定梁",
+    "explanationSummary": "同跨同截面的一階彈性彎曲強度比較：最大可載重量 c＞b＞a。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "令跨長 L、跨中集中力 P、EI 均勻。圖 a 簡支梁最大絕對彎矩 PL/4。圖 b 將滾支端位移設為零，以懸臂懸端變形相容求出反力 5P/16，固定端彎矩絕對值 3PL/16 大於跨中 5PL/32。圖 c 兩端負彎矩和跨中正彎矩的絕對值均為 PL/8。同一彎矩限值下，容許 P 與係數成反比；若實際由撓度、剪力或接頭控制，仍須另查。",
+    "optionExplanations": [
+      "把次序反過來，簡支 a 每單位荷重的彎矩需求其實最大。",
+      "撐持懸臂 b 的最大彎矩係數仍比 c 大。",
+      "c 的單位荷重彎矩需求最低，b 次之，a 最高。",
+      "桿件相同，但支承轉動拘束不同，導致不同彎矩需求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue University｜Beam Design Formulas With Shear and Moment Diagrams",
+        "url": "https://engineering.purdue.edu/~ce474/Docs/DA6-BeamFormulas.pdf"
+      }
+    ]
   },
   {
     "id": "101-structure-03",
@@ -179,7 +206,7 @@
     "id": "101-structure-04",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "下列耐震壁的配置,何者最適當?",
     "options": [
       "圖示 A",
@@ -198,7 +225,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -209,7 +236,7 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/101-04.webp",
@@ -221,7 +248,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙向外周耐震牆",
+    "explanationSummary": "兩組 L 形耐震牆分置對角，可同時提供雙向側向抵抗與抗扭力臂。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "題圖 A 的兩組 L 牆各有一個水平及一個垂直牆肢，且分置平面對角。樓板傳遞水平力時，兩個主軸各有分散的抗側牆肢，對控制配置偏心與增加抗扭力臂都有利。實際工程仍須使用各牆肢剛度、連接與質量分布計算。",
+    "optionExplanations": [
+      "兩方向都具周邊牆肢，而且分置對角。",
+      "豎牆雖左右成對，橫牆只在下側。",
+      "三面牆都平行，另一主方向沒有對應牆組。",
+      "只有上下兩面水平牆，缺垂直方向對應牆。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜建築物耐震設計規範及解說，第2章",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "101-structure-05",

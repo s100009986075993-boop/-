@@ -1562,7 +1562,7 @@
     "id": "103-structure-24",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下圖構架在 B 點受力矩 M 作用,令材料性質 EI 為常數,則下列何者最有可能為其彎矩圖(繪於拉張邊)?",
     "options": [
       "圖示 A",
@@ -1581,7 +1581,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1592,7 +1592,7 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/103-24.webp",
@@ -1604,7 +1604,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剛架受節點力矩的彎矩圖",
+    "explanationSummary": "鉸端彎矩為零；柱兩端拉張側相反，所以柱中間有反曲點。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "以題圖 C 為鉸支承，採考題常用的桿件軸向變形忽略模型。A 固定且 C 限制平移，B 點只轉動、不側移。設兩桿長 L、B 轉角 θ，AB 對 B 的轉動勁度為 4EI/L，BC 因遠端 C 為鉸為 3EI/L；節點平衡得 θ＝ML/(7EI)。AB 的 A 端承有 2EIθ/L 的傳遞端矩，柱兩端在拉張側圖中異號，故柱內出現反曲點；BC 無跨中載重，彎矩由 B 線性降至 C 的零，拉張側在梁上方。與圖 A 相符。",
+    "optionExplanations": [
+      "同時符合柱反曲、梁線性遞減及 C 端零矩。",
+      "梁畫成等值，給鉸支承非零彎矩。",
+      "柱畫成同側等值，忽略柱剪力及兩端拉張側變換。",
+      "把 A 固定端畫成零；AB 的遠端傳遞力矩並不為零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 5,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：剛架平衡、端部條件與變形",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "103-structure-25",
@@ -2124,7 +2151,7 @@
     "id": "103-structure-32",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土結構",
     "question": "如圖所示,耐震設計梁之縱向鋼筋以90°標準彎鉤錨定於梁柱接頭區內時,梁上下主筋端部之彎鉤方向以何者正確?",
     "options": [
       "圖示 A",
@@ -2143,7 +2170,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2154,7 +2181,7 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/103-32.webp",
@@ -2166,13 +2193,40 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外部梁柱接頭縱筋標準彎鉤",
+    "explanationSummary": "上筋往下彎、下筋往上彎，兩端都朝梁柱接頭受箍筋圍束的核心。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "題圖是梁只由一側接入的外部梁柱接頭。地震往復作用會使上筋、下筋輪流受拉，兩者的 90° 標準彎鉤都應把尾端導向接頭核心，以利錨定力留在受圍束區域。從同一個外柱側觀察，上層筋的尾段向下、下層筋的尾段向上，因此是 C。判方向不等於已滿足整個接頭設計；仍須另核對發展長度、圍束與接頭剪力。",
+    "optionExplanations": [
+      "上筋向下合理，但下筋仍向下，背離接頭核心。",
+      "下筋向上合理，但上筋也向上，背離接頭核心。",
+      "上筋向下、下筋向上，兩鉤均指向核心。",
+      "上筋向上、下筋向下，兩鉤均背離核心。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST｜Seismic Design of Reinforced Concrete Special Moment Frames",
+        "url": "https://doi.org/10.6028/NIST.GCR.16-917-40"
+      }
+    ]
   },
   {
     "id": "103-structure-33",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土結構",
     "question": "鋼筋混凝土構材承受扭力時,下列那一項無法防止扭應力產生之螺旋狀裂縫?",
     "options": [
       "增加構材斷面兩側之腰鋼筋",
@@ -2191,7 +2245,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2202,7 +2256,7 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/103-33.webp",
@@ -2214,13 +2268,40 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "扭轉裂縫與抗扭配筋",
+    "explanationSummary": "只補接頭局部拉筋，不等於沿構材配置能傳遞扭矩的閉合系統。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "扭力使構材周邊產生剪應力，主拉應力方向傾斜，可能形成繞構材周邊發展的斜裂縫。開裂後的典型抗扭機制是空間桁架：周邊縱向筋及閉合箍筋受拉，混凝土形成斜壓桿。適當增加周邊腰筋或密配閉合箍筋可提供抗扭配筋、約束裂縫；加大斷面可降低同一扭矩下的名義扭剪需求。只在接頭局部增加一般拉筋，沒有補上受扭構件沿長度的抗扭路徑，故選 B。此處「防止」按題意指抗扭與裂縫控制，不是保證完全不開裂。",
+    "optionExplanations": [
+      "適當錨定的周邊腰筋可以是縱向抗扭筋的一部分。",
+      "接頭局部拉筋不能取代沿段閉合箍筋與周邊縱筋。",
+      "斷面加大通常有利於降低同一外力下的扭剪應力，延後開裂。",
+      "適當密配的閉合箍筋能在扭轉裂縫形成後承受環向拉力並控制裂縫。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "103-structure-34",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土結構",
     "question": "在無梁版系統中(如下之建築平面圖),若有管線開孔之需要時,應將開孔配置在圖示柱心線所區劃範圍內。在圖示之a、b、c、d 四個區域中,何者開口時最為有利?",
     "options": [
       "a 區",
@@ -2239,7 +2320,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2250,7 +2331,7 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/103-34.webp",
@@ -2262,7 +2343,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無梁樓版開孔與柱帶",
+    "explanationSummary": "本圖 d 是兩方向中央帶的交會區，離柱與最敏感的柱周剪力區較遠。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "先依柱心連線把兩方向的樓版分成柱帶和中央帶：a 靠柱；b、c 各仍在一個方向的柱帶；d 是兩方向中央帶的交集。無梁版重力直接傳到柱，柱周須抵抗沖切剪力，柱帶也是支承彎矩與傳力的重要區域。四區比較，d 開孔對主要柱周傳力干擾通常最少。這是題圖的相對判讀；設計個案仍要驗算孔尺寸、鋼筋補強和剪力臨界周長。",
+    "optionExplanations": [
+      "a 靠柱，孔洞可能削減沖切剪力有效周長。",
+      "b 雖在兩柱間，但仍落在某一方向柱帶。",
+      "c 也仍落在另一方向柱帶，不能只看離單一柱的距離。",
+      "d 是兩向中央帶交會區，四選項中優先。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "103-structure-35",
@@ -2465,7 +2573,7 @@
     "id": "103-structure-38",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "現有一行人天橋以范倫第(Vierendeel)構架系統設計,其兩端以簡支方式支承,若為提高系統整體性的經濟效益,較合理的斷面型態應採下列之何者?",
     "options": [
       "圖示 A",
@@ -2484,7 +2592,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2495,7 +2603,7 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/103-38.webp",
@@ -2507,7 +2615,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "范倫第構架的節間寬度",
+    "explanationSummary": "簡支端附近剪力大，以較短節間降低無斜桿節間的局部彎矩。",
+    "explanationBatch": "2026-12-07-99",
+    "solution": "對本題所比較的典型簡支、分布重力載重，整體剪力絕對值在支承附近大、跨中小。范倫第構架沒有斜材，節間剪力靠剛接的弦桿與豎桿傳遞，會引起局部彎矩；同一節間剪力下，局部彎矩量級會隨節間長度增大。因此把窄開口優先排在近支承，較寬開口留到近跨中，符合圖 B。實際尺寸與經濟性仍要由荷重、節點及弦材強度一起判斷，不能只看開口。",
+    "optionExplanations": [
+      "中央留窄，而部分近支承的節間反而較寬，分配趨勢不對。",
+      "兩端窄、往跨中逐步變寬，把較短節間留給高剪力區。",
+      "兩側的較寬節間離支承不遠，中央反而偏窄。",
+      "端部最寬、中央最窄，與按剪力控制局部彎矩的方向相反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Solid Mechanics：剛架平衡、端部條件與變形",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/"
+      }
+    ]
   },
   {
     "id": "103-structure-39",
