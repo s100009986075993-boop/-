@@ -396,7 +396,7 @@
     "id": "105-law-07",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "緊急用昇降機",
     "question": "有關建築技術規則中緊急用昇降機之敘述,下列何者錯誤?",
     "options": [
       "超過10 層樓之各層樓地板面積之和未達500 平方公尺者,可免設緊急用昇降機",
@@ -416,7 +416,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -427,19 +427,46 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "十層檢討界線",
+    "explanationSummary": "超過10層即開始檢討，不是11層以下概免。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "題年第55、106、107條須分開看設置判斷、數量構造及避難層動線。超過10層後，特定面積條件可豁免，但不能以11層本身概括免檢討；機間10㎡及步行30m屬其他數值。",
+    "optionExplanations": [
+      "超過10層部分總面積未達500㎡屬題示面積例外",
+      "11層已是超過10層，不能概括免檢討",
+      "機間面積至少10㎡",
+      "避難層往戶外出口步行距離不逾30m"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "105-law-08",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "有關緊急進口之敘述,下列何者錯誤?",
     "options": [
       "緊急進口之間隔不得大於40 公尺",
@@ -459,7 +486,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -470,13 +497,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急進口尺寸",
+    "explanationSummary": "緊急進口下端距樓地板面不得超出80cm。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "第109條將緊急進口的間距、可面向道路或通路位置、開口寬高及下端高度分別規範。下端太高不合題示外部救援進入口條件；寬75cm和高120cm是另一組尺寸。",
+    "optionExplanations": [
+      "40m是間距上限",
+      "100cm寫錯，應以80cm為界",
+      "最低寬75cm、高120cm",
+      "臨道路或至少4m寬通路之各層外牆，符合題意"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "105-law-09",
@@ -965,7 +1019,7 @@
     "id": "105-law-17",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "某企業總部大樓之何種內部設備可以不必接至緊急電源?",
     "options": [
       "地下室排水、污水抽水幫浦",
@@ -985,7 +1039,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -996,13 +1050,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "需接建築緊急電源的設備",
+    "explanationSummary": "辦公室電腦UPS不是條文所問的法定緊急電源負載。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "建築設備編的緊急電源負載用於建築防災與安全維持，題示地下排水、消防告警及避難指示均在其範圍。一般辦公電腦可因營運自行保護，但不會因此自動變成該條要求接線的設備。",
+    "optionExplanations": [
+      "地下室排水和污水幫浦是規定設備",
+      "辦公電腦不斷電系統不在強制清單",
+      "出口標示燈涉及人員避難",
+      "火警自動警報屬防火警報設備"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設備編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070117"
+      }
+    ]
   },
   {
     "id": "105-law-18",
@@ -3983,7 +4064,7 @@
     "id": "105-law-62",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "下列何者為機關委託技術服務廠商評選及計費辦法中屬於專案管理之工作?\n①設計進度之管理及協調 \n②施工計畫之擬訂 \n③發包預算之審查 \n④設計工作之品管及檢核",
     "options": [
       "①②③",
@@ -4003,7 +4084,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4014,14 +4095,41 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "專案管理與施工計畫",
+    "explanationSummary": "設計進度協調、發包預算審查、設計品管檢核為題示專案管理。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "題年技服辦法把專案管理的協調、審查和檢核，與由施工廠商擬訂施工計畫區分。專管可按契約審查或協調施工事項，但題目所列「擬訂施工計畫」不是此一角色的題示工作。",
+    "optionExplanations": [
+      "含②並漏④",
+      "含②並漏①",
+      "①③④均屬專案管理，排除②",
+      "含②並漏③"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託技術服務廠商評選及計費辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030077"
+      }
+    ]
   },
   {
     "id": "105-law-63",
@@ -4101,7 +4209,7 @@
     "id": "105-law-64",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "依據機關委託技術服務廠商評選及計費辦法,下列何者應另予增加費用?\n①於設計核准後須變更者 \n②修改招標文件重行招標之服務費用 \n③超過契約內容之設計報告製圖、送審、審圖等相關費用 \n④辦理都市設計審議費用",
     "options": [
       "①②③",
@@ -4121,7 +4229,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4132,14 +4240,41 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "技術服務另行加費",
+    "explanationSummary": "①②③直接對應題年另加服務費事由。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "題年技服辦法把核准後變更、改招標文件重招、原約外報告圖說與送審相關服務等分列。都市設計審議費不能只看名稱便一概加費，仍先看契約範圍與是否另有委託。",
+    "optionExplanations": [
+      "所列①②③均屬題示另加條件",
+      "漏①，且以④概括加費",
+      "漏②，且以④概括加費",
+      "漏③，且以④概括加費"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託技術服務廠商評選及計費辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030077"
+      }
+    ]
   },
   {
     "id": "105-law-65",
@@ -4375,7 +4510,7 @@
     "id": "105-law-69",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "依機關委託技術服務廠商評選及計費辦法附表一,下列何者應另行計費?",
     "options": [
       "驗收之協辦",
@@ -4395,7 +4530,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4406,13 +4541,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "候選智慧建築證書與標章費",
+    "explanationSummary": "獨立委託申請公有建築候選智慧建築證書或標章，依題年費用表另計。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "技服辦法附表一區分原設計監造基本服務與追加代辦事項。候選證書及標章另有申請、文件與審查工作，依題年附表屬另行費用；仍應把是否委託及給付方式寫進個案契約。",
+    "optionExplanations": [
+      "協辦驗收屬常規監造服務",
+      "證書或標章申請為題年另行計費的項目",
+      "重要分包與設備商的審查屬通常服務",
+      "剩餘土石方處理方案建議屬題示通常服務"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託技術服務廠商評選及計費辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030077"
+      }
+    ]
   },
   {
     "id": "105-law-70",
@@ -5143,7 +5305,7 @@
     "id": "105-law-80",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙",
     "question": "有關無障礙客房規定,下列何者錯誤?",
     "options": [
       "建築物使用類組B-4 旅館類者,客房數15 間以下者,免設無障礙客房",
@@ -5163,7 +5325,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5174,12 +5336,43 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "旅館無障礙客房衛浴",
+    "explanationSummary": "應設的無障礙客房不能省去無障礙衛浴設備。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "題年先由設計施工編判斷B-4旅館客房總數是否觸發，再依無障礙規範檢核房內動線與求助裝置。15間以下的免設是整體數量例外，不是已設無障礙客房可免配置衛浴。",
+    "optionExplanations": [
+      "15間以下為題年數量免設級距",
+      "已設無障礙客房仍要有相應衛浴設備",
+      "房內通路至少120cm",
+      "房內依規範至少兩處求助鈴"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 8,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署無障礙設施設計規範及歷史版本",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   }
 ]

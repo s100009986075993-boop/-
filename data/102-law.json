@@ -807,7 +807,7 @@
     "id": "102-law-17",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "有關建築法制定目的之敘述,下列何者錯誤?",
     "options": [
       "維護公共安全",
@@ -827,7 +827,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -838,13 +838,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "制定目的的列舉",
+    "explanationSummary": "維護公共設施並非建築法第1條列舉的制定目的。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "本法首條為實施建築管理，明列維護公共安全、公共交通、公共衛生及增進市容觀瞻；公共設施可在其他法律事項中出現，但不是本條的同義替換。",
+    "optionExplanations": [
+      "公共安全明列",
+      "公共交通明列",
+      "公共設施不是列舉的公共衛生等目的",
+      "增進市容觀瞻明列"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "102-law-18",
@@ -893,7 +920,7 @@
     "id": "102-law-19",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築法中所稱「建造」是指下列何者?\n①新建 \n②增建 \n③重建 \n④修建 \n⑤改建",
     "options": [
       "①②③④",
@@ -913,7 +940,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -924,14 +951,41 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "建造行為的四種類型",
+    "explanationSummary": "第9條建造包括新建、增建、改建與修建，不另列重建。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "題目問法定用語不是日常說法；拆除全部再建在一般情形由新建規定處理，不能把「重建」當成第9條第五種。按①②④⑤的組合作答。",
+    "optionExplanations": [
+      "納入③且漏⑤",
+      "納入③且漏④",
+      "納入③且漏②",
+      "①②④⑤完整符合法定類型"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "102-law-20",
@@ -1257,7 +1311,7 @@
     "id": "102-law-26",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "用語定義",
     "question": "依建築技術規則建築設計施工編第一條用語之定義,避難層是指:",
     "options": [
       "屋頂",
@@ -1277,7 +1331,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1288,13 +1342,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避難層",
+    "explanationSummary": "避難層是有出入口直接通達基地地面的樓層。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "第1條以是否可從該樓層直接通達基地地面判斷，不以樓層名稱或是否可暫留為準。屋頂避難平臺及排煙室雖有防災功能，並非因此成為避難層。",
+    "optionExplanations": [
+      "屋頂並無必然直接通基地地面",
+      "只說可以避難，未給法定動線條件",
+      "有排煙室不等於該樓直接通地面",
+      "符合題目所指通達基地地面的概念"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "102-law-27",
@@ -1343,7 +1424,7 @@
     "id": "102-law-28",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築高度",
     "question": "依建築技術規則之規定,女兒牆高度最高在幾公尺以內,不用計入建築物高度?",
     "options": [
       "2.0",
@@ -1363,7 +1444,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1374,13 +1455,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "女兒牆高度免計",
+    "explanationSummary": "女兒牆高度1.5m以內，依第1條得不計入建築物高度。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "此款用1.5m判定女兒牆可否作法定高度例外。題問的是可免計最大值，不是設置女兒牆的安全高度或屋頂突出物的其他限值。1.5m以內包含1.5m。",
+    "optionExplanations": [
+      "2m超過此例外",
+      "1.5m為最高免計值",
+      "1.8m超過例外範圍",
+      "1.2m雖可在範圍，不是最大"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "102-law-29",
@@ -3745,7 +3853,7 @@
     "id": "102-law-69",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "基於工程特性,將工程規劃、設計、施工及安裝等部分或全部合併辦理招標係指下列何者?",
     "options": [
       "OT",
@@ -3765,7 +3873,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3776,13 +3884,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "合併設計施工的統包",
+    "explanationSummary": "將符合規定的設計、施工等併為同一採購契約辦理招標，屬統包。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "政府採購法第24條著重同一契約整合設計與施工、供應、安裝或一定期間維修等工作；題幹問的是工作合併招標方式，不是由民間營運公共設施再移轉。",
+    "optionExplanations": [
+      "OT著重營運移轉",
+      "BOT包括興建、營運與移轉，不是題問整合招標",
+      "同一契約合併設計施工等屬統包",
+      "聯合招標的稱呼不是本題的法定定義"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 7,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "102-law-70",
@@ -3944,7 +4079,7 @@
     "id": "102-law-72",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "有關底價於決標後得不予公開之敘述,下列何者錯誤?",
     "options": [
       "廠商提出決標爭議,仲裁尚未結束者",
@@ -3964,7 +4099,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3975,13 +4110,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "決標後底價不公開的例外",
+    "explanationSummary": "單純有決標爭議且仲裁未結束，不是題問得不公開底價的列舉原因。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "依考期政府採購法施行細則，決標後例外不公開應有明列原因，如特定機密國防採購、轉售商業機密或複數決標尚有相關部分未決標。不能從其他救濟程序自動創造秘密事由。",
+    "optionExplanations": [
+      "仲裁未結因題示事實不足以適用列舉例外",
+      "符題示機密國防採購類別",
+      "轉售與商業機密條件符合",
+      "尚有相關部分未決標，符合例外"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030058"
+      }
+    ]
   },
   {
     "id": "102-law-73",
@@ -4233,7 +4395,7 @@
     "id": "102-law-77",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程品管",
     "question": "公共工程品管制度中所要求的「自主檢查表」是下列何者的工作?",
     "options": [
       "工程主管機關",
@@ -4253,7 +4415,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4264,19 +4426,50 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "自主檢查表的編製",
+    "explanationSummary": "自主檢查表是施工承包商第一級品管之工作。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "承包商依品質計畫編製表單並執行自檢；監造再依監造計畫做抽查驗證。主管機關與主辦機關的監督責任不取代施工廠商製表和填寫。",
+    "optionExplanations": [
+      "工程主管機關辦施工查核等工作",
+      "主辦機關為品質保證體系，不替廠商自檢",
+      "監造辦理抽查或查驗，不是自主檢查表責任主體",
+      "承包商編製及執行其自檢表"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "公共工程委員會公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
   },
   {
     "id": "102-law-78",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程品管",
     "question": "建築師事務所負責監造工作時與主辦機關同屬於三級品管制度中之何一層級?",
     "options": [
       "一",
@@ -4296,7 +4489,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4307,13 +4500,44 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監造在第二級品保",
+    "explanationSummary": "辦理監造的建築師事務所，與主辦機關同屬第二級品質保證。",
+    "explanationBatch": "2026-12-07-119",
+    "solution": "題目問事務所實際負責監造的職能，而不是所有建築師工作的統一層級。施工承包商自檢屬第一級；監造依計畫做審查與抽查屬第二級；工程施工查核是第三級。",
+    "optionExplanations": [
+      "一級是承攬施工廠商自主品管",
+      "監造及主辦機關屬二級品保",
+      "三級是施工查核",
+      "無第四級"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "公共工程委員會公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
   },
   {
     "id": "102-law-79",
