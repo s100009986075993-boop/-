@@ -1606,7 +1606,7 @@
     "id": "107-construction-25",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "有關RC 梁主筋搭接位置,下圖何者正確?",
     "options": [
       "圖示 A",
@@ -1626,7 +1626,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1637,7 +1637,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-25.webp",
@@ -1649,7 +1649,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁主筋搭接與拉力區",
+    "explanationSummary": "圖B同時把上筋與下筋搭接放在各自較低應力區",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "連續梁受一般重力載重時，柱側負彎矩通常使上筋受拉，跨中正彎矩則常使下筋受拉。原圖的典型搭接配置把上筋接在跨中半跨、下筋接在端部四分之一跨內，因此選B。這是圖示判讀；實務仍以設計圖與耐震接頭限制為準。",
+    "optionExplanations": [
+      "A把上筋接在端部、下筋接在跨中，兩處都偏向各自拉力較大的區域。",
+      "B上筋在跨中區、下筋在端部區，兩者位置都吻合圖示原則。",
+      "C雖然上筋在跨中，下筋也放跨中，沒有避開下筋的主要受拉區。",
+      "D下筋在端部正確，但上筋也在端部，未避開常見負彎矩高區。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市政府工程施工查核缺失預防手冊：主筋搭接位置",
+        "url": "https://www.rdec.taichung.gov.tw/media/352213/%E8%87%BA%E4%B8%AD%E5%B8%82%E6%94%BF%E5%BA%9C%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E6%9F%A5%E6%A0%B8%E5%B8%B8%E8%A6%8B%E7%BC%BA%E5%A4%B1%E6%94%B9%E5%96%84%E6%9A%A8%E9%A0%90%E9%98%B2%E6%89%8B%E5%86%8A-%E7%AC%AC%E4%B8%80%E7%89%88.pdf#page=91"
+      }
+    ]
   },
   {
     "id": "107-construction-26",
@@ -3167,7 +3194,7 @@
     "id": "107-construction-51",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "下圖為鋼骨工程之銲接部位詳細圖,下列敘述何者錯誤?",
     "options": [
       "1為母材(Base Metal),意指欲施銲的工件",
@@ -3187,7 +3214,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3198,7 +3225,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-51.webp",
@@ -3210,7 +3237,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "填角銲剖面術語",
+    "explanationSummary": "銲喉深取最短有效距離，不取剖面上的最大距離",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "從原圖先辨認相交的母材、銲根和銲面。角銲腳長反映銲根沿母材到銲趾的尺寸，與銲喉深是不同投影。設計一般填角銲有效喉深用銲根到理想銲面的最短距離，才代表有效承力厚度；D把量法說成最大距離，因而錯誤。",
+    "optionExplanations": [
+      "編號1所在的板件是施銲前的母材，不是後填的銲道金屬。",
+      "熔合深度描述融入母材的深度，不是量最外緣凸出的高度。",
+      "角銲腳長以銲根到銲趾為基準，與垂直銲面的喉深不同。",
+      "選項說取最大距離，與有效喉深取最短距離的原則相反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC 研究報告：填角銲有效喉深",
+        "url": "https://www.aisc.org/media/rp2pj0bm/fillet-and-pjp-welds-final-report-rev1.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "107-construction-52",
@@ -4705,7 +4759,7 @@
     "id": "107-construction-75",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "下圖為某一工程作業之施工網圖,試判斷何者為要徑?",
     "options": [
       "B→D→G",
@@ -4725,7 +4779,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4736,7 +4790,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-75.webp",
@@ -4748,7 +4802,34 @@
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "要徑法與虛作業",
+    "explanationSummary": "把零工期虛作業也當成前置關係，最長是32",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "原圖從C終點接到G起點有虛作業，這條線只表示前置，工期為零。在G之前，B→D需18個時間單位，A→C需20，故G最早在20開始。G再耗12，成為32；另兩條完成路線A→C→F與B→E→H分別為28、29。",
+    "optionExplanations": [
+      "B→D→G為12＋6＋12＝30；G還須等較晚完成的C。",
+      "B→E→H為12＋8＋9＝29，沒有控制完工時間。",
+      "A→C→F為10＋10＋8＝28，早於經G的路線。",
+      "A→C→虛作業→G為10＋10＋0＋12＝32，決定最早完工。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 10,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國政府問責署 GAO：進度評估指南與要徑",
+        "url": "https://www.gao.gov/assets/gao-16-89g.pdf#page=89"
+      }
+    ]
   },
   {
     "id": "107-construction-76",

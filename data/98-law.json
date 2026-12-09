@@ -2040,7 +2040,7 @@
     "id": "98-law-45",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "都市計畫經發布實施後,應依據下列何者實施建築管理?",
     "options": [
       "營造業法",
@@ -2060,7 +2060,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2070,13 +2070,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築管理法源",
+    "explanationSummary": "都市計畫發布實施後，依法由建築法施行建築管理。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "都市計畫法直接規定發布實施後依建築法實施建築管理；使用分區及開發條件仍要檢討都市計畫。題問承接都市計畫的建管基本法，而非否定其他專法同時適用。",
+    "optionExplanations": [
+      "營造業法主要管理施工產業及資格。",
+      "都市計畫法明指依建築法實施建築管理。",
+      "建築師法管理建築師業務，不是本題轉介的建管法源。",
+      "消防法處理消防安全，不取代建築法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "98-law-46",
@@ -3249,7 +3276,7 @@
     "id": "98-law-67",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "依政府採購法之規定,徵求專案管理技術服務,下列那一種招標方式得不經公告程序?",
     "options": [
       "公開",
@@ -3269,7 +3296,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3279,13 +3306,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "招標方式與評選",
+    "explanationSummary": "依法符合限制性招標事由時，可能不經公告程序。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "政府採購法第 18 條將招標分為公開、選擇性、限制性。第 22 條部分限制性招標事由仍須公開客觀評選，例如公告金額以上的專業與技術服務，不能以本題反推所有專案管理採購都可跳過公告。",
+    "optionExplanations": [
+      "公開招標以公告邀請不特定廠商投標。",
+      "選擇性招標先公告資格，再邀合格廠商。",
+      "限制性招標是三種方式中可能不經公告者，但須有法定事由。",
+      "最有利標是決標原則或評選方式，不是第 18 條列舉的招標方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "98-law-68",

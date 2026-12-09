@@ -1166,7 +1166,7 @@
     "id": "97-law-19",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "以權利變換方式實施都市更新時,倘同一位置有二人以上申請分配,應如何處理?",
     "options": [
       "依權利價值大小決定",
@@ -1186,7 +1186,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1196,13 +1196,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "同一位置重複選配",
+    "explanationSummary": "依 97 年考時規定，同一位置多人申請時須公開抽籤。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "本題考更新後選配位置，不是權利價值估價。現行辦法先依事業計畫所載分配及選配原則；對 108 年修法前已報核未載原則者，仍有自行選擇及同位置多人申請時公開抽籤的過渡規定。",
+    "optionExplanations": [
+      "權利價值影響分配額度，不等於位置先後順序。",
+      "公開抽籤是題示競合的法定處理方式。",
+      "審議會職責不替代這項抽籤程序。",
+      "地方調解不能替代權利變換辦法所定分配程序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新權利變換實施辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070025"
+      }
+    ]
   },
   {
     "id": "97-law-20",
@@ -2533,7 +2560,7 @@
     "id": "97-law-43",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "下列那一項目是都市更新條例規定之行為?",
     "options": [
       "重建,整修,管理",
@@ -2553,7 +2580,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2563,13 +2590,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定處理方式",
+    "explanationSummary": "都市更新法定方式為重建、整建及維護。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "重建可拆除重建並調整公共設施；整建著重既有建築改建、修建或充實設備；維護著重管理與保持良好機能。題目考的是上位法定分類，而非措施中的單項工程。",
+    "optionExplanations": [
+      "「整修」與「管理」並非與重建並列的正式分類。",
+      "完整列出三項法定處理方式。",
+      "修建、增建屬工程行為詞，不能取代都更分類。",
+      "新建不獨立成為都市更新方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "97-law-44",
@@ -4122,7 +4176,7 @@
     "id": "97-law-72",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "下列何者非屬建築物室內裝修管理辦法所稱之「室內裝修」?",
     "options": [
       "固定於地板之隔屏",
@@ -4142,7 +4196,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4152,13 +4206,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "壁紙與隔屏認定",
+    "explanationSummary": "張貼壁紙或壁布屬排除的室內布置，不是室內裝修。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築物室內裝修管理辦法第 3 條將壁紙、壁布等布置排除；內部牆面裝修、逾 1.2 公尺的固定隔屏或兼作櫥櫃的隔屏及分間牆變更有明列。本題 A、B 須按法文高度及固定條件認定，不能概括所有隔屏。",
+    "optionExplanations": [
+      "符合固定高度等條件的隔屏可能屬室內裝修。",
+      "兼作櫥櫃的隔屏是條文涉及項目，個案須查高度及固定方式。",
+      "分間牆變更直接列入室內裝修行為。",
+      "張貼壁紙或壁布是法文明列排除的布置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 8,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築物室內裝修管理辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070148&flno=3"
+      }
+    ]
   },
   {
     "id": "97-law-73",
@@ -6595,7 +6676,7 @@
     "id": "98-law-45",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "都市計畫經發布實施後,應依據下列何者實施建築管理?",
     "options": [
       "營造業法",
@@ -6615,7 +6696,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -6625,13 +6706,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築管理法源",
+    "explanationSummary": "都市計畫發布實施後，依法由建築法施行建築管理。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "都市計畫法直接規定發布實施後依建築法實施建築管理；使用分區及開發條件仍要檢討都市計畫。題問承接都市計畫的建管基本法，而非否定其他專法同時適用。",
+    "optionExplanations": [
+      "營造業法主要管理施工產業及資格。",
+      "都市計畫法明指依建築法實施建築管理。",
+      "建築師法管理建築師業務，不是本題轉介的建管法源。",
+      "消防法處理消防安全，不取代建築法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "98-law-46",
@@ -7804,7 +7912,7 @@
     "id": "98-law-67",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "依政府採購法之規定,徵求專案管理技術服務,下列那一種招標方式得不經公告程序?",
     "options": [
       "公開",
@@ -7824,7 +7932,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -7834,13 +7942,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "招標方式與評選",
+    "explanationSummary": "依法符合限制性招標事由時，可能不經公告程序。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "政府採購法第 18 條將招標分為公開、選擇性、限制性。第 22 條部分限制性招標事由仍須公開客觀評選，例如公告金額以上的專業與技術服務，不能以本題反推所有專案管理採購都可跳過公告。",
+    "optionExplanations": [
+      "公開招標以公告邀請不特定廠商投標。",
+      "選擇性招標先公告資格，再邀合格廠商。",
+      "限制性招標是三種方式中可能不經公告者，但須有法定事由。",
+      "最有利標是決標原則或評選方式，不是第 18 條列舉的招標方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "98-law-68",
@@ -9794,7 +9929,7 @@
     "id": "99-law-25",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "公共工程有關建築師之評選,應依下列何種規定辦理?",
     "options": [
       "最有利標",
@@ -9814,7 +9949,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -9824,13 +9959,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築師技術服務評選",
+    "explanationSummary": "本題問評選原則，採最有利標精神。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "公共工程委託建築師提供設計監造等技術服務時，評選綜合專業、人力、技術方法與評選項目。相關辦法依最有利標評選規則辦理，與資格審查或後續議價是不同階段。",
+    "optionExplanations": [
+      "可綜合比較方案與廠商能力，符合最有利標評選。",
+      "「最合理標」不是題述法定評選原則。",
+      "資格審查只是判斷能否進入後續評選。",
+      "不是以單純支持者最多為法定決標類型。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託技術服務廠商評選及計費辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030077"
+      }
+    ]
   },
   {
     "id": "99-law-26",
@@ -10640,7 +10802,7 @@
     "id": "99-law-40",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法之相關規定,下列何者不屬於建築師該負的責任範圍?",
     "options": [
       "建築設計必須符合建築技術規則及相關建築法的規定",
@@ -10660,7 +10822,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -10670,13 +10832,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監造責任與行政申報",
+    "explanationSummary": "監督按圖施工，不等於由建築師單獨負責所有建管申報。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築師法第 17、18、19 條分別規範合規設計及監造責任。建築法第 56 條的施工勘驗由承造人會同監造人申報；第 70 條使用執照申請由起造人會同承造人及監造人提出。",
+    "optionExplanations": [
+      "建築師所設計內容應符合建築法與技術規則。",
+      "材料查驗及試驗是監造監督事項。",
+      "將勘驗及使照申請說成建築師單獨負責，與法定申報角色不符。",
+      "重點在監督按圖施工，符合監造責任。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築師法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "99-law-41",
@@ -10808,7 +10997,7 @@
     "id": "99-law-44",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定有效採光面積與居室樓地板面積之比,至少達多少百分比則非屬無窗戶居室?",
     "options": [
       "1",
@@ -10828,7 +11017,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -10838,13 +11027,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "有效採光門檻",
+    "explanationSummary": "有效採光面積小於居室樓地板面積 5%，符合無窗戶居室的採光判定。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築設計施工編第 1 條的無窗戶居室有不同判斷條件。本題只問有效採光這項；達 5% 代表不落入這一款低採光條件，仍須另外查防火避難開口與通風是否符合。",
+    "optionExplanations": [
+      "1% 不足 5%，符合低採光條件。",
+      "2% 同樣不足，不能拿別項通風比例代替。",
+      "4% 雖接近，但仍在 5% 以下。",
+      "5% 達本題考查的採光門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 1 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "99-law-45",
@@ -11437,7 +11653,7 @@
     "id": "99-law-57",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列那些空間是建築技術規則所定義的居室?\n①門廳\n②餐廳\n③臥室\n④廚房\n⑤廁所\n⑥走廊\n⑦店鋪",
     "options": [
       "①②⑥⑦",
@@ -11457,7 +11673,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -11467,14 +11683,41 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "居室定義",
+    "explanationSummary": "餐廳、臥室、廚房及店鋪屬居室；門廳、廁所及走廊不屬。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "居室是供居住、工作、集會、娛樂、烹飪等使用的房間。檢討採光與避難時不能僅憑是否有人經過；空間使用目的及定義中的明列排除比停留時間更關鍵。",
+    "optionExplanations": [
+      "門廳與走廊並非居室。",
+      "廁所與走廊排除，不能連同臥室與廚房選入。",
+      "②餐廳、③臥室、④廚房、⑦店鋪均符合。",
+      "門廳不是居室，且漏了店鋪。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 1 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "99-law-58",
@@ -11522,7 +11765,7 @@
     "id": "99-law-59",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築",
     "question": "依建築技術規則規定,山坡地設計時計算平均坡度之坵塊圖,其每邊長最大不得大於多少公尺?",
     "options": [
       "20",
@@ -11542,7 +11785,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -11552,13 +11795,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "平均坡度方格尺度",
+    "explanationSummary": "計算平均坡度的正方格坵塊每邊最多 25 公尺。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "山坡地建築規範以實測地形資料畫正方格，利用等高線與格線的交點統計坡度。題問允許的方格邊長上限，而非地形圖比例尺或等高距。",
+    "optionExplanations": [
+      "20 公尺未超限，但不是題問最大值。",
+      "25 公尺為最大容許方格邊長。",
+      "30 公尺超過上限，會放大取樣範圍。",
+      "50 公尺也超過上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（山坡地建築）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "99-law-60",
@@ -12661,7 +12931,7 @@
     "id": "99-law-78",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築法所稱「建築物造價」,下列何者正確?",
     "options": [
       "建築物發包施作結算之價格",
@@ -12681,7 +12951,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -12691,13 +12961,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築物造價法定定義",
+    "explanationSummary": "建築法所稱建築物造價依主管機關公定。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築法第 29 條以建築物造價計徵建照規費；實務依地方主管機關公告的工程造價標準按構造、層數等項目核算，而非直接採用承包價。工程市場的成交或最終結算是不同數值。故用來算建管事項時，不能直接改套承造人的成本或發包價。",
+    "optionExplanations": [
+      "發包後結算是個別契約實支，不是法定造價。",
+      "建物公告現值屬另一估價語境。",
+      "政府公定造價對應本法定義。",
+      "實際交易價格由市場交易決定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 8,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      },
+      {
+        "title": "新北市建築執照工程造價標準表",
+        "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT01.aspx?lncode=1C0170032"
+      }
+    ]
   },
   {
     "id": "99-law-79",
@@ -13048,7 +13349,7 @@
     "id": "100-law-05",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "「監造人」是指負責監造工作之:",
     "options": [
       "相關人員",
@@ -13068,7 +13369,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -13079,13 +13380,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築物監造人資格",
+    "explanationSummary": "一般建築物依法由登記開業建築師監造。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築法第 13 條以登記開業建築師為一般建築物的設計人與監造人，並另定公有建築物得由機關內符合資格人員任之的例外。題目未給例外情境。設計、監造資格應按法律所列職務分別判斷，不能用現場施工管理人員直接替代。",
+    "optionExplanations": [
+      "「相關人員」沒有說明法定資格。",
+      "施工現場人員不因駐場取得法定監造人資格。",
+      "建築師符合題示一般法定監造人角色。",
+      "專業技師在公有建築物等情境另有規定，不能代替本題一般原則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      },
+      {
+        "title": "新北市建築執照工程造價標準表",
+        "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT01.aspx?lncode=1C0170032"
+      }
+    ]
   },
   {
     "id": "100-law-06",
@@ -14281,7 +14613,7 @@
     "id": "100-law-28",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程",
     "question": "建築物專案管理(PCM)包含監造時,該監造工作應由下列何者執行?",
     "options": [
       "品管技師",
@@ -14301,7 +14633,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -14312,13 +14644,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "專案管理包含建築監造",
+    "explanationSummary": "採 PCM 不會免除建築物監造人的法定資格。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "專案管理可以包含多類技術服務；當受託內容包含依法建築物監造，第 13 條資格仍適用。題面為一般建築物，作答選擇建築師；監造與品管或專案協調不能互換。",
+    "optionExplanations": [
+      "品管是管理施工品質，不等同法定建築監造。",
+      "專案管理職稱不能取代建築師開業資格。",
+      "承辦一般建築物法定監造應由開業建築師。",
+      "營造業專任工程人員負施工端專業職務。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      },
+      {
+        "title": "新北市建築執照工程造價標準表",
+        "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT01.aspx?lncode=1C0170032"
+      }
+    ]
   },
   {
     "id": "100-law-29",
@@ -14453,7 +14816,7 @@
     "id": "100-law-32",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "避難設施",
     "question": "依建築技術規則建築設計施工編第96 條之規定,建築物至少幾層高時,其直通樓梯必須為特別安全梯?",
     "options": [
       "6",
@@ -14473,7 +14836,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -14484,13 +14847,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "直通樓梯型式門檻",
+    "explanationSummary": "第 15 層是本題所考較高等級安全梯的層數門檻。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築設計施工編第 96 條依直通樓梯所通達樓層分級。可通達第 6 至第 14 層者須有安全梯構造；第 15 層以上進入戶外安全梯或特別安全梯的規範層級，題幹不可延伸成依法一律排除戶外安全梯。",
+    "optionExplanations": [
+      "第 6 層進入安全梯規範，不是本題較高等級門檻。",
+      "第 12 層尚在第 6 至第 14 層的級距。",
+      "第 14 層仍為前一級距上限。",
+      "第 15 層是進入下一級規範的答案。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 96 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=96"
+      }
+    ]
   },
   {
     "id": "100-law-33",
@@ -15504,7 +15894,7 @@
     "id": "100-law-52",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫",
     "question": "區域計畫不得因下列何者隨時檢討變更之?",
     "options": [
       "發生重大災害",
@@ -15524,7 +15914,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -15535,13 +15925,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "隨時檢討變更事由",
+    "explanationSummary": "民意機關決議不能獨立作為區域計畫隨時檢討變更事由。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "考時區域計畫法第 13 條把隨時檢討變更和定期通盤檢討區分，列有重大災害、重大開發及區域建設推行委員會建議等事由。民意機關決議並非同條列舉。",
+    "optionExplanations": [
+      "發生或避免重大災害明列。",
+      "依法成立的區域建設推行委員會提出建議屬列舉。",
+      "泛稱民意機關決議不在列舉內。",
+      "興辦重大開發或建設事業明列。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 6,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "區域計畫法第 13 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070030&flno=13"
+      }
+    ]
   },
   {
     "id": "100-law-53",
@@ -16081,7 +16498,7 @@
     "id": "100-law-60",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "有關承包廠商之分包商的敘述,下列何者錯誤?",
     "options": [
       "分包商應具備履行契約分包事項之能力",
@@ -16101,7 +16518,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -16112,13 +16529,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分包契約與業主",
+    "explanationSummary": "分包商對得標廠商履約，不因分包就與業主建立同一契約。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "政府採購法第 67 條允許得標廠商將非轉包部分約定由其他廠商履行。分包契約可報備；法規就報備且設定權利質權另有保護，但得標廠商仍是機關採購契約相對人。",
+    "optionExplanations": [
+      "分包廠商仍要有能力履行承接部分。",
+      "原採購與分包是兩個法律關係，不能說完全相同。",
+      "就本題契約架構，分包契約直接存在於得標與分包廠商間。",
+      "第 67 條承認分包契約報備於機關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 6,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "100-law-61",
@@ -17926,7 +18370,7 @@
     "id": "101-law-11",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "有關「監造人」與「監工人」之敘述,下列何者正確?",
     "options": [
       "工作內容相同,權責相同",
@@ -17946,7 +18390,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -17957,13 +18401,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監造與監工角色",
+    "explanationSummary": "法定監造與施工端監工並非同名同責。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "監造人負監督施工、材料等法定及約定工作；施工端現場監工依承造組織及契約派工，負現場執行與管理。即使兩人都在現場檢查，也不能把權責彼此移轉。監造發現與核准圖說不符時有法定督正責任，不因施工端另派人員檢查而解除。",
+    "optionExplanations": [
+      "有協作與交集，不代表職務及權責均相同。",
+      "工作內容不同，權責也不相同。",
+      "權責不同，職務內容也存在區別。",
+      "同時指出法定角色及實際職務的差異。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築師法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "101-law-12",
@@ -20051,7 +20522,7 @@
     "id": "101-law-49",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程",
     "question": "下列何種計費方式適用於計畫性質複雜,服務費用不易確實預估或履約成果不確定之服務?",
     "options": [
       "服務成本加公費法",
@@ -20071,7 +20542,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -20082,13 +20553,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "技術服務計費",
+    "explanationSummary": "複雜或成本難事前估準的服務，可採服務成本加公費。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "此法按可核實之直接費用、管理等費用及公費計算，不必把成果、工量及人力一開始都固定。現行技術服務辦法與專業服務辦法均設成本加公費的規範。",
+    "optionExplanations": [
+      "對應題示的成本或結果不確定。",
+      "以建造費用為基數，不是題述計費邏輯。",
+      "按時日月適合已知可度量投入或約定費率，非題述所指。",
+      "比較計算法不是此處法定選項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託專業服務廠商評選及計費辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030076"
+      }
+    ]
   },
   {
     "id": "101-law-50",
@@ -21242,7 +21740,7 @@
     "id": "101-law-68",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "有關政府採購之敘述,下列何者正確?",
     "options": [
       "底價決標前後,皆應保密",
@@ -21262,7 +21760,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -21273,13 +21771,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "投標文件保密",
+    "explanationSummary": "投標文件原則保密，公務使用或法令規定例外。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "採購法第 34 條要分清招標文件、底價與廠商投標文件。招標文件公告前原則保密；底價在開標後至決標前原則仍保密，決標後除特殊情形公開；投標文件仍依法保密。",
+    "optionExplanations": [
+      "不得將決標前的保密無條件延續到決標後。",
+      "底價於開標前原則保密，適用公開例外要有法定依據。",
+      "對應投標文件的保密及兩個例外。",
+      "公告前原則保密，不能用公開公平否定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "101-law-69",
@@ -21694,7 +22219,7 @@
     "id": "101-law-75",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "有關機關辦理驗收事項之敘述,下列何者正確?",
     "options": [
       "機關承辦採購單位之人員,可為所辦採購之檢驗人,但不可擔任主驗人",
@@ -21714,7 +22239,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -21725,13 +22250,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "採購驗收與會驗",
+    "explanationSummary": "採購事項單純者可免會驗人員。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "採購法第 71、72 條及施行細則規定驗收人員分工，簡單個案得免會驗。但採購承辦不得擔任主驗或樣品、材料檢驗人，驗收局部不符也可能依法先行使用並辦部分驗收；另有減價收受制度。",
+    "optionExplanations": [
+      "承辦採購者也不得作所辦採購之樣品、材料檢驗人。",
+      "專責會驗人員可於單純採購免除。",
+      "其他部分確有先行使用必要時，依法可辦部分驗收。",
+      "法定安全、需求等條件及核准程序具備時，可減價收受。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 8,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030058"
+      }
+    ]
   },
   {
     "id": "101-law-76",
@@ -23149,7 +23701,7 @@
     "id": "102-law-21",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地保育",
     "question": "山坡地保育利用條例所稱主管機關在中央為:",
     "options": [
       "行政院公共工程委員會",
@@ -23169,7 +23721,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -23180,13 +23732,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "中央主管機關更名",
+    "explanationSummary": "102 年考時中央主管機關是行政院農業委員會。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "山坡地保育利用條例第 2 條的考時中央主管機關為行政院農業委員會；112 年 8 月 1 日中央組織改制後，相關權責由農業部承接。不要把現行機關名稱拿來否定歷屆答案。",
+    "optionExplanations": [
+      "工程會主管公共工程政策、政府採購等，非考時本條例主管。",
+      "營建署主管營建業務，非本條例指定中央主管。",
+      "環保署非本條例考時中央主管。",
+      "農委會是考時法定答案，現行由農業部承接。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "山坡地保育利用條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0110006"
+      }
+    ]
   },
   {
     "id": "102-law-22",
@@ -23383,7 +23962,7 @@
     "id": "102-law-25",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "實施區域計畫地區建築管理辦法是依據下列何者訂定?",
     "options": [
       "區域計畫法",
@@ -23403,7 +23982,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -23414,13 +23993,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "區域計畫地區建管授權",
+    "explanationSummary": "辦法處理區域計畫地區，但直接授權依據是建築法。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "實施區域計畫地區建築管理辦法第 1 條明示依建築法授權訂定。區域計畫法及其管制規則可能用於分區與用地編定，並不是這部建管辦法第 1 條的授權條文。",
+    "optionExplanations": [
+      "是適用地區與分區管理背景，非法源。",
+      "建築法是辦法明定的直接授權法。",
+      "管制規則是另一項土地使用規範，不是建管辦法上位授權。",
+      "都市計畫法適用都市計畫制度，非本題授權。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "實施區域計畫地區建築管理辦法第 1 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070123&flno=1"
+      }
+    ]
   },
   {
     "id": "102-law-26",
@@ -23779,7 +24385,7 @@
     "id": "102-law-32",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計",
     "question": "居室內斜面天花板淨高之計算,其最低處至多不得小於多少公尺?",
     "options": [
       "2.1",
@@ -23799,7 +24405,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -23810,13 +24416,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "斜天花板局部淨高",
+    "explanationSummary": "居室斜面天花板最低處不得低於 1.7 公尺。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "題目問斜天花板局部最低點，不是整體淨高或平均值。建築設計施工編將此最低點下限與各用途天花板通常的淨高要求分開，檢討時不能用最低點數值代替全室標準。",
+    "optionExplanations": [
+      "2.1 公尺不是本題所問的最低點門檻。",
+      "1.8 公尺較高但不是法定最低的選項。",
+      "1.7 公尺對應本題局部淨高底限。",
+      "1.5 公尺低於局部底限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（天花板淨高）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "102-law-33",
@@ -26932,7 +27565,7 @@
     "id": "103-law-04",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "建築物在第十一層以上之樓層,各層之樓地板面積至少在多少m2 以上者,應按規定設置自動撒水設備?",
     "options": [
       "100",
@@ -26952,7 +27585,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -26963,13 +27596,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高樓層自動撒水面積",
+    "explanationSummary": "自第 11 層起，各層樓地板面積達 100 平方公尺觸及題定門檻。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "本題將層數與該樓層面積合併判斷，不能用整幢樓地板總面積代替。相關消防安全設備設置標準在第 11 層以上分支同樣以一百平方公尺為門檻；個案仍需另看用途及條文例外。",
+    "optionExplanations": [
+      "100 平方公尺為本題最小門檻，包含等於。",
+      "150 平方公尺已超過門檻，不是起算值。",
+      "200 平方公尺並非這一分支的最低門檻。",
+      "300 平方公尺可能出現在其他條件，不能移用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 1,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "各類場所消防安全設備設置標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      }
+    ]
   },
   {
     "id": "103-law-05",
@@ -27401,7 +28061,7 @@
     "id": "103-law-13",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火間隔",
     "question": "一基地內二幢防火構造建築物間之防火間隔至少應超過多少 m 以上,該建築物外牆開口門窗免檢討防火性能?",
     "options": [
       "3",
@@ -27421,7 +28081,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -27432,19 +28092,46 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "同基地兩幢間距",
+    "explanationSummary": "本題查兩幢之間、不是以各幢至地界的距離為基準，依選項取 6 公尺。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築設計施工編第 110 條規定，同一基地內兩幢防火構造之間的間隔在 3 公尺以上未達 6 公尺，其外牆及開口仍須符合防火時效規定。不要把地界退縮分支的 3 公尺誤套到兩幢淨間隔。",
+    "optionExplanations": [
+      "3 公尺仍屬同基地兩幢的性能管制區間。",
+      "4 公尺介於 3 與 6 之間。",
+      "5 公尺也未達 6，仍受管制。",
+      "6 公尺為題意所指區間上界。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 110 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=110"
+      }
+    ]
   },
   {
     "id": "103-law-14",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火區劃",
     "question": "防火構造建築物之管道間應有多少(X)小時以上防火時效之牆壁,多少(Y)小時防火時效之維修門?",
     "options": [
       "(X)= 1,(Y)= 0.5",
@@ -27464,7 +28151,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -27475,13 +28162,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "管道間牆與維修門",
+    "explanationSummary": "牆與維修門的防火時效均至少一小時。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "考時建築設計施工編把管道間視為可能沿樓層垂直延燒的空間，要求牆面形成獨立區劃，維修門也不能弱化其最低防火時效；現行條文另明列遮煙性能。只做到牆一小時而忽略維修門，整個區劃仍存在較弱的防火開口。",
+    "optionExplanations": [
+      "牆的一小時正確，但維修門半小時不足。",
+      "維修門一小時正確，牆的最低不是二小時。",
+      "牆與維修門同為一小時，符合題問。",
+      "兩者都可採較高性能，但二小時不是法定最低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "103-law-15",
@@ -27604,7 +28318,7 @@
     "id": "103-law-17",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "高層建築",
     "question": "依建築技術規則建築設計施工編第12 章「高層建築物」之規定,必須設置之排煙室可以由那些空間共同使用?",
     "options": [
       "安全梯與機電空間",
@@ -27624,7 +28338,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -27635,13 +28349,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "排煙室共用界線",
+    "explanationSummary": "特別安全梯排煙室可與緊急昇降機間兼用。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "兩座特別安全梯各自維持獨立的排煙室，不能彼此合用；緊急昇降機間與特別安全梯排煙室兼用則是法規明定的配置，仍須符合兼用的排煙設備條件。判斷時先分清「兩梯共用」與「一梯加一部緊急昇降機間兼用」，兩者不是同一種配置。",
+    "optionExplanations": [
+      "機電空間不是可作這項兼用的對象。",
+      "管道間是設備通過的垂直空間，不等於緊急昇降機間。",
+      "兩座特別安全梯不得共用排煙室。",
+      "正確區分兩梯共用與一座梯配緊急昇降機間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "各類場所消防安全設備設置標準（排煙）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      }
+    ]
   },
   {
     "id": "103-law-18",
@@ -27918,7 +28659,7 @@
     "id": "103-law-22",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建造執照申請書須有那些人簽名用印?\n①起造人 \n②設計人 \n③監造人 \n④承造人",
     "options": [
       "③④",
@@ -27938,7 +28679,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -27949,14 +28690,41 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "建造執照申請書",
+    "explanationSummary": "建照申請書辨別起造人與設計人，勿混入開工申報人。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "依建築法第 30 條，申請書填明起造人資料並由設計人載明資料及簽章。承造人與監造人並非本題建照申請書的配對，兩者與起造人會同申報開工，是第 54 條的下一階段。",
+    "optionExplanations": [
+      "監造人與承造人配對的是開工管理角色。",
+      "起造人為申請主體、設計人須簽章，故為此組。",
+      "列入起造人，但誤將設計人換成監造人。",
+      "列到設計人，卻漏起造人並混入監造人。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第 30 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=30"
+      }
+    ]
   },
   {
     "id": "103-law-23",
@@ -28231,7 +28999,7 @@
     "id": "103-law-28",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物安全維護",
     "question": "下列供公眾使用建築物的那些空間至少應設置一處監視攝影裝置?\n①基地內通路 \n②車道出入口 \n③停車空間 \n④避難層出入口 \n⑤排煙室",
     "options": [
       "①⑤",
@@ -28251,7 +29019,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -28262,14 +29030,45 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "攝影標示表法",
+    "explanationSummary": "車道出入口及題示停車空間的監視攝影為必設配對。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "考時第 116 條之 2 附表以「○」表示至少一處、「△」表示視需要設置。應讀監視攝影那一欄，而非把安全照明或緊急求救列誤判為攝影；本題的車道出入口與室內停車空間，都要讀攝影欄的「○」。",
+    "optionExplanations": [
+      "基地內通路及排煙室不能按必設攝影組合。",
+      "車道出入口與停車空間是本題兩項。",
+      "避難層出入口的攝影不能與必設照明混讀。",
+      "避難層出入口、排煙室並非這組必設攝影項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 116 條之 2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=116-2"
+      },
+      {
+        "title": "內政部 96 年公告安全維護設計附表",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12667"
+      }
+    ]
   },
   {
     "id": "103-law-29",
@@ -29615,7 +30414,7 @@
     "id": "103-law-51",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈",
     "question": "依據公寓大廈管理條例,下列何者可為約定專用部分?",
     "options": [
       "社區內巷道",
@@ -29635,7 +30434,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -29646,13 +30445,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不得約定專用",
+    "explanationSummary": "本題露臺不當然落入第 7 條的禁止列舉。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "先判斷是否為共用部分，再看第 7 條不得約定專用的情形。本題依法退縮的露臺不同於所列巷道、連通走廊與建築所占地面；個案仍須依使用限制、核准圖說及規約判斷，並非所有退縮空間都可專用。",
+    "optionExplanations": [
+      "社區內巷道屬第 7 條不得約定專用項目。",
+      "連通專有部分的走廊受通行與避難功能限制。",
+      "就題面列舉，露臺並非當然禁止項目。",
+      "公寓大廈本身所占地面，法文明列不得約定專用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 5,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "公寓大廈管理條例第 7 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=7"
+      }
+    ]
   },
   {
     "id": "103-law-52",
@@ -30846,7 +31672,7 @@
     "id": "103-law-70",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "下列何者得不適用政府採購法?\n①颱風受災區之搶修工程 \n②口蹄疫區疫苗之採購案 \n③立法院開議前之整修工程 \n④雙十國慶觀禮台工程",
     "options": [
       "①③",
@@ -30866,7 +31692,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -30877,14 +31703,41 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "緊急採購適用",
+    "explanationSummary": "救災搶修與疫區緊急採購，可不適用法定一般招標決標規定。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "考時採購法第 105 條的例外不是把整部採購法排除，而是對緊急危難所需採購容許例外招標、決標處理。本題①②符合題意，預定議期與國慶日期本身不是危難。",
+    "optionExplanations": [
+      "①符合，但③預定議期不當然屬緊急危難。",
+      "②符合，但④預定活動不當然屬緊急危難。",
+      "③④均只有行事期限，沒有題示急難。",
+      "①②分別對應財產及衛生的緊急處置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 105 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=105"
+      }
+    ]
   },
   {
     "id": "103-law-71",
@@ -32373,7 +33226,7 @@
     "id": "104-law-15",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築法規定,建築物設計人及監造人為建築師,以依法登記開業之建築師為限,但有關建築物專業工程部分,除五層以下非供公眾使用之建築物外,應由承辦建築師交由依法登記開業何種專業工業技師負責辦理?\n①結構技師 \n②電機技師 \n③空調技師 \n④景觀技師 \n⑤室內設計技師",
     "options": [
       "②④",
@@ -32393,7 +33246,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -32404,14 +33257,41 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "建築師與專業技師",
+    "explanationSummary": "題列結構、電機屬建築物專業工程分工。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築法第 13 條區別登記開業建築師負責的建築設計與監造，及依法移由開業專業工業技師辦理的專業工程。題列①結構、②電機為對應組合；移交專業部分仍由建築師負連帶責任。",
+    "optionExplanations": [
+      "電機項正確，但景觀不是本題所列法定分工配對。",
+      "結構與電機均切合題述專業工程。",
+      "結構項正確，但用景觀替代電機不合。",
+      "空調專業不可與題示的室內設計技師組合視為本款答案。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第 13 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=13"
+      }
+    ]
   },
   {
     "id": "104-law-16",
@@ -32939,7 +33819,7 @@
     "id": "104-law-24",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "住宅區建築基地之綠化,其二氧化碳固定量基準值為多少(kg/m²)?",
     "options": [
       "200",
@@ -32959,7 +33839,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -32970,13 +33850,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊制二氧化碳固定量",
+    "explanationSummary": "104 年考時住宅區基準值為 400 kg/m²。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "本題問舊制基地土地使用分區的二氧化碳固定量基準，不是某樹種或植栽單位固定量。現行已改採每年固碳當量，住宅多落在前二類以外建築基地 0.66 kg／（m²·年），量綱與考時不同。",
+    "optionExplanations": [
+      "200 不是考時住宅區的分區基準。",
+      "300 不是題述住宅分區採用的數值。",
+      "400 對應舊制住宅區基準。",
+      "500 不能替代住宅區的舊基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 302 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=302"
+      },
+      {
+        "title": "內政部建研所舊制住宅區綠化基準",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMjQ0LzE0NDc5Mjk5NDkxLnBkZg%3D%3D#page=51"
+      }
+    ]
   },
   {
     "id": "104-law-25",
@@ -33136,7 +34047,7 @@
     "id": "104-law-28",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築",
     "question": "依建築技術規則山坡地建築規定,下列何者錯誤?",
     "options": [
       "在地形圖上區劃正方格坵塊計算山坡地之平均坡度,其每邊長不大於25 m",
@@ -33156,7 +34067,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -33167,13 +34078,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坡度與法定空地",
+    "explanationSummary": "超過 30% 至 55% 可作法定空地或開放空間，但不得配置建築物。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "第 262 條將坡度「超過 55%」與「超過 30%、未逾 55%」區分。後者不是當然扣出法定空地，應另配合山坡地人行退縮及擋土設施淨距。",
+    "optionExplanations": [
+      "每邊不超過 25 公尺是坵塊尺度規定。",
+      "人行步道退縮 1.5 公尺為條文原則。",
+      "題示擋土設施高度對應至少 2 公尺的外牆淨距。",
+      "把超過 55% 不得計入空地的限制錯套到 30% 至 55%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（山坡地）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "104-law-29",
@@ -35199,7 +36137,7 @@
     "id": "104-law-60",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "下列何者屬辦理統包之主要目的?\n①效率 \n②品質 \n③促進異業結合 \n④產業國際化",
     "options": [
       "①③",
@@ -35219,7 +36157,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -35230,14 +36168,41 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "統包制度的法定目的",
+    "explanationSummary": "政府採購採統包之直接法定理由為效率與品質。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "政府採購法第 24 條許可機關基於效率及品質而採統包。統包將設計與施工等納入同一採購契約，跨業與國際化可能是個案效果，不能當成條文所列目的。",
+    "optionExplanations": [
+      "效率正確，異業結合不是法文明定的另一理由。",
+      "品質正確，國際化不是本條配對理由。",
+      "兩項均不是本條明定而可直接援引的理由。",
+      "效率及品質正是第 24 條所列。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 24 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=24"
+      }
+    ]
   },
   {
     "id": "104-law-61",
@@ -36384,7 +37349,7 @@
     "id": "104-law-80",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "行政法規",
     "question": "依中央法規標準法第 3 條所述「各機關發布之命令,得依其性質,稱規程、規則、細則、辦法、綱要、標準或準則。」下列相關法規名稱用法何者正確?",
     "options": [
       "屬於規定應行遵守或應行照辦之事項者稱之「辦法」,如非都市土地使用管制辦法",
@@ -36404,7 +37369,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -36415,13 +37380,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施行細則的用語",
+    "explanationSummary": "區域計畫法施行細則是母法施行的補充規定。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "中央法規標準法第 3 條列舉機關命令得使用的名稱，依內容性質選用。本題以有實際法規名稱且用語適當者為正解；勿把列舉名稱誤認為法定逐一配對字典。",
+    "optionExplanations": [
+      "實際名稱是非都市土地使用管制規則，非管制辦法。",
+      "違章建築處理法規名為「辦法」，不是「規則」。",
+      "施行細則用於母法的施行與細節補充，例子也正確。",
+      "題示「營造業組織規程」不是相應真實法規名稱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央法規標準法第 3 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030133&flno=3"
+      }
+    ]
   },
   {
     "id": "105-law-01",
@@ -44772,7 +45764,7 @@
     "id": "106-law-45",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地保育",
     "question": "依山坡地保育利用條例規定,下列何者正確?",
     "options": [
       "山坡地保育利用條例主管機關在中央為內政部",
@@ -44792,7 +45784,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -44803,19 +45795,46 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "超限利用改正及處罰",
+    "explanationSummary": "山坡地超限利用先通知改正，逾期不改正處罰。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "山坡地保育利用條例先由直轄市或縣市主管機關通知經營人、使用人或所有人限期改正，不從時依第 35 條處 6 萬至 30 萬元等法定處置。中央機關與山坡地劃定也另有條件。",
+    "optionExplanations": [
+      "106 年中央主管為農委會，現行由農業部承接，不是內政部。",
+      "標高是劃定條件之一，仍須依條例排除及公告，不是所有 100 公尺以上土地。",
+      "改正程序及罰鍰金額均符合題問。",
+      "不得轉租不代表違規轉租者必得收割期限或可請求估價補償，條例另定處理。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "山坡地保育利用條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0110006"
+      }
+    ]
   },
   {
     "id": "106-law-46",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "依照非都市土地使用管制規則,政府徵收土地拆遷戶住宅安置計畫,得依其核定計畫內容之土地使用性質,申請變更編定為適當使用地,其於農業區供住宅使用者,可變更編定為下列何種用地?",
     "options": [
       "甲種建築用地",
@@ -44835,7 +45854,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -44846,13 +45865,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "拆遷安置用地",
+    "explanationSummary": "經核定的住宅安置計畫於農業區供住宅，變更編定為甲種。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "第 42 條對於政府興建住宅或徵收拆遷戶住宅安置，先要求目的事業上級主管機關核定計畫；農業區供住宅使用的分支明文指定甲種建築用地，非由申請人自行選擇。",
+    "optionExplanations": [
+      "為農業區供住宅的明文編定。",
+      "乙種不能替代這項安置專款的明定類別。",
+      "丙種不是題述安置規定指定的編定。",
+      "丁種以工業相關用途為主，與題述住宅安置不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      },
+      {
+        "title": "內政部國土署非都市土地使用管制規則第 42 條及相鄰條文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/7008"
+      }
+    ]
   },
   {
     "id": "106-law-47",
@@ -44928,7 +45978,7 @@
     "id": "106-law-48",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "原住民保留地地區計畫興建住宅,欲申請變更編定為適當使用地,下列敘述何者正確?",
     "options": [
       "其於山坡地範圍外之農業區者,得變更編定為甲種建築用地",
@@ -44948,7 +45998,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -44959,13 +46009,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "原住民保留地住宅計畫",
+    "explanationSummary": "山坡地範圍外農業區為甲種，指定山坡地或森林風景等區域為丙種。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "原住民保留地住宅興建計畫須按規定整體規劃、申請核准；依當時管制規則，山坡地範圍外農業區列甲種；森林區、山坡地保育區、風景區及山坡地內農業區則對應丙種。",
+    "optionExplanations": [
+      "具備題示山坡地外農業區條件，對應甲種。",
+      "森林區規定對應丙種，不是乙種。",
+      "應以是否在法定山坡地範圍內判斷，不能據山坡地保育區以外直接配丙種。",
+      "風景區對應丙種，而非工業性質的丁種。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      },
+      {
+        "title": "內政部國土署非都市土地使用管制規則第 42 條及相鄰條文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/7008"
+      }
+    ]
   },
   {
     "id": "106-law-49",
@@ -46451,7 +47532,7 @@
     "id": "106-law-71",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "建築師與營造業共同參與投標的統包工程中,建築師扮演何種角色?",
     "options": [
       "設計",
@@ -46471,7 +47552,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -46482,13 +47563,40 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "統包共同投標的專業分工",
+    "explanationSummary": "與營造業共同投標的建築師，主要負責設計端。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "依統包實施辦法及建築法第 13 條，設計與施工可在同一採購契約，但各成員仍按照專業資格分工。建築師在題示共同投標結構提供設計，不能由此推論可獨立監造自己所屬統包團隊。",
+    "optionExplanations": [
+      "設計為建築師與營造業組隊時的專業分工。",
+      "施工承攬由具相應營造資格的成員負責。",
+      "品管屬契約施工管理議題，不是本題建築師的主要角色。",
+      "監造須另辨機關所委服務及利益衝突，並非此配對。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 6,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "統包實施辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030063"
+      }
+    ]
   },
   {
     "id": "106-law-72",
@@ -49018,7 +50126,7 @@
     "id": "107-law-30",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新建築容積獎勵辦法規定,為處理占有他人土地之舊違章建築戶,得給予容積獎勵。其舊違章建築戶之認定,由下列那個機關或組織定之?",
     "options": [
       "內政部",
@@ -49038,7 +50146,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -49049,13 +50157,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊違章建築戶認定",
+    "explanationSummary": "由直轄市或縣（市）主管機關認定。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "考時都市更新建築容積獎勵辦法第 11 條，對處理占用他人土地之舊違章建築戶設獎勵，由地方主管機關認定；現行規則移至第 17 條而主管機關相同，計算條件仍須讀實際適用版本。",
+    "optionExplanations": [
+      "內政部制定中央辦法，不是個案所問地方認定機關。",
+      "直轄市或縣市政府為題示地方主管層級。",
+      "審議會可審議計畫，和法定認定主管機關不是同一概念。",
+      "實施者提出資料及處理方案，非職權認定者。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "現行都市更新建築容積獎勵辦法第 17 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070027&flno=17"
+      },
+      {
+        "title": "國土署歷史都市更新建築容積獎勵辦法",
+        "url": "https://uract.nlma.gov.tw/rule/detail/32"
+      }
+    ]
   },
   {
     "id": "107-law-31",
@@ -50882,7 +52021,7 @@
     "id": "107-law-59",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "執行公共工程合約如發生爭執未能達成協議時,下列何者不是公共工程契約範本中建議採用之處理方式?",
     "options": [
       "提起民事訴訟",
@@ -50902,7 +52041,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -50913,13 +52052,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工程契約履約爭議",
+    "explanationSummary": "工程會按工程慣例直接處理，不是契約範本通列方式。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "雙方協調未果，工程採購契約及採購法提供申訴審議委員會調解、仲裁、民事訴訟與契約或合意其他方式。工程會可提供行政協調，不等於由其直接按慣例裁決。",
+    "optionExplanations": [
+      "民事訴訟是範本列出的方式。",
+      "沒有本題所述工程會依工程慣例直接作成裁決的路徑。",
+      "仲裁可依書面協議及仲裁法辦理，另亦有採購法特別規定。",
+      "契約或雙方合意之其他合法方式亦可。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 85 條之 1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=85-1"
+      },
+      {
+        "title": "工程會 107 年採購履約爭議說明",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=NTDnrKzkvI3nq6DmnKzmlodfMTA3MDQwMl%2FmoLjlrppfXzc36aCBLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9iNDAyMTRjMS1jODg5LTQ5ZTQtODMzYi1iYzgyMjNhMTY4MmQucGRm#page=10"
+      }
+    ]
   },
   {
     "id": "107-law-60",
@@ -52007,7 +53177,7 @@
     "id": "107-law-75",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "下列何者不屬建築法所稱之供公眾使用建築物?",
     "options": [
       "殯儀館",
@@ -52027,7 +53197,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -52038,13 +53208,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "供公眾使用建築物",
+    "explanationSummary": "單純五層集合住宅未達六層門檻。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築法第 5 條規定供公眾使用的建築物類型，內政部認定範圍包含六層以上集合住宅以及殯儀館、寺廟與俱樂部。個案若有混合用途或改作特定住宿，應依實際用途分別檢討，不只看住宅樓層。",
+    "optionExplanations": [
+      "殯儀館屬認定範圍。",
+      "寺廟是所列宗教用途。",
+      "題示五層單純集合住宅未達門檻。",
+      "俱樂部屬所列娛樂用途。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第 5 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=5"
+      },
+      {
+        "title": "內政部 99 年令供公眾使用建築物範圍",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/9358"
+      }
+    ]
   },
   {
     "id": "107-law-76",
@@ -61096,7 +62297,7 @@
     "id": "109-law-41",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "建築物之防火避難設施依建築技術規則規定包括:出入口、走廊、樓梯,有關樓梯之規定,下列何者錯誤?",
     "options": [
       "6 樓以上建築物應設置兩座樓梯",
@@ -61116,7 +62317,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -61127,13 +62328,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓梯座數與構造混淆",
+    "explanationSummary": "達六層會影響安全梯型式，但不當然必須兩座直通樓梯。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築設計施工編第 95 條依樓層、用途與面積等條件定直通樓梯座數，第 96 條另定安全梯型式與防火時效。先判座數，再判每座怎麼做，不可用同一門檻代替。",
+    "optionExplanations": [
+      "六層條件與安全梯構造相關，不能單獨推出兩座。",
+      "安全梯與特別安全梯是依法設置的直通避難樓梯型式。",
+      "直通樓梯構造至少應具半小時防火時效。",
+      "題示集合住宅樓層超過 240 平方公尺已達兩座條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 95 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=95"
+      }
+    ]
   },
   {
     "id": "109-law-42",

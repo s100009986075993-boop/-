@@ -1683,7 +1683,7 @@
     "id": "97-construction-28",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨鋼筋混凝土",
     "question": "有關SRC 下列敘述何者正確?",
     "options": [
       "不得採用內部填充混凝土的鋼管當作結構柱",
@@ -1703,7 +1703,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1714,13 +1714,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SRC 梁柱接頭及柱主筋",
+    "explanationSummary": "梁柱接頭的柱主筋不能穿過鋼骨翼板",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "SRC結構的鋼骨和混凝土鋼筋共同工作。矩形包覆構材的主筋可依一般原則放於四角，在接頭應規劃能直接通過的路徑，但不能把鋼梁翼板鑽孔讓柱主筋穿越。規範容許合條件的填充型鋼管柱；搭配鋼梁的可行性不能只看柱有沒有包覆。",
+    "optionExplanations": [
+      "填充混凝土的鋼管就是一種填充型組合構材，並非一律禁止。",
+      "柱主筋不得貫穿H型鋼翼板，應在製圖及配筋階段協調。",
+      "矩形SRC構材四角正是規則列為原則配置主筋的位置。",
+      "相接梁種類取決於設計與接頭傳力，並不因柱採包覆型就一律禁止裸露H型鋼梁。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《建築技術規則建築構造編》SRC 第509條",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "97-construction-29",
@@ -3218,7 +3245,7 @@
     "id": "97-construction-53",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "傳統建築",
     "question": "台灣傳統閩南式磚造建築物有燕尾、馬背、護龍...等專有建築物部位名稱。請問燕尾是下列何者的施作方法之一?",
     "options": [
       "建築物山牆",
@@ -3238,7 +3265,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3249,13 +3276,44 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "閩南屋頂燕尾正脊",
+    "explanationSummary": "燕尾是主脊端部上翹再分岔的作法",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "正脊是兩片主屋面在高處相交的最高屋脊。燕尾描述正脊兩端曲線上揚，並在末端分成兩股，並不是因為從山牆一側看見它，就把燕尾歸作山牆。文化資產局的鹿港南靖宮紀錄把其前殿正脊明確列為燕尾脊。",
+    "optionExplanations": [
+      "山牆可能承托屋架，但「燕尾」指的是屋脊兩端的造型。",
+      "披水是在相接部位把雨水導走的細部，不是這種分岔屋脊。",
+      "出簷是屋面向牆外突出的簷部，與屋頂最高的主脊不同。",
+      "主脊兩端上揚並分岔，才是燕尾的辨識要件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "文化部文化資產局 鹿港南靖宮前殿燕尾正脊紀錄",
+        "url": "https://nchdb.boch.gov.tw/embed/assets/overview/monument/20000714000002"
+      },
+      {
+        "title": "高雄市政府 傳統建築類型",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/302/relfile/0/66671/914835a4-7047-4e72-923c-33839b0bb20a.pdf#page=14"
+      }
+    ]
   },
   {
     "id": "97-construction-54",
@@ -18405,7 +18463,7 @@
     "id": "100-construction-55",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆",
     "question": "下列何者不屬於帷幕牆風雨試驗項目?",
     "options": [
       "氣密試驗(CNS 13971)",
@@ -18425,7 +18483,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -18436,13 +18494,44 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "風雨性能與垂直承載試驗區分",
+    "explanationSummary": "氣密、動壓水密及層間變位屬風雨試體的性能檢驗",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "風雨試驗關注外牆在壓差、淋水和設計變位等條件下的性能，例如空氣滲漏、入水及層間變位的相容性。單元垂直載重並非題列這類試驗；而且標檢局的標準目錄把題列CNS 13976列為石材錨助強度試驗法。以官方答案D作答，不把題中括注當成標準名稱。",
+    "optionExplanations": [
+      "氣密量測同一壓差下漏氣量，屬帷幕牆性能試驗。",
+      "動壓水密結合動態風壓和淋水，觀察是否出現不允許的滲水。",
+      "層間變位測試檢查外牆單元與接縫能否配合相鄰樓層的相對位移。",
+      "垂直載重不是題列風雨試體試驗項目；該選項的CNS編號也不是其正式名稱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 9,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部標準檢驗局 國家標準分類目錄",
+        "url": "https://www.bsmi.gov.tw/bsmiGIP/wSite/public/Data/f1371797660987.pdf#page=80"
+      },
+      {
+        "title": "內政部建築研究所 帷幕牆工程標準規範與解說",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=37689"
+      }
+    ]
   },
   {
     "id": "100-construction-56",
@@ -50970,7 +51059,7 @@
     "id": "107-construction-25",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "有關RC 梁主筋搭接位置,下圖何者正確?",
     "options": [
       "圖示 A",
@@ -50990,7 +51079,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -51001,7 +51090,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-25.webp",
@@ -51013,7 +51102,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁主筋搭接與拉力區",
+    "explanationSummary": "圖B同時把上筋與下筋搭接放在各自較低應力區",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "連續梁受一般重力載重時，柱側負彎矩通常使上筋受拉，跨中正彎矩則常使下筋受拉。原圖的典型搭接配置把上筋接在跨中半跨、下筋接在端部四分之一跨內，因此選B。這是圖示判讀；實務仍以設計圖與耐震接頭限制為準。",
+    "optionExplanations": [
+      "A把上筋接在端部、下筋接在跨中，兩處都偏向各自拉力較大的區域。",
+      "B上筋在跨中區、下筋在端部區，兩者位置都吻合圖示原則。",
+      "C雖然上筋在跨中，下筋也放跨中，沒有避開下筋的主要受拉區。",
+      "D下筋在端部正確，但上筋也在端部，未避開常見負彎矩高區。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市政府工程施工查核缺失預防手冊：主筋搭接位置",
+        "url": "https://www.rdec.taichung.gov.tw/media/352213/%E8%87%BA%E4%B8%AD%E5%B8%82%E6%94%BF%E5%BA%9C%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E6%9F%A5%E6%A0%B8%E5%B8%B8%E8%A6%8B%E7%BC%BA%E5%A4%B1%E6%94%B9%E5%96%84%E6%9A%A8%E9%A0%90%E9%98%B2%E6%89%8B%E5%86%8A-%E7%AC%AC%E4%B8%80%E7%89%88.pdf#page=91"
+      }
+    ]
   },
   {
     "id": "107-construction-26",
@@ -52531,7 +52647,7 @@
     "id": "107-construction-51",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "下圖為鋼骨工程之銲接部位詳細圖,下列敘述何者錯誤?",
     "options": [
       "1為母材(Base Metal),意指欲施銲的工件",
@@ -52551,7 +52667,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -52562,7 +52678,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-51.webp",
@@ -52574,7 +52690,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "填角銲剖面術語",
+    "explanationSummary": "銲喉深取最短有效距離，不取剖面上的最大距離",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "從原圖先辨認相交的母材、銲根和銲面。角銲腳長反映銲根沿母材到銲趾的尺寸，與銲喉深是不同投影。設計一般填角銲有效喉深用銲根到理想銲面的最短距離，才代表有效承力厚度；D把量法說成最大距離，因而錯誤。",
+    "optionExplanations": [
+      "編號1所在的板件是施銲前的母材，不是後填的銲道金屬。",
+      "熔合深度描述融入母材的深度，不是量最外緣凸出的高度。",
+      "角銲腳長以銲根到銲趾為基準，與垂直銲面的喉深不同。",
+      "選項說取最大距離，與有效喉深取最短距離的原則相反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC 研究報告：填角銲有效喉深",
+        "url": "https://www.aisc.org/media/rp2pj0bm/fillet-and-pjp-welds-final-report-rev1.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "107-construction-52",
@@ -54069,7 +54212,7 @@
     "id": "107-construction-75",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "下圖為某一工程作業之施工網圖,試判斷何者為要徑?",
     "options": [
       "B→D→G",
@@ -54089,7 +54232,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -54100,7 +54243,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-75.webp",
@@ -54112,7 +54255,34 @@
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "要徑法與虛作業",
+    "explanationSummary": "把零工期虛作業也當成前置關係，最長是32",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "原圖從C終點接到G起點有虛作業，這條線只表示前置，工期為零。在G之前，B→D需18個時間單位，A→C需20，故G最早在20開始。G再耗12，成為32；另兩條完成路線A→C→F與B→E→H分別為28、29。",
+    "optionExplanations": [
+      "B→D→G為12＋6＋12＝30；G還須等較晚完成的C。",
+      "B→E→H為12＋8＋9＝29，沒有控制完工時間。",
+      "A→C→F為10＋10＋8＝28，早於經G的路線。",
+      "A→C→虛作業→G為10＋10＋0＋12＝32，決定最早完工。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 10,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國政府問責署 GAO：進度評估指南與要徑",
+        "url": "https://www.gao.gov/assets/gao-16-89g.pdf#page=89"
+      }
+    ]
   },
   {
     "id": "107-construction-76",
@@ -54908,7 +55078,7 @@
     "id": "108-construction-08",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "吸水率是石材選用時需考量的性質之一,下列何種石材具較高之吸水率?",
     "options": [
       "大理石",
@@ -54928,7 +55098,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -54939,13 +55109,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "石材孔隙與吸水",
+    "explanationSummary": "凝灰岩常保留火山灰堆積形成的孔隙",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "吸水率看開口孔隙與連通裂隙，不只看石材屬於何種岩類。題目比較一般常見樣本：未強烈熔結的火山灰在堆積固結後容易形成連通孔隙，因此凝灰岩通常較易吸水。熔結程度、風化與裂隙會改變結果，實際選材仍應看試驗值。",
+    "optionExplanations": [
+      "大理石是再結晶的碳酸鹽岩，緻密樣本的開口孔隙通常不大。",
+      "安山岩屬火山岩，不等於火山灰固結的凝灰岩；常見緻密安山岩吸水不會較高。",
+      "蛇紋岩實樣可能有脈隙，但題目沒有給出特別風化或高孔隙條件。",
+      "凝灰岩可能保留連通孔隙，是四項中題意所指的高吸水率石材。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USGS 火山灰凝灰岩熔結程度與孔隙",
+        "url": "https://pubs.usgs.gov/ha/ha730/ch_b/B-text2.html"
+      }
+    ]
   },
   {
     "id": "108-construction-09",
@@ -55276,7 +55473,7 @@
     "id": "108-construction-14",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "一般結構用木材需經過乾燥處理,其含水率會控制在:",
     "options": [
       "39%以下",
@@ -55296,7 +55493,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -55307,13 +55504,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木材含水率",
+    "explanationSummary": "一般結構用乾燥木材，題目採19%以下",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "木材乾燥的目的不是去除全部水，而是把含水率降到符合用途及驗收條件的範圍，減少後續乾縮、翹曲與接合變形。依題意，一般結構用乾燥木材取19%以下；規範可對框組式構造、不同產品或濕使用環境另列條件，不宜用這個數字概括全部木構材。",
+    "optionExplanations": [
+      "39%偏高，不能作本題一般已乾燥構材的驗收界線。",
+      "29%仍明顯高於本題19%的等級。",
+      "19%以下符合本題所採一般結構用乾燥木材口徑。",
+      "0%是絕乾基準，不是木構材在工地使用時的目標。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《木構造建築物設計及施工技術規範》框組式構造",
+        "url": "https://www.nlma.gov.tw/uploads/files/d7ec75e8a53db79b399ef77b658a4a2f.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "108-construction-15",
@@ -56835,7 +57059,7 @@
     "id": "108-construction-40",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "裝修施工",
     "question": "在臺灣外牆面磚張貼工程中,常用「海菜粉」添加於無機接著劑(水泥砂漿)作為黏著材料,以達到保水緩凝之效果,其正式名稱為何?",
     "options": [
       "合成橡膠乳膠",
@@ -56855,7 +57079,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -56866,13 +57090,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水泥砂漿添加劑",
+    "explanationSummary": "海菜粉是甲基纖維素，主要作用是保水",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "甲基纖維素屬親水的纖維素衍生物。摻進水泥砂漿後，可減緩水分被底材吸走或向外散失，改善操作時間；它是保水增稠添加劑，不是磁磚的主要膠結料。可施工時間變長也不代表摻得越多，接著強度就越高。",
+    "optionExplanations": [
+      "合成橡膠乳膠是另一類聚合物改質材料，不是海菜粉。",
+      "聚胺脂樹脂可用於特定接著或填縫，但不等於甲基纖維素。",
+      "甲基纖維素就是題目所說的海菜粉，利用親水性幫助砂漿保水。",
+      "熱塑性樹脂乳液是另一類分散型材料，不能當作海菜粉學名。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所 瓷磚外加劑與保水作用",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/2529/1583746665x56d15.pdf#page=35"
+      }
+    ]
   },
   {
     "id": "108-construction-41",
@@ -61899,7 +62150,7 @@
     "id": "109-construction-41",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震補強",
     "question": "何種結構補強工法可改善柱的強度而提升耐震能力,但可能導致短梁效應的發生,故不適用於柱間距較小之建物?",
     "options": [
       "梁的剪力補強",
@@ -61919,7 +62170,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -61930,13 +62181,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "翼牆與短梁效應",
+    "explanationSummary": "翼牆能提高抗側力，但也會縮短相鄰梁的有效淨跨",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "翼牆在原柱側增設鋼筋混凝土牆肢，增加側向強度和勁度。若兩側翼牆伸入原本很窄的柱間，剩餘的梁淨跨縮短，同樣的端彎矩變化會對應較大的梁剪力，可能使梁先出現脆性剪壞。因此小柱距須特別檢核，而非只看柱變強。",
+    "optionExplanations": [
+      "補強梁剪力是為提高梁本身的抗剪容量，不會按題意伸長柱側牆體。",
+      "翼牆直接侵入柱間的淨跨，正是題述短梁效應的來源。",
+      "碳纖維包覆主要改變柱的圍束、抗剪或延性，幾何尺寸增加遠小於翼牆。",
+      "梁彎矩補強提高抗彎容量，不是柱旁新增造成梁縮短的牆肢。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國家地震工程研究中心 翼牆補強工法",
+        "url": "https://www.ncree.org/safehome/ncr05/pc6_1.htm"
+      },
+      {
+        "title": "國土管理署 短梁剪力破壞機制",
+        "url": "https://www.nlma.gov.tw/uploads/files/bb3513524dfc5cef717bccfde6c41666.pdf#page=40"
+      }
+    ]
   },
   {
     "id": "109-construction-42",
@@ -63641,7 +63923,7 @@
     "id": "109-construction-69",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築工法",
     "question": "有關開放建築(open building)之敘述,下列何者錯誤?",
     "options": [
       "強調支架體與填充體分離之概念",
@@ -63661,7 +63943,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -63672,13 +63954,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開放建築的支架與填充",
+    "explanationSummary": "開放建築的重點是不同壽命構件可獨立更新",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "開放建築把較長壽、共用的支架體與可依住戶或用途變更的填充體分開，使內部隔間設備能更換而不牽動主要結構。重點是建築的可調整性與管制層級，不是內外部和戶外開放空間的空間整合。乾式可拆與管線可及常協助更新。",
+    "optionExplanations": [
+      "支架與填充的分離是核心概念。",
+      "為預留分離、可及與調整能力，初期可能多投入；這是題目的比較情境，非所有案必較貴。",
+      "把名稱中的開放理解成戶外空間整合，偏離可更換填充體的核心。",
+      "可拆裝的乾式隔間與可維修管路有助於降低日後改造干擾。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "TU Delft Open Building：Support and Infill",
+        "url": "https://research.tudelft.nl/en/activities/open-building/"
+      }
+    ]
   },
   {
     "id": "109-construction-70",
@@ -63801,7 +64110,7 @@
     "id": "109-construction-72",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "有關工地現場的施工管理,下列敘述何者最不適當?",
     "options": [
       "鋼構建築之工地設施配置方式,應以塔式吊車位置及吊裝施工半徑為優先考量",
@@ -63821,7 +64130,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -63832,13 +64141,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "銲接氣瓶的安全放置",
+    "explanationSummary": "固定不代表可倒放，氧氣與可燃氣體要分開貯存",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "本題問工地管理何者最不適當。熔接作業用氣瓶應直立穩妥固定，氧氣鋼瓶與乙炔等可燃氣體鋼瓶應分開貯存。防倒固定和分開貯存是兩個不同的控制措施，固定完成不能替代直立放置，也不能取消分存。",
+    "optionExplanations": [
+      "大型鋼構件起吊受塔式吊車工作半徑影響，需在平面配置時先考慮。",
+      "本選項以大容量吊車操作資格提醒工地查驗；個案應依吊升荷重、設備類別與作業規定認定。",
+      "袋裝水泥防潮且先進先用，能避免儲放過久受潮結塊。",
+      "倒立與混放都不當；氣瓶須防傾倒，氧氣與可燃氣體須分開貯存。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 10,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部《職業安全衛生設施規則》第108條",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=108&id=FL015021"
+      },
+      {
+        "title": "勞動部《職業安全衛生設施規則》第190條",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=190&id=FL015021"
+      }
+    ]
   },
   {
     "id": "109-construction-73",

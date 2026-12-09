@@ -191,7 +191,7 @@
     "id": "103-law-04",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "建築物在第十一層以上之樓層,各層之樓地板面積至少在多少m2 以上者,應按規定設置自動撒水設備?",
     "options": [
       "100",
@@ -211,7 +211,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -222,13 +222,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高樓層自動撒水面積",
+    "explanationSummary": "自第 11 層起，各層樓地板面積達 100 平方公尺觸及題定門檻。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "本題將層數與該樓層面積合併判斷，不能用整幢樓地板總面積代替。相關消防安全設備設置標準在第 11 層以上分支同樣以一百平方公尺為門檻；個案仍需另看用途及條文例外。",
+    "optionExplanations": [
+      "100 平方公尺為本題最小門檻，包含等於。",
+      "150 平方公尺已超過門檻，不是起算值。",
+      "200 平方公尺並非這一分支的最低門檻。",
+      "300 平方公尺可能出現在其他條件，不能移用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 1,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "各類場所消防安全設備設置標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      }
+    ]
   },
   {
     "id": "103-law-05",
@@ -660,7 +687,7 @@
     "id": "103-law-13",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火間隔",
     "question": "一基地內二幢防火構造建築物間之防火間隔至少應超過多少 m 以上,該建築物外牆開口門窗免檢討防火性能?",
     "options": [
       "3",
@@ -680,7 +707,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -691,19 +718,46 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "同基地兩幢間距",
+    "explanationSummary": "本題查兩幢之間、不是以各幢至地界的距離為基準，依選項取 6 公尺。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築設計施工編第 110 條規定，同一基地內兩幢防火構造之間的間隔在 3 公尺以上未達 6 公尺，其外牆及開口仍須符合防火時效規定。不要把地界退縮分支的 3 公尺誤套到兩幢淨間隔。",
+    "optionExplanations": [
+      "3 公尺仍屬同基地兩幢的性能管制區間。",
+      "4 公尺介於 3 與 6 之間。",
+      "5 公尺也未達 6，仍受管制。",
+      "6 公尺為題意所指區間上界。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 110 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=110"
+      }
+    ]
   },
   {
     "id": "103-law-14",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火區劃",
     "question": "防火構造建築物之管道間應有多少(X)小時以上防火時效之牆壁,多少(Y)小時防火時效之維修門?",
     "options": [
       "(X)= 1,(Y)= 0.5",
@@ -723,7 +777,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -734,13 +788,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "管道間牆與維修門",
+    "explanationSummary": "牆與維修門的防火時效均至少一小時。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "考時建築設計施工編把管道間視為可能沿樓層垂直延燒的空間，要求牆面形成獨立區劃，維修門也不能弱化其最低防火時效；現行條文另明列遮煙性能。只做到牆一小時而忽略維修門，整個區劃仍存在較弱的防火開口。",
+    "optionExplanations": [
+      "牆的一小時正確，但維修門半小時不足。",
+      "維修門一小時正確，牆的最低不是二小時。",
+      "牆與維修門同為一小時，符合題問。",
+      "兩者都可採較高性能，但二小時不是法定最低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "103-law-15",
@@ -863,7 +944,7 @@
     "id": "103-law-17",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "高層建築",
     "question": "依建築技術規則建築設計施工編第12 章「高層建築物」之規定,必須設置之排煙室可以由那些空間共同使用?",
     "options": [
       "安全梯與機電空間",
@@ -883,7 +964,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -894,13 +975,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "排煙室共用界線",
+    "explanationSummary": "特別安全梯排煙室可與緊急昇降機間兼用。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "兩座特別安全梯各自維持獨立的排煙室，不能彼此合用；緊急昇降機間與特別安全梯排煙室兼用則是法規明定的配置，仍須符合兼用的排煙設備條件。判斷時先分清「兩梯共用」與「一梯加一部緊急昇降機間兼用」，兩者不是同一種配置。",
+    "optionExplanations": [
+      "機電空間不是可作這項兼用的對象。",
+      "管道間是設備通過的垂直空間，不等於緊急昇降機間。",
+      "兩座特別安全梯不得共用排煙室。",
+      "正確區分兩梯共用與一座梯配緊急昇降機間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "各類場所消防安全設備設置標準（排煙）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      }
+    ]
   },
   {
     "id": "103-law-18",
@@ -1177,7 +1285,7 @@
     "id": "103-law-22",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建造執照申請書須有那些人簽名用印?\n①起造人 \n②設計人 \n③監造人 \n④承造人",
     "options": [
       "③④",
@@ -1197,7 +1305,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1208,14 +1316,41 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "建造執照申請書",
+    "explanationSummary": "建照申請書辨別起造人與設計人，勿混入開工申報人。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "依建築法第 30 條，申請書填明起造人資料並由設計人載明資料及簽章。承造人與監造人並非本題建照申請書的配對，兩者與起造人會同申報開工，是第 54 條的下一階段。",
+    "optionExplanations": [
+      "監造人與承造人配對的是開工管理角色。",
+      "起造人為申請主體、設計人須簽章，故為此組。",
+      "列入起造人，但誤將設計人換成監造人。",
+      "列到設計人，卻漏起造人並混入監造人。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第 30 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=30"
+      }
+    ]
   },
   {
     "id": "103-law-23",
@@ -1490,7 +1625,7 @@
     "id": "103-law-28",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物安全維護",
     "question": "下列供公眾使用建築物的那些空間至少應設置一處監視攝影裝置?\n①基地內通路 \n②車道出入口 \n③停車空間 \n④避難層出入口 \n⑤排煙室",
     "options": [
       "①⑤",
@@ -1510,7 +1645,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1521,14 +1656,45 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "攝影標示表法",
+    "explanationSummary": "車道出入口及題示停車空間的監視攝影為必設配對。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "考時第 116 條之 2 附表以「○」表示至少一處、「△」表示視需要設置。應讀監視攝影那一欄，而非把安全照明或緊急求救列誤判為攝影；本題的車道出入口與室內停車空間，都要讀攝影欄的「○」。",
+    "optionExplanations": [
+      "基地內通路及排煙室不能按必設攝影組合。",
+      "車道出入口與停車空間是本題兩項。",
+      "避難層出入口的攝影不能與必設照明混讀。",
+      "避難層出入口、排煙室並非這組必設攝影項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 116 條之 2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=116-2"
+      },
+      {
+        "title": "內政部 96 年公告安全維護設計附表",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12667"
+      }
+    ]
   },
   {
     "id": "103-law-29",
@@ -2874,7 +3040,7 @@
     "id": "103-law-51",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈",
     "question": "依據公寓大廈管理條例,下列何者可為約定專用部分?",
     "options": [
       "社區內巷道",
@@ -2894,7 +3060,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2905,13 +3071,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不得約定專用",
+    "explanationSummary": "本題露臺不當然落入第 7 條的禁止列舉。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "先判斷是否為共用部分，再看第 7 條不得約定專用的情形。本題依法退縮的露臺不同於所列巷道、連通走廊與建築所占地面；個案仍須依使用限制、核准圖說及規約判斷，並非所有退縮空間都可專用。",
+    "optionExplanations": [
+      "社區內巷道屬第 7 條不得約定專用項目。",
+      "連通專有部分的走廊受通行與避難功能限制。",
+      "就題面列舉，露臺並非當然禁止項目。",
+      "公寓大廈本身所占地面，法文明列不得約定專用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 5,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "公寓大廈管理條例第 7 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=7"
+      }
+    ]
   },
   {
     "id": "103-law-52",
@@ -4105,7 +4298,7 @@
     "id": "103-law-70",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "下列何者得不適用政府採購法?\n①颱風受災區之搶修工程 \n②口蹄疫區疫苗之採購案 \n③立法院開議前之整修工程 \n④雙十國慶觀禮台工程",
     "options": [
       "①③",
@@ -4125,7 +4318,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4136,14 +4329,41 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "緊急採購適用",
+    "explanationSummary": "救災搶修與疫區緊急採購，可不適用法定一般招標決標規定。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "考時採購法第 105 條的例外不是把整部採購法排除，而是對緊急危難所需採購容許例外招標、決標處理。本題①②符合題意，預定議期與國慶日期本身不是危難。",
+    "optionExplanations": [
+      "①符合，但③預定議期不當然屬緊急危難。",
+      "②符合，但④預定活動不當然屬緊急危難。",
+      "③④均只有行事期限，沒有題示急難。",
+      "①②分別對應財產及衛生的緊急處置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 105 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=105"
+      }
+    ]
   },
   {
     "id": "103-law-71",

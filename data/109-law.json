@@ -2844,7 +2844,7 @@
     "id": "109-law-41",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "建築物之防火避難設施依建築技術規則規定包括:出入口、走廊、樓梯,有關樓梯之規定,下列何者錯誤?",
     "options": [
       "6 樓以上建築物應設置兩座樓梯",
@@ -2864,7 +2864,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2875,13 +2875,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓梯座數與構造混淆",
+    "explanationSummary": "達六層會影響安全梯型式，但不當然必須兩座直通樓梯。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築設計施工編第 95 條依樓層、用途與面積等條件定直通樓梯座數，第 96 條另定安全梯型式與防火時效。先判座數，再判每座怎麼做，不可用同一門檻代替。",
+    "optionExplanations": [
+      "六層條件與安全梯構造相關，不能單獨推出兩座。",
+      "安全梯與特別安全梯是依法設置的直通避難樓梯型式。",
+      "直通樓梯構造至少應具半小時防火時效。",
+      "題示集合住宅樓層超過 240 平方公尺已達兩座條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 95 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=95"
+      }
+    ]
   },
   {
     "id": "109-law-42",

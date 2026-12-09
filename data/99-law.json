@@ -1231,7 +1231,7 @@
     "id": "99-law-25",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "公共工程有關建築師之評選,應依下列何種規定辦理?",
     "options": [
       "最有利標",
@@ -1251,7 +1251,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1261,13 +1261,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築師技術服務評選",
+    "explanationSummary": "本題問評選原則，採最有利標精神。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "公共工程委託建築師提供設計監造等技術服務時，評選綜合專業、人力、技術方法與評選項目。相關辦法依最有利標評選規則辦理，與資格審查或後續議價是不同階段。",
+    "optionExplanations": [
+      "可綜合比較方案與廠商能力，符合最有利標評選。",
+      "「最合理標」不是題述法定評選原則。",
+      "資格審查只是判斷能否進入後續評選。",
+      "不是以單純支持者最多為法定決標類型。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託技術服務廠商評選及計費辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030077"
+      }
+    ]
   },
   {
     "id": "99-law-26",
@@ -2077,7 +2104,7 @@
     "id": "99-law-40",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法之相關規定,下列何者不屬於建築師該負的責任範圍?",
     "options": [
       "建築設計必須符合建築技術規則及相關建築法的規定",
@@ -2097,7 +2124,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2107,13 +2134,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監造責任與行政申報",
+    "explanationSummary": "監督按圖施工，不等於由建築師單獨負責所有建管申報。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築師法第 17、18、19 條分別規範合規設計及監造責任。建築法第 56 條的施工勘驗由承造人會同監造人申報；第 70 條使用執照申請由起造人會同承造人及監造人提出。",
+    "optionExplanations": [
+      "建築師所設計內容應符合建築法與技術規則。",
+      "材料查驗及試驗是監造監督事項。",
+      "將勘驗及使照申請說成建築師單獨負責，與法定申報角色不符。",
+      "重點在監督按圖施工，符合監造責任。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築師法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "99-law-41",
@@ -2245,7 +2299,7 @@
     "id": "99-law-44",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定有效採光面積與居室樓地板面積之比,至少達多少百分比則非屬無窗戶居室?",
     "options": [
       "1",
@@ -2265,7 +2319,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2275,13 +2329,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "有效採光門檻",
+    "explanationSummary": "有效採光面積小於居室樓地板面積 5%，符合無窗戶居室的採光判定。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築設計施工編第 1 條的無窗戶居室有不同判斷條件。本題只問有效採光這項；達 5% 代表不落入這一款低採光條件，仍須另外查防火避難開口與通風是否符合。",
+    "optionExplanations": [
+      "1% 不足 5%，符合低採光條件。",
+      "2% 同樣不足，不能拿別項通風比例代替。",
+      "4% 雖接近，但仍在 5% 以下。",
+      "5% 達本題考查的採光門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 1 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "99-law-45",
@@ -2874,7 +2955,7 @@
     "id": "99-law-57",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列那些空間是建築技術規則所定義的居室?\n①門廳\n②餐廳\n③臥室\n④廚房\n⑤廁所\n⑥走廊\n⑦店鋪",
     "options": [
       "①②⑥⑦",
@@ -2894,7 +2975,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2904,14 +2985,41 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "居室定義",
+    "explanationSummary": "餐廳、臥室、廚房及店鋪屬居室；門廳、廁所及走廊不屬。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "居室是供居住、工作、集會、娛樂、烹飪等使用的房間。檢討採光與避難時不能僅憑是否有人經過；空間使用目的及定義中的明列排除比停留時間更關鍵。",
+    "optionExplanations": [
+      "門廳與走廊並非居室。",
+      "廁所與走廊排除，不能連同臥室與廚房選入。",
+      "②餐廳、③臥室、④廚房、⑦店鋪均符合。",
+      "門廳不是居室，且漏了店鋪。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 1 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "99-law-58",
@@ -2959,7 +3067,7 @@
     "id": "99-law-59",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築",
     "question": "依建築技術規則規定,山坡地設計時計算平均坡度之坵塊圖,其每邊長最大不得大於多少公尺?",
     "options": [
       "20",
@@ -2979,7 +3087,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2989,13 +3097,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "平均坡度方格尺度",
+    "explanationSummary": "計算平均坡度的正方格坵塊每邊最多 25 公尺。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "山坡地建築規範以實測地形資料畫正方格，利用等高線與格線的交點統計坡度。題問允許的方格邊長上限，而非地形圖比例尺或等高距。",
+    "optionExplanations": [
+      "20 公尺未超限，但不是題問最大值。",
+      "25 公尺為最大容許方格邊長。",
+      "30 公尺超過上限，會放大取樣範圍。",
+      "50 公尺也超過上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（山坡地建築）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "99-law-60",
@@ -4098,7 +4233,7 @@
     "id": "99-law-78",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築法所稱「建築物造價」,下列何者正確?",
     "options": [
       "建築物發包施作結算之價格",
@@ -4118,7 +4253,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4128,13 +4263,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築物造價法定定義",
+    "explanationSummary": "建築法所稱建築物造價依主管機關公定。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築法第 29 條以建築物造價計徵建照規費；實務依地方主管機關公告的工程造價標準按構造、層數等項目核算，而非直接採用承包價。工程市場的成交或最終結算是不同數值。故用來算建管事項時，不能直接改套承造人的成本或發包價。",
+    "optionExplanations": [
+      "發包後結算是個別契約實支，不是法定造價。",
+      "建物公告現值屬另一估價語境。",
+      "政府公定造價對應本法定義。",
+      "實際交易價格由市場交易決定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 8,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      },
+      {
+        "title": "新北市建築執照工程造價標準表",
+        "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT01.aspx?lncode=1C0170032"
+      }
+    ]
   },
   {
     "id": "99-law-79",

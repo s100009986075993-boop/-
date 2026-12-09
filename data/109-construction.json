@@ -2477,7 +2477,7 @@
     "id": "109-construction-41",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震補強",
     "question": "何種結構補強工法可改善柱的強度而提升耐震能力,但可能導致短梁效應的發生,故不適用於柱間距較小之建物?",
     "options": [
       "梁的剪力補強",
@@ -2497,7 +2497,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2508,13 +2508,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "翼牆與短梁效應",
+    "explanationSummary": "翼牆能提高抗側力，但也會縮短相鄰梁的有效淨跨",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "翼牆在原柱側增設鋼筋混凝土牆肢，增加側向強度和勁度。若兩側翼牆伸入原本很窄的柱間，剩餘的梁淨跨縮短，同樣的端彎矩變化會對應較大的梁剪力，可能使梁先出現脆性剪壞。因此小柱距須特別檢核，而非只看柱變強。",
+    "optionExplanations": [
+      "補強梁剪力是為提高梁本身的抗剪容量，不會按題意伸長柱側牆體。",
+      "翼牆直接侵入柱間的淨跨，正是題述短梁效應的來源。",
+      "碳纖維包覆主要改變柱的圍束、抗剪或延性，幾何尺寸增加遠小於翼牆。",
+      "梁彎矩補強提高抗彎容量，不是柱旁新增造成梁縮短的牆肢。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國家地震工程研究中心 翼牆補強工法",
+        "url": "https://www.ncree.org/safehome/ncr05/pc6_1.htm"
+      },
+      {
+        "title": "國土管理署 短梁剪力破壞機制",
+        "url": "https://www.nlma.gov.tw/uploads/files/bb3513524dfc5cef717bccfde6c41666.pdf#page=40"
+      }
+    ]
   },
   {
     "id": "109-construction-42",
@@ -4219,7 +4250,7 @@
     "id": "109-construction-69",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築工法",
     "question": "有關開放建築(open building)之敘述,下列何者錯誤?",
     "options": [
       "強調支架體與填充體分離之概念",
@@ -4239,7 +4270,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4250,13 +4281,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開放建築的支架與填充",
+    "explanationSummary": "開放建築的重點是不同壽命構件可獨立更新",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "開放建築把較長壽、共用的支架體與可依住戶或用途變更的填充體分開，使內部隔間設備能更換而不牽動主要結構。重點是建築的可調整性與管制層級，不是內外部和戶外開放空間的空間整合。乾式可拆與管線可及常協助更新。",
+    "optionExplanations": [
+      "支架與填充的分離是核心概念。",
+      "為預留分離、可及與調整能力，初期可能多投入；這是題目的比較情境，非所有案必較貴。",
+      "把名稱中的開放理解成戶外空間整合，偏離可更換填充體的核心。",
+      "可拆裝的乾式隔間與可維修管路有助於降低日後改造干擾。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "TU Delft Open Building：Support and Infill",
+        "url": "https://research.tudelft.nl/en/activities/open-building/"
+      }
+    ]
   },
   {
     "id": "109-construction-70",
@@ -4379,7 +4437,7 @@
     "id": "109-construction-72",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "有關工地現場的施工管理,下列敘述何者最不適當?",
     "options": [
       "鋼構建築之工地設施配置方式,應以塔式吊車位置及吊裝施工半徑為優先考量",
@@ -4399,7 +4457,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4410,13 +4468,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "銲接氣瓶的安全放置",
+    "explanationSummary": "固定不代表可倒放，氧氣與可燃氣體要分開貯存",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "本題問工地管理何者最不適當。熔接作業用氣瓶應直立穩妥固定，氧氣鋼瓶與乙炔等可燃氣體鋼瓶應分開貯存。防倒固定和分開貯存是兩個不同的控制措施，固定完成不能替代直立放置，也不能取消分存。",
+    "optionExplanations": [
+      "大型鋼構件起吊受塔式吊車工作半徑影響，需在平面配置時先考慮。",
+      "本選項以大容量吊車操作資格提醒工地查驗；個案應依吊升荷重、設備類別與作業規定認定。",
+      "袋裝水泥防潮且先進先用，能避免儲放過久受潮結塊。",
+      "倒立與混放都不當；氣瓶須防傾倒，氧氣與可燃氣體須分開貯存。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 10,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部《職業安全衛生設施規則》第108條",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=108&id=FL015021"
+      },
+      {
+        "title": "勞動部《職業安全衛生設施規則》第190條",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=190&id=FL015021"
+      }
+    ]
   },
   {
     "id": "109-construction-73",
