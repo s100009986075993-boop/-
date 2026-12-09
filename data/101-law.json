@@ -1270,7 +1270,7 @@
     "id": "101-law-29",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法第70 條之規定,建築工程完竣後應如何處理?",
     "options": [
       "承造人會同監造人申請使用執照",
@@ -1290,7 +1290,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/101-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1301,13 +1301,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "使用執照的申請主體",
+    "explanationSummary": "起造人是申請主體，會同承造人及監造人申請使用執照。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "依民國101年與現行第70條，建築工程完竣，應由起造人會同承造人和監造人申請。主管建築機關接到申請後再依圖查驗。三方都參與，但考點是法定誰會同誰，不能把實際代送件人當成法定申請主體。",
+    "optionExplanations": [
+      "漏掉起造人，且改以承造人為主。",
+      "起造人會同承造人及監造人，順序及角色均符合。",
+      "雖三人都有，卻把申請主體改成承造人。",
+      "監造人是會同者，非本題主體。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：建築法第70條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=70"
+      },
+      {
+        "title": "當年法源及修法資料",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "101-law-30",
@@ -2812,7 +2843,7 @@
     "id": "101-law-61",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "有關營造業法規定承攬工程之敘述,下列何者正確?",
     "options": [
       "綜合營造業,應將其專業工程項目發包予專業營造業施作",
@@ -2832,7 +2863,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/101-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2843,13 +2874,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "依圖施工與施工製造文件",
+    "explanationSummary": "承攬工程的營造業負責施工製造圖和施工計畫。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國101年與現行營造業法第26條，承攬工程應按圖及說明製作施工製造圖與施工計畫書，並負責施工。綜合營造得依法自行或交專業業者施作合規部分，兼任及統包另有限制，不是把設計資格要求等同專任工程人員個人。",
+    "optionExplanations": [
+      "專業工程並非一律強制全部發包。",
+      "施工製造圖及施工計畫書是承造端的法定工作。",
+      "負責人和專任工程人員是不同角色，不能僅以具資格判定可兼任。",
+      "統包須結合具資格的規劃設計者，不以專任工程人員本人為建築師為條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 6,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：營造業法第26條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=26"
+      },
+      {
+        "title": "當年法源及修法資料",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      }
+    ]
   },
   {
     "id": "101-law-62",
@@ -2898,7 +2960,7 @@
     "id": "101-law-63",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "政府採購法第3 章有關決標之敘述,下列何者錯誤?",
     "options": [
       "機關辦理採購決標時,決標時應要求投標廠商到場,全部投標廠商到齊始能決標,其結果並應書面通知各投標廠商",
@@ -2918,7 +2980,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/101-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2929,13 +2991,52 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "最低標決標與到場條件",
+    "explanationSummary": "法條並未要求投標廠商全數到齊後才可決標。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國101年採100年修正的第52條；最低標仍要合乎文件、底價或預算等適用條件。第58條處理偏低價，第61條處理公告、通知，兩者都不是廠商必須全部到場才可決標的依據。108年修正不改本題這項分辨。",
+    "optionExplanations": [
+      "把到場列作普遍必要條件，錯誤。",
+      "有底價最低標須合規並在底價以內。",
+      "無底價最低標須合理並在預算額以內。",
+      "偏低價未合理說明或擔保時，可依第58條不決標予該廠商。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第52條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=52"
+      },
+      {
+        "title": "法務部：政府採購法現行第56條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=56"
+      },
+      {
+        "title": "總統府：100年修正公布政府採購法",
+        "url": "https://www.president.gov.tw/Page/294/41465"
+      },
+      {
+        "title": "法務部：政府採購法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "101-law-64",
@@ -3070,7 +3171,7 @@
     "id": "101-law-67",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關政府採購法第7 條詳述工程、財物及勞務採購定義之敘述,下列何者錯誤?",
     "options": [
       "財物採購指各種物品、材料、設備、機具與其他動產、不動產、權利及其他經主管機關認定之財物採購",
@@ -3090,7 +3191,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/101-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3101,13 +3202,48 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混合採購按預算構成判別",
+    "explanationSummary": "工程、財物、勞務難分類時，按所占預算金額比例最高者歸屬。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "依民國101年與現行第7條第4項，採購兼具不同性質且難認定時，應以預算中比例最高的性質認定。統包是第24條規定的合併契約辦理方式，不是混合採購的法律分類準則。",
+    "optionExplanations": [
+      "財物定義包含設備、材料、各種動產與不動產等。",
+      "專業及技術服務等屬勞務。",
+      "工程包括構造物及其設施的施工等。",
+      "將統包辦理等同採購分類，與第7條不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=7"
+      },
+      {
+        "title": "總統府：90年修正政府採購法第7條",
+        "url": "https://www.president.gov.tw/Page/294/34098"
+      },
+      {
+        "title": "總統府：制定政府採購法",
+        "url": "https://www.president.gov.tw/Page/294/33868"
+      }
+    ]
   },
   {
     "id": "101-law-68",
@@ -3199,7 +3335,7 @@
     "id": "101-law-70",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "建築師受委託辦理公共工程之規劃設計監造,係屬「政府採購法」所稱之何種採購?",
     "options": [
       "工程",
@@ -3219,7 +3355,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/101-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3230,13 +3366,48 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "規劃設計與監造屬技術勞務",
+    "explanationSummary": "建築師接受規劃、設計及監造委託，其採購類型是勞務。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國101年及現行政府採購法第7條把專業服務及技術服務歸勞務。在題設中建築師提供圖說與監造等專業工作，並不承攬營造施工，不能用公共工程是未來成果而把這份委託判成工程採購。",
+    "optionExplanations": [
+      "實作營造工程本身與這份專業委託不同。",
+      "圖說等交付物不是題設主要採購財物。",
+      "這是專業、技術性勞務，故選 C。",
+      "技術服務是勞務的子類型，不是並列的第四類。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=7"
+      },
+      {
+        "title": "總統府：90年修正政府採購法第7條",
+        "url": "https://www.president.gov.tw/Page/294/34098"
+      },
+      {
+        "title": "總統府：制定政府採購法",
+        "url": "https://www.president.gov.tw/Page/294/33868"
+      }
+    ]
   },
   {
     "id": "101-law-71",
@@ -3328,7 +3499,7 @@
     "id": "101-law-73",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法規定,借用或冒用他人名義或證件,或以偽造、變造之文件參加投標、訂約或履約者被刊登於政府採購公報之廠商,至少於幾年內不得參加投標或作為決標對象或分包廠商?",
     "options": [
       "0.5",
@@ -3348,7 +3519,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/101-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3359,13 +3530,48 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冒借名義或文件違規的停權期",
+    "explanationSummary": "考試當時以及現行對應第101條第2款，期間是刊登次日起三年。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國101年適用91年版第101、103條，借名、冒名或以偽變造文件參與所列階段，若依法刊登，屬三年級距。108年修法調整其他事由的期間並增加程序，本款仍是三年。先辨認法定事由，再查何時起算及是否經刊登。",
+    "optionExplanations": [
+      "半年不是這一款的停權期間。",
+      "一年是其他類型或條件的級距，不可混用。",
+      "三年，由刊登次日開始依規定計算。",
+      "法條沒有對本款設五年。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 8,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第103條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=103"
+      },
+      {
+        "title": "總統府：91年政府採購法修正公報",
+        "url": "https://www.president.gov.tw/Page/294/34638"
+      },
+      {
+        "title": "法務部：政府採購法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "101-law-74",
@@ -3500,7 +3706,7 @@
     "id": "101-law-77",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關政府採購法第8 章附則之敘述,下列何者錯誤?",
     "options": [
       "機關辦理採購,得以電子化方式為之,其電子化資料並視同正式文件,得免另備書面文件",
@@ -3520,7 +3726,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "101 年以第94條舊版 5 至17 人與專家學者至少三分之一作答；108 年第94條改為五人以上，現行組織準則第4條仍為 5 至17 人。",
     "image": "assets/101-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3531,13 +3737,48 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "評選委員組成與停權效力",
+    "explanationSummary": "當年法定總數為5至17人，專家學者不少於三分之一；題項兩個數值均不符。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國101年第94條規定成立5至17人的評選委員會，專家學者至少三分之一。108年修正後，母法改為5人以上並限制現職政府機關人員擔任外聘專家學者；現行組織準則仍規定5至17人。電子採購與刊登停權是其他條文。",
+    "optionExplanations": [
+      "第93條之1認可電子化資料的正式文件效力。",
+      "委員總數不是5至13人，且專家學者比例不是四分之一。",
+      "第103條確有一定期間的採購參與限制。",
+      "這是考試當年條文的註銷制度；現行應依各款文字及裁判類型判斷。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 8,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第94條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=94"
+      },
+      {
+        "title": "工程會：《政府採購法》108年修法前條文",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "法務部：採購評選委員會組織準則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030103"
+      }
+    ]
   },
   {
     "id": "101-law-78",

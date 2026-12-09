@@ -3068,7 +3068,7 @@
     "id": "105-law-58",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法規定,廠商於驗收後不履行保固責任者,並依規定刊登於政府採購公報之廠商,不得於下列期間內參加投標或作為決標對象或分包廠商?",
     "options": [
       "6個月",
@@ -3088,7 +3088,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "105 年題目按 91 年版第103條，刊登次日算一年。108 年修正後，相關各款依通知日前五年內紀錄分為三個月、六個月及一年。",
     "image": "assets/105-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3099,13 +3099,48 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保固不履行的歷史停權",
+    "explanationSummary": "按105年考試當時規定是刊登次日起一年；現行並非一律一年。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "第101條第9款所問驗收後不履行保固責任，在105年依當時第103條歸一年級距。108年修正事由及程序，現行第7至12款依通知前五年內刊登紀錄，分三個月、六個月及一年；不宜把考古答案直接用於現案。",
+    "optionExplanations": [
+      "半年可見於現行部分次數條件，並非考試當時答案。",
+      "105年適用的是一年級距。",
+      "無二年此級距。",
+      "三年適用於其他列舉違規，不是本題。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 6,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第103條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=103"
+      },
+      {
+        "title": "總統府：91年政府採購法修正公報",
+        "url": "https://www.president.gov.tw/Page/294/34638"
+      },
+      {
+        "title": "法務部：政府採購法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "105-law-59",
@@ -3292,7 +3327,7 @@
     "id": "105-law-63",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依據政府採購法第六章爭議處理有關申訴審議委員會組成之敘述,下列何者錯誤?",
     "options": [
       "主管機關及直轄市、縣(市)政府為處理機關採購之廠商申訴及機關與廠商間之履約爭議調解, 分別設採購申訴審議委員會;置委員7 人至35 人",
@@ -3312,7 +3347,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/105-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3323,13 +3358,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "採購申訴會設置及遴聘",
+    "explanationSummary": "採購申訴會的委員不是由地方法院遴聘。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國105年1月第86條修正後，主管機關和直轄市、縣市政府設會及聘任具法律或採購知識的公正人士，委員共7至35人；可派兼高級人員以3人為限，且未得超過全體1/5。現行第86條的重點與題考相同。",
+    "optionExplanations": [
+      "各級依法設會及7到35人是題考版本。",
+      "可由機關高級人員派兼但須兼顧人數比例。",
+      "法律未將聘任權交給該管地方法院。",
+      "政府派兼委員不得逾五分之一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第86條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=86"
+      },
+      {
+        "title": "總統府：105年採購法修正公報",
+        "url": "https://www.president.gov.tw/PORTALS/0/BULLETINS/PAPER/PDF/7227-7.PDF"
+      }
+    ]
   },
   {
     "id": "105-law-64",

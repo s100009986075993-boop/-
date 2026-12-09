@@ -5117,7 +5117,7 @@
     "id": "112-law-80",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "農舍法規",
     "question": "依農業用地興建農舍辦法規定,下列何者非屬申請興建農舍應備具之工程圖樣?",
     "options": [
       "農舍平面圖",
@@ -5137,7 +5137,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/112-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5148,12 +5148,39 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "農舍建照必備的工程圖樣",
+    "explanationSummary": "工程圖樣有平面、立面、剖面，無透視圖。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "112年依111年11月1日公布版本。《農業用地興建農舍辦法》第8條把平、立、剖面列為工程圖樣，比例尺不得小於1:100；農業用地配置圖另列，是不同文件。透視圖可作設計溝通，但不是該款必備圖。現行同。",
+    "optionExplanations": [
+      "平面圖是法列工程圖樣。",
+      "立面圖也在清單。",
+      "剖面圖同樣明列。",
+      "透視圖不是該款規定的必備工程圖樣。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《農業用地興建農舍辦法》111年11月1日修正版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0110013"
+      }
+    ]
   }
 ]

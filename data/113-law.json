@@ -848,7 +848,7 @@
     "id": "113-law-12",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "農舍法規",
     "question": "依實施區域計畫地區建築管理辦法,於各種用地內申請建造自用農舍者,下列敘述何者錯誤?",
     "options": [
       "其總樓地板面積不得超過495 平方公尺",
@@ -868,7 +868,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/113-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -879,19 +879,46 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "區域計畫地區自用農舍的尺寸上限",
+    "explanationSummary": "法規所列高度為3層且10.5公尺，非12公尺。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "113年考試引用《實施區域計畫地區建築管理辦法》第5條（88年12月24日公布修正文本）。總樓地板上限495平方公尺、建築面積不超過耕地10%、最大基層面積330平方公尺；高度同時符合3層、10.5公尺上限。現行公布條文相同，個案還需檢視其他適用法令。",
+    "optionExplanations": [
+      "495平方公尺是該條總樓地板面積上限。",
+      "建築面積比例上限10%。",
+      "樓層數對，但12公尺應改為10.5公尺。",
+      "330平方公尺是最大基層建築面積的上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《實施區域計畫地區建築管理辦法》第5至7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070123"
+      }
+    ]
   },
   {
     "id": "113-law-13",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "農舍法規",
     "question": "依實施區域計畫地區建築管理辦法規定,申請建造農舍時,應填具申請書,並檢附下列書圖文件向當地主管建築機關申請辦理,下列敘述何者錯誤?",
     "options": [
       "現耕農身分證明",
@@ -911,7 +938,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/113-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -922,19 +949,46 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "區域計畫地區農舍申請書圖",
+    "explanationSummary": "農舍配置圖不得小於1:1200，不是1:1500。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "113年按《實施區域計畫地區建築管理辦法》第6條。申請須有農民身分、土地權利等證明，並附基地位置圖及農舍配置圖。判讀比例尺時，1:1500畫得比1:1200小，達不到最低要求。現行公布條文相同，勿和農舍工程圖樣比例混用。",
+    "optionExplanations": [
+      "現耕農身分證明在清單。",
+      "土地權利證明文件也明列。",
+      "基地位置圖在申請書圖清單。",
+      "農舍配置圖最低為1:1200；1:1500不足。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《實施區域計畫地區建築管理辦法》第5至7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070123"
+      }
+    ]
   },
   {
     "id": "113-law-14",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "農舍法規",
     "question": "依實施區域計畫地區建築管理辦法規定,原有農舍之修建,改建或增建面積最多在多少平方公尺以下之平房得免申請建築執照,但其建蔽率及總樓地板面積不得超過本辦法之有關規定?",
     "options": [
       "30",
@@ -954,7 +1008,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/113-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -965,13 +1019,40 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "原有農舍的小規模平房修改增建",
+    "explanationSummary": "題引規則在45平方公尺以下有免申請建照條件。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "依113年適用且目前公布相同的《實施區域計畫地區建築管理辦法》第7條，對原有農舍修建、改建或增建面積在45平方公尺以下的平房，得免申請建造執照；仍受建蔽率和總樓地板面積限制，不能套用到新建農舍。",
+    "optionExplanations": [
+      "30平方公尺不是法定最大值。",
+      "45平方公尺是本題的免執照面積上限。",
+      "60平方公尺超出上限。",
+      "90平方公尺更超出上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《實施區域計畫地區建築管理辦法》第5至7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070123"
+      }
+    ]
   },
   {
     "id": "113-law-15",
@@ -2367,7 +2448,7 @@
     "id": "113-law-39",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "農舍法規",
     "question": "下列何者非屬農業用地興建農舍辦法規定申請興建農舍之條件?",
     "options": [
       "申請人應為農民,已成年者",
@@ -2387,7 +2468,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/113-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2398,13 +2479,40 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "集村農舍土地取得年限例外",
+    "explanationSummary": "集村農舍坐落的農地，不受土地取得須滿2年之限制。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "113年適用的111年11月1日版《農業用地興建農舍辦法》第2條，一般有農民、成年、同縣市、年限、面積及農用等條件；針對集村農舍建築物坐落的農業用地，例外只寫不受土地取得2年限制，不能推成其戶籍條件一併免除。現行同。",
+    "optionExplanations": [
+      "申請人須是成年農民。",
+      "0.25公頃有集村及離島例外。",
+      "所有權、實際農用、無重複申請及不影響農業環境均在條文。",
+      "把該例外用地的土地取得年限也寫成必須滿2年，因此錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《農業用地興建農舍辦法》111年11月1日修正版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0110013"
+      }
+    ]
   },
   {
     "id": "113-law-40",
@@ -3237,7 +3345,7 @@
     "id": "113-law-51",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "依國土計畫法規定,下列何者不是都會區域規劃基本原則?",
     "options": [
       "應配合區域特色與整體發展需要",
@@ -3257,7 +3365,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/113-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3268,13 +3376,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "都會區域規劃與原住民族原則",
+    "explanationSummary": "尊重保存原住民族文化另有專款，不是都會區域專款用語。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "113年依109年4月版《國土計畫法》第6條第7款。都會區域以區域特色、整體發展、跨域整合、資源互補和提升競爭力為核心；涉及原住民族土地的文化保障是第9款，仍應依法落實，並非都會區規劃可忽略。現行第6條相同。",
+    "optionExplanations": [
+      "配合特色和整體發展是都會區規劃原則。",
+      "跨域整合及資源互補列於第7款。",
+      "原住民族文化保障是另款專門事項，非此題所問的都會區專款。",
+      "強化區域機能與提升競爭力符合第7款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢系統《國土計畫法》考試適用歷史版本",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      },
+      {
+        "title": "全國法規資料庫《國土計畫法》現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070230"
+      }
+    ]
   },
   {
     "id": "113-law-52",
@@ -4069,7 +4208,7 @@
     "id": "113-law-65",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法規",
     "question": "依採購評選委員會組織準則規定,評選委員會召集人由誰擔任?",
     "options": [
       "委員互推一人擔任",
@@ -4089,7 +4228,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/113-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4100,19 +4239,50 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "評選委員會召集人的產生",
+    "explanationSummary": "由機關首長，或首長／授權人員指定的一級主管以上人員擔任。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "以113年考試適用、110年11月11日修正公布的《採購評選委員會組織準則》第7條作答。委員互選是更早版本曾有的作法，不能套回113年；現行同條的召集人資格及指定程序與答項一致。",
+    "optionExplanations": [
+      "不是113年適用規定的產生方式。",
+      "沒有只由專家學者互推一人的規定。",
+      "機關首長或經指定的一級主管以上人員符合條文。",
+      "工作小組組長與評選召集人為不同職務。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 7,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報・110年11月11日採購評選委員會組織準則修正條文",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg027214/ch06/type1/gov51/num16/Eg.htm"
+      },
+      {
+        "title": "全國法規資料庫現行第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030103&flno=7"
+      }
+    ]
   },
   {
     "id": "113-law-66",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法規定,有關機關辦理採購之招標方式,下列敘述何者正確?",
     "options": [
       "皆應經過公告方式,以確保公平公開之原則",
@@ -4132,7 +4302,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/113-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4143,13 +4313,40 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公開、選擇性與限制性招標",
+    "explanationSummary": "限制性招標可不經公告邀兩家以上比價或一家議價。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "考試適用且現行同義的《政府採購法》第18條分三類：公開招標是公告邀請不特定廠商；選擇性招標須公告資格審查再邀合格廠商；限制性招標可不經公告邀請比價或議價。採限制性招標仍須符合第22條適用事由，不是一律自由選用。",
+    "optionExplanations": [
+      "第18條並未規定三類皆必須經公告程序。",
+      "依法有公開招標及公告資格預審，不是皆採秘密。",
+      "選擇性招標定義中資格審查階段須公告。",
+      "符合限制性招標的定義及一家／兩家區分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 7,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《政府採購法》第18條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=18"
+      }
+    ]
   },
   {
     "id": "113-law-67",
@@ -4946,7 +5143,7 @@
     "id": "113-law-80",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "農舍法規",
     "question": "依農業用地興建農舍辦法規定,直轄市主管機關為辦理申請興建農舍之核定作業,得由農業單位邀集各單位組成審查小組,下列那個單位非在邀請範圍?",
     "options": [
       "環境保護",
@@ -4966,7 +5163,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/113-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4977,12 +5174,39 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "核定農舍申請的審查小組",
+    "explanationSummary": "環保、建管、地政及都計明列；財政未列。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "113年按111年11月1日修正版本《農業用地興建農舍辦法》第2條。農業單位得邀環境保護、建築管理、地政、都市計畫等單位組成核定審查小組。本題在辨認法條明列，並非說政府在所有個案完全不能請相關財政單位協助。現行同。",
+    "optionExplanations": [
+      "環境保護是明列單位。",
+      "財政未由條文列為小組的明列邀集對象。",
+      "地政是明列單位。",
+      "都市計畫也明列於同條。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《農業用地興建農舍辦法》111年11月1日修正版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0110013"
+      }
+    ]
   }
 ]

@@ -175,7 +175,7 @@
     "id": "102-law-05",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法第60 條之規定,承造人未按核准圖說施工,而監造人認為合格,經主管建築機關勘驗不合規定,肇致起造人蒙受損失時,下列有關賠償責任之敘述,何者正確?",
     "options": [
       "承造人及監造人共同負賠償責任,起造人負連帶責任",
@@ -195,7 +195,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/102-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -206,13 +206,44 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "承造人違圖與監造誤認的賠償",
+    "explanationSummary": "承造人負責賠償，專任工程人員及監造人負連帶責任。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國102年與現行建築法第60條第2款，承造人未照核准圖施工、監造誤認合格、主管機關勘驗不合規定並須處置時，由承造人負賠償，承造人的專任工程人員與監造人負連帶責任。另須區分第1款監造已認為不合規定等情形。",
+    "optionExplanations": [
+      "起造人是可能受損的一方，條文未令其負本款連帶責任。",
+      "把負賠償主體誤列為監造。",
+      "原題此項與B相同，依第60條仍非正解。",
+      "正確區分承造人及兩類法定連帶責任者。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：建築法第60條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=60"
+      },
+      {
+        "title": "當年法源及修法資料",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "102-law-06",
@@ -1757,7 +1788,7 @@
     "id": "102-law-39",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "依都市計畫法變更都市計畫時,得先劃定計劃地區範圍,經由該管都市計畫委員會通過後,並得禁止在該地區範圍內一切建築物之新建、增建、改建等行為,但最長不得超過多少年?",
     "options": [
       "1",
@@ -1777,7 +1808,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/102-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1788,13 +1819,48 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "變更計畫先行禁建期間",
+    "explanationSummary": "符合第81條時，禁建不能逾兩年。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國102年與現行都市計畫法第81條，依本法新訂、擴大或變更都市計畫，可先劃定範圍並經計畫委員會通過，禁止所列建築、地形變更與大量採取土石等，範圍及期限須報行政院核定，最長不超過兩年。法條另有特許條件。",
+    "optionExplanations": [
+      "一年度並非法定最長期間。",
+      "兩年是禁建上限。",
+      "三年逾法條上限。",
+      "四年亦逾上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：都市計畫法第81條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=81"
+      },
+      {
+        "title": "當年法源及修法資料",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070001"
+      },
+      {
+        "title": "總統府：91年都市計畫法第81條修正公報",
+        "url": "https://www.president.gov.tw/Page/294/33480"
+      }
+    ]
   },
   {
     "id": "102-law-40",
@@ -2631,7 +2697,7 @@
     "id": "102-law-58",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依據政府採購法第六章爭議處理之規定,廠商與機關間異議、申訴與履約爭議處理之敘述,下列何者錯誤?",
     "options": [
       "針對採購申訴,採購申訴審議委員會於完成審議前,必要時得通知招標機關暫停採購程序。審議委員會審議判斷,視同訴願決定",
@@ -2651,7 +2717,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "102 年適用 96 年7月4日修正的第85條之1；105 年後工程及技術服務採購另有特別調解規定。",
     "image": "assets/102-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2662,13 +2728,48 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "申訴與履約協議的程序分流",
+    "explanationSummary": "仲裁不是一律須先經申訴會調解不成才可提付。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國102年適用96年修正第85條之1，履約爭議未合意可申請調解或提付仲裁，並有特定條件下機關不得拒絕仲裁的例外保障；這不等於所有仲裁都需先調解。105年後工程與技術服務均納入特別規定，仍不是一律前置。",
+    "optionExplanations": [
+      "申訴審議可按必要性通知暫停，判斷視同訴願決定。",
+      "把調解不成說成仲裁的普遍必要前提，錯誤。",
+      "調解委員有書面建議制度，機關拒絕須走核定與說明程序。",
+      "機關對調解方案提出異議，亦有報上級及書面說明要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 6,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第85-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=85-1"
+      },
+      {
+        "title": "總統府：96年7月4日修正第85條之1",
+        "url": "https://www.president.gov.tw/Page/294/38641"
+      },
+      {
+        "title": "總統府：105 年採購法修正公報",
+        "url": "https://www.president.gov.tw/PORTALS/0/BULLETINS/PAPER/PDF/7227-7.PDF"
+      }
+    ]
   },
   {
     "id": "102-law-59",
@@ -2803,7 +2904,7 @@
     "id": "102-law-62",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "建築師參與某公立學校規劃設計之甄選,屬於「政府採購法」中的何種採購?",
     "options": [
       "勞務採購",
@@ -2823,7 +2924,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/102-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2834,19 +2935,54 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築師規劃設計的分類",
+    "explanationSummary": "學校選的是規劃設計服務，屬於勞務採購。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "第7條在考試當年及現行均把專業服務與技術服務列入勞務。規劃設計會影響未來興建工程，但分類要看本次契約標的；題中沒有把實際施工納入同一契約，亦不是採買有形設備或產品。",
+    "optionExplanations": [
+      "符合專業與技術服務的法定類型。",
+      "若標的是施工，才符合工程類的典型情形。",
+      "設計案不是買受財物。",
+      "「技術」是勞務中的服務描述，不是獨立類型。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 7,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=7"
+      },
+      {
+        "title": "總統府：90年修正政府採購法第7條",
+        "url": "https://www.president.gov.tw/Page/294/34098"
+      },
+      {
+        "title": "總統府：制定政府採購法",
+        "url": "https://www.president.gov.tw/Page/294/33868"
+      }
+    ]
   },
   {
     "id": "102-law-63",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關政府採購法第五章有關採購驗收作業規定之敘述,下列何者錯誤?",
     "options": [
       "主驗人員為機關首長或其授權人員指派適當人員",
@@ -2866,7 +3002,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/102-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2877,19 +3013,54 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "驗收人員及分段驗收",
+    "explanationSummary": "分段查驗不是機關想何時辦分段驗收都可以。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國102年適用的第71條要求限期驗收，得依法部分驗收或分段查驗；必要時還要與第72條部分使用及分別驗收的條件分開。主驗與會驗有職責分工，承辦採購人員不得任主驗。第72條對部分驗收另有條件，不應和一般分段查驗互換。",
+    "optionExplanations": [
+      "主驗由首長或授權者指派適當人員。",
+      "會驗可由使用或接管單位人員依規定參與。",
+      "承辦採購單位人員不得任同一採購主驗。",
+      "沒有可任意隨時分段辦理驗收的通則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 7,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第71條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=71"
+      },
+      {
+        "title": "法務部：政府採購法現行第72條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=72"
+      },
+      {
+        "title": "總統府：制定政府採購法",
+        "url": "https://www.president.gov.tw/Page/294/33868"
+      }
+    ]
   },
   {
     "id": "102-law-64",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依據政府採購法之相關規定,下列敘述何者正確?",
     "options": [
       "查核金額應大於公告金額",
@@ -2909,7 +3080,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "102 年公告金額為新臺幣100萬元，112 年起為150萬元；查核門檻按採購分類判定。",
     "image": "assets/102-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2920,13 +3091,56 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公告與查核金額分層",
+    "explanationSummary": "考試時查核金額高於公告金額；現行公告金額提高後仍然如此。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國102年公告金額為100萬元；查核金額按類別，工程、財物5,000萬元，勞務1,000萬元。112年起公告提高為150萬元，查核級距仍較高。兩層門檻涉及不同監辦與程序，不能把公告、查核和巨額混成一個數。",
+    "optionExplanations": [
+      "各類查核門檻均高於公告門檻。",
+      "以工程會訂定金額可直接比較，並非沒有關係。",
+      "兩者適用不同門檻。",
+      "實際高低順序相反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 7,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：歷史公告金額與查核金額",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5LqM56ugLeWFrOWFseW3peeoi%2BeuoeeQhuebuOmXnOazleimj%2BamguimgV8xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS80YzY4M2YyZi05OTk2LTQ5Y2MtODM1Ny1kNTkxYmVlODlhODQucGRm#page=7"
+      },
+      {
+        "title": "工程會：112年起公告金額",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?lang=1&n=7C2882A8AA7EB4B0"
+      },
+      {
+        "title": "工程會：查核金額",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=BC4D19EA6E561641"
+      },
+      {
+        "title": "法務部：政府採購法第12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=12"
+      },
+      {
+        "title": "法務部：政府採購法第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=13"
+      }
+    ]
   },
   {
     "id": "102-law-65",
@@ -2975,7 +3189,7 @@
     "id": "102-law-66",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "建築師經公開客觀評選為優勝者之後得以進入議價程序,這樣的招標方式屬於「政府採購法」中的那一種招標?",
     "options": [
       "公開招標",
@@ -2995,7 +3209,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/102-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3006,13 +3220,48 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "先公開評選、後議價的招標類型",
+    "explanationSummary": "公開客觀評選是法定程序，評選優勝後議價仍可屬限制性招標。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "依民國102年適用第22條第1項第9款，技術服務可在公開客觀評選優勝者之後採限制性招標。不要因選任程序公開，就把整案的法定招標分類誤認為公開招標；108年修法仍保留技術服務這條路徑。",
+    "optionExplanations": [
+      "程序公開不等同第18條的公開招標類型。",
+      "選擇性招標是資格預審後再邀請。",
+      "法律並無所謂合理性招標。",
+      "以法定評選事由邀優勝者議價，符合限制性招標。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 7,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第22條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=22"
+      },
+      {
+        "title": "總統府：91年政府採購法修正公報",
+        "url": "https://www.president.gov.tw/Page/294/34638"
+      },
+      {
+        "title": "法務部：政府採購法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "102-law-67",
@@ -3159,7 +3408,7 @@
     "id": "102-law-70",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依據政府採購法有關最有利標的敘述,下列何者錯誤?",
     "options": [
       "最有利標適用於異質之工程、財物或勞務採購",
@@ -3179,7 +3428,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/102-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3190,13 +3439,52 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "最有利標與最低標",
+    "explanationSummary": "最有利標須依評選項目綜合判斷，不照搬最低價決標程序。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "按照考試時第52、56條，最有利標可用在具異質性的工程、財物或勞務，依招標文件的標準對技術、品質、功能、商業條款及價格等作合適評選。現行也不是簡單取最低價；不同項目的價格納入方式須依招標文件。",
+    "optionExplanations": [
+      "異質性是使用最有利標的重要背景。",
+      "它是法定決標方式之一。",
+      "評審方式並非與最低標相同，為題問錯項。",
+      "最低報價不一定是最有利選擇。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 7,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第52條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=52"
+      },
+      {
+        "title": "法務部：政府採購法現行第56條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=56"
+      },
+      {
+        "title": "總統府：100年修正公布政府採購法",
+        "url": "https://www.president.gov.tw/Page/294/41465"
+      },
+      {
+        "title": "法務部：政府採購法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "102-law-71",
@@ -3288,7 +3576,7 @@
     "id": "102-law-73",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "下列何種招標不是政府採購法規定之招標方式?",
     "options": [
       "限制性招標",
@@ -3308,7 +3596,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/102-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3319,13 +3607,52 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三種法定招標方式",
+    "explanationSummary": "公開、選擇性、限制性是法定類型，不包括審議性。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國102年及現行第18條，公開是公告邀不特定廠商；選擇性先公告及資格審查；限制性為依法不經公告邀比價或議價。評選或審議是過程中的行為，不能拿來再命名一種與這三類並立的招標。",
+    "optionExplanations": [
+      "限制性招標是依法可能使用的類型。",
+      "「審議性」不是第18條用語。",
+      "公開招標屬法定方式。",
+      "選擇性招標屬法定方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第18條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=18"
+      },
+      {
+        "title": "法務部：政府採購法現行第47條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=47"
+      },
+      {
+        "title": "總統府：制定政府採購法",
+        "url": "https://www.president.gov.tw/Page/294/33868"
+      },
+      {
+        "title": "法務部：政府採購法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "102-law-74",
@@ -3417,7 +3744,7 @@
     "id": "102-law-76",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依據政府採購法,下列何者不屬於勞務服務?",
     "options": [
       "技術服務",
@@ -3437,7 +3764,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/102-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3448,13 +3775,48 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工與服務標的分類",
+    "explanationSummary": "實際施工依本法屬工程，不因用「服務」一詞改變性質。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "依民國102年及現行第7條，建造、增改修拆等工程行為屬工程；技術服務、研究發展及資訊服務屬勞務。辨識標的核心，不依契約口語單獨看「服務」兩字，才能區分委託設計與承攬施工。",
+    "optionExplanations": [
+      "技術服務是列舉的勞務。",
+      "研究發展也是列舉勞務。",
+      "資訊服務屬勞務。",
+      "題設是施工工程的履行，不能歸為勞務。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=7"
+      },
+      {
+        "title": "總統府：90年修正政府採購法第7條",
+        "url": "https://www.president.gov.tw/Page/294/34098"
+      },
+      {
+        "title": "總統府：制定政府採購法",
+        "url": "https://www.president.gov.tw/Page/294/33868"
+      }
+    ]
   },
   {
     "id": "102-law-77",

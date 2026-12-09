@@ -2314,7 +2314,7 @@
     "id": "110-law-40",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "容積移轉",
     "question": "依都市計畫容積移轉實施辦法,位於整體開發地區、實施都市更新地區、面臨永久性空地或其他都市計畫指定地區範圍內之接受基地,其可移入容積得酌予增加。但至多不得超過該接受基地基準容積之多少?",
     "options": [
       "20%",
@@ -2334,7 +2334,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/110-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2345,13 +2345,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特定地區接受基地移入上限",
+    "explanationSummary": "題列特定區位得酌增至基準容積40%的上限。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "110年考試適用的《都市計畫容積移轉實施辦法》第8條須先分一般與特定區位；本題明列整體開發、都市更新、面臨永久性空地或都市計畫指定地區，經審查可酌增，但不可超過接受基地基準容積40%。現行條文相同，地方實際審查可能有較嚴控制。",
+    "optionExplanations": [
+      "20%不是題列情形的中央上限。",
+      "30%與一般原則有關，不能拿來替代本題的酌增上限。",
+      "40%是這些特定接受基地的中央法規上限，並非保證給足。",
+      "50%超過該條的上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《都市計畫容積移轉實施辦法》第8、9及9-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070028"
+      }
+    ]
   },
   {
     "id": "110-law-41",
@@ -2431,7 +2458,7 @@
     "id": "110-law-42",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "容積移轉",
     "question": "依都市計畫容積移轉實施辦法之規定,接受基地移入之容積,應按送出基地及接受基地之何種比值計算?",
     "options": [
       "法定容積",
@@ -2451,7 +2478,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/110-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2462,13 +2489,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "送出、接受基地價值換算",
+    "explanationSummary": "採申請當期送出及接受基地公告土地現值的比值。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "110年考試適用的《都市計畫容積移轉實施辦法》第9條，一般式為送出面積乘以兩地申請當期公告土地現值的比值，再乘接受基地容積率；某些送出類別另有特別調整。現行同。容積率是公式的另一個因素，不是本題問的比值。",
+    "optionExplanations": [
+      "法定容積不是送出對接受的價格換算比。",
+      "當期公告土地現值才是條文指定的比值依據。",
+      "法規未用市場成交價直接換算此比值。",
+      "只有兩地現值相等比率才可能恰好是1比1。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《都市計畫容積移轉實施辦法》第8、9及9-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070028"
+      }
+    ]
   },
   {
     "id": "110-law-43",
