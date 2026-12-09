@@ -3424,7 +3424,7 @@
     "id": "105-construction-61",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工地安全",
     "question": "建築工程鋼構之組配,地面或最高永久性樓版層上,尚未螺栓緊結之樓層數不得超過若干層?",
     "options": [
       "4",
@@ -3444,7 +3444,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3455,13 +3455,44 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼構組配未緊結樓層上限",
+    "explanationSummary": "尚未緊結的樓層數不得超過四層，要和組合骨架的其他門檻分開。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "考時及後續《營造安全衛生設施標準》第 152 條，以地面或最高永久性樓板為基準，未鉚接、熔接或螺栓緊結的鋼構不得超過四層。這與第 150 條的組合骨架及永久性樓板逐次構築要求不同，兩者都須各自檢查，也不能用來替代整體穩定與施工計畫。",
+    "optionExplanations": [
+      "四層是尚未緊結的法定上限。",
+      "五層超過規定。",
+      "六層超過規定，不能將其他高處作業條款混作此上限。",
+      "七層也超過第 152 條四層上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 9,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部：考年前營造安全衛生設施標準第 152 條沿革",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDAT0801.aspx?id=FL015026&ldate=20011231&modify=1"
+      },
+      {
+        "title": "法務部：營造安全衛生設施標準第 152 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060014&flno=152"
+      }
+    ]
   },
   {
     "id": "105-construction-62",
@@ -4139,7 +4170,7 @@
     "id": "105-construction-74",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程管理",
     "question": "有關工程進行中之變更設計,下列敘述何者正確?",
     "options": [
       "設計單位提出,監造單位同意",
@@ -4159,7 +4190,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4170,13 +4201,44 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "變更設計核准權限",
+    "explanationSummary": "變更設計不以監造或承商雙方同意取代機關核可。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "公共工程進入履約後，設計或施工單位可能提出變更需求，但正式辦理仍須依契約與機關權責核准。工程會的考年前履約指引及後續工程採購契約範本，均將機關同意、通知或契約變更程序與技術審查分開。若涉及建照核定圖說，另須依建築法辦理，機關契約同意不是建管許可。",
+    "optionExplanations": [
+      "設計提案與監造審查可能是前置流程，不能替代主辦機關同意。",
+      "承商同意監造提案，不是機關的正式變更程序。",
+      "承商提出、監造同意不代表已核准契約或圖說變更。",
+      "應經主辦機關依權責同意並辦理各項適用程序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 10,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：工程採購履約變更注意事項",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=22E3BC8A4FF53F8A"
+      },
+      {
+        "title": "工程會：工程採購契約範本",
+        "url": "https://www.pcc.gov.tw/content/index?eid=9812&type=C"
+      }
+    ]
   },
   {
     "id": "105-construction-75",

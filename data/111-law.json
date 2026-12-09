@@ -405,7 +405,7 @@
     "id": "111-law-08",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙建築物",
     "question": "某一新建 30 層之純集合住宅大樓依法設有 200 個停車位,依建築技術規則之規定,至少應設置幾個無障礙停車位?",
     "options": [
       "1 個",
@@ -425,7 +425,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -436,13 +436,44 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "純住宅停車位計算",
+    "explanationSummary": "200 個法定汽車位至少需 3 個無障礙車位。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "111 年適用 110 年 10 月 7 日起生效的設計施工編第 167 條之 6。集合住宅先於前 50 輛設 1 輛，再對超出部分每 100 輛或餘數加 1。200−50＝150，增設 2，共 3；層數不進入計算。",
+    "optionExplanations": [
+      "1 只涵蓋第一級距。",
+      "2 會漏算 150 超出第一個 100 的 50 餘數。",
+      "1＋進位（150÷100）＝3。",
+      "4 相當於再多算一級，法定最低不需四個。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條之 6",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167-6"
+      },
+      {
+        "title": "內政部 110 年新制生效公告",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=145&s=237455"
+      }
+    ]
   },
   {
     "id": "111-law-09",
@@ -779,7 +810,7 @@
     "id": "111-law-14",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙建築物",
     "question": "依建築技術規則規定,為便利行動不便者進出及使用建築物,新建或增建建築物在下列那些空間需設置無障礙通路通達?\n①居室出入口 \n②各專有部分使用單元內之廁所盥洗室 \n③昇降設備 \n④停車空間",
     "options": [
       "②③④",
@@ -799,7 +830,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -810,14 +841,41 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "無障礙通路要通達的空間",
+    "explanationSummary": "居室出入口、昇降設備、停車空間均要檢討，非指定的所有私有單元廁所不一概納入。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "依 111 年及現行設計施工編第 167 條之 1，室內無障礙通路要通達居室出入口及指定設施。條文是具無障礙設施的廁所盥洗室，不是各專有部分的每間廁所。本題合於條文的是①③④。",
+    "optionExplanations": [
+      "誤列各專有單元廁所，又漏居室出入口。",
+      "前三項設施之外誤加所有專有單元廁所。",
+      "①③④是題列中的法定對象。",
+      "包含錯誤②並漏停車空間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條之 1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167-1"
+      }
+    ]
   },
   {
     "id": "111-law-15",
@@ -2093,7 +2151,7 @@
     "id": "111-law-36",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙建築物",
     "question": "依建築技術規則無障礙建築物專章之規定,建築物用途為集合住宅,設置停車空間總數共800 輛,且全為法定車位,其需設置之無障礙停車位數至少不得少於幾輛?",
     "options": [
       "8 輛",
@@ -2113,7 +2171,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2124,13 +2182,44 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "大型集合住宅停車位進位",
+    "explanationSummary": "800 個法定汽車位，依集合住宅級距至少需 9 個無障礙車位。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "111 年與現行第 167 條之 6 住宅表：先計前 50 輛為 1，超出 750 輛，以每 100 輛或其餘數加 1，進位為 8，合計 9。不可對總量 800 直接除以 100 取整作全部。",
+    "optionExplanations": [
+      "8 是增量部分，未加前段 1。",
+      "1＋進位（750÷100）＝9。",
+      "10 多進一級。",
+      "25 並非集合住宅的級距結果。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條之 6",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167-6"
+      },
+      {
+        "title": "內政部 110 年新制生效公告",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=145&s=237455"
+      }
+    ]
   },
   {
     "id": "111-law-37",
@@ -4389,7 +4478,7 @@
     "id": "111-law-72",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範有關無障礙樓梯之規定,下列敘述何者錯誤?",
     "options": [
       "得設置梯級間無垂直板之露空式樓梯",
@@ -4409,7 +4498,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4420,13 +4509,48 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙樓梯形式和級深",
+    "explanationSummary": "梯級間無垂直板的露空式樓梯不得設置。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "111 年適用的 108 生效版規範第 302.1 點禁止露空式梯級；樓梯底部及樓梯上方垂直淨高另檢核 190 公分。第 304.1 點要求級數尺度一致、R≤16、T≥26 且 55≤2R＋T≤65，單位均為公分。",
+    "optionExplanations": [
+      "選項把不得設寫成得設，故錯。",
+      "底版下方未達 190 公分處須防護，防止撞入。",
+      "梯級鼻端至過梁淨高至少 190 公分。",
+      "三項尺寸和一致性均符合規範。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 9,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "108 年無障礙設施設計規範修正對照表",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/10708205503-2.pdf#page=23"
+      },
+      {
+        "title": "國土署 304.1 樓梯級高及級深說明",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/13607"
+      }
+    ]
   },
   {
     "id": "111-law-73",
@@ -4475,7 +4599,7 @@
     "id": "111-law-74",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範有關無障礙廁所盥洗室之規定,下列敘述何者錯誤?",
     "options": [
       "無障礙廁所盥洗室之止水,不得採用截水溝",
@@ -4495,7 +4619,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4506,19 +4630,54 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "廁所止水與引導標誌",
+    "explanationSummary": "截水溝是規範許可的止水方式，並不是禁止。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "111 年適用的 108 生效版規範第 502.3 點要求入口無高差，止水得採截水溝，不應改用妨礙輪椅通過的門檻。第 503 節另規定位置指示與無障礙標誌。",
+    "optionExplanations": [
+      "規範寫得採，選項誤寫不得採。",
+      "適當處應做廁所位置指示。",
+      "廁所前牆壁或門上應設無障礙標誌。",
+      "和主要動線平行時另加垂直標誌，方便沿走廊辨識。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 10,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "國土署 108 年 7 月生效《建築物無障礙設施設計規範》",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf"
+      },
+      {
+        "title": "國土署無障礙規範與勘誤沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/927"
+      }
+    ]
   },
   {
     "id": "111-law-75",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範規定,有關無障礙輪椅觀眾席位地面有高差且無適當阻隔者之防護設施,下列敘述何者正確?",
     "options": [
       "應設置高度5 公分以上之邊緣防護與高度75 公分之防護設施",
@@ -4538,7 +4697,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4549,19 +4708,50 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輪椅觀眾席位的兩層防護",
+    "explanationSummary": "高差且無阻隔時，邊緣防護至少 5 公分，另設高 75 公分的防護設施。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "111 年適用規範第 704.5 點。兩道防護目的不同：低矮邊緣防護主要阻止輪椅車輪滑出，高處設施提供邊緣防護；不要把其他樓層或走廊的欄杆高度搬進本題。",
+    "optionExplanations": [
+      "5 公分與 75 公分對應本點兩種設施。",
+      "10 與 80 不是本點的法定組合。",
+      "15 與 85 不是本點的法定組合。",
+      "20 與 90 不是本點的法定組合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 10,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "國土署 108 年 7 月生效《建築物無障礙設施設計規範》",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=77"
+      }
+    ]
   },
   {
     "id": "111-law-76",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範有關無障礙停車空間之停車格線劃設規定,下列敘述何者錯誤?",
     "options": [
       "停車格線之顏色應與地面具有辨識之反差效果",
@@ -4581,7 +4771,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4592,19 +4782,50 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "汽車停車位標誌與下車區斜線",
+    "explanationSummary": "地面標誌的長與寬均至少 90 公分，不是 80 公分。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "111 年適用的 108 生效版規範第 803.3、803.4 點分辨標誌淨尺寸與標線：標誌長寬各至少 90，地面格線顏色須有辨識反差，斜線間淨距不超過 40 且標線寬 10，單位為公分。",
+    "optionExplanations": [
+      "文字符合可辨識對比要求。",
+      "把 90 公分錯減至 80 公分。",
+      "斜線之間留空不超過 40 公分。",
+      "每條斜線的標線寬度為 10 公分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 10,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "108 無障礙規範第 803.3、803.4 點",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=79"
+      }
+    ]
   },
   {
     "id": "111-law-77",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範有關無障礙客房之規定,下列敘述何者錯誤?",
     "options": [
       "無障礙客房內通路寬度不得小於120 公分",
@@ -4624,7 +4845,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4635,13 +4856,48 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "客房通行及求助設備",
+    "explanationSummary": "無障礙客房內求助鈴應至少兩處。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "111 年適用的 108 生效版規範，第 1004 節區分客房內通路與床間距離及設備可操作高度；第 1005.1 點要求至少兩個求助點，分供一般情形及跌倒時觸及。",
+    "optionExplanations": [
+      "一般通路最小 120 公分。",
+      "床間淨寬不得小於 90 公分。",
+      "插座與開關高度及距柱牆角的條件均符合。",
+      "只設 1 處不足，應至少 2 處。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 10,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "108 生效無障礙設施設計規範第十章",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf"
+      },
+      {
+        "title": "第 1005 節 108 年新舊對照表",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/10708205503-2.pdf#page=67"
+      }
+    ]
   },
   {
     "id": "111-law-78",

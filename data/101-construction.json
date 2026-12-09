@@ -260,7 +260,7 @@
     "id": "101-construction-05",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "下列有關新拌普通混凝土浮水之敘述,何者錯誤?",
     "options": [
       "新拌混凝土於塑性狀態時,灰漿及水浮出表面的現象稱為浮水",
@@ -280,7 +280,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -291,13 +291,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "表面浮水處理",
+    "explanationSummary": "不能灑乾水泥吸掉新拌混凝土表面泌水以防塑性裂縫。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "澆置後泌水是固體顆粒沉降伴隨水上浮。若趁泌水在表面抹入乾水泥，會形成配比不均的薄弱面，日後易粉化或剝落；應在核准配比、施工時點、蒸發控制及適當養護上處理。",
+    "optionExplanations": [
+      "新拌期間水向上移動為泌水，可能伴隨表面的漿。",
+      "相同材料下因水偏多而高坍度，常有較多浮水，不以坍度單獨確診。",
+      "表層水快速蒸發可能助長塑性收縮。",
+      "用乾水泥吸收泌水是錯誤整面方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "101-construction-06",
@@ -369,7 +396,7 @@
     "id": "101-construction-07",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料性能",
     "question": "粉刷工程施作時,在砂漿中加入金鋼砂,下列何者非其主要目的?",
     "options": [
       "防水性能",
@@ -389,7 +416,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -400,13 +427,36 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "金鋼砂與耐磨",
+    "explanationSummary": "金鋼砂以硬質粒料提升表面耐磨耐衝擊，不會直接形成防水膜。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "加入耐磨的礦物粒料可使地坪或砂漿表層較耐車輪磨耗與碰撞。即使改善表面耐久，材料仍可能多孔且有施工縫，防水應另外依基層、接縫及防水系統檢核，不能用耐磨面替代。",
+    "optionExplanations": [
+      "防水不是加硬質骨材的主要目的。",
+      "硬質面層可較耐一般衝磨作用。",
+      "減少表面磨蝕有利耐久。",
+      "耐磨是題中最直接的改良功能。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "101-construction-08",
@@ -751,7 +801,7 @@
     "id": "101-construction-14",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "下圖所示之手指接合法(Finger Joint),較常用於何種木構材料?",
     "options": [
       "定向木片板(Oriented Strand Board)",
@@ -771,7 +821,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -782,7 +832,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-14.webp",
@@ -794,13 +844,40 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "指接延長集成材層片",
+    "explanationSummary": "指接用互咬齒形及膠合，把短木材接成集成材所需的長層片。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "集成材由多層同向木片膠合，內部長料可依認可的結構指接把短段端接。端部齒形提供接著面積及力流，仍要驗證膠合強度。OSB及纖維板以木片或纖維重組，並非利用整段指接形成面板。",
+    "optionExplanations": [
+      "OSB用木片依方向壓製，不是長層片指接用料。",
+      "木心板的典型核心不是本題這類結構層片。",
+      "膠合木用指接延長層片，符合圖示接合方式。",
+      "纖維板以分散的纖維製板，不用端指接。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜木構造建築物設計及施工技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/960"
+      }
+    ]
   },
   {
     "id": "101-construction-15",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "下列對木材的敘述,何者錯誤?",
     "options": [
       "弦切面板較易呈現山形的紋理",
@@ -820,7 +897,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -831,7 +908,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-15.webp",
@@ -843,7 +920,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "弦切徑切和濕度變形",
+    "explanationSummary": "弦向收縮通常大於徑向，不是比徑向小。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "年輪的切線方向和從髓心向外的半徑方向，遇到木材含水變化時伸縮不同。正常木材的弦向收縮一般較大，故弦切面可呈山形紋且易翹曲；徑切多呈較直的紋路且寬度變形相對小。",
+    "optionExplanations": [
+      "弦切切過歲輪，可呈山形紋。",
+      "徑切面多為近平行直線紋。",
+      "弦向縮率通常較大，題目說較小為錯。",
+      "兩面收縮不均時弦切板較可能瓦曲。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA｜木材乾燥及方向性",
+        "url": "https://www.fpl.fs.usda.gov/documnts/usda/ah188/chapter01.pdf"
+      }
+    ]
   },
   {
     "id": "101-construction-16",
@@ -990,7 +1094,7 @@
     "id": "101-construction-19",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "臺灣地屬環太平洋地震帶,地震災害頻仍。下列建築物的平面佈局形狀,何者最不利於抵抗地震力的破壞?",
     "options": [
       "正三角形",
@@ -1010,7 +1114,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1021,7 +1125,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-19.webp",
@@ -1033,13 +1137,40 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "平面凹角與不規則",
+    "explanationSummary": "L 形建物有內凹角及兩翼，較容易發生不規則傳力與應力集中。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "L 形平面相較規則圓形、矩形或對稱三角形，有幾何不連續及樓版傳遞路徑轉折。地震載重下需查剛質心偏置、扭轉和凹角應力，或以合宜分縫及構造配置改善，不能只按外形假定實案安全。",
+    "optionExplanations": [
+      "正三角形較規則，其設計仍要控制各方向穩定。",
+      "L 形凹角和兩翼相互作用最符合題旨。",
+      "圓形形狀規則，並不必然有 L 形的凹角問題。",
+      "矩形通常可清楚安排兩方向抗側力系統。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "101-construction-20",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "下列有關混凝土之鋼筋保護層之敘述,何者最不適當?",
     "options": [
       "梁主筋外側至模板內側所量測最小距離為梁之最小保護層",
@@ -1059,7 +1190,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1070,13 +1201,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保護層從最外筋量測",
+    "explanationSummary": "梁有箍筋時，鋼筋保護層從模板內側量到箍筋外緣，不是到裡面的主筋。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "混凝土保護層是暴露表面到最近鋼筋表面的實際距離。普通 RC 梁外側常為箍筋包住主筋，直接量至主筋會把箍徑加進保護層。實作應用間隔器維持核定尺寸，設計另按暴露、耐火與配筋。",
+    "optionExplanations": [
+      "量到內側主筋會高估保護層，題目要找此錯誤。",
+      "輕量混凝土若要求較大保護層要依適用耐火、耐久規範。",
+      "最低值與現場允差要分開，題項是在說預留施作裕度。",
+      "清水混凝土可按耐久與品質需求在設計時酌增。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "101-construction-21",
@@ -1125,7 +1283,7 @@
     "id": "101-construction-22",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "環境性能",
     "question": "下列那項構造設計的改變,對於減少南向RC 外牆及其上開口的熱負荷上,有較佳的效果?",
     "options": [
       "熱線反射玻璃改為熱線吸收玻璃",
@@ -1145,7 +1303,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1156,13 +1314,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "南向開口與日射負荷",
+    "explanationSummary": "四選項中把開口改為實牆最直接阻斷透射日射，並不代表總體設計應取消採光。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "南向外殼的玻璃與框除傳導外，還可能有顯著太陽短波得熱。縮減玻璃面積比只更換窗框更直接降低透射量；場外實牆也要檢核其熱阻與室內退熱。題目只比熱負荷，未算照明、通風、視野與法定採光。",
+    "optionExplanations": [
+      "反射與吸收玻璃不能只按名稱判改善，還須看整窗日射得熱係數。",
+      "改善窗框降低傳導，但對玻璃主要透射得熱影響有限。",
+      "把整個開口改不透明牆能直接去除該處透射的日射。",
+      "玻璃磚仍可接受和透過日射，不如移除開口直接。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜窗戶熱貫流與日射得熱",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "101-construction-23",
@@ -1287,7 +1472,7 @@
     "id": "101-construction-25",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "下圖中鋼筋混凝土柱的破壞,最有可能的原因是:",
     "options": [
       "鋼筋主筋續接不當",
@@ -1307,7 +1492,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1318,7 +1503,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-25.webp",
@@ -1330,7 +1515,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱端箍筋及核心圍束",
+    "explanationSummary": "照片顯示柱腳混凝土剝落且縱筋側向外彎，考題優先考慮箍筋太疏。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "在反覆側力下，柱底可發生塑性變形。若箍筋間距過大，核心混凝土圍束及主筋側向支承不足，外覆混凝土剝落後縱向筋更易鼓出或挫曲。照片進行考題辨識，現場須調查箍筋、材料與搭接實際狀況。",
+    "optionExplanations": [
+      "若是續接失效應找到搭接位置及滑脫跡象，圖中重點非此。",
+      "照片不能直接看出主筋錨入基礎長度。",
+      "柱腳縱筋外彎及核心受損符合圍束不足的典型。",
+      "照片不是單一水平施工接合面分離的清楚證據。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "101-construction-26",
@@ -2076,7 +2288,7 @@
     "id": "101-construction-40",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料性能",
     "question": "構法計畫中,下列有關複層材構造(例如分間牆)性能之敘述,何者最不恰當?",
     "options": [
       "質量是各層的和",
@@ -2096,7 +2308,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2107,13 +2319,36 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "複層牆隔音與耦合",
+    "explanationSummary": "多層牆的隔音不是質量與空氣層的線性相加，還受耦合及共振影響。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "每單位面積質量可以逐層相加，串聯材料熱阻也可依傳熱模型相加；但面板及空腔構成質量—空氣彈簧—質量系統，隔音依頻率、氣密和支承方式變化。材料表面的耐燃與整面牆體耐火也須分開。",
+    "optionExplanations": [
+      "總面積質量在相同面積下為各層之和。",
+      "一維穩態總熱阻可合計各材阻及內外表面熱阻。",
+      "隔音並非由各層因素形成簡單線性關係。",
+      "耐燃階段常考裝修表面性能，不能再推成整牆耐火一樣。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 8,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "101-construction-41",
@@ -2232,7 +2467,7 @@
     "id": "101-construction-43",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地工與基礎",
     "question": "有關反循環基樁之主要施工作業項目包括:1混凝土澆置 2超音波測定 3安放套管後進行鑽掘 4吊放鋼筋籠後安放特密管 5特密管拔出後拔出套管。請問下列之施工順序,何者正確?",
     "options": [
       "3→2→1→4→5",
@@ -2252,7 +2487,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2263,13 +2498,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "反循環基樁工序",
+    "explanationSummary": "先鑽掘及按題意驗孔，再入鋼筋籠及特密管，澆置後退出。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "此題超音波列在成孔檢核階段，理解為檢查孔形、垂直或深度，不是完成樁體後的音測完整性檢測。套管及鑽掘形成作業通道，按計畫確認成孔，然後放筋籠與特密管、灌澆及退場。",
+    "optionExplanations": [
+      "在裝筋前就澆置，無法完成題示樁的配筋。",
+      "先澆置再忙成孔檢核及入籠，工序顛倒。",
+      "把成孔檢查放在澆置後，並非題列驗孔。",
+      "③②④①⑤符合本題成孔、確認、置籠、澆置的依存關係。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 8,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "101-construction-44",
@@ -3222,7 +3484,7 @@
     "id": "101-construction-60",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "環境性能",
     "question": "下圖之浮式地坪構造,其用途為何?",
     "options": [
       "隔音隔振",
@@ -3242,7 +3504,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3253,7 +3515,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-60.webp",
@@ -3265,7 +3527,30 @@
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "浮式地坪隔音隔振",
+    "explanationSummary": "原卷浮式地坪以彈性或彈簧的分離構造降低設備振動傳入樓板。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "要從荷重傳遞跟聲音傳遞兩個角度看圖：上層地坪或設備基礎和結構樓板之間有隔離元件，使部分振動能量不再走剛性短路，並可減少固體傳聲。若螺栓或周邊牆身剛跨彈性層仍會旁路傳遞。",
+    "optionExplanations": [
+      "隔振及減少固體傳聲是原卷構造的用途。",
+      "防火要求需有不同的系統認定，不是所示功能。",
+      "這是可留做完成構造的隔離細節。",
+      "看不出連續防水及端部收頭，並非重點。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 10,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "101-construction-61",
@@ -3590,7 +3875,7 @@
     "id": "101-construction-66",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "施工網圖做時程分析時,「最早開始」時程在進度管制上之最主要功用為何?",
     "options": [
       "供施工人員材料準備之依據",
@@ -3610,7 +3895,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3621,13 +3906,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "最早開始在執行現場的用途",
+    "explanationSummary": "最早開始顯示前置條件具備後可開工的時點，可倒推供料與人力。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "用正向推算可得作業在既有工序關係下最早能開始的日期。現場常用於提醒何時材料要到、何時要排定班組。評估要徑、趕工或可延後的浮時則還要最遲時點及路徑，不宜只盯一個欄位。",
+    "optionExplanations": [
+      "最早可開工的日期可做備料及人員準備。",
+      "是否需要趕工還要看控制進度與期限。",
+      "要徑須整體網路及浮時，不只最早開始。",
+      "浮時計算還要最晚開始或完成時點。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 11,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國政府問責署｜專案排程指引",
+        "url": "https://www.gao.gov/assets/690/687052.pdf"
+      }
+    ]
   },
   {
     "id": "101-construction-67",
@@ -4049,7 +4361,7 @@
     "id": "101-construction-74",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "下列何者不屬於施工計畫書之必要內容?",
     "options": [
       "工程概要",
@@ -4069,7 +4381,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4080,19 +4392,46 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工計畫與招標文件之分",
+    "explanationSummary": "施工計畫描述已承攬工程如何做，發包資料不是施工計畫自身的必要章節。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "施工計畫是承包商依契約、圖說和現場條件排訂工法、順序、進度及安全措施。工程概要、適用安全衛生計畫和涉及吊裝時的專項計畫都關係實際作業；發包資料則是招標／契約階段的輸入文件。",
+    "optionExplanations": [
+      "工程概要交代適用範圍及作業背景。",
+      "發包資料是先於施工計畫的契約資訊。",
+      "安全衛生措施與工地執行直接相關。",
+      "有吊裝的工程須清楚計畫人員、機具及程序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 12,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會｜公共工程施工查核作業參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2518&type=C"
+      }
+    ]
   },
   {
     "id": "101-construction-75",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "工地內建材之存放方式,下列何者較適當?",
     "options": [
       "油毛氈應直立放置於室內乾燥之處",
@@ -4112,7 +4451,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4123,13 +4462,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "卷材與現場材料存放",
+    "explanationSummary": "柏油油毛氈應依料規立置於乾燥遮蔽處，避受壓變形及曝曬。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "卷材堆放時若橫疊過量可能壓扁、黏結或變形；立置、乾燥及依溫度限制存放可維持施工狀態。塗料須避免不當陽光及熱源，模板與門窗也需依規格有支撐、保護及間隔，不能憑乾燥一項草率疊放。",
+    "optionExplanations": [
+      "室內乾燥直立最符合一般卷材保護。",
+      "日照與高溫會影響塗料及儲存安全。",
+      "外曝日曬雨淋可能造成模板翹曲或污染。",
+      "鋁門窗直接水平多層疊壓會造成框、玻璃變形損傷。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 12,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜第07505章屋頂防水層",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/1121225-17.pdf"
+      }
+    ]
   },
   {
     "id": "101-construction-76",

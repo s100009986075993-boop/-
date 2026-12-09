@@ -1320,7 +1320,7 @@
     "id": "112-law-22",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙建築物",
     "question": "依建築技術規則規定,有關公共建築物之無障礙設施設計,下列敘述何者正確?",
     "options": [
       "公共建築物之建築基地面積未達150 平方公尺者,可免設置無障礙設施",
@@ -1340,7 +1340,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1351,13 +1351,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公共建築物之特殊核准",
+    "explanationSummary": "設置確有困難並經主管建築機關核准，才可按特殊情形不適用專章。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "112 年及現行設計施工編第 167 條：小基地、小樓層面積的一般例外排除公共建築物，但基地地形、垂直增建、構造或使用用途特殊而確有困難者，仍可依法申請核准不適用部分或全部規定。",
+    "optionExplanations": [
+      "基地小於 150 平方公尺不能使公共建築物逕行免設。",
+      "每層小於 100 平方公尺也不是公共建築物的一般豁免。",
+      "特殊困難及核准兩要件均有，故正確。",
+      "忽略了依法核准的特殊路徑，故錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "112-law-23",
@@ -4909,7 +4936,7 @@
     "id": "112-law-76",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "無障礙輪椅觀眾席位,席位地面有高差且無適當阻隔者,其防護設施高度規定,下列何者正確?",
     "options": [
       "120 公分",
@@ -4929,7 +4956,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4940,19 +4967,50 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輪椅觀眾席臨高差防護高度",
+    "explanationSummary": "輪椅席位臨高差無適當阻隔時，防護設施高 75 公分。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "112 年依 108 生效版規範第 704.5 點，高差又缺少適當阻隔者，應設 5 公分以上邊緣防護和高 75 公分防護設施；本題只問後者。不可與樓層防墜或其他位置的欄杆要求混記。",
+    "optionExplanations": [
+      "120 公分不是此處規範高度。",
+      "110 公分可能出現在其他防護情境，不是輪椅觀眾席本點。",
+      "90 公分不是題述防護設施高度。",
+      "75 公分是本點高度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "國土署 108 年 7 月生效《建築物無障礙設施設計規範》",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf#page=77"
+      }
+    ]
   },
   {
     "id": "112-law-77",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "有關無障礙客房內求助鈴設計,應至少設置2 處,有關其設置高度,下列何者正確?",
     "options": [
       "其中一處求助鈴按鍵中心點距地板高150 公分",
@@ -4972,7 +5030,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4983,19 +5041,54 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "客房求助鈴的高低位置",
+    "explanationSummary": "一般操作鈴按鍵中心 90 至 120 公分，備用低位鈴 15 至 25 公分。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "112 年依 108 生效版規範第 1005.1 點，以按鍵中心自地板量測，兩處求助鈴要照顧能坐站使用及跌倒後兩種情境。選項中只有 100 公分符合任一高度範圍。",
+    "optionExplanations": [
+      "150 公分高於一般鈴上限。",
+      "100 公分落在一般操作鈴範圍。",
+      "80 公分低於一般鈴下限，又高於低位鈴上限。",
+      "70 公分同樣不在兩個高度帶內。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "108 生效無障礙設施設計規範第十章",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf"
+      },
+      {
+        "title": "第 1005 節 108 年新舊對照表",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/10708205503-2.pdf#page=67"
+      }
+    ]
   },
   {
     "id": "112-law-78",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範之無障礙廁所盥洗室之馬桶及扶手規定,下列敘述何者錯誤?",
     "options": [
       "馬桶側面牆壁裝置扶手時,應設置L 型扶手",
@@ -5015,7 +5108,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5026,13 +5119,48 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "馬桶側牆 L 型扶手的定位",
+    "explanationSummary": "水平段上緣距馬桶座墊 27 公分，不是 50 公分。",
+    "explanationBatch": "2026-12-07-110",
+    "solution": "112 年規範第 505.5、505.6 點應分清 L 型扶手和掀起式扶手。側牆 L 型扶手的水平段上緣相對座墊為 27 公分；可動扶手的外緣相對馬桶中心線為 35 公分，兩個尺寸的量測方向不同。",
+    "optionExplanations": [
+      "側牆裝設時採 L 型扶手。",
+      "50 不是扶手上緣至座墊的垂直距離，應為 27 公分。",
+      "至少一側為可固定的掀起式扶手正確。",
+      "外緣離馬桶中心線 35 公分符合可動扶手規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "國土署 108 年 7 月生效《建築物無障礙設施設計規範》",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf"
+      },
+      {
+        "title": "國土署 109 年側邊 L 型扶手函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/embedded/15659"
+      }
+    ]
   },
   {
     "id": "112-law-79",
