@@ -1207,7 +1207,7 @@
     "id": "100-construction-19",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆防水",
     "question": "下列何者為外牆窗台較正確的作法?",
     "options": [
       "圖示 A",
@@ -1227,7 +1227,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1238,7 +1238,7 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/100-19.webp",
@@ -1250,7 +1250,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外窗臺向外排水",
+    "explanationSummary": "圖 D 由窗框下方向室外側連續找坡。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "原圖左室內、右室外。窗臺受雨後宜沿明確外坡排離窗框，並在外端按細部避免水沿底面回流。D 由窗框外側接點往右迅速下坡，中間沒有 B、C 所見外側局部高起的阻水折線。",
+    "optionExplanations": [
+      "A 面層接近水平，出水方向不易形成。",
+      "B 外段局部隆起，窗框前方水路不如 D 連續。",
+      "C 外側同樣有較高轉折，可能在框前累積水。",
+      "正確：D 的坡面把水從外框方向導到室外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築全生命週期防水工項參考事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "100-construction-20",

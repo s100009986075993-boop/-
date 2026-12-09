@@ -1684,7 +1684,7 @@
     "id": "112-construction-26",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "傳統木構造",
     "question": "日式木造建築中,此種榫接形式通常須由側面擊入兩支水平木栓,其主要作用為何?",
     "options": [
       "防止榫接部位受垂直剪力作用而脫榫",
@@ -1704,7 +1704,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1715,7 +1715,7 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/112-26.webp",
@@ -1727,7 +1727,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水平木栓的接頭鎖定",
+    "explanationSummary": "圖示木栓的主要目的是阻止上下相對移動後脫榫。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "兩段木材以加工出的接觸面搭合，側面打入的木栓橫貫榫接區，形成機械鎖定。題目針對這一構造問垂直剪力導致的脫榫，並非說木栓可單獨取代整個木構接頭的彎矩、軸力或側剪設計。",
+    "optionExplanations": [
+      "正確：有橫向栓鎖後，上下受剪較不容易錯移而脫榫。",
+      "整個榫接的彎矩容量不由小木栓單獨提供。",
+      "雖然木栓方向為水平，不表示其主要作用是抵抗水平剪力。",
+      "可能有其他方向的約束，但題圖問主要的垂直剪力防脫。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林產品實驗室《木材手冊》：木材接合件與荷重傳遞",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr190/chapter_08.pdf"
+      }
+    ]
   },
   {
     "id": "112-construction-27",

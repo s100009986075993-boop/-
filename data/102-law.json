@@ -3,7 +3,7 @@
     "id": "102-law-01",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關建築技術規則防火區劃規定之敘述,下列何者錯誤?",
     "options": [
       "連跨樓層數在三層以下,樓地板1,500 m² 以下之挑空,可不予區劃",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,19 +34,46 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "十一層以上防火區劃",
+    "explanationSummary": "十一層以上內牆和天花板等均用耐燃一級時，通常上限500平方公尺，非一律1,000平方公尺。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "第83條先定十一層以上之區劃面積分級；符合自動滅火設備條件時，才得將有效範圍的面積按規定減計。題干未給此條件，不能直接把500平方公尺翻倍。其他選項各屬不同條文，不能共用面積門檻。",
+    "optionExplanations": [
+      "三層以下且1,500平方公尺以下的連跨挑空，符合第79條之2例外的規模條件。",
+      "無法分隔的工廠生產線依法自成防火區劃，可免一般再分隔。",
+      "僅以內裝耐燃一級不足以採1,000平方公尺。",
+      "主要構造不燃的非防火構造依第80條每1,000平方公尺區劃。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第83條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=83"
+      }
+    ]
   },
   {
     "id": "102-law-02",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關防火門性能之敘述,下列何者錯誤?",
     "options": [
       "戶外安全梯之出入口應有具一小時以上防火時效及半小時以上阻熱性之防火門",
@@ -66,7 +93,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,13 +104,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "戶外安全梯室外連接例外",
+    "explanationSummary": "第97條明定以室外走廊連接安全梯時，其戶外安全梯出入口得免設防火門。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "本題辨認一般門的條件與法定例外：一般戶外梯出入口需一小時防火及半小時阻熱；特別安全梯從室內入排煙室的門同樣有兩項要求，排煙室入梯間則為半小時防火。",
+    "optionExplanations": [
+      "普通情況的戶外安全梯門符合題列兩項要求。",
+      "特別安全梯前一道門符合。",
+      "從排煙室進梯間的後一道門至少半小時防火。",
+      "室外走廊連接屬得免裝的例外，寫必須裝設錯誤。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第97條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=97"
+      }
+    ]
   },
   {
     "id": "102-law-03",
@@ -482,13 +536,13 @@
     "id": "102-law-09",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則建築設計施工編第92 條規定,走廊地板面有高低時,其坡度不得超過幾分之一,並不得設置臺階: 1 1 1 1",
     "options": [
-      "1 6",
-      "1 8",
-      "1 10",
-      "1 12"
+      "1/6",
+      "1/8",
+      "1/10",
+      "1/12"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -502,7 +556,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -513,13 +567,41 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "走廊高低差與坡度",
+    "explanationSummary": "走廊地板有高低時，第92條規定坡度不超過1/10，並不得設臺階。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "坡度是垂直高差除以水平長度。以1公尺水平長度而言，本條上限相當於10公分高差。這是走廊高差題，若同一路徑另屬無障礙通路，仍須遵守其適用要求。",
+    "optionExplanations": [
+      "1/6更陡，不能作本條上限。",
+      "1/8也陡於1/10。",
+      "1/10是第92條規定。",
+      "1/12較緩，但不是第92條所問的最大值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第92條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=92"
+      }
+    ]
   },
   {
     "id": "102-law-10",
@@ -669,7 +751,7 @@
     "id": "102-law-12",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築工程中必須勘驗部分,經主管機關於核定建築計畫時指定由何人按時申報後,方得繼續施工?",
     "options": [
       "監造人會同承造人",
@@ -689,7 +771,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -700,13 +782,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "必須勘驗部分的申報人",
+    "explanationSummary": "建築法第56條指定承造人會同監造人按時申報，之後方得繼續施工。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "主管機關於核定計畫時指定需勘驗的部分；法律把申報角色寫作「承造人會同監造人」。主管建築機關仍得隨時勘驗，地方建管規則可再訂申報項目、方式及各角色配合事項。",
+    "optionExplanations": [
+      "雖有同兩個角色，卻將法條主體與會同角色顛倒。",
+      "會同者應為監造人，不是起造人。",
+      "承造人會同監造人，順序與角色均符。",
+      "不是起造人主辦並會同承造人。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第56條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=56"
+      }
+    ]
   },
   {
     "id": "102-law-13",
@@ -1070,7 +1179,7 @@
     "id": "102-law-18",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列何種防火設備不需要阻熱性?",
     "options": [
       "面積區劃之鐵捲門",
@@ -1090,7 +1199,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1101,13 +1210,44 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "挑空垂直區劃的阻熱",
+    "explanationSummary": "一般挑空垂直區劃防火設備須具規定防火時效，但沒有像面積區劃一樣一律另定阻熱。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "第79條的面積區劃與第79條之2的垂直區劃不同。內政部94年函亦指出，後者要視位置和另行規定而定；安全梯仍須按第97條檢核。故題問不須阻熱的常態組合是挑空垂直區劃。",
+    "optionExplanations": [
+      "面積區劃防火設備另有阻熱規定。",
+      "題列挑空垂直區劃的捲門，該條無一般阻熱要求。",
+      "室內進特別安全梯排煙室之門另須半小時以上阻熱。",
+      "安全梯的題列進入口門按第97條檢核阻熱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第79條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=79-2"
+      },
+      {
+        "title": "內政部94年函：垂直防火區劃防火設備",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12520"
+      }
+    ]
   },
   {
     "id": "102-law-19",
@@ -3079,7 +3219,7 @@
     "id": "102-law-51",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法及其施行細則有關資本額之規定,下列何者錯誤?",
     "options": [
       "甲等綜合營造業為新臺幣3600 萬元以上",
@@ -3099,7 +3239,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3110,13 +3250,44 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "營造業資本額的102年舊制",
+    "explanationSummary": "102年甲等綜合營造資本額下限是2,250萬元，不是3,600萬元。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "依考試當時營造業法施行細則第4、6條，甲、乙、丙下限依序為2,250萬、1,000萬、300萬元，土木包工業80萬元。107年修正後甲等未變，乙、丙及土木包工業分別為1,200萬、360萬及100萬元，不可回填舊題。",
+    "optionExplanations": [
+      "甲等2,250萬元，不是3,600萬元。",
+      "乙等1,000萬元在102年為正確。",
+      "丙等300萬元在102年為正確。",
+      "土木包工業80萬元在102年為正確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "營造業法施行細則第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070111&flno=4"
+      },
+      {
+        "title": "臺北市建管處收錄107年修正前施行細則",
+        "url": "https://www.dbaweb.tcg.gov.tw/TempRules/rules/front/Rule_show.aspx?entry=355"
+      }
+    ]
   },
   {
     "id": "102-law-52",
@@ -4644,7 +4815,7 @@
     "id": "102-law-74",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依據政府採購法第22 條機關辦理公告金額以上之採購,得採限制性招標之敘述,下列何者錯誤?",
     "options": [
       "辦理設計競圖,經公開客觀評選為優勝者",
@@ -4664,7 +4835,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4675,13 +4846,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "限制性招標追加工程",
+    "explanationSummary": "依第22條第1項第6款，符合其他要件時追加金額上限為原主契約50%，不是30%。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "追加不是只看百分比。須檢視原招標目的、不可預見的追加必要、另辦的重大不便及技術或經濟困難，以及非洽原廠商不能達契約目的等。題考法定要件，30%不是法條寫定的上限。",
+    "optionExplanations": [
+      "設計競賽公開客觀評選，是第22條所列情形。",
+      "將第6款法定50%門檻寫成30%，為本題錯項。",
+      "無投標或無合格標且原招標內容無重大改變，可依相應款別。",
+      "不可預見緊急事故而通常程序不及辦理且確有必要，是列舉事由。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第22條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=22"
+      }
+    ]
   },
   {
     "id": "102-law-75",

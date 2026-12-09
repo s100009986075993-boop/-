@@ -1335,7 +1335,7 @@
     "id": "108-construction-22",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構銲接",
     "question": "依據下圖銲接實況,下列何者為正確的表示方法?",
     "options": [
       "圖示 A",
@@ -1355,7 +1355,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1366,7 +1366,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-22.webp",
@@ -1378,7 +1378,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙面並列間斷角銲標註",
+    "explanationSummary": "兩側各有相對段落，每段 50、節距 150。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "實況圖兩側角銲位置相對，不是交錯，且每段 50 的銲道按中心節距 150 反覆。角銲符號是有直角腳的三角符號；雙側均有銲時參考線兩側均標，圖 A 同時符合並列的雙角銲符號方向及尺寸。",
+    "optionExplanations": [
+      "A 使用符合圖例方向的雙面角銲，並標 50–150。",
+      "B 把角銲符號方向反置，並非題圖對應的標法。",
+      "C 的對稱斜面不是本題的直角角銲三角符號。",
+      "D 的符號形狀和標示側別未同時對應雙面角銲。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國海軍工程教材：角銲及施工圖符號",
+        "url": "https://media.defense.gov/2014/Jun/20/2002655935/-1/-1/1/140620-N-ZZ182-6575.pdf#page=87"
+      }
+    ]
   },
   {
     "id": "108-construction-23",
@@ -3313,7 +3340,7 @@
     "id": "108-construction-53",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙",
     "question": "有關無障礙樓梯於平臺靠牆側設置單道扶手,下列圖示何者正確?",
     "options": [
       "圖示 A",
@@ -3333,7 +3360,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3344,7 +3371,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-53.webp",
@@ -3356,7 +3383,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓梯扶手下端水平延伸",
+    "explanationSummary": "圖 C 隨坡至底端，再轉為水平延伸。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "樓梯靠牆側的扶手要在使用者踏至平臺時仍有可握持的段落。無障礙設施設計規範第 305 節要求兩端水平延伸至少 30 公分，端部並須按規定避免突出絆撞；原圖只有 C 在底端有相符的水平段。",
+    "optionExplanations": [
+      "A 扶手提前在坡段末前中止，沒有水平段。",
+      "B 保持斜率直到端點，不能替代水平延伸。",
+      "正確：底端轉成水平並持續一段。",
+      "垂直下收可為端頭形態之一，但沒有先做題問的水平延伸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 7,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，第 305 節",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1070820550.pdf#page=41"
+      }
+    ]
   },
   {
     "id": "108-construction-54",

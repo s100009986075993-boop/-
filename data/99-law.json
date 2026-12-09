@@ -1340,7 +1340,7 @@
     "id": "99-law-24",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則建築設計施工編之規定,20 層樓高之大學教學及實驗之建築物,其頂樓層自居室任何一點至樓梯口之步行距離最大不得超過多少公尺?",
     "options": [
       "20",
@@ -1360,7 +1360,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1370,13 +1370,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "20層校舍步行距離",
+    "explanationSummary": "一般大學教學使用按其他用途50公尺，至15層以上縮為40公尺。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "第93條先依用途選起始距離，教學使用不在一般30公尺的指定用途清單；20層再適用十五層以上減為40公尺的規則。依題設通常教學及實驗大樓判定，若另有其他類組或非防火、不燃條件不符，須專案查其限制。",
+    "optionExplanations": [
+      "20公尺是部分原限30公尺用途於高樓層的調整值。",
+      "30公尺不是本題通常構造與用途的頂樓值。",
+      "50公尺按15層以上規則減為40公尺。",
+      "50公尺是該類通常基準，未考慮第20層。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第93條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=93"
+      }
+    ]
   },
   {
     "id": "99-law-25",
@@ -1817,7 +1844,7 @@
     "id": "99-law-31",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "一般集合住宅建築物內,那些區位須施以防火區劃?\n①安全梯之樓梯間\n②昇降機間\n③機械設備間\n④垂直貫穿樓板之管道間",
     "options": [
       "①②③",
@@ -1837,7 +1864,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1847,14 +1874,41 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "集合住宅的垂直防火區劃",
+    "explanationSummary": "依防火構造建築的垂直區劃規定，安全梯、昇降機及貫穿樓板的管道間是本題正確組合。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "題列①②④與垂直延燒的隔絕相符。現行條文區分昇降機道與前方昇降機間是否併同區劃，並有不同門件要求；機械設備間仍可能依設備種類或其他規定區劃，但不因本題一般稱呼就列入這個組合。",
+    "optionExplanations": [
+      "納入一般機械設備間，漏掉垂直管道間。",
+      "漏掉昇降機項目，並加入本題不選的機械設備間。",
+      "含安全梯、昇降機與垂直管道間。",
+      "漏掉安全梯，並誤把一般機械設備間當此類的一律要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第79條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=79-2"
+      }
+    ]
   },
   {
     "id": "99-law-32",
@@ -2071,7 +2125,7 @@
     "id": "99-law-35",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則建築設計施工編有關結構樑之規定,下列何者具有三小時以上之防火時效?",
     "options": [
       "鋼骨鋼筋混凝土造",
@@ -2091,7 +2145,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2101,13 +2155,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三小時防火時效的樑",
+    "explanationSummary": "第71條三小時樑的例示構造包含鋼骨鋼筋混凝土造。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "比對時先選樑條款，不要誤套柱的保護層。條文另列包覆鋼骨的材料與厚度；一般磚石包覆至少9公分，鐵絲網水泥粉刷至少8公分，輕骨材也各有獨立下限。",
+    "optionExplanations": [
+      "鋼骨鋼筋混凝土樑為條文所列。",
+      "鋼骨混凝土保護層5公分不是本條三小時樑的例示。",
+      "砌磚包覆7公分未達法定的該組合門檻。",
+      "鐵絲網水泥粉刷5公分未達三小時的表列厚度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第71條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=71"
+      }
+    ]
   },
   {
     "id": "99-law-36",
@@ -2255,7 +2336,7 @@
     "id": "99-law-38",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "私人或團體經當地直轄市、縣(市)(局)政府核准後,得舉辦新市區之建設事業。有關申請計畫書件的內容,下列何者正確?\n①公共設施計畫\n②財務計畫\n③土地面積及權利證明文件\n④主要計畫及其圖說\n⑤工程進度及竣工期限",
     "options": [
       "②③④⑤",
@@ -2275,7 +2356,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2285,14 +2366,41 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "民間舉辦新市區建設書件",
+    "explanationSummary": "第61條要求細部計畫及圖說，不是主要計畫及圖說；四項應附文件為①②③⑤。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "比對第61條：土地面積及權利證明、細部計畫及其圖說、公共設施計畫、建築物配置圖、工程進度及竣工期限、財務計畫。題列④把計畫層級換成「主要」，為唯一不符的子項。",
+    "optionExplanations": [
+      "含誤列的主要計畫，也漏掉公共設施計畫。",
+      "含公共設施、財務、權利證明、工期四項，不含誤列的④。",
+      "把主要計畫列入，漏掉財務計畫。",
+      "亦誤列主要計畫並漏掉工程進度及竣工期限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第61條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=61"
+      }
+    ]
   },
   {
     "id": "99-law-39",
@@ -3019,7 +3127,7 @@
     "id": "99-law-51",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則建築設計施工編第 1 條用語定義,山坡地建築其基地地面高低不同,其基地地面之水平面應以每相差多少公尺之水平面為該部分基地地面?",
     "options": [
       "1",
@@ -3039,7 +3147,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3049,13 +3157,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "山坡基地地面認定",
+    "explanationSummary": "基地地面接觸高低差超過3公尺時，以每相差3公尺的水平面認定相應部分。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "第1條基地地面定義先以整地完竣後外牆接觸的基準認定；超過3公尺高差，再依每3公尺分段。此為建築高度與層數認定的基準，不是說所有坡地以原道路標高或等高線間距取代。",
+    "optionExplanations": [
+      "1公尺不是本項分段標準。",
+      "2公尺也不是此處法定高差間隔。",
+      "3公尺是條文所定判定值。",
+      "4公尺不是分段值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      },
+      {
+        "title": "內政部函：基地地面認定",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/11453"
+      }
+    ]
   },
   {
     "id": "99-law-52",
@@ -3427,7 +3566,7 @@
     "id": "99-law-58",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "實施都市計畫及容積管制地區之建築基地,跨越兩個以上使用分區時,空地及建築物樓地板面積之配置不予限制,惟不包括下列何種使用分區?",
     "options": [
       "住宅區",
@@ -3447,7 +3586,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3457,13 +3596,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "跨分區配置的排除",
+    "explanationSummary": "第165條跨分區配置規則明文排除都市計畫法第32條所稱特定專用區。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "基地跨越適用的兩個以上使用分區時，得依第165條配置空地與樓地板面積；但應保留的空地面積仍須各分區分別計算，不能理解成容積與使用管制全免。其他使用區及特定專用區另被排除。",
+    "optionExplanations": [
+      "住宅區不是本題明文排除的特定專用區類型。",
+      "商業區不是該第二項列舉排除的選項。",
+      "工業區同樣不是本題列舉的排除類型，仍須看各分區用途要求。",
+      "特定專用區是第165條第2項明文排除者。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第165條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=165"
+      }
+    ]
   },
   {
     "id": "99-law-59",
@@ -4254,7 +4420,7 @@
     "id": "99-law-70",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "建築技術規則有關「自樓面居室之任一點至樓梯口之步行距離」以及「自樓面居室之任一點至二座以上樓梯之步行路徑重複部分之長度不得大於最大容許步行距離之1/2」,以上距離指的是:",
     "options": [
       "直線距離",
@@ -4274,7 +4440,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4284,13 +4450,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "步行距離按實際路徑量測",
+    "explanationSummary": "步行距離與兩座樓梯的重複路徑，均沿隔間後可行動線量測。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "依第93條，自居室任一點至樓梯口，以人能走的路徑累計；第95條的重複路徑是兩條避難路線尚未分岔時的共同段，須另外核對不超過最大容許步行距離的一半。不是把去回路線相加。",
+    "optionExplanations": [
+      "直線可能穿越隔間，不能代表實際可走距離。",
+      "不以往返計算。",
+      "沒有「折衷距離」的替代標準。",
+      "沿隔間後真正可走的路徑，符合條文。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第93條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=93"
+      },
+      {
+        "title": "同編第95條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=95"
+      }
+    ]
   },
   {
     "id": "99-law-71",

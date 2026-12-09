@@ -793,7 +793,7 @@
     "id": "101-law-14",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關何種樓梯應通達屋頂避難平台之規定,下列何者正確?",
     "options": [
       "地面層以上之各種安全梯",
@@ -813,7 +813,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -824,13 +824,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通達屋頂避難平臺的安全梯",
+    "explanationSummary": "五層以上樓層供A-1、B-1、B-2使用時，屋頂避難平臺應有戶外或特別安全梯通達。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "第99條採樓層與用途雙重條件，並明定到達平臺的梯種。不要與第96條就高樓層或地下樓層判斷應設何種安全梯的規定混成一道門檻。",
+    "optionExplanations": [
+      "不是任何地面以上安全梯一律須接平臺。",
+      "十五層、地下三層屬辨認安全梯類型的其他規定，不是本題第99條條件。",
+      "所列用途及戶外、特別安全梯符合第99條。",
+      "規定並未取消。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第99條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=99"
+      }
+    ]
   },
   {
     "id": "101-law-15",
@@ -879,7 +906,7 @@
     "id": "101-law-16",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則之規定,在法定上限內,下列何者應計入容積樓地板面積?",
     "options": [
       "共同使用之電梯廳",
@@ -899,7 +926,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -910,13 +937,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非居室仍可能計入容積",
+    "explanationSummary": "浴廁、儲藏不因屬非居室就免計容積；免計須有第162條等特定依據。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "先判斷是否為樓地板面積，再核對是否符合專章免計項目、用途及面積上限。共同梯廳、合規機電空間和緊急昇降機道可按各款處理；非居室是一種使用概念，不是一般免計條文。",
+    "optionExplanations": [
+      "共同梯廳於法定條件及上限內有免計途徑。",
+      "符合定義及上限的機電空間得依專條免計，專用部分等例外另核。",
+      "浴廁、儲藏不能以非居室為由一般免計。",
+      "緊急昇降機道屬條文所列的合規免計項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第162條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=162"
+      }
+    ]
   },
   {
     "id": "101-law-17",
@@ -1934,7 +1988,7 @@
     "id": "101-law-34",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則建築設計施工編第1 條用語定義,總樓地板面積得不包括下列何者的面積?",
     "options": [
       "地下室",
@@ -1954,7 +2008,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1965,13 +2019,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "總樓地板面積與陽臺",
+    "explanationSummary": "第1條容許符合條件的陽臺面積不計，不能同樣排除地下室、屋突或電梯廳。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "分清一般總樓地板面積與容積總樓地板面積。第1條樓地板面積定義連動不計建築面積的構件；合規陽臺可排除，但「陽臺全免」不對。梯廳或特定屋突是否得免計容積，應另按第162條而非本題的第1條。",
+    "optionExplanations": [
+      "地下層一併計入一般總樓地板面積。",
+      "屋頂突出物列入第1條總樓地板面積的合計。",
+      "陽臺在符合第1條所列不計部分的條件時得排除。",
+      "電梯廳不能用可能免計容積的規定推論一般樓地板面積一律免列。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "101-law-35",
@@ -2117,7 +2198,7 @@
     "id": "101-law-37",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "建築技術規則所要求設置之設施,下列何者係針對火災時提供消防隊救火之需要?\n①特別安全梯 \n②戶外安全梯 \n③緊急昇降機 \n④緊急入口",
     "options": [
       "①②",
@@ -2137,7 +2218,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2148,14 +2229,45 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "消防救災專用進入設施",
+    "explanationSummary": "緊急昇降機及緊急進口是本題針對消防救災人員進入的兩項設施。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "依第106至109條區分消防進入、移動所需的設備與安全梯所處理的垂直避難路徑。梯間在實務上也能協助救災，但題問的是制度設計上直接列為消防救災進入的設施。",
+    "optionExplanations": [
+      "①②都是安全梯，沒有題列救災進入設備。",
+      "選了緊急昇降機但漏緊急進口，特別安全梯不能替代。",
+      "同樣漏掉緊急進口，並誤納戶外梯。",
+      "③緊急昇降機、④緊急進口是正確組合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第108條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=108"
+      },
+      {
+        "title": "同編第109條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=109"
+      }
+    ]
   },
   {
     "id": "101-law-38",
@@ -3760,7 +3872,7 @@
     "id": "101-law-62",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關機關得辦理工程部分驗收之敘述,下列何者錯誤?",
     "options": [
       "已履約之部分有減損滅失之虞時",
@@ -3780,7 +3892,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3791,13 +3903,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工程部分驗收的事由",
+    "explanationSummary": "部分驗收是處理先行使用必要或已履約部分有減損滅失風險，不是為了趕預算。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "採購法第71條容許部分驗收，施行細則第99條列明先行使用或有減損滅失之虞時的做法，並容許依該部分付款、起算保固。取得相關使用執照本身不是第99條獨立事由，但與合法先行使用的可行性相關。",
+    "optionExplanations": [
+      "已履約部分有減損滅失風險，是第99條所列事由。",
+      "有部分先行使用必要，也是法定事由。",
+      "加速執行列管預算不能當作部分驗收理由。",
+      "使用執照可作先行使用的合法性檢查，不是用預算取代驗收條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 6,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法施行細則第99條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030058&flno=99"
+      }
+    ]
   },
   {
     "id": "101-law-63",
@@ -4029,7 +4168,7 @@
     "id": "101-law-66",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程採購",
     "question": "公共工程施工綱要規範編碼系統中,03 字頭代表那一類工作項目?",
     "options": [
       "鋼筋",
@@ -4049,7 +4188,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4060,13 +4199,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工綱要規範章碼03",
+    "explanationSummary": "施工綱要規範的03大類是混凝土；鋼筋作為混凝土構件工項可另有同大類章碼。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "章碼前兩位先辨認工作大類，再讀細章。例如工程會以03050指混凝土基本材料及施工一般要求。不能把同大類內的某項材料當作整個兩位數分類。",
+    "optionExplanations": [
+      "鋼筋有個別章次，不能代表全部03大類。",
+      "圬工另屬04類。",
+      "金屬另屬05類。",
+      "03是混凝土及其相關工項的分類。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "工程會工程品質管理：第03050章例",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5LiJ56ugLeWFrOWFseW3peeoi%2BWxpee0hOeuoeeQhl8xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9kN2U4NDhmZS05Yzg2LTRkZWUtOTIxNC1lOTkxN2Y0MzQ5ZTAucGRm#page=52"
+      }
+    ]
   },
   {
     "id": "101-law-67",

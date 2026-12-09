@@ -77,7 +77,7 @@
     "id": "103-law-02",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列那些建築物用途組別設置於室外走廊之欄桿,不得設有可供直徑 10 cm 物體穿越之鏤空或可供攀爬之水平橫條?\n①商場百貨 \n②國小校舍 \n③住宅 \n④旅館 \n⑤辦公場所 \n⑥醫療照護",
     "options": [
       "①②③④",
@@ -97,7 +97,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -108,14 +108,41 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "室外走廊欄桿防穿越與攀爬",
+    "explanationSummary": "第38條涵蓋B-2商場百貨、D-3國小、H-2住宅及G-2辦公，組合為①②③⑤。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "題問的是列舉用途的欄桿開口和水平橫條，不是欄桿高度，也不是「所有有兒童可能出入」的概括判斷。先把名稱換成用途類組，再從第38條列舉用途選出。",
+    "optionExplanations": [
+      "含旅館④，不含屬列舉的辦公⑤。",
+      "商場、國小、住宅與辦公均屬列舉。",
+      "旅館④及醫療照護⑥不是所問列舉組別。",
+      "含④和⑥，且漏掉商場及住宅。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 1,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第38條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=38"
+      }
+    ]
   },
   {
     "id": "103-law-03",
@@ -1785,7 +1812,7 @@
     "id": "103-law-29",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "下列有關「畸零地」之敘述何者錯誤?",
     "options": [
       "未達規定最小面積之寬度及深度,不得建築",
@@ -1805,7 +1832,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1816,13 +1843,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "畸零基地調處與徵收補償",
+    "explanationSummary": "第45條的徵收補償中，土地取市價，建築物取重建價格；不能一律按當期公告現值補償土地。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "依第44至46條，先看是否須協議調整或合併；協議不成可申請調處，調處不成得在法定範圍內預繳價款申請徵收、出售。第45條另有範圍內公有土地讓售的公告現值規則，勿與徵收補償混淆。",
+    "optionExplanations": [
+      "不足所定最小寬深的基地，原則須先調整或合併至符合規定。",
+      "協議不成可申請調處；再不成時可依法定程序申請徵收出售。",
+      "建物重建價格正確，但土地徵收補償應採市價。",
+      "面積狹小或地界曲折是第46條所稱的情形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第45條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=45"
+      }
+    ]
   },
   {
     "id": "103-law-30",

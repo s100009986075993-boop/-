@@ -980,7 +980,7 @@
     "id": "101-construction-16",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構型式",
     "question": "照片中所示之屋頂構造屬於何種構造形式?",
     "options": [
       "框架構造",
@@ -1000,7 +1000,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1011,7 +1011,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-16.webp",
@@ -1023,7 +1023,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "照片辨識拱構造",
+    "explanationSummary": "主承重線是照片中一列列跨越空間的拱。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "照片可見從兩側支承上升、跨過中央再回到另一側的主曲線，以及沿長向串接各拱的次構件。題目依這種反覆配置的拱判讀，不應僅因整體屋面呈曲形，就假定由一片連續薄殼本身承重。",
+    "optionExplanations": [
+      "普通梁柱框架不以照片所見的拱形受力線跨越中央。",
+      "正確：由多榀拱配合次構件支持屋面。",
+      "薄殼強調連續曲面傳力，照片識別重點為離散的主要拱線。",
+      "照片未以多層三角網格的空間桁架特徵為主。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ACI 334.1：薄殼型式及定義",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/334.1-22_preview.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "101-construction-17",

@@ -408,7 +408,7 @@
     "id": "100-law-07",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "特別安全梯之構造由室內進入排煙室,再由排煙室進入樓梯間,其二座防火門之規定依序為:",
     "options": [
       "1 小時防火時效、半小時阻熱性;半小時防火時效",
@@ -428,7 +428,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -439,19 +439,46 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特別安全梯兩道門性能",
+    "explanationSummary": "先遇到的一道門須1小時防火及半小時阻熱；再進樓梯間的一道門須半小時防火。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "第97條在特別安全梯的構造款下分開列出兩個出入口。讀圖時按避難順序畫室內→排煙室→樓梯間；防火時效與阻熱性是不同檢核，不能互換，也不能任意把阻熱移到第二扇門。",
+    "optionExplanations": [
+      "第一門1小時防火並半小時阻熱、第二門至少半小時防火。",
+      "第一門的半小時防火不足，且第二門並非題列的1小時最低。",
+      "第一門還缺半小時阻熱。",
+      "先後性能顛倒，第一門不符規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第97條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=97"
+      }
+    ]
   },
   {
     "id": "100-law-08",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "防火構造之建築物,其主要構造之屋頂部分至少應具有多少小時之防火時效?",
     "options": [
       "0.5",
@@ -471,7 +498,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -482,13 +509,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火構造屋頂時效",
+    "explanationSummary": "第70條表列防火構造的屋頂最低防火時效為0.5小時。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "先找構件欄的「屋頂」，而不是拿頂層樓地板或承重構件的時效替代。屋頂突出物、特殊屋頂或特別用途如另有條件，需分別依法確認。",
+    "optionExplanations": [
+      "半小時正是表列的屋頂最低值。",
+      "1小時不是一般屋頂表列下限。",
+      "1.5小時不是題問的下限。",
+      "2小時不能從其他主要構件橫移到屋頂。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第70條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=70"
+      }
+    ]
   },
   {
     "id": "100-law-09",
@@ -537,7 +591,7 @@
     "id": "100-law-10",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則建築設計施工編第9 條之規定,下列何者不得視為可突出建築線之建築物?",
     "options": [
       "紀念碑",
@@ -557,7 +611,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -568,19 +622,50 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "突出建築線的例外類型",
+    "explanationSummary": "第9條列紀念性、特定公共用途或臨時性等例外，地下室不是當然可突出建築線的類型。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "先確認構造是否屬第9條列舉例外，再查主管機關許可及其條件。地下室在地下並不消除地界、建築線或道路範圍的土地管制；不能只因地面不見其構造就視為可突出。",
+    "optionExplanations": [
+      "紀念碑是紀念性建築物的例示。",
+      "符合短期有需要、無礙交通等條件的牌樓屬例示。",
+      "地下室不是第9條的列舉例外。",
+      "架空走廊得依規定辦理，構造另受第10條限制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=9"
+      },
+      {
+        "title": "國土署彙編建築線例示",
+        "url": "https://www.nlma.gov.tw/uploads/files/3ff6b74a98f6df6d0256c368e75d09f4.pdf#page=14"
+      }
+    ]
   },
   {
     "id": "100-law-11",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列何種居室之內部裝修材料,不合建築技術規則之規定?",
     "options": [
       "歌劇院內部──耐燃三級以上",
@@ -600,7 +685,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -611,13 +696,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下建築物裝修級別",
+    "explanationSummary": "按題設300平方公尺以上區劃的通常要求，地下建築物的居室裝修須耐燃一級，二級不足。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "第88條裝修表要分用途、空間和區劃面積。地下建築物較大的區劃採耐燃一級；同表另有自動滅火設備等註記，不在題設時不任意推定。歌劇院居室、走廊與用途特別空間也不可用同一個級別代替。",
+    "optionExplanations": [
+      "公共集會用途的居室通常為耐燃三級以上，不是拿走廊級別套用。",
+      "無窗戶居室採耐燃二級以上。",
+      "地下建築物題列區劃按通常條件須耐燃一級。",
+      "使用燃燒設備房間在該表適用範圍內要求耐燃二級以上。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第88條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=88"
+      }
+    ]
   },
   {
     "id": "100-law-12",
@@ -818,7 +930,7 @@
     "id": "100-law-15",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列何種空間不受防火面積區劃之限制?",
     "options": [
       "旅館",
@@ -838,7 +950,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -849,13 +961,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "教室自成防火區劃",
+    "explanationSummary": "教室若符合第79條之1，得自成防火區劃、不受普通分隔面積限制；並非完全不必區劃。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "第79條之1允許列舉用途無法分隔的部分，以規定時效的牆、門窗及樓地板圍成單一區劃。教室列在例外內；其他選項的旅館、醫院及百貨名稱本身不是這項例外。",
+    "optionExplanations": [
+      "旅館不是本條所問列舉用途。",
+      "符合條件的教室可自成一區劃。",
+      "醫院不是以整院用途名稱取得本例外。",
+      "百貨商場不是本條所列的教室、零售市場等同一適用概念。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第79條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=79-1"
+      }
+    ]
   },
   {
     "id": "100-law-16",
@@ -1382,7 +1521,7 @@
     "id": "100-law-24",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關架空走廊規定之敘述,下列何者錯誤?",
     "options": [
       "廊身兩側牆壁高度應在1.5 m 以上",
@@ -1402,7 +1541,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1413,13 +1552,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "架空走廊側牆材料",
+    "explanationSummary": "架空走廊側牆不得以玻璃等易破損材料裝修；沒有全用玻璃的要求。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "第10條區分構造種類、側牆最低高度、穿越道路垂直淨距及支柱不妨礙交通。重點是道路上方的安全與構造保護，通透視線並非法定要求。",
+    "optionExplanations": [
+      "廊身兩側牆壁須至少1.5公尺。",
+      "須採防火構造或不燃材料。",
+      "穿越道路的垂直淨距須至少4.6公尺。",
+      "側牆反而不得使用玻璃等易破損材料。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=10"
+      }
+    ]
   },
   {
     "id": "100-law-25",
@@ -2014,7 +2180,7 @@
     "id": "100-law-34",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則建築設計施工編之規定,建築物四面臨道路但各層外牆未設有窗口,須在下列何者設置緊急進口?",
     "options": [
       "各面臨道路自二層以上,十層以下",
@@ -2034,7 +2200,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2045,13 +2211,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急進口適用樓層",
+    "explanationSummary": "四面臨道路且不具合格外牆開口，依題設可擇一臨道路外牆於二至十層設置。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "第108條先定樓層範圍及合格開口例外，第109條再定進口設於臨道路或符合寬度之通路外牆與配置間隔。題目問樓層與可布置的立面；選定立面後仍須檢查間隔、尺寸等，不代表整棟只設一個。",
+    "optionExplanations": [
+      "二至十層對，但不是每一臨道立面都因四面臨道而一律必設。",
+      "36公尺不是此條所用樓層界線。",
+      "適用二至十層，臨道路外牆可按條件擇設。",
+      "50公尺不是第108條門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第108條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=108"
+      },
+      {
+        "title": "同編第109條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=109"
+      }
+    ]
   },
   {
     "id": "100-law-35",

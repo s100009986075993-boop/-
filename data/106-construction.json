@@ -1575,7 +1575,7 @@
     "id": "106-construction-26",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "機電與結構",
     "question": "跨距6米長的RC構造梁，梁深60公分，有兩支直徑12公分的管線須穿過此梁，下列何者較恰當（圖中單位為公分）？",
     "options": [
       "圖示 A",
@@ -1595,7 +1595,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1606,7 +1606,7 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/106-26.webp",
@@ -1619,7 +1619,34 @@
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "從圖比較梁孔和柱邊距離",
+    "explanationSummary": "選 C：柱側 120 cm、孔同排居中且彼此有間距。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "梁深 60 cm，C 的第一孔離柱面約 120 cm（兩倍梁深），兩孔在梁腹中線同一水平帶，且淨距 36 cm，避免兩孔在同一橫斷面疊放。這是考圖的相對判斷，實際孔位置須由結構設計核准，不能依題圖在既有梁自行鑽孔。",
+    "optionExplanations": [
+      "A 單排居中但第一孔距柱僅 60 cm，過近梁端。",
+      "B 也靠梁端且上下疊孔，削弱同一截面。",
+      "正確：兼顧距柱面、水平位置與兩孔淨距。",
+      "D 雖遠離柱面但在同一橫斷面上下設兩孔。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "高雄市政府公開教材：RC 梁穿孔原則",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/411/relfile/74337/283655/30436d30-575b-44f1-9d2c-e67111dce8c7.pdf#page=72"
+      }
+    ]
   },
   {
     "id": "106-construction-27",
@@ -2067,7 +2094,7 @@
     "id": "106-construction-34",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "SRC 細部",
     "question": "如圖示,有關SRC 構造之柱構材斷面鋼筋主筋的配置方式,何者正確?",
     "options": [
       "圖示 A",
@@ -2087,7 +2114,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2098,7 +2125,7 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/106-34.webp",
@@ -2110,7 +2137,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱主筋配置與鋼骨避讓",
+    "explanationSummary": "B 在截面外周角部配置主筋，保留灌置空間。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "題圖鋼骨翼板向四周伸出。主筋分群集於外周角區，可避開鋼骨翼板端部、保留鋼骨與鋼筋間的淨距，同時仍由外周箍筋圍束。不要單看個別主筋間距是否均勻，還要核對鋼骨干涉與混凝土能否流過。",
+    "optionExplanations": [
+      "A 於翼板端相對位置排列多支筋，留給骨材通過的空間較緊。",
+      "正確：角區布置降低與翼板正對的擁擠。",
+      "C 在鋼骨腹部周圍擁擠集中，安裝與灌置較不利。",
+      "D 在翼板中線方向束置，仍與伸出的翼板區競爭空間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：鋼骨鋼筋混凝土構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/977"
+      }
+    ]
   },
   {
     "id": "106-construction-35",
@@ -2797,7 +2851,7 @@
     "id": "106-construction-46",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構接合",
     "question": "鋼骨以螺栓接合時,其螺栓群之鎖緊順序何者正確?",
     "options": [
       "3-2-1",
@@ -2817,7 +2871,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2828,7 +2882,7 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/106-46.webp",
@@ -2840,7 +2894,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "螺栓群由接合中心往外鎖",
+    "explanationSummary": "題圖由 1 往 2，再往 3 逐步擴展。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "C.L. 是題圖接合中心線，兩側最靠內一列標 1，向外依序 2、3。先讓較剛的內側區貼合，再向自由邊逐列完成，可避免先鎖邊緣而把間隙困在中心。實案仍須按核准程序先密貼、再完成所需預拉。",
+    "optionExplanations": [
+      "3→2→1 是先鎖自由邊，方向相反。",
+      "正確：由最靠中心的 1，依序擴到 2、3。",
+      "先 3 再回 1 不是系統性由內向外。",
+      "先 1 卻跳至外側 3，未依圖逐列擴展。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "RCSC 高強度螺栓接合規範：按接合較剛部位向外密貼",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a348-20w.pdf#page=76"
+      }
+    ]
   },
   {
     "id": "106-construction-47",
@@ -3446,7 +3527,7 @@
     "id": "106-construction-56",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "下列鋼筋混凝土柱筋搭接位置示意圖何者正確?",
     "options": [
       "柱主筋",
@@ -3466,7 +3547,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3477,7 +3558,7 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/106-56.webp",
@@ -3489,7 +3570,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱搭接位置圖解",
+    "explanationSummary": "原圖 B 將兩支柱主筋接頭置在中段而非柱端。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "圖以柱高 L 的中央 L/2 與兩端各 L/4 為判讀框架。比較搭接線的位置，B 的接頭遠離上下梁柱交接，保留較完整的柱端鋼筋與圍束段。實構造搭接需按受力、接頭長度、圍束與錯開規定，不把圖示取代施工圖。",
+    "optionExplanations": [
+      "A 的接頭接近柱端區，不是圖示中央段組合。",
+      "正確：B 標示的兩支筋搭接均安排在柱中段。",
+      "C 有接點配置近端部，未符合題圖重點。",
+      "D 有搭接線進入其中一端的高應力段。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 6,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "106-construction-57",

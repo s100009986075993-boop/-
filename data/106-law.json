@@ -4828,7 +4828,7 @@
     "id": "106-law-69",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙",
     "question": "新建集合住宅之建築物,依法應設置250 輛停車位,至少應設置多少無障礙停車位?",
     "options": [
       "1",
@@ -4848,7 +4848,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4859,13 +4859,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "集合住宅250席無障礙車位",
+    "explanationSummary": "106年考題採基本1席，超過50席的200席每100席增1，合計3席。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "歷史適用標準為住宅或集合住宅50席內先設1席，超過部分每增加100席及其餘數增1。計算是1＋⌈(250－50)÷100⌉＝3，且是含於法定停車位，不是另外加3。現行條文仍應查當次公布的類型、級距及例外。",
+    "optionExplanations": [
+      "1席只涵蓋首50席。",
+      "1席加上2席，合計3。",
+      "超過50席部分恰好200，沒有須多進位的餘數。",
+      "不能用其他用途的比率計算集合住宅。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 6,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第167條之6",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167-6"
+      },
+      {
+        "title": "內政部103年函：住宅停車位數",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12909"
+      }
+    ]
   },
   {
     "id": "106-law-70",

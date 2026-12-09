@@ -1830,7 +1830,7 @@
     "id": "105-construction-29",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "為增加梁下空間,下列縮減結構梁深方式,何者較為正確?",
     "options": [
       "圖示 A",
@@ -1850,7 +1850,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1861,7 +1861,7 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/105-29.webp",
@@ -1873,7 +1873,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁端保深與梁底斜向過渡",
+    "explanationSummary": "圖 D 在跨中抬高梁底，保留梁端並平順過渡。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "依題圖為連續柱梁構架，須保留主梁柱端的耐力與接合空間，又希望跨中下方有淨空。D 的跨中梁底抬高、梁端仍較深，並以斜段連接；相較突變台階，較有利於鋼筋及內力的連續。實案跨中彎矩、變形和斜段仍須驗算，不能憑圖減薄。",
+    "optionExplanations": [
+      "把跨中做深、梁端較淺，不達題圖要求的跨中淨空方向。",
+      "有斜段但跨中仍較深，過渡方向不符。",
+      "保留梁端但以直角突變中斷，不如 D 平順。",
+      "正確：梁端較深，梁底於中央抬高且斜向連接。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "105-construction-30",
@@ -2815,7 +2842,7 @@
     "id": "105-construction-46",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌磚施工",
     "question": "在合歡山寒冷地區建一棟二層樓遊客中心,外牆採清水磚造,下列圖示砌磚灰縫何者正確?",
     "options": [
       "圖示 A",
@@ -2835,7 +2862,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2846,7 +2873,7 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/105-46.webp",
@@ -2858,7 +2885,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "寒冷地區外露灰縫排水",
+    "explanationSummary": "圖 C 的內凹工具縫將砂漿壓實。",
+    "explanationBatch": "2026-12-07-124",
+    "solution": "清水磚外牆的灰縫直接迎風雨。以圓形或對應工具將灰縫適時壓成內凹，可使磚與填縫砂漿接觸緊密，降低雨水滲入及凍融破壞風險。對照圖形，C 是內凹工具縫，不是把縫整段刮深成矩形凹槽。",
+    "optionExplanations": [
+      "A 為退縮槽形，露出下磚上緣，容易留水。",
+      "B 的外凸輪廓不是本題所採用的內凹壓實做法。",
+      "正確：C 為內凹、壓實的灰縫形式。",
+      "D 的斜面下緣後退，會留下雨水可停留的磚面邊緣。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Brick Industry Association：防止滲雨的砌磚施工與內凹灰縫",
+        "url": "https://www.gobrick.com/media/file/7b-water-penetration-resistance-construction-and-workmanship.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "105-construction-47",
