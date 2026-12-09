@@ -1157,7 +1157,7 @@
     "id": "106-construction-20",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋細部",
     "question": "有關鋼筋搭接,下列敘述何者錯誤?",
     "options": [
       "搭接長度符合規定",
@@ -1177,7 +1177,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1188,13 +1188,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "搭接處受力",
+    "explanationSummary": "本題應選受力較小處，不可概括在高拉力區搭接",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "搭接的力量經鋼筋、周圍混凝土與相鄰鋼筋傳遞，會受保護層、圍束與接頭集中程度影響。優先避開拉應力最大或禁止搭接的位置，長度符合規定並依圖錯開。不是所有受拉鋼筋都禁止搭接；許可位置的受拉搭接另有設計規定。",
+    "optionExplanations": [
+      "所需搭接長度必須滿足規定",
+      "錯開可減少接頭集中劣化風險",
+      "題意不應把受拉區當作優先搭接位置",
+      "低受力區通常較適當，仍須按核定圖說"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《建築物混凝土結構設計規範》",
+        "url": "https://www.nlma.gov.tw/uploads/files/34f8103d5ef2b7f82dde347c52758207.pdf"
+      }
+    ]
   },
   {
     "id": "106-construction-21",
@@ -2315,7 +2342,7 @@
     "id": "106-construction-39",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "輕型鋼構",
     "question": "下列外牆材料何者較不適用於冷軋型鋼構造物?",
     "options": [
       "預鑄型混凝土帷幕牆板",
@@ -2335,7 +2362,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2346,13 +2373,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆自重",
+    "explanationSummary": "預鑄混凝土牆板是選項中較重的外掛牆材",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "冷成型薄壁鋼構常和乾式輕質外覆配合。預鑄混凝土帷幕板的自重會提高支承、錨接、吊裝及地震慣性力要求，未經特殊設計不宜直接套用於輕鋼構。其他面板也需檢核防火、防潮、耐風和連接細節。",
+    "optionExplanations": [
+      "預鑄RC板較重，對薄壁鋼支承連接不利",
+      "纖維水泥外覆可配乾式支承與防水",
+      "木質覆板是常見輕質選項，須處理耐候",
+      "薄型成形鋼板屬較輕選項，仍應核性能"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署建築物預鑄混凝土設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/7212"
+      }
+    ]
   },
   {
     "id": "106-construction-40",
@@ -3085,7 +3139,7 @@
     "id": "106-construction-52",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土品管",
     "question": "有關混凝土坍度何者敘述正確?",
     "options": [
       "坍度越大施工性越差,但強度不受影響",
@@ -3105,7 +3159,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3116,13 +3170,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坍度與水膠比",
+    "explanationSummary": "只有在加水增坍的前提下才能推論強度較差",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "坍度反映新拌拌合物稠度，不是直接強度測試。傳統題型假定水泥、粒料與工法相同，靠加水增加坍度，則施工較易但水膠比提高、強度可能降低。若改用高效減水劑，則可在同水膠比提高流動性，不能套用該強度結論。",
+    "optionExplanations": [
+      "通常增坍讓作業較易而非相反",
+      "符合本題用加水增加坍度的比較",
+      "加水通常不提高硬化強度",
+      "坍度能反映新拌稠度，但不能單獨代表強度"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA 混凝土用飛灰",
+        "url": "https://www.fhwa.dot.gov/pavement/recycling/fach03.cfm"
+      }
+    ]
   },
   {
     "id": "106-construction-53",
@@ -3806,7 +3887,7 @@
     "id": "106-construction-67",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程進度",
     "question": "有關網圖作業及網圖表示法,下列敘述何者錯誤?",
     "options": [
       "要徑作業必定為建築工程中最困難或最重要之施工作業",
@@ -3826,7 +3907,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3837,13 +3918,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "關鍵路徑與浮時",
+    "explanationSummary": "要徑由工期與邏輯控制，不代表最難工作",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "計算時以前置關係及活動時間做正算、逆算並判讀浮時。簡單的材料確認如果沒有浮時也可能在要徑；工藝困難的工作若能平行且有餘裕，未必決定完工日。干擾浮時是延遲不妨礙總完工但會消耗其他活動餘裕的部分。",
+    "optionExplanations": [
+      "重要或困難不等於沒有浮時",
+      "浮時可由早晚時間或到達節點的時差判讀",
+      "干擾浮時不使總完工延期，但可能影響後續",
+      "活動在節點或箭線上皆有對應網圖"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 7,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 GAO 工程時程管理指引",
+        "url": "https://www.gao.gov/assets/690/687052.pdf"
+      }
+    ]
   },
   {
     "id": "106-construction-68",
@@ -4247,7 +4355,7 @@
     "id": "106-construction-74",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "依公有建築物施工階段契約約定權責分工表之內容,工程竣工圖說作業下列何者錯誤?\n①工程竣工圖說之繪製應由設計人辦理 \n②工程竣工圖說之審查應由監造人辦理 \n③工程竣工圖說之審查應由設計人及監造人共同辦理 \n④工程竣工圖說之審查應由業主核定",
     "options": [
       "②④",
@@ -4267,7 +4375,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4278,14 +4386,41 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "竣工圖繪製、審查、核定",
+    "explanationSummary": "施工廠商繪製，監造審查，業主核定",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "本題依工程會公有建築物施工契約權責分工理解：實際施工與變更內容由廠商繪成竣工圖，監造核對現況和契約資料後審查，業主再核定。將繪製改成設計人辦理、或把審查一概改成設計與監造共同辦理，皆不符合本題分工。",
+    "optionExplanations": [
+      "②④均是表內角色，不是要選的錯誤",
+      "①錯②對，因此不是錯誤組合",
+      "①與③都把既定權責轉給不同角色",
+      "③錯而④對，非兩項皆錯"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會監造計畫、品質計畫及契約權責分工表",
+        "url": "https://www.pcc.gov.tw/content/index?eid=383&type=C"
+      }
+    ]
   },
   {
     "id": "106-construction-75",
@@ -4361,7 +4496,7 @@
     "id": "106-construction-76",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋細部",
     "question": "含高碳之鋼筋較適合之續接方式為何?\n①搭接 \n②瓦斯壓接 \n③銲接 \n④續接器",
     "options": [
       "①②",
@@ -4381,7 +4516,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4392,14 +4527,41 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "高碳鋼筋續接",
+    "explanationSummary": "搭接和機械續接可避免熱影響區",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "較高碳當量會提高銲後局部硬化及裂紋風險，不能只因能加熱就直接採電銲或現場壓接。按照本題常規，優先選不用直接加熱鋼筋端部的搭接及機械續接器；實際採用仍應確認強度、續接位置及相關試驗。",
+    "optionExplanations": [
+      "含瓦斯壓接，並非本題最穩妥組合",
+      "兩項皆涉及加熱接合",
+      "續接器適當但含未核可銲接",
+      "搭接及機械續接都不靠建立銲縫"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《結構混凝土施工規範》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "106-construction-77",

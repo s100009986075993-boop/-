@@ -1435,7 +1435,7 @@
     "id": "111-law-23",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依違章建築處理辦法規定,既存違章建築之處理,下列敘述何者錯誤?",
     "options": [
       "既存違章建築之劃分日期由中央主管建築機關統一訂定,全國一致,以符合公平性原則",
@@ -1455,7 +1455,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1466,13 +1466,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "既存違建日期與拆除排序",
+    "explanationSummary": "既存違建劃分日期不是中央定一個全國一致的日期。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "111 年及現行《違章建築處理辦法》第 11 條之 1，劃分日期由當地主管機關依轄區實情分區公告，以一次為限。影響公共安全者應限拆，不影響者分類分期列管拆除；列管不是合法化。",
+    "optionExplanations": [
+      "主管機關層級與全國一致說法均不符。",
+      "影響公共安全應由當地機關訂拆除計畫並限期拆除。",
+      "不影響公共安全則分類分期列管拆除。",
+      "條文允許地方認有必要的其他類型，但仍須依法認定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "違章建築處理辦法第 11 條之 1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070124&flno=11-1"
+      }
+    ]
   },
   {
     "id": "111-law-24",
@@ -2385,7 +2412,7 @@
     "id": "111-law-40",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,某建築物總樓地板面積合計3,000 平方公尺,該建築物以基地內通路為進出道路。該建築物之基地內通路寬度至少應為幾公尺?",
     "options": [
       "5 公尺",
@@ -2405,7 +2432,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2416,13 +2443,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基地內通路的法定寬度",
+    "explanationSummary": "基地內通路作進出道路且總樓地板面積達 1,000 平方公尺，通路至少 6 公尺。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "111 年及現行設計施工編第 163 條有基地內通路的特別最低值。題示 3,000 平方公尺已達 1,000 平方公尺門檻，而且建築物以它為進出道路，直接適用 6 公尺；不是用基地面積或住戶數計算。",
+    "optionExplanations": [
+      "5 公尺未達本案條件的下限。",
+      "6 公尺符合。",
+      "7 公尺可大於要求，但不是最低。",
+      "8 公尺不是最低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 6,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 163 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=163"
+      }
+    ]
   },
   {
     "id": "111-law-41",
@@ -3990,7 +4044,7 @@
     "id": "111-law-64",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法施行細則規定,下列何者為甲等綜合營造業資本額最低門檻?",
     "options": [
       "新臺幣2,500 萬元",
@@ -4010,7 +4064,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4021,13 +4075,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "甲等綜合營造業最低資本額",
+    "explanationSummary": "甲等綜合營造業最低為 2,250 萬元。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "111 年適用 107 年 8 月修正的《營造業法施行細則》第 4 條，甲等 2,250 萬、乙等 1,200 萬、丙等 360 萬元，現行同條一般基準亦同。這是分等設立資格，不是單件工程的承攬造價。",
+    "optionExplanations": [
+      "2,500 萬已高於最低規定，不是最低值。",
+      "2,250 萬是條文明定最低。",
+      "2,000 萬未達甲等門檻。",
+      "1,750 萬也低於當時甲等門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 9,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "營造業法施行細則第 4 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070111&flno=4"
+      }
+    ]
   },
   {
     "id": "111-law-65",
@@ -4903,7 +4984,7 @@
     "id": "111-law-78",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "危老重建",
     "question": "依都市危險及老舊建築物建築容積獎勵辦法規定,重建計畫範圍內建築基地面積達500 平方公尺以上者,取得銀級候選等級智慧建築證書之容積獎勵額度為基準容積百分之幾?",
     "options": [
       "10",
@@ -4923,7 +5004,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4934,19 +5015,50 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "智慧建築銀級容積獎勵",
+    "explanationSummary": "銀級候選智慧建築證書按基準容積的 6% 計入該項獎勵。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "111 年適用 109 年版危老容積獎勵辦法第 8 條，符合面積條件及取得銀級候選智慧建築證書時，該項額度按基準容積 6% 算。現行同項級距相同；仍須另查整案容積上限及履約條件。",
+    "optionExplanations": [
+      "10% 對應鑽石級。",
+      "8% 對應黃金級。",
+      "6% 對應銀級。",
+      "4% 對應銅級。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 10,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "危老重建容積獎勵辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070258"
+      },
+      {
+        "title": "國土署 109 年版及歷史沿革",
+        "url": "https://uract.nlma.gov.tw/rule/detail/1296"
+      }
+    ]
   },
   {
     "id": "111-law-79",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "危老重建",
     "question": "依都市危險及老舊建築物建築容積獎勵辦法規定,重建計畫範圍內原建築基地之原建築容積高於基準容積者,其容積獎勵額度為原建築基地之基準容積百分之幾,或依原建築容積建築?",
     "options": [
       "5",
@@ -4966,7 +5078,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4977,13 +5089,44 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "原建築容積高於基準的選擇",
+    "explanationSummary": "可按原基地基準容積 10% 作該項獎勵，或依原建築容積建築。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "111 年及現行危老容積獎勵辦法第 3 條，以原建築容積高於基準為前提。兩條路是按原基地的基準容積計算 10% 額度，或依原建築容積建築；不是先選原容積再加它的 10%。",
+    "optionExplanations": [
+      "5% 非第 3 條此項額度。",
+      "10% 符合，分母應是原基地基準容積。",
+      "15% 可能混到母法原容積總上限，不是此條項目額度。",
+      "20% 不是此項獎勵。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 10,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "危老重建容積獎勵辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070258"
+      },
+      {
+        "title": "國土署 109 年版及歷史沿革",
+        "url": "https://uract.nlma.gov.tw/rule/detail/1296"
+      }
+    ]
   },
   {
     "id": "111-law-80",

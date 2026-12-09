@@ -4606,7 +4606,7 @@
     "id": "108-law-77",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "住宅法",
     "question": "依住宅法規定有關住宅基本居住水準之說明,何者錯誤?",
     "options": [
       "住宅基本居住水準由中央主管機關訂定",
@@ -4626,7 +4626,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4637,13 +4637,44 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基本居住水準之檢討週期",
+    "explanationSummary": "中央主管機關每四年檢視修正，不是五年。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "108 年及現行《住宅法》第 40 條以居住品質為目標，中央主管機關訂定基本居住水準，每四年檢視修正。適用的基本居住水準規定另將最低居住面積及重要衛生設備具體化。",
+    "optionExplanations": [
+      "訂定機關確為中央主管機關。",
+      "五年不符第 40 條，法定週期四年。",
+      "以家戶人數相應的最小居住樓地板面積檢查，是水準之一。",
+      "便器、洗面盆、浴缸或淋浴屬重要衛生設備的檢查內容。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "住宅法第 40 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070195&flno=40"
+      },
+      {
+        "title": "國土署住宅基本居住水準",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regunu/1359"
+      }
+    ]
   },
   {
     "id": "108-law-78",

@@ -2233,7 +2233,7 @@
     "id": "105-construction-40",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "現場的施工圖(shop drawing)應由何單位準備?",
     "options": [
       "業主",
@@ -2253,7 +2253,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2264,13 +2264,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工圖責任",
+    "explanationSummary": "營造廠與專業分包商依設計圖製作施工圖",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "施工圖是把設計要求轉成可以現場安裝、加工和協調的尺寸與細節，例如鋼筋加工圖、帷幕牆組件或機電整合圖。由承包商及專業分包商製作提送，設計監造依契約審查，審查並不把施工圖的製作責任轉移出去。",
+    "optionExplanations": [
+      "業主掌握需求和契約，不是施工圖製作者",
+      "建築師負責設計及契約約定之審查",
+      "施工與分包單位掌握加工安裝條件，負責提送",
+      "銷售並無圖說製作責任"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 6,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會監造計畫、品質計畫及契約權責分工表",
+        "url": "https://www.pcc.gov.tw/content/index?eid=383&type=C"
+      }
+    ]
   },
   {
     "id": "105-construction-41",
@@ -2835,7 +2862,7 @@
     "id": "105-construction-50",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "RC施工",
     "question": "當建築物之柱牆與梁或樓版同時澆置混凝土時,須先澆置柱牆至少若干小時後,方可繼續澆置其上之梁版?",
     "options": [
       "1",
@@ -2855,7 +2882,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2866,13 +2893,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱牆及梁板分段澆置",
+    "explanationSummary": "柱牆先澆，梁板至少延後二小時",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "依題目適用的結構混凝土施工做法，柱或牆先澆置，至少二小時讓新拌混凝土初期沉降趨緩，再續澆上面的梁板。如此可減少交界因差異沉降而裂開。若首段已相當凝結，仍須按施工規範處理接面，不能為達時數而直接覆澆。",
+    "optionExplanations": [
+      "一小時低於題問門檻",
+      "二小時是本規範條件下的下限",
+      "三小時並非題目問的最少時間",
+      "四小時同樣不是規範門檻"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署結構混凝土施工規範第9.3節",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=84"
+      }
+    ]
   },
   {
     "id": "105-construction-51",
@@ -3159,7 +3213,7 @@
     "id": "105-construction-56",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "有關鋼筋混凝土構造的敘述,下列何者錯誤?",
     "options": [
       "鋼筋與混凝土有相同的熱膨脹係數",
@@ -3179,7 +3233,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3190,13 +3244,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼與混凝土互補",
+    "explanationSummary": "鋼與混凝土的抗拉和抗壓表現並不相同",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "RC利用混凝土抗壓與鋼筋抗拉互補；混凝土抗拉相對弱，拉裂後由鋼筋繼續傳遞拉力。兩者熱膨脹係數量級接近而非所有條件數值全同。混凝土可隨模板塑形，水泥熟料製造及材料用量也帶來碳排。",
+    "optionExplanations": [
+      "在題目中指熱膨脹量級接近；精確數值會隨材料變動",
+      "澆置前可依模板形狀成形",
+      "水泥熟料及其他製造過程涉及碳排",
+      "兩種材料的抗拉及抗壓表現並不相同"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 8,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《結構混凝土施工規範》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "105-construction-57",
@@ -3272,7 +3353,7 @@
     "id": "105-construction-58",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋細部",
     "question": "混凝土構材以 D16 鋼筋為肋筋或箍筋時,其 135 度標準彎鉤於彎轉後之直線延伸長度至少應為該鋼筋直徑(db)之若干倍?",
     "options": [
       "4",
@@ -3292,7 +3373,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3303,19 +3384,46 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "箍筋135度彎鉤",
+    "explanationSummary": "此題的標準彎鉤直段下限為6db",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "區分標準箍筋彎鉤與特別耐震彎鉤。依題意在135度轉彎後，沿尾端切線量直線伸長6db，D16約為96毫米；這段不是量內彎直徑或整條彎鉤總長。如對特定耐震用途有其他最小毫米值與朝向條件，須另核對。",
+    "optionExplanations": [
+      "4db不足標準直段要求",
+      "6db符合題型，D16約96毫米",
+      "8db較長不是題問下限",
+      "12db常聯想到其他彎鉤要求，不適用本問"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 9,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《建築物混凝土結構設計規範》",
+        "url": "https://www.nlma.gov.tw/uploads/files/34f8103d5ef2b7f82dde347c52758207.pdf"
+      }
+    ]
   },
   {
     "id": "105-construction-59",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋細部",
     "question": "當使用SD420 鋼筋施工時,鋼筋不可進行下列何種施作?",
     "options": [
       "搭接",
@@ -3335,7 +3443,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3346,13 +3454,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SD420銲接",
+    "explanationSummary": "普通SD420不等同可銲接級SD420W",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "同級降伏強度的鋼筋是否適宜銲接，要看鋼材成分、材料證明及程序，不是只看SD420名目。一般鋼筋依核定細部可搭接、加工彎鉤和採束筋；電銲在本題不可直接採用。勿以現場施工便利取代規範及設計確認。",
+    "optionExplanations": [
+      "搭接本身可按設計細部採用",
+      "不能逕對一般SD420進行電銲",
+      "90度彎鉤須符合彎徑、延伸和用途",
+      "束筋需按數量及發展長度要求設計"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 9,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《結構混凝土施工規範》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "105-construction-60",
@@ -4127,7 +4262,7 @@
     "id": "105-construction-73",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程契約",
     "question": "設計變更有新增項目以致總價有所變更時,應在何時辦理估驗計價?",
     "options": [
       "提報追加減帳變更項目後",
@@ -4147,7 +4282,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4158,13 +4293,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "新增工項及估驗",
+    "explanationSummary": "新增項目總價須依程序完成契約變更",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "提報變更、工地討論和監造的技術審查，均可能是必要前置步驟，但不等於主辦機關已核准增加契約價金。本題在沒有特殊約定的情況下，要先將新增項目及單價納入修正總價表，報機關核定後，再依約估驗計價；如按特別約定先估驗，新增單價也須先經機關核定。",
+    "optionExplanations": [
+      "提報不等於契約已經變更",
+      "協商只是形成方案的一個步驟",
+      "監造審查未替代機關核定契約總價",
+      "完成價金變更核定後才有本題計價依據"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 10,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：新增項目經機關核定後估驗處理",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2653&type=C"
+      }
+    ]
   },
   {
     "id": "105-construction-74",
@@ -4244,7 +4406,7 @@
     "id": "105-construction-75",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "有關建造執照圖說中工程造價欄之填寫,下列何種方式最為常見?",
     "options": [
       "依中央主管建築機關訂定之工程造價表計算",
@@ -4264,7 +4426,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4275,13 +4437,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建照造價認定",
+    "explanationSummary": "一般先按各地方政府的造價標準表",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "建造執照上的工程造價常是按地方政府訂定的標準表按構造、樓層、面積等換算，用於規費等行政計算；不必等發包，不一定等於實際造價。例如臺中市由都市發展局訂定。特殊未列構造才依當地規定另以實際造價估算。",
+    "optionExplanations": [
+      "中央有建築法架構，但不是題目所稱一般填值的單一全國表",
+      "地方主管機關所訂標準表是一般依據",
+      "建築師估算可能適用於表未列等例外",
+      "決標在後且屬採購契約價格，與行政計算有別"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 10,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市建築管理自治條例，第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?Range=1%7C6&id=GL002282&media=print"
+      }
+    ]
   },
   {
     "id": "105-construction-76",
@@ -4431,7 +4620,7 @@
     "id": "105-construction-78",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "下列建築管理作業,何者需由起造人會同申請,或於申請書中簽章?\n①建造執照申請 \n②申請開工備查 \n③申報勘驗 \n④申請使用執照",
     "options": [
       "③",
@@ -4451,7 +4640,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4462,20 +4651,47 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "執照、開工及施工勘驗",
+    "explanationSummary": "①建造執照②申報開工④使用執照需要起造人",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "依建築法，建照申請由起造人提出；開工由起造人會同承造人、監造人申報；通常完竣後也是起造人會同承造人、監造人申請使用執照。施工期間必須勘驗部分則由承造人會同監造人申報，不應混成起造人也必須簽章。",
+    "optionExplanations": [
+      "③的通常法定申報人不是起造人",
+      "①符合但③不符合",
+      "②④符合但不應加入③",
+      "①②④符合本題的通常責任分工"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 10,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《建築法》第30、54、56、70條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "105-construction-79",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "有關監工與監造,下列敘述何者錯誤?",
     "options": [
       "監工是營造廠的職責",
@@ -4495,7 +4711,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4506,13 +4722,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工管理與監造",
+    "explanationSummary": "不能把營造廠的現場監工工作說成由建築師指導",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "營造廠應管理工班、施工順序與自主檢查，屬第一線執行；建築師或監造單位依圖說契約查驗、抽查與要求改善，不直接代管營造廠工班。監造並非只能在完工看結果，也可按限制點或停留點查驗施工中工序。",
+    "optionExplanations": [
+      "工班與施工過程日常管理是廠商的責任",
+      "為題目對兩者重心的簡化，監造也有必要的過程查驗",
+      "按契約抽查已完成或在作的工項屬監造職責",
+      "將承商的日常監工交給建築師直接指導混淆權責"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 10,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會監造、品質計畫及權責分工",
+        "url": "https://www.pcc.gov.tw/content/index?eid=383&type=C"
+      }
+    ]
   },
   {
     "id": "105-construction-80",

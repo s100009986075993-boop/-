@@ -456,7 +456,7 @@
     "id": "112-law-07",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,建築物用途類組非供H-2 組使用,高度至少達幾公尺以上者,應辦理防火避難綜合檢討評定,或檢具經中央主管建築機關認可之建築物防火避難性能設計計畫書及評定書?",
     "options": [
       "70",
@@ -476,7 +476,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -487,13 +487,44 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高度門檻與防火避難評定",
+    "explanationSummary": "題問非 H-2 的高度單一門檻，答案是 90 公尺。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "112 年《建築技術規則》總則編第 3 條之 4，達 25 層或 90 公尺的高層建築物，須走防火避難綜合檢討評定，或依法檢附性能設計計畫書及評定書辦理認可。此項是「或」，即使高度未達 90，層數或其他款仍可能觸發。",
+    "optionExplanations": [
+      "70 公尺不是本款高度值。",
+      "80 公尺不符本題所問高度門檻。",
+      "90 公尺是題問條件。",
+      "100 公尺高於法定門檻，不是最小值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則總則編第 3 條之 4",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070114&flno=3-4"
+      },
+      {
+        "title": "國土署歷史版總則編",
+        "url": "https://www.nlma.gov.tw/uploads/files/28f94ac4aed2f70f39f307ac04e2db7a.pdf#page=34"
+      }
+    ]
   },
   {
     "id": "112-law-08",
@@ -659,7 +690,7 @@
     "id": "112-law-11",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列何者為建築技術規則所稱之「防火設備」?",
     "options": [
       "防火門窗",
@@ -679,7 +710,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -690,13 +721,44 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火設備的分類",
+    "explanationSummary": "防火門窗是用在防火區劃開口的法定防火設備。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "112 年及現行設計施工編的防火區劃用語，要區分阻隔延燒的防火設備與偵測、通報或滅火的消防設備。防火門窗在本編明列為防火設備，設在區劃或開口以維持所需防火性能。",
+    "optionExplanations": [
+      "防火門窗是設計施工編所稱防火設備。",
+      "防焰窗簾著重材料防焰性，不能替代阻隔火勢的防火門窗。",
+      "消防栓是滅火用的消防安全設備。",
+      "火災警報器是警報設備，不是防火區劃構件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 79 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=79"
+      },
+      {
+        "title": "消防署防火安全說明",
+        "url": "https://www.nfa.gov.tw/upload/cht/attachment/05c6da105d222a5749c029403717de9a.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "112-law-12",
@@ -2394,7 +2456,7 @@
     "id": "112-law-38",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "依都市計畫法規定,有關都市計畫公共設施之敘述,下列何者錯誤?",
     "options": [
       "公共設施保留地在未取得前,得申請為臨時建築使用",
@@ -2414,7 +2476,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2425,13 +2487,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公共設施位置及公設保留地",
+    "explanationSummary": "有較大環境影響的設施在適當邊緣地點配置，不按人口分布設置。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "112 年及現行《都市計畫法》第 47 條規範屠宰場、垃圾處理場、殯儀館等於適當邊緣地點設置；依居民分布配置是第 46 條的部分服務性公共設施原則。保留地臨時使用、交換及五類開放空間比例，另分查第 50、50 條之 2 及第 45 條。",
+    "optionExplanations": [
+      "未取得前得依法申請臨時建築使用。",
+      "私有保留地交換及劃設逾 25 年優先的敘述符合條文。",
+      "五類公共空間合計除特殊情形外不低於計畫 10%。",
+      "應按適當邊緣位置而非居民分布配置，故錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "112-law-39",
@@ -3598,7 +3687,7 @@
     "id": "112-law-56",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國家公園法",
     "question": "依國家公園法規定,在史蹟保存區、特別景觀區或生態保護區內,下列何者得經國家公園管理處許可辦理,其餘均應予禁止?",
     "options": [
       "水面水道之填塞改道或擴展",
@@ -3618,7 +3707,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3629,13 +3718,44 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特別分區內第 14 條事項的例外",
+    "explanationSummary": "特別分區內纜車等機械化運輸可在法定條件下提出許可。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "112 年及現行《國家公園法》第 16 條，史蹟保存、特別景觀或生態保護區原則排除第 14 條的許可事項，僅第 1 項第 1、6 款得依規定許可。另有地形、分區及審查條件；不能把這項例外理解為可逕行興建。",
+    "optionExplanations": [
+      "水面水道填塞改道或擴展不是保留款。",
+      "開墾或變更使用不是保留款。",
+      "垂釣或放牧不是保留款。",
+      "纜車等機械化運輸設施屬第 6 款，為本題保留事項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國家公園法第 13 至 20 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070105"
+      },
+      {
+        "title": "國家公園署法規",
+        "url": "https://www.nps.gov.tw/ch/titlelist/reginquiry/2885"
+      }
+    ]
   },
   {
     "id": "112-law-57",

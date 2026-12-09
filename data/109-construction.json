@@ -635,7 +635,7 @@
     "id": "109-construction-12",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "玻璃與門窗",
     "question": "有關Low-E 玻璃(低輻射鍍膜玻璃)之特性,下列敘述何者錯誤?",
     "options": [
       "鍍膜玻璃之放射率(輻射率)須小於0.2(ε<0.2)",
@@ -655,7 +655,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -666,13 +666,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "低放射率鍍膜",
+    "explanationSummary": "不能禁止浮式、強化、膠合相關基板成為Low-E產品",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "Low-E的節能機理在玻璃表面薄膜降低長波放射率，不取決於名稱是否強化或膠合。依製程、產品相容性與鍍膜位置，可選用可再加工材料或符合性能的膜層。題中0.2是本題採用的評定基準，不可外推到所有分類。",
+    "optionExplanations": [
+      "是本題採用的低放射率基準",
+      "並非一概不能鍍膜，還要看製程及產品",
+      "薄膜可用不同沉積法形成",
+      "膜層能改變不同波段的透射、反射及放射"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部節能門窗評估",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_windows.pdf#page=18"
+      }
+    ]
   },
   {
     "id": "109-construction-13",
@@ -1437,7 +1464,7 @@
     "id": "109-construction-25",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材",
     "question": "有關鋼材防銹之敘述,下列何者錯誤?",
     "options": [
       "耐候鋼的防銹機制是借助於表面生成的穩定性的鐵銹,形成保護膜,來阻止銹蝕向深部侵入",
@@ -1457,7 +1484,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1468,13 +1495,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐候與表面處理",
+    "explanationSummary": "摩擦型接面須達指定滑移性能，不是一切鏽層都要刮到見底",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "鋼面除鏽依塗裝、銲接或摩擦接合性質分別指定。高力螺栓摩擦面重點在規定的表面等級和滑移係數，不得有妨礙接合的油污、鬆鏽等，不等於一律刮除任何鏽層。耐候鋼則相反，需要能保持穩定的自然氧化層。",
+    "optionExplanations": [
+      "穩定鏽層在適當暴露可減緩腐蝕",
+      "能乾濕交替且不持續積水是重點，題列環境是常見條件",
+      "不分接合、塗裝或銲接一律刮除全部鏽層過度泛化",
+      "完整混凝土包覆一般可提供鋼骨防火與防蝕保護"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：耐候鋼使用注意事項",
+        "url": "https://www.fhwa.dot.gov/bridge/t514022.cfm"
+      }
+    ]
   },
   {
     "id": "109-construction-26",
@@ -2506,7 +2560,7 @@
     "id": "109-construction-44",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "擋土工程",
     "question": "下列擋土措施之敘述,何者錯誤?",
     "options": [
       "鋼板樁適用於軟弱土層,且水密性好,可重複使用",
@@ -2526,7 +2580,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2537,13 +2591,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "排樁與連續壁止水",
+    "explanationSummary": "排樁通常不能直接視同完整水密壁",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "預壘排樁以樁列擋土，樁間界面或間隙可能透水，若工程要求止水，須另外做止水設計，不能只靠排樁名稱保證水密。地下連續壁和互鎖鋼板樁有較連續的擋水界面，但仍須處理接縫與實際地層條件。",
+    "optionExplanations": [
+      "互鎖鋼板樁適合某些軟弱地層且可回收，止水仍看鎖口",
+      "一般排樁不能直接宣稱水密性佳",
+      "連續壁可兼當永久壁，卵礫石施工難度可能較高",
+      "鋼軌樁配擋土板可在適合地層使用，並可能回收"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《建築物基礎構造設計規範》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "109-construction-45",
@@ -2647,7 +2728,7 @@
     "id": "109-construction-47",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎施工",
     "question": "有一全開挖(open cut)工地,開挖深度為 8 公尺(含地下二層及筏基)尚未回填,目前工地正在施工一樓地面層,假設颱風來襲又遇到大豪雨,工地通知建築師開挖中建築物四周之水位已漲到地面下 5 公尺時,下列那一事項最為重要,必須立刻處理?",
     "options": [
       "立即通知工地負責人及承造人主任技師採取預防地下室上浮之所有措施",
@@ -2667,7 +2748,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2678,13 +2759,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下構造抗浮",
+    "explanationSummary": "遇水位急升應先啟動地下室抗浮安排",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "水位上升時地下室底板受浮力，且施工中上部重量未達完成值，抗浮安全可能比完工時不利。應立即通報及依監測和核定施工防災計畫採措施，確認水位、現況重量與可靠的抗浮能力；不能先任意停止降水或抽乾內部。",
+    "optionExplanations": [
+      "立即通報並檢討採取抗浮對策最優先",
+      "任意停抽可能使地下水位及浮力上升",
+      "抽去結構內水可能減少抵抗浮力的重量",
+      "防雨遮蓋不能解決已升高的地下水壓"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《建築物基礎構造設計規範》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "109-construction-48",

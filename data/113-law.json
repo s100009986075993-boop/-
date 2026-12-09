@@ -1594,7 +1594,7 @@
     "id": "113-law-23",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "住宅法",
     "question": "下列何者非屬住宅法所規定主管機關應定期蒐集、分析及公布之住宅資訊?",
     "options": [
       "租賃與買賣住宅市場之供給、需求",
@@ -1614,7 +1614,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1625,13 +1625,40 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定住宅資訊蒐集",
+    "explanationSummary": "違章建築分布並非住宅法列舉的定期住宅資訊。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "113 年及現行《住宅法》第 47 條為住宅政策定期蒐集、分析、公布資訊，涵蓋市場供需、居住品質及相關政策成效。違章建築分布可由建管機關掌握，但不是第 47 條列舉的資訊項目。",
+    "optionExplanations": [
+      "租賃、買賣供需是住宅市場資訊。",
+      "違建分布不在法定列舉，故選此。",
+      "經濟或社會弱勢者住宅補貼成效是法定項目。",
+      "居住品質亦屬法定資訊。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "住宅法第 47 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070195&flno=47"
+      }
+    ]
   },
   {
     "id": "113-law-24",
@@ -3228,7 +3255,7 @@
     "id": "113-law-49",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "依國土計畫法規定,國土永續發展基金來源,有關政府之撥款方式,下列何者錯誤?",
     "options": [
       "直轄市、縣(市)主管機關應視檢討變更情形逐年編列預算移撥",
@@ -3248,7 +3275,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3259,13 +3286,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "國土永續發展基金的政府撥款",
+    "explanationSummary": "逐年編列預算移撥的是中央主管機關，不是地方主管機關。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "113 年適用《國土計畫法》第 44 條，中央主管機關按計畫檢討變更情形逐年編列，法施行後十年累計不得低於 500 億元；若涉及法條列舉的公用事業附徵來源則看第十一年與相關辦法。114 年修法未改本條。",
+    "optionExplanations": [
+      "把中央主管機關錯置為地方主管機關。",
+      "十年累計至少 500 億元符合。",
+      "自來水、電力附徵法定來源自第十一年起適用。",
+      "附徵項目及比率等相關辦法由中央主管機關訂定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土計畫法現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070230"
+      },
+      {
+        "title": "109 年修正的歷史國土計畫法",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      }
+    ]
   },
   {
     "id": "113-law-50",
@@ -3419,7 +3477,7 @@
     "id": "113-law-52",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "依國土計畫法規定,土地於符合國土功能分區使用及其分類之使用原則下,得申請使用許可。其程序下列何者正確?",
     "options": [
       "使用許可之申請由中央主管機關受理",
@@ -3439,7 +3497,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3450,13 +3508,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "使用許可的受理與審議分工",
+    "explanationSummary": "範圍跨兩個以上直轄市、縣市者，由中央主管機關審議。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "113 年適用《國土計畫法》第 24 條；先區分向地方主管機關提出申請，與案件由何級機關審議。國土保育、海洋資源、跨縣市及填海造地等類型依條文由中央審議。114 年修法未改本條；個案另要讀實施與過渡規定。",
+    "optionExplanations": [
+      "一般申請向地方主管機關提出，勿和中央審議混淆。",
+      "國土保育、海洋資源範圍依該條並非地方審議。",
+      "跨二個以上地方行政區符合中央審議規定。",
+      "填海造地亦由中央審議，不是地方。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土計畫法現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070230"
+      },
+      {
+        "title": "109 年修正的歷史國土計畫法",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      }
+    ]
   },
   {
     "id": "113-law-53",
@@ -3607,7 +3696,7 @@
     "id": "113-law-55",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫法",
     "question": "依區域計畫法規定,中央、直轄市、縣(市)主管機關為推動區域計畫之實施及區域公共設施之興修, 得組成區域建設推行委員會。其任務包含下列何者?",
     "options": [
       "有關區域計畫之審查事項",
@@ -3627,7 +3716,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3638,19 +3727,46 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "推行委員會的任務是推動及協調",
+    "explanationSummary": "個別開發建設事業的協調，屬區域建設推行委員會任務。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "113 年與現行《區域計畫法》第 19 條，推行委員會負責推動既定區域計畫及公共設施，對區域計畫實施、開發建設、個別開發及籌經費等做聯繫、協調或建議；不要將本會與負責法定審議之區域計畫委員會相混。",
+    "optionExplanations": [
+      "區域計畫之審查不是本會的列定職務。",
+      "開發建設事業計畫可協調推動，不是本會的審查核准職權。",
+      "個別開發事業協調是第 19 條明文。",
+      "對公共設施經費可建議，不是籌措經費的審查機關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "區域計畫法第 19 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070030&flno=19"
+      }
+    ]
   },
   {
     "id": "113-law-56",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國家公園法",
     "question": "依國家公園法規定,一般管制區或遊憩區內,經國家公園管理處之許可,得為下列何種行為?",
     "options": [
       "焚燬草木或引火整地",
@@ -3670,7 +3786,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3681,19 +3797,50 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般管制區與遊憩區可許可事項",
+    "explanationSummary": "礦物或土石勘採屬需經許可事項，並非可自行進行。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "113 年及現行《國家公園法》第 13、14 條，一般管制或遊憩區的礦物、土石勘採是列舉許可事項；規模廣大或性質重要仍須依法報核。其他三項屬第 13 條所列禁止行為，不由本題一般許可取代。",
+    "optionExplanations": [
+      "焚燬草木或引火整地屬禁止項目。",
+      "狩獵或捕捉魚類是第 13 條列舉禁止項目。",
+      "採折花木非第 14 條所列。",
+      "礦物或土石勘採為第 14 條第 3 款，故選此。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國家公園法第 13 至 20 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070105"
+      },
+      {
+        "title": "國家公園署法規",
+        "url": "https://www.nps.gov.tw/ch/titlelist/reginquiry/2885"
+      }
+    ]
   },
   {
     "id": "113-law-57",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "依國土計畫法規定,填海造地案件限於何種國土功能分區始得申請?",
     "options": [
       "國土保育地區",
@@ -3713,7 +3860,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3724,13 +3871,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "填海造地使用許可的分區",
+    "explanationSummary": "法定申請範圍限城鄉發展地區，並須符合海岸及海域規劃。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "113 年與現行《國土計畫法》第 24 條明定填海造地限於城鄉發展地區。工程位於濱海不表示應歸入海洋資源地區即可申請；還須符合國土計畫分區、規劃及個案許可程序，不能逕行開發。",
+    "optionExplanations": [
+      "國土保育不是本條准入分區。",
+      "海域位置不等於海洋資源地區就可申請。",
+      "農業發展地區不是本條准入分區。",
+      "城鄉發展地區正確，仍須符合其他要件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土計畫法現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070230"
+      },
+      {
+        "title": "109 年修正的歷史國土計畫法",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      }
+    ]
   },
   {
     "id": "113-law-58",
@@ -4810,7 +4988,7 @@
     "id": "113-law-73",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "中央法規標準法",
     "question": "縣市政府受理人民聲請許可案件適用法規時,下列何者錯誤?",
     "options": [
       "依其性質應適用行為時之法規",
@@ -4830,7 +5008,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4841,13 +5019,40 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "許可審理中法規變更",
+    "explanationSummary": "許可案件新舊法適用是法定規則，不由機關自由選擇。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "113 年及現行《中央法規標準法》第 18 條：除案件性質應用行為時法外，處理程序終結前准許依據有變更原則用新法；若舊法更有利且新法未廢除或禁止所請事項，則適用舊法。依這個順序審查，不能自由裁選。",
+    "optionExplanations": [
+      "案件性質依法應適用行為時法規的情況已被保留。",
+      "程序終結前通常適用新法，但須再核對舊法有利例外。",
+      "兩個條件同時成立時，適用舊法。",
+      "主管機關須依第 18 條判斷，不是任意決定，故錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央法規標準法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030133"
+      }
+    ]
   },
   {
     "id": "113-law-74",
@@ -4928,7 +5133,7 @@
     "id": "113-law-75",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "中央法規標準法",
     "question": "依中央法規標準法規定,下列敘述何者錯誤?",
     "options": [
       "法規應規定施行日期,或授權以命令規定施行日期",
@@ -4948,7 +5153,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4959,13 +5164,40 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法規公布發布與生效日",
+    "explanationSummary": "明定公布或發布日施行時，從公布發布日起算至第三日生效。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "113 年及現行《中央法規標準法》第 12 至 15 條分別管施行日期、公布發布起算、特定日期及施行區域。例：明定公布日施行，若 10 日公布，10 日算第一日，12 日生效，不是隔天。",
+    "optionExplanations": [
+      "應規定施行日或授權命令規定。",
+      "公布日施行從本日計至第三日，並非次日。",
+      "若明定特定日期，按該日期生效。",
+      "有特定施行區域者在該區域發生效力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央法規標準法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030133"
+      }
+    ]
   },
   {
     "id": "113-law-76",
@@ -5014,7 +5246,7 @@
     "id": "113-law-77",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "住宅法",
     "question": "依住宅法施行細則規定,直轄市、縣(市)主管機關,應定期查核接受自建、自購、修繕住宅貸款利息補貼或承租住宅租金補貼者家庭成員擁有住宅狀況,其定期查核之頻率,下列何者正確?",
     "options": [
       "應每半年查核1 次,並得視需要隨時辦理",
@@ -5034,7 +5266,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5045,19 +5277,46 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅補貼資格定期查核",
+    "explanationSummary": "每年查核一次，且機關仍可視需要隨時辦理。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "113 年及現行《住宅法》施行細則有關母法第 17 條的定期查核規定，地方主管機關對本題這類補貼家庭的住宅持有狀況應每年查一次；若有其他必要，仍可加查。定期週期與臨時查核權須分開。",
+    "optionExplanations": [
+      "半年不是一般定期週期。",
+      "一年一次並得必要時加查，符合。",
+      "兩年太久，非定期標準。",
+      "三年不是本條頻率。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "住宅法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070201"
+      }
+    ]
   },
   {
     "id": "113-law-78",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "危老重建",
     "question": "依都市危險及老舊建築物建築容積獎勵辦法規定,建築物取得耐震設計標章,其容積獎勵額度為基準容積百分之多少?",
     "options": [
       "5",
@@ -5077,7 +5336,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5088,19 +5347,50 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震設計標章獎勵",
+    "explanationSummary": "取得耐震設計標章的此項額度，為基準容積 10%。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "113 年及現行《都市危險及老舊建築物建築容積獎勵辦法》第 6 條把耐震設計標章與住宅性能評估的結構安全級別分列；本題直接查耐震設計標章的 10%，額度不是以原建築容積或整案增加容積為分母。",
+    "optionExplanations": [
+      "5% 不是標章本身的額度。",
+      "10% 符合。",
+      "15% 不是本條標章額度。",
+      "20% 也不是此項額度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "危老重建容積獎勵辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070258"
+      },
+      {
+        "title": "國土署 109 年版及歷史沿革",
+        "url": "https://uract.nlma.gov.tw/rule/detail/1296"
+      }
+    ]
   },
   {
     "id": "113-law-79",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "危老重建",
     "question": "依都市危險及老舊建築物加速重建條例施行細則規定,下列何者非屬重建計畫應載明事項?",
     "options": [
       "土地使用分區",
@@ -5120,7 +5410,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5131,13 +5421,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "重建計畫必要內容",
+    "explanationSummary": "公共設施改善計畫構想不是施行細則所列的必備欄位。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "依 113 年及現行危老條例施行細則，重建計畫須辨識土地使用分區、法定尺寸資料、具簽證的配置設計及申請各獎勵額度等；這是危老計畫必備欄位，不應與都市更新事業計畫的公設改善項目混用。",
+    "optionExplanations": [
+      "土地使用分區是法定計畫資料。",
+      "依法登記開業建築師簽證的配置與設計圖說屬必要內容。",
+      "公共設施改善計畫構想非必備欄位，故選此。",
+      "申請容積獎勵時需載明項目與額度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "危老重建條例施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070256"
+      },
+      {
+        "title": "危老重建條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070249"
+      }
+    ]
   },
   {
     "id": "113-law-80",
