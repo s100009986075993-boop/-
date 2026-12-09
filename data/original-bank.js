@@ -51286,5 +51286,560 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-327",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 327,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明",
+    "question": "同距2 m且垂直照射，甲乙投射燈皆800 lm，軸向光強1200、480 cd。軸上照度各多少？",
+    "options": [
+      "皆200 lx",
+      "300、120 lx",
+      "600、240 lx",
+      "120、300 lx"
+    ],
+    "answer": 1,
+    "solution": "流明為全方向光通量，軸上照度由軸向光強決定。垂直入射且忽略反射，E＝I/d²，平方距離4 m²，因此分別300與120 lx；兩款即使總光量相同，配光不同仍會改變局部照度。",
+    "explanation": "流明為全方向光通量，軸上照度由軸向光強決定。垂直入射且忽略反射，E＝I/d²，平方距離4 m²，因此分別300與120 lx；兩款即使總光量相同，配光不同仍會改變局部照度。",
+    "optionExplanations": [
+      "拿總流明取代方向光強。",
+      "正確：兩軸向光強分別除以平方距離。",
+      "只除以2，未平方距離。",
+      "甲方向光強較高，照度不能較低。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE 照明指引",
+        "url": "https://integratedlightingcampaign.energy.gov/sites/default/files/2024-10/LED%20and%20Controls%20Guidance%20for%20GSA_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-328",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 328,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "灌溉",
+    "question": "坡地灌溉連開第8分鐘起明顯流失水；短時間停灌待入滲後可再開。要維持24分鐘總噴灑而降低流失，如何設定？",
+    "options": [
+      "連續24分鐘但延後",
+      "只開一次7分鐘",
+      "分成四段6分鐘，每段間隔足夠入滲時間",
+      "仍連開24分鐘並加大瞬時流量"
+    ],
+    "answer": 2,
+    "solution": "題設的瓶頸是施水連續時間超過坡面當下入滲能力。把24分鐘拆為四段6分鐘，每段均低於試驗出現逕流的8分鐘，留足停歇給入滲；應在現場確認間隔確能恢復入滲。",
+    "explanation": "題設的瓶頸是施水連續時間超過坡面當下入滲能力。把24分鐘拆為四段6分鐘，每段均低於試驗出現逕流的8分鐘，留足停歇給入滲；應在現場確認間隔確能恢復入滲。",
+    "optionExplanations": [
+      "只改鐘點不能直接消除連續過久。",
+      "不足題定總時間。",
+      "正確：既區分入滲間隔又保留總時間。",
+      "增加瞬時流量可能提早出現逕流。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPA WaterSense 灌溉",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1018SRP.txt"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-329",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 329,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調水系統",
+    "question": "兩種冰水泵控制均6 L/s、總效率60%。節流時泵壓差250 kPa，降速時160 kPa。降速減少多少輸入電功率？",
+    "options": [
+      "0.54 kW",
+      "1.50 kW",
+      "1.60 kW",
+      "0.90 kW"
+    ],
+    "answer": 3,
+    "solution": "水力功率為流量乘壓差，6 L/s ×90 kPa＝540 W。再除總效率0.60，得輸入端節省900 W；亦可分算兩方案的輸入2.50及1.60 kW，再取差值。",
+    "explanation": "水力功率為流量乘壓差，6 L/s ×90 kPa＝540 W。再除總效率0.60，得輸入端節省900 W；亦可分算兩方案的輸入2.50及1.60 kW，再取差值。",
+    "optionExplanations": [
+      "是水力差而非電功率差。",
+      "是節流的水力輸出。",
+      "是降速後本身電功率，不是差值。",
+      "正確：2.50減1.60，得0.90。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE 泵系統速查",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/Better%20Plants%20-%20Pump%20System%20Cheat%20Sheet.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-330",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 330,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "道路噪音",
+    "question": "高架道路第二側增設平行硬質牆後，第一側既有牆後屏障效果下降；模型確認兩牆間反射為主因。何者最對症？",
+    "options": [
+      "在面對車道的適當牆面安裝戶外吸音面",
+      "只在住宅內增加熱絕緣",
+      "只加厚原本不透聲的牆，表面反射不變",
+      "再設一片與原牆平行的硬反射面"
+    ],
+    "answer": 0,
+    "solution": "兩道硬牆使部分聲能在道路內往返反射，再從屏障頂緣繞射到外側。針對題設路徑，可在面對車道處引入吸收，降低反覆反射能量；效果仍取決於幾何及頻率。",
+    "explanation": "兩道硬牆使部分聲能在道路內往返反射，再從屏障頂緣繞射到外側。針對題設路徑，可在面對車道處引入吸收，降低反覆反射能量；效果仍取決於幾何及頻率。",
+    "optionExplanations": [
+      "正確：吸收面直接削弱兩牆間反射。",
+      "熱絕緣不改變道路反射聲路。",
+      "傳透原本已不是這次變化主因。",
+      "再加反射面並未減少反射。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA 屏障聲學",
+        "url": "https://www.fhwa.dot.gov/ENVIRONMENT/noise/noise_barriers/design_construction/design/design03.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-331",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 331,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "動態窗",
+    "question": "西曬藝廊的電致變色窗實測需8分鐘達遮光狀態。已能預知晴天直射起點，哪種控制能改善遲滯，又保留陰天採光？",
+    "options": [
+      "全天最深色",
+      "等直射到工作面再變色",
+      "晴天預先下令，陰天維持可回淺色",
+      "人工照明常滿載且不控制變色"
+    ],
+    "answer": 2,
+    "solution": "電致變色窗有轉態時間而非瞬間到達設定。晴天按照可預知的直射時刻提前約一個實測轉態時間，才能在日射到達前著色；保留陰天淺色條件，便不必犧牲全天自然採光。",
+    "explanation": "電致變色窗有轉態時間而非瞬間到達設定。晴天按照可預知的直射時刻提前約一個實測轉態時間，才能在日射到達前著色；保留陰天淺色條件，便不必犧牲全天自然採光。",
+    "optionExplanations": [
+      "無法兼顧陰天採光。",
+      "正是題設的延遲原因。",
+      "正確：提早轉態並給陰天例外。",
+      "加強室內照明不攔下直射光。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE 電致變色窗",
+        "url": "https://www.energy.gov/sites/default/files/2023-12/bto-electrochromic-window-report-121123.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-332",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 332,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風量",
+    "question": "兩區各設計30與50人，同時設計最大60人。每人4 L/s、面積外氣合計120 L/s。未修正外氣量等於人員部分乘60/80再加面積部分，結果為何？",
+    "options": [
+      "270 L/s",
+      "320 L/s",
+      "360 L/s",
+      "440 L/s"
+    ],
+    "answer": 2,
+    "solution": "個別人數加總80人，以同時占用60人修正，人員成分為80×4×0.75＝240 L/s。面積成分不乘人員比例，再加120 L/s，合計360 L/s；本題不另外計入系統修正。",
+    "explanation": "個別人數加總80人，以同時占用60人修正，人員成分為80×4×0.75＝240 L/s。面積成分不乘人員比例，再加120 L/s，合計360 L/s；本題不另外計入系統修正。",
+    "optionExplanations": [
+      "把360又乘一次0.75。",
+      "只算兩區各自滿載的人員成分。",
+      "正確：可另算60×4＋120得到同值。",
+      "把兩區個別峰值同時計入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 工程參考",
+        "url": "https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v25.1.0/EngineeringReference.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-333",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 333,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "灌溉均勻度",
+    "question": "四個等面積集水杯讀值4、8、10、10 mm。低四分位均勻度＝最低杯深度／全區平均。若全體杯深度同步乘2，結果如何？",
+    "options": [
+      "由0.50變1.00",
+      "由0.25變0.50",
+      "由0.50變0.25",
+      "維持0.50"
+    ],
+    "answer": 3,
+    "solution": "四杯原平均8 mm，最低4 mm，均勻度0.50；加倍後，最低杯8 mm，而平均也加倍成16 mm，所以比值仍0.50。施水深度增加不能自動改善此一定義下的均勻度。",
+    "explanation": "四杯原平均8 mm，最低4 mm，均勻度0.50；加倍後，最低杯8 mm，而平均也加倍成16 mm，所以比值仍0.50。施水深度增加不能自動改善此一定義下的均勻度。",
+    "optionExplanations": [
+      "只有分子加倍才會到1.00。",
+      "起始比值算錯，原為4/8。",
+      "只有分母加倍才會降至0.25。",
+      "正確：8/16和4/8完全相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPA WaterSense 灌溉",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1018SRP.txt"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-334",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 334,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "窗玻璃",
+    "question": "甲玻璃VT0.60、SHGC0.40；乙VT0.48、SHGC0.24。只比較VT/SHGC，何者正確？",
+    "options": [
+      "乙的2.0大於甲的1.5，但乙的絕對VT較小",
+      "甲絕對VT較高所以比值必較大",
+      "乙比值較大所以絕對VT較大",
+      "因整窗U值相同所以比值相同"
+    ],
+    "answer": 0,
+    "solution": "甲0.60除0.40為1.5，乙0.48除0.24為2.0。乙每單位相對日射得熱對應較大的可見光透射比，但在相同入射條件下，甲的絕對可見光透射比仍較高，兩個判斷並不矛盾。",
+    "explanation": "甲0.60除0.40為1.5，乙0.48除0.24為2.0。乙每單位相對日射得熱對應較大的可見光透射比，但在相同入射條件下，甲的絕對可見光透射比仍較高，兩個判斷並不矛盾。",
+    "optionExplanations": [
+      "正確：比值及絕對VT判斷皆正確。",
+      "忽略乙的分母更小。",
+      "混淆兩個不同的指標。",
+      "U值不在題定比值公式內。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE 外窗選購",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-335",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 335,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "聲學量測",
+    "question": "改設隔音設施前後分別讀得70與63 dBA；但兩日交通量和風況相差很大，未設同步參考麥克風。能否直接宣稱屏障插入損失為7 dB？",
+    "options": [
+      "可以，任何兩個聲級都可代表插入損失",
+      "可以，只要兩測點高度相同",
+      "不宜；應先比對源強與傳播條件或以參考測點校正",
+      "不行，應將70除以63取代相減"
+    ],
+    "answer": 2,
+    "solution": "插入損失是同一接收點在可比條件下有無屏障的聲級差。這裡雖然兩次讀值相差7 dB，但車流與風的變化也會改變聲級；宜依等效條件重測，或用參考麥克風跟蹤聲源並記錄氣象。",
+    "explanation": "插入損失是同一接收點在可比條件下有無屏障的聲級差。這裡雖然兩次讀值相差7 dB，但車流與風的變化也會改變聲級；宜依等效條件重測，或用參考麥克風跟蹤聲源並記錄氣象。",
+    "optionExplanations": [
+      "讀值差不是排除其他因素的設施效應。",
+      "高度一致仍不能消除車流及氣象差。",
+      "正確：控制或校正主要混雜因素才能估算設施效果。",
+      "對數聲級差以相減表示，不是相除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA 噪音術語",
+        "url": "https://www.fhwa.dot.gov/ENVIRonment/noise/noise_barriers/design_construction/design/design02.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-336",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 336,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外窗標示",
+    "question": "兩款相同玻璃都使用同一名義玻璃中央U值，但其中一款窗框與間隔材不同。要估算整扇窗的冬季傳熱，還需優先比較什麼？",
+    "options": [
+      "整窗U值，含玻璃、窗框及邊緣效應",
+      "只比較玻璃VT",
+      "只比較窗的面積，材料不影響",
+      "比較兩款的色溫"
+    ],
+    "answer": 0,
+    "solution": "玻璃中央值只描述遠離窗框的局部傳熱，框材與間隔材會形成不同的熱流途徑，使整窗U值不同。估計整個窗洞的溫差傳熱，應比對同等評定面積和尺寸基準的整窗U值。",
+    "explanation": "玻璃中央值只描述遠離窗框的局部傳熱，框材與間隔材會形成不同的熱流途徑，使整窗U值不同。估計整個窗洞的溫差傳熱，應比對同等評定面積和尺寸基準的整窗U值。",
+    "optionExplanations": [
+      "正確：用整窗指標才能納入所有主要傳熱途徑。",
+      "VT為透光指標，不能代替U。",
+      "面積相同時，整窗U值差仍會引起熱流差。",
+      "照明色溫不是外窗傳熱率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE 外窗選購",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-337",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 337,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調水系統",
+    "question": "兩泵測試的水力輸出皆3.0 kW，實測設備總輸入甲4.0、乙5.0 kW。只比較泵與驅動系統效率，哪個正確？",
+    "options": [
+      "甲80%、乙100%",
+      "甲75%、乙60%",
+      "甲60%、乙75%",
+      "兩者一樣，因出力相等"
+    ],
+    "answer": 1,
+    "solution": "電輸入到水力輸出的總效率，分母為耗用的電功率。甲3.0除以4.0為75%，乙3.0除以5.0為60%。同水力工況也可以比較維持同樣輸出時兩台各有多少未轉成水力功率的損失。",
+    "explanation": "電輸入到水力輸出的總效率，分母為耗用的電功率。甲3.0除以4.0為75%，乙3.0除以5.0為60%。同水力工況也可以比較維持同樣輸出時兩台各有多少未轉成水力功率的損失。",
+    "optionExplanations": [
+      "80%是使用錯誤分母，乙也不會無損失。",
+      "正確：兩台輸出各除自己的電輸入即得。",
+      "顛倒兩台不同的輸入功率。",
+      "相同輸出但所需輸入不同，總效率必不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE 泵系統速查",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/Better%20Plants%20-%20Pump%20System%20Cheat%20Sheet.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-338",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 338,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明熱負荷",
+    "question": "展示室原有30盞實測全燈輸入每盞48 W，新方案同照明時段與效果，每盞32 W。忽略透窗逸出光與吊頂分流，全部電功率最終成室內熱。改裝降低多少穩態室內得熱？",
+    "options": [
+      "0.016 kW",
+      "0.96 kW",
+      "0.48 kW",
+      "1.44 kW"
+    ],
+    "answer": 2,
+    "solution": "用完整燈具含驅動的實測輸入計算，在題設無外逸的能量邊界內，節省的電功率最後相當於較少室內得熱。30×(48−32)＝480 W，即0.48 kW；這是熱負載差，不是冷凍機輸入耗電差。",
+    "explanation": "用完整燈具含驅動的實測輸入計算，在題設無外逸的能量邊界內，節省的電功率最後相當於較少室內得熱。30×(48−32)＝480 W，即0.48 kW；這是熱負載差，不是冷凍機輸入耗電差。",
+    "optionExplanations": [
+      "只有單盞的16 W。",
+      "是新方案總輸入0.96 kW。",
+      "正確：1.44−0.96為0.48 kW。",
+      "是舊方案總輸入，未扣除新方案。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE 照明指引",
+        "url": "https://integratedlightingcampaign.energy.gov/sites/default/files/2024-10/LED%20and%20Controls%20Guidance%20for%20GSA_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-339",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 339,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照明維護",
+    "question": "走廊同款LED仍達照度，但部分燈光色偏綠。應增加何種檢查？",
+    "options": [
+      "功率因數",
+      "色品座標或色差",
+      "總電費",
+      "只核照度"
+    ],
+    "answer": 1,
+    "solution": "LED在仍可點亮且照度達標時，依然可能出現色品漂移。用可重現的色品量測和新燈基線比較，才可直接判讀發光顏色是否達到原本的視覺要求。",
+    "explanation": "LED在仍可點亮且照度達標時，依然可能出現色品漂移。用可重現的色品量測和新燈基線比較，才可直接判讀發光顏色是否達到原本的視覺要求。",
+    "optionExplanations": [
+      "是電氣量，不表示光色。",
+      "正確：直接跟蹤色品改變。",
+      "電費不能用來推定光譜相同。",
+      "照度衡量受光量，不保證顏色相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE LED技術",
+        "url": "https://www.energy.gov/cmei/ssl/led-basics"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-340",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 340,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼",
+    "question": "低透濕外牆板周圍有未密封的孔洞；有壓差時漏風。若專門處理漏風，何者最直接？",
+    "options": [
+      "降低完整板面透濕率但不封孔",
+      "只提高牆體熱阻",
+      "只提高室內相對濕度",
+      "將孔洞周邊接回連續氣密層"
+    ],
+    "answer": 3,
+    "solution": "壓差驅動的空氣流動和水蒸氣透過材料擴散是不同機制。孔洞使氣密層中斷時，即使完整板面更不透濕，仍有開放路徑供空氣流動，所以應封閉孔洞並接回連續氣密層。",
+    "explanation": "壓差驅動的空氣流動和水蒸氣透過材料擴散是不同機制。孔洞使氣密層中斷時，即使完整板面更不透濕，仍有開放路徑供空氣流動，所以應封閉孔洞並接回連續氣密層。",
+    "optionExplanations": [
+      "降低透濕率不能關閉實體通道。",
+      "熱阻不必然等於氣密。",
+      "不消除空氣路徑，且可能增加水分搬運。",
+      "正確：直接重建氣密連續性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL 連續氣密層",
+        "url": "https://basc.pnnl.gov/resource-guides/continuous-air-barrier-exterior-walls"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-341",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 341,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用水資料判讀",
+    "question": "水表記累積量。停業後首筆420.40 m³，1.5小時後420.58 m³，均無合法用水。估計時段平均異常流率。",
+    "options": [
+      "2.0 L/min",
+      "0.12 L/min",
+      "12 L/min",
+      "120 L/min"
+    ],
+    "answer": 0,
+    "solution": "累積讀值差0.18 m³即180 L，經過1.5小時即90分鐘。平均異常流率為180/90＝2 L/min；單看主表差值不能知道異常用水發生在哪一支路。",
+    "explanation": "累積讀值差0.18 m³即180 L，經過1.5小時即90分鐘。平均異常流率為180/90＝2 L/min；單看主表差值不能知道異常用水發生在哪一支路。",
+    "optionExplanations": [
+      "正確：180 L除以90分鐘。",
+      "0.12的單位其實是m³/h。",
+      "相當於錯用15分鐘。",
+      "120是L/h而非L/min。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPA 漏水監測",
+        "url": "https://www.epa.gov/watersense/leak-detection-and-flow-monitoring-devices"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
