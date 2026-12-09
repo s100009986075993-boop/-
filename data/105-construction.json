@@ -2761,7 +2761,7 @@
     "id": "105-construction-49",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "模板施工時,脫模劑之適當使用時機為何?",
     "options": [
       "模板未開始組立前",
@@ -2781,7 +2781,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2792,13 +2792,44 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "模板脫模劑施作時點",
+    "explanationSummary": "先把模板工作面準備好，排放鋼筋前完成脫模劑塗敷。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "依結構混凝土施工規範 4.5，模板面塗敷脫模劑應於排置鋼筋前完成，且不得過量或污染新舊混凝土接觸面。題設一般現場組模順序，選模板組立後、尚未放置鋼筋，便於按工作面薄塗。可拆式模具或工廠生產若有專用作法，重點仍是防止污染、符合契約，不把所有工序一律套本題。",
+    "optionExplanations": [
+      "一般現場作業題中此時尚未完整定位工作面，不是最適切組模節點；條文重點在排筋前。",
+      "組模後且未排筋，符合題選的接觸面處理順序。",
+      "排放鋼筋後再塗，增加污染及影響握裹的風險。",
+      "等待即將澆置才著手通常已完成排筋及澆置前查驗，不能視作正常安排。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：結構混凝土施工規範與歷年版",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      },
+      {
+        "title": "國土管理署：結構混凝土施工規範 4.5",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=41"
+      }
+    ]
   },
   {
     "id": "105-construction-50",
@@ -4167,7 +4198,7 @@
     "id": "105-construction-76",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業管理",
     "question": "根據現行法令規定,督察按圖施工、解決施工技術問題,應由何人負責?",
     "options": [
       "營造業負責人",
@@ -4187,7 +4218,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4198,13 +4229,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "督察按圖施工及施工技術",
+    "explanationSummary": "《營造業法》明列此項是營造業專任工程人員職責。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "考年與現行《營造業法》第 35 條第 3 款，營造業專任工程人員負責督察按圖施工與解決施工技術問題。第 32 條的工地主任依施工計畫執行按圖施工，兩者不是同一層面的法定工作；監造建築師依職責查核、監督，不因此接手承商的施工技術決策。",
+    "optionExplanations": [
+      "營造業負責人有經營與法定管理責任，但本句不是其法定職掌條目。",
+      "工地主任著重依施工計畫執行按圖施工，不能把「執行」當成第 35 條的技術督察。",
+      "選項與第 35 條第 3 款直接對應。",
+      "監造可監督是否依圖說施工，不是此條規定的營造業技術負責角色。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 10,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：營造業法第 35 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=35"
+      }
+    ]
   },
   {
     "id": "105-construction-77",

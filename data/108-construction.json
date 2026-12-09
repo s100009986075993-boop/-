@@ -299,7 +299,7 @@
     "id": "108-construction-06",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "為提昇木構造建築之耐火性及延長防火時效,下列何者不是有效措施?",
     "options": [
       "外掛鐵絲網並粉刷水泥砂漿構成防火層",
@@ -319,7 +319,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -330,13 +330,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火保護與空腔阻火",
+    "explanationSummary": "單純留下空心夾層，不能據此認定木構造的防火時效增加。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "木構造防火須看經認可的整組構造、被覆和連續性。外側有效被覆或經合格評估的防火處理可能有助表面火反應或延緩受熱，但不能只憑塗料或處理名稱換算時效。第九章指出空腔一旦進入火焰易成為延燒路徑，應有適當區劃或阻火構造，因此 D 的單純留空心夾層不可作為有效保護。",
+    "optionExplanations": [
+      "具有合規防火層的外覆作法能隔開熱源；效果取決於整體構造。",
+      "防火塗層可能有效，須以認可與適用條件驗證，不能只看「防火漆」三字。",
+      "合格阻燃處理可改善部分火反應指標，未必單獨增加承載防火時效。",
+      "沒有阻火細節的空腔可能成為隱蔽延燒路徑，不能以留空當作答案要求的措施。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：木構造建築物設計及施工技術規範，第九章防火規定",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/rule9.pdf"
+      }
+    ]
   },
   {
     "id": "108-construction-07",
@@ -4397,7 +4424,7 @@
     "id": "108-construction-75",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工地安全",
     "question": "依據危險性工作場所審查及檢查辦法,下列何者不需要審查申請?",
     "options": [
       "建築物高度85 公尺之辦公大樓",
@@ -4417,7 +4444,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4428,19 +4455,46 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "丁類危險性工作場所規模",
+    "explanationSummary": "17 m 開挖深度及 300 m² 開挖面積不達題示丁類開挖規模。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "依考年及後續《危險性工作場所審查及檢查辦法》第 2 條第 4 款，建物高度達 80 m 為一項；開挖須深度至少 18 m 且面積至少 500 m²；模板支撐須高度至少 7 m 且面積至少 330 m²。逐類比較即可，不以旅館或住宅用途取代規模條件。D 不因這組開挖數值列入丁類，但其他適用條款與一般勞安義務照常檢核。",
+    "optionExplanations": [
+      "85 m 已達 80 m 的建築工程門檻。",
+      "19 m 及 550 m² 同時達到開挖兩門檻。",
+      "9 m 及 350 m² 同時達到模板支撐兩門檻。",
+      "17 m 和 300 m² 都未達開挖列管條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 9,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：危險性工作場所審查及檢查辦法第 2 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0070019&flno=2"
+      }
+    ]
   },
   {
     "id": "108-construction-76",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築工程管理",
     "question": "有關建築施工管理,下列敘述何者錯誤?",
     "options": [
       "建築期限以開工之日起算,若因故未能於建築期限內完工時,得申請展期1 年,並以1 次為限",
@@ -4460,7 +4514,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4471,13 +4525,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定勘驗與竣工使用",
+    "explanationSummary": "施工中必須勘驗部分，由承造人會同監造人申報，不是起造人。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "依考年與現行《建築法》第 56 條，核定建築計畫時指定之必須勘驗部分，由承造人會同監造人按時申報，之後才能繼續施工；主管機關得隨時勘驗。第 53 條的工期展期、第 60 條的擅自施工等經認定後賠償，以及第 73 條領照後使用，各有獨立適用條件；第 73 條另有例外，選項 D 宜理解為一般規則。",
+    "optionExplanations": [
+      "第 53 條以開工起算，申請一年展期並以一次為限是一般規則。",
+      "把承造人錯換成起造人，與第 56 條不同。",
+      "第 60 條在題述法定情形及主管機關認定下，由承造人負賠償責任。",
+      "為第 73 條的一般要求；條文對經許可接水接電等另有例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 9,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：建築法第 53、56、60、73 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "108-construction-77",

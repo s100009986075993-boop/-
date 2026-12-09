@@ -751,7 +751,7 @@
     "id": "106-construction-14",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "有關集成材的敘述,下列何者錯誤?",
     "options": [
       "集成材係以平行於纖維方向之木料疊合,用黏著劑膠合成一體,並具結構耐力之構材",
@@ -771,7 +771,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -782,13 +782,44 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "集成材纖維方向與 CNS",
+    "explanationSummary": "結構用集成材早有 CNS 11031，不是未建立國家標準。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "結構用集成材以木料纖維大致同方向疊合膠合，與相鄰層交錯方向的直交集成板概念不同。考年可用《木構造建築物設計及施工技術規範》查得 CNS 11031 結構用集成材，已足以推翻尚無相應國家標準的概括說法。通過材質或產品標準後仍須按設計檢核尺寸與接合，現場不能隨意削弱有效斷面。",
+    "optionExplanations": [
+      "集成材的典型疊合方向與纖維平行，為本題所用的結構用集成材。",
+      "既有 CNS 11031 足以否定其全面否認有相應國家標準的敘述。",
+      "切口或鑽孔會改變斷面與力流，應按設計或核可辦理。",
+      "合規結構用集成材可作結構構材，但仍需完成工程設計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：木構造建築物設計及施工技術規範沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/960"
+      },
+      {
+        "title": "國土管理署：木構造建築物設計及施工技術規範第 7 章（CNS 11031）",
+        "url": "https://www.nlma.gov.tw/uploads/files/d7ec75e8a53db79b399ef77b658a4a2f.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "106-construction-15",
@@ -3791,7 +3822,7 @@
     "id": "106-construction-68",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築給排水",
     "question": "有關設備材料與施工,下列敘述何者最不恰當?",
     "options": [
       "給水管可經由電梯豎穴配管,但要特別進行水壓試驗",
@@ -3811,7 +3842,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3822,13 +3853,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "昇降機道不得配置給水管",
+    "explanationSummary": "昇降機道不是給水管路空間，做水壓試驗也不能例外。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "本題重點是位置限制與試驗合格是兩回事。建築設備編的昇降機道規定，機廂及附屬機械裝置之外不得在機道放置其他物件；給水管路配置規定亦排除昇降機道。管路水壓試驗只能證明其耐壓與防漏，不能代替機道安全限制。排煙設備涉及耐燃或不燃要求時仍依適用條款、材料與認可構造檢核。",
+    "optionExplanations": [
+      "給水管不得穿行昇降機道；附加水壓試驗也不構成例外。",
+      "加工後的彎曲半徑須依設計及材料規格，避免截面縮小或受損。",
+      "天然排煙開口仍須依適用消防規定檢核與煙接觸部分的用材，不能以給水管的試驗取代。",
+      "污水處理設備應避免滲漏污染並使用符合設計及環境曝露的材料。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築技術規則建築設備編，給排水及昇降設備規定",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6172"
+      }
+    ]
   },
   {
     "id": "106-construction-69",
@@ -4412,7 +4470,7 @@
     "id": "106-construction-79",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程管理",
     "question": "公共工程依規定登錄於行政院公共工程委員會資訊網路之監造人員何時可解除其登錄並轉任於其他工地?",
     "options": [
       "完成驗收時",
@@ -4432,7 +4490,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4443,13 +4501,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監造派駐現場人員解除登錄",
+    "explanationSummary": "工程會考年可援用函釋的關鍵，是工程竣工並經機關同意依規定初驗。",
+    "explanationBatch": "2026-12-07-106",
+    "solution": "工程會 95 年 11 月 20 日函說明，當施工廠商提報竣工，且機關已同意依政府採購程序辦理初驗，就可解除該受訓合格監造現場人員登錄並轉登；後續用語改為監造單位派駐現場人員。這裡的竣工不是廠商單方報完工，也不能自動免除契約尚應辦的初驗、驗收及配合作業。",
+    "optionExplanations": [
+      "驗收是後續程序，不是考題函釋所定的最早時點。",
+      "提報竣工且獲機關同意辦初驗時，即對應函釋認定。",
+      "使用執照是建管程序，非工程會登錄解除的此項判準。",
+      "完成結算更晚，函釋不要求等到此時。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：95.11.20 監造現場人員解除登錄函釋",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=52EF28EFFC873BF8"
+      }
+    ]
   },
   {
     "id": "106-construction-80",
