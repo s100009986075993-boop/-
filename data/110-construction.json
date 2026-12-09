@@ -3076,7 +3076,7 @@
     "id": "110-construction-48",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "營造工地偶遇拆除結構物遇到既有的油氣管,考量安全防護與災害擴大,其施工的順序以下列何者為優先作業?",
     "options": [
       "停止供氣與抽排氣體並封閉管線",
@@ -3096,7 +3096,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3107,13 +3107,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "拆除碰到既有管線",
+    "explanationSummary": "先停工通報與隔離，由權責單位安全處理。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "遇不明或可能仍在使用的油氣管線，須立即停止受影響作業、限制出入並通知管線權責單位。題目選停供及安全隔離的方向；不應由未授權工班自行切管、放散或點火。確認由權責單位處理並評估安全後，才可恢復相關拆除。",
+    "optionExplanations": [
+      "正確：先消除供氣與殘餘風險，由權責單位確認安全。",
+      "直接拆解可能損壞仍帶壓或帶料的管線。",
+      "點火可釀成火災或爆炸。",
+      "讓住戶自行進入回收無法管制暴露及作業危險。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "營造安全衛生設施標準：既有管線與構造物拆除",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014"
+      }
+    ]
   },
   {
     "id": "110-construction-49",

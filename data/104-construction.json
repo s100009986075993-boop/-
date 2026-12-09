@@ -4589,7 +4589,7 @@
     "id": "104-construction-78",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "品質管理",
     "question": "下圖為 A、B 兩預拌混凝土廠強度品控結果(橫軸為強度;縱軸為頻度),若實際強度均可達設計強度要求,請問下列敘述何者較為適當?",
     "options": [
       "A、B 廠的品控水準相同",
@@ -4609,7 +4609,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4620,7 +4620,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-78.webp",
@@ -4632,7 +4632,34 @@
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "用分布寬窄讀出強度變異",
+    "explanationSummary": "同一強度尺度下，A 的分布較窄。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "題設兩家混凝土實際強度都達設計要求，接著比較強度分散情形。圖中 A 鐘形曲線較窄，B 較寬；按圖所示強度尺度，A 的標準差較小，批次強度較一致。若只有標準化的曲線而無共同橫軸尺度，則不能單憑曲線外觀作此判斷。",
+    "optionExplanations": [
+      "同樣達設計強度不能證明批間波動相同。",
+      "正確：圖示 A 的強度較集中，這一面向的品控較佳。",
+      "B 的曲線較寬，不宜讀成較穩定。",
+      "題目有強度分布圖，按同尺度比較已有品控線索。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 12,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST 工程統計手冊：製程變異與標準差",
+        "url": "https://www.itl.nist.gov/div898/handbook/toolaids/pff/ppc.pdf#page=12"
+      }
+    ]
   },
   {
     "id": "104-construction-79",

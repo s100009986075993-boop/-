@@ -2260,7 +2260,7 @@
     "id": "107-construction-36",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "使用兩部吊車共同吊抬作業時,下列敘述何者錯誤?",
     "options": [
       "儘量把工作限於捲上捲下,以及桁架之俯仰",
@@ -2280,7 +2280,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2291,13 +2291,44 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙機抬吊統一指揮",
+    "explanationSummary": "有兩部機具仍由單一指揮來源統籌。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "共抬一件構件時，兩台機具的動作互相影響，指令矛盾可能造成荷重轉移與超載。可有人協助觀測或傳遞訊號，但不應有兩人各自下達操作命令。臺灣規則要求約定運轉指揮信號並指派專人負責。",
+    "optionExplanations": [
+      "降低不必要的複合動作，有助於抑制荷重轉移；動作依抬吊計畫。",
+      "題設討論雙機配置的安全做法，不據此推論一切情況的法定機數。",
+      "選用相近性能機具較易協調，也須核對實際工作半徑與荷重。",
+      "正確選項：兩名獨立指揮可能造成矛盾訊號。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 5,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "起重升降機具安全規則：指派專人負責指揮",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060013"
+      },
+      {
+        "title": "美國 OSHA：多部吊車共同抬吊的統一指揮原則",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1432"
+      }
+    ]
   },
   {
     "id": "107-construction-37",

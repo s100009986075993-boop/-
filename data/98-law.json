@@ -773,7 +773,7 @@
     "id": "98-law-16",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地下建築物",
     "question": "下列何種建築物屬於建築技術規則所謂之「地下建築物」?",
     "options": [
       "地下變電站",
@@ -793,7 +793,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -803,13 +803,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "專章用語與適用範圍",
+    "explanationSummary": "道路下連接捷運站的地下商場，屬題問地下建築物專章的典型案例。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "建築設計施工編第 178、179 條要結合公共設施用地、地下使用單元與必要構造物辨認。獨立捷運系統、設備設施，或一般建築地下層僅透過緩衝區連接，不可只憑位於地面下便視為同款。",
+    "optionExplanations": [
+      "地下變電站單一設備用途，不能僅憑在地下判為本題專章案例。",
+      "捷運站本體及附屬設施屬地下運輸系統，不應與相連商場合併當成同一選項。",
+      "既有建築物地下層透過緩衝區連接，連通不會使之當然變為專章地下商場。",
+      "道路下設置且連接捷運的商場符合條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 179 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=179"
+      }
+    ]
   },
   {
     "id": "98-law-17",
@@ -1025,7 +1052,7 @@
     "id": "98-law-22",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基地保水",
     "question": "建築基地之保水設計檢討以一宗基地為原則,如為單一基地內之局部新建執照,下列何者正確?",
     "options": [
       "應以整宗基地綜合檢討",
@@ -1045,7 +1072,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1055,13 +1082,48 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單一基地局部新建",
+    "explanationSummary": "考時局部新建可依基地內道路分割範圍單獨檢討。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "98 年內政部函引述當時第 306 條，原則一宗基地，單宗基地內局部新建得整宗綜合檢討或依基地內道路分割。101 年 7 月 1 日起改稱依基地內合理分割範圍單獨檢討；現案不能以考期用語代替現行規定。",
+    "optionExplanations": [
+      "整宗檢討是可選，不是題面「應」的唯一方式。",
+      "考時函釋明文容許依基地內道路分割範圍單獨檢討。",
+      "所有權人個數不是此條認定基準。",
+      "不能不依範圍條件任意圈選局部。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 306 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=306"
+      },
+      {
+        "title": "內政部 98 年基地保水分割檢討函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/13053"
+      },
+      {
+        "title": "臺中市都市發展局：第 306 條及 101 年 7 月 1 日版",
+        "url": "https://www.ud.taichung.gov.tw/media/1069565/%E7%B6%A0%E5%BB%BA%E7%AF%89%E6%9F%A5%E6%A0%B8%E8%A1%A8-2021%E7%89%88-%E4%B8%8D%E5%90%AB%E7%B8%BD%E8%A1%A8%E5%B0%81%E9%9D%A2.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "98-law-23",
@@ -1405,7 +1467,7 @@
     "id": "98-law-29",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "建築技術規則規定之建築基地保水指標,應大於下列何者與基地內法定空地比率之乘積?",
     "options": [
       "1",
@@ -1425,7 +1487,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1435,13 +1497,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基地保水指標與空地比率",
+    "explanationSummary": "保水指標應大於法定空地比率乘 0.5。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "先把法定空地面積除以基地面積作成比例，再乘 0.5 作設計比較值。估算例如法定空地比 40%，法規比較基準為 0.20；需大於它，不是把兩項相加。",
+    "optionExplanations": [
+      "1 會把目標錯算成整個法定空地比率。",
+      "0.75 不是條文係數。",
+      "0.6 不是題述保水指標公式中的乘數。",
+      "0.5 為法定乘數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（基地保水）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "98-law-30",
@@ -2026,7 +2115,7 @@
     "id": "98-law-41",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫法台灣省施行細則,有關保護區劃定原則,下列何者錯誤?",
     "options": [
       "維護天然資源",
@@ -2046,7 +2135,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2056,19 +2145,46 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保護區劃定目的",
+    "explanationSummary": "維護古蹟不是臺灣省施行細則列舉的保護區劃定目的。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "保護區著眼於水土保持、國土保安與維護天然資源等；古蹟以文化資產指定及保存區等規定處理。某古蹟實際位於保護區並不表示古蹟保存就是本條明列的劃定目的。",
+    "optionExplanations": [
+      "天然資源維護為明列目的。",
+      "國土保安為明列目的。",
+      "古蹟保護屬不同制度，非題問條文列舉。",
+      "水土保持為明列目的。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法臺灣省施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070012"
+      }
+    ]
   },
   {
     "id": "98-law-42",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "有關市鎮計畫實施進度之敘述,下列何者正確?",
     "options": [
       "第一期發展地區應於主要計畫發布實施後,最多5 年完成細部計畫",
@@ -2088,7 +2204,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2098,13 +2214,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第一期發展進度",
+    "explanationSummary": "第一期細部計畫發布後，最多五年完成公共設施。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "都市計畫法第 17 條規定先於主要計畫發布後最多二年完成第一期細部計畫，再於細部計畫發布後最多五年完成公共設施。其他地區按發展優先次序，並非同時開發。",
+    "optionExplanations": [
+      "完成第一期細部計畫的期限最多二年，非五年。",
+      "五年為細部計畫發布後完成公共設施的期限。",
+      "其他地區在第一期開始後依序訂定，不須同時進行。",
+      "未發布細部計畫時的特殊建照條件，以主要計畫發布逾二年等要件判斷。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第 17 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=17"
+      }
+    ]
   },
   {
     "id": "98-law-43",
@@ -2164,7 +2307,7 @@
     "id": "98-law-44",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例之相關規定,下列何者不屬於都市更新建築容積獎勵之項目?",
     "options": [
       "實施容積管制前已興建完成之合法建築物,其原建築容積高於法定容積者",
@@ -2184,7 +2327,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2194,13 +2337,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "獎勵容積與文化資產容轉",
+    "explanationSummary": "古蹟指定所損失的基準容積，屬文化資產的容積移轉制度，不是本題都市更新獎勵項。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "作答關鍵是分清兩種來源：都市更新獎勵是為推動更新而按辦法增加；古蹟指定使原依法可建築的容積受限，得依法轉移其受限容積。舊制更新獎勵及計算仍須依考時版本。",
+    "optionExplanations": [
+      "舊制可按符合條件的原建築容積與法定容積檢討。",
+      "古蹟指定所受限制的容積對應移轉，不是題述的都市更新獎勵。",
+      "符合考時規定的期限內申請，可查時程獎勵。",
+      "舊制對更新後多數原權利人分配低於平均有其條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新建築容積獎勵辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070027"
+      },
+      {
+        "title": "國土署都市更新建築容積獎勵法規歷史版本",
+        "url": "https://uract.nlma.gov.tw/rule/detail/32"
+      }
+    ]
   },
   {
     "id": "98-law-45",
@@ -3400,7 +3574,7 @@
     "id": "98-law-66",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程",
     "question": "依「公共工程施工品質管理作業要點」,機關委託監造者,查核金額以上但未達巨額採購之工程, 至少應置受訓合格之現場人員幾人?",
     "options": [
       "1",
@@ -3420,7 +3594,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3430,13 +3604,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監造駐地人數",
+    "explanationSummary": "查核金額以上但未達巨額採購，受託監造至少派一名合格監工。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "工程會 96 年函直接重述考時品管作業要點，適用於每一標案。先判定工程是否達巨額，再查監造派駐下限；實際契約仍得依工程規模要求更多人。",
+    "optionExplanations": [
+      "一人為該級距最低。",
+      "二人是考時巨額採購的最低人數。",
+      "三人不是該級距的法定下限。",
+      "四人不是題問的最低要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 70 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=70"
+      },
+      {
+        "title": "工程會 96 年監造現場人數函釋",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2578&type=C"
+      }
+    ]
   },
   {
     "id": "98-law-67",
@@ -3932,7 +4137,7 @@
     "id": "98-law-76",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程",
     "question": "依「公共工程施工品質管理制度」三級品管制度,所謂三級品管係指下列何者?",
     "options": [
       "承商",
@@ -3952,7 +4157,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3962,13 +4167,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三級施工品質管理",
+    "explanationSummary": "第三級是工程主管機關透過施工查核小組進行查核。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "自 91 年依政府採購法第 70 條調整，工程三級品管分為廠商自行品管、主辦與監造品質保證、工程主管機關施工查核。第三級查核不是來替承商每日執行自主檢查。",
+    "optionExplanations": [
+      "承商對施工製程做自主品管，屬第一級。",
+      "主辦機關的品質保證屬第二級。",
+      "工程主管機關組成或運用查核小組，屬第三級。",
+      "監造單位協助查驗與品質保證，屬第二級。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 70 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=70"
+      },
+      {
+        "title": "工程會三級品管架構圖",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=5bel56iL5pyD5bCN5aSW5Lit6Iux5paH6ZuZ6Kqe57Ch5aCxXzExMDA1MTcucGRm&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8zZTQwZjJjNy00YzZiLTRmNTQtOWRkOS1jNzgwNDExOGU1ZjQucGRm#page=19"
+      }
+    ]
   },
   {
     "id": "98-law-77",

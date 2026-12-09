@@ -77,7 +77,7 @@
     "id": "107-law-02",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙樓梯",
     "question": "航空站之無障礙設施樓梯,扶手與欄杆規定,下列何者錯誤?",
     "options": [
       "單道扶手高度為75-85 公分",
@@ -97,7 +97,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -108,13 +108,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "扶手端頭水平延伸",
+    "explanationSummary": "樓梯兩端扶手原則須水平延伸至少 30 公分，非禁止延伸。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "考時規範第 304 節規定單道與雙道扶手的高度及端部防勾撞。延伸部分不得突入走道形成障礙；中間連續扶手於平台有規定例外，但不能把例外推成所有端頭不得延伸。",
+    "optionExplanations": [
+      "單道扶手距梯級鼻端 75–85 公分。",
+      "雙道設於 65、85 公分。",
+      "應做水平延伸，原題否定延伸錯誤。",
+      "端頭應做防勾撞處理。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（無障礙設計）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署 97／101 年版建築物無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/a5fc1f6258d7a0d88ce06afde8c68128.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "107-law-03",

@@ -2915,7 +2915,7 @@
     "id": "105-law-44",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "申請非都市土地開發,應辦理土地使用分區變更,下列何者錯誤?",
     "options": [
       "申請開發社區之計畫其土地面積達1 公頃以上,應變更為鄉村區",
@@ -2935,7 +2935,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2946,13 +2946,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開發面積與分區變更",
+    "explanationSummary": "依產業創新條例工業使用的分區變更門檻為五公頃，不是二公頃。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "判讀第 11 條要先分開開發用途再查所需規模和應變更的分區。工業一般門檻十公頃，適用產業創新條例的門檻另為五公頃。小於門檻不等於免除所有審查或其他用地程序。",
+    "optionExplanations": [
+      "開發社區達一公頃屬鄉村區變更門檻之一，條文另列戶數門檻。",
+      "一般工業開發十公頃以上應變更為工業區。",
+      "產創條例專款非二公頃，而為五公頃。",
+      "學校達十公頃應變更為特定專用區。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第 11 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=11"
+      },
+      {
+        "title": "民國 105 年行政院公報非都市土地規則條文",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg022223/ch02/type1/gov10/num1/Eg.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "105-law-45",

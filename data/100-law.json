@@ -221,7 +221,7 @@
     "id": "100-law-04",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師執業",
     "question": "有關建築師執業之敘述,下列何者正確?",
     "options": [
       "調查街道建築線不屬建築師業務",
@@ -241,7 +241,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -252,13 +252,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "執照費與設計監造責任",
+    "explanationSummary": "行政規費及執照費原則由委託端負擔。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "建築法第 29 條將執照規費或工本費向起造人或所有人收取。建築師的設計、監造、變更設計與承造人的施工責任須分清，不能任意修正已核准的圖說，也不能斷言施工不良時設計人一律連帶。",
+    "optionExplanations": [
+      "調查街道建築線與基地設計檢討相關，不能排除於業務之外。",
+      "行政規費與執照費不是建築師依法應自行吸收的服務費。",
+      "發現問題應依法及依委任分工辦理變更，非監造人自行改。",
+      "是否連帶須看各方違失及因果，不因是設計人就當然負責。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第 29 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=29"
+      }
+    ]
   },
   {
     "id": "100-law-05",
@@ -1512,7 +1539,7 @@
     "id": "100-law-27",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計",
     "question": "向鄰地或鄰幢建築物,或同一幢建築物內之相對部分,裝設廢氣排出口,其距離境界線或相對之水平淨距離應至少為幾公尺?",
     "options": [
       "1",
@@ -1532,7 +1559,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1543,13 +1570,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "廢氣排出口水平間隔",
+    "explanationSummary": "朝向鄰地或相對部分的廢氣排出口，水平淨距至少 2 公尺。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "建築設計施工編按對象查距離：對鄰地看基地境界線，對鄰幢或同幢相對部分看水平淨距。此要求專指廢氣排出口，不是一般只開單側窗戶所用的一公尺分支。",
+    "optionExplanations": [
+      "1 公尺不能拿單側開口規則代替排氣口淨距。",
+      "2 公尺是題問的最低值。",
+      "3 公尺較大，但不是題問下限。",
+      "4 公尺也不是法定最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（排出口）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "100-law-28",
@@ -2448,7 +2502,7 @@
     "id": "100-law-43",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "都市計畫經頒布實施後,不得隨時任意變更,有關都市計畫法中規定的變更途徑,下列何者錯誤?",
     "options": [
       "自行擬定細部計畫",
@@ -2468,7 +2522,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2479,13 +2533,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "計畫變更的程序路徑",
+    "explanationSummary": "「特殊變更」不是都市計畫法所列的程序名稱。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "都市計畫法第 24 條規範土地權利關係人自行擬定或變更細部計畫；第 26 條是通盤檢討，第 27 條是在列舉情況下迅行變更。不能因個案特殊就另創不受法定條件的程序。",
+    "optionExplanations": [
+      "第 24 條有土地權利關係人提出細部計畫的法定路徑。",
+      "法無此事由名稱，個案仍須依適當法定程序。",
+      "通盤檢討是定期整體檢視的路徑。",
+      "迅行變更有法定啟動事由。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第 24、26、27 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "100-law-44",
@@ -3681,7 +3762,7 @@
     "id": "100-law-62",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程",
     "question": "公共工程招標,下列何者不是必要的書圖文件?",
     "options": [
       "詳細設計圖",
@@ -3701,7 +3782,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3712,19 +3793,46 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工程招標圖說與執照圖",
+    "explanationSummary": "招標須用可報價與施工的詳細圖說，不以建築執照圖為必備招標圖。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "詳細設計圖、施工規範與空白標單分別提供圖示、技術要求及估價格式；建築執照圖供主管機關辦理建照審查，不能因此等同所有公共工程的必要招標文件。",
+    "optionExplanations": [
+      "詳細設計圖使廠商可依相同設計範圍估價。",
+      "施工規範說明工法、材料與驗收要求。",
+      "空白標單提供一致填價基礎。",
+      "建築執照圖屬建管程序用途，不是題問的招標必備圖。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 6,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 70 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=70"
+      }
+    ]
   },
   {
     "id": "100-law-63",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "建築師參加評選獲得第一名後尚須經過議價程序方得以完成決標,這是出自下列何者之規定?",
     "options": [
       "選擇性招標",
@@ -3744,7 +3852,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3755,13 +3863,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "技術服務先評選再議價",
+    "explanationSummary": "公告公開評選的技術服務，得依限制性招標事由辦理評選後議價。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "政府採購法第 22 條允許專業或技術服務經公開客觀評選優勝者採限制性招標。公告徵求和「公開招標」不是同一概念；通常依優勝順序議價完成決標，固定費用等契約方式另有規定。",
+    "optionExplanations": [
+      "選擇性招標先審廠商資格再邀請，不是題示評選優勝後議價的法源。",
+      "限制性招標規定包含專業技術服務的公開客觀評選事由。",
+      "有公開評選，不等於採公開招標這一招標方式。",
+      "最合理標不是本題招標方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 6,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 22 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=22"
+      }
+    ]
   },
   {
     "id": "100-law-64",
@@ -4013,7 +4148,7 @@
     "id": "100-law-68",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "技術服務",
     "question": "依據「機關委託技術服務評選及計費辦法」,下列何者不能被計入設計費計算?",
     "options": [
       "實際施工成本",
@@ -4033,7 +4168,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4044,13 +4179,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設計費計價排除保險",
+    "explanationSummary": "本題按建造費用百分比作答，承包商綜合保險費應排除。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "建造費用並非現場一切支出的總和。依技術服務計費辦法，工程的基地施工成本與相關項目可依適用契約列入，承包商辦理工程的保險費是另列排除；現行第 29 條也明列排除。",
+    "optionExplanations": [
+      "施工成本是辨識費用基礎的工程支出，仍須按適用方式剔除排除項目。",
+      "變更設計之加減帳須依考時契約規定處理，非此題指定排除。",
+      "假設工程等工程內容可納入工程費用。",
+      "綜合保險費屬承包商投保支出，不計入此基礎。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 7,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託技術服務廠商評選及計費辦法第 29 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030077&flno=29"
+      }
+    ]
   },
   {
     "id": "100-law-69",
@@ -4419,7 +4581,7 @@
     "id": "100-law-75",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程",
     "question": "依行政院公共工程委員會制定之「公共工程技術服務契約範本」,乙方履約結果涉及智慧財產權者時,下列敘述何者正確?",
     "options": [
       "甲方取得全部權利",
@@ -4439,7 +4601,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4450,13 +4612,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設計成果智慧財產權",
+    "explanationSummary": "履約成果的智慧財產權按契約約定，不必然全歸機關或只有授權。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "委託創作成果可能約定全部或部分權利讓與，也可能保留權利並授權機關利用。應檢視有效契約文字和著作權法對委託、著作人與著作財產權約定的規則。",
+    "optionExplanations": [
+      "機關未必取得全部權利，須有相應約定。",
+      "也沒有統一的部分權利配比。",
+      "應依契約協議來判斷成果的權利或利用方式。",
+      "授權是可能選擇之一，不是所有案子的一律處理。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 8,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "著作權法第 12 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=12"
+      }
+    ]
   },
   {
     "id": "100-law-76",

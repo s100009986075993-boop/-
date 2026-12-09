@@ -1796,7 +1796,7 @@
     "id": "106-law-27",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設計",
     "question": "有關無障礙廁所盥洗室,下列何者錯誤?",
     "options": [
       "設置直徑160 公分之迴轉空間",
@@ -1816,7 +1816,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1827,13 +1827,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙廁所淨空",
+    "explanationSummary": "小便器中心線左右各需至少 50 公分，40 公分不足。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "規範分別檢查輪椅迴轉直徑、馬桶前緣與小便器左右空間。題面 160 公分迴轉和 80 公分馬桶前緣都可高於規範最低，因此不應因不是最低限值就誤選。",
+    "optionExplanations": [
+      "160 公分大於最低 150 公分。",
+      "設置小便器淨空按中心線左右各至少 50 公分。",
+      "規範要求兩處緊急求助裝置位置，兼顧坐姿與跌倒後。",
+      "80 公分大於考時的馬桶前緣最低 70 公分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（無障礙設計）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署 97／101 年版建築物無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/a5fc1f6258d7a0d88ce06afde8c68128.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "106-law-28",
@@ -4524,7 +4555,7 @@
     "id": "106-law-66",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "技術服務",
     "question": "政府採購依建造費用百分比法給付服務費用時下列何者可計入建造費用計算?\n①機關工程管理費 \n②承包商利潤 \n③工務所建置費用 \n④承包商財物損失險",
     "options": [
       "①②",
@@ -4544,7 +4575,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -4555,14 +4586,41 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "工程成本與排除費用",
+    "explanationSummary": "承包商利潤、工務所建置可列入題定建造費用，機關管理與工程保險排除。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "技術服務百分比法須分清工程費本身及排除項目。承包商的管理利潤與工務所屬工程支出；主辦機關的工程管理費、承包商各項保險費屬規範列舉的排除項。",
+    "optionExplanations": [
+      "②可計，但①機關管理費不可。",
+      "①與④都是排除項。",
+      "②與③屬題定成本項，符合。",
+      "③可計，但④承包商財損險排除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託技術服務廠商評選及計費辦法第 29 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030077&flno=29"
+      }
+    ]
   },
   {
     "id": "106-law-67",
@@ -4837,7 +4895,7 @@
     "id": "106-law-72",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙住宅",
     "question": "某一建設公司因應市場需求計畫在新北市新建住宅商品,為便利行動不便者進出及使用建築物,該公司依法令所設想的無障礙設施設置原則,下列何者錯誤?",
     "options": [
       "若以連棟建築物來規劃提供住宅之建築物,則無需設置無障礙設施",
@@ -4857,7 +4915,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4868,19 +4926,50 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "連棟不當然免設",
+    "explanationSummary": "連棟形式不能直接免除無障礙設施。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "考時建築技術規則及設計規範以每棟是否為同一住宅單位、樓層用途及基地條件等判斷例外。特別規定下仍須查地面層室外通路，另有使通路也免設或部分設置的具體要件。",
+    "optionExplanations": [
+      "僅稱連棟便全面免設，缺少法定條件。",
+      "供住宅的公寓大廈專有及約定專用部分，與共用設施的要求須分開。",
+      "共同使用的地面層通達與出入仍應檢討。",
+      "題述單一住宅且樓上純住宅符合特別處理方向，但地面通路有無附加例外須查個案。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 6,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（無障礙設計）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署 97／101 年版建築物無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/a5fc1f6258d7a0d88ce06afde8c68128.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "106-law-73",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設計",
     "question": "為便利行動不便者進出及使用建築物,新建或增建建築物,依法需設置之無障礙設施或設備之敘述下列何者錯誤?",
     "options": [
       "建築物供觀覽場使用設有120 席固定座椅,輪椅觀眾席位數量不得少於2 席",
@@ -4900,7 +4989,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4911,19 +5000,50 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輪椅觀眾席與旅館客房",
+    "explanationSummary": "106 年考時超過 2,000 席分支是每增加 500 席增一席，不是 450。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "以考時輪椅觀眾席表與旅館客房分級表逐一查值。大型場館的級距後來已改，現行不可沿用 2,000／500 的舊制；考題仍以當時數字判斷。",
+    "optionExplanations": [
+      "120 個固定座椅依題示級距至少 2 席輪椅席。",
+      "當時超過 2,000 個後每增加 500 個，而不是 450。",
+      "16 間一般旅館客房進入至少一間的級距。",
+      "200 間客房在至少兩間門檻的級距內。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 6,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（無障礙觀眾席）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署無障礙席位表歷史對照",
+        "url": "https://www.nlma.gov.tw/uploads/files/c0a465c95adcfd3980fcc885dd1491b5.pdf#page=16"
+      }
+    ]
   },
   {
     "id": "106-law-74",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設計",
     "question": "依據建築技術規則所擬定之建築物無障礙設施設計規範內容,下列敘述何者正確?",
     "options": [
       "尺寸上若未註明「限定範圍」(如a-b 公分)與最大或最小時,所有該項尺寸的誤差最多不得大於5%",
@@ -4943,7 +5063,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4954,13 +5074,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "尺寸誤差與走廊淨寬",
+    "explanationSummary": "無門扇干擾的室內無障礙走廊淨寬仍至少 120 公分。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "當時規範第 103.1 節對未註明最大、最小或限定範圍的尺寸誤差上限是 3%，不能套用 5% 到最低值。第 204.2.2 節以實際通行寬度判斷，第 202.2 節則另有小高差容許。",
+    "optionExplanations": [
+      "未註明那類尺寸的誤差上限為 3%，不是 5%。",
+      "不是所有規範尺寸都可扣減 5%。",
+      "0.4 公分低於一般高低差 0.5 公分的免限制門檻，不可這樣概括判違規。",
+      "無門扇占用時，仍須按實際寬度達 120 公分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 6,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（無障礙設計）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署 97／101 年版建築物無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/a5fc1f6258d7a0d88ce06afde8c68128.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "106-law-75",
@@ -5282,7 +5433,7 @@
     "id": "106-law-79",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙昇降設備",
     "question": "有關無障礙昇降機的引導標誌設置,下列敘述何者正確?",
     "options": [
       "關於入口的引導,建築物主要入口處及沿路轉彎處都應設置無障礙昇降機方向指引",
@@ -5302,7 +5453,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -5313,19 +5464,50 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "引導標誌與地面提示",
+    "explanationSummary": "建築物主要入口與沿路轉彎處均須設置無障礙昇降機方向指引。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "考時規範第 403 節區別入口引導、一般或點字呼叫區地面提示與牆面標誌。突出式與平行牆面標誌有不同條件，不能只依行進方向要求全部標誌放同一類牆面。",
+    "optionExplanations": [
+      "主要入口與沿路轉彎處均有引導義務。",
+      "突出式標誌下緣為 200–220 公分，不是 235–250。",
+      "不同材質處理設於點字呼叫鈕前方 30 公分處，不是一般呼叫鈕前方 60。",
+      "規範允許不同形式的牆面標誌，不能一律指定與行進方向平行的牆。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 6,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（無障礙設計）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署 97／101 年版建築物無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/a5fc1f6258d7a0d88ce06afde8c68128.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "106-law-80",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙停車",
     "question": "有關無障礙停車位的設置規範,下列何者正確?\n①位於地下停車空間之無障礙停車位應設置車位豎立標誌 \n②停車位之地坪應設置無障礙停車位標誌 \n③停車位地坪面上標誌圖之尺寸不得小於80 公分×80 公分 \n④停車位地面高低差不得大於0.5 公分,坡度不得大於2%",
     "options": [
       "①③",
@@ -5345,7 +5527,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -5356,13 +5538,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "停車位標示與地坪",
+    "explanationSummary": "②地坪設標誌、④地面高差不逾 0.5 公分且坡度不逾 2% 正確。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "依考時規範第 803 節，室外車位設豎立標誌，室內車位採懸掛或張貼，地面標誌不得小於 90 公分見方。地面坡度 1/50 等於 2%，不應和地面高低差混讀。",
+    "optionExplanations": [
+      "①地下空間不是室外車位豎立要求，③最低不為 80。",
+      "②正確，③最低 80 說法錯。",
+      "④正確，但①把室內與室外標誌作法混淆。",
+      "②④均符合考時規範。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 6,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（無障礙設計）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署 97／101 年版建築物無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/a5fc1f6258d7a0d88ce06afde8c68128.pdf#page=1"
+      }
+    ]
   }
 ]

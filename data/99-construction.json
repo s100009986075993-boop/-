@@ -3,7 +3,7 @@
     "id": "99-construction-01",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "密閉的室內牆面張貼花崗石板時,下列何種物質的逸散對人體的健康有負面影響?",
     "options": [
       "電磁波",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "天然石材與室內氡",
+    "explanationSummary": "花崗石中天然核素的衰變可能產生氡。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "氡是天然放射性氣體，部分岩石內的鈾系核素衰變可產生氡。密閉場所通風不足可能使室內濃度累積，但不能僅憑有花崗石就判定超標；一般房屋主要來源常是地底的氡，實際應以量測辨別。",
+    "optionExplanations": [
+      "此題問可逸散物質，並非抽象的電磁波。",
+      "甲醛較常來自部分黏著劑、木質製品等，不是天然石材題設的特徵來源。",
+      "正確：氡可由某些花崗石內的天然核素衰變產生。",
+      "TVOC 是有機揮發物的綜合指標，不等於氡。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國環保署：花崗石與氡來源",
+        "url": "https://www.epa.gov/radon/what-about-radon-and-radioactivity-granite-countertops"
+      }
+    ]
   },
   {
     "id": "99-construction-02",
@@ -796,7 +823,7 @@
     "id": "99-construction-13",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "有關建築物防水施作,下列敘述何者最不適當?",
     "options": [
       "地下室外壁防水以施作於外側最佳",
@@ -816,7 +843,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -827,13 +854,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下室複壁防水與導排",
+    "explanationSummary": "複壁內層不是外側防水層的替代品。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "以地下室外牆迎水側阻水為原則；複壁另配合導水與排水，截收偶發滲水，並將濕氣與室內裝修分隔。題目將內層壁的室內側再做防水一概列為必須，不是複壁排水的原理，也不能取代已漏水的外層與接縫處理。",
+    "optionExplanations": [
+      "外防水是在水進入牆體前加以阻隔。",
+      "是此舊題比較乾式住宅廚房的說法，不代表濕作廚房或現行圖說可免防水。",
+      "正確選項：把排水複壁室內面防水列為必須，不符題設。",
+      "淋浴受水區須考慮上翻高度，1.8 m 是此題既定做法，實案依規格。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築物全生命週期防水工項參考注意事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "99-construction-14",
@@ -4754,7 +4808,7 @@
     "id": "99-construction-74",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "石材工程",
     "question": "如圖所示之牆面石材屬於何種構法?",
     "options": [
       "拉線張貼構法",
@@ -4774,7 +4828,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4785,7 +4839,7 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/99-74.webp",
@@ -4797,7 +4851,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "乾式吊掛的圖面識別",
+    "explanationSummary": "板背留空，以金屬繫件連到背牆。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "圖中石材板片並非用一整層砂漿貼到基面，板後有離空，並可見卡持板片的離散金屬支托與錨固點。這代表荷重透過金屬件傳到背部結構，是乾式吊掛而非依靠砂漿層的濕式貼面。",
+    "optionExplanations": [
+      "非僅靠拉線或傳統配合背填的張貼形式。",
+      "正確：可見金屬托件以及板背離空。",
+      "未見連續砂漿背填層。",
+      "圖是獨立的外牆飾板與背牆，不是夾芯複合板。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市工務局：第 04410 章石材，乾式工法金屬支撐系統",
+        "url": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1051/9079226f-f2bd-4601-9bfb-98aabc0b117d.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "99-construction-75",

@@ -723,7 +723,7 @@
     "id": "97-construction-12",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "有關防水材料之特性與應用,下列敘述何者最為恰當?",
     "options": [
       "混凝土防水層在相同的水灰比情況下,粒料粒度愈小、厚度愈小者透水性愈大",
@@ -743,7 +743,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -754,13 +754,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "瀝青防水與屋頂使用",
+    "explanationSummary": "可步行屋面須另外保護防水層。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "砂粒面油毛氈的礦粒面可減少曝曬損害，但不等於供人行走的耐磨層或承載面。步行會造成反覆磨耗或局部刺破，故依使用設計另設保護與步行面，並維持排水口及收頭的連續防水。",
+    "optionExplanations": [
+      "粒料粒徑不能單獨決定透水性，還有級配、孔隙、厚度與施工。",
+      "正確：露出用砂粒面不等同於步行面。",
+      "傳統層數應按系統和圖說核對，題項顛倒了常見三氈、瀝青交替的層數。",
+      "水槽須選符合用途及水質相容要求的材料，不能以溶劑型一概判為最適。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築物全生命週期防水工項參考注意事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "97-construction-13",
@@ -1381,7 +1408,7 @@
     "id": "97-construction-23",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨鋼筋混凝土",
     "question": "在同規模、同性質之工程前提下,有關鋼骨鋼筋混凝土構造(SRC)、鋼筋混凝土構造(RC)及鋼骨構造(SS)等三種構造類型之特性比較,下列敘述何者最不正確?",
     "options": [
       "RC 造勁度最小",
@@ -1401,7 +1428,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1412,13 +1439,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "構造型式與施工性",
+    "explanationSummary": "SRC 多出鋼骨、鋼筋與模板交接，並非最簡易。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "包覆型 SRC 不能只把 SS 與 RC 的圖疊在一起；鋼骨吊裝後還須處理主筋、箍筋、續接、模板及狹窄處的灌置。梁柱接頭尤其要檢查碰撞和澆置空間，所以在本題同性質規模的常見比較，SRC 施工最簡易最不合理。",
+    "optionExplanations": [
+      "勁度還取決於斷面、跨距和系統，不能把題目的簡化比較當成分析結果。",
+      "鋼構可場外製作並現場裝配，通常減少主要構件的現澆作業。",
+      "正確選項：SRC 多了複合介面，施工難度不會因材料合併而自動降低。",
+      "工廠可精準製作鋼構，但安裝及接合仍須檢驗，非必然絕對排序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築研究所：鋼骨鋼筋混凝土建築結構施工實務手冊研究",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMTEyLzE0NDc5MzAwODExLnBkZg%3D%3D#page=46"
+      }
+    ]
   },
   {
     "id": "97-construction-24",
@@ -3019,7 +3073,7 @@
     "id": "97-construction-49",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "高層構造",
     "question": "依建築技術規則規定:下列何種建築物應提出結構理論分析,且必要時得要求提出結構試驗作為該設計評估之依據?",
     "options": [
       "基地地面以上高度超過50 公尺者",
@@ -3039,7 +3093,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3050,13 +3104,44 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "理論分析與塔狀比",
+    "explanationSummary": "塔狀比為高度除以短邊長度，達四以上。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "建築設計施工編第 234 條針對高層建築物規定加強理論分析的觸發情形，必要時可要求試驗。塔狀比用高度除以短邊長度，本項門檻為 4 以上。不要把第 227 條辨識高層建築的高度門檻，誤當成本條必須提出理論分析的高度條件。",
+    "optionExplanations": [
+      "50 m 涉及高層建築物範圍，條文明列的本項地上高度觸發條件是超過 75 m。",
+      "深開挖需要另行安全檢討；不是第 234 條列的這個固定深度門檻。",
+      "塔狀比未達 4 時，單以這項尚未觸發，仍可能符合其他款。",
+      "正確：比值 4 也包括在「四以上」。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築技術規則第 234 條及相鄰章節",
+        "url": "https://www.nlma.gov.tw/uploads/files/e56a67b8bc08a4d7ecdf436ce39ae476.pdf#page=182"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 234 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=234"
+      }
+    ]
   },
   {
     "id": "97-construction-50",
