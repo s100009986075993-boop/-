@@ -68,3 +68,23 @@ test('九題轉錄勘誤在年度、整合及瀏覽器資料一致，不改官�
   }
  }
 });
+
+test('105年施工第71與72題選項圈號符合原卷且保留A單一官方答案',()=>{
+ const bank=require('../data/construction-bank.json');
+ const annual=require('../data/105-construction.json');
+ const view=vm.runInNewContext(fs.readFileSync('data/construction-bank.js','utf8')+';constructionBank');
+ const values={
+  '105-construction-71':['③④①②','④①②③','③④②①','①②③④'],
+  '105-construction-72':['①②③','②③④','①③④','①②④'],
+ };
+ for(const [id,options] of Object.entries(values)){
+  assert.deepEqual(fixes[id].options,options,id);
+  for(const source of [bank,annual,view]){
+   const row=source.find(x=>x.id===id);
+   assert.deepEqual(Array.from(row.options),options,id);
+   assert.equal(row.answer,0,id);
+   assert.deepEqual(Array.from(row.acceptedAnswers),[0],id);
+   assert.equal(row.sourcePage,10,id);
+  }
+ }
+});

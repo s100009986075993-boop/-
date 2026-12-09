@@ -1325,7 +1325,7 @@
     "id": "114-construction-21",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構材料",
     "question": "關於鋼構造的敘述,下列何者錯誤?",
     "options": [
       "在構材斷面的圖面中,鋼板的符號,一般以PL 表示",
@@ -1345,7 +1345,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1356,13 +1356,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "主要銲接構材用鋼",
+    "explanationSummary": "一般SS鋼不能只憑CNS符合就斷定適合主結構銲接",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "SS系列是一般結構用途；重要銲接部位應按圖說核對鋼級、化學成分及銲接性，例如採適用的SM或SN級材，不能只憑SS標示決定。剪力釘彎折與冷彎加工現場還要遵照適用規範、材料種類及核定品質程序。",
+    "optionExplanations": [
+      "PL在鋼構圖上一般代表鋼板",
+      "符合一般SS級不等於已滿足主要結構銲接要求",
+      "錘擊彎曲是某些剪力釘安裝抽檢方法",
+      "板厚及材料影響冷彎加工，實作依核定規範"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署第05122章鋼構造",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/05122.pdf"
+      }
+    ]
   },
   {
     "id": "114-construction-22",

@@ -4174,13 +4174,13 @@
     "id": "105-construction-71",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "公共工程之工程結案程序,下列何者正確?\n①驗收 \n②結算 \n③申報竣工 \n④監造查驗",
     "options": [
-      "③②①②",
-      "②①②③",
-      "③②②①",
-      "①②③②"
+      "③④①②",
+      "④①②③",
+      "③④②①",
+      "①②③④"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -4194,7 +4194,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4205,26 +4205,53 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "竣工、驗收與結算",
+    "explanationSummary": "廠商申報竣工，查驗後進入正式驗收及結案",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "題目所稱結算指驗收確認後完成的正式結案。廠商先申報竣工，機關會同監造及廠商按契約、圖說核對，後續辦理驗收並完成結算驗收證明。施行細則也要求在驗收前送工程結算明細表等資料，那是供審查的明細，並非把正式驗收排在結案之後。",
+    "optionExplanations": [
+      "③④①②符合此題的完整流程",
+      "尚未申報就開始查驗且把申報放最後",
+      "把驗收後的正式結案提前",
+      "把驗收放在申報竣工前"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 10,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會公共工程結算驗收流程",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5LiJ56ugLeWFrOWFseW3peeoi%2BWxpee0hOeuoeeQhl8xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9kN2U4NDhmZS05Yzg2LTRkZWUtOTIxNC1lOTkxN2Y0MzQ5ZTAucGRm#page=88"
+      }
+    ]
   },
   {
     "id": "105-construction-72",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "公共工程的營建發包合約包含下列那些內容?\n①工程項目詳細表 \n②單價分析 \n③包商利潤管理費 \n④建築師專業保險費",
     "options": [
       "①②③",
-      "②③②",
-      "①③②",
-      "①②②"
+      "②③④",
+      "①③④",
+      "①②④"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -4238,7 +4265,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4249,14 +4276,41 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "施工契約價目",
+    "explanationSummary": "工程價目、單價分析和營造廠費用屬發包資料",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "工程價目表定義工項和價格，單價分析列材料、人機及其他價格組成；承包商利潤管理費屬工程成本或契約報價的一部分。建築師專業責任保險若有要求，通常在委託技術服務或個別約定中處理，不是本題所稱一般營建施工發包的必備成本項。",
+    "optionExplanations": [
+      "①②③都可對應施工契約與報價內容",
+      "錯納入另屬技術服務的④並漏①",
+      "錯納入④且漏單價分析②",
+      "錯納入④且漏承包商費用③"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 10,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會《工程價格資料庫作業辦法》",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?lang=1&n=1FB8EEE9A4F116FF"
+      }
+    ]
   },
   {
     "id": "105-construction-73",

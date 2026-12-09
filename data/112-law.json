@@ -323,7 +323,7 @@
     "id": "112-law-05",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築基地法定空地",
     "question": "依建築基地法定空地分割辦法規定,建築基地之法定空地併同建築物之分割,分割後應符合之規定, 下列何者正確?",
     "options": [
       "每一建築基地之法定空地與建築物所占地面應相連接,連接部分寬度不得小於3.5 公尺",
@@ -343,7 +343,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -354,13 +354,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "併同分割",
+    "explanationSummary": "分割後各建築基地均須接建築線、可單獨申請建築。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "考期及現行《建築基地法定空地分割辦法》第 3 條規範法定空地併同建築物的分割，重點是每一分割後基地都能獨立合法使用，不是只查原基地整體。",
+    "optionExplanations": [
+      "空地與建築物所占地面須相接，最窄為 2 m，非 3.5 m。",
+      "本條列的是建蔽率且有早期執照的例外，不是列舉建築物高度。",
+      "各基地均須連接建築線且可單獨申請建築。",
+      "各建築物須有獨立出入口。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築基地法定空地分割辦法第 3 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070113&flno=3"
+      }
+    ]
   },
   {
     "id": "112-law-06",
@@ -1339,7 +1366,7 @@
     "id": "112-law-21",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依據建築技術規則建築設計施工編規定,有關建築面積之計算,部分構造得在符合特定條件下不計入建築面積。上述所稱部分構造,不包括下列何項?",
     "options": [
       "電業單位規定之配電設備及其防護設施",
@@ -1359,7 +1386,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1370,13 +1397,44 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "免計建築面積",
+    "explanationSummary": "兩幢建築間的高架人行道不在第 1 條第 3 款列舉免計項目內。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "考期與現行第 1 條第 3 款從外牆或替代柱中心線計最大水平投影，再查法定得免計項目。本題只問建築面積，不能混用容積總樓地板面積的免計規則。",
+    "optionExplanations": [
+      "電業單位規定的配電及其防護設施在列。",
+      "這類高架人行道不在本款所列免計項目，是題問排除項。",
+      "地下層突出未超過 1.2 m 在列，等於門檻亦屬未超過。",
+      "透空至少一半且深度至多 2.0 m 的遮陽板在列。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部函釋：建築面積的考期前條文",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12128"
+      },
+      {
+        "title": "全國法規：建築面積第 1 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "112-law-22",
@@ -2969,7 +3027,7 @@
     "id": "112-law-45",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新建築容積獎勵辦法規定,取得候選智慧建築證書,給予一定之獎勵容積。下列敘述何者正確?",
     "options": [
       "鑽石級:基準容積8%、黃金級:基準容積6%",
@@ -2989,7 +3047,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3000,13 +3058,44 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "智慧建築獎勵",
+    "explanationSummary": "鑽石級 10%，黃金級 8%。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "考期 108 年版及現行第 11 條級距均依基準容積按 10%、8%、6%、4%、2% 遞減，各等級不累計；低兩級須符合額外限制。例如基準容積1,000平方公尺時，兩級分別加100與80平方公尺；不能以申請後的容積為計算母數。",
+    "optionExplanations": [
+      "8%、6% 是黃金、銀級。",
+      "4%、2% 是銅、合格級。",
+      "鑽石、黃金依序為 10%、8%。",
+      "銀、銅應為 6%、4%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規：108 年 5 月 15 日都市更新建築容積獎勵辦法",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL003615?date=20190515"
+      },
+      {
+        "title": "全國法規：現行都市更新建築容積獎勵辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070027"
+      }
+    ]
   },
   {
     "id": "112-law-46",
@@ -3182,7 +3271,7 @@
     "id": "112-law-48",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新條例規定,各級主管機關劃定或變更策略性更新地區,屬政府主導都市更新方式辦理者, 且更新單元面積達1 萬平方公尺以上,其獎勵後之建築容積敘述,何者正確?",
     "options": [
       "不得超過各該建築基地1.5 倍之基準容積,或各該建築基地0.5 倍之基準容積再加其原建築容積",
@@ -3202,7 +3291,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3213,13 +3302,44 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "政府主導策略性更新",
+    "explanationSummary": "上限為 2 倍基準，或原容積加 0.5 倍基準。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "110 年 5 月版第 65 條第 2 項第 3 款須同時有策略性更新地區、政府主導、更新單元達 1 萬 m²；兩種上限不加總，不等於必定核給。現行第 65 條保留此架構。",
+    "optionExplanations": [
+      "第二式正確，第一式應為 2 倍。",
+      "兩式皆符合該款。",
+      "第一式少寫，第二式多寫。",
+      "第一式正確，第二式僅可加 0.5 倍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規：110 年 5 月 28 日都市更新條例",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20210528"
+      },
+      {
+        "title": "全國法規：現行都市更新條例第 65 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=65"
+      }
+    ]
   },
   {
     "id": "112-law-49",
@@ -3305,7 +3425,7 @@
     "id": "112-law-50",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新建築容積獎勵辦法規定,下列敘述何者正確?",
     "options": [
       "實施容積管制前已興建完成之合法建築物,其原建築容積高於基準容積者,得依原建築容積建築, 或依原建築基地基準容積15%給予獎勵容積",
@@ -3325,7 +3445,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3336,19 +3456,50 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "文資整體保存",
+    "explanationSummary": "符合條件的文資可不計容積，外加其實際面積 1.5 倍獎勵。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "考期 108 年 5 月版用第 5、6、9 條逐項查，古蹟等須整體保存、修復、再利用及管理維護；採容積移轉不能再依同條獎勵。現行第 9 條仍有相同基本架構。",
+    "optionExplanations": [
+      "第 5 條比例 10%，非 15%。",
+      "第 6 條列舉拆除或危險補強情形為 10%。",
+      "安全性能未達最低等級為 8%。",
+      "第 9 條列舉文資符合整體辦理條件得按實際面積 1.5 倍獎勵。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規：108 年 5 月 15 日都市更新建築容積獎勵辦法",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL003615?date=20190515"
+      },
+      {
+        "title": "全國法規：現行都市更新建築容積獎勵辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070027"
+      }
+    ]
   },
   {
     "id": "112-law-51",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "依都市更新建築容積獎勵辦法規定,處理占有他人土地之舊違章建築戶,依都市更新事業計畫報核前之實測面積給予獎勵容積,且每戶不得超過最近一次行政院主計總處人口及住宅普查報告各該直轄市、縣(市)平均每戶住宅樓地板面積,其獎勵額度以基準容積多少為上限?",
     "options": [
       "20%",
@@ -3368,7 +3519,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3379,13 +3530,44 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊違章建築戶獎勵",
+    "explanationSummary": "總額以基準容積 20% 為上限。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "考期 108 年 5 月版第 17 條先按報核前實測面積，以當地最近一次普查每戶住宅平均樓地板面積限制單戶，再限制獎勵總量 20%。現行申請須核對適用條文及普查。",
+    "optionExplanations": [
+      "20% 為總額上限。",
+      "30% 不是本項法定總額。",
+      "40% 是實際規定的兩倍。",
+      "50% 不是本項上限，不能套用其他制度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規：108 年 5 月 15 日都市更新建築容積獎勵辦法",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL003615?date=20190515"
+      },
+      {
+        "title": "全國法規：現行都市更新建築容積獎勵辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070027"
+      }
+    ]
   },
   {
     "id": "112-law-52",

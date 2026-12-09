@@ -323,7 +323,7 @@
     "id": "104-construction-07",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基地工程",
     "question": "下列鋪面材料何者最適用於一般腳踏車道?",
     "options": [
       "預鑄水泥平板磚",
@@ -343,7 +343,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -354,13 +354,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "自行車道平順鋪面",
+    "explanationSummary": "一般車道以平順、少接縫的瀝青鋪面較適合",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "交通部自行車道參考手冊將安全防滑和平坦列為要點，一般常採瀝青鋪面，可形成平順、連續且容易修補的路面。混凝土及各種磚鋪面均可因地制宜，但應處理接縫、差異沉陷、濕滑及排水，不能不分場地一律排除其他材料。",
+    "optionExplanations": [
+      "板磚塊接縫較多，須評估縫高差與積水",
+      "常用且適合形成連續、平順的騎乘面",
+      "可用於特定場合，但伸縮縫和表面處理須控制",
+      "塊材便於拆換，接縫及平整度常需額外注意"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "交通部運輸研究所《自行車道系統規劃設計參考手冊》",
+        "url": "https://www.iot.gov.tw/uploads/asset/data/661999f3367376304acd502a/%E8%87%AA%E8%A1%8C%E8%BB%8A%E9%81%93%E7%B3%BB%E7%B5%B1%E8%A6%8F%E5%8A%83%E8%A8%AD%E8%A8%88%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A.pdf#page=37"
+      }
+    ]
   },
   {
     "id": "104-construction-08",
@@ -1483,7 +1510,7 @@
     "id": "104-construction-28",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "一般廚房檯面上的牆壁,下列何種面飾建材處理最易清理?",
     "options": [
       "霧面磁磚",
@@ -1503,7 +1530,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1514,19 +1541,46 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "廚房防濺面",
+    "explanationSummary": "平滑不多孔的玻璃最容易擦除油污",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "比較四個面飾時，要看表面孔隙、凹凸與接縫。平滑的白膜玻璃正面不容易吸附油水，可整片擦洗，且接縫可以做得少。靠近火源與廚具時仍須另看安全玻璃、耐熱、邊緣防護及接縫設計，而不是只靠好清理判斷。",
+    "optionExplanations": [
+      "霧面紋理和磚縫較可能積垢",
+      "平光漆膜的耐刷洗不一定可與玻璃相比",
+      "平整少孔且接縫少，最容易擦拭",
+      "粉光水泥仍可能吸污，除非另做封閉處理"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會建築工程施工查核作業參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2518&type=C"
+      }
+    ]
   },
   {
     "id": "104-construction-29",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨施工",
     "question": "與RC 構造比較,下列敘述何者不是鋼構造的絕對優點?",
     "options": [
       "施工快速,工期較短",
@@ -1546,7 +1600,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1557,13 +1611,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼構耐久性",
+    "explanationSummary": "耐久要看防蝕與維護，不能一律認為優於RC",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "鋼構預製組裝可減少現場濕作，且鋼材強度高，常能以較輕構件跨越大空間。不過鋼構暴露在濕氣、鹽害等環境下仍會腐蝕，建築的耐久性取決於防蝕、排水、接合細節和維護；不能由鋼構這個材料名稱保證。",
+    "optionExplanations": [
+      "預製吊裝常可縮短現場工期",
+      "常見等條件下鋼構較輕，非材料密度較小",
+      "腐蝕及維護條件左右耐久，並非絕對優勢",
+      "大跨距較容易創造彈性的空間"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署第05122章鋼構造",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/05122.pdf"
+      }
+    ]
   },
   {
     "id": "104-construction-30",
@@ -1930,7 +2011,7 @@
     "id": "104-construction-36",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "SRC施工",
     "question": "有關鋼骨鋼筋混凝土構造,下列敘述何者最不適當?",
     "options": [
       "柱及梁之混凝土保護層厚度,對應於鋼骨時須達10 cm 以上,對應於鋼筋時須達4 cm 以上",
@@ -1950,7 +2031,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1961,13 +2042,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼筋錨定與澆置",
+    "explanationSummary": "SRC內鋼筋不可一律只做一半錨定長度",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "SRC是混凝土、鋼筋及鋼骨共同作用，並不因此讓鋼筋不用發展設計應力。梁柱相關鋼筋仍應按適用規範、接頭與圍束計算錨定，各類保護層按適用條文及工程條件確認；構材交會處含鋼骨與鋼筋，施工需特別注意澆置可達性。",
+    "optionExplanations": [
+      "題目依構件與鋼材類型分列保護層，實案依適用規範",
+      "無法宣稱所有部位錨定可減半",
+      "混凝土與鋼骨相互約束可改善受力與勁度",
+      "接頭配筋較密，可能使混凝土填充困難"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署鋼骨鋼筋混凝土構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/977"
+      }
+    ]
   },
   {
     "id": "104-construction-37",
@@ -2893,7 +3001,7 @@
     "id": "104-construction-55",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "模板工程",
     "question": "下列有關模板工程之敘述,何者錯誤?",
     "options": [
       "地下室之垂直開挖面,若垂直精度許可,可做為外牆之外模",
@@ -2913,7 +3021,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -2924,13 +3032,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "模板與開挖面",
+    "explanationSummary": "不能只憑土壁垂直即把它視為地下外牆外模",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "外模除了幾何精度，還應能抵抗新拌混凝土側壓、維持保護層與表面品質。裸露開挖面有土壤掉落、滲水、位移及污染風險，不能因夠垂直而直接替代模板。採單側模板等特殊做法仍須依設計與施工規範處理。",
+    "optionExplanations": [
+      "垂直精度不是可充當可靠外模的充分條件",
+      "預拱可依圖說抵銷部分拆模撓度",
+      "底座要防沉陷並妥善固定",
+      "作業路徑不得直接支承在鋼筋上以免踩動配筋"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 10,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "104-construction-56",
@@ -2979,7 +3114,7 @@
     "id": "104-construction-57",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "下列何種地盤狀況不適合以地盤改良工法處理?",
     "options": [
       "基地地質軟弱",
@@ -2999,7 +3134,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3010,13 +3145,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地盤改良的目的",
+    "explanationSummary": "地盤改良不能消除活動斷層的斷錯及場址限制",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "灌漿、密實或深層攪拌等方法可以提高局部土層的強度、降低壓縮或改善滲透條件。鄰近斷層所涉及的是地質構造尺度的地表變形及場址安全篩選，不能當成普通軟地盤靠局部改良解決；須依專業調查及適用法令評估。",
+    "optionExplanations": [
+      "軟弱土可視條件改善強度和沉陷",
+      "承載力不足可藉適當改良減輕",
+      "斷層變形不能由局部土體改良消除",
+      "改善底部土層可在適當設計中降低隆起風險"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 10,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "104-construction-58",
@@ -3065,7 +3227,7 @@
     "id": "104-construction-59",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "土方工程",
     "question": "有關土方開挖之敘述何者錯誤?",
     "options": [
       "土方開挖以抓斗、吊斗、履帶運輸",
@@ -3085,7 +3247,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3096,13 +3258,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坡頂堆載",
+    "explanationSummary": "邊坡頂堆土增加附加載重與失穩風險",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "開挖出的土不能為了省搬運而直接堆在坡頂。附加荷重會增加滑動傾向，物料也可能掉落坑內。挖填平衡需考慮土質和施工安全，開挖依放樣、施工計畫進行；土堆位置與距離需依地況與核定工法檢核。",
+    "optionExplanations": [
+      "具條件時可用所列機具挖運",
+      "合適土方可協調挖填，但受安全及材料條件限制",
+      "坡頂增載不應只按運輸方便決定",
+      "放樣與高度標誌用於控制開挖範圍"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 10,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "104-construction-60",
@@ -3439,7 +3628,7 @@
     "id": "104-construction-66",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "採用「快速跟蹤管理」(fast-track management)時,單層樓高的廠房建築在基本設計(SD)與設計發展(DD)階段,下列那一項工作將影響後續施工?",
     "options": [
       "基礎系統設計",
@@ -3459,7 +3648,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3470,13 +3659,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "快速跟蹤與先行包",
+    "explanationSummary": "基礎系統影響早期施工及後續工程界面",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "快速跟蹤讓設計和施工按包件重疊，不是整案圖說未定便先施工。單層廠房的基礎形式、柱腳位置和上部荷重是最早施工的關鍵界面；若未先安排協調，將推遲基礎及後續構架。空調、屋面與窗也要配合，但並非本題最早控制項。",
+    "optionExplanations": [
+      "基礎是後續結構工作的直接前置",
+      "設備需求須協調，不是選項中的先行基礎包",
+      "屋面材料要檢核荷重，包件常晚於基礎",
+      "窗戶界面須協調但不直接決定先做的基礎工序"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 11,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國工程時程查核指引",
+        "url": "https://www.gao.gov/assets/690/687052.pdf"
+      }
+    ]
   },
   {
     "id": "104-construction-67",
@@ -3696,7 +3912,7 @@
     "id": "104-construction-70",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "有關統包(turn-key)的專案推動方式(project delivery process)的敘述,下列何者顯為不當?",
     "options": [
       "設計建築師與施工承包商組成團隊於統包契約中共同具名,為求履約順利,設計建築師得兼任監造建築師",
@@ -3716,7 +3932,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3727,13 +3943,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "統包與監造分工",
+    "explanationSummary": "統包設計廠商不能因求順利而兼任監造",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "統包將設計施工整合在同一採購，得縮減界面溝通；監造則對業主負責查驗並確認履約，若統包團隊的設計建築師兼任監造會出現自我查核。可把傳統大木作同一師傅統籌作為概念比方，但不能把它當作採購法定統包程序。",
+    "optionExplanations": [
+      "把統包設計與獨立監造混為一談，產生角色衝突",
+      "設計施工整合不同於分開設計再招標施工",
+      "是將設計施工集中於同一責任主體的類比",
+      "責任單一化可降低設計施工介面交易成本"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 11,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《統包實施辦法》",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030063"
+      }
+    ]
   },
   {
     "id": "104-construction-71",
@@ -4280,7 +4523,7 @@
     "id": "104-construction-80",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構品管",
     "question": "檢驗鋼骨構造銲道表面附近之龜裂,最適宜的方法是:",
     "options": [
       "放射線檢驗",
@@ -4300,7 +4543,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4311,12 +4554,39 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "表面裂紋檢測",
+    "explanationSummary": "開口在焊道表面的細裂紋可做滲透檢驗",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "液體滲透法利用毛細作用進入與表面連通的缺陷，再透過顯像判讀細裂紋。若缺陷未與表面連通，不可期待滲透法看到內部；內部銲道可能改用放射線或超音波等適合厚度及缺陷方向的非破壞檢測。",
+    "optionExplanations": [
+      "射線主要檢查內部不連續，不是本題表面裂紋首選",
+      "超音波常用於內部反射缺陷",
+      "真空測漏不是一般鋼銲道微小表面裂紋的首選",
+      "滲透液可顯示與表面連通的龜裂"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 12,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署第05122章鋼構造",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/05122.pdf"
+      }
+    ]
   }
 ]

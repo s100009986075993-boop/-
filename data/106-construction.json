@@ -3030,7 +3030,7 @@
     "id": "106-construction-50",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "昇降設備",
     "question": "有關電梯昇降設備,下列敘述何者錯誤?",
     "options": [
       "升降路中固定導軌所須之托架、鋼梁等應由電梯專業廠商提供並安裝",
@@ -3050,7 +3050,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3061,13 +3061,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "檢查申請責任",
+    "explanationSummary": "安全檢查不是監造人依法一手包辦",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "專業廠商須配合安裝及相關檢查文件，監造依圖說與契約查驗；申請使用許可、定期安全檢查則要看階段及規定，分由起造人、管理人等有責主體辦理或依規定委託。題中把安全檢驗與取得合格證全部指定給監造人，並不符責任分工。",
+    "optionExplanations": [
+      "導軌及支承等應由電梯專業廠商按約配置",
+      "出入口數量、同開限制是設備安全設計要求",
+      "門扉不燃性能應依規定",
+      "監造審查配合不等於成為一切檢查的申請人"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物昇降設備設置及檢查管理辦法",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/191"
+      }
+    ]
   },
   {
     "id": "106-construction-51",
@@ -3322,7 +3349,7 @@
     "id": "106-construction-55",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構施工",
     "question": "關於鋼骨建築構造的性質及施工,下列何者錯誤?",
     "options": [
       "鋼結構建築採用高強度螺栓,螺栓群之鎖緊工作應由中間向兩側上下、左右交叉方式進行",
@@ -3342,7 +3369,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3353,13 +3380,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼管柱填充與品管",
+    "explanationSummary": "鋼柱填充不能單以防火概括",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "鋼管內灌混凝土可以形成合成構材，使內填混凝土承壓並減緩鋼管向內局部挫屈。填充也可能對耐火有利，但防火時效須由具體斷面、受火條件及核可設計或試驗確認，不能說鋼柱工作的主要目的都只是防火或做了就達成。",
+    "optionExplanations": [
+      "螺栓分段由中間向外鎖固可使孔群貼合較均勻",
+      "超音波或射線都能用於適當的銲道非破壞檢驗",
+      "忽略了鋼管混凝土合成受力及耐火驗證",
+      "鋼構預製和構造形式可能降低濕作廢料，但須按實案核算"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署鋼骨鋼筋混凝土構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/977"
+      }
+    ]
   },
   {
     "id": "106-construction-56",

@@ -3,7 +3,7 @@
     "id": "110-law-01",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "水土保持法",
     "question": "依水土保持法規之規定,下列敘述何者錯誤?",
     "options": [
       "所謂山坡地超限利用,係指依山坡地保育利用條例規定查定為宜林地或加強保育地內,從事農、漁、 牧業之墾殖、經營或使用者。但不包括依區域計畫法編定為農牧用地,或依都市計畫法、國家公園法及其他依法得為農、漁、牧業之墾殖、經營或使用",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保護帶之定義",
+    "explanationSummary": "保護帶須造林或維護植生，不宜農耕。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "110 年及現行水土保持法第 3 條第 7 款，保護帶是依法造林、維持自然林木或植生且不宜農耕的土地。開發建築用地的計畫義務見第 12 條，應劃特定水保區的條件見第 16 條。",
+    "optionExplanations": [
+      "超限利用須核對依法使用例外，不能一概處罰。",
+      "山坡地或森林區內開發建築用地須先依規定提水保計畫。",
+      "把不宜農耕倒寫成維持農耕，故錯。",
+      "陡峭且危害公共安全的山坡地是特定水保區劃定情形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 1,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "水土保持法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0110001"
+      }
+    ]
   },
   {
     "id": "110-law-02",
@@ -315,7 +342,7 @@
     "id": "110-law-07",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物公共安全",
     "question": "依建築物公共安全檢查簽證及申報辦法,供住宿類(H-2)組集合住宅使用之建築物,規定檢查項目除直通樓梯、避難層出入口、昇降設備、避雷設備、緊急供電系統外,尚包括下列那一項?",
     "options": [
       "內部裝修材料",
@@ -335,7 +362,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -346,13 +373,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "集合住宅 H-2 公安六項",
+    "explanationSummary": "直通樓梯以外，安全梯亦列在集合住宅 H-2 的檢查項目。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "110 年依《建築物公共安全檢查簽證及申報辦法》第 6 條附表二的集合住宅專屬項目：直通樓梯、安全梯、避難層出入口、昇降設備、避雷設備、緊急供電系統；111 年修正以後相關官方函釋仍列相同六項。",
+    "optionExplanations": [
+      "內部裝修材料不在題問的 H-2 六項中。",
+      "走廊不是本表對 H-2 所列的單獨項目。",
+      "防火區劃是其他情境可能須查的項目，並不在這個 H-2 六項清單。",
+      "安全梯確實是尚缺的一項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 1,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築物公共安全檢查簽證及申報辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070149"
+      },
+      {
+        "title": "國土署集合住宅 H-2 附表二簽證項目函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/16047"
+      }
+    ]
   },
   {
     "id": "110-law-08",
@@ -498,7 +556,7 @@
     "id": "110-law-10",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築管理",
     "question": "依山坡地建築管理辦法規定,下列何項非屬於起造人申請雜項執照時,應檢附之文件?",
     "options": [
       "申請書",
@@ -518,7 +576,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -529,13 +587,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雜項執照書件",
+    "explanationSummary": "工程合約不在山坡地雜項執照的法定申請附件內。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "110 年與現行山坡地建築管理辦法第 4 條列申請書、土地權利證明、工程圖樣及說明書、水保核定或免提證明、依法須環評者的通過文件。施工所據的工程圖樣不是工程合約。",
+    "optionExplanations": [
+      "申請書是法定附件。",
+      "土地權利證明是附件。",
+      "核定或免申請水保文件是附件。",
+      "工程合約不是該條附件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "山坡地建築管理辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070131"
+      },
+      {
+        "title": "建築法第 3 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=3"
+      }
+    ]
   },
   {
     "id": "110-law-11",
@@ -755,7 +844,7 @@
     "id": "110-law-14",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物公共安全",
     "question": "依建築物公共安全檢查簽證及申報辦法規定,下列何者非屬建築物公共安全檢查申報項目?",
     "options": [
       "直通樓梯",
@@ -775,7 +864,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -786,13 +875,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公安申報與消防檢修申報",
+    "explanationSummary": "消防安全設備檢修申報不以建築物公安檢查申報替代。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "110 年及現行制度把公共安全中的防火避難設施、建築設備安全標準檢查，與消防安全設備的消防法檢修申報分列。這是申報途徑區分，不表示建物不需要消防設備，也不否定同棟可能同時有兩種申報義務。",
+    "optionExplanations": [
+      "直通樓梯屬建築物防火避難檢查項目。",
+      "避難層出入口屬公安防火避難設施。",
+      "昇降設備屬建築設備安全類。",
+      "消防安全設備另依消防法檢修申報，故選此。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築物公共安全檢查簽證及申報辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070149"
+      },
+      {
+        "title": "國土署集合住宅 H-2 附表二簽證項目函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/16047"
+      }
+    ]
   },
   {
     "id": "110-law-15",
@@ -2030,7 +2150,7 @@
     "id": "110-law-32",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築管理",
     "question": "有一位於山坡地之建築物,基地建蔽率為40%,容積率為100%,除經目的事業主管機關審定有增加其建築物高度必要者外,其建築物高度非屬依都市計畫法或區域計畫法有關規定許可者,此其建築物高度至多不得超過多少公尺?",
     "options": [
       "15",
@@ -2050,7 +2170,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -2061,13 +2181,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般高度上限計算",
+    "explanationSummary": "100%÷40%×3.6×2＝18 公尺。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "110 年及現行設計施工編第 268 條，題設未適用都市或區域計畫另有許可等例外，以法定最大容積率除以法定最大建蔽率再乘 3.6 與 2；題中兩比率視為法定上限，商是 2.5。",
+    "optionExplanations": [
+      "15 公尺不是本題代入所得。",
+      "2.5×3.6×2＝18 公尺。",
+      "21 公尺超出題設一般上限。",
+      "24 公尺也超出。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 268 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=268"
+      }
+    ]
   },
   {
     "id": "110-law-33",
@@ -3439,7 +3586,7 @@
     "id": "110-law-51",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用管制",
     "question": "依非都市土地使用管制規則之規定,下列何者用地均應由行政院農業委員會會同建築管理、地政機關訂定其建蔽率及容積率?",
     "options": [
       "礦業、窯業、國土保安",
@@ -3459,7 +3606,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3470,13 +3617,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建蔽率容積率之會同主管機關",
+    "explanationSummary": "農牧、林業、生態保護及國土保安為同一農業主管組。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "110 年依非都市土地使用管制規則第 9 條，表列外使用地由各目的事業主管機關會同建管及地政機關訂定。農牧、林業、生態保護、國土保安同屬當時農委會；112 年組織調整後由農業部承接。",
+    "optionExplanations": [
+      "礦業由經濟主管機關負責，混列錯。",
+      "養殖、水利權責分屬不同機關，特定目的事業一般上限則有表列。",
+      "四類均為當時農委會會同業務。",
+      "古蹟保存主管機關為文化部。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第 9 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=9"
+      },
+      {
+        "title": "國土署管制規則及歷史沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regush/7008"
+      }
+    ]
   },
   {
     "id": "110-law-52",
@@ -4646,7 +4824,7 @@
     "id": "110-law-69",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "依建築物無障礙設施設計規範,下列敘述何者正確?",
     "options": [
       "戶外平台階梯之寬度在5 公尺以上者,應於中間加裝扶手",
@@ -4666,7 +4844,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4677,19 +4855,54 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓梯扶手與梯級",
+    "explanationSummary": "在應設扶手的無障礙樓梯，雙側扶手高度為距梯級鼻端 75 至 85 公分。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "110 年適用規範第 304、305、307 節：級高最多 16、級深至少 26 公分，且須滿足 2R＋T；高差超過 20 公分的樓梯應按規定設扶手，戶外平台階梯寬達 6 公尺時加中間扶手。",
+    "optionExplanations": [
+      "戶外平台階梯的加中間扶手門檻是 6 公尺。",
+      "級高不是 20，而是 16 公分以下。",
+      "扶手高度 75 至 85 公分正確；仍應先檢查是否屬應設扶手者。",
+      "將 20 公分的高差條件放寬成 25 公分，錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "108 年生效版建築物無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf"
+      },
+      {
+        "title": "國土署樓梯 304、305、307 解釋函",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/13607"
+      }
+    ]
   },
   {
     "id": "110-law-70",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "設置無障礙昇降機的引導設施及引導標誌,下列敘述何者錯誤?",
     "options": [
       "建築物主要入口處及沿路轉彎處應設置無障礙昇降機方向指引",
@@ -4709,7 +4922,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4720,13 +4933,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "昇降機引導標誌",
+    "explanationSummary": "第 403 節的無障礙標誌下緣為 190 至 220 公分，非 120 至 160 公分。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "110 年適用 108 生效版《建築物無障礙設施設計規範》第 403 節。區分入口沿途方向指引、昇降機旁無障礙標誌，以及輪椅操作高度。標誌下緣 190 至 220 公分，長寬各不得小於 15 公分。",
+    "optionExplanations": [
+      "主要入口及沿路轉彎方向指引是規範要求。",
+      "210 公分落在 190 至 220 公分之間。",
+      "120 至 160 公分不是此種標誌的下緣高度規定。",
+      "長寬至少 15 公分符合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "國土署 108 生效無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf"
+      }
+    ]
   },
   {
     "id": "110-law-71",
@@ -4853,7 +5097,7 @@
     "id": "110-law-73",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "有關無障礙設施室外通路之設計,獨棟或連棟之建築物其地面坡度至多不得大於下列何種比例?",
     "options": [
       "1/12",
@@ -4873,7 +5117,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4884,19 +5128,50 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "獨棟及連棟室外無障礙通路坡度",
+    "explanationSummary": "符合 202.4 類型的室外地面通路坡度不得大於 1/10。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "110 年適用規範第 203.2.2 點，一般室外通路坡度 1/15，適用第 202.4 點的獨棟或連棟例外至 1/10；坡度超過時依第 206 節設坡道，不可把 1/10 當成所有建築的通則。",
+    "optionExplanations": [
+      "1/12 比本題上限平緩，但不是所問上限。",
+      "1/10 符合獨棟或連棟特別情形。",
+      "1/8 斜率較大，不符題問地面通路上限。",
+      "1/6 更陡，也不符此上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "國土署 108 生效無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf"
+      }
+    ]
   },
   {
     "id": "110-law-74",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施設計",
     "question": "有關無障礙客房之規定,下列敘述何者錯誤?",
     "options": [
       "建築物使用類組B-4 旅館類者,客房數80 間者,應設置1 間無障礙客房",
@@ -4916,7 +5191,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4927,19 +5202,50 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "旅館無障礙客房的床間淨寬",
+    "explanationSummary": "床間淨寬至少 90 公分，不是 60 公分。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "110 年按設計施工編第 167 條之 7 查旅館所需房數，再按規範第 1003.2、1004.1、1005.1 點查細部設備。80 間旅館要 1 間；指定客房的衛浴迴轉直徑至少 135、床間距至少 90 公分，房間內求助鈴至少兩處。",
+    "optionExplanations": [
+      "80 間屬 16 至 100 級距，須設 1 間。",
+      "衛浴設備空間至少 135 公分迴轉直徑。",
+      "60 公分不足規範 90 公分。",
+      "至少兩處求助鈴正確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 167 條之 7",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167-7"
+      },
+      {
+        "title": "108 年生效版建築物無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9abb44ff171074d23a7d1d5ee35b4a4.pdf"
+      }
+    ]
   },
   {
     "id": "110-law-75",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產保存法",
     "question": "依古蹟土地容積移轉辦法規定,下列敘述何者錯誤?",
     "options": [
       "送出基地之可移出容積,得分次移出",
@@ -4959,7 +5265,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4970,13 +5276,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分次移轉",
+    "explanationSummary": "限額內可分次自不同送出基地移入。",
+    "explanationBatch": "2026-12-07-112",
+    "solution": "考期舊第 7 條規範一般 40% 與得酌增至 50% 的情形，第 8 條准許分次；114 年更名修正後仍允許依規定分次，個案上限另看現行法。分次只影響辦理方式，不會讓接受基地每次重新取得一份上限。",
+    "optionExplanations": [
+      "送出可以分次。",
+      "一般限額為接受基地基準容積 40%。",
+      "在法定限額內可分次自不同來源移入，故否定句錯。",
+      "都市更新地區屬得酌增類型，但非一律核給 50%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "彰化縣政府：考期古蹟土地容積移轉辦法",
+        "url": "https://urbanmap.chcg.gov.tw/public/content/Laws/all/13%E5%8F%A4%E8%B9%9F%E5%9C%9F%E5%9C%B0%E5%AE%B9%E7%A9%8D%E7%A7%BB%E8%BD%89%E8%BE%A6%E6%B3%95.pdf"
+      },
+      {
+        "title": "全國法規：現行古蹟歷史建築紀念建築土地容積移轉辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070029"
+      }
+    ]
   },
   {
     "id": "110-law-76",
