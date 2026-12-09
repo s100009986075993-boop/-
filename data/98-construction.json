@@ -338,7 +338,7 @@
     "id": "98-construction-06",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建材耐候",
     "question": "下列何種材料不易因受到光化學作用而老劣化?\n①陶瓷材料\n②高分子材料\n③磚石材料\n④非鐵金屬材料",
     "options": [
       "①②③",
@@ -358,7 +358,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -369,14 +369,41 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "光化學老化",
+    "explanationSummary": "有機高分子相較於陶瓷、磚石和非鐵金屬更易光化學老化",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "紫外線可引發部分高分子鍵結斷裂與光氧化，造成粉化、變色或失去彈性。陶瓷及磚石主要為無機骨架，常用非鐵金屬也不是題目所稱有機高分子光降解；它們仍可能因水、污染或其他暴露環境造成劣化。",
+    "optionExplanations": [
+      "納入了較易受紫外線老化的②",
+      "納入了②而漏掉陶瓷",
+      "③④①皆相對不易發生題示光化學老化",
+      "②是相對容易光降解的一類"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST：硬質PVC受候性與材料性質",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2304.pdf"
+      }
+    ]
   },
   {
     "id": "98-construction-07",
@@ -631,7 +658,7 @@
     "id": "98-construction-11",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "隔熱材料",
     "question": "有關影響材料隔熱性的因素,下列敘述何者錯誤?",
     "options": [
       "形狀上為多孔質及纖維質的材料,通常具有較好的隔熱性",
@@ -651,7 +678,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -662,13 +689,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "孔隙含水與傳熱",
+    "explanationSummary": "水分相變可能傳遞潛熱，不能說會改善隔熱",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "乾燥多孔材料能把低導熱空氣拘束於小孔內。水分侵入使孔隙中的空氣被較能導熱的水取代，蒸發與凝結還可能搬移潛熱，造成表觀傳熱增加。材料密度與溫度的影響要按同類材料和實際工作範圍判斷。",
+    "optionExplanations": [
+      "乾燥而微孔多或纖維密集的材料常可限制傳熱",
+      "水取代空氣通常使保溫效果下降",
+      "相變移熱可能使隔熱更差，不是改善機制",
+      "題述為常見趨勢，非適用所有材質的定律"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部保溫材料",
+        "url": "https://www.energy.gov/energysaver/insulation-materials"
+      }
+    ]
   },
   {
     "id": "98-construction-12",
@@ -927,7 +981,7 @@
     "id": "98-construction-16",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆石材",
     "question": "有關石材安裝工程,下列敘述何者正確?",
     "options": [
       "結晶玻璃(人造石材)若與水泥接觸,則易因吸收水泥中的鹼成分,而損及其表面的光澤與美觀",
@@ -947,7 +1001,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -958,13 +1012,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "固定件耐腐蝕",
+    "explanationSummary": "室外石材機械固定件應考慮耐腐蝕",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "外牆水分可進入石板與固定件背面，鏽蝕會降低連接可靠度並可能把石材撐裂，故題中採耐蝕材質為合理要求。實際須按材料相容、濕氣鹽害、承載力與產品認證選用，不靠砂漿配比或石材分類概括判定。",
+    "optionExplanations": [
+      "不能由接觸水泥一概判定結晶玻璃吸鹼失光",
+      "題述並非可用的完整標準分類",
+      "軟硬石施工配比須依工法而非此概括配法",
+      "不鏽鋼等耐蝕材料可降低金屬固定件受腐蝕劣化"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會建築施工查核參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2588&lang=1&type=C"
+      }
+    ]
   },
   {
     "id": "98-construction-17",
@@ -1126,7 +1207,7 @@
     "id": "98-construction-20",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構構造",
     "question": "下列何者為建築物設置伸縮縫之條件?\n①新舊建築物之交接面\n②土壤差異導致沉陷量不同時\n③建築物太高時\n④建築物太長時",
     "options": [
       "①②③",
@@ -1146,7 +1227,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1157,14 +1238,41 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "位移分隔設置條件",
+    "explanationSummary": "新舊相接、差異沉陷及長度引致變形都可要求分隔",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "長形量體的溫度位移隨長度增加，新舊構造及不同土層可能有不同沉陷或側移，宜設適當分隔系統。高度本身並不自動構成設置溫度伸縮縫的充分條件，但高樓仍須依耐震、相鄰位移及構造需求檢核。",
+    "optionExplanations": [
+      "包含僅以高度判斷的③且漏長度④",
+      "包含③而漏新舊交接",
+      "包含③且漏差異沉陷",
+      "④①②都是需應對相對變形的條件"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築技術規則建築構造編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "98-construction-21",
@@ -1451,7 +1559,7 @@
     "id": "98-construction-26",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "RC梁施工",
     "question": "鋼筋混凝土建築物,梁之中央段下緣呈現垂直裂紋,其主要原因為何?",
     "options": [
       "梁下層主筋量不足",
@@ -1471,7 +1579,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1482,19 +1590,46 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "跨中撓曲裂縫",
+    "explanationSummary": "跨中底面豎裂符合正彎矩拉裂的方向",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "一般以向下重力作用的梁跨中受正彎矩，截面下緣受拉、裂縫常自梁底向上大致垂直發展。依題目較可能是下部主筋不足或底部抗彎能力不夠。實案還須由裂縫分布及載重核對，不能僅以裂紋直接證實鋼筋量。",
+    "optionExplanations": [
+      "底部縱筋是跨中正彎矩主要受拉筋",
+      "上層筋更關乎負彎矩區等位置",
+      "箍筋不足常表現為近支承的斜剪裂",
+      "壓碎通常在受壓區，與題示底面豎裂不同"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "98-construction-27",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "RC材料",
     "question": "有關鋼筋混凝土構造,下列敘述何者最不適當?",
     "options": [
       "鋼筋與混凝土的線膨脹係數不同,須考慮隨氣候溫度變化造成兩材料間的應力",
@@ -1514,7 +1649,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1525,13 +1660,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼筋混凝土共同作用",
+    "explanationSummary": "常溫的一般鋼筋與混凝土熱膨脹量級相近",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "RC可共同受力的一項有利條件，是一般使用溫度下鋼與混凝土的熱膨脹相近，不能將兩者看成顯著不相容。混凝土提供鋼筋保護、支撐與鹼性環境。在火災高溫下，材料性能不再按常溫估計，高強度混凝土也須評估爆裂。",
+    "optionExplanations": [
+      "一般氣候變動下兩者係數接近，不是題述的顯著不相容",
+      "適當保護層有助降低鋼筋腐蝕",
+      "有效包覆與圍束能保護並支承鋼筋",
+      "高溫爆裂是高強度混凝土耐火評估事項"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "98-construction-28",

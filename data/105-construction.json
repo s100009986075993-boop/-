@@ -379,7 +379,7 @@
     "id": "105-construction-07",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土外觀",
     "question": "建築物表面經常產生白色的結晶稱為「白華」,下列敘述何者最不適宜?",
     "options": [
       "混凝土內部的氧化鈣(CaO)與水反應後成為氫氧化鈣(Ca(OH)2)及碳酸鈣(CaCO3)等,變成白色粉狀浮現於表面稱為白華",
@@ -399,7 +399,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -410,13 +410,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "白華與滲水診斷",
+    "explanationSummary": "白華本身多為外觀問題，不必然危及承載",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "白華是水把可溶鹽或氫氧化鈣等帶向表面，蒸發、反應後留下結晶；先排查水來源和滲流路徑，再按底材選清潔工法。沉積鹽不直接等於結構失效。如果同時發現保護層劣化、鏽蝕或裂縫變化，再由專業人員檢視。",
+    "optionExplanations": [
+      "是含鈣白華的常見遷移反應之一",
+      "不能由白華逕推有嚴重結構危險",
+      "可清潔和防水，但要先解決滲水來源",
+      "沉積物也可能含其他可溶鹽，不只是石灰"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會建築施工查核參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2588&lang=1&type=C"
+      }
+    ]
   },
   {
     "id": "105-construction-08",
@@ -930,7 +957,7 @@
     "id": "105-construction-16",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌體構造",
     "question": "磚構造中,兩承重牆垂直交接處,下列何種工法不可使用?",
     "options": [
       "交丁砌",
@@ -950,7 +977,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -961,19 +988,46 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "承重牆轉角結合",
+    "explanationSummary": "承重牆垂直接頭不能只留直通對縫",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "兩片承重牆的轉角若垂直對縫且無其他連結，無法有效傳遞剪力或拉力並降低角隅整體性。交丁使砌塊互相咬合，拉結件或RC構件也可在規範允許及經設計下連接。不是任意放一段鋼材或混凝土就可取代完整細部。",
+    "optionExplanations": [
+      "交丁能在平面上互相咬合",
+      "僅對縫沒有可靠的受力連結",
+      "RC細部可依設計加強牆段交接",
+      "依適用規範核定的金屬連結件可傳應力"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築技術規則建築構造編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "105-construction-17",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆設計",
     "question": "梁柱主結構承受建築物的垂直力與水平力。而「外牆結構」(exterior wall structure)則是主結構與外牆裝修材料間的介面結構。下列敘述何者錯誤?",
     "options": [
       "「外牆結構」的主要功能是將水平風力傳導至主結構上",
@@ -993,7 +1047,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1004,13 +1058,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆支承介面",
+    "explanationSummary": "外牆支承負責傳力，防水隔熱要由完整牆系統處理",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "外牆構架支承面材，將風力、自重及相應的地震力傳到主梁柱。防水要靠搭接、排水和完整的水密層，隔熱靠絕熱層及連續介面；這些由整套外牆系統處理，不能把兩項任務直接等同於單一介面結構的結構功能。",
+    "optionExplanations": [
+      "風壓經外牆支承進入主結構",
+      "外牆自重同樣須有明確傳力路徑",
+      "防水隔熱是整合牆體各層的工作，非題目定義的構件本身必然提供",
+      "RC外牆可為常見界面，非唯一做法"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署帷幕牆構造與施工規範分類",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/bizupdates/4740"
+      }
+    ]
   },
   {
     "id": "105-construction-18",
@@ -1510,7 +1591,7 @@
     "id": "105-construction-26",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆工程",
     "question": "有關鋁框玻璃帷幕牆,下列何者不屬於建築師的設計範圍?",
     "options": [
       "單元式(unit system)或骨架式(stick system)的系統選擇",
@@ -1530,7 +1611,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1541,13 +1622,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設計與專業施工圖",
+    "explanationSummary": "內部防排水的詳細鋁擠型構造通常由專業廠商深化",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "建築師決定系統方向、立面表現、材料外觀與應達性能，供應商按圖說深化鋁框腔體及排水路徑，再提施工圖和性能試驗供審查。題目問細部製作設計的分工，不表示建築師可不訂水密性能、介面或不審查施工圖。",
+    "optionExplanations": [
+      "基本系統方案由建築設計協調",
+      "立面分割與玻璃性能是設計需求",
+      "外觀型材輪廓與塗裝會影響設計表現",
+      "型材腔體細部與內排水由專業廠商技術設計及驗證"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署帷幕牆構造與施工規範分類",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/bizupdates/4740"
+      }
+    ]
   },
   {
     "id": "105-construction-27",

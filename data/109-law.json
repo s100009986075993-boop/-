@@ -194,7 +194,7 @@
     "id": "109-law-04",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈管理",
     "question": "甲在某社區居住 20 年,每年均按月繳交管理費納入公共基金,今年甲因搬家而出售位於該社區之房地之產權給乙,試問甲對於該公共基金之權利應如何處理?",
     "options": [
       "用剩的部分返還給甲",
@@ -214,7 +214,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -225,13 +225,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公共基金權利移轉",
+    "explanationSummary": "公共基金權利隨區分所有權由甲移轉給乙。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期及現行《公寓大廈管理條例》第 19 條將權利連結於區分所有權；基金服務社區共用事務，不是個人可在搬走時取回的存款，也不得因私人原因抵銷或設定負擔。",
+    "optionExplanations": [
+      "出售不發生由基金退還原所有權人餘款。",
+      "搬家費是個人費用，不能用公共基金抵銷。",
+      "銀行債務亦非可以抵銷基金權利的事由。",
+      "伴隨區分所有權移轉才是第 19 條處理方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 1,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：公寓大廈管理條例第 19 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=19"
+      }
+    ]
   },
   {
     "id": "109-law-05",
@@ -681,7 +708,7 @@
     "id": "109-law-12",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物無障礙",
     "question": "無障礙坡道之坡度,當高低差為30 公分時,坡度至多不得大於下列何者?",
     "options": [
       "1/12",
@@ -701,7 +728,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -712,13 +739,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坡道坡度",
+    "explanationSummary": "高差 30 cm 不適用短小高差例外，一般上限為 1/12。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "依考期適用的 108 年版設計規範第 206.2.3 節，坡度是高差除以水平長度。30 cm 按 1/12 計算，坡段水平投影至少 360 cm，還未計兩端或其他應設平台。實務另查當期規範及適用既有改善規定。",
+    "optionExplanations": [
+      "30/360 等於 1/12，符合坡度上限。",
+      "1/10 較陡，不能以小高差例外套用 30 cm。",
+      "1/8 也大於坡度上限。",
+      "1/6 應排除，水平長度不足。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：無障礙設施設計規範及 108 年版沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      },
+      {
+        "title": "全國法規：建築設計施工編無障礙專章",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "109-law-13",
@@ -1546,7 +1604,7 @@
     "id": "109-law-25",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修管理",
     "question": "依建築物室內裝修管理辦法之規定,下列何者非屬室內裝修從業者?",
     "options": [
       "開業建築師",
@@ -1566,7 +1624,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1577,13 +1635,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "從業者範圍",
+    "explanationSummary": "專業技師的身分不單獨列為室內裝修從業者。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期 108 年修正版本及現行第 4 條都是列舉開業建築師、營造業及室內裝修業；個人也可能具其他資格，但不能把專業技師名稱本身當作該條定義。",
+    "optionExplanations": [
+      "開業建築師有明列。",
+      "營造業有明列，實際承辦仍須依從業範圍。",
+      "室內裝修業是第三種列舉從業者。",
+      "專業技師本身不在該定義，為題問排除項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築物室內裝修管理辦法第 4 條及沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070148&flno=4"
+      }
+    ]
   },
   {
     "id": "109-law-26",
@@ -1946,7 +2031,7 @@
     "id": "109-law-31",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "違章建築處理",
     "question": "直轄市、縣(市)主管建築機關,應於接到違章建築查報人員報告之日起幾日內實施勘查,認定必須拆除者,應即拆除之?",
     "options": [
       "5 日",
@@ -1966,7 +2051,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1977,13 +2062,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "查報後勘查期限",
+    "explanationSummary": "接到查報人員報告後，主管建築機關應於五日內勘查。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期及現行《違章建築處理辦法》第 5 條先勘查，再依是否構成拆除要件處理。認定必須拆除即拆；尚未構成拆除要件則依規定通知限期補行申請執照；後者期限不是本題。",
+    "optionExplanations": [
+      "五日是接獲查報後的勘查期限。",
+      "七日不是本條指定期限。",
+      "十日超過題示法定勘查期間。",
+      "十四日並非本條的勘查或補申請期限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：違章建築處理辦法第 5 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070124&flno=5"
+      }
+    ]
   },
   {
     "id": "109-law-32",
@@ -2336,7 +2448,7 @@
     "id": "109-law-38",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,非屬於昇降機道相鄰之分間牆其空氣音隔音構造,如使用鋼筋混凝土建造,其含粉刷層之牆厚至少需幾公分以上?",
     "options": [
       "8",
@@ -2356,7 +2468,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2367,13 +2479,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般 RC 分間牆空氣音隔音",
+    "explanationSummary": "非與昇降機道相鄰的題設 RC 分間牆，含粉刷總厚至少 10 cm。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "依考期 108 年修正及現行建築設計施工編第 46 條之 3 的指定構造路徑，量測用含粉刷總厚，且本題已排除鄰昇降機道的特殊分間牆要求。不是所有牆均可只憑厚度判合格。",
+    "optionExplanations": [
+      "8 cm 小於此路徑下限。",
+      "10 cm 為含粉刷總厚的法定最低。",
+      "12 cm 雖大於下限，但不是最低值。",
+      "15 cm 不是題示一般牆採該材質的最低。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：108 年隔音規定修正對照",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg025155/ch02/type1/gov10/num2/images/AA.pdf#page=4"
+      },
+      {
+        "title": "全國法規：建築設計施工編第 46 條之 3",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=46-3"
+      }
+    ]
   },
   {
     "id": "109-law-39",
@@ -2855,7 +2998,7 @@
     "id": "109-law-48",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則工廠類建築物之規定,如需設置裝卸位者,其寬度、長度各不得小於多少公尺?",
     "options": [
       "3、10",
@@ -2875,7 +3018,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2886,13 +3029,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "裝卸位長與寬",
+    "explanationSummary": "工廠類裝卸位最小寬 4 m、最小長 13 m。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期及現行第 278 條先依作業廠房面積判裝卸位處數，再驗證每處長度、寬度及淨高。題目問寬再問長，法條的列出順序則是長、寬，應按題意調整。",
+    "optionExplanations": [
+      "3、10 兩值均不足。",
+      "依題敘次序，寬 4、長 13。",
+      "5、16 雖較大，非法定最小值。",
+      "6、19 同樣不是最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築設計施工編第 278 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=278"
+      }
+    ]
   },
   {
     "id": "109-law-49",
@@ -3027,7 +3197,7 @@
     "id": "109-law-52",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則老人住宅專章規定,老人住宅之臥室,居住人數不得超過2 人,其樓地板面積至少應為多少平方公尺以上?",
     "options": [
       "6",
@@ -3047,7 +3217,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3058,13 +3228,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "老人住宅臥室面積",
+    "explanationSummary": "老人住宅臥室每間至少 9 m²，並限最多二人。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期及現行第 294 條有兩個獨立條件：每間居住人數不得超過二人、臥室樓地板面積至少 9 m²。不能把公共服務空間每人面積與臥室門檻混在一起。",
+    "optionExplanations": [
+      "6 m² 不足。",
+      "7 m² 亦未達最低。",
+      "8 m² 仍少 1 m²。",
+      "9 m² 是每間臥室最低面積；人數另檢討。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國家公園署：考期前建築設計施工編老人住宅條文",
+        "url": "https://www.ncpd.gov.tw/df_ufiles/h/%E5%BB%BA%E7%AF%89%E6%8A%80%E8%A1%93%E8%A6%8F%E5%89%87%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E5%B7%A5%E7%B7%A8.pdf#page=92"
+      },
+      {
+        "title": "全國法規：建築設計施工編第 294 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=294"
+      }
+    ]
   },
   {
     "id": "109-law-53",
@@ -4083,7 +4284,7 @@
     "id": "109-law-68",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國家公園法",
     "question": "關於國家公園,下列敘述何者正確?",
     "options": [
       "國家公園得按土地利用型態及資源特性劃分為一般管制區、遊憩區、史蹟保存區、災害防護區及生態保護區",
@@ -4103,7 +4304,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4114,13 +4315,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "國家自然公園",
+    "explanationSummary": "國家自然公園同依本法劃設，變更、管理及違規處罰適用國家公園規定。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期及現行第 27 條之 1 是國家自然公園的直接法源。分區名目看第 12 條，史蹟內修繕許可看第 15 條，一般進入許可與在特定區內從事受管制行為不同。",
+    "optionExplanations": [
+      "應是特別景觀區，不是災害防護區。",
+      "史蹟保存區原有建物修復或重建的法定許可機關是內政部，非地方政府。",
+      "一般管制區並非一概禁止進入；切勿與生態保護區混淆。",
+      "題意符合第 27 條之 1。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國家公園署：國家公園法及歷史沿革",
+        "url": "https://www.nps.gov.tw/ch/titlelist/reginquiry/2885"
+      },
+      {
+        "title": "全國法規：國家公園法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070105"
+      }
+    ]
   },
   {
     "id": "109-law-69",

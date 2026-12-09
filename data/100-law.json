@@ -89,7 +89,7 @@
     "id": "100-law-03",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法第25 條之規定,建築師不得兼任或兼營某些職業,惟下列何者為建築師法所允許?",
     "options": [
       "營造業承攬工程之保證人",
@@ -109,7 +109,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -120,13 +120,48 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "兼業限制",
+    "explanationSummary": "工程技術顧問公司董事長未被第 25 條列為一律排除。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期及現行第 25 條列舉公務員、營造業相關職務或保證人、建材商等。不在該條禁止名單不代表一律可兼，還應查顧問公司法規、利益衝突、實際執業及登記限制。",
+    "optionExplanations": [
+      "營造業承攬工程的保證人是明列禁止項。",
+      "建築材料商是明列禁止項。",
+      "工程技術顧問公司董事長不因該職名直接落入第 25 條。",
+      "依公務人員任用法任用的職務在禁止名單內。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "總統府公報：94 年建築師法修正",
+        "url": "https://www.president.gov.tw/Page/294/36844"
+      },
+      {
+        "title": "內政部國土署：建築師法及歷史沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/183"
+      },
+      {
+        "title": "全國法規：建築師法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "100-law-04",
@@ -1186,7 +1221,7 @@
     "id": "100-law-26",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "監造建築師發現現場施工與發包圖說不符時,應通知:\n①起造人 \n②承造人 \n③直接施作之分包商 \n④建築主管機關",
     "options": [
       "②③",
@@ -1206,7 +1241,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1217,14 +1252,41 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "監造發現圖說不符",
+    "explanationSummary": "先通知起造人及承造人修改，未依規修改再申報主管機關。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期與現行建築法第 61 條連結第 58 條所列情形，監造人是法定通知者，承造人及起造人是第一階段通知對象。未改正才進到主管建築機關處理，這不排除主管機關的獨立勘驗權。",
+    "optionExplanations": [
+      "須通知起造人而非直接把分包商列為法定通知對象。",
+      "主管機關是未依法修改時的申報對象，不替代起造人的第一階段通知。",
+      "起造人及承造人兩者正確。",
+      "本組漏了承造人。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築法第 61 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=61"
+      }
+    ]
   },
   {
     "id": "100-law-27",
@@ -4011,7 +4073,7 @@
     "id": "100-law-78",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "某公立大學依照政府採購法第 47 條之規定,擬將新建圖書館以最有利標決標方式辦理招標,依照 「最有利標評選辦法」第11 條之規定,下列何者不得使用?",
     "options": [
       "總評分法",
@@ -4031,7 +4093,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4042,13 +4104,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "最有利標評定方式",
+    "explanationSummary": "不能由校長另定評選方式取代法定的三種。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期及現行《最有利標評選辦法》第 11 條以總評分、評分單價、序位擇一，並在招標文件載明。校長對採購的核定權不等於可自行增加法定評比方式。重點在評選方法要在投標前公開，不能看過廠商後另擇方式。",
+    "optionExplanations": [
+      "總評分法是法定方式。",
+      "評分單價法是法定方式。",
+      "序位法是法定方式。",
+      "校長核定的其他方式不是第 11 條列舉項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 8,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：考期最有利標評選辦法",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=1C5595E1CCB626DC"
+      },
+      {
+        "title": "全國法規：現行最有利標評選辦法第 11 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030080&flno=11"
+      }
+    ]
   },
   {
     "id": "100-law-79",
@@ -4125,7 +4218,7 @@
     "id": "100-law-80",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "營造業負責人對「於施工前或施工中如發現其內容在施工上顯有困難或有公共危險之虞時」應即告知定作人,並依定作人提出之改善計畫為適當之處理。定作人未於前項通知後及時提出改善計畫者, 如因而造成危險或損害,營造業是否須負損害賠償責任?",
     "options": [
       "必須",
@@ -4145,7 +4238,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4156,12 +4249,43 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通知後未及時改善",
+    "explanationSummary": "定作人收到通知後未及時提出改善計畫，其所致損害依本條由營造業免負賠償。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "依考期與現行第 37 條，專任工程人員先報告，營造業負責人即告知定作人並依改善計畫處理。免責只及於因定作人遲未提計畫所致損害，不是全面免除其他責任；有立即危險仍應依第 38 條採必要措施。",
+    "optionExplanations": [
+      "依法完成題示通知且損害有因果關聯，不是一律必須賠。",
+      "第 37 條第 3 項直接規定此情形不負損害賠償責任。",
+      "題問法定責任，不能只答依契約。",
+      "適用的是營造業法的特定規定，不是採購法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 8,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "總統府公報：營造業法原始條文",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      },
+      {
+        "title": "全國法規：現行營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ]
   }
 ]

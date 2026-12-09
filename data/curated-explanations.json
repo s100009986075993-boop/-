@@ -60912,5 +60912,1638 @@
       }
     ],
     "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "98-construction-06": {
+    "answerIndex": 2,
+    "chapter": "建材耐候",
+    "chapterDetail": "光化學老化",
+    "explanationSummary": "有機高分子相較於陶瓷、磚石和非鐵金屬更易光化學老化",
+    "solution": "紫外線可引發部分高分子鍵結斷裂與光氧化，造成粉化、變色或失去彈性。陶瓷及磚石主要為無機骨架，常用非鐵金屬也不是題目所稱有機高分子光降解；它們仍可能因水、污染或其他暴露環境造成劣化。",
+    "optionExplanations": [
+      "納入了較易受紫外線老化的②",
+      "納入了②而漏掉陶瓷",
+      "③④①皆相對不易發生題示光化學老化",
+      "②是相對容易光降解的一類"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "NIST：硬質PVC受候性與材料性質",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2304.pdf"
+      }
+    ]
+  },
+  "98-construction-11": {
+    "answerIndex": 2,
+    "chapter": "隔熱材料",
+    "chapterDetail": "孔隙含水與傳熱",
+    "explanationSummary": "水分相變可能傳遞潛熱，不能說會改善隔熱",
+    "solution": "乾燥多孔材料能把低導熱空氣拘束於小孔內。水分侵入使孔隙中的空氣被較能導熱的水取代，蒸發與凝結還可能搬移潛熱，造成表觀傳熱增加。材料密度與溫度的影響要按同類材料和實際工作範圍判斷。",
+    "optionExplanations": [
+      "乾燥而微孔多或纖維密集的材料常可限制傳熱",
+      "水取代空氣通常使保溫效果下降",
+      "相變移熱可能使隔熱更差，不是改善機制",
+      "題述為常見趨勢，非適用所有材質的定律"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "美國能源部保溫材料",
+        "url": "https://www.energy.gov/energysaver/insulation-materials"
+      }
+    ]
+  },
+  "98-construction-16": {
+    "answerIndex": 3,
+    "chapter": "外牆石材",
+    "chapterDetail": "固定件耐腐蝕",
+    "explanationSummary": "室外石材機械固定件應考慮耐腐蝕",
+    "solution": "外牆水分可進入石板與固定件背面，鏽蝕會降低連接可靠度並可能把石材撐裂，故題中採耐蝕材質為合理要求。實際須按材料相容、濕氣鹽害、承載力與產品認證選用，不靠砂漿配比或石材分類概括判定。",
+    "optionExplanations": [
+      "不能由接觸水泥一概判定結晶玻璃吸鹼失光",
+      "題述並非可用的完整標準分類",
+      "軟硬石施工配比須依工法而非此概括配法",
+      "不鏽鋼等耐蝕材料可降低金屬固定件受腐蝕劣化"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會建築施工查核參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2588&lang=1&type=C"
+      }
+    ]
+  },
+  "98-construction-20": {
+    "answerIndex": 3,
+    "chapter": "結構構造",
+    "chapterDetail": "位移分隔設置條件",
+    "explanationSummary": "新舊相接、差異沉陷及長度引致變形都可要求分隔",
+    "solution": "長形量體的溫度位移隨長度增加，新舊構造及不同土層可能有不同沉陷或側移，宜設適當分隔系統。高度本身並不自動構成設置溫度伸縮縫的充分條件，但高樓仍須依耐震、相鄰位移及構造需求檢核。",
+    "optionExplanations": [
+      "包含僅以高度判斷的③且漏長度④",
+      "包含③而漏新舊交接",
+      "包含③且漏差異沉陷",
+      "④①②都是需應對相對變形的條件"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土署建築技術規則建築構造編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
+  },
+  "98-construction-26": {
+    "answerIndex": 0,
+    "chapter": "RC梁施工",
+    "chapterDetail": "跨中撓曲裂縫",
+    "explanationSummary": "跨中底面豎裂符合正彎矩拉裂的方向",
+    "solution": "一般以向下重力作用的梁跨中受正彎矩，截面下緣受拉、裂縫常自梁底向上大致垂直發展。依題目較可能是下部主筋不足或底部抗彎能力不夠。實案還須由裂縫分布及載重核對，不能僅以裂紋直接證實鋼筋量。",
+    "optionExplanations": [
+      "底部縱筋是跨中正彎矩主要受拉筋",
+      "上層筋更關乎負彎矩區等位置",
+      "箍筋不足常表現為近支承的斜剪裂",
+      "壓碎通常在受壓區，與題示底面豎裂不同"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
+  },
+  "98-construction-27": {
+    "answerIndex": 0,
+    "chapter": "RC材料",
+    "chapterDetail": "鋼筋混凝土共同作用",
+    "explanationSummary": "常溫的一般鋼筋與混凝土熱膨脹量級相近",
+    "solution": "RC可共同受力的一項有利條件，是一般使用溫度下鋼與混凝土的熱膨脹相近，不能將兩者看成顯著不相容。混凝土提供鋼筋保護、支撐與鹼性環境。在火災高溫下，材料性能不再按常溫估計，高強度混凝土也須評估爆裂。",
+    "optionExplanations": [
+      "一般氣候變動下兩者係數接近，不是題述的顯著不相容",
+      "適當保護層有助降低鋼筋腐蝕",
+      "有效包覆與圍束能保護並支承鋼筋",
+      "高溫爆裂是高強度混凝土耐火評估事項"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
+  },
+  "99-construction-03": {
+    "answerIndex": 3,
+    "chapter": "玻璃材料",
+    "chapterDetail": "熱強化製程",
+    "explanationSummary": "高溫加熱後快速冷卻是熱強化玻璃的製程",
+    "solution": "熱強化讓表層先冷卻而形成殘留壓應力，其抗彎、抗熱衝擊及破碎形態因而不同於一般退火玻璃。切割、鑽孔通常在熱處理前加工完成。夾膠、輥壓形成花紋，以及透過成分調整吸光，則是不同的玻璃分類依據。",
+    "optionExplanations": [
+      "膠合玻璃的關鍵是中間膜及膠合作用",
+      "壓花表面是製程壓印花紋",
+      "吸熱著眼光學性能並非快冷",
+      "加熱後快速淬冷是製造強化玻璃的關鍵"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "美國能源部節能門窗性能參考",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_windows.pdf"
+      }
+    ]
+  },
+  "99-construction-05": {
+    "answerIndex": 2,
+    "chapter": "室內材料",
+    "chapterDetail": "吸放濕性能",
+    "explanationSummary": "吸放濕與可接觸空氣的孔隙及表面性質有關",
+    "solution": "木材纖維、具孔隙的木炭及具相應孔徑和表面性的矽土材料，皆可能隨相對濕度變化吸濕及放濕。鋁合金的表面一般不提供這種材料內部可逆吸濕機制。實際調濕量取決於材質、有效暴露面積和厚度，不能取代除濕與通風。",
+    "optionExplanations": [
+      "含②鋁合金且漏矽土",
+      "含②且漏木材",
+      "①③④有題目要求的吸放濕機制",
+      "②不是吸放濕材料，且③被漏列"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "美國能源部保溫材料",
+        "url": "https://www.energy.gov/energysaver/insulation-materials"
+      }
+    ]
+  },
+  "99-construction-16": {
+    "answerIndex": 3,
+    "chapter": "鋼構防火",
+    "chapterDetail": "裸鋼樓梯的時效",
+    "explanationSummary": "鋼材不燃不等於整座裸鋼樓梯有一小時防火時效",
+    "solution": "鋼材雖不燃，高溫仍會使承載能力及勁度下降。樓梯的法定時效要依類型、構成、保護措施及適用的認可方式確認，不可直接把未被覆鋼梯說成有一小時。噴覆厚度及補強網等細節要按材料系統與設計圖說。",
+    "optionExplanations": [
+      "表達高溫鋼材會衰減，精確數值須看鋼種及時間",
+      "礦棉類可為經認可噴覆系統之一",
+      "較寬翼板有需要時按核定工法加網以維持被覆",
+      "裸鋼沒有因材料不燃就自動取得一小時"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土署建築技術規則建築設計施工編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      }
+    ]
+  },
+  "100-construction-16": {
+    "answerIndex": 0,
+    "chapter": "混凝土材料",
+    "chapterDetail": "徐變與粒料",
+    "explanationSummary": "硬實粗粒料比例較高時通常會限制漿體徐變",
+    "solution": "徐變是恆定應力下隨時間增加的變形，漿體或水泥凝膠貢獻較大。用較黏結良好、剛度高的骨材限制漿體，通常可使徐變降低，而非使其更容易。比值還受含水條件、載入齡期、應力水準及骨材性質影響。",
+    "optionExplanations": [
+      "常見剛硬骨材比漿體更能抗徐變，方向說反",
+      "不同水泥的徐變可能不同，不能脫離配比及齡期用定值",
+      "較高水灰比常伴隨孔隙與不同長期變形",
+      "乾縮和徐變可受相同濕度與材料條件影響"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
+  },
+  "100-construction-21": {
+    "answerIndex": 2,
+    "chapter": "屋頂隔熱",
+    "chapterDetail": "覆土植栽與熱負荷",
+    "explanationSummary": "厚覆土、遮蔭及蒸散同時作用可減少入熱",
+    "solution": "題列的30厘米覆土和密植植物能同時提供遮蔭、蒸散及較深材料層的熱阻和熱容量，較單一薄塗層或薄磚有利削減本題夏季熱負荷。設計實案時仍應按含水、日照、結構額外重量、防水、排水及維護比較，不能只按厚度評估。",
+    "optionExplanations": [
+      "隔熱漆可能提高反射，厚度不足以形成等效的保溫層",
+      "孔洞空氣有幫助，但未包含遮蔭與蒸散",
+      "植栽及厚覆土有多種削減熱通量機制",
+      "薄磚能保護屋面，但熱阻通常有限"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "建研所技術手冊：EEWH及綠建材各版",
+        "url": "https://www.abri.gov.tw/News.aspx?n=20916&sms=9512"
+      }
+    ]
+  },
+  "101-construction-11": {
+    "answerIndex": 1,
+    "chapter": "構造變形",
+    "chapterDetail": "混凝土乾縮",
+    "explanationSummary": "澆置後長期乾縮不能輕率判為小於日常吸放濕",
+    "solution": "混凝土在硬化後失去水分，會逐漸產生明顯乾燥收縮；後續短期吸濕放濕變形只是視暴露變化深度的循環效應，不能取代長期乾縮檢核。不同材料受溫度或濕度梯度易翹曲，管線固定件也需要允許塑膠熱伸縮。",
+    "optionExplanations": [
+      "固定太緊會限制塑膠管變位",
+      "題述把初期長期乾燥收縮與日常濕度循環大小關係說反",
+      "較濕一側纖維膨脹會造成兩面差異變形",
+      "受熱側伸長較大可能使門板向該側拱曲"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
+  },
+  "101-construction-18": {
+    "answerIndex": 2,
+    "chapter": "RC施工",
+    "chapterDetail": "束筋緊密排列",
+    "explanationSummary": "三支直列不是本題可接受的緊湊束筋配置",
+    "solution": "束筋以少數鋼筋集中在較緊密的斷面中，題目採兩支併排、三支L形、四支方形等典型配置。三支同一直線排開不是同等緊湊的構造；實作還要檢核束數、箍筋包束、淨距及發展或截斷長度。",
+    "optionExplanations": [
+      "兩支併列可形成兩根的束",
+      "L形讓三根集中於相鄰角",
+      "三根全排成一長列非題示典型束筋",
+      "四根方形是可辨認的緊密配置"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
+  },
+  "102-construction-14": {
+    "answerIndex": 3,
+    "chapter": "外窗材料",
+    "chapterDetail": "PVC壓條老化觀察",
+    "explanationSummary": "抗拉、伸長率和硬度變化可反映高分子老化",
+    "solution": "窗用PVC壓條日久可因熱、光及配方老化出現脆化、硬化，拉伸試驗與硬度測試能比較老化前後的性質。吸水率另為材料測試值，但本題並不是把它當作辨認壓條脆化的主要指標。須注意配方和產品使用條件。",
+    "optionExplanations": [
+      "錯納③並漏④",
+      "錯納③且漏抗拉評估①",
+      "錯納③且漏伸長性②",
+      "①②④可分別量測強度、延性及硬度變化"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "NIST：硬質PVC受候性與材料性質",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2304.pdf"
+      }
+    ]
+  },
+  "105-construction-07": {
+    "answerIndex": 1,
+    "chapter": "混凝土外觀",
+    "chapterDetail": "白華與滲水診斷",
+    "explanationSummary": "白華本身多為外觀問題，不必然危及承載",
+    "solution": "白華是水把可溶鹽或氫氧化鈣等帶向表面，蒸發、反應後留下結晶；先排查水來源和滲流路徑，再按底材選清潔工法。沉積鹽不直接等於結構失效。如果同時發現保護層劣化、鏽蝕或裂縫變化，再由專業人員檢視。",
+    "optionExplanations": [
+      "是含鈣白華的常見遷移反應之一",
+      "不能由白華逕推有嚴重結構危險",
+      "可清潔和防水，但要先解決滲水來源",
+      "沉積物也可能含其他可溶鹽，不只是石灰"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會建築施工查核參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2588&lang=1&type=C"
+      }
+    ]
+  },
+  "105-construction-16": {
+    "answerIndex": 1,
+    "chapter": "砌體構造",
+    "chapterDetail": "承重牆轉角結合",
+    "explanationSummary": "承重牆垂直接頭不能只留直通對縫",
+    "solution": "兩片承重牆的轉角若垂直對縫且無其他連結，無法有效傳遞剪力或拉力並降低角隅整體性。交丁使砌塊互相咬合，拉結件或RC構件也可在規範允許及經設計下連接。不是任意放一段鋼材或混凝土就可取代完整細部。",
+    "optionExplanations": [
+      "交丁能在平面上互相咬合",
+      "僅對縫沒有可靠的受力連結",
+      "RC細部可依設計加強牆段交接",
+      "依適用規範核定的金屬連結件可傳應力"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土署建築技術規則建築構造編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
+  },
+  "105-construction-17": {
+    "answerIndex": 2,
+    "chapter": "外牆設計",
+    "chapterDetail": "外牆支承介面",
+    "explanationSummary": "外牆支承負責傳力，防水隔熱要由完整牆系統處理",
+    "solution": "外牆構架支承面材，將風力、自重及相應的地震力傳到主梁柱。防水要靠搭接、排水和完整的水密層，隔熱靠絕熱層及連續介面；這些由整套外牆系統處理，不能把兩項任務直接等同於單一介面結構的結構功能。",
+    "optionExplanations": [
+      "風壓經外牆支承進入主結構",
+      "外牆自重同樣須有明確傳力路徑",
+      "防水隔熱是整合牆體各層的工作，非題目定義的構件本身必然提供",
+      "RC外牆可為常見界面，非唯一做法"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土署帷幕牆構造與施工規範分類",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/bizupdates/4740"
+      }
+    ]
+  },
+  "105-construction-26": {
+    "answerIndex": 3,
+    "chapter": "帷幕牆工程",
+    "chapterDetail": "設計與專業施工圖",
+    "explanationSummary": "內部防排水的詳細鋁擠型構造通常由專業廠商深化",
+    "solution": "建築師決定系統方向、立面表現、材料外觀與應達性能，供應商按圖說深化鋁框腔體及排水路徑，再提施工圖和性能試驗供審查。題目問細部製作設計的分工，不表示建築師可不訂水密性能、介面或不審查施工圖。",
+    "optionExplanations": [
+      "基本系統方案由建築設計協調",
+      "立面分割與玻璃性能是設計需求",
+      "外觀型材輪廓與塗裝會影響設計表現",
+      "型材腔體細部與內排水由專業廠商技術設計及驗證"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土署帷幕牆構造與施工規範分類",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/bizupdates/4740"
+      }
+    ]
+  },
+  "107-construction-11": {
+    "answerIndex": 2,
+    "chapter": "結構補強",
+    "chapterDetail": "梁彎矩補強位置",
+    "explanationSummary": "梁補強應對照拉力區及彎矩圖，不能以兩端底部四分之一跨概括",
+    "solution": "一般重力：簡支跨中正彎矩使梁底受拉；連續梁的支承區常為負彎矩使梁頂受拉。補強須依原結構、載重與地震反覆作用定位並檢核錨定，沒有固定的兩端梁底四分之一跨通則。柱剪力不足或橋接新舊構件則需不同措施。",
+    "optionExplanations": [
+      "新增耐震壁須設計能把力傳入既有構架的接合",
+      "增加橫向圍束是柱剪力補強策略之一",
+      "與普通重力彎矩圖及施工情形均不宜一概而論",
+      "圓柱可採適合的纖維圍束系統"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
+  },
+  "107-construction-15": {
+    "answerIndex": 2,
+    "chapter": "高性能建材",
+    "chapterDetail": "Low-E不等於低逸散",
+    "explanationSummary": "節能光熱性能與健康綠建材低逸散是兩套評定",
+    "solution": "Low-E鍍膜的作用是降低放射率，玻璃產品若符合節能基準可申請高性能綠建材；這不是因室內使用就自動有健康低逸散資格。購置時要依標章類別、產品範圍及基準判讀，不能只憑商品名或價格。",
+    "optionExplanations": [
+      "Low Emissivity即低放射率",
+      "符合適用性能基準者可申請，產品類型本身不是證書",
+      "低逸散有獨立評定，並非Low-E的自然結果",
+      "鍍膜製程通常增加成本，但不是標章門檻"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "建研所技術手冊：EEWH及綠建材各版",
+        "url": "https://www.abri.gov.tw/News.aspx?n=20916&sms=9512"
+      }
+    ]
+  },
+  "107-construction-16": {
+    "answerIndex": 1,
+    "chapter": "健康綠建材",
+    "chapterDetail": "健康與高性能評定",
+    "explanationSummary": "鋁門窗不是題期健康綠建材受理材項",
+    "solution": "健康綠建材關注室內材料污染物釋出，典型包括塗料、木質地板與相關填縫材料。鋁門窗可具隔音、節能等高性能，並不因其低逸散直覺就成為本題所問的健康類既有受理項目。實務上應查核手冊版本、類別及實際標章。",
+    "optionExplanations": [
+      "木質地板可依室內污染逸散評定",
+      "鋁門窗不屬本題考期所指健康類材項",
+      "填縫劑可有逸散量評估",
+      "油性也不是一律排除，須依實測表現評定"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "建研所技術手冊：EEWH及綠建材各版",
+        "url": "https://www.abri.gov.tw/News.aspx?n=20916&sms=9512"
+      }
+    ]
+  },
+  "107-construction-17": {
+    "answerIndex": 0,
+    "chapter": "生態綠建材",
+    "chapterDetail": "結構木材評定",
+    "explanationSummary": "生態木材不要求百分之百皆採天然林",
+    "solution": "生態評定看素材來源是否具合理永續性，及製程能耗、所用處理物質、文件證明等。受到適當經營的人工林材也可能符合條件，不應把消耗天然林當成標章要求，尤其不能只以材種名稱取代來源及管理證明。",
+    "optionExplanations": [
+      "天然森林百分之百並非必要條件",
+      "低耗能是評估製造環境負擔的一環",
+      "需確認處理過程及物質的安全性",
+      "文件用來核實製程和所用物質"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "建研所技術手冊：EEWH及綠建材各版",
+        "url": "https://www.abri.gov.tw/News.aspx?n=20916&sms=9512"
+      }
+    ]
+  },
+  "108-construction-11": {
+    "answerIndex": 2,
+    "chapter": "石材防水",
+    "chapterDetail": "吐白的水分路徑",
+    "explanationSummary": "乾拌砂漿後再澆水可能造成拌合與密實不均",
+    "solution": "吐白常由水經砂漿或石材孔隙，溶解成分並帶至飾面後乾燥析出。要從源頭減少進水、配合相容的阻水層與密封，維持基層均一。乾拌水泥砂後僅澆水可能難以拌勻，造成孔隙及持續水源，不能作為一般防止吐白方法。",
+    "optionExplanations": [
+      "相容的密封材可減少水由接縫進入",
+      "防水砂漿可限制水分搬運",
+      "現場乾拌澆水不利均質，並非防吐白措施",
+      "預處理洞石孔隙及背面可減少水路，須依產品"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會建築施工查核參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2588&lang=1&type=C"
+      }
+    ]
+  },
+  "111-construction-24": {
+    "answerIndex": 2,
+    "chapter": "RC樓板",
+    "chapterDetail": "中空板的受力斷面",
+    "explanationSummary": "孔洞間形成肋，樓板可整體以類I梁作用跨越較大跨度",
+    "solution": "中空樓板在斷面內移去部分受力較少的混凝土，保留上下翼面與縱向肋，使彎曲材料遠離中性軸並保有抗剪路徑。題中旋楞鋼管常是成孔材料，不能把跨距能力全歸給套管強度；仍須考慮剪力、剛度及支承附近實心區。",
+    "optionExplanations": [
+      "鋼管主要提供成孔，相對不是主承載斷面",
+      "自重減少有利但題問跨越較大跨度的主要構造機理",
+      "上下翼及肋形成接近I形的有效斷面",
+      "不需要以輕質混凝土才能形成這種構造"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
+  },
+  "107-construction-19": {
+    "answerIndex": 0,
+    "chapter": "基礎讀圖",
+    "chapterDetail": "筏基地梁深度標示",
+    "explanationSummary": "地梁深度須從圖說的一樓結構面起算",
+    "solution": "梁深140厘米是構件上緣至下緣的垂直尺寸；本題筏基地梁的上緣對應一樓地坪結構面，所以起算基準不是整地後的室外GL。若標示的+20厘米指完成面而另有地坪面層，仍須從圖上換算實際結構標高後才可求梁底。",
+    "optionExplanations": [
+      "從圖示的一樓地坪結構面起算符合題意",
+      "GL零點是基地基準，不能代替梁的構造上緣",
+      "外部地面標高不會自行成為梁深的起點",
+      "任取其他GL標高不能確定構造深度"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
+  },
+  "97-law-34": {
+    "answerIndex": 0,
+    "chapter": "政府採購法",
+    "chapterDetail": "刊登採購公報事由",
+    "explanationSummary": "得標後沒有正當理由而不簽約，是法定通知及刊登事由。",
+    "solution": "考期第 101 條第 7 款列無正當理由不訂約；不是發現後略過異議申訴直接刊登，仍須依第 102 條辦理。現行第 101 條保留此事由並有陳述意見等程序。",
+    "optionExplanations": [
+      "得標後無正當理由不訂約，符合條文要件。",
+      "依法分包不同於違法轉包；不能因分包本身刊登。",
+      "驗收不合格須達情節重大；選項欠缺。",
+      "延誤還須可歸責於廠商且情節重大。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：108 年修法之前政府採購法條文",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規：現行政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ],
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "97-law-44": {
+    "answerIndex": 0,
+    "chapter": "政府採購法",
+    "chapterDetail": "刊登爭議申訴門檻",
+    "explanationSummary": "對第 101 條刊登通知循異議後申訴，無公告金額門檻。",
+    "solution": "考期及現行第 102 條第 2 項均特別規定，對異議處理結果不服或機關逾期未處理，無論是否逾公告金額，可依期限向管轄申訴審議委員會提出。不要與其他一般招標爭議的救濟條件混用。",
+    "optionExplanations": [
+      "金額大小不影響此特殊申訴條件。",
+      "公告金額不是第 102 條的門檻。",
+      "查核金額屬採購監辦等級，與此無關。",
+      "小額採購的金額也不是此條的下限。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：108 年修法之前政府採購法條文",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規：現行政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ],
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "98-law-59": {
+    "answerIndex": 2,
+    "chapter": "政府採購法",
+    "chapterDetail": "特殊工程的跨徑",
+    "explanationSummary": "單一跨徑 25 m 不是法定門檻，跨徑門檻是 50 m。",
+    "solution": "考期及現行《投標廠商資格與特殊或巨額採購認定標準》第 6 條分列特殊工法、跨徑、高度或層數、隧道等情形；符合其一即可，不同於按預算金額分類的巨額採購。",
+    "optionExplanations": [
+      "使用特殊施工方法或技術是列舉情形。",
+      "隧道長達 1,000 m 是列舉情形。",
+      "跨徑應達 50 m，不能把 25 m 當起算點。",
+      "地面高度超過 50 m 或地面超過 15 層屬列舉情形。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：98 年版資格及特殊採購標準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2859&type=C"
+      },
+      {
+        "title": "全國法規：特殊或巨額採購認定標準第 6 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030099&flno=6"
+      }
+    ],
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "98-law-65": {
+    "answerIndex": 2,
+    "chapter": "政府採購法",
+    "chapterDetail": "外聘專家學者比例",
+    "explanationSummary": "考期委員五至十七人，外聘專家學者至少占三分之一。",
+    "solution": "依考期《採購評選委員會組織準則》第 4 條，比例以全體委員計，例如 7 名委員至少 3 名外聘。現行文字改為委員五人以上，專家學者比例仍不得少於三分之一，並另有資格規定。",
+    "optionExplanations": [
+      "五分之一低於法定最低比例。",
+      "四分之一亦低於最低比例。",
+      "三分之一為考期最低比例。",
+      "二分之一不是最低要求，可自行超過最低比例但非必須。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：考期採購評選委員會組織準則",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2881&lang=1&type=C"
+      },
+      {
+        "title": "全國法規：現行組織準則第 4 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030103&flno=4"
+      }
+    ],
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "98-law-69": {
+    "answerIndex": 1,
+    "chapter": "政府採購法",
+    "chapterDetail": "共同投標",
+    "explanationSummary": "招標機關可視採購特性，在文件規定一定家數內共同投標。",
+    "solution": "考期及現行採購法第 25 條以個案與招標文件為準，不能認定所有案件當然允許或禁止；第 24、29 條分別管統包理由和領標保密。",
+    "optionExplanations": [
+      "統包是基於效率及品質，不是題示機密及公共安全理由。",
+      "有此裁量，但須在招標文件規定。",
+      "第 25 條未一概排除勞務。",
+      "公開發給或發售文件不得登記領標廠商名稱。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：108 年修法之前政府採購法條文",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規：現行政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ],
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "98-law-77": {
+    "answerIndex": 3,
+    "chapter": "政府採購法",
+    "chapterDetail": "採購機關的範圍",
+    "explanationSummary": "臺北市政府委託舞台設計，是題示臺灣政府機關辦理勞務採購。",
+    "solution": "考期及現行第 3 條以政府機關、公立學校、公營事業為採購機關；不是只看工作地點。其他法人有特定受補助等情況才依第 4 條等適用，題目沒有提供這些條件。",
+    "optionExplanations": [
+      "外國政府委託，不因位於臺灣當然適用我國採購法。",
+      "臺商是題示私人業主，且未述法定適用事由。",
+      "題目沒有第 4 條受補助等條件，不能由設計學校推定公部門採購。",
+      "臺北市政府是本法第 3 條的機關。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：108 年修法之前政府採購法條文",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規：現行政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ],
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "98-law-78": {
+    "answerIndex": 3,
+    "chapter": "政府採購法",
+    "chapterDetail": "異質採購的舊定義",
+    "explanationSummary": "依考期施行細則第 66 條，功能、效益、特性均可構成差異。",
+    "solution": "原題首句印「財務」，後句及法條實為「財物」；保留原題不影響答案。考期列技術、品質、功能、效益、特性、商業條款等。108 年修正後第 66 條已刪，不能把舊定義當成現行強制適用條件。",
+    "optionExplanations": [
+      "技術、品質有列，財力不在題示供應標的差異清單。",
+      "技術、功能有列，經驗不是這個定義列項。",
+      "品質、效益有列，但經驗不在列。",
+      "功能、效益、特性三者均在考期舊定義。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：施行細則第 66 條刪除對照表",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=MTA45bm0R1BM57Sw5YmH5L%2Bu5q2j57i96Kqq5piO5Y%2BK5bCN54Wn6KGoKOaguOWumikucGRm&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9lYTNlMjRiNC1iM2RmLTQ5MjktYjllZS04YmY3NDAzODhjZDYucGRm#page=5"
+      },
+      {
+        "title": "全國法規：現行政府採購法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030058"
+      }
+    ],
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "99-law-11": {
+    "answerIndex": 3,
+    "chapter": "政府採購法",
+    "chapterDetail": "異質採購與價格",
+    "explanationSummary": "純標價差異不足以構成考期的異質採購差異。",
+    "solution": "考期施行細則第 66 條以不同廠商所供應標的之技術、品質、功能、效益、特性或商業條款等辨認異質。標價可在最有利標評選時依法考量，不等於異質定義的差異；108 年修法及配套已刪除舊第 66 條。",
+    "optionExplanations": [
+      "品質是法條列舉差異。",
+      "不同履約結果的效益是列舉差異。",
+      "技術差異是列舉差異。",
+      "單純標價高低不是考期舊定義列項。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：施行細則第 66 條刪除對照表",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=MTA45bm0R1BM57Sw5YmH5L%2Bu5q2j57i96Kqq5piO5Y%2BK5bCN54Wn6KGoKOaguOWumikucGRm&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9lYTNlMjRiNC1iM2RmLTQ5MjktYjllZS04YmY3NDAzODhjZDYucGRm#page=5"
+      },
+      {
+        "title": "全國法規：現行政府採購法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030058"
+      }
+    ],
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "99-law-30": {
+    "answerIndex": 3,
+    "chapter": "政府採購法",
+    "chapterDetail": "採購金額級距排序",
+    "explanationSummary": "巨額採購金額大於查核金額，查核金額大於公告金額。",
+    "solution": "要在同一採購類別比較門檻，用工程作例，考期公告金額為 100 萬元、查核 5,000 萬元、巨額 2 億元。112 年公告金額提高為 150 萬元，排序仍相同；實務應查當期令與標的類別。",
+    "optionExplanations": [
+      "把公告與查核金額次序寫反。",
+      "查核不高於巨額。",
+      "三類次序顛倒。",
+      "從高到低為巨額、查核、公告。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：考期巨額認定標準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2859&type=C"
+      },
+      {
+        "title": "澎湖縣政府：現行各金額級距及生效日",
+        "url": "https://www.penghu.gov.tw/uploaddowndoc?file=unit02%2F202508011126270.pdf&filedisplay=Q%26A%E5%95%8F%E7%AD%94%E9%9B%86.pdf&flag=pdf"
+      },
+      {
+        "title": "全國法規：投標廠商資格與特殊或巨額採購認定標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030099"
+      }
+    ],
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "100-law-78": {
+    "answerIndex": 3,
+    "chapter": "政府採購法",
+    "chapterDetail": "最有利標評定方式",
+    "explanationSummary": "不能由校長另定評選方式取代法定的三種。",
+    "solution": "考期及現行《最有利標評選辦法》第 11 條以總評分、評分單價、序位擇一，並在招標文件載明。校長對採購的核定權不等於可自行增加法定評比方式。重點在評選方法要在投標前公開，不能看過廠商後另擇方式。",
+    "optionExplanations": [
+      "總評分法是法定方式。",
+      "評分單價法是法定方式。",
+      "序位法是法定方式。",
+      "校長核定的其他方式不是第 11 條列舉項。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：考期最有利標評選辦法",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=1C5595E1CCB626DC"
+      },
+      {
+        "title": "全國法規：現行最有利標評選辦法第 11 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030080&flno=11"
+      }
+    ],
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "106-law-44": {
+    "answerIndex": 2,
+    "chapter": "政府採購法",
+    "chapterDetail": "刊登事由與其他違法",
+    "explanationSummary": "單純違反專利法，不是考期第 101 條列舉的刊登事由。",
+    "solution": "考期第 101 條依列舉行為判斷，不能把其他法律違規一律轉成政府採購刊登。現行 108 年修正版留下題示三類列舉行為，但適用程序及其他事由應另查。",
+    "optionExplanations": [
+      "停業處分期間仍投標屬考期列舉。",
+      "擅自減省工料而情節重大屬考期列舉。",
+      "單純違反專利法非本條所列。",
+      "延誤須可歸責且情節重大，選項寫齊。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：108 年修法之前政府採購法條文",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規：現行政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ],
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "97-law-03": {
+    "answerIndex": 3,
+    "chapter": "建築師法",
+    "chapterDetail": "不得充任建築師",
+    "explanationSummary": "考期仍稱受禁治產宣告尚未撤銷；98 年後改為監護或輔助宣告。",
+    "solution": "94 年修正的第 4 條應逐項看構成要件；沒有撤銷的禁治產宣告是當時明文，不能直接套現行用語。98 年 11 月起修法改用監護或輔助宣告等。",
+    "optionExplanations": [
+      "條文另要求為與業務有關之犯罪，不是所有判決。",
+      "舊法要求公立醫院，不是私有醫院。",
+      "考期法定累計期限不是四年；須看第 45 條規定的五年處分關係。",
+      "受禁治產宣告且未撤銷符合舊第 4 條。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "總統府公報：94 年建築師法修正",
+        "url": "https://www.president.gov.tw/Page/294/36844"
+      },
+      {
+        "title": "內政部國土署：建築師法及歷史沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/183"
+      },
+      {
+        "title": "全國法規：建築師法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ],
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "97-law-40": {
+    "answerIndex": 1,
+    "chapter": "營造業法",
+    "chapterDetail": "專任工程人員限制",
+    "explanationSummary": "營造業專任工程人員不得任意兼任其他營造業職務。",
+    "solution": "考期第 34 條以繼續性及專任為原則，舊法另有經認可的教學研究等例外。第 35 條規範由誰查核及簽名；現行第 34 條明列其他綜合或專業營造業，不宜把考題理解成所有外部職務一律禁止。",
+    "optionExplanations": [
+      "應為繼續性人員，禁止定期契約勞工。",
+      "對其他營造業的兼任限制符合專任原則。",
+      "查核認可後應由專任工程人員簽名或蓋章。",
+      "督察材料試驗及查驗，由專任工程人員依法於相關文件簽章，不是要求工地主任代簽。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "總統府公報：營造業法原始條文",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      },
+      {
+        "title": "全國法規：現行營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ],
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "98-law-32": {
+    "answerIndex": 3,
+    "chapter": "建築師法",
+    "chapterDetail": "開業登記與公會",
+    "explanationSummary": "獨立開業仍須加入公會，不能以自行執業免除。",
+    "solution": "考期依第 8、9、9-1、28 條分別檢核建築師證書、工程經驗、所在地登記、有效期及公會；98 年後其他條文修正也不因獨立設所取消公會義務。",
+    "optionExplanations": [
+      "持證且具有兩年以上規定的建築工程經驗符合開業要件。",
+      "向所在地主管機關申請審查登記。",
+      "開業證書有效期六年，期滿依規定申請換發。",
+      "仍須依法入會，本項否定句錯。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "總統府公報：94 年建築師法修正",
+        "url": "https://www.president.gov.tw/Page/294/36844"
+      },
+      {
+        "title": "內政部國土署：建築師法及歷史沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/183"
+      },
+      {
+        "title": "全國法規：建築師法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ],
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "100-law-03": {
+    "answerIndex": 2,
+    "chapter": "建築師法",
+    "chapterDetail": "兼業限制",
+    "explanationSummary": "工程技術顧問公司董事長未被第 25 條列為一律排除。",
+    "solution": "考期及現行第 25 條列舉公務員、營造業相關職務或保證人、建材商等。不在該條禁止名單不代表一律可兼，還應查顧問公司法規、利益衝突、實際執業及登記限制。",
+    "optionExplanations": [
+      "營造業承攬工程的保證人是明列禁止項。",
+      "建築材料商是明列禁止項。",
+      "工程技術顧問公司董事長不因該職名直接落入第 25 條。",
+      "依公務人員任用法任用的職務在禁止名單內。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "總統府公報：94 年建築師法修正",
+        "url": "https://www.president.gov.tw/Page/294/36844"
+      },
+      {
+        "title": "內政部國土署：建築師法及歷史沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/183"
+      },
+      {
+        "title": "全國法規：建築師法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ],
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "100-law-26": {
+    "answerIndex": 2,
+    "chapter": "建築法",
+    "chapterDetail": "監造發現圖說不符",
+    "explanationSummary": "先通知起造人及承造人修改，未依規修改再申報主管機關。",
+    "solution": "考期與現行建築法第 61 條連結第 58 條所列情形，監造人是法定通知者，承造人及起造人是第一階段通知對象。未改正才進到主管建築機關處理，這不排除主管機關的獨立勘驗權。",
+    "optionExplanations": [
+      "須通知起造人而非直接把分包商列為法定通知對象。",
+      "主管機關是未依法修改時的申報對象，不替代起造人的第一階段通知。",
+      "起造人及承造人兩者正確。",
+      "本組漏了承造人。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "全國法規：建築法第 61 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=61"
+      }
+    ],
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "100-law-80": {
+    "answerIndex": 1,
+    "chapter": "營造業法",
+    "chapterDetail": "通知後未及時改善",
+    "explanationSummary": "定作人收到通知後未及時提出改善計畫，其所致損害依本條由營造業免負賠償。",
+    "solution": "依考期與現行第 37 條，專任工程人員先報告，營造業負責人即告知定作人並依改善計畫處理。免責只及於因定作人遲未提計畫所致損害，不是全面免除其他責任；有立即危險仍應依第 38 條採必要措施。",
+    "optionExplanations": [
+      "依法完成題示通知且損害有因果關聯，不是一律必須賠。",
+      "第 37 條第 3 項直接規定此情形不負損害賠償責任。",
+      "題問法定責任，不能只答依契約。",
+      "適用的是營造業法的特定規定，不是採購法。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "總統府公報：營造業法原始條文",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      },
+      {
+        "title": "全國法規：現行營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ],
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "101-law-30": {
+    "answerIndex": 3,
+    "chapter": "建築師法",
+    "chapterDetail": "建材商不得兼營",
+    "explanationSummary": "第 25 條明列建築材料商。",
+    "solution": "考期與現行第 25 條禁止特定兼任或兼營職業，以保持專業執業之獨立。其他職業未被該條概括列為禁止，個案仍須看實際營業內容與其他法令。答題時應先辨識條文列舉的業別，不把所有與建築相關業務一併視為禁止。",
+    "optionExplanations": [
+      "保險業不是本條列名的類型。",
+      "公關業不是本條明列的類型。",
+      "一般製造業非條文本身列名；實際同時經營建材商仍須檢討。",
+      "建築材料商是法定禁止兼營。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "總統府公報：94 年建築師法修正",
+        "url": "https://www.president.gov.tw/Page/294/36844"
+      },
+      {
+        "title": "內政部國土署：建築師法及歷史沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/183"
+      },
+      {
+        "title": "全國法規：建築師法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ],
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "101-law-59": {
+    "answerIndex": 2,
+    "chapter": "營造業法",
+    "chapterDetail": "承攬範圍與造價限額",
+    "explanationSummary": "甲等綜合營造業單一工程造價限額為資本額十倍，不是二十倍。",
+    "solution": "考期《營造業承攬工程造價限額等認定辦法》分開個案承攬造價與工程規模；第 23 條的淨值二十倍則是一定期間總額概念。現行其他金額可能改訂，不能把歷史等級的固定額沿用。",
+    "optionExplanations": [
+      "丙等高度及地下開挖的兩項上限是 21 m、6 m。",
+      "乙等兩項上限是 36 m、9 m。",
+      "甲等單案造價用資本額十倍，故錯。",
+      "專業營造業依該辦法用資本額十倍。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土管理署：營造業承攬工程造價、規模標準及歷次沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/163 ; rewritten summary of https://www.nlma.gov.tw/ch/legislation/law&regusw/163"
+      },
+      {
+        "title": "全國法規：營造業承攬工程造價限額及規模認定辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070161"
+      }
+    ],
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "102-law-16": {
+    "answerIndex": 2,
+    "chapter": "建築師法",
+    "chapterDetail": "懲戒通知與答辯",
+    "explanationSummary": "懲戒委員會應通知被付懲戒人，給予二十日答辯或到會陳述。",
+    "solution": "考期與現行第 47、48 條分地方初審、中央覆審；不遵限答辯或陳述才得依條文逕行決定。限期內有合法答辯，委員會應納入處理，而不是不得作成最終決定。",
+    "optionExplanations": [
+      "內政部設建築師懲戒覆審委員會。",
+      "地方主管機關依法設建築師懲戒委員會。",
+      "法定程序是應通知，非不得通知。",
+      "在期限內答辯，不能當成不答辯而逕行決定。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "總統府公報：94 年建築師法修正",
+        "url": "https://www.president.gov.tw/Page/294/36844"
+      },
+      {
+        "title": "內政部國土署：建築師法及歷史沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/183"
+      },
+      {
+        "title": "全國法規：建築師法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ],
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "102-law-22": {
+    "answerIndex": 1,
+    "chapter": "建築師法",
+    "chapterDetail": "公會業務章則",
+    "explanationSummary": "法定業務章則列業務、酬金、責任義務，不列委任標準契約。",
+    "solution": "考期與現行第 37 條按條款列舉記憶：會務上的業務章則和建築師與委託人間的委任契約，效力層級不同。章則須依題述程序通過並報核。",
+    "optionExplanations": [
+      "受取酬金標準明列。",
+      "標準委任契約不是第 37 條的列舉要求。",
+      "執業業務內容明列。",
+      "應盡責任、義務明列。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "總統府公報：94 年建築師法修正",
+        "url": "https://www.president.gov.tw/Page/294/36844"
+      },
+      {
+        "title": "內政部國土署：建築師法及歷史沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/183"
+      },
+      {
+        "title": "全國法規：建築師法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ],
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "102-law-53": {
+    "answerIndex": 3,
+    "chapter": "營造業法",
+    "chapterDetail": "乙等綜合營造業高度",
+    "explanationSummary": "乙等綜合營造業承攬建築物高度以 36 m 以下為限。",
+    "solution": "考期及現行承攬規模認定辦法第 2 條同時對乙等工程設高度、地下開挖及橋樑柱跨限制，這題只問高度，法定單位為公尺而非層數。",
+    "optionExplanations": [
+      "五樓不是以公尺表示的法定限制。",
+      "21 m 是丙等高度級距。",
+      "十二樓不能替代依規定量測的高度。",
+      "36 m 以下正確。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土管理署：營造業承攬工程造價、規模標準及歷次沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/163 ; rewritten summary of https://www.nlma.gov.tw/ch/legislation/law&regusw/163"
+      },
+      {
+        "title": "全國法規：營造業承攬工程造價限額及規模認定辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070161"
+      }
+    ],
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "103-law-53": {
+    "answerIndex": 2,
+    "chapter": "營造業法",
+    "chapterDetail": "主任到場與文件簽章",
+    "explanationSummary": "查驗到場說明有工地主任，簽章則是專任工程人員。",
+    "solution": "依考期及現行第 32 條區分工地管理，第 41 條區分兩職別到場說明及由專任工程人員簽章。C 前段正確，後段誤將查驗文件簽章歸給主任，整項選為錯。",
+    "optionExplanations": [
+      "依施工計畫書執行按圖施工屬主任職務。",
+      "管理人員、機具及材料屬主任職務。",
+      "主任須到場說明，但查驗文件由專任工程人員簽章。",
+      "工地職安、公共環境與安全等屬主任職務。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "總統府公報：營造業法原始條文",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      },
+      {
+        "title": "全國法規：現行營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ],
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "97-law-35": {
+    "answerIndex": 1,
+    "chapter": "政府採購法",
+    "chapterDetail": "公開招標等標期",
+    "explanationSummary": "公告金額以上、未達查核金額，一般最短十四日。",
+    "solution": "採購法第 28 條授權招標期限標準，考期第 2 條依金額區分原則最低天數。現行仍須先分金額及招標方式，再確認重招、電子領標及條約等特別規定，不能一律套固定天數。",
+    "optionExplanations": [
+      "未達公告金額一般最低七日，不是三日。",
+      "公告以上未達查核的一般最低是十四日。",
+      "查核以上未達巨額的一般最低為二十一日，不是二十日。",
+      "巨額的一般最低二十八日，不是三十日。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：招標期限標準及歷史沿革",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=902BE43D150CD2DF"
+      },
+      {
+        "title": "全國法規：招標期限標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030093"
+      },
+      {
+        "title": "全國法規：特殊及巨額採購認定標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030099"
+      }
+    ],
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "101-law-65": {
+    "answerIndex": 0,
+    "chapter": "政府採購法",
+    "chapterDetail": "投標用數量清單",
+    "explanationSummary": "投標用的數量清單是估計數，不等於實際履約數。",
+    "solution": "考期工程會《採購契約要項》第 33 點的精神，是先用估計數形成共同計價基礎，實際施工或供應量、支付及變更依契約計價方式及履約情形判斷。不能反過來把招標估算當成竣工實測。",
+    "optionExplanations": [
+      "估計數與實際履約數有別。",
+      "估算不是事前精確確認的所有施工數。",
+      "不能因其為估算便任意於議價時增減履約範圍。",
+      "結算須看實際數量、契約方式等，不是把投標附表直接當結算表。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：採購契約要項第 33 點說明",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=MS7nlbDluLjmjqHos7zmlofku7blj4rmjqHos7zooYzngrrkuYvmn6Xlr5%2FmioDlt6fmjqLoqI4tKOS4u%2Bism%2BS6uuadnOWci%2Bato%2B%2B8iS5wZGY%3D&u=LzAwMS9VcGxvYWQvb2xkL2hvbWUvcGNjYXAvdXBsb2FkL2ZpbGVzL291dGVyL0QyMDA4MDAwMDAyLzEu55Ww5bi45o6h6LO85paH5Lu25Y%2BK5o6h6LO86KGM54K65LmL5p%2Bl5a%2Bf5oqA5ben5o6i6KiOLSjkuLvorJvkurrmnZzlnIvmraPvvIkucGRm#page=28"
+      },
+      {
+        "title": "全國法規：政府採購法第 63 條（契約要項法源）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=63"
+      }
+    ],
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "101-law-78": {
+    "answerIndex": 3,
+    "chapter": "政府採購法",
+    "chapterDetail": "申誡與停業的區別",
+    "explanationSummary": "受申誡期間投標，不等於考期第 101 條列的停業期間仍投標。",
+    "solution": "考期第 101 條按列舉事由啟動通知與刊登程序，申誡不當然停止營業。現行 108 年修正調整部分事由及情節要件，現場查處應看現行條文，不照抄考期譬例。",
+    "optionExplanations": [
+      "考期可歸責於廠商致契約解除或終止是列舉事由。",
+      "考期偽造、變造所列文件是列舉事由。",
+      "得標後無正當理由不簽約是列舉事由。",
+      "只有申誡，不能直接套停業處分期間投標這一款。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：108 年修法前政府採購法",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規：現行政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ],
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "101-law-79": {
+    "answerIndex": 2,
+    "chapter": "政府採購法",
+    "chapterDetail": "巨額勞務等標期",
+    "explanationSummary": "5,000 萬元設計監造為巨額勞務，公開程序一般最低二十八日。",
+    "solution": "考期先判斷設計監造屬勞務而非工程工項，巨額勞務門檻 2,000 萬元。按無縮期、條約等特別情形的題意，適用公開招標的一般最低二十八日；不拿工程巨額門檻比對。",
+    "optionExplanations": [
+      "十四日是較低級距的一般公開招標期限。",
+      "二十一日是查核以上未達巨額的一般級距。",
+      "題款屬巨額，適用二十八日。",
+      "三十日可能實務採用，但非法定一般最短。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：招標期限標準及歷史沿革",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=902BE43D150CD2DF"
+      },
+      {
+        "title": "全國法規：招標期限標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030093"
+      },
+      {
+        "title": "全國法規：特殊及巨額採購認定標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030099"
+      }
+    ],
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "103-law-56": {
+    "answerIndex": 1,
+    "chapter": "政府採購法",
+    "chapterDetail": "巨額工程遲延舊門檻",
+    "explanationSummary": "考期未載明時，巨額工程進度落後 10% 以上。",
+    "solution": "103 年照當時採購法施行細則第 111 條，先看招標文件是否載明；未載明且屬巨額工程時用 10%。108 年 11 月刪該條，現行須按第 101 條因素判斷情節，不可把 10% 當現行通則。",
+    "optionExplanations": [
+      "5% 不到考期巨額門檻。",
+      "10% 是考期文字的起算點。",
+      "15% 可能超過門檻，但不是最少。",
+      "20% 是考期其他採購另搭日數的比例，非本題級距。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "行政院公報：105 年施行細則第 111 條修正",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg022217/ch06/type1/gov51/num16/Eg.htm"
+      },
+      {
+        "title": "臺中市：103 年採購申訴審議判斷載考期舊條文",
+        "url": "https://www.legal.taichung.gov.tw/30340/1777185/1777557"
+      },
+      {
+        "title": "全國法規：政府採購法施行細則（第 111 條已刪除）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030058"
+      }
+    ],
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "104-law-58": {
+    "answerIndex": 1,
+    "chapter": "政府採購法",
+    "chapterDetail": "上級授權監辦",
+    "explanationSummary": "上級機關得視需要授權招標機關自行辦理查核金額以上的開標。",
+    "solution": "考期及現行採購法第 12 條原則為上級派員監辦開標、比價、議價、決標及驗收，但可視實際需要授權機關自行辦理。授權不等於免除採購其他程序。",
+    "optionExplanations": [
+      "不能以規避公告程序為由分批辦理。",
+      "查核金額以上仍有可授權自行辦理的法定途徑。",
+      "機關內會同監辦依法另行判斷，非一概不必。",
+      "不能為了行政方便便一概排除外國廠商。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：108 年修法前政府採購法",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規：現行政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ],
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "105-law-60": {
+    "answerIndex": 1,
+    "chapter": "政府採購法",
+    "chapterDetail": "遲延重大舊規則",
+    "explanationSummary": "考期巨額工程在招標文件未載明時，以進度落後至少 10% 判斷。",
+    "solution": "考期施行細則第 111 條對巨額工程及其他採購分列，其他採購須落後 20% 且達十日，不可互換。108 年 11 月刪該條；現行按採購法第 101 條的情節及程序認定。",
+    "optionExplanations": [
+      "未載明有當時規則判斷，不是自動改由協議。",
+      "巨額工程未載明時的進度門檻為 10%。",
+      "其他採購的比例應為 20%，不是 15%。",
+      "履約完成仍逾期的判斷另有條件，不能以題示低於門檻且短期逾期直接成立。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "行政院公報：105 年施行細則第 111 條修正",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg022217/ch06/type1/gov51/num16/Eg.htm"
+      },
+      {
+        "title": "臺中市：103 年採購申訴審議判斷載考期舊條文",
+        "url": "https://www.legal.taichung.gov.tw/30340/1777185/1777557"
+      },
+      {
+        "title": "全國法規：政府採購法施行細則（第 111 條已刪除）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030058"
+      }
+    ],
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "105-law-66": {
+    "answerIndex": 2,
+    "chapter": "政府採購法",
+    "chapterDetail": "評選委員遴選",
+    "explanationSummary": "沒有依個案由相關公會按比例推薦決定委員的法定途徑。",
+    "solution": "考期採購評選委員會組織準則第 4 條及工程會函釋，機關可參考建議名單或依個案自行提出具專業人選，按程序核定。現行仍由機關按資格遴選，不以公會配額決定。",
+    "optionExplanations": [
+      "自建議名單提出並簽請核定符合途徑。",
+      "機關可依案情提名單外的專業人選，並辦核定。",
+      "公會推薦不具按比例決定委員的效果，故為錯項。",
+      "機關得考量能力及適任情形，按法定程序決定。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "行政院公報：組織準則第 4 條舊新對照沿革",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg025209/ch06/type1/gov51/num2/Eg.pdf"
+      },
+      {
+        "title": "全國法規：現行組織準則第 4 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030103&flno=4"
+      }
+    ],
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "106-law-53": {
+    "answerIndex": 3,
+    "chapter": "政府採購法",
+    "chapterDetail": "工程竣工圖繪製",
+    "explanationSummary": "實作與發包圖說不符，由廠商繪竣工圖，監造單位向機關送審。",
+    "solution": "考期及現行施行細則第 92 條區分文件產製與送審。一般除契約另訂，監造於竣工後七日內送資料；如竣工結果與發包圖不符，先由承包商繪圖說明，不因此推定不實或已同意變更。",
+    "optionExplanations": [
+      "僅有圖面差異不足直接認定監造不實。",
+      "不符也可能是經核准變更，不能由題幹直接判承包商不實。",
+      "監造負向機關送審，並非這項差異圖的法定繪製者。",
+      "承包商以竣工圖說明實際施工狀況。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "全國法規：政府採購法施行細則第 92 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030058&flno=92"
+      }
+    ],
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "106-law-64": {
+    "answerIndex": 0,
+    "chapter": "政府採購法",
+    "chapterDetail": "刊登後停權年限",
+    "explanationSummary": "考期情節重大的擅減工料列三年。",
+    "solution": "依考期第 101、103 條連看「刊登事由」和「自刊登次日起不得參與採購的期間」。當時第 101 條第一至第五款列三年，後面本題的各履約事由列一年。108 年修正後新增依刊登次數區分的期間，實務不可沿用考期的一年表。",
+    "optionExplanations": [
+      "重大擅減工料是第 101 條第三款，考期列三年。",
+      "重大查驗或驗收不合格是第八款，考期不是三年類。",
+      "驗收後不履行保固是第九款，考期不是三年類。",
+      "可歸責重大延誤是第十款，考期不是三年類。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "工程會：108 年修法前政府採購法",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規：現行政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ],
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "113-law-64": {
+    "answerIndex": 0,
+    "chapter": "政府採購法",
+    "chapterDetail": "工程查核直接列丙等",
+    "explanationSummary": "混凝土結構物鑽心試體試驗不合格，屬直接列丙等事由。",
+    "solution": "考期適用 112 年 8 月修正《工程施工查核小組作業辦法》第 8 條，區分依分數評等與符合指定重大缺失直接列丙等。一般缺失仍會扣分，不能把沒有列舉等同不用改善。",
+    "optionExplanations": [
+      "結構混凝土鑽心試驗不合格是第 8 條明列。",
+      "題示人行道破損不當然等於列舉的路面瀝青鑽心試驗不合格。",
+      "輕隔間框架間距不足須改善，但不是題示的直接丙等事由。",
+      "粉刷不平整是施工缺失，單憑通常不直接判丙。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "全國法規：工程施工查核小組作業辦法第 8 條（112 年版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070080&flno=8"
+      }
+    ],
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "109-law-04": {
+    "answerIndex": 3,
+    "chapter": "公寓大廈管理",
+    "chapterDetail": "公共基金權利移轉",
+    "explanationSummary": "公共基金權利隨區分所有權由甲移轉給乙。",
+    "solution": "考期及現行《公寓大廈管理條例》第 19 條將權利連結於區分所有權；基金服務社區共用事務，不是個人可在搬走時取回的存款，也不得因私人原因抵銷或設定負擔。",
+    "optionExplanations": [
+      "出售不發生由基金退還原所有權人餘款。",
+      "搬家費是個人費用，不能用公共基金抵銷。",
+      "銀行債務亦非可以抵銷基金權利的事由。",
+      "伴隨區分所有權移轉才是第 19 條處理方式。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "全國法規：公寓大廈管理條例第 19 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=19"
+      }
+    ],
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "109-law-12": {
+    "answerIndex": 0,
+    "chapter": "建築物無障礙",
+    "chapterDetail": "坡道坡度",
+    "explanationSummary": "高差 30 cm 不適用短小高差例外，一般上限為 1/12。",
+    "solution": "依考期適用的 108 年版設計規範第 206.2.3 節，坡度是高差除以水平長度。30 cm 按 1/12 計算，坡段水平投影至少 360 cm，還未計兩端或其他應設平台。實務另查當期規範及適用既有改善規定。",
+    "optionExplanations": [
+      "30/360 等於 1/12，符合坡度上限。",
+      "1/10 較陡，不能以小高差例外套用 30 cm。",
+      "1/8 也大於坡度上限。",
+      "1/6 應排除，水平長度不足。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國土管理署：無障礙設施設計規範及 108 年版沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      },
+      {
+        "title": "全國法規：建築設計施工編無障礙專章",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ],
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "109-law-25": {
+    "answerIndex": 3,
+    "chapter": "室內裝修管理",
+    "chapterDetail": "從業者範圍",
+    "explanationSummary": "專業技師的身分不單獨列為室內裝修從業者。",
+    "solution": "考期 108 年修正版本及現行第 4 條都是列舉開業建築師、營造業及室內裝修業；個人也可能具其他資格，但不能把專業技師名稱本身當作該條定義。",
+    "optionExplanations": [
+      "開業建築師有明列。",
+      "營造業有明列，實際承辦仍須依從業範圍。",
+      "室內裝修業是第三種列舉從業者。",
+      "專業技師本身不在該定義，為題問排除項。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "全國法規：建築物室內裝修管理辦法第 4 條及沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070148&flno=4"
+      }
+    ],
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "109-law-31": {
+    "answerIndex": 0,
+    "chapter": "違章建築處理",
+    "chapterDetail": "查報後勘查期限",
+    "explanationSummary": "接到查報人員報告後，主管建築機關應於五日內勘查。",
+    "solution": "考期及現行《違章建築處理辦法》第 5 條先勘查，再依是否構成拆除要件處理。認定必須拆除即拆；尚未構成拆除要件則依規定通知限期補行申請執照；後者期限不是本題。",
+    "optionExplanations": [
+      "五日是接獲查報後的勘查期限。",
+      "七日不是本條指定期限。",
+      "十日超過題示法定勘查期間。",
+      "十四日並非本條的勘查或補申請期限。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "全國法規：違章建築處理辦法第 5 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070124&flno=5"
+      }
+    ],
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "109-law-38": {
+    "answerIndex": 1,
+    "chapter": "建築技術規則",
+    "chapterDetail": "一般 RC 分間牆空氣音隔音",
+    "explanationSummary": "非與昇降機道相鄰的題設 RC 分間牆，含粉刷總厚至少 10 cm。",
+    "solution": "依考期 108 年修正及現行建築設計施工編第 46 條之 3 的指定構造路徑，量測用含粉刷總厚，且本題已排除鄰昇降機道的特殊分間牆要求。不是所有牆均可只憑厚度判合格。",
+    "optionExplanations": [
+      "8 cm 小於此路徑下限。",
+      "10 cm 為含粉刷總厚的法定最低。",
+      "12 cm 雖大於下限，但不是最低值。",
+      "15 cm 不是題示一般牆採該材質的最低。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "行政院公報：108 年隔音規定修正對照",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg025155/ch02/type1/gov10/num2/images/AA.pdf#page=4"
+      },
+      {
+        "title": "全國法規：建築設計施工編第 46 條之 3",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=46-3"
+      }
+    ],
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "109-law-48": {
+    "answerIndex": 1,
+    "chapter": "建築技術規則",
+    "chapterDetail": "裝卸位長與寬",
+    "explanationSummary": "工廠類裝卸位最小寬 4 m、最小長 13 m。",
+    "solution": "考期及現行第 278 條先依作業廠房面積判裝卸位處數，再驗證每處長度、寬度及淨高。題目問寬再問長，法條的列出順序則是長、寬，應按題意調整。",
+    "optionExplanations": [
+      "3、10 兩值均不足。",
+      "依題敘次序，寬 4、長 13。",
+      "5、16 雖較大，非法定最小值。",
+      "6、19 同樣不是最低值。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "全國法規：建築設計施工編第 278 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=278"
+      }
+    ],
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "109-law-52": {
+    "answerIndex": 3,
+    "chapter": "建築技術規則",
+    "chapterDetail": "老人住宅臥室面積",
+    "explanationSummary": "老人住宅臥室每間至少 9 m²，並限最多二人。",
+    "solution": "考期及現行第 294 條有兩個獨立條件：每間居住人數不得超過二人、臥室樓地板面積至少 9 m²。不能把公共服務空間每人面積與臥室門檻混在一起。",
+    "optionExplanations": [
+      "6 m² 不足。",
+      "7 m² 亦未達最低。",
+      "8 m² 仍少 1 m²。",
+      "9 m² 是每間臥室最低面積；人數另檢討。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國家公園署：考期前建築設計施工編老人住宅條文",
+        "url": "https://www.ncpd.gov.tw/df_ufiles/h/%E5%BB%BA%E7%AF%89%E6%8A%80%E8%A1%93%E8%A6%8F%E5%89%87%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E5%B7%A5%E7%B7%A8.pdf#page=92"
+      },
+      {
+        "title": "全國法規：建築設計施工編第 294 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=294"
+      }
+    ],
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "109-law-68": {
+    "answerIndex": 3,
+    "chapter": "國家公園法",
+    "chapterDetail": "國家自然公園",
+    "explanationSummary": "國家自然公園同依本法劃設，變更、管理及違規處罰適用國家公園規定。",
+    "solution": "考期及現行第 27 條之 1 是國家自然公園的直接法源。分區名目看第 12 條，史蹟內修繕許可看第 15 條，一般進入許可與在特定區內從事受管制行為不同。",
+    "optionExplanations": [
+      "應是特別景觀區，不是災害防護區。",
+      "史蹟保存區原有建物修復或重建的法定許可機關是內政部，非地方政府。",
+      "一般管制區並非一概禁止進入；切勿與生態保護區混淆。",
+      "題意符合第 27 條之 1。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "國家公園署：國家公園法及歷史沿革",
+        "url": "https://www.nps.gov.tw/ch/titlelist/reginquiry/2885"
+      },
+      {
+        "title": "全國法規：國家公園法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070105"
+      }
+    ],
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "110-law-20": {
+    "answerIndex": 3,
+    "chapter": "建築師法",
+    "chapterDetail": "一般委託事項與專業簽證",
+    "explanationSummary": "鑽探簽證不是第 16 條列舉的一般建築師委託事項。",
+    "solution": "考期及現行第 16 條列建築物與環境調查、測量、設計、估價等。地基鑽探成果簽證要依建築法第 13 條、主管機關函釋及個案法定例外判斷適格簽證者，不能將題目解為建築師一概不得受託協調鑽探。",
+    "optionExplanations": [
+      "建築物實質環境調查是第 16 條列舉。",
+      "估價是列舉業務。",
+      "測量是列舉業務。",
+      "鑽探專業簽證不在第 16 條一般列舉，須依各案專業簽證法源判定。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "全國法規：建築師法第 16 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=16"
+      },
+      {
+        "title": "內政部：鑽探簽證與建築法第 13 條適用函釋",
+        "url": "https://files.chcg.gov.tw/files/119_20240418081335650_%E7%99%BC%E6%96%87%E5%AD%97%E8%99%9F%EF%BC%9A%E5%85%A7%E6%8E%88%E5%9C%8B%E5%BB%BA%E7%AE%A1%E5%AD%97%E7%AC%AC1130803045%E8%99%9F.pdf#page=2"
+      }
+    ],
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "110-law-80": {
+    "answerIndex": 0,
+    "chapter": "建築技術規則",
+    "chapterDetail": "防火避難綜合評定例外",
+    "explanationSummary": "僅供 H-2 使用的高層建築物有題示例外；混合其他用途應另檢核。",
+    "solution": "依考期及現行總則編第 3 條之 4，高度達 25 層或 90 m 的高層建築通常須評定或提認可計畫及評定書，但僅供 H-2 使用者例外；另有大型 B-2 和地下捷運連接地下街等獨立門檻。",
+    "optionExplanations": [
+      "依題意只供 H-2 使用，屬明文例外。",
+      "達 25 層且供 G-2 不是該用途例外。",
+      "B-2 商場百貨達 30,000 m² 是另一須檢討的類型。",
+      "地下捷運系統相連的地下街也是獨立列舉類型。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "全國法規：建築技術規則總則編第 3、3-4 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070114"
+      }
+    ],
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。"
+  },
+  "113-law-25": {
+    "answerIndex": 2,
+    "chapter": "建築技術規則",
+    "chapterDetail": "防火避難性能設計認可",
+    "explanationSummary": "防火避難設施可依規定提出性能設計、經評定與中央認可後，對特定條文適用例外。",
+    "solution": "考期及現行總則編第 3 條要求申請書、建築物防火避難性能設計計畫書及由指定單位作成的評定書；經中央主管機關認可，才在其列舉範圍內免適用，不是整部建築技術規則一概免除。",
+    "optionExplanations": [
+      "無障礙設施不是本項授權標的。",
+      "有效日照的檢討方式另有規定，非此性能認可途徑。",
+      "防火避難性能設計符合所述途徑及限定章節。",
+      "安全維護不是第 3 條這項特例所指。"
+    ],
+    "batch": "2026-12-07-114",
+    "extraSources": [
+      {
+        "title": "全國法規：建築技術規則總則編第 3、3-4 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070114"
+      }
+    ],
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。"
   }
 }

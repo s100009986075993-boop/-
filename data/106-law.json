@@ -2396,7 +2396,7 @@
     "id": "106-law-44",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法第 101 條規定,機關辦理採購業務時,應將查得之事實及理由通知廠商並刊登政府採購公報之情形,不包括下列何者?",
     "options": [
       "受停業處分期間仍參加投標者",
@@ -2416,7 +2416,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2427,13 +2427,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "刊登事由與其他違法",
+    "explanationSummary": "單純違反專利法，不是考期第 101 條列舉的刊登事由。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期第 101 條依列舉行為判斷，不能把其他法律違規一律轉成政府採購刊登。現行 108 年修正版留下題示三類列舉行為，但適用程序及其他事由應另查。",
+    "optionExplanations": [
+      "停業處分期間仍投標屬考期列舉。",
+      "擅自減省工料而情節重大屬考期列舉。",
+      "單純違反專利法非本條所列。",
+      "延誤須可歸責且情節重大，選項寫齊。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：108 年修法之前政府採購法條文",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規：現行政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "106-law-45",
@@ -2897,7 +2928,7 @@
     "id": "106-law-53",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法施行細則,工程竣工後除契約另有規定者外,監造單位應於竣工後 7 日內,將竣工圖表、工程結算明細表及契約規定之其他資料,送請機關審核。如有施工結果與發包圖說不符時,下列敘述何者正確?",
     "options": [
       "屬監造單位監造不實之責任",
@@ -2917,7 +2948,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2928,13 +2959,40 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工程竣工圖繪製",
+    "explanationSummary": "實作與發包圖說不符，由廠商繪竣工圖，監造單位向機關送審。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期及現行施行細則第 92 條區分文件產製與送審。一般除契約另訂，監造於竣工後七日內送資料；如竣工結果與發包圖不符，先由承包商繪圖說明，不因此推定不實或已同意變更。",
+    "optionExplanations": [
+      "僅有圖面差異不足直接認定監造不實。",
+      "不符也可能是經核准變更，不能由題幹直接判承包商不實。",
+      "監造負向機關送審，並非這項差異圖的法定繪製者。",
+      "承包商以竣工圖說明實際施工狀況。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：政府採購法施行細則第 92 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030058&flno=92"
+      }
+    ]
   },
   {
     "id": "106-law-54",
@@ -3646,7 +3704,7 @@
     "id": "106-law-64",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法規定,廠商有下列何種違法或重大違約的情形,於依規定刊登於政府採購公報之次日起3 年內,該廠商不得參加投標或作為決標對象或分包廠商?",
     "options": [
       "擅自減省工料情節重大者",
@@ -3666,7 +3724,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3677,13 +3735,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "刊登後停權年限",
+    "explanationSummary": "考期情節重大的擅減工料列三年。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "依考期第 101、103 條連看「刊登事由」和「自刊登次日起不得參與採購的期間」。當時第 101 條第一至第五款列三年，後面本題的各履約事由列一年。108 年修正後新增依刊登次數區分的期間，實務不可沿用考期的一年表。",
+    "optionExplanations": [
+      "重大擅減工料是第 101 條第三款，考期列三年。",
+      "重大查驗或驗收不合格是第八款，考期不是三年類。",
+      "驗收後不履行保固是第九款，考期不是三年類。",
+      "可歸責重大延誤是第十款，考期不是三年類。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：108 年修法前政府採購法",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規：現行政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "106-law-65",

@@ -1420,7 +1420,7 @@
     "id": "98-law-32",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法有關開業規定,下列敘述何者錯誤?",
     "options": [
       "領有建築師證書,具有2 年以上建築工程經驗者",
@@ -1440,7 +1440,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1450,13 +1450,48 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開業登記與公會",
+    "explanationSummary": "獨立開業仍須加入公會，不能以自行執業免除。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期依第 8、9、9-1、28 條分別檢核建築師證書、工程經驗、所在地登記、有效期及公會；98 年後其他條文修正也不因獨立設所取消公會義務。",
+    "optionExplanations": [
+      "持證且具有兩年以上規定的建築工程經驗符合開業要件。",
+      "向所在地主管機關申請審查登記。",
+      "開業證書有效期六年，期滿依規定申請換發。",
+      "仍須依法入會，本項否定句錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "總統府公報：94 年建築師法修正",
+        "url": "https://www.president.gov.tw/Page/294/36844"
+      },
+      {
+        "title": "內政部國土署：建築師法及歷史沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/183"
+      },
+      {
+        "title": "全國法規：建築師法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "98-law-33",
@@ -2781,7 +2816,7 @@
     "id": "98-law-59",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法之相關規定,下列何者不是特殊採購?",
     "options": [
       "使用特殊施工方法或技術之工程",
@@ -2801,7 +2836,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2811,13 +2846,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特殊工程的跨徑",
+    "explanationSummary": "單一跨徑 25 m 不是法定門檻，跨徑門檻是 50 m。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期及現行《投標廠商資格與特殊或巨額採購認定標準》第 6 條分列特殊工法、跨徑、高度或層數、隧道等情形；符合其一即可，不同於按預算金額分類的巨額採購。",
+    "optionExplanations": [
+      "使用特殊施工方法或技術是列舉情形。",
+      "隧道長達 1,000 m 是列舉情形。",
+      "跨徑應達 50 m，不能把 25 m 當起算點。",
+      "地面高度超過 50 m 或地面超過 15 層屬列舉情形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：98 年版資格及特殊採購標準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2859&type=C"
+      },
+      {
+        "title": "全國法規：特殊或巨額採購認定標準第 6 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030099&flno=6"
+      }
+    ]
   },
   {
     "id": "98-law-60",
@@ -3068,7 +3134,7 @@
     "id": "98-law-65",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依「採購評選委員會組織準則」評選委員會置委員5 人至17 人,就具有與採購案相關專門知識之人員派兼或聘兼之,其中外聘專家、學者人數不得少於多少比例?",
     "options": [
       "五分之一",
@@ -3088,7 +3154,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3098,13 +3164,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外聘專家學者比例",
+    "explanationSummary": "考期委員五至十七人，外聘專家學者至少占三分之一。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "依考期《採購評選委員會組織準則》第 4 條，比例以全體委員計，例如 7 名委員至少 3 名外聘。現行文字改為委員五人以上，專家學者比例仍不得少於三分之一，並另有資格規定。",
+    "optionExplanations": [
+      "五分之一低於法定最低比例。",
+      "四分之一亦低於最低比例。",
+      "三分之一為考期最低比例。",
+      "二分之一不是最低要求，可自行超過最低比例但非必須。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：考期採購評選委員會組織準則",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2881&lang=1&type=C"
+      },
+      {
+        "title": "全國法規：現行組織準則第 4 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030103&flno=4"
+      }
+    ]
   },
   {
     "id": "98-law-66",
@@ -3236,7 +3333,7 @@
     "id": "98-law-69",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關政府採購之敘述,下列何者正確?",
     "options": [
       "機關基於機密及公共安全之要求,得以統包辦理招標",
@@ -3256,7 +3353,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3266,13 +3363,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "共同投標",
+    "explanationSummary": "招標機關可視採購特性，在文件規定一定家數內共同投標。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期及現行採購法第 25 條以個案與招標文件為準，不能認定所有案件當然允許或禁止；第 24、29 條分別管統包理由和領標保密。",
+    "optionExplanations": [
+      "統包是基於效率及品質，不是題示機密及公共安全理由。",
+      "有此裁量，但須在招標文件規定。",
+      "第 25 條未一概排除勞務。",
+      "公開發給或發售文件不得登記領標廠商名稱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：108 年修法之前政府採購法條文",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規：現行政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "98-law-70",
@@ -3626,7 +3754,7 @@
     "id": "98-law-77",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "作為一個建築師,在下列何種情況下會涉及「政府採購法」相關規定?",
     "options": [
       "接受美國政府的委託為美國政府在台灣地區設計辦事處",
@@ -3646,7 +3774,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3656,19 +3784,50 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "採購機關的範圍",
+    "explanationSummary": "臺北市政府委託舞台設計，是題示臺灣政府機關辦理勞務採購。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期及現行第 3 條以政府機關、公立學校、公營事業為採購機關；不是只看工作地點。其他法人有特定受補助等情況才依第 4 條等適用，題目沒有提供這些條件。",
+    "optionExplanations": [
+      "外國政府委託，不因位於臺灣當然適用我國採購法。",
+      "臺商是題示私人業主，且未述法定適用事由。",
+      "題目沒有第 4 條受補助等條件，不能由設計學校推定公部門採購。",
+      "臺北市政府是本法第 3 條的機關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：108 年修法之前政府採購法條文",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規：現行政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "98-law-78",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "採購法中所稱異質工程、財務或勞務採購,指不同廠商所供應之工程、財物或勞務,係指下列何者有差異?",
     "options": [
       "技術、品質、財力",
@@ -3688,7 +3847,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3698,13 +3857,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "異質採購的舊定義",
+    "explanationSummary": "依考期施行細則第 66 條，功能、效益、特性均可構成差異。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "原題首句印「財務」，後句及法條實為「財物」；保留原題不影響答案。考期列技術、品質、功能、效益、特性、商業條款等。108 年修正後第 66 條已刪，不能把舊定義當成現行強制適用條件。",
+    "optionExplanations": [
+      "技術、品質有列，財力不在題示供應標的差異清單。",
+      "技術、功能有列，經驗不是這個定義列項。",
+      "品質、效益有列，但經驗不在列。",
+      "功能、效益、特性三者均在考期舊定義。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：施行細則第 66 條刪除對照表",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=MTA45bm0R1BM57Sw5YmH5L%2Bu5q2j57i96Kqq5piO5Y%2BK5bCN54Wn6KGoKOaguOWumikucGRm&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9lYTNlMjRiNC1iM2RmLTQ5MjktYjllZS04YmY3NDAzODhjZDYucGRm#page=5"
+      },
+      {
+        "title": "全國法規：現行政府採購法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030058"
+      }
+    ]
   },
   {
     "id": "98-law-79",

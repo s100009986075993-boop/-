@@ -2717,7 +2717,7 @@
     "id": "103-law-53",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "下列何項非營造業之工地主任應負責辦理的工作?",
     "options": [
       "依施工計畫書執行按圖施工",
@@ -2737,7 +2737,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2748,13 +2748,44 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "主任到場與文件簽章",
+    "explanationSummary": "查驗到場說明有工地主任，簽章則是專任工程人員。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "依考期及現行第 32 條區分工地管理，第 41 條區分兩職別到場說明及由專任工程人員簽章。C 前段正確，後段誤將查驗文件簽章歸給主任，整項選為錯。",
+    "optionExplanations": [
+      "依施工計畫書執行按圖施工屬主任職務。",
+      "管理人員、機具及材料屬主任職務。",
+      "主任須到場說明，但查驗文件由專任工程人員簽章。",
+      "工地職安、公共環境與安全等屬主任職務。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 6,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "總統府公報：營造業法原始條文",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      },
+      {
+        "title": "全國法規：現行營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "103-law-54",
@@ -2889,7 +2920,7 @@
     "id": "103-law-56",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "政府採購法第 101 條所稱延誤履約期限情節重大者,機關得於招標文件載明其情形;其未載明者, 於巨額工程採購,履約進度落後至少百分之多少以上屬前述情節重大者?",
     "options": [
       "5",
@@ -2909,7 +2940,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2920,13 +2951,48 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "巨額工程遲延舊門檻",
+    "explanationSummary": "考期未載明時，巨額工程進度落後 10% 以上。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "103 年照當時採購法施行細則第 111 條，先看招標文件是否載明；未載明且屬巨額工程時用 10%。108 年 11 月刪該條，現行須按第 101 條因素判斷情節，不可把 10% 當現行通則。",
+    "optionExplanations": [
+      "5% 不到考期巨額門檻。",
+      "10% 是考期文字的起算點。",
+      "15% 可能超過門檻，但不是最少。",
+      "20% 是考期其他採購另搭日數的比例，非本題級距。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 6,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：105 年施行細則第 111 條修正",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg022217/ch06/type1/gov51/num16/Eg.htm"
+      },
+      {
+        "title": "臺中市：103 年採購申訴審議判斷載考期舊條文",
+        "url": "https://www.legal.taichung.gov.tw/30340/1777185/1777557"
+      },
+      {
+        "title": "全國法規：政府採購法施行細則（第 111 條已刪除）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030058"
+      }
+    ]
   },
   {
     "id": "103-law-57",

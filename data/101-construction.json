@@ -618,7 +618,7 @@
     "id": "101-construction-11",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "構造變形",
     "question": "下列有關變形的敘述,何者最不恰當?",
     "options": [
       "外露之塑膠材質之雨水管,不宜用鐵製五金緊結固定",
@@ -638,7 +638,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -649,13 +649,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混凝土乾縮",
+    "explanationSummary": "澆置後長期乾縮不能輕率判為小於日常吸放濕",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "混凝土在硬化後失去水分，會逐漸產生明顯乾燥收縮；後續短期吸濕放濕變形只是視暴露變化深度的循環效應，不能取代長期乾縮檢核。不同材料受溫度或濕度梯度易翹曲，管線固定件也需要允許塑膠熱伸縮。",
+    "optionExplanations": [
+      "固定太緊會限制塑膠管變位",
+      "題述把初期長期乾燥收縮與日常濕度循環大小關係說反",
+      "較濕一側纖維膨脹會造成兩面差異變形",
+      "受熱側伸長較大可能使門板向該側拱曲"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "101-construction-12",
@@ -1051,7 +1078,7 @@
     "id": "101-construction-18",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "RC施工",
     "question": "當梁柱構材之鋼筋須以束筋方式排置時,下列方式何者錯誤?",
     "options": [
       "兩支平行排列",
@@ -1071,7 +1098,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1082,13 +1109,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "束筋緊密排列",
+    "explanationSummary": "三支直列不是本題可接受的緊湊束筋配置",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "束筋以少數鋼筋集中在較緊密的斷面中，題目採兩支併排、三支L形、四支方形等典型配置。三支同一直線排開不是同等緊湊的構造；實作還要檢核束數、箍筋包束、淨距及發展或截斷長度。",
+    "optionExplanations": [
+      "兩支併列可形成兩根的束",
+      "L形讓三根集中於相鄰角",
+      "三根全排成一長列非題示典型束筋",
+      "四根方形是可辨認的緊密配置"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "101-construction-19",

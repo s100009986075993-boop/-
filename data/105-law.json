@@ -3530,7 +3530,7 @@
     "id": "105-law-60",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "政府採購法第 101 條規定,因可歸責於廠商之事由,致延誤履約期限,情節重大者,得依規定及程序將廠商刊登政府採購公報,所謂延誤履約期限情節重大之敘述下列何者正確?",
     "options": [
       "招標文件未載明者,機關得與廠商協議認定之",
@@ -3550,7 +3550,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3561,13 +3561,48 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "遲延重大舊規則",
+    "explanationSummary": "考期巨額工程在招標文件未載明時，以進度落後至少 10% 判斷。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期施行細則第 111 條對巨額工程及其他採購分列，其他採購須落後 20% 且達十日，不可互換。108 年 11 月刪該條；現行按採購法第 101 條的情節及程序認定。",
+    "optionExplanations": [
+      "未載明有當時規則判斷，不是自動改由協議。",
+      "巨額工程未載明時的進度門檻為 10%。",
+      "其他採購的比例應為 20%，不是 15%。",
+      "履約完成仍逾期的判斷另有條件，不能以題示低於門檻且短期逾期直接成立。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 6,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：105 年施行細則第 111 條修正",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg022217/ch06/type1/gov51/num16/Eg.htm"
+      },
+      {
+        "title": "臺中市：103 年採購申訴審議判斷載考期舊條文",
+        "url": "https://www.legal.taichung.gov.tw/30340/1777185/1777557"
+      },
+      {
+        "title": "全國法規：政府採購法施行細則（第 111 條已刪除）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030058"
+      }
+    ]
   },
   {
     "id": "105-law-61",
@@ -3821,7 +3856,7 @@
     "id": "105-law-66",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法採購評選委員會組織準則,下列何者不是評選委員名單產生方式?",
     "options": [
       "由主管機關會同相關機關建立之建議名單中列出遴選名單,簽報機關首長核定",
@@ -3841,7 +3876,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3852,13 +3887,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "評選委員遴選",
+    "explanationSummary": "沒有依個案由相關公會按比例推薦決定委員的法定途徑。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期採購評選委員會組織準則第 4 條及工程會函釋，機關可參考建議名單或依個案自行提出具專業人選，按程序核定。現行仍由機關按資格遴選，不以公會配額決定。",
+    "optionExplanations": [
+      "自建議名單提出並簽請核定符合途徑。",
+      "機關可依案情提名單外的專業人選，並辦核定。",
+      "公會推薦不具按比例決定委員的效果，故為錯項。",
+      "機關得考量能力及適任情形，按法定程序決定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：組織準則第 4 條舊新對照沿革",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg025209/ch06/type1/gov51/num2/Eg.pdf"
+      },
+      {
+        "title": "全國法規：現行組織準則第 4 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030103&flno=4"
+      }
+    ]
   },
   {
     "id": "105-law-67",
