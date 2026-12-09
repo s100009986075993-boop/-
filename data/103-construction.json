@@ -3,7 +3,7 @@
     "id": "103-construction-01",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木材工程",
     "question": "原木的徑級(直徑)是指原木的那一個部位尺寸?",
     "options": [
       "樹徑最大處",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "原木檢尺使用的小頭端直徑",
+    "explanationSummary": "徑級辨識看原木小頭端，不取最大或中段。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "原木由根端往梢端通常逐漸變細，國內原木分類以末徑作規格辨識。檢尺應依標準量小頭端、按規定處理樹皮及不規則截面；題目所說最小處應理解為原木的小頭端，不是沿全長尋找節疤或局部凹口的最窄點。",
+    "optionExplanations": [
+      "最大處常在根端，不能代表原木末徑。",
+      "正確：原木分類所用的小頭端直徑。",
+      "大小端平均值可用於其他估算，但不等同 CNS 的末徑。",
+      "中間位置直徑也不是原木分類所稱的小頭端。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 1,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "農業部林業及自然保育署：CNS 442 原木檢尺節錄",
+        "url": "https://www.forest.gov.tw/file/199692#page=15"
+      }
+    ]
   },
   {
     "id": "103-construction-02",
@@ -2438,7 +2465,7 @@
     "id": "103-construction-39",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "金屬外牆",
     "question": "如圖所示之金屬板外牆構法,下列敘述何者正確?",
     "options": [
       "部位1具有隔熱功能",
@@ -2458,7 +2485,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2469,7 +2496,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-39.webp",
@@ -2481,7 +2508,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "托架可調方向及風壓傳力",
+    "explanationSummary": "③是兩件托架重疊的位置，要配合前後校正。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "按圖從板片往後追：①是外板界面，②是板片與上部折件，③兩金屬件水平搭接，④把後支件錨固到 RC。安裝須在③容納結構面與外牆完成面的位置誤差；④仍要把外板自重與風荷載透過托架送回結構。",
+    "optionExplanations": [
+      "①是板端界面的一部分，不應僅因有填物就判定其主要功能為隔熱。",
+      "②是板與架接點；是否容納熱位移須配合完整施工細部，不能從圖推為本題辨識項。",
+      "正確：③水平搭接位置可配合外牆前後基準調整。",
+      "④為傳力錨固，不能略去風力檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市工務局：第 08910 章金屬帷幕牆，固定及安裝",
+        "url": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/a9469add-4b86-4a88-9852-781e3e055e5f.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "103-construction-40",

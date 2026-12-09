@@ -1498,7 +1498,7 @@
     "id": "110-construction-23",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "樓板構造",
     "question": "下列何者不是中空樓板優點?",
     "options": [
       "增強樓板剛性",
@@ -1518,7 +1518,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1529,13 +1529,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "中空樓板減重不等於薄板",
+    "explanationSummary": "中空降低自重，但不保證樓板厚度更小。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "中空樓板可把靠近中性軸的部分混凝土換成中空體，降低自重；在同重量比較有機會做得較深、提高有效剛性並增加跨度。外輪廓相同時挖空不會增加截面慣性矩；是否能降低樓層噪音還須看樓板構成及試驗結果，不應以存在空腔即保證。",
+    "optionExplanations": [
+      "同等用料可設計較大的截面深度，某些系統因此有較佳剛性；並非同厚挖空就增加剛性。",
+      "正確選項：減重不表示同等跨度、承載及變形條件下板厚必然更小。",
+      "隔音可因構造、厚度與面層改善，須依實際系統檢核。",
+      "自重降低且設計配合時，有機會增加經濟跨度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物預鑄混凝土結構設計規範，樓版分類",
+        "url": "https://www.nlma.gov.tw/uploads/files/c3966af832c2949155554e6ee3f50c7d.pdf#page=48"
+      }
+    ]
   },
   {
     "id": "110-construction-24",
@@ -3298,7 +3325,7 @@
     "id": "110-construction-51",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆施工",
     "question": "關於金屬鋁包板及玻璃欄杆施作順序,下列何者正確?",
     "options": [
       "圖示 A",
@@ -3318,7 +3345,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3329,7 +3356,7 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/110-51.webp",
@@ -3341,7 +3368,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "玻璃欄杆與金屬包板工序",
+    "explanationSummary": "②①⑤④③，先定欄杆框架，再包覆，玻璃後裝。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "圖示立柱②的固定點位於陽臺結構，先放樣與固定，接著將扶手①接到立柱。留出操作空間後，依圖裝包板支架⑤、再上鋁板④；最後安裝較脆弱的玻璃③，避免前面動火、鑽孔及包板搬運碰撞。實案依核准工序和安全設施。",
+    "optionExplanations": [
+      "把玻璃放在支承欄杆框架前，不符合構件依附順序。",
+      "正確：立柱、扶手、包板支架、鋁板、玻璃。",
+      "先封鋁板可能遮到原圖立柱固定及校正的工作區。",
+      "玻璃未等包板骨架與面板完成便安裝，易受後續作業影響。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市工務局：第 08910 章金屬帷幕牆，固定及安裝",
+        "url": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/a9469add-4b86-4a88-9852-781e3e055e5f.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "110-construction-52",

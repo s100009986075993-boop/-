@@ -325,7 +325,7 @@
     "id": "98-law-06",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "建築物在 5 層以上之樓層供下列何種建築使用時須設置屋頂避難平臺?\n①集會表演\n②運輸場所\n③娛樂場所\n④商場百貨\n⑤餐飲場所",
     "options": [
       "①④⑤",
@@ -345,7 +345,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -355,14 +355,41 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "屋頂避難平臺用途組合",
+    "explanationSummary": "第99條規定五層以上樓層供A-1、B-1、B-2使用，對應①集會表演、③娛樂場所、④商場百貨。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "以實際用途組別及使用樓層交叉檢核；五層以上並非任何用途都須設，條文列舉特定組別，並要求戶外安全梯或特別安全梯通達。題列運輸場所及餐飲場所不能僅因人群集中就納入。",
+    "optionExplanations": [
+      "納入餐飲⑤並漏娛樂③。",
+      "納入餐飲⑤並漏集會表演①。",
+      "①③④與A-1、B-1、B-2的對應符合規定。",
+      "運輸及餐飲不在這組，且漏集會與商場。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第99條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=99"
+      }
+    ]
   },
   {
     "id": "98-law-07",
@@ -759,7 +786,7 @@
     "id": "98-law-13",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築耐震",
     "question": "建築物結構以隔震設計時,有關其隔震層之敘述,下列何者錯誤?",
     "options": [
       "得不計入樓地板面積",
@@ -779,7 +806,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -789,13 +816,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "隔震層面積與高度認定",
+    "explanationSummary": "依法設置的隔震層可依函釋不計面積與層數，但未概括排除建築物高度。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "內政部91年函把樓地板面積、容積面積及層數列為不計；建築物高度另受各計畫及專法控制，未一律放寬。無人常用或不計容積並不意味物理高度與法定高度可以忽略。",
+    "optionExplanations": [
+      "依題年函釋可不計樓地板面積。",
+      "可不計容積樓地板面積。",
+      "高度未列入不計項目，因此此敘述錯誤。",
+      "依法設置的隔震層不列作建築物層數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      },
+      {
+        "title": "內政部91年隔震層函",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12118"
+      }
+    ]
   },
   {
     "id": "98-law-14",
@@ -1050,7 +1108,7 @@
     "id": "98-law-18",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列何者不能由地方主管建築機關自行訂定與建築技術規則不同的規定?",
     "options": [
       "私設通路",
@@ -1070,7 +1128,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1080,19 +1138,50 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地方另定與集合住宅樓高",
+    "explanationSummary": "地方可以依法另定若干事項，但第164條之1規範的集合住宅等樓層高度排除於該項授權外。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "總則編第3條之2的另定權是列舉且須報中央核定，不是地方可以在任何議題任意修改中央規則。樓高雖有一般授權，設計施工編第164條之1所定的住宅等用途例外排除；停車規定現行另須注意都市計畫法令優先。",
+    "optionExplanations": [
+      "私設通路在地方得另定的清單內。",
+      "建築物停車空間列入授權，仍須遵守程序及適用的都市計畫規定。",
+      "第164條之1適用的集合住宅樓高不能引用此一般授權另定。",
+      "日照與通風均是列舉可依法另定的項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則總則編第3條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070114&flno=3-2"
+      },
+      {
+        "title": "設計施工編第164條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=164-1"
+      }
+    ]
   },
   {
     "id": "98-law-19",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關建築物汽車出入口不得臨接下列道路及場所之敘述,何者正確?",
     "options": [
       "自地下道上下口起10 公尺以內",
@@ -1112,7 +1201,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1122,13 +1211,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "汽車出入口臨接限制",
+    "explanationSummary": "第135條列不得臨接坡度超過八比一的道路。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "本節的出入口審查須依條文及適用車庫等用途判斷。坡度寫法須按法定八比一讀取，不可把它混成停車場內坡道第61條的一比六；其他臨接點亦各有不同距離。",
+    "optionExplanations": [
+      "地下道上下口的列舉距離是5公尺，不是10公尺。",
+      "坡度超過八比一的道路確屬列舉限制。",
+      "公車招呼站由站牌起10公尺以內，不是20公尺。",
+      "題年幼稚園出入口列20公尺以內，不是30公尺；後續用語改為幼兒園。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第135條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=135"
+      },
+      {
+        "title": "107年修正對照表",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1060815874.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "98-law-20",
@@ -3400,7 +3520,7 @@
     "id": "98-law-56",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "職業安全衛生",
     "question": "有關營建工程中之危險性工作場所之審查,下列敘述何者錯誤?",
     "options": [
       "事業單位應於施工前提施工計畫書及施工安全評估報告書",
@@ -3420,7 +3540,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3430,13 +3550,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "危險性營造工程的安全評估人員",
+    "explanationSummary": "法定監造建築師不因監造身分即當然成為施工安全評估人員。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "施工安全評估是事業單位的法定責任，應由符合法令及工程需要的人員與施工團隊辦理，並在該危險性工作場所作業前送檢。題列分段施工與重大工法變更須按考試當年程序理解；現行工法變更另有重新評估、更新與記錄規定。",
+    "optionExplanations": [
+      "施工前提出施工計畫書等及安全評估是當時送審制度的要求。",
+      "建築監造和專門施工安全評估的資格及職責不可自動畫等號。",
+      "較複雜工程經檢查機構同意可分段施工，不代表可規避整體申請審查。",
+      "依題年制度主要分項工程變更須重新評估，不能沿用未反映變更的安全報告。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "危險性工作場所審查及檢查辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019"
+      }
+    ]
   },
   {
     "id": "98-law-57",

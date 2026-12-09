@@ -1378,7 +1378,7 @@
     "id": "107-law-20",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "依非都市土地開發審議作業規範規定,如有一塊位於山坡地之土地,擬申請開發為住宅社區,下列何者屬規劃開發者應配合辦理之事項?",
     "options": [
       "基地內之原始地形在坵塊圖上之平均坡度在 55%以上之地區,其面積之 80%以上土地應維持原始地形地貌,列為不可開發區",
@@ -1398,7 +1398,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1409,13 +1409,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅社區保育區40%與70%",
+    "explanationSummary": "山坡地先扣除不可開發區，剩餘基地至少40%列保育區；保育區內至少70%維持原始地形地貌。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "同時核對兩種不同分母。若基地面積100、不可開發20，保育區至少0.4×80＝32；若正好劃32，至少22.4維持原始地貌。坡度分類及面積另有規則，不可把多組臨界坡度和百分比綁成一條。",
+    "optionExplanations": [
+      "把高坡地認定與八成原貌規則混稱，非該專編此項要求。",
+      "40%至55%的敘述不符合題年住宅社區專編所列適用條件。",
+      "此一全區面積條件對應的坡度門檻為30%，不是40%。",
+      "40%的分母是扣除不可開發區後面積，70%的分母是保育區，兩者皆正確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      },
+      {
+        "title": "國土署非都市土地開發審議作業規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regush/10"
+      }
+    ]
   },
   {
     "id": "107-law-21",
@@ -2213,7 +2244,7 @@
     "id": "107-law-33",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,建築物附建防空避難設備,下列何者錯誤?",
     "options": [
       "按建築面積全部附建之防空避難設備,其建築固定設備面積不得超過附建避難設備面積1/4",
@@ -2233,7 +2264,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2244,13 +2275,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避難設備固定設備面積",
+    "explanationSummary": "107年考題第142條明定進出口樓梯、機械停車設備不視作該項固定設備面積。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "題問全建築面積附建的固定設備上限與不列面積。按考試當年條文，某些固定設備及盥洗室占用總額不得超過四分之一，進出口樓梯與機械停車設備另有明文排除；115年修正後應以新版構造和計算規定核對。",
+    "optionExplanations": [
+      "全建築面積附建案件的固定設備面積上限為四分之一。",
+      "把明文排除的樓梯、機械停車算成固定設備，為錯項。",
+      "題年供避難層達200平方公尺時，以兼作停車為限。",
+      "舊制達240平方公尺有兩處階梯式進出口且至少一處通戶外的要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "現行建築技術規則建築設計施工編第142條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=142"
+      },
+      {
+        "title": "國土署含舊第142條條文彙編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      }
+    ]
   },
   {
     "id": "107-law-34",

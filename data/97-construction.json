@@ -2820,7 +2820,7 @@
     "id": "97-construction-45",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚構造",
     "question": "依建築技術規則磚構造之牆身規定,下列何者正確?",
     "options": [
       "1B 隔戶牆長度沒有限制,但高度不得超過20 倍牆身厚度",
@@ -2840,7 +2840,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2851,13 +2851,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "欄杆牆不得單獨用磚砌",
+    "explanationSummary": "屋頂欄杆牆應依磚構造相關規定加強。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "屋頂欄杆牆是突出於屋面、側向自由的短牆，須抵抗風、地震和使用側力。建築構造編磚構造規定屋頂、陽臺欄杆牆等不得單獨用磚砌造，應有鋼筋混凝土梁柱補強設計。不要把一般磚牆限制套到屋頂安全構件。",
+    "optionExplanations": [
+      "隔戶牆的牆長、厚度及高度須配合設計與補強，非長度毫無限制。",
+      "轉角交丁有助兩面砌體相互咬合，不是全面禁止。",
+      "正確：屋頂欄杆牆不能單獨砌磚，應按規定配置補強。",
+      "外牆並非一律禁止 1B，仍須依適用的配置與補強要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則構造編：磚構造牆身與補強規定",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070116"
+      }
+    ]
   },
   {
     "id": "97-construction-46",
@@ -3287,7 +3314,7 @@
     "id": "97-construction-52",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "鋼構建築物自重較輕,抗震性較佳,一般高層建築常用之。惟冷軋型鋼構造有下列何種高度與樓層之限制?",
     "options": [
       "簷高不得超過10 公尺及3 層樓",
@@ -3307,7 +3334,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3318,13 +3345,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冷軋型鋼的簷高及樓層",
+    "explanationSummary": "冷軋型鋼規定上限是 14 公尺且不超過四層。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "建築構造編第 521 條限定冷軋型鋼構造建物適用範圍，簷高不得超過 14 公尺，並且樓層數不得超過四層。兩項必須同時符合，並不是選一項過關即可；也不要用題目前半段一般鋼構的高層案例擴張冷軋型鋼的適用範圍。",
+    "optionExplanations": [
+      "10 公尺與三層不是本條上限。",
+      "正確：簷高與樓層數上限須同時滿足。",
+      "21 公尺、七層均超過本條上限。",
+      "30 公尺、十層更非冷軋型鋼構造本條所許。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則構造編第 521 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=521"
+      }
+    ]
   },
   {
     "id": "97-construction-53",
@@ -4580,7 +4634,7 @@
     "id": "97-construction-72",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "預鑄工程",
     "question": "有關預鑄混凝土構造,下列陳述何者不正確?",
     "options": [
       "壁式預鑄鋼筋混凝土造之建築物高度不得超過五層樓",
@@ -4600,7 +4654,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4611,13 +4665,44 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "成本與工期是兩個比較",
+    "explanationSummary": "預鑄可縮短現場時間，但不是一般都比較便宜。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "預鑄可讓工場製作和現場作業重疊，且工場較能固定模板及品管條件。能否節省總成本還要看標準化、重複數量、運距、吊裝和接頭成本，不能由工期短直接推論費用較低。壁式預鑄建物的考期條文範圍也不是所有預鑄系統的總限制。",
+    "optionExplanations": [
+      "五層是構造編對壁式預鑄類型的限制，非全部預鑄結構。",
+      "正確選項：是否降低成本取決於規模與施工條件。",
+      "工廠與現場工作可並行，有機會縮短工期。",
+      "工場可以較穩定控制模板、材料及養護，較便於品管。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 7,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則構造編第 475 條之 1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=475-1"
+      },
+      {
+        "title": "國土署：建築物預鑄混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/c3966af832c2949155554e6ee3f50c7d.pdf"
+      }
+    ]
   },
   {
     "id": "97-construction-73",
