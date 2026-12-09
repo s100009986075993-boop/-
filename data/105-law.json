@@ -804,7 +804,7 @@
     "id": "105-law-19",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用",
     "question": "依區域計畫法施行細則,下列何者不屬於非都市土地使用區?",
     "options": [
       "一般農業區",
@@ -824,7 +824,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -835,13 +835,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非都市分區水域名稱",
+    "explanationSummary": "非都市土地分區列河川等，不以「水庫區」列一類。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期及現行區域計畫法施行細則第 13 條與管制規則第 2 條都可檢索使用分區名目。水庫或相關設施的實際管制不等於存在名為水庫區的法定分區。",
+    "optionExplanations": [
+      "一般農業區是非都市分區。",
+      "工業區是非都市分區。",
+      "水庫區不是該細則列名。",
+      "國家公園區是列舉分區，其內依專法管制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：區域計畫法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070031"
+      },
+      {
+        "title": "全國法規：非都市土地使用管制規則第 2、3 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      }
+    ]
   },
   {
     "id": "105-law-20",
@@ -1535,7 +1566,7 @@
     "id": "105-law-30",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物公共安全",
     "question": "下列何者不是「建築物公共安全檢查簽證及申報辦法」中所規定安全檢查簽證之防火避難設施項目?",
     "options": [
       "屋頂避難平台",
@@ -1555,7 +1586,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1566,13 +1597,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火避難與設備安全",
+    "explanationSummary": "昇降設備是設備安全，不是防火避難設施類。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期依舊版公安申報辦法的檢查簽證項目表分類；設施須檢查不代表一定屬防火避難類。現行實務另應查新版附表二及實際使用類組。",
+    "optionExplanations": [
+      "屋頂避難平臺列防火避難。",
+      "安全梯列防火避難。",
+      "昇降設備列設備安全，為本題排除項。",
+      "直通樓梯列防火避難。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市政府：考期建築物公共安全檢查舊附表",
+        "url": "https://www.labor.taichung.gov.tw/media/360368/2%E8%81%B7%E6%A5%AD%E8%A8%93%E7%B7%B4%E6%A9%9F%E6%A7%8B%E8%A8%AD%E7%AB%8B%E5%8F%8A%E7%AE%A1%E7%90%86%E4%BD%9C%E6%A5%AD%E6%89%8B%E5%86%8A.pdf#page=38"
+      },
+      {
+        "title": "全國法規：現行公安簽證申報辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070149"
+      }
+    ]
   },
   {
     "id": "105-law-31",
@@ -2366,7 +2428,7 @@
     "id": "105-law-43",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用",
     "question": "非都市土地各使用地別的建蔽率及容積率擬定之敘述何者錯誤?",
     "options": [
       "直轄市或縣(市)政府可以視實際需要酌予調降,並報請內政部備查",
@@ -2386,7 +2448,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2397,13 +2459,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "擬定強度的權責",
+    "explanationSummary": "鹽業、礦業及水利用地由經濟部會同訂定，不是農委會。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期第 9 條區別中央主管機關會同訂定與地方酌降備查。現行條文部分組織名仍沿用舊稱，申辦應對照行政院組織改造公告及法規沿革。",
+    "optionExplanations": [
+      "地方得視實際需要酌予調降，報中央備查。",
+      "所列三種用地由經濟部主管，故題示農委會錯。",
+      "考期古蹟保存用地由文化部會同相關機關。",
+      "考期生態保護及國土保安用地由農委會會同相關機關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：非都市土地法規彙編",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_NLSC/uploadfile/3643186.pdf#page=865"
+      },
+      {
+        "title": "全國法規：非都市土地使用管制規則第 9 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=9"
+      }
+    ]
   },
   {
     "id": "105-law-44",

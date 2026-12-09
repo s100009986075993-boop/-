@@ -2368,7 +2368,7 @@
     "id": "103-law-48",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈管理",
     "question": "公寓大廈之管理負責人若無正當理由拒絕利害關係人於必要時請求閱覽公共基金餘額時,可由主管機關處以新臺幣多少之罰鍰?",
     "options": [
       "一千元以上,五千元以下",
@@ -2388,7 +2388,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2399,13 +2399,44 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "查閱公共基金罰鍰",
+    "explanationSummary": "管理負責人無正當理由拒絕必要查閱，罰鍰新臺幣 1,000 至 5,000 元。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "依考期及現行第 35 條，利害關係人必要時得請求閱覽或影印公共基金餘額等資料。無正當理由拒絕適用第 48 條第 3 款，並得令限期改善或履行。",
+    "optionExplanations": [
+      "1,000 至 5,000 元符合該款。",
+      "6,000 至 10,000 元不是本款。",
+      "10,000 至 20,000 元不合本款。",
+      "20,000 至 30,000 元亦非適用區間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 5,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：考期前第 35 條及第 48 條第 3 款函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/11981"
+      },
+      {
+        "title": "全國法規：公寓大廈管理條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118"
+      }
+    ]
   },
   {
     "id": "103-law-49",
@@ -2608,7 +2639,7 @@
     "id": "103-law-52",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法之相關規定,下列何者錯誤?",
     "options": [
       "綜合營造業應結合依法具有規劃、設計資格者,始得以統包方式承攬",
@@ -2628,7 +2659,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2639,13 +2670,48 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "人員兼任與聘僱限制",
+    "explanationSummary": "專任工程人員不得為定期契約勞工。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "按考期及現行第 22、28、31、34 條分辨統包資格、負責人跨營造業兼任、工地主任回訓與專任工程人員的繼續性。不能把統包合作與聘僱職位的規則互用。",
+    "optionExplanations": [
+      "綜合營造業須結合具有法定規劃設計資格者，方能以統包承攬。",
+      "營造業負責人不得為其他營造業的負責人、專任工程人員或工地主任。",
+      "工地主任每逾四年須有最近四年內回訓證明。",
+      "定期契約勞工不符專任工程人員的繼續性要求，為錯項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 6,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "總統府公報：營造業法原始條文及基本架構",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      },
+      {
+        "title": "內政部國土管理署：營造業法歷史沿革含 95、99 年修正",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/1144"
+      },
+      {
+        "title": "全國法規：現行營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "103-law-53",
@@ -3846,7 +3912,7 @@
     "id": "103-law-76",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "住宅法",
     "question": "依據住宅法規定,下列敘述何者錯誤?",
     "options": [
       "居住為基本人權,任何人不得拒絕或妨礙住宅使用人因視覺功能障礙而飼養導盲犬",
@@ -3866,7 +3932,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3877,13 +3943,44 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "社宅只租不售",
+    "explanationSummary": "考期社宅專供出租，不得把出售列入定義。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "103 年考題適用 100 年公布的住宅法，第 3 條社會住宅定義當時包括至少 10% 供特殊情形或身分者承租，但不得出售。現行第 3 條仍是專供出租，比例改由第 4 條等現行規定處理。",
+    "optionExplanations": [
+      "住宅使用人飼養導盲犬不得遭拒絕妨礙。",
+      "考期社宅規劃、興建、獎勵及管理列入地方權責。",
+      "10% 符合考期制度，加入出售才是錯處。",
+      "考期民間興辦所需公有非公用地或建物，公產機關可出租或設定地上權並予優惠。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規：100 年公布住宅法",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL063805?date=20111230"
+      },
+      {
+        "title": "全國法規：現行住宅法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070195"
+      }
+    ]
   },
   {
     "id": "103-law-77",

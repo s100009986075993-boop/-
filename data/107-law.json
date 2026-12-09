@@ -1404,7 +1404,7 @@
     "id": "107-law-24",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用",
     "question": "非都市土地申請開發遊憩設施,當土地面積達幾公頃以上,即應辦理土地使用分區變更為特定專用區?",
     "options": [
       "2",
@@ -1424,7 +1424,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1435,13 +1435,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "遊憩設施開發",
+    "explanationSummary": "遊憩設施達 5 公頃應辦特定專用區變更。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期與現行第 11 條第 1 項第 3 款把 5 公頃列作遊憩設施起算點；同條其他用途各有門檻，不替代個案事業審查。",
+    "optionExplanations": [
+      "2 公頃不足規定門檻。",
+      "3 公頃仍低於法定級距。",
+      "5 公頃恰達法定門檻。",
+      "10 公頃會超過，但不是開始適用的最低面積。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：考期非都市土地法規彙編",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_NLSC/uploadfile/3643186.pdf#page=866"
+      },
+      {
+        "title": "全國法規：非都市土地使用管制規則第 11 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=11"
+      }
+    ]
   },
   {
     "id": "107-law-25",
@@ -1958,7 +1989,7 @@
     "id": "107-law-34",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫工商綜合專用區審議規範,申請變更為工商綜合專用區者,其基地內之原始地形在坵塊圖之平均坡度超過30%以上之地區,該土地面積之百分之多少以上應維持原始地形地貌,不可開發?",
     "options": [
       "50",
@@ -1978,7 +2009,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1989,13 +2020,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工商綜合專用區坡地保存",
+    "explanationSummary": "題示陡坡地區面積的 80% 以上應保持原始地形地貌。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期規範第 13 點先依原始地形坵塊圖辨識題示平均坡度地區，80% 的分母是該坡地範圍面積，不是整個基地。107 年修正的是其他點及附表，本點所涉比例未變。",
+    "optionExplanations": [
+      "50% 少於該陡坡範圍法定保存比例。",
+      "60% 並非第 13 點門檻。",
+      "70% 仍低於 80%。",
+      "80% 為第 13 點所定至少要保存的比例。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 5,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：工商綜合專用區審議規範第 13 點",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/41"
+      },
+      {
+        "title": "全國法規：都市計畫法（授權法源）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "107-law-35",
@@ -2071,7 +2133,7 @@
     "id": "107-law-36",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫法臺灣省施行細則,下列何者非屬風景區可提供之使用項目?",
     "options": [
       "住宅",
@@ -2091,7 +2153,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2102,13 +2164,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "風景區容許使用",
+    "explanationSummary": "汽車修理廠不在題示風景區容許清單。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "依考期《都市計畫法臺灣省施行細則》第 25 條，風景區因保育與開發自然風景劃定，應看該條列舉用途與審查條件，不能因其他分區可能容許便套用。現行該條仍有同一選項辨別。",
+    "optionExplanations": [
+      "住宅是第 1 款。",
+      "宗祠及宗教建築是第 2 款。",
+      "汽車修理廠不是列舉項。",
+      "招待所是第 3 款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 5,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：106 年修正臺灣省施行細則及對照表",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023121/ch02/type3/gov10/num4/images/Eg01.pdf#page=19"
+      },
+      {
+        "title": "全國法規：都市計畫法臺灣省施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070012"
+      }
+    ]
   },
   {
     "id": "107-law-37",
@@ -3570,7 +3663,7 @@
     "id": "107-law-66",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,建築師辦理建築物公共安全檢查,簽證內容不實者,處新臺幣多少之罰鍰?",
     "options": [
       "6 萬元以上20 萬元以下",
@@ -3590,7 +3683,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3601,13 +3694,40 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公安簽證不實罰鍰",
+    "explanationSummary": "檢查簽證不實，法定罰鍰新臺幣 6 萬至 30 萬元。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期及現行建築法第 91 條之 1 第 1 款針對辦理第 77 條第 3 項檢查簽證內容不實者處罰。題目對象是簽證建築師，不能拿所有權人未申報等不同構成要件代替。",
+    "optionExplanations": [
+      "下限同，但上限不是 20 萬元。",
+      "兩端均符合本條。",
+      "下限、上限都不符合。",
+      "上限同，但下限不是 5 萬元。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築法第 91 條之 1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=91-1"
+      }
+    ]
   },
   {
     "id": "107-law-67",

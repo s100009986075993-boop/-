@@ -1796,7 +1796,7 @@
     "id": "97-construction-30",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "建築物的基樁基礎以整支應用為原則,其必需接合施工時有關接頭之規定,下列何者為正確?",
     "options": [
       "不得在基礎版面下3 公尺以內",
@@ -1816,7 +1816,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1827,13 +1827,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基樁接頭位置",
+    "explanationSummary": "接頭禁限範圍從基礎版面向下量三公尺",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "依建築構造編基樁施工規定，以整支施工為原則；確須接合時，距離由基礎版面起算，不是由基地天然地面起算。接頭除了避開上部三公尺範圍，也要避免脫節或彎曲；實案仍須檢視規範及接頭設計。",
+    "optionExplanations": [
+      "三公尺由基礎版面起算，符合規定",
+      "起算基準寫成基地地面",
+      "基準雖對但誤寫五公尺",
+      "起算面和數值皆與題期規定不同"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《建築技術規則》建築構造編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "97-construction-31",
@@ -1909,7 +1936,7 @@
     "id": "97-construction-32",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "粉刷工程",
     "question": "有關「水泥砂漿粉刷工程」之「粉刷層數」,下列敘述何者最為正確?",
     "options": [
       "一般工程以底度、中度、上度三次粉刷為標準",
@@ -1929,7 +1956,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1940,13 +1967,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水泥砂漿分層",
+    "explanationSummary": "傳統一般砂漿粉刷以底、中、面層分工",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "底度粉刷讓砂漿和底材可靠接合並填補凹陷；中度用來調整厚度及平整；上度提供表面質感。實際是否可減層，要按圖說、系統試驗和基層狀況，不是因鐵網或混凝土基層就可以直接少做底層。",
+    "optionExplanations": [
+      "傳統一般作法分底度、中度與上度",
+      "不是有上度便能取代其餘層的功能",
+      "鐵網須由砂漿包覆及形成底層",
+      "混凝土仍需表面處理及依規格分道施工"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會建築工程施工查核作業參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2518&type=C"
+      }
+    ]
   },
   {
     "id": "97-construction-33",
@@ -2268,7 +2322,7 @@
     "id": "97-construction-39",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋頂工程",
     "question": "RC 平屋頂採用柏油油毛氈防水、泡沫混凝土隔熱時,由上而下排列構造層次,下列順序何者是正確?\n①高壓水泥磚\n②五皮柏油油毛氈\n③泡沫混凝土\n④結構混凝土",
     "options": [
       "①②③④",
@@ -2288,7 +2342,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2299,14 +2353,41 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "傳統防水及隔熱分層",
+    "explanationSummary": "由表面磚往下為泡沫隔熱、防水膜、結構混凝土",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "本題為題設的傳統組合：表面高壓水泥磚供行走及保護，泡沫混凝土為較輕的隔熱層，防水油毛氈承接上部滲水並設在混凝土結構版上。這不是所有屋頂的唯一層序；另有設計把防水放在不同位置，應按圖說與排水細節。",
+    "optionExplanations": [
+      "把油毛氈放在隔熱上方，不是本題組合",
+      "①③②④符合材料防護及題設層序",
+      "防水層不作直接暴露於步行表面的主材",
+      "泡沫混凝土不作最上面的高耐磨面"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會建築工程施工查核作業參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2518&type=C"
+      }
+    ]
   },
   {
     "id": "97-construction-40",
@@ -2382,7 +2463,7 @@
     "id": "97-construction-41",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "RC 構造之梁主筋錨定於邊柱之規定,下列何者為正確?",
     "options": [
       "梁主筋須以135 度彎折埋入柱中",
@@ -2402,7 +2483,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2413,13 +2494,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "邊柱梁筋錨定",
+    "explanationSummary": "有彎鉤的梁主筋應伸入受圍束柱核心",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "梁筋拉力要完整傳到梁柱接頭，邊柱不能讓鋼筋通過到相鄰跨時，常需以標準彎鉤或經核定的機械錨定延伸至受圍束核心。彎鉤應深入超過柱中心線，且檢核自適用臨界斷面計算的發展長度、保護層與間距。",
+    "optionExplanations": [
+      "本題不以135度作一般梁主筋彎鉤要求",
+      "柱中線不是一概適用的發展長度起點",
+      "不要求與柱主筋直接銲接",
+      "超過中線可深入柱核心並按規定錨定"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《結構混凝土施工規範》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "97-construction-42",
@@ -2495,7 +2603,7 @@
     "id": "97-construction-43",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水施工",
     "question": "有關排水陰井,下列敘述何者錯誤?",
     "options": [
       "排水管溝直角轉彎處須設置陰井",
@@ -2515,7 +2623,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2526,13 +2634,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "排水陰井沉砂",
+    "explanationSummary": "陰井的出口一般要保留低於管底的沉砂空間",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "本題以能攔砂並清理的陰井為前提，井底保留在排水管下，讓經雨水帶來的泥砂有空間沉積。改向處可設陰井以供清理，井蓋也要有檢修能力。帶流槽的人孔是另一種配置，不能把其流路底面與題目的沉砂陰井混用。",
+    "optionExplanations": [
+      "轉折處設陰井有利檢查及疏通",
+      "井蓋可開啟才便於掏清沉積物",
+      "流入口比井底高才保有沉積容積",
+      "若排出口管底貼齊井底，便失去所需的沉砂深度"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《建築物給水排水設備設計技術規範》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/1487"
+      }
+    ]
   },
   {
     "id": "97-construction-44",
@@ -2717,7 +2852,7 @@
     "id": "97-construction-47",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌體構造",
     "question": "混凝土空心磚牆將磚孔插入鋼筋並填充水泥沙漿可作成牆中柱,下列何處不需作此補強?",
     "options": [
       "牆身端部",
@@ -2737,7 +2872,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2748,13 +2883,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空心磚牆中柱",
+    "explanationSummary": "開口補強設在兩邊，不在開口正中央",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "將空心磚孔填實並插筋，形成針對端部、轉折或一定間距的局部補強。門窗開口處通常要照顧左右邊緣及上方過梁，使力能繞過開口；在開口中央沒有連續砌塊可形成牆中柱，也會阻擋原來的使用功能。",
+    "optionExplanations": [
+      "牆端對面外穩定及錨定重要",
+      "轉角是力流及構面轉向處",
+      "牆長方向需按該題構造條件設置補強間距",
+      "開口中央不是牆中柱的位置，應看開口兩側與過梁"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《建築技術規則》建築構造編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "97-construction-48",
@@ -3379,7 +3541,7 @@
     "id": "97-construction-58",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構防火",
     "question": "下列何種防火被覆工法,最能彰顯鋼結構之原始外觀,適合表現露明鋼結構之美感?",
     "options": [
       "箱式防火成形板覆蓋",
@@ -3399,7 +3561,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3410,13 +3572,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "露明鋼構防火被覆",
+    "explanationSummary": "防火漆能相對完整保留鋼構件的輪廓",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "符合評定的膨脹型防火塗料在常溫時比箱板、厚噴覆或粉刷薄，保留翼緣、腹板、接頭及轉折線，受熱後膨脹成隔熱炭層。須選經認可的系統並依規定膜厚、底漆、面漆及耐候條件施作，普通面漆並不能代替。",
+    "optionExplanations": [
+      "箱板包覆通常遮住斷面細節",
+      "噴附防火材常較厚且表面粗糙",
+      "粉刷保護層會掩蓋部分形狀",
+      "合格防火漆較適合保持露明形貌"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署鋼構造施工章",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/05122.pdf"
+      }
+    ]
   },
   {
     "id": "97-construction-59",
@@ -3488,7 +3677,7 @@
     "id": "97-construction-60",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "資源循環",
     "question": "考慮台灣現有營建廢棄物循環之體系,採用何種建築結構材料,最有利於建築物生命週期終了時再生循環?",
     "options": [
       "木材",
@@ -3508,7 +3697,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3519,19 +3708,46 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼材回收性",
+    "explanationSummary": "成熟廢鋼回收及電爐熔煉有利閉合循環",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "以題目所指的整體回收體系，拆除後的鋼可從其他材料中分選和回收，經處理再熔煉用於鋼材。木材受防腐或膠合影響；混凝土及磚常需要破碎分級，較常轉為再生粒料或基層。能回收不代表與新材能耗相同或忽略拆解。",
+    "optionExplanations": [
+      "可再利用但材種與塗膠、防腐影響回收",
+      "廢鋼有成熟的分選、回收與再冶煉途徑",
+      "水泥與骨材較難原樣回復，常作再生粒料",
+      "磚常破碎低階回用，難像鋼材回熔成同類材"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所綠建材解說與評估手冊",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=862&s=323741&sms=9511"
+      }
+    ]
   },
   {
     "id": "97-construction-61",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土品管",
     "question": "下列何者不屬於混凝土的非破壞檢驗方法?",
     "options": [
       "超音波試驗",
@@ -3551,7 +3767,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3562,13 +3778,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非破壞及取樣",
+    "explanationSummary": "鑽心取出試體，會造成局部永久破壞",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "超音波以波速判讀均勻性，反彈錘以表層回彈反映硬度；貫入針會小幅損及測點，題目把它與間接、局部微損方法相比。鑽心是把完整圓柱從既有混凝土切取再測強度，原構件留孔，明確不是非破壞試驗。",
+    "optionExplanations": [
+      "傳遞波速不需取出試體",
+      "僅局部表面敲擊，用於間接推估",
+      "有測點微損，但不同於取出整支試體",
+      "切割取出試體是清楚的局部破壞"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《結構混凝土施工規範》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "97-construction-62",
@@ -3984,7 +4227,7 @@
     "id": "97-construction-69",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地盤改良",
     "question": "下列工法何者不適用於黏土地盤的改良?",
     "options": [
       "砂井排水法",
@@ -4004,7 +4247,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4015,13 +4258,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "黏土與浮動振實",
+    "explanationSummary": "浮振靠鬆散粒料重排，不適合一般細黏土",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "浮動振實用於能在振動下重新排列的鬆砂或砂礫土。黏土顆粒細、黏滯與排水慢，通常考慮砂井加載排水、生石灰樁或依土況設計的混合與注漿；低滲透黏土不能將灌漿一概理解為普通滲透注入。",
+    "optionExplanations": [
+      "砂井配預壓能縮短孔隙水排出路徑",
+      "生石灰可與黏性土作用並改善性質",
+      "適合與否要看注漿機理和土質，並非全部排除",
+      "振實主要用於無黏性、能重排的粒料"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 7,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《建築物基礎構造設計規範》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "97-construction-70",
@@ -4393,7 +4663,7 @@
     "id": "97-construction-76",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工品質",
     "question": "下列何者不屬於品質控制(QC)七大手法之一?",
     "options": [
       "柏拉圖",
@@ -4413,7 +4683,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4424,13 +4694,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "QC七工具",
+    "explanationSummary": "風險圖不屬於經典品管七工具",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "柏拉圖用於由多至少排列缺失，特性要因圖分析可能原因，散佈圖則用來觀察兩變數的關聯。風險圖是把發生機率、影響程度等因素組織於矩陣的風險管理做法，即使工程常用，也不是這一套品管七工具的典型成員。",
+    "optionExplanations": [
+      "柏拉圖用來找出需優先處理的影響因素",
+      "因果圖是魚骨分析，又稱特性要因圖",
+      "風險矩陣是別類工具，不屬經典QC七手法",
+      "散佈圖是品管常用的變數關聯分析"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 8,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASQ 經典品質七工具",
+        "url": "https://asq.org/quality-resources/seven-basic-quality-tools"
+      }
+    ]
   },
   {
     "id": "97-construction-77",

@@ -143,7 +143,7 @@
     "id": "110-law-03",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物公共安全",
     "question": "依建築物公共安全檢查簽證及申報辦法規定,有關耐震能力評估檢查,下列敘述何者錯誤?",
     "options": [
       "中華民國88 年12 月31 日以前領得建造執照之所有建築物均須列入檢查",
@@ -163,7 +163,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -174,13 +174,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐震評估範圍",
+    "explanationSummary": "88 年底前領得建照只是必要條件之一，不是所有建築物一律檢查。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "按考期 107 年版第 7 條，還須檢查法定用途、面積累計及所有權或使用歸屬等；第 4、7、9 條分別處理代報、分級評估、免報事由。現在依現行條文及主管機關公告核對。",
+    "optionExplanations": [
+      "忽略用途、規模及歸屬等條件，故錯。",
+      "初評判定尚無疑慮可免進一步詳細評估。",
+      "由同一使用人使用者，該使用人可代報。",
+      "已拆除可檢具證明送主管機關備查依規免報。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 1,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：107 年 2 月 21 日公安申報辦法及附表",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg024033/ch02/type1/gov10/num2/images/AA.pdf"
+      },
+      {
+        "title": "全國法規：現行公安簽證申報辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070149"
+      }
+    ]
   },
   {
     "id": "110-law-04",
@@ -256,7 +287,7 @@
     "id": "110-law-05",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物公共安全",
     "question": "依建築物公共安全檢查簽證及申報辦法規定,下列敘述何者正確?",
     "options": [
       "僅需申報建築物防火避難設施檢查",
@@ -276,7 +307,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -287,13 +318,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "申報人與代報",
+    "explanationSummary": "防火避難與設備安全可由所有權人或使用人申報，公寓大廈可有代報。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "依考期 107 年版及現行第 3、4 條，安全標準檢查由所有權人或使用人申報；耐震原則列所有權人，但公寓大廈與同一使用人的特定代報規則仍須留意。",
+    "optionExplanations": [
+      "還有設備安全及在適用情形的耐震評估，非只有防火避難。",
+      "也有安全標準檢查，非只有耐震。",
+      "符合安全標準檢查的申報人及公寓大廈代報規則。",
+      "所有權人是耐震申報人原則，但排除法定代報就太絕對。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 1,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：107 年 2 月 21 日公安申報辦法及附表",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg024033/ch02/type1/gov10/num2/images/AA.pdf"
+      },
+      {
+        "title": "全國法規：現行公安簽證申報辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070149"
+      }
+    ]
   },
   {
     "id": "110-law-06",

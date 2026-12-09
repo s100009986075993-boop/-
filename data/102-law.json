@@ -2371,7 +2371,7 @@
     "id": "102-law-49",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公寓大廈管理",
     "question": "公寓大廈管理服務人員使用他人之認可證執業,中央主管機關可通知其限期改正,屆期不改正者, 可停止其執行管理業務多久?",
     "options": [
       "一個月以上,三個月以下",
@@ -2391,7 +2391,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2402,13 +2402,44 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "管理服務人員認可證",
+    "explanationSummary": "依第 45 條受規範者，限期未改可停業務 6 個月至 3 年。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期及現行第 51 條分兩種關係：受僱於管理維護公司適用第 44 條，停止期間 3 個月至 3 年；前項以外者適用第 45 條，為 6 個月至 3 年。題幹未明載受僱關係，官方 C 對應後者；不宜視為兩類都從 6 個月起算。",
+    "optionExplanations": [
+      "一至三個月不是兩款任何一款。",
+      "三至五個月也不是；公司受僱類的上限仍是三年。",
+      "六個月至三年符合第 51 條第二項及官方答案。",
+      "四年至六年超過同條兩種停業務上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：公寓大廈管理條例歷史沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/174"
+      },
+      {
+        "title": "全國法規：公寓大廈管理條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118"
+      }
+    ]
   },
   {
     "id": "102-law-50",
@@ -2500,7 +2531,7 @@
     "id": "102-law-52",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法規定評鑑為優良營造業者,於承攬政府工程時,押標金、工程保證金或工程保留款,至多得降低多少%以下?",
     "options": [
       "20",
@@ -2520,7 +2551,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2531,13 +2562,48 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "優良營造業優惠",
+    "explanationSummary": "押標金、工程保證金或保留款至多降低 50%。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期適用 99 年修正後的第 51 條，第一級評鑑且複評合格為優良營造業；承攬政府工程時的降低比例與工程預付款增加幅度分開規定。現行目標款仍為 50%。",
+    "optionExplanations": [
+      "20% 並非條文所定最高降幅。",
+      "30% 也不是最高降幅。",
+      "40% 小於條文所允許的最高降幅。",
+      "50% 是上限，不表示任何案件一律減半。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "總統府公報：營造業法原始條文及基本架構",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      },
+      {
+        "title": "內政部國土管理署：營造業法歷史沿革含 95、99 年修正",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/1144"
+      },
+      {
+        "title": "全國法規：現行營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "102-law-53",
@@ -2657,7 +2723,7 @@
     "id": "102-law-55",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "有關營造業法工地主任規定之敘述,下列何者錯誤?",
     "options": [
       "工地主任應負責按日填報施工日誌",
@@ -2677,7 +2743,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2688,13 +2754,48 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工地主任回訓",
+    "explanationSummary": "法定回訓週期是四年，不是六年。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期 95 年修正後的第 31 條與現行相同：每逾四年再取得最近四年內回訓證明，才能繼續擔任；第 32 條另列工地職務。證照資格仍須連同相應年資和訓練檢核。",
+    "optionExplanations": [
+      "按日填報施工日誌是第 32 條職務。",
+      "乙級建築工程管理技術士可依資格路徑並滿足其他條件。",
+      "四年門檻被誤改為六年。",
+      "工地主任執業證由中央主管機關依規核發。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 6,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "總統府公報：營造業法原始條文及基本架構",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      },
+      {
+        "title": "內政部國土管理署：營造業法歷史沿革含 95、99 年修正",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/1144"
+      },
+      {
+        "title": "全國法規：現行營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "102-law-56",

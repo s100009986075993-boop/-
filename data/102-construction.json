@@ -2751,7 +2751,7 @@
     "id": "102-construction-46",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構施工",
     "question": "鋼構件焊接後母材產生龜裂現象的主要原因是:",
     "options": [
       "熱應力",
@@ -2771,7 +2771,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2782,13 +2782,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "銲接殘留應力",
+    "explanationSummary": "不均勻熱循環及拘束引致銲後殘留拉應力",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "焊接區先局部受熱再冷卻收縮，周圍較冷母材限制變形；冷卻後即使無外力也可能保留拉壓自平衡的應力。若材料脆化及拘束等條件同時存在，殘留拉應力會加重母材開裂風險；不是所有裂紋都只由殘留應力造成。",
+    "optionExplanations": [
+      "瞬時熱應力是形成過程的一部分，但題問銲後",
+      "冷卻後未消失的拉應力是本題重點",
+      "剪應力並非必然主因",
+      "疲勞需反覆載重，不是一般單次銲後立即開裂的判斷"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署鋼構造施工章",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/05122.pdf"
+      }
+    ]
   },
   {
     "id": "102-construction-47",

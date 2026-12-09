@@ -2433,7 +2433,7 @@
     "id": "114-law-36",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,除都市計畫書圖或都市計畫法規另有規定外,實施都市計畫地區建築基地綜合設計之開放空間,下列敘述何者錯誤?",
     "options": [
       "指建築基地內依規定留設達一定規模且連通道路開放供公眾通行或休憩之開放空間",
@@ -2453,7 +2453,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2464,13 +2464,40 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "廣場開放空間頂蓋",
+    "explanationSummary": "最小淨寬 6 m 正確，但符合條件可設頂蓋。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "依考期及現行第 283 條，頂蓋須有至少 6 m 淨高，深度在高度四倍範圍內，且周圍立面按規定扣除主要梁柱後的透空淨開口面積至少三分之二。不能只看平面淨寬。",
+    "optionExplanations": [
+      "連通道路、提供公眾通行休憩是定義要件。",
+      "淨寬符合，但絕對禁止頂蓋錯誤。",
+      "法定最小面積依指定使用區分為 200 或 100 m²。",
+      "供車輛出入的車道不計入開放空間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築技術規則建築設計施工編第 282、283 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "114-law-37",
@@ -3021,7 +3048,7 @@
     "id": "114-law-45",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫法臺灣省施行細則規定,下列何者屬違規使用?",
     "options": [
       "住宅區內一樓設置便利商店",
@@ -3041,7 +3068,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3052,13 +3079,44 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "行政區禁止住宅",
+    "explanationSummary": "行政區供公務、團體及其他公益使用，不得作一般住宅使用。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "依考期及現行臺灣省施行細則第 15、23 至 25 條，按實際分區和使用項目查列舉、限制與例外。住宅區便利商店的容許仍受細部計畫和個案限制，不代表任何規模都可以。",
+    "optionExplanations": [
+      "一樓便利商店不因題示條件即屬禁止用途。",
+      "行政區明列不得建築住宅，為題問違規使用。",
+      "風景區列舉住宅為可使用項目，須符景觀審查。",
+      "文教區列舉博物館。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：106 年修正臺灣省施行細則及對照表",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg023121/ch02/type3/gov10/num4/images/Eg01.pdf#page=19"
+      },
+      {
+        "title": "全國法規：都市計畫法臺灣省施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070012"
+      }
+    ]
   },
   {
     "id": "114-law-46",

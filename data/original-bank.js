@@ -46846,5 +46846,1115 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-297",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 297,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調配風",
+    "question": "空調末端有彼此獨立的冷、暖兩股送風，在同一混合箱匯合。冷風12°C、暖風32°C，要求合成送風20°C且總質量流率1.50 kg/s；兩風的比熱相同，不凝結，忽略箱體散熱。所需冷風流率為何？",
+    "options": [
+      "0.90 kg/s",
+      "0.60 kg/s",
+      "0.75 kg/s",
+      "1.20 kg/s"
+    ],
+    "answer": 0,
+    "solution": "相同比熱下，以熱量平衡配比分別比較冷風升溫8 K、暖風降溫12 K，故冷風流率是暖風的12/8倍；又兩股合為1.50 kg/s，得冷0.90與暖0.60 kg/s。反代0.90×12＋0.60×32＝30.0，除以1.50得20°C。",
+    "explanation": "相同比熱下，以熱量平衡配比分別比較冷風升溫8 K、暖風降溫12 K，故冷風流率是暖風的12/8倍；又兩股合為1.50 kg/s，得冷0.90與暖0.60 kg/s。反代0.90×12＋0.60×32＝30.0，除以1.50得20°C。",
+    "optionExplanations": [
+      "正確：符合顯熱與質量兩條守恆式。",
+      "這是暖風流量；若交換，混合溫度升為24°C。",
+      "等質量混合為22°C，不是20°C。",
+      "以冷1.20、暖0.30混合將變為16°C。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE EnergyPlus：Air System Distribution Terminals，Dual-Duct",
+        "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/14.1-air-system-distribution-terminals.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-298",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 298,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能源",
+    "question": "兩棟同面積辦公樓的年場址能源都為100 MWh。甲由用電70、燃氣30 MWh組成，乙由用電40、燃氣60 MWh組成。題設電力與燃氣的源端／場址係數分別2.5及1.1，無其他項。比較年度源端用能，何者正確？",
+    "options": [
+      "兩棟場址量相同，所以源端量也相同",
+      "甲208、乙166 MWh，甲多42 MWh",
+      "甲166、乙208 MWh，乙多42 MWh",
+      "甲175、乙100 MWh，因燃氣不計入"
+    ],
+    "answer": 1,
+    "solution": "源端量要先按各能源專屬係數換算，再於相同評估邊界合計。甲70×2.5＋30×1.1＝208；乙40×2.5＋60×1.1＝166 MWh，差42。也可用多用的30 MWh電替代相量燃氣，得到30×(2.5−1.1)＝42。",
+    "explanation": "源端量要先按各能源專屬係數換算，再於相同評估邊界合計。甲70×2.5＋30×1.1＝208；乙40×2.5＋60×1.1＝166 MWh，差42。也可用多用的30 MWh電替代相量燃氣，得到30×(2.5−1.1)＝42。",
+    "optionExplanations": [
+      "場址總量不揭示能源種類及上游損耗差別。",
+      "正確：按兩能源各自換算，差值也可由替代量回算。",
+      "將各棟的能源配比效果對調。",
+      "兩種能源均在比較邊界內，不能漏燃氣。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA ENERGY STAR：Source Energy Technical Reference",
+        "url": "https://portfoliomanager.energystar.gov/pdf/reference/Source%20Energy.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-299",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 299,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電系統",
+    "question": "同一款雙面光伏模組擬搭在兩個屋頂，正面日照、傾角、支架淨高、遮蔽和冷卻條件在比較時均維持不變。乙屋面比甲有較高的太陽反射率，且模組背面確實能接收屋面反射光。何者合理？",
+    "options": [
+      "因正面日照相同，背面輻照度一定相同",
+      "高反射面會自動將電轉換效率加倍",
+      "乙可能增加背面接收的輻照，發電增量仍須依幾何及電特性估算",
+      "屋面反射率只影響模組品牌，不影響光照"
+    ],
+    "answer": 2,
+    "solution": "雙面模組背面可利用從屋面反射而來的一部分日射。控制正面日射及支架條件後，提高有視域的表面反射率可以增加背面光量，但全陣列效果還受反射角、背面遮蔽、端部和電氣匹配影響，不能直接把反射率增加量當發電增加量。",
+    "explanation": "雙面模組背面可利用從屋面反射而來的一部分日射。控制正面日射及支架條件後，提高有視域的表面反射率可以增加背面光量，但全陣列效果還受反射角、背面遮蔽、端部和電氣匹配影響，不能直接把反射率增加量當發電增加量。",
+    "optionExplanations": [
+      "比較條件只固定正面，未固定反射路徑的輸入。",
+      "增加光照不是把元件的轉換效率乘二。",
+      "正確：說明合理方向，未假定固定增益率。",
+      "反射率是屋面光學性質，會改變反射日射。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NLR：Photovoltaic Bifacial Irradiance and Performance Modeling Toolkit",
+        "url": "https://www.nlr.gov/pv/pv-bifacial-irradiance-toolkit"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-300",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 300,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水效率",
+    "question": "同一洗手台於一般供水壓力範圍內比較兩種出水嘴。甲的普通孔口在高壓時實測出水太快、濺水；乙標示能在指定壓力範圍內調節有效通流面積以穩定出水。何者描述乙的機制最適當？",
+    "options": [
+      "壓力變大就把通流孔放得更大",
+      "在所有壓力下必能提供同一流量，不用確認型錄範圍",
+      "主要靠調高上游壓力才減少出流",
+      "壓力上升時可縮小有效通流面積，讓出流量不隨壓力大幅提高"
+    ],
+    "answer": 3,
+    "solution": "普通固定開口在其他條件相近時，壓差提高通常使流量上升。壓力補償式產品可在指定範圍隨壓力改變有效開口，較高壓力時抑制增加的流量。達標條件仍依設備的壓力與流量資料，不保證在任何供壓下都維持恆流。",
+    "explanation": "普通固定開口在其他條件相近時，壓差提高通常使流量上升。壓力補償式產品可在指定範圍隨壓力改變有效開口，較高壓力時抑制增加的流量。達標條件仍依設備的壓力與流量資料，不保證在任何供壓下都維持恆流。",
+    "optionExplanations": [
+      "有效開口增加會使高壓的流量增加更明顯。",
+      "越過工作範圍時不保證控制相同。",
+      "只提升壓力並非流量補償本身。",
+      "正確：說明可變孔口抵銷增壓影響的方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense at Work 3.3：Faucets",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1017K3D.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-301",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 301,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼",
+    "question": "冬季一棟住宅加裝內側二次窗。結露只出現在兩窗之間靠原有外窗的冷玻璃上，測試確認主要是濕暖的室內空氣由新內窗邊縫進入空腔，無雨滲。哪項最直接對應成因？",
+    "options": [
+      "改善內側二次窗周邊氣密，另確認原外窗排水不被施工堵住",
+      "加大內側邊縫，使更多室內濕空氣進入空腔",
+      "只改原玻璃顏色，不處理內窗漏氣",
+      "用家具阻擋全部原外窗排水孔"
+    ],
+    "answer": 0,
+    "solution": "兩窗間結露要同時有較冷的玻璃和足以觸發冷凝的水氣。測試已把水氣路徑定位在內側漏縫，故宜對症降低室內暖濕空氣流入冷空腔並保留外窗原排水機制，而不是假定厚玻璃就能取代氣密。",
+    "explanation": "兩窗間結露要同時有較冷的玻璃和足以觸發冷凝的水氣。測試已把水氣路徑定位在內側漏縫，故宜對症降低室內暖濕空氣流入冷空腔並保留外窗原排水機制，而不是假定厚玻璃就能取代氣密。",
+    "optionExplanations": [
+      "正確：直接切斷已確認的濕空氣來源，未犧牲既有排水。",
+      "會把更多水氣送到冷的空腔。",
+      "顏色調整不解決已知漏縫。",
+      "堵住排水不能減少室內漏氣，還增加積水機會。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL BASC：Interior Storm Windows and Panels",
+        "url": "https://basc.pnnl.gov/resource-guides/interior-storm-windows-and-panels"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-302",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 302,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲環境",
+    "question": "一處戶外聲學樣場只改地面覆材由硬面換成具聲學孔隙的軟地面，保持聲源、測點、距離、天氣相近。有人宣稱可對全部頻帶的聲音均一律扣5 dB。何者較合理？",
+    "options": [
+      "軟地面等同把聲源功率固定減5 dB",
+      "地面效應關係直接聲、地面反射、頻帶及幾何，不能不分頻一律扣除",
+      "硬地面一定能吸收全部反射聲",
+      "只在測點儀器改加權即可反映真正地面差異"
+    ],
+    "answer": 1,
+    "solution": "地面改變會影響反射波的幅度與相位；反射波和直接聲在接收端的合成，對頻率及聲源與受音點高度等條件有依賴。軟地面的額外衰減應按適用量測或模型，不等於改變源聲功率或所有情形固定減相同分貝。",
+    "explanation": "地面改變會影響反射波的幅度與相位；反射波和直接聲在接收端的合成，對頻率及聲源與受音點高度等條件有依賴。軟地面的額外衰減應按適用量測或模型，不等於改變源聲功率或所有情形固定減相同分貝。",
+    "optionExplanations": [
+      "覆材改變傳播路徑，不直接改變題設聲源發聲功率。",
+      "正確：指出反射與傳播條件而未誤用固定修正。",
+      "硬面通常有顯著反射，非完全吸收。",
+      "改變讀值加權不會真正改變聲場。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：Ground and Pavement Effects",
+        "url": "https://www.fhwa.dot.gov/Environment/noise/resources/ground_and_pavement_effects/gpeffects01.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-303",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 303,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調水系統",
+    "question": "典型一次／二次冰水系統在供回水集管間有低阻力共通管。某一時刻一次供水流量90 L/s、二次設備群由二次泵送出110 L/s，流量已達穩態且忽略其他支路。共通管流向及流量何者正確？",
+    "options": [
+      "供水側流向回水側20 L/s",
+      "不流，因一次二次迴路獨立",
+      "回水側流向供水側20 L/s",
+      "供水側流向回水側200 L/s"
+    ],
+    "answer": 2,
+    "solution": "供水集管需餵入二次側110 L/s，一次側現只提供90 L/s。差額20 L/s須由同一連接的回水側經共通管補入供水集管，兩者才滿足流量平衡；因此也可能令二次供水被回水混暖，但本題不指定溫度。",
+    "explanation": "供水集管需餵入二次側110 L/s，一次側現只提供90 L/s。差額20 L/s須由同一連接的回水側經共通管補入供水集管，兩者才滿足流量平衡；因此也可能令二次供水被回水混暖，但本題不指定溫度。",
+    "optionExplanations": [
+      "流向為反，這種方向在一次流量大於二次時才吻合。",
+      "液壓解耦並不表示連接管永遠沒有流量。",
+      "正確：90＋20正好供應二次側110。",
+      "錯將兩個迴路的數值直接加總。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trane Engineering：Decoupled Classic Primary-Secondary Chilled Water",
+        "url": "https://www.trane.com/content/dam/Trane/Commercial/global/learning-center/engineers-newsletters/APP-PRC006A-EN_02252021.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-304",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 304,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "低衝擊開發",
+    "question": "一處生態滯留花台底部為低透水原土，核准目標是藉植栽介質過濾逕流、短期積水後排入允許的出路，不假設原土能快速吸收。哪項構造最符合目標？",
+    "options": [
+      "只把表層換成不透水鋪面，沒有其他排水",
+      "取消出水機制，單靠低透水原土處理全部入流",
+      "把入流直接在頂面短路繞過介質",
+      "在介質下依需求設集排水並保留超額逕流的溢流路徑"
+    ],
+    "answer": 3,
+    "solution": "當原土導水能力不足且本案主要目標不是地下補注，可用下部排水設施收集穿過介質的水並依核准出路排放，再以溢流承擔設計超過容量的入流。目標是讓預定處理量先通過介質，而非無限制把所有雨水留在表面。",
+    "explanation": "當原土導水能力不足且本案主要目標不是地下補注，可用下部排水設施收集穿過介質的水並依核准出路排放，再以溢流承擔設計超過容量的入流。目標是讓預定處理量先通過介質，而非無限制把所有雨水留在表面。",
+    "optionExplanations": [
+      "封住介質表面不能達成有效過濾。",
+      "系統在低透水條件下可能不能在預定時間退水。",
+      "直接短路會削弱預定處理量的過濾功能。",
+      "正確：同時兼顧介質處理、退水及超量事件路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Bioretention Design Handbook",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1018SVQ.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-305",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 305,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調計量",
+    "question": "某冰水支路兩個30分鐘區段的實際量測如下：甲質量流量2.0 kg/s、供回水溫差6 K；乙流量4.0 kg/s、溫差3 K。水比熱4.2 kJ/(kg·K)，每區段內視為穩定，無其他能量交換。求全小時輸送冷量。",
+    "options": [
+      "50.4 kWh",
+      "56.7 kWh",
+      "100.8 kWh",
+      "25.2 kWh"
+    ],
+    "answer": 0,
+    "solution": "兩區段的流量與溫差須在同一時間相乘，各得2×6×4.2及4×3×4.2，都是50.4 kW。兩段各半小時，總量50.4 kWh。若把流量、溫差分別取平均再相乘，忽略了兩者在數據中反向變動而會高估。",
+    "explanation": "兩區段的流量與溫差須在同一時間相乘，各得2×6×4.2及4×3×4.2，都是50.4 kW。兩段各半小時，總量50.4 kWh。若把流量、溫差分別取平均再相乘，忽略了兩者在數據中反向變動而會高估。",
+    "optionExplanations": [
+      "正確：每一時段先算熱率再乘時間。",
+      "取平均流量3及平均溫差4.5直接相乘，沒有保留同步配對。",
+      "將兩段各誤當一整小時。",
+      "只積分其中一個半小時。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：Metering Best Practices—Thermal Energy",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/tools/MeteringBestPractices.pdf#page=125"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-306",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 306,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築光環境",
+    "question": "甲燈具含驅動器的完整電輸入為42 W，燈具端流明4,200 lm；乙的完整輸入為36 W，燈具端3,960 lm。題設兩款功率與光量皆在同一量測基準。只問燈具端發光效率，不比較安裝後工作面照度。何者正確？",
+    "options": [
+      "甲約110 lm/W、乙約100 lm/W",
+      "甲100 lm/W、乙110 lm/W",
+      "甲出光量較大，所以甲lm/W一定較高",
+      "因兩燈光通量相近，必定效率完全相同"
+    ],
+    "answer": 1,
+    "solution": "整具燈具的效率以對外光通量除量測總功率，包含題給驅動器耗電等因素。甲為4,200/42＝100 lm/W，乙為3,960/36＝110 lm/W。即使甲總光更高，乙仍能每瓦提供較多的流明；照度尚需配光與布置。",
+    "explanation": "整具燈具的效率以對外光通量除量測總功率，包含題給驅動器耗電等因素。甲為4,200/42＝100 lm/W，乙為3,960/36＝110 lm/W。即使甲總光更高，乙仍能每瓦提供較多的流明；照度尚需配光與布置。",
+    "optionExplanations": [
+      "兩組效率對調。",
+      "正確：量測基準一致，兩項商數均正確。",
+      "未同時考慮甲較大的輸入功率。",
+      "光量相近不代表兩個分母也相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE：Reporting LED Luminaire Product Performance",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/ssl/led_productperformanceguide.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-307",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 307,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "景觀用水",
+    "question": "600 m²植栽區某週參考蒸散量ETo為35 mm，題設景觀係數0.60、有效降雨5 mm、灌溉效率0.80，無可利用的期初土壤蓄水。按「淨需水＝景觀蒸散−有效雨量，毛灌溉量＝淨需水／灌溉效率」估算。應供多少水？",
+    "options": [
+      "9.6 m³",
+      "15.75 m³",
+      "12.0 m³",
+      "7.68 m³"
+    ],
+    "answer": 2,
+    "solution": "先以0.60×35求估計植栽蒸散21 mm，減去有效降雨5 mm後，需補入根區16 mm；設備效率0.80，故毛灌溉深度20 mm。每平方米1 mm為1 L，因此600×20＝12,000 L，也就是12.0 m³。",
+    "explanation": "先以0.60×35求估計植栽蒸散21 mm，減去有效降雨5 mm後，需補入根區16 mm；設備效率0.80，故毛灌溉深度20 mm。每平方米1 mm為1 L，因此600×20＝12,000 L，也就是12.0 m³。",
+    "optionExplanations": [
+      "這是忽略配送損失、只給根區淨需求的量。",
+      "對21 mm植物蒸散全量供水，沒有扣掉有效雨量。",
+      "正確：依序處理景觀係數、雨量和灌溉效率。",
+      "把淨深度乘效率而非除以效率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "California DWR CIMIS：Irrigation Overview—ETo and water requirements",
+        "url": "https://cimis.water.ca.gov/resources/irrigation-overview"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-308",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 308,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲環境",
+    "question": "某牆面在指定頻帶有9 m²的實牆（傳音損失40 dB）和1 m²的門（傳音損失20 dB）。假設面上入射聲強均一，只計兩者直接傳聲，功率透射係數τ＝10^(−TL/10)。求組合面傳音損失約多少？",
+    "options": [
+      "38.0 dB",
+      "40.0 dB",
+      "20.0 dB",
+      "29.6 dB"
+    ],
+    "answer": 3,
+    "solution": "先換成可按能量相加的透射係數：實牆0.0001、門0.010。全牆透射係數為(9×0.0001＋1×0.010)/10＝0.00109；再取−10log₁₀得到29.63 dB。面積僅一成的門仍可能主宰透射聲能，不能直接對dB做算術平均。",
+    "explanation": "先換成可按能量相加的透射係數：實牆0.0001、門0.010。全牆透射係數為(9×0.0001＋1×0.010)/10＝0.00109；再取−10log₁₀得到29.63 dB。面積僅一成的門仍可能主宰透射聲能，不能直接對dB做算術平均。",
+    "optionExplanations": [
+      "這是以面積直接加權分貝，並非功率守恆。",
+      "忽略傳音較大的門。",
+      "只拿門的數字，未按整體10 m²的入射功率正規化。",
+      "正確：先以透射功率加總，再換回對數尺度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FAA：Guidelines for Sound Insulation of Residences，Composite TL",
+        "url": "https://www.faa.gov/documentLibrary/media/advisory_Circular/150_5000_9a_withReport.pdf#page=63"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-309",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 309,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱濕",
+    "question": "冬季室內22°C、露點12°C，室外2°C。外牆簡化為穩態一維，不計熱容量，已把內外表面熱阻計入牆體兩段。自室內到木質覆板的熱阻1.0、自覆板到室外的熱阻3.0 m²·K/W。只問估算的覆板溫度及若室內濕氣接觸時的露點比較。",
+    "options": [
+      "17°C，高於露點",
+      "7°C，低於露點",
+      "12°C，等於露點",
+      "2°C，低於露點"
+    ],
+    "answer": 0,
+    "solution": "總熱阻4.0，在內外差20 K下，穩態熱流密度5 W/m²。自室內到覆板跌落5×1.0＝5 K，覆板估溫17°C，高於所給12°C露點。結論只在均質一維與給定工況成立，實際還要考慮局部熱橋及氣密。",
+    "explanation": "總熱阻4.0，在內外差20 K下，穩態熱流密度5 W/m²。自室內到覆板跌落5×1.0＝5 K，覆板估溫17°C，高於所給12°C露點。結論只在均質一維與給定工況成立，實際還要考慮局部熱橋及氣密。",
+    "optionExplanations": [
+      "正確：由內向外第一段溫降5 K，得17°C。",
+      "錯把外側3.0當作室內至覆板的熱阻。",
+      "誤將覆板視為熱阻總量的中點。",
+      "把位於層內的覆板當作室外邊界。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL BASC：Condensation Control for Walls in Cold Weather",
+        "url": "https://basc.pnnl.gov/resource-guides/condensation-control-walls-cold-weather"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-310",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 310,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調配風",
+    "question": "新教室的風口在同一送風量下可選不同配風面。既有冷房試作顯示射流沿天花板走，到對面牆仍高速，導致牆邊座位有下洗風；其他區域並不缺風。若主要改風口的投射與方向，何者適當？",
+    "options": [
+      "把所有出風集中成更長單射流",
+      "選可在合適距離減速、調整射流方向或分散送風的風口，並在座位量測",
+      "把風口末端速度改為標示值，不做現場確認",
+      "只換高容量風機，維持原風口幾何"
+    ],
+    "answer": 1,
+    "solution": "投射距離用特定末端速度定義，不表示射流碰到牆就必然消失。牆面下洗是過長射流與空間幾何相遇的結果，應用選型圖與樣板把射流在入占用區前的速度和方向驗證，而不是單靠總風量代表氣流分布。",
+    "explanation": "投射距離用特定末端速度定義，不表示射流碰到牆就必然消失。牆面下洗是過長射流與空間幾何相遇的結果，應用選型圖與樣板把射流在入占用區前的速度和方向驗證，而不是單靠總風量代表氣流分布。",
+    "optionExplanations": [
+      "更長投射可能加強牆邊下洗。",
+      "正確：同時對應現象、末端速度與實際受風位置。",
+      "名目資料需配合工況與空間，無法取代座位查驗。",
+      "提高風機容量不直接消除已知配風問題。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE Building America：Air Distribution Basics and Duct Design",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/strategy_guide_air_distr.pdf#page=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-311",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 311,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "道路光環境",
+    "question": "一處行穿線旁，新照明的地面水平照度達標，設計者還要減少駕駛看不清行人的問題。題設主要考慮人被照亮、以正對比從相對較暗背景中辨識，而不是用剪影。應優先補核哪個量？",
+    "options": [
+      "只量車輛前照燈的相關色溫",
+      "只查行穿線中央的平均水平照度",
+      "朝來車方向的行人立面垂直照度，以及背景亮度對比",
+      "背向來車的照度，不必看駕駛視向"
+    ],
+    "answer": 2,
+    "solution": "駕駛辨識的是相對於背景的行人可見立面；滿足地面水平照度未必讓面向駕駛的身體受光。若策略是正對比，提高來車側可見面的垂直照度並核對背景明暗比，才直接對應這個目標，仍須查對向等實際視向。",
+    "explanation": "駕駛辨識的是相對於背景的行人可見立面；滿足地面水平照度未必讓面向駕駛的身體受光。若策略是正對比，提高來車側可見面的垂直照度並核對背景明暗比，才直接對應這個目標，仍須查對向等實際視向。",
+    "optionExplanations": [
+      "相關色溫不能直接代表行人可見面的受光。",
+      "水平量測只反映地面，並未查對比。",
+      "正確：對應要被看見的面及其相對背景的視覺條件。",
+      "背側可能較亮，但不等於駕駛看到的立面足夠。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：Informational Report on Lighting Design for Midblock Crosswalks",
+        "url": "https://www.fhwa.dot.gov/publications/research/safety/08053/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-312",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 312,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能源",
+    "question": "照明更新投資36萬元，每年可省電9,000 kWh，專案以每度電新臺幣4元估算；另有可確認的維護費淨節省每年9,000元。不計利率、能源漲價及其他收益，問把兩項年度節省都納入的簡單回收年限。",
+    "options": [
+      "10年",
+      "40年",
+      "6.4年",
+      "8年"
+    ],
+    "answer": 3,
+    "solution": "年度電費節省9,000×4＝36,000元，再加維護淨節省9,000元得到45,000元。簡單回收＝360,000÷45,000＝8年；這只表示累計未折現節省達初始成本的估計時點，並不等於設備壽命或精算後報酬率。",
+    "explanation": "年度電費節省9,000×4＝36,000元，再加維護淨節省9,000元得到45,000元。簡單回收＝360,000÷45,000＝8年；這只表示累計未折現節省達初始成本的估計時點，並不等於設備壽命或精算後報酬率。",
+    "optionExplanations": [
+      "只算電費而漏掉維護。",
+      "只以維護節省作分母。",
+      "不符合題示兩項節省的合計。",
+      "正確：以全部已確認年度淨節省45,000元計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：Purchasing Energy-Efficient Commercial and Industrial LED Luminaires",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-commercial-and-industrial-led-luminaires"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-313",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 313,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築日射",
+    "question": "某瞬間太陽天頂角60°，直達法向輻照度DNI＝760 W/m²，天空散射在水平面上DHI＝110 W/m²。題設無遮擋，不計上方物體反射。求該瞬間水平面的總日射GHI。",
+    "options": [
+      "490 W/m²",
+      "870 W/m²",
+      "380 W/m²",
+      "768 W/m²"
+    ],
+    "answer": 0,
+    "solution": "直達法向輻照是垂直於光束的面收到的強度，換至水平面須乘水平面法線與光束夾角的餘弦。所得直達水平分量760 cos60°＝380 W/m²；散射量已是水平面的110，不再投影，故總值490。",
+    "explanation": "直達法向輻照是垂直於光束的面收到的強度，換至水平面須乘水平面法線與光束夾角的餘弦。所得直達水平分量760 cos60°＝380 W/m²；散射量已是水平面的110，不再投影，故總值490。",
+    "optionExplanations": [
+      "正確：正確投影直達光並另加既有的水平散射分量。",
+      "把DNI直接當成水平直達分量。",
+      "只算直達投影，漏算天空散射。",
+      "約用sin60°求直達分量，角度應取對法線的餘弦。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NLR：Solar Resource Glossary—DNI, DHI and GHI",
+        "url": "https://www.nlr.gov/grid/solar-resource/solar-glossary"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-314",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 314,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用水效率",
+    "question": "辦公室採兩段式沖水馬桶，實測大沖6.0 L、小沖3.0 L。現場計數一個代表性期間有80次大沖、220次小沖；若原設備這300次每次均用6.0 L，不考慮漏水。新設備約使用多少水、節省多少？",
+    "options": [
+      "1,350、450 L",
+      "1,140、660 L",
+      "900、900 L",
+      "660、1,140 L"
+    ],
+    "answer": 1,
+    "solution": "以實際次數而非假設大小沖各半加權。新總量為80×6＋220×3＝1,140 L；原總量是(80＋220)×6＝1,800 L，差660 L。也可直接用220次小沖每次少3 L逆算，與前式相符；不是型錄加權法。",
+    "explanation": "以實際次數而非假設大小沖各半加權。新總量為80×6＋220×3＝1,140 L；原總量是(80＋220)×6＝1,800 L，差660 L。也可直接用220次小沖每次少3 L逆算，與前式相符；不是型錄加權法。",
+    "optionExplanations": [
+      "用大小沖各半估算新設備，非題示分布。",
+      "正確：符合實際次數、單次量和兩方案差額。",
+      "把全部當小沖。",
+      "把新使用量和節省量互換。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA WaterSense at Work 3.1：Toilets",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1017K41.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-315",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 315,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱回收",
+    "question": "一具室外新風與室內排風交叉但不混合的回收芯，在冷天排風側冷端下游結霜，風道壓降上升且實際新風下降，兩風機仍正常。何項工程方向較合理？",
+    "options": [
+      "在回收芯前關小供風，改把新風下降當成設計值",
+      "把結霜顆粒視為集塵效果，不影響空氣阻力",
+      "按設備核准方式校核防霜／除霜控制並驗證實際交付新風量",
+      "在冬天一律永久停掉全部通風"
+    ],
+    "answer": 2,
+    "solution": "含濕排風遇到低溫換熱面時可凝結或結霜，霜增厚會縮小通流截面並升高阻力。應使用適用於該設備的防霜或除霜序列，檢查效果的同時量測送入的新風；不能因換熱器有節能功能就省略必要通風查核。",
+    "explanation": "含濕排風遇到低溫換熱面時可凝結或結霜，霜增厚會縮小通流截面並升高阻力。應使用適用於該設備的防霜或除霜序列，檢查效果的同時量測送入的新風；不能因換熱器有節能功能就省略必要通風查核。",
+    "optionExplanations": [
+      "下降的新風是須查核的症狀，不能任意改低目標。",
+      "霜會妨礙空氣通行，不是可接受的過濾。",
+      "正確：兼顧換熱器保持通暢和通風實際交付。",
+      "全停偏離通風目的，一般不是正常序列。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Chapter 26：Air-to-Air Energy Recovery—Frost Control",
+        "url": "https://handbook.ashrae.org/Handbooks/S20/SI/S20_Ch26/S20_ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-316",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 316,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築蓄熱",
+    "question": "室內吊頂以相變材料削弱翌日的溫升。材料白天吸熱逐步熔融，熱浪期間夜間沒有降到可使它重新凝固的溫度，因此前一天下午後它大部分保持液態。下一天對相同熱負荷的潛熱蓄熱能力如何？",
+    "options": [
+      "材料只要是液態，就有比第一天更多可用熔融潛熱",
+      "不用夜間恢復，任何升溫都能重複用完整熔融潛熱",
+      "基於題設必定改成主動製冷來源",
+      "因未重新凝固，下一個日間可再利用的熔融潛熱減少"
+    ],
+    "answer": 3,
+    "solution": "熔融能吸收潛熱是因材料由固態變成液態。要在下一個熱循環重複利用相變容量，需前一晚有適當冷源把相關部分凝固；若已大部分液化，翌日能再熔的固態比例變小。仍可能有顯熱吸收，但不能把那部分稱作完整的再熔潛熱。",
+    "explanation": "熔融能吸收潛熱是因材料由固態變成液態。要在下一個熱循環重複利用相變容量，需前一晚有適當冷源把相關部分凝固；若已大部分液化，翌日能再熔的固態比例變小。仍可能有顯熱吸收，但不能把那部分稱作完整的再熔潛熱。",
+    "optionExplanations": [
+      "已液化的部分不能再由固態熔出同一份潛熱。",
+      "完整的循環需要有可逆相變，非單純跨日即恢復。",
+      "相變材料不能被動產生低溫冷源。",
+      "正確：抓住可用容量取決於相變材料恢復的固態比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE：Multipurpose Latent Heat Storage System for Building Applications",
+        "url": "https://www.energy.gov/cmei/buildings/articles/multipurpose-latent-heat-storage-system-building-applications"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-317",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 317,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地雨水",
+    "question": "簡化滯洪槽底部固定圓孔在兩個測試點在槽內側整個孔口均位於水面下，槽外側則向空氣自由出流，出流係數不變。水面高於孔中心0.80 m時量得12 L/s；水頭降為0.20 m。依孔口流量與水頭平方根成正比，預估流量多少？",
+    "options": [
+      "6 L/s",
+      "3 L/s",
+      "12 L/s",
+      "24 L/s"
+    ],
+    "answer": 0,
+    "solution": "這是同一孔口在兩個靜水頭下的比值，面積、係數與重力常數可消掉。所求比例為√(0.20/0.80)＝0.50，故12×0.50＝6 L/s。這只比較兩個準穩態點，並非整槽退水的平均速率。",
+    "explanation": "這是同一孔口在兩個靜水頭下的比值，面積、係數與重力常數可消掉。所求比例為√(0.20/0.80)＝0.50，故12×0.50＝6 L/s。這只比較兩個準穩態點，並非整槽退水的平均速率。",
+    "optionExplanations": [
+      "正確：水頭剩四分之一，流量是原來一半。",
+      "直接用水頭比，不符合平方根關係。",
+      "即使孔板固定，驅動水頭下降仍會減少流量。",
+      "把新舊比值倒置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：SWMM User’s Manual 5.2，Orifice flow",
+        "url": "https://www.epa.gov/system/files/documents/2022-04/swmm-users-manual-version-5.2.pdf#page=63"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-318",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 318,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲環境",
+    "question": "一次單獨的道路車輛通過事件，24秒事件窗口內量得LAeq＝62 dBA，背景可忽略。題設聲曝露級SEL將相同總聲能換成以1秒為基準，不問瞬間最大值。該事件SEL約多少？",
+    "options": [
+      "62.0 dBA",
+      "75.8 dBA",
+      "66.0 dBA",
+      "48.2 dBA"
+    ],
+    "answer": 1,
+    "solution": "以24秒計的等效聲級已按該時段平均，要轉為以1秒集中同能量的級值，需加10log₁₀(24/1)＝13.80 dB。所得75.8 dBA是聲曝露級，與真正某1秒的量測最大值無關。",
+    "explanation": "以24秒計的等效聲級已按該時段平均，要轉為以1秒集中同能量的級值，需加10log₁₀(24/1)＝13.80 dB。所得75.8 dBA是聲曝露級，與真正某1秒的量測最大值無關。",
+    "optionExplanations": [
+      "是題給24秒能量平均，未轉至1秒基準。",
+      "正確：以相同事件總聲能重新正規化。",
+      "沒有套入正確的24秒對數修正。",
+      "誤減時間修正，結果反而降低。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：Noise Measurement Definitions，SEL",
+        "url": "https://www.fhwa.dot.gov/Environment/noise/resources/fhwahep17053.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-319",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 319,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調除濕",
+    "question": "高濕氣候的一間公寓在溫和雨天，室內乾球溫度已達標，房內含濕比卻持續偏高。冷房出風只有在壓縮機有冷房指令時才除濕。哪項變更能最直接處理「低顯熱負荷仍有潛熱負荷」？",
+    "options": [
+      "只做乾球控制且把室溫目標調得更低，不管過冷",
+      "提高室內外空氣混合，不查室外含濕比",
+      "設可依濕度啟動的獨立除濕或分擔潛熱控制，並避免過冷",
+      "以陽光加熱把相對濕度降一點，當作已移除水分"
+    ],
+    "answer": 2,
+    "solution": "溫度達標意味顯熱控制器可能不再呼叫冷房，並不表示濕量已平衡；潮濕外氣和室內水源仍可增加潛熱負荷。獨立濕度控制可在不需進一步降溫時提供除濕，並協調其放熱或冷房效應。",
+    "explanation": "溫度達標意味顯熱控制器可能不再呼叫冷房，並不表示濕量已平衡；潮濕外氣和室內水源仍可增加潛熱負荷。獨立濕度控制可在不需進一步降溫時提供除濕，並協調其放熱或冷房效應。",
+    "optionExplanations": [
+      "不直接控制濕量，且可能讓房間過冷。",
+      "室外水氣高時未必有利，仍需先檢查。",
+      "正確：讓濕度有獨立啟動條件，符合負荷拆分。",
+      "升溫可降低相對濕度但不因此移除水蒸氣。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL BASC：Whole-House Dehumidification",
+        "url": "https://basc.pnnl.gov/resource-guides/whole-house-dehumidification"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-320",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 320,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱舒適",
+    "question": "夏季一間有恆溫空調的教室試用循環吊扇。室溫、濕度和平均輻射溫度穩定，座位的人因風感變得較涼快。教室平時有完整的新風系統；在只希望改善有人時體感的前提下，何者合理？",
+    "options": [
+      "把吊扇當成新風設備並取消原系統",
+      "吊扇必排出室內熱量，所以無人也要一直開",
+      "風速提高一定降低乾球溫度若干度，不需量測",
+      "吊扇可藉提高人體周遭風速改變熱交換，無人時通常不需為體感運轉"
+    ],
+    "answer": 3,
+    "solution": "風扇扇動室內空氣主要提高皮膚周遭氣流，使適當條件下的對流與汗液蒸發更有效率，因此人的熱感可改變，即使室內乾球未明顯下降。吊扇沒有外氣路徑，不可視為換氣，無人時也沒有對使用者的單純舒適收益。",
+    "explanation": "風扇扇動室內空氣主要提高皮膚周遭氣流，使適當條件下的對流與汗液蒸發更有效率，因此人的熱感可改變，即使室內乾球未明顯下降。吊扇沒有外氣路徑，不可視為換氣，無人時也沒有對使用者的單純舒適收益。",
+    "optionExplanations": [
+      "循環室內空氣與引入外氣是不同功能。",
+      "一般吊扇沒有把熱輸出房間的機制，本身還有用電。",
+      "體感溫度差並不是乾球溫度量測值。",
+      "正確：與題目把功能限於占用時體感的目的相符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE：Ceiling Fans",
+        "url": "https://www.energy.gov/cmei/buildings/ceiling-fans"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-321",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 321,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調配風",
+    "question": "一條封閉矩形風管淨寬0.60 m、淨高0.30 m。在流動相關計算中，題目特別指定用水力直徑Dh＝4倍流通面積除以濕周，非阻力等效圓管直徑。水力直徑為何？",
+    "options": [
+      "0.40 m",
+      "0.45 m",
+      "0.48 m",
+      "0.20 m"
+    ],
+    "answer": 0,
+    "solution": "矩形淨流通面積為0.60×0.30＝0.18 m²；封閉風管四側皆接觸流體，濕周為2×(0.60＋0.30)＝1.80 m。依定義4×0.18÷1.80＝0.40 m。這個幾何參數不能混同由等流量、等摩擦所另定的圓管換算。",
+    "explanation": "矩形淨流通面積為0.60×0.30＝0.18 m²；封閉風管四側皆接觸流體，濕周為2×(0.60＋0.30)＝1.80 m。依定義4×0.18÷1.80＝0.40 m。這個幾何參數不能混同由等流量、等摩擦所另定的圓管換算。",
+    "optionExplanations": [
+      "正確：按實際四邊濕周及面積計算。",
+      "是寬與高的算術平均，非所問公式。",
+      "接近等截面圓管直徑，但面積相等不是水力直徑定義。",
+      "等於正確值一半，少算水力直徑係數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—Fundamentals：Duct Design",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch21/F25_Ch21_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-322",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 322,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築採光",
+    "question": "辦公樓窗面設計有上部日光窗、下部視野窗及反光導光板。業主想透過上部窗把日光伸至較深處，而非把亮點直接照到桌面。哪項設計最能配合這個機制？",
+    "options": [
+      "天花板改成深色高吸收並遮住上部窗",
+      "利用適當高度的導光板將光引向淺色漫反射天花，再驗證眩光與光量",
+      "導光板越亮越好，不問反射方向或觀者所見",
+      "把所有開窗區都永久遮黑，改依桌面太陽直射"
+    ],
+    "answer": 1,
+    "solution": "導光板將一部分日光向上轉折，使天花成為較廣的二次光源，能增加室內較深區域可利用光線。淺色漫反射天花有利於重新分配光，但實際仍要查反射角、板與窗的高程、季節日照及可見眩光。",
+    "explanation": "導光板將一部分日光向上轉折，使天花成為較廣的二次光源，能增加室內較深區域可利用光線。淺色漫反射天花有利於重新分配光，但實際仍要查反射角、板與窗的高程、季節日照及可見眩光。",
+    "optionExplanations": [
+      "深色及遮窗減少可向室內轉送的自然光。",
+      "正確：符合先轉向天花、再分布至室內的原理。",
+      "不控制方向可能只形成眩光或將日光送出室外。",
+      "遮光之後不能再期待原直射路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE：The Building Architectural Design，Daylighting",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf#page=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-323",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 323,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築給排水",
+    "question": "建築地下層的污水集水槽因低於接管高程而需以泵排出。設計要在值勤泵異常時仍留有下一步排水手段並及早示警。題設所有設備容量另行核算。何種控制概念較合理？",
+    "options": [
+      "只裝一台泵且把水位固定顯示為正常",
+      "高液位時取消警報，避免人員誤以為異常",
+      "保留備用泵可依核准邏輯接手或補充，並配置高液位異常警報",
+      "讓泵維持常停，再開放地下層地漏作溢流出口"
+    ],
+    "answer": 2,
+    "solution": "集水槽不能靠重力順利外排時，水位控制用來安排值勤泵、備用泵及警報。當值勤未能降低液位，所設備援可按核准序列接手；高液位警報則指出泵未及時排出或遇異常超量，不應用隱藏訊號替代備援調度。",
+    "explanation": "集水槽不能靠重力順利外排時，水位控制用來安排值勤泵、備用泵及警報。當值勤未能降低液位，所設備援可按核准序列接手；高液位警報則指出泵未及時排出或遇異常超量，不應用隱藏訊號替代備援調度。",
+    "optionExplanations": [
+      "單泵及固定顯示都不能達成題目指定備援和告警。",
+      "取消警報使人員無法及時處理高液位。",
+      "正確：同時對應不中斷處理及發現異常兩種要求。",
+      "不能用建築內地漏作可接受的故障排放。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：Collection Systems Technology Fact Sheet—Sewers, Lift Stations",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=901U0X00.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-324",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 324,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築能源",
+    "question": "一座機房的不斷電設備（UPS）暫不充放電，穩態輸入量50 kW，供給下游負載的有用電力46 kW，損失全在UPS機房內化成熱。只問該UPS自身當下的效率及對房間的發熱率。何者正確？",
+    "options": [
+      "效率92%、發熱46 kW",
+      "效率108.7%、發熱4 kW",
+      "效率8%、發熱4 kW",
+      "效率92%、發熱4 kW"
+    ],
+    "answer": 3,
+    "solution": "UPS效率為有用輸出除輸入，46/50＝92%。供給下游的46 kW並非UPS機房內由設備損失造成的熱；本題假設無儲能變化，所以輸入與輸出間的損耗，即50−46＝4 kW，為UPS的附加散熱。",
+    "explanation": "UPS效率為有用輸出除輸入，46/50＝92%。供給下游的46 kW並非UPS機房內由設備損失造成的熱；本題假設無儲能變化，所以輸入與輸出間的損耗，即50−46＝4 kW，為UPS的附加散熱。",
+    "optionExplanations": [
+      "把傳給下游的有用輸出誤列成UPS自身熱損。",
+      "輸入／輸出倒置，得到不符合題示的效率。",
+      "8%是損失比例而非效率。",
+      "正確：輸出／輸入與其差分別對應效率及散熱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 DOE FEMP：Purchasing Energy-Efficient Uninterruptible Power Supplies",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-uninterruptible-power-supplies"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-325",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 325,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲環境",
+    "question": "一間矩形試驗室兩面相對硬牆相距4.0 m，只考慮此方向的軸向駐波，兩邊界近似剛性。室溫下取聲速344 m/s。該方向最低的非零軸向模態頻率約多少？",
+    "options": [
+      "43 Hz",
+      "86 Hz",
+      "21.5 Hz",
+      "172 Hz"
+    ],
+    "answer": 0,
+    "solution": "在理想兩剛性端的最低非零軸向聲學模態中，兩牆間放入半個波長，即λ＝2×4.0＝8.0 m。由f＝c/λ得344/8.0＝43 Hz。只算一個方向，並不代表真實矩形室只有這個共振頻率。",
+    "explanation": "在理想兩剛性端的最低非零軸向聲學模態中，兩牆間放入半個波長，即λ＝2×4.0＝8.0 m。由f＝c/λ得344/8.0＝43 Hz。只算一個方向，並不代表真實矩形室只有這個共振頻率。",
+    "optionExplanations": [
+      "正確：符合兩相對剛性端的半波長基本模態。",
+      "將整個4 m當作首個模態的波長。",
+      "使用四分之一波長條件，與兩剛性端不符。",
+      "對應本方向的更高倍數，不是最低非零值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Penn State Acoustics：Driving Room Modes",
+        "url": "https://www.acs.psu.edu/drussell/Demos/roommodes/driving.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-326",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 326,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅通風",
+    "question": "單戶住宅浴室有定流量以外的普通機械排風。開門時實測排氣達標，關門後浴室相對走廊負壓明顯增大、排氣不足。風機、風管和外氣入口均驗證正常，題設問題限於門關閉時的室內補氣路徑。何者合理？",
+    "options": [
+      "加強浴室門氣密，不保留室內補風路徑",
+      "核對並改善符合法規及聲光需求的室內轉移通風，再測關門排氣量",
+      "關閉所有住宅外氣入口，讓排風機自行解決",
+      "只在浴室進行熱像測溫，不再查壓差"
+    ],
+    "answer": 1,
+    "solution": "排風機送出房間的空氣，仍要透過預定路徑進入作為補氣；若門關閉後該路徑阻力太大，浴室負壓增大，風機工作點可能移至較低流量。宜改善經核准的轉移開口或管路並於實際關門條件重測。",
+    "explanation": "排風機送出房間的空氣，仍要透過預定路徑進入作為補氣；若門關閉後該路徑阻力太大，浴室負壓增大，風機工作點可能移至較低流量。宜改善經核准的轉移開口或管路並於實際關門條件重測。",
+    "optionExplanations": [
+      "會讓既有室內補氣限制更嚴重。",
+      "正確：對症修正受限路徑並把實際門狀態納入驗收。",
+      "外氣入口已驗證正常且不應因單室補風問題封閉。",
+      "溫度影像不能代替路徑、壓差及風量查核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL BASC：Undercut Doors—Air Transfer",
+        "url": "https://basc.pnnl.gov/resource-guides/undercut-doors"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
