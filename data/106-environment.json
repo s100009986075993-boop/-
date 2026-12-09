@@ -1492,7 +1492,7 @@
     "id": "106-environment-24",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "下列有關各種過電流保護器之敘述,何者錯誤?",
     "options": [
       "無熔絲開關(NFB)的跳脫原理分為熱動跳脫式與磁動跳脫式兩種",
@@ -1512,7 +1512,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1523,13 +1523,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "過電流保護及油斷路器",
+    "explanationSummary": "斷路器體積與裝設環境不能單憑油或空氣的名稱判定。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "傳統油斷路器採絕緣油協助滅弧，早期多油型還有槽體、油量與油相關風險須考量。空氣式同樣有不同電壓等級、滅弧形式和配置。不能照 D 將油斷路器概括為較小且多採室內裝設。設備選型要依型式、額定值及電力設備規範，本題僅考辨識。",
+    "optionExplanations": [
+      "A 熱動常對應過負載，磁動常對應短路瞬時跳脫；亦有電子式等其他實作。",
+      "B 題指傳統低壓栓形熔絲的保護用途；馬達是否另需過載保護需按實際裝置配合。",
+      "C 依題中的歷史用語，戶外熔絲鏈開關可用於分岐線過電流保護，不應把 PCB 誤讀成印刷電路板。",
+      "D 為本題錯項：不得按滅弧介質一概比較體積或指定安裝位置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ABB：開關設備史，多油型與空氣式斷路器",
+        "url": "https://library.e.abb.com/public/5c673aae46094efd9c964dcf5abc15c9/PPMV%20special%20report%20-%20FINAL_2.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "106-environment-25",

@@ -451,7 +451,7 @@
     "id": "99-environment-08",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內環境",
     "question": "下列何種污染物不是由居室內產生?",
     "options": [
       "揮發性有機氣體(VOC)",
@@ -471,7 +471,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -482,13 +482,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內氮氧化物來源",
+    "explanationSummary": "官方 C；若居室有燃燒源，室內亦可生成氮氧化物。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "以題目的一般居室理解，人體、材料和活動可分別提供二氧化碳、揮發性有機物及粒狀污染，氮氧化物可能由室外交通污染滲入。但 EPA 指出瓦斯爐與無排氣燃燒設備等也能在室內產生氮氧化物。原題並未明列沒有室內燃燒源，因此應區分官方計分與真實場所。",
+    "optionExplanations": [
+      "漆料及清潔用品等可釋放揮發性有機物。",
+      "人體呼吸可增加二氧化碳。",
+      "官方定此項；若實際有燃燒設備則不能排除室內來源。",
+      "衣物及人體活動可能產生棉絮或揚起粉塵。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 EPA：室內二氧化氮與燃燒來源",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/nitrogen-dioxides-impact-indoor-air-quality"
+      }
+    ]
   },
   {
     "id": "99-environment-09",

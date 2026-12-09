@@ -38847,5 +38847,350 @@
       }
     ],
     "regulation": "民國113年考題，依考試當時適用規定。所列答題條件已與現行條文比對；實務應另查個案適用版本。"
+  },
+  "97-environment-37": {
+    "answerIndex": 3,
+    "chapter": "給排水",
+    "chapterDetail": "污水處理與接觸曝氣",
+    "explanationSummary": "接觸曝氣以供氧支持附著型生物膜，不是典型厭氧處理。",
+    "solution": "接觸曝氣槽內的濾材供微生物附著，曝氣使溶氧傳入水中，生物膜利用氧分解有機物，降低出流水有機負荷。這與傳統化糞池內的缺氧、厭氧消化不同，因此 D 把兩種處理環境混淆。BOD 去除率要比較同一污染指標在進、出水的差值；原題的濃度和粒徑用語屬歷史命題語境，不是今天可通用的法定限值或分析定義。",
+    "optionExplanations": [
+      "A 在相同進、出流水量等比較條件下，BOD 去除率較低表示此項污染削減比例較小。",
+      "B 是本題的老式水質敘述，不是通用法定放流水上限；實務須看適用類別、時點與檢測方式。",
+      "C 描述的是水中未溶解懸浮固體；現行測定依指定濾材與重量法，不以題中的粒徑當通用判準。",
+      "D 為本題錯項。接觸曝氣的主要有機物去除過程為供氧下的附著生物膜反應。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "環境部：接觸氧化與曝氣水質淨化",
+        "url": "https://water.moenv.gov.tw/Public/CHT/WaterPurif/OS_treatment.aspx"
+      }
+    ]
+  },
+  "101-environment-21": {
+    "answerIndex": 1,
+    "chapter": "熱舒適",
+    "chapterDetail": "ET、ET* 與作用溫度",
+    "explanationSummary": "ET* 的等效條件不等於一律坐著、穿 1 clo。",
+    "solution": "解這題要分清楚早期有效溫度 ET、新有效溫度 ET* 與標準有效溫度 SET* 的不同。新有效溫度以相對濕度 50% 的等效均溫環境表達人體熱狀態，人體衣著、活動與皮膚濕潤仍影響熱平衡；不能把一組人的試驗條件當作指標的通用定義。因此依考選部更正答案選 B。",
+    "optionExplanations": [
+      "A 早期 ET 的描述主要整理空氣溫度、濕度及氣流對感受的影響，不明確納入壁面輻射。",
+      "B 為本題錯項：ET*不是特指坐姿、1 clo、無風的一個固定工況。",
+      "C 是考題採用的歷史歸屬；Bedford 的等價溫度是早期室內熱環境指標之一。",
+      "D 作用溫度合併對流與輻射的顯熱效應，若在高溫下蒸發散熱重要，不能單靠它描述舒適。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "ASHRAE Fundamentals：Thermal Comfort，溫熱指標",
+        "url": "https://handbook.ashrae.org/handbooks/F21/SI/F21_Ch09/F21_Ch09_si.aspx"
+      }
+    ]
+  },
+  "113-environment-32": {
+    "answerIndex": 1,
+    "chapter": "空調與通風",
+    "chapterDetail": "感測器位置與 EEWH 主機容量效率",
+    "explanationSummary": "正式更正接受 B、C 或同選 BC，並非全送分。",
+    "solution": "若控制目標是人員使用區的熱環境，溫度感測器應量到能代表該控制區的位置，而不是一律置於廠房最上方。另按當時 2023 年版 EEWH-BC 表 2-4.2，人潮可瞬間湧入的類別，其 HSCc 是 1.50 的基準；在適用公式時，是計算出的 HSC 不得超過 HSCc，並非將基準 HSCc 設為低於 1.50。考選部更正表接受 B、C 或同選 BC。",
+    "optionExplanations": [
+      "A 二氧化碳濃度可協助判斷人員活動與通風需求，但不能取代所有空氣品質量測。",
+      "B 是錯誤手法之一。感測點應代表該控制目的，不能把空間上方熱分層直接當成有人區溫度。",
+      "C 是錯誤手法之一。混淆計算結果 HSC 與表列基準 HSCc；商場等該類分區基準為 1.50。",
+      "D 適當的全熱交換器能回收排風熱量及部分水分相關能量，實際效益仍視設計與工況。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "內政部建研所：EEWH-BC 2023 年版，表 2-4.2",
+        "url": "https://www.abri.gov.tw/News_Content.aspx?n=20916&s=322425"
+      }
+    ],
+    "regulation": "民國113年考題，參照2023年版 EEWH-BC 表2-4.2；依更正答案表，B、C 或同選 BC 均給分。"
+  },
+  "106-environment-24": {
+    "answerIndex": 3,
+    "chapter": "建築設備",
+    "chapterDetail": "過電流保護及油斷路器",
+    "explanationSummary": "斷路器體積與裝設環境不能單憑油或空氣的名稱判定。",
+    "solution": "傳統油斷路器採絕緣油協助滅弧，早期多油型還有槽體、油量與油相關風險須考量。空氣式同樣有不同電壓等級、滅弧形式和配置。不能照 D 將油斷路器概括為較小且多採室內裝設。設備選型要依型式、額定值及電力設備規範，本題僅考辨識。",
+    "optionExplanations": [
+      "A 熱動常對應過負載，磁動常對應短路瞬時跳脫；亦有電子式等其他實作。",
+      "B 題指傳統低壓栓形熔絲的保護用途；馬達是否另需過載保護需按實際裝置配合。",
+      "C 依題中的歷史用語，戶外熔絲鏈開關可用於分岐線過電流保護，不應把 PCB 誤讀成印刷電路板。",
+      "D 為本題錯項：不得按滅弧介質一概比較體積或指定安裝位置。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "ABB：開關設備史，多油型與空氣式斷路器",
+        "url": "https://library.e.abb.com/public/5c673aae46094efd9c964dcf5abc15c9/PPMV%20special%20report%20-%20FINAL_2.pdf#page=8"
+      }
+    ]
+  },
+  "99-environment-08": {
+    "answerIndex": 2,
+    "chapter": "室內環境",
+    "chapterDetail": "室內氮氧化物來源",
+    "explanationSummary": "官方 C；若居室有燃燒源，室內亦可生成氮氧化物。",
+    "solution": "以題目的一般居室理解，人體、材料和活動可分別提供二氧化碳、揮發性有機物及粒狀污染，氮氧化物可能由室外交通污染滲入。但 EPA 指出瓦斯爐與無排氣燃燒設備等也能在室內產生氮氧化物。原題並未明列沒有室內燃燒源，因此應區分官方計分與真實場所。",
+    "optionExplanations": [
+      "漆料及清潔用品等可釋放揮發性有機物。",
+      "人體呼吸可增加二氧化碳。",
+      "官方定此項；若實際有燃燒設備則不能排除室內來源。",
+      "衣物及人體活動可能產生棉絮或揚起粉塵。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "美國 EPA：室內二氧化氮與燃燒來源",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/nitrogen-dioxides-impact-indoor-air-quality"
+      }
+    ]
+  },
+  "100-environment-22": {
+    "answerIndex": 1,
+    "chapter": "空調與熱環境",
+    "chapterDetail": "定風量設備機房配置",
+    "explanationSummary": "依題目對典型辦公大樓的比較，CAV 各層空調箱所需機房累計最多。",
+    "solution": "先區分冷熱源主機與送風設備。典型 CAV 空調箱提供一定送風量，每層配置時要重複留設箱體、檢修與風管空間，符合官方 B 的比較意圖。實務沒有固定排序：容量、集中程度、檢修方式及是否納入外氣機房都可改變結果。",
+    "optionExplanations": [
+      "集中空調箱通常不需每層完整留設箱房。",
+      "每層重複留設設備及檢修空間，符合本題前提。",
+      "FCU 可在各空間分散裝設，未必需要每層全空氣空調箱。",
+      "小型 VRF 串接室內外機，通常不需每層大型 CAV 箱房。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "美國能源部：VRF 系統",
+        "url": "https://www.energy.gov/cmei/buildings/variable-refrigerant-flow-air-conditioners-and-heat-pumps"
+      }
+    ]
+  },
+  "114-environment-08": {
+    "answerIndex": 0,
+    "chapter": "室內環境",
+    "chapterDetail": "事務機排放與石棉肺",
+    "explanationSummary": "官方只計 A；原卷 D 的石棉肺與矽肺病也不能混用。",
+    "solution": "事務機的排放應看設備及製程，部分影印機與雷射印表機可產生粒狀物，不能統稱主要為一氧化氮。原卷 D 的確寫「矽肺病」：石棉可造成肺癌和石棉肺，而矽肺病是吸入可呼吸結晶型二氧化矽粉塵所致，為另一個不正確的描述。官方只計 A，原題及計分均不改。",
+    "optionExplanations": [
+      "不能概括事務機主要排放一氧化氮，官方定此項。",
+      "部分建材、黏著劑可逸散甲醛及其他揮發性有機物。",
+      "部分生物性污染物可引起過敏、呼吸刺激或傳染。",
+      "石棉可致肺癌，但不能將石棉肺稱為矽肺病；官方並未接受 D。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "美國 EPA：室內粒狀物來源",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/sources-indoor-particulate-matter-pm"
+      },
+      {
+        "title": "美國 OSHA：石棉與肺病",
+        "url": "https://www.osha.gov/asbestos"
+      },
+      {
+        "title": "美國 OSHA：結晶型二氧化矽與矽肺病",
+        "url": "https://www.osha.gov/silica-crystalline/background-info"
+      }
+    ]
+  },
+  "110-construction-13": {
+    "answerIndex": 3,
+    "chapter": "建築材料",
+    "chapterDetail": "外牆面磚分類與施工",
+    "explanationSummary": "二丁掛是常見尺寸規格的俗稱，不是吸水率材質類別。",
+    "solution": "先分辨「規格尺寸的俗稱」與「國家標準的性能分類」：國家標準以吸水率分組，二丁掛則習慣指一定長寬比例的外牆壁磚，實際尺寸仍向供應商核對。填縫工法不能只由磚體吸水率決定，還須看施釉面、紋理和填縫材料；屋外用馬賽克亦應按系統適用性和黏結性能檢查，不能以有無背溝一刀切。",
+    "optionExplanations": [
+      "A 題所列類別的區分基礎是吸水率而非原料配方。",
+      "B 表面是否好清理及可否用抹縫，要看表面和填縫材相容性，低吸水率本身不充分。",
+      "C 無背溝不是外牆禁用的充分條件；適用性須查產品系統、黏結性能及工程規範。",
+      "D 正確。二丁掛是壁磚尺寸型式的俗稱。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "南部科學園區管理局：面磚及其施工規範",
+        "url": "https://www.stsp.gov.tw/attached/rule/1744004328862.pdf#page=7"
+      },
+      {
+        "title": "行政院公報：外裝壁磚應施檢驗（109 年公告）",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg026213/ch04/type1/gov31/num2/Eg.htm"
+      }
+    ]
+  },
+  "110-construction-78": {
+    "answerIndex": 2,
+    "chapter": "施工管理",
+    "chapterDetail": "PERT 與 CPM",
+    "explanationSummary": "兩者共有網圖與要徑觀念，資源配置可運用分析結果。",
+    "solution": "PERT 與 CPM 都把工作及前後依存關係表示成網圖，依路徑與工期辨識要徑，並可將關鍵工作、浮時資訊作為安排資源的參考。本題共同點取①③④。PERT 典型重點是處理工期不確定性，傳統 CPM 可進一步談工期與成本權衡；網圖分析本身不會自動給出最適工期或最低成本。",
+    "optionExplanations": [
+      "A ①④可選，但②把要徑辨識與最適工期的決策混在一起。",
+      "B ④可選，②⑤不是兩者必然的共同功能。",
+      "C 正確：要徑概念、資源安排參考及作業相互關係皆適用。",
+      "D ③④可選，但⑤不是共同核心。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "美國 GAO：Schedule Assessment Guide",
+        "url": "https://www.gao.gov/products/gao-16-89g"
+      }
+    ]
+  },
+  "111-construction-13": {
+    "answerIndex": 3,
+    "chapter": "建築材料",
+    "chapterDetail": "鋼材防蝕與面層",
+    "explanationSummary": "鍍鋅與各類塗裝都能納入鋼材防蝕，功能與檢查重點不同。",
+    "solution": "熱浸鍍鋅以金屬鋅層隔離環境並提供犧牲保護；富鋅底漆依塗膜配方與接觸條件提供防蝕。粉體烤漆（題載「粉底烤漆」）及氟碳烤漆可藉塗膜阻隔環境，後者也可作耐候面層；規格上仍要評估底材前處理、完整系統與腐蝕環境。四項都可用於防蝕，並非可在同一案件無條件互換。",
+    "optionExplanations": [
+      "A 缺少④，合宜的鋼材氟碳塗裝系統也可作防護。",
+      "B 缺少①的金屬鍍層及③的阻隔塗膜。",
+      "C 缺少①②對鋼材的防蝕用途。",
+      "D 正確，四者均可作防蝕手段或系統的一部分。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "內政部：冷軋型鋼構造施工規範，表面處理及防銹蝕",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMTI3LzE0NDc5MzAwODIxLnBkZg%3D%3D#page=49"
+      },
+      {
+        "title": "國發會公開工程規範：金屬件表面處理",
+        "url": "https://ws.ndc.gov.tw/Download.ashx?icon=.pdf&n=MTPmlr3lt6Xopo%2Fnr4QucGRm&u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNjE4NS8zODI5NC80YjM0NTk1OS0wZDZlLTRjYmMtYWM4MS02MjI0YjA4MTI2ZjUucGRm#page=53"
+      }
+    ]
+  },
+  "110-construction-08": {
+    "answerIndex": 1,
+    "chapter": "鋼構造",
+    "chapterDetail": "SRC 內包鋼骨的鏽蝕判讀",
+    "explanationSummary": "題目選輕微表面鏽斑，但不能把包入混凝土當成免檢理由。",
+    "solution": "考選部將 B 判為正確，宜理解為未造成截面、接合或表面性能問題的輕微鏽斑。混凝土包覆不是容許任何鏽蝕的理由；施工須依圖說查核浮鏽、剝落、截面損失與有礙黏結的污染。壓桿也能用鋼，但須檢核挫屈，不能把材料的一般強度直接當作單獨受壓構件適用的完整判斷。",
+    "optionExplanations": [
+      "A 鋼可做受壓構件，但受壓適用性取決於斷面、長細比與側向支撐，題目不採此泛稱。",
+      "B 考選部選此項；限輕微且符合檢查與規範，不能忽略浮鏽或腐蝕損失。",
+      "C 水淬是製程特徵，使用續接器須看接頭資格、鋼筋種類和設計，非由水淬一項決定。",
+      "D 熱浸鍍鋅鋼由鋅層防蝕，並不因此成為不鏽鋼。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "內政部建研所：SRC 工程施工規範研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=37813"
+      },
+      {
+        "title": "標準檢驗局：熱浸鍍鋅鋼片及鋼捲",
+        "url": "https://www.bsmi.gov.tw/wSite/laws/review.jsp?lawId=52c50c904472db2801448bf3a3da00a8"
+      }
+    ]
+  },
+  "111-construction-25": {
+    "answerIndex": 1,
+    "chapter": "傳統構造",
+    "chapterDetail": "土埆牆的地震穩定性",
+    "explanationSummary": "土埆磚用作主要牆材時，優先檢視抗震穩定及連結。",
+    "solution": "傳統土埆牆由土塊砌成，未補強牆體抗拉抗彎有限。地震時除了牆面內剪裂，也要留意面外翻倒、轉角或牆頂接合失效。評估須看是否承重、有無構架、牆與屋架的連接及受潮劣化情況。",
+    "optionExplanations": [
+      "土材能吸放水氣，不代表抗震穩定。",
+      "抗震是題問重點，要看牆身、轉角及屋架連接。",
+      "表面粗糙多關係清潔及裝修，不是受震失效判準。",
+      "隔音是另一種性能，不能代替結構檢查。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "臺中市文化資產處：土埆構造物調查",
+        "url": "https://www.tchac.taichung.gov.tw/FileConversion?filename=tchac%2Ffiles%2F202008%2Fc1b5f7c6-c35b-49b4-bffa-6bf21432f7e1.pdf&name=3.%E7%AC%AC%E4%B8%89%E7%AB%A0+%E7%92%B0%E5%A2%83%E5%8F%8A%E6%A7%8B%E9%80%A0%E7%89%A9%E8%AA%BF%E6%9F%A5.-1-50.pdf#page=44"
+      }
+    ]
+  },
+  "111-construction-48": {
+    "answerIndex": 3,
+    "chapter": "建築材料",
+    "chapterDetail": "珪藻土與抗撞性能",
+    "explanationSummary": "多孔珪藻土的吸附性能不等於高硬度或耐撞。",
+    "solution": "珪藻土以多孔、輕質及吸附能力見長；若作為塗料、板材或複合壁材，抗撞、隔熱、吸附與防火須看配方、厚度、基底和實測結果。不能由原料無機性推出所有商品都不燃、無有害排放或能完全除臭。",
+    "optionExplanations": [
+      "原料主要為無機質；成品仍須看黏結材等成分及防火試驗。",
+      "多孔低密度有助降低熱傳，整體效能仍與厚度及孔隙相關。",
+      "多孔表面可吸附部分物質，但不能取代通風。",
+      "高硬度與良好耐撞不能直接由多孔輕質推出，為題定錯項。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "內政部建研所：多孔材料在建築構法的應用",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC82MTgvMTQ0NzkyOTgzMTEucGRm#page=116"
+      },
+      {
+        "title": "核能安全委員會：天然矽藻土物理特性",
+        "url": "https://www.nusc.gov.tw/share/file/information/rgHI7SzZyGzMJUuaDLxkkQ__.pdf#page=15"
+      }
+    ]
+  },
+  "112-construction-72": {
+    "answerIndex": 1,
+    "chapter": "傳統構造",
+    "chapterDetail": "土角承重牆與梁柱構架",
+    "explanationSummary": "承重土角牆屬牆體傳力，不能直接稱為梁柱構架。",
+    "solution": "土角或土埆通常以在地土料混纖維，製成日曬土塊後砌牆。題目的典型作法由整片土牆作主要構築，不以梁柱骨架傳力。若個案另有木框而土牆僅填充，應按實際結構另判；厚土牆可緩和溫度變動，但長期進水易劣化。",
+    "optionExplanations": [
+      "厚土牆的熱惰性可延緩室溫變動，不等同高熱阻。",
+      "題指典型承重土角牆，不是梁柱構架。",
+      "泥土及稻殼或稻梗等符合就地取材的特點。",
+      "未經防護土牆怕長期受潮與沖刷。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "臺中市文化資產處：土埆構造物調查",
+        "url": "https://www.tchac.taichung.gov.tw/FileConversion?filename=tchac%2Ffiles%2F202008%2Fc1b5f7c6-c35b-49b4-bffa-6bf21432f7e1.pdf&name=3.%E7%AC%AC%E4%B8%89%E7%AB%A0+%E7%92%B0%E5%A2%83%E5%8F%8A%E6%A7%8B%E9%80%A0%E7%89%A9%E8%AA%BF%E6%9F%A5.-1-50.pdf#page=44"
+      }
+    ]
+  },
+  "113-construction-27": {
+    "answerIndex": 3,
+    "chapter": "木構造",
+    "chapterDetail": "北美輕木框組壁",
+    "explanationSummary": "原圖是北美 2×4 輕木框組壁。",
+    "solution": "圖中的豎框、上下框、窗楣及木地檻可辨識輕木框組壁。平台式完成樓板平台後逐層立牆；氣球式可見跨樓層的連續長豎框。2×4 是名義英吋尺度；常見實際刨光尺寸約 1.5×3.5 英吋，即 3.8×8.9 公分。",
+    "optionExplanations": [
+      "密排豎框、上下框是典型框組壁辨識線索。",
+      "氣球式與平台式為兩種典型工法，豎框跨層方式不同。",
+      "約 3.8×8.9 公分為常見實際尺寸，和名義 2×4 要區分。",
+      "主要發展於北美，不能與日本木造軸組混淆，為本題錯項。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "內政部建研所：北美 2×4、平台式與氣球式",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=100&n=861&s=2633"
+      }
+    ]
+  },
+  "113-construction-70": {
+    "answerIndex": 1,
+    "chapter": "室內裝修",
+    "chapterDetail": "壁磚的基面、放樣及品管",
+    "explanationSummary": "水泥砂漿打底前應保持適當濕潤，或採核准的吸水調整材。",
+    "solution": "營建署第 09310 章第 3.1.4(4) 要求掃淨施工面並保持濕潤或塗吸水調整材，可避免多孔基面急速抽走水分。規範亦載基準線與容許差；第 3.5.2 的兩週是完工檢查時間，不應一律當成拉拔試驗的法定齡期。",
+    "optionExplanations": [
+      "試驗的齡期及頻率仍按契約或核定規範。",
+      "充分保持乾燥與應濕潤或採吸水調整材的要求相反。",
+      "第 3.2.10 規定 3 m 範圍內 ±3 mm 允差。",
+      "找中間基準線後向左右鋪貼，符合放樣要求。"
+    ],
+    "batch": "2026-12-07-93",
+    "extraSources": [
+      {
+        "title": "內政部：第 09310 章壁磚",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09310.pdf#page=6"
+      }
+    ]
   }
 }

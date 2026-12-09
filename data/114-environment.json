@@ -503,7 +503,7 @@
     "id": "114-environment-08",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內環境",
     "question": "關於室內空氣污染源及其對健康的影響,下列敘述何者錯誤?",
     "options": [
       "辦公室事務機產生的空氣污染物主要為一氧化氮",
@@ -523,7 +523,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -534,13 +534,48 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "事務機排放與石棉肺",
+    "explanationSummary": "官方只計 A；原卷 D 的石棉肺與矽肺病也不能混用。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "事務機的排放應看設備及製程，部分影印機與雷射印表機可產生粒狀物，不能統稱主要為一氧化氮。原卷 D 的確寫「矽肺病」：石棉可造成肺癌和石棉肺，而矽肺病是吸入可呼吸結晶型二氧化矽粉塵所致，為另一個不正確的描述。官方只計 A，原題及計分均不改。",
+    "optionExplanations": [
+      "不能概括事務機主要排放一氧化氮，官方定此項。",
+      "部分建材、黏著劑可逸散甲醛及其他揮發性有機物。",
+      "部分生物性污染物可引起過敏、呼吸刺激或傳染。",
+      "石棉可致肺癌，但不能將石棉肺稱為矽肺病；官方並未接受 D。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 EPA：室內粒狀物來源",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/sources-indoor-particulate-matter-pm"
+      },
+      {
+        "title": "美國 OSHA：石棉與肺病",
+        "url": "https://www.osha.gov/asbestos"
+      },
+      {
+        "title": "美國 OSHA：結晶型二氧化矽與矽肺病",
+        "url": "https://www.osha.gov/silica-crystalline/background-info"
+      }
+    ]
   },
   {
     "id": "114-environment-09",

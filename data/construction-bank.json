@@ -48844,7 +48844,7 @@
     "id": "110-construction-08",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "關於鋼材的性質敘述,下列何者正確?",
     "options": [
       "鋼材適合作為單獨承受壓力的構材",
@@ -48864,7 +48864,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -48875,13 +48875,44 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SRC 內包鋼骨的鏽蝕判讀",
+    "explanationSummary": "題目選輕微表面鏽斑，但不能把包入混凝土當成免檢理由。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "考選部將 B 判為正確，宜理解為未造成截面、接合或表面性能問題的輕微鏽斑。混凝土包覆不是容許任何鏽蝕的理由；施工須依圖說查核浮鏽、剝落、截面損失與有礙黏結的污染。壓桿也能用鋼，但須檢核挫屈，不能把材料的一般強度直接當作單獨受壓構件適用的完整判斷。",
+    "optionExplanations": [
+      "A 鋼可做受壓構件，但受壓適用性取決於斷面、長細比與側向支撐，題目不採此泛稱。",
+      "B 考選部選此項；限輕微且符合檢查與規範，不能忽略浮鏽或腐蝕損失。",
+      "C 水淬是製程特徵，使用續接器須看接頭資格、鋼筋種類和設計，非由水淬一項決定。",
+      "D 熱浸鍍鋅鋼由鋅層防蝕，並不因此成為不鏽鋼。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：SRC 工程施工規範研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=37813"
+      },
+      {
+        "title": "標準檢驗局：熱浸鍍鋅鋼片及鋼捲",
+        "url": "https://www.bsmi.gov.tw/wSite/laws/review.jsp?lawId=52c50c904472db2801448bf3a3da00a8"
+      }
+    ]
   },
   {
     "id": "110-construction-09",
@@ -49156,7 +49187,7 @@
     "id": "110-construction-13",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "關於外牆磁磚的敘述,下列何者正確?",
     "options": [
       "現行CNS 將磁磚分為Ia、Ib、II、III 四大類,其分類是根據磁磚原料的成分",
@@ -49176,7 +49207,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -49187,13 +49218,44 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆面磚分類與施工",
+    "explanationSummary": "二丁掛是常見尺寸規格的俗稱，不是吸水率材質類別。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "先分辨「規格尺寸的俗稱」與「國家標準的性能分類」：國家標準以吸水率分組，二丁掛則習慣指一定長寬比例的外牆壁磚，實際尺寸仍向供應商核對。填縫工法不能只由磚體吸水率決定，還須看施釉面、紋理和填縫材料；屋外用馬賽克亦應按系統適用性和黏結性能檢查，不能以有無背溝一刀切。",
+    "optionExplanations": [
+      "A 題所列類別的區分基礎是吸水率而非原料配方。",
+      "B 表面是否好清理及可否用抹縫，要看表面和填縫材相容性，低吸水率本身不充分。",
+      "C 無背溝不是外牆禁用的充分條件；適用性須查產品系統、黏結性能及工程規範。",
+      "D 正確。二丁掛是壁磚尺寸型式的俗稱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "南部科學園區管理局：面磚及其施工規範",
+        "url": "https://www.stsp.gov.tw/attached/rule/1744004328862.pdf#page=7"
+      },
+      {
+        "title": "行政院公報：外裝壁磚應施檢驗（109 年公告）",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg026213/ch04/type1/gov31/num2/Eg.htm"
+      }
+    ]
   },
   {
     "id": "110-construction-14",
@@ -52897,7 +52959,7 @@
     "id": "110-construction-78",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "下列何者為計畫評核術(P.E.R.T.)與要徑分析(C.P.M.)之共同點?\n①尋求要徑觀念 \n②尋求最佳工期 \n③合理資源分配 \n④顯示各作業相互關係 \n⑤調整成本費用",
     "options": [
       "①②④",
@@ -52917,7 +52979,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -52928,14 +52990,41 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "PERT 與 CPM",
+    "explanationSummary": "兩者共有網圖與要徑觀念，資源配置可運用分析結果。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "PERT 與 CPM 都把工作及前後依存關係表示成網圖，依路徑與工期辨識要徑，並可將關鍵工作、浮時資訊作為安排資源的參考。本題共同點取①③④。PERT 典型重點是處理工期不確定性，傳統 CPM 可進一步談工期與成本權衡；網圖分析本身不會自動給出最適工期或最低成本。",
+    "optionExplanations": [
+      "A ①④可選，但②把要徑辨識與最適工期的決策混在一起。",
+      "B ④可選，②⑤不是兩者必然的共同功能。",
+      "C 正確：要徑概念、資源安排參考及作業相互關係皆適用。",
+      "D ③④可選，但⑤不是共同核心。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 10,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 GAO：Schedule Assessment Guide",
+        "url": "https://www.gao.gov/products/gao-16-89g"
+      }
+    ]
   },
   {
     "id": "110-construction-79",
@@ -53819,7 +53908,7 @@
     "id": "111-construction-13",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "常見運用在鋼材料防鏽的材料有那些?\n①熱浸鍍鋅 \n②鋅粉漆 \n③粉底烤漆 \n④氟碳烤漆",
     "options": [
       "僅①②③",
@@ -53839,7 +53928,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -53850,14 +53939,45 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "鋼材防蝕與面層",
+    "explanationSummary": "鍍鋅與各類塗裝都能納入鋼材防蝕，功能與檢查重點不同。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "熱浸鍍鋅以金屬鋅層隔離環境並提供犧牲保護；富鋅底漆依塗膜配方與接觸條件提供防蝕。粉體烤漆（題載「粉底烤漆」）及氟碳烤漆可藉塗膜阻隔環境，後者也可作耐候面層；規格上仍要評估底材前處理、完整系統與腐蝕環境。四項都可用於防蝕，並非可在同一案件無條件互換。",
+    "optionExplanations": [
+      "A 缺少④，合宜的鋼材氟碳塗裝系統也可作防護。",
+      "B 缺少①的金屬鍍層及③的阻隔塗膜。",
+      "C 缺少①②對鋼材的防蝕用途。",
+      "D 正確，四者均可作防蝕手段或系統的一部分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：冷軋型鋼構造施工規範，表面處理及防銹蝕",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMTI3LzE0NDc5MzAwODIxLnBkZg%3D%3D#page=49"
+      },
+      {
+        "title": "國發會公開工程規範：金屬件表面處理",
+        "url": "https://ws.ndc.gov.tw/Download.ashx?icon=.pdf&n=MTPmlr3lt6Xopo%2Fnr4QucGRm&u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNjE4NS8zODI5NC80YjM0NTk1OS0wZDZlLTRjYmMtYWM4MS02MjI0YjA4MTI2ZjUucGRm#page=53"
+      }
+    ]
   },
   {
     "id": "111-construction-14",
@@ -54413,7 +54533,7 @@
     "id": "111-construction-25",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "傳統構造",
     "question": "臺灣傳統建築「土埆厝」以「土埆磚」作為傳統建築牆面主要材料時,需特別注意那一項性能?",
     "options": [
       "室內濕度調整",
@@ -54433,7 +54553,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -54444,13 +54564,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "土埆牆的地震穩定性",
+    "explanationSummary": "土埆磚用作主要牆材時，優先檢視抗震穩定及連結。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "傳統土埆牆由土塊砌成，未補強牆體抗拉抗彎有限。地震時除了牆面內剪裂，也要留意面外翻倒、轉角或牆頂接合失效。評估須看是否承重、有無構架、牆與屋架的連接及受潮劣化情況。",
+    "optionExplanations": [
+      "土材能吸放水氣，不代表抗震穩定。",
+      "抗震是題問重點，要看牆身、轉角及屋架連接。",
+      "表面粗糙多關係清潔及裝修，不是受震失效判準。",
+      "隔音是另一種性能，不能代替結構檢查。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市文化資產處：土埆構造物調查",
+        "url": "https://www.tchac.taichung.gov.tw/FileConversion?filename=tchac%2Ffiles%2F202008%2Fc1b5f7c6-c35b-49b4-bffa-6bf21432f7e1.pdf&name=3.%E7%AC%AC%E4%B8%89%E7%AB%A0+%E7%92%B0%E5%A2%83%E5%8F%8A%E6%A7%8B%E9%80%A0%E7%89%A9%E8%AA%BF%E6%9F%A5.-1-50.pdf#page=44"
+      }
+    ]
   },
   {
     "id": "111-construction-26",
@@ -55799,7 +55946,7 @@
     "id": "111-construction-48",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "有關室內牆面材料珪藻土之敘述,下列何者錯誤?",
     "options": [
       "為無機質組成具不燃性且不會產生有毒氣體",
@@ -55819,7 +55966,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -55830,13 +55977,44 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "珪藻土與抗撞性能",
+    "explanationSummary": "多孔珪藻土的吸附性能不等於高硬度或耐撞。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "珪藻土以多孔、輕質及吸附能力見長；若作為塗料、板材或複合壁材，抗撞、隔熱、吸附與防火須看配方、厚度、基底和實測結果。不能由原料無機性推出所有商品都不燃、無有害排放或能完全除臭。",
+    "optionExplanations": [
+      "原料主要為無機質；成品仍須看黏結材等成分及防火試驗。",
+      "多孔低密度有助降低熱傳，整體效能仍與厚度及孔隙相關。",
+      "多孔表面可吸附部分物質，但不能取代通風。",
+      "高硬度與良好耐撞不能直接由多孔輕質推出，為題定錯項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：多孔材料在建築構法的應用",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC82MTgvMTQ0NzkyOTgzMTEucGRm#page=116"
+      },
+      {
+        "title": "核能安全委員會：天然矽藻土物理特性",
+        "url": "https://www.nusc.gov.tw/share/file/information/rgHI7SzZyGzMJUuaDLxkkQ__.pdf#page=15"
+      }
+    ]
   },
   {
     "id": "111-construction-49",
@@ -62119,7 +62297,7 @@
     "id": "112-construction-72",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "傳統構造",
     "question": "傳統建築的構造與工法,經常可以做為現代生態工法的參考。土角牆(或稱土埆牆)所興建的建築物, 所具有的特性何者錯誤?",
     "options": [
       "隔熱性強",
@@ -62139,7 +62317,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -62150,13 +62328,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "土角承重牆與梁柱構架",
+    "explanationSummary": "承重土角牆屬牆體傳力，不能直接稱為梁柱構架。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "土角或土埆通常以在地土料混纖維，製成日曬土塊後砌牆。題目的典型作法由整片土牆作主要構築，不以梁柱骨架傳力。若個案另有木框而土牆僅填充，應按實際結構另判；厚土牆可緩和溫度變動，但長期進水易劣化。",
+    "optionExplanations": [
+      "厚土牆的熱惰性可延緩室溫變動，不等同高熱阻。",
+      "題指典型承重土角牆，不是梁柱構架。",
+      "泥土及稻殼或稻梗等符合就地取材的特點。",
+      "未經防護土牆怕長期受潮與沖刷。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 10,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市文化資產處：土埆構造物調查",
+        "url": "https://www.tchac.taichung.gov.tw/FileConversion?filename=tchac%2Ffiles%2F202008%2Fc1b5f7c6-c35b-49b4-bffa-6bf21432f7e1.pdf&name=3.%E7%AC%AC%E4%B8%89%E7%AB%A0+%E7%92%B0%E5%A2%83%E5%8F%8A%E6%A7%8B%E9%80%A0%E7%89%A9%E8%AA%BF%E6%9F%A5.-1-50.pdf#page=44"
+      }
+    ]
   },
   {
     "id": "112-construction-73",
@@ -64405,7 +64610,7 @@
     "id": "113-construction-27",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "下列工法為臺灣常見的木構造工法,對於此工法的敘述何者錯誤?",
     "options": [
       "此工法稱為框組式構造,又稱為2×4 工法",
@@ -64425,7 +64630,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -64436,7 +64641,7 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/113-27.webp",
@@ -64448,7 +64653,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "北美輕木框組壁",
+    "explanationSummary": "原圖是北美 2×4 輕木框組壁。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "圖中的豎框、上下框、窗楣及木地檻可辨識輕木框組壁。平台式完成樓板平台後逐層立牆；氣球式可見跨樓層的連續長豎框。2×4 是名義英吋尺度；常見實際刨光尺寸約 1.5×3.5 英吋，即 3.8×8.9 公分。",
+    "optionExplanations": [
+      "密排豎框、上下框是典型框組壁辨識線索。",
+      "氣球式與平台式為兩種典型工法，豎框跨層方式不同。",
+      "約 3.8×8.9 公分為常見實際尺寸，和名義 2×4 要區分。",
+      "主要發展於北美，不能與日本木造軸組混淆，為本題錯項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：北美 2×4、平台式與氣球式",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=100&n=861&s=2633"
+      }
+    ]
   },
   {
     "id": "113-construction-28",
@@ -67224,7 +67456,7 @@
     "id": "113-construction-70",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "關於鋪貼牆面壁磚的敘述,下列何者錯誤?",
     "options": [
       "為確保其黏著效果,黏著後之面磚通常會於黏貼兩週後進行拉拔試驗",
@@ -67244,7 +67476,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -67257,7 +67489,7 @@
     "extractionIssues": [
       "數學排版需對照附圖"
     ],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/113-70.webp",
@@ -67269,7 +67501,34 @@
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "壁磚的基面、放樣及品管",
+    "explanationSummary": "水泥砂漿打底前應保持適當濕潤，或採核准的吸水調整材。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "營建署第 09310 章第 3.1.4(4) 要求掃淨施工面並保持濕潤或塗吸水調整材，可避免多孔基面急速抽走水分。規範亦載基準線與容許差；第 3.5.2 的兩週是完工檢查時間，不應一律當成拉拔試驗的法定齡期。",
+    "optionExplanations": [
+      "試驗的齡期及頻率仍按契約或核定規範。",
+      "充分保持乾燥與應濕潤或採吸水調整材的要求相反。",
+      "第 3.2.10 規定 3 m 範圍內 ±3 mm 允差。",
+      "找中間基準線後向左右鋪貼，符合放樣要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 11,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：第 09310 章壁磚",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09310.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "113-construction-71",

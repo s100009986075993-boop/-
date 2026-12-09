@@ -392,7 +392,7 @@
     "id": "110-construction-08",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "關於鋼材的性質敘述,下列何者正確?",
     "options": [
       "鋼材適合作為單獨承受壓力的構材",
@@ -412,7 +412,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -423,13 +423,44 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SRC 內包鋼骨的鏽蝕判讀",
+    "explanationSummary": "題目選輕微表面鏽斑，但不能把包入混凝土當成免檢理由。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "考選部將 B 判為正確，宜理解為未造成截面、接合或表面性能問題的輕微鏽斑。混凝土包覆不是容許任何鏽蝕的理由；施工須依圖說查核浮鏽、剝落、截面損失與有礙黏結的污染。壓桿也能用鋼，但須檢核挫屈，不能把材料的一般強度直接當作單獨受壓構件適用的完整判斷。",
+    "optionExplanations": [
+      "A 鋼可做受壓構件，但受壓適用性取決於斷面、長細比與側向支撐，題目不採此泛稱。",
+      "B 考選部選此項；限輕微且符合檢查與規範，不能忽略浮鏽或腐蝕損失。",
+      "C 水淬是製程特徵，使用續接器須看接頭資格、鋼筋種類和設計，非由水淬一項決定。",
+      "D 熱浸鍍鋅鋼由鋅層防蝕，並不因此成為不鏽鋼。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：SRC 工程施工規範研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=37813"
+      },
+      {
+        "title": "標準檢驗局：熱浸鍍鋅鋼片及鋼捲",
+        "url": "https://www.bsmi.gov.tw/wSite/laws/review.jsp?lawId=52c50c904472db2801448bf3a3da00a8"
+      }
+    ]
   },
   {
     "id": "110-construction-09",
@@ -704,7 +735,7 @@
     "id": "110-construction-13",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "關於外牆磁磚的敘述,下列何者正確?",
     "options": [
       "現行CNS 將磁磚分為Ia、Ib、II、III 四大類,其分類是根據磁磚原料的成分",
@@ -724,7 +755,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -735,13 +766,44 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆面磚分類與施工",
+    "explanationSummary": "二丁掛是常見尺寸規格的俗稱，不是吸水率材質類別。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "先分辨「規格尺寸的俗稱」與「國家標準的性能分類」：國家標準以吸水率分組，二丁掛則習慣指一定長寬比例的外牆壁磚，實際尺寸仍向供應商核對。填縫工法不能只由磚體吸水率決定，還須看施釉面、紋理和填縫材料；屋外用馬賽克亦應按系統適用性和黏結性能檢查，不能以有無背溝一刀切。",
+    "optionExplanations": [
+      "A 題所列類別的區分基礎是吸水率而非原料配方。",
+      "B 表面是否好清理及可否用抹縫，要看表面和填縫材相容性，低吸水率本身不充分。",
+      "C 無背溝不是外牆禁用的充分條件；適用性須查產品系統、黏結性能及工程規範。",
+      "D 正確。二丁掛是壁磚尺寸型式的俗稱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "南部科學園區管理局：面磚及其施工規範",
+        "url": "https://www.stsp.gov.tw/attached/rule/1744004328862.pdf#page=7"
+      },
+      {
+        "title": "行政院公報：外裝壁磚應施檢驗（109 年公告）",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg026213/ch04/type1/gov31/num2/Eg.htm"
+      }
+    ]
   },
   {
     "id": "110-construction-14",
@@ -4445,7 +4507,7 @@
     "id": "110-construction-78",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "下列何者為計畫評核術(P.E.R.T.)與要徑分析(C.P.M.)之共同點?\n①尋求要徑觀念 \n②尋求最佳工期 \n③合理資源分配 \n④顯示各作業相互關係 \n⑤調整成本費用",
     "options": [
       "①②④",
@@ -4465,7 +4527,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4476,14 +4538,41 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "PERT 與 CPM",
+    "explanationSummary": "兩者共有網圖與要徑觀念，資源配置可運用分析結果。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "PERT 與 CPM 都把工作及前後依存關係表示成網圖，依路徑與工期辨識要徑，並可將關鍵工作、浮時資訊作為安排資源的參考。本題共同點取①③④。PERT 典型重點是處理工期不確定性，傳統 CPM 可進一步談工期與成本權衡；網圖分析本身不會自動給出最適工期或最低成本。",
+    "optionExplanations": [
+      "A ①④可選，但②把要徑辨識與最適工期的決策混在一起。",
+      "B ④可選，②⑤不是兩者必然的共同功能。",
+      "C 正確：要徑概念、資源安排參考及作業相互關係皆適用。",
+      "D ③④可選，但⑤不是共同核心。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 10,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 GAO：Schedule Assessment Guide",
+        "url": "https://www.gao.gov/products/gao-16-89g"
+      }
+    ]
   },
   {
     "id": "110-construction-79",

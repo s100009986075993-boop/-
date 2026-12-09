@@ -2189,7 +2189,7 @@
     "id": "113-environment-32",
     "year": 113,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與通風",
     "question": "為達到空調節約能源與室內舒適度,下列那一種節能手法錯誤?",
     "options": [
       "裝設二氧化碳濃度偵測器的目的,在掌握室內空氣品質,以便適時引入新鮮外氣",
@@ -2217,7 +2217,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第32題答B或C或BC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國113年考題，參照2023年版 EEWH-BC 表2-4.2；依更正答案表，B、C 或同選 BC 均給分。",
     "image": "assets/113-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2228,13 +2228,40 @@
     "originalQuestionLabel": "113 年建築環境控制｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "感測器位置與 EEWH 主機容量效率",
+    "explanationSummary": "正式更正接受 B、C 或同選 BC，並非全送分。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "若控制目標是人員使用區的熱環境，溫度感測器應量到能代表該控制區的位置，而不是一律置於廠房最上方。另按當時 2023 年版 EEWH-BC 表 2-4.2，人潮可瞬間湧入的類別，其 HSCc 是 1.50 的基準；在適用公式時，是計算出的 HSC 不得超過 HSCc，並非將基準 HSCc 設為低於 1.50。考選部更正表接受 B、C 或同選 BC。",
+    "optionExplanations": [
+      "A 二氧化碳濃度可協助判斷人員活動與通風需求，但不能取代所有空氣品質量測。",
+      "B 是錯誤手法之一。感測點應代表該控制目的，不能把空間上方熱分層直接當成有人區溫度。",
+      "C 是錯誤手法之一。混淆計算結果 HSC 與表列基準 HSCc；商場等該類分區基準為 1.50。",
+      "D 適當的全熱交換器能回收排風熱量及部分水分相關能量，實際效益仍視設計與工況。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築環境控制原題",
+        "url": "assets/113-environment/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：EEWH-BC 2023 年版，表 2-4.2",
+        "url": "https://www.abri.gov.tw/News_Content.aspx?n=20916&s=322425"
+      }
+    ]
   },
   {
     "id": "113-environment-33",

@@ -768,7 +768,7 @@
     "id": "111-construction-13",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "常見運用在鋼材料防鏽的材料有那些?\n①熱浸鍍鋅 \n②鋅粉漆 \n③粉底烤漆 \n④氟碳烤漆",
     "options": [
       "僅①②③",
@@ -788,7 +788,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -799,14 +799,45 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "鋼材防蝕與面層",
+    "explanationSummary": "鍍鋅與各類塗裝都能納入鋼材防蝕，功能與檢查重點不同。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "熱浸鍍鋅以金屬鋅層隔離環境並提供犧牲保護；富鋅底漆依塗膜配方與接觸條件提供防蝕。粉體烤漆（題載「粉底烤漆」）及氟碳烤漆可藉塗膜阻隔環境，後者也可作耐候面層；規格上仍要評估底材前處理、完整系統與腐蝕環境。四項都可用於防蝕，並非可在同一案件無條件互換。",
+    "optionExplanations": [
+      "A 缺少④，合宜的鋼材氟碳塗裝系統也可作防護。",
+      "B 缺少①的金屬鍍層及③的阻隔塗膜。",
+      "C 缺少①②對鋼材的防蝕用途。",
+      "D 正確，四者均可作防蝕手段或系統的一部分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：冷軋型鋼構造施工規範，表面處理及防銹蝕",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMTI3LzE0NDc5MzAwODIxLnBkZg%3D%3D#page=49"
+      },
+      {
+        "title": "國發會公開工程規範：金屬件表面處理",
+        "url": "https://ws.ndc.gov.tw/Download.ashx?icon=.pdf&n=MTPmlr3lt6Xopo%2Fnr4QucGRm&u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNjE4NS8zODI5NC80YjM0NTk1OS0wZDZlLTRjYmMtYWM4MS02MjI0YjA4MTI2ZjUucGRm#page=53"
+      }
+    ]
   },
   {
     "id": "111-construction-14",
@@ -1362,7 +1393,7 @@
     "id": "111-construction-25",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "傳統構造",
     "question": "臺灣傳統建築「土埆厝」以「土埆磚」作為傳統建築牆面主要材料時,需特別注意那一項性能?",
     "options": [
       "室內濕度調整",
@@ -1382,7 +1413,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1393,13 +1424,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "土埆牆的地震穩定性",
+    "explanationSummary": "土埆磚用作主要牆材時，優先檢視抗震穩定及連結。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "傳統土埆牆由土塊砌成，未補強牆體抗拉抗彎有限。地震時除了牆面內剪裂，也要留意面外翻倒、轉角或牆頂接合失效。評估須看是否承重、有無構架、牆與屋架的連接及受潮劣化情況。",
+    "optionExplanations": [
+      "土材能吸放水氣，不代表抗震穩定。",
+      "抗震是題問重點，要看牆身、轉角及屋架連接。",
+      "表面粗糙多關係清潔及裝修，不是受震失效判準。",
+      "隔音是另一種性能，不能代替結構檢查。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市文化資產處：土埆構造物調查",
+        "url": "https://www.tchac.taichung.gov.tw/FileConversion?filename=tchac%2Ffiles%2F202008%2Fc1b5f7c6-c35b-49b4-bffa-6bf21432f7e1.pdf&name=3.%E7%AC%AC%E4%B8%89%E7%AB%A0+%E7%92%B0%E5%A2%83%E5%8F%8A%E6%A7%8B%E9%80%A0%E7%89%A9%E8%AA%BF%E6%9F%A5.-1-50.pdf#page=44"
+      }
+    ]
   },
   {
     "id": "111-construction-26",
@@ -2748,7 +2806,7 @@
     "id": "111-construction-48",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "有關室內牆面材料珪藻土之敘述,下列何者錯誤?",
     "options": [
       "為無機質組成具不燃性且不會產生有毒氣體",
@@ -2768,7 +2826,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2779,13 +2837,44 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "珪藻土與抗撞性能",
+    "explanationSummary": "多孔珪藻土的吸附性能不等於高硬度或耐撞。",
+    "explanationBatch": "2026-12-07-93",
+    "solution": "珪藻土以多孔、輕質及吸附能力見長；若作為塗料、板材或複合壁材，抗撞、隔熱、吸附與防火須看配方、厚度、基底和實測結果。不能由原料無機性推出所有商品都不燃、無有害排放或能完全除臭。",
+    "optionExplanations": [
+      "原料主要為無機質；成品仍須看黏結材等成分及防火試驗。",
+      "多孔低密度有助降低熱傳，整體效能仍與厚度及孔隙相關。",
+      "多孔表面可吸附部分物質，但不能取代通風。",
+      "高硬度與良好耐撞不能直接由多孔輕質推出，為題定錯項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：多孔材料在建築構法的應用",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC82MTgvMTQ0NzkyOTgzMTEucGRm#page=116"
+      },
+      {
+        "title": "核能安全委員會：天然矽藻土物理特性",
+        "url": "https://www.nusc.gov.tw/share/file/information/rgHI7SzZyGzMJUuaDLxkkQ__.pdf#page=15"
+      }
+    ]
   },
   {
     "id": "111-construction-49",
