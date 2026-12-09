@@ -764,7 +764,7 @@
     "id": "109-law-16",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "農舍法規",
     "question": "依農業用地興建農舍辦法規定申請興建農舍,下列敘述何者錯誤?",
     "options": [
       "起造人應為該農舍坐落土地之所有權人",
@@ -784,7 +784,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/109-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -795,13 +795,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "標準農舍圖樣與設計資格",
+    "explanationSummary": "採用主管機關農舍標準圖樣者，得免由建築師設計。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "109年依104年9月4日版《農業用地興建農舍辦法》第8、9條。標準圖樣是依法可免建築師設計的特例，不表示可以免申請建照。非離島情形原則有農舍用地10%上限；地下層樓地板原則計入，法定停車空間得免列入。現行這些規則相同。",
+    "optionExplanations": [
+      "起造人須為農舍坐落土地的所有權人。",
+      "把「得免由建築師設計」寫成一律應由其設計，是錯項。",
+      "10%是非離島題設的一般農舍用地上限。",
+      "地下層原則納入總樓地板面積，法定停車空間有明列例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "農業部主管法規系統・104年9月4日歷史法規",
+        "url": "https://law.moa.gov.tw/LawContentHistory.aspx?hid=3084&media=print"
+      },
+      {
+        "title": "全國法規資料庫《農業用地興建農舍辦法》111年11月1日修正版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0110013"
+      }
+    ]
   },
   {
     "id": "109-law-17",
@@ -3049,7 +3080,7 @@
     "id": "109-law-59",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "下列何者非屬直轄市、縣(市)國土計畫應載明事項?",
     "options": [
       "直轄市、縣(市)空間發展及成長管理計畫",
@@ -3069,7 +3100,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/109-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3080,13 +3111,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地方國土計畫之應載事項",
+    "explanationSummary": "「國土永續發展目標」是全國計畫項目；地方列自身發展目標。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "109年4月修正版的《國土計畫法》第9、10條區分中央目標策略和地方實質空間計畫。地方載自身發展目標、成長管理、部門空間及氣候調適計畫，不用全國項目的名稱取代自身目標。現行相同。",
+    "optionExplanations": [
+      "地方空間發展及成長管理計畫列於第10條。",
+      "「國土永續發展目標」列於第9條全國計畫。",
+      "地方部門空間發展計畫列於第10條。",
+      "地方氣候變遷調適計畫也是地方計畫項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢系統《國土計畫法》考試適用歷史版本",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      },
+      {
+        "title": "全國法規資料庫《國土計畫法》現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070230"
+      }
+    ]
   },
   {
     "id": "109-law-60",
@@ -3357,7 +3419,7 @@
     "id": "109-law-64",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫法",
     "question": "關於區域計畫之擬定,下列何者錯誤?",
     "options": [
       "跨越兩個省(市)行政區以上之區域計畫,由中央主管機關擬定",
@@ -3377,7 +3439,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/109-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3388,13 +3450,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "區域計畫擬定與計畫年期",
+    "explanationSummary": "當時法規的區域計畫年期以不超過25年為原則。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "109年考試適用的《區域計畫法》第6條依範圍分配擬定機關，跨兩個以上地方行政區的題列情形由中央擬定。當時及現行公布的施行細則第3條皆以25年為年期原則，第5條另列環境敏感地區內容。實際適用仍須查國土功能分區圖公告及過渡規定。",
+    "optionExplanations": [
+      "跨省市行政區的題列計畫由中央擬定。",
+      "跨兩個縣市行政區以上，依規定由中央擬定。",
+      "把25年寫成20年。",
+      "列出的災害、生態、文化景觀及資源等符合施行細則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《區域計畫法》",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070030"
+      },
+      {
+        "title": "全國法規資料庫《區域計畫法施行細則》",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070031"
+      }
+    ]
   },
   {
     "id": "109-law-65",
@@ -3486,7 +3579,7 @@
     "id": "109-law-67",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "國土計畫中央主管機關應設置國土永續發展基金,下列何者為國土永續發展基金之用途?",
     "options": [
       "依國土計畫規劃之公共建設所需工程經費",
@@ -3506,7 +3599,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/109-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3517,13 +3610,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "國土永續發展基金的支出用途",
+    "explanationSummary": "依法辦理補償所需支出，是基金明列用途。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "109年4月修正及現行《國土計畫法》第44條，將基金來源與用途分開；用途包括依法補償、國土規劃研究與監測、特定來源補助查處等。不能因工程或復育與國土政策相關，就當成第44條明列同名用途。",
+    "optionExplanations": [
+      "一般公共建設工程經費不是第44條明列的用途。",
+      "土地徵收經費不等於該法明列的補償支出。",
+      "依本法辦理補償所需支出，為明列用途。",
+      "復育計畫執行經費未以選項所述獨立項目列於第44條。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢系統《國土計畫法》考試適用歷史版本",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      },
+      {
+        "title": "全國法規資料庫《國土計畫法》現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070230"
+      }
+    ]
   },
   {
     "id": "109-law-68",
@@ -3874,7 +3998,7 @@
     "id": "109-law-74",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法規定,機關成立評選委員會,專家學者人數不得少於多少比例,且不得為政府機關之現職人員?",
     "options": [
       "1/3",
@@ -3894,7 +4018,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/109-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3905,13 +4029,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "評選委員會專家學者最低比例",
+    "explanationSummary": "專家學者至少占三分之一，該專家學者委員不得是政府機關現職。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "109年考試適用之《政府採購法》第94條規定評選委員會至少五人、專家學者比例至少三分之一；當時及現行的《採購評選委員會組織準則》另辨識這類委員不能為政府機關現職。要求針對專家學者身分，並非所有委員一律不得是現職。",
+    "optionExplanations": [
+      "三分之一為法定最低比例。",
+      "二分之一不是一般法定最低比例。",
+      "四分之三也不是條文門檻。",
+      "第94條有明文比例限制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《政府採購法》第94條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=94"
+      },
+      {
+        "title": "全國法規資料庫《採購評選委員會組織準則》第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030103&flno=4"
+      }
+    ]
   },
   {
     "id": "109-law-75",
@@ -4003,7 +4158,7 @@
     "id": "109-law-77",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法規定,機關辦理下列何種採購,應依採購之特性及實際需要,成立採購工作及審查小組, 協助審查採購需求與經費、採購策略、招標文件等事項,及提供與採購有關事務之諮詢?",
     "options": [
       "6,000 萬元之財物採購",
@@ -4023,7 +4178,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/109-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4034,13 +4189,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "巨額工程採購工作及審查小組",
+    "explanationSummary": "法規指定巨額工程採購；3億元工程達2億元門檻。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "109年適用之《政府採購法》第11條之1，以巨額「工程」採購為成立採購工作及審查小組的強制類型，再依案件特性及需要組成。依認定標準，工程採購新臺幣2億元即達巨額，3億元符合。其他類型機關得比照辦理，不等同一律強制；現行本題要旨相同。",
+    "optionExplanations": [
+      "選項是財物採購，不是第11條之1第一項強制類型。",
+      "勞務採購也並非第一項指定的工程採購。",
+      "3億元工程跨過2億元巨額門檻。",
+      "條文並未把各類與各金額採購一律納入。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《政府採購法》第11-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=11-1"
+      },
+      {
+        "title": "全國法規資料庫・投標廠商資格與特殊或巨額採購認定標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030099"
+      }
+    ]
   },
   {
     "id": "109-law-78",

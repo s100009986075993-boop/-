@@ -631,7 +631,7 @@
     "id": "111-law-12",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "農舍法規",
     "question": "依農業用地興建農舍辦法規定,若興建35 棟集村農舍,下列何者非屬該集村農舍應設置之公共設施?",
     "options": [
       "基地內通路",
@@ -651,7 +651,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/111-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -662,13 +662,44 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "集村農舍公共設施附表",
+    "explanationSummary": "35棟集村農舍的法定附表未列社區活動中心。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "111年考試適用的《農業用地興建農舍辦法》第11條附表，35棟適用30棟以上未滿40棟區間。附表包括每戶車位、基地內通路、社區公共停車及以每棟6平方公尺計的綠地；35棟綠地基準計210平方公尺。同年修正第2條而不影響本附表。",
+    "optionExplanations": [
+      "基地內通路在附表。",
+      "每戶至少1個停車位在附表，和社區公共停車場不是同項。",
+      "每棟6平方公尺的公園綠地是必要項。",
+      "附表未列每棟10平方公尺的社區活動中心。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《農業用地興建農舍辦法》111年11月1日修正版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0110013"
+      },
+      {
+        "title": "國土署・農舍管理法令彙編，第11條公共設施附表",
+        "url": "https://www.nlma.gov.tw/uploads/files/7de00345e2fbaae5c40968a74d95e306.pdf"
+      }
+    ]
   },
   {
     "id": "111-law-13",
@@ -2769,7 +2800,7 @@
     "id": "111-law-49",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "容積移轉",
     "question": "依都市計畫容積移轉實施辦法規定,接受基地得以折繳代金方式移入容積,其折繳代金金額之查估及其所需費用之負擔,下列敘述何者正確?",
     "options": [
       "由直轄市、縣(市)主管機關委託三家以上專業估價者查估後評定之;必要時,查估工作得由直轄市、縣(市)主管機關辦理。其所需費用,由接受基地所有權人或公有土地地上權人負擔",
@@ -2789,7 +2820,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/111-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2800,13 +2831,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "折繳代金的估價及費用負擔",
+    "explanationSummary": "地方主管機關原則委託至少三家專業估價，接受方負擔。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "111年考試適用的《都市計畫容積移轉實施辦法》第9條之1規定，折繳代金金額由地方主管機關委託三家以上專業估價者查估後評定，必要時得由地方自行查估；費用由接受基地所有權人或公有土地地上權人負擔。現行同。",
+    "optionExplanations": [
+      "估價家數、例外權限、費用負擔三項皆符合條文。",
+      "家數對，但費用負擔錯放在送出方。",
+      "負擔人正確，但二家不足法定原則家數。",
+      "家數及付費對象都錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《都市計畫容積移轉實施辦法》第8、9及9-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070028"
+      }
+    ]
   },
   {
     "id": "111-law-50",
@@ -3036,7 +3094,7 @@
     "id": "111-law-53",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "依國土計畫法規定,關於國土計畫之使用許可,下列敘述何者正確?",
     "options": [
       "依國土計畫法規定,未來於農業發展地區申請使用許可後,可將農業發展地區變更為城鄉發展地區",
@@ -3056,7 +3114,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/111-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3067,19 +3125,50 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "使用許可的審議內容及國土保育費",
+    "explanationSummary": "審議考量土地適宜性、公共服務水準和環境設施容受力。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "111年適用的109年4月修正版，第26條要求審查土地適宜性、交通及公共設施服務、自然環境及人為設施容受程度；第24條規定使用許可不改變功能分區、分類，填海造地只能在城鄉發展地區申請。第28條分別規範國土保育費與影響費，不宜互換用途。現行本題要旨相同。",
+    "optionExplanations": [
+      "個案使用許可不能把農業發展區改為城鄉發展區。",
+      "填海造地不是農業發展區的許可選項。",
+      "列舉的審查因素符合第26條。",
+      "改善或增建公共設施是影響費用途的考點，不是此處的國土保育費。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢系統《國土計畫法》考試適用歷史版本",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      },
+      {
+        "title": "全國法規資料庫《國土計畫法》現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070230"
+      }
+    ]
   },
   {
     "id": "111-law-54",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫法",
     "question": "依區域計畫法規定,區域計畫公告實施後之分區變更,下列敘述何者錯誤?",
     "options": [
       "為加強資源保育須檢討變更使用分區者,得由直轄市、縣(市)政府報經上級主管機關核定時,逕為辦理分區變更",
@@ -3099,7 +3188,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/111-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3110,19 +3199,50 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非都市分區變更與開發影響費順序",
+    "explanationSummary": "取得開發許可後，要先完成法定事項，再辦理分區或用地變更。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "依111年考試適用、目前公布文字相同的《區域計畫法》第15條之1及之3，開發申請先送審；許可後，依法處理公共設施用地分割、移轉，並依規定繳交開發影響費，再辦理分區或用地變更。現行實務須另確認當地國土計畫過渡適用。",
+    "optionExplanations": [
+      "資源保育變更可以依所述地方報上級核定的程序辦理。",
+      "開發利用計畫向地方提出並依法報審。",
+      "擬定機關許可前須提區域計畫委員會審議。",
+      "先變更再繳開發影響費顛倒程序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《區域計畫法》",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070030"
+      },
+      {
+        "title": "全國法規資料庫《區域計畫法施行細則》",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070031"
+      }
+    ]
   },
   {
     "id": "111-law-55",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫法",
     "question": "依區域計畫法施行細則規定,關於區域計畫之使用地編定,下列敘述何者錯誤?",
     "options": [
       "甲種建築用地:供山坡地範圍外之農業區內建築使用者",
@@ -3142,7 +3262,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/111-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3153,19 +3273,46 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非都市土地的甲乙丙丁種建築用地",
+    "explanationSummary": "乙種供鄉村區，選項寫的是丙種。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "依111年考試及現行公布的《區域計畫法施行細則》第13條，甲種對應山坡地範圍外農業區、乙種對應鄉村區、丙種對應森林區、山坡地保育區、風景區及山坡地範圍內的農業區，丁種供工廠及工業設施。實務仍須看土地個案編定、容許使用及過渡法制。",
+    "optionExplanations": [
+      "所列甲種分類正確。",
+      "森林區等所述範圍屬丙種；乙種是鄉村區。",
+      "丁種提供工業用途，符合細則。",
+      "農牧用地用於農牧生產及設施。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《區域計畫法施行細則》第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070031&flno=13"
+      }
+    ]
   },
   {
     "id": "111-law-56",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "依國土計畫法規定,關於國土計畫之擬定與變更,下列敘述何者錯誤?",
     "options": [
       "全部行政轄區均已發布實施都市計畫或國家公園計畫者,得免擬訂直轄市、縣(市)國土計畫",
@@ -3185,7 +3332,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/111-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3196,13 +3343,44 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地方國土計畫定期檢討",
+    "explanationSummary": "地方國土計畫每5年、全國每10年通盤檢討。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "111年依109年4月版《國土計畫法》第15條作答。地方計畫公告後按實際發展每5年通盤檢討，與全國每10年區分；特定法定事由可提前適時變更。全部行政轄區已由都市計畫或國家公園計畫覆蓋時另有免擬條件。114年修法未改本條。",
+    "optionExplanations": [
+      "全轄區皆已發布實施符合規定的都市計畫或國家公園計畫者，可免地方國土計畫。",
+      "10年屬全國計畫，地方是5年。",
+      "加強資源保育或避免重大災害為適時變更事由。",
+      "政府國防、重大公共設施或公用事業也是法列事由。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢系統《國土計畫法》考試適用歷史版本",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20200421"
+      },
+      {
+        "title": "全國法規資料庫《國土計畫法》現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070230"
+      }
+    ]
   },
   {
     "id": "111-law-57",
@@ -3573,7 +3751,7 @@
     "id": "111-law-62",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "廠商對於公告金額以上採購異議之處理結果不服,得於收受異議處理結果之次日起最多不超過多少日內,以書面分別向主管機關、直轄市或縣(市)政府所設之採購申訴審議委員會申訴?",
     "options": [
       "10",
@@ -3593,7 +3771,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/111-law/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3604,13 +3782,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "異議處理後的申訴期限",
+    "explanationSummary": "收受異議處理結果的次日起15日內。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "依111年適用且目前本題要旨不變的《政府採購法》第76條，公告金額以上案件對異議結果不服，須在收受結果翌日起15日內書面申訴。招標機關逾期未處理時，則自法定處理期限屆滿的次日起算。",
+    "optionExplanations": [
+      "10日不是條文所給期間。",
+      "翌日起15日是第76條的期限。",
+      "20日會超出法定期限，不能當作上限。",
+      "25日同樣超出本項期限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 9,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《政府採購法》第76條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=76"
+      }
+    ]
   },
   {
     "id": "111-law-63",
@@ -4528,7 +4733,7 @@
     "id": "111-law-80",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "農舍法規",
     "question": "依農業用地興建農舍辦法之規定,除離島地區外,申請興建農舍之農業用地,其農舍用地面積最多不得超過該農業用地面積百分之幾?",
     "options": [
       "5",
@@ -4548,7 +4753,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/111-law/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4559,12 +4764,39 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "農舍用地與農業經營用地比例",
+    "explanationSummary": "非離島題設下農舍用地最多占該筆農業用地10%。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "111年考試《農業用地興建農舍辦法》第9條明定農舍用地上限，扣除後農業經營用地須保持完整區塊並至少90%。農舍用地不同於單純建築物投影。題幹已排除離島，不代表離島任何案件均無上限；法規的離島例外另有取得條件。現行本題要旨相同。",
+    "optionExplanations": [
+      "5%不是法定上限。",
+      "8%也比法定上限低。",
+      "10%是條文上限。",
+      "15%會超出本題所適用的用地比例。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 10,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫《農業用地興建農舍辦法》111年11月1日修正版",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0110013"
+      }
+    ]
   }
 ]

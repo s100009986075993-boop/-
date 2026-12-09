@@ -3004,7 +3004,7 @@
     "id": "104-law-55",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "營造業法規定,經營造業評鑑為第幾級之綜合營造業不得承攬依政府採購法辦理之營繕工程?",
     "options": [
       "第一級",
@@ -3024,7 +3024,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/104-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3035,13 +3035,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "評鑑級別與政府工程承攬",
+    "explanationSummary": "第三級營造業不得承攬依政府採購法辦理的營繕工程。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國104年與現行營造業法第44條規定，依政府採購法辦理的營繕工程不得交由評鑑第三級的綜合及專業營造業承攬。這是評鑑第一、二、三級，並非將綜合營造業的甲乙丙等級直接套入。",
+    "optionExplanations": [
+      "第一級不是題考的禁止級別。",
+      "第二級不是本條禁止級別。",
+      "第三級是第44條明定的對象。",
+      "營造業評鑑不是以第四級作此條門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：營造業法第44條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=44"
+      },
+      {
+        "title": "當年法源及修法資料",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      }
+    ]
   },
   {
     "id": "104-law-56",
@@ -3091,7 +3122,7 @@
     "id": "104-law-57",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "機關委託技術服務,不經公告程序,邀請二家以上廠商比價或僅邀請一家廠商議價的招標方式,是屬於政府採購法中下列何者?",
     "options": [
       "公開招標",
@@ -3111,7 +3142,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/104-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3122,13 +3153,52 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "限制性招標定義",
+    "explanationSummary": "不經公告而邀兩家以上比價或一家議價，是限制性招標的定義。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "依民國104年及現行第18條，競爭公開的範圍依招標方式有所不同。題目描述不經公告後直接邀比價或議價，對應限制性招標；是否有足以採此方式的理由要另外檢查第22條，並非技術服務一律無須公告。",
+    "optionExplanations": [
+      "公開招標是用公告邀請不特定廠商。",
+      "選擇性招標是預先公告及資格審查。",
+      "不經公告而直接邀比價或議價正是題述。",
+      "最有利標是決標方式，不是依公告方式定義的招標種類。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第18條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=18"
+      },
+      {
+        "title": "法務部：政府採購法現行第47條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=47"
+      },
+      {
+        "title": "總統府：制定政府採購法",
+        "url": "https://www.president.gov.tw/Page/294/33868"
+      },
+      {
+        "title": "法務部：政府採購法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "104-law-58",
@@ -3177,7 +3247,7 @@
     "id": "104-law-59",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法之規定,下列何者為其中央主管機關?",
     "options": [
       "經濟部",
@@ -3197,7 +3267,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/104-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3208,13 +3278,52 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "中央主管機關",
+    "explanationSummary": "政府採購法所稱主管機關為行政院公共工程委員會。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "依民國104年及現行第9條，中央主管機關是工程會。第10條再列制度規劃、法令研修、採購資訊及機關協調等事項；政府其他部會可能辦理本身採購或負責競爭、公平交易等議題，並非因此成為本法中央主管機關。",
+    "optionExplanations": [
+      "經濟部不是第9條指定的採購主管。",
+      "國發會負責發展政策等不同事項。",
+      "公共工程委員會就是本法所定主管機關。",
+      "公平會掌公平交易法令等不同事項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=5"
+      },
+      {
+        "title": "法務部：政府採購法現行第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=10"
+      },
+      {
+        "title": "總統府：制定政府採購法",
+        "url": "https://www.president.gov.tw/Page/294/33868"
+      },
+      {
+        "title": "法務部：政府採購法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "104-law-60",
@@ -3307,7 +3416,7 @@
     "id": "104-law-62",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "政府採購法規定,有關轉包之敘述,下列何者錯誤?",
     "options": [
       "轉包指將原契約中應自行履行之部分,由其他廠商代為履行",
@@ -3327,7 +3436,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "104 年依當時第103條，違法轉包並刊登者停權一年。108 年修法後依通知日前五年刊登紀錄分級。",
     "image": "assets/104-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3338,19 +3447,62 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "勞務採購不得轉包的部分",
+    "explanationSummary": "合法分包不包括勞務採購原契約應自行履行的主要部分。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國104年及現行第65條規定，工程與勞務得標廠商不得轉包，其範圍重點是原契約應自行履行的部分。當年依第101、103條經刊登，違法轉包為一年；108年後針對同款改依過去五年刊登紀錄分三個月、六個月或一年。",
+    "optionExplanations": [
+      "原契約應自行履行部分另交他人，符合轉包概念。",
+      "勞務主要部分若依約應自行履行，不能假分包之名轉作他人履行。",
+      "當年轉包受刊登的停權為一年，現行期間不宜直接照用。",
+      "第66條允許終止或解除、沒收保證金並得請求損害賠償。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第65條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=65"
+      },
+      {
+        "title": "法務部：政府採購法現行第67條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=67"
+      },
+      {
+        "title": "法務部：政府採購法現行第103條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=103"
+      },
+      {
+        "title": "總統府：制定政府採購法",
+        "url": "https://www.president.gov.tw/Page/294/33868"
+      },
+      {
+        "title": "總統府：91年政府採購法修正公報",
+        "url": "https://www.president.gov.tw/Page/294/34638"
+      }
+    ]
   },
   {
     "id": "104-law-63",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法,機關採最有利標方式決標時,必須符合下列何項條件?",
     "options": [
       "異質工程",
@@ -3370,7 +3522,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/104-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3381,13 +3533,52 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "最有利標的異質性",
+    "explanationSummary": "題問採購案的性質，異質性而非國防、災後等用途本身。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國104年適用政府採購法第52、56條，異質性採購可依品質、技術、工法等差異綜合評選。工程不能只靠特定名稱便選最有利標，仍須按法定採購方式及招標文件辦理；現行仍重視異質條件與適用程序。",
+    "optionExplanations": [
+      "異質性是選擇最有利標的重要前提。",
+      "國防用途本身不是這一選擇的必要條件。",
+      "災後工程仍有標的及適用程序判斷。",
+      "「優質」不是本題法定條件用語。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 7,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第52條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=52"
+      },
+      {
+        "title": "法務部：政府採購法現行第56條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=56"
+      },
+      {
+        "title": "總統府：100年修正公布政府採購法",
+        "url": "https://www.president.gov.tw/Page/294/41465"
+      },
+      {
+        "title": "法務部：政府採購法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "104-law-64",
@@ -3436,7 +3627,7 @@
     "id": "104-law-65",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "下列何者不是政府採購法所稱採購?",
     "options": [
       "契約工之僱傭",
@@ -3456,7 +3647,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/104-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3467,13 +3658,48 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "承租與出租的區別",
+    "explanationSummary": "機關承租是取得財物使用權；將土地出租是對外提供。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國104年及現行第2條以工程定作、財物買受、定製、承租及勞務委任或僱傭界定採購。在題設中機關是出租人，把土地的使用權交由他方，不是機關向外取得財物；仍可能另受公產管理等法規拘束。",
+    "optionExplanations": [
+      "就題意屬機關以契約取得所需勞務。",
+      "契約取得工程成果是採購。",
+      "承租時機關取得約定期間的財物使用。",
+      "出租與承租方向相反，不是本題的採購。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 7,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=7"
+      },
+      {
+        "title": "總統府：90年修正政府採購法第7條",
+        "url": "https://www.president.gov.tw/Page/294/34098"
+      },
+      {
+        "title": "總統府：制定政府採購法",
+        "url": "https://www.president.gov.tw/Page/294/33868"
+      }
+    ]
   },
   {
     "id": "104-law-66",
@@ -3565,7 +3791,7 @@
     "id": "104-law-68",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "機關依政府採購法招標,第一次開標因未滿三家而流標者,第二次招標得以開標之家數最少應達多少家?",
     "options": [
       "一",
@@ -3585,7 +3811,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/104-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3596,13 +3822,48 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "首次未滿三家後的第二次招標",
+    "explanationSummary": "第一次因未滿三家流標，第二次符合規定即可不受三家限制。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "依民國104年及現行第48條，第一次因未滿三家廠商投標流標後，第二次招標得縮短等標期，並得不受三家限制。這不表示沒有投標也可以開出得標者，至少應有可依法進入開標審查的投標。",
+    "optionExplanations": [
+      "一家具備開標前提即可，不是自動決標。",
+      "不是第二次的法定最低家數。",
+      "第一次的三家限制依法得不適用於第二次。",
+      "沒有四家門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 7,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第48條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=48"
+      },
+      {
+        "title": "總統府：91年政府採購法修正公報",
+        "url": "https://www.president.gov.tw/Page/294/34638"
+      },
+      {
+        "title": "法務部：政府採購法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "104-law-69",
@@ -3651,7 +3912,7 @@
     "id": "104-law-70",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "政府採購法中有關廠商對於公告金額以上採購異議之處理結果不服之申訴,下列何者錯誤?",
     "options": [
       "採購申訴得僅就書面審議之",
@@ -3671,7 +3932,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/104-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3682,13 +3943,48 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "申訴判斷的法律性質",
+    "explanationSummary": "採購申訴審議判斷視同訴願決定，不是法院判決。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "依民國104年及現行第78、79、83條，申訴可以書面審議，依法向其他機關誤提有收件日的認定規定，法定審議原則期間亦有規範。申訴會作出的是審議判斷，其效力視同訴願決定，仍與後續法院審判不同。",
+    "optionExplanations": [
+      "程序可僅憑書面審議。",
+      "誤向別機關時，以該機關收受日為提起日。",
+      "審議判斷不是法院判決，故錯。",
+      "自收受次日起40日為原則，必要時另有延長。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 7,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第83條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=83"
+      },
+      {
+        "title": "總統府：91年政府採購法修正公報",
+        "url": "https://www.president.gov.tw/Page/294/34638"
+      },
+      {
+        "title": "法務部：政府採購法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "104-law-71",

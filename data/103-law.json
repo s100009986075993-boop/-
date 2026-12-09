@@ -820,7 +820,7 @@
     "id": "103-law-19",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法第13 條之規定,建築師受委託辦理建築物之設計及監造,應負該工程之設計及監督施工之責任。但部分建築物之結構與設備等專業工程部分,應由承辦建築師交由依法登記開業之專業工業技師負責辦理,建築師負連帶責任。所謂部分建築物係指下列何者?",
     "options": [
       "五層以上供公眾使用之建築物",
@@ -840,7 +840,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/103-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -851,13 +851,44 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築師專業工程委託的例外",
+    "explanationSummary": "五層以下且非供公眾使用才是題考例外，其他仍依專業分工。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "依民國103年及現行第13條，結構與設備等專業工程原則交依法開業的專業技師辦理，由承辦建築師負連帶責任；五層以下非供公眾使用者為例外。正確解法是把兩個例外條件一起看，再取其餘範圍。",
+    "optionExplanations": [
+      "只列高樓且供公眾使用，漏掉其他仍適用的建築物。",
+      "只列高樓且非供公眾使用，範圍過窄。",
+      "這正是例外，不是題問的原則適用範圍。",
+      "排除同時具有例外兩條件者，符合題目所問。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：建築法第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=13"
+      },
+      {
+        "title": "當年法源及修法資料",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "103-law-20",
@@ -2450,7 +2481,7 @@
     "id": "103-law-54",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "政府採購法規定,有關得標廠商與轉包分包廠商之責任與義務,下列敘述何者錯誤?",
     "options": [
       "分包廠商就其分包部分,與得標廠商連帶負瑕疵擔保責任",
@@ -2470,7 +2501,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/103-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2481,13 +2512,56 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分包與違法轉包的責任",
+    "explanationSummary": "分包瑕疵擔保與轉包的連帶履行、賠償，是不同制度。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "依103年及現行政府採購法第65至67條，應自行履行的部分不得轉包；若違法轉包，轉包廠商就其轉包部分，與得標廠商負連帶履行及賠償責任。合法分包則就分包部分適用瑕疵擔保及設定權利質權後的直接給付條件。",
+    "optionExplanations": [
+      "分包廠商與得標者就分包部分有法定瑕疵擔保責任。",
+      "具備法定設定及未按約付款等條件時，分包商可能直接請求。",
+      "把違法轉包的連帶履行與賠償責任否定了。",
+      "依法登記或設立及具備履約能力，是分包的法定條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 6,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第65條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=65"
+      },
+      {
+        "title": "法務部：政府採購法現行第67條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=67"
+      },
+      {
+        "title": "法務部：政府採購法現行第103條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=103"
+      },
+      {
+        "title": "總統府：制定政府採購法",
+        "url": "https://www.president.gov.tw/Page/294/33868"
+      },
+      {
+        "title": "總統府：91年政府採購法修正公報",
+        "url": "https://www.president.gov.tw/Page/294/34638"
+      }
+    ]
   },
   {
     "id": "103-law-55",
@@ -2665,7 +2739,7 @@
     "id": "103-law-59",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "下列何者須依政府採購法辦理採購?",
     "options": [
       "300 萬元補助對象之選定",
@@ -2685,7 +2759,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/103-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2696,19 +2770,54 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "買受不動產和出售資產",
+    "explanationSummary": "機關買受房地產屬財物採購，不同於機關標售、出租。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國103年及現行第2、7條把機關以契約取得財物列為採購，不動產亦屬財物。不動產買受須依適用採購程序；補助對象之選定、機關出售資源回收物以及將自有財物出租，則不是題設的機關買受、租用或定作。",
+    "optionExplanations": [
+      "甄選補助對象本身不等於買受財物或服務；受補助者另案採購須另判斷。",
+      "機關為標售人，不是取得財物。",
+      "機關買受房地產是在取得不動產，屬財物採購。",
+      "機關出租與機關向他人承租是不同方向。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 6,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=7"
+      },
+      {
+        "title": "總統府：90年修正政府採購法第7條",
+        "url": "https://www.president.gov.tw/Page/294/34098"
+      },
+      {
+        "title": "總統府：制定政府採購法",
+        "url": "https://www.president.gov.tw/Page/294/33868"
+      }
+    ]
   },
   {
     "id": "103-law-60",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法第22 條,機關辦理公告金額以上之採購,符合一定情形者,得採限制性招標,但不包括下列何者?",
     "options": [
       "以公開方式招標結果,無廠商投標或無合格標,且以原定招標內容及條件未經重大改變者",
@@ -2728,7 +2837,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/103-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2739,13 +2848,48 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "限制性招標的列舉事由",
+    "explanationSummary": "首長認定廠商符合利益，不會自行創設第22條的例外。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "民國103年版第22條列有無合格標且條件未重大改變、專屬權利無適合替代、公開競價市場取得財物等情形。機關需個別符合要件並留存理由；108年有部分條文修正，仍不能以首長考察喜好代替法定事由。",
+    "optionExplanations": [
+      "無合格標且原條件未有重大改變，為法定類型。",
+      "專屬或獨家且無替代品，為法定類型。",
+      "在集中交易或公開競價市場採購財物，亦為列舉類型。",
+      "首長認為符合機關利益，不是獨立法定事由。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 6,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第22條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=22"
+      },
+      {
+        "title": "總統府：91年政府採購法修正公報",
+        "url": "https://www.president.gov.tw/Page/294/34638"
+      },
+      {
+        "title": "法務部：政府採購法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "103-law-61",
@@ -2800,7 +2944,7 @@
     "id": "103-law-62",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關政府採購法及相關規定中,下列何者非屬巨額採購之認定?",
     "options": [
       "技術服務採購金額新臺幣1800 萬元",
@@ -2820,7 +2964,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/103-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2831,13 +2975,44 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "巨額採購按採購性質分門檻",
+    "explanationSummary": "勞務2,000萬元、財物1億元、工程2億元；1,800萬元技術服務未達巨額。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "考試當年應比對投標廠商資格與特殊或巨額採購認定標準第8條，巨額門檻按工程、財物及勞務分別判斷，不用查核金額替代。雖歷次修正調整其他資格規定，現行這三個門檻仍與本題相同。",
+    "optionExplanations": [
+      "技術服務屬勞務，1,800萬元低於2,000萬元。",
+      "不動產屬財物，1.2億元達1億元門檻。",
+      "2.5億元工程超過2億元門檻。",
+      "營運管理若按題意屬勞務，2,100萬元達2,000萬元。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：投標廠商資格與特殊或巨額採購認定標準，第8條",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2859&type=C"
+      },
+      {
+        "title": "法務部：投標廠商資格與特殊或巨額採購認定標準第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030099&flno=8"
+      }
+    ]
   },
   {
     "id": "103-law-63",
@@ -3027,7 +3202,7 @@
     "id": "103-law-67",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法規定,容許他人借用本人名義或證件參加投標者,依規定刊登於政府採購公報之廠商, 不得於下列何者期間內參加投標或作為決標對象或分包廠商?",
     "options": [
       "6 個月",
@@ -3047,7 +3222,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/103-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3058,13 +3233,48 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "出借名義與三年期間",
+    "explanationSummary": "容許他人借用名義或證件投標，被依法刊登後停權三年。",
+    "explanationBatch": "2026-12-07-104",
+    "solution": "區分政府採購法第101條第1款的出借者與第2款的借用、冒用者。民國103年適用版兩類都在第103條三年組，起算為刊登次日。108年修正區分部分事由為不同長短，但第1款仍不按那些短期級距。",
+    "optionExplanations": [
+      "六個月不適用於題列第一款。",
+      "一年是部分不同刊登事由的期間。",
+      "法律沒有為這一款定兩年。",
+      "依當年及現行法，起算日為刊登次日，期間三年。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法現行第103條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=103"
+      },
+      {
+        "title": "總統府：91年政府採購法修正公報",
+        "url": "https://www.president.gov.tw/Page/294/34638"
+      },
+      {
+        "title": "法務部：政府採購法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "103-law-68",
