@@ -115,13 +115,13 @@
     "id": "100-structure-03",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "圖示結構系統A 端固定,D 端滾支承,B、C 為鉸,本系統之穩定與可定性質為何?",
     "options": [
-      "不穩定 C D",
+      "不穩定",
       "靜定",
-      "1次靜不定 A B",
-      "A B 2次靜不定"
+      "1次靜不定",
+      "2次靜不定"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -134,7 +134,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -145,7 +145,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-03.webp",
@@ -157,7 +157,35 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "不穩定機構與內鉸釋放",
+    "explanationSummary": "固定端A無法阻止上部兩個內鉸及滾支承允許的側向機構。",
+    "explanationBatch": "2026-12-07-91",
+    "solution": "把構件理想成剛桿檢查可能的運動。AB固定使B不平移，但BC可繞B轉動；C為鉸接，BC、CD的轉角不必相同，D只能約束垂直位移。BC一轉，CD可配合轉動與水平滑移。不能因A端固定或反力總數不少，就認定全系統穩定。",
+    "optionExplanations": [
+      "上部可隨鉸轉動與滾支承運動，構成機構。",
+      "靜定先要穩定，AB自身能承力不等於整體穩定。",
+      "漏算兩處內鉸的彎矩釋放就可能誤高估約束。",
+      "把內鉸當成剛接才會高估冗餘，原圖仍可變形成機構。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT Solid Mechanics：靜力平衡及構件內力",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/readings/"
+      }
+    ]
   },
   {
     "id": "100-structure-04",
@@ -1467,7 +1495,7 @@
     "id": "100-structure-23",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下圖所示剛架結構靜不定度為:",
     "options": [
       "18",
@@ -1486,7 +1514,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1497,7 +1525,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-23.webp",
@@ -1509,7 +1537,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "兩層兩跨平面剛架靜不定度",
+    "explanationSummary": "10個桿件、9個節點、9個反力分量，靜不定度為12。",
+    "explanationBatch": "2026-12-07-91",
+    "solution": "三條柱線各兩段柱共6個桿件，兩層各兩跨梁共4個。節點含3個柱腳及6個梁柱交點；三個固定柱腳各有兩力一矩，共9個外反力。對穩定且無內鉸的平面剛架，度數為3m＋r−3j＝30＋9−27＝12。",
+    "optionExplanations": [
+      "18不是依原圖的10桿、9點及9反力所求。",
+      "逐段數桿件、節點及三個固定柱腳，得12。",
+      "6僅等於外部冗餘r−3，漏掉內部冗餘。",
+      "把三個柱腳各當一個反力會低估；固定端有三分量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT Solid Mechanics：靜力平衡及構件內力",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/readings/"
+      }
+    ]
   },
   {
     "id": "100-structure-24",
@@ -1696,13 +1751,13 @@
     "id": "100-structure-27",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下圖所示之桁架結構,「零桿」總共有多少根?",
     "options": [
       "3",
       "4",
       "5",
-      "6 P"
+      "6"
     ],
     "answer": 1,
     "acceptedAnswers": [
@@ -1715,7 +1770,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1726,7 +1781,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-27.webp",
@@ -1738,7 +1793,35 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "零力桿：節點平衡與支座相容",
+    "explanationSummary": "最左端兩桿、載重點右側第一段水平桿、最右支承間立桿，共四根。",
+    "explanationBatch": "2026-12-07-91",
+    "solution": "最左端無外載且只接兩根不共線桿，兩者皆為零。到下方載重節點，P與立桿力皆垂直，左水平桿已是零，故右側第一段水平桿力也為零。右側上下鉸支承皆不平移，若無初應變或支承位移，兩支承間立桿長度不變、軸力為零。其餘桿件則需要將荷重傳向支承。",
+    "optionExplanations": [
+      "只由左端及載重鉸節點的平衡找三根，漏掉最右立桿的變形相容。",
+      "按節點平衡及支承相容，共四根。",
+      "若算到五根，還多刪了一根須參與傳力的桿。",
+      "桁架不是把所有斜桿或立桿都視為零，須保留傳力路徑。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 6,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT：桁架靜力分析與拉壓內力",
+        "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/3727c43985b09ce1601dc18850441542_05_trusses.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "100-structure-28",
@@ -1882,13 +1965,13 @@
     "id": "100-structure-31",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "如圖所示的桁架中,那些構件有發生挫屈的可能性?",
     "options": [
-      "a、c P P P",
-      "b、d c",
-      "a、b a d",
-      "b、c b"
+      "a、c",
+      "b、d",
+      "a、b",
+      "b、c"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -1901,7 +1984,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1912,7 +1995,7 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/100-31.webp",
@@ -1924,7 +2007,35 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "桁架壓桿、拉桿與挫屈",
+    "explanationSummary": "a、c在圖示荷載下受壓，才是四根中可能壓縮挫屈者。",
+    "explanationBatch": "2026-12-07-91",
+    "solution": "三個相同節點荷重對稱，左右垂直反力各3P/2，水平反力零。左上角只接兩不共線桿且無外力，兩桿力為零。左支承處，a要提供向下分力故受壓，b以拉力平衡其水平分力。中央上載重點的立桿須受壓提供向上分力；其下端需兩側斜桿上拉，故d受拉。回到第一個上載重點可知c須以壓力平衡該處其他桿的向右分力。",
+    "optionExplanations": [
+      "a、c受壓；是否實際挫屈仍取決於細長比、支承等。",
+      "b、d受拉，不屬此荷載下的壓桿。",
+      "a受壓但b受拉，且漏了c。",
+      "c受壓但b受拉，且漏了a。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 7,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT：桁架靜力分析與拉壓內力",
+        "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/3727c43985b09ce1601dc18850441542_05_trusses.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "100-structure-32",

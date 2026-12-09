@@ -38150,5 +38150,334 @@
         "url": "https://www.laws.taipei.gov.tw/law/LawSearch/LawExport/FL103224?date=20250715&type=2#page=28"
       }
     ]
+  },
+  "99-structure-01": {
+    "answerIndex": 0,
+    "chapter": "結構靜力學",
+    "chapterDetail": "剛架的外部靜不定度",
+    "explanationSummary": "左固定端三個反力，右滾支承一個，扣除平面三條平衡式得一次靜不定。",
+    "solution": "先看支承符號：左端可傳水平力、垂直力與彎矩，右下滾支承只提供垂直反力。把整個剛架畫成一個自由體，四個支承未知量只能用ΣFx＝0、ΣFy＝0、ΣM＝0列三式。轉角是剛接而不是內鉸，也沒有封閉剛架環路，所以只剩一個冗餘；可移去滾支承並用該點垂直位移為零求回。",
+    "optionExplanations": [
+      "正確：四個反力未知量減三條獨立平衡式等於一。",
+      "若把右端誤看成鉸支承而多算水平反力，才會得到二。",
+      "把右端誤看成固定端才會增加到三個冗餘。",
+      "四是未知反力的總數，不是扣除平衡式後的不定度。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "印度理工學院 NPTEL：一次超靜定與相容條件",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-1/Lecture-4/1.4_3.html"
+      }
+    ]
+  },
+  "101-structure-24": {
+    "answerIndex": 1,
+    "chapter": "梁的內力分析",
+    "chapterDetail": "跨中集中力與撐桿懸臂",
+    "explanationSummary": "釋放右支點寫零撓度條件，求出反力5P/16，再取矩得3PL/16。",
+    "solution": "以跨長L、等EI，小變形且右滾支承不沉陷為模型。釋放右支點後，跨中向下P使自由端下撓5PL³/(48EI)，而右端向上冗力R使自由端上撓RL³/(3EI)。令兩者等量，得R＝5P/16。對左端取矩，抵銷P×L/2中被R×L分擔的部分，固定端反力矩依題示逆時針，大小3PL/16。",
+    "optionExplanations": [
+      "3PL/8不是右端零撓度時的解；也不能把均布荷載公式套給跨中集中力。",
+      "正確：PL/2−(5P/16)×L＝3PL/16。",
+      "3PL/32少了一半；P的力臂已在PL/2算入，不能再除以二。",
+      "3PL/64也偏小，右端反力不能拿來取代固定端反力矩。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "印度理工學院 NPTEL：力法與撐桿懸臂梁",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-5/Lecture-3/5.3_6.html"
+      }
+    ]
+  },
+  "102-structure-15": {
+    "answerIndex": 0,
+    "chapter": "耐震結構系統",
+    "chapterDetail": "側推曲線的初始剛度與峰值",
+    "explanationSummary": "先看起段的切線斜率，圖中①比②陡，②又比③陡。",
+    "solution": "橫軸是變形、縱軸是荷載。初始剛度是小位移階段的斜率，不是曲線往右延伸多遠；強度則比較各曲線最高的縱座標。①斜率最陡且峰值較高，②居中，③初始較平、延伸較遠。題設的RC二元系統②是一個比較基準，不可單憑曲線唯一反推出材料或系統。",
+    "optionExplanations": [
+      "正確：按起段斜率，初始剛度①＞②＞③。",
+      "③變形較大不等於③峰值最高；圖中①最高。",
+      "圖①的高剛度、較短變形區並非題組用來辨認一般抗彎剛架的典型特徵。",
+      "圖③展現較長的變形歷程，並非此題用來代表通常較脆的未加強砌體承重牆。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "美國 NIST：側推曲線之初始斜率與峰值示意",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2084.pdf#page=90"
+      }
+    ]
+  },
+  "103-structure-03": {
+    "answerIndex": 1,
+    "chapter": "鋼筋混凝土規劃",
+    "chapterDetail": "一般樓層中的長跨大梁",
+    "explanationSummary": "在題圖的傳統梁版系統與3.3公尺層高下，15公尺大梁跨距是最需重新檢討的項目。",
+    "solution": "讀圖要分大梁跨距15 m、小梁配置間距3 m與樓版厚0.15 m。大梁承接小梁反力，跨長增加會提高撓度、彎矩及所需梁深，可能擠壓一般樓層淨高與設備空間。這是比較方案的初判，不能據此宣稱15 m鋼筋混凝土梁不可能，亦不能直接核准其他三個尺寸。",
+    "optionExplanations": [
+      "60×60公分柱可作初估，但軸力、細長與耐震配筋須另核算。",
+      "正確：15公尺大梁對此普通梁版配置比例較不利，優先檢討長跨系統或柱網。",
+      "小梁每3公尺使樓版支承較密，並不是圖中最不合理的項目。",
+      "15公分版厚在約3公尺小梁間距下應按荷重與撓度檢核，非明顯最大的配置疑點。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "美國 NIST：RC特殊抗彎構架之尺寸、勁度與耐震性能",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-40.pdf#page=8"
+      }
+    ]
+  },
+  "103-structure-05": {
+    "answerIndex": 2,
+    "chapter": "耐震結構系統",
+    "chapterDetail": "CBF、EBF與SMRF的側推曲線辨識",
+    "explanationSummary": "圖(a)對應高初始剛度CBF，(b)為有消能連桿的EBF，(c)為SMRF。",
+    "solution": "在圖示同一建築的概念比較中，CBF同心斜撐主要以斜撐軸向力抗側移，常有較高初始剛度；達較大變形可能因斜撐挫屈而掉強度，符合(a)。EBF保有斜撐提供的剛度，藉偏心造成的梁段連桿承受剪彎並塑化消能，符合(b)。SMRF主要透過梁柱抗彎傳力，圖中(c)起段斜率較小但可延伸。這不是所有構架設計的固定數值排序。",
+    "optionExplanations": [
+      "把初期最陡、較早下降的(a)指為SMRF，忽略圖中斜撐主導的剛度。",
+      "把最低起段斜率的(c)指為CBF，與題示典型受力方式不符。",
+      "正確：CBF、EBF、SMRF分別對應(a)、(b)、(c)。",
+      "雖將EBF對上(b)，但把CBF與SMRF對調。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "美國 NIST：偏心斜撐與塑性連桿",
+        "url": "https://www.nist.gov/programs-projects/improved-assessment-criteria-performance-based-seismic-design"
+      },
+      {
+        "title": "美國 NIST：特殊同心斜撐構架",
+        "url": "https://www.nist.gov/publications/nehrp-seismic-design-technical-brief-no-8-seismic-design-steel-special-concentrically"
+      }
+    ]
+  },
+  "105-structure-18": {
+    "answerIndex": 1,
+    "chapter": "結構靜力學",
+    "chapterDetail": "固定支承、鉸支承與剛接轉角",
+    "explanationSummary": "固定端和鉸支承共五個反力，轉折點沒有內鉸，故為二次靜不定。",
+    "solution": "圖中左端固定可傳水平力、垂直力與力矩，右下是鉸支承，只限制兩方向平移。中間折線是剛接構件的幾何轉折，沒有支承符號也沒有釋放彎矩。整體有五個反力分量和三個平衡式。不必把兩段剛接桿件當成兩個可各自用平衡式求解的靜定體。",
+    "optionExplanations": [
+      "一次會少算右端鉸支承的一個平移反力，或誤把轉折處當內鉸。",
+      "正確：3＋2−3＝2。",
+      "若誤把右端也視為固定端，才得到3。",
+      "不能把構件數量與反力未知量混作不定度；依本圖只多2個反力。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "印度理工學院 NPTEL：一次超靜定與相容條件",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-1/Lecture-4/1.4_3.html"
+      }
+    ]
+  },
+  "105-structure-21": {
+    "answerIndex": 1,
+    "chapter": "地震工程",
+    "chapterDetail": "反應譜短週期平台的右轉折",
+    "explanationSummary": "地盤條件改變短週期與中長週期的相對放大程度，因而改變分界週期T₀。",
+    "solution": "圖中A及B兩條曲線的縱軸是水平譜加速度係數，不是建築側推力。兩條曲線短週期平台高度相近，B比A更晚離開平台。在此類規範反應譜中，短週期平台SDS與中週期段SD1/T相接時，有T₀＝SD1/SDS；地盤條件可不同程度放大兩段，改變分界位置。近斷層也可透過規範係數影響譜形，但圖示主要辨認場址地盤效應。",
+    "optionExplanations": [
+      "斷層遠近可能影響地震危害與近斷層調整，並非本圖要判認的主因。",
+      "正確：堅實或軟弱地盤可有不同的譜段放大比例，對應不同T₀。",
+      "結構系統韌性容量主要影響設計力調整，不是決定工址彈性譜右轉折的系統參數。",
+      "鋼構或RC會改變建築自身週期與反應，但不是這兩條工址譜的地盤分類。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "內政部國土管理署：建築物耐震設計規範及解說與沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      },
+      {
+        "title": "國土管理署規範第2.6節及(2-6)式",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130104-1.pdf#page=7"
+      }
+    ],
+    "regulation": "民國105年考題；工址反應譜之一般原理。實務另按適用版規範及工址特殊分區確認。"
+  },
+  "107-structure-17": {
+    "answerIndex": 1,
+    "chapter": "地震工程",
+    "chapterDetail": "樓板剛心與各方向抗側剛度",
+    "explanationSummary": "剛心不是質量中心或單片牆的位置；要比較兩主軸抗側構件的剛度分布。",
+    "solution": "將樓板近似剛性。水平向力的抗力主要來自同向牆及構架，其剛度分布決定剛心的另一座標；垂直於圖面水平軸的平面向力亦用另一方向的牆及構架判斷。按本圖北側橫牆、中央折牆與右側縱牆的分布，剛心會相對質量中心偏向右上方一帶，四選項B最合理。題圖無各牆截面、層高與構架剛度，不能求精確座標。",
+    "optionExplanations": [
+      "A較近圖上側局部橫牆，忽略右側縱向牆及中央抗側構件的共同作用。",
+      "正確：B位於兩方向抗側剛度分布所約束的中央偏右區域。",
+      "C鄰近中央局部牆段，但不能把靠近單一牆簇等同整層剛心。",
+      "D落在右下端局部強牆附近；圖上側與中央牆仍會拉回整體剛心。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "NEHRP：剛性樓板的剛心、抗側構件與扭轉",
+        "url": "https://nehrpsearch.nist.gov/static/files/NSF/PB90208638.pdf#page=78"
+      }
+    ]
+  },
+  "99-structure-06": {
+    "answerIndex": 2,
+    "chapter": "結構力學",
+    "chapterDetail": "彈簧支承反力與端點下陷",
+    "explanationSummary": "先用全梁力矩平衡求彈簧反力wL/2，再除以彈簧剛度。",
+    "solution": "圖中A是鉸支承，不傳端矩；全跨均布載重wL作用在跨中。對A取矩得R_B L＝wL×L/2，因此R_B＝wL/2。B端下陷等於彈簧壓縮量，Δ_B＝R_B/K＝(wL/2)/(2EI/L³)＝wL⁴/(4EI)，與假設兩端不下陷時的跨中撓度不同。",
+    "optionExplanations": [
+      "乘回K只提供wL/4，不足以平衡均布載重對A的力矩。",
+      "乘回K為wL/3，不符跨中合力取矩的平衡式。",
+      "乘回K是wL/2，符合支承反力。",
+      "乘回K是wL，等於把全部垂直荷重都算到B。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "MIT Solid Mechanics：靜力平衡及構件內力",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/readings/"
+      }
+    ]
+  },
+  "100-structure-03": {
+    "answerIndex": 0,
+    "chapter": "結構力學",
+    "chapterDetail": "不穩定機構與內鉸釋放",
+    "explanationSummary": "固定端A無法阻止上部兩個內鉸及滾支承允許的側向機構。",
+    "solution": "把構件理想成剛桿檢查可能的運動。AB固定使B不平移，但BC可繞B轉動；C為鉸接，BC、CD的轉角不必相同，D只能約束垂直位移。BC一轉，CD可配合轉動與水平滑移。不能因A端固定或反力總數不少，就認定全系統穩定。",
+    "optionExplanations": [
+      "上部可隨鉸轉動與滾支承運動，構成機構。",
+      "靜定先要穩定，AB自身能承力不等於整體穩定。",
+      "漏算兩處內鉸的彎矩釋放就可能誤高估約束。",
+      "把內鉸當成剛接才會高估冗餘，原圖仍可變形成機構。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "MIT Solid Mechanics：靜力平衡及構件內力",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/readings/"
+      }
+    ]
+  },
+  "100-structure-23": {
+    "answerIndex": 1,
+    "chapter": "結構力學",
+    "chapterDetail": "兩層兩跨平面剛架靜不定度",
+    "explanationSummary": "10個桿件、9個節點、9個反力分量，靜不定度為12。",
+    "solution": "三條柱線各兩段柱共6個桿件，兩層各兩跨梁共4個。節點含3個柱腳及6個梁柱交點；三個固定柱腳各有兩力一矩，共9個外反力。對穩定且無內鉸的平面剛架，度數為3m＋r−3j＝30＋9−27＝12。",
+    "optionExplanations": [
+      "18不是依原圖的10桿、9點及9反力所求。",
+      "逐段數桿件、節點及三個固定柱腳，得12。",
+      "6僅等於外部冗餘r−3，漏掉內部冗餘。",
+      "把三個柱腳各當一個反力會低估；固定端有三分量。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "MIT Solid Mechanics：靜力平衡及構件內力",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/readings/"
+      }
+    ]
+  },
+  "100-structure-27": {
+    "answerIndex": 1,
+    "chapter": "結構力學",
+    "chapterDetail": "零力桿：節點平衡與支座相容",
+    "explanationSummary": "最左端兩桿、載重點右側第一段水平桿、最右支承間立桿，共四根。",
+    "solution": "最左端無外載且只接兩根不共線桿，兩者皆為零。到下方載重節點，P與立桿力皆垂直，左水平桿已是零，故右側第一段水平桿力也為零。右側上下鉸支承皆不平移，若無初應變或支承位移，兩支承間立桿長度不變、軸力為零。其餘桿件則需要將荷重傳向支承。",
+    "optionExplanations": [
+      "只由左端及載重鉸節點的平衡找三根，漏掉最右立桿的變形相容。",
+      "按節點平衡及支承相容，共四根。",
+      "若算到五根，還多刪了一根須參與傳力的桿。",
+      "桁架不是把所有斜桿或立桿都視為零，須保留傳力路徑。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "MIT：桁架靜力分析與拉壓內力",
+        "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/3727c43985b09ce1601dc18850441542_05_trusses.pdf#page=2"
+      }
+    ]
+  },
+  "100-structure-31": {
+    "answerIndex": 0,
+    "chapter": "結構力學",
+    "chapterDetail": "桁架壓桿、拉桿與挫屈",
+    "explanationSummary": "a、c在圖示荷載下受壓，才是四根中可能壓縮挫屈者。",
+    "solution": "三個相同節點荷重對稱，左右垂直反力各3P/2，水平反力零。左上角只接兩不共線桿且無外力，兩桿力為零。左支承處，a要提供向下分力故受壓，b以拉力平衡其水平分力。中央上載重點的立桿須受壓提供向上分力；其下端需兩側斜桿上拉，故d受拉。回到第一個上載重點可知c須以壓力平衡該處其他桿的向右分力。",
+    "optionExplanations": [
+      "a、c受壓；是否實際挫屈仍取決於細長比、支承等。",
+      "b、d受拉，不屬此荷載下的壓桿。",
+      "a受壓但b受拉，且漏了c。",
+      "c受壓但b受拉，且漏了a。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "MIT：桁架靜力分析與拉壓內力",
+        "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/3727c43985b09ce1601dc18850441542_05_trusses.pdf#page=2"
+      }
+    ]
+  },
+  "103-structure-06": {
+    "answerIndex": 0,
+    "chapter": "結構力學",
+    "chapterDetail": "剪力中心與彎扭耦合",
+    "explanationSummary": "水平力作用線偏離剪力中心時，同時有彎曲及扭轉；本圖是(b)、(d)。",
+    "solution": "(a)槽形截面的水平對稱線通過剪力中心；即使中心在截面外，只要力沿此線便沒有扭矩力臂。(c)為雙軸對稱截面，半深水平線也通過剪力中心。(b)頂部有開口，(d)上下翼板寬度不同，半深水平線不是兩者的剪力中心所在高度。因此(b)、(d)除承受橫向彎曲外，也有偏心扭矩。",
+    "optionExplanations": [
+      "(b)有上方開口，(d)上下翼板不對稱，兩者的力線均有偏心。",
+      "(a)、(c)力線通過剪力中心，會彎曲而非只扭轉。",
+      "(c)可純彎，但(b)還有扭轉。",
+      "(d)彎扭兼有，但(c)力線通過剪力中心。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "MIT Structural Mechanics：剪力中心與開口薄壁梁斷面",
+        "url": "https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/13881c48c7c4654e4b5b689cb6987803_unit14.pdf#page=28"
+      }
+    ]
+  },
+  "103-structure-28": {
+    "answerIndex": 1,
+    "chapter": "結構力學",
+    "chapterDetail": "遠端固定桿件的彎矩分配",
+    "explanationSummary": "ab占b點四桿總轉動剛度的1/7，端矩量值M/7。",
+    "solution": "依不計桿件軸伸的題圖模型，b點可轉動但不平移；四個遠端均固定，近端轉動剛度是4EI/L。同EI，ba、bc、bd、be長度依次3、2、2、1 m，故相對剛度比為2：3：3：6。ab分配比為2/(2＋3＋3＋6)＝1/7，對應端彎矩量值M/7。",
+    "optionExplanations": [
+      "9不是四桿相對剛度正確加總後的分母。",
+      "占總剛度2/14，端矩量值M/7。",
+      "M/5高估最長桿ab的轉動約束份額。",
+      "1/3只是比例量之一，沒再除以四桿比例量的總和。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "Purdue Structural Analysis：彎矩分配與轉動剛度",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Moment%20distribution%20basics.pdf#page=2"
+      }
+    ]
+  },
+  "108-structure-01": {
+    "answerIndex": 2,
+    "chapter": "結構力學",
+    "chapterDetail": "L形懸臂端點的水平與垂直位移",
+    "explanationSummary": "垂直荷重有偏心，使柱產生水平側移；端點垂直下陷則更大。",
+    "solution": "荷重使直柱BC承受常彎矩PL，柱頂水平位移的量值PL³/(2EI)，且小變形下同時是A點的水平位移。柱頂轉角PL²/EI透過水平臂L造成垂直下移PL³/EI，另有水平臂自身撓度PL³/(3EI)。不計軸變形合計4PL³/(3EI)；若計柱壓縮再加PL/(EA)，大小關係不變。",
+    "optionExplanations": [
+      "自由端沒有位移約束，而且柱、梁都變形。",
+      "荷重相對直柱偏心L，產生彎矩及側移。",
+      "PL³/(2EI)小於4PL³/(3EI)，與圖示受力符合。",
+      "不能只看柱頂平移而漏算轉角造成的下陷及梁自身撓度。"
+    ],
+    "batch": "2026-12-07-91",
+    "extraSources": [
+      {
+        "title": "MIT Structural Mechanics：虛功及懸臂位移",
+        "url": "https://live.ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/eec547b7a855e39415afcee080bc1a6d_unit21.pdf#page=7"
+      }
+    ]
   }
 }

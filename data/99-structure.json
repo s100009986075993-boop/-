@@ -3,7 +3,7 @@
     "id": "99-structure-01",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構靜力學",
     "question": "下圖所示剛架結構靜不定度為:",
     "options": [
       "1",
@@ -22,7 +22,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -32,7 +32,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-01.webp",
@@ -44,7 +44,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剛架的外部靜不定度",
+    "explanationSummary": "左固定端三個反力，右滾支承一個，扣除平面三條平衡式得一次靜不定。",
+    "explanationBatch": "2026-12-07-91",
+    "solution": "先看支承符號：左端可傳水平力、垂直力與彎矩，右下滾支承只提供垂直反力。把整個剛架畫成一個自由體，四個支承未知量只能用ΣFx＝0、ΣFy＝0、ΣM＝0列三式。轉角是剛接而不是內鉸，也沒有封閉剛架環路，所以只剩一個冗餘；可移去滾支承並用該點垂直位移為零求回。",
+    "optionExplanations": [
+      "正確：四個反力未知量減三條獨立平衡式等於一。",
+      "若把右端誤看成鉸支承而多算水平反力，才會得到二。",
+      "把右端誤看成固定端才會增加到三個冗餘。",
+      "四是未知反力的總數，不是扣除平衡式後的不定度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "印度理工學院 NPTEL：一次超靜定與相容條件",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-1/Lecture-4/1.4_3.html"
+      }
+    ]
   },
   {
     "id": "99-structure-02",
@@ -292,13 +319,13 @@
     "id": "99-structure-06",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "2EI 圖示系統之彈簧勁度為K = ,則B 點下陷量為: L3 4",
+    "chapter": "結構力學",
+    "question": "圖示系統之彈簧勁度為 K＝2EI/L³，則 B 點下陷量為：",
     "options": [
-      "wL w 8EI 4",
-      "wL 6EI B 4 A",
-      "wL E,I 4EI K 4",
-      "wL L 2EI"
+      "wL⁴/(8EI)",
+      "wL⁴/(6EI)",
+      "wL⁴/(4EI)",
+      "wL⁴/(2EI)"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -311,7 +338,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -321,7 +348,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-06.webp",
@@ -333,7 +360,35 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "彈簧支承反力與端點下陷",
+    "explanationSummary": "先用全梁力矩平衡求彈簧反力wL/2，再除以彈簧剛度。",
+    "explanationBatch": "2026-12-07-91",
+    "solution": "圖中A是鉸支承，不傳端矩；全跨均布載重wL作用在跨中。對A取矩得R_B L＝wL×L/2，因此R_B＝wL/2。B端下陷等於彈簧壓縮量，Δ_B＝R_B/K＝(wL/2)/(2EI/L³)＝wL⁴/(4EI)，與假設兩端不下陷時的跨中撓度不同。",
+    "optionExplanations": [
+      "乘回K只提供wL/4，不足以平衡均布載重對A的力矩。",
+      "乘回K為wL/3，不符跨中合力取矩的平衡式。",
+      "乘回K是wL/2，符合支承反力。",
+      "乘回K是wL，等於把全部垂直荷重都算到B。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT Solid Mechanics：靜力平衡及構件內力",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/readings/"
+      }
+    ]
   },
   {
     "id": "99-structure-07",

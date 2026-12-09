@@ -1124,7 +1124,7 @@
     "id": "105-structure-18",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構靜力學",
     "question": "下圖剛架結構之靜不定度為:",
     "options": [
       "1",
@@ -1143,7 +1143,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1154,7 +1154,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-18.webp",
@@ -1166,7 +1166,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "固定支承、鉸支承與剛接轉角",
+    "explanationSummary": "固定端和鉸支承共五個反力，轉折點沒有內鉸，故為二次靜不定。",
+    "explanationBatch": "2026-12-07-91",
+    "solution": "圖中左端固定可傳水平力、垂直力與力矩，右下是鉸支承，只限制兩方向平移。中間折線是剛接構件的幾何轉折，沒有支承符號也沒有釋放彎矩。整體有五個反力分量和三個平衡式。不必把兩段剛接桿件當成兩個可各自用平衡式求解的靜定體。",
+    "optionExplanations": [
+      "一次會少算右端鉸支承的一個平移反力，或誤把轉折處當內鉸。",
+      "正確：3＋2−3＝2。",
+      "若誤把右端也視為固定端，才得到3。",
+      "不能把構件數量與反力未知量混作不定度；依本圖只多2個反力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "印度理工學院 NPTEL：一次超靜定與相容條件",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-1/Lecture-4/1.4_3.html"
+      }
+    ]
   },
   {
     "id": "105-structure-19",
@@ -1305,7 +1332,7 @@
     "id": "105-structure-21",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地震工程",
     "question": "在耐震設計時通常根據工址的水平加速度反應譜來計算工址的設計水平譜加速度係數,而在規範加速度反應譜的加速度係數曲線中,短週期與中、長週期之分界點位置的週期值,如下圖 A、B 曲線之(T0)A 及(T0)B 的位置大小變化,主要是受到那種因素影響?",
     "options": [
       "工址與斷層的距離遠近",
@@ -1324,7 +1351,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國105年考題；工址反應譜之一般原理。實務另按適用版規範及工址特殊分區確認。",
     "image": "assets/105-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1335,7 +1362,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-21.webp",
@@ -1347,7 +1374,38 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "反應譜短週期平台的右轉折",
+    "explanationSummary": "地盤條件改變短週期與中長週期的相對放大程度，因而改變分界週期T₀。",
+    "explanationBatch": "2026-12-07-91",
+    "solution": "圖中A及B兩條曲線的縱軸是水平譜加速度係數，不是建築側推力。兩條曲線短週期平台高度相近，B比A更晚離開平台。在此類規範反應譜中，短週期平台SDS與中週期段SD1/T相接時，有T₀＝SD1/SDS；地盤條件可不同程度放大兩段，改變分界位置。近斷層也可透過規範係數影響譜形，但圖示主要辨認場址地盤效應。",
+    "optionExplanations": [
+      "斷層遠近可能影響地震危害與近斷層調整，並非本圖要判認的主因。",
+      "正確：堅實或軟弱地盤可有不同的譜段放大比例，對應不同T₀。",
+      "結構系統韌性容量主要影響設計力調整，不是決定工址彈性譜右轉折的系統參數。",
+      "鋼構或RC會改變建築自身週期與反應，但不是這兩條工址譜的地盤分類。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：建築物耐震設計規範及解說與沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      },
+      {
+        "title": "國土管理署規範第2.6節及(2-6)式",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130104-1.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "105-structure-22",

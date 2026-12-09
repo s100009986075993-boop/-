@@ -31517,5 +31517,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-213",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 213,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋混凝土",
+    "question": "矩形RC梁在服務正彎矩下採彈性開裂換算截面。梁寬250 mm，受拉鋼筋距頂面160 mm，換算受拉鋼筋面積nAs＝10,000 mm²。忽略受拉混凝土與受壓筋，軸力為零。中性軸距受壓頂面多深？",
+    "options": [
+      "80 mm",
+      "70 mm",
+      "100 mm",
+      "160 mm"
+    ],
+    "answer": 0,
+    "solution": "設中性軸距梁頂x。換算截面的壓、拉兩側對中性軸的面積一次矩須相等：125x²＝10,000(160−x)。取物理上可用的正根80 mm。驗算兩側都是800,000 mm³。這不是未裂混凝土截面的形心，也不是極限強度的等效壓力塊深度。",
+    "explanation": "設中性軸距梁頂x。換算截面的壓、拉兩側對中性軸的面積一次矩須相等：125x²＝10,000(160−x)。取物理上可用的正根80 mm。驗算兩側都是800,000 mm³。這不是未裂混凝土截面的形心，也不是極限強度的等效壓力塊深度。",
+    "optionExplanations": [
+      "正確：正根符合開裂換算截面一次矩平衡。",
+      "壓區一次矩612,500，小於拉區900,000 mm³。",
+      "壓區一次矩1,250,000，大於拉區600,000 mm³。",
+      "中性軸若與鋼筋同高，鋼筋力臂為零，無法平衡壓區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設的力學原理與模型假設，不作工程規範或整體設計判定。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW：彈性開裂的混凝土換算截面",
+        "url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/dcb50766ade10faab525c85ad0309c07_probset_2sol.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-214",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 214,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "土壤力學與基礎",
+    "question": "均質飽和土層初厚6.0 m，長期載重後平均孔隙比由0.86降至0.80。只算一維體積變化造成的沉陷，假設側向面積固定且土粒體積不變。這一土層造成多少沉陷？",
+    "options": [
+      "0.360 m",
+      "0.194 m",
+      "0.200 m",
+      "0.419 m"
+    ],
+    "answer": 1,
+    "solution": "孔隙比是孔隙體積除以土粒體積；土層總厚度等於土粒等效厚度乘(1＋e)。原厚6.0 m的土層，土粒等效厚度為6.0/1.86 m，縮短量是這個厚度乘初末孔隙比差0.06，約0.1935 m。亦可求末厚約5.806 m再從6.0 m扣除。",
+    "explanation": "孔隙比是孔隙體積除以土粒體積；土層總厚度等於土粒等效厚度乘(1＋e)。原厚6.0 m的土層，土粒等效厚度為6.0/1.86 m，縮短量是這個厚度乘初末孔隙比差0.06，約0.1935 m。亦可求末厚約5.806 m再從6.0 m扣除。",
+    "optionExplanations": [
+      "將孔隙比差直接乘原總厚度，誤把總體積當土粒體積。",
+      "正確：先換成固定的土粒等效厚度，再乘孔隙比差。",
+      "分母誤用1.80，6.0 m對應的是初始1.86。",
+      "以0.86作分母，把原孔隙體積當成原土層總體積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設的力學原理與模型假設，不作工程規範或整體設計判定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：土壤三相體積關係",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf#page=59"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-215",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 215,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構動力學",
+    "question": "無阻尼單自由度系統原先靜止。固定大小的力突然作用0.20秒後撤除。自振週期0.80秒，該力的靜態位移為5.0 mm。撤力後自由振動的最大位移絕對值為何？",
+    "options": [
+      "5.0 mm",
+      "10.0 mm",
+      "約7.1 mm",
+      "約3.5 mm"
+    ],
+    "answer": 2,
+    "solution": "設ω＝2π/T。施力時的階躍解為x＝5(1−cosωt) mm。撤力瞬間ωt＝π/2，故位移5 mm，速度除以ω也等於5 mm。改以零外力的原平衡位置振動，幅值為√〔x²＋(v/ω)²〕＝√50≈7.07 mm。撤力當下速度不為零，不能把當下位置當極值。",
+    "explanation": "設ω＝2π/T。施力時的階躍解為x＝5(1−cosωt) mm。撤力瞬間ωt＝π/2，故位移5 mm，速度除以ω也等於5 mm。改以零外力的原平衡位置振動，幅值為√〔x²＋(v/ω)²〕＝√50≈7.07 mm。撤力當下速度不為零，不能把當下位置當極值。",
+    "optionExplanations": [
+      "只計撤力瞬間的位移，漏了速度。",
+      "10 mm是持續階躍到半週期的峰值；這次提早撤力。",
+      "正確：以撤力瞬間的位移及速度設定自由振動初始條件。",
+      "撤力時位移已達5 mm，幅值不可能只有3.5 mm。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設的力學原理與模型假設，不作工程規範或整體設計判定。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW：有限歷時負荷與受迫振動",
+        "url": "https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/a54c949236d9ff27622af1c2c13c4d2e_unit23.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-216",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 216,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "大地工程與耐震",
+    "question": "地下水面下的鬆散飽和砂，在地震循環剪切期間難以排水。監測顯示總上覆應力近似不變，但超額孔隙水壓快速增加。哪項最能解釋承載能力可能突然降低？",
+    "options": [
+      "顆粒密度須先降為零，土才會失去抗剪能力",
+      "孔壓上升必同步增加有效應力，使砂土更穩",
+      "須有穩定向上的長期滲流，才可能出現有效應力下降",
+      "有效應力隨孔壓上升而降低，粒間摩擦抗剪能力可能大減"
+    ],
+    "answer": 3,
+    "solution": "反覆剪切可能使鬆散砂有緻密趨勢，但短時間來不及排水，會累積超額孔壓。有效應力等於總應力減孔壓；總應力近似固定時，土粒骨架承擔的應力下降，依賴粒間摩擦的抗剪能力也可能大幅衰減。這是題設的循環液化機制，與穩態湧砂不同。",
+    "explanation": "反覆剪切可能使鬆散砂有緻密趨勢，但短時間來不及排水，會累積超額孔壓。有效應力等於總應力減孔壓；總應力近似固定時，土粒骨架承擔的應力下降，依賴粒間摩擦的抗剪能力也可能大幅衰減。這是題設的循環液化機制，與穩態湧砂不同。",
+    "optionExplanations": [
+      "顆粒密度無須變化，重點是土粒骨架承擔的有效應力。",
+      "孔壓是減項，不是加項。",
+      "循環荷載下近似不排水即可產生超額孔壓。",
+      "正確：可用有效應力降低解釋抗剪能力衰減。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設的力學原理與模型假設，不作工程規範或整體設計判定。",
+    "explanationSources": [
+      {
+        "title": "USGS：液化",
+        "url": "https://www.usgs.gov/news/science-snippet/earthword-liquefaction"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-217",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 217,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "砌體構造",
+    "question": "無筋砌體填充牆原與框架上下界緊密接觸，面外受力時可能形成壓拱。改修保留牆厚，但在頂界做淨空，計算位移下仍不接觸，也未加等效抗側構件。何者合理？",
+    "options": [
+      "不能再計入依賴頂邊反力的壓拱作用，應重核面外支承",
+      "牆厚未變，因此拱形傳力完全相同",
+      "未接觸的空隙仍可傳出拱推力",
+      "只核砌體抗壓強度即可，不必檢查支承"
+    ],
+    "answer": 0,
+    "solution": "面外壓拱要有邊界承接兩端推力。設計位移下不接觸的頂界不能給出所需反力，牆厚不變也不能因此保留原模型的傳力機制。須重新確認可用的面外傳力路徑或替代支承；這不等於宣稱所有方向的抵抗均為零。",
+    "explanation": "面外壓拱要有邊界承接兩端推力。設計位移下不接觸的頂界不能給出所需反力，牆厚不變也不能因此保留原模型的傳力機制。須重新確認可用的面外傳力路徑或替代支承；這不等於宣稱所有方向的抵抗均為零。",
+    "optionExplanations": [
+      "正確：頂界不接觸，原先仰賴它的壓拱無法形成。",
+      "牆厚相同不代表邊界維持。",
+      "空隙無接觸也無替代構件，沒有傳力路徑。",
+      "壓材強度不能替代端部反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設的力學原理與模型假設，不作工程規範或整體設計判定。",
+    "explanationSources": [
+      {
+        "title": "CMHA TEK 14-23：填充砌體的面外傳力",
+        "url": "https://www.cmha.org/resource/tek-14-23/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-218",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 218,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成型鋼構",
+    "question": "帶唇邊的冷成型槽鋼受軸壓，已排除構件整體彎扭。觀察翼板與唇邊同組轉動，腹板和翼板交界線也有位移，截面輪廓改變。哪一種挫屈型態最符合？",
+    "options": [
+      "整體歐拉彎曲挫屈",
+      "畸變挫屈",
+      "板件原有交界線近似不動的局部板挫屈",
+      "全截面均勻達軸向降伏且沒有局部幾何變化"
+    ],
+    "answer": 1,
+    "solution": "畸變挫屈的特徵是開口薄壁截面的輪廓改變，例如翼板與唇邊相對腹板一起轉動、交界線移動。純局部板挫屈主要表現在個別板件內起伏，交界線近似不動；整體挫屈則以構件整體彎扭為主，截面形狀大致保留。",
+    "explanation": "畸變挫屈的特徵是開口薄壁截面的輪廓改變，例如翼板與唇邊相對腹板一起轉動、交界線移動。純局部板挫屈主要表現在個別板件內起伏，交界線近似不動；整體挫屈則以構件整體彎扭為主，截面形狀大致保留。",
+    "optionExplanations": [
+      "題設已排除整體彎曲或扭轉。",
+      "正確：輪廓改變及翼板唇邊同組轉動符合畸變模式。",
+      "純局部板模式與題示交界線明顯位移不符。",
+      "已見幾何變化，不能僅判定材料均勻降伏。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設的力學原理與模型假設，不作工程規範或整體設計判定。",
+    "explanationSources": [
+      {
+        "title": "AISI RP00-1：冷成型薄壁型鋼的畸變挫屈",
+        "url": "https://www.buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP00-1.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-219",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 219,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預力混凝土",
+    "question": "梁採兩端錨定的內部無黏結鋼腱，載重使局部截面開裂。忽略摩擦、端錨滑移及其他鋼腱滑移阻力，鋼腱仍線彈性。如何估算因加載增加的鋼腱應力？",
+    "options": [
+      "直接把開裂截面同高度混凝土的局部應變指定給整根鋼腱",
+      "無黏結意味兩端錨定的腱力永遠不會變",
+      "求兩錨點間鋼腱路徑總長增量，再用全長平均應變",
+      "裂縫寬除以梁深，不問跨度及筋形即可求得"
+    ],
+    "answer": 2,
+    "solution": "無黏結鋼腱可相對周圍混凝土滑移，不能強令它與單一截面混凝土具有相同局部應變。忽略摩擦且保持線彈性時，以腱路徑總長增量除以原長，再乘鋼腱彈性模數即可估算應力增量。局部裂縫只是全梁變形的一部分。",
+    "explanation": "無黏結鋼腱可相對周圍混凝土滑移，不能強令它與單一截面混凝土具有相同局部應變。忽略摩擦且保持線彈性時，以腱路徑總長增量除以原長，再乘鋼腱彈性模數即可估算應力增量。局部裂縫只是全梁變形的一部分。",
+    "optionExplanations": [
+      "把有黏結的局部應變相容套到無黏結鋼腱。",
+      "兩端錨定仍可能因路徑變長而提高拉應力。",
+      "正確：依兩錨點間整體變形求平均應變，再按線彈性換算應力。",
+      "裂縫寬不能表達整根鋼腱路徑或總伸長。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設的力學原理與模型假設，不作工程規範或整體設計判定。",
+    "explanationSources": [
+      {
+        "title": "ACI Structural Journal：無黏結鋼腱應力",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=12121&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-220",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 220,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼材與構件破壞",
+    "question": "戶外鋼連接有厚板、高拘束與尖銳缺口，使用環境可能低溫，且連接受拉。已知鋼材降伏強度合格，若要辨識脆性斷裂風險，哪項合理？",
+    "options": [
+      "降伏強度愈高，任何溫度下抗缺口斷裂就一定愈佳",
+      "淨斷面平均應力未達降伏，裂縫就不可能擴展",
+      "同一鋼等和厚度無須考慮溫度、缺口及拘束",
+      "仍須檢核使用溫度下的材料韌性、缺口細部及受拉拘束條件"
+    ],
+    "answer": 3,
+    "solution": "降伏強度描述塑性變形起始門檻，不等同裂縫擴展抗力。尖銳缺口造成裂尖應力集中，高拘束可限制塑性緩解，部分鋼材在低溫下的韌性亦會降低。需依個案核對材料韌性、使用溫度、連接細部及拉力狀態，不能以降伏合格取代斷裂查核。",
+    "explanation": "降伏強度描述塑性變形起始門檻，不等同裂縫擴展抗力。尖銳缺口造成裂尖應力集中，高拘束可限制塑性緩解，部分鋼材在低溫下的韌性亦會降低。需依個案核對材料韌性、使用溫度、連接細部及拉力狀態，不能以降伏合格取代斷裂查核。",
+    "optionExplanations": [
+      "降伏強度和低溫缺口韌性是不同指標。",
+      "平均應力沒反映裂尖局部的應力及斷裂狀態。",
+      "環境和細部不同，即使鋼材相同也可能有不同風險。",
+      "正確：把材料性質和使用環境、荷重及缺口拘束都納入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設的力學原理與模型假設，不作工程規範或整體設計判定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：結構鋼及斷裂韌性",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/bridge/11062/001.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]

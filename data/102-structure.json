@@ -944,7 +944,7 @@
     "id": "102-structure-15",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震結構系統",
     "question": "圖示為三棟平面尺寸及樓層規模相似之不同建築結構,承受水平載重時之載重與變形關係圖,若已知結構2為鋼筋混凝土造二元系統,則下列何者正確?",
     "options": [
       "就剛度而言1>2>3",
@@ -963,7 +963,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -974,7 +974,7 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/102-15.webp",
@@ -986,7 +986,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "側推曲線的初始剛度與峰值",
+    "explanationSummary": "先看起段的切線斜率，圖中①比②陡，②又比③陡。",
+    "explanationBatch": "2026-12-07-91",
+    "solution": "橫軸是變形、縱軸是荷載。初始剛度是小位移階段的斜率，不是曲線往右延伸多遠；強度則比較各曲線最高的縱座標。①斜率最陡且峰值較高，②居中，③初始較平、延伸較遠。題設的RC二元系統②是一個比較基準，不可單憑曲線唯一反推出材料或系統。",
+    "optionExplanations": [
+      "正確：按起段斜率，初始剛度①＞②＞③。",
+      "③變形較大不等於③峰值最高；圖中①最高。",
+      "圖①的高剛度、較短變形區並非題組用來辨認一般抗彎剛架的典型特徵。",
+      "圖③展現較長的變形歷程，並非此題用來代表通常較脆的未加強砌體承重牆。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 NIST：側推曲線之初始斜率與峰值示意",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2084.pdf#page=90"
+      }
+    ]
   },
   {
     "id": "102-structure-16",
