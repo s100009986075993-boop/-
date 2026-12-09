@@ -1709,7 +1709,7 @@
     "id": "107-construction-26",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "傳統木構造",
     "question": "圖示木構材的組構方式,最有可能屬於那一類型的建築?",
     "options": [
       "傳統日式木構建築",
@@ -1729,7 +1729,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1740,7 +1740,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-26.webp",
@@ -1752,7 +1752,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "日式木地檻與榫接軸組",
+    "explanationSummary": "圖有木地檻、立柱與加工榫卯的軸組。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "原圖從基礎往上有橫置木地檻，柱腳以加工榫位與土台組合，上部柱、梁也以榫與插入件組裝。對照日式木住宅軸組的柱腳、土台及梁柱連接，題圖最接近 A；不可只因同用木材便類推至其他三類。",
+    "optionExplanations": [
+      "正確：日式軸組常見由木地檻承接柱腳，再以木榫組接。",
+      "閩南民居也會用榫，但圖以日式土台和接頭組合為辨識線索。",
+      "2×4 以反覆密列小骨柱及釘接板材為主，不是這組完整加工榫接。",
+      "西式木構種類多，圖示土台與榫的組合更符合題列日式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市文化局：中壢國小日式宿舍調查，木地檻與編竹牆",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=6Kq%2F5p%2Bl56CU56m25pyf5pyr5aCx5ZGK5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTA2NjgyMS9hYjcxYTBhMC01NzdjLTQ1OGQtOTAxZi0wZTQyNjliMjQzYmYucGRm#page=71"
+      }
+    ]
   },
   {
     "id": "107-construction-27",
@@ -2793,7 +2820,7 @@
     "id": "107-construction-43",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "預鑄工程",
     "question": "有關預鑄中空樓板與KT(K truss)板的比較,下列敘述何者錯誤?",
     "options": [
       "預鑄中空樓板的開口較靈活",
@@ -2813,7 +2840,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2824,13 +2851,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "中空預力樓板的開孔限制",
+    "explanationSummary": "不能認為預鑄中空板比 KT 板任意開孔更靈活。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "預力中空板的孔槽、腹部與鋼腱位置在製造時固定。切孔若傷及鋼腱或板肋會改變承載，應在設計階段確認開孔與補強；KT 半預鑄板可在工場和後澆階段協調出線、設備小開孔，但同樣不能未經核准切桁架。",
+    "optionExplanations": [
+      "正確選項：中空板開口受孔槽與鋼腱位置限制。",
+      "中空板在部分厚度、面層及接縫設計下可有較佳隔音，並非無條件具某等級。",
+      "KT 板可在工廠依機電圖預留盒件。",
+      "板片數量與吊裝工期依所選模組；題目將可能的效率與「開孔靈活」分開。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 6,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物預鑄混凝土結構設計規範，樓版分類",
+        "url": "https://www.nlma.gov.tw/uploads/files/c3966af832c2949155554e6ee3f50c7d.pdf#page=48"
+      }
+    ]
   },
   {
     "id": "107-construction-44",

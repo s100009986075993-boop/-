@@ -3944,7 +3944,7 @@
     "id": "99-construction-61",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地下室防水",
     "question": "圖示為一般地下室外牆剖面示意圖;針對該圖,下列敘述何者錯誤?",
     "options": [
       "本施工圖未充分考慮日後維修之問題",
@@ -3964,7 +3964,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3975,7 +3975,7 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/99-61.webp",
@@ -3987,7 +3987,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "複壁導水與外牆防滲是兩回事",
+    "explanationSummary": "有內側導排，不代表地下外牆較不容易漏。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "圖為地下室複壁與排水構造，水若穿過外牆，可進入複壁間隙，沿排水溝與 PVC 管排放。這能減少室內看見水或濕氣的機會，但不是阻止水先滲入外牆本體。若要降低外牆漏水仍要處理迎水側、防水與其施工縫。",
+    "optionExplanations": [
+      "圖示複壁內部並無容易從室內檢修的通路，保養條件要另確認。",
+      "複壁與導排可改善室內面受潮，但結露仍須視溫、濕度與通風。",
+      "正確選項：排走滲入的水，不等於原外牆水密性提高。",
+      "較複雜的地梁與連接坡面會增加成形、防水收頭與查驗難度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築物防水工項規劃、施工、維管注意事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "99-construction-62",
@@ -4954,7 +4981,7 @@
     "id": "99-construction-76",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆磁磚",
     "question": "如圖所示A、B、C、D 四種外裝磁磚勾縫方式,何者耐久性最佳?",
     "options": [
       "1",
@@ -4974,7 +5001,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4985,7 +5012,7 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/99-76.webp",
@@ -4997,7 +5024,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "凹面勾縫工具壓實",
+    "explanationSummary": "圖③為壓實的內凹縫。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "外牆磁磚縫應密實且讓水易離開。圖③以凹弧壓實縫材，與磚邊接合較完整，不作向外伸出的薄邊，也不像深退槽留出明顯積水臺階。實際耐久仍需適當縫材、施工與保養，而不只看截形。",
+    "optionExplanations": [
+      "① 連同磚邊倒角形成較明顯的凹槽，封口形式不同。",
+      "② 的填縫外凸，與內凹工具縫的保護方式不同。",
+      "正確：③ 應藉工具壓實兩側，形成內凹的緻密表面。",
+      "④ 後退的斜縫在磚緣留下較容易滯水的邊緣，不如題示③。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 8,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Brick Industry Association：勾縫施工與耐候性，凹縫原理",
+        "url": "https://www.gobrick.com/media/file/7b-water-penetration-resistance-construction-and-workmanship.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "99-construction-77",

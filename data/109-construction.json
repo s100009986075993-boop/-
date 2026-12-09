@@ -73,7 +73,7 @@
     "id": "109-construction-02",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "採光設計",
     "question": "下列何種樓梯間開窗可減少眩光的產生,並具有良好的漫射光?",
     "options": [
       "圖示 A",
@@ -93,7 +93,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -104,7 +104,7 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/109-02.webp",
@@ -116,7 +116,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "以遮蔽及反射面降低樓梯眩光",
+    "explanationSummary": "C 的側向斜開口配合不透明斜面，可較柔和導光。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "判斷樓梯頂部採光要看行進視線能否直視高亮開口，以及光是否先經較大不透明表面反射。圖 C 單側入光並有斜面遮導，較能把直接強光轉成分布較均勻的反射光。實際成效仍取決朝向、入射角與表面反射率。",
+    "optionExplanations": [
+      "A 的開口在主要視線正上方，缺少圖 C 的斜面遮導。",
+      "B 只偏移開口，未形成圖 C 的遮反射配置。",
+      "正確：側向斜開口和寬大斜面相配合。",
+      "D 雙斜採光仍有從上方直入的光線，不是圖 C 的單側遮導。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 1,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "英國教育部：日光、電照明與眩光控制技術附件",
+        "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1119602/GDB_Annex_2E_DaylightAndElectricLighting-A-C11.pdf"
+      }
+    ]
   },
   {
     "id": "109-construction-03",
@@ -3347,7 +3374,7 @@
     "id": "109-construction-52",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "RC 構造柱梁配筋接合詳圖中,彎鉤錨定長度為多少db? 梁主筋梁箍筋彎鉤錨定長度_?",
     "options": [
       "4",
@@ -3367,7 +3394,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3378,7 +3405,7 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/109-52.webp",
@@ -3390,7 +3417,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "90 度標準彎鉤端部延伸",
+    "explanationSummary": "圖中問的直尾長度按標準彎鉤為 12db。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "題圖梁主筋伸到柱內後轉 90 度，標示的是鉤後垂直直尾的倍數。標準主筋 90 度彎鉤的直尾取 12 倍鋼筋直徑；這不是將整支鋼筋的發展長度也說成 12db。錨定能力還要依混凝土、鋼筋與圍束條件檢核。",
+    "optionExplanations": [
+      "4db 不能拿來作本圖主筋 90 度標準鉤的直尾。",
+      "8db 不是本題此種彎角的尾端要求。",
+      "正確：12db 是題圖對應的標準直尾延伸。",
+      "16db 不是題示此種標準鉤的倍數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物混凝土結構設計規範與彎鉤細部",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "109-construction-53",

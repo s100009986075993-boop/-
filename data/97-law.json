@@ -719,7 +719,7 @@
     "id": "97-law-11",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "非都市土地開發辦理土地分區變更,不需申請那一項手續?",
     "options": [
       "環評手續",
@@ -739,7 +739,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -749,13 +749,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分區變更與消防審查",
+    "explanationSummary": "消防審查並非非都市土地分區變更程序的通案前置申請。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "《非都市土地使用管制規則》第13條以開發許可與分區及使用地異動等為主軸；個案另可能須環評、水土保持及雜項執照。題目比較的是分區變更相關程序，不是說後續建築及消防法令一律免辦。",
+    "optionExplanations": [
+      "環評達法定類別及規模時應辦，不是每案當然要環評。",
+      "需辦分區變更的開發案件原則先申請開發許可。",
+      "消防審查不是該分區變更程序的通案申請。",
+      "涉及整地、擋土等法定雜項工程時，須按適用規定請照。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=13"
+      }
+    ]
   },
   {
     "id": "97-law-12",
@@ -1881,7 +1908,7 @@
     "id": "97-law-29",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築耐震",
     "question": "建築物構造採用靜力分析方法者,第一類建築物(地震災害發生後,必須維持機能以救濟大眾之重要建築物)之用途係數值(I)應為多少?",
     "options": [
       "一‧○",
@@ -1901,7 +1928,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1911,13 +1938,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地震後須維持機能的用途係數",
+    "explanationSummary": "題年耐震規範的第一類重要建築物用途係數I＝1.5。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "用途係數反映地震後的必要機能與公共安全重要性，不表示地盤係數或震度。題目已給定第一類，不必另猜建築物類別；依題年係數表代入1.5。",
+    "optionExplanations": [
+      "1.0不是第一類重要建築物係數。",
+      "1.2非題年第一類係數。",
+      "1.25亦非第一類用途係數。",
+      "1.5符合第一類係數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築構造編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070116"
+      },
+      {
+        "title": "國土管理署：111 年版耐震規範第 2.8 節，係數對照",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law2/111061502.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "97-law-30",

@@ -1971,7 +1971,7 @@
     "id": "105-law-29",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "有關「特種建築物」及「特定建築物」之敘述,下列何者正確?",
     "options": [
       "特定建築物因用途特殊,得經行政院之許可,不適用建築法全部或一部之規定",
@@ -1991,7 +1991,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -2002,13 +2002,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特種建築物免照時的備查",
+    "explanationSummary": "行政院核定免照的特種建築物，除涉及國家機密者，開工前與完工後仍須檢送圖說備查。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "建築法第98條是行政院許可的特種建築物制度；內政部處理原則另要求非機密免照個案開工前檢附工程圖、完工後使用前繳竣工等資料，交主管機關備查。不可把「特定建築物」用途管理與免照制度互換。",
+    "optionExplanations": [
+      "得經行政院許可的是特種建築物，不是泛稱特定建築物。",
+      "這些用途不能依選項分類就認為具有行政院核定的特種身分。",
+      "如題列開工前及完工後備查，機密例外另處理。",
+      "基地臨路的一般特定用途規則不能套成所有特種建築物的共同規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第98條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=98"
+      },
+      {
+        "title": "內政部審議特種建築物申請案處理原則",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/155"
+      }
+    ]
   },
   {
     "id": "105-law-30",
@@ -2817,7 +2848,7 @@
     "id": "105-law-41",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫法",
     "question": "違反非都市土地編定使用之規定,相關處罰之敘述何者錯誤?",
     "options": [
       "該管縣(市)政府必須處以新臺幣 6 萬元以上 30 萬元以下罰鍰,即可辦理免拆除其地上物繼續使用",
@@ -2837,7 +2868,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2848,13 +2879,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "違規使用罰鍰不會補成合法",
+    "explanationSummary": "繳付罰鍰並不能取得免拆或繼續違規使用的權利。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "依題年區域計畫法第21條，裁罰與命限期變更、停止或回復原狀是不同法律效果。未遵行可按次處罰或強制回復。選項D反映當時母法第22條字面；現行實務應依行政執行制度確認受移送機關，不按考古題直接向法院辦理。",
+    "optionExplanations": [
+      "處罰後並不因此可免拆而繼續違規使用。",
+      "逾期不遵從可按次處罰與採斷水電、強制拆除等恢復措施。",
+      "題年規定將強制拆除等費用由土地或地上物所有人、使用人或管理人負擔。",
+      "舊法條文以限期仍不繳而移送法院強制執行描述，不是本題選擇的錯項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "區域計畫法第21條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070030&flno=21"
+      }
+    ]
   },
   {
     "id": "105-law-42",
@@ -3125,7 +3183,7 @@
     "id": "105-law-46",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "非都市土地之山坡地擬申請開發住宅社區,下列敘述何者正確?",
     "options": [
       "申請開發基地位於一般農業區者,面積須為1 公頃以上",
@@ -3145,7 +3203,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3156,19 +3214,50 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地質敏感區評估資料",
+    "explanationSummary": "依法須做基地地質調查及安全評估時，送審書圖應納入成果。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "地質法第8、9條區分開發行為是否達應評估條件，以及依法由專業人員辦理簽證。把既有公部門資料用於初步辨識不等於替代依法須辦的現地調查、評估及簽證；住宅社區保育規範也應另查。",
+    "optionExplanations": [
+      "一般農業區住宅社區另有較高的規模條件，不能用1公頃通稱。",
+      "引用政府資料不等於免技師依法簽證。",
+      "公告敏感區且依法須做評估者，書圖須納入調查及評估結果。",
+      "保育要求不是所有保育區面積一律完全維持地貌，按適用規範所定比例。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "地質法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0020052&flno=9"
+      },
+      {
+        "title": "同法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0020052&flno=8"
+      }
+    ]
   },
   {
     "id": "105-law-47",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "農業用地",
     "question": "關於在非都市土地興建農舍的法令規定,下列敘述何者正確?",
     "options": [
       "水利用地或林業用地依法不能申請興建農舍",
@@ -3188,7 +3277,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3199,13 +3288,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般農舍與集村資格",
+    "explanationSummary": "題列水利用地與林業用地非本題容許一般農舍的使用編定；森林區農牧及特定農業區不能逕做集村。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "土地有農林經營外觀，不等於可蓋農舍。辦法分一般規劃與集村特殊限制；非都市特定農業區及森林區農牧用地是禁止依本辦法申請興建集村農舍的明列類別。另應區分農舍用地面積上限與農業經營面積下限。",
+    "optionExplanations": [
+      "此兩種使用編定不能直接申請本題的一般農舍。",
+      "森林區農牧用地是集村的禁止類別。",
+      "特定農業區亦屬集村禁止類別，別與一般農舍混同。",
+      "農舍用地上限並非題寫的5%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "農業用地興建農舍辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0110013"
+      }
+    ]
   },
   {
     "id": "105-law-48",
@@ -4435,7 +4551,7 @@
     "id": "105-law-65",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依行政院公共工程委員會制定之「公共工程技術服務契約範本」,下列何者不符合履約期限延期條件?",
     "options": [
       "甲方要求全部或部分暫停履約",
@@ -4455,7 +4571,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4466,13 +4582,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "技術服務履約展期事由",
+    "explanationSummary": "廠商應自行辦妥的事項延誤，且無不可歸責事由，不是當然可以展期。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "題引的是契約範本：機關要求暫停、變更增加工作或承認不可歸責於廠商的原因，可能形成展期事由。仍須有實際工期影響及依契約通知、申請；廠商自己落後不能直接拿這條免除責任。",
+    "optionExplanations": [
+      "機關要求全或部分暫停，可能影響履約期限。",
+      "經認定非廠商所致，是範本所列事由。",
+      "新增或變更標的須考量相應工期。",
+      "廠商自負責任的遲延，非題列展期事由。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "公共工程技術服務契約範本（文化部收錄）",
+        "url": "https://file.moc.gov.tw/Download.ashx?n=MDYt5YWs5YWx5bel56iL5bCI5qGI566h55CG5aWR57SE5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDcwL3JlbGZpbGUvMTA1NTEvMjIzMDQwLzM0ODUzY2U2LTAyNjItNDRlNi04YWUwLTA2NThkMWVmOWZhNS5wZGY%3D#page=12"
+      }
+    ]
   },
   {
     "id": "105-law-66",
@@ -4622,7 +4769,7 @@
     "id": "105-law-68",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法及其相關子法規定,機關委託廠商辦理技術服務,其服務費用採建造費用百分比法計算時,若涉及測量、地質調查、水文氣象調查者,其費用由機關依個案特性及實際需要另行估算, 並得按下列何種方式計算?",
     "options": [
       "廠商報價法",
@@ -4642,7 +4789,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4653,13 +4800,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "技術服務測量調查另行估價",
+    "explanationSummary": "已採建造費用百分比計基本服務時，題列另估的調查費可用服務成本加公費法。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "先判斷哪些調查服務需依個案另估，不重複套進原建造費百分比。服務成本加公費法以實際需要的投入、費用和合理公費計算，適合此題列舉的地質、水文、氣象或測量調查。",
+    "optionExplanations": [
+      "單寫廠商報價不等於題引辦法所問的計費方法。",
+      "重複採原建造費百分比不是題列另估方法。",
+      "服務成本加公費法可依工作投入估算。",
+      "歷史資料可供參考，不是題引另行計算的法定方法名稱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託技術服務廠商評選及計費辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030077"
+      }
+    ]
   },
   {
     "id": "105-law-69",
@@ -5261,7 +5435,7 @@
     "id": "105-law-77",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙",
     "question": "有關公共建築物行動不便者使用設施規定之敘述,下列何者正確?",
     "options": [
       "供行動不便者單獨使用之廁所其深度及寬度均不得小於2 公尺",
@@ -5281,7 +5455,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5292,13 +5466,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓梯側邊防護緣",
+    "explanationSummary": "無障礙樓梯梯級未接牆的外緣，應設高出梯級至少5公分的防護緣。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "依題年建築物無障礙設施設計規範303.4，樓梯開放側防止輔具偏出，需檢核防護緣。廁所則應逐項檢核迴轉、移位及入口等，而坡道例外斜度取決高低差，不能將短高差例外套至21公分。",
+    "optionExplanations": [
+      "不能以一律深寬各2公尺字樣代替題年全部無障礙廁所的規範。",
+      "至少5公分，符合303.4。",
+      "21公分超出得採1:10的題年低高差級距。",
+      "無障礙汽車位不能以寬3.3公尺當規範下限；另有平行與共用下車區做法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 8,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編無障礙規定",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      },
+      {
+        "title": "105年考期適用無障礙設施設計規範303.4",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf#page=22"
+      }
+    ]
   },
   {
     "id": "105-law-78",

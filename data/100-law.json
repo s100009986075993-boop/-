@@ -3015,7 +3015,7 @@
     "id": "100-law-47",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產保存法",
     "question": "有關「古蹟土地容積移轉辦法」之敘述,下列何者錯誤?",
     "options": [
       "古蹟土地所有權人得依本辦法申請其土地基準容積受到限制部分,移轉至其他地區建築使用",
@@ -3035,7 +3035,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3046,13 +3046,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "古蹟受限容積的移轉地域",
+    "explanationSummary": "古蹟受限容積不因符合換算公式就可移往其他縣市任一建地，仍須符合地域要件。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "依100年考期古蹟土地容積移轉制度，以受限的原基準容積為移轉標的，並按當時中心計畫及縣市界線確認接受基地。現行辦法已擴納歷史建築、紀念建築等，但仍有區域範圍與審議條件。",
+    "optionExplanations": [
+      "受限的原基準容積得按規定申請移轉。",
+      "基準容積以土地面積乘適用的容積率計算。",
+      "跨縣市任選接受基地無法只靠換算公式取得合法性。",
+      "移出來源為送出基地，接受移入的土地為接受基地。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "古蹟歷史建築紀念建築土地容積移轉辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070029"
+      },
+      {
+        "title": "國土署規範及沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/28"
+      }
+    ]
   },
   {
     "id": "100-law-48",
@@ -4153,7 +4184,7 @@
     "id": "100-law-64",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "非都市土地申請開發許可階段,基地夾雜部分國有土地且需納入申請範圍時,有關申請人應辦理之項目,下列敘述何者正確?",
     "options": [
       "向當地縣市政府土地主管機關辦理申購文件",
@@ -4173,7 +4204,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4184,13 +4215,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "夾雜國有地的開發證明",
+    "explanationSummary": "開發範圍必須納入國有地時，應依土地管理機關程序取得國有土地同意合併開發證明。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "題年的機關名稱為財政部國有財產局，現行為財政部國有財產署及其執行機關。國有非公用土地能否納入須先審查；同意合併開發證明不等同買賣成立或可逕行占用。",
+    "optionExplanations": [
+      "不由當地縣市土地主管機關代替國有地管理機關辦理。",
+      "題年向財政部國有財產局申請對應的同意證明。",
+      "不宜未先確認管理機關同意就自行把土地納入。",
+      "經機關審核得依法同意者，不必一概排除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 7,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=13"
+      },
+      {
+        "title": "財政部國有非公用土地提供申請開發案件處理要點",
+        "url": "https://law-out.mof.gov.tw/LawContent.aspx?KeyWord=&id=GL008781"
+      }
+    ]
   },
   {
     "id": "100-law-65",

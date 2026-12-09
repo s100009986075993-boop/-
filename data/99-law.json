@@ -260,7 +260,7 @@
     "id": "99-law-05",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "按「非都市土地開發審議作業規範」規定,住宅社區申請開發基地位於一般農業區者,面積至少須為多少公頃?",
     "options": [
       "1",
@@ -280,7 +280,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -290,13 +290,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般農業區住宅社區最小基地",
+    "explanationSummary": "依題年住宅社區專編，基地位於一般農業區者至少須10公頃。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "開發審議專編針對一般農業區另列規模，不能用其他基地或一般分區變更的面積門檻代入。這只回答最小申請規模，不表示足夠面積即可逕開發。",
+    "optionExplanations": [
+      "1公頃未達一般農業區本項標準。",
+      "3公頃未達本項十公頃。",
+      "5公頃只有本項門檻的一半。",
+      "10公頃是題年專編的最小值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      },
+      {
+        "title": "內政部：住宅社區專編第一之一點",
+        "url": "https://www.nlma.gov.tw/uploads/files/e9a49dc8a2341235e2d17cee9a03c790.pdf#page=106"
+      }
+    ]
   },
   {
     "id": "99-law-06",
@@ -375,7 +406,7 @@
     "id": "99-law-07",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "於非都市土地內之法定山坡地申請住宅社區之規劃原則,下列敘述何者正確?",
     "options": [
       "基地開發臨基地界線退縮5 公尺做為緩衝帶",
@@ -395,7 +426,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -405,13 +436,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅社區人口與戶數核算",
+    "explanationSummary": "按住宅社區專編，住宅樓地板30平方公尺計一人，四人計一戶。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "開發計畫將估算居住人數及戶數作為公共服務量的基礎。30平方公尺是每人樓地板標準，四人是每戶推估值；緩衝、分流步道、閭鄰公園各有自己的規定，不宜用這組人口參數替代。",
+    "optionExplanations": [
+      "不能將臨界一律限縮成5公尺，仍須查總編緩衝規範。",
+      "主要道路的人車分離原則有依據，但題列1公尺不是專編的步道下限。",
+      "每人30平方公尺及每四人一戶均符合核算方式。",
+      "題列2平方公尺與0.3公頃不是該專編的一般閭鄰公園門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      },
+      {
+        "title": "非都市土地開發審議作業規範住宅社區專編",
+        "url": "https://www.nps.gov.tw/ch/titlelist/reginquiry/2928"
+      }
+    ]
   },
   {
     "id": "99-law-08",
@@ -4535,7 +4597,7 @@
     "id": "99-law-72",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關地下建築物直通樓梯之規定,下列敘述何者錯誤?",
     "options": [
       "地下廣場周圍應設定兩座可直通地面之樓梯",
@@ -4555,7 +4617,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4565,19 +4627,46 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下廣場直通樓梯的淨寬",
+    "explanationSummary": "地下廣場直通樓梯淨寬至少2公尺；不能以專用梯的1.5公尺取代。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "第190條分地下廣場、地下通道及專用直通樓梯等。應先辨認梯子服務的避難動線，再對上淨寬及數量。選項B與D寫相同數字，但各服務空間的法定值不一樣。",
+    "optionExplanations": [
+      "地下廣場周圍應有兩座可直通地面的樓梯。",
+      "地下廣場的直通樓梯淨寬須至少2公尺，非1.5。",
+      "地下通道的直通樓梯淨寬不得小於該地下通道寬度。",
+      "專用直通樓梯可按其條款採至少1.5公尺。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 8,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第190條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=190"
+      }
+    ]
   },
   {
     "id": "99-law-73",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "建築技術規則之法定停車空間之計算,下列何種空間應列入計算停車位之面積?",
     "options": [
       "儲藏室",
@@ -4597,7 +4686,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4607,13 +4696,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "停車位數計算的樓地板基礎",
+    "explanationSummary": "計算法定停車位數時，題列一般儲藏室仍計入第59條表列樓地板面積。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "題目措辭「計算停車位之面積」容易被看成車格尺寸；選項其實在問以哪種樓地板面積為基礎計算應設車位數。依第59條表說明扣除門廊等無牆面積、法定避難設備、機械房等；一般儲藏室沒有同項的當然扣除。",
+    "optionExplanations": [
+      "一般儲藏室不屬題列當然排除項。",
+      "門廊等無牆壁面積可按表說明排除。",
+      "機械房屬表列不計的相應用途。",
+      "法定防空避難設備面積明列不計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 8,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第59條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=59"
+      }
+    ]
   },
   {
     "id": "99-law-74",

@@ -2072,7 +2072,7 @@
     "id": "98-construction-33",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "圖甲之構造設計得應用於圖a、b、c、d 所示四種結構中的那幾種?",
     "options": [
       "a、b、d",
@@ -2092,7 +2092,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2103,7 +2103,7 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/98-33.webp",
@@ -2115,7 +2115,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱腳鉸支承符號",
+    "explanationSummary": "圖甲是鉸接柱腳，可用於 a、b、d 的鉸支點。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "圖甲以中間銷軸使柱腳可繞軸旋轉，柱腳底板則用錨栓固定，並非整個支承可平移。圖 a 左右皆為鉸、b 左為鉸、d 兩柱腳皆為鉸；圖 c 左端畫滾支，右端固定，沒有與圖甲相應的柱腳。",
+    "optionExplanations": [
+      "a、b、d 各有鉸接柱腳。",
+      "包含 c，c 左滾支、右固定，不符合。",
+      "包含 c，且漏掉有鉸支柱腳的 d。",
+      "包含 c，且漏掉 b 的左鉸支。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FEMA：抗震設計概念及結構系統",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-749-earthquake-resistant-design-concepts_112022.pdf"
+      }
+    ]
   },
   {
     "id": "98-construction-34",
@@ -4687,7 +4714,7 @@
     "id": "98-construction-74",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造管理",
     "question": "有關營造業法中人員設置之規定,下列敘述何者錯誤?",
     "options": [
       "營造業負責人不得為其他營造業之負責人、專任工程人員或工地主任",
@@ -4707,7 +4734,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4718,13 +4745,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "學歷與施工年資門檻",
+    "explanationSummary": "高中、高職學歷的路徑是畢業後十年，不是五年。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "依營造業法第 31 條，題中列的高中或高職等學歷路徑須有畢業後至少十年土木或建築工程經驗，並按規定取得工地主任資格。不能把其他學歷類別的五年門檻換到本選項；領證後另有回訓制度。",
+    "optionExplanations": [
+      "營造業負責人不得兼擔其他營造業所列職務。",
+      "正確選項：將十年錯寫為五年，不能因此擔任工地主任。",
+      "專任工程人員是繼續性從業人員，不是定期契約勞工。",
+      "依第 31 條每逾四年須取得最近四年內回訓證明，才能繼續執業。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "營造業法第 31、34 條及其他人員條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "98-construction-75",

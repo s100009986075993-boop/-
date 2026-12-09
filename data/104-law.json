@@ -3164,7 +3164,7 @@
     "id": "104-law-47",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "產業土地",
     "question": "下列何者屬獎勵投資條例、促進產業升級條例或產業創新條例所編定之工業區?",
     "options": [
       "新竹科學工業園區",
@@ -3184,7 +3184,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3195,13 +3195,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般編定工業區與專法園區",
+    "explanationSummary": "五股工業區依獎勵投資條例開發，後更名新北產業園區。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "題問園區的編定法律，不是都俗稱工業園區便使用同一套法源。經濟部沿革證實五股工業區於民國73年奉行政院核准，依獎勵投資條例開發，100年更名仍不改其設置依據。",
+    "optionExplanations": [
+      "新竹科學工業園區按科學園區的設置管理專法。",
+      "臺中加工出口區是加工出口區制度，後續改名不影響題年法源。",
+      "五股工業區確依獎勵投資條例開發。",
+      "屏東農業科技園區屬農業科技園區專法制度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "產業創新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0040051"
+      },
+      {
+        "title": "經濟部新北產業園區服務中心沿革",
+        "url": "https://www.bip.gov.tw/iphw/ntp/index.do?id=10"
+      }
+    ]
   },
   {
     "id": "104-law-48",
@@ -5375,7 +5406,7 @@
     "id": "104-law-78",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "農業用地",
     "question": "依農業用地興建農舍辦法,以「集村」方式興建農舍者,下列敘述何者錯誤?",
     "options": [
       "集村農舍用地面積應大於l 公頃,規劃興建20 棟以上之農舍",
@@ -5395,7 +5426,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5406,13 +5437,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "集村農舍用地規模",
+    "explanationSummary": "集村農舍用地依法須小於1公頃；不能把通常由20位農民興建20棟與基地面積方向混同。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "依第11條，區分用地面積、共同興建棟數及離島例外。即使本島二十棟的說法有依據，選項將用地面積寫成大於1公頃，整項仍錯。山坡地強度及集村公共設施另須分項核對。",
+    "optionExplanations": [
+      "大於1公頃錯，應小於1公頃。",
+      "山坡地建蔽率40%、容積率120%符合條文。",
+      "通路任一側應增設至少1.5公尺人行步道。",
+      "公園綠地按每棟6平方公尺計是集村公共設施要求之一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "農業用地興建農舍辦法第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0110013&flno=11"
+      }
+    ]
   },
   {
     "id": "104-law-79",

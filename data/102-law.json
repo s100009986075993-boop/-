@@ -2233,7 +2233,7 @@
     "id": "102-law-33",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產保存法",
     "question": "有關「古蹟歷史建築及聚落修復或再利用建築管理土地使用消防安全處理辦法」(以下稱本辦法) 之條文敘述,下列何者錯誤?",
     "options": [
       "本辦法依文化資產保存法第二十二條規定訂定之",
@@ -2253,7 +2253,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2264,13 +2264,44 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "文資修復與分區變更併行",
+    "explanationSummary": "題年舊辦法第3條明定分區變更期間得先行實施修復或再利用，非一律停工。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "依當時文資法第22條授權的辦法，主管機關可請土地使用主管機關處理分區；建築、消防法適用有困難時須另有因應計畫。得先行不等於免除核准、工程查驗或再次許可使用的要求。",
+    "optionExplanations": [
+      "正確辨認題年辦法的母法授權。",
+      "前半有依據，但變更期間計畫得先行實施，不是須暫停。",
+      "有適用困難時應在修復或再利用計畫外提出因應計畫。",
+      "工程完工後依核准計畫會同機關查驗，通過才許可使用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "現行文資建管土地消防處理辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170066"
+      },
+      {
+        "title": "文化資產局手冊：題年舊辦法",
+        "url": "https://data.boch.gov.tw/upload/file/2021-04-19/bbb39f49-4090-4329-8f37-6e147fa1eae4/%E5%8F%A4%E8%B9%9F%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%89%E5%8F%8A%E8%81%9A%E8%90%BD%E6%A0%B8%E7%99%BC%E4%BD%BF%E7%94%A8%E8%A8%B1%E5%8F%AF%E5%8F%8A%E6%97%A5%E5%B8%B8%E7%AE%A1%E7%90%86%E7%B6%AD%E8%AD%B7%E6%9F%A5%E6%A0%B8%E4%BD%9C%E6%A5%AD%E6%89%8B%E5%86%8A.pdf#page=44"
+      }
+    ]
   },
   {
     "id": "102-law-34",
@@ -2433,7 +2464,7 @@
     "id": "102-law-37",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "主管機關依規定優先劃定之更新地區,自公告日起六年內,實施者申請都市更新事業,得給予容積獎勵,其獎勵額度以法定容積百分之多少為上限?",
     "options": [
       "5",
@@ -2453,7 +2484,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2464,19 +2495,50 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "優先劃定更新的時程獎勵",
+    "explanationSummary": "題年都市更新建築容積獎勵辦法第9條，在公告起6年內申請者得獎勵，該項上限10%。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "這是特定地區、特定申請時限的一項獎勵，不是整個更新案累計容積上限，也不必然給足。都市更新法規其後已改制，實案應查現行容積獎勵及地方細則。",
+    "optionExplanations": [
+      "5%不是該歷史條款上限。",
+      "法定容積10%為題年該項獎勵上限。",
+      "15%是舊辦法其他項目可能使用的上限，與本條不可混同。",
+      "20%不是第9條的此類上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "現行都市更新建築容積獎勵辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070027"
+      },
+      {
+        "title": "國土署歷史都市更新建築容積獎勵辦法第9條",
+        "url": "https://uract.nlma.gov.tw/rule/detail/31"
+      }
+    ]
   },
   {
     "id": "102-law-38",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "按都市更新條例,實施權利變換地區,主管機關得於權利變換計畫核定後實施禁建,下列何者不在公告禁止之事項內?",
     "options": [
       "建築物之移轉",
@@ -2496,7 +2558,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2507,13 +2569,44 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "權利變換後公告禁止事項",
+    "explanationSummary": "題年禁止事項包括建築物移轉、增建與地形變更，未列一般租賃。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "依舊都市更新條例第33條，權利變換計畫核定後主管機關得公告禁止列舉事項，以維持計畫可執行性。禁止範圍和期間按公告判斷，不能因有所有權移轉禁令就等同禁止租賃關係。",
+    "optionExplanations": [
+      "建築物移轉是列舉管制事項。",
+      "增建屬建造行為，為條文所列。",
+      "地形變更為列舉事項。",
+      "租賃不是此處明列禁止項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "現行都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      },
+      {
+        "title": "國土署歷史都市更新條例第33條",
+        "url": "https://uract.nlma.gov.tw/rule/detail/5"
+      }
+    ]
   },
   {
     "id": "102-law-39",
@@ -2831,7 +2924,7 @@
     "id": "102-law-44",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "有關非都市土地開發土地使用變更在開發許可核定後申請雜項執照之敘述,下列何者錯誤?",
     "options": [
       "一年內須申請",
@@ -2851,7 +2944,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2862,19 +2955,50 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊制雜項執照申請展期",
+    "explanationSummary": "考期開發許可後原則一年內申請，展期每次最長一年、以二次為限。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "此題考105年程序改制之前的非都市土地使用管制。依題期程序，開發案件不能在期限內申領雜照者，須敘明理由申請展期，每次最長一年但可二次；不得將一次性的其他建照展延條件套用。",
+    "optionExplanations": [
+      "一年內申請是題列舊制的原期限。",
+      "每次展期不超過一年。",
+      "明定二次為限，不是一次。",
+      "逾期可由地方政府依程序報請廢止開發許可。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      },
+      {
+        "title": "國土署舊制第23條展期函",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/5516"
+      }
+    ]
   },
   {
     "id": "102-law-45",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "依非都市土地使用管制規則申請變更編定為遊憩用地者,按規定設置之保育綠地需編定為下列何種用地?",
     "options": [
       "丙種建築",
@@ -2894,7 +3018,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2905,19 +3029,46 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "遊憩開發保育綠地編定",
+    "explanationSummary": "依非都市土地使用管制規則，依法留設的這部分保育綠地改編為國土保安用地。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "開發主體是遊憩用地，但保育綠地須獨立依條文編定，並由申請開發人或所有權人管理維護；不能再申請開發或納入其他開發案基地。其餘土地依核定計畫處理，並非一律改成保安用地。",
+    "optionExplanations": [
+      "非供建築使用，不按丙種建築用地編定。",
+      "有保育功能不等同法定生態保護用地。",
+      "特定目的事業用地不是本項明定類別。",
+      "國土保安用地符合遊憩開發保育綠地的專條。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      }
+    ]
   },
   {
     "id": "102-law-46",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "非都市土地開發土地辦理使用變更,在辦理變更編定為允許之使用分區及使用地前應完成事項之順序為何?\n①雜項執照 \n②公共設施用地分割 \n③雜項工程使用執照 \n④公共設施移轉登記",
     "options": [
       "②④①③",
@@ -2937,7 +3088,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2948,20 +3099,51 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "舊制雜照完工與公設移轉順序",
+    "explanationSummary": "題年一般流程是雜項執照、完工取雜項使用執照、公共設施用地分割、再移轉登記。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "先區分施工許可與驗收完工的雜項使用執照；取得完工文件後再完成題列土地分割及移轉，才進入題年分區及使用地異動。105年年底部分程序已調整，現行個案須查新規定及過渡條款。",
+    "optionExplanations": [
+      "先完成分割及移轉再請雜照，與題年流程不符。",
+      "①③②④依題年流程排列。",
+      "將分割放在取雜照之前。",
+      "把分割排在取得完工使用文件之前。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      },
+      {
+        "title": "國土署舊制第23條展期函",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/5516"
+      }
+    ]
   },
   {
     "id": "102-law-47",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "土地登記",
     "question": "建物所有權狀中,所指建物下列何者歸屬為附屬建物?",
     "options": [
       "陽台、花台",
@@ -2981,7 +3163,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2992,13 +3174,44 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "附屬建物與共同使用部分",
+    "explanationSummary": "題年測量登記規則把按圖標示的陽臺、花臺歸在附屬建物，不是公共梯間等共用空間。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "附屬建物是依附於主要建物且具測繪依據的部分。要區分考試時的舊第273條、主管機關函釋與後來第一次測量登記制度；現行個案請核對建照及申請基準日，考題不能作任意擴建、補登的依據。",
+    "optionExplanations": [
+      "陽臺、花臺為此題考期認定的組合。",
+      "公共梯間是共同使用類，不因此成個別戶附屬建物。",
+      "屋頂突出物未必是某專有部分的附屬建物，不能只憑構造名稱判定。",
+      "防空避難室為法定用途空間，不因此歸入題問的附屬建物。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "地籍測量實施規則第273條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060053&flno=273"
+      },
+      {
+        "title": "高雄市地政機關：第一次測量登記新舊規定",
+        "url": "https://smland.kcg.gov.tw/News_Content/4831/17901/"
+      }
+    ]
   },
   {
     "id": "102-law-48",
@@ -5154,7 +5367,7 @@
     "id": "102-law-79",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "職業安全衛生",
     "question": "依勞動檢查法第二十六條及營造工程危險性工作場所修正指定公告之規定,下列那一工程必須申請危險性工程評估?",
     "options": [
       "地上八層地下四層,每層450 平方公尺之辦公大樓",
@@ -5174,7 +5387,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5185,19 +5398,50 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "四層地下室及開挖規模",
+    "explanationSummary": "題年指定公告的四層地下室、500平方公尺門檻由B同時達成。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "依題年丁類危險性營造工程條件，地下深度或樓層與開挖面積須按公告配對檢核。題目以地下層規模供判斷，四層500平方公尺是唯一兩項皆達者。實案仍應用開挖面積及實際深度等資料查當時告示，不能把地上總樓地板面積替代。",
+    "optionExplanations": [
+      "雖四層，所列面積450平方公尺未達題年門檻。",
+      "地下四層且500平方公尺，符合題列適用條件。",
+      "商場單層面積大，題列地下樓層及高度並未指出達該門檻。",
+      "地下只有三層，不能憑800平方公尺就判定符合四層條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "危險性工作場所審查及檢查辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019"
+      },
+      {
+        "title": "勞動部行政院公報：丁類營造工程認定",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg021143/ch08/type1/gov82/num22/OEg.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "102-law-80",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "觀光旅館",
     "question": "依「觀光旅館事業管理規則」之規定,觀光旅館申請之程序為何?",
     "options": [
       "取得建造執照後方得向主管機關申請籌設觀光旅館",
@@ -5217,7 +5461,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5228,12 +5472,43 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "先籌設核准後建照",
+    "explanationSummary": "新建觀光旅館先向觀光主管機關取得籌設核准，再向地方建築主管機關請領建照。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "將程序拆為籌設、合法興建、竣工查驗及發照營業等階段。本題是新申請興建，建照不是籌設的先決文件；既有合法建築物的變更用途另有適用程序。",
+    "optionExplanations": [
+      "把籌設與建照先後顛倒。",
+      "使用執照屬後段，不是提出籌設的前置。",
+      "先籌設核准，再循建築管理程序申請建照。",
+      "不待申請使照才補行籌設。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "觀光旅館業管理規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110006"
+      },
+      {
+        "title": "觀光署觀光旅館籌設說明",
+        "url": "https://admin.taiwan.net.tw/BusinessInfo/Articles?a=242"
+      }
+    ]
   }
 ]

@@ -490,7 +490,7 @@
     "id": "104-construction-09",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外殼性能",
     "question": "RC 外牆15 cm 厚,表面貼面磚裝飾,其外牆熱傳透率U 值(單位:kcal/m2h°C)大約:",
     "options": [
       "0.5",
@@ -510,7 +510,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -521,13 +521,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆熱傳透率與舊單位",
+    "explanationSummary": "依常見材料參數估算，最接近 3.5 kcal/(m²·h·°C)。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "取題型常用示例：外、內表面熱阻約 1/23 與 1/9 m²K/W、15 cm RC 的導熱係數約 1.4 W/(m·K)，再加 1 cm 面磚約 0.0077 m²K/W。總熱阻約 0.269，倒數約 3.71 W/(m²·K)，換算舊單位約 3.2、最接近 3.5。這是估計，非未給定各材料時可取得的唯一精確值。",
+    "optionExplanations": [
+      "0.5 的熱傳透率遠低，通常需要明顯較大的隔熱熱阻。",
+      "正確：一般 RC 面磚牆的上述估計最接近 3.5。",
+      "6.5 高於題設牆厚與氣膜熱阻所推估的量級。",
+      "9.5 也不符合題設牆體的總熱阻級距。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：節約能源設計附錄，氣膜及建築外牆熱傳透率計算",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1080807172.pdf#page=138"
+      }
+    ]
   },
   {
     "id": "104-construction-10",
@@ -1399,7 +1426,7 @@
     "id": "104-construction-25",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "傳統木構造",
     "question": "圖示構造常見於何種建築類型?",
     "options": [
       "中式傳統大木作",
@@ -1419,7 +1446,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1430,7 +1457,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-25.webp",
@@ -1442,7 +1469,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辨認日式編竹土壁",
+    "explanationSummary": "木柱、木地檻及多道塗層的編竹土壁符合圖示日式木構住宅。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "圖中木柱和木地檻構成軸組，柱間用編竹作牆芯，表面再分下塗、中塗與上塗。臺灣日式宿舍的調查亦可見這類編竹夾泥及灰泥作法。編竹泥牆不是日本獨有，這題要依圖示的整體組合，而非見到編竹就判定文化類型。",
+    "optionExplanations": [
+      "中式大木作也可有泥牆，但圖示木地檻及分道塗層不是題意要選的典型。",
+      "正確：原圖構造與日式木住宅的編竹土壁細部相符。",
+      "西式重木構架常有不同牆體填充，不能只由木柱判斷。",
+      "2×4 輕木框架以密列骨柱、樓層平臺及板材覆面為主要辨識項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市文化局：中壢國小日式宿舍調查，木地檻與編竹牆",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=6Kq%2F5p%2Bl56CU56m25pyf5pyr5aCx5ZGK5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTA2NjgyMS9hYjcxYTBhMC01NzdjLTQ1OGQtOTAxZi0wZTQyNjliMjQzYmYucGRm#page=71"
+      }
+    ]
   },
   {
     "id": "104-construction-26",
@@ -2666,7 +2720,7 @@
     "id": "104-construction-45",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工監測",
     "question": "下列何者不是地下開挖安全觀測系統之儀器?",
     "options": [
       "水位觀測井",
@@ -2686,7 +2740,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2697,13 +2751,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下開挖安全觀測量",
+    "explanationSummary": "題列常設監測項目有水位、孔壓與鄰房傾斜。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "安全觀測應先分辨量測目標：水位觀測井讀地下水位，水壓計讀點位的水壓，鄰房傾度盤看建物旋轉。一般紅外線測距儀屬距離量測工具，並非題目所列的常設監測感測器類型；光學測量可依計畫另用於位移觀測。",
+    "optionExplanations": [
+      "水位井觀察降水或地下水回升。",
+      "傾度盤觀察鄰房是否有傾斜趨勢。",
+      "水壓計讀特定位置的孔隙水壓。",
+      "正確選項：泛稱紅外線測距儀不能直接替代前述水壓、傾度或水位感測器。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：基礎構造設計規範，開挖及監測",
+        "url": "https://www.nlma.gov.tw/uploads/files/eae780dc06eb6f461525004a032b5401.pdf"
+      }
+    ]
   },
   {
     "id": "104-construction-46",
@@ -3762,7 +3843,7 @@
     "id": "104-construction-62",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "石材外裝",
     "question": "吊掛在建築外牆上的石材,下列敘述何者錯誤?",
     "options": [
       "每塊石材需要考慮施工人員可施工的適當尺寸及重量",
@@ -3782,7 +3863,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3793,13 +3874,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "乾掛錨件耐久性",
+    "explanationSummary": "不能把熱浸鍍鋅直接列為最能延長壽命的固定件。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "外牆乾掛的支承及繫件須按暴露環境設計耐久性，常見以適當級別不鏽鋼支承或按核准系統控制腐蝕，並考慮異種金屬接觸。鍍鋅層是保護措施，但其厚度、缺口與暴露會影響耐久，不能稱它最能確保使用年限。",
+    "optionExplanations": [
+      "面板大小與重量影響吊裝及錨件力，須事前規劃。",
+      "正確選項：熱浸鍍鋅不能一概排在最耐久，材料依環境驗證。",
+      "暗裂會降低面板可靠性，按規範不得把未查明的板片直接上牆。",
+      "開放式接縫可減少接縫膠老化污染，但仍需控制風雨與排水。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 10,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市石材商業同業公會：石材乾式安裝施工規範研擬",
+        "url": "https://www.tpc-stone.org.tw/upload/8d4fc5f113f91e5d6bf63157c0806a53.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "104-construction-63",
@@ -4568,7 +4676,7 @@
     "id": "104-construction-75",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "招標文件",
     "question": "工程標單應呈現的內容不包括下列何種項目?",
     "options": [
       "工項",
@@ -4588,7 +4696,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4599,13 +4707,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空白標單與廠商報價",
+    "explanationSummary": "單價欄可預設，但未填的單價待投標人填寫。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "題目在辨認招標方提供的空白工程標單。機關先列計價工項、規格、數量等，讓廠商針對同範圍報價。空白表格可以有單價欄，但不是在發給投標人時先告知每項已填妥的單價；須區分表格欄位與表內預填內容。",
+    "optionExplanations": [
+      "工項是合同計價分項，需由標單表明。",
+      "數量欄可讓投標人比較同一工作範圍。",
+      "正確：廠商須自行報價，空白標單不由招標方提供已填的單價。",
+      "規格應列明或與招標文件相互參照。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 12,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：投標標價清單範本",
+        "url": "https://www.pcc.gov.tw/content/Download.ashx?icon=.pdf&n=5oqV5qiZ5qiZ5YO55riF5Zau56%2BE5pysLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvb2xkL2hvbWUvcGNjYXAvdXBsb2FkL2ZpbGVzL291dGVyL0QyMDA4MDAwMDAyLzE0NDc0Rl%2FmipXmqJnmqJnlg7nmuIXllq7nr4TmnKwucGRm#page=1"
+      }
+    ]
   },
   {
     "id": "104-construction-76",

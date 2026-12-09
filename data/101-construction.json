@@ -1878,7 +1878,7 @@
     "id": "101-construction-29",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木屋架",
     "question": "圖示之木屋架平面圖及相關細部,最適合圖左側何種建築屋面形式?",
     "options": [
       "①",
@@ -1898,7 +1898,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1909,7 +1909,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-29.webp",
@@ -1922,7 +1922,34 @@
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "由隅木辨識四坡屋頂",
+    "explanationSummary": "圖示屋脊端接斜隅木，最符合④四坡屋面。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "屋架平面中央有長向屋脊，端部斜隅木從屋脊端向角部展開，使端部也有從脊向外落水的坡面。放大接頭的斜向構件與原平面斜線一致，對應④。只有長向平行脊線或有山牆的配置，不需要相同的四側隅木組合。",
+    "optionExplanations": [
+      "①有高起的中央構造，與所示屋脊端部細節不同。",
+      "②是長向平行的兩坡構形，沒有題圖斜出至轉角的端坡。",
+      "③的端部屋頂轉折與題圖的完整隅木排列不同。",
+      "正確：④四坡頂的脊端及屋角以斜隅木銜接。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林產品實驗室木材手冊第 17 章：木屋架及屋頂構架",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr190/chapter_17.pdf"
+      }
+    ]
   },
   {
     "id": "101-construction-30",
@@ -2318,7 +2345,7 @@
     "id": "101-construction-36",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木桁架",
     "question": "如圖所示桁架,下列敘述何者錯誤?",
     "options": [
       "傳統工程施作中,123桁架系統之構法,可以是鋼構,也可以是木構",
@@ -2338,7 +2365,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2349,7 +2376,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-36.webp",
@@ -2361,7 +2388,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "中柱並非必定是受壓柱",
+    "explanationSummary": "②的中柱是王柱式繫吊構件，不能稱主要抗壓桿。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "辨認屋脊中心通到下弦中央的木件。王柱式木屋架常利用中柱吊住較長的下弦或負擔下部吊掛力，這個角色與地面承重柱受壓不同。受力須依荷載及節點分析；理想桁架下弦中央沒荷載時，中柱甚至可為零力，而不是由直立外形斷定受壓。",
+    "optionExplanations": [
+      "三類桁架幾何可用不同材料完成，接點和構件另設計。",
+      "③ Fink 的斜材形成多個短三角分段，常見於屋蓋長跨組構。",
+      "①屬偶柱配置；加斜材可維持桁架分段三角形。",
+      "正確選項：把中柱當成主要抗壓桿件是本題錯誤。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare：力與桁架的節點平衡",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ]
   },
   {
     "id": "101-construction-37",

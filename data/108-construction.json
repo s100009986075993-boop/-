@@ -2952,7 +2952,7 @@
     "id": "108-construction-47",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "下列何種工法係不使用任何擋土設施及支撐,僅藉由土壤之剪力強度,使其自承土壓力而可垂直開挖?",
     "options": [
       "地錨工法",
@@ -2972,7 +2972,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2983,13 +2983,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辨認土體自立的開挖工法",
+    "explanationSummary": "題述不靠擋土支撐，是自立式垂直開挖。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "題目把條件限定為不配置擋土設施或支撐，靠土體短期能提供的剪力強度維持開挖面，於選項即自立式垂直擋土工法。這是工法辨識，不是允許任意在工地垂直挖；應按地質、地下水、鄰近載重及支撐、職安規定檢核。",
+    "optionExplanations": [
+      "地錨是向外側土體傳遞拉力的支撐。",
+      "沉箱本體具有圍護作用，不是裸露土體自立。",
+      "以支撐構件承受擋土壁力，正與題設排除條件相反。",
+      "正確：題設靠土壤本身剪力維持，不設擋土或支撐。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部：營造安全衛生設施標準第 71 條，露天開挖擋土原則",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060014&flno=71"
+      }
+    ]
   },
   {
     "id": "108-construction-48",

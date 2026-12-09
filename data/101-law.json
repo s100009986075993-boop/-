@@ -3,7 +3,7 @@
     "id": "101-law-01",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關高層建築物之防火避難之敘述,下列何者錯誤?",
     "options": [
       "通達高度50 公尺以上或16 層以上樓層之直通樓梯均應為特別安全梯或戶外梯",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高層專章特別安全梯",
+    "explanationSummary": "高層建築達第241條門檻處的直通樓梯應為特別安全梯，不能任選戶外梯代替。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "高層建築物專章在一般安全梯規定之外，有更嚴格的特別安全梯及區劃要求。重點是50公尺以上或十六層以上樓層的直通梯，以及地上與地下梯間分隔；昇降機走廊與燃氣單元另看各自區劃。",
+    "optionExplanations": [
+      "選項誤加一般戶外梯可以替代。",
+      "通達地上與地下的梯間不得直通。",
+      "昇降機間連接走廊依專章為一小時以上獨立區劃。",
+      "設燃氣設備的使用單元須依專章與其他部分一小時以上區劃。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第241條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=241"
+      }
+    ]
   },
   {
     "id": "101-law-02",
@@ -89,7 +116,7 @@
     "id": "101-law-03",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關排煙設備規定之敘述,下列何者錯誤?",
     "options": [
       "每層樓地板面積500 平方公尺以內者,得以防煙壁區劃",
@@ -109,7 +136,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -120,13 +147,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "排煙口水平距離",
+    "explanationSummary": "第101條規定防煙區劃任一部分至排煙口水平距離不超過45公尺，不是30公尺。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "區分排煙口的水平服務距離、開口大小與垂直安裝位置。45公尺為此條排煙口的水平值；30公尺常見於其他避難規則，不可互相替代。",
+    "optionExplanations": [
+      "500平方公尺以內的防煙區劃安排符合條文。",
+      "正確上限為45公尺，選項30不是法定數字。",
+      "排煙口面積不得小於防煙區劃樓地板面積2%。",
+      "天花板等位置或直接與排煙風道相接，符合條文。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第101條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=101"
+      }
+    ]
   },
   {
     "id": "101-law-04",
@@ -343,7 +397,7 @@
     "id": "101-law-07",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關建築技術規則內對緊急用昇降機規定之敘述,下列何者錯誤?",
     "options": [
       "機間應設置排煙室",
@@ -363,7 +417,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -374,13 +428,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急用昇降機速度",
+    "explanationSummary": "緊急用昇降機一般最低60公尺／分鐘，不是90；高層還有到達時間限制。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "依第107條及高層專章，從井道、機間、機廂與緊急電源分別辨認。每分鐘60公尺是法定一般速度下限；高層個案還須滿足自避難層至最上層一分鐘內，實際設備可能因此選得更快。",
+    "optionExplanations": [
+      "緊急昇降機間按構造條件應處理排煙室。",
+      "題列90公尺／分鐘並非法定一般下限。",
+      "緊急昇降機應接緊急電源。",
+      "機道每二部以具一小時以上時效牆壁隔開，屬條文明定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第107條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=107"
+      }
+    ]
   },
   {
     "id": "101-law-08",
@@ -863,7 +944,7 @@
     "id": "101-law-15",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法第5 條之規定,總樓地板面積1000 平方公尺之建築物,下列何者不是都市計畫範圍內所稱供公眾使用之建築物?",
     "options": [
       "5 層樓集合住宅",
@@ -883,7 +964,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -894,13 +975,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "供公眾使用與集合住宅層數",
+    "explanationSummary": "總樓地板1,000平方公尺的五層集合住宅，未達題年一般住宅的六層門檻。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "所謂供公眾使用與是否公有無關，須按用途及樓層或面積的公告門檻判定。題目限定都市計畫區及同一面積，集合住宅仍看層數；同一幢混合用途應分別查該用途的樓地板面積。",
+    "optionExplanations": [
+      "五層集合住宅未達公告所列的六層門檻。",
+      "私人辦公不因所有權私有而排除，仍按辦公用途面積判定。",
+      "市場供公共營業，按公告用途規模判定。",
+      "題設都市計畫區且1,000平方公尺的工廠依其題年的適用門檻列入。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=5"
+      },
+      {
+        "title": "內政部：供公眾使用建築物之範圍",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/9358"
+      }
+    ]
   },
   {
     "id": "101-law-16",
@@ -1074,7 +1186,7 @@
     "id": "101-law-19",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "自基地境界線所退縮之防火間隔,不得作為下列何種用途使用?",
     "options": [
       "花台、雨遮",
@@ -1094,7 +1206,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1105,13 +1217,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火間隔內可設設施",
+    "explanationSummary": "自基地境界退縮的防火間隔不能當作一般陽臺或露臺。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "內政部關於第110條的解釋容許不妨礙目的且符合不燃、免計建築面積等條件的特定構造。另須保存法定避難通路所需淨寬，不得以獲容許的設施侵入所需通路。",
+    "optionExplanations": [
+      "符合法定條件的花臺及雨遮可設，非當然禁止。",
+      "陽臺、露臺不是此函所列可在防火間隔內設置的一般例外。",
+      "符合條件的汽車坡道可酌設，前提是不妨礙其目的。",
+      "採光井可在符合條件時設置，不能侵入法定淨寬。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第110條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=110"
+      },
+      {
+        "title": "內政部營建署防火間隔使用會議函",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/11134"
+      }
+    ]
   },
   {
     "id": "101-law-20",
@@ -1546,7 +1689,7 @@
     "id": "101-law-27",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關安全梯設置規定之敘述,下列何者錯誤?",
     "options": [
       "通達地上6 層以上,15 層以下,應設置安全梯",
@@ -1566,7 +1709,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1577,13 +1720,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "安全梯的十四、十五層分界",
+    "explanationSummary": "第96條一般安全梯樓層段為六至十四層；十五層以上進入戶外或特別安全梯的判定。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "第96條按通達的樓層分組，另有該層樓地板面積未超過100平方公尺的例外。高層建築仍應核對第241條更嚴格規定，不能用一般戶外梯取代專章要求。",
+    "optionExplanations": [
+      "將一般規則的上限從十四層誤延至十五層。",
+      "通達地下二層屬應設安全梯。",
+      "高層專章所要求的特別安全梯，不得用一般戶外安全梯取代。",
+      "地下三層在符合面積例外時，可以改一般安全梯，不是免除安全梯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第96條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=96"
+      },
+      {
+        "title": "同編第241條高層專章",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=241"
+      }
+    ]
   },
   {
     "id": "101-law-28",
@@ -3087,7 +3261,7 @@
     "id": "101-law-50",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "非都市土地申請土地開發,辦理使用分區變更,依規定何時須繳交「開發影響費」?",
     "options": [
       "申請雜項執照或建造執照前",
@@ -3107,7 +3281,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3118,13 +3292,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開發影響費繳納前置程序",
+    "explanationSummary": "依法須繳交者，須在申請辦理分區變更或使用地變更編定的異動登記前繳納。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "把開發案分成審議許可、履行法定義務、地政異動等階段。開發影響費屬取得許可後、進入異動登記前的關卡；不要與開發審查規費或請領工程執照的費用混為一類。",
+    "optionExplanations": [
+      "雜照或建照不是這筆費用的法定時間基準。",
+      "開發審議前可能有審議費，不能當作開發影響費時間。",
+      "正確辨認分區或編定異動登記前。",
+      "法定時點非由委員會任意另定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第26條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=26"
+      },
+      {
+        "title": "非都市土地開發影響費徵收辦法第3條行政院公報",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg021228/ch02/type1/gov10/num1/images/Eg01.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "101-law-51",
@@ -3204,7 +3409,7 @@
     "id": "101-law-52",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "非都市土地開發辦理土地使用分區變更,有關開發許可申請之敘述,下列何者錯誤?",
     "options": [
       "由區域計畫委員會審議",
@@ -3224,7 +3429,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3235,13 +3440,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開發許可受理與核發",
+    "explanationSummary": "地方主管機關受理、由法定審議及許可體系處理；沒有由擬定機關核發後一律公告30日這項通則。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "依題年區域計畫法第15條之1及使用管制規則第13條，先向地方政府提出，由區域計畫委員會體系審議後依權限核發開發許可。中央與地方可依規模及委辦規定配置權限，勿套用其他法規的公告期間。",
+    "optionExplanations": [
+      "適用區域計畫委員會的審議體系。",
+      "案件向土地所在直轄市或縣市政府申請。",
+      "區域計畫擬定機關辦理核發，另留意依法委辦。",
+      "不是每件開發許可核發後都由該機關公告30日。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=13"
+      }
+    ]
   },
   {
     "id": "101-law-53",

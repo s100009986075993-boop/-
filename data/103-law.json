@@ -2693,7 +2693,7 @@
     "id": "103-law-42",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "非都市土地申請開發許可之規定,下列敘述何者正確?",
     "options": [
       "申請人於獲准開發許可後,應於收受通知之日起六個月內擬具水土保持計畫送核准",
@@ -2713,7 +2713,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2724,13 +2724,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "整地排水未完工的展期",
+    "explanationSummary": "因故未能期限內完工，題年整地排水施工展延每次最長6個月、限2次。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "要分開開發許可後送計畫、計畫核定後申領施工許可、以及已施工未能完工三種期限。題問C屬已施工的展期，不能將6個月套到申請計畫或領施工許可。現行相應規定見第23條之2。",
+    "optionExplanations": [
+      "六個月不是題列取得開發許可後申送水保計畫的通常期限。",
+      "整地排水計畫核定後領施工許可並非題列六個月。",
+      "未完工可敘明事由申請，按每次不超過六個月及最多二次。",
+      "逾期需依法廢止原核定計畫及相關施工證，並非仍當然保留整地排水計畫一年。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第23條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=23-2"
+      }
+    ]
   },
   {
     "id": "103-law-43",
@@ -4116,7 +4143,7 @@
     "id": "103-law-63",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "機關辦理採購採最低標決標時,如認為最低標廠商之總標價或部分標價偏低顯不合理,有關不合理價格之敘述,下列何者錯誤?",
     "options": [
       "廠商之總標價低於底價80%",
@@ -4136,7 +4163,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4147,13 +4174,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "偏低標價的判斷門檻",
+    "explanationSummary": "施行細則第79條對部分標價列可比較一般價格的70%，不是60%。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "數字門檻用於辨識偏低標而進入採購法第58條的說明或擔保等評估程序，不是直接排除。選項D以60%作法律門檻錯誤；實際低於60%的價格當然也會低於正確的70%門檻。",
+    "optionExplanations": [
+      "總標價低於底價80%為列舉門檻。",
+      "未訂底價時，得按低於預算或預估需用金額70%檢討。",
+      "委員會依題列程序認定偏低，是另一列舉情形。",
+      "部分標價的法定數值應為70%而非60%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法施行細則第79條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030058&flno=79"
+      }
+    ]
   },
   {
     "id": "103-law-64",
@@ -5033,7 +5087,7 @@
     "id": "103-law-77",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產保存法",
     "question": "依文化資產保存法規定,下列敘述何者正確?",
     "options": [
       "文化資產是指具有歷史、文化、藝術、經濟、科學等價值,並經指定或登錄之資產",
@@ -5053,7 +5107,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5064,13 +5118,44 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "受補助文資成果資料列冊",
+    "explanationSummary": "103年適用舊法已要求受政府補助的文資成果資料列冊送保存；105年後另明定公有文資與定期管理。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "依題年舊法，保存義務包括補助案的調查、發掘、修復、再利用等成果，不限物件本身。現行條文納入公有文資並要求定期管理維護；比對考期時應避免用後來增訂文字修改答案。",
+    "optionExplanations": [
+      "舊法定義列歷史、文化、藝術、科學等價值，並未將「經濟」列為題列式的法定項目。",
+      "舊法列公有文資保存、修復及管理維護，並無選項所列通常「重建」義務。",
+      "不服指定等行政處分並非一律不得提起行政救濟。",
+      "受政府補助案的資料予以列冊並送主管機關收藏，符合舊法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "文化資產保存法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170001"
+      },
+      {
+        "title": "文化資產保存法民國100年舊版",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawExport/FL009589?date=20111109&type=0"
+      }
+    ]
   },
   {
     "id": "103-law-78",
@@ -5216,7 +5301,7 @@
     "id": "103-law-80",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "農業用地",
     "question": "下列非都市土地,何者得依法申請興建農舍?",
     "options": [
       "工業區",
@@ -5236,7 +5321,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5247,12 +5332,39 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非都市土地農舍的編定限制",
+    "explanationSummary": "四個選項中，特定農業區的合格農業用地可依法申請一般農舍；不是所有特定農業區土地均可。",
+    "explanationBatch": "2026-12-07-125",
+    "solution": "先看分區及使用地編定是否容許農舍，再查農民身分、農業使用及基地等條件；題目沒有說集村，不能把集村農舍禁止在特定農業區的例外誤當作一律不准興建一般農舍。",
+    "optionExplanations": [
+      "工業區不是用分區名稱就可申請一般農舍的農業用地。",
+      "山坡地保育區內林業用地，不因屬山坡地即可建一般農舍。",
+      "特定農業區中合格農業用地得依法申請，仍須個案審查。",
+      "森林區的養殖編定不能取代農舍許可的用地類型與條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "農業用地興建農舍辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0110013"
+      }
+    ]
   }
 ]
