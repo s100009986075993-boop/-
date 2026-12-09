@@ -133,7 +133,7 @@
     "id": "110-environment-03",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築熱濕環境",
     "question": "建築物有關濕度之敘述,下列何者錯誤?",
     "options": [
       "材料受潮後,熱傳導將降低",
@@ -161,7 +161,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第3題答A或C或AC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國110年考選部更正給分不變。此為觀念解析，不等同官方給分理由。",
     "image": "assets/110-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -172,13 +172,44 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "含濕量、容積絕對濕度與結露",
+    "explanationSummary": "官方 A、C 或 AC 給分；重量含濕量是水蒸氣質量／乾空氣質量。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "濕空氣含濕量 W 是水蒸氣質量除以乾空氣質量；容積絕對濕度則是每單位濕空氣體積的水蒸氣質量。空氣接觸低於其露點的表面才會發生表面結露，不是只要碰到比氣溫低的表面就結露。多孔隔熱材受潮時，水分通常使有效導熱增加、熱阻下降，不應一概認為導熱降低。",
+    "optionExplanations": [
+      "錯誤：典型多孔材料受潮後隔熱表現變差，有效導熱係數通常增加。",
+      "概念正確，須補充表面低於鄰近空氣的露點。",
+      "錯誤：分子應是水蒸氣質量，分母是乾空氣質量。",
+      "容積絕對濕度為水蒸氣質量除以濕空氣體積，如 g/m³。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook：Psychrometrics",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch01/F25_Ch01_si.aspx"
+      },
+      {
+        "title": "美國能源部：建築外殼與熱傳",
+        "url": "https://bsesc.energy.gov/energy-basics/building-envelope-building-science-intro-heat-flow"
+      }
+    ]
   },
   {
     "id": "110-environment-04",

@@ -789,7 +789,7 @@
     "id": "108-environment-13",
     "year": 108,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築照明",
     "question": "有關人工照明燈具之敘述,下列何者錯誤?",
     "options": [
       "以發光強度的分布而言,長條型螢光燈屬於非對稱配光的燈具",
@@ -817,7 +817,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第13題答A或C或AC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國108年考選部更正給分不變。此為觀念解析，不等同官方給分理由。",
     "image": "assets/108-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -828,13 +828,44 @@
     "originalQuestionLabel": "108 年建築環境控制｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "管燈配光、色溫與演色",
+    "explanationSummary": "官方 A、C 或 AC 給分；燈管形狀不必然決定配光，T5 尺寸也不會決定色溫。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "配光是各方向光強分布，受光源配置、反射件及出光元件影響，僅見長管無法斷定為非對稱配光。T5 命名指管徑分類而不指色溫；2500 K 屬偏暖，同為 T5 可有不同色溫，如日光色產品6500 K。功率、相關色溫與演色性是不同指標，應查看產品資料。",
+    "optionExplanations": [
+      "光源外觀長條並不足以判斷燈具的對稱性，需看出光分布。",
+      "只比題給燈管額定功率，28 W 低於40 W；整套相同照度下用電仍取決於安定器、光輸出及配置。",
+      "2500 K 是偏暖的色溫，並非 T5 日光色的固定值。",
+      "一般鹵素燈演色性高；日光燈可能採高演色規格，兩者應對照特定產品 Ra。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築環境控制原題",
+        "url": "assets/108-environment/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Philips：TL5 28 W 日光色燈管規格例",
+        "url": "https://www.assets.lighting.philips.com/is/content/PhilipsLighting/fp927925886536-pss-global"
+      },
+      {
+        "title": "CIE 國際照明詞彙：Luminous intensity",
+        "url": "https://cie.co.at/eilvterm/17-21-045"
+      }
+    ]
   },
   {
     "id": "108-environment-14",

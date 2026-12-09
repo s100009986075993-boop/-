@@ -782,7 +782,7 @@
     "id": "100-environment-13",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築音環境",
     "question": "在常溫與常壓環境下,有關以空氣為介質的聲音敘述,下列何者錯誤?",
     "options": [
       "在無反射面(自由)空間中,聲強與音源距離平方成反比",
@@ -802,7 +802,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -813,13 +813,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "聲壓倍增的分貝差",
+    "explanationSummary": "聲壓變兩倍是約＋6 dB；聲強或聲功率變兩倍才約＋3 dB。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "聲壓級使用 20 log₁₀(p/p₀)，在同一介質及可視為行進波的條件下，聲強與均方根聲壓平方成正比。故聲壓倍增使聲強成四倍，音壓級增加 20 log₁₀2≈6.02 dB，官方選 B。若問的是聲強或功率倍增，才用 10 log₁₀2≈3.01 dB。",
+    "optionExplanations": [
+      "理想點聲源在自由場球面擴散，聲強與距離平方成反比；不宜推廣到各種聲源與近場。",
+      "錯誤：壓力倍增應為約6 dB，不是3 dB。",
+      "對自由場行進波用 I＝pᵣₘₛ²/(ρc)，支持聲強與聲壓平方成正比。",
+      "原卷用「位能現象」不精確：功率是能量傳遞率，聲強是每單位面積的能量傳遞率，聲波同時涉及動能與壓縮能。不是官方給分選項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "OpenStax University Physics：Sound Intensity",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity"
+      }
+    ]
   },
   {
     "id": "100-environment-14",
@@ -1234,7 +1261,7 @@
     "id": "100-environment-20",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防與避難",
     "question": "依照「各類場所消防安全設備設置標準」之規定,有關避難逃生設備之敘述,下列何者錯誤?",
     "options": [
       "出口標示燈裝設高度應距樓地板面一點五公尺以上",
@@ -1266,7 +1293,7 @@
     "allAward": false,
     "excludeFromAccuracy": true,
     "explanation": "第20題答A或B或C或D者給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國100年歷屆題；歷史給分與現行法規判讀分列。",
     "image": "assets/100-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1277,13 +1304,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "出口標示燈與避難方向指示燈",
+    "explanationSummary": "官方接受四個單選，不能把題目任一數字背成現行通則。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "把四項拆成出口標示燈的裝設、避難方向指示燈的裝設、步行距離及亮燈性能。現行規則依設備種類與情況分別檢討，步行距離也按燈具級別及符號等條件查表。歷史計分只反映本題的更正方式，不表示四句都在現行法規下錯誤，也不是不作答即給分。",
+    "optionExplanations": [
+      "不能只靠離地1.5公尺判定出口燈；先核對設備及安裝條件。",
+      "避難方向指示燈與出口標示燈不同，依場所與實際設備檢討。",
+      "現行方向指示燈 A、B、C 級對應步行距離20、15、10公尺，不能一律套15公尺。",
+      "30公尺可出現在特定級別的距離規定，不是出口燈一律適用的目視亮度要求；亮燈也有條件性例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "各類場所消防安全設備設置標準｜全國法規資料庫",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      }
+    ]
   },
   {
     "id": "100-environment-21",
@@ -2547,7 +2601,7 @@
     "id": "100-environment-40",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調與熱環境",
     "question": "空調系統提高室內乾球溫度設定之主要目的為何?",
     "options": [
       "提高設備效率",
@@ -2567,7 +2621,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2578,12 +2632,39 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "乾球設定、舒適與外氣負荷",
+    "explanationSummary": "官方 C 指放寬冷房溫度的要求；提高設定不等於提高設備額定效率。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "夏季冷房調高設定乾球溫度，會允許空間較暖，放寬原本的冷度要求。人仍可能舒適，要看濕度、風速、輻射溫度、活動及穿著。當外氣較熱且通風量不變時，室內外溫差縮小，外氣顯熱負荷可能下降；這是可能的節能效果，不等於減少外氣量或必然降低潛熱負荷。",
+    "optionExplanations": [
+      "運轉能耗與設備效率不是同一量，調設定不會直接改額定效率。",
+      "炎熱外氣的顯熱負荷可能降低，但外氣量與濕負荷不能只由乾球設定判斷。",
+      "官方用語指放寬冷房乾球溫度要求，不等於完全犧牲舒適。",
+      "溫度設定不必然改變通風量、過濾或污染物控制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部：夏季冷房溫控與節能",
+        "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeHeatingandCooling_081221.pdf#page=2"
+      }
+    ]
   }
 ]

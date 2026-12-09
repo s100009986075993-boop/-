@@ -1535,7 +1535,7 @@
     "id": "106-environment-25",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "泡沫滅火設備適用於何種火災?",
     "options": [
       "A類(普通火災)",
@@ -1563,7 +1563,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第25題答A或B或AB者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國106年考選部更正給分不變。此為觀念解析，不等同官方給分理由。",
     "image": "assets/106-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1574,13 +1574,48 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "泡沫滅火的火災分類",
+    "explanationSummary": "依考選部更正，A 普通可燃物、B 可燃液體，單選任一或同選均給分。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "泡沫製劑及設備有不同適用範圍。典型 B 類泡沫可在相容的可燃液體表面形成覆層，抑制蒸氣釋出；也有針對 A 類普通可燃固體的泡沫，重點是潤濕及冷卻。只說「泡沫設備」不足以唯一限定火災類別，官方接受 A、B 或 AB。實際設備適用性須依核准用途及產品標示，不能用考題替代。",
+    "optionExplanations": [
+      "有針對普通可燃固體的 A 類泡沫，官方給分。",
+      "泡沫常見於相容可燃液體的 B 類防護，官方給分。",
+      "一般水基泡沫不是帶電設備通用選擇，須依核准分類。",
+      "可燃金屬各有專用防護，普通泡沫不能當作通用 D 類設備。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "職業安全衛生署：滅火器與火災分類",
+        "url": "https://www.osha.gov/etools/evacuation-plans-procedures/emergency-standards/portable-extinguishers/about"
+      },
+      {
+        "title": "各類場所消防安全設備設置標準：泡沫滅火設備",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      },
+      {
+        "title": "ANSUL：A 類與 B 類泡沫製劑分類",
+        "url": "https://www.ansul.com/foam-concentrates-and-equipment"
+      }
+    ]
   },
   {
     "id": "106-environment-26",
@@ -1925,7 +1960,7 @@
     "id": "106-environment-31",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築照明",
     "question": "有關輝度(Luminance)之敘述,下列何者錯誤?",
     "options": [
       "輝度係指光源體在某方向上,單位面積所發出的光度",
@@ -1953,7 +1988,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第31題答A或C或AC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國106年考選部更正給分不變。此為觀念解析，不等同官方給分理由。",
     "image": "assets/106-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1964,13 +1999,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輝度、投影面積與均齊度",
+    "explanationSummary": "官方 A、C 或 AC 給分；輝度分母用指定方向的投影面積，明暗比越大不等於越均勻。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "CIE 定義的輝度可理解為指定方向上的光度除以該方向的投影面積。對平面小面元，其投影為 dA cosθ，不一定等於原面積 dA，也可描述反射光的表面。明暗對比若用最大／最小輝度表示，比值越大表示越不均；若改用最小／平均作均勻度指標，方向相反，不宜混為一談。",
+    "optionExplanations": [
+      "不完整：不能漏掉投影關係，也不只限自發光物體。",
+      "輝度可描述眼睛看到的方向性亮度；評估眩光等反應仍需結合對比、視角等因素。",
+      "錯誤：若比的是亮區／暗區，輝度比越大表示明暗差越大。",
+      "cd/m² 為單位，nit（nt）是同一量值的慣用稱呼。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "CIE 國際照明詞彙：Luminance",
+        "url": "https://www.cie.co.at/eilvterm/17-21-050"
+      }
+    ]
   },
   {
     "id": "106-environment-32",

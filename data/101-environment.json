@@ -398,7 +398,7 @@
     "id": "101-environment-07",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "聲學",
     "question": "下列何者不屬於隔音構造之因素?",
     "options": [
       "內損因素",
@@ -430,7 +430,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第7題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國101年考選部更正給分不變。此為觀念解析，不等同官方給分理由。",
     "image": "assets/101-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -441,13 +441,40 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "構造隔音與側路傳聲",
+    "explanationSummary": "官方一律給分。材料、頻段、組合構造和側路都能影響隔音，不能為了單選硬排除一項。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "隔音須區分直接穿過分隔牆的傳聲，及沿樓板、鄰近牆體或接點繞行的側路傳聲。質量控制是部分頻段的描述，內損是材料振動能量耗散，雙層是構造策略，側路則影響房間間的實際隔音量；四者並非同類分類，但皆可能影響隔音結果。",
+    "optionExplanations": [
+      "材料內損可使振動能量耗散，影響共振附近的傳聲。",
+      "質量控制段描述隔音隨頻率及面密度變化的一段區域。",
+      "雙層分離可改善部分頻段，但仍要處理共振與聲橋。",
+      "側路不一定穿過分隔牆本體，卻會降低整體表觀隔音。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "加拿大國家研究委員會：直接與側路傳聲評估",
+        "url": "https://nrc.canada.ca/en/research-development/products-services/software-applications/soundpaths-web-application-predict-sound-transmission-between-rooms"
+      }
+    ]
   },
   {
     "id": "101-environment-08",

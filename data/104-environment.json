@@ -733,7 +733,7 @@
     "id": "104-environment-12",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建材",
     "question": "我國綠建材標章中,下列何者不屬於TVOC 之管制項目?",
     "options": [
       "甲苯",
@@ -765,7 +765,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第12題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國104年考選部更正給分不變。此為觀念解析，不等同官方給分理由。",
     "image": "assets/104-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -776,13 +776,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "健康綠建材 TVOC 檢測項目",
+    "explanationSummary": "官方一律給分；建研所2015年版健康綠建材的12種 VOC 列有四個選項。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "題幹要找不屬於管制項目者，但建研所公布的2015年版健康綠建材評定清單中，甲苯、乙苯、二甲苯和苯乙烯均有列名，無法從四者擇一排除。標章的版次清單與化學上所有 VOC 的範圍不同，不能拿別版測項或另一套制度倒推原題。",
+    "optionExplanations": [
+      "甲苯在該版12種評定 VOC 之中。",
+      "乙苯亦在該版清單。",
+      "二甲苯也列名，不能因有異構體就排除。",
+      "苯乙烯亦列名；與其他三項同為該版項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：2015 健康綠建材 TVOC 評定項目",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=true&key=71&n=861&s=1818"
+      }
+    ]
   },
   {
     "id": "104-environment-13",
@@ -2628,7 +2655,7 @@
     "id": "104-environment-39",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "在綠建築評估手冊住宿類中,下列何者不是熱島減緩效益評估中「地表輻射因子」所評估的項目?",
     "options": [
       "隔熱優良之不透光涼亭、開放迴廊、遮簷之屋面",
@@ -2660,7 +2687,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第39題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國104年考選部更正給分不變。此為觀念解析，不等同官方給分理由。",
     "image": "assets/104-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2671,13 +2698,40 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱島評估：遮蔭與地表材料分類",
+    "explanationSummary": "官方一律給分；依參考住宿類表，遮蔭設施與涼屋頂、灑水鋪面、透水鋪面分屬不同類。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "依參考手冊表，隔熱涼亭、迴廊及遮簷靠遮擋直射，列地表遮蔭；高反射涼屋頂、灑水／噴霧鋪面及透水鋪面在地表輻射因子欄。表頭是手冊的評估分類，不表示物理上只有輻射，後兩者也可能藉蒸發降溫。引用的是公開的後續住宿類表，可用來了解分類但不推翻當年一律給分。",
+    "optionExplanations": [
+      "參考表列在遮蔭因子；仍有降溫效益。",
+      "涼屋頂以較高反射減少吸收，參考表列地表輻射因子。",
+      "表內將灑水或噴霧鋪面放在地表輻射因子，仍可能靠蒸發冷卻。",
+      "透水鋪面也在參考表地表輻射因子欄，並不表示沒有保水及蒸發作用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：綠建築評估住宿類地表材料降溫係數（表2-2.2）",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218727/a918b0bc-9109-4069-b97c-7dcdb1df67c6.pdf#page=42"
+      }
+    ]
   },
   {
     "id": "104-environment-40",

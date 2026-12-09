@@ -1721,7 +1721,7 @@
     "id": "98-environment-27",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "電氣與能源",
     "question": "有關一般建築物預備電源設備之設置目的及構成敘述,下列何者錯誤?",
     "options": [
       "建築物停電時,維持建築物平常時之所有設備用電正常功能",
@@ -1741,7 +1741,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1752,13 +1752,40 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "備用電源與不斷電系統",
+    "explanationSummary": "考選部定 A。備用電源按負載優先性與容量設計，不保證所有日常設備照常用電。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "電力中斷時，緊急供電優先維持避難及救災等需求；重要機電或資訊設備不容許短暫斷電時，可再設 UPS 作為不中斷的銜接。原題 D 把發電機列為 UPS 構成，混稱建築整套備援與 UPS 裝置；獨立發電機可供其上游電源，但不是每部 UPS 的必備內部零件。本站照考選部保留 A，不增列 D。",
+    "optionExplanations": [
+      "所有設備是過度絕對的用語；須按緊急負載與供電容量取捨。",
+      "為避難及救災供電是緊急電源的用途之一。",
+      "不能中斷的負載可由 UPS 銜接，仍須按負載與備援時間設計。",
+      "可看成建築整體備援配套，而非現代 UPS 裝置一律內含發電機。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Eaton：Power Xpert 9395 UPS 組件與外部供電架構",
+        "url": "https://www.eaton.com/content/dam/eaton/products/backup-power-ups-surge-it-power-distribution/backup-power-ups/power-xpert-9395/9395/9395-resources/eaton-powerxpert9395-1000-1100kva-installation-manual-164201764.pdf#page=147"
+      }
+    ]
   },
   {
     "id": "98-environment-28",

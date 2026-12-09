@@ -37438,5 +37438,378 @@
       }
     ],
     "regulation": "依民國114年考題與官方最終答案；法條於民國115年12月9日核對。"
+  },
+  "100-environment-13": {
+    "answerIndex": 1,
+    "chapter": "建築音環境",
+    "chapterDetail": "聲壓倍增的分貝差",
+    "explanationSummary": "聲壓變兩倍是約＋6 dB；聲強或聲功率變兩倍才約＋3 dB。",
+    "solution": "聲壓級使用 20 log₁₀(p/p₀)，在同一介質及可視為行進波的條件下，聲強與均方根聲壓平方成正比。故聲壓倍增使聲強成四倍，音壓級增加 20 log₁₀2≈6.02 dB，官方選 B。若問的是聲強或功率倍增，才用 10 log₁₀2≈3.01 dB。",
+    "optionExplanations": [
+      "理想點聲源在自由場球面擴散，聲強與距離平方成反比；不宜推廣到各種聲源與近場。",
+      "錯誤：壓力倍增應為約6 dB，不是3 dB。",
+      "對自由場行進波用 I＝pᵣₘₛ²/(ρc)，支持聲強與聲壓平方成正比。",
+      "原卷用「位能現象」不精確：功率是能量傳遞率，聲強是每單位面積的能量傳遞率，聲波同時涉及動能與壓縮能。不是官方給分選項。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "OpenStax University Physics：Sound Intensity",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity"
+      }
+    ]
+  },
+  "105-environment-12": {
+    "answerIndex": 1,
+    "chapter": "室內空氣品質",
+    "chapterDetail": "揮發性物質常壓沸點",
+    "explanationSummary": "官方 B、D 或 BD 均給分；按純物質常壓沸點比較，最低的是 D 乙烯。",
+    "solution": "比較沸點要指定壓力，也要分清純物質與溶液。NIST 常壓沸點資料的近似值依低到高為乙烯約−104°C、甲醛約−19°C、甲苯約111°C、乙苯約136°C。因此按物性資料，D 乙烯最低；考選部更正表另接受 B、D 或同選 BD，保留原給分規則，不將甲醛與乙烯的沸點說成相同。",
+    "optionExplanations": [
+      "甲苯約111°C，高於兩個低沸點選項。",
+      "甲醛約−19°C，高於乙烯；按官方更正仍可得分，並不是純物質比較的最低值。",
+      "乙苯約136°C，四者中級序靠高，不是最低。",
+      "乙烯約−104°C，在同一壓力下是四者最低，官方也給分。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "NIST Chemistry WebBook：Ethylene",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C74851&Mask=4"
+      },
+      {
+        "title": "NIST Chemistry WebBook：Formaldehyde",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C50000&Mask=4"
+      },
+      {
+        "title": "NIST Chemistry WebBook：Toluene",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C108883&Mask=4"
+      },
+      {
+        "title": "NIST Chemistry WebBook：Ethylbenzene",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C100414&Mask=4"
+      }
+    ],
+    "regulation": "民國105年考選部更正給分不變。此為觀念解析，不等同官方給分理由。"
+  },
+  "106-environment-25": {
+    "answerIndex": 0,
+    "chapter": "消防設備",
+    "chapterDetail": "泡沫滅火的火災分類",
+    "explanationSummary": "依考選部更正，A 普通可燃物、B 可燃液體，單選任一或同選均給分。",
+    "solution": "泡沫製劑及設備有不同適用範圍。典型 B 類泡沫可在相容的可燃液體表面形成覆層，抑制蒸氣釋出；也有針對 A 類普通可燃固體的泡沫，重點是潤濕及冷卻。只說「泡沫設備」不足以唯一限定火災類別，官方接受 A、B 或 AB。實際設備適用性須依核准用途及產品標示，不能用考題替代。",
+    "optionExplanations": [
+      "有針對普通可燃固體的 A 類泡沫，官方給分。",
+      "泡沫常見於相容可燃液體的 B 類防護，官方給分。",
+      "一般水基泡沫不是帶電設備通用選擇，須依核准分類。",
+      "可燃金屬各有專用防護，普通泡沫不能當作通用 D 類設備。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "職業安全衛生署：滅火器與火災分類",
+        "url": "https://www.osha.gov/etools/evacuation-plans-procedures/emergency-standards/portable-extinguishers/about"
+      },
+      {
+        "title": "各類場所消防安全設備設置標準：泡沫滅火設備",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      },
+      {
+        "title": "ANSUL：A 類與 B 類泡沫製劑分類",
+        "url": "https://www.ansul.com/foam-concentrates-and-equipment"
+      }
+    ],
+    "regulation": "民國106年考選部更正給分不變。此為觀念解析，不等同官方給分理由。"
+  },
+  "106-environment-31": {
+    "answerIndex": 0,
+    "chapter": "建築照明",
+    "chapterDetail": "輝度、投影面積與均齊度",
+    "explanationSummary": "官方 A、C 或 AC 給分；輝度分母用指定方向的投影面積，明暗比越大不等於越均勻。",
+    "solution": "CIE 定義的輝度可理解為指定方向上的光度除以該方向的投影面積。對平面小面元，其投影為 dA cosθ，不一定等於原面積 dA，也可描述反射光的表面。明暗對比若用最大／最小輝度表示，比值越大表示越不均；若改用最小／平均作均勻度指標，方向相反，不宜混為一談。",
+    "optionExplanations": [
+      "不完整：不能漏掉投影關係，也不只限自發光物體。",
+      "輝度可描述眼睛看到的方向性亮度；評估眩光等反應仍需結合對比、視角等因素。",
+      "錯誤：若比的是亮區／暗區，輝度比越大表示明暗差越大。",
+      "cd/m² 為單位，nit（nt）是同一量值的慣用稱呼。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "CIE 國際照明詞彙：Luminance",
+        "url": "https://www.cie.co.at/eilvterm/17-21-050"
+      }
+    ],
+    "regulation": "民國106年考選部更正給分不變。此為觀念解析，不等同官方給分理由。"
+  },
+  "107-environment-21": {
+    "answerIndex": 2,
+    "chapter": "給排水與衛生",
+    "chapterDetail": "受水槽檢修空間與洩水",
+    "explanationSummary": "官方 C；一般檢修淨距至少60公分，不是30公分。50 mm也不是通用的進水管最小徑。",
+    "solution": "建築物給水排水設備設計技術規範第3.2.2節要求人孔、通氣及溢排水設備，槽底洩水坡至少1/50，一般檢修空間至少60公分，與結構柱緊鄰時的例外仍至少45公分。考選部最終給分為 C。D 也不宜背成通則：第3.2.4節的50 mm是低於地面之進水口達一定口徑時觸發附加措施的條件；第3.1.3節才是進水管徑設計的通用起點。",
+    "optionExplanations": [
+      "A 的設備要求符合第3.2.2節。",
+      "1/50是槽底洩水坡度的下限；用2%幫助記憶。",
+      "官方錯誤選項，30公分低於一般60公分及鄰柱例外45公分。",
+      "不屬官方給分選項，但條文不是把進水管徑一律定為大於50 mm；要看特定安裝條件及系統設計。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "國土署：給水排水設備設計技術規範 §3.1–3.2",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/v1120104-1.pdf#page=14"
+      },
+      {
+        "title": "國土署：舊版給水排水設備設計技術規範 §3.2",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1090811791a.pdf#page=14"
+      }
+    ],
+    "regulation": "民國107年歷屆題；歷史給分與現行法規判讀分列。"
+  },
+  "108-environment-13": {
+    "answerIndex": 0,
+    "chapter": "建築照明",
+    "chapterDetail": "管燈配光、色溫與演色",
+    "explanationSummary": "官方 A、C 或 AC 給分；燈管形狀不必然決定配光，T5 尺寸也不會決定色溫。",
+    "solution": "配光是各方向光強分布，受光源配置、反射件及出光元件影響，僅見長管無法斷定為非對稱配光。T5 命名指管徑分類而不指色溫；2500 K 屬偏暖，同為 T5 可有不同色溫，如日光色產品6500 K。功率、相關色溫與演色性是不同指標，應查看產品資料。",
+    "optionExplanations": [
+      "光源外觀長條並不足以判斷燈具的對稱性，需看出光分布。",
+      "只比題給燈管額定功率，28 W 低於40 W；整套相同照度下用電仍取決於安定器、光輸出及配置。",
+      "2500 K 是偏暖的色溫，並非 T5 日光色的固定值。",
+      "一般鹵素燈演色性高；日光燈可能採高演色規格，兩者應對照特定產品 Ra。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "Philips：TL5 28 W 日光色燈管規格例",
+        "url": "https://www.assets.lighting.philips.com/is/content/PhilipsLighting/fp927925886536-pss-global"
+      },
+      {
+        "title": "CIE 國際照明詞彙：Luminous intensity",
+        "url": "https://cie.co.at/eilvterm/17-21-045"
+      }
+    ],
+    "regulation": "民國108年考選部更正給分不變。此為觀念解析，不等同官方給分理由。"
+  },
+  "110-environment-03": {
+    "answerIndex": 0,
+    "chapter": "建築熱濕環境",
+    "chapterDetail": "含濕量、容積絕對濕度與結露",
+    "explanationSummary": "官方 A、C 或 AC 給分；重量含濕量是水蒸氣質量／乾空氣質量。",
+    "solution": "濕空氣含濕量 W 是水蒸氣質量除以乾空氣質量；容積絕對濕度則是每單位濕空氣體積的水蒸氣質量。空氣接觸低於其露點的表面才會發生表面結露，不是只要碰到比氣溫低的表面就結露。多孔隔熱材受潮時，水分通常使有效導熱增加、熱阻下降，不應一概認為導熱降低。",
+    "optionExplanations": [
+      "錯誤：典型多孔材料受潮後隔熱表現變差，有效導熱係數通常增加。",
+      "概念正確，須補充表面低於鄰近空氣的露點。",
+      "錯誤：分子應是水蒸氣質量，分母是乾空氣質量。",
+      "容積絕對濕度為水蒸氣質量除以濕空氣體積，如 g/m³。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "ASHRAE Handbook：Psychrometrics",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch01/F25_Ch01_si.aspx"
+      },
+      {
+        "title": "美國能源部：建築外殼與熱傳",
+        "url": "https://bsesc.energy.gov/energy-basics/building-envelope-building-science-intro-heat-flow"
+      }
+    ],
+    "regulation": "民國110年考選部更正給分不變。此為觀念解析，不等同官方給分理由。"
+  },
+  "113-environment-20": {
+    "answerIndex": 1,
+    "chapter": "室內空氣品質",
+    "chapterDetail": "粒徑、質量濃度及 AQI",
+    "explanationSummary": "官方 B、C 或 BC 給分；PM₁₀ 的10指微米，濃度標準才是微克每立方公尺。",
+    "solution": "臺灣室內空氣品質標準的24小時值是 PM₁₀ 75、PM₂.₅ 35 μg/m³，因此前者的法定值不是較低。PM₁₀、PM₂.₅ 的數字是空氣動力粒徑分類的尺度，單位 μm，μg 或 μg/m³ 分別量質量及質量濃度。室外監測的 AQI 也納入 PM₂.₅，但不能把戶外 AQI 換算門檻當成室內法定值。",
+    "optionExplanations": [
+      "臺灣 AQI 納入 PM₂.₅ 的分項指標。",
+      "錯誤：室內24小時標準 PM₁₀ 75 高於 PM₂.₅ 35 μg/m³，而非較低。",
+      "錯誤：粒徑用長度 μm，不是質量 μg。",
+      "交通排放、營建揚塵的細粒部分和露天燃燒都可能貢獻細懸浮微粒。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "室內空氣品質標準｜全國法規資料庫",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0130005"
+      },
+      {
+        "title": "環境部：空氣品質指標",
+        "url": "https://airtw.moenv.gov.tw/cht/Information/Standard/AirQualityIndicatorNew.aspx"
+      },
+      {
+        "title": "美國環保署：粒徑與懸浮微粒來源",
+        "url": "https://www.epa.gov/pm-pollution/particulate-matter-pm-basics"
+      }
+    ],
+    "regulation": "民國113年考選部更正給分不變。此為觀念解析，不等同官方給分理由。"
+  },
+  "98-environment-27": {
+    "answerIndex": 0,
+    "chapter": "電氣與能源",
+    "chapterDetail": "備用電源與不斷電系統",
+    "explanationSummary": "考選部定 A。備用電源按負載優先性與容量設計，不保證所有日常設備照常用電。",
+    "solution": "電力中斷時，緊急供電優先維持避難及救災等需求；重要機電或資訊設備不容許短暫斷電時，可再設 UPS 作為不中斷的銜接。原題 D 把發電機列為 UPS 構成，混稱建築整套備援與 UPS 裝置；獨立發電機可供其上游電源，但不是每部 UPS 的必備內部零件。本站照考選部保留 A，不增列 D。",
+    "optionExplanations": [
+      "所有設備是過度絕對的用語；須按緊急負載與供電容量取捨。",
+      "為避難及救災供電是緊急電源的用途之一。",
+      "不能中斷的負載可由 UPS 銜接，仍須按負載與備援時間設計。",
+      "可看成建築整體備援配套，而非現代 UPS 裝置一律內含發電機。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "Eaton：Power Xpert 9395 UPS 組件與外部供電架構",
+        "url": "https://www.eaton.com/content/dam/eaton/products/backup-power-ups-surge-it-power-distribution/backup-power-ups/power-xpert-9395/9395/9395-resources/eaton-powerxpert9395-1000-1100kva-installation-manual-164201764.pdf#page=147"
+      }
+    ]
+  },
+  "100-environment-20": {
+    "answerIndex": 0,
+    "chapter": "消防與避難",
+    "chapterDetail": "出口標示燈與避難方向指示燈",
+    "explanationSummary": "官方接受四個單選，不能把題目任一數字背成現行通則。",
+    "solution": "把四項拆成出口標示燈的裝設、避難方向指示燈的裝設、步行距離及亮燈性能。現行規則依設備種類與情況分別檢討，步行距離也按燈具級別及符號等條件查表。歷史計分只反映本題的更正方式，不表示四句都在現行法規下錯誤，也不是不作答即給分。",
+    "optionExplanations": [
+      "不能只靠離地1.5公尺判定出口燈；先核對設備及安裝條件。",
+      "避難方向指示燈與出口標示燈不同，依場所與實際設備檢討。",
+      "現行方向指示燈 A、B、C 級對應步行距離20、15、10公尺，不能一律套15公尺。",
+      "30公尺可出現在特定級別的距離規定，不是出口燈一律適用的目視亮度要求；亮燈也有條件性例外。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "各類場所消防安全設備設置標準｜全國法規資料庫",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      }
+    ],
+    "regulation": "民國100年歷屆題；歷史給分與現行法規判讀分列。"
+  },
+  "100-environment-40": {
+    "answerIndex": 2,
+    "chapter": "空調與熱環境",
+    "chapterDetail": "乾球設定、舒適與外氣負荷",
+    "explanationSummary": "官方 C 指放寬冷房溫度的要求；提高設定不等於提高設備額定效率。",
+    "solution": "夏季冷房調高設定乾球溫度，會允許空間較暖，放寬原本的冷度要求。人仍可能舒適，要看濕度、風速、輻射溫度、活動及穿著。當外氣較熱且通風量不變時，室內外溫差縮小，外氣顯熱負荷可能下降；這是可能的節能效果，不等於減少外氣量或必然降低潛熱負荷。",
+    "optionExplanations": [
+      "運轉能耗與設備效率不是同一量，調設定不會直接改額定效率。",
+      "炎熱外氣的顯熱負荷可能降低，但外氣量與濕負荷不能只由乾球設定判斷。",
+      "官方用語指放寬冷房乾球溫度要求，不等於完全犧牲舒適。",
+      "溫度設定不必然改變通風量、過濾或污染物控制。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "美國能源部：夏季冷房溫控與節能",
+        "url": "https://www.energy.gov/sites/default/files/2021-08/ES-HomeHeatingandCooling_081221.pdf#page=2"
+      }
+    ]
+  },
+  "101-environment-07": {
+    "answerIndex": 0,
+    "chapter": "聲學",
+    "chapterDetail": "構造隔音與側路傳聲",
+    "explanationSummary": "官方一律給分。材料、頻段、組合構造和側路都能影響隔音，不能為了單選硬排除一項。",
+    "solution": "隔音須區分直接穿過分隔牆的傳聲，及沿樓板、鄰近牆體或接點繞行的側路傳聲。質量控制是部分頻段的描述，內損是材料振動能量耗散，雙層是構造策略，側路則影響房間間的實際隔音量；四者並非同類分類，但皆可能影響隔音結果。",
+    "optionExplanations": [
+      "材料內損可使振動能量耗散，影響共振附近的傳聲。",
+      "質量控制段描述隔音隨頻率及面密度變化的一段區域。",
+      "雙層分離可改善部分頻段，但仍要處理共振與聲橋。",
+      "側路不一定穿過分隔牆本體，卻會降低整體表觀隔音。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "加拿大國家研究委員會：直接與側路傳聲評估",
+        "url": "https://nrc.canada.ca/en/research-development/products-services/software-applications/soundpaths-web-application-predict-sound-transmission-between-rooms"
+      }
+    ],
+    "regulation": "民國101年考選部更正給分不變。此為觀念解析，不等同官方給分理由。"
+  },
+  "104-environment-12": {
+    "answerIndex": 0,
+    "chapter": "綠建材",
+    "chapterDetail": "健康綠建材 TVOC 檢測項目",
+    "explanationSummary": "官方一律給分；建研所2015年版健康綠建材的12種 VOC 列有四個選項。",
+    "solution": "題幹要找不屬於管制項目者，但建研所公布的2015年版健康綠建材評定清單中，甲苯、乙苯、二甲苯和苯乙烯均有列名，無法從四者擇一排除。標章的版次清單與化學上所有 VOC 的範圍不同，不能拿別版測項或另一套制度倒推原題。",
+    "optionExplanations": [
+      "甲苯在該版12種評定 VOC 之中。",
+      "乙苯亦在該版清單。",
+      "二甲苯也列名，不能因有異構體就排除。",
+      "苯乙烯亦列名；與其他三項同為該版項目。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "內政部建築研究所：2015 健康綠建材 TVOC 評定項目",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=true&key=71&n=861&s=1818"
+      }
+    ],
+    "regulation": "民國104年考選部更正給分不變。此為觀念解析，不等同官方給分理由。"
+  },
+  "104-environment-39": {
+    "answerIndex": 0,
+    "chapter": "綠建築",
+    "chapterDetail": "熱島評估：遮蔭與地表材料分類",
+    "explanationSummary": "官方一律給分；依參考住宿類表，遮蔭設施與涼屋頂、灑水鋪面、透水鋪面分屬不同類。",
+    "solution": "依參考手冊表，隔熱涼亭、迴廊及遮簷靠遮擋直射，列地表遮蔭；高反射涼屋頂、灑水／噴霧鋪面及透水鋪面在地表輻射因子欄。表頭是手冊的評估分類，不表示物理上只有輻射，後兩者也可能藉蒸發降溫。引用的是公開的後續住宿類表，可用來了解分類但不推翻當年一律給分。",
+    "optionExplanations": [
+      "參考表列在遮蔭因子；仍有降溫效益。",
+      "涼屋頂以較高反射減少吸收，參考表列地表輻射因子。",
+      "表內將灑水或噴霧鋪面放在地表輻射因子，仍可能靠蒸發冷卻。",
+      "透水鋪面也在參考表地表輻射因子欄，並不表示沒有保水及蒸發作用。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "內政部：綠建築評估住宿類地表材料降溫係數（表2-2.2）",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218727/a918b0bc-9109-4069-b97c-7dcdb1df67c6.pdf#page=42"
+      }
+    ],
+    "regulation": "民國104年考選部更正給分不變。此為觀念解析，不等同官方給分理由。"
+  },
+  "107-environment-35": {
+    "answerIndex": 0,
+    "chapter": "環境科學",
+    "chapterDetail": "臭氧層分布與紫外線吸收",
+    "explanationSummary": "官方 A、B 或 AB 給分；B 把紫外線寫成紅外線，A 的下層說法需區分定義。",
+    "solution": "臭氧為 O₃，約九成大氣臭氧在平流層並吸收有害的紫外線。分布峰值視採數密度或混合比、緯度及季節而不同；NASA 的平均混合比約在30至35公里最高，不能把「下層」寫成無條件精確定義。更正表並未交代接受 A 的理由，勿擅自把接受組合當作唯一的科學分類。",
+    "optionExplanations": [
+      "大氣中占比低、臭氧主要位於平流層可成立，但「下層」欠明確，官方接受 A。",
+      "臭氧分子確由三個氧原子構成，對生物的主要保護來自吸收紫外線，不是此處所稱紅外線。",
+      "某些含氯、含溴的臭氧消耗物質可釋出活性成分，加速平流層臭氧破壞。",
+      "臭氧會影響平流層熱結構，與氣候亦有交互作用；生態影響不宜只歸於單一路徑。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "NASA Ozone Watch：臭氧的分布與紫外線吸收",
+        "url": "https://ozonewatch.gsfc.nasa.gov/facts/"
+      }
+    ],
+    "regulation": "民國107年考選部更正給分不變。此為觀念解析，不等同官方給分理由。"
+  },
+  "112-environment-08": {
+    "answerIndex": 0,
+    "chapter": "聲學",
+    "chapterDetail": "游泳池館混響與廣播清晰度",
+    "explanationSummary": "官方一律給分；迴響受容積與吸聲量影響，廣播可懂度不只取決於迴響。",
+    "solution": "用近似的 Sabine 式 T₆₀≈0.161V/A 理解：容積V大、等效吸聲面積A小，迴響通常較長；大空間或高頻也可納入空氣吸收。泳池需查材料耐濕、耐蝕與保護層是否讓聲能進入吸音層。廣播可懂度還取決於噪音、揚聲器布局及直達聲，因此原題不能把一個因素當成所有情況的保證。",
+    "optionExplanations": [
+      "溫濕度會影響空氣吸收，卻不能排除容積與表面吸聲的影響。",
+      "沖孔板可做聲學面板；實效取決於孔率、背後吸音層或空腔，還要適合泳池環境。",
+      "玻璃棉能吸音，但裸露張貼不等於合用；須核對防護、耐濕和維護。",
+      "縮短過長迴響一般有助可懂度，仍受背景聲與揚聲器配置影響。"
+    ],
+    "batch": "2026-12-07-89",
+    "extraSources": [
+      {
+        "title": "MIT OpenCourseWare：室內音響、吸聲及 Sabine 公式",
+        "url": "https://live.ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/d315c75efb01cb76ca897958570bab87_MIT21M_380F16_ses18_note.pdf#page=4"
+      }
+    ],
+    "regulation": "民國112年考選部更正給分不變。此為觀念解析，不等同官方給分理由。"
   }
 }

@@ -497,7 +497,7 @@
     "id": "112-environment-08",
     "year": 112,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "聲學",
     "question": "在一座游泳池體育館中,有關體育館餘(迴)響時間的敘述,下列何者錯誤?",
     "options": [
       "餘響時間的長短變化決定於聲能在空氣中傳遞的衰減情形,也就是受空氣之溫度及相對濕度高低影響",
@@ -529,7 +529,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第8題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "民國112年考選部更正給分不變。此為觀念解析，不等同官方給分理由。",
     "image": "assets/112-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -540,13 +540,40 @@
     "originalQuestionLabel": "112 年建築環境控制｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "游泳池館混響與廣播清晰度",
+    "explanationSummary": "官方一律給分；迴響受容積與吸聲量影響，廣播可懂度不只取決於迴響。",
+    "explanationBatch": "2026-12-07-89",
+    "solution": "用近似的 Sabine 式 T₆₀≈0.161V/A 理解：容積V大、等效吸聲面積A小，迴響通常較長；大空間或高頻也可納入空氣吸收。泳池需查材料耐濕、耐蝕與保護層是否讓聲能進入吸音層。廣播可懂度還取決於噪音、揚聲器布局及直達聲，因此原題不能把一個因素當成所有情況的保證。",
+    "optionExplanations": [
+      "溫濕度會影響空氣吸收，卻不能排除容積與表面吸聲的影響。",
+      "沖孔板可做聲學面板；實效取決於孔率、背後吸音層或空腔，還要適合泳池環境。",
+      "玻璃棉能吸音，但裸露張貼不等於合用；須核對防護、耐濕和維護。",
+      "縮短過長迴響一般有助可懂度，仍受背景聲與揚聲器配置影響。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築環境控制原題",
+        "url": "assets/112-environment/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare：室內音響、吸聲及 Sabine 公式",
+        "url": "https://live.ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/d315c75efb01cb76ca897958570bab87_MIT21M_380F16_ses18_note.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "112-environment-09",
