@@ -1299,7 +1299,7 @@
     "id": "107-law-23",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用管制規則",
     "question": "有關非都市土地建蔽率及容積率之規定,下列何者正確?",
     "options": [
       "交通用地:建蔽率百分之五十,容積率百分之一百",
@@ -1319,7 +1319,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/107-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1330,13 +1330,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不同使用地建蔽率及容積率",
+    "explanationSummary": "特定目的事業用地的一般值為 60%／180%。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "107 年及現行《非都市土地使用管制規則》第 9 條，一般表列交通、遊憩、殯葬均為 40%／120%，特定目的事業用地為 60%／180%。現行另有專案例外，本題只問一般表列。",
+    "optionExplanations": [
+      "交通用地為 40%／120%，不是 50%／100%。",
+      "遊憩用地容積率應為 120%，非 160%。",
+      "殯葬用地建蔽率應為 40%，非 30%。",
+      "特定目的事業用地一般配對正確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第 9 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=9"
+      },
+      {
+        "title": "苗栗縣政府 107 年法規留存版",
+        "url": "https://webws.miaoli.gov.tw/Download.ashx?n=MjAxODExMjEwODI3Mjc4NDUzNDcyMjgwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDU4L3JlbGZpbGUvMTA1NjEvMTU0Nzc2L2Q4YzhlYmU0LTA1MmItNGViZS1hNmVhLWI1MjY5YjYzNzEyNS5wZGY%3D#page=3"
+      }
+    ]
   },
   {
     "id": "107-law-24",
@@ -1385,7 +1416,7 @@
     "id": "107-law-25",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "下列何者不屬都市更新之優先劃定地區?",
     "options": [
       "建築物窳陋且非防火構造或鄰棟間隔不足,有妨害公共安全之虞",
@@ -1405,7 +1436,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/107-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1416,13 +1447,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "優先劃定更新地區事由",
+    "explanationSummary": "僅稱具有經濟價值，並不是法定保存維護的優先理由。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "107 年考試時仍依 99 年版《都市更新條例》第 6 條。涉及保存者，著眼歷史、文化、藝術、紀念價值且亟須保存維護，不把經濟收益當成條文條件。現行同條仍列此類非純經濟保存理由。",
+    "optionExplanations": [
+      "建物窳陋且符合構造、間距、公安全條件，是優先事由。",
+      "建物不符合都市應有機能，法律明列。",
+      "純經濟價值與條文所稱的待保存價值不同，故不屬。",
+      "建物未能與重大建設配合也是優先事由。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例現行法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      },
+      {
+        "title": "99 年公布之歷史版都市更新條例",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      }
+    ]
   },
   {
     "id": "107-law-26",

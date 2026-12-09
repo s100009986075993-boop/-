@@ -3,7 +3,7 @@
     "id": "97-law-01",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "建築師對於因業務知悉他人之秘密,不得洩漏。若違反前述規定,應受建築師法何種懲戒?",
     "options": [
       "應予撤銷或廢止開業證書",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -33,19 +33,50 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "業務保密與懲戒",
+    "explanationSummary": "洩漏因業務知悉的秘密，依第27條及第46條適用申誡或停止執行業務。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "第27條先確立業務上保密義務，第46條再依違反的條次分配懲戒。97年考題適用當時條文；現行第46條第二款仍將第27條列在申誡或停止執行業務的類別。不要把洩密和允諾借名視為相同的懲戒。",
+    "optionExplanations": [
+      "撤銷或廢止開業證書對應其他特定違法，例如借名，不是第27條選項。",
+      "申誡或停止執行業務為正確組合。",
+      "警告或申誡不是此類列出的組合。",
+      "此處問建築師法的專業懲戒，不是以該金額範圍作答。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築師法現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      },
+      {
+        "title": "總統府公報｜94 年修正建築師法第 4、46 條",
+        "url": "https://www.president.gov.tw/Page/294/36844"
+      }
+    ]
   },
   {
     "id": "97-law-02",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "建築師不得允諾他人假借其名義執行業務,違反前述規定者,應受建築師法何種懲戒?",
     "options": [
       "應予撤銷或廢止開業證書",
@@ -65,7 +96,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -75,13 +106,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "允諾借名執業",
+    "explanationSummary": "第26條禁止允諾假借名義執業，第46條列為撤銷或廢止開業證書。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "處分要先找違反的義務：把自身開業名義借人而允許其執行建築師業務，屬第26條的禁止事項。第46條將第26條與第4條列在撤銷或廢止開業證書一組；97 年作答與現行此一分類相同。",
+    "optionExplanations": [
+      "法律針對第26條的懲戒類別就是撤銷或廢止。",
+      "申誡或停止業務是第46條另列的其他義務。",
+      "警告或申誡不適用本題的借名情形。",
+      "條文未把此項懲戒設成首次半年再犯一年。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築師法現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      },
+      {
+        "title": "總統府公報｜94 年修正建築師法第 4、46 條",
+        "url": "https://www.president.gov.tw/Page/294/36844"
+      }
+    ]
   },
   {
     "id": "97-law-03",
@@ -267,7 +329,7 @@
     "id": "97-law-06",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法規定,領有建築師證書者,尚需幾年以上建築工程經驗,始得申請發給開業證書?",
     "options": [
       "二年",
@@ -287,7 +349,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -297,13 +359,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "領證與開業的工作經驗",
+    "explanationSummary": "建築師證書和開業證書不同；開業須兩年以上建築工程經驗。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "先取得建築師證書，只具資格證明。欲以開業建築師身分執業，尚須依第6條於具兩年以上建築工程經驗後申請開業證書，並遵守加入公會等要求。97年與現行在兩年資格相同，申請機關與程序仍需依適用版本。",
+    "optionExplanations": [
+      "二年符合最低經驗規定。",
+      "三年可能與其他資格年資混淆，不是開業申請之下限。",
+      "五年不是此處最低年資。",
+      "條文明訂最低工作經驗，非無限制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築師法現行條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      },
+      {
+        "title": "總統府公報｜98 年 12 月修正第 6、46 條等",
+        "url": "https://www.president.gov.tw/Page/294/40650"
+      }
+    ]
   },
   {
     "id": "97-law-07",
@@ -715,7 +808,7 @@
     "id": "97-law-14",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "依區域計畫法施行細則規定,供鄉村區內建築使用所編定之用地,稱為:",
     "options": [
       "甲種建築用地",
@@ -735,7 +828,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -745,13 +838,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鄉村區乙建",
+    "explanationSummary": "鄉村區是使用分區；供其中建築使用所編定的是乙種建築用地。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "《區域計畫法施行細則》區分土地使用分區與筆地使用地編定。題問的是在鄉村區內供建築使用的用地類別，屬乙種；並非鄉村區內每筆土地都自然成為乙建，實際仍查編定及使用管制。",
+    "optionExplanations": [
+      "甲種原則對應農業區內的建築用地。",
+      "乙種對應鄉村區內之建築使用。",
+      "丙種指森林、山坡地保育、風景等區內之建築用地。",
+      "丁種主要供工廠及相關設施使用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜區域計畫法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070031"
+      }
+    ]
   },
   {
     "id": "97-law-15",
@@ -900,7 +1020,7 @@
     "id": "97-law-17",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "按都市計畫土地之容積移轉,接受基地移入送出基地之容積,係以各該送出基地及接受基地之何種條件為其計算基準?",
     "options": [
       "房屋稅率",
@@ -920,7 +1040,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -930,13 +1050,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "容積移轉地價基準",
+    "explanationSummary": "不同基地轉換容積，要用申請當期送出與接受基地的公告土地現值比。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "《都市計畫容積移轉實施辦法》第9條，以送出基地可移出容積為基礎，乘以申請當期送出基地與接受基地之公告土地現值比換算。基準容積仍可能用於算出原可移出的量，但題目所問兩基地之間的換算項是地價比。",
+    "optionExplanations": [
+      "房屋稅率不是土地間換算項。",
+      "送出、接受兩個公告土地現值是所問基準。",
+      "不是自行調查相鄰土地的成交均價。",
+      "原始基準容積不是兩基地換算用地價。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫容積移轉實施辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070028"
+      }
+    ]
   },
   {
     "id": "97-law-18",
@@ -1486,7 +1633,7 @@
     "id": "97-law-30",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "室內裝修施工從業者應依照核定之室內裝修圖說施工,但下列何種情形准予修改竣工圖,一次報驗?",
     "options": [
       "提昇天花板之耐燃級數",
@@ -1506,7 +1653,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1516,19 +1663,50 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "變更設計與一次報驗",
+    "explanationSummary": "提高天花耐燃等級且不動其他限制項目，可備竣工圖一次報驗。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "97年適用室內裝修管理辦法92年版第27條：設計變更原則重新審核；不動防火避難與區劃，且耐燃等級、分間牆防火時效均未降低，才能竣工一次報驗。提高天花耐燃符合題設。現行條次移至第30條，另有消防法規須分開判斷。",
+    "optionExplanations": [
+      "升級耐燃並維持其他條件，不觸發規定中的降等限制。",
+      "灑水增設涉及消防設備設計，不能用一次報驗迴避消防前審。",
+      "降低分間牆防火時效明確不是例外。",
+      "增設室內梯可能改變避難或結構，不屬題問單純提高等級。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法，92 年舊版",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20030624&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法，現行",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "97-law-31",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "依政府採購法第7 條規定,「權利」之採購應屬下列何種採購?",
     "options": [
       "工程採購",
@@ -1548,7 +1726,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1558,13 +1736,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "財物包含權利",
+    "explanationSummary": "採購法第7條把各種權利列入財物，不能只把財物理解為有形物。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "工程、財物與勞務為政府採購法分類。法律對財物除列物品、設備等有形標的，還包括權利；因此取得一項權利作為標的，不因無形就變成接受勞務。若混合數種標的，應依法以主要性質判斷。",
+    "optionExplanations": [
+      "工程是法定工程行為的定作。",
+      "權利依第7條屬財物。",
+      "勞務是服務性標的，並非所有無形財產。",
+      "質權不是第7條另外設立的採購種類。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "97-law-32",
@@ -1794,7 +1999,7 @@
     "id": "97-law-36",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "依政府採購法規定,下列那一種工程採購金額係屬「巨額採購」?",
     "options": [
       "新台幣一千萬元以上",
@@ -1814,7 +2019,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1824,19 +2029,46 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工程巨額採購",
+    "explanationSummary": "巨額門檻按工程、財物與勞務區分，工程採購為新臺幣2億元。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "應把母法第36條的授權與認定標準第8條合讀：工程採購巨額以新臺幣二億元為門檻，不用較小的財物、勞務門檻代入。題問的是工程類別，達該數額即可歸入巨額；查核金額則是不同分級。",
+    "optionExplanations": [
+      "一千萬元不是巨額工程採購門檻。",
+      "五千萬元另可能與其他類採購門檻混淆。",
+      "一億元不是工程巨額分級。",
+      "工程採購達二億元是題列正確門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜投標廠商資格與特殊或巨額採購認定標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030099"
+      }
+    ]
   },
   {
     "id": "97-law-37",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法規定,下列那一項非屬營繕工程承攬契約之應記載事項?",
     "options": [
       "依物價指數調整工程款之規定",
@@ -1856,7 +2088,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1866,13 +2098,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "承攬契約應記載事項",
+    "explanationSummary": "法定列舉物價指數、驗收保固及工程品管，不單列材料性質為應記載類別。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "《營造業法》第27條指定營繕承攬契約應記載的法律事項；材料品質性質仍可放入圖說、施工規範或契約技術附件。這題問的是法定列舉項，不是問材料規格在工程上有沒有作用。",
+    "optionExplanations": [
+      "物價指數調整工程款由條文明列。",
+      "驗收與保固都屬明文要求。",
+      "工程材料性質不是第27條個別列名的項目。",
+      "工程品管亦是法定的記載事項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "97-law-38",
@@ -1920,7 +2179,7 @@
     "id": "97-law-39",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "下列何者係屬政府採購法所稱「與履約能力有關」之投標廠商基本資格?",
     "options": [
       "營業稅或所得稅之證明",
@@ -1940,7 +2199,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1950,13 +2209,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "履約能力基本資格",
+    "explanationSummary": "維修人員技術訓練直接反映履約能力；納稅、會員及登記另屬基本身分文件。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "依投標廠商資格認定標準第3條，與履約能力有關的證明包括人員技能、履約實績及維修售後能力等。若採購包含售後服務，維修人員受訓可證明本案支援能力；不能以有證照登記就代替專業履約證明。",
+    "optionExplanations": [
+      "主要證明納稅資格或紀錄。",
+      "主要是加入公會的資格文件。",
+      "主要證明相關行業合法登記。",
+      "技術人員受訓與案後履約服務能力直接相關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜投標廠商資格與特殊或巨額採購認定標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030099"
+      }
+    ]
   },
   {
     "id": "97-law-40",
@@ -2046,7 +2332,7 @@
     "id": "97-law-42",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法規定,工地主任應負責辦理下列那一項工作?",
     "options": [
       "於開工、竣工報告文件及工程查報表簽名或蓋章",
@@ -2066,7 +2352,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2076,13 +2362,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工地主任與技術人員職責",
+    "explanationSummary": "工地主任負責工地安衛及日常行政，專任工程人員負責專業技術督察與簽認。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "《營造業法》第32條及第35條分工。工地主任執行施工計畫、日誌、工地人機料、安衛與緊急通報；專任工程人員查核與簽認施工計畫、督察按圖並處理技術問題。依法免置工地主任案件才看法定代行。",
+    "optionExplanations": [
+      "開竣工等文件簽章列在專任工程人員的工作。",
+      "選項是專任工程人員的督察及解題職責。",
+      "施工計畫查核及認可後簽章是專任工程人員。",
+      "安衛、公共環境安全與行政明列於工地主任工作。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "97-law-43",
@@ -2172,7 +2485,7 @@
     "id": "97-law-45",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "依營造業法規定,營造業聯合承攬工程時,應檢附聯合承攬協議書,共負工程契約之責。下列何者不屬於聯合承攬協議書之內容?",
     "options": [
       "出資比例",
@@ -2192,7 +2505,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2202,13 +2515,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "聯合承攬協議書",
+    "explanationSummary": "協議須載工作範圍、出資比率與權利義務，工期非該條的獨立列項。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "第24條聯合承攬要求各方共同具名簽約、附協議書且共同對工程契約負責。法定三項說明內部分工及分擔；工程期限仍要依對外承攬契約處理，但不能把它當成該協議法條列名的第四事項。",
+    "optionExplanations": [
+      "出資比率屬法定記載項。",
+      "權利義務屬法定記載項。",
+      "工作範圍屬法定記載項。",
+      "工程期限不是本條對聯合承攬協議的獨立列舉項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "97-law-46",
@@ -2256,7 +2596,7 @@
     "id": "97-law-47",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "有關「室內裝修從業者」之執業範圍,下列敘述何者正確?",
     "options": [
       "室內裝修業從事室內裝修設計業務者,應置專業設計技術人員1 人以上",
@@ -2276,7 +2616,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2286,19 +2626,50 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設計、施工與專任管理",
+    "explanationSummary": "從事室內裝修設計的裝修業，至少要置一位專業設計技術人員。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "考期92年版管理辦法第5、9條區分開業建築師作設計、依法開業營造業作施工，以及室內裝修業設計或施工。裝修業需依登記性質配置專任的人員；現行仍有相應分工，不能以工地主任取代專業施工技術人員。",
+    "optionExplanations": [
+      "只做設計的裝修業至少應有專業設計技術人員一人。",
+      "開業建築師的身分本身只給此處的設計業務。",
+      "營造業在此管理辦法下對應施工。",
+      "裝修業做施工須專業施工技術人員，不是以工地主任一人替代。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法，92 年舊版",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20030624&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法，現行",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "97-law-48",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "有關室內裝修涉及消防安全設備變更之管理,下列敘述何者正確?",
     "options": [
       "消防安全設備概由消防設備師簽證負責,免送消防主管機關審查",
@@ -2318,7 +2689,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2328,13 +2699,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "消防安全設備變更的前審",
+    "explanationSummary": "室內裝修改動消防安全設備，施工前須取得消防主管機關合格文件。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "考期管理辦法第25條要求依消防法規處理變更，在開始施工前取得當地消防主管機關的審核合格文件；現行對應第28條。建築端的室內裝修許可與消防端圖說審查不是同一項簽證，不能事後以一方合格擴張另一方權限。",
+    "optionExplanations": [
+      "專業簽證不能概括免除法定消防審查。",
+      "施工前取得消防主管機關所出具之合格文件，為正確。",
+      "不能將查驗不合格概括為必然撤銷既有建管文件。",
+      "消防設備的審核仍屬消防主管機關，不由裝修審查機構取代。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法，92 年舊版",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20030624&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法，現行",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "97-law-49",
@@ -3237,7 +3639,7 @@
     "id": "97-law-68",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "下列何者是政府採購法之主管機關?",
     "options": [
       "中央為內政部,地方為地方政府",
@@ -3257,7 +3659,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3267,19 +3669,46 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "採購主管機關",
+    "explanationSummary": "政府採購法第9條明定主管機關為行政院公共工程委員會。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "第9條的主管機關與個別採購的招標主辦機關、上級機關並非同一角色。各地方政府可自行辦理其採購，或依權限管考案件，不能因此取代工程會作為法規所定的採購主管機關。",
+    "optionExplanations": [
+      "內政部是部分其他營建法規機關，不適用第9條。",
+      "地方政府有其採購職權，不是中央法定主管機關。",
+      "上級機關屬案件監督體系的相對概念。",
+      "行政院公共工程委員會為採購法主管機關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 7,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "97-law-69",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法第77 條之2 規定,某政府單位因新首長上任,室內辦公室重新裝修,並改變主要承重牆, 請問應辦理以下那項許可?",
     "options": [
       "變更設計",
@@ -3299,7 +3728,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3309,13 +3738,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "裝修涉及主要構造",
+    "explanationSummary": "已使用的辦公室改主要承重牆，不能只辦裝修許可，須走變更使用相關程序。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "《建築法》第73條把主要構造等與原核定使用不合之變更納入變更使用執照管理，第77條之2的室內裝修又禁止妨害主要構造。辦公用途名稱沒換，不表示更動承重牆可以視為純表面裝修；仍須確認構造設計、許可及個案是否涉其他執照。",
+    "optionExplanations": [
+      "未領使用執照前的變更設計與已使用建物的變更使用不是同一程序。",
+      "主要承重牆變更對應題目之變更使用執照。",
+      "裝修許可不取代主要構造變更程序。",
+      "不能僅以更動承重牆一項就通案要求重新申請全案建造執照。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 7,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "97-law-70",
@@ -3475,7 +3931,7 @@
     "id": "97-law-73",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "直轄市、縣(市)(局)主管建築機關因都市計畫或區域計畫之變更,對已領有執照正在施工中之建築物,如有妨礙變更後之都市計畫或區域計畫者,應如何處理?",
     "options": [
       "應令其停工,俟重新領得建造執照後始得施工",
@@ -3495,7 +3951,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；依詳解與來源區分考試當時及現行規定，作答以原卷最終答案為準。",
     "image": "assets/97-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3505,13 +3961,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "計畫變更與已領執照的工程",
+    "explanationSummary": "已領照但施工妨礙新計畫時，主管機關得令停工並依法辦理變更設計。",
+    "explanationBatch": "2026-12-07-108",
+    "solution": "《建築法》第59條針對都市或區域計畫變更，既有建造執照尚未開工或正在施工，且妨礙變更後計畫的情形，授權地方主管建築機關得令停工，另依規定辦理變更設計。關鍵是法定的裁量及接續程序。",
+    "optionExplanations": [
+      "把得令停工改成應令，並硬性改為重新領照。",
+      "本條沒有以一律強制拆除作處理。",
+      "停工後依法變更設計，與條文一致。",
+      "本條不直接以國家賠償取代變更程序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 8,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "97-law-74",
