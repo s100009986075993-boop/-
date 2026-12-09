@@ -1643,7 +1643,7 @@
     "id": "102-structure-25",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下列何者是圖示構架受力下之彎矩圖(繪於壓力側)?",
     "options": [
       "圖示 A",
@@ -1662,7 +1662,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1673,7 +1673,7 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/102-25.webp",
@@ -1685,7 +1685,30 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "對稱閉合剛架彎矩圖",
+    "explanationSummary": "中央集中力使彎矩圖左右對稱；上梁跨中及梁端須呈相反號。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "左右幾何、載重和支承皆互為鏡像，故無整體側移、上梁跨中圖形對稱。集中力位置的剪力會跳躍，因此上梁彎矩線在 E 有折點；柱上無橫向分布力，彎矩線為直線。下梁無跨間外力：其端彎矩分布在相同側且等值，故為常值。題指定畫在壓力側，符合 A。",
+    "optionExplanations": [
+      "上梁、兩柱與下梁的對稱和下梁常值都吻合。",
+      "上下梁的左右趨勢不對稱，且集中力位置未表現正確折點。",
+      "左柱與右柱以及下梁圖形不對稱。",
+      "下梁斜率及兩柱不對稱，和鏡像載重與邊界不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-structure-26",
@@ -2335,7 +2358,7 @@
     "id": "102-structure-35",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "如圖的四種立面桁架,何者配置較好?",
     "options": [
       "圖a",
@@ -2354,7 +2377,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2365,7 +2388,7 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/102-35.webp",
@@ -2377,13 +2400,40 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "多層立面桁架布置",
+    "explanationSummary": "連續斜撐外，基底擴寬能把較大的底部傾覆力矩分散至更多柱線。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "四圖皆見中央立面斜撐，辨別關鍵在寬度是否用於需要的樓層。向下累積的側移剪力和基底傾覆力矩較大；C 在最底層用較寬的三跨斜撐分配基底作用力，並保持中央斜撐上下連續，較符合題圖的清楚傳力要求。",
+    "optionExplanations": [
+      "中央斜撐連續，但底部只有中央跨。",
+      "擴寬只在頂部，而底部仍較窄。",
+      "底部與頂部擴寬，中央維持連續傳力；四圖中最有利。",
+      "中段增寬未延伸至底部，仍在基底收窄。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST｜特殊同心斜撐鋼構架耐震設計",
+        "url": "https://nehrp.nist.gov/pdf/nistgcr13-917-24.pdf"
+      }
+    ]
   },
   {
     "id": "102-structure-36",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "附圖為四種耐震壁配置的位置圖,何種配置較佳?",
     "options": [
       "圖a",
@@ -2402,7 +2452,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2413,7 +2463,7 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/102-36.webp",
@@ -2425,7 +2475,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "平面剪力牆扭轉控制",
+    "explanationSummary": "在兩主軸分散布置剪力牆，並將相對牆拉開來提高抗扭力臂。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "平面設計先確保兩個方向都有合宜的抗側力構件，再檢查剛心偏心及抗扭剛度。圖 d 兩主軸都有成對分開的外側牆肢，兩側有較大力臂，平衡程度優於只有單方向或在一側增設的方案。實案還須按質量和牆剛度計算。",
+    "optionExplanations": [
+      "兩角 L 肢有雙向剛度，但同方向牆肢未如 d 充分鋪展於外緣。",
+      "主要是平行的兩側牆，垂直方向的抗側力配置不足。",
+      "多了一方向的底側牆，該方向仍有單側集中。",
+      "兩方向都有位置相對、距離拉開的牆肢，較能控制偏心與扭轉。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物耐震設計規範及解說",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "102-structure-37",

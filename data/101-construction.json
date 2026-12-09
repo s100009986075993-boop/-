@@ -116,7 +116,7 @@
     "id": "101-construction-03",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防安全",
     "question": "下列何種材料不屬於消防法規定之「防焰物品」?",
     "options": [
       "地毯",
@@ -136,7 +136,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -147,19 +147,50 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防焰物品與室內裝修材料",
+    "explanationSummary": "消防法列地毯、窗簾及布幕；壁紙、壁布不是這組列舉的防焰物品。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "考年《消防法》第 11 條及後續規範要求特定場所使用具防焰標示的地毯、窗簾、布幕、展示用廣告板及其他指定物品。壁紙、壁布通常是室內牆面材料，仍可因建築用途與施工方式另受裝修材料耐燃規定，不能由本題推成不受任何防火法規約束。",
+    "optionExplanations": [
+      "地毯為消防法明列的物品類別，仍須看場所與產品適用條件。",
+      "壁紙、壁布未列入題問之防焰物品，為正解。",
+      "窗簾屬消防法列舉的防焰物品。",
+      "布幕同樣列於消防法的防焰物品範圍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：消防法第 11 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120001&flno=11"
+      },
+      {
+        "title": "法務部：防焰性能認證實施辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120073"
+      }
+    ]
   },
   {
     "id": "101-construction-04",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "普通混凝土抗壓強度最主要之影響因素為何?",
     "options": [
       "骨材粒徑",
@@ -179,7 +210,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -190,13 +221,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水灰比與抗壓強度",
+    "explanationSummary": "在其他條件相近時，普通混凝土水灰比是抗壓強度的首要配比變數。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "水灰比是拌合水質量除以水泥質量；同樣材料、搗實、養護與齡期下，水灰比愈高，水泥漿硬化後毛細孔隙通常增多、抗壓強度下降。骨材品質與化學摻料都可能改變結果；含爐石、飛灰等其他膠結材時，規範設計另以水膠比評估。",
+    "optionExplanations": [
+      "粒徑影響級配、用水和工作性，但相對不是此題首要配比參數。",
+      "坍度主要衡量新拌工作性，不能由某一坍度直接判斷抗壓強度。",
+      "水灰比最直接影響普通混凝土中水泥漿密實與強度。",
+      "摻料可影響多項性能，但既未指定品種、作用及用量，不能取代此題的基本主因。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：混凝土抗壓強度與水灰比",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38647"
+      }
+    ]
   },
   {
     "id": "101-construction-05",
@@ -1159,7 +1217,7 @@
     "id": "101-construction-24",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "我國建築技術規則中有關避雷針設備設置之規定,普通建築物之保護角不得超過幾度?",
     "options": [
       "30",
@@ -1179,7 +1237,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1190,13 +1248,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避雷針保護角",
+    "explanationSummary": "傳統富蘭克林避雷針的普通建築物保護角至多 60°。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "依建築技術規則建築設備編避雷設備章，富蘭克林避雷針由針尖及受保護地面形成圓錐，保護角是其頂角的一半。考年普通建築物為 60° 上限，危險物品倉庫為 45° 上限；不是所有防雷設計方法都使用同一個角度。",
+    "optionExplanations": [
+      "30° 不是本條對普通建築給的最大值。",
+      "45° 是題設規則中的另一特定場所上限，不適用於此問。",
+      "60° 是一般建築的規定最大半角。",
+      "75° 超過普通建築物適用上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：建築技術規則建築設備編，避雷設備",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070117"
+      }
+    ]
   },
   {
     "id": "101-construction-25",
@@ -3851,7 +3936,7 @@
     "id": "101-construction-72",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工地安全",
     "question": "有關雇主應提供工地勞工安全衛生相關事宜,下列敘述中,何者與規定不符?",
     "options": [
       "工作場所暴露之鋼筋易發生被刺及擦傷災害,應採取彎曲尖端、加蓋或加裝護套等防護設施",
@@ -3871,7 +3956,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -3882,13 +3967,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雇主應提供安全帽",
+    "explanationSummary": "進入營繕工作場所的適當安全帽，應由雇主提供並使作業人員戴用。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "考年及後續《營造安全衛生設施標準》第 11 條以雇主為安全帽提供責任主體，不是由勞工負擔自備義務。暴露鋼筋應防刺割、特定條件的交流電銲機應防電擊，墜落風險則須依作業條件規劃防護；危害類型不同，不能只靠安全帽取代其他防護。",
+    "optionExplanations": [
+      "暴露鋼筋可能刺傷人員，應依規定採防護措施。",
+      "把雇主提供改成作業人員自備，是題目錯項。",
+      "高導電性接地物相關的交流電銲作業有電擊防護要求。",
+      "高處作業有墜落風險時應依規劃採取安全設施，不以安全帽替代。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 12,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：營造安全衛生設施標準第 11 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060014&flno=11"
+      }
+    ]
   },
   {
     "id": "101-construction-73",

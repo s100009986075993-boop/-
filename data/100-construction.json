@@ -284,7 +284,7 @@
     "id": "100-construction-06",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建材",
     "question": "依據建築技術規則中有關綠建築基準,綠建材要求之性能不包括下列何者?",
     "options": [
       "生態性",
@@ -304,7 +304,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -315,13 +315,44 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "綠建材性能用語",
+    "explanationSummary": "舒適性可作設計目標，但不是題考綠建材法規的列舉性能。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "當年建築技術規則綠建築基準及後續《綠建材設計技術規範》用語包括生態性、再生性、環保性、健康性與高性能，不包括名為舒適性的獨立項目。法規用語和標章評定群組應分開讀，不能把舒適程度直接當成標章或法定合格依據。",
+    "optionExplanations": [
+      "生態性是法規用語之一。",
+      "再生性是法規用語之一。",
+      "健康性亦是法規用語之一。",
+      "舒適性不是規範所列的綠建材性能用語。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：綠整建手冊引建築技術規則綠建材用語",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/o_gov/pws9712254.pdf#page=14"
+      },
+      {
+        "title": "國土管理署：綠建材設計技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/170"
+      }
+    ]
   },
   {
     "id": "100-construction-07",
@@ -1381,7 +1412,7 @@
     "id": "100-construction-27",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚構造",
     "question": "依內政部之建築物磚構造設計及施工規範,磚造結構牆體的開口規定,下列何者正確?",
     "options": [
       "結構牆開口超過一公尺者,開口部上緣楣梁得改為平拱或弧拱",
@@ -1401,7 +1432,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1412,13 +1443,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "磚造結構牆開口限制",
+    "explanationSummary": "單片牆的開口長度總和至多為牆身的一半，整層另以三分之一限制。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "依考年適用的《建築物磚構造設計及施工規範》4.3.1–4.3.3，先算單片牆的開口總長≤牆身長度的 1/2，再檢查各層牆壁合計值≤該層牆身總長的 1/3。開口上方一般要有鋼筋混凝土楣梁，只有開口長度在 1 m 以下才可依法改為平拱或弧拱，楣梁兩端伸入牆壁則不得少於 20 公分。",
+    "optionExplanations": [
+      "把可改用拱的 ≤1 m 條件顛倒；超過 1 m 不能憑本條改用。",
+      "20 公分是最少伸入長度，不是上限。",
+      "單片牆開口寬度總和的上限確為牆身長度二分之一。",
+      "整層合計的上限為三分之一，不是四分之一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物磚構造設計及施工規範第 4.3 節",
+        "url": "https://www.nlma.gov.tw/uploads/files/a330f948adae03e3425ebb1a129ddb65.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "100-construction-28",
@@ -2512,7 +2570,7 @@
     "id": "100-construction-50",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "依混凝土工程施工規範之規定,場鑄基樁或地下連續壁混凝土澆置之高度與設計高度之關係為何?",
     "options": [
       "低於設計頂面50 cm",
@@ -2532,7 +2590,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2543,13 +2601,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "場鑄樁或連續壁超澆",
+    "explanationSummary": "一般場鑄樁或地下連續壁混凝土要超澆設計頂面至少 50 公分。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "按結構混凝土施工規範，水中或穩定液環境的澆置頂層可能混入浮漿、淤泥或穩定液，品質低於下層。應預留至少 50 公分超澆高度，硬化後除去劣質層達到設計面；僅作臨時設施的地下連續壁若經檢討並獲許可，另有得減之例外。",
+    "optionExplanations": [
+      "低於設計頂面會短少實體材料，與預留去除頂層相反。",
+      "直接停在設計頂面，剔除不良層後便低於設計面。",
+      "多澆 30 公分低於一般的 50 公分要求。",
+      "比設計頂面高 50 公分符合題問的通常最低超澆量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 8,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：結構混凝土施工規範，場鑄樁及地下連續壁混凝土澆置",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=91"
+      }
+    ]
   },
   {
     "id": "100-construction-51",
@@ -3215,7 +3300,7 @@
     "id": "100-construction-64",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "當混凝土澆置於土壤表面時,澆置面之要求為何?",
     "options": [
       "原樣保持乾燥即可",
@@ -3235,7 +3320,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3246,13 +3331,44 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "土質澆置面之整備",
+    "explanationSummary": "乾燥多孔土質澆置面先夯實再潤濕，但不要積水。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "《結構混凝土施工規範》9.2.2 明列乾燥、多孔土質的澆置面須夯實並灑水潤濕，同時不得積水，可避免鬆動基面與過度吸收新拌混凝土水分。實作先依契約整平、清除有機物及雜物，洩除積水，並檢查其他施工條件；題意不是把水灌滿基面。",
+    "optionExplanations": [
+      "保持原樣未處理鬆土，也未降低乾燥基面過度吸水。",
+      "僅夯實而不潤濕，仍不符題考乾燥多孔土質之要求。",
+      "灑水過量造成積水，反而不符合規範。",
+      "夯實及適度潤濕均符合，同時應避免積水。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 11,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：結構混凝土施工規範第 9.2.2 節",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=83"
+      },
+      {
+        "title": "工程會：工程施工查核參考基準，混凝土澆置前灑水",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2591&type=C"
+      }
+    ]
   },
   {
     "id": "100-construction-65",
@@ -3387,7 +3503,7 @@
     "id": "100-construction-68",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "下列何種施工行為不屬於「建築物室內裝修管理辦法」之管轄範疇?",
     "options": [
       "固著於禮堂或集會空間構造體的天花板,全面翻新為礦棉天花板",
@@ -3407,7 +3523,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3418,13 +3534,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "固定隔屏與分間牆變更",
+    "explanationSummary": "1000 mm 的普通固定隔屏未超過 1.2 m，不因固定就列為此處室內裝修。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "依考年及後續《建築物室內裝修管理辦法》第 3 條，固著於構造體的天花板裝修、分間牆變更均列管；普通固定隔屏須高於地板面 1.2 m 才納入該項，兼作櫥櫃者另有規定。題中的固定隔屏為 1000 mm＝1 m，且未敘兼作櫥櫃。是否要申請仍須另讀空間用途及應辦理的條文，不只由樓層數決定。",
+    "optionExplanations": [
+      "天花板固著於構造體且全面翻新，屬條文所列。",
+      "改變既有分間牆，屬室內裝修定義。",
+      "1 m 固定隔屏未超過 1.2 m，且題未表示兼作櫥櫃。",
+      "由一間改三間是分間牆變更，不因材質為白磚就排除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 11,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：建築物室內裝修管理辦法第 3 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070148&flno=3"
+      }
+    ]
   },
   {
     "id": "100-construction-69",
@@ -3473,7 +3616,7 @@
     "id": "100-construction-70",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程管理",
     "question": "依政府採購法相關規定,工程進行過程中之施工檢驗停留點應由下列何者訂定?",
     "options": [
       "業主工程主辦機關",
@@ -3493,7 +3636,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3504,13 +3647,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監造檢驗停留點",
+    "explanationSummary": "監造人應在監造計畫中訂定檢驗停留點；廠商依其提報查驗。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "工程會 95 年函釋要求監造計畫就結構安全、隱蔽部分等重要工項訂定監造檢驗停留點。到點而未獲相應檢驗或同意，不應擅自繼續施工。施工廠商在品質計畫中訂自主檢查查驗點，並把監造點納入配合；機關則負責督導及依契約審定或核定。",
+    "optionExplanations": [
+      "機關督導及依契約審核計畫，不是題問起草、訂定停留點的監造角色。",
+      "營建顧問可協調或管理，但不是因其 PCM 身分就訂定監造停留點。",
+      "監造人在監造計畫明定與執行查驗。",
+      "承包商負自主檢查及報驗，不自行取消或取代監造點。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 11,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：95.09.28 監造檢驗停留點與自主查驗點函釋",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=B566B811EE0B42F6"
+      }
+    ]
   },
   {
     "id": "100-construction-71",
@@ -3813,7 +3983,7 @@
     "id": "100-construction-76",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "SRC 施工",
     "question": "依內政部之鋼骨鋼筋混凝土構造設計規範與解說,「施工詳圖」應由下列何者繪製?",
     "options": [
       "建築師",
@@ -3833,7 +4003,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -3844,19 +4014,50 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設計圖與施工詳圖",
+    "explanationSummary": "承造人按設計圖繪製施工詳圖，不是由原設計者代為製作。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "考年《鋼骨鋼筋混凝土構造設計規範與解說》要求承造者於施工前依設計圖說繪製施工詳圖。這套詳圖補足製造、組立、安裝等現場資訊，不能任意偏離結構設計。監造人依契約審查核可，與繪製或設計變更的權責應分開。",
+    "optionExplanations": [
+      "建築師負設計圖說等工作，不是此條要求繪製施工詳圖的承造者。",
+      "結構技師負結構設計與相關審核，不取代承造人準備施工詳圖。",
+      "承造人負責依設計圖說製作施工所需詳圖。",
+      "監造人辦理審查等事項，不因審查就成為繪圖責任主體。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 12,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：鋼骨鋼筋混凝土構造設計規範與解說，施工詳圖",
+        "url": "https://www.nlma.gov.tw/uploads/files/48f9d80693ec2ddad35db6cd0657f13d.pdf#page=5"
+      },
+      {
+        "title": "國土管理署：SRC 施工規範",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/10008054682.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "100-construction-77",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程專案管理",
     "question": "專案管理(PCM)為現行制度之技術服務項目之一,下列項目中,何者為其較合適之服務內容?",
     "options": [
       "申報開工、工程爭議處理、施工監造",
@@ -3876,7 +4077,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -3887,13 +4088,44 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "PCM 服務與法定執行分工",
+    "explanationSummary": "界面協調、爭議協辦及協助技術服務招標最符合 PCM 的典型角色。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "考年工程會《機關委託技術服務廠商評選及計費辦法》及修正沿革可見，專案管理服務包含各工作界面整合、協助選任技術服務廠商、履約與爭議協辦等。監造可以依契約與專案管理適當整合，但須排除重複與利益衝突；是否受委託代辦各行政程序不能一概而論。",
+    "optionExplanations": [
+      "爭議處理可屬協辦，申報開工和施工監造不能一概當作 PCM 的本有工作。",
+      "爭議協辦可屬 PCM，但監造與申請綠建築標章須有獨立的法定或契約基礎。",
+      "三項均是典型業主側管理服務：界面、履約爭議與協助招標。",
+      "可協助驗收，但申請建照及正式接水電不是 PCM 必然執行的核心組合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 12,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：考年前機關委託技術服務評選及計費規定",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2834&type=C"
+      },
+      {
+        "title": "法務部：機關委託技術服務廠商評選及計費辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030077"
+      }
+    ]
   },
   {
     "id": "100-construction-78",

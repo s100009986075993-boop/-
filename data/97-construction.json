@@ -299,7 +299,7 @@
     "id": "97-construction-06",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與外牆",
     "question": "施作RC 平屋頂之洩水坡度,下列工法何者最為可靠?",
     "options": [
       "RC 樓版本身做成1/30 以上之單斜坡或雙斜坡,再於其上施作防水層",
@@ -319,7 +319,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -330,13 +330,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂洩水坡",
+    "explanationSummary": "最有把握把坡做進防水層下的穩固基底，再連續施作防水。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "四個做法同樣追求題設的洩水坡度。若結構樓板本體先形成坡面，防水層下有連續而穩固的坡基，可降低另加找坡層空鼓或開裂所致的風險。仍要確保落水頭是低點、轉角收頭連續，不能只看坡度數字。",
+    "optionExplanations": [
+      "本體先形成可排水的穩固坡面，再作防水。",
+      "泥作找坡可用，但增加另一道界面與施工誤差。",
+      "以隔熱層找坡需要相應構法，不能直接視為較可靠。",
+      "薄防水層的工作不是堆厚找坡。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜第07505章屋頂防水層",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/1121225-17.pdf"
+      }
+    ]
   },
   {
     "id": "97-construction-07",
@@ -529,7 +556,7 @@
     "id": "97-construction-10",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "在同樣鋼筋號數之前題下,場鑄鋼筋混凝土構件之「鋼筋保護層厚度」的排序,下列何者最為正確?",
     "options": [
       "與土壤接觸之構件者>暴露於室外之構件者>位於室內且不與土壤接觸之構件者",
@@ -549,7 +576,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -560,19 +587,46 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保護層與暴露環境",
+    "explanationSummary": "在題設同鋼筋號數的一般比較，直接接土比室外暴露更需厚保護層。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "保護層用於維持握裹、阻隔水分與侵蝕物，並在火災中延緩鋼筋升溫。永久直接接觸土壤者風險較高，未接土但露天者次之，一般室內較少受侵蝕。實際厚度仍按成形方法、構件種類、鋼筋及耐火設計查表。",
+    "optionExplanations": [
+      "正確排列為直接接土、露天、一般室內。",
+      "直接接土並不低於一般露天情形。",
+      "把較少受環境侵蝕的室內排在最前。",
+      "把直接接土排在最後，在題目條件下不當。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130219-1.pdf"
+      }
+    ]
   },
   {
     "id": "97-construction-11",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "有關鋼骨鋼筋混凝土構造(SRC)之力學特性,下列敘述何者最為正確?",
     "options": [
       "SRC 構造之韌性較一般鋼筋混凝土構造(RC 造)之韌性為小",
@@ -592,7 +646,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -603,13 +657,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SRC構材剛度",
+    "explanationSummary": "若以同類骨架並讓包覆混凝土發揮合成作用，SRC 可提升有效勁度。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "型鋼外加適當配筋與包覆混凝土後，截面有效剛度常可大於原裸鋼構架，因此同水平力下側移有機會下降。這是選項中正確的典型比較，不是不同斷面、裂損或系統的必要排序。",
+    "optionExplanations": [
+      "型鋼與圍束細節常提升韌性，不能直接說較一般 RC 差。",
+      "包覆可對鋼材提供約束並改善壓屈表現。",
+      "包覆混凝土有效參與時可提高剛度及降低側移。",
+      "勁度衰減較小不代表耗能較差；耗能要看遲滯圈。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜SRC 混凝土配比與施工",
+        "url": "https://www.nlma.gov.tw/uploads/files/d5379a671495190301c8cf82c2279245.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "97-construction-12",
@@ -993,7 +1074,7 @@
     "id": "97-construction-19",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "鋼骨鋼筋混凝土構造施工,為維持適當工作度,其混凝土之配比中,下列何種材料得以酌減?",
     "options": [
       "粗骨材",
@@ -1013,7 +1094,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1024,13 +1105,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SRC擁擠截面充填",
+    "explanationSummary": "鋼骨與鋼筋間距較窄時，可按配比適量減少粗粒料以改善充填。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "SRC 的型鋼、主筋和箍筋會分割澆置通路，若粗粒料過多或過大，較容易在窄處架橋阻流。按核准試拌調整粗粒料比例或粒徑，可改善流動及填充；任意少用膠結材料或加水都不是同一措施。",
+    "optionExplanations": [
+      "適量降低粗骨材，有助於軟拌合料通過擁擠區。",
+      "調低細骨材不會直接解決粗粒料卡住。",
+      "任意減水泥可能減少包裹粒料的膠漿。",
+      "摻料可有減水或改善流變等作用，不是題旨應先酌減項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜SRC 混凝土配比與施工",
+        "url": "https://www.nlma.gov.tw/uploads/files/d5379a671495190301c8cf82c2279245.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "97-construction-20",
@@ -1149,7 +1257,7 @@
     "id": "97-construction-22",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "在相同規模及相同屬性的工程前提下,鋼骨鋼筋混凝土構造(SRC)、鋼筋混凝土構造(RC)及鋼骨構造(SS)等三種構造之工期比較,下列敘述何者較為正確?",
     "options": [
       "SS 造工期最短",
@@ -1169,7 +1277,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1180,13 +1288,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼構及混凝土工期",
+    "explanationSummary": "同規模比較時，鋼構常以工廠預製與現場接合減少現地濕作工期。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "一般鋼骨可先在工廠加工，與部分基礎工程並行，現場以吊裝及接合作業為主。RC 多有模板、配筋、澆置、養護等現場工序，SRC 還須協調鋼骨與包覆混凝土。考題問典型比較，工廠交期與工序安排仍可能改變實案結論。",
+    "optionExplanations": [
+      "鋼骨減少現場濕作，四項中最切合題設。",
+      "SRC 疊加鋼骨與混凝土工序，通常非最短。",
+      "RC 有澆置和養護，不是題意的最快。",
+      "構造方式直接影響加工及現場順序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/157"
+      }
+    ]
   },
   {
     "id": "97-construction-23",
@@ -1354,7 +1489,7 @@
     "id": "97-construction-26",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "鋼骨構造之H 型鋼柱斷面較小時,有關接頭之敘述下列何者正確?",
     "options": [
       "可在柱端設連接板接合不同斷面",
@@ -1374,7 +1509,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1385,19 +1520,46 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱斷面轉接",
+    "explanationSummary": "不同大小的柱可依圖以接合板傳力，不必限定就在樓板面轉接。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "鋼柱接頭須傳遞由軸力、剪力與彎矩造成的內力。上下不同斷面時，設計者可透過配合不同尺寸的連接板或其餘核定細節建立力路；接頭高程、現場銲接及尺寸變化由設計與查驗要求共同決定。",
+    "optionExplanations": [
+      "可設計適合的連接板傳力，須依核准圖說。",
+      "接頭位置應依傳力、安裝與設計選定，不一定設樓板面。",
+      "達規範與資格的現場銲接不是概括禁止。",
+      "柱斷面的幾何尺寸也可以按載重改變。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/157"
+      }
+    ]
   },
   {
     "id": "97-construction-27",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基地保水",
     "question": "在未開挖地下室之空地上,設置可供車行之通路,下列何種通路斷面具有最佳之基地保水效用?",
     "options": [
       "AC 層+PC 層",
@@ -1417,7 +1579,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1428,13 +1590,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "透水鋪面組成",
+    "explanationSummary": "透水面層、粗砂與開放粒料層相連，才有向下滲透路徑。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "本題基地未開挖地下室，可把入滲路徑由面層一路連到土壤。連鎖磚縫、粗砂與級配砂石連續時較能入滲；若下面放一般不透水的普通混凝土，或上面覆普通密級配瀝青，透水路徑便受阻。",
+    "optionExplanations": [
+      "普通AC與PC的組合不是連續透水構造。",
+      "有砂石底層，但普通AC面層限制入滲。",
+      "表層可進水，但底部普通PC中斷入滲。",
+      "磚縫、砂層、粒料底層均沒有題中其他不透水界面。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜透水鋪面",
+        "url": "https://www.nlma.gov.tw/uploads/files/ae481e57ea61e2e8e1c612fb80fe0d40.pdf#page=41"
+      }
+    ]
   },
   {
     "id": "97-construction-28",
@@ -1483,7 +1672,7 @@
     "id": "97-construction-29",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "木構造建築物受限於木料特性,一般5 公尺跨度以上房屋,其屋架使用下列何種結構系統最適宜?",
     "options": [
       "箱式結構系統",
@@ -1503,7 +1692,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1514,13 +1703,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木屋架跨越",
+    "explanationSummary": "以三角單元組成的桁架可用較短木料組合成大跨屋架。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "木料長度與截面有所限制時，屋架可用上弦、下弦、腹桿組成三角形。合理把荷載導入節點，桿件以拉壓傳力為主，得藉由增加桁架高度控制彎曲變形。我國建築構造編第188條規定跨度五公尺以上之木屋架採桁架。",
+    "optionExplanations": [
+      "箱式可做中空構材，但非題目的常見木屋架形式。",
+      "板式的受力方式和所問的大跨桿件屋架不同。",
+      "網狀系統常屬空間構造，並非此一般屋架首選。",
+      "桁架適合用個別短桿組合成可跨越的屋架。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築技術規則建築構造編第188條",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "97-construction-30",
@@ -1569,7 +1785,7 @@
     "id": "97-construction-31",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌體構造",
     "question": "加強磚造建築的壁體、過梁與加強柱之施工程序有一定的規定,下列何者是正確的敘述?",
     "options": [
       "磚牆與圍梁應配置繫材",
@@ -1589,7 +1805,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1600,13 +1816,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "加強磚造施工順序",
+    "explanationSummary": "加強磚造先砌牆再澆加強柱，和先搭 RC 框架再填牆不同。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "加強磚造的砌體承擔部分原定傳力功能，砌牆端預留合適的牙口或連繫細部，再與後澆加強柱密實接合，以共同整體工作。若先把梁柱框架全部做完再填砌，便是另一類構造與施工邏輯。",
+    "optionExplanations": [
+      "繫材不是本題所問關鍵工序，仍應按細部查核。",
+      "先完成加強柱不符合這類牆柱接合做法。",
+      "先砌磚牆後澆加強柱，維持與牆的連結。",
+      "先構框架後填牆屬框架填充做法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜磚構造設計及施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/246"
+      }
+    ]
   },
   {
     "id": "97-construction-32",
@@ -1858,7 +2101,7 @@
     "id": "97-construction-37",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌體構造",
     "question": "紅磚牆體砌築施工每日收工時所留接頭是下列何種型式的接頭?",
     "options": [
       "十字型",
@@ -1878,7 +2121,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1889,13 +2132,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "停砌接頭",
+    "explanationSummary": "每日停砌處留成階梯形，讓下次砌築能以錯縫搭接。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "砌磚一次無法完成時，停砌部位按每皮逐步退縮，不形成從牆底到牆頂的一條連續直縫。續砌時各皮長度不同，能與既有磚皮搭接、維持砌體組砌關係；現場仍應依指定詳圖處理。",
+    "optionExplanations": [
+      "十字型不是每日停砌的施工界面。",
+      "順丁描述組砌排列，不是停砌端面形狀。",
+      "階梯形可避免連續通縫，使兩次砌體咬合。",
+      "交丁同樣是砌法名詞，非停砌斷面的正確選項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物磚構造設計及施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/246"
+      }
+    ]
   },
   {
     "id": "97-construction-38",
@@ -1988,7 +2258,7 @@
     "id": "97-construction-40",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "在一片12 cm 的RC 牆上,為防止窗開口部之邊角發生裂紋,下列補強鋼筋何者配置錯誤?",
     "options": [
       "沿開口垂直邊增加一根4# 鋼筋",
@@ -2008,7 +2278,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2019,13 +2289,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開口角隅斜向補強",
+    "explanationSummary": "矩形開口的角部易有斜裂縫，典型補強為約 45° 角隅斜筋。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "牆中開口使連續配筋遭切斷並令內力繞流，應沿洞口兩向補回適合的鋼筋。尖角附近應力集中時，典型端部斜筋與開口邊約成45°，用來穿越預期裂縫。選項中的根數與號數是題設，實案仍由設計決定。",
+    "optionExplanations": [
+      "垂直邊補強可替代洞口截去的部分豎向配筋功能。",
+      "水平邊加筋維持洞口上、下連續性。",
+      "角隅45° 補強符合傳統防裂配置。",
+      "任意改為75° 不是題設採用的典型角隅補強。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130219-1.pdf"
+      }
+    ]
   },
   {
     "id": "97-construction-41",
@@ -2160,7 +2457,7 @@
     "id": "97-construction-44",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與外牆",
     "question": "為防止外牆窗台積灰導致牆面污染,下列細部處理何者與此無關?",
     "options": [
       "窗台板面作成斜坡",
@@ -2180,7 +2477,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2191,13 +2488,36 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "窗台滴水細部",
+    "explanationSummary": "向外坡、突出和滴水線可把含灰雨水導離牆面。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "雨水若沿窗台板上表面洗下積灰，應把水引向外緣，讓滴點離開立面。板面向外坡引流、板端突出拉開距離、下側滴水槽破壞底面回流水路。窗台板下的排水孔不是直接處理板面含灰雨流。",
+    "optionExplanations": [
+      "外坡引導水向外排。",
+      "突出增加滴點與牆面的距離。",
+      "滴水線阻止雨水沿板底回爬至牆。",
+      "板下排水孔通常處理構造內排水，不直接控制表面灰水。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "97-construction-45",
@@ -2246,7 +2566,7 @@
     "id": "97-construction-46",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "有關空間桁架,下列敘述何者正確?",
     "options": [
       "節點上各桿件之軸心應交會於一點",
@@ -2266,7 +2586,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2277,13 +2597,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空間桁架節點偏心",
+    "explanationSummary": "空間桁架把桿件軸線交於節點，可減少非預期偏心彎矩。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "理想桁架分析把外力施在節點，各桿主要受軸拉或軸壓。若各桿軸線不交於同一點，軸力的作用線便有偏心，會引入節點彎矩及次應力。軸線共點與每根桿長、材徑或角度是否相同無關。",
+    "optionExplanations": [
+      "軸線共點保留假設的直接受力路徑。",
+      "桿截面應按力及挫屈需求選擇，不需相同。",
+      "拓樸幾何不同，桿件間角度不必統一。",
+      "合格的螺栓、球接頭等同樣可作節點。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/157"
+      }
+    ]
   },
   {
     "id": "97-construction-47",
@@ -2784,7 +3131,7 @@
     "id": "97-construction-56",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "一座木造的涼亭有四根圓木支柱,下列何者讓柱腳最不易腐爛?",
     "options": [
       "將柱腳埋入土中",
@@ -2804,7 +3151,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2815,13 +3162,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱腳防腐細部",
+    "explanationSummary": "把端木抬離積水面，並用可排乾的金屬接頭固定。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "戶外柱腳若常接觸濕土或濕地板，端木吸水且通風不足，容易長期潮濕與腐朽。題中抬高於混凝土墩面、另以金屬件固定可減少淋濺與積水，仍需柱腳有排水、可通風及適當防腐細部。",
+    "optionExplanations": [
+      "埋土時木材經常接觸濕氣且不易乾燥。",
+      "埋入混凝土可能在界面夾水，且難檢查。",
+      "墩座抬高柱腳，金屬件保持結構連接。",
+      "直接立於地坪仍可能長期接近沖洗與積水區。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林產品實驗室｜木材乾縮與方向性",
+        "url": "https://www.fpl.fs.usda.gov/documnts/usda/ah188/chapter01.pdf#page=12"
+      }
+    ]
   },
   {
     "id": "97-construction-57",
@@ -3183,7 +3557,7 @@
     "id": "97-construction-64",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "下列那一項陳述與混凝土品質控制沒有必然相關性?",
     "options": [
       "要注意預拌車運輸的時間",
@@ -3203,7 +3577,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3214,13 +3588,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混凝土品管變數",
+    "explanationSummary": "運送時間、落料高度與水灰比有直接機理，日期本身不是品質變數。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "品質查驗要看新拌料距拌合經歷多久、澆置方式會不會離析、以及配比和養護是否符合規定。澆置日期是追溯與安排紀錄，某日遇炎熱或降雨時須管控的也是環境條件，而不是日曆上的數字本身。",
+    "optionExplanations": [
+      "運輸久可能造成坍度消失和溫度變化。",
+      "落料太高可導致離析或模內流向失控。",
+      "水灰比影響漿體孔隙、強度及耐久。",
+      "日期可追溯，但不能獨立判斷實物品質。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 7,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "97-construction-65",
@@ -3538,7 +3939,7 @@
     "id": "97-construction-71",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "有關預力混凝土構造,下列陳述何者不正確?",
     "options": [
       "預力混凝土構造是克服混凝土材料抗壓強度大、抗張強度弱的一種方案",
@@ -3558,7 +3959,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3569,13 +3970,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預力原理及損失",
+    "explanationSummary": "預力可使使用階段拉應力較小，在建築的大跨構件不罕見。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "先施加適當壓應力，可抵銷部份載重造成的拉應力，常用於大跨樓板、梁與預鑄構件。先拉和後拉按鋼腱張拉時序分類；混凝土潛變會增加壓縮變形並降低長期有效預力，和題目說極少應用無關。",
+    "optionExplanations": [
+      "預壓利用混凝土擅長承壓的特性。",
+      "張拉相對澆置或硬化時序區分先、後拉。",
+      "潛變是長期預力損失來源之一。",
+      "建築樓板與大跨梁均可採用，不能概括為極少。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 7,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130219-1.pdf"
+      }
+    ]
   },
   {
     "id": "97-construction-72",
@@ -3667,7 +4095,7 @@
     "id": "97-construction-74",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "有關鋼骨構造焊接,下列陳述何者不正確?",
     "options": [
       "厚度較大的鋼板應預熱至相當溫度再焊接",
@@ -3687,7 +4115,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3698,13 +4126,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "多層焊道層間溫度",
+    "explanationSummary": "多道銲要控制層間溫度與清理，不是無停頓地保持最高溫度。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "依核准銲接程序，注意預熱與層間溫度應在規定範圍，前一道還要清理必要的熔渣並查驗。過低可能提高某些冷裂風險，過高則可能傷害材料性能，不能用不停連銲替代量測與程序控制。",
+    "optionExplanations": [
+      "厚板依材質、厚度及程序要求可能需要預熱。",
+      "銲前需去掉污物、油和妨礙銲接的附著物。",
+      "各道應依允許層間溫度及程序施作，非為避免降溫而盲目連銲。",
+      "環境溫、濕及風的條件都會影響施銲品質。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 8,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/157"
+      }
+    ]
   },
   {
     "id": "97-construction-75",

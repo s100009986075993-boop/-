@@ -431,7 +431,7 @@
     "id": "102-construction-08",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防安全",
     "question": "防焰材料係指下列何者?",
     "options": [
       "具有防止因微小火源而起火或迅速延燒性能之材料",
@@ -451,7 +451,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -462,13 +462,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防焰、不燃與防火時效",
+    "explanationSummary": "防焰著眼於微小火源下不易引燃或減慢火焰蔓延，不等同不燃。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "消防主管機關的防焰說明，是減低窗簾、布幕等被小火源引燃或迅速延燒的可能。法定產品仍須依適用防焰試驗與認證；它不是承重牆、門或梁柱的防火時效，也不保證高溫環境下不燃、無煙或無毒。",
+    "optionExplanations": [
+      "防止微小火源引燃或迅速延燒，符合防焰概念。",
+      "經防焰處理的材料仍可能燃燒或熔化，不能承諾完全不燃。",
+      "防焰試驗不等於有害氣體零排放測試。",
+      "以廣泛的火災高溫情境定義，沒有抓住此分類的小火源與試驗條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "新北市消防局：防焰物品與微小火源",
+        "url": "https://www.fire.ntpc.gov.tw/PageDoc/Detail?fid=26&id=986"
+      }
+    ]
   },
   {
     "id": "102-construction-09",
@@ -1791,7 +1818,7 @@
     "id": "102-construction-35",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎與開挖",
     "question": "就水密性而言,下列何者擋土措施最佳?",
     "options": [
       "鋼版樁",
@@ -1811,7 +1838,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1822,13 +1849,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "擋土工法水密性",
+    "explanationSummary": "題列一般典型施工條件中，地下連續壁的止水表現較佳。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "依基礎構造設計規範相關擋土設施比較，連續壁以連成一體的牆體抵抗土水壓，施工接頭仍須控管止水。鋼板樁互鎖可阻水，但接槽及穿越土層的施工品質會影響滲漏；承擔擋土功能不必然代表具等效水密性。此為一般比較，實際止水尚須看接頭、地層、壁體貫入及必要補強。",
+    "optionExplanations": [
+      "鋼板樁具一定阻水能力，但連接鎖口的水密性取決於施工與處理。",
+      "鋼軌加襯板以擋土為主，板與構件間存在接縫。",
+      "預壘樁或一般排樁有樁間施工接縫，通常須另考量止水措施。",
+      "連續壁壁體相對完整且可設止水接頭，是這組一般比較的最佳答案。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物基礎構造設計規範，擋土設施水密性",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120713.pdf#page=196"
+      }
+    ]
   },
   {
     "id": "102-construction-36",
@@ -1904,7 +1958,7 @@
     "id": "102-construction-37",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "有關鋼筋混凝土構造物模板的施工敘述,下列何者錯誤?",
     "options": [
       "梁及樓版之模板中央部,應提高跨距1/250~1/500 之預拱",
@@ -1924,7 +1978,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1935,13 +1989,44 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "模板工法與電熱養護",
+    "explanationSummary": "電熱養護是管理混凝土硬化與早期強度，不是增加拌合物的流動性。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "電熱模板以受控熱量協助養護、加快適用條件下的強度發展；流動性是新拌混凝土的工作性問題，應由配比、摻劑及澆置程序控制。預拱量須依設計、模板體系及施工載重確定，考題所列比值只可視作某些工法的一般經驗值，不是所有梁板通用的法定值。",
+    "optionExplanations": [
+      "預拱用以抵銷指定施工或構造變形，實際比例仍從設計與規範。",
+      "千斤頂與預定支承桿件構成所述垂直活動模板系統。",
+      "飛模是藉起重機運移大型成組模板的工法。",
+      "把加熱養護的作用誤寫成提升新拌流動性。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：預鑄混凝土結構施工規範，養護及電熱",
+        "url": "https://www.nlma.gov.tw/uploads/files/914c0c67b953aa95317ea2042530053a.pdf#page=34"
+      },
+      {
+        "title": "國土管理署：場鑄結構混凝土用模板規範",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/lw/03110.pdf"
+      }
+    ]
   },
   {
     "id": "102-construction-38",
@@ -3099,7 +3184,7 @@
     "id": "102-construction-58",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "品質管理",
     "question": "近年來,國際標準組織發展出 ISO 系列品質保證模式,成為一種通用之品質管制制度。國內營造廠業務不包括工程設計,通常採用下列何種品質系統?",
     "options": [
       "ISO9001",
@@ -3119,7 +3204,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3130,13 +3215,48 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊版 ISO 品質保證系統分類",
+    "explanationSummary": "考題用舊版分工：不含設計、涵蓋生產與安裝的是 ISO 9002；該認證模式現已撤銷。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "ISO 9002:1994 涵蓋生產、安裝與服務，與另含設計開發的 ISO 9001:1994 及只重最終檢驗測試的 ISO 9003:1994 分別為舊版品質保證模型。ISO 文件已標示 1994 年的 9002 撤銷且由 9001:2000 整合取代；即便 102 年題目仍考該分類，也不能把 B 當成現行營造廠認證建議。",
+    "optionExplanations": [
+      "A 的 1994 年舊模式還包含設計開發；現行認證不能直接照舊題分類。",
+      "B 是題考舊版「生產、安裝、服務」模型，其版本已撤銷。",
+      "C 的舊模式僅針對最終檢驗和試驗，範圍較窄。",
+      "D 是品質管理指南，不是本題舊式第三方品質保證模型。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ISO：ISO 9002:1994 舊品質系統及撤銷狀態",
+        "url": "https://www.iso.org/standard/16537.html"
+      },
+      {
+        "title": "ISO：ISO 9001:1994 舊設計及生產模式",
+        "url": "https://www.iso.org/standard/16534.html"
+      },
+      {
+        "title": "ISO：ISO 9003:1994 舊最終檢驗模式",
+        "url": "https://www.iso.org/standard/16539.html"
+      }
+    ]
   },
   {
     "id": "102-construction-59",
@@ -3337,7 +3457,7 @@
     "id": "102-construction-63",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程管理",
     "question": "依現行三級品管制度,施工自主檢查表應由何單位負責執行?",
     "options": [
       "主辦單位",
@@ -3357,7 +3477,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3368,13 +3488,44 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "第一級施工自主檢查",
+    "explanationSummary": "施工自主檢查表是施工單位的第一級品管工作。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "公共工程三級品管中，施工廠商依本身品質計畫做自主檢查並填表、處置缺失；主辦機關與監造辦理第二級品質查證；主管體系之施工查核小組實施第三級查核。就同一工項可能同時有自主檢查、監造停留點紀錄及查核紀錄，但三者不能互相替代。",
+    "optionExplanations": [
+      "主辦單位督導品質與契約，不代替廠商填施工自主檢查表。",
+      "PCM 檢核協調與管控，並非第一級施工自主檢查執行者。",
+      "監造單位執行查證、抽查及停留點查驗，表單功能不同。",
+      "施工單位依品質計畫執行並保存自主檢查紀錄。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 6,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：歷年公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      },
+      {
+        "title": "工程會：自主檢查及監造查驗分工",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=B566B811EE0B42F6"
+      }
+    ]
   },
   {
     "id": "102-construction-64",
@@ -3980,7 +4131,7 @@
     "id": "102-construction-75",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "土方工程",
     "question": "一般建築工程之分層回填土作業,下列敘述何者正確?",
     "options": [
       "每層厚度約30 cm 須進行夯實",
@@ -4000,7 +4151,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4011,13 +4162,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分層回填厚度與夯實",
+    "explanationSummary": "考題指一般回填每層約 30 公分即夯實，不是累積成厚層再一次夯。",
+    "explanationBatch": "2026-12-07-107",
+    "solution": "國土管理署土方施工規範的回填條文以每層鬆方厚度不得超過 30 公分為一種常用規定，逐層夯實、控制含水、依契約檢測密度。實際可允許層厚須依材料、機具、結構鄰近條件與工程規範區分；不同規範可能用鬆方或夯實厚，不可混用。",
+    "optionExplanations": [
+      "約 30 公分分層壓實符合此題的一般做法。",
+      "60 公分厚再夯可能無法壓實下部，也超過題問常用的層厚。",
+      "90 公分更不是此題一般層厚。",
+      "分層厚度須受控制，依設計與施工規範辦理。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：開挖及回填施工規範，鬆方分層厚度",
+        "url": "https://www.nlma.gov.tw/uploads/files/4247791ce20a8636fb7f1a0d39392196.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "102-construction-76",
