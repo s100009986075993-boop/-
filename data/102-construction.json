@@ -870,7 +870,7 @@
     "id": "102-construction-14",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外窗材料",
     "question": "下列何者與鋁窗之PVC 壓條老化現象有關?\n①抗拉強度 \n②伸長率 \n③吸水率 \n④硬度",
     "options": [
       "①②③",
@@ -890,7 +890,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -901,14 +901,41 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "PVC壓條老化觀察",
+    "explanationSummary": "抗拉、伸長率和硬度變化可反映高分子老化",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "窗用PVC壓條日久可因熱、光及配方老化出現脆化、硬化，拉伸試驗與硬度測試能比較老化前後的性質。吸水率另為材料測試值，但本題並不是把它當作辨認壓條脆化的主要指標。須注意配方和產品使用條件。",
+    "optionExplanations": [
+      "錯納③並漏④",
+      "錯納③且漏抗拉評估①",
+      "錯納③且漏伸長性②",
+      "①②④可分別量測強度、延性及硬度變化"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST：硬質PVC受候性與材料性質",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2304.pdf"
+      }
+    ]
   },
   {
     "id": "102-construction-15",

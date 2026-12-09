@@ -943,7 +943,7 @@
     "id": "100-construction-16",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "下列有關混凝土構材潛變(Creep)的敘述,何者不正確?",
     "options": [
       "混凝土構件中粒料(粗骨材)使用的比例越高,發生潛變的機會越大",
@@ -963,7 +963,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -974,13 +974,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "徐變與粒料",
+    "explanationSummary": "硬實粗粒料比例較高時通常會限制漿體徐變",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "徐變是恆定應力下隨時間增加的變形，漿體或水泥凝膠貢獻較大。用較黏結良好、剛度高的骨材限制漿體，通常可使徐變降低，而非使其更容易。比值還受含水條件、載入齡期、應力水準及骨材性質影響。",
+    "optionExplanations": [
+      "常見剛硬骨材比漿體更能抗徐變，方向說反",
+      "不同水泥的徐變可能不同，不能脫離配比及齡期用定值",
+      "較高水灰比常伴隨孔隙與不同長期變形",
+      "乾縮和徐變可受相同濕度與材料條件影響"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "100-construction-17",
@@ -1251,7 +1278,7 @@
     "id": "100-construction-21",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋頂隔熱",
     "question": "下列有關鋼筋混凝土造平屋頂的隔熱改善作法,何者效果最佳?",
     "options": [
       "塗佈3 mm 厚的隔熱漆",
@@ -1271,7 +1298,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1282,13 +1309,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "覆土植栽與熱負荷",
+    "explanationSummary": "厚覆土、遮蔭及蒸散同時作用可減少入熱",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "題列的30厘米覆土和密植植物能同時提供遮蔭、蒸散及較深材料層的熱阻和熱容量，較單一薄塗層或薄磚有利削減本題夏季熱負荷。設計實案時仍應按含水、日照、結構額外重量、防水、排水及維護比較，不能只按厚度評估。",
+    "optionExplanations": [
+      "隔熱漆可能提高反射，厚度不足以形成等效的保溫層",
+      "孔洞空氣有幫助，但未包含遮蔭與蒸散",
+      "植栽及厚覆土有多種削減熱通量機制",
+      "薄磚能保護屋面，但熱阻通常有限"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所技術手冊：EEWH及綠建材各版",
+        "url": "https://www.abri.gov.tw/News.aspx?n=20916&sms=9512"
+      }
+    ]
   },
   {
     "id": "100-construction-22",

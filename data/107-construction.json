@@ -651,7 +651,7 @@
     "id": "107-construction-11",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構補強",
     "question": "有關建築結構體補強工法之敘述,下列何者錯誤?",
     "options": [
       "增設耐震壁時,其與原結構體的接合,一般採機械式錨栓(俗稱壁虎)及樹脂錨栓(化學錨栓) 居多",
@@ -671,7 +671,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -682,13 +682,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁彎矩補強位置",
+    "explanationSummary": "梁補強應對照拉力區及彎矩圖，不能以兩端底部四分之一跨概括",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "一般重力：簡支跨中正彎矩使梁底受拉；連續梁的支承區常為負彎矩使梁頂受拉。補強須依原結構、載重與地震反覆作用定位並檢核錨定，沒有固定的兩端梁底四分之一跨通則。柱剪力不足或橋接新舊構件則需不同措施。",
+    "optionExplanations": [
+      "新增耐震壁須設計能把力傳入既有構架的接合",
+      "增加橫向圍束是柱剪力補強策略之一",
+      "與普通重力彎矩圖及施工情形均不宜一概而論",
+      "圓柱可採適合的纖維圍束系統"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "107-construction-12",
@@ -877,7 +904,7 @@
     "id": "107-construction-15",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "高性能建材",
     "question": "下列有關Low-E 玻璃的敘述,何者錯誤?",
     "options": [
       "Low-E 玻璃即低輻射鍍膜玻璃(Low-Emissivity Glass)",
@@ -897,7 +924,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -908,19 +935,46 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "Low-E不等於低逸散",
+    "explanationSummary": "節能光熱性能與健康綠建材低逸散是兩套評定",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "Low-E鍍膜的作用是降低放射率，玻璃產品若符合節能基準可申請高性能綠建材；這不是因室內使用就自動有健康低逸散資格。購置時要依標章類別、產品範圍及基準判讀，不能只憑商品名或價格。",
+    "optionExplanations": [
+      "Low Emissivity即低放射率",
+      "符合適用性能基準者可申請，產品類型本身不是證書",
+      "低逸散有獨立評定，並非Low-E的自然結果",
+      "鍍膜製程通常增加成本，但不是標章門檻"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所技術手冊：EEWH及綠建材各版",
+        "url": "https://www.abri.gov.tw/News.aspx?n=20916&sms=9512"
+      }
+    ]
   },
   {
     "id": "107-construction-16",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "健康綠建材",
     "question": "下列何者不屬於現有健康綠建材之評定項目?",
     "options": [
       "木質地板",
@@ -940,7 +994,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -951,19 +1005,46 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "健康與高性能評定",
+    "explanationSummary": "鋁門窗不是題期健康綠建材受理材項",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "健康綠建材關注室內材料污染物釋出，典型包括塗料、木質地板與相關填縫材料。鋁門窗可具隔音、節能等高性能，並不因其低逸散直覺就成為本題所問的健康類既有受理項目。實務上應查核手冊版本、類別及實際標章。",
+    "optionExplanations": [
+      "木質地板可依室內污染逸散評定",
+      "鋁門窗不屬本題考期所指健康類材項",
+      "填縫劑可有逸散量評估",
+      "油性也不是一律排除，須依實測表現評定"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所技術手冊：EEWH及綠建材各版",
+        "url": "https://www.abri.gov.tw/News.aspx?n=20916&sms=9512"
+      }
+    ]
   },
   {
     "id": "107-construction-17",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "生態綠建材",
     "question": "下列敘述何者並非生態綠建材標章中,有關木構造結構材的評定要項?",
     "options": [
       "木材應百分之百產自天然森林,且無匱乏危機",
@@ -983,7 +1064,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -994,13 +1075,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "結構木材評定",
+    "explanationSummary": "生態木材不要求百分之百皆採天然林",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "生態評定看素材來源是否具合理永續性，及製程能耗、所用處理物質、文件證明等。受到適當經營的人工林材也可能符合條件，不應把消耗天然林當成標章要求，尤其不能只以材種名稱取代來源及管理證明。",
+    "optionExplanations": [
+      "天然森林百分之百並非必要條件",
+      "低耗能是評估製造環境負擔的一環",
+      "需確認處理過程及物質的安全性",
+      "文件用來核實製程和所用物質"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所技術手冊：EEWH及綠建材各版",
+        "url": "https://www.abri.gov.tw/News.aspx?n=20916&sms=9512"
+      }
+    ]
   },
   {
     "id": "107-construction-18",
@@ -1077,7 +1185,7 @@
     "id": "107-construction-19",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎讀圖",
     "question": "住宅的基礎結構採筏式基礎。一樓高程為+20 cm 且無地下室,其地梁深度為140 cm 之基準從何高程算起?",
     "options": [
       "一樓地坪結構面",
@@ -1097,7 +1205,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1108,13 +1216,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "筏基地梁深度標示",
+    "explanationSummary": "地梁深度須從圖說的一樓結構面起算",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "梁深140厘米是構件上緣至下緣的垂直尺寸；本題筏基地梁的上緣對應一樓地坪結構面，所以起算基準不是整地後的室外GL。若標示的+20厘米指完成面而另有地坪面層，仍須從圖上換算實際結構標高後才可求梁底。",
+    "optionExplanations": [
+      "從圖示的一樓地坪結構面起算符合題意",
+      "GL零點是基地基準，不能代替梁的構造上緣",
+      "外部地面標高不會自行成為梁深的起點",
+      "任取其他GL標高不能確定構造深度"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "107-construction-20",

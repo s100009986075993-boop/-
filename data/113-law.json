@@ -1734,7 +1734,7 @@
     "id": "113-law-25",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,下列何者可以透過中央指定之專業機構完成評定並向中央主管建築機關申請認可,得不適用本規則一部或全部之規定?",
     "options": [
       "無障礙設施設計",
@@ -1754,7 +1754,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1765,13 +1765,40 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火避難性能設計認可",
+    "explanationSummary": "防火避難設施可依規定提出性能設計、經評定與中央認可後，對特定條文適用例外。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期及現行總則編第 3 條要求申請書、建築物防火避難性能設計計畫書及由指定單位作成的評定書；經中央主管機關認可，才在其列舉範圍內免適用，不是整部建築技術規則一概免除。",
+    "optionExplanations": [
+      "無障礙設施不是本項授權標的。",
+      "有效日照的檢討方式另有規定，非此性能認可途徑。",
+      "防火避難性能設計符合所述途徑及限定章節。",
+      "安全維護不是第 3 條這項特例所指。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築技術規則總則編第 3、3-4 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070114"
+      }
+    ]
   },
   {
     "id": "113-law-26",
@@ -4397,7 +4424,7 @@
     "id": "113-law-64",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法相關規定,查核小組查核結果,有下列何種情況之一者,應列為丙等?",
     "options": [
       "混凝土結構物鑽心試體試驗結果不合格",
@@ -4417,7 +4444,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4428,13 +4455,40 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工程查核直接列丙等",
+    "explanationSummary": "混凝土結構物鑽心試體試驗不合格，屬直接列丙等事由。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期適用 112 年 8 月修正《工程施工查核小組作業辦法》第 8 條，區分依分數評等與符合指定重大缺失直接列丙等。一般缺失仍會扣分，不能把沒有列舉等同不用改善。",
+    "optionExplanations": [
+      "結構混凝土鑽心試驗不合格是第 8 條明列。",
+      "題示人行道破損不當然等於列舉的路面瀝青鑽心試驗不合格。",
+      "輕隔間框架間距不足須改善，但不是題示的直接丙等事由。",
+      "粉刷不平整是施工缺失，單憑通常不直接判丙。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 7,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：工程施工查核小組作業辦法第 8 條（112 年版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070080&flno=8"
+      }
+    ]
   },
   {
     "id": "113-law-65",

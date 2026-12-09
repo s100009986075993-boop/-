@@ -1524,7 +1524,7 @@
     "id": "111-construction-24",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "RC樓板",
     "question": "中空樓板可運用於大跨度空間的主因為何?",
     "options": [
       "旋楞鋼管有優良勁度",
@@ -1544,7 +1544,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1555,13 +1555,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "中空板的受力斷面",
+    "explanationSummary": "孔洞間形成肋，樓板可整體以類I梁作用跨越較大跨度",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "中空樓板在斷面內移去部分受力較少的混凝土，保留上下翼面與縱向肋，使彎曲材料遠離中性軸並保有抗剪路徑。題中旋楞鋼管常是成孔材料，不能把跨距能力全歸給套管強度；仍須考慮剪力、剛度及支承附近實心區。",
+    "optionExplanations": [
+      "鋼管主要提供成孔，相對不是主承載斷面",
+      "自重減少有利但題問跨越較大跨度的主要構造機理",
+      "上下翼及肋形成接近I形的有效斷面",
+      "不需要以輕質混凝土才能形成這種構造"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物混凝土結構設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "111-construction-25",

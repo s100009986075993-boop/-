@@ -3336,7 +3336,7 @@
     "id": "104-law-58",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "為縮短行政流程,機關辦理採購時,可以採下列何種方式執行,以節省時效?",
     "options": [
       "為避免公告程序分批辦理公告金額以上的採購",
@@ -3356,7 +3356,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3367,13 +3367,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "上級授權監辦",
+    "explanationSummary": "上級機關得視需要授權招標機關自行辦理查核金額以上的開標。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期及現行採購法第 12 條原則為上級派員監辦開標、比價、議價、決標及驗收，但可視實際需要授權機關自行辦理。授權不等於免除採購其他程序。",
+    "optionExplanations": [
+      "不能以規避公告程序為由分批辦理。",
+      "查核金額以上仍有可授權自行辦理的法定途徑。",
+      "機關內會同監辦依法另行判斷，非一概不必。",
+      "不能為了行政方便便一概排除外國廠商。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：108 年修法前政府採購法",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規：現行政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "104-law-59",

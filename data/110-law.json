@@ -1355,7 +1355,7 @@
     "id": "110-law-20",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "下列何者不是建築師得接受委託範圍?",
     "options": [
       "實質環境之調查",
@@ -1375,7 +1375,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1386,13 +1386,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般委託事項與專業簽證",
+    "explanationSummary": "鑽探簽證不是第 16 條列舉的一般建築師委託事項。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期及現行第 16 條列建築物與環境調查、測量、設計、估價等。地基鑽探成果簽證要依建築法第 13 條、主管機關函釋及個案法定例外判斷適格簽證者，不能將題目解為建築師一概不得受託協調鑽探。",
+    "optionExplanations": [
+      "建築物實質環境調查是第 16 條列舉。",
+      "估價是列舉業務。",
+      "測量是列舉業務。",
+      "鑽探專業簽證不在第 16 條一般列舉，須依各案專業簽證法源判定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築師法第 16 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=16"
+      },
+      {
+        "title": "內政部：鑽探簽證與建築法第 13 條適用函釋",
+        "url": "https://files.chcg.gov.tw/files/119_20240418081335650_%E7%99%BC%E6%96%87%E5%AD%97%E8%99%9F%EF%BC%9A%E5%85%A7%E6%8E%88%E5%9C%8B%E5%BB%BA%E7%AE%A1%E5%AD%97%E7%AC%AC1130803045%E8%99%9F.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "110-law-21",
@@ -5646,7 +5677,7 @@
     "id": "110-law-80",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,下列何者建築物無須辦理防火避難綜合檢討評定或檢具防火避難性能設計計畫書及評定書?",
     "options": [
       "高度達90 公尺以上之H-2 類組建築物",
@@ -5666,7 +5697,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5677,12 +5708,39 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火避難綜合評定例外",
+    "explanationSummary": "僅供 H-2 使用的高層建築物有題示例外；混合其他用途應另檢核。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "依考期及現行總則編第 3 條之 4，高度達 25 層或 90 m 的高層建築通常須評定或提認可計畫及評定書，但僅供 H-2 使用者例外；另有大型 B-2 和地下捷運連接地下街等獨立門檻。",
+    "optionExplanations": [
+      "依題意只供 H-2 使用，屬明文例外。",
+      "達 25 層且供 G-2 不是該用途例外。",
+      "B-2 商場百貨達 30,000 m² 是另一須檢討的類型。",
+      "地下捷運系統相連的地下街也是獨立列舉類型。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築技術規則總則編第 3、3-4 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070114"
+      }
+    ]
   }
 ]

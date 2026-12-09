@@ -116,7 +116,7 @@
     "id": "99-construction-03",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "玻璃材料",
     "question": "在生產過程中,將平板玻璃加熱至軟化點再做急速冷卻,係下列何種玻璃?",
     "options": [
       "膠合玻璃",
@@ -136,7 +136,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -147,13 +147,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱強化製程",
+    "explanationSummary": "高溫加熱後快速冷卻是熱強化玻璃的製程",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "熱強化讓表層先冷卻而形成殘留壓應力，其抗彎、抗熱衝擊及破碎形態因而不同於一般退火玻璃。切割、鑽孔通常在熱處理前加工完成。夾膠、輥壓形成花紋，以及透過成分調整吸光，則是不同的玻璃分類依據。",
+    "optionExplanations": [
+      "膠合玻璃的關鍵是中間膜及膠合作用",
+      "壓花表面是製程壓印花紋",
+      "吸熱著眼光學性能並非快冷",
+      "加熱後快速淬冷是製造強化玻璃的關鍵"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部節能門窗性能參考",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_windows.pdf"
+      }
+    ]
   },
   {
     "id": "99-construction-04",
@@ -229,7 +256,7 @@
     "id": "99-construction-05",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內材料",
     "question": "下列建築材料何種具有調節濕度的功能?\n①木材 \n②鋁合金 \n③木炭 \n④矽土",
     "options": [
       "①②③",
@@ -249,7 +276,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -260,14 +287,41 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "吸放濕性能",
+    "explanationSummary": "吸放濕與可接觸空氣的孔隙及表面性質有關",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "木材纖維、具孔隙的木炭及具相應孔徑和表面性的矽土材料，皆可能隨相對濕度變化吸濕及放濕。鋁合金的表面一般不提供這種材料內部可逆吸濕機制。實際調濕量取決於材質、有效暴露面積和厚度，不能取代除濕與通風。",
+    "optionExplanations": [
+      "含②鋁合金且漏矽土",
+      "含②且漏木材",
+      "①③④有題目要求的吸放濕機制",
+      "②不是吸放濕材料，且③被漏列"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部保溫材料",
+        "url": "https://www.energy.gov/energysaver/insulation-materials"
+      }
+    ]
   },
   {
     "id": "99-construction-06",
@@ -921,7 +975,7 @@
     "id": "99-construction-16",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構防火",
     "question": "有關鋼結構之防火被覆的敘述,下列何者錯誤?",
     "options": [
       "一般未經防火被覆處理之鋼材於攝氏500 度時,強度約為常溫時的60-70%",
@@ -941,7 +995,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -952,13 +1006,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "裸鋼樓梯的時效",
+    "explanationSummary": "鋼材不燃不等於整座裸鋼樓梯有一小時防火時效",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "鋼材雖不燃，高溫仍會使承載能力及勁度下降。樓梯的法定時效要依類型、構成、保護措施及適用的認可方式確認，不可直接把未被覆鋼梯說成有一小時。噴覆厚度及補強網等細節要按材料系統與設計圖說。",
+    "optionExplanations": [
+      "表達高溫鋼材會衰減，精確數值須看鋼種及時間",
+      "礦棉類可為經認可噴覆系統之一",
+      "較寬翼板有需要時按核定工法加網以維持被覆",
+      "裸鋼沒有因材料不燃就自動取得一小時"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築技術規則建築設計施工編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      }
+    ]
   },
   {
     "id": "99-construction-17",

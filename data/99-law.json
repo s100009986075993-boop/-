@@ -488,7 +488,7 @@
     "id": "99-law-11",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "機關採「最有利標」決標者,以異質之工程、財物或勞務採購而不宜以最低價標決標辦理者為限, 下列那一項差異性不符合「異質」之定義?",
     "options": [
       "品質",
@@ -508,7 +508,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -518,13 +518,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "異質採購與價格",
+    "explanationSummary": "純標價差異不足以構成考期的異質採購差異。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期施行細則第 66 條以不同廠商所供應標的之技術、品質、功能、效益、特性或商業條款等辨認異質。標價可在最有利標評選時依法考量，不等於異質定義的差異；108 年修法及配套已刪除舊第 66 條。",
+    "optionExplanations": [
+      "品質是法條列舉差異。",
+      "不同履約結果的效益是列舉差異。",
+      "技術差異是列舉差異。",
+      "單純標價高低不是考期舊定義列項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：施行細則第 66 條刪除對照表",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=MTA45bm0R1BM57Sw5YmH5L%2Bu5q2j57i96Kqq5piO5Y%2BK5bCN54Wn6KGoKOaguOWumikucGRm&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9lYTNlMjRiNC1iM2RmLTQ5MjktYjllZS04YmY3NDAzODhjZDYucGRm#page=5"
+      },
+      {
+        "title": "全國法規：現行政府採購法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030058"
+      }
+    ]
   },
   {
     "id": "99-law-12",
@@ -1504,7 +1535,7 @@
     "id": "99-law-30",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關採購金額,下列排序何者正確?",
     "options": [
       "巨額採購之金額>公告金額>查核金額",
@@ -1524,7 +1555,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1534,13 +1565,48 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "採購金額級距排序",
+    "explanationSummary": "巨額採購金額大於查核金額，查核金額大於公告金額。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "要在同一採購類別比較門檻，用工程作例，考期公告金額為 100 萬元、查核 5,000 萬元、巨額 2 億元。112 年公告金額提高為 150 萬元，排序仍相同；實務應查當期令與標的類別。",
+    "optionExplanations": [
+      "把公告與查核金額次序寫反。",
+      "查核不高於巨額。",
+      "三類次序顛倒。",
+      "從高到低為巨額、查核、公告。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：考期巨額認定標準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2859&type=C"
+      },
+      {
+        "title": "澎湖縣政府：現行各金額級距及生效日",
+        "url": "https://www.penghu.gov.tw/uploaddowndoc?file=unit02%2F202508011126270.pdf&filedisplay=Q%26A%E5%95%8F%E7%AD%94%E9%9B%86.pdf&flag=pdf"
+      },
+      {
+        "title": "全國法規：投標廠商資格與特殊或巨額採購認定標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030099"
+      }
+    ]
   },
   {
     "id": "99-law-31",

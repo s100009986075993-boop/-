@@ -149,7 +149,7 @@
     "id": "97-law-03",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法第4 條規定,有下列情形之一者不得充任建築師:",
     "options": [
       "曾受一年以上有期徒刑之判決確定,而未受緩刑之宣告者",
@@ -169,7 +169,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -179,13 +179,48 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不得充任建築師",
+    "explanationSummary": "考期仍稱受禁治產宣告尚未撤銷；98 年後改為監護或輔助宣告。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "94 年修正的第 4 條應逐項看構成要件；沒有撤銷的禁治產宣告是當時明文，不能直接套現行用語。98 年 11 月起修法改用監護或輔助宣告等。",
+    "optionExplanations": [
+      "條文另要求為與業務有關之犯罪，不是所有判決。",
+      "舊法要求公立醫院，不是私有醫院。",
+      "考期法定累計期限不是四年；須看第 45 條規定的五年處分關係。",
+      "受禁治產宣告且未撤銷符合舊第 4 條。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "總統府公報：94 年建築師法修正",
+        "url": "https://www.president.gov.tw/Page/294/36844"
+      },
+      {
+        "title": "內政部國土署：建築師法及歷史沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/183"
+      },
+      {
+        "title": "全國法規：建築師法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "97-law-04",
@@ -1915,7 +1950,7 @@
     "id": "97-law-34",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "廠商在機關採購中有下列那種情事者,應將其事實刊登於採購公報?",
     "options": [
       "得標後,無正當理由而不訂約者",
@@ -1935,7 +1970,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1945,19 +1980,50 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "刊登採購公報事由",
+    "explanationSummary": "得標後沒有正當理由而不簽約，是法定通知及刊登事由。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期第 101 條第 7 款列無正當理由不訂約；不是發現後略過異議申訴直接刊登，仍須依第 102 條辦理。現行第 101 條保留此事由並有陳述意見等程序。",
+    "optionExplanations": [
+      "得標後無正當理由不訂約，符合條文要件。",
+      "依法分包不同於違法轉包；不能因分包本身刊登。",
+      "驗收不合格須達情節重大；選項欠缺。",
+      "延誤還須可歸責於廠商且情節重大。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：108 年修法之前政府採購法條文",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規：現行政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "97-law-35",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "機關辦理公開招標,下列那一項等標期(公告至截止投標日止)是政府採購法所規定者?",
     "options": [
       "未達公告金額之採購:三日",
@@ -1977,7 +2043,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1987,13 +2053,48 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公開招標等標期",
+    "explanationSummary": "公告金額以上、未達查核金額，一般最短十四日。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "採購法第 28 條授權招標期限標準，考期第 2 條依金額區分原則最低天數。現行仍須先分金額及招標方式，再確認重招、電子領標及條約等特別規定，不能一律套固定天數。",
+    "optionExplanations": [
+      "未達公告金額一般最低七日，不是三日。",
+      "公告以上未達查核的一般最低是十四日。",
+      "查核以上未達巨額的一般最低為二十一日，不是二十日。",
+      "巨額的一般最低二十八日，不是三十日。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：招標期限標準及歷史沿革",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=902BE43D150CD2DF"
+      },
+      {
+        "title": "全國法規：招標期限標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030093"
+      },
+      {
+        "title": "全國法規：特殊及巨額採購認定標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030099"
+      }
+    ]
   },
   {
     "id": "97-law-36",
@@ -2248,7 +2349,7 @@
     "id": "97-law-40",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "營造業之專任工程人員規定,以下何者正確?",
     "options": [
       "應為定期契約勞工",
@@ -2268,7 +2369,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2278,13 +2379,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "專任工程人員限制",
+    "explanationSummary": "營造業專任工程人員不得任意兼任其他營造業職務。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期第 34 條以繼續性及專任為原則，舊法另有經認可的教學研究等例外。第 35 條規範由誰查核及簽名；現行第 34 條明列其他綜合或專業營造業，不宜把考題理解成所有外部職務一律禁止。",
+    "optionExplanations": [
+      "應為繼續性人員，禁止定期契約勞工。",
+      "對其他營造業的兼任限制符合專任原則。",
+      "查核認可後應由專任工程人員簽名或蓋章。",
+      "督察材料試驗及查驗，由專任工程人員依法於相關文件簽章，不是要求工地主任代簽。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "總統府公報：營造業法原始條文",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      },
+      {
+        "title": "全國法規：現行營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "97-law-41",
@@ -2443,7 +2575,7 @@
     "id": "97-law-44",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "廠商對於機關就政府採購法第 101 條通知將刊登政府採購公報之異議處理結果不服,或招標機關逾採購法規定期限不為處理者,得向採購申訴審議委員會申訴,其申訴之門檻金額為:",
     "options": [
       "無論金額大小",
@@ -2463,7 +2595,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2473,13 +2605,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "刊登爭議申訴門檻",
+    "explanationSummary": "對第 101 條刊登通知循異議後申訴，無公告金額門檻。",
+    "explanationBatch": "2026-12-07-114",
+    "solution": "考期及現行第 102 條第 2 項均特別規定，對異議處理結果不服或機關逾期未處理，無論是否逾公告金額，可依期限向管轄申訴審議委員會提出。不要與其他一般招標爭議的救濟條件混用。",
+    "optionExplanations": [
+      "金額大小不影響此特殊申訴條件。",
+      "公告金額不是第 102 條的門檻。",
+      "查核金額屬採購監辦等級，與此無關。",
+      "小額採購的金額也不是此條的下限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：108 年修法之前政府採購法條文",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?n=395D76054510BE04"
+      },
+      {
+        "title": "全國法規：現行政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "97-law-45",
