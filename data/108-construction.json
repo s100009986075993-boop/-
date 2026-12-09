@@ -2010,7 +2010,7 @@
     "id": "108-construction-33",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "表面裝修",
     "question": "有關牆面鋪貼磁磚之裝修工程,下列敘述那些較正確?\n①塗抹黏著劑時,以水紋狀塗抹較佳 \n②內牆磁磚鋪貼後應立即以溼海綿擦拭並進行抹縫作業 \n③外牆磁磚可透過雷射水平儀調整施工區塊內磁磚之水平及垂直度 \n④勾縫作業較適合磚片厚度大、接縫間隙較寬處",
     "options": [
       "①②",
@@ -2030,7 +2030,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2041,14 +2041,41 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "外牆面磚校正與填縫",
+    "explanationSummary": "③雷射校正，加上④較寬接縫用勾縫。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "磁磚的水平、垂直及縫線位置須在鋪貼時對準，雷射線可作輔助基準。較寬、較深的接縫可按圖逐條填實與修整。黏著劑梳紋應便於排氣和壓實，抹縫須待黏著材依規定穩定，不是面磚一貼完就立刻作。",
+    "optionExplanations": [
+      "①水紋不利把空氣沿單一方向排出；②忽略黏著材料的等待時間。",
+      "③合理，但②將清面與立即抹縫混為一談。",
+      "④合理，但①不是適當的通用鏝塗原則。",
+      "正確：③用基準線校正；④視縫深、縫寬選用勾縫。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "營建署：施工規範第 09310 章，牆地磚鋪貼及填縫",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09310.pdf"
+      }
+    ]
   },
   {
     "id": "108-construction-34",
@@ -3859,7 +3886,7 @@
     "id": "108-construction-62",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌磚工程",
     "question": "空心磚的特性不包括下列何者?",
     "options": [
       "隔音",
@@ -3879,7 +3906,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第62題答C給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3890,13 +3917,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空心磚不能單靠孔洞止水",
+    "explanationSummary": "空心砌體不自帶可靠的防水功能。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "空心磚的中空和塊體可用於隔熱或隔音砌體設計；產品等級、灌漿及配筋符合規範時也可作承重構造。孔洞、砂漿縫與裂隙仍可能成為水路，所以不能把隔絕水分滲透直接當成空心磚的固有性能。",
+    "optionExplanations": [
+      "空腔、厚度與封閉情形可影響隔音，非每種砌體都達同一性能。",
+      "空腔可納入防熱設計。",
+      "正確選項：抵抗滲水須配合材料與防水細部。",
+      "合格承重磚及符合規範的牆體可承重，不能拿非承重磚替換。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築技術規則構造編磚構造",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "108-construction-63",
@@ -4042,7 +4096,7 @@
     "id": "108-construction-65",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "永續建材",
     "question": "有關綠建材之敘述,下列何者錯誤?",
     "options": [
       "現行綠建材標章評定區分為生態、健康、再生與高性能四個範疇",
@@ -4062,7 +4116,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4073,13 +4127,44 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "綠建材比例的法規版本",
+    "explanationSummary": "108 年一般比例是 45%，不是 30%。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "108 年內政部函釋引述當時第 321 條，室內裝修材料、樓地板面材料及窗原則上合計至少 45%，並有未使用綠建材窗的計入例外。110 年 1 月起提高為 60%；作答先用考期規定，現案再查總面積分母與當期技術規範。",
+    "optionExplanations": [
+      "生態、健康、再生、高性能是標章四個領域。",
+      "正確選項：30% 不是 108 年當時的門檻。",
+      "限制性物質的評定在查有害成分，不等於產品其他性能試驗。",
+      "國內無適用標準時得按評定程序送適用國際標準，不是業者自行免驗。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "營建署 108 年 3 月 14 日函：第 321 條室內綠建材比例",
+        "url": "https://www.idroc.org.tw/upload/20190329134122.pdf#page=1"
+      },
+      {
+        "title": "內政部：綠建材條文修正整理及 110 年生效門檻",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9451/322471/45e7f463-8060-4dd5-bd9f-fa008b45c3bb.pdf#page=167"
+      }
+    ]
   },
   {
     "id": "108-construction-66",

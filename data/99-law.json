@@ -244,7 +244,7 @@
     "id": "99-law-06",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "建築基地之綠化,其設計之綠化總二氧化碳固定量值,至少應大於建築基地之多少最小綠化面積與所規定二氧化碳固定量基準值之乘積?",
     "options": [
       "1/2",
@@ -264,7 +264,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -274,13 +274,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊制基地綠化最低值",
+    "explanationSummary": "99 年考時，為二分之一最小綠化面積乘二氧化碳固定量基準。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "98 年 1 月修正公報的第 302 條可核對此係數。現行規則與技術規範改用年度固碳當量，不能以現行三分之一系統回改舊題答案，亦不能直接比較兩制的數字。",
+    "optionExplanations": [
+      "二分之一是題示考時版本的比例。",
+      "三分之一不是 99 年舊制該式的係數。",
+      "四分之一會少估考時應達基準。",
+      "五分之一也不足以代替二分之一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "現行建築技術規則建築設計施工編第 302 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=302"
+      },
+      {
+        "title": "行政院公報 98 年綠化公式",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015013/ch02/type3/gov10/num2/Eg.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "99-law-07",
@@ -722,7 +753,7 @@
     "id": "99-law-15",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程",
     "question": "驗收合格結算並付清工程尾款後,但仍在保固期間內,業主發現屋頂漏水而告知建築師,則建築師宜採下列何種動作?",
     "options": [
       "不予理會,因建築師之委任關係已終止",
@@ -742,7 +773,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -752,13 +783,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工程保固瑕疵通知",
+    "explanationSummary": "保固期間發現屋頂漏水，宜促請承包廠商勘查並依約改正。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "驗收、結算付款與工程保固是不同階段。通知廠商及記錄現況有助釐清原因與歸責，不能因付款完成就拒絕協助，也不能在原因未查明前認定建築師須負費用或修繕。",
+    "optionExplanations": [
+      "尾款結清不等於工程保固終止。",
+      "通知廠商勘查並依約改正符合保固處理。",
+      "未確認是施工、設計或其他原因前，不能逕分攤費用。",
+      "實際改正原則由承攬廠商依工程契約執行。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "民法（承攬瑕疵修補）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=493"
+      },
+      {
+        "title": "工程會工程採購契約範本（保固）",
+        "url": "https://www.pcc.gov.tw/DL.aspx?icon=.pdf&n=5bel56iL5o6h6LO85aWR57SE56%2BE5pysLeS%2Fruato%2BW%2BjC5wZGY%3D&nodeid=2712&sitessn=297&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS83OGM5NjE0Yi1hMzdiLTQxMWQtOGQzZi1mMzJhZmVkZGEwOWQucGRm#page=31"
+      }
+    ]
   },
   {
     "id": "99-law-16",
@@ -806,7 +868,7 @@
     "id": "99-law-17",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程",
     "question": "公共工程施工品質管理制度中「確認工程品質管理工作執行之成效」,是那一級品質管理的責任?",
     "options": [
       "一",
@@ -826,7 +888,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -836,13 +898,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三級品管查核責任",
+    "explanationSummary": "確認工程品質管理執行成效，屬第三級施工查核。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "依工程會三級架構，第一級負責製程品質管制、第二級是主辦與監造的品質保證。中央及地方政府的查核小組從外部確認前兩級是否有效執行，並查核施工品質及進度。",
+    "optionExplanations": [
+      "第一級為承商施工自主管制。",
+      "第二級為主辦與監造品質保證。",
+      "第三級為查核前兩層級及施工管理成效。",
+      "制度本題分三級，不另列第四級。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 70 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=70"
+      },
+      {
+        "title": "工程會三級品質管理說明",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5LiJ56ugLeWFrOWFseW3peeoi%2BWxpee0hOeuoeeQhl8xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9kN2U4NDhmZS05Yzg2LTRkZWUtOTIxNC1lOTkxN2Y0MzQ5ZTAucGRm#page=41"
+      }
+    ]
   },
   {
     "id": "99-law-18",
@@ -3009,7 +3102,7 @@
     "id": "99-law-55",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "都市更新地區內之土地及建築物,有關可減免稅捐之規定,下列何者錯誤?",
     "options": [
       "更新期間土地無法使用者,免徵地價稅",
@@ -3029,7 +3122,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3039,13 +3132,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "更新稅負的時間切點",
+    "explanationSummary": "更新後地價稅與房屋稅基本減半二年，不是一年。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "99 年適用舊都市更新條例，現行基本期間仍二年，房屋稅的特別延長另有要件。更新期間土地是否能使用，及不參加權利變換而領現金補償，另按不同條款處理。",
+    "optionExplanations": [
+      "更新期間因更新事業不能使用的土地免徵地價稅。",
+      "仍能使用的土地，考時規則為減半。",
+      "基本期間二年，選項的一年錯。",
+      "不參加權利變換領現金補償，符合考時條件時有 40% 土增稅減徵。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例第 67 條（現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=67"
+      },
+      {
+        "title": "都市更新條例沿革及歷史條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "99-law-56",
@@ -3483,7 +3607,7 @@
     "id": "99-law-63",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程",
     "question": "依公共工程施工品質管理作業要點規定,機關辦理巨額採購之工程,受託之監造單位,現場至少應聘僱受訓合格之工程人員幾人?",
     "options": [
       "1",
@@ -3503,7 +3627,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3513,13 +3637,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "巨額採購監造派駐",
+    "explanationSummary": "考時巨額採購工程至少派兩名受訓合格監造現場人員。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "工程會 96 年函說明品管作業要點的兩級門檻：查核金額以上未達巨額至少一人，巨額至少二人。本題是監造端的人數，與承包廠商品管人員數量須另認。",
+    "optionExplanations": [
+      "一人是另一個較低金額級距。",
+      "二人為巨額採購的監造現場最低值。",
+      "三人可因工程需求增加，但不是題問下限。",
+      "四人也非此處最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 70 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=70"
+      },
+      {
+        "title": "工程會 96 年監造現場人數函釋",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2578&type=C"
+      }
+    ]
   },
   {
     "id": "99-law-64",
@@ -4541,7 +4696,7 @@
     "id": "99-law-80",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "技術服務",
     "question": "公共工程之建築師服務費用多以「建造費用百分比法」計費,其建造費用的內容包括:①變更設計追加減金額 ②承包商違約罰款 ③承包商之營業稅 ④承包商之保險費 ⑤承包商之管理及利潤 ⑥勞工安全衛生管理費 ⑦直接工程費",
     "options": [
       "①②③④",
@@ -4561,7 +4716,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4571,12 +4726,39 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建造費用百分比法的基礎",
+    "explanationSummary": "題示選變更設計追加減、承包商管理利潤、勞安衛費和直接工程費。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "考時以建造費用為服務費的基礎，應區分工程自身支出與排除項目；營業稅、罰款、保險費不因出現在結算就一概列入。現行第 29 條核定基礎和履約變更須另依契約及協議處理，不能直接套用舊題算法。",
+    "optionExplanations": [
+      "把罰款、營業稅及保險費列入，不符題意。",
+      "①⑤⑦可取，但③營業稅應排除。",
+      "①⑤⑥⑦符合考時這組計價項目。",
+      "組入罰款、營業稅與保險費，且漏掉直接工程費等。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 8,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託技術服務廠商評選及計費辦法第 29 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030077&flno=29"
+      }
+    ]
   }
 ]

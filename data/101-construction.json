@@ -1029,7 +1029,7 @@
     "id": "101-construction-17",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "下圖為高流動性混凝土的坍度試驗結果,下列相關敘述何者較為恰當?",
     "options": [
       "該混凝土的工作度不佳",
@@ -1049,7 +1049,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1060,7 +1060,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-17.webp",
@@ -1072,7 +1072,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高流動混凝土坍流試驗",
+    "explanationSummary": "鋪展形狀反映流動性，不能拿來判斷強度。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "圖中混凝土在水平板上攤成近圓盤狀，量的是坍流的水平展開尺寸。高流動混凝土經材料驗證可用於不易振動搗實的鋼管柱；尚須確認抗離析、充填與強度，不能由一張坍流圖判斷所有要求都通過。",
+    "optionExplanations": [
+      "圖示攤展說明具有較明顯的流動性。",
+      "強度是硬化後試驗指標，不是從圓盤尺寸讀到。",
+      "正確：配比和施工條件核定後，高流動性有利狹窄或不易搗實的柱內充填。",
+      "高樓不因使用高流動混凝土而被排除，應檢核輸送、澆置與硬化性能。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市施工規範第 03315 章：自充填混凝土",
+        "url": "https://laws.gov.taipei/Law/File/0000365785"
+      }
+    ]
   },
   {
     "id": "101-construction-18",
@@ -2227,7 +2254,7 @@
     "id": "101-construction-38",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "傳統木構造",
     "question": "圖示建築桁架是:",
     "options": [
       "抬梁式桁架",
@@ -2247,7 +2274,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2258,7 +2285,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-38.webp",
@@ -2270,7 +2297,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "穿斗式架扇的柱與穿枋",
+    "explanationSummary": "多根落地柱上承屋架，橫枋穿聯各柱。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "圖面有多道直柱自地面向上，沿屋坡承托屋架，水平方向則以穿枋連結柱列。判別重點是屋面由許多柱承托，不是採少柱配大跨疊梁，也不是以一根中柱為主要識別特徵。",
+    "optionExplanations": [
+      "抬梁式以柱上疊梁和短柱逐層承托屋頂，不是本圖的多柱等列。",
+      "疊斗式會看到斗和栱的逐層疊托，本圖主要是直接柱列。",
+      "正確：多根柱由橫枋穿聯的穿斗式木構造。",
+      "不是只靠屋架中央的一根中柱辨認。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國家文化資產網：埔鹽南勢埔公館穿斗構架",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/historicalBuilding/20200415000001"
+      }
+    ]
   },
   {
     "id": "101-construction-39",

@@ -549,7 +549,7 @@
     "id": "97-law-09",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "參與都市更新之稅捐減免條件,下列敘述何者錯誤?",
     "options": [
       "實施權利變換,以土地及建築物抵付權利變換負擔者,免徵土地增值稅及契稅",
@@ -569,7 +569,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -579,13 +579,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "更新前中後的稅負",
+    "explanationSummary": "更新後地價稅及房屋稅減半徵收的基本期間是二年，而非三年。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "97 年適用當時都市更新條例第 46 條；現行規定移至第 67 條，基本二年。更新中土地可否使用、更新後第一次移轉與用不動產抵付權利變換負擔是不同類別，不能套同一個期限。",
+    "optionExplanations": [
+      "依法以土地及建築物抵付權利變換負擔，符合題示兩稅免徵。",
+      "權利變換取得後的第一次移轉，考時規定有 40% 減徵。",
+      "更新期間按土地能否使用分免徵或減半。",
+      "更新後基本為二年，不是三年。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例第 67 條（現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=67"
+      },
+      {
+        "title": "都市更新條例沿革及歷史條文",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "97-law-10",
@@ -1692,7 +1723,7 @@
     "id": "97-law-28",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建材",
     "question": "依綠建材設計技術規範規定,綠建材評估基準公式中的「Rg」係指:",
     "options": [
       "綠建材使用總表面積",
@@ -1712,7 +1743,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1722,13 +1753,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "評估符號 Rg",
+    "explanationSummary": "Rg 代表綠建材使用率，為比例而不是面積。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "97 年內政部函以該次申請的室內空間總表面積檢討使用率。以合格材料的面積相對於應列入檢討的總表面積計算；後來規範有更細的室內與戶外符號，但 Rg 的概念不是某一類材料面積。",
+    "optionExplanations": [
+      "合格材料表面積可作分子，不等同使用率。",
+      "Rg 是以比例或百分比表達的綠建材使用率。",
+      "牆面只是可能納入總面積的類別。",
+      "使用特定再生材的面積不等同所有綠建材使用率。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（綠建材）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=321"
+      },
+      {
+        "title": "內政部綠建材技術規範（Rg 定義）",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/1010805787a.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "97-law-29",
@@ -3256,7 +3318,7 @@
     "id": "97-law-52",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "停車設計",
     "question": "依建築技術規則規定,每輛機械停車設備的長、寬尺度最少設計值應為多少?",
     "options": [
       "寬二‧一公尺;長五‧五公尺",
@@ -3276,7 +3338,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3286,13 +3348,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "機械停車位歷年尺度",
+    "explanationSummary": "97 年原題機械停車設備的尺度為寬 2.20 公尺、長 5.50 公尺。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "99 年內政部修正第 60 條，將機械停車位寬度等規定調整，與 97 年考題所指版本不同。現行與較新案件須另外檢查尺寸規定及不供乘客進出型式的例外。",
+    "optionExplanations": [
+      "長度符合考時值，寬度 2.10 不足。",
+      "寬度 2.15 不足，5.75 也不是考時最小長度。",
+      "2.20 及 5.50 均符合 97 年的題定尺度。",
+      "較大的尺度不是題問的最小設計值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 60 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=60"
+      },
+      {
+        "title": "國土署 99 年停車條文修正說明",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1120522-9.pdf#page=185"
+      }
+    ]
   },
   {
     "id": "97-law-53",
@@ -3340,7 +3433,7 @@
     "id": "97-law-54",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設計",
     "question": "依建築技術規則規定,學校教室天花板淨高度不得小於三公尺,其他居室及浴廁則不得小於多少?",
     "options": [
       "一‧七公尺",
@@ -3360,7 +3453,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3370,13 +3463,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "天花板淨高",
+    "explanationSummary": "其他居室及浴廁的一般天花板淨高至少 2.1 公尺。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "建築設計施工編分用途規定：學校教室與一般居室浴廁不可共用同一淨高。若天花板有高低變化，另須逐一檢查合格範圍和局部最低點，不能整間都用較低值。",
+    "optionExplanations": [
+      "1.7 公尺是高低不同時的局部最低點，不是一般淨高。",
+      "1.9 公尺低於一般標準。",
+      "2.1 公尺符合其他居室及浴廁的一般規定。",
+      "2.4 公尺高於最低，不是本題基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 32 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=32"
+      },
+      {
+        "title": "國土署建築設計施工編完整條文",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      }
+    ]
   },
   {
     "id": "97-law-55",
@@ -3520,7 +3644,7 @@
     "id": "97-law-58",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建材",
     "question": "建築物之室內裝修材料及樓地板面材料應採用綠建材,其使用率應達室內裝修材料及樓地板面材料總面積的若干值?",
     "options": [
       "百分之五",
@@ -3540,7 +3664,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3550,13 +3674,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "歷年綠建材比例",
+    "explanationSummary": "97 年考試室內裝修及樓地板面材料的綠建材比例為 5% 以上。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "內政部考時函釋直接引述第 321 條的 5%。現行第 321 條已將室內裝修、樓地板面材料及窗列入，並採至少 60%；題目所問版本和現案計算應分開。",
+    "optionExplanations": [
+      "5% 對應民國 97 年條文。",
+      "10% 不是本題考試年度值。",
+      "15% 不是該版室內綠建材門檻。",
+      "20% 不是 97 年該項室內門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 321 條（現行）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=321"
+      },
+      {
+        "title": "內政部於 97 年前後綠建材比例函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/13055"
+      }
+    ]
   },
   {
     "id": "97-law-59",

@@ -798,7 +798,7 @@
     "id": "102-law-15",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築執照",
     "question": "有關免申請拆除執照之敘述,下列何者錯誤?",
     "options": [
       "為私有產權且有相關證明文件者",
@@ -818,7 +818,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -829,13 +829,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "拆除執照法定例外",
+    "explanationSummary": "私有且有權利證明，並非免申請拆除執照的事由。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "建築法第 78 條原則要求拆除前請領拆除執照，另列規模或造價、通知拆除、緊急危險等免請領情形。產權合法只是權利判斷，不會自行排除公共安全管理。",
+    "optionExplanations": [
+      "私有及有證明不在例外內，故是錯誤敘述。",
+      "符合主管機關的造價或規模標準，可依此例外。",
+      "傾頹或朽壞有立即危險為明列例外。",
+      "主管機關通知限期拆除或強制拆除為另列例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第 78 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=78"
+      }
+    ]
   },
   {
     "id": "102-law-16",
@@ -1601,7 +1628,7 @@
     "id": "102-law-27",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "依建築技術規則綠建築基準中建築物節約能源之規定,下列何者不會影響其建築外殼節約能源之設計?",
     "options": [
       "氣候分區",
@@ -1621,7 +1648,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1632,13 +1659,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外殼節能與植栽計算分別",
+    "explanationSummary": "喬木株數不是題示外殼節能規範的直接計算參數。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "外殼節能按建築物用途及氣候分區檢討外牆與窗體等性能，開窗率與日射取得量可直接進入判定。喬木可能改善微氣候或遮陰，但株數本身屬基地綠化議題，不能當成外殼節能計算因子。",
+    "optionExplanations": [
+      "氣候分區影響採用的外殼性能基準。",
+      "用途不同，可能適用不同外殼檢討條件。",
+      "開窗及窗面日射關係到外殼熱得量。",
+      "植栽喬木數量非題示外殼計算參數。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（外殼節能）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "102-law-28",
@@ -1841,7 +1895,7 @@
     "id": "102-law-31",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設計",
     "question": "供行動不便者使用之室內出入口之淨寬不得小於多少公分?",
     "options": [
       "100",
@@ -1861,7 +1915,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1872,13 +1926,44 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內出入口門框淨寬",
+    "explanationSummary": "一般室內無障礙出入口兩門框間至少 90 公分。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "考時規範第 205.2.3 節以門扇打開時的門框間淨距檢查，不用標稱門片尺寸或走廊寬度代替。折疊門扣除折疊門扇後另有室內使用條件。",
+    "optionExplanations": [
+      "100 公分大於門檻，但不是最小值。",
+      "90 公分是本題所問的一般室內出入口門框間淨距。",
+      "110 公分不是法定最小值。",
+      "120 公分是另項室內通路寬度，非本題門框。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（無障礙設計）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署 97／101 年版建築物無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/a5fc1f6258d7a0d88ce06afde8c68128.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "102-law-32",

@@ -3757,7 +3757,7 @@
     "id": "102-construction-62",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "有關施工計畫,下列敘述何者最不適當?",
     "options": [
       "假設工程與模板工程等工項,由於機械化困難,施工計畫的良否所造成的施工費用差異不大",
@@ -3777,7 +3777,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3788,13 +3788,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "假設工程成本與資源安排",
+    "explanationSummary": "模板與假設工程的工法規劃會改變成本。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "即使某工項不容易全面機械化，工序、模板周轉次數、臨時支撐與人力排程仍會影響用量及工期。模板周轉與各工區交接若未安排，可能增加投入套數或造成等待，不能推論施工計畫優劣的費用差很小。",
+    "optionExplanations": [
+      "正確選項：人工與臨設同樣對工法、周轉及排程敏感。",
+      "短期吊裝可比較機動式吊車與需設拆的塔吊，不可只看起重能力。",
+      "網圖的浮時有助於安排人工與材料到場。",
+      "照明可能長時間同時使用，焊機較間歇；實際係數仍依用電工況。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 6,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：公共工程施工進度管理作業參考要項",
+        "url": "https://www.pcc.gov.tw/content/index?eid=7546&lang=1&type=C"
+      }
+    ]
   },
   {
     "id": "102-construction-63",

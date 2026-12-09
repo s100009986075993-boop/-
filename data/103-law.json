@@ -4309,7 +4309,7 @@
     "id": "103-law-69",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "農舍管理",
     "question": "申請建造自用農舍時應符合之規定,下列何者錯誤?",
     "options": [
       "申請興建農舍之該筆農業用地面積不得小於0.25 公頃",
@@ -4329,7 +4329,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4340,13 +4340,44 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "活動斷層線通過地區",
+    "explanationSummary": "活動斷層線公告範圍內，符合建築資格的自用農舍限兩層、簷高七公尺。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "實施區域計畫地區建築管理辦法第 4 條之 1 是斷層公告範圍內的特別規定，先於第 5 條一般農舍三層、10.5 公尺限制。原有農舍小規模修建免照及用地最小面積等條件各有法定例外，不能混為一談。",
+    "optionExplanations": [
+      "0.25 公頃是相關農業用地興建農舍辦法的通常門檻，另有例外。",
+      "原有農舍符合第 7 條的平房小規模修建改建可免照，仍須合法定面積等條件。",
+      "三層、10.5 公尺屬一般農舍數值，斷層公告範圍另有限制。",
+      "耕地 10% 與最大基層 330 平方公尺是題示一般面積檢討值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "實施區域計畫地區建築管理辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070123"
+      },
+      {
+        "title": "農業用地興建農舍辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0110013"
+      }
+    ]
   },
   {
     "id": "103-law-70",

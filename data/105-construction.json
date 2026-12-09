@@ -2551,7 +2551,7 @@
     "id": "105-construction-43",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "反循環基樁較不適用於下列何種地層?",
     "options": [
       "黏土",
@@ -2571,7 +2571,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2582,13 +2582,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "反循環鑽掘遇粗粒料",
+    "explanationSummary": "礫石較可能阻礙反循環吸排。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "反循環以泥水帶出鑽渣，作業能力受鑽頭、抽吸通道口徑、顆粒大小與孔壁穩定等限制。相較其他選項，礫石尤其大粒徑卵礫石較可能阻塞吸排系統；並非任意含礫地層都不能用，應按探勘及機具能力判定。",
+    "optionExplanations": [
+      "黏土雖可能黏附鑽具，並非此題比較中最不利的粗粒地層。",
+      "砂需注意孔壁穩定，但鑽渣較易隨泥水抽排。",
+      "正確：粗礫尺寸可能超過可吸排的通道。",
+      "砂質黏土不具有本題礫石粗粒易堵塞的代表問題。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "鐵道局：鐵路改建工程施工安全防制規劃，卵礫石地層基樁工法",
+        "url": "https://www.rb.gov.tw/public/files/artsinfo/1526563973-0.pdf#page=162"
+      }
+    ]
   },
   {
     "id": "105-construction-44",

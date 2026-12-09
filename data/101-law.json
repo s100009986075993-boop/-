@@ -1106,7 +1106,7 @@
     "id": "101-law-21",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設計",
     "question": "有關無障礙馬桶之敘述,除醫療或療養機構有特殊需求外,下列何者錯誤?",
     "options": [
       "馬桶至少有一側邊之淨空間不得小於70 公分",
@@ -1126,7 +1126,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1137,13 +1137,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "馬桶座位與側方移位",
+    "explanationSummary": "一般無障礙馬桶座位應高 40–45 公分，並非 50–55 公分。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "應分開檢查側方輪椅移位空間、座面高度與靠背。一般型馬桶保持至少一側可供接近移位；若是醫療及療養機構有特殊需求，另查其適用規定。",
+    "optionExplanations": [
+      "側方淨空至少 70 公分，供輪椅移位。",
+      "一般形式馬桶符合本題所問的配置。",
+      "50–55 公分超出規範普通座位 40–45 公分的範圍。",
+      "無蓋且應有可使用的靠背，符合規範考點。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（無障礙設計）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署 97／101 年版建築物無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/a5fc1f6258d7a0d88ce06afde8c68128.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "101-law-22",
@@ -1332,7 +1363,7 @@
     "id": "101-law-25",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設計",
     "question": "有關無障礙樓梯之敘述,下列何者錯誤?",
     "options": [
       "樓梯兩側應裝設距梯級鼻端高度75~85 公分之扶手",
@@ -1352,7 +1383,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1363,13 +1394,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓梯梯級與扶手",
+    "explanationSummary": "一般無障礙樓梯梯級級高上限為 16 公分，不是 18。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "梯級級高與級深須統一，並檢查 55–65 公分的兩倍級高加級深條件。梯級突沿及扶手上緣與延伸是其他獨立尺寸，不因級高小就可免檢。",
+    "optionExplanations": [
+      "單道扶手以梯級鼻端起算 75–85 公分。",
+      "18 公分不是本題一般無障礙樓梯上限。",
+      "突沿彎曲半徑不得大於 1.3 公分。",
+      "兩端扶手原則水平延伸至少 30 公分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（無障礙設計）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署 97／101 年版建築物無障礙設施設計規範",
+        "url": "https://www.nlma.gov.tw/uploads/files/a5fc1f6258d7a0d88ce06afde8c68128.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "101-law-26",
@@ -1700,7 +1762,7 @@
     "id": "101-law-31",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築停車",
     "question": "有關停車空間規定之敘述,下列何者錯誤?",
     "options": [
       "室內停車位,四分之一車位數可規劃寬2.25 公尺、長5.75 公尺及淨高2.1 公尺",
@@ -1720,7 +1782,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1731,13 +1793,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "機械停車與一般車位尺度",
+    "explanationSummary": "機械停車位考時原則 2.50 × 5.50 公尺，淨高至少 1.8 公尺；選項 B 混用尺度。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "101 年前後條文對照可分辨一般室內停車、機械車位及不供乘車人進出的例外。地下車道的緩衝距與汽車昇降機數量是相鄰但獨立的檢查，不用一套尺寸涵蓋。",
+    "optionExplanations": [
+      "考時一般車位 2.50×6.00，指定室內四分之一可各減 0.25，成為題示尺度；長邊鄰牆另有限制。",
+      "2.20、5.70、1.9 不是考時機械停車位一般尺度，2.20 和 5.70 分別出現在不同例外或設備條件。",
+      "地下停車坡道出入口須留至少 2 公尺深緩衝車道。",
+      "利用汽車昇降機的車庫，每 1,200 平方公尺以內設一台。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 60 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=60"
+      },
+      {
+        "title": "國土署考時停車條文修正對照",
+        "url": "https://www.nlma.gov.tw/uploads/files/e01e13f6facb080d2699dd526b35735b.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "101-law-32",
@@ -3738,7 +3831,7 @@
     "id": "101-law-64",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "依公共工程規劃設計服務廠商評選作業注意事項,採固定費率決標時是否須議減價格?",
     "options": [
       "仍須",
@@ -3758,7 +3851,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3769,13 +3862,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "固定費率不另議減",
+    "explanationSummary": "招標先確定固定費率者，議價時無須再議減該價格。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "先區分招標階段已定固定服務費率與得標後尚要議定的服務事項。固定費率不再作為壓價標的，不等於不須完成議價或契約確認等其他程序。",
+    "optionExplanations": [
+      "不是採固定費率仍一定要降價。",
+      "題述固定費率決標，固定價格不再議減。",
+      "機關並非可不受固定費率及招標文件拘束臨時決定。",
+      "是否議減由採購及計價方式判斷，與預算金額大小不是同一條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託技術服務廠商評選及計費辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030077"
+      }
+    ]
   },
   {
     "id": "101-law-65",

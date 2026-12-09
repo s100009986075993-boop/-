@@ -403,7 +403,7 @@
     "id": "109-construction-08",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木質建材",
     "question": "下圖為何種木質材料的製作流程?",
     "options": [
       "集成材",
@@ -423,7 +423,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -434,7 +434,7 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/109-08.webp",
@@ -446,7 +446,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單板積層材與其他膠合產品",
+    "explanationSummary": "薄單板逐層積疊，主纖維方向大致平行。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "左圖是由原木切取連續薄單板，不是把原木鋸成較厚的板條，也非刨成碎片。右圖是多張單板以大致相同的纖維方向膠合，符合 LVL 單板積層材；合板常見的相鄰層則多為交錯纖維方向。",
+    "optionExplanations": [
+      "一般結構用集成材由木板或較厚層板膠合，非此圖的薄單板。",
+      "正確：薄木單板順向層積是 LVL 的主要特徵。",
+      "合板常以交錯方向組層，與題圖的同向箭頭不同。",
+      "塑合板以木質顆粒等形成板材，不是層疊連續單板。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "加拿大天然資源部：Laminated veneer lumber",
+        "url": "https://natural-resources.canada.ca/forests-forestry/forest-industry-trade/laminated-veneer-lumber"
+      }
+    ]
   },
   {
     "id": "109-construction-09",
@@ -958,7 +985,7 @@
     "id": "109-construction-17",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "永續建材",
     "question": "有關再生綠建材之敘述,下列何者錯誤?",
     "options": [
       "使用一定比率以上之回收材料,以適當降低對原素材之需求,並符合廢棄物減量的目的",
@@ -978,7 +1005,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -989,13 +1016,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "再生綠建材原料與評定",
+    "explanationSummary": "109 年題本的比例分子只計國內產生的回收料。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "考期手冊第 6-1、6-2 節規定，只有國內產出的回收料能計入最低使用比率；「國內或鄰近國家」擴大了可計入的範圍，因此錯。注意規定指計算標章比率，不是說所有進口材料都不得使用。另須核對限制物質及各品類的性能與使用比率。",
+    "optionExplanations": [
+      "用合格回收原料可取代部分原生材料、減量廢棄物。",
+      "正確選項：鄰近國家產出的回收料也不計入這個考期標章比率。",
+      "按本題所據手冊處理限制物質與含氯高分子規定，實際送審應查用適用版本。",
+      "產品用途及性能分級不同時，回收料比例要求也可能不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "考期手冊：再生綠建材評定原則及材料來源，第 51–52 頁",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218804/50d22202-6672-4c69-bde1-bcf238631874.pdf#page=65"
+      },
+      {
+        "title": "建築研究所：2024 年版綠建材解說與評估手冊",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=862&s=323741"
+      }
+    ]
   },
   {
     "id": "109-construction-18",
@@ -1788,7 +1846,7 @@
     "id": "109-construction-30",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "金屬屋頂",
     "question": "有關金屬屋頂板設計與施工之敘述,下列何者錯誤?",
     "options": [
       "屋頂板可在工地現場依尺寸加工,鋪設方式原則由屋簷至屋脊,為多片續接構成",
@@ -1808,7 +1866,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1819,13 +1877,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "長尺屋面與泛水接縫",
+    "explanationSummary": "題用規範要求工廠成型、簷至脊單片。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "有關金屬屋頂板的公共工程規範以工廠成型，並從簷到脊無續接為該系統的原則；減少沿坡橫向續接可減少水進入的界面。不是說所有產品都禁止現場成型，特種系統與現場屋面仍應按契約、製品核可及水密設計。",
+    "optionExplanations": [
+      "正確選項：不符題用規範的工廠成型及簷到脊單片做法。",
+      "按題用規範採隔離材料處理異材接觸，不將此文字視為任意材種的例外。",
+      "隔熱板修整配合下框架，避免強行嵌入變形與形成明顯縫隙。",
+      "泛水板開縫先以規定材封處，其他收頭仍須按核可製配圖。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "農業部臺南農改場：金屬屋頂板工程施工規範，第 2.2、3.2 節",
+        "url": "https://www.tndais.gov.tw/redirect_files.php?file_name=VPHBmhAWGEqualWGEqualroWGSlashUDFNoLqbF7VQ&link=PlusNPpLZ4tZbabmt9zZHbK8kzSyo7j4K9IFM7XTPUC4JPsHIu0KeKEVtWDCsbaYRiEWG#page=122"
+      }
+    ]
   },
   {
     "id": "109-construction-31",

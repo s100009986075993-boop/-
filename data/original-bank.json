@@ -55799,5 +55799,1115 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-379",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 379,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪品管",
+    "question": "一間倉儲地坪按契約分別驗收FF與FL，題設適用此試驗法。實測FF達標但FL不達標。哪項結論合理？",
+    "options": [
+      "兩者必同時通過，應把FL改列合格",
+      "FF與FL是同一項指標的兩種單位",
+      "局部平整度通過，不代表整體水平度通過",
+      "只用混凝土抗壓試驗可取代FL"
+    ],
+    "answer": 2,
+    "solution": "FF檢視地坪輪廓局部起伏，FL評估試驗定義下地坪相對水平的變化。可出現局部波浪小、但較長尺度仍偏離水平特徵的組合；兩項獨立要求應分別依契約判定。",
+    "explanation": "FF檢視地坪輪廓局部起伏，FL評估試驗定義下地坪相對水平的變化。可出現局部波浪小、但較長尺度仍偏離水平特徵的組合；兩項獨立要求應分別依契約判定。",
+    "optionExplanations": [
+      "局部起伏合格不能授權改列水平度。",
+      "兩者衡量的是不同幾何特徵。",
+      "正確：符合兩個指標分別查驗的屬性。",
+      "抗壓強度不是地坪高程指標。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 03 30 00 現場澆置混凝土・地坪平整與水平",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2003%2030%2000.pdf#page=82"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-380",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 380,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "大體積混凝土",
+    "question": "厚混凝土基座剛至水化放熱高峰，核心明顯較熱。工班擬澆大量冷水讓表面立刻降溫，尚無評估水溫對表面熱變化。何者最合理？",
+    "options": [
+      "先查核准的養護與溫控安排，避免快速冷卻表面而放大內外梯度",
+      "只要表面濕潤，就不可能發生溫差裂縫",
+      "水越冷對所有溫控越有利",
+      "只記空氣溫度，核心溫度不相關"
+    ],
+    "answer": 0,
+    "solution": "水養護涉及保濕，也可能迅速帶走表層熱。核心仍熱時，突然以顯著較冷的水強冷表面會擴大體內梯度並增加變形拘束風險。應將水溫與養護方式納入核准溫控方案。",
+    "explanation": "水養護涉及保濕，也可能迅速帶走表層熱。核心仍熱時，突然以顯著較冷的水強冷表面會擴大體內梯度並增加變形拘束風險。應將水溫與養護方式納入核准溫控方案。",
+    "optionExplanations": [
+      "正確：同時考慮保濕與熱梯度。",
+      "保持濕潤不能排除溫度所致應變。",
+      "冷水並非越冷越好，可能擴大梯度。",
+      "無核心資料不能評估內外差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI 大體積混凝土水養護與溫度梯度",
+        "url": "https://www.concrete.org/frequentlyaskedquestions.aspx?faqid=895"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-381",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 381,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木構隱藏接頭",
+    "question": "膠合木梁採經核准的隱藏式金屬吊件。遮蓋前發現掛件未到指定坐實位置，螺釘也已裝滿指定孔。按品管何者合適？",
+    "options": [
+      "加一片非結構飾板即可取代坐實",
+      "螺釘足量，未坐實可忽略",
+      "做飾面遮住，保留現況",
+      "先不要封閉，確認未坐實原因並依核准程序修正及複驗"
+    ],
+    "answer": 3,
+    "solution": "隱藏掛件的設計及查驗包括位置、裝配和指定扣件。螺釘數量符合不能證明兩構件已正確嚙合到位；應在遮蓋前核對實際安裝狀態並依核准程序處理。",
+    "explanation": "隱藏掛件的設計及查驗包括位置、裝配和指定扣件。螺釘數量符合不能證明兩構件已正確嚙合到位；應在遮蓋前核對實際安裝狀態並依核准程序處理。",
+    "optionExplanations": [
+      "飾板未被核准作為傳力部件。",
+      "孔數無法證明掛件位置符合。",
+      "遮蓋會讓缺失更難查驗。",
+      "正確：先保留可視狀態，改正並取得確認。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks 大型木構查驗・隱藏吊件",
+        "url": "https://www.woodworks.org/wp-content/uploads/wood_solution_paper_Construction_Quality_Assurance_Mass_Timber_Projects_Inspection_Observation_3.2025.pdf#page=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-382",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 382,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "瀝青混合料檢驗",
+    "question": "同一批熱拌混合料須分別提供鬆散樣的理論最大比重和已壓實試體的體積比重。工班只取出未壓實樣做Rice試驗。確實取得的是哪個指標？",
+    "options": [
+      "實際壓實路面的取芯體積比重",
+      "鬆散混合料的理論最大比重",
+      "現場混合料含水量",
+      "粗粒料單獨比重"
+    ],
+    "answer": 1,
+    "solution": "Rice試驗是對未壓實瀝青混合料求無空隙參考下的理論最大比重。壓實後的體積比重需另以適用方法測既有空隙在內的試體，不能直接以Rice值代替。",
+    "explanation": "Rice試驗是對未壓實瀝青混合料求無空隙參考下的理論最大比重。壓實後的體積比重需另以適用方法測既有空隙在內的試體，不能直接以Rice值代替。",
+    "optionExplanations": [
+      "試驗標的不是現場壓實取芯。",
+      "正確：對應T209所提供的參考比重。",
+      "此試驗目的不是含水測定。",
+      "材料為瀝青混合料，不是只有粗粒料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA 熱拌瀝青 T209 理論最大比重試驗",
+        "url": "https://www.fhwa.dot.gov/pavement/materials/hmec/pubs/module_f/lab_manual_mix.pdf#page=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-383",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 383,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外窗水密查驗",
+    "question": "窗牆接合在有風壓伴雨時才滲水。工班用無壓手持水管沖了幾分鐘未見水，想用它取代契約指定的現場壓差噴淋試驗。何者合理？",
+    "options": [
+      "應按核准方法建立指定壓差和噴水條件重查",
+      "用色卡對照代替噴淋",
+      "以無壓沖水無漏即可證明設計風雨條件無漏",
+      "只檢查窗扇操作順暢即可通過水密"
+    ],
+    "answer": 0,
+    "solution": "水密試驗若指定同時加水及建立壓差，兩個條件都關係到水經縫隙進入的能力。無壓手沖可能有助初步定位，但沒有重現指定壓力及供水條件，不能作契約替代。",
+    "explanation": "水密試驗若指定同時加水及建立壓差，兩個條件都關係到水經縫隙進入的能力。無壓手沖可能有助初步定位，但沒有重現指定壓力及供水條件，不能作契約替代。",
+    "optionExplanations": [
+      "正確：能檢查題定風壓與雨共同作用。",
+      "色卡不測水密。",
+      "漏掉驅動水穿越接縫的壓差。",
+      "窗扇操作功能與外殼水密屬不同驗收項目。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WBDG 外窗及外牆防水性試驗",
+        "url": "https://legacy.wbdg.org/resources/integrity-testing-roofing-and-waterproofing-membranes"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-384",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 384,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土耐久品管",
+    "question": "同配比兩試區水膠比與抗壓強度均相近；其中一區可確認密實及養護不足。驗收欲直接判斷該區滲水相關性能，何者合理？",
+    "options": [
+      "同水膠比就能排除滲透性不同",
+      "不以強度相近當成滲透性相同，依契約核查密實養護並做適用試驗",
+      "僅從水泥袋色彩判定",
+      "只要強度相近，施工密實度一定相同"
+    ],
+    "answer": 1,
+    "solution": "水膠比是混凝土滲透性的重要因素，但密實程度及養護也是影響傳輸路徑的因素。水膠比和強度相近不足以證明滲透性能相同，欲直接判讀仍須採題定查驗方法。",
+    "explanation": "水膠比是混凝土滲透性的重要因素，但密實程度及養護也是影響傳輸路徑的因素。水膠比和強度相近不足以證明滲透性能相同，欲直接判讀仍須採題定查驗方法。",
+    "optionExplanations": [
+      "高估水膠比一項的解釋力。",
+      "正確：針對現場已知差異及真正關心的性能。",
+      "袋色與硬化後孔隙連通無關。",
+      "抗壓結果不能反推所有施工條件相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI 混凝土滲透性影響因子",
+        "url": "https://www.concrete.org/frequentlyaskedquestions.aspx?faqid=660"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-385",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 385,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋪面統計驗收",
+    "question": "同類鋪面兩批密度樣本平均相同且接近契約目標，但乙批標準差較大。契約採同一組上下限的PWL統計法。何者正確？",
+    "options": [
+      "須把平均和變異一併帶入規定算法，不可只以相同平均推等百分比",
+      "平均相同就必有相同PWL",
+      "標準差較大必表示每一點都更接近平均",
+      "只比最低一點即可計出PWL"
+    ],
+    "answer": 0,
+    "solution": "PWL估計一批材料落在規格上、下限之內的比例，所用統計量不只平均，也看樣本分散程度。題設沒有給完整資料，不能算出確值，更不能由兩批均值一樣就認定結果相同。",
+    "explanation": "PWL估計一批材料落在規格上、下限之內的比例，所用統計量不只平均，也看樣本分散程度。題設沒有給完整資料，不能算出確值，更不能由兩批均值一樣就認定結果相同。",
+    "optionExplanations": [
+      "正確：符合統計驗收概念。",
+      "分散情況未必一樣。",
+      "標準差較大一般表示更分散而非更集中。",
+      "單點未提供變異及整批位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA 材料施工驗收・批次平均和變異",
+        "url": "https://www.fhwa.dot.gov/construction/specs.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-386",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 386,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預拌用水品管",
+    "question": "預拌車混凝土到場未大量卸料，契約允許依核准程序調整。批量4.0 m³，每方最高有效拌合水175 kg，目前帳列全車670 kg。忽略新增水以外水分與質量改變，最多還有多少加水餘裕？",
+    "options": [
+      "5 kg",
+      "20 kg",
+      "30 kg",
+      "700 kg"
+    ],
+    "answer": 2,
+    "solution": "依全車體積將每立方公尺上限換成總水量，4×175＝700 kg；現有670 kg，餘30 kg。實際是否可添加仍須確認坍度等條件並量測記錄，計算餘裕不是現場任意加水的命令。",
+    "explanation": "依全車體積將每立方公尺上限換成總水量，4×175＝700 kg；現有670 kg，餘30 kg。實際是否可添加仍須確認坍度等條件並量測記錄，計算餘裕不是現場任意加水的命令。",
+    "optionExplanations": [
+      "沒有用全車體積換算。",
+      "加20仍低於上限，非最大餘裕。",
+      "正確：670＋30＝700 kg，恰達題定上限。",
+      "700是所有拌合水上限，不是可再加量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NRMCA CIP 26 預拌混凝土現場加水",
+        "url": "https://www.nrmca.org/wp-content/uploads/2021/01/26pr.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-387",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 387,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土試拌",
+    "question": "某耐久混凝土換用另一水泥與高效減水劑組合，單項材料均有合格證明；但轉運及泵送時間很長，需證明新組合在現場條件下仍能維持工作性。哪項最對症？",
+    "options": [
+      "只測拌合後第一分鐘，且不管本案轉運時間",
+      "只比兩項材料證明的印章顏色",
+      "按將實際使用的材料及代表性攪拌、運送、置放條件進行試拌核查",
+      "依供貨商相同品牌名稱直接宣布相容"
+    ],
+    "answer": 2,
+    "solution": "單品符合標準不等同材料組合在指定時間、環境下有同樣施工性。用預定水泥、外加劑等實際材料做代表性試拌，可核對經等待與輸送後坍度或其他施工性能。",
+    "explanation": "單品符合標準不等同材料組合在指定時間、環境下有同樣施工性。用預定水泥、外加劑等實際材料做代表性試拌，可核對經等待與輸送後坍度或其他施工性能。",
+    "optionExplanations": [
+      "起初性能不能反映保持性。",
+      "印章顏色不能測混合後性能。",
+      "正確：會把材料交互作用和預定運輸條件一起確認。",
+      "品牌名稱不能取代組合試驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACA 混合水泥與試拌施工",
+        "url": "https://www.cement.org/cement-concrete/blended-cements/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-388",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 388,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地坪面層施工",
+    "question": "彈性地板準備黏貼，板面平整度和含水試驗均通過，但契約及核准膠材另規定基面鹼度範圍，尚未測試。何者合理？",
+    "options": [
+      "同一混凝土牌號的鹼度一定相同",
+      "應檢查所指定的基面鹼度，不能用含水試驗代替",
+      "只多塗一層膠即自動豁免",
+      "量樓層高程可間接證明鹼度"
+    ],
+    "answer": 1,
+    "solution": "基材含水和酸鹼性是不同檢測項目，也可能以不同機制影響黏著系統。題設已要求確認鹼度，故既有平整與含水合格不能取代指定的基面化學條件檢查。",
+    "explanation": "基材含水和酸鹼性是不同檢測項目，也可能以不同機制影響黏著系統。題設已要求確認鹼度，故既有平整與含水合格不能取代指定的基面化學條件檢查。",
+    "optionExplanations": [
+      "同一材料仍可能受現場條件影響。",
+      "正確：能補足缺少且獨立的驗收資料。",
+      "增加用量並未證明相容。",
+      "尺寸資料不能測pH。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 09 65 00 彈性地坪基面試驗",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2065%2000.pdf#page=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-389",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 389,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "石膏板固定",
+    "question": "隔間樣板石膏板螺釘有多個陷入過深，紙面已撕破。核准技術資料要求釘頭略沉但不可切破面紙。修飾前如何查驗？",
+    "options": [
+      "只批土蓋住所有破紙便算固定到位",
+      "標示受損處，依核准方法補正有效固定後再做接縫及飾面",
+      "再將每個破紙釘頭往內打更深",
+      "板面能看平即不用看固定"
+    ],
+    "answer": 1,
+    "solution": "石膏板固定不只看釘頭是否突出，也須保證面紙沒有被釘頭切斷。過深破紙會削弱該點的夾持，接縫膠及表面補平不能代替鋼骨或木骨上的有效固定。",
+    "explanation": "石膏板固定不只看釘頭是否突出，也須保證面紙沒有被釘頭切斷。過深破紙會削弱該點的夾持，接縫膠及表面補平不能代替鋼骨或木骨上的有效固定。",
+    "optionExplanations": [
+      "只修視覺，未證明夾持。",
+      "正確：先恢復題定可依賴的固定，再做飾面。",
+      "進一步破壞面紙而非復原。",
+      "外觀平不等於固定良好。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Gypsum Association GA-216 石膏板安裝",
+        "url": "https://gypsum.org/ga-216-application-and-finishing-of-gypsum-panel-products/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-390",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 390,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑽掘樁查驗",
+    "question": "兩支同型鑽掘樁完整性檢測均有某深度異常訊號。甲樁該位置有導管澆置中斷紀錄，乙樁同段施工紀錄正常。題設檢測本身尚不能定性。何者合理？",
+    "options": [
+      "乙沒有中斷，故完整性試驗一定錯誤",
+      "甲只要有施工紀錄即視為未異常",
+      "甲樁疑點互相印證，宜依程序調查；也不可只因乙紀錄正常就刪除其異常",
+      "兩樁都直接判定整支報廢，不必檢查"
+    ],
+    "answer": 2,
+    "solution": "施工紀錄不是完整性測試的替代物，但有時提供異常深度的獨立佐證。甲樁兩類訊息相符，使專案更有理由追查；乙樁同樣要按核准程序分辨儀器或材料因素。",
+    "explanation": "施工紀錄不是完整性測試的替代物，但有時提供異常深度的獨立佐證。甲樁兩類訊息相符，使專案更有理由追查；乙樁同樣要按核准程序分辨儀器或材料因素。",
+    "optionExplanations": [
+      "未記中斷不能證明檢測無效。",
+      "中斷紀錄反而是需要評估的背景。",
+      "正確：適當綜合證據且不略過不一致的情形。",
+      "訊號並不能直接判定報廢。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC15 深基礎驗收與施工紀錄",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/hif22024.pdf#page=68"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-391",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 391,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "帷幕性能樣板",
+    "question": "契約要求全尺寸帷幕樣板測橫料直料交會漏水。廠商只送一片玻璃與一截直料，未做實際交會、窗扇或密封細部。何者適當？",
+    "options": [
+      "把未測的小樣拍照留存代替性能資料",
+      "只測玻璃片即可代表交會處",
+      "只要小樣外觀像成品即同等",
+      "要求樣板納入合約所列的交會、接縫與實際組件後再測"
+    ],
+    "answer": 3,
+    "solution": "性能樣板要重現預定查核的構造及相互接合。若缺少真正風雨進入的可能路徑，即使單一板片通過也無法證實橫直料交會具所需性能，須按合約完整樣板重核。",
+    "explanation": "性能樣板要重現預定查核的構造及相互接合。若缺少真正風雨進入的可能路徑，即使單一板片通過也無法證實橫直料交會具所需性能，須按合約完整樣板重核。",
+    "optionExplanations": [
+      "照片沒有載重或水密測驗結果。",
+      "玻璃片未包含管控的交會接縫。",
+      "外觀相似不能代替受測組態。",
+      "正確：補上真正受檢驗的接縫路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 08 44 00 玻璃帷幕全尺寸樣板",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/08%2044%2000.pdf#page=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-392",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 392,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂膜層風掀",
+    "question": "低坡屋頂使用機械固定單層膜。風來時屋面局部明顯鼓動，已查明膜下有相通的補氣縫，膜尚未破。除檢查固定外，哪項物理機制需要處理？",
+    "options": [
+      "鼓動能保證固定件沒有受力",
+      "只看膜色深淺",
+      "膜上吸力與膜下補氣共同作用，應查連續空氣控制層",
+      "只有膜上積水推擠，膜下壓力不會影響"
+    ],
+    "answer": 2,
+    "solution": "風造成膜面上方吸力，而經孔縫進入的空氣可讓膜下維持較高的壓力。兩側壓差會促成鼓動，故評估不能只看膜是否破裂，還須確認膜下空氣路徑及核准固定設計。",
+    "explanation": "風造成膜面上方吸力，而經孔縫進入的空氣可讓膜下維持較高的壓力。兩側壓差會促成鼓動，故評估不能只看膜是否破裂，還須確認膜下空氣路徑及核准固定設計。",
+    "optionExplanations": [
+      "鼓動不能證明固定無荷載。",
+      "顏色不是題定風壓機制。",
+      "正確：對應膜兩側壓差及空氣滲入。",
+      "膜下補氣條件是已確認的線索。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL 低坡屋頂負壓與膜層固定",
+        "url": "https://basc.pnnl.gov/resource-guides/low-slope-flat-roofs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-393",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 393,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋面改坡估算",
+    "question": "屋面改用楔形保溫板找坡，從距落水口最遠處到落水口的水平長6 m，設計坡度1.5%，且屋面基面假設水平。兩端保溫厚度差應是多少？",
+    "options": [
+      "9 mm",
+      "40 mm",
+      "60 mm",
+      "90 mm"
+    ],
+    "answer": 3,
+    "solution": "設計坡度是兩端高差除水平長度。0.015乘6 m得到0.090 m，即90 mm；基面水平使所需的高差全由板件厚度變化提供。落水口成品細部仍要另核對。",
+    "explanation": "設計坡度是兩端高差除水平長度。0.015乘6 m得到0.090 m，即90 mm；基面水平使所需的高差全由板件厚度變化提供。落水口成品細部仍要另核對。",
+    "optionExplanations": [
+      "把1.5%誤小十倍。",
+      "此差不足以形成指定坡度。",
+      "60 mm對6 m只形成1%。",
+      "正確：90 mm除6,000 mm為1.5%。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL 平屋頂重作與改坡",
+        "url": "https://basc.pnnl.gov/resource-guides/water-managed-roof-re-roofing-and-adding-insulation-over-flat-roof"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-394",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 394,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土地坪局部品管",
+    "question": "契約同時有全區綜合FF指標和每一局部區最低FF。全區統計通過，但其中一個局部測區低於已明定的最低值，沒有同意豁免。何者合理？",
+    "options": [
+      "全區合格不能抵消局部最低規定，應按契約處理該區",
+      "以所有其他區域通過為理由替代局部要求",
+      "用全區結果刪除局部數據",
+      "把該區改當室外鋪面案例即可"
+    ],
+    "answer": 0,
+    "solution": "全區綜合指標看較大範圍的整體完成品質，而局部最低值專門避免一段很差卻被其他段平均掉。題設兩者都是獨立條件，局部不合必須按其適用要求處理。",
+    "explanation": "全區綜合指標看較大範圍的整體完成品質，而局部最低值專門避免一段很差卻被其他段平均掉。題設兩者都是獨立條件，局部不合必須按其適用要求處理。",
+    "optionExplanations": [
+      "正確：理解了兩道允收的不同用途。",
+      "其他區域好不能讓該區物理平整度改善。",
+      "會破壞測試可追溯性。",
+      "試驗範圍不可因不利結果任意變更。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 03 30 00 現場澆置混凝土・地坪平整與水平",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2003%2030%2000.pdf#page=82"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-395",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 395,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統功能複驗",
+    "question": "送風系統空載啟停已合格。其原功能試驗在「故障後主備機切換」失敗，承包商修改程式後只證明兩台可手動啟停。如何結案？",
+    "options": [
+      "按原核准故障情境重做切換測試並留下結果",
+      "只換掉操作鍵標籤",
+      "移除失敗紀錄，不再查驗",
+      "手動啟停成功等同自動切換合格"
+    ],
+    "answer": 0,
+    "solution": "複驗應針對曾經不符合的功能及觸發條件。兩台可各自手動運轉，只是各設備能啟動；要證實程式修正，仍須在指定的故障情境驗證自動切換順序與結果。",
+    "explanation": "複驗應針對曾經不符合的功能及觸發條件。兩台可各自手動運轉，只是各設備能啟動；要證實程式修正，仍須在指定的故障情境驗證自動切換順序與結果。",
+    "optionExplanations": [
+      "正確：直接檢驗已修正的原失敗功能。",
+      "改標示不能證明切換。",
+      "既失去記錄也未閉合缺失。",
+      "手動成功與自動切換是不同要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE 聯邦建築系統驗證與回測",
+        "url": "https://www.energy.gov/sites/prod/files/2013/10/f3/commissioning_fed_facilities.pdf#page=118"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-396",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 396,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工區動線品質",
+    "question": "施工樓梯仍供工班通行，拆下的模板和帶外露鐵釘的木料堆在踏階，另有指定堆置區可用。最直接控制危害的處置？",
+    "options": [
+      "只貼警告，照常讓人穿過",
+      "多照一盞燈便視為已無障礙",
+      "在料堆上加醒目膠帶永久保留",
+      "控管通行並移除階上雜物至核准堆置區，恢復安全淨空"
+    ],
+    "answer": 3,
+    "solution": "樓梯是連續使用的動線，雜物同時造成通行阻隔、絆倒及外露釘刺傷風險。僅告知不能移走實體障礙；應先依安全安排管制使用，再清除雜物並確認淨空。",
+    "explanation": "樓梯是連續使用的動線，雜物同時造成通行阻隔、絆倒及外露釘刺傷風險。僅告知不能移走實體障礙；應先依安全安排管制使用，再清除雜物並確認淨空。",
+    "optionExplanations": [
+      "只有告知，沒有清除實體危害。",
+      "照明可幫辨識但不會清掉障礙。",
+      "標示仍未使樓梯可安全通行。",
+      "正確：直接移除風險來源。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "OSHA 工區動線雜物管理 1926.25",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-397",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 397,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "工程成本預測",
+    "question": "一工項總預算BAC為400萬元，當期實獲值EV為160萬元，實際成本AC為200萬元。題設用目前CPI＝EV/AC持續的假設，令完工估計EAC＝BAC/CPI。結果為何？",
+    "options": [
+      "320萬元",
+      "400萬元",
+      "500萬元",
+      "600萬元"
+    ],
+    "answer": 2,
+    "solution": "先以實獲除實支得CPI＝160/200＝0.80，依題設的持續效率假設，400÷0.80＝500萬元。可反算已花200萬元加剩餘預算240÷0.8＝300，也得500萬元。",
+    "explanation": "先以實獲除實支得CPI＝160/200＝0.80，依題設的持續效率假設，400÷0.80＝500萬元。可反算已花200萬元加剩餘預算240÷0.8＝300，也得500萬元。",
+    "optionExplanations": [
+      "把CPI乘上BAC，方向相反。",
+      "等於假設CPI為1。",
+      "正確：符合持續實際效率下的計算。",
+      "將已支出重複加入原預算而未處理效率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GAO 成本及實獲值管理指引",
+        "url": "https://www.gao.gov/assets/gao-20-195g.pdf#page=269"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-398",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 398,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "水準放樣查驗",
+    "question": "已知基準標高100.000 m，一架站後視讀數1.250 m。待放樣的完成面設計標高100.400 m。由該架站對完成面讀尺應得到多少？",
+    "options": [
+      "1.250 m",
+      "1.650 m",
+      "0.400 m",
+      "0.850 m"
+    ],
+    "answer": 3,
+    "solution": "儀器水平視線高程為100.000＋1.250＝101.250 m。目標完成面較基準高0.400 m，其尺讀數應較後視小0.400 m：101.250−100.400＝0.850 m。",
+    "explanation": "儀器水平視線高程為100.000＋1.250＝101.250 m。目標完成面較基準高0.400 m，其尺讀數應較後視小0.400 m：101.250−100.400＝0.850 m。",
+    "optionExplanations": [
+      "仍是基準點尺讀。",
+      "將點較高誤作尺讀數較大。",
+      "是兩點高差而非瞄尺讀數。",
+      "正確：0.850加完成標高回到視線高程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USGS 地面差分高程量測原理",
+        "url": "https://pubs.usgs.gov/tm/11d3/tm11d3.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-399",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 399,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外牆密封施工",
+    "question": "已通過現場黏著試作的施工組合是未塗裝金屬與指定底漆。下一批遇到改為粉體塗裝的同形金屬，材料更換已允許，但核准計畫要求重新檢查基面相容性。何者適當？",
+    "options": [
+      "依實際粉體表面與核准前處理重做代表性試作",
+      "同金屬合金就證明表面相容",
+      "只用不同顏色密封膠便可免試",
+      "只測舊未塗裝樣片再抄一次數據"
+    ],
+    "answer": 0,
+    "solution": "密封膠直接接觸的是金屬外層表面而不只是金屬基材，變更塗裝可能改變黏著與底漆相容性。已有舊試驗不能免除新組合的代表性檢查，應依合約重做試作。",
+    "explanation": "密封膠直接接觸的是金屬外層表面而不只是金屬基材，變更塗裝可能改變黏著與底漆相容性。已有舊試驗不能免除新組合的代表性檢查，應依合約重做試作。",
+    "optionExplanations": [
+      "正確：用真正會出現在界面上的材料驗證。",
+      "合金相同不意味表層化學及處理相同。",
+      "顏色不是取消相容性要求的理由。",
+      "再次驗證舊系統無法證明新界面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tremco 密封膠現場黏著檢測",
+        "url": "https://www.tremcosealants.com/blog/eliminate-costly-rework-with-the-field-adhesion-test"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-400",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 400,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土粒料耐久",
+    "question": "本案既有配比用A砂源已確認符合鹼矽反應（ASR）防治計畫。工班想更換B砂源，篩分析近似、抗壓試拌也達標，但B砂的反應性及原有抑制配比適用性未證明。何者合理？",
+    "options": [
+      "把B砂磨細便不用任何確認",
+      "按核准程序重新檢核B砂反應性與配比的防治措施",
+      "級配相同即證明礦物組成及反應性相同",
+      "只要早期抗壓強度達即免評估耐久"
+    ],
+    "answer": 1,
+    "solution": "鹼矽反應與粒料礦物、含鹼量及水分相關，不由篩分析或短期強度單獨決定。來源變更可能讓原抑制方案失去適用性，應依合約重新核對材料與配比。",
+    "explanation": "鹼矽反應與粒料礦物、含鹼量及水分相關，不由篩分析或短期強度單獨決定。來源變更可能讓原抑制方案失去適用性，應依合約重新核對材料與配比。",
+    "optionExplanations": [
+      "任意改變尺寸也不能免除試驗。",
+      "正確：查新來源與整體配合措施才對應風險。",
+      "級配僅粒徑分布，不提供足夠礦物證據。",
+      "早期強度不足以證明長期體積穩定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA 粒料反應與ASR防治評估",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/asr/hif09001/hif09001.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-401",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 401,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "纖維混凝土試驗",
+    "question": "地坪配比使用纖維，驗收目標重點是開裂後在指定撓度仍能承載。廠商只交28天圓柱抗壓和未開裂彈性模數。哪項追加測試最貼切？",
+    "options": [
+      "只做表面色差",
+      "做符合核准程序的梁式撓曲試驗並取得指定撓度的殘餘強度",
+      "只重算圓柱截面積",
+      "只測混凝土拌合後溫度"
+    ],
+    "answer": 1,
+    "solution": "纖維在裂縫形成後的橋接效果，應從裂後荷重隨撓度變化判讀；圓柱抗壓及彈性模數都不直接量到指定撓度的承載。按所採試驗版本取梁式残餘強度才對應目標。",
+    "explanation": "纖維在裂縫形成後的橋接效果，應從裂後荷重隨撓度變化判讀；圓柱抗壓及彈性模數都不直接量到指定撓度的承載。按所採試驗版本取梁式残餘強度才對應目標。",
+    "optionExplanations": [
+      "顏色與纖維跨裂隙能力不同。",
+      "正確：量測對應設計規定的曲線區段。",
+      "圓柱面積只用於其自身應力換算。",
+      "拌合溫度不表示裂後承載。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1609/C1609M-24 纖維混凝土撓曲試驗",
+        "url": "https://store.astm.org/c1609_c1609m-24.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-402",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 402,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋除蝕修補",
+    "question": "混凝土修復區鋼筋背面仍貼著已確認鬆裂的舊混凝土，正面尚可看到腐蝕；核准修復詳圖要求鋼筋周圍有充分空間清理及使修補料包覆。何者適當？",
+    "options": [
+      "按核准範圍清除背面劣化材，檢查鋼筋與留足修補料包覆空間",
+      "只把正面補平便可",
+      "把壞料封在背後以減少工時",
+      "直接靠面漆遮掩"
+    ],
+    "answer": 0,
+    "solution": "僅處理露出的正面可能留下鬆裂材料及鋼筋背面不可清理區。題設細部要求周邊能清理並讓新修補混凝土完整進入，應照核准範圍處理且檢查後再封填。",
+    "explanation": "僅處理露出的正面可能留下鬆裂材料及鋼筋背面不可清理區。題設細部要求周邊能清理並讓新修補混凝土完整進入，應照核准範圍處理且檢查後再封填。",
+    "optionExplanations": [
+      "正確：維持鋼筋清理與修補料可放置的完整條件。",
+      "未達周邊清理及可包覆要求。",
+      "保留的劣化材可能妨礙黏結與密實。",
+      "飾面不是斷面及界面的修復。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI 364.6T 混凝土修復時鋼筋周邊處理",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/3646t_02-11.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-403",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 403,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鍍鋅外觀判讀",
+    "question": "戶外欄杆熱浸鍍鋅完成，平時表面完整，但降雨後重疊鋼板縫口流出有色液並污染完好鍍層。查驗考慮是前處理溶液殘留，應優先核對哪項？",
+    "options": [
+      "將液體概括為日曬色差，不看流出位置",
+      "直接認定實牆混凝土泌水所致",
+      "只量距縫很遠處的一個鍍層厚度，數字夠即可結案",
+      "重疊面是否形成困住清洗液的細縫，以及核准的封接、排放細部"
+    ],
+    "answer": 3,
+    "solution": "緊密重疊縫可能在前處理進入液體後不易充分沖洗或排出，之後於特定濕潤情境在縫口滲出。應先追查重疊界面的製作與處理方式，再按專案評估修復及鍍層。",
+    "explanation": "緊密重疊縫可能在前處理進入液體後不易充分沖洗或排出，之後於特定濕潤情境在縫口滲出。應先追查重疊界面的製作與處理方式，再按專案評估修復及鍍層。",
+    "optionExplanations": [
+      "液體由縫流出不是純粹日曬色差。",
+      "與題內鋼板重疊界面無關。",
+      "遠處膜厚無法回答縫內殘留問題。",
+      "正確：對準特定縫口及可疑殘液路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AGA 熱浸鍍鋅重疊面查驗",
+        "url": "https://galvanizeit.org/design-and-fabrication/fabrication-considerations/overlapped-surfaces1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-404",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 404,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土通過能力",
+    "question": "接頭配筋中心距48 mm，相鄰兩支筋直徑各16與20 mm。題設採粒料公稱最大尺寸不大於鋼筋淨距四分之三，其他條件均不控制，不考慮例外。下列庫存粒徑哪種為最大可用？",
+    "options": [
+      "16 mm",
+      "20 mm",
+      "25 mm",
+      "32 mm"
+    ],
+    "answer": 1,
+    "solution": "兩支筋表面淨距須扣兩半徑，48−8−10＝30 mm。以題定比例得允用上限22.5 mm，所以四個選項中20 mm最大且不超過。不能用中心距直接乘四分之三。",
+    "explanation": "兩支筋表面淨距須扣兩半徑，48−8−10＝30 mm。以題定比例得允用上限22.5 mm，所以四個選項中20 mm最大且不超過。不能用中心距直接乘四分之三。",
+    "optionExplanations": [
+      "能用，但不是題目要求的最大庫存規格。",
+      "正確：20不超過22.5且比16大。",
+      "已超過22.5。",
+      "只看中心距才可能誤判為可用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI 粒料公稱最大尺寸與鋼筋淨距",
+        "url": "https://www.concrete.org/frequentlyaskedquestions.aspx?faqid=754"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-405",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 405,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "中空鋼構裝配",
+    "question": "一封閉箱型鋼柱的外側要固定托架，核准詳圖卻畫一般通孔螺栓附內側螺帽，現場兩端均封閉且無法伸手至內側。尚未鑽孔時何者合理？",
+    "options": [
+      "釐清安裝可達性，依設計及核准程序修正接合後再作業",
+      "先照原圖鑽孔，外側單獨旋螺栓就等於有螺帽",
+      "塗層加厚可以代替螺栓接合",
+      "自行選相同直徑任一市售膨脹件代用"
+    ],
+    "answer": 0,
+    "solution": "傳統螺栓螺帽組通常須在內外側取得安裝與檢查可達性。已知封閉柱內側不可操作，不能僅由外部硬裝或未經核准換件；應經設計協調確認有足夠性能且能安裝查驗的細部。",
+    "explanation": "傳統螺栓螺帽組通常須在內外側取得安裝與檢查可達性。已知封閉柱內側不可操作，不能僅由外部硬裝或未經核准換件；應經設計協調確認有足夠性能且能安裝查驗的細部。",
+    "optionExplanations": [
+      "正確：在不可逆施工前釐清接合與可查驗性。",
+      "沒有完成原圖的螺栓與螺帽接合。",
+      "塗裝不提供結構螺栓接合。",
+      "直徑相同不能證明設計性能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Steel Tube Institute 封閉斷面螺栓施工",
+        "url": "https://steeltubeinstitute.org/resources/bolting-hss-members/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-406",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 406,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋保護層量測",
+    "question": "梁側邊模板內面到閉合箍筋外緣實測32 mm，到主筋外緣40 mm。契約指最外鋼筋的保護層不得小於35 mm（已計允差）。僅判定此測點，何者正確？",
+    "options": [
+      "合格，主筋有40 mm",
+      "合格，兩距離平均36 mm",
+      "合格，32 mm小於35 mm代表符合最大值",
+      "不合，最近的箍筋外緣只32 mm"
+    ],
+    "answer": 3,
+    "solution": "保護層要量至最靠模板的鋼筋表面，箍筋若比主筋更靠外就先控制。題設直接給量得32 mm，低於已納入允差的35 mm門檻，不以兩鋼筋平均距離計算。",
+    "explanation": "保護層要量至最靠模板的鋼筋表面，箍筋若比主筋更靠外就先控制。題設直接給量得32 mm，低於已納入允差的35 mm門檻，不以兩鋼筋平均距離計算。",
+    "optionExplanations": [
+      "取了比較深的主筋而未取最近位置。",
+      "規定採最外緣的實際距離，不是平均。",
+      "題設35 mm是下限而非上限。",
+      "正確：由箍筋最近外緣判讀，32不足35。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI 鋼筋保護層定義及允差說明",
+        "url": "https://www.concrete.org/portals/0/Files/PDF/ci3305mccall.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-407",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 407,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "拆除材再使用",
+    "question": "辦公室整修時，合約指定保留十樘完整室內門供他處再安裝，已查無特殊危害材料。拆除班提議先當混合廢料拆碎，事後分出木料回收來達成要求。何者合理？",
+    "options": [
+      "只有金屬才可有再使用計畫",
+      "碎成木料回收和再安裝整門等同",
+      "應先辨識編號、按再使用需求分拆並保護五金與門扇",
+      "把所有門框混運可保證可按原編號重配"
+    ],
+    "answer": 2,
+    "solution": "再使用以產品保留原功能為重點，門被拆碎只餘可再製材料，不再是可安裝門組。施工前編號、依相容方式分拆及保護配件，才能支援指定的整樘回用。",
+    "explanation": "再使用以產品保留原功能為重點，門被拆碎只餘可再製材料，不再是可安裝門組。施工前編號、依相容方式分拆及保護配件，才能支援指定的整樘回用。",
+    "optionExplanations": [
+      "門扇等材料也可安排再使用。",
+      "混同材料回收與原用途再安裝。",
+      "正確：保留產品及配件的功能與可追蹤性。",
+      "混運降低辨識與後續配對可靠性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPA 拆解與再使用實務",
+        "url": "https://www.epa.gov/smm/best-practices-reducing-reusing-and-recycling-construction-and-demolition-materials"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-408",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 408,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土抗壓加載速率",
+    "question": "某圓柱試驗的核准程序要求接近破壞時，以應力速率0.25 MPa/s加載。試體實測圓截面積17,600 mm²。若試驗機須輸入力的增加速率，不計控制允差，最接近哪值？",
+    "options": [
+      "0.25 kN/s",
+      "4.40 kN/s",
+      "44.0 kN/s",
+      "70.4 kN/s"
+    ],
+    "answer": 1,
+    "solution": "應力是力除截面積且面積固定，因此應力速度乘截面積得力速度。0.25 N/(mm²·s)乘17,600 mm²為4,400 N/s，即4.40 kN/s。反算4,400除17,600即題定應力速率。",
+    "explanation": "應力是力除截面積且面積固定，因此應力速度乘截面積得力速度。0.25 N/(mm²·s)乘17,600 mm²為4,400 N/s，即4.40 kN/s。反算4,400除17,600即題定應力速率。",
+    "optionExplanations": [
+      "誤把應力速度直接當力速度。",
+      "正確：由題定應力速度及實測面積換算。",
+      "換算kN時少除一位數。",
+      "將0.25當除數而非乘數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI 混凝土抗壓試驗影響條件",
+        "url": "https://www.concrete.org/frequentlyaskedquestions.aspx?faqid=826"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]

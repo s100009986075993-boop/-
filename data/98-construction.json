@@ -2094,7 +2094,7 @@
     "id": "98-construction-34",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "圖示為原有建築物(B 棟)與增建建築物(A 棟)屋面接合部位之詳圖;針對該詳圖,下列敘述何者錯誤?",
     "options": [
       "接合部位應考量A 棟可能產生之沉陷量",
@@ -2114,7 +2114,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2125,7 +2125,7 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/98-34.webp",
@@ -2137,7 +2137,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "新舊建物交界泛水",
+    "explanationSummary": "不能靠縮小間距取代可變位的泛水。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "圖中新增 A 棟屋面靠既有 B 棟外牆處採金屬披水、填縫及接縫構造。新舊構造可能各自沉陷或熱伸縮，應保持能容納設計相對位移的間隙，分側固定與收頭；若擠在一起，變位反而可能擠壞構造或拉開防水接縫。",
+    "optionExplanations": [
+      "新建體可能相對舊建物下沉，不能把交界看成同一整體。",
+      "正確選項：間隙不是越窄越止水，應與預期變位和泛水一起設計。",
+      "各自施作可降低兩邊結構位移直接扯動同一硬性接頭。",
+      "圖有接縫板位置，填充材不能成為限制相對變位的剛性橋。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築物全生命週期防水工項參考注意事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "98-construction-35",
@@ -3199,7 +3226,7 @@
     "id": "98-construction-53",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "下列何者為反循環基樁之正確施工順序?\n①假設工程、放樣、樁心確認\n②安裝套管、鑽掘機安裝、 注入穩定液\n③吊放鋼筋籠、安裝特密管、沉泥處理、混凝土澆置\n④鑽掘、深度完成、超音波檢測",
     "options": [
       "①②③④",
@@ -3219,7 +3246,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3230,14 +3257,41 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "反循環鑽掘樁工序",
+    "explanationSummary": "先成孔與查孔，再裝鋼筋及澆置。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "樁心決定鑽掘位置；套管與穩定液就位後才可成孔。成孔達深度後確認孔深、垂直度等，題目的超音波是孔壁檢測，不是成樁完整性試驗。確認後下鋼筋籠和特密管，完成沉泥處理才澆置，故為①②④③。",
+    "optionExplanations": [
+      "把下籠和澆置排在鑽孔前。",
+      "設備與鋼筋先於放樣，不可能確認正確樁位。",
+      "正確：放樣、安裝、鑽掘檢查、下籠與澆置。",
+      "鑽掘之前須先定位，不能將成孔留到最後。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署施工規範第 02468 章：反循環式鑽掘混凝土基樁",
+        "url": "https://www.nlma.gov.tw/uploads/files/5cbed21167d317ce1b020d13ed03f94f.pdf"
+      }
+    ]
   },
   {
     "id": "98-construction-54",
@@ -3700,7 +3754,7 @@
     "id": "98-construction-61",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "下列何者屬止水擋土壁工法?\n①立柱橫向版樁工法\n②鋼版樁工法\n③柱列壁工法\n④連續壁工法",
     "options": [
       "①②③",
@@ -3720,7 +3774,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3731,14 +3785,41 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "具有止水能力的擋土壁",
+    "explanationSummary": "②互鎖板樁、③止水柱列、④連續壁。",
+    "explanationBatch": "2026-12-07-122",
+    "solution": "辨別能否形成連續阻水面。互鎖鋼板樁、相切加封縫或相割的柱列壁，以及接頭妥善處理的地下連續壁，可按水密要求設計。立柱間插橫向擋土板主要防坍，板縫通常不能單獨構成可靠止水壁，所以排除①。",
+    "optionExplanations": [
+      "納入一般橫向擋土板，少了連續壁。",
+      "正確：選擇可形成連續阻水面的②③④。",
+      "納入①，漏掉可互鎖封縫的鋼板樁。",
+      "納入①，漏掉依排列及接頭處理可止水的柱列壁。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：基礎構造設計規範、地下開挖擋土壁水密性",
+        "url": "https://www.nlma.gov.tw/uploads/files/eae780dc06eb6f461525004a032b5401.pdf#page=199"
+      }
+    ]
   },
   {
     "id": "98-construction-62",
