@@ -1838,7 +1838,7 @@
     "id": "104-environment-28",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "假設樓地板面積、開窗率及外殼構造均相同,若上方為北向且位於開闊基地上,在臺灣氣候下,何種平面之建築外殼熱負荷最小?",
     "options": [
       "圖示 A",
@@ -1866,7 +1866,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第28題答A或B或AB者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1877,7 +1877,7 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-environment/104-28.webp",
@@ -1889,7 +1889,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "量體朝向與日射",
+    "explanationSummary": "依更正表選A、選B或同時選AB都給分。",
+    "explanationBatch": "2026-12-07-85",
+    "solution": "圖中上方為北，A和B的主立面偏南北向，東西面相對短；C、D的長面偏東西向，較容易承受早晚較低角度的日射。A、B主要差在較寬的一面朝南或朝北，題目沒有足夠的窗位與逐時日射資料唯一排序；考選部更正接受A、B或AB。真實負荷還要算開口在哪一面、遮陽條件及逐時熱得。",
+    "optionExplanations": [
+      "A：長面大致朝南北；較長的南向面可依日照角度配置遮陽，官方接受。",
+      "B：同樣減少東西向長面，而且較寬的一面朝北，官方也接受。",
+      "C：較長的面近西向，不是更正表的給分選項。",
+      "D：較長的面近東向，也不是更正表的給分選項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部／NREL｜建築設計、朝向與遮陽圖解",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/commercial_initiative/sustainable_guide_ch4.pdf#page=10"
+      }
+    ]
   },
   {
     "id": "104-environment-29",

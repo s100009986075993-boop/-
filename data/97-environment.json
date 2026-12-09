@@ -919,7 +919,7 @@
     "id": "97-environment-15",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調設計",
     "question": "某RC 構造、開窗率50%,合乎建築法規之辦公建築物之總樓地板面積約為1000 坪,請問其中央空調之冷凍噸需求量,大約為多少較適當?",
     "options": [
       "150 冷凍噸",
@@ -939,7 +939,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -950,13 +950,40 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冷凍噸容量初估",
+    "explanationSummary": "按舊題辦公空間的粗估尺度，1,000坪約需150 USRT，是最接近的選項。",
+    "explanationBatch": "2026-12-07-85",
+    "solution": "這題在考估算量級。考選部101年同科第31題也以開窗率50%的普通辦公室舉例，採7～8坪/USRT；交叉檢核時，1,000÷8到1,000÷7約為125～143 USRT，四個選項以150最接近。不能把這個題庫尺度當作設計標準；實際容量還要看空調面積、外殼、日射、內部及外氣尖峰負荷。",
+    "optionExplanations": [
+      "A：150 USRT和同類歷屆題的估算量級最接近。",
+      "B：相當於4坪/USRT，按題設估算偏大。",
+      "C：相當於10坪/USRT，與估算區間較遠。",
+      "D：約2.86坪/USRT，負荷密度在四選項中最大。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "考選部｜101年環控第31題：辦公空調估算尺度",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=801&code=101180&q=1&s=0104&t=Q#page=4"
+      }
+    ]
   },
   {
     "id": "97-environment-16",
@@ -1882,13 +1909,13 @@
     "id": "97-environment-30",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "關於音響dB 值之計算公式,下列何者為錯誤?",
     "options": [
-      "音壓級Lp=10 log P / Po,Po=2×10-5(Pa) 10",
-      "音強級LI=10 log I / Io,Io=10-12(w/m²) 10",
-      "音能密度級LE=10 log E / Eo,Eo=2.94×10-15(ws/ m³) 10",
-      "音響功率級Lw=10 log W / Wo,Wo=10-12(w/m²) 10"
+      "音壓級 Lp＝10 log₁₀(P/P₀)，P₀＝2×10⁻⁵ Pa",
+      "音強級 LI＝10 log₁₀(I/I₀)，I₀＝10⁻¹² W/m²",
+      "音能密度級 LE＝10 log₁₀(E/E₀)，E₀＝2.94×10⁻¹⁵ W·s/m³",
+      "音響功率級 Lw＝10 log₁₀(W/W₀)，W₀＝10⁻¹² W/m²"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -1902,7 +1929,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1913,13 +1940,45 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "分貝公式與參考量",
+    "explanationSummary": "聲壓振幅比要乘20；原卷D的參考聲功率單位另有誤。",
+    "explanationBatch": "2026-12-07-85",
+    "solution": "官方選A：對有效聲壓比應用20 log₁₀(p/p₀)，等價於10 log₁₀(p²/p₀²)，空氣中的參考聲壓為20 µPa。聲強、聲功率和能量密度都是以相應物理量的比取10 log₁₀。原卷D把參考聲功率單位列成W/m²，實際上應是W；此印列問題不改動考選部公布的給分選項。",
+    "optionExplanations": [
+      "A：直接對振幅比乘10，少了平方帶來的倍數。",
+      "B：聲強是單位面積聲功率，參考10⁻¹² W/m²。",
+      "C：聲能密度是能量除體積，量綱J/m³，對能量密度比以10取對數。",
+      "D：聲功率級的公式形式可用10對數，但原卷所列W/m²是聲強單位，參考聲功率為10⁻¹² W。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Illinois｜聲強級與聲壓級",
+        "url": "https://jontalle.web.engr.illinois.edu/uploads/473.F18/Lectures/Chapter_5c.pdf#page=8"
+      },
+      {
+        "title": "美國聲學學會｜分貝與聲壓",
+        "url": "https://acousticalsociety.org/wp-content/uploads/2020/07/Classroom-Acoustics.pdf#page=11"
+      }
+    ]
   },
   {
     "id": "97-environment-31",

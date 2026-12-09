@@ -1855,7 +1855,7 @@
     "id": "110-construction-35",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構與施工載重",
     "question": "依建築技術規則建築構造編,有關架空吊車所受橫力,下列敘述何者錯誤?",
     "options": [
       "架空吊車行駛方向之剎車力,為剎止各車輪載重百分之十,作用於軌道頂",
@@ -1875,7 +1875,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1886,13 +1886,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "架空吊車的剎車力與擺動側力",
+    "explanationSummary": "沿軌道方向的剎車力取各剎止車輪載重15%，不是10%。",
+    "explanationBatch": "2026-12-07-85",
+    "solution": "110年適用的建築技術規則建築構造編第24條，將不同方向與來源的作用分列。沿軌道的剎車力為各剎止車輪載重15%；每側車道梁的擺動側力取吊車車輪重10%，均作用在軌頂。斜向牽引須另核計；題設吊車地震力按吊車自身重量。勿把第23條垂直衝擊加成當成橫力。",
+    "optionExplanations": [
+      "A：位置在軌頂正確，剎車力比例應為15%。",
+      "B：每側車道梁的擺動側力按10%。",
+      "C：斜向牽引需另核計受力構材。",
+      "D：第24條的吊車地震力按吊車重量核計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築構造編第24條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=24"
+      }
+    ]
   },
   {
     "id": "110-construction-36",
@@ -2643,7 +2670,7 @@
     "id": "110-construction-50",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構防火施工",
     "question": "鋼構件有防火需求時,常用的防火工法或材料不包含下列那種?",
     "options": [
       "外覆矽酸鈣板等包板",
@@ -2663,7 +2690,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2674,7 +2701,7 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/110-50.webp",
@@ -2686,7 +2713,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼構件的耐火被覆",
+    "explanationSummary": "包板、噴覆及適用防火漆是常見作法，普通玻璃纖維用樹脂黏著不等同耐火系統。",
+    "explanationBatch": "2026-12-07-85",
+    "solution": "防火被覆是為了延緩鋼材升溫，避免火災時承載能力過早下降。包板、噴覆與膨脹型塗料的施作方法不同，均須按認可或試驗條件核對鋼件斷面、厚度及防火時效。選C不是說玻璃纖維不能成為任何專用產品的一部分，而是所述普通材料作法不能代替經驗證的耐火被覆。",
+    "optionExplanations": [
+      "A：經確認適用的矽酸鈣板可沿構件包覆隔熱。",
+      "B：水泥系噴覆為常見的被覆方法。",
+      "C：一般纖維以樹脂黏著，未指出經驗證的耐火系統。",
+      "D：認可的防火塗層應達試驗要求的乾膜厚度及時效。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜鋼構耐火材料與防火塗料",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=100&n=861&s=2596"
+      }
+    ]
   },
   {
     "id": "110-construction-51",
@@ -2741,7 +2795,7 @@
     "id": "110-construction-52",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基地保水施工",
     "question": "下圖為某國小校園之透水鋪面詳圖,地坪材料為連鎖磚,其透水性能主要由磚與磚的乾砌間隙達成, 而下方的基層則由透水性良好的砂石級配構成。若依據綠建築評估手冊(2019 年版)規定,該鋪面要達到「基地保水」指標,其基層本身可依孔隙率0.05 與體積計算其保水量,但基層厚度以多少公分為上限?",
     "options": [
       "15 公分",
@@ -2761,7 +2815,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2772,7 +2826,7 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/110-52.webp",
@@ -2784,7 +2838,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "乾砌透水鋪面的計入厚度",
+    "explanationSummary": "按孔隙率0.05計算一般透水鋪面基層時，計入厚度上限25公分。",
+    "explanationBatch": "2026-12-07-85",
+    "solution": "原圖由上而下可辨認連鎖磚、墊砂層和級配層。題設是由乾砌縫讓水下滲、靠透水基層貯留的鋪面。按指定的保水算法，基層以可計入體積乘0.05，厚度計至0.25 m。實體若因承載或排水需要加厚，不代表超過上限的體積都能計入這一項保水量。",
+    "optionExplanations": [
+      "A：15公分可為實際厚度，但不是上限。",
+      "B：20公分低於可計入上限。",
+      "C：25公分就是基層計算上限0.25 m。",
+      "D：30公分比上限多5公分，超出部分不能按題設公式加計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜108年建築基地保水設計技術規範",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg025240/ch02/type1/gov10/num1/images/Eg03.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "110-construction-53",
