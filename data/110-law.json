@@ -428,7 +428,7 @@
     "id": "110-law-09",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定強制拆除之建築物,違反規定重建者,應受下列那一項罰則?",
     "options": [
       "處新臺幣6 萬以上30 萬元以下罰鍰",
@@ -448,7 +448,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年考題，依考試當時適用規定。所列答題條件已與現行條文比對；實務應另查個案適用版本。",
     "image": "assets/110-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -459,13 +459,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "強制拆除後違規重建的刑責",
+    "explanationSummary": "依法強制拆除後又違規重建，適用建築法第95條的刑罰。",
+    "explanationBatch": "2026-12-07-92",
+    "solution": "先看兩個前提：曾依建築法規定被強制拆除，且後來的重建違反規定。第95條處一年以下有期徒刑、拘役，或科或併科最高新臺幣30萬元罰金。這是刑事的「罰金」，不是主管機關直接裁處的行政「罰鍰」。依法重新申請核准的重建，不因原物曾遭拆除就當然成立此罪。",
+    "optionExplanations": [
+      "混淆刑事罰金和行政罰鍰；相同的30萬元上限不足以認定條文。",
+      "符合第95條的刑種、期間及罰金上限。",
+      "一年半超過條文的一年上限。",
+      "一年以上、二年以下不是此條的期間。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第95條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=95"
+      }
+    ]
   },
   {
     "id": "110-law-10",
@@ -627,7 +654,7 @@
     "id": "110-law-13",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築基地",
     "question": "依建築法規定,下列何者得經直轄市、縣(市)(局)主管建築機關許可,突出建築線?",
     "options": [
       "公有建築物",
@@ -647,7 +674,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年考題，依考試當時適用規定。所列答題條件已與現行條文比對；實務應另查個案適用版本。",
     "image": "assets/110-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -658,13 +685,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築線外突出的許可例外",
+    "explanationSummary": "公益上或短期內有需要且不妨礙交通，經地方主管建築機關許可，才可適用例外。",
+    "explanationBatch": "2026-12-07-92",
+    "solution": "建築法第51條以不突出建築線為原則；但書列紀念性建築物，以及在公益上或短期內有需要且不礙交通的建築物，仍須取得地方主管建築機關許可。不能把「公有」等同「公益必要」，也不能用外牆突出物的一般尺寸規定直接判定可越過建築線。",
+    "optionExplanations": [
+      "是否公有是所有權分類，不是第51條的當然例外。",
+      "具條文的公益或短期需要、不妨礙交通，再經主管機關許可，符合原題。",
+      "不礙交通的陽臺不因此當然得突出建築線。",
+      "不礙交通的露臺也不是同條單獨列舉的例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第51條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=51"
+      },
+      {
+        "title": "內政部國土署：建築技術規則設計施工編第9條",
+        "url": "https://www.nlma.gov.tw/uploads/files/3ff6b74a98f6df6d0256c368e75d09f4.pdf#page=14"
+      }
+    ]
   },
   {
     "id": "110-law-14",
@@ -826,7 +884,7 @@
     "id": "110-law-17",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築許可",
     "question": "下列那一種情形不符合建築法規所稱建築工程部分完竣?",
     "options": [
       "連棟式建築物,其中任一棟業經施工完竣",
@@ -846,7 +904,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年考題，依考試當時適用規定。所列答題條件已與現行條文比對；實務應另查個案適用版本。",
     "image": "assets/110-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -857,13 +915,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "部分完竣與部分使用執照",
+    "explanationSummary": "6,000平方公尺未達規定的8,000平方公尺門檻，題設也未交代其他符合條件。",
+    "explanationBatch": "2026-12-07-92",
+    "solution": "核發辦法第3條區分多幢中一幢全完竣、連棟式中有一棟完竣，以及符合規模條件、由指定樓層到基地地面之間都已完竣的建築。最後一類看高度逾36公尺、12層以上或建築面積規模門檻。還要依建築法第70條之1及辦法第4、5條確認可獨立使用、安全防護及勘驗，不能把部分完竣直接當成已可使用。",
+    "optionExplanations": [
+      "連棟式建築其中一棟已完竣，符合第3條所列類型。",
+      "本題所求：只給6,000平方公尺，未達8,000平方公尺門檻，也沒有其他條件。",
+      "12層達層數規模；指定樓層到地面之間均完成，符合題設。",
+      "50公尺已超過36公尺；再配合到基地地面各層完竣，符合題設。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築物部分使用執照核發辦法第3至5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070146"
+      },
+      {
+        "title": "建築法第70條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=70-1"
+      }
+    ]
   },
   {
     "id": "110-law-18",
