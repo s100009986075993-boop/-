@@ -46,7 +46,7 @@
     "id": "103-construction-02",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "RC鋼筋施工",
     "question": "在工地現場使用SD420 鋼筋施工時,鋼筋不可為下列何者施工方式?",
     "options": [
       "電銲加工",
@@ -66,7 +66,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,13 +77,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼筋級別與銲接",
+    "explanationSummary": "SD420不可直接當成可銲接的SD420W",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "本題以一般SD420鋼筋為前提，答案是不可逕行電銲。電銲涉及鋼筋化學成分與碳當量、銲材和工法的核可，不是看到同樣的降伏強度就能施工。彎鉤、束筋及搭接屬可依規範和設計採用的細節，並非表示任意製作。",
+    "optionExplanations": [
+      "電銲不能直接用一般SD420代替可銲級",
+      "彎鉤須由合規的彎徑和角度控制",
+      "束筋可依數量與斷面細部設計",
+      "搭接可按長度位置及錯開要求施工"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 1,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《結構混凝土施工規範》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "103-construction-03",
@@ -138,7 +165,7 @@
     "id": "103-construction-04",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材與鋼構",
     "question": "有關耐候性鋼(Weathering Steel)的特性,下列敘述何者錯誤?",
     "options": [
       "耐候性鋼材表面即使不作防銹措施,亦具抗蝕之特性",
@@ -158,7 +185,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -169,13 +196,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐候鋼保護鏽層",
+    "explanationSummary": "穩定保護鏽層是材料在適宜環境自然形成",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "耐候鋼不是不會生鏽；在適當乾濕交替下，合金有助於生成緻密、附著良好的氧化層，降低向內腐蝕速率。棕紅外觀可隨自然風化形成，不以特殊防鏽處理為前提。題目以一般條件說明耐候性較高，不是保證任何環境固定倍數。",
+    "optionExplanations": [
+      "適宜乾濕交替下裸露也可形成防護",
+      "四至六倍是題目教材比較，不宜作定量通則",
+      "緻密穩定鏽層減少水氧進入",
+      "自然風化即可呈現色澤，並非必須先做特殊防鏽"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 1,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA 鋼橋材料參考手冊：耐候鋼",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/nhi16016.pdf#page=88"
+      }
+    ]
   },
   {
     "id": "103-construction-05",
@@ -407,7 +461,7 @@
     "id": "103-construction-09",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "拌合混凝土時添加飛灰,主要目的是增加混凝土的何種特性?",
     "options": [
       "耐久性",
@@ -427,7 +481,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -438,13 +492,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "飛灰與新拌性質",
+    "explanationSummary": "題目著眼新拌混凝土的工作度",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "合適的飛灰顆粒多近球形，可改善新拌混凝土流動並降低同工作度下的需水量。硬化後也可能藉卜作嵐反應改善緻密性與耐久，但那是另一期齡的效益；部分替代水泥常降低早期水化放熱，並非為了增加放熱或透水。",
+    "optionExplanations": [
+      "耐久改善可能是硬化後效益，但非本題最佳",
+      "部分替代水泥通常是減熱不是增熱",
+      "球形顆粒讓新拌拌合物較易流動",
+      "一般配比並不以提高透水性為目標"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA 混凝土用飛灰",
+        "url": "https://www.fhwa.dot.gov/pavement/recycling/fach03.cfm"
+      }
+    ]
   },
   {
     "id": "103-construction-10",
@@ -1143,7 +1224,7 @@
     "id": "103-construction-21",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "下列有關木構造之敘述,何者錯誤?",
     "options": [
       "木構造建築物之地基,須先清除表土深30 公分以上的花草樹根",
@@ -1163,7 +1244,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1174,19 +1255,46 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地面防腐與接合",
+    "explanationSummary": "木構材不因維持長期耐力而禁止防腐防蟻",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "濕氣、腐朽菌與白蟻會破壞斷面，有效防腐防蟻反而是維持強度的手段。技術規則另要求清除樹根和足夠深度表土；不能用長材貫通的柱須以適當接合維持原有承載能力。靠近地面的主要木構材是防護重點。",
+    "optionExplanations": [
+      "清除表土及有機物有技術規則依據",
+      "拼接不得成為原柱的薄弱點",
+      "防護用來減少材質劣化，不應省略",
+      "距地面一公尺內主要構材須有效防腐"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《建築技術規則》構造編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "103-construction-22",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "RC鋼筋施工",
     "question": "下列關於結構鋼筋基本圖說何者錯誤?",
     "options": [
       "配筋圖中10mm 直徑鋼筋可以D10 或#10 表示",
@@ -1206,7 +1314,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1217,13 +1325,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼筋標示與讀圖",
+    "explanationSummary": "D10是公制標稱，不能寫成同義的#10",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "讀基本配筋圖要分開直徑代號與線材號數。D10是約10毫米的標稱，但英制鋼筋編號的#10不是10毫米，不能互換。雙向等間距則表示兩個方向分別依圖配置，工程縮寫仍應核對該份圖說的總註及圖例。",
+    "optionExplanations": [
+      "D10不等同英制#10鋼筋",
+      "題列鋼筋號及鐵線號數的增減方式不同",
+      "縱橫兩向均以標示間距排列",
+      "為題例的縮寫，實案仍看圖例"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《結構混凝土施工規範》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "103-construction-23",
@@ -1528,7 +1663,7 @@
     "id": "103-construction-28",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "模板工程",
     "question": "一般標準RC 澆置之建物拆除模板之先後次序,下列何者正確?",
     "options": [
       "梁底模→梁側模→柱模→板模",
@@ -1548,7 +1683,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1559,13 +1694,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "拆模順序與強度",
+    "explanationSummary": "通常先拆側模，後拆板底，再拆梁底",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "依本題考試的通常順序，梁側模、柱模屬不直接支承構件自重的模面，板底及梁底涉及承重及支撐，後拆；梁底放在最後。現場不能僅靠口訣，要確認混凝土實際強度、施工荷重、支撐或再支撐配置與核定拆除順序。",
+    "optionExplanations": [
+      "開頭便拆梁底，會過早去除承重部位",
+      "雖先側模但未依本題慣用柱與梁側順序",
+      "符合本題標準次序",
+      "柱模後逕拆梁底，落入側模與底模混淆"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《結構混凝土施工規範》",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf"
+      }
+    ]
   },
   {
     "id": "103-construction-29",
@@ -3009,7 +3171,7 @@
     "id": "103-construction-54",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "RC施工",
     "question": "下列關於混凝土「施工縫」之敘述何者錯誤?",
     "options": [
       "施工縫多為冷縫,常發生漏水問題",
@@ -3029,7 +3191,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3040,13 +3202,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工縫與剪力傳遞",
+    "explanationSummary": "不能為了安全一律把施工縫設成平行主筋",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "施工縫是分次澆置的界面，適當位置要按圖說與構件受力決定。一般梁板的平面位置選在較低剪力區，縫面常橫截構件，讓連續鋼筋跨過界面，加以清理、粗糙化及適當傳力處理，而不是把縫方向一律定成平行主筋。",
+    "optionExplanations": [
+      "未處理佳的澆置界面可能形成滲漏途徑",
+      "牆柱常在上方梁板底分段澆置",
+      "弱界面會影響剪力傳遞，需按規範處理",
+      "縫面須按圖與受力條件，不是一概與主筋平行"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 9,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《結構混凝土施工規範》",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf"
+      }
+    ]
   },
   {
     "id": "103-construction-55",
@@ -3794,7 +3983,7 @@
     "id": "103-construction-68",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "承包商應於工程預定竣工日前或竣工當日辦理會勘,下列那個單位不屬於法定會勘單位?",
     "options": [
       "主辦機關(含使用單位)",
@@ -3814,7 +4003,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3825,13 +4014,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "竣工確認角色",
+    "explanationSummary": "協力廠商可能到場，但非本題法定必備角色",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "公共工程以機關及監造依程序確認廠商申報的竣工日期及契約完成狀況。施工廠商提出資料並配合查驗。協力廠商可能受承包商邀請操作設備或提供資料，並不因此取得和主辦機關、監造或契約廠商同樣的程序身分。",
+    "optionExplanations": [
+      "機關依規定核對及辦理後續程序",
+      "協力廠商並非程序必須有的獨立參與單位",
+      "監造負責檢核完工及相關資料",
+      "契約承包商申報竣工並配合查驗"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 11,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：竣工通知與監造查驗",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2595&type=C"
+      }
+    ]
   },
   {
     "id": "103-construction-69",
@@ -3950,7 +4166,7 @@
     "id": "103-construction-71",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程進度",
     "question": "有關繪製工程進度要徑網狀圖,下列敘述何者錯誤?",
     "options": [
       "要徑與工期有關",
@@ -3970,7 +4186,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -3981,13 +4197,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "要徑與前置關係",
+    "explanationSummary": "前置邏輯是決定施工要徑的核心",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "要徑取決於活動工期和相互關係。例如防水試水完成後才可做保護層，若移除這項限制，保護層的最早開工與整體要徑可能改變。天氣非網圖的邏輯關係，但可藉工作日曆或工期估計間接影響結果。",
+    "optionExplanations": [
+      "工期改變可能讓另一條路徑變成要徑",
+      "忽略前置作業會算錯最早時程與路徑",
+      "開始時間及前置限制影響進度安排",
+      "氣候若造成歇工仍可藉工期或日曆納入"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 11,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國 GAO 工程時程管理指引",
+        "url": "https://www.gao.gov/assets/690/687052.pdf"
+      }
+    ]
   },
   {
     "id": "103-construction-72",
@@ -4060,7 +4303,7 @@
     "id": "103-construction-73",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "有關工程專案管理(PCM)的敘述,下列何者錯誤?",
     "options": [
       "在執行過程中,應堅守業主立場",
@@ -4080,7 +4323,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4091,13 +4334,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "專案管理角色",
+    "explanationSummary": "受業主委託不等於不問合約而偏袒業主",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "本題考的是PCM應按專業、法規與委託範圍管理，而非不論事實一律站在業主一邊。工程會規範列出招標文件檢討、契約履約管理及進度品質督導等事項；能代理或核定的範圍仍須以業主授權和委託契約為準。",
+    "optionExplanations": [
+      "絕對地「堅守業主立場」不能取代公正專業判斷",
+      "依委託可代理處理履約管理，並非無限代理",
+      "招標及發包文件檢討可在委託範圍",
+      "施工進度、品質的管理督導是常見工作項目"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 11,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：機關委託技術服務與專案管理",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2834&type=C"
+      }
+    ]
   },
   {
     "id": "103-construction-74",
@@ -4458,7 +4728,7 @@
     "id": "103-construction-79",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "模板工在組立 2 樓模板時,因安全防護措施不足,不慎從 2 樓工作架墜落至 1 樓地面。現場立即叫救護車送醫。監造人的下列何種作為最不恰當?",
     "options": [
       "要求施工廠商立即檢查相關設施是否妥善及符合勞安規定",
@@ -4478,7 +4748,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4489,13 +4759,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "承商改善與監造查證",
+    "explanationSummary": "監造督促查證，不能取代承商擬定具體作業安全措施",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "事故發生後除了救護、依法通報，還要控制現場後續風險與保留必要紀錄。施工廠商應按事故原因擬定並執行改善；監造可以要求提出、審查、查證並要求補正，不宜由監造替承包商自行擬妥措施，將承商對作業方法的責任移走。",
+    "optionExplanations": [
+      "查明類似設施是否安全是適當監督",
+      "督促依緊急程序處理和通報適當",
+      "要求書面原因與改善計畫有助查證",
+      "自行擬施工安全方案替代施工者權責最不恰當"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 12,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會監造計畫、品質計畫及契約權責分工表",
+        "url": "https://www.pcc.gov.tw/content/index?eid=383&type=C"
+      }
+    ]
   },
   {
     "id": "103-construction-80",

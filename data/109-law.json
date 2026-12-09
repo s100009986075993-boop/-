@@ -697,7 +697,7 @@
     "id": "109-law-13",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "危老重建",
     "question": "依都市危險及老舊建築物加速重建條例及其施行細則規定申請重建時,下列何者不是應檢附文件之一?",
     "options": [
       "合法建築物之證明文件或尚未完成重建之危險建築物證明文件",
@@ -717,7 +717,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -728,13 +728,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "重建計畫與建照分階段",
+    "explanationSummary": "建造執照申請書不是先行申請核准危老重建計畫的必備附件。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "109 年適用危老條例第 5 條及施行細則。先檢附重建計畫、資格證明及全體權利人同意資料，向地方主管機關申請核准；核准後另依建築法令申請建照。現行基本程序仍區分兩階段。",
+    "optionExplanations": [
+      "合法建物或符合過渡規定的危險建物證明，用以確認重建資格。",
+      "所有權人名冊及同意書證明法定同意要件。",
+      "重建計畫是核准的主要文件。",
+      "建造執照申請書在之後建照階段使用，故選此。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "危老重建條例施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070256"
+      },
+      {
+        "title": "危老重建條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070249"
+      }
+    ]
   },
   {
     "id": "109-law-14",
@@ -4481,7 +4512,7 @@
     "id": "109-law-80",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "危老重建",
     "question": "有關都市危險及老舊建築物加速重建條例之獎勵措施,下列何者錯誤?",
     "options": [
       "補助拆除費用",
@@ -4501,7 +4532,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4512,12 +4543,43 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定獎勵與地方另行補助",
+    "explanationSummary": "補助拆除費不是這部條例直接列舉的普遍獎勵項目。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "109 年適用危老條例第 6 條的容積獎勵及第 8 條的地價稅、房屋稅減免等措施；現行架構亦分列。地方另有拆除補助不等於本條例直接授予一般拆除費獎勵。",
+    "optionExplanations": [
+      "條例未把拆除費補助列為本題所指獎勵，故錯。",
+      "建築容積獎勵有第 6 條依據。",
+      "地價稅優惠在第 8 條，仍須符合要件。",
+      "房屋稅優惠亦在第 8 條，不是一律免稅。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "危老重建條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070249"
+      },
+      {
+        "title": "國土署危老重建條例沿革及歷史版本",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/3965"
+      }
+    ]
   }
 ]

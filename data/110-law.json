@@ -868,7 +868,7 @@
     "id": "110-law-16",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "專任工程人員係指受聘於下列何者之技師或建築師?",
     "options": [
       "建設公司",
@@ -888,7 +888,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -899,13 +899,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "專任工程人員的受聘對象",
+    "explanationSummary": "專任工程人員是受聘於營造業的技師或建築師。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "110 年及現行《營造業法》第 3 條第 9 款，專任工程人員負責其營造業所承攬工程的施工技術指導及施工安全；依其資格稱主任技師或主任建築師。不是泛稱任何有固定職務的工程專業人員。",
+    "optionExplanations": [
+      "建設公司是開發組織名稱，不當然具有此法定雇主身分。",
+      "在建築師事務所工作不等於擔任營造業專任工程人員。",
+      "營造業是條文明定之受聘對象。",
+      "督導機關是外部管理角色，非本定義的雇主。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 2,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "營造業法第 3 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070110&flno=3"
+      }
+    ]
   },
   {
     "id": "110-law-17",
@@ -1267,7 +1294,7 @@
     "id": "110-law-22",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,廣告牌塔主要部分之構造不得為下列何者?",
     "options": [
       "磚造",
@@ -1287,7 +1314,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1298,13 +1325,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "廣告牌塔主要構造材質",
+    "explanationSummary": "廣告牌塔的主要構造不得用磚造或無筋混凝土造。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "110 年及現行設計施工編第 147 條，廣告牌塔等雜項工作物主要部分不能採磚造或無筋混凝土造。這是材質禁用規定，不等於其他材質免作風力、基礎和結構安全檢討。",
+    "optionExplanations": [
+      "磚造是本條明文禁止材質。",
+      "鋼骨鋼筋混凝土不是本條明文禁止材質。",
+      "鋼構造並非條文排除。",
+      "鋼筋混凝土造與明文禁用的無筋混凝土造不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 147 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=147"
+      }
+    ]
   },
   {
     "id": "110-law-23",
@@ -1466,7 +1520,7 @@
     "id": "110-law-25",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,高層建築物之總樓地板面積與留設空地之比,在商業區時至多不得大於多少?",
     "options": [
       "25",
@@ -1486,7 +1540,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1497,19 +1551,46 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高層商業區總樓地板與空地",
+    "explanationSummary": "高層建築位於商業區時，總樓地板面積除以留設空地至多為 30。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "110 年及現行設計施工編第 228 條，高層建築物此比值在商業區不得大於 30、住宅或其他分區不得大於 15。注意分母是留設空地，並非整筆基地面積，所以不等於一般容積率。",
+    "optionExplanations": [
+      "25 不是商業區的法定上限。",
+      "30 符合。",
+      "35 已超上限。",
+      "40 也超上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 228 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=228"
+      }
+    ]
   },
   {
     "id": "110-law-26",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "都市更新地區內土地增值稅得予減免,下列何者依規定係減徵40%?",
     "options": [
       "依權利變換取得之土地,於更新後第一次移轉時",
@@ -1529,7 +1610,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1540,13 +1621,48 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "土地增值稅減徵與免徵",
+    "explanationSummary": "權利變換取得土地後的第一次移轉，土地增值稅減徵 40%。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "110 年適用《都市更新條例》第 67、68 條，先分辨三種結果：第一次移轉減徵四成、分配太小而改領現金或抵付共同負擔等免徵、符合信託條件且因信託移轉者不課徵。現行對應條文仍分別規定。",
+    "optionExplanations": [
+      "權利變換取得後第一次移轉是減徵四成。",
+      "未達最小分配面積改領現金，法律用免徵。",
+      "用土地與建物抵付權利變換負擔，土地增值稅及契稅是免徵。",
+      "符合前項自益信託要件的信託移轉，屬不課徵，不是減徵四成。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例第 67 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=67"
+      },
+      {
+        "title": "都市更新條例第 68 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070008&flno=68"
+      },
+      {
+        "title": "110 年都市更新條例歷史版本",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL003598?date=20210528"
+      }
+    ]
   },
   {
     "id": "110-law-27",
@@ -1630,7 +1746,7 @@
     "id": "110-law-28",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,架空走廊如穿越道路,其廊身與路面垂直淨距離最低不得小於多少?",
     "options": [
       "4.2 公尺",
@@ -1650,7 +1766,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1661,19 +1777,46 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "穿越道路架空走廊垂直淨距",
+    "explanationSummary": "跨道路的架空走廊至路面垂直淨距至少 4.6 公尺。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "110 年及現行設計施工編第 10 條規定架空走廊之構造，穿越道路時從廊身至路面的垂直可通行淨空不得小於 4.6 公尺；勿把側牆高度與跨路淨空相加代替檢核。",
+    "optionExplanations": [
+      "4.2 不足 4.6。",
+      "4.4 仍低於最低淨距。",
+      "4.6 是本條最低限。",
+      "4.8 可高於下限，卻不是法定最小值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 10 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=10"
+      }
+    ]
   },
   {
     "id": "110-law-29",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,高度超過幾公尺之煙囪應為鋼筋混凝土造或鋼鐵造?",
     "options": [
       "6",
@@ -1693,7 +1836,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1704,13 +1847,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "煙囪高度與構造材料",
+    "explanationSummary": "煙囪高度超過 10 公尺時應採鋼筋混凝土或鋼鐵造。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "110 年及現行設計施工編第 146 條特別規定高度超過 10 公尺者之構造。注意條文使用「超過」，所以等於 10 公尺不由這一款觸發；仍須符合煙囪其他構造與相關規定。",
+    "optionExplanations": [
+      "6 公尺不是該款高度門檻。",
+      "8 公尺也不是。",
+      "9 公尺未達該款需要更換材料的界線。",
+      "10 公尺是題問「超過」的界線。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 146 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=146"
+      }
+    ]
   },
   {
     "id": "110-law-30",
@@ -1790,7 +1960,7 @@
     "id": "110-law-31",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "樓地板面積超過50 平方公尺之居室,其天花板或天花板下方80 公分範圍以內之有效通風面積未達樓地板面積至多百分之多少者,視為無窗戶居室?",
     "options": [
       "1",
@@ -1810,7 +1980,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1821,13 +1991,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無窗戶居室的高位通風判準",
+    "explanationSummary": "超過 50 平方公尺的居室，高位有效通風面積未達樓地板 2% 者屬無窗戶居室。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "110 年及現行設計施工編第 1 條第 35 款，除了有效採光及可供避難開口，另獨立檢查大居室天花板或其下 80 公分內的高位有效通風。若居室 60 平方公尺，這一款的門檻等於 1.2 平方公尺。",
+    "optionExplanations": [
+      "1% 少算一半，不是條文值。",
+      "2% 符合高位通風判準。",
+      "3% 不是這款。",
+      "4% 亦不是，勿與其他開口規定混用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 1 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "110-law-32",
@@ -1954,7 +2151,7 @@
     "id": "110-law-34",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則之規定,建築物內規定應設置之樓梯可以何者代替之?",
     "options": [
       "坡道",
@@ -1974,7 +2171,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1985,13 +2182,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定樓梯可用坡道替代",
+    "explanationSummary": "符合淨寬、坡度及防滑規定的坡道，可替代建築物法定樓梯。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "110 年及現行設計施工編第 39 條對可代替樓梯的坡道要求依第 33 條取淨寬、坡度不得超過 1/8、並使用粗面或其他防滑處理。若兼作無障礙通路，仍須另外符合該部分的坡度或平台規定。",
+    "optionExplanations": [
+      "坡道是第 39 條明列的替代方式。",
+      "昇降階梯為運輸設備，不是該條替代項目。",
+      "昇降機不能援此條取代法定樓梯。",
+      "輪椅昇降台解決特定通達問題，亦不是本條替代方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則設計施工編第 39 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=39"
+      }
+    ]
   },
   {
     "id": "110-law-35",
@@ -2985,7 +3209,7 @@
     "id": "110-law-48",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫法",
     "question": "有關國土計畫及區域計畫之法定計畫年期,下列敘述何者正確?",
     "options": [
       "全國國土計畫之計畫年期,以不超過30 年為原則",
@@ -3005,7 +3229,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3016,13 +3240,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "國土及區域計畫年期",
+    "explanationSummary": "全國及地方國土計畫原則 20 年，區域計畫原則 25 年。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "110 年及現行《國土計畫法施行細則》第 3、6 條，無論全國或直轄市、縣市國土計畫皆以不超過 20 年為原則；《區域計畫法施行細則》第 3 條另採 25 年原則。要先辨識計畫法源，不能只按行政層級猜數字。",
+    "optionExplanations": [
+      "全國國土計畫原則是 20 年，非 30 年。",
+      "地方國土計畫原則 20 年正確。",
+      "全國區域計畫用 25 年原則，非 20。",
+      "地方區域計畫也不是 10 年原則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土計畫法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070241"
+      },
+      {
+        "title": "區域計畫法施行細則第 3 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070031&flno=3"
+      }
+    ]
   },
   {
     "id": "110-law-49",
@@ -3313,7 +3568,7 @@
     "id": "110-law-54",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國家公園法",
     "question": "國家公園內之特別景觀區,為應特殊需要,經國家公園管理處之許可,下列何者非屬得為之行為?",
     "options": [
       "引進外來動、植物",
@@ -3333,7 +3588,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3344,13 +3599,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特別景觀區的特殊許可",
+    "explanationSummary": "利用溫泉水源不是第 17 條特別景觀區管理處許可的列項。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "110 年及現行《國家公園法》第 17 條在特別景觀區或生態保護區就特殊需要列了管理處許可項目。第 14 條的一般管制區或遊憩區規定不能套用；涉及水資源開發另有第 20 條的審議核准。",
+    "optionExplanations": [
+      "引進外來動植物是第 17 條列項，須特殊需要並經許可。",
+      "採集標本也是列項，非自由採集。",
+      "使用農藥在第 17 條有特殊許可規定，另受分區及相關法限制。",
+      "溫泉水源利用是第 14 條列項，不是第 17 條事由，故選此。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國家公園法第 13 至 20 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070105"
+      },
+      {
+        "title": "國家公園署法規",
+        "url": "https://www.nps.gov.tw/ch/titlelist/reginquiry/2885"
+      }
+    ]
   },
   {
     "id": "110-law-55",
@@ -4696,7 +4982,7 @@
     "id": "110-law-76",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "住宅法",
     "question": "依住宅法及住宅性能評估實施辦法規定,下列敘述何者錯誤?",
     "options": [
       "住宅性能評估分新建住宅性能評估及既有住宅性能評估2 類",
@@ -4716,7 +5002,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4727,19 +5013,50 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅性能評估申請主體",
+    "explanationSummary": "既有住宅的承租人不能以承租身分單獨申請。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "110 年考試時的《住宅性能評估實施辦法》分新建及既有兩類、各性能以第 1 至 4 級表達。新建由起造人申請，既有由所有權人或公寓大廈管理委員會申請。現行亦維持對承租人不具單獨申請主體的區分。",
+    "optionExplanations": [
+      "新建、既有是兩種評估情境。",
+      "第 1 至第 4 級為四個等級。",
+      "新建申請主體為起造人。",
+      "租賃身分不是既有評估的法定申請資格，故錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "住宅性能評估實施辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070207"
+      },
+      {
+        "title": "內政部不動產資訊平台住宅性能評估",
+        "url": "https://pip.moi.gov.tw/Publicize/Info/J2010"
+      }
+    ]
   },
   {
     "id": "110-law-77",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "危老重建",
     "question": "依都市危險及老舊建築物加速重建條例規定申請重建時,下列敘述何者錯誤?",
     "options": [
       "由新建建築物之設計人擬具重建計畫",
@@ -4759,7 +5076,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4770,13 +5087,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "起造人與設計人的程序角色",
+    "explanationSummary": "擬具並提出重建計畫的法定主體是起造人，不是設計人。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "110 年及現行危老條例第 5 條，以起造人擬具重建計畫，取得範圍內全體土地及合法建物所有權人同意後，送地方主管機關核准，再依建築法令申請建照。建築師協助繪圖與簽證不使其當然成為起造人。",
+    "optionExplanations": [
+      "把起造人誤寫成設計人。",
+      "須有範圍內全體法定權利主體的同意。",
+      "向直轄市、縣市主管機關申請核准正確。",
+      "計畫核准後依法另申請建築執照正確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "危老重建條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070249"
+      },
+      {
+        "title": "國土署危老重建條例沿革及歷史版本",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/3965"
+      }
+    ]
   },
   {
     "id": "110-law-78",
@@ -4825,7 +5173,7 @@
     "id": "110-law-79",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "危老重建",
     "question": "依都市危險及老舊建築物建築容積獎勵辦法規定,重建計畫範圍內建築基地面積達500 平方公尺以上者,取得候選等級綠建築證書之容積獎勵額度,下列何者錯誤?",
     "options": [
       "鑽石級:基準容積百分之十",
@@ -4845,7 +5193,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4856,13 +5204,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "綠建築候選證書獎勵分級",
+    "explanationSummary": "危老獎勵的綠建築合格級為基準容積 2%，不是 4%。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "110 年適用 109 年公布版《都市危險及老舊建築物建築容積獎勵辦法》第 7 條，面積條件依題成立時，綠建築候選證書從鑽石至合格按 10、8、6、4、2% 分級；現行同條分級未改。不能把銅級的數值放到合格級。",
+    "optionExplanations": [
+      "鑽石級 10% 符合。",
+      "黃金級 8% 符合。",
+      "銀級 6% 符合。",
+      "4% 對應銅級，合格級為 2%，故錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "危老重建容積獎勵辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070258"
+      },
+      {
+        "title": "國土署 109 年版及歷史沿革",
+        "url": "https://uract.nlma.gov.tw/rule/detail/1296"
+      }
+    ]
   },
   {
     "id": "110-law-80",

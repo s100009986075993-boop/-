@@ -2059,7 +2059,7 @@
     "id": "108-construction-36",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "在建築工地經常使用吊升荷重在3 公噸以上之移動式起重機進行資材吊升,下列敘述何者錯誤?",
     "options": [
       "起重機操作人員僅接受特殊作業安全衛生教育訓練後便可操作起重機",
@@ -2079,7 +2079,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2090,13 +2090,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "危險性起重機操作資格",
+    "explanationSummary": "三公噸以上不是只有一般特殊作業訓練便可操作",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "三公噸以上移動式起重機屬危險性機械；機械須依規定接受檢查，操作員要具該類機具的訓練或技能資格。吊掛前仍須確認用具及防脫裝置，不可用合格人員身分取代機械本體或吊具安全查驗。",
+    "optionExplanations": [
+      "將危險性機械操作資格與一般特殊作業訓練混同",
+      "製造或輸入後使用須走檢查程序",
+      "吊具強度規格是吊掛前的重要檢點",
+      "吊鉤應有防止被吊物脫落的裝置"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部《職業安全衛生教育訓練規則》第12條",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=12&id=FL015022"
+      }
+    ]
   },
   {
     "id": "108-construction-37",

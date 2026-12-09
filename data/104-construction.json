@@ -1051,7 +1051,7 @@
     "id": "104-construction-21",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構構法",
     "question": "同一建築物由高層量體及低層量體建築物組成時,量體間採取何種處理方式較恰當?",
     "options": [
       "以伸縮縫完全分開",
@@ -1071,7 +1071,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1082,13 +1082,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高低量體分隔與防碰撞",
+    "explanationSummary": "依兩量體變形留有足夠的結構分隔距離",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "高層與低層量體的剛度、振動週期和側移可不同。如果設計為兩個獨立結構體，分隔縫須按相對變形留足有效淨寬，並處理跨縫構件，不是只留裝飾性縫。題中選伸縮縫完全分開；實務上須按耐震設計檢核，亦可另外設計一體式系統。",
+    "optionExplanations": [
+      "四個選項中惟有構造分隔直接對應兩量體差異變形",
+      "梁柱尺寸相同並不代表側向變形相同",
+      "只加強一側不等於已處理變形協調",
+      "削減低樓層梁柱不會解決碰撞或傳力問題"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《建築物耐震設計規範及解說》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "104-construction-22",

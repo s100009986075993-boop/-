@@ -4302,7 +4302,7 @@
     "id": "107-construction-72",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "有關新建建築物對土壤液化之對策,下列敘述何者錯誤?",
     "options": [
       "土壤改良",
@@ -4322,7 +4322,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4333,13 +4333,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "土壤液化對策",
+    "explanationSummary": "連續基礎本身不消除液化或其影響",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "液化時土體失去強度和剛度，連續基礎只能分攤部分受力，不能單靠連成一條就當作對策。經評估可改良地盤、採延伸至適當持力層的樁基礎，或在具條件時挖除淺層易液化土後置換；仍須檢核沉陷與側移。",
+    "optionExplanations": [
+      "土壤改良可提高抗液化或減少變形",
+      "樁可穿越弱層但須檢核地震土作用",
+      "連續並未處理液化土體及相應變形",
+      "淺層有條件時可挖除置換，不能只加深而不評估"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 9,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA 基礎耐震分析與液化改良參考",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi11032/nhi11032.pdf"
+      }
+    ]
   },
   {
     "id": "107-construction-73",

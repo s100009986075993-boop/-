@@ -998,7 +998,7 @@
     "id": "114-law-14",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物公共安全",
     "question": "依原有合法建築物公共安全改善辦法規定,各類組建築物各改善項目的改善方式,與下列何者無關?",
     "options": [
       "建築物領得建造執照時間",
@@ -1018,7 +1018,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1029,13 +1029,40 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "原合法建物改善的法規時間基準",
+    "explanationSummary": "產權移轉時間不是附表用來判斷改善方式的時間。",
+    "explanationBatch": "2026-12-07-111",
+    "solution": "114 年與現行《原有合法建築物公共安全改善辦法》附表一依使用類組與改善項目列出改善方式。時間欄看興建完成、領得建造執照或變更使用執照的適用日期；買賣交屋不會單以產權移轉時間重定這項標準。",
+    "optionExplanations": [
+      "領得建造執照的時間列在附表欄名。",
+      "興建完成的時間也是欄位判斷基準。",
+      "產權移轉是物權交易，不是本附表時間基準。",
+      "變更使用執照的時間列入。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 2,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "原有合法建築物公共安全改善辦法與附表一",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070150"
+      }
+    ]
   },
   {
     "id": "114-law-15",
