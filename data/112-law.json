@@ -542,7 +542,7 @@
     "id": "112-law-09",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "高層建築",
     "question": "依建築技術規則有關高層建築物之規定,高層建築物之總樓地板面積與留設空地之比不得大於一定值,如基地屬工業區其值為何?",
     "options": [
       "15",
@@ -562,7 +562,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題，依考試當時適用規定。所列答題條件已與現行條文比對；實務應另查個案適用版本。",
     "image": "assets/112-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -573,13 +573,44 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工業區高層建築的留設空地",
+    "explanationSummary": "工業區屬其他使用分區，總樓地板面積與留設空地之比上限是15。",
+    "explanationBatch": "2026-12-07-92",
+    "solution": "設計施工編第228條把商業區上限定為30，住宅區及其他使用分區定為15，工業區並無單獨額度。這裡分母是留設空地，不是整塊基地，不能當成容積率。若總樓地板面積6,000平方公尺，按此比例至少要有400平方公尺留設空地，仍須查其他要求。",
+    "optionExplanations": [
+      "工業區用其他使用分區的上限15。",
+      "20不是本條列的上限。",
+      "25不是本條比值，不能與其他高層建築規則混用。",
+      "30是商業區上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第228條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=228"
+      },
+      {
+        "title": "內政部國土管理署：112年前規範彙編第228條",
+        "url": "https://www.nlma.gov.tw/uploads/files/e56a67b8bc08a4d7ecdf436ce39ae476.pdf#page=181"
+      }
+    ]
   },
   {
     "id": "112-law-10",
@@ -671,7 +702,7 @@
     "id": "112-law-12",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "老人住宅",
     "question": "依建築技術規則規定,老人住宅之臥室,其樓地板面積應為9 平方公尺以上,居住人數最多不得超過多少人?",
     "options": [
       "1",
@@ -691,7 +722,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題，依考試當時適用規定。所列答題條件已與現行條文比對；實務應另查個案適用版本。",
     "image": "assets/112-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -702,19 +733,46 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單間臥室人數與面積限制",
+    "explanationSummary": "老人住宅每間臥室至多2人，且樓地板面積至少9平方公尺。",
+    "explanationBatch": "2026-12-07-92",
+    "solution": "設計施工編第294條分別規定每間臥室的人數上限與面積下限。單人房或雙人房都要符合最低面積；不能因面積加大就讓同一間住三人以上，也不需要把9平方公尺乘以每間人數。此處是單間老人住宅臥室的規定。",
+    "optionExplanations": [
+      "單人入住可符合，但1人不是上限。",
+      "2人是每間上限，面積仍至少9平方公尺。",
+      "臥室做大也不能依本條當作三人房。",
+      "不能把整戶人數和一間臥室的人數混同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第294條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=294"
+      }
+    ]
   },
   {
     "id": "112-law-13",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "特定建築物",
     "question": "下列何者不是建築技術規則所稱的特定建築物?",
     "options": [
       "電影院",
@@ -734,7 +792,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題，依考試當時適用規定。所列答題條件已與現行條文比對；實務應另查個案適用版本。",
     "image": "assets/112-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -745,13 +803,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "列舉用途與特定規模條件",
+    "explanationSummary": "電影院、學校、汽車加油站明列；集合住宅不因達1,000平方公尺就列入。",
+    "explanationBatch": "2026-12-07-92",
+    "solution": "設計施工編第117條按用途列舉特定建築物，部分用途另有附加規模條件。電影院在第1款、學校在第5款、汽車加油站在第10款。不能把另一用途的面積門檻移給集合住宅；若有複合用途，仍需依各部分用途另查。",
+    "optionExplanations": [
+      "電影院明列第1款，不應套用同款集會堂規定。",
+      "學校明列第5款。",
+      "汽車加油站明列第10款。",
+      "本題所求：集合住宅沒有因1,000平方公尺而列入。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第117條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=117"
+      }
+    ]
   },
   {
     "id": "112-law-14",
@@ -1118,7 +1203,7 @@
     "id": "112-law-20",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "高層建築",
     "question": "依建築技術規則規定,高層建築物地下各層最大樓地板面積之計算公式Ao≦(1+Q)A/2,下列敘述何者正確?",
     "options": [
       "公式中之Q,為該案件實際設計之建蔽率",
@@ -1138,7 +1223,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題，依考試當時適用規定。所列答題條件已與現行條文比對；實務應另查個案適用版本。",
     "image": "assets/112-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1149,13 +1234,44 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下層面積公式中的基地面積及建蔽率",
+    "explanationSummary": "第230條公式以A為基地面積，Q為該基地的最大建蔽率。",
+    "explanationBatch": "2026-12-07-92",
+    "solution": "地下各層依Aₒ≤(1＋Q)A/2檢討，不以現況或提案的地面層投影倒推。例：基地1,000平方公尺、最大建蔽率60%，代入Q＝0.60，通常上限為800平方公尺。因施工安全或停車設備等特殊需要，仍須依條文完成預審並認定有增加必要，才可用例外。",
+    "optionExplanations": [
+      "實際設計建蔽率可能比最大建蔽率低，卻不是公式的Q。",
+      "公式以適用法規所定的最大建蔽率為Q。",
+      "A是基地面積，不是建築物地面投影面積。",
+      "最大建築面積是基地乘建蔽率得到的量，不可代替A。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第230條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=230"
+      },
+      {
+        "title": "內政部國土管理署：高層建築規範彙編",
+        "url": "https://www.nlma.gov.tw/uploads/files/b900e8541e7bf949c03f44d1fa2add27.pdf#page=183"
+      }
+    ]
   },
   {
     "id": "112-law-21",
@@ -1403,7 +1519,7 @@
     "id": "112-law-26",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依違章建築處理辦法,直轄市、縣(市)主管建築機關,應於接到違章建築查報人員報告之日起最多幾日內實施勘查,認定必須拆除者,應即拆除之?",
     "options": [
       "3",
@@ -1423,7 +1539,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題，依考試當時適用規定。所列答題條件已與現行條文比對；實務應另查個案適用版本。",
     "image": "assets/112-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1434,13 +1550,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "查報違章建築後的勘查期限",
+    "explanationSummary": "地方主管建築機關收到查報後，須於5日內勘查。",
+    "explanationBatch": "2026-12-07-92",
+    "solution": "違章建築處理辦法第5條所說的5日，是從地方主管建築機關收到查報人員的報告起算的勘查期限。勘查後認定必須拆除者應即拆除，不能把勘查的5日換成認定後還可等5日才拆。題問是法定勘查期限。",
+    "optionExplanations": [
+      "3日勘查並未超期，但不是條文規定的期限。",
+      "5日是收到報告後應實施勘查的法定期限。",
+      "10日已超過勘查期限。",
+      "15日亦不是本條勘查期限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "違章建築處理辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070124&flno=5"
+      }
+    ]
   },
   {
     "id": "112-law-27",
@@ -2342,7 +2485,7 @@
     "id": "112-law-40",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築管理",
     "question": "依違章建築處理辦法,既存違章建築影響公共安全者,當地主管建築機關應訂定拆除計畫限期拆除; 不影響公共安全者,由當地主管建築機關分類分期予以列管拆除。有關影響公共安全之範圍(不考慮經當地主管建築機關認有必要情形),下列敘述何者錯誤?",
     "options": [
       "供營業使用之整幢違章建築。營業使用之對象由當地主管建築機關於查報及拆除計畫中定之",
@@ -2362,7 +2505,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題，依考試當時適用規定。所列答題條件已與現行條文比對；實務應另查個案適用版本。",
     "image": "assets/112-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2373,13 +2516,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "既存違建納入公共安全拆除計畫",
+    "explanationSummary": "單憑增建一層不達所列二層門檻；但占用法定屋頂避難平臺是另一獨立條件。",
+    "explanationBatch": "2026-12-07-92",
+    "solution": "違章建築處理辦法第11條之1分列整幢營業違建、合法建物垂直及水平增建等。垂直增建列占用法定屋頂避難平臺，或違建樓層達二層以上。只有一層且未交代占平臺時，不能說是本題所列公共安全類型；不符該分類也不會使違建合法。",
+    "optionExplanations": [
+      "營業用的整幢違建屬明列類型。",
+      "本題的單層垂直增建未達二層門檻，且未指出占用法定避難平臺。",
+      "水平違建占用防火間隔屬條文所列情形。",
+      "水平違建占用騎樓也有明文。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "違章建築處理辦法第11條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070124&flno=11-1"
+      }
+    ]
   },
   {
     "id": "112-law-41",
@@ -2539,7 +2709,7 @@
     "id": "112-law-43",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫公共設施保留地臨時建築使用辦法規定,在公共設施道路及綠地保留地上,申請臨時建築者,限於計畫寬度在15 公尺寬以上,並應於其兩側至少各保留多少公尺寬之通路?",
     "options": [
       "2",
@@ -2559,7 +2729,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題，依考試當時適用規定。所列答題條件已與現行條文比對；實務應另查個案適用版本。",
     "image": "assets/112-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2570,13 +2740,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "道路或綠地保留地的兩側通路",
+    "explanationSummary": "計畫寬度須達15公尺，兩側通路各留4公尺。",
+    "explanationBatch": "2026-12-07-92",
+    "solution": "公共設施保留地臨時建築使用辦法第7條，對計畫寬度達15公尺的道路或綠地保留地，要求兩側各留4公尺寬通路。不能把合計8公尺改留同一側，也不能套用前條就其他保留地連接既成巷道或自設通路的條件。",
+    "optionExplanations": [
+      "2公尺是前條所涉的其他通路條件，不是本題兩側寬度。",
+      "兩側各4公尺，符合第7條。",
+      "6公尺不是第7條各側寬度。",
+      "8公尺只是兩側相加，不是每側都要8公尺。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫公共設施保留地臨時建築使用辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070003&flno=7"
+      }
+    ]
   },
   {
     "id": "112-law-44",
@@ -3563,7 +3760,7 @@
     "id": "112-law-62",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "廣告物管理",
     "question": "某公寓大廈屋頂平台擬設置高度7 公尺之樹立廣告,其申請審查許可之規定,下列敘述何者錯誤?",
     "options": [
       "應備具申請書及設計圖說,並委由開業建築師申請雜項執照",
@@ -3583,7 +3780,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國112年考題，依考試當時適用規定。所列答題條件已與現行條文比對；實務應另查個案適用版本。",
     "image": "assets/112-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3594,13 +3791,48 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公寓屋頂樹立廣告的執照與同意",
+    "explanationSummary": "7公尺屋頂樹立廣告不在免雜照內；住戶同意與行政審查是兩道不同要求。",
+    "explanationBatch": "2026-12-07-92",
+    "solution": "屋頂和地面的樹立廣告有不同免照高度；屋頂免雜項執照限高度未超過3公尺。7公尺須將審查許可併同雜照辦理，並檢附圖說及設置處所權利證明。公寓大廈另要檢查有無報備的規約或會議決議，以及第33條第2款就屋頂廣告決議所要求的頂層所有權人同意。不能拿行政許可取代這些程序。",
+    "optionExplanations": [
+      "超出屋頂免照高度，依雜照申請與設計人規定備圖送審。",
+      "廣告招牌燈須按設備編第14條，不因屬樹立式而豁免。",
+      "本題所求：不能把屋頂廣告的一律免經頂層區分所有權人同意視為正確。",
+      "已報備的規約或會議決議禁止設置時仍受其限制，不能靠申請雜照避開。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 7,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "招牌廣告及樹立廣告管理辦法第3、5、7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070140"
+      },
+      {
+        "title": "公寓大廈管理條例第8、33條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118"
+      },
+      {
+        "title": "建築法第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=13"
+      }
+    ]
   },
   {
     "id": "112-law-63",

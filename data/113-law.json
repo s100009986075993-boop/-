@@ -2184,7 +2184,7 @@
     "id": "113-law-36",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "依建築技術規則規定,除衛生醫療類(F-1 組)或經中央主管建築機關認可之建築物外,其總樓地板面積最少達多少平方公尺以上之新建建築物,應適用建築物雨水或生活雜排水回收再利用項目之檢討?",
     "options": [
       "4000",
@@ -2204,7 +2204,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國113年考題，依考試當時適用規定。所列答題條件已與現行條文比對；實務應另查個案適用版本。",
     "image": "assets/113-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2215,13 +2215,40 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築用水回收再利用的適用規模",
+    "explanationSummary": "新建建築總樓地板面積達一萬平方公尺即應檢討，F-1或經中央認可者除外。",
+    "explanationBatch": "2026-12-07-92",
+    "solution": "建築設計施工編第298條第4款的判讀順序是：是否為新建、總樓地板面積是否達10,000平方公尺、是否屬F-1或經中央主管建築機關認可的例外。「達」包含正好10,000；此款是雨水或生活雜排水回收再利用，不等同基地保水或貯集滯洪。",
+    "optionExplanations": [
+      "4,000未達本款門檻；不代表沒有其他雨水規定。",
+      "6,000也未達本款門檻。",
+      "10,000是本款新建案門檻，仍須檢查例外。",
+      "12,000已超過門檻，但不是門檻本身。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第298條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=298"
+      }
+    ]
   },
   {
     "id": "113-law-37",
