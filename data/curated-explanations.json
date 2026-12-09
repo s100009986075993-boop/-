@@ -40292,5 +40292,340 @@
         "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070256&flno=2"
       }
     ]
+  },
+  "98-environment-31": {
+    "answerIndex": 0,
+    "chapter": "綠建築",
+    "chapterDetail": "室內環境指標的評估目的",
+    "explanationSummary": "室內環境指標以健康性與環境性觀察居住品質，不是把節能列為本指標的兩大角度之一。",
+    "solution": "先區分室內環境和日常節能兩個指標。室內環境著重隔音、採光、通風換氣及室內建材裝修等對健康與環境的影響；自然通風採光可能順帶節能，不能把節能效果換成該指標的主軸。台灣建築中心的指標說明使用健康性與環境性，也列出提高外窗氣密性及選用生態建材等作法。",
+    "optionExplanations": [
+      "把環境性換成節能性，混淆兩種指標。",
+      "通風、採光、聲環境與污染負荷皆屬所列範疇。",
+      "良好氣密性有助減少聲音由窗縫漏入，整體仍看窗及安裝的隔音性能。",
+      "生態建材是改善方向之一，實際仍須依材料性能與適用評估手冊判定。"
+    ],
+    "batch": "2026-12-07-97",
+    "extraSources": [
+      {
+        "title": "台灣建築中心：室內環境指標",
+        "url": "https://gb.tabc.org.tw/modules/pages/indoor"
+      },
+      {
+        "title": "內政部建築研究所：技術手冊",
+        "url": "https://www.abri.gov.tw/News.aspx?n=20916&sms=9512"
+      }
+    ],
+    "regulation": "民國98年考題；用當年題意區分綠建築室內環境與日常節能，不以舊選項替代現行評估手冊。"
+  },
+  "103-environment-21": {
+    "answerIndex": 0,
+    "chapter": "建築給排水",
+    "chapterDetail": "傳統住宅化糞系統的氧化槽順序",
+    "explanationSummary": "就題目的四槽配置，先腐敗，再沉澱、過濾，最後氧化。",
+    "solution": "按考題採用的傳統四槽配置，原污水先進腐敗槽作前段處理，再經沉澱分離固體；經過濾後，才進氧化槽。可用臺北市環保局的化糞池四槽示意對照槽名與先後；這不是現行所有住宅污水設備的唯一流程。不同生物處理系統可有不同的曝氣、沉澱、消毒配置，實際設計仍按核准型式及適用規範。",
+    "optionExplanations": [
+      "四階段順序符合題述傳統配置。",
+      "把過濾放在前處理之前，且倒置腐敗與沉澱。",
+      "把氧化當首道、腐敗當尾段，與題示型式相反。",
+      "漏了過濾前的沉澱次序，並將沉澱放在氧化之後。"
+    ],
+    "batch": "2026-12-07-97",
+    "extraSources": [
+      {
+        "title": "臺北市環保局：社區大廈環境衛生管理手冊圖2-3",
+        "url": "https://www-ws.gov.taipei/001/Upload/001/upload/public/attachment/711913512090.pdf#page=7"
+      },
+      {
+        "title": "國土管理署：建築物污水處理設施設計技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/5"
+      },
+      {
+        "title": "考選部：103年更正清冊建築環境控制，無更正",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=103170&t=A#page=4"
+      }
+    ],
+    "regulation": "民國103年考題；傳統四槽型式，不代表所有現行核准處理流程。"
+  },
+  "111-construction-08": {
+    "answerIndex": 0,
+    "chapter": "建築材料",
+    "chapterDetail": "瓷器、炻器、陶器的吸水率與燒成",
+    "explanationSummary": "題中石製品依燒成脈絡理解為炻器，典型吸水率由瓷、炻、陶遞增，典型燒成溫度反向。",
+    "solution": "先確認題目在比較需要燒成的三種陶瓷體，因此「石製品」按炻器（stoneware）理解，不是天然石材。一般陶器體較多孔，炻器較緻密，瓷器高度玻化後通常吸水最低；在題目的典型分類中，燒成溫度趨勢是瓷器高於炻器、高於陶器。實際區間會因配方與製程重疊，數值分類以產品檢測為準。",
+    "optionExplanations": [
+      "兩個順序均符合題目以典型陶瓷為對象的比較。",
+      "把炻器的吸水率和燒成溫度都排在瓷器的另一側。",
+      "典型燒成順序正確，但瓷器吸水率通常更低。",
+      "典型吸水順序正確，但題中瓷器燒成溫度較高。"
+    ],
+    "batch": "2026-12-07-97",
+    "extraSources": [
+      {
+        "title": "美國國家公園署：陶瓷材質分類與孔隙",
+        "url": "https://www.nps.gov/subjects/museums/upload/MHI_AppP_CeramicGlassStoneObjects.pdf#page=4"
+      }
+    ]
+  },
+  "111-construction-15": {
+    "answerIndex": 2,
+    "chapter": "木材",
+    "chapterDetail": "木材乾燥、纖維方向與心邊材",
+    "explanationSummary": "按選項比較，C 最接近一般性質；心材耐久和乾燥變形仍受樹種及加工支配。",
+    "solution": "含水率宜按材種、用途及使用環境設定，40%至50%通常仍過高；受壓性能與纖維方向有關，不能看成等向材料。部分樹種的心材含抽出物，使其較邊材耐腐朽，故依考選部選C；但不可把心材一概等同不翹曲、不受蟲害，收縮與翹曲也受年輪方向、含水梯度和乾燥控制影響。人工乾燥以窯乾等控制程序為例，與單純暴露在空氣中自然乾燥有別。",
+    "optionExplanations": [
+      "不能將40%至50%當成一般構造用乾材的目標。",
+      "順紋與橫紋的抗壓行為不同，不能忽略纖維方向。",
+      "屬四項中最適當的常見心邊材比較；耐久和變形有樹種及條件差異。",
+      "自然空氣乾燥不是與浸水並列的兩種人工乾燥法。"
+    ],
+    "batch": "2026-12-07-97",
+    "extraSources": [
+      {
+        "title": "USDA Forest Products Lab：木材含水與物性",
+        "url": "https://research.fs.usda.gov/treesearch/62243"
+      },
+      {
+        "title": "USDA Forest Products Lab：木材方向與力學性質",
+        "url": "https://research.fs.usda.gov/treesearch/62244"
+      },
+      {
+        "title": "USDA Forest Products Lab：木材乾燥與尺寸控制",
+        "url": "https://research.fs.usda.gov/treesearch/62261"
+      }
+    ]
+  },
+  "111-construction-20": {
+    "answerIndex": 1,
+    "chapter": "基礎工程",
+    "chapterDetail": "辨別基樁作用種類與施工方式",
+    "explanationSummary": "基樁可按作用分端承、摩擦等；離心式RC或預力樁通常屬預製樁。",
+    "solution": "先區分荷重怎麼傳到地盤，和樁怎麼製造。端承樁主要把力傳至樁尖持力層，摩擦樁主要靠樁側抗力；題列壓實樁則偏向地盤改良的用途分類，不能把幾類當成同一個完全互斥的分法。離心式RC與預力樁通常在廠內成形，反循環鑽掘為現地成孔，需要依孔壁和地下水條件考慮穩定液。",
+    "optionExplanations": [
+      "聯合基礎是相鄰柱共用基腳，非遇塑流性軟土便適用。",
+      "列舉端承、摩擦及具壓實目的的類型，符合依需求區分。",
+      "離心成形的RC及預力樁一般是預製，不是現場鑄造樁。",
+      "反循環鑽孔並非一律免用穩定液，應依地層與成孔要求。"
+    ],
+    "batch": "2026-12-07-97",
+    "extraSources": [
+      {
+        "title": "國土管理署：基礎設計規範樁基礎",
+        "url": "https://www.nlma.gov.tw/uploads/files/eae780dc06eb6f461525004a032b5401.pdf#page=75"
+      },
+      {
+        "title": "國土管理署：第02468章反循環式鑽掘混凝土基樁",
+        "url": "https://www.nlma.gov.tw/uploads/files/5cbed21167d317ce1b020d13ed03f94f.pdf#page=6"
+      }
+    ]
+  },
+  "111-construction-28": {
+    "answerIndex": 0,
+    "chapter": "木作接合",
+    "chapterDetail": "常見木料固定鐵件",
+    "explanationSummary": "一般木作常見釘、螺釘與雙尖固定鐵件；鉚釘不是題目所指通常的固定方式。",
+    "solution": "本題問的是常用，而非有無任何例外。鐵釘以錘擊或釘槍固定，螺釘以螺紋咬持，螞蝗釘是傳統的雙尖固定件；一般鉚釘多藉端部成形夾緊板件，常見於薄金屬。某些工程木接頭確有專用木構鉚固件，但不是這道題的一般木作慣例。",
+    "optionExplanations": [
+      "在題目的普通木作語境，鉚釘不是常規鐵件。",
+      "鐵釘是常用木作固定件。",
+      "螺釘可用於板件或木構接合，為常用鐵件。",
+      "雙尖形固定件可釘入木料，用於傳統木作固定。"
+    ],
+    "batch": "2026-12-07-97",
+    "extraSources": [
+      {
+        "title": "USDA Forest Products Lab：Wood Handbook 第8章固定件",
+        "url": "https://research.fs.usda.gov/treesearch/62253"
+      }
+    ]
+  },
+  "111-construction-65": {
+    "answerIndex": 1,
+    "chapter": "裝修工程",
+    "chapterDetail": "長條實木地板的支承層順序",
+    "explanationSummary": "架高木地板由角材支承夾板，再鋪面板；不能把夾板錯放到角材下作為同一鋪法。",
+    "solution": "按題設的混凝土樓板上架高木地板，由下而上為防潮層、角材骨架、承托面層的夾板和實木板條。面板要有平整且連續的支承，周邊留縫讓木材因含水率改變可伸縮，踢腳板遮住縫但不宜把面板鎖住。題示約1公分是考題的做法，工程留縫與防潮要求仍看產品和契約。",
+    "optionExplanations": [
+      "防潮、角材、夾板、面板的順序正確。",
+      "將角材與夾板顛倒，不能形成題意中的面層基板。",
+      "周邊留伸縮縫再以踢腳板覆蓋，符合此鋪法的目的。",
+      "先整平底面或以適當墊件調平骨架，目標是確保連續支承。"
+    ],
+    "batch": "2026-12-07-97",
+    "extraSources": [
+      {
+        "title": "國土管理署：住宅整建工程檢核表，木地板",
+        "url": "https://www.nlma.gov.tw/uploads/files/67055080d7e0fc3d6324048acd16eb55.pdf#page=18"
+      }
+    ]
+  },
+  "111-construction-80": {
+    "answerIndex": 1,
+    "chapter": "鋼骨鋼筋混凝土",
+    "chapterDetail": "托梁物流與SRC主筋續接位置",
+    "explanationSummary": "工廠銲托梁不保證降低運輸成本；托梁凸出反而可能增加裝載空間。",
+    "solution": "區分工廠銲接的品質控制與運送。柱上凸出的托梁會改變裝車外廓及可堆疊性，不能從移到工廠銲接就推論運輸成本大幅降低。包覆型SRC柱可配SRC梁或鋼梁；當年設計規範另對主筋續接位置作規定，機械續接器須和鋼骨續接補強板或螺栓錯開，以保留混凝土填充空間，梁筋續接也須離開柱面附近區域。",
+    "optionExplanations": [
+      "包覆型SRC柱允許搭配包覆型SRC梁或鋼梁。",
+      "工廠施工和運輸便利是兩件事，凸出托梁不能保證省運費。",
+      "題示250 mm的距離為當年設計規範所列條件，目的在保留填充性。",
+      "梁筋續接距柱混凝土面至少1.5倍梁深，是該考題適用規範的條件。"
+    ],
+    "batch": "2026-12-07-97",
+    "extraSources": [
+      {
+        "title": "國土管理署：SRC構造設計規範第8章",
+        "url": "https://www.nlma.gov.tw/uploads/files/81a17efb5ef8039d7c320ff52282ebc0.pdf#page=14"
+      },
+      {
+        "title": "國土管理署：建築構造編第508條",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ],
+    "regulation": "民國111年考題；依國土管理署公布的SRC構造設計規範第8章。"
+  },
+  "112-construction-04": {
+    "answerIndex": 1,
+    "chapter": "木構造",
+    "chapterDetail": "結構集成材與木心板",
+    "explanationSummary": "集成材由多層木層板順木紋膠合，不是薄面板包夾拼木條的木心板。",
+    "solution": "集成材以多層經分等的木層板疊合，形成可控制強度和尺寸的構材。題中厚度及片數是本題採用的說明；工程選料須核對適用標準及產品等級，不可單用兩個數字驗收。木材接頭須按位置與受力設計，木節、裂痕及蟲孔也會影響斷面或等級。",
+    "optionExplanations": [
+      "木心板有面板與木條芯，不等於多用作主要結構。",
+      "多片木層板順紋膠合是集成材的辨識重點。",
+      "接頭位置不能任意，須檢核該處內力及接合性能。",
+      "節疤、裂痕及蟲孔可能影響強度，不可忽略。"
+    ],
+    "batch": "2026-12-07-97",
+    "extraSources": [
+      {
+        "title": "國土管理署：建築構造編木構設計及集成材",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
+  },
+  "112-construction-30": {
+    "answerIndex": 1,
+    "chapter": "屋面防水",
+    "chapterDetail": "屋面混凝土的工作性與水密",
+    "explanationSummary": "不能把約18 cm坍度視作屋面防水材料的通用條件。",
+    "solution": "坍度是新拌混凝土的工作性指標，本身不是防水性能。配比、鋼筋密度、澆置方式及坡度都影響工作性需求，不能為增流動性任意添水。樓板與洩水坡度按結構和排水需求設計；施工接縫應清除乳沫並按契約妥善處理。",
+    "optionExplanations": [
+      "15 cm是題中工法建議，不是所有屋面通用的法規下限。",
+      "將18 cm當作通用防水坍度不妥。",
+      "洩水坡度有助減少積水，實際值按圖說。",
+      "清除乳沫並整備接縫有助新舊混凝土接續。"
+    ],
+    "batch": "2026-12-07-97",
+    "extraSources": [
+      {
+        "title": "高雄市政府：工程材料及斜屋頂坍度條件",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/411/relfile/74337/283655/a56e1abf-0111-4845-9be2-3d01ea2609e0.pdf#page=10"
+      }
+    ]
+  },
+  "112-construction-31": {
+    "answerIndex": 0,
+    "chapter": "外牆與帷幕",
+    "chapterDetail": "辨認SSG結構膠黏玻璃",
+    "explanationSummary": "原圖顯示玻璃背後有連續框料，未見離散點件，符合結構膠黏玻璃。",
+    "solution": "由四片玻璃交會的圖看，橫直框材連續，玻璃面沒有突出的點式扣件。SSG利用經設計的結構性密封膠把玻璃承受的風等作用傳入框體。耐候填縫膠不能直接替代結構膠；玻璃自重支承和接縫構造需另依系統設計。",
+    "optionExplanations": [
+      "連續框邊、外側無顯著扣件，與SSG圖示吻合。",
+      "原卷未顯示MPG所需的離散金屬固定點。",
+      "DPG以局部點位固定，圖中則沿連續框邊。",
+      "縫窄不能證明是MJG，須看支承與荷重路徑。"
+    ],
+    "batch": "2026-12-07-97",
+    "extraSources": [
+      {
+        "title": "Dow：結構膠黏玻璃工程手冊",
+        "url": "https://www.dow.com/documents/63/63-6132-01-structural-sealant-glazing-manual-asia.pdf?iframe=true#page=5"
+      }
+    ]
+  },
+  "112-construction-33": {
+    "answerIndex": 0,
+    "chapter": "外牆石材",
+    "chapterDetail": "石材乾掛與濕貼的差異",
+    "explanationSummary": "不能一律把乾掛等同較厚重、工期較久；須看面板及固定系統。",
+    "solution": "乾掛以錨件或機械支承固定石板，省去部分濕作養護，但仍需放樣和調整接件。濕式砂漿遇水滲流可造成白華；不能只憑乾濕工法判斷性能，耐震和耐衝擊應按支承、錨件、容許變位及背襯條件檢核。",
+    "optionExplanations": [
+      "以乾掛概括較厚重、較慢，忽略系統選型。",
+      "妥善設計的機械固定及變位容許有利耐震，並非乾掛就保證安全。",
+      "水泥砂漿有水分運移時可能析出白華。",
+      "濕作背襯可提供連續支承，是題中比較脈絡，非所有系統的固定強弱排名。"
+    ],
+    "batch": "2026-12-07-97",
+    "extraSources": [
+      {
+        "title": "建築研究所：外牆濕、乾式更新構法",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38798"
+      }
+    ]
+  },
+  "112-construction-39": {
+    "answerIndex": 3,
+    "chapter": "室內裝修",
+    "chapterDetail": "地坪與踢腳板的收頭順序",
+    "explanationSummary": "通常地坪及牆面裝修完成後才裝踢腳板收頭。",
+    "solution": "踢腳板遮覆和保護牆地交界，常用於收整鋪面周邊縫隙。第09206章塑膠木蕊踢腳板亦要求在牆面與地坪裝修完成後施工。浮式樓板用隔振降低傳遞，高架地板則另核側向支撐；書架是否屬固定分隔或只是家具，須按實際用途判斷。",
+    "optionExplanations": [
+      "機房可利用浮式地板降低結構傳聲。",
+      "有支腳的高架地板須核對側向穩定及必要補強。",
+      "獨立書架是家具，不當然列為內裝面材；固定隔屏則須另看。",
+      "將一般踢腳板收頭工序倒置，是題問錯項。"
+    ],
+    "batch": "2026-12-07-97",
+    "extraSources": [
+      {
+        "title": "國土管理署：第09206章塑膠木蕊踢腳板",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09206.pdf#page=3"
+      }
+    ]
+  },
+  "112-construction-40": {
+    "answerIndex": 2,
+    "chapter": "防火與裝修",
+    "chapterDetail": "木框組壁岩棉與完整防火構造",
+    "explanationSummary": "岩棉可用於認可防火系統，不應認為只為隔音、與防火無關。",
+    "solution": "木框組壁的耐火表現看覆面板、接縫、骨料、空腔填充及固定方式。國土署公布的一小時木構牆體作法包含岩棉，顯示它可以是防火相關構件，但不能由單一棉材自行認定整牆達一小時。天花板的周邊細部也須以選定的耐震系統核對。",
+    "optionExplanations": [
+      "非結構磚牆仍可能影響剛度及受力，拆除前需評估。",
+      "重物應有骨架或其他經設計的承托，不可只交由板材。",
+      "岩棉兼具隔音及減緩熱傳作用，不能說與防火無關。",
+      "相鄰兩邊固定、另兩邊浮置加間隙是可採用的耐震細部之一。"
+    ],
+    "batch": "2026-12-07-97",
+    "extraSources": [
+      {
+        "title": "國土管理署：木框組壁認可防火構造",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/10908150021.pdf#page=25"
+      },
+      {
+        "title": "建築研究所：輕鋼架天花板耐震工法",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMTQ4LzE0NDc5Mjk5MzcxLnBkZg%3D%3D#page=16"
+      }
+    ]
+  },
+  "112-construction-41": {
+    "answerIndex": 3,
+    "chapter": "室內裝修",
+    "chapterDetail": "明架天花板設備的支承與防墜",
+    "explanationSummary": "不能一律只靠天花板格架承重；應核對設備重量、連接、獨立支承和防墜要求。",
+    "solution": "主架、副架、吊線與周邊約束用途不同。燈具、出風口等設備須依系統及重量確定支承與補強，不能因格架有吊線就推論設備可僅由格架承受。牆體防火則要看包括岩棉、覆面等在內的完整認可組合。",
+    "optionExplanations": [
+      "岩棉可延緩牆腔及木骨料受熱，作用不只一種。",
+      "封板後移管可能須拆板並重整穿越路線。",
+      "整體浴室底盤架高可留設排水、洩水坡度及調平空間。",
+      "把燈具與風口一概交由格架承重，忽略防墜及依重量檢核。"
+    ],
+    "batch": "2026-12-07-97",
+    "extraSources": [
+      {
+        "title": "國土管理署：懸吊式輕鋼架天花板耐震施工指南",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law2/0990810250-12-3.pdf#page=3"
+      }
+    ]
   }
 }

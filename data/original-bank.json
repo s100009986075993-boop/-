@@ -33293,5 +33293,301 @@
       }
     ],
     "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-225",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 225,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱傳與設備保溫",
+    "question": "熱水管均勻包覆單層圓筒保溫，保溫內、外半徑為0.030、0.060 m，導熱係數0.040 W/(m·K)，兩表面溫度為55與25°C。忽略端部，每公尺穩態散熱 q′＝2πk(T內−T外)/ln(r外/r內)，q′約為何？",
+    "options": [
+      "10.9 W/m",
+      "7.5 W/m",
+      "15.1 W/m",
+      "21.8 W/m"
+    ],
+    "answer": 0,
+    "solution": "半徑比為2，對數項為ln2≈0.693。表面溫差30 K，使分子2π×0.040×30≈7.54，除以ln2得到約10.88 W/m。圓筒的導熱面積隨半徑改變，不能固定採外表面面積。題目給的是保溫表面溫度，不再加表面對流熱阻。",
+    "explanation": "半徑比為2，對數項為ln2≈0.693。表面溫差30 K，使分子2π×0.040×30≈7.54，除以ln2得到約10.88 W/m。圓筒的導熱面積隨半徑改變，不能固定採外表面面積。題目給的是保溫表面溫度，不再加表面對流熱阻。",
+    "optionExplanations": [
+      "正確：按半徑比、對數以及兩表面溫差計算，單位是每公尺熱率。",
+      "只算到分子，漏除ln2。",
+      "近似以外圓周面積套平板公式，會高估傳熱。",
+      "相當於將正確值重複乘2，題目只有一層保溫。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Fundamentals：圓筒管線保溫熱傳",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_Ch23/f25_ch23_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-226",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 226,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲環境",
+    "question": "單層均質板進行空氣音隔音試驗，已排除漏縫、側向傳音、第二層板及低頻邊界共振。某較高頻帶的斜入射聲波沿板方向波數與彎曲波數相合，隔音量低於質量定律推估，何者可解釋？",
+    "options": [
+      "兩片板與空腔的質量－空氣－質量共振",
+      "吻合效應使聲波更有效激發板的彎曲振動",
+      "漏縫讓聲音繞過板，因此與頻帶無關",
+      "室內殘響縮短必使板的隔音量下降"
+    ],
+    "answer": 1,
+    "solution": "斜入射聲波沿板面有相應的波數。與板的彎曲波相配時，入射聲可更有效激發板振動，板再向另一側輻射聲能，隔音圖上因而出現低谷。這是特定頻帶的效應，並非雙層板夾空氣的共振。",
+    "explanation": "斜入射聲波沿板面有相應的波數。與板的彎曲波相配時，入射聲可更有效激發板振動，板再向另一側輻射聲能，隔音圖上因而出現低谷。這是特定頻帶的效應，並非雙層板夾空氣的共振。",
+    "optionExplanations": [
+      "題設只有單片板，沒有第二片與夾層。",
+      "正確：波數吻合和傳音增加符合吻合效應。",
+      "題設排除漏縫，也不能用漏縫解釋波數吻合。",
+      "室內吸音與板材隔音是不同性能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "美國國家標準局：單層牆聲傳輸與吻合效應",
+        "url": "https://nvlpubs.nist.gov/nistpubs/jres/42/jresv42n6p605_A1b.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-227",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 227,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "通風與空氣品質",
+    "question": "某教室呼吸區外氣需求用 Vbz＝Rp×P＋Ra×A，區域外氣量 Vz＝Vbz/Ez。人員係數2.5 L/(s·人)、面積係數0.30 L/(s·m²)，30人、120 m²，分布有效度0.80。依題設，只求此單區的 Vz 約為何？",
+    "options": [
+      "75.0 L/s",
+      "111.0 L/s",
+      "138.8 L/s",
+      "88.8 L/s"
+    ],
+    "answer": 2,
+    "solution": "人員項2.5×30＝75 L/s，面積項0.30×120＝36 L/s，呼吸區需求共111 L/s。以有效度0.80修正，送入區域的外氣量須為111÷0.80＝138.75 L/s，約138.8。係數為題設，不代表本地法定最低值。",
+    "explanation": "人員項2.5×30＝75 L/s，面積項0.30×120＝36 L/s，呼吸區需求共111 L/s。以有效度0.80修正，送入區域的外氣量須為111÷0.80＝138.75 L/s，約138.8。係數為題設，不代表本地法定最低值。",
+    "optionExplanations": [
+      "只計人員項。",
+      "得出呼吸區需求，尚未修正。",
+      "正確：先加兩項再除以有效度。",
+      "誤把除以0.80做成乘以0.80。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 62.1-2022 Addendum w：Ventilation Rate Procedure",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/62_1_2022_w_20250930.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-228",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 228,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然採光與日射",
+    "question": "某教室的受評工作面共240 m²。年模擬判定其中36 m²的每一評估點都超過直射日光照度1,000 lx及年度250小時的暴露門檻，其餘未同時超過。只問ASE₁₀₀₀,₂₅₀的數值，不問認證合格，何者正確？",
+    "options": [
+      "36%",
+      "85%",
+      "12%",
+      "15%"
+    ],
+    "answer": 3,
+    "solution": "ASE關注直射日光照度超過門檻且持續足夠久的區域占比，不是平均照度或全部日光進入的時間比例。題目已給超過年度暴露門檻的面積，分母用所有受評區域，36÷240＝0.15，即15%。",
+    "explanation": "ASE關注直射日光照度超過門檻且持續足夠久的區域占比，不是平均照度或全部日光進入的時間比例。題目已給超過年度暴露門檻的面積，分母用所有受評區域，36÷240＝0.15，即15%。",
+    "optionExplanations": [
+      "把36 m²的面積讀成百分比。",
+      "是未同時達到兩個暴露門檻區域的比例。",
+      "12%在本案只對應28.8 m²。",
+      "正確：用受評總面積作分母所得比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "USGBC：Daylight Reference Guide，Annual Sunlight Exposure",
+        "url": "https://www.usgbc.org/node/2758276"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-229",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 229,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調風管與壓力",
+    "question": "水平送風管經擴張段，平均風速由9降至5 m/s，空氣密度1.20 kg/m³。全壓為靜壓加上速度壓，速度壓0.5ρv²。兩點間全壓損失12 Pa，無風機。下游靜壓相對上游變化為何？",
+    "options": [
+      "增加21.6 Pa",
+      "增加33.6 Pa",
+      "降低12.0 Pa",
+      "增加45.6 Pa"
+    ],
+    "answer": 0,
+    "solution": "速度壓由0.5×1.20×81＝48.6 Pa降到0.5×1.20×25＝15.0 Pa，少33.6 Pa。全壓同時下降12 Pa，故靜壓增加33.6−12＝21.6 Pa。被動風管可回收一部分靜壓，但全壓不會因此增加。",
+    "explanation": "速度壓由0.5×1.20×81＝48.6 Pa降到0.5×1.20×25＝15.0 Pa，少33.6 Pa。全壓同時下降12 Pa，故靜壓增加33.6−12＝21.6 Pa。被動風管可回收一部分靜壓，但全壓不會因此增加。",
+    "optionExplanations": [
+      "正確：速度壓減少量扣除全壓損失，即靜壓增量。",
+      "只算理想無損的回升。",
+      "把全壓變化誤當靜壓變化。",
+      "將損失項的正負號顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Fundamentals：風管全壓、靜壓與速度壓",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch21/F25_Ch21_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-230",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 230,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內熱舒適",
+    "question": "冬季大面玻璃旁，面向窗的平面輻射溫度明顯低於背窗朝室內的方向。空氣溫度、全方向平均輻射溫度、風速、衣著和活動都與房間中部的舒適座位近似，但靠窗的人仍覺得單側偏冷。哪項合理？",
+    "options": [
+      "平均輻射溫度相同就能排除任何輻射不適",
+      "可能是輻射不對稱，宜比較兩個相反方向的平面輻射溫度",
+      "把空氣溫度轉為開爾文即可排除不適",
+      "只能靠提高風速處理，與玻璃無關"
+    ],
+    "answer": 1,
+    "solution": "全方向平均輻射溫度是把各方向輻射交換整合成一個量，不能指出哪一側特別冷。朝冷玻璃與朝室內的平面輻射溫度差較大，人體兩側交換的熱量可能不一樣，形成局部不適，即使整體指標接近也要看方向。",
+    "explanation": "全方向平均輻射溫度是把各方向輻射交換整合成一個量，不能指出哪一側特別冷。朝冷玻璃與朝室內的平面輻射溫度差較大，人體兩側交換的熱量可能不一樣，形成局部不適，即使整體指標接近也要看方向。",
+    "optionExplanations": [
+      "平均相同仍可能有方向差。",
+      "正確：對應題示的單側冷感和兩方向差值。",
+      "換溫標不改變熱交換。",
+      "冷玻璃可造成方向差，增加風速不是唯一處理方法。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Fundamentals：方向性輻射溫差與熱舒適",
+        "url": "https://handbook.ashrae.org/Handbooks/F21/SI/F21_Ch09/f21_ch09_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-231",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 231,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "景觀用水管理",
+    "question": "草地噴灌用16只等口面罐收水。同次測試深度依序為3、4、4、5、6、6、7、7、8、8、9、9、10、10、11、11 mm。低四分位分布均勻度為最低四分之一的平均除以全部平均，約是多少？",
+    "options": [
+      "41%",
+      "70%",
+      "54%",
+      "75%"
+    ],
+    "answer": 2,
+    "solution": "十六罐的最低四分之一為四罐，平均(3＋4＋4＋5)÷4＝4 mm。全體加總118 mm，平均7.375 mm。兩者相除4÷7.375約54.2%。此指標代表偏乾區相對全區，不能只取單一低點。",
+    "explanation": "十六罐的最低四分之一為四罐，平均(3＋4＋4＋5)÷4＝4 mm。全體加總118 mm，平均7.375 mm。兩者相除4÷7.375約54.2%。此指標代表偏乾區相對全區，不能只取單一低點。",
+    "optionExplanations": [
+      "誤用單一最低量3 mm除以全區平均。",
+      "以全區平均除以上四分位平均約70%，與題設不同。",
+      "正確：用最低四罐平均除以全體平均。",
+      "是其餘十二罐數量占比，並非接水深度比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "美國環保署：WaterSense 噴灌稽核指南",
+        "url": "https://www.epa.gov/sites/default/files/2017-02/documents/ws-specification-home-irr-audit-guidelines-v1.0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-environment-232",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 232,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調除濕設備",
+    "question": "一台冷凍式除濕機置於封閉房間，蒸發器、冷凝器均在室內，凝結水排走，無對外送排風。正常運轉時，何者最能解釋出風含濕比下降、乾球溫度卻通常上升？",
+    "options": [
+      "設備將吸收熱量全部排到戶外",
+      "凝結水回到出風中蒸發，因此含濕比下降",
+      "只要有結露，出風必低於入風溫度",
+      "空氣先在蒸發器冷卻結露，再由室內冷凝器回熱"
+    ],
+    "answer": 3,
+    "solution": "蒸發器使空氣冷到露點以下，排出的凝結水降低含濕比。暖冷凝器在同一房間與氣流路徑，將循環吸收的熱和壓縮功所對應的熱放回空氣，讓溫度回升。這與將冷凝器放到戶外的冷房空調不同，不可當成房間的淨冷源。",
+    "explanation": "蒸發器使空氣冷到露點以下，排出的凝結水降低含濕比。暖冷凝器在同一房間與氣流路徑，將循環吸收的熱和壓縮功所對應的熱放回空氣，讓溫度回升。這與將冷凝器放到戶外的冷房空調不同，不可當成房間的淨冷源。",
+    "optionExplanations": [
+      "無室外冷凝器，不能把熱全排室外。",
+      "再蒸發會增加空氣含濕量，且題設凝結水已排出。",
+      "只見蒸發器冷卻，忽略冷凝器回熱。",
+      "正確：同時解釋了除濕和出風升溫。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE HVAC Systems and Equipment：冷凍式除濕機",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/IP/s24_ch25/s24_ch25_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
   }
 ]
