@@ -620,7 +620,7 @@
     "id": "111-law-13",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定之主管建築機關,在臺北市轄區內為臺北市政府,在陽明山國家公園範圍內為經內政部核定之陽明山國家公園管理處。當建築執照申請基地跨越臺北市轄區及陽明山國家公園範圍時,辦理方式為何?",
     "options": [
       "由臺北市政府全權辦理",
@@ -640,7 +640,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國111年考題；依考試適用條文與題設作答。現行案件另依個案適用法規判斷。",
     "image": "assets/111-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -651,13 +651,44 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "跨主管建築機關轄區",
+    "explanationSummary": "雙方依轄管權責審查，需協調時由基地所占轄區面積較大的一方主辦。",
+    "explanationBatch": "2026-12-07-84",
+    "solution": "依建築法第2條，一般地方主管機關與經核定的特設管理機關可各有轄區。內政部民國79年10月26日台內營字第840684號函即處理跨陽明山國家公園的建築執照，雙方應會同審查，並以各轄區內的基地面積判定主辦。由一方主辦不代表另一方失去審查權，也不是比較兩機關整體轄區面積。",
+    "optionExplanations": [
+      "A：市府不得僅因基地位於臺北市地域即全權辦理。",
+      "B：國家公園管理處也不包辦園區外的轄管部分。",
+      "C：保留各機關權責，需會商時有明確主辦原則。",
+      "D：中央核定特設管理機關，不等於中央接手全部執照審查。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=2"
+      },
+      {
+        "title": "內政部國土署｜內政部79年10月26日台內營字第840684號函",
+        "url": "https://www.nlma.gov.tw/uploads/files/0665567ef857d4794e81cc580a70f058.pdf#page=11"
+      }
+    ]
   },
   {
     "id": "111-law-14",
@@ -750,7 +781,7 @@
     "id": "111-law-16",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "供公眾使用建築物及經內政部認定有必要之非供公眾使用建築物,依建築物室內裝修管理辦法規定, 下列敘述何者錯誤?",
     "options": [
       "室內裝修材料應合於建築技術規則之規定,且不得妨害或破壞防火避難設施、消防設備、防火區劃、 主要構造及保護民眾隱私權設施",
@@ -770,7 +801,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國111年考題；依考試適用條文與題設作答。現行案件另依個案適用法規判斷。",
     "image": "assets/111-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -781,13 +812,48 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分間牆與建築師簽證",
+    "explanationSummary": "分間牆變更經審查認定涉及公共安全，施工署名不能取代開業建築師簽證。",
+    "explanationBatch": "2026-12-07-84",
+    "solution": "依111年適用的管理辦法第25條，圖說一般由開業建築師或專業設計技術人員署名；若變更分間牆位置或數量，且審查機構認定涉及公共安全，仍要開業建築師簽證。施工責任是另一件事。另外，指定的非供公眾使用集合住宅及辦公廳涉及增設廁浴時，原令的所有權例外是地面層至最上層均為同一權利主體。",
+    "optionExplanations": [
+      "A：材料合規及保護防火等設施屬建築法第77條之2。",
+      "B：第4條確有這三類從業者，個別業務範圍再看第5條。",
+      "C：施工署名不能免除已觸發的開業建築師簽證。",
+      "D：原令確實涵蓋指定集合住宅、辦公廳的戶內增設廁浴；所有權例外精確範圍為地面層至最上層。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國111年版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20220609&lser=001&pcode=D0070148"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第77條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=77-2"
+      },
+      {
+        "title": "新北市政府｜訴願決定援引內政部96年2月26日台內營字第0960800834號令",
+        "url": "https://web.law.ntpc.gov.tw/Scripts/Su_contents03.aspx?EANO=1093111391&EDATE=20210118&NO=3&ecase=%E6%96%B0%E5%8C%97%E5%BA%9C%E8%A8%B4%E6%B1%BA&ecode=Z00000&eno=1092109552"
+      }
+    ]
   },
   {
     "id": "111-law-17",
@@ -2459,7 +2525,7 @@
     "id": "111-law-48",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "依都市計畫法規定,依本法指定之公共設施保留地供公用事業設施之用者,由各該事業機構依法予以徵收或購買;其餘由該管政府或鄉、鎮、縣轄市公所取得之,其取得方式不包含下列何者?",
     "options": [
       "撥用",
@@ -2479,7 +2545,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國111年考題；依考試適用條文與題設作答。現行案件另依個案適用法規判斷。",
     "image": "assets/111-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2490,13 +2556,44 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公共設施保留地取得方式",
+    "explanationSummary": "扣除供公用事業使用的情形後，取得方式不含撥用。",
+    "explanationBatch": "2026-12-07-84",
+    "solution": "依111年適用的第48條，供公用事業設施使用的保留地，由相應事業機構依法徵收或購買；其他保留地才由所管政府或公所按三種法定方式取得。本題問第二種情形，不應把公有財產另有的處理程序算作第48條的列舉。",
+    "optionExplanations": [
+      "A：撥用未列在後段三種方式內。",
+      "B：徵收是第1款。",
+      "C：區段徵收是第2款。",
+      "D：市地重劃是第3款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫法第48條：保留地取得",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=48"
+      },
+      {
+        "title": "臺北市法規查詢系統｜都市計畫法（111年考試適用版）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003591"
+      }
+    ]
   },
   {
     "id": "111-law-49",

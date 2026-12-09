@@ -1000,7 +1000,7 @@
     "id": "102-law-23",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "有關建築物室內裝修管理辦法之敘述,下列何者錯誤?",
     "options": [
       "供公眾使用建築物,其室內裝修應依本辦法之規定辦理",
@@ -1020,7 +1020,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國102年考題；依考試適用條文與題設作答。現行案件另依個案適用法規判斷。",
     "image": "assets/102-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1031,13 +1031,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "登記與業務範圍",
+    "explanationSummary": "營造業可辦理裝修施工，不能僅憑營造業登記承作裝修設計。",
+    "explanationBatch": "2026-12-07-84",
+    "solution": "依民國102年適用的管理辦法第2、4、5條，先分建物是否受規範，再分設計與施工。開業建築師可設計，開業營造業可施工，室內裝修業則在許可範圍內辦理設計或施工。第18條另規定專業技術人員的申領程序，證書是資格文件，並非已領登記證。",
+    "optionExplanations": [
+      "A：供公眾使用建築物的裝修適用第2條。",
+      "B：第5條未授權營造業以該身分從事裝修設計。",
+      "C：經內政部認定有必要者，雖非供公眾使用也適用。",
+      "D：這是第18條所列專業施工技術人員的證書申領途徑之一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國102年版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20130301&lser=001&pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "102-law-24",

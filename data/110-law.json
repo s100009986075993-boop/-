@@ -46,7 +46,7 @@
     "id": "110-law-02",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "依建築物室內裝修管理辦法規定,室內裝修從業者業務範圍,下列敘述何者錯誤?",
     "options": [
       "依法登記開業之建築師得從事室內裝修設計業務",
@@ -66,7 +66,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年考題；依考試適用條文與題設作答。現行案件另依個案適用法規判斷。",
     "image": "assets/110-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -77,13 +77,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定設計及施工資格",
+    "explanationSummary": "工業技師開業身分不等於室內裝修設計從業資格。",
+    "explanationBatch": "2026-12-07-84",
+    "solution": "依110年適用的管理辦法第4、5條，先問從業者以何種法定身分承作，再對照設計或施工。開業建築師可辦設計，開業營造業可辦施工，室內裝修業按其登記許可範圍營業。工業技師即便可能依法具備其他審查資格，也不能用審查職務反推有裝修設計資格。",
+    "optionExplanations": [
+      "A：開業建築師的設計業務符合第5條第1款。",
+      "B：開業營造業辦理裝修施工符合第5條第2款。",
+      "C：室內裝修業依法可登記從事設計或施工。",
+      "D：第4、5條未把工業技師開業身分列為裝修設計資格。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 1,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築物室內裝修管理辦法（民國108年版）",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?lnndate=20190617&lser=001&pcode=D0070148"
+      }
+    ]
   },
   {
     "id": "110-law-03",
@@ -132,7 +159,7 @@
     "id": "110-law-04",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築法所稱建築執照分為四種,如單獨申請圍牆之興建,須申請下列那一種執照?",
     "options": [
       "建造執照",
@@ -152,7 +179,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年考題；依考試適用條文與題設作答。現行案件另依個案適用法規判斷。",
     "image": "assets/110-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -163,13 +190,40 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "圍牆與雜項執照",
+    "explanationSummary": "單獨興建圍牆，歸入雜項工作物及雜項執照。",
+    "explanationBatch": "2026-12-07-84",
+    "solution": "依建築法第7條，圍牆屬雜項工作物。第28條再以工程對象區分執照：本題是單獨興建圍牆，應選第2款的雜項執照，不是建築物工程的建造執照。第9條的增建、修建是建造行為分類，不是獨立的執照種類。",
+    "optionExplanations": [
+      "A：本題單申請雜項工作物，不是建築物新建工程。",
+      "B：圍牆對應第7條和第28條第2款。",
+      "C：增建不是第28條列出的獨立執照。",
+      "D：修建也不是獨立執照類型。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 1,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第7、9、28條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "110-law-05",
@@ -1926,7 +1980,7 @@
     "id": "110-law-41",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "有關都市計畫法用語定義,下列敘述何者錯誤?",
     "options": [
       "都市計畫事業:係指依本法規定所舉辦之公共設施、新市區建設、舊市區更新等實質建設之事業",
@@ -1946,7 +2000,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國110年考題；依考試適用條文與題設作答。現行案件另依個案適用法規判斷。",
     "image": "assets/110-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1957,13 +2011,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "優先發展區定義",
+    "explanationSummary": "優先發展區是預計十年內優先規劃建設，不是五年。",
+    "explanationBatch": "2026-12-07-84",
+    "solution": "110年有效的第7條第4款用十年定義優先發展區。不要把它和第15條實施進度原則每五年一期，或第17條第一期發展地區細部計畫發布後最多五年完成公共設施混為一談，三者處理的階段和義務不同。",
+    "optionExplanations": [
+      "A：都市計畫事業的實質建設定義符合第3款。",
+      "B：第4款是十年，選項的五年不對。",
+      "C：建物稀少且尚未依都市計畫實施建設，符合第5款。",
+      "D：密集老舊區有更新、整建或維護需要，符合第6款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫法第7條：用語定義",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=7"
+      },
+      {
+        "title": "臺北市法規查詢系統｜都市計畫法（110年考試適用版）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003591"
+      }
+    ]
   },
   {
     "id": "110-law-42",

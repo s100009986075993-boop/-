@@ -2901,7 +2901,7 @@
     "id": "109-law-57",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫公共設施",
     "question": "依都市計畫公共設施用地多目標使用辦法規定,下列何者錯誤?",
     "options": [
       "公共設施用地作多目標使用時,不得影響原規劃設置公共設施之機能,並注意維護景觀、環境安寧、 公共安全、衛生及交通順暢",
@@ -2921,7 +2921,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國109年考題；依考試適用條文與題設作答。現行案件另依個案適用法規判斷。",
     "image": "assets/109-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2932,13 +2932,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公共設施用地多目標使用",
+    "explanationSummary": "可同時採用立體和平面多目標使用，不必擇一。",
+    "explanationBatch": "2026-12-07-84",
+    "solution": "本題四項要分別查原設施機能、逕流限制、相鄰用地合併及配置方式：第2條保留原有機能，第2條之1控制新建前後的逕流，第9條容許相鄰用地合併，第12條准平面與立體同時使用。109年考試後12月的修法只改第3條，不影響這四項。",
+    "optionExplanations": [
+      "A：第2條要求原有公共設施機能不受影響，並維護環境與公共安全。",
+      "B：第2條之1原則是新建案興建後逕流量不得大於興建前。",
+      "C：選項把第12條允許同時使用寫成禁止。",
+      "D：第9條允許相鄰公共設施用地合併規劃興建。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫公共設施用地多目標使用辦法第2、2-1、9、12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070013"
+      },
+      {
+        "title": "全國法規資料庫｜多目標使用辦法修法沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070013"
+      }
+    ]
   },
   {
     "id": "109-law-58",
