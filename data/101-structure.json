@@ -1182,7 +1182,7 @@
     "id": "101-structure-20",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "靜定與靜不定",
     "question": "下列何者為靜不定梁結構?",
     "options": [
       "圖示 A",
@@ -1201,7 +1201,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1212,7 +1212,7 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/101-20.webp",
@@ -1224,7 +1224,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "內鉸與梁的冗餘反力",
+    "explanationSummary": "固定端加一個滾支承、梁中無內鉸時，是一次靜不定。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "圖 C 的固定端有三個反力分量，另一端滾支承再加一個。平面全梁只有水平力、垂直力及力矩三項獨立平衡，所以多一個未知量，要再用位移相容式。圖 D 雖有同樣外部支承，內鉸不傳矩；切開後可對鉸點取矩增加獨立條件，故和圖 C 不同。",
+    "optionExplanations": [
+      "簡支梁為鉸加滾，共三個外部反力，可由平衡求解。",
+      "單一固定端懸臂的三個反力可由整體平衡求解。",
+      "沒有內鉸，四個外部反力對三條平衡式，是一次靜不定。",
+      "內鉸提供一條獨立零矩條件，消除多出的未知反力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Felix Udoeyo，《Structural Analysis》：梁、剛架及內部鉸接的平衡",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.03%3A_Equilibrium_Structures_Support_Reactions_Determinacy_and_Stability_of_Beams_and_Frames"
+      }
+    ]
   },
   {
     "id": "101-structure-21",

@@ -3,6 +3,15 @@ from pathlib import Path
 import json,re,fitz
 ROOT=Path(__file__).resolve().parents[1]
 FIXES={
+ '98-structure-19':{'question': '下圖所示桿件，自由端 a 點受 2P 力作用，a 點垂直向下伸長量為 δₐᵥ＝KPL/(AE)，試問 K 值為何？', 'options': ['4/3', '1', '2/3', '1/3']},
+ '98-structure-39':{'options': ['20', '20√2', '40', '40√2']},
+ '98-structure-13':{'question': '一頂端為定向支承之梁，若於頂部產生 Δ＝1 位移所需之底部固端彎矩為 M₁，如圖①所示，當一切條件不變惟梁長度倍增 2L 如圖②所示，則其對應之底部固端彎矩為：', 'options': ['2M₁', '4M₁', 'M₁/2', 'M₁/4']},
+ '99-structure-07':{'options': ['Δ', '2Δ', '4Δ', '8Δ']},
+ '103-structure-31':{'options': ['9EI_c/H³', '15EI_c/H³', '18EI_c/H³', '24EI_c/H³']},
+ '104-structure-22':{'question': '下圖構架中，A 點為固定端，C 點為輥支承（roller），若 B 點無法傳遞軸力（見下圖）時，則 A 點之彎矩為：'},
+ '104-structure-31':{'question': '下圖構架中，A 點為固定端，C 點為輥支承（roller），若 B 點構造無法傳遞彎矩，則 C 點之垂直反力為：'},
+ '105-structure-29':{'options': ['M_A＝4Pℓ/9（逆針向）、M_D＝16Pℓ/9（逆針向）', 'M_A＝4Pℓ/9（逆針向）、M_D＝16Pℓ/9（順針向）', 'M_A＝2Pℓ/9（順針向）、M_D＝10Pℓ/9（逆針向）', 'M_A＝5Pℓ/9（順針向）、M_D＝16Pℓ/9（逆針向）']},
+ '106-structure-21':{'options': ['ac 和 ce', 'ad 和 bd', 'ad 和 be', 'ae 和 ce']},
  '106-structure-29':{'options':['36','12','24','30']},
  '98-structure-10':{'options':['圖示 A','圖示 B','圖示 C','圖示 D']},
  '98-structure-35':{'options':['0','4','4.8','6.4']},

@@ -1331,13 +1331,13 @@
     "id": "106-structure-21",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架與穩定",
     "question": "下圖結構原為不穩定,擬於各節點間增加兩根桿件進行改善,則下列選項何者仍為不穩定結構?",
     "options": [
-      "ac 和ce c",
-      "ad 和bd",
-      "ad 和be b d",
-      "ae 和ce a e"
+      "ac 和 ce",
+      "ad 和 bd",
+      "ad 和 be",
+      "ae 和 ce"
     ],
     "answer": 3,
     "acceptedAnswers": [
@@ -1350,7 +1350,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1361,7 +1361,7 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/106-21.webp",
@@ -1373,7 +1373,35 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "補桿須限制可移動節點",
+    "explanationSummary": "ae 連的是已被約束的兩個支承點，不能消除上部尚存的機構。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "圖中 a、e 皆為鉸支承，彼此距離由支承固定。加 ae 不能多限制 b、c、d 的一階平面位移；選 D 等效只在自由節點部分加 ce，約束仍不足。其他三組均可由兩鉸支承逐步組成穩定的三角化路徑。可見相同的桿件數增加量不等於相同數目的獨立約束。",
+    "optionExplanations": [
+      "ac 與 ce 先使 c 受兩支承方向約束，再以三角形固定 b、d。",
+      "ad 先穩定 d，bd 與 ab 再約束 b，其後 c 可由兩斜桿約束。",
+      "ad 和 be 分別使 d、b 由兩支承固定，c 再由兩桿約束。",
+      "ae 接在原已約束的支承間，只有 ce 有效補上活動區約束，仍不穩定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare：Truss Analysis，逐節點平衡與穩定",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf"
+      }
+    ]
   },
   {
     "id": "106-structure-22",

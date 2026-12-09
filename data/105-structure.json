@@ -1298,7 +1298,7 @@
     "id": "105-structure-22",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架與零力桿",
     "question": "下圖所示桁架A、B 兩端皆為鉸支承,D 點受水平外力P 作用,則此桁架中有多少根零桿?",
     "options": [
       "3",
@@ -1317,7 +1317,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1328,7 +1328,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-22.webp",
@@ -1340,7 +1340,38 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "零力桿的平衡與變形相容",
+    "explanationSummary": "三根可由未載方向的節點平衡判零，再加兩支承間底桿 AB，共四根。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "由圖頂點 C 無載且只有兩根不共線的桿，可知 CD 與向右下的斜桿均為零。到 D，外力 P 與往右的桿同為水平，CD 又已為零，因此 D 往正下方的桿也無軸力。底桿 AB 的兩端都是鉸支承，兩端皆無沿 AB 方向位移；題圖未給溫變、支座位移或初始應變，AB 沒有軸向長度改變，因此也是零力桿。",
+    "optionExplanations": [
+      "只數到節點平衡的三根，漏掉兩端固定位置的 AB。",
+      "三根由平衡式判零，加上變形相容得 AB 為零，共四根。",
+      "其餘桿分擔水平外力，不能只因未直接受外力就再多算。",
+      "節點沒有外載只在特定的桿件共線條件下才可判零，不能泛用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 4,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare：Truss Analysis，節點平衡",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf"
+      },
+      {
+        "title": "David Roylance，《Mechanics of Materials》：桁架桿件相容",
+        "url": "https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Mechanics_of_Materials_%28Roylance%29/02%3A_Simple_Tensile_and_Shear_Structures/2.01%3A_Trusses"
+      }
+    ]
   },
   {
     "id": "105-structure-23",
@@ -1746,13 +1777,13 @@
     "id": "105-structure-29",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "剛架側移",
     "question": "圖示構架中BC 桿之I=∞,AB 及CD 兩桿之I 值為定值,則A、D 兩點之彎矩反力為何?",
     "options": [
-      "4 Pl 16 Pl MA = (逆針向)、MD = (逆針向) 9 9 4P 16P",
-      "4 Pl 16 Pl MA = (逆針向)、MD = (順針向) 9 9 2P 10P",
-      "2 Pl 10 Pl MA = (順針向)、MD = (逆針向) 9 9 5P 16P",
-      "5 Pl 16 Pl MA = (順針向)、MD = (逆針向) 9 9"
+      "M_A＝4Pℓ/9（逆針向）、M_D＝16Pℓ/9（逆針向）",
+      "M_A＝4Pℓ/9（逆針向）、M_D＝16Pℓ/9（順針向）",
+      "M_A＝2Pℓ/9（順針向）、M_D＝10Pℓ/9（逆針向）",
+      "M_A＝5Pℓ/9（順針向）、M_D＝16Pℓ/9（逆針向）"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -1765,7 +1796,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1776,7 +1807,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-29.webp",
@@ -1788,7 +1819,35 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "高低柱的剪力與柱腳反力矩",
+    "explanationSummary": "A、D 的反力矩同為逆時針，量值分別 4Pℓ/9、16Pℓ/9。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "圖 AB 高 8ℓ，CD 高 4ℓ，兩柱 EI 相同。以剛梁一階側移模型忽略軸向變形，柱頂位移相同且轉角取零，側移勁度按 12EI/h³ 變化，故柱剪力比 1:8，兩柱分別為 P/9 及 8P/9。兩端不轉的柱以雙曲率變形，柱腳矩量值為剪力乘半柱高；兩柱抵抗同向推力，反力矩都逆時針。",
+    "optionExplanations": [
+      "左右剪力分別乘 4ℓ、2ℓ，兩值及方向均相符。",
+      "D 的大小對，但方向不是順時針。",
+      "與按柱高立方反比分配的剪力及方向不符。",
+      "D 正確，但 A 是 4Pℓ/9 逆時針。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 6,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue University｜斜率撓度法與構架側移例題",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf"
+      }
+    ]
   },
   {
     "id": "105-structure-30",

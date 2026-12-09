@@ -822,13 +822,13 @@
     "id": "98-structure-13",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "一頂端為定向支承之梁,若於頂部產生∆ = 1 位移所需之底部固端彎矩為M1如圖①所示,當一切條件不變惟梁長度倍增2L如圖②所示,則其對應之底部固端彎矩為:",
+    "chapter": "剛架側移",
+    "question": "一頂端為定向支承之梁，若於頂部產生 Δ＝1 位移所需之底部固端彎矩為 M₁，如圖①所示，當一切條件不變惟梁長度倍增 2L 如圖②所示，則其對應之底部固端彎矩為：",
     "options": [
-      "2M1",
-      "4M1 ∆ = 1 ∆ = 1 M",
-      "M1 2 M",
-      "M1 4 L 2L M1 圖① M = ? 圖②"
+      "2M₁",
+      "4M₁",
+      "M₁/2",
+      "M₁/4"
     ],
     "answer": 3,
     "acceptedAnswers": [
@@ -841,7 +841,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -850,11 +850,9 @@
     "originalAnswer": "D",
     "questionNo": 13,
     "originalQuestionLabel": "98 年建築結構｜測驗第 13 題",
-    "textStatus": "needs-review",
-    "extractionIssues": [
-      "數學排版需對照附圖"
-    ],
-    "explanationStatus": "pending",
+    "textStatus": "native",
+    "extractionIssues": [],
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-13.webp",
@@ -866,7 +864,35 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "定向支承的位移與固端矩",
+    "explanationSummary": "位移相同而長度加倍，底端矩降為 M₁/4。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "原圖頂端可水平平移但不轉，底端也不轉。斜率撓度式的端矩量值為 (2EI/L)×3Δ/L＝6EIΔ/L²。兩幅圖都給 Δ＝1，且 EI 不變；因此長度變成 2L 時，端矩按長度平方成反比，得到 M₁/4。不要把本題固定的位移改成固定水平力。",
+    "optionExplanations": [
+      "端矩不隨長度加倍而增加。",
+      "長度平方在分母，並非乘四。",
+      "平方倒數不是一次方倒數，所以不會只減半。",
+      "同一位移代入 2L，為原端矩的四分之一。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue University｜斜率撓度法與構架側移例題",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf"
+      }
+    ]
   },
   {
     "id": "98-structure-14",
@@ -1213,13 +1239,13 @@
     "id": "98-structure-19",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "KPL 下圖所示桿件,自由端a 點受2P 力作用,a 點垂直向下伸長量為δav = ,試問K 值為何?",
+    "chapter": "材料力學",
+    "question": "下圖所示桿件，自由端 a 點受 2P 力作用，a 點垂直向下伸長量為 δₐᵥ＝KPL/(AE)，試問 K 值為何？",
     "options": [
-      "4 b 3",
-      "1 2",
-      "2 3 3AE 2L 1",
-      "1 3 a 2P"
+      "4/3",
+      "1",
+      "2/3",
+      "1/3"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -1232,7 +1258,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1243,7 +1269,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-19.webp",
@@ -1255,7 +1281,35 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "均勻拉桿的軸向伸長",
+    "explanationSummary": "用圖示實際的 2P、2L、3AE，伸長量為 4PL/(3AE)。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "自由端 a 受向下 2P，桿件在軸向受拉。均勻彈性拉桿的伸長量為 Nℓ/(EA)，其中實際內力 N＝2P、桿長 ℓ＝2L、軸向剛度參數為 3AE。因此 δₐᵥ＝(2P)(2L)/(3AE)＝4PL/(3AE)，和題示 δₐᵥ＝KPL/(AE) 比較得 K＝4/3。不要用彎曲剛度 EI，也不要把圖中的 2L 當基準 L。",
+    "optionExplanations": [
+      "力與長度各為基準的兩倍，除以三倍 EA，故 K＝4/3。",
+      "K＝1 忽略圖示倍率，或把三倍剛度與分子錯誤抵消。",
+      "2/3 只在力或長度其中一項取兩倍，少計一項。",
+      "1/3 只按 3AE 除，未納入圖示 2P 及 2L。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "David Roylance，《Mechanics of Materials》：軸力與彈性伸長",
+        "url": "https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Mechanics_of_Materials_%28Roylance%29/01%3A_Tensile_Response_of_Materials/1.04%3A_Stress-Strain_Curves"
+      }
+    ]
   },
   {
     "id": "98-structure-20",
@@ -2495,13 +2549,13 @@
     "id": "98-structure-39",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "圖示系統為AB 梁、BD 梁與CD 二力桿件之組合構架,A 點之固定端彎矩為多少tf-m?",
     "options": [
-      "20 A C EI=1",
-      "A C EI=1 B 20 2",
+      "20",
+      "20√2",
       "40",
-      "40 2 EI=1 2m = EA 2 D 10tf 2m 4m"
+      "40√2"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -2514,7 +2568,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2525,7 +2579,7 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/98-39.webp",
@@ -2537,7 +2591,35 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "組合剛架的固定端反力矩",
+    "explanationSummary": "10 tf 水平力的垂直力臂是 2 m，固定端反力矩量值為 20 tf·m。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "把 AB、BD 和 CD 一起包進自由體，只保留 A 的支承反力與 D 處 10 tf 向左外力。CD 在兩端提供的力對整體是內力，不能重複加進平衡式。從 A 到外力作用線的垂直距離為 2 m，外力產生順時針 20 tf·m，所以 A 提供逆時針 20 tf·m。桿件剛度可影響內力分配，但不改變此整體力矩平衡。",
+    "optionExplanations": [
+      "以正確的垂直力臂計算，量值為 20 tf·m。",
+      "√2 不能從斜桿或其軸向剛度帶入整體外力矩。",
+      "4 m 是水平尺寸，不是 10 tf 水平力的垂直力臂。",
+      "同時把水平尺寸或斜桿幾何誤用在外力矩。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：平面剛體平衡",
+        "url": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html"
+      }
+    ]
   },
   {
     "id": "98-structure-40",

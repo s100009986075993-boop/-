@@ -403,7 +403,7 @@
     "id": "103-structure-08",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架與穩定",
     "question": "下圖桁架中,桿件BC 之受力行為何者正確?",
     "options": [
       "桁架不穩定,無解",
@@ -422,7 +422,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -433,7 +433,7 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/103-08.webp",
@@ -445,7 +445,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "計數相等仍可能有機構",
+    "explanationSummary": "沒有斜撐的中央四邊形不穩定，不能以靜力平衡求出 BC 的桿力。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "直接檢驗節點：F 受 P 向下，因 AF 與 FE 水平，BF 必須提供向上分力，因此 BF 受拉。E 無載且兩底弦水平，鉛直 CE 為零。到 C，既然 CE 為零且 BC 水平，斜桿 CD 也必為零，接著 BC 為零。回到 B，BC 為零使傾斜 AB 無法在滿足水平平衡時再提供向上的力量，與 BF 向下拉 B 矛盾。這是中央無斜撐的幾何機構，不能只靠桿件數與反力數判穩定。",
+    "optionExplanations": [
+      "節點平衡出現矛盾，結構在題設荷載下沒有完整靜力解。",
+      "不能只靠 B 點某一個分量猜 BC 有 P 的拉力。",
+      "也不能假定 BC 為 P 的壓力來替代不足的幾何約束。",
+      "在 C 局部推得零只是反證中間步驟，整座桁架仍無法平衡。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare：Truss Analysis，逐節點平衡與穩定",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf"
+      }
+    ]
   },
   {
     "id": "103-structure-09",
@@ -1806,7 +1833,7 @@
     "id": "103-structure-30",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "剛架結構受力如下圖,桿件AC 軸力為多少kN?",
     "options": [
       "6",
@@ -1825,7 +1852,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1836,7 +1863,7 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/103-30.webp",
@@ -1848,19 +1875,46 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "內鉸兩側自由體與柱軸力",
+    "explanationSummary": "CB 未受有力臂的垂直外力；B 垂直反力為零，所以 AC 軸力也為零。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "圖中 C 是內鉸，不傳彎矩。切出水平段 CB，B 僅有垂直反力，對 C 取矩時施加在 C 的 6 kN 水平力力臂為零，故 B 的垂直反力為零。全架沒有垂直外荷載，所以 A 的垂直反力也為零，直立構件 AC 沒有沿自身軸線的力，但仍需承擔水平力造成的剪力或彎矩。",
+    "optionExplanations": [
+      "6 kN 是水平外力，不是直立 AC 的軸力。",
+      "把整架當剛角、漏掉 C 的內鉸釋放，會誤算垂直反力。",
+      "不能把水平力分成兩半當作 AC 軸力。",
+      "C 釋放使 CB 無垂直支承反力，AC 軸力為零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Felix Udoeyo，《Structural Analysis》：梁、剛架及內部鉸接的平衡",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.03%3A_Equilibrium_Structures_Support_Reactions_Determinacy_and_Stability_of_Beams_and_Frames"
+      }
+    ]
   },
   {
     "id": "103-structure-31",
     "year": 103,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "剛架側移",
     "question": "下圖剛架中,梁的慣性矩Ib趨近於無限大。使剛架產生單位側位移時,所須施加之水平力P 等於多少?",
     "options": [
-      "9EI /(H3) c",
-      "15EI /(H3) c",
-      "18EI /(H3) c",
-      "24EI /(H3) c"
+      "9EI_c/H³",
+      "15EI_c/H³",
+      "18EI_c/H³",
+      "24EI_c/H³"
     ],
     "answer": 1,
     "acceptedAnswers": [
@@ -1873,7 +1927,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1884,7 +1938,7 @@
     "originalQuestionLabel": "103 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/103-31.webp",
@@ -1896,7 +1950,35 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "一鉸一固柱腳的並聯勁度",
+    "explanationSummary": "左右兩柱分別為 3EI_c/H³ 與 12EI_c/H³，單位側移需 15EI_c/H³。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "原圖左柱腳為鉸、右柱腳固定；剛梁使兩柱頂等位移且頂端轉角取零。右柱上下端不轉，側移剪力為 12EI_cΔ/H³。左柱柱腳矩為零，從斜率撓度式消去柱腳轉角後，柱頂彎矩量值為 3EI_cΔ/H²，對應剪力 3EI_cΔ/H³。兩項相加再取 Δ＝1。",
+    "optionExplanations": [
+      "比單獨一根固定腳柱的 12 還小，不可能是總勁度。",
+      "同一屋頂位移時左右剪力相加，得 15。",
+      "套用錯誤邊界條件，沒有以左鉸右固之 3 與 12 加總。",
+      "把兩根柱的柱腳都誤當成固定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築結構原題",
+        "url": "assets/103-structure/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue University｜斜率撓度法與構架側移例題",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf"
+      }
+    ]
   },
   {
     "id": "103-structure-32",

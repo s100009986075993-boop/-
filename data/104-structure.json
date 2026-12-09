@@ -1337,8 +1337,8 @@
     "id": "104-structure-22",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "下圖構架中,A 點為固定端,C 點為輥支承(roller),若B 點無法傳遞軸力(見下圖)時,則A 點之彎矩為: 10 B B C L/2 L/2 L A",
+    "chapter": "剛架平衡",
+    "question": "下圖構架中，A 點為固定端，C 點為輥支承（roller），若 B 點無法傳遞軸力（見下圖）時，則 A 點之彎矩為：",
     "options": [
       "0",
       "2.5 L",
@@ -1356,7 +1356,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1367,7 +1367,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-22.webp",
@@ -1379,7 +1379,35 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "豎向滑槽釋放柱軸力",
+    "explanationSummary": "C 承擔全部 10 的豎向力；A 端反力矩量值為 5L。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "B 的剖面是沿柱豎向滑動的導向構造，不能傳遞柱軸向力，但仍限制相對轉角，不可當作內鉸。柱 A 的豎反力因此為零，載重 10 由右端滾支承 C 承擔。全架繞 A 取矩，C 向上 10 的力臂為 L，跨中向下載重的力臂為 L/2，兩者淨矩逆時針 5L；A 須以順時針 5L 平衡。",
+    "optionExplanations": [
+      "把滑槽誤認成彎矩釋放，或漏掉外力的相對位置。",
+      "C 端與跨中的力臂在圖上已分別給為 L 與 L/2，不會得到 2.5L。",
+      "兩個外力矩相減後，由 A 反向平衡 5L。",
+      "只計 C 端反力矩，未扣掉跨中向下力的矩。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：平面剛體平衡",
+        "url": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html"
+      }
+    ]
   },
   {
     "id": "104-structure-23",
@@ -1912,8 +1940,8 @@
     "id": "104-structure-31",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
-    "question": "下圖構架中,A 點為固定端,C 點為輥支承(roller),若B 點構造無法傳遞彎矩,則C 點之垂直反力為: 10 B C L/2 L/2 L A",
+    "chapter": "剛架平衡",
+    "question": "下圖構架中，A 點為固定端，C 點為輥支承（roller），若 B 點構造無法傳遞彎矩，則 C 點之垂直反力為：",
     "options": [
       "0",
       "2.5",
@@ -1931,7 +1959,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1942,7 +1970,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-31.webp",
@@ -1954,7 +1982,35 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "內鉸切段求滾支承反力",
+    "explanationSummary": "切出 BC 並對 B 取矩，C 的豎向反力為 5。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "題目明定 B 不傳彎矩，故可以將 BC 切出：B 點傳力但端矩為零，C 處水平面上的滾支承只提供豎力。載重 10 在跨中，取 B 為矩心便有 C_y L＝10L/2，所以 C_y＝5 且方向向上。這是內鉸釋放彎矩，與另一題 B 滑槽釋放軸力不同。",
+    "optionExplanations": [
+      "如果 C 反力為零，跨中荷重矩無其他力矩可抵消。",
+      "2.5×L 不能抵消 10×L/2。",
+      "5×L 等大反向，BC 段平衡。",
+      "C 不承擔全部載重；10×L 會超過跨中載重矩。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 7,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics：平面剛體平衡",
+        "url": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html"
+      }
+    ]
   },
   {
     "id": "104-structure-32",
@@ -2363,7 +2419,7 @@
     "id": "104-structure-38",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "下圖鋼結構梁柱桿件皆為 H 型鋼斷面,利用雙角鋼與螺栓鎖固接合,此種接合裝置在分析時不能傳遞下列那一種力?",
     "options": [
       "梁拉力",
@@ -2382,7 +2438,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2393,7 +2449,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-38.webp",
@@ -2405,7 +2461,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙角鋼簡單接頭的轉動理想化",
+    "explanationSummary": "圖示腹板雙角鋼接頭按簡單接頭分析，不以它傳梁端彎矩。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "圖示角鋼連結梁腹板，與樓板及梁一起工作的簡單梁接頭會允許較多端部轉動。題目限定『在分析時』，可將其理想化為彎矩釋放，不能把它當成翼板與柱接合的剛接。在實際設計中仍須按接合細部核對剪力、規定的軸力及轉動能力；簡單接頭不等於實物任何轉角都毫無彎矩。",
+    "optionExplanations": [
+      "題問理想化不傳的主要內力為彎矩；需傳拉力時仍應另檢核接合細部。",
+      "鉸式模型可有沿梁方向的力，但壓力也要有經確認的傳力路徑。",
+      "腹板角鋼及螺栓的主要工作之一即傳遞梁剪力。",
+      "簡單梁接頭在題示分析採端彎矩釋放。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC｜Connections：簡單剪力接頭的轉動及剪力、拉力",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/5-connections/"
+      }
+    ]
   },
   {
     "id": "104-structure-39",
