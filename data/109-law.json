@@ -3700,7 +3700,7 @@
     "id": "109-law-53",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "建築技術規則規定建築物附設防空避難設備之設計及構造,下列敘述何者正確?",
     "options": [
       "天花板高度或地板至樑底之高度不得小於1.7 公尺",
@@ -3720,7 +3720,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3731,13 +3731,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避難設備兼用及進出口",
+    "explanationSummary": "按109年規定，供避難設備使用的樓層樓地板達200平方公尺，以兼作停車空間為限。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "讀題須區別200平方公尺的兼用分界與240平方公尺的出口形式分界。小於240不是只需一處出口，當年得以通達戶外的爬梯式緊急出口替代其中一處。免計容積仍須有法定或專條依據。",
+    "optionExplanations": [
+      "考期淨高一般至少2.1公尺，不是1.7。",
+      "較小面積仍有兩處要求，只是其中一處形式可依舊法調整。",
+      "達200平方公尺，以兼作停車為限。",
+      "不能因自行設置就比照所有法定避難空間免計容積。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "現行建築技術規則建築設計施工編第142條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=142"
+      },
+      {
+        "title": "國土署第六章歷史條文及解釋",
+        "url": "https://www.nlma.gov.tw/uploads/files/007510e91d9efc570983499915d579fd.pdf#page=72"
+      }
+    ]
   },
   {
     "id": "109-law-54",

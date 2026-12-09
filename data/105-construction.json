@@ -914,7 +914,7 @@
     "id": "105-construction-15",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建材",
     "question": "下列有關「綠建材」的敘述,何者錯誤?",
     "options": [
       "綠建材是對人體、環境較無害的建材",
@@ -934,7 +934,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -945,13 +945,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "技術評定與標章由誰核發",
+    "explanationSummary": "認可權屬內政部，不是籠統寫成由當時營建署核發。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "綠建材制度要區分產品技術評定與行政認可。由指定專業機構出具規格性能評定書，申請人再依作業要點向內政部申請標章認可。不能將建築管理機關、技術評定單位或辦理行政收件的單位直接視為核發權責。",
+    "optionExplanations": [
+      "說明建材在健康與環境方面須符合綠建材要求，方向正確。",
+      "建築技術規則有定義與使用要求，不只是民間自行標示。",
+      "題期規範依建築物用途與指定範圍適用。",
+      "正確選項：誤把營建署寫成法定標章核發機關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：綠建材標章認可之評定及行政程序",
+        "url": "https://www.abri.gov.tw/News_toggle.aspx?n=866&sms=9514"
+      }
+    ]
   },
   {
     "id": "105-construction-16",
@@ -1493,7 +1520,7 @@
     "id": "105-construction-24",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "下列無障礙落地拉窗,何者防水較為有效?",
     "options": [
       "圖示 A",
@@ -1513,7 +1540,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1524,7 +1551,7 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/105-24.webp",
@@ -1536,7 +1563,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙落地拉窗",
+    "explanationSummary": "低門檻需同時整理外排水路和框底連續防水。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "從原圖室內外標示追蹤水路：B 的外側做出向外洩水的坡向，框底防水收頭接到基座內側並向下轉折，且圖示為連續基座。D 雖然有相似排水與收頭，但另畫出二次混凝土接縫，增加了必須另行處理的界面。不要只看門檻高低，應同時比排水、防水連續性及界面。",
+    "optionExplanations": [
+      "有外側洩水坡，但框內側防水收頭不像 B 有連續的轉折。",
+      "同時可讀到外洩坡、框底防水轉折與較連續的基座。",
+      "外側沒有畫出 B 所示的向外洩水坡，框底細部也不同。",
+      "二次混凝土接縫是額外滲水界面，圖上不能視為等同整體基座。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築物防水工項參考注意",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "105-construction-25",

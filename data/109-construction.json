@@ -2557,7 +2557,7 @@
     "id": "109-construction-39",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產修復",
     "question": "下列何種磚材常應用於臺灣之古蹟修復?",
     "options": [
       "陶磚",
@@ -2577,7 +2577,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2588,13 +2588,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "修復原有燒成土磚",
+    "explanationSummary": "臺灣古蹟原有砌體常見燒成的黏土磚。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "傳統民居、廟宇及部分歷史建築常見黏土成形燒製紅磚。修復應先調查原磚規格、吸水率、耐候性及原砂漿，再決定可否維修原件或選相容的替代材；不是只選最硬或顏色最接近的現代磚。",
+    "optionExplanations": [
+      "泛稱陶磚未精確指認此題的傳統砌牆紅磚材別。",
+      "正確：臺灣傳統紅磚多屬燒成黏土磚。",
+      "頁岩磚可用於某些砌體，但不是本題一般辨認的代表材。",
+      "青灰磚可見於個別歷史案例，非此題選出的常見紅磚類。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "監察院：古蹟院舍紅磚修復",
+        "url": "https://building.cy.gov.tw/cp.aspx?n=293"
+      },
+      {
+        "title": "文化部國家文化資產網：傳統土水修造技術",
+        "url": "https://nchdb.boch.gov.tw/embed/assets/overview/ptp/20160808000002"
+      }
+    ]
   },
   {
     "id": "109-construction-40",
@@ -4366,7 +4397,7 @@
     "id": "109-construction-66",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "下列工作之先後程序何者正確?\n①申報竣工 \n②消防安全檢查 \n③拆鷹架 \n④完成外牆磁磚",
     "options": [
       "④②①③",
@@ -4386,7 +4417,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4397,14 +4428,45 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "竣工與消防查驗",
+    "explanationSummary": "依工項先後看外牆收尾、拆架、竣工與消防查驗。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "外牆磁磚還要用到鷹架，因而先完成外牆再拆架，便於收尾和查驗。本題之後才申報竣工，再進消防安全檢查；建築法對供公眾使用建築物明定申請使用執照時會同消防主管機關，合格後才發照。地方勘驗與拆除臨設的流程仍應依適用規定。",
+    "optionExplanations": [
+      "把正式消防查驗放在申報竣工前、拆架也過晚。",
+      "外牆後先拆架對，但倒置本題所指的申報與消防查驗。",
+      "把拆架放在流程末端，不合本題施工收尾順序。",
+      "外牆磁磚→拆架→申報竣工→消防安全檢查。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法第 70、72 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      },
+      {
+        "title": "臺北市建築管理自治條例",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL004106"
+      }
+    ]
   },
   {
     "id": "109-construction-67",

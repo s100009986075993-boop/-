@@ -1223,7 +1223,7 @@
     "id": "111-law-18",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法及其相關規定,對於原有合法建築物防火避難設施及消防設備的改善要求,下列敘述何者錯誤?",
     "options": [
       "依現行原有合法建築物防火避難設施及消防設備改善辦法之規定,僅民國 84 年該辦法發布施行日以前興建完成之建築物方有其適用",
@@ -1243,7 +1243,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1254,13 +1254,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "既有合法建築改善的適用",
+    "explanationSummary": "既有合法建築改善不限於民國84年以前完工；應依核定時間、使用及現行不符項目判定。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "依建築法第77條及既有合法建築改善辦法，主管機關按個案命限期辦理，不以最初發布日期作唯一分界。改善完竣應併公共安全檢查申報，實際申報週期依用途、規模等，不應將選項的「年度例行」概括成所有類型每年一次。",
+    "optionExplanations": [
+      "以84年為唯一界線，錯在排除後續仍須改善的合法建物。",
+      "主管機關按個案條件通知改善項目與期限。",
+      "完竣後應併公共安全檢查申報，週期仍按該類適用規定。",
+      "完工、領照或變更使用時間等可能影響適用的改善標準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "原有合法建築物公共安全改善辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070150"
+      }
+    ]
   },
   {
     "id": "111-law-19",

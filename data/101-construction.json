@@ -1461,7 +1461,7 @@
     "id": "101-construction-23",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "有關圖示木構造細部做法之敘述,何者錯誤?",
     "options": [
       "2為錨定螺栓(anchor bolt),1為木地檻,每根木地檻至少須用兩只螺栓與勒腳牆(基牆)錨定接合",
@@ -1481,7 +1481,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1492,7 +1492,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-23.webp",
@@ -1504,7 +1504,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地檻與牆腳雨押",
+    "explanationSummary": "外側下緣最重要的是把水導離牆腳，不是形成室內氣密層。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "從構造剖面看，1 位在基牆上方承接木構，2 穿入下方基牆，3 介於兩種材質的接觸面，4 是基牆外側防水粉刷。5 的小木料及金屬片在外露下緣形成遮雨與滴水，讓雨水排向外側，不能單憑這個外側收邊就認定完成室內的連續氣密層。",
+    "optionExplanations": [
+      "1 與 2 的位置及錨定功能符合此傳統細部。",
+      "4 在基牆外側，是本圖的外側防水粉刷。",
+      "3 處的填塞可減少界面縫隙與蟲蟻通道。",
+      "5 著重外露牆腳防雨收邊，非以阻擋外氣為主要目的。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市政府：歷史建築調查，木構牆腳與雨押細部",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=6Kq%2F5p%2Bl56CU56m25pyf5pyr5aCx5ZGK5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTA2NjgyMS9hYjcxYTBhMC01NzdjLTQ1OGQtOTAxZi0wZTQyNjliMjQzYmYucGRm#page=71"
+      }
+    ]
   },
   {
     "id": "101-construction-24",

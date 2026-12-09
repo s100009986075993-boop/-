@@ -2853,7 +2853,7 @@
     "id": "106-law-41",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫",
     "question": "依區域計畫法施行細則規定,區域土地之土地分區使用計畫其管制對象有那些?\n①都市土地 \n②非都市土地 \n③國家公園土地",
     "options": [
       "①③",
@@ -2873,7 +2873,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2884,14 +2884,45 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "區域土地的兩種使用管制",
+    "explanationSummary": "題年區域計畫法施行細則第10條先分都市、非都市兩項；國家公園另適用其計畫。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "國家公園土地可能坐落於前述範圍內，但細則另規定依國家公園計畫管制，不能在本題列為與都市、非都市並列的第三個管制選項。應分清地理範圍與適用的管制體系。",
+    "optionExplanations": [
+      "納入另依國家公園計畫者，且漏非都市土地。",
+      "都市土地及非都市土地是第10條第一項列舉的兩類。",
+      "把國家公園並列，且漏都市土地。",
+      "不能因空間上在區域內就把三類都算作第一項的並列管制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "區域計畫法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070030"
+      },
+      {
+        "title": "國土署：區域計畫法施行細則第10條",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/20"
+      }
+    ]
   },
   {
     "id": "106-law-42",

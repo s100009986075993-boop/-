@@ -2247,7 +2247,7 @@
     "id": "97-construction-36",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "設計載重",
     "question": "下列何種用途之建築物樓地版的活載重規定最高?",
     "options": [
       "餐廳",
@@ -2267,7 +2267,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2278,13 +2278,44 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓地板用途與最低活載重",
+    "explanationSummary": "四種用途中，舞廳的表列最低活載重最高。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "建築構造編第17條按使用用途分組，不能用同一最低值計所有公共場所。題列餐廳為300，市場及博物館為400，舞廳為500，數值以表列的公斤每平方公尺表達；工程用途不符表列或集中設備重時仍須按實際荷重檢核。",
+    "optionExplanations": [
+      "餐廳表列300，低於本題舞廳。",
+      "市場表列400，與百貨商場、拍賣商場不同組。",
+      "博物館表列400，並非題列最高。",
+      "正確：舞廳表列500，為四項中最高。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築構造編第17條",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6174"
+      },
+      {
+        "title": "臺中市政府公開教材：構造編最低活載重表",
+        "url": "https://www.secretariat.taichung.gov.tw/media/520772/%E6%AA%94%E6%A1%88%E5%85%A5%E5%BA%AB%E4%BF%9D%E7%AE%A1%E8%88%87%E8%A8%AD%E6%96%BD%E5%BB%BA%E7%BD%AE.pdf#page=34"
+      }
+    ]
   },
   {
     "id": "97-construction-37",
@@ -2360,7 +2391,7 @@
     "id": "97-construction-38",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "平行排置木桁於磚牆作為樓版之骨架,下列敘述何者為正確?",
     "options": [
       "木桁端頭埋入牆中應切削成上斜面",
@@ -2380,7 +2411,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2391,13 +2422,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "傳統磚牆木樓桁",
+    "explanationSummary": "辨認牆穴支承端的防火斜切，並和一般木接頭固定分開。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "傳統做法把木樓桁伸入磚牆支承穴，將端頭上部切斜。火災時若樓桁下撓失效，削角提供轉動與脫離牆穴的空間，降低像槓桿一樣撬動磚牆的機會。這是特定傳統構法的防火細部；既有木樓版也可能負責側向繫結，不可據此自行切削或解除連接。",
+    "optionExplanations": [
+      "斜切上緣可在樓桁下轉時保留退出空間。",
+      "塞死牆穴反而可能使失效樓桁槓桿作用更明顯。",
+      "不是本題辨識傳統防火斜切的構造原則。",
+      "鳩尾榫以咬合限制退出，與本題目的相反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部國家實驗室：木樓桁端部防火斜切調查",
+        "url": "https://www.nrel.gov/docs/fy16osti/64765.pdf#page=34"
+      }
+    ]
   },
   {
     "id": "97-construction-39",

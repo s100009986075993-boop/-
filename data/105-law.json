@@ -637,7 +637,7 @@
     "id": "105-law-10",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則之規定,基地臨接二條以上道路之商場大樓,其中第 2 層設有二個單元之電影院, 每一單元之電影院之觀眾席面積各為1,200 平方公尺,建築物基地之面前道路寬度至少應為多少公尺以上?",
     "options": [
       "8",
@@ -657,7 +657,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -668,13 +668,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "電影院觀眾席臨路門檻",
+    "explanationSummary": "依第121條，觀眾席樓地板合計達1,000平方公尺時，面前道路至少15公尺。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "兩單元觀眾席各1,200平方公尺，合計2,400；即使單一單元亦達1,000門檻。不要把整棟一般商場或道路臨接長度的標準代替電影院的面前道路寬度。",
+    "optionExplanations": [
+      "8公尺未達題列電影用途要求。",
+      "10公尺亦不足。",
+      "12公尺是未達1,000平方公尺的觀眾席級距。",
+      "15公尺為本案級距的最低寬度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第121條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=121"
+      },
+      {
+        "title": "國土署第121條條文",
+        "url": "https://www.nlma.gov.tw/uploads/files/007510e91d9efc570983499915d579fd.pdf#page=26"
+      }
+    ]
   },
   {
     "id": "105-law-11",
@@ -3140,7 +3171,7 @@
     "id": "105-law-45",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "區域計畫擬定機關核發開發許可後,申請人有變更下列情形者,應依規定申請變更開發計畫,下列何者錯誤?",
     "options": [
       "減少原經核准之開發計畫土地涵蓋範圍",
@@ -3160,7 +3191,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3171,13 +3202,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "取得開發許可後的配置變更",
+    "explanationSummary": "本題所指配置變更門檻不是三分之一或大於1公頃；應按第22條的適用規定。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "配置變更的面積依原核准開發面積及絕對值雙軌判定，條文對應所列為達二分之一或大於2公頃。增減範圍、變更主要公共設施等也各有適用事由；舊工業區的審查權另看是否改變興辦目的。",
+    "optionExplanations": [
+      "減少核准開發範圍也屬範圍變更。",
+      "依原規定編定工業區且不變更興辦目的的情形，有相應審查程序。",
+      "原核准的主要設施或設備變更屬列舉事項。",
+      "將配置變更門檻錯寫為三分之一及1公頃。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第22條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=22"
+      }
+    ]
   },
   {
     "id": "105-law-46",

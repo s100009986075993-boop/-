@@ -859,7 +859,7 @@
     "id": "98-law-14",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關特別安全梯之規定,下列敘述何者正確?",
     "options": [
       "高層建築物之直通樓梯應為特別安全梯或戶外安全梯",
@@ -879,7 +879,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第14題答B給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -889,13 +889,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通達五層以上商場安全梯",
+    "explanationSummary": "通達五層以上供第99條指定商場用途的樓層，梯應為戶外或特別安全梯。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "依第96條第3款，先定位五層以上供B-2使用，依規定的梯型通達屋頂避難平臺。高層專章另有更嚴的特別安全梯規定；「排煙室不得共用」要看條件，不能擴張為所有排煙功能一概不可兼用。",
+    "optionExplanations": [
+      "高層專章的特定直通梯不能一律任選戶外安全梯。",
+      "符合第96及99條在五層以上B-2等指定用途的條件。",
+      "不能把高層二座特別安全梯不共用的限制寫成所有排煙室一概禁止兼用。",
+      "特別安全梯排煙室的面積依樓層與用途等條件判定，非一律10平方公尺。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第96條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=96"
+      }
+    ]
   },
   {
     "id": "98-law-15",
@@ -1934,7 +1961,7 @@
     "id": "98-law-30",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則建築設計施工編第九章「容積管制」之規定,20 層樓之集合住宅每層一戶,其樓梯間、 昇降機間之梯廳得不計入該層樓地板面積者,其面積最大不得超過該層樓地板面積之多少%?",
     "options": [
       "0",
@@ -1954,7 +1981,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1964,13 +1991,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梯廳與該層樓地板面積",
+    "explanationSummary": "題年法定共同梯廳符合條件者，最多可依該層樓地板面積的10%檢討不計。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "第162條第一款以「該層」為分母，不是全棟容積或每戶專有面積。選項只問百分比；能否採用還要符合梯廳共同使用的性質及當時條文，不能把每層一戶的整個專用門廳都列入。",
+    "optionExplanations": [
+      "0%把條件式免計理解成一律不准。",
+      "5%不是本條梯廳的面積上限。",
+      "10%是題列共同梯廳的上限。",
+      "15%可能出現在其他免計檢核，不是本題梯廳單項值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第162條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=162"
+      }
+    ]
   },
   {
     "id": "98-law-31",
@@ -2901,7 +2955,7 @@
     "id": "98-law-46",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "都市計畫必須由上級政府同意後方能實施。依據都市計畫法,下列何者不屬於上級政府同意的用語?",
     "options": [
       "核定",
@@ -2921,7 +2975,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2931,13 +2985,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "核定與行政研議的區分",
+    "explanationSummary": "研議是審議或內部討論階段，不是法規用來表示上級機關已作成處理的名稱。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "都市計畫程序明定何者應核定、備案或備查，不同程序法律效果並不完全相同。第20條甚至明文部分應備案計畫須准予備案才可發布，不能統稱所有備查都是許可。題目只問哪一名詞不是上級正式處理用語。",
+    "optionExplanations": [
+      "核定是法定正式處理方式。",
+      "研議仍是討論研究，不能表示正式處理已完成。",
+      "備案在若干主要計畫可能是法定效力條件。",
+      "備查是一定程序的正式報送，效力與核定並不相同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第20條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=20"
+      }
+    ]
   },
   {
     "id": "98-law-47",
@@ -3012,7 +3093,7 @@
     "id": "98-law-48",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "環境影響評估法",
     "question": "有關非都市土地開發審議辦理環境影響評估之審查,下列敘述何者錯誤?",
     "options": [
       "由目的事業主管機關同級之環保主管機關審查",
@@ -3032,7 +3113,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3042,13 +3123,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "先提環境影響說明書",
+    "explanationSummary": "第一階段是在申請開發許可時向目的事業主管機關提出環境影響說明書；不能稱直接提出環評報告書。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "依題年環評法，第7條初期文件是環境影響說明書，目的事業主管機關轉送環保機關；是否進入第二階段及評估書，另有法定門檻。行政層級的一級一審與環評的一、二階段是不同概念。",
+    "optionExplanations": [
+      "依題年分工由有權環保主管機關審查，不由申辦人自行擇機關。",
+      "行政層級的一級一審不是主張永遠只有第一階段環評。",
+      "把初期法定「說明書」誤成後段評估書。",
+      "由目的事業主管機關轉送環保主管機關，符合程序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "環境影響評估法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=O0090001&flno=7"
+      }
+    ]
   },
   {
     "id": "98-law-49",

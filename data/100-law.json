@@ -548,7 +548,7 @@
     "id": "100-law-09",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則,有關排煙設備構造之敘述,下列何者正確?",
     "options": [
       "排煙口之開口面積,不得小於當層樓地板面積百分之二",
@@ -568,7 +568,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -579,13 +579,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "排煙口位置及風量",
+    "explanationSummary": "排煙口依法在天花板或其下80公分內之外牆，或直接連接排煙風道。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "第101條的2%分母是防煙區劃部分的樓地板面積，不是任取整層。另查水平距離45公尺；設排風機時須同時符合每分鐘至少120立方公尺及依服務區劃面積計算的最低量。",
+    "optionExplanations": [
+      "2%以防煙區劃部分作分母。",
+      "選項完整反映法定可設位置。",
+      "水平距離法定上限為45公尺，非30。",
+      "100立方公尺／分鐘低於條文最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第101條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=101"
+      }
+    ]
   },
   {
     "id": "100-law-10",
@@ -1225,7 +1252,7 @@
     "id": "100-law-19",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "如居室樓地板面積60 平方公尺,下列何種情形視為無窗戶居室?",
     "options": [
       "有效採光面積4 平方公尺",
@@ -1245,7 +1272,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1256,13 +1283,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無窗戶居室面積換算",
+    "explanationSummary": "60平方公尺的居室，題年有效通風面積須達2%即1.2平方公尺；1平方公尺不足。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "第1條的無窗戶居室是法規定義，不是肉眼有窗就排除。60平方公尺大於50，天花板或下方規定範圍的有效通風以2%比較；獨立採光檢核則以5%即3平方公尺判斷。題目逐項給定一項條件，實案兩面向均須查核。",
+    "optionExplanations": [
+      "4平方公尺大於有效採光3平方公尺門檻。",
+      "1平方公尺小於有效通風1.2平方公尺門檻。",
+      "6平方公尺高於採光門檻。",
+      "1.8平方公尺不低於通風門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "100-law-20",
@@ -1591,7 +1645,7 @@
     "id": "100-law-25",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關防空避難設備之敘述,下列何者錯誤?",
     "options": [
       "學校類建築物之防空避難室得集中設置,但校舍或居室任一點至最近之避難設備之步行距離,不得超過300 m",
@@ -1611,7 +1665,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1622,13 +1676,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避難空間兼供他用的面積界線",
+    "explanationSummary": "100年舊制在200平方公尺設分界，不是一律僅能兼停車。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "按當年設計施工編第140至142條，應分指定地區是否須附設、如何計算及兼用限制。達200平方公尺以兼作停車為限；未達者得兼作其他用途，仍受地方規定。新版請以個案適用時間查核。",
+    "optionExplanations": [
+      "考期學校得集中規劃，步行距離上限為300公尺。",
+      "「不論面積」錯，未達200平方公尺有其他兼用可能。",
+      "題年150公尺內有適當處所並經會勘屬實，有免設途徑。",
+      "所列演藝用途按題年該類標準全數附建。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "現行建築技術規則建築設計施工編第142條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=142"
+      },
+      {
+        "title": "國土署第六章歷史條文及解釋",
+        "url": "https://www.nlma.gov.tw/uploads/files/007510e91d9efc570983499915d579fd.pdf#page=72"
+      }
+    ]
   },
   {
     "id": "100-law-26",
@@ -1993,7 +2078,7 @@
     "id": "100-law-31",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關建築樓地板面積計算之敘述,下列何者錯誤?",
     "options": [
       "法定之防空避難設備空間,應計入為樓地板面積",
@@ -2013,7 +2098,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第31題答D給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2024,13 +2109,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "進出通道陽臺與樓地板面積",
+    "explanationSummary": "官方更正為D：不能僅因合規陽臺兼作通道，就一概計入樓地板面積。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "按第1條建築面積、樓地板面積的連動定義及考期函釋，應先查陽臺是否超過應計門檻及其他條件。依法免計容積的空間也可能仍屬一般樓地板面積，不能只看容積結果判斷。",
+    "optionExplanations": [
+      "避難設備雖可能依法免計容積，通常仍是樓地板面積。",
+      "陽臺超過法規容許不計部分，依法計入。",
+      "本題所述夾層當層未連通的公共梯間面積，應依考期計算解釋，不以一律各層重複計入處理。",
+      "兼作通道本身不足以命所有陽臺面積均須計入。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      },
+      {
+        "title": "內政部73年函釋彙編",
+        "url": "https://www.nlma.gov.tw/uploads/files/0943a6068efae0df13a4fe47155bb5bf.pdf#page=47"
+      }
+    ]
   },
   {
     "id": "100-law-32",
@@ -2898,7 +3014,7 @@
     "id": "100-law-45",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "工商綜合專用區內得以平面或立體方式規劃,有關其容許使用項目,下列何者錯誤?",
     "options": [
       "綜合工業及修理服務",
@@ -2918,7 +3034,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2929,13 +3045,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工商綜合區允許用途",
+    "explanationSummary": "專編列購物中心，但沒有將一般辦公大樓獨立列為一類，因此C的組合錯。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "工商綜合區是按計畫使用內容管理。專編列綜合工業、倉儲物流、工商服務及展覽、修理服務、批發量販及購物中心等；配套的辦公機能與獨立辦公大樓是不同判斷。",
+    "optionExplanations": [
+      "綜合工業及修理服務皆為專編用語。",
+      "修理服務與批發量販亦可在計畫內核定。",
+      "購物中心可列，不能因此把獨立辦公大樓也列作同等的一般項目。",
+      "工商服務及展覽屬專編列舉。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      },
+      {
+        "title": "國土署工商綜合區容許使用規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/41"
+      }
+    ]
   },
   {
     "id": "100-law-46",
@@ -3089,7 +3236,7 @@
     "id": "100-law-48",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "非都市土地規劃申請為工業區時,下列敘述何者正確?",
     "options": [
       "一律必須劃設20 公尺寬度之隔離綠帶或設施",
@@ -3109,7 +3256,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3120,13 +3267,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工業區配設住宅社區",
+    "explanationSummary": "依工業區專編，得因需求設住宅社區，其面積以不超過工業區總面積5%為原則。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "應以工業區總面積計算該用地原則比例，還要按居住人口、配置和土地使用強度另作檢核。隔離綠帶、出入道路、保育區須分別依實際毗鄰條件及基地性質，不宜用一組通則代替。",
+    "optionExplanations": [
+      "隔離設施依相鄰使用及審議條件，不是題列所稱一律20公尺。",
+      "道路配置、淨寬須看專編，所列兩組寬度不是本案通則。",
+      "保育區不能不問基地條件就用整區30%與原貌條件一概判定。",
+      "配設住宅社區以工業區總面積5%為原則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      },
+      {
+        "title": "國土署非都市土地開發審議作業規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/10"
+      }
+    ]
   },
   {
     "id": "100-law-49",

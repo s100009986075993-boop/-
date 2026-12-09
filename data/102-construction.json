@@ -1784,7 +1784,7 @@
     "id": "102-construction-30",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防墜構造",
     "question": "設置於露臺、陽臺及平屋頂等之欄杆構造,下列敘述何者最不適當?",
     "options": [
       "金屬製直立桿式,桿間隔8 公分,高130 公分,外側襯以鐵絲網玻璃板",
@@ -1804,7 +1804,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1815,13 +1815,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "內側水平桿的攀爬問題",
+    "explanationSummary": "欄杆不能只看高度與桿距，也要看內側是否能踩。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "題圖文字所述 B 把水平金屬桿放在人可接觸的室內側，玻璃在欄杆外側，因而不能阻斷踩桿攀爬。高度130公分與桿間距8公分不能消除攀爬風險；應依適用使用組別查防攀爬、防穿越及結構承載要求。",
+    "optionExplanations": [
+      "A 是直立桿，與連續水平腳踏位置不同。",
+      "正確：玻璃在外，內側仍可踐踏水平細桿。",
+      "玻璃在內，可隔開水平桿；其連續性、邊隙及強度仍需檢查。",
+      "實體牆面不提供這類連續橫桿可踩的路徑。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：防墜圍籬及第38條欄杆規定的說明",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/1424"
+      }
+    ]
   },
   {
     "id": "102-construction-31",
@@ -3741,7 +3768,7 @@
     "id": "102-construction-61",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "施工廠商的施工計畫主要是依據何種上位計畫擬定?",
     "options": [
       "業主的工程契約",
@@ -3761,7 +3788,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3772,13 +3799,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監造計畫與廠商施工計畫",
+    "explanationSummary": "題問上位計畫，對應監造單位的監造計畫。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "公共工程的監造單位按契約訂定監造計畫，並審查承攬廠商的施工計畫及品質計畫。廠商仍以契約和核定設計文件為履約依據；題目限定「何種上位計畫」，要區分監造計畫與契約、圖說等不同性質的文件。",
+    "optionExplanations": [
+      "契約決定履約義務，但不是本題所比較的上位執行計畫名稱。",
+      "工程會訂管理要點和文件範本，不代個案編廠商品質計畫。",
+      "正確：個案監造計畫是上位查驗與執行管理文件。",
+      "施工圖定義工程做法，與監造計畫的分工不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 6,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：監造計畫暨品質計畫等品質管理相關規定",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2511&lang=1&type=C"
+      }
+    ]
   },
   {
     "id": "102-construction-62",
@@ -4353,7 +4407,7 @@
     "id": "102-construction-70",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌體工程",
     "question": "如圖所示之磚牆屬於何種砌法?",
     "options": [
       "荷蘭式砌法",
@@ -4373,7 +4427,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4384,7 +4438,7 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/102-70.webp",
@@ -4396,7 +4450,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "荷蘭式轉角",
+    "explanationSummary": "觀察皮層是否丁順交替，再看轉角七五磚。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "原圖可先沿水平灰縫分皮：有整皮丁磚與整皮順磚錯開，而不是每一皮中都交替露出丁、順兩面。再看轉角採縮短的七五磚收邊，讓上下豎縫不對齊；依本題的構法分類，這個角部是荷蘭式辨識重點，不只是丁順皮交替。",
+    "optionExplanations": [
+      "丁、順分皮交替，加上本圖的七五磚轉角，屬荷蘭式。",
+      "圖中不是同一皮交替出現丁面與順面的判讀形式。",
+      "只看丁順分皮會誤判，還要讀出圖上七五磚的角部配置。",
+      "不像以多皮順磚間插丁磚皮為辨識點的美式常見配置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 7,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：砌紅磚施工綱要規範第 04211 章",
+        "url": "https://www.nlma.gov.tw/uploads/files/5828f355262208aedf50727b2c615d8e.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "102-construction-71",

@@ -2450,7 +2450,7 @@
     "id": "113-construction-37",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨鋼筋混凝土",
     "question": "鋼骨鋼筋混凝土(SRC)構造樑柱接頭處的接合方式有「現場銲接之接合」還有「托樑螺栓之接合」 兩種。關於兩種工法優缺點的比較,下列敘述何者錯誤?",
     "options": [
       "現場銲接易受天候影響,因此工期較易受影響",
@@ -2470,7 +2470,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2481,13 +2481,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SRC 梁柱接頭施工比較",
+    "explanationSummary": "施工品質較易控制，不等於某種接合必然更耐震。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "建研所比較現場銲接與托梁螺栓施工，托梁可在鋼構廠內預接至柱，再把主要現場工序移到螺栓接合。廠內作業有助降低天候變異，但把現場接合位置與彎矩需求一起考量，不表示任一工法本身耐震一定較好。仍要對接頭需求、韌性與細部設計逐項驗證；工期、運輸和成本也隨案改變。",
+    "optionExplanations": [
+      "工地銲接受天候與現場條件影響，是本題比較項目。",
+      "題設的傳統現場銲接配置可減少外伸托梁的運送負擔，非每案成本都較低。",
+      "托梁與柱於廠內銲接，作業環境與品管較易控制。",
+      "只憑接合型式和彎矩圖無法斷定托梁式的耐震性能必定較佳。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：SRC 構造規範修正研究，第六章梁柱接合",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/327815/56efb53e-3199-414d-b919-2094e79f0a7f.pdf#page=211"
+      }
+    ]
   },
   {
     "id": "113-construction-38",

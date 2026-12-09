@@ -1565,7 +1565,7 @@
     "id": "100-construction-24",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆",
     "question": "下圖所示之帷幕牆變形狀況會發生在何種繫結設計?",
     "options": [
       ":固定",
@@ -1585,7 +1585,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1596,7 +1596,7 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/100-24.webp",
@@ -1608,7 +1608,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "層間位移與錨定",
+    "explanationSummary": "辨認上部允許相對位移、下部為固定點的圖例。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "先比對大圖面板相對於上下樓層的位置，再讀支點圖例。B 在下方用固定錨點定位置，上方設可位移的連接，樓層相對移動時，上部可在設計方向調整。不等於上端沒有支承或可任意位移，仍須依設計傳遞面外風力等荷重，並保留位移量。",
+    "optionExplanations": [
+      "兩層圖示均為固定，沒有這種滑移配置。",
+      "下固定、上可位移，對應題圖面板與樓層的相對變形。",
+      "上固定、下可位移，與題圖判讀相反。",
+      "銷的轉動自由不等於題圖的上方滑移、下方定位組合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：金屬帷幕牆規範的層間變位性能",
+        "url": "https://www.nlma.gov.tw/uploads/files/6d8632d78726f5eb4369b26c7cfae72d.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "100-construction-25",
@@ -2706,7 +2733,7 @@
     "id": "100-construction-43",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗工程",
     "question": "如圖所示之窗框剖面構造,其安裝順序為何?",
     "options": [
       "c→d→a→b",
@@ -2726,7 +2753,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2737,7 +2764,7 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/100-43.webp",
@@ -2749,7 +2776,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "玻璃窗框組裝",
+    "explanationSummary": "按圖從固定基座、放入玻璃、扣壓條到封縫。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "沿原圖標示看施工依存：a 是承托窗玻璃的框座構件，先就位；b 是往下置入的玻璃。玻璃位置確立後，才能以 c 所示扣壓構件夾持；最後封閉圖中 d 的玻璃周邊接縫。這是該剖面的讀圖順序，不代表每種壓條或預裝膠條系統都採完全相同施工法。",
+    "optionExplanations": [
+      "c 要固定玻璃，不能在框座和玻璃前就扣妥。",
+      "先扣 c 再放 b，會妨礙本圖從上插置玻璃。",
+      "a 框座→b 玻璃→c 扣壓固定→d 周邊封縫。",
+      "先放 b 再裝承托玻璃的 a，不合本圖組立方向。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 7,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：鋁窗施工綱要規範第 08520 章",
+        "url": "https://www.nlma.gov.tw/uploads/files/f3b446d450f0f41ff1e5a1db42352b7a.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "100-construction-44",
@@ -3763,7 +3817,7 @@
     "id": "100-construction-60",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "下圖梁構件的接續施工,螺栓鎖固順序,何者最為恰當?",
     "options": [
       "一排a 一排b 交叉地鎖固 bbaa aabb",
@@ -3783,7 +3837,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3794,7 +3848,7 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/100-60.webp",
@@ -3806,7 +3860,34 @@
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁翼板螺栓接續",
+    "explanationSummary": "先從圖中靠接合中心的 a 群著手，再向兩側 b 群推進。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "在原圖兩側對照字母：靠接合處的一組標 a，較外的一組標 b。鎖固應由接合較剛緊密處往外推進，使接合板逐步貼合；不能只以施工順手任選起點。實際施工仍應依接合類別、預拉力方式與核可施工規範，必要時按規定複檢。",
+    "optionExplanations": [
+      "交替一排 a、一排 b 未依圖示由內向外完成。",
+      "先 b 是由較外側向內，順序反了。",
+      "圖中較內側先鎖 a，再往外側鎖 b。",
+      "鎖固次序影響接合面貼合，並非不限順序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 10,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "RCSC：高強度螺栓接合規範，第 8 章",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a348-20w.pdf#page=76"
+      }
+    ]
   },
   {
     "id": "100-construction-61",
@@ -3882,7 +3963,7 @@
     "id": "100-construction-62",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "RC 工程",
     "question": "下圖中鋼筋混凝土構造柱間或梁間之鋼筋續接部位,以在那一區最為適當?",
     "options": [
       "在C 區續接 A",
@@ -3902,7 +3983,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3913,7 +3994,7 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/100-62.webp",
@@ -3925,7 +4006,34 @@
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱梁主筋續接區",
+    "explanationSummary": "題目選項與區號不是同一套符號，正解是選第三個、續接在 A 區。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "先按原圖圖例找 A 區：柱段在樓層梁間的中央，梁段則在柱間跨中的中央區。圖中這種續接安排避開梁柱端及接頭附近的高需求區；B、C 分別是圖示不同端部區。這只判讀題圖；實案尚依構架耐震等級、鋼筋性質、接續方式和設計圖，不能以圖示代替規範。",
+    "optionExplanations": [
+      "C 是圖例另一區，包含端部附近，非本題所選。",
+      "B 是靠近梁柱交接的圖示區之一，不能作本題通用答案。",
+      "A 區圖樣在柱段中央及梁跨中央，符合題圖所示較佳區。",
+      "各區的應力、箍筋與耐震條件不同，不能任選。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 10,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：混凝土結構設計規範（歷史版本）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "100-construction-63",

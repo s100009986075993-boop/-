@@ -143,7 +143,7 @@
     "id": "103-construction-03",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌體工程",
     "question": "有關圖示12磚構法的敘述,何者錯誤?",
     "options": [
       "1為英式砌法",
@@ -163,7 +163,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -174,7 +174,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-03.webp",
@@ -186,7 +186,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "英式與荷式轉角辨識",
+    "explanationSummary": "兩圖都不能只看丁順皮，決定英荷差別的是角部收邊。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "圖①沿牆面看，丁皮、順皮交替；角部透過配磚錯開相鄰皮豎縫。圖②同樣可見丁順分皮，但以圖中的七五磚作轉角收邊，是本題辨認荷式的特徵。兩個答案都要看原圖角部，不能把圖②的特徵直接轉成圖①的英式定義。",
+    "optionExplanations": [
+      "圖①所示為英式，丁順分皮且角部搭接錯縫。",
+      "圖②角部七五磚配置是本題對荷式的辨識點。",
+      "圖①在相鄰皮間安排破縫，描述是合理的。",
+      "七五磚角部特徵被放到錯誤的圖式，故是錯誤選項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 1,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：砌紅磚施工綱要規範第 04211 章",
+        "url": "https://www.nlma.gov.tw/uploads/files/5828f355262208aedf50727b2c615d8e.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "103-construction-04",

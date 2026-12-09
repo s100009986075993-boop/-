@@ -2241,7 +2241,7 @@
     "id": "106-construction-36",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給排水配置",
     "question": "下列四個RC 柱梁構造建築的下排式廁所設計,較為正確的是:",
     "options": [
       "圖示 A",
@@ -2261,7 +2261,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2272,7 +2272,7 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/106-36.webp",
@@ -2284,7 +2284,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "RC 樓板下排式廁所",
+    "explanationSummary": "下排馬桶要看樓板下的立體路徑，不能只看隔間平面。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "下排式器具的排水出口須往下穿過樓板，布置便器要同時考量柱和梁的範圍。圖 B 將第一間的隔牆和器具整列往柱的下方起排，且器具靠著縱向線的一側，與上部柱梁區錯開。A、D 仍讓第一組器具貼近柱及上方梁線；C 的上方也保留一個跨到柱向範圍的首間。實案仍應依剖面、天花與排水高程校核。",
+    "optionExplanations": [
+      "第一間保留在上部柱角旁，器具與梁柱避讓不如 B 明確。",
+      "第一間從柱下方開始，各便器可在對應梁側安排樓板下排。",
+      "上端首間仍跨在柱旁區域，平面安排不如 B 錯開清楚。",
+      "雖有加厚的側壁區，首間仍在上方柱角旁。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 4,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物給水排水設備設計技術規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/1487"
+      }
+    ]
   },
   {
     "id": "106-construction-37",
@@ -4087,7 +4114,7 @@
     "id": "106-construction-66",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設計",
     "question": "有關視覺障礙者引導設施,下列敘述何者錯誤?",
     "options": [
       "有視障學生之學校,可進行視覺障礙引導設施需求之設計",
@@ -4107,7 +4134,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4118,13 +4145,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "視障導引不是只鋪點字或直通廁所",
+    "explanationSummary": "公務機關的此條要求是導引至服務台。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "考期視覺障礙引導設施設計指引分場所設置：公務機關指向服務台，確保第一次進入的使用者能找到人員協助。引導可由觸、聽覺或連續邊界等系統協作；不能把一種材料或一個目的地套用到所有場所。",
+    "optionExplanations": [
+      "有視障學生時，學校可由相關專業人員研判需求。",
+      "觸覺、聲音及環境邊界均可納入導引配置。",
+      "導盲磚是可用的觸覺元素，不是唯一途徑。",
+      "正確選項：此指引在公務機關所列目的地是服務台，而非一律由同一引導線至廁所。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 7,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築物無障礙設施設計規範（衛生局存檔），A302.3–A302.5",
+        "url": "https://long-term.hlshb.gov.tw/img/blog/upload/files/10_%E5%BB%BA%E7%AF%89%E7%89%A9%E7%84%A1%E9%9A%9C%E7%A4%99%E8%A8%AD%E6%96%BD%E8%A8%AD%E8%A8%88%E8%A6%8F%E7%AF%84.pdf#page=64"
+      }
+    ]
   },
   {
     "id": "106-construction-67",
