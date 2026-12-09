@@ -311,7 +311,7 @@
     "id": "109-construction-06",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料耐久",
     "question": "下圖所示之柱上裂縫,較可能的成因為何?",
     "options": [
       "地震的剪力破壞",
@@ -331,7 +331,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -342,7 +342,7 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/109-06.webp",
@@ -354,7 +354,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保護層不足與沿箍筋裂紋",
+    "explanationSummary": "柱側若反覆出現局部平行裂痕，先疑查保護層。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "圖中柱側多道短裂痕約呈水平、局部平行，與周邊箍筋所在方向相近。保護層不足會讓近表層鋼筋較易腐蝕，鏽脹使混凝土沿筋脹裂。這是試題所問較可能原因，實際仍須看分布、深度與鋼筋位置，調查後才能定因。",
+    "optionExplanations": [
+      "剪力破壞較典型為斜向、可能成組的剪裂紋，與本示意不同。",
+      "乾縮裂縫不一定依箍筋高度在一側間隔排列。",
+      "粉刷瑕疵可能只在表層，不能單憑它解釋此圖的沿箍筋裂紋。",
+      "正確：最符合題意，應用保護層與腐蝕檢查驗證。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：鋼筋混凝土劣化、保護層與腐蝕",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/o_gov/pw971225.pdf#page=73"
+      }
+    ]
   },
   {
     "id": "109-construction-07",
@@ -2849,7 +2876,7 @@
     "id": "109-construction-46",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "設備施工",
     "question": "水電配管穿越結構伸縮縫時,下圖那些正確?",
     "options": [
       "僅甲丁",
@@ -2869,7 +2896,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2880,7 +2907,7 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/109-46.webp",
@@ -2892,7 +2919,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "機電管線跨結構縫",
+    "explanationSummary": "選乙、丁兩種可隨兩側位移的做法。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "結構縫兩側可能發生相對位移，跨縫管線不能被兩側剛性吊點同時鎖死。圖乙以可繞設備接頭跨越，圖丁以有可變形長度的電纜及轉接箱銜接；由柔性段吸收位移。須按預期位移、系統適用性及兩側固定需求核定。",
+    "optionExplanations": [
+      "甲的不鏽鋼配管沒有圖示柔性補償，雖丁合理仍不能組合。",
+      "正確：乙與丁都有可變形段。",
+      "戊的剛性匯流排跨縫未設柔性轉接。",
+      "甲、丙缺少可辨認的柔性跨縫設計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FEMA P-749：設備管線跨耐震縫的位移相容",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-749-earthquake-resistant-design-concepts_112022.pdf#page=140"
+      }
+    ]
   },
   {
     "id": "109-construction-47",
@@ -3017,7 +3071,7 @@
     "id": "109-construction-49",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "下列窗臺細部詳圖,何者較容易造成室內漏水?",
     "options": [
       "防水層外室內",
@@ -3037,7 +3091,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3048,7 +3102,7 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/109-49.webp",
@@ -3060,13 +3114,40 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "窗臺前緣坡度、滴水及收頭",
+    "explanationSummary": "A 的窗臺外側出水線較弱，較容易漏向室內。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "對照四幅原圖，A 的外窗臺接近水平，外緣沒有 B 的專設金屬滴水板，也不像 C、D 有較明顯的坡面及階差構造。雨水不易在貼近窗框的位置立即離開，易滯留於封縫周圍，故為相對不利做法。",
+    "optionExplanations": [
+      "正確選項：A 缺少其他圖所見的排水坡或突出的滴水細部。",
+      "B 金屬滴水板向外伸，能將水帶離外牆面。",
+      "C 的外窗臺斜面及下方防水銜接較利於向外排。",
+      "D 用斜面及階差布置水路，仍須保留外排。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：公有建築物防水工項規劃、施工與維管參考事項",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxODQyNTEwNTMyNOWFrOacieW7uuevieeJqemYsuawtOW3pemgheWPg%2BiAg%2BazqOaEjy5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9jd3MvZmlsZXMvZm4xMS8yMDE4NDI1MTA1MzI05YWs5pyJ5bu656%2BJ54mp6Ziy5rC05bel6aCF5Y%2BD6ICD5rOo5oSPLnBkZg%3D%3D"
+      }
+    ]
   },
   {
     "id": "109-construction-50",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "預鑄施工",
     "question": "下圖之半預鑄樓板屬於下列何種系統?",
     "options": [
       "FC 半預鑄樓板系統",
@@ -3086,7 +3167,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3097,7 +3178,7 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/109-50.webp",
@@ -3109,7 +3190,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "KT 半預鑄樓板剖面",
+    "explanationSummary": "下部預鑄薄板上有連續三角鋼桁架，即 KT 板。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "題剖面有薄底板及上伸的三角鋼筋桁架，施工時可先就位作為底模；按設計配置上層筋及澆置頂層後形成合成樓板。辨識關鍵為 Kaiser Truss 的上弦及斜腹筋，不可只憑任何半預鑄底板就判成 KT。",
+    "optionExplanations": [
+      "只看到半預鑄字樣不足以選 FC，題圖三角桁架為辨識重點。",
+      "正確：上伸三角桁架是 KT 筋的特徵。",
+      "題圖特徵對應 KT，而非題列 Picos。",
+      "沒有以旋楞鋼管作為圖示的識別部件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：半預鑄合成樓板及 KT 筋，圖 R7.24、R7.25",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031021/ch02/type2/gov10/num4/Eg.pdf#page=41"
+      }
+    ]
   },
   {
     "id": "109-construction-51",
@@ -4647,7 +4755,7 @@
     "id": "109-construction-74",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "若工程未達查核金額以上,可視個案需要調整、縮減施工計畫書內容。下列那些為至少必要涵蓋之內容?\n①開工前置作業 \n②施工作業管理 \n③進度管理 \n④假設工程計畫 \n⑤勞工安全衛生管理計畫",
     "options": [
       "①②③",
@@ -4667,7 +4775,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4678,14 +4786,41 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "小型工程施工計畫的核心",
+    "explanationSummary": "至少保留②施作、③進度及⑤職業安全衛生。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "工程會施工管理教材容許未達查核金額的工程按規模及特性適度縮減內容。題問仍不可缺的核心是現場如何作業、如何追蹤期程、如何管理職安；開工籌備與假設工程並非不重要，仍須依工程特性及契約保留具體內容。",
+    "optionExplanations": [
+      "缺少職安衛，施工計畫不能因規模較小就不管作業風險。",
+      "缺少施工作業管理。",
+      "正確：同時包含現場施作管理、進度及職業安全衛生。",
+      "缺少進度管理，不能以臨設安排代替。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 10,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：公共工程施工管理教材，施工計畫書大綱與界面管理",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5LqU56ugLeaWveW3peeuoeWItuiIh%2Baqoumpl18xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8wODlmYWZkMi1lZGYwLTQ5ZDAtYmYxYi1jMTBlNWNmNzkyZjkucGRm#page=16"
+      }
+    ]
   },
   {
     "id": "109-construction-75",

@@ -89,7 +89,7 @@
     "id": "102-law-03",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火避難",
     "question": "依建築技術規則,有關緊急昇降機之規定,下列何者錯誤?",
     "options": [
       "防火構造建築物超過10 層樓之各樓層地板面積之和未達500 m² 者,得不設置緊急昇降機",
@@ -109,7 +109,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -120,19 +120,46 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急用昇降機間連接",
+    "explanationSummary": "緊急用昇降機間不能直接連接居室。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "緊急用昇降機間是防火救援與進出緩衝的空間，門的防火時效與通達動線須同時符合第 106、107 條，不能因門達一小時就跳過動線限制。先看開口通向梯間或救援流線，不能以直接開向居室來縮短室內行走距離。",
+    "optionExplanations": [
+      "考時對高於十層部分面積總和低於 500 平方公尺的防火構造有例外。",
+      "每座機間原則至少 10 平方公尺並設排煙設備。",
+      "錯在將機間出入口直接通居室，不符合條件。",
+      "避難層上自機間到戶外出入口的步行距離不得逾 30 公尺。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 106、107 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "102-law-04",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關需設置二座以上之直通樓梯達避難層或地面之使用組別之敘述,下列何者錯誤?",
     "options": [
       "三層集會堂樓地板面積500 平方公尺",
@@ -152,7 +179,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -163,13 +190,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "七層建築的兩座直通樓梯",
+    "explanationSummary": "以防火構造或不燃材料的通常適用條件判斷，七層集合住宅單層200平方公尺未超過240。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "依第95條，八層以上之樓層先受規範；以下樓層再看用途、面積及構造。本題依第一款的防火構造或不燃材料條件判斷。若不符合該構造條件，第二款降低門檻，不能將本題的結論套用到任何七層住宅。",
+    "optionExplanations": [
+      "A-1集會堂在避難層以外即屬第一款列舉用途。",
+      "F-1病房樓地板面積200平方公尺已超過100。",
+      "集合住宅單層200平方公尺未超過240，亦未達八層門檻。",
+      "旅館B-4單層500平方公尺已超過240。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第95條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=95"
+      }
+    ]
   },
   {
     "id": "102-law-05",
@@ -2955,7 +3009,7 @@
     "id": "102-law-50",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "下列何種工程條件,依法可免設工地主任?",
     "options": [
       "承攬工程金額新臺幣8,000 萬元",
@@ -2975,7 +3029,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2986,13 +3040,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工地主任設置門檻",
+    "explanationSummary": "21公尺未達建築物高度36公尺的門檻，僅依此一條件不必設置。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "營造業法施行細則第18條各款分別看承攬金額、建築高度、地下開挖深度及橋樑柱跨距等；任一條件達門檻即須設。各選項應各自比較門檻，不能因某一個工程指標未達就免查其他。",
+    "optionExplanations": [
+      "8,000萬元已達承攬金額門檻。",
+      "21公尺小於36公尺，這個數值本身不觸發。",
+      "12公尺已達地下室開挖10公尺門檻。",
+      "30公尺已達橋樑柱跨距門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "營造業法施行細則第18條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070111&flno=18"
+      }
+    ]
   },
   {
     "id": "102-law-51",

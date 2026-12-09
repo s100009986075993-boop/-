@@ -1757,7 +1757,7 @@
     "id": "100-law-30",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火間隔",
     "question": "於基地內設計兩幢木構造建築物,其外牆與屋頂部分無法以不燃材料覆蓋時,其防火間隔至少應為多少公尺?",
     "options": [
       "30",
@@ -1777,7 +1777,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1788,13 +1788,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "同基地兩幢木造不燃覆蓋例外",
+    "explanationSummary": "同一基地兩幢的間隔，以超過 12 公尺方適用不燃覆蓋例外。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "本題依題定答案選 12，但第 110 條文字是間隔超過 12 公尺，實務不能把剛好 12 當成已符合。基地境界線退縮是另一條件，不能與同一基地兩幢直接混用。",
+    "optionExplanations": [
+      "30 公尺會超過門檻，但不是法定門檻值。",
+      "6 公尺是另一種基地境界線退縮尺度。",
+      "10 公尺不足以符合本項例外。",
+      "12 公尺是題目所問界線，實際間隔須超過。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 110 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=110"
+      }
+    ]
   },
   {
     "id": "100-law-31",
@@ -2299,7 +2326,7 @@
     "id": "100-law-39",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫公共設施保留地臨時建築使用辦法,都市計畫公共設施保留地之土地所有權人,得有條件申請下列何種使用之一層樓、3.5 公尺高之臨時建築?",
     "options": [
       "R.C.造之商業店鋪",
@@ -2319,7 +2346,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2330,13 +2357,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保留地臨時建築的用途與構造",
+    "explanationSummary": "題示磚造、地上一層且簷高 3.5 公尺的幼稚園，是考時可有條件申請者。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "申請公共設施保留地臨時建築，要先判公共設施是否已核定開闢，再查用途、地面層數及可使用的構造。選項要同時符合用途與構造，不能只因是一層樓就通過。",
+    "optionExplanations": [
+      "鋼筋混凝土構造不符題述臨時構造限制。",
+      "鋼構雖可能是容許構造，但電子遊樂場不是題目指定容許使用。",
+      "磚造及幼稚園符合考時用途與構造條件，仍須個案許可。",
+      "鋼筋混凝土出租套房不符題述臨時建築組合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫公共設施保留地臨時建築使用辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070003"
+      }
+    ]
   },
   {
     "id": "100-law-40",

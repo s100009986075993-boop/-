@@ -5122,7 +5122,7 @@
     "id": "99-construction-79",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆",
     "question": "圖中PC 帷幕牆接縫防水採用開放式接頭(Open joint),應於何處設置填封材效果最佳?",
     "options": [
       "1",
@@ -5142,7 +5142,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5153,7 +5153,7 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/99-79.webp",
@@ -5165,7 +5165,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開放式接頭填封位置",
+    "explanationSummary": "依剖面將封材置於靠室內的④。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "從原圖室外往室內讀，①②位在較低的開口排水段，③位於折高後的中間，④位於靠室內的第二道密封處。開放式接縫應讓外側雨屏及排水通路有效，室內側設密封控制壓差與殘餘進水，而不是先把排水口填死。",
+    "optionExplanations": [
+      "位於外側開口，填死會破壞開放與排水機能。",
+      "位於外側低處，仍在排水通路內。",
+      "較靠近折高處，但不是連續內側密封線所取位置。",
+      "正確：④在室內側，可形成內防線。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 8,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "加拿大國家研究院：壓力平衡雨屏與雨水滲透研究",
+        "url": "https://nrc-publications.canada.ca/eng/view/ft/?id=1293b01f-f0f6-4cc5-935c-7e1c4ce0e8a3#page=2"
+      }
+    ]
   },
   {
     "id": "99-construction-80",

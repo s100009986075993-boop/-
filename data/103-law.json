@@ -1269,7 +1269,7 @@
     "id": "103-law-21",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則建築設計施工編第 9 章之規定,實施容積管制前已申請或領有建造執照,在建造執照有效期限內,依申請變更時之法令辦理變更設計,以不增加原核准總樓地板面積及地下各層樓地板面積不移到地面以上樓層者,建築物樓層高度為何?",
     "options": [
       "地面一層樓高不超過6 m,其餘各樓層之高度不超過4.2 m",
@@ -1289,7 +1289,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1300,13 +1300,44 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "容積管制前建照變更",
+    "explanationSummary": "未增加原核准總樓地板面積且未把地下樓地板移到地上者，一樓4.2公尺、其餘3.6公尺。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "第166條之1是容積管制前既有申請案或建照的過渡規則。須仍在有效期限、按申請變更設計時法令辦理並符合題設兩項面積條件。先認出過渡規則，再區分地面一層與其餘樓層，不宜與一般樓高規定混用。",
+    "optionExplanations": [
+      "一樓6公尺超出此過渡規則，其他層4.2也不符。",
+      "分別為4.2及3.6公尺，符合條文。",
+      "其餘層的限制不是4.2公尺。",
+      "只有其他層3.6公尺正確。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第166條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=166-1"
+      },
+      {
+        "title": "內政部民國95年相關函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12886"
+      }
+    ]
   },
   {
     "id": "103-law-22",
@@ -2538,7 +2569,7 @@
     "id": "103-law-41",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "向政府申請辦理土地使用分區及使用地變更編定異動登記時,申請人應先完成的義務事項不包括那一項?",
     "options": [
       "完成捐贈土地之分割、移轉登記",
@@ -2558,7 +2589,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2569,13 +2600,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分區異動前義務",
+    "explanationSummary": "捐贈、公設土地移轉及繳費依案先辦，登記加註則是機關的登記程序。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "題目問「申請人應先完成」而非「整個行政程序包括」。有適用捐贈、回饋或設施用地移轉義務時，申請人須先履行；核定用途由機關依程序註記。現行條文所用的登載系統和考題所稱登記簿標示部不完全相同，但權責區別不變。",
+    "optionExplanations": [
+      "適用捐贈條件者先完成土地分割及移轉。",
+      "開發影響費等是依法或許可所定的 申請人義務。",
+      "公共設施用地經核定須移轉者，亦由申請人先辦分割、移轉。",
+      "註記既已核定的用途是登記或機關程序，不是申請人先行完成的同類義務。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      }
+    ]
   },
   {
     "id": "103-law-42",
@@ -2694,7 +2752,7 @@
     "id": "103-law-44",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "非都市土地因公營機構擬進行開發,需辦理土地使用分區變更時,下列敘述何者正確?",
     "options": [
       "因為同屬政府機關,可採逕為變更之行政程序,直接變更土地使用分區,不需取得開發許可",
@@ -2714,7 +2772,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2725,19 +2783,50 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公墓開發分區變更",
+    "explanationSummary": "依考題所據非都市土地管制規則，公墓開發達5公頃者須辦土地使用分區變更。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "先依目的事業與規模判斷是否達分區變更門檻，再依個案核對許可和應備文件。公營身分並非一般性免許可的理由；法定水土保持計畫的完工證明不能任意以整地排水證明替代。",
+    "optionExplanations": [
+      "是否能逕為變更須有明文依據，公營機構身分本身不足。",
+      "依法須辦水土保持計畫者，應按該制度認定完工，不是以整地排水證明一概取代。",
+      "選項把海埔地開發的應備文件絕對化，不能以是否山坡地一項判定。",
+      "公墓達5公頃屬該開發分區變更規模。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 5,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=11"
+      },
+      {
+        "title": "行政院公報：非都市土地使用管制規則修正",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg022223/ch02/type1/gov10/num1/Eg.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "103-law-45",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "工業區以外之丁種建築用地所包圍或夾雜土地,經主管機關認定適宜做低污染、附加產值高之投資事業者,得申請變更編定為丁種建築用地,惟其面積最高不得大於多少公頃?",
     "options": [
       "1",
@@ -2757,7 +2846,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2768,13 +2857,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "被丁建包圍的零星土地",
+    "explanationSummary": "考題要辨認2公頃門檻；第33條原文為「未達」，恰好2公頃不符合。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "工業區外、原編定公告丁種建築用地包圍或夾雜的土地，須面積未達2公頃，且經工業主管機關審查認定適合作低污染、高附加產值事業，才得依此途徑申請變更。題幹「不得大於」並不精確，實作採條文的嚴格小於。",
+    "optionExplanations": [
+      "1公頃不是法定界線。",
+      "2公頃是選項所指的門檻，不包含恰為2公頃。",
+      "3公頃已不符合此條規模。",
+      "5公頃也不符合，不能借用其他開發門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 5,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第33條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=33"
+      }
+    ]
   },
   {
     "id": "103-law-46",
@@ -4266,7 +4382,7 @@
     "id": "103-law-68",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "非都市土地申請開發案之土地使用與周邊不相容者,除與區外公園、綠地鄰接外,應自基地邊界設置緩衝綠帶,其寬度至少為多少m?",
     "options": [
       "5",
@@ -4286,7 +4402,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4297,13 +4413,44 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不相容使用的緩衝綠帶",
+    "explanationSummary": "本題所據非都市土地開發審議規範，原則自基地邊界留至少10公尺緩衝綠帶。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "問題限定開發使用與周邊不相容，且排除與區外公園、綠地相鄰的情形。依開發審議作業規範總編相關要求，按此題設定採至少10公尺，不可將其他退縮、道路或特定目的事業的個別標準混用。",
+    "optionExplanations": [
+      "5公尺未達此題的一般緩衝綠帶寬度。",
+      "6公尺也未達規定。",
+      "10公尺符合此題的最低值。",
+      "12公尺可能超過最低值，但不是法定最小數字。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      },
+      {
+        "title": "國土署：非都市土地開發審議作業規範總編",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/1080816024.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "103-law-69",
@@ -4618,7 +4765,7 @@
     "id": "103-law-74",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國有財產",
     "question": "依「國有財產法」及「都市更新事業範圍內國有土地處理原則」之規定,有關國有土地之敘述,何者正確?",
     "options": [
       "非公用財產類之空屋、空地,並無預定用途,面積未達1650 m2者,得由財政部國有財產局辦理標售",
@@ -4638,7 +4785,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4649,19 +4796,46 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空屋空地標售面積",
+    "explanationSummary": "非公用、無預定用途且未達 1,650 平方公尺的空屋空地得依法標售。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "國有財產法第 53 條規定的是主管機關得辦理標售的條件，而非一律應標售。條文仍用國有財產局稱呼，現由改制後的財政部國有財產署及分署承辦。都市更新參與另依相關規範，不能單由毗鄰推定。",
+    "optionExplanations": [
+      "列出非公用、無預定用途及面積門檻，符合。",
+      "條文明定一類得標售財產，不能說一律不得。",
+      "參加都市更新另須查更新範圍與計畫，不是只因相鄰。",
+      "一千平方公尺不是第 53 條的分界。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國有財產法第 53 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0370001&flno=53"
+      }
+    ]
   },
   {
     "id": "103-law-75",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程",
     "question": "下列何者不是建築師詳細設計之項目?",
     "options": [
       "結構計算",
@@ -4681,7 +4855,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4692,13 +4866,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "詳細設計與施工放樣",
+    "explanationSummary": "現場施作放樣圖屬施工端，不是題示建築師詳細設計工作。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "詳細設計將方案具體化，可包括建築、結構與機電等專業成果，必要由對應開業技師完成。承造人按核定圖說安排現場放樣，監造人另負檢查、查驗等相應責任。",
+    "optionExplanations": [
+      "結構計算屬詳細設計的專業成果之一。",
+      "給排水系統屬機電類詳細設計。",
+      "電氣亦屬工程設計專業內容。",
+      "現場施作放樣是按照設計落實施工定位，不是題問的設計階段文件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託技術服務廠商評選及計費辦法（設計）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030077"
+      }
+    ]
   },
   {
     "id": "103-law-76",
@@ -4821,7 +5022,7 @@
     "id": "103-law-78",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地利用",
     "question": "山坡地供農業使用者,「山坡地土地可利用限度分類標準」以坡度、土壤有效深度、土壤沖蝕程度、 母岩性質等項目為基準。下列敘述何者錯誤?",
     "options": [
       "土地可利用限度分為宜農、牧地、宜林地、加強保育地等類別",
@@ -4841,7 +5042,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4852,13 +5053,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坡度六級與土壤分類",
+    "explanationSummary": "一級坡最緩、六級坡為最陡，不能反轉為六級宜農牧。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "山坡地土地可利用限度依坡度、土壤有效深度、沖蝕程度及母岩等條件分類。一級坡與六級坡不能任意互換；宜農牧、宜林或加強保育仍須依各級坡與其他條件綜合判定。",
+    "optionExplanations": [
+      "宜農牧地、宜林地、加強保育地是分類。",
+      "把最緩與最陡的利用方向顛倒，故錯。",
+      "有效深度量至妨礙根系伸展位置；甚深層採題示 90 公分的分級。",
+      "表土流失不逾 25% 可屬輕微沖蝕分級。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "山坡地土地可利用限度分類標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0110024"
+      }
+    ]
   },
   {
     "id": "103-law-79",

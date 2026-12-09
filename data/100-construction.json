@@ -851,7 +851,7 @@
     "id": "100-construction-14",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構銲接",
     "question": "下圖箭頭所指焊接部位a 之名稱為何?",
     "options": [
       "腳長",
@@ -871,7 +871,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -882,7 +882,7 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/100-14.webp",
@@ -894,7 +894,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "角銲的喉厚與腳長",
+    "explanationSummary": "從銲根垂向斜銲面量得的距離是喉厚。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "原圖 a 指向角銲三角形中銲根到斜銲面的短線，而不是沿母材接觸面的距離。前者是喉厚，關係到角銲有效受力截面；腳長從銲根沿接合面量到銲趾。實際凸凹銲面與有效喉厚仍應依規範定義。",
+    "optionExplanations": [
+      "腳長沿母材面由根部至銲趾，不是圖中垂向斜面的線。",
+      "正確：a 標示由根至銲面方向的喉厚。",
+      "銲線表示銲接走向，不是截面的短距離。",
+      "銲道指施銲後的銲金屬條帶，不是圖中量測名稱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國海軍工程教材：角銲腳長及喉厚",
+        "url": "https://media.defense.gov/2014/Jun/20/2002655935/-1/-1/1/140620-N-ZZ182-6575.pdf#page=87"
+      }
+    ]
   },
   {
     "id": "100-construction-15",
@@ -1847,7 +1874,7 @@
     "id": "100-construction-30",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內環境",
     "question": "如圖所示教室內裝,那個部位的光「反射率」需求最高?",
     "options": [
       "天花板",
@@ -1867,7 +1894,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1878,7 +1905,7 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/100-30.webp",
@@ -1890,7 +1917,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "教室各表面反射率配置",
+    "explanationSummary": "教室的天花板通常需要最高的漫反射率。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "高反射、低眩光的天花板可把燈光與日光較均勻地反射回教室，有助工作面照度。牆面也是亮度分布的一部分，但通常低於天花板；地板和黑板不宜追求最高反射率，尤其黑板要維持與字跡的對比。勿將高反射率誤解為亮面鏡射。",
+    "optionExplanations": [
+      "正確：淺色漫反射天花有利室內光分布。",
+      "黑板應維持字跡對比並控制反光，非最高反射面。",
+      "牆面宜有一定反射，通常少於天花。",
+      "地板的反射率一般取較低，否則容易形成不利反射亮度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "英國教育部學校照明技術規格，表面反射率模型表",
+        "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1119602/GDB_Annex_2E_DaylightAndElectricLighting-A-C11.pdf#page=40"
+      }
+    ]
   },
   {
     "id": "100-construction-31",
@@ -2011,7 +2065,7 @@
     "id": "100-construction-33",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "如圖所示為木質集成材建造之防火構造建築物的主要構造接合部,下列敘述何者正確?",
     "options": [
       "A 圖之鐵件採隱藏於木構件內為正確作法",
@@ -2031,7 +2085,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2042,7 +2096,7 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/100-33.webp",
@@ -2054,7 +2108,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "集成材連接鐵件防火保護",
+    "explanationSummary": "本圖採 A 的內藏式鐵件，非直接外露。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "木構造接頭的鐵件若直接受火會快速受熱，可能先於木構材失去接合能力。圖 A 讓木材包覆接合鐵件，可對照防火保護的概念；仍應檢查木材炭化後的剩餘保護厚度，也不能僅因鐵件隱藏就宣稱已有某一耐火時效。",
+    "optionExplanations": [
+      "正確：A 的接頭將鐵件藏於木構件內。",
+      "部分外露仍有傳熱部位，不能單憑本圖認為防火已足。",
+      "把 A 改成外露會改變原防火設計。",
+      "B 亦不能任意把全部鐵件外露而保留原防火評定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "WoodWorks 大型木構材接頭防火設計研究說明",
+        "url": "https://www.woodworks.org/resources/fire-design-of-mass-timber-connections/"
+      }
+    ]
   },
   {
     "id": "100-construction-34",

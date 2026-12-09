@@ -2578,7 +2578,7 @@
     "id": "101-law-44",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "有關都市更新事業計畫之敘述,下列何者錯誤?",
     "options": [
       "屬於都市更新計畫的實施計畫",
@@ -2598,7 +2598,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2609,19 +2609,46 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "事業計畫與自行劃定更新單元",
+    "explanationSummary": "都市更新不是只能在政府事先劃定的更新地區辦理。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "考時都市更新條例已容許未經劃定為應實施更新地區的土地及合法建築物所有權人，依地方所定基準自行劃定更新單元申請。這並非自行施工，仍須依條例擬具事業計畫並報核。",
+    "optionExplanations": [
+      "事業計畫具體安排實施方式。",
+      "財務、進度及效益屬事業計畫應考量的內容。",
+      "考時法規允許依信託方式實施。",
+      "把政府先劃定寫成不得例外，忽略自行劃定更新單元。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例（更新單元及事業計畫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "101-law-45",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "都市計畫範圍內土地或建築物之使用或建造,違反都市計畫法,有關主管機關得依法對其土地或建築物所有人、使用人或管理人處以罰則之敘述,下列何者錯誤?",
     "options": [
       "處新臺幣六萬元以上,三十萬元以下之罰鍰",
@@ -2641,7 +2668,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2652,13 +2679,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "違規使用與執行",
+    "explanationSummary": "都市計畫違規處理沒有一律先給一年緩衝期的規定。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "都市計畫法第 79 條列得處罰鍰、勒令改善或恢復原狀，不從時可按次處罰與採取停止供水供電等措施；第 80 條另定不遵守時的刑事規則。個案改善期限不等於法律保證的一年。",
+    "optionExplanations": [
+      "6 萬元至 30 萬元是第 79 條法定級距。",
+      "沒有一律一年才可命改善的條件。",
+      "不遵從處分後得依法停水停電。",
+      "依法強制執行外，另可能處六月以下有期徒刑或拘役。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第 79、80 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+      }
+    ]
   },
   {
     "id": "101-law-46",

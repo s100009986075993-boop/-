@@ -1174,7 +1174,7 @@
     "id": "103-construction-20",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆",
     "question": "下列何者是帷幕牆?",
     "options": [
       "僅④⑤",
@@ -1194,7 +1194,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1205,7 +1205,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-20.webp",
@@ -1218,7 +1218,34 @@
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "依荷重傳遞辨識非承重外牆",
+    "explanationSummary": "原圖五例皆將外牆作為由主體構架支承的外皮。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "帷幕牆的限定不是一定採玻璃或跨過樓板邊，而是不傳遞建築主結構的樓板與樓層重力，外牆只傳遞其自重及所受側力。原圖五種做法以樓板或梁邊主體作支承，按題意沒有把牆材當成承托樓層的構件。",
+    "optionExplanations": [
+      "只答④⑤會把可見的拋掛型式誤當成唯有的判斷。",
+      "④固然是外皮，⑤的石材組合也同樣可形成非承重外牆。",
+      "①②③的填入型式不排除④⑤。",
+      "正確：依題圖荷重路徑辨識五例，不是所有磚牆或窗都無條件叫帷幕牆。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築設計施工編第 1 條用語定義",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "103-construction-21",
@@ -1776,7 +1803,7 @@
     "id": "103-construction-30",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "圖示木構架為何種構築方式?",
     "options": [
       "傳統日式木構架",
@@ -1796,7 +1823,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1807,7 +1834,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-30.webp",
@@ -1819,7 +1846,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "2×4 平臺式輕木構架",
+    "explanationSummary": "密列小斷面立柱、逐層平臺與面板是圖中線索。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "原圖木柱間距小且同一牆面有大量反覆排列的立柱，門窗上有過梁，樓層以擱柵及樓板構成平臺，屋面則另有密列椽條。這些構件和釘接面板共同工作，與以少數大型柱、梁及傳統榫接作骨架不同。",
+    "optionExplanations": [
+      "圖未用典型日式傳統大尺寸柱梁、貫材和榫接組合。",
+      "沒有閩式成列落地柱配穿枋或疊斗作法。",
+      "不是大型重木構架以少數柱梁承重的組構。",
+      "正確：密列木構件加樓層平臺是 2×4 輕木框架典型線索。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 5,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林產品實驗室木材手冊第 17 章：輕木構架",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr190/chapter_17.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "103-construction-31",

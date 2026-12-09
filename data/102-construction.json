@@ -4174,7 +4174,7 @@
     "id": "102-construction-68",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "圖示為女兒牆泛水之詳圖;針對該詳圖,下列敘述何者錯誤?",
     "options": [
       "砌磚部分之主要功能在支撐女兒牆泛水 Scale:1/10",
@@ -4194,7 +4194,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4205,7 +4205,7 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/102-68.webp",
@@ -4217,7 +4217,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "女兒牆泛水與屋面保護層",
+    "explanationSummary": "不把防水保護用砌磚當成泛水主支承。",
+    "explanationBatch": "2026-12-07-123",
+    "solution": "原圖泛水轉折收在主牆，砌磚在上翻防水的外側，與壓護及收邊部位相連。看泛水要先確認出牆坡度、外端滴水和主牆收頭；旁邊砌磚不能被當成該泛水構造主要的支承件。屋面保護層還需排水坡度與變位縫。",
+    "optionExplanations": [
+      "正確選項：圖示砌磚是保護與收邊的構造部分，不是主要支承泛水。",
+      "屋面保護層留縫，避免受溫度或收縮約束後任意開裂。",
+      "圖上標示保護層排水坡度 1/50 至 1/100。",
+      "泛水外緣設滴水線，避免水沿底面折回牆身。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 6,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "新北市工程施工查核小組：屋頂防水及女兒牆滴水設計建議",
+        "url": "https://www.cop.ntpc.gov.tw/uploaddowndoc?file=cop04%2F202203211520450.pdf&filedisplay=111%E5%B9%B41-2%E6%9C%88%E8%A8%AD%E8%A8%88%E5%BB%BA%E8%AD%B0.pdf&flag=doc#page=1"
+      }
+    ]
   },
   {
     "id": "102-construction-69",
