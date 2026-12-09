@@ -264,7 +264,7 @@
     "id": "100-law-05",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "「監造人」是指負責監造工作之:",
     "options": [
       "相關人員",
@@ -284,7 +284,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -295,13 +295,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築物監造人資格",
+    "explanationSummary": "一般建築物依法由登記開業建築師監造。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築法第 13 條以登記開業建築師為一般建築物的設計人與監造人，並另定公有建築物得由機關內符合資格人員任之的例外。題目未給例外情境。設計、監造資格應按法律所列職務分別判斷，不能用現場施工管理人員直接替代。",
+    "optionExplanations": [
+      "「相關人員」沒有說明法定資格。",
+      "施工現場人員不因駐場取得法定監造人資格。",
+      "建築師符合題示一般法定監造人角色。",
+      "專業技師在公有建築物等情境另有規定，不能代替本題一般原則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      },
+      {
+        "title": "新北市建築執照工程造價標準表",
+        "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT01.aspx?lncode=1C0170032"
+      }
+    ]
   },
   {
     "id": "100-law-06",
@@ -1497,7 +1528,7 @@
     "id": "100-law-28",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程",
     "question": "建築物專案管理(PCM)包含監造時,該監造工作應由下列何者執行?",
     "options": [
       "品管技師",
@@ -1517,7 +1548,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1528,13 +1559,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "專案管理包含建築監造",
+    "explanationSummary": "採 PCM 不會免除建築物監造人的法定資格。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "專案管理可以包含多類技術服務；當受託內容包含依法建築物監造，第 13 條資格仍適用。題面為一般建築物，作答選擇建築師；監造與品管或專案協調不能互換。",
+    "optionExplanations": [
+      "品管是管理施工品質，不等同法定建築監造。",
+      "專案管理職稱不能取代建築師開業資格。",
+      "承辦一般建築物法定監造應由開業建築師。",
+      "營造業專任工程人員負施工端專業職務。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      },
+      {
+        "title": "新北市建築執照工程造價標準表",
+        "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT01.aspx?lncode=1C0170032"
+      }
+    ]
   },
   {
     "id": "100-law-29",
@@ -1669,7 +1731,7 @@
     "id": "100-law-32",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "避難設施",
     "question": "依建築技術規則建築設計施工編第96 條之規定,建築物至少幾層高時,其直通樓梯必須為特別安全梯?",
     "options": [
       "6",
@@ -1689,7 +1751,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1700,13 +1762,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "直通樓梯型式門檻",
+    "explanationSummary": "第 15 層是本題所考較高等級安全梯的層數門檻。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築設計施工編第 96 條依直通樓梯所通達樓層分級。可通達第 6 至第 14 層者須有安全梯構造；第 15 層以上進入戶外安全梯或特別安全梯的規範層級，題幹不可延伸成依法一律排除戶外安全梯。",
+    "optionExplanations": [
+      "第 6 層進入安全梯規範，不是本題較高等級門檻。",
+      "第 12 層尚在第 6 至第 14 層的級距。",
+      "第 14 層仍為前一級距上限。",
+      "第 15 層是進入下一級規範的答案。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 96 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=96"
+      }
+    ]
   },
   {
     "id": "100-law-33",
@@ -2720,7 +2809,7 @@
     "id": "100-law-52",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫",
     "question": "區域計畫不得因下列何者隨時檢討變更之?",
     "options": [
       "發生重大災害",
@@ -2740,7 +2829,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2751,13 +2840,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "隨時檢討變更事由",
+    "explanationSummary": "民意機關決議不能獨立作為區域計畫隨時檢討變更事由。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "考時區域計畫法第 13 條把隨時檢討變更和定期通盤檢討區分，列有重大災害、重大開發及區域建設推行委員會建議等事由。民意機關決議並非同條列舉。",
+    "optionExplanations": [
+      "發生或避免重大災害明列。",
+      "依法成立的區域建設推行委員會提出建議屬列舉。",
+      "泛稱民意機關決議不在列舉內。",
+      "興辦重大開發或建設事業明列。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 6,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "區域計畫法第 13 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070030&flno=13"
+      }
+    ]
   },
   {
     "id": "100-law-53",
@@ -3297,7 +3413,7 @@
     "id": "100-law-60",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "有關承包廠商之分包商的敘述,下列何者錯誤?",
     "options": [
       "分包商應具備履行契約分包事項之能力",
@@ -3317,7 +3433,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3328,13 +3444,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分包契約與業主",
+    "explanationSummary": "分包商對得標廠商履約，不因分包就與業主建立同一契約。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "政府採購法第 67 條允許得標廠商將非轉包部分約定由其他廠商履行。分包契約可報備；法規就報備且設定權利質權另有保護，但得標廠商仍是機關採購契約相對人。",
+    "optionExplanations": [
+      "分包廠商仍要有能力履行承接部分。",
+      "原採購與分包是兩個法律關係，不能說完全相同。",
+      "就本題契約架構，分包契約直接存在於得標與分包廠商間。",
+      "第 67 條承認分包契約報備於機關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 6,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "100-law-61",

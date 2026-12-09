@@ -963,7 +963,7 @@
     "id": "104-law-15",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築法規定,建築物設計人及監造人為建築師,以依法登記開業之建築師為限,但有關建築物專業工程部分,除五層以下非供公眾使用之建築物外,應由承辦建築師交由依法登記開業何種專業工業技師負責辦理?\n①結構技師 \n②電機技師 \n③空調技師 \n④景觀技師 \n⑤室內設計技師",
     "options": [
       "②④",
@@ -983,7 +983,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -994,14 +994,41 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "建築師與專業技師",
+    "explanationSummary": "題列結構、電機屬建築物專業工程分工。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築法第 13 條區別登記開業建築師負責的建築設計與監造，及依法移由開業專業工業技師辦理的專業工程。題列①結構、②電機為對應組合；移交專業部分仍由建築師負連帶責任。",
+    "optionExplanations": [
+      "電機項正確，但景觀不是本題所列法定分工配對。",
+      "結構與電機均切合題述專業工程。",
+      "結構項正確，但用景觀替代電機不合。",
+      "空調專業不可與題示的室內設計技師組合視為本款答案。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第 13 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=13"
+      }
+    ]
   },
   {
     "id": "104-law-16",
@@ -1529,7 +1556,7 @@
     "id": "104-law-24",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "住宅區建築基地之綠化,其二氧化碳固定量基準值為多少(kg/m²)?",
     "options": [
       "200",
@@ -1549,7 +1576,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1560,13 +1587,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "舊制二氧化碳固定量",
+    "explanationSummary": "104 年考時住宅區基準值為 400 kg/m²。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "本題問舊制基地土地使用分區的二氧化碳固定量基準，不是某樹種或植栽單位固定量。現行已改採每年固碳當量，住宅多落在前二類以外建築基地 0.66 kg／（m²·年），量綱與考時不同。",
+    "optionExplanations": [
+      "200 不是考時住宅區的分區基準。",
+      "300 不是題述住宅分區採用的數值。",
+      "400 對應舊制住宅區基準。",
+      "500 不能替代住宅區的舊基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 302 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=302"
+      },
+      {
+        "title": "內政部建研所舊制住宅區綠化基準",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMjQ0LzE0NDc5Mjk5NDkxLnBkZg%3D%3D#page=51"
+      }
+    ]
   },
   {
     "id": "104-law-25",
@@ -1726,7 +1784,7 @@
     "id": "104-law-28",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築",
     "question": "依建築技術規則山坡地建築規定,下列何者錯誤?",
     "options": [
       "在地形圖上區劃正方格坵塊計算山坡地之平均坡度,其每邊長不大於25 m",
@@ -1746,7 +1804,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1757,13 +1815,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坡度與法定空地",
+    "explanationSummary": "超過 30% 至 55% 可作法定空地或開放空間，但不得配置建築物。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "第 262 條將坡度「超過 55%」與「超過 30%、未逾 55%」區分。後者不是當然扣出法定空地，應另配合山坡地人行退縮及擋土設施淨距。",
+    "optionExplanations": [
+      "每邊不超過 25 公尺是坵塊尺度規定。",
+      "人行步道退縮 1.5 公尺為條文原則。",
+      "題示擋土設施高度對應至少 2 公尺的外牆淨距。",
+      "把超過 55% 不得計入空地的限制錯套到 30% 至 55%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編（山坡地）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "104-law-29",
@@ -3789,7 +3874,7 @@
     "id": "104-law-60",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "下列何者屬辦理統包之主要目的?\n①效率 \n②品質 \n③促進異業結合 \n④產業國際化",
     "options": [
       "①③",
@@ -3809,7 +3894,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3820,14 +3905,41 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "統包制度的法定目的",
+    "explanationSummary": "政府採購採統包之直接法定理由為效率與品質。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "政府採購法第 24 條許可機關基於效率及品質而採統包。統包將設計與施工等納入同一採購契約，跨業與國際化可能是個案效果，不能當成條文所列目的。",
+    "optionExplanations": [
+      "效率正確，異業結合不是法文明定的另一理由。",
+      "品質正確，國際化不是本條配對理由。",
+      "兩項均不是本條明定而可直接援引的理由。",
+      "效率及品質正是第 24 條所列。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第 24 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=24"
+      }
+    ]
   },
   {
     "id": "104-law-61",
@@ -4974,7 +5086,7 @@
     "id": "104-law-80",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "行政法規",
     "question": "依中央法規標準法第 3 條所述「各機關發布之命令,得依其性質,稱規程、規則、細則、辦法、綱要、標準或準則。」下列相關法規名稱用法何者正確?",
     "options": [
       "屬於規定應行遵守或應行照辦之事項者稱之「辦法」,如非都市土地使用管制辦法",
@@ -4994,7 +5106,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5005,12 +5117,39 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施行細則的用語",
+    "explanationSummary": "區域計畫法施行細則是母法施行的補充規定。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "中央法規標準法第 3 條列舉機關命令得使用的名稱，依內容性質選用。本題以有實際法規名稱且用語適當者為正解；勿把列舉名稱誤認為法定逐一配對字典。",
+    "optionExplanations": [
+      "實際名稱是非都市土地使用管制規則，非管制辦法。",
+      "違章建築處理法規名為「辦法」，不是「規則」。",
+      "施行細則用於母法的施行與細節補充，例子也正確。",
+      "題示「營造業組織規程」不是相應真實法規名稱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "中央法規標準法第 3 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030133&flno=3"
+      }
+    ]
   }
 ]

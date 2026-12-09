@@ -579,7 +579,7 @@
     "id": "101-law-11",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "有關「監造人」與「監工人」之敘述,下列何者正確?",
     "options": [
       "工作內容相同,權責相同",
@@ -599,7 +599,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -610,13 +610,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "監造與監工角色",
+    "explanationSummary": "法定監造與施工端監工並非同名同責。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "監造人負監督施工、材料等法定及約定工作；施工端現場監工依承造組織及契約派工，負現場執行與管理。即使兩人都在現場檢查，也不能把權責彼此移轉。監造發現與核准圖說不符時有法定督正責任，不因施工端另派人員檢查而解除。",
+    "optionExplanations": [
+      "有協作與交集，不代表職務及權責均相同。",
+      "工作內容不同，權責也不相同。",
+      "權責不同，職務內容也存在區別。",
+      "同時指出法定角色及實際職務的差異。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築師法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070112"
+      }
+    ]
   },
   {
     "id": "101-law-12",
@@ -2704,7 +2731,7 @@
     "id": "101-law-49",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程",
     "question": "下列何種計費方式適用於計畫性質複雜,服務費用不易確實預估或履約成果不確定之服務?",
     "options": [
       "服務成本加公費法",
@@ -2724,7 +2751,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2735,13 +2762,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "技術服務計費",
+    "explanationSummary": "複雜或成本難事前估準的服務，可採服務成本加公費。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "此法按可核實之直接費用、管理等費用及公費計算，不必把成果、工量及人力一開始都固定。現行技術服務辦法與專業服務辦法均設成本加公費的規範。",
+    "optionExplanations": [
+      "對應題示的成本或結果不確定。",
+      "以建造費用為基數，不是題述計費邏輯。",
+      "按時日月適合已知可度量投入或約定費率，非題述所指。",
+      "比較計算法不是此處法定選項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託專業服務廠商評選及計費辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030076"
+      }
+    ]
   },
   {
     "id": "101-law-50",
@@ -3895,7 +3949,7 @@
     "id": "101-law-68",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "有關政府採購之敘述,下列何者正確?",
     "options": [
       "底價決標前後,皆應保密",
@@ -3915,7 +3969,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3926,13 +3980,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "投標文件保密",
+    "explanationSummary": "投標文件原則保密，公務使用或法令規定例外。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "採購法第 34 條要分清招標文件、底價與廠商投標文件。招標文件公告前原則保密；底價在開標後至決標前原則仍保密，決標後除特殊情形公開；投標文件仍依法保密。",
+    "optionExplanations": [
+      "不得將決標前的保密無條件延續到決標後。",
+      "底價於開標前原則保密，適用公開例外要有法定依據。",
+      "對應投標文件的保密及兩個例外。",
+      "公告前原則保密，不能用公開公平否定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      }
+    ]
   },
   {
     "id": "101-law-69",
@@ -4347,7 +4428,7 @@
     "id": "101-law-75",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "有關機關辦理驗收事項之敘述,下列何者正確?",
     "options": [
       "機關承辦採購單位之人員,可為所辦採購之檢驗人,但不可擔任主驗人",
@@ -4367,7 +4448,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4378,13 +4459,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "採購驗收與會驗",
+    "explanationSummary": "採購事項單純者可免會驗人員。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "採購法第 71、72 條及施行細則規定驗收人員分工，簡單個案得免會驗。但採購承辦不得擔任主驗或樣品、材料檢驗人，驗收局部不符也可能依法先行使用並辦部分驗收；另有減價收受制度。",
+    "optionExplanations": [
+      "承辦採購者也不得作所辦採購之樣品、材料檢驗人。",
+      "專責會驗人員可於單純採購免除。",
+      "其他部分確有先行使用必要時，依法可辦部分驗收。",
+      "法定安全、需求等條件及核准程序具備時，可減價收受。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 8,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030058"
+      }
+    ]
   },
   {
     "id": "101-law-76",

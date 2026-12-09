@@ -1683,7 +1683,7 @@
     "id": "97-construction-28",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨鋼筋混凝土",
     "question": "有關SRC 下列敘述何者正確?",
     "options": [
       "不得採用內部填充混凝土的鋼管當作結構柱",
@@ -1703,7 +1703,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1714,13 +1714,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SRC 梁柱接頭及柱主筋",
+    "explanationSummary": "梁柱接頭的柱主筋不能穿過鋼骨翼板",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "SRC結構的鋼骨和混凝土鋼筋共同工作。矩形包覆構材的主筋可依一般原則放於四角，在接頭應規劃能直接通過的路徑，但不能把鋼梁翼板鑽孔讓柱主筋穿越。規範容許合條件的填充型鋼管柱；搭配鋼梁的可行性不能只看柱有沒有包覆。",
+    "optionExplanations": [
+      "填充混凝土的鋼管就是一種填充型組合構材，並非一律禁止。",
+      "柱主筋不得貫穿H型鋼翼板，應在製圖及配筋階段協調。",
+      "矩形SRC構材四角正是規則列為原則配置主筋的位置。",
+      "相接梁種類取決於設計與接頭傳力，並不因柱採包覆型就一律禁止裸露H型鋼梁。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《建築技術規則建築構造編》SRC 第509條",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "97-construction-29",
@@ -3218,7 +3245,7 @@
     "id": "97-construction-53",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "傳統建築",
     "question": "台灣傳統閩南式磚造建築物有燕尾、馬背、護龍...等專有建築物部位名稱。請問燕尾是下列何者的施作方法之一?",
     "options": [
       "建築物山牆",
@@ -3238,7 +3265,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3249,13 +3276,44 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "閩南屋頂燕尾正脊",
+    "explanationSummary": "燕尾是主脊端部上翹再分岔的作法",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "正脊是兩片主屋面在高處相交的最高屋脊。燕尾描述正脊兩端曲線上揚，並在末端分成兩股，並不是因為從山牆一側看見它，就把燕尾歸作山牆。文化資產局的鹿港南靖宮紀錄把其前殿正脊明確列為燕尾脊。",
+    "optionExplanations": [
+      "山牆可能承托屋架，但「燕尾」指的是屋脊兩端的造型。",
+      "披水是在相接部位把雨水導走的細部，不是這種分岔屋脊。",
+      "出簷是屋面向牆外突出的簷部，與屋頂最高的主脊不同。",
+      "主脊兩端上揚並分岔，才是燕尾的辨識要件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "文化部文化資產局 鹿港南靖宮前殿燕尾正脊紀錄",
+        "url": "https://nchdb.boch.gov.tw/embed/assets/overview/monument/20000714000002"
+      },
+      {
+        "title": "高雄市政府 傳統建築類型",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/302/relfile/0/66671/914835a4-7047-4e72-923c-33839b0bb20a.pdf#page=14"
+      }
+    ]
   },
   {
     "id": "97-construction-54",

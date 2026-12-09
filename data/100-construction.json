@@ -3272,7 +3272,7 @@
     "id": "100-construction-55",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆",
     "question": "下列何者不屬於帷幕牆風雨試驗項目?",
     "options": [
       "氣密試驗(CNS 13971)",
@@ -3292,7 +3292,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3303,13 +3303,44 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "風雨性能與垂直承載試驗區分",
+    "explanationSummary": "氣密、動壓水密及層間變位屬風雨試體的性能檢驗",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "風雨試驗關注外牆在壓差、淋水和設計變位等條件下的性能，例如空氣滲漏、入水及層間變位的相容性。單元垂直載重並非題列這類試驗；而且標檢局的標準目錄把題列CNS 13976列為石材錨助強度試驗法。以官方答案D作答，不把題中括注當成標準名稱。",
+    "optionExplanations": [
+      "氣密量測同一壓差下漏氣量，屬帷幕牆性能試驗。",
+      "動壓水密結合動態風壓和淋水，觀察是否出現不允許的滲水。",
+      "層間變位測試檢查外牆單元與接縫能否配合相鄰樓層的相對位移。",
+      "垂直載重不是題列風雨試體試驗項目；該選項的CNS編號也不是其正式名稱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 9,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部標準檢驗局 國家標準分類目錄",
+        "url": "https://www.bsmi.gov.tw/bsmiGIP/wSite/public/Data/f1371797660987.pdf#page=80"
+      },
+      {
+        "title": "內政部建築研究所 帷幕牆工程標準規範與解說",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=37689"
+      }
+    ]
   },
   {
     "id": "100-construction-56",

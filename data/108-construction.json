@@ -439,7 +439,7 @@
     "id": "108-construction-08",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "吸水率是石材選用時需考量的性質之一,下列何種石材具較高之吸水率?",
     "options": [
       "大理石",
@@ -459,7 +459,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -470,13 +470,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "石材孔隙與吸水",
+    "explanationSummary": "凝灰岩常保留火山灰堆積形成的孔隙",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "吸水率看開口孔隙與連通裂隙，不只看石材屬於何種岩類。題目比較一般常見樣本：未強烈熔結的火山灰在堆積固結後容易形成連通孔隙，因此凝灰岩通常較易吸水。熔結程度、風化與裂隙會改變結果，實際選材仍應看試驗值。",
+    "optionExplanations": [
+      "大理石是再結晶的碳酸鹽岩，緻密樣本的開口孔隙通常不大。",
+      "安山岩屬火山岩，不等於火山灰固結的凝灰岩；常見緻密安山岩吸水不會較高。",
+      "蛇紋岩實樣可能有脈隙，但題目沒有給出特別風化或高孔隙條件。",
+      "凝灰岩可能保留連通孔隙，是四項中題意所指的高吸水率石材。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USGS 火山灰凝灰岩熔結程度與孔隙",
+        "url": "https://pubs.usgs.gov/ha/ha730/ch_b/B-text2.html"
+      }
+    ]
   },
   {
     "id": "108-construction-09",
@@ -807,7 +834,7 @@
     "id": "108-construction-14",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "一般結構用木材需經過乾燥處理,其含水率會控制在:",
     "options": [
       "39%以下",
@@ -827,7 +854,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -838,13 +865,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木材含水率",
+    "explanationSummary": "一般結構用乾燥木材，題目採19%以下",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "木材乾燥的目的不是去除全部水，而是把含水率降到符合用途及驗收條件的範圍，減少後續乾縮、翹曲與接合變形。依題意，一般結構用乾燥木材取19%以下；規範可對框組式構造、不同產品或濕使用環境另列條件，不宜用這個數字概括全部木構材。",
+    "optionExplanations": [
+      "39%偏高，不能作本題一般已乾燥構材的驗收界線。",
+      "29%仍明顯高於本題19%的等級。",
+      "19%以下符合本題所採一般結構用乾燥木材口徑。",
+      "0%是絕乾基準，不是木構材在工地使用時的目標。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署《木構造建築物設計及施工技術規範》框組式構造",
+        "url": "https://www.nlma.gov.tw/uploads/files/d7ec75e8a53db79b399ef77b658a4a2f.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "108-construction-15",
@@ -2366,7 +2420,7 @@
     "id": "108-construction-40",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "裝修施工",
     "question": "在臺灣外牆面磚張貼工程中,常用「海菜粉」添加於無機接著劑(水泥砂漿)作為黏著材料,以達到保水緩凝之效果,其正式名稱為何?",
     "options": [
       "合成橡膠乳膠",
@@ -2386,7 +2440,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2397,13 +2451,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水泥砂漿添加劑",
+    "explanationSummary": "海菜粉是甲基纖維素，主要作用是保水",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "甲基纖維素屬親水的纖維素衍生物。摻進水泥砂漿後，可減緩水分被底材吸走或向外散失，改善操作時間；它是保水增稠添加劑，不是磁磚的主要膠結料。可施工時間變長也不代表摻得越多，接著強度就越高。",
+    "optionExplanations": [
+      "合成橡膠乳膠是另一類聚合物改質材料，不是海菜粉。",
+      "聚胺脂樹脂可用於特定接著或填縫，但不等於甲基纖維素。",
+      "甲基纖維素就是題目所說的海菜粉，利用親水性幫助砂漿保水。",
+      "熱塑性樹脂乳液是另一類分散型材料，不能當作海菜粉學名。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所 瓷磚外加劑與保水作用",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/2529/1583746665x56d15.pdf#page=35"
+      }
+    ]
   },
   {
     "id": "108-construction-41",

@@ -1166,7 +1166,7 @@
     "id": "97-law-19",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "以權利變換方式實施都市更新時,倘同一位置有二人以上申請分配,應如何處理?",
     "options": [
       "依權利價值大小決定",
@@ -1186,7 +1186,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1196,13 +1196,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "同一位置重複選配",
+    "explanationSummary": "依 97 年考時規定，同一位置多人申請時須公開抽籤。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "本題考更新後選配位置，不是權利價值估價。現行辦法先依事業計畫所載分配及選配原則；對 108 年修法前已報核未載原則者，仍有自行選擇及同位置多人申請時公開抽籤的過渡規定。",
+    "optionExplanations": [
+      "權利價值影響分配額度，不等於位置先後順序。",
+      "公開抽籤是題示競合的法定處理方式。",
+      "審議會職責不替代這項抽籤程序。",
+      "地方調解不能替代權利變換辦法所定分配程序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新權利變換實施辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070025"
+      }
+    ]
   },
   {
     "id": "97-law-20",
@@ -2533,7 +2560,7 @@
     "id": "97-law-43",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新",
     "question": "下列那一項目是都市更新條例規定之行為?",
     "options": [
       "重建,整修,管理",
@@ -2553,7 +2580,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2563,13 +2590,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定處理方式",
+    "explanationSummary": "都市更新法定方式為重建、整建及維護。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "重建可拆除重建並調整公共設施；整建著重既有建築改建、修建或充實設備；維護著重管理與保持良好機能。題目考的是上位法定分類，而非措施中的單項工程。",
+    "optionExplanations": [
+      "「整修」與「管理」並非與重建並列的正式分類。",
+      "完整列出三項法定處理方式。",
+      "修建、增建屬工程行為詞，不能取代都更分類。",
+      "新建不獨立成為都市更新方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 5,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      }
+    ]
   },
   {
     "id": "97-law-44",
@@ -4122,7 +4176,7 @@
     "id": "97-law-72",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "下列何者非屬建築物室內裝修管理辦法所稱之「室內裝修」?",
     "options": [
       "固定於地板之隔屏",
@@ -4142,7 +4196,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4152,13 +4206,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "壁紙與隔屏認定",
+    "explanationSummary": "張貼壁紙或壁布屬排除的室內布置，不是室內裝修。",
+    "explanationBatch": "2026-12-07-120",
+    "solution": "建築物室內裝修管理辦法第 3 條將壁紙、壁布等布置排除；內部牆面裝修、逾 1.2 公尺的固定隔屏或兼作櫥櫃的隔屏及分間牆變更有明列。本題 A、B 須按法文高度及固定條件認定，不能概括所有隔屏。",
+    "optionExplanations": [
+      "符合固定高度等條件的隔屏可能屬室內裝修。",
+      "兼作櫥櫃的隔屏是條文涉及項目，個案須查高度及固定方式。",
+      "分間牆變更直接列入室內裝修行為。",
+      "張貼壁紙或壁布是法文明列排除的布置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 8,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築物室內裝修管理辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070148&flno=3"
+      }
+    ]
   },
   {
     "id": "97-law-73",
