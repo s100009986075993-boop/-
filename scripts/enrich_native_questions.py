@@ -72,6 +72,9 @@ FIXES.update({qid:{k:fix[k] for k in ['question','options'] if k in fix} for qid
 # .95: verified against original figures and formula typography.
 FIXES.update({'97-structure-14': {'options': ['D 點有垂直向上反力 30 kN', '桁架除了 BC 桿件受力外，其餘桿件均不受力', 'AC 桿為承受拉力之桿件', 'BD 為承受壓力之桿件']}, '97-structure-21': {'options': ['圖示 A', '圖示 B', '圖示 C', '圖示 D']}, '100-structure-26': {'question': '在下列結構載重與彎矩圖之組合中，何者錯誤？（彎矩圖繪於壓力側）', 'options': ['圖示 A', '圖示 B', '圖示 C', '圖示 D'], 'diagrams': [{'src': 'assets/native-structure/100-26.webp', 'alt': '載重與彎矩圖的 A 至 D 四組選項', 'kind': 'question-supplement'}]}, '100-structure-28': {'options': ['圖示 A', '圖示 B', '圖示 C', '圖示 D'], 'diagrams': [{'src': 'assets/native-structure/100-28.webp', 'alt': '支承沉陷的 A 至 D 四個梁支承選項', 'kind': 'question-supplement'}]}, '114-structure-24': {'options': ['PL−qL²/2', 'PL−qL²/4', 'PL＋qL²/4', 'PL＋qL²/6']}})
 
+# .98: original 109 construction Q63 specifies both approximate unit conversions.
+FIXES.update({'109-construction-63': {'question': '長 3 m、寬 27 cm、厚 3 cm 的木料 3 塊，總共是多少才？（假定 1 台寸＝3 cm，1 台尺＝30 cm）'}})
+
 curated=json.loads((ROOT/'data/curated-explanations.json').read_text());summary={}
 for slug,var in [('structure','officialBank'),('environment','environmentBank'),('law','lawBank'),('construction','constructionBank')]:
  combined=[]
