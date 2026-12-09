@@ -339,13 +339,13 @@
     "id": "99-structure-07",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "剛架側移",
     "question": "已知一頂端為定向支承之梁承受外力 P 可產生 Δ 之位移如圖①所示,若一切條件不變但梁長度倍增如圖②所示,則其對應之位移量為:",
     "options": [
-      "Δ Δ ?",
-      "2Δ P P",
+      "Δ",
+      "2Δ",
       "4Δ",
-      "8Δ L 2L 圖① 圖②"
+      "8Δ"
     ],
     "answer": 3,
     "acceptedAnswers": [
@@ -358,7 +358,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -366,11 +366,9 @@
     "answerSource": "assets/99-structure/corrected-answers.pdf",
     "questionNo": 7,
     "originalQuestionLabel": "99 年建築結構｜測驗第 7 題",
-    "textStatus": "needs-review",
-    "extractionIssues": [
-      "數學排版需對照附圖"
-    ],
-    "explanationStatus": "pending",
+    "textStatus": "native",
+    "extractionIssues": [],
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-07.webp",
@@ -382,7 +380,35 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "同一水平力下的側移倍率",
+    "explanationSummary": "力固定、桿長加倍，位移增加為 8Δ。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "上下兩端轉角都為零，柱的側移勁度是 12EI/L³，因此給定水平力 P 時，Δ＝PL³/(12EI)。兩圖的頂部約束、力與截面剛度不變，桿長換成 2L，位移便變為原本的 2³ 倍。和指定同一位移求端矩時所用的 L² 關係不要混用。",
+    "optionExplanations": [
+      "忽略長度對側移勁度的影響。",
+      "位移不只與長度一次方成正比。",
+      "四倍會把立方的柔度誤當成平方。",
+      "2³＝8，與定力的側移公式相符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue University｜斜率撓度法與構架側移例題",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf"
+      }
+    ]
   },
   {
     "id": "99-structure-08",
@@ -810,7 +836,7 @@
     "id": "99-structure-15",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構動力",
     "question": "下圖所示的四個結構,柱的材料相同,梁為剛體,假定質量全部集中在梁,則有關四個結構的振動週期(T)比較,下列何者正確?",
     "options": [
       "Td > Tc > Tb > Ta",
@@ -829,7 +855,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -839,7 +865,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-15.webp",
@@ -851,7 +877,38 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剛梁側移模型的週期排序",
+    "explanationSummary": "按質量除以勁度的比值，週期依次為 d、c、b、a。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "四組都以梁集中質量、柱彎曲側移描述，兩柱總勁度為 24EI_c/H_c³。b、d 的柱高 1.5H 且每柱 EI 是基準兩倍，故勁度都是 a 的 16/27；c 與 a 相同。c、d 的質量為 2M，a、b 為 M。用 T＝2π√(m/K)，以 a 為基準的週期平方比為 1、27/16、2、27/8，所以 Td＞Tc＞Tb＞Ta。",
+    "optionExplanations": [
+      "依 m/K 的四個數值正確排序。",
+      "b 的 27/16 小於 c 的 2，兩者位置倒了。",
+      "c、d 質量相等但 d 較柔，d 週期更長。",
+      "a 是最小的基準值，不會超過 b 或 d。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜單自由度系統的勁度及自然頻率",
+        "url": "https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/609687cf29516e13e864ff310af328a7_unit20.pdf#page=3"
+      },
+      {
+        "title": "A. K. Chopra，《Dynamics of Structures》：剪力屋架側移勁度",
+        "url": "https://gacbe.ac.in/images/E%20books/Dynamics%20of%20Structures%20Theory%20and%20Applications%20to%20Earthquake%20Engineering%20A.K.%20Chopra_NNN_bb.pdf#page=345"
+      }
+    ]
   },
   {
     "id": "99-structure-16",

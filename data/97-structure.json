@@ -1026,7 +1026,7 @@
     "id": "97-structure-20",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "結構力學",
+    "chapter": "剛架側移",
     "question": "下圖之門形構架，當 (EI)beam/(EI)column ≈ ∞ 時，且忽略桿件軸向變形之條件下，B 點產生向右一單位位移時所需施加於 B 點之向右推力為何？",
     "options": [
       "3(EI)column/L³",
@@ -1039,7 +1039,7 @@
       3
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-20.png",
     "sourcePage": 3,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1048,7 +1048,7 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/97-20.webp",
@@ -1061,7 +1061,34 @@
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "兩柱並聯的單位側移勁度",
+    "explanationSummary": "兩根固定腳柱共享柱頂位移，合計側移勁度為 24(EI)柱/L³。",
+    "explanationBatch": "2026-12-07-83",
+    "solution": "忽略桿件軸向變形且梁遠較柱剛，梁的兩端同向平移且不轉。對圖示每根柱，底端固定、頂端轉角也為零，兩端彎矩量值皆為 6(EI)柱Δ/L²；兩端矩的抵抗對應到柱的水平剪力 12(EI)柱Δ/L³。兩柱對同一位移並聯，取 Δ＝1 合計為 24(EI)柱/L³。",
+    "optionExplanations": [
+      "3 是一根柱一端轉動自由的側移勁度係數，不是此門架。",
+      "6 相當於兩根柱都誤採係數 3。",
+      "12 只計算一根固定兩端轉角的柱。",
+      "兩柱同位移、剪力相加，所以是 24。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue University｜斜率撓度法與構架側移例題",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf"
+      }
+    ]
   },
   {
     "id": "97-structure-21",

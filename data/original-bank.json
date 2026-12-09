@@ -29149,5 +29149,301 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-197",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 197,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "超靜定結構與力矩分配",
+    "question": "剛節點 J 連兩根線彈性等斷面梁 JA、JB。A、B 遠端固定，節點無平移，也沒有支承沉陷。鎖住 J 時，J 的端矩代數合計為＋40 kN·m，且沒有外加節點力矩。兩梁在 J 的轉動勁度比為 20:30。釋放 J 時，JA 在 J 端的修正與向 A 端的傳遞量各為何？",
+    "options": [
+      "−16、−8 kN·m",
+      "＋16、＋8 kN·m",
+      "−24、−12 kN·m",
+      "−16、0 kN·m"
+    ],
+    "answer": 0,
+    "solution": "原有不平衡矩是＋40 kN·m，因此要分配 −40 kN·m。JA 按近端轉動勁度取得 20/(20＋30)＝0.4，近端修正為 −16 kN·m。等斷面桿且遠端 A 固定，傳遞係數為＋1/2，故 A 端再加 −8 kN·m。這兩個值是修正量，並未加上原端矩。",
+    "explanation": "原有不平衡矩是＋40 kN·m，因此要分配 −40 kN·m。JA 按近端轉動勁度取得 20/(20＋30)＝0.4，近端修正為 −16 kN·m。等斷面桿且遠端 A 固定，傳遞係數為＋1/2，故 A 端再加 −8 kN·m。這兩個值是修正量，並未加上原端矩。",
+    "optionExplanations": [
+      "正確：近端反向平衡原不平衡量，並以 1/2 傳向固定遠端。",
+      "正向修正會加重原有的正不平衡矩。",
+      "−24 是另一根梁 JB 的近端修正。",
+      "遠端 A 固定，不是端矩無法傳遞的理想鉸支承。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Felix Udoeyo，《Structural Analysis》｜力矩分配及固定遠端傳遞",
+        "url": "https://temple.manifoldapp.org/read/structural-analysis/section/978a8c3e-7795-4a58-b1b1-eab500f34ed5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-198",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 198,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "擋土結構與側壓",
+    "question": "一座高 4 m 的擋土牆後回填可動員主動土壓，取 Ka＝0.30。表面加上大範圍均布上載 25 kPa。只算這項增量，按題設模型，附加側壓全高均為 Ka×25。每公尺牆長對牆底增加的傾覆矩為何？",
+    "options": [
+      "30 kN·m",
+      "60 kN·m",
+      "40 kN·m",
+      "120 kN·m"
+    ],
+    "answer": 1,
+    "solution": "均布上載造成 7.5 kPa 的矩形附加側壓，不是因土自重形成的三角形壓力。每公尺牆長合力為 7.5×4＝30 kN，作用於矩形形心，距牆底 2 m，故對牆底增加 60 kN·m。再依設計規定處理其他各項荷載的組合。",
+    "explanation": "均布上載造成 7.5 kPa 的矩形附加側壓，不是因土自重形成的三角形壓力。每公尺牆長合力為 7.5×4＝30 kN，作用於矩形形心，距牆底 2 m，故對牆底增加 60 kN·m。再依設計規定處理其他各項荷載的組合。",
+    "optionExplanations": [
+      "30 是合力的 kN 數，不是已乘力臂的彎矩。",
+      "正確：矩形側壓與半高力臂都計入。",
+      "使用了三角形自重土壓的 H/3 力臂。",
+      "把合力作用在全高，而非矩形的半高。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Rockery Design and Construction：Uniform Surcharge",
+        "url": "https://www.fhwa.dot.gov/clas/ctip/rockery_design_construction_guidelines/ch_4_recommended.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-199",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 199,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構屋面與穩定",
+    "question": "低坡輕鋼屋面先積少量雨水，使梁跨中下撓，形成比未變形時深的局部水盆。排水口位置固定，且短時間仍有水流入。哪項描述最符合要檢核的積水失穩效應？",
+    "options": [
+      "下撓後積水必變少",
+      "用未變形的水深作固定荷重就一定足夠",
+      "下撓可增加蓄水深度及水重，造成正回饋，須檢視變形後水深及結構勁度",
+      "鋼材未降伏時必然沒有積水回饋"
+    ],
+    "answer": 2,
+    "solution": "水深可受屋面變形形狀影響；若下撓使局部能積更多水，新增水重又可能使構件進一步下撓。此耦合關係不能一律用與位移無關的固定面載重代表。須另外核驗排水條件、變形後水荷重及勁度，強度合格不等同於穩定性已證明。",
+    "explanation": "水深可受屋面變形形狀影響；若下撓使局部能積更多水，新增水重又可能使構件進一步下撓。此耦合關係不能一律用與位移無關的固定面載重代表。須另外核驗排水條件、變形後水荷重及勁度，強度合格不等同於穩定性已證明。",
+    "optionExplanations": [
+      "是否積水須看變形後的幾何與排水，並非必然減少。",
+      "忽略水深和結構變形互相影響。",
+      "正確：辨認水重與下撓互相增大的機制。",
+      "回饋屬系統變形及荷重問題，不必等到鋼材降伏才出現。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "AISC｜屋面積水與勁度互制研究",
+        "url": "https://www.aisc.org/media/lnyhtvy4/grondin_2007.pdf#page=45"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-200",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 200,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼梁開孔與局部受力",
+    "question": "辦公室鋼梁利用經設計的腹板開孔穿管。較長的孔洞處整體正彎矩有餘裕，但仍有顯著剪力，且上下弦段沿孔長不能視為無變形。哪個局部效應仍須辨認？",
+    "options": [
+      "只算整梁扭轉，不需查孔口力路",
+      "整體彎矩低便一定沒有局部彎矩",
+      "孔緣磨光可以代替受力驗算",
+      "剪力繞孔引起上下弦段局部維倫迪爾彎曲，須核對與其他內力的合併作用"
+    ],
+    "answer": 3,
+    "solution": "腹板有大孔時，該處不能再靠完整腹板直接傳剪；剪力須改走剩餘截面，可將上下弦段與孔端想成無斜撐的小構架。這會引起局部維倫迪爾彎曲，還需與截面其他內力組合。整梁彎矩裕度不代表孔區局部受力安全。",
+    "explanation": "腹板有大孔時，該處不能再靠完整腹板直接傳剪；剪力須改走剩餘截面，可將上下弦段與孔端想成無斜撐的小構架。這會引起局部維倫迪爾彎曲，還需與截面其他內力組合。整梁彎矩裕度不代表孔區局部受力安全。",
+    "optionExplanations": [
+      "扭轉不是題目所問傳剪繞孔的局部機制。",
+      "整體低彎矩不能排除由剪力引起的孔周局部作用。",
+      "孔緣加工不能代替剩餘斷面的強度及穩定檢核。",
+      "正確：同時辨認剪力力路及上下弦局部內力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Chung 等｜鋼梁腹板開孔與維倫迪爾機制",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0143974X00000353"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-201",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 201,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構動力與穩態反應",
+    "question": "某線性黏滯阻尼單自由度樓板等效系統的阻尼比為 0.05。機械的簡諧力頻率恰等於無阻尼自振頻率。題給同幅力之穩態位移對靜位移的放大率在頻率比為 1 時等於 1/(2ζ)。放大率為何？",
+    "options": [
+      "10",
+      "20",
+      "1",
+      "0.10"
+    ],
+    "answer": 0,
+    "solution": "當頻率比等於一，位移放大公式中與剛度、慣性差值相關的項抵銷，分母只剩兩倍阻尼比。2ζ＝2×0.05＝0.10，因此穩態位移放大率為 10。題目比較同一力幅下的兩種位移，不要求最大峰頻，也不是在問暫態峰值。",
+    "explanation": "當頻率比等於一，位移放大公式中與剛度、慣性差值相關的項抵銷，分母只剩兩倍阻尼比。2ζ＝2×0.05＝0.10，因此穩態位移放大率為 10。題目比較同一力幅下的兩種位移，不要求最大峰頻，也不是在問暫態峰值。",
+    "optionExplanations": [
+      "正確：以兩倍阻尼比為分母，正確得到 10。",
+      "只倒除阻尼比，漏掉係數 2。",
+      "1 表示沒有位移放大，與題設近共振小阻尼不符。",
+      "0.10 是分母，不是放大率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare｜簡諧激振的放大因數",
+        "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/2cdba03827d012dc69402e8bb8828815_system_behavior.pdf#page=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-202",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 202,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構疲勞與累計損傷",
+    "question": "某鋼構附件的同一疲勞細節採簡化 Miner 線性累積法。第一應力幅區有 250,000 次，該區參考循環數為 1,000,000；第二區有 300,000 次、參考數為 500,000。各區使用量為實際次數除以該區參考次數。求總指標 D。",
+    "options": [
+      "0.55",
+      "0.85",
+      "1.20",
+      "85.0"
+    ],
+    "answer": 1,
+    "solution": "第一區的無量綱使用量為 250,000/1,000,000＝0.25；第二區為 300,000/500,000＝0.60。簡化 Miner 法把兩區各自使用量相加，D＝0.85。不同應力幅對應不同參考壽命，不可先相加次數再用單一分母；這個估算也不能單獨保證現場剩餘壽命。",
+    "explanation": "第一區的無量綱使用量為 250,000/1,000,000＝0.25；第二區為 300,000/500,000＝0.60。簡化 Miner 法把兩區各自使用量相加，D＝0.85。不同應力幅對應不同參考壽命，不可先相加次數再用單一分母；這個估算也不能單獨保證現場剩餘壽命。",
+    "optionExplanations": [
+      "把兩區都除以 100 萬次，漏了第二區的參考值。",
+      "正確：按各區分別正規化再相加。",
+      "不等於 0.25 加 0.60。",
+      "85% 等同無量綱的 0.85，不是 85.0。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Bridge Fatigue：Miner’s Linear Damage Rule",
+        "url": "https://ops-dr.fhwa.dot.gov/freight/sw/map21tswstudy/technical_rpts/bscanalysis/05bridge_fatigue.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-203",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 203,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構力學與活載配置",
+    "question": "某三跨連續梁的線彈性結果顯示，同強度均布活載分別只載第一、二、三跨時，目標斷面的彎矩增量依序為＋32、−18、＋6 kN·m。三跨活載可獨立選擇，固定載重不變。哪種配置使該斷面正彎矩增量最大？",
+    "options": [
+      "三跨皆載，＋20 kN·m",
+      "只載第一跨，＋32 kN·m",
+      "載第一及第三跨，＋38 kN·m",
+      "只載第二及第三跨，−12 kN·m"
+    ],
+    "answer": 2,
+    "solution": "採線性疊加時，目標斷面要最大正效應，就保留產生正增量的第一與第三跨，排除產生負增量的第二跨，合計＋38 kN·m。全跨滿載反而有 −18 kN·m 抵銷，只剩＋20。固定載重在所有配置中相同，不改變這種比較。",
+    "explanation": "採線性疊加時，目標斷面要最大正效應，就保留產生正增量的第一與第三跨，排除產生負增量的第二跨，合計＋38 kN·m。全跨滿載反而有 −18 kN·m 抵銷，只剩＋20。固定載重在所有配置中相同，不改變這種比較。",
+    "optionExplanations": [
+      "全載包含第二跨負效應，總載量大不等於目標正矩最大。",
+      "漏了第三跨可提供的額外＋6。",
+      "正確：同時納入兩項正效應，並排除負項。",
+      "此次配置的淨效應甚至為負。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "Felix Udoeyo，《Structural Analysis》｜超靜定構架影響線",
+        "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.13%3A_Influence_Lines_for_Statically_Indeterminate_Structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
+  },
+  {
+    "id": "original-structure-204",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 204,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料力學與非對稱彎曲",
+    "question": "均質鋼梁有不對稱截面。以通過形心的水平、垂直軸表示，兩軸的面積慣性積不為零。在沒有軸向力時，施加只沿原水平軸的純彎矩。就線彈性平截面理論，下列何者正確？",
+    "options": [
+      "一個外加彎矩分量足以保證原水平軸是中性軸",
+      "所有形心軸都是主軸，無須看慣性積",
+      "純彎曲中性軸必過剪力中心卻不過形心",
+      "先找主軸並分解彎矩，再疊加應力；原水平形心軸不必然為中性軸"
+    ],
+    "answer": 3,
+    "solution": "軸通過形心，只保證以形心為基準的一階矩關係，不保證這組形心軸上的慣性積為零。當施力軸不是主軸，彎矩在主軸上可能有兩個分量，應分開求線彈性應力並疊加，得到可能傾斜於原水平軸的中性軸。",
+    "explanation": "軸通過形心，只保證以形心為基準的一階矩關係，不保證這組形心軸上的慣性積為零。當施力軸不是主軸，彎矩在主軸上可能有兩個分量，應分開求線彈性應力並疊加，得到可能傾斜於原水平軸的中性軸。",
+    "optionExplanations": [
+      "外加彎矩只有一個原座標分量，不代表耦合項為零。",
+      "主軸需是慣性積為零的特定形心軸。",
+      "剪力中心用於剪力引起扭轉；無軸力的均質截面純彎中性軸仍經形心。",
+      "正確：主軸分解與應力疊加適用題設非對稱截面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "題設下的基本原理與計算；非現行法規或工程施工指示。",
+    "explanationSources": [
+      {
+        "title": "University of Washington｜Bending of Beams with Unsymmetrical Sections",
+        "url": "https://courses.washington.edu/me354a/Unsym.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與量測單位參考。"
   }
 ]
