@@ -1060,7 +1060,7 @@
     "id": "109-construction-20",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地工與基礎",
     "question": "地基調查調查點數依下列規定,何者錯誤?",
     "options": [
       "基地面積每五百平方公尺,應設一調查點",
@@ -1080,7 +1080,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1091,13 +1091,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基地與基礎涵蓋面積的調查點數",
+    "explanationSummary": "原則是基地每600 m²或基礎涵蓋每300 m²設一點，不是基地每500 m²。",
+    "explanationBatch": "2026-12-07-98",
+    "solution": "建築構造編第65條分別使用基地面積和基礎涵蓋面積。基地超過6,000 m²或基礎涵蓋超過3,000 m²時，得按地形、地層與構造需求調整超出部分的調查點數；同一基地不得少於兩點。兩處差異明顯時仍須增加調查。",
+    "optionExplanations": [
+      "條文不是每500 m²。",
+      "300 m²是基礎涵蓋面積的基準。",
+      "兩項數字正確；適用依條文的「或」，不必兩者同時超過。",
+      "同一基地最少兩點，地層變異可能還須增設。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築構造編第65條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=65"
+      }
+    ]
   },
   {
     "id": "109-construction-21",
@@ -1243,7 +1270,7 @@
     "id": "109-construction-23",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "以現代科技興建18 層樓以上的中高層木構造大樓可採用:",
     "options": [
       "輕木構造(light framing construction)",
@@ -1263,7 +1290,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1274,13 +1301,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高層木混合構造中的CLT",
+    "explanationSummary": "交錯層積木材可作大型樓板或牆面板，是高層木混合構造可採的一項技術。",
+    "explanationBatch": "2026-12-07-98",
+    "solution": "CLT由多層木板交錯方向膠合，可形成有結構作用的樓板或牆板。UBC的18層Brock Commons採木構與混凝土核心、基座混合，不是全棟只用CLT。這是材料技術辨識，不能據此省略臺灣案件的防火、高度和結構檢討。",
+    "optionExplanations": [
+      "輕木框組壁不等於題目所指的大型重木面板。",
+      "梁柱構架可與CLT搭配，但不是交錯層積面板。",
+      "CLT能提供混合構造使用的承重面板。",
+      "乾燥是材料處理，不是高層系統。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "UBC：Brock Commons 18層木混合構造",
+        "url": "https://planning.ubc.ca/brock-commons-student-residence"
+      }
+    ]
   },
   {
     "id": "109-construction-24",
@@ -1852,7 +1906,7 @@
     "id": "109-construction-34",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "有關建築工地施工中電梯開口處的防護措施,下列敘述何者錯誤?",
     "options": [
       "電梯開口應設置欄杆或柵門式護欄加以防護",
@@ -1872,7 +1926,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1883,19 +1937,46 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "電梯井施工開口護欄",
+    "explanationSummary": "工地開口若以護欄防墜，上欄杆至少90公分，80公分不足。",
+    "explanationBatch": "2026-12-07-98",
+    "solution": "題目是施工中尚有墜落風險的井道開口，不是完工後電梯門的尺寸題。依營造安全衛生設施標準第20條，護欄要核對上欄杆、中欄杆或等效設施、腳趾板、杆柱與固定。可開啟的防護門要按出入需求確保閉鎖和防護完整。",
+    "optionExplanations": [
+      "施工開口需要有效護欄或適當柵門防護。",
+      "誤把上欄杆最低高度寫成80公分。",
+      "所列為典型構成，尚須整體支承和固定。",
+      "可靠閉鎖可減少忘記關閉，不取代護欄其他要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部：營造安全衛生設施標準第20條",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=20&id=FL015026"
+      }
+    ]
   },
   {
     "id": "109-construction-35",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地工與基礎",
     "question": "下列各種連續壁工法中,何者的施工機械可同時進行鑽孔、注漿與拌合等工作?",
     "options": [
       "ICOS 工法",
@@ -1915,7 +1996,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1926,13 +2007,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SMW原位鑽掘注漿攪拌",
+    "explanationSummary": "SMW用多軸鑽機將漿液與原土攪拌，靠搭接形成土水泥壁。",
+    "explanationBatch": "2026-12-07-98",
+    "solution": "關鍵在原地土攪拌，不只是工法最後能做出一面壁。多軸鑽頭鑽進時注入漿材並拌合原土，按設計相鄰單元相接形成連續壁，必要時配置應力材。判讀時區分原土拌合成壁與成槽後置入鋼筋並澆築混凝土。",
+    "optionExplanations": [
+      "ICOS不是此種多軸原土拌合。",
+      "同步鑽掘、注漿與攪拌對應SMW。",
+      "BW的成槽概念與同步原土攪拌不同。",
+      "MHL屬挖掘連續壁槽的機具工法，不等同SMW。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "交通部鐵道局：臺北鐵路地下化與SMW工法",
+        "url": "https://www.rb.gov.tw/public/files/artsinfo/1526560184-0.pdf#page=41"
+      }
+    ]
   },
   {
     "id": "109-construction-36",
@@ -2621,7 +2729,7 @@
     "id": "109-construction-51",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工品管",
     "question": "根據設計圖說(包括構想圖、設計圖及施工規範等)而製作完成之圖樣為何?",
     "options": [
       "規劃圖",
@@ -2641,7 +2749,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2652,13 +2760,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "辨別施工製造圖及設計圖",
+    "explanationSummary": "把契約圖規深化成可加工製造、組裝施工的圖，就是施工製造圖。",
+    "explanationBatch": "2026-12-07-98",
+    "solution": "廠商依設計及規範出施工製造圖，把構件尺寸、接件、材料、安裝程序和介面表達充分，依契約提出後才供製造或施工。它是深化設計而非擅自改設計，若有差異要明列並依程序核可。",
+    "optionExplanations": [
+      "規劃圖主要表達早期構想，非施工細部。",
+      "施工製造圖用於製造或施工，符合題意。",
+      "請照圖主要用於申請許可。",
+      "竣工圖是完工後對實際結果的記錄。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：第01330章施工製造圖",
+        "url": "https://www.nlma.gov.tw/uploads/files/b80c805457f3e6c65858b2d019d47247.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "109-construction-52",
@@ -3026,7 +3161,7 @@
     "id": "109-construction-59",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "下列何者不是冷軋型鋼構造主要接合方式?",
     "options": [
       "銲接接合",
@@ -3046,7 +3181,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3057,13 +3192,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冷軋型鋼的搭接與固定方式",
+    "explanationSummary": "搭接描述構件如何重疊，並未指定銲接、螺栓或螺絲等固定方式。",
+    "explanationBatch": "2026-12-07-98",
+    "solution": "將兩件薄鋼板重疊是一種接頭排列。要傳遞設計內力，重疊區仍須依接頭設計採機械固定件或銲道。因而問主要固定方法時，幾何型式不能與銲接、螺栓、螺絲並列。",
+    "optionExplanations": [
+      "銲接是接合方式，仍須符合材質、厚度及設計。",
+      "搭接只說有重疊，不說如何固定傳力。",
+      "螺栓是機械接合方式。",
+      "螺絲是冷軋型鋼接頭可採方式。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築研究所：冷軋型鋼施工規範及接合",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMTI3LzE0NDc5MzAwODIxLnBkZg%3D%3D#page=13"
+      }
+    ]
   },
   {
     "id": "109-construction-60",
@@ -3279,8 +3441,8 @@
     "id": "109-construction-63",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
-    "question": "長3 m、寬27 cm、厚3 cm 的木料3 塊,總共是多少才?",
+    "chapter": "施工估價",
+    "question": "長 3 m、寬 27 cm、厚 3 cm 的木料 3 塊，總共是多少才？（假定 1 台寸＝3 cm，1 台尺＝30 cm）",
     "options": [
       "27",
       "18",
@@ -3299,7 +3461,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3310,19 +3472,47 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "三塊實木的體積才",
+    "explanationSummary": "依原卷近似換算，每塊9才，三塊共27才。",
+    "explanationBatch": "2026-12-07-98",
+    "solution": "實木1才為1台寸×1台寸×10台尺。原題假定1台寸＝3 cm、1台尺＝30 cm，所以每才2,700 cm³。每塊300×27×3＝24,300 cm³，除以2,700得9才，乘三塊得27才。實際若以30.3 cm換算，答案會略變；本題以給定值為準。",
+    "optionExplanations": [
+      "每塊9才，共三塊。",
+      "等於只算兩塊。",
+      "是單塊值，不是總量。",
+      "不是依原卷三塊及尺寸得到的值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國家林產技術平臺：實木交易的才數單位",
+        "url": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=knowledge-detail&id=12"
+      }
+    ]
   },
   {
     "id": "109-construction-64",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工估價",
     "question": "一塊120cm×150cm 的玻璃約為多少才?",
     "options": [
       "25",
@@ -3342,7 +3532,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3353,13 +3543,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "玻璃的面積才",
+    "explanationSummary": "玻璃用面積才，120×150 cm約20才，與木材體積才不同。",
+    "explanationBatch": "2026-12-07-98",
+    "solution": "用近似的30 cm×30 cm為1才，18,000 cm²除以900 cm²得到20才。不乘玻璃厚度。若用30.3 cm見方，約19.6才，同樣以20最接近；實際報價的最小尺寸和進位按契約。",
+    "optionExplanations": [
+      "25才對應比題目大的面積。",
+      "18,000÷900＝20。",
+      "15才只對應約13,500 cm²。",
+      "10才約為本題面積一半。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "玻璃施工業者：面積才丈量說明",
+        "url": "https://www.glass-sticker.com.tw/measurement.html"
+      }
+    ]
   },
   {
     "id": "109-construction-65",
@@ -3496,7 +3713,7 @@
     "id": "109-construction-68",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "景觀與鋪面",
     "question": "有關透水鋪面功能之敘述,下列何者錯誤?",
     "options": [
       "具補注與涵養地下水之功能",
@@ -3516,7 +3733,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3527,13 +3744,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "透水鋪面減少逕流",
+    "explanationSummary": "在設計條件下讓雨水滲入或暫存，增加地面逕流不是透水鋪面的目的。",
+    "explanationBatch": "2026-12-07-98",
+    "solution": "透水面層與基層可形成蓄排通路，減少或延後地表外排；土質、堵塞、坡度及襯層會影響實際效益。未設阻隔時可有補注，適合條件也可有供水及蒸發降溫；超設計雨量仍要安全溢流。",
+    "optionExplanations": [
+      "地質適宜且無阻隔時可補注地下水。",
+      "蓄滲可有助根域含水，仍須看設計。",
+      "目的為蓄滲及減緩地表逕流，不是增加。",
+      "適當水分及蒸發可降低表面溫度，非無條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：低衝擊開發透水鋪面技術",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/nup/nuplid42.pdf#page=61"
+      }
+    ]
   },
   {
     "id": "109-construction-69",
@@ -4048,7 +4292,7 @@
     "id": "109-construction-80",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "在鋼結構中,當你使用高拉力螺栓時,要求工人鎖螺栓的順序何者正確(參考如下圖)?",
     "options": [
       "由中央端鎖到外側端,由上端鎖到下端",
@@ -4068,7 +4312,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4079,7 +4323,7 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/109-80.webp",
@@ -4091,6 +4335,33 @@
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高強度螺栓依圖由貼合處向外",
+    "explanationSummary": "原圖翼板由中央向兩側，少量腹板螺栓由上往下。",
+    "explanationBatch": "2026-12-07-98",
+    "solution": "鋼結構施工規範原則從接頭較密合處向外逐次鎖緊。本題圖例翼板從中央向外，少量腹板螺栓由上至下；規範對較多腹板螺栓另有由中央向上下兩端的示例，不能把本題方向泛化為所有螺栓群。",
+    "optionExplanations": [
+      "同時符合原圖翼板和腹板順序。",
+      "腹板方向與圖相同，但翼板反向。",
+      "翼板與本圖腹板的順序均不符。",
+      "翼板正確，本圖腹板上下方向顛倒。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 10,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：高強度螺栓鎖緊次序圖C5.3-1",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg013128/ch02/type2/gov10/num4/OEg.pdf#page=95"
+      }
+    ]
   }
 ]

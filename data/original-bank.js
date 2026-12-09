@@ -33590,5 +33590,375 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-213",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 213,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "土方估算",
+    "question": "回填需完成900 m³壓實方，成品乾密度1,800 kg/m³，取土場原狀乾密度1,650 kg/m³。假設乾土質量無損且不摻別料，需開挖多少原狀土？",
+    "options": [
+      "約982 m³",
+      "825 m³",
+      "900 m³",
+      "約1,080 m³"
+    ],
+    "answer": 0,
+    "solution": "成品需要乾土質量900×1,800＝1,620,000 kg，除以取土場原狀乾密度1,650，得到約981.8 m³。原狀乾密度較低，原狀體積較大。若要算車斗鬆方，需另外知道鬆方係數或密度。",
+    "explanation": "成品需要乾土質量900×1,800＝1,620,000 kg，除以取土場原狀乾密度1,650，得到約981.8 m³。原狀乾密度較低，原狀體積較大。若要算車斗鬆方，需另外知道鬆方係數或密度。",
+    "optionExplanations": [
+      "正確：同一乾土質量分別對應原狀和成品狀態。",
+      "用錯密度比例的方向。",
+      "原狀和壓實乾密度不相等，體積也不同。",
+      "題目沒有給1.20的鬆方係數，也不求鬆方。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "FHWA：原狀及壓實土方量",
+        "url": "https://highways.fhwa.dot.gov/federal-lands/pddm/dpg/earthwork-design"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-214",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 214,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土檢驗",
+    "question": "圓柱水平劈裂試驗的破壞荷重280 kN，直徑150 mm、長300 mm。題給劈裂抗拉強度 ft＝2P/(πDL)，結果約多少？",
+    "options": [
+      "1.98 MPa",
+      "3.96 MPa",
+      "6.22 MPa",
+      "15.84 MPa"
+    ],
+    "answer": 1,
+    "solution": "換算280 kN＝280,000 N，代入2×280,000/(π×150×300)≈3.961 N/mm²，即3.96 MPa。外力雖是沿母線施壓，求的是圓柱內部的劈裂拉應力，不能套軸向抗壓的圓形斷面公式。",
+    "explanation": "換算280 kN＝280,000 N，代入2×280,000/(π×150×300)≈3.961 N/mm²，即3.96 MPa。外力雖是沿母線施壓，求的是圓柱內部的劈裂拉應力，不能套軸向抗壓的圓形斷面公式。",
+    "optionExplanations": [
+      "漏掉分子的係數2。",
+      "正確：轉換成牛頓後正確套式。",
+      "把荷重除以DL，忽略2/π。",
+      "接近用圓截面積求軸向抗壓的值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "FHWA：混凝土試體劈裂抗拉試驗",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/07052/pro62.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-215",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 215,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "瀝青鋪面",
+    "question": "瀝青逐車道分次攤鋪。車道中段芯樣合格，但依核准方式在縱縫另取樣，結果反覆低於本案接縫密度要求，紋理亦較開放。何者適當？",
+    "options": [
+      "以車道中段結果覆蓋接縫讀值",
+      "以配合設計材證證明現場接縫密度",
+      "保留接縫區獨立不合格，追查接縫成形與邊部壓實",
+      "縫帶密度低反而能阻止水進入，因此免查"
+    ],
+    "answer": 2,
+    "solution": "縱縫的邊緣拘束和壓實條件可能比車道中段不利，低密度可能伴隨開放孔隙。既然契約有獨立接縫密度要求，不能以中段合格替代；應保留異常、查接縫及壓實細部並按品質程序處理。",
+    "explanation": "縱縫的邊緣拘束和壓實條件可能比車道中段不利，低密度可能伴隨開放孔隙。既然契約有獨立接縫密度要求，不能以中段合格替代；應保留異常、查接縫及壓實細部並按品質程序處理。",
+    "optionExplanations": [
+      "中心取樣不能代表縱縫相同。",
+      "配比材證與完工實測密度不同。",
+      "正確：查驗和處理均對準異常部位。",
+      "較低密度可能增加滲透，不宜免查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "FHWA：瀝青縱向接縫性能",
+        "url": "https://www.fhwa.dot.gov/pavement/asphalt/pubs/hif21023.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-216",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 216,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內裝修與面磚",
+    "question": "暖風吹過基面，師傅一次梳開大片貼磚砂漿。等到要貼時條齒還在，但表面已乾膜、不黏，確認超過產品開放時間。何者適當？",
+    "options": [
+      "保持原層，把磚壓得更大力",
+      "向砂漿加水，開放時間重新起算",
+      "等硬化後在同一層灑水即可貼磚",
+      "刮除結皮砂漿，換新料分小區，在有效時間內貼磚"
+    ],
+    "answer": 3,
+    "solution": "開放時間指上料於基面後仍能可靠黏結的時段，和桶內是否可攪動不同。暖風會使表面較快失水，條齒存在不代表砂漿能完整轉移到磚背。依產品說明移除失效層並分小區重新施作。",
+    "explanation": "開放時間指上料於基面後仍能可靠黏結的時段，和桶內是否可攪動不同。暖風會使表面較快失水，條齒存在不代表砂漿能完整轉移到磚背。依產品說明移除失效層並分小區重新施作。",
+    "optionExplanations": [
+      "加大壓力不會恢復配方要求的黏結。",
+      "灑水不能重新起算產品開放時間。",
+      "硬化後不能靠水恢復薄貼功能。",
+      "正確：移除失效層，控制新料暴露時間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "MAPEI：高溫貼磚與黏著層開放時間",
+        "url": "https://cdnmedia.mapei.com/docs/librariesprovider65/line-technical-documentation-documents/installing-tile-in-hot-weather.pdf?sfvrsn=d2538020_2"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-217",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 217,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工安全與吊裝",
+    "question": "兩件相同重量的外牆構件，一件近實心寬平板、一件為高開口格構。當天有陣風，核准方案只驗證格構件的風中條件。兩件重量均在荷重表範圍，何者正確？",
+    "options": [
+      "仍須按寬平板的迎風面及設備核准風況重新檢討",
+      "同重量就有相同風力",
+      "只查吊索斷裂強度即可",
+      "加快起升可消除側向風力"
+    ],
+    "answer": 0,
+    "solution": "重量是起重判斷的一項，陣風側向作用也依投影面積、形狀、姿態與風速而變。寬板即使同重，風的作用仍可能較大，須按實際構件、設備文件及核准方案另行檢討，不能搬用格構的結論。",
+    "explanation": "重量是起重判斷的一項，陣風側向作用也依投影面積、形狀、姿態與風速而變。寬板即使同重，風的作用仍可能較大，須按實際構件、設備文件及核准方案另行檢討，不能搬用格構的結論。",
+    "optionExplanations": [
+      "正確：重量合格不能取代風況及幾何查驗。",
+      "風作用不取決於重量一項。",
+      "吊具強度不能保障風中穩定和操控。",
+      "速度提高不能抵銷側向風。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "Liebherr：風對起重機作業與吊件的影響",
+        "url": "https://assets-cdn.liebherr.com/versions/61d28acb-d5bc-4fad-8941-6b243f024396/original/#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-218",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 218,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "機電安裝",
+    "question": "離心泵已初次對中，外管由獨立支架支承，但待接法蘭仍偏位。核准手冊不允許泵口受管線強拉，何者適當？",
+    "options": [
+      "用墊片補償強拉位移",
+      "調整管路及支吊架使法蘭自然對正，接合後複核對中",
+      "換高強度螺栓拉正即可",
+      "初次對中完成後，接管不可能有影響"
+    ],
+    "answer": 1,
+    "solution": "以螺栓拉合偏位管線會把力和力矩傳入泵嘴、泵殼或底座，改變設備對中並影響密封或軸承。管應由自身支承並按允差與泵口對正，按手冊接合，最後驗證沒有因接管而跑位。",
+    "explanation": "以螺栓拉合偏位管線會把力和力矩傳入泵嘴、泵殼或底座，改變設備對中並影響密封或軸承。管應由自身支承並按允差與泵口對正，按手冊接合，最後驗證沒有因接管而跑位。",
+    "optionExplanations": [
+      "墊片不能消除強拉產生的反力。",
+      "正確：先校正管路，避免設備承接額外管應力。",
+      "更強的螺栓仍會將管應力帶到泵口。",
+      "接管負荷可能改變初次對中結果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "Xylem Goulds：泵浦安裝及配管手冊",
+        "url": "https://www.xylem.com/siteassets/brand/goulds-water-technology/resources/manual/iomgwdwtr02.pdf#page=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-219",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 219,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "砌體施工",
+    "question": "燒結黏土磚的初期吸水率過高，試砌顯示砂漿在接面很快失水。核准工法已規定這類磚的預濕方式和鋪砌前狀態。下一步何者合理？",
+    "options": [
+      "任意增加砂漿水量",
+      "一律禁止預濕，吸水永遠有利於黏結",
+      "按核准方式降低砌築當下吸水，確認表面狀態後砌築",
+      "浸泡到表面可見自由水，不需核對工法"
+    ],
+    "answer": 2,
+    "solution": "初期吸水過強可能抽走砂漿的水，妨礙接合。按核准程序預濕並確認適當表面狀態，可控制砌築時的吸水；有沒有預濕、預濕多久及表面條件須由材料與規格決定，不是一律照作。",
+    "explanation": "初期吸水過強可能抽走砂漿的水，妨礙接合。按核准程序預濕並確認適當表面狀態，可控制砌築時的吸水；有沒有預濕、預濕多久及表面條件須由材料與規格決定，不是一律照作。",
+    "optionExplanations": [
+      "任意改拌和水會影響砂漿性能。",
+      "吸水太快可能削弱黏結。",
+      "正確：依題設已核准的材料控制要求處理。",
+      "自由水膜未必符合接面要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "Brick Industry Association：磚砌施工技術規格",
+        "url": "https://www.gobrick.com/media/file/11b-guide-specifications-for-brick-masonry-part-3.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-220",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 220,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋面防水施工",
+    "question": "使用中建物分區換屋面新膜。一區已完成，但未接續的邊緣鄰接未完工區，今晚可能下雨，新保溫層可能從交界進水。何者適當？",
+    "options": [
+      "只護中央新膜，邊緣放開",
+      "把雨導入膜下等隔天抽",
+      "臨時邊緣可永久埋入，不查細部",
+      "收工前按相容細部暫時封水並維持排水，續作前檢查"
+    ],
+    "answer": 3,
+    "solution": "雨水可由未接實的分區邊緣到膜下及保溫層。依核准細部作臨時封水可切斷入水路徑，但仍應讓雨水排走。續工前查封水完整和膜下是否受潮；臨時材料能否留在永久構造應依核准做法。",
+    "explanation": "雨水可由未接實的分區邊緣到膜下及保溫層。依核准細部作臨時封水可切斷入水路徑，但仍應讓雨水排走。續工前查封水完整和膜下是否受潮；臨時材料能否留在永久構造應依核准做法。",
+    "optionExplanations": [
+      "中央完整不代表邊緣不進水。",
+      "引水入膜下會增加受潮。",
+      "臨時封水不自動符合永久細部。",
+      "正確：管控隔夜雨水並讓續作前能查驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SynTec：屋面防水分區施工的臨時封水",
+        "url": "https://www.carlislesyntec.com/en/Resources/Media/Blog-Landing-Page/SpecTopics/2020/06/05/A-Daily-Seal-for-Roofing-Projects"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-221",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 221,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "深開挖施工監測",
+    "question": "深開挖測斜管的管底也在變動區，整支可能平移，分析卻將每期管底位移固定為零。若要報告絕對側位移，何者合理？",
+    "options": [
+      "用穩定參考或獨立測量約束可定位端點",
+      "提升傾角解析度即可得到剛體位移",
+      "量測深度更密便不需要定位",
+      "任意把管口也固定為零便可得到絕對位移"
+    ],
+    "answer": 0,
+    "solution": "測斜管可由分段傾角重建相對形狀，但積分需要一個位移基準。管底若跟著土體平移，設定零會抹去整體位移。須依核准方案接到穩定參考或量出端點位置；提高角度解析度無法補回剛體平移。",
+    "explanation": "測斜管可由分段傾角重建相對形狀，但積分需要一個位移基準。管底若跟著土體平移，設定零會抹去整體位移。須依核准方案接到穩定參考或量出端點位置；提高角度解析度無法補回剛體平移。",
+    "optionExplanations": [
+      "正確：補足角度到絕對位置所需的基準。",
+      "整體平移可以完全不改變傾角。",
+      "增加點數只細化形狀。",
+      "任意定管口零仍是相對量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "Nebraska DOT：測斜管及監測參考",
+        "url": "https://govdocs.nebraska.gov/epubs/R6000/H050-2012.pdf#page=84"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
+  },
+  {
+    "id": "original-construction-222",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 222,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防火構造查驗",
+    "question": "既有防火門要裝有自身合格證明的電子鎖，但須在門扇開槽，超出該門組的核准現場加工範圍。何者適當？",
+    "options": [
+      "鎖有證明就能加工",
+      "暫停加工，核對門組及五金認可，必要時採經核准替代或評估",
+      "保留舊門標示就表示新加工仍合格",
+      "開槽後用一般填料補平即可維持認可"
+    ],
+    "answer": 1,
+    "solution": "耐火及使用性能屬門扇、門框和五金組合，不是單一電子鎖的證明。加工超出門組認可範圍，須先查原核准資料及製造商，再按當地制度取得適用核准或換用合宜方式，不能用外觀和原標示取代。",
+    "explanation": "耐火及使用性能屬門扇、門框和五金組合，不是單一電子鎖的證明。加工超出門組認可範圍，須先查原核准資料及製造商，再按當地制度取得適用核准或換用合宜方式，不能用外觀和原標示取代。",
+    "optionExplanations": [
+      "單件證明不能覆蓋門扇新增開槽。",
+      "正確：先保留原門組，在認可框架內找處理方法。",
+      "舊標示不涵蓋未核准改造。",
+      "補平外觀不是耐火或使用性能的證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設及所引技術參考判斷，非本地強制法規或工程驗收標準。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions：防火門檢查與現場評估",
+        "url": "https://www.ul.com/resources/ul-fire-door-inspection-and-field-evaluation-programs-what-are-differences"
+      }
+    ],
+    "sourceNote": "自編原創草稿，非官方考題，待專家覆核。"
   }
 ];
