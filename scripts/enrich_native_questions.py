@@ -75,6 +75,9 @@ FIXES.update({'97-structure-14': {'options': ['D 點有垂直向上反力 30 kN'
 # .98: original 109 construction Q63 specifies both approximate unit conversions.
 FIXES.update({'109-construction-63': {'question': '長 3 m、寬 27 cm、厚 3 cm 的木料 3 塊，總共是多少才？（假定 1 台寸＝3 cm，1 台尺＝30 cm）'}})
 
+# .109: options and circled references visually matched to the unchanged examination originals.
+FIXES.update(json.loads((ROOT/'data/transcription-repairs-20261207-109.json').read_text()))
+
 curated=json.loads((ROOT/'data/curated-explanations.json').read_text());summary={}
 for slug,var in [('structure','officialBank'),('environment','environmentBank'),('law','lawBank'),('construction','constructionBank')]:
  combined=[]

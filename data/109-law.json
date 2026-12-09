@@ -1313,7 +1313,7 @@
     "id": "109-law-23",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物廣告管理",
     "question": "下列那一項規模之招牌廣告免申請雜項執照?",
     "options": [
       "正面式招牌廣告縱長未超過3 公尺者",
@@ -1333,7 +1333,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；以詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1344,13 +1344,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "免雜項執照的規模",
+    "explanationSummary": "側懸式縱長不逾 6 公尺可免申請雜項執照，但仍須檢查適用許可規定。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "109 年及現行《招牌廣告及樹立廣告管理辦法》第 3 條分四種：正面式縱長 2 公尺、側懸式縱長 6 公尺、地面樹立高度 6 公尺、屋頂樹立高度 3 公尺，均以不超過為界。免雜項執照不表示沒有其他設置審查要求。",
+    "optionExplanations": [
+      "正面式門檻是 2 公尺，不是 3。",
+      "側懸式縱長 6 公尺符合。",
+      "地面樹立門檻是 6 公尺，不是 9。",
+      "屋頂樹立門檻最多 3 公尺，不是 6。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "招牌廣告及樹立廣告管理辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070140"
+      }
+    ]
   },
   {
     "id": "109-law-24",
@@ -3974,7 +4001,7 @@
     "id": "109-law-72",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "有關營造業承攬工程承攬造價限額與工程規模範圍,下列敘述何者正確?",
     "options": [
       "甲等綜合營造業承攬造價限額為其資本額之10 倍,其工程規模不受限制",
@@ -3994,7 +4021,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；以詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4005,19 +4032,50 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單案造價與工程規模",
+    "explanationSummary": "甲等綜合營造業單案造價上限是資本額 10 倍，工程規模不受此辦法限制。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "109 年 7 月修正的承攬限額辦法第 4 條及現行同條：甲等資本額 10 倍、無工程規模限制；乙等建築物高度 36 公尺以下，丙等 21 公尺以下；專業營造業另依第 5 條，為資本額 10 倍。淨值 20 倍則是期間總額。",
+    "optionExplanations": [
+      "資本額倍數與規模兩欄均正確。",
+      "當年乙等一般基準為 9,000 萬元且建築物高 36 公尺以下，不是本項兩數。",
+      "丙等 2,700 萬元正確，但高度上限是 21 公尺。",
+      "專業營造業單案是資本額 10 倍，不是 20 倍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "承攬限額與規模認定辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070161"
+      },
+      {
+        "title": "新北市 106 年營造業淨值申報說明",
+        "url": "https://www.publicwork.ntpc.gov.tw/userfiles/1061400/files/106%E5%B9%B4%E6%B7%A8%E5%80%BC%E7%94%B3%E5%A0%B1%E5%AE%A3%E5%B0%8E%E6%84%B7%E5%88%9D%E7%89%88%28%E5%89%8D%E6%AE%B5%29%E4%B8%8A%E5%82%B3%E7%89%88106_5_31.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "109-law-73",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "營造業法第30 條所定應置工地主任之工程金額或規模之敘述,下列何者正確?",
     "options": [
       "承攬金額新臺幣1 千萬元以上之工程",
@@ -4037,7 +4095,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；以詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4048,13 +4106,48 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "需設工地主任的開挖深度",
+    "explanationSummary": "開挖深度達 10 公尺已觸及施行細則的任一項門檻。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "109 年及現行《營造業法》第 30 條配合施行細則第 18 條查核：承攬 5,000 萬元以上、高 36 公尺以上、地下開挖 10 公尺以上、橋樑柱跨距 25 公尺以上，任一符合。這是工地主任設置，並非營造業分等承攬限額。",
+    "optionExplanations": [
+      "承攬金額門檻是 5,000 萬，非 1,000 萬。",
+      "高度門檻是 36 公尺，非 20 公尺。",
+      "地下室開挖 10 公尺以上正確。",
+      "橋樑柱跨距 25 公尺以上，非 20 公尺。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      },
+      {
+        "title": "營造業法施行細則第 18 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070111&flno=18"
+      },
+      {
+        "title": "國土署施行細則及沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/196"
+      }
+    ]
   },
   {
     "id": "109-law-74",

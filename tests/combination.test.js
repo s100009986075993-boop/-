@@ -46,3 +46,25 @@ test('新增149題原卷圈號與分項修復可重建，含六題圖解選項',
 test('PDF正規化保留圈號，也保留普通數字及全形數字的正常用途',()=>{
  const {execFileSync}=require('node:child_process');const result=execFileSync('python3',['-c',"import sys;sys.path.insert(0,'scripts');from native_questions import clean;assert clean('①② １２ cm2')=='①② 12 cm²';assert clean('12')=='12';assert clean('\\ue000\\ue001')=='①②'"],{encoding:'utf8'});assert.equal(result,'');
 });
+
+test('九題轉錄勘誤在年度、整合及瀏覽器資料一致，不改官方答案',()=>{
+ const repairs=require('../data/transcription-repairs-20261207-109.json');
+ const keys={'99-structure-30':2,'104-structure-23':3,'100-construction-08':1,'100-construction-46':0,'104-construction-27':1,'104-construction-41':2,'104-construction-61':2,'105-construction-70':0,'107-construction-60':1};
+ assert.deepEqual(Object.keys(repairs).sort(),Object.keys(keys).sort());
+ const browser={};
+ for(const [slug,name] of [['structure','officialBank'],['construction','constructionBank']]){
+  browser[slug]=vm.runInNewContext(fs.readFileSync(`data/${slug}-bank.js`,'utf8')+`;${name}`);
+ }
+ for(const [id,repair] of Object.entries(repairs)){
+  const [year,slug]=id.split('-');
+  const froms=[require(`../data/${year}-${slug}.json`),require(`../data/${slug}-bank.json`),browser[slug]];
+  for(const bank of froms){
+   const row=JSON.parse(JSON.stringify(bank.find(q=>q.id===id)));
+   for(const [k,v] of Object.entries(repair))assert.deepEqual(row[k],v,id);
+   assert.equal(new Set(row.options).size,4,id);
+   assert.equal(row.answer,keys[id],id);
+   assert.deepEqual(row.acceptedAnswers,[keys[id]],id);
+   if(repair.diagrams)assert.ok(fs.existsSync(repair.diagrams[0].src));
+  }
+ }
+});

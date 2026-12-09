@@ -602,7 +602,7 @@
     "id": "99-construction-11",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗與玻璃",
     "question": "關於鋁窗之材料與施工,下列敘述何者錯誤?",
     "options": [
       "窗框設計應附室外滴水裝置,以供冷凝水或滯水引洩之用",
@@ -622,7 +622,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -633,19 +633,46 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "入槽玻璃的墊塊支承",
+    "explanationSummary": "大片玻璃須有指定的墊塊、間隙和扣持，不能直接硬碰鋁槽底。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "玻璃邊緣受集中應力易破裂；墊塊能支承自重、分配荷重並維持槽底間隙，以吸收尺度差和熱脹。外圍填縫要負責水密，不是把玻璃自重直接傳給硬鋁框的理由。各金屬件相容性與排水仍應配合系統。",
+    "optionExplanations": [
+      "洩水孔或排水路徑有助把冷凝和滯水引至室外。",
+      "固定件應防腐且與鋁材相容，按規格選材。",
+      "直接把玻璃放到鋁溝槽底而未置墊塊是不當。",
+      "加強與固定件可按規格採用防蝕材料及絕緣措施。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜玻璃及鑲嵌 08800",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/08800.pdf"
+      }
+    ]
   },
   {
     "id": "99-construction-12",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "環境性能",
     "question": "有關亞熱帶地區日常節能指標之敘述,下列何者錯誤?",
     "options": [
       "南向的外遮陽以水平遮陽板較為有效",
@@ -665,7 +692,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -676,13 +703,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "遮陽方向與太陽角度",
+    "explanationSummary": "格子遮陽仍受方位、深度和日照角度影響，不能宣稱各向皆最有效。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "南面常有較高日照仰角，可用水平板阻隔；東西面的清晨與午後日照仰角較低，需視情況採豎向、可調或組合遮陽。格子型兼有縱橫遮擋，但效果仍看方位、深度及時段，不能概括同等或最優。",
+    "optionExplanations": [
+      "較高日照仰角適合水平外挑遮陽。",
+      "熱濕空調地區通常需優先控制透窗日射得熱。",
+      "東西向的低角度日照可考慮豎向可調裝置。",
+      "格子仍依方位角與太陽高度有不同表現，無通用最好。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜窗戶 U值、SHGC 與遮陽",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "99-construction-13",
@@ -801,7 +855,7 @@
     "id": "99-construction-15",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "環境性能",
     "question": "有關建築構造之隔音性能,下列敘述何者錯誤?",
     "options": [
       "單位重量愈重之材料,其隔音性能愈好",
@@ -821,7 +875,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -832,13 +886,36 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙層樓板的隔音與隔振",
+    "explanationSummary": "雙層樓板配合彈性隔離，可同時改善部分撞擊音及空氣聲傳遞。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "樓地板的撞擊音仰賴減少相互剛接，也可用浮動層切斷結構傳聲；相互分離的兩片面層與適當空腔填材，還能改善某些頻段的空氣聲隔絕，實際表現受共振、側傳及密封控制。選項說完全不隔音太絕對。",
+    "optionExplanations": [
+      "同類無孔單構件在質量律適用區，表面質量較高有利。",
+      "質密且無漏孔的平滑實體通常反射較高，但還須看質量與構造。",
+      "將有效隔振的雙層系統斷言對隔音無作用，不正確。",
+      "若間隙形成漏音路徑，整體隔音可能下降。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "99-construction-16",
@@ -1181,7 +1258,7 @@
     "id": "99-construction-23",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "環境性能",
     "question": "某住宅廚房外陽台有洗衣機、熱水器,並在陽台女兒牆上裝鋁窗。經發現陽台平頂之油漆容易潮濕而剝落,研判下列何者為其主因?",
     "options": [
       "樓上陽台排水管阻塞積水而下滲",
@@ -1201,7 +1278,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1212,13 +1289,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "封窗潮濕陽台結露",
+    "explanationSummary": "陽台封窗且有濕源，冷平頂低於露點可產生水膜並使漆面剝落。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "洗衣與熱水使用增加空氣水汽，鋁窗若長期關閉，換氣降低。熱而濕的空氣接觸冷樓版底面，表面溫度低於露點便凝結，長期反覆可使油漆失去附著。這是題設最符合的情境，實案仍應排除滲漏。",
+    "optionExplanations": [
+      "題目無上樓積水證據，不能當最可能原因。",
+      "封窗及設備濕源提供更直接的凝結解釋。",
+      "未提管線漏水的局部水痕或測試。",
+      "濕氣高、又有冷表面，可出現表面結露。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜窗戶 U值、SHGC 與遮陽",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "99-construction-24",
@@ -1434,7 +1538,7 @@
     "id": "99-construction-27",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "大面積工廠地坪,經常發生龜裂;下列何種方式不是防止龜裂之對策?",
     "options": [
       "卵礫石回填土方壓實度應達95%以上",
@@ -1454,7 +1558,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1465,19 +1569,46 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地坪裂縫與防潮分工",
+    "explanationSummary": "防潮布阻斷地氣，不是直接控制地坪裂縫的主要措施。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "地坪裂紋常見自體或乾燥收縮拘束、基底不均勻沉陷等原因，設分隔與施工接縫、妥善夯實或改善地盤能直接減少這些風險。PE膜主要阻斷水汽，鋪膜仍應視系統評估收縮及收面，不能代替裂縫控制。",
+    "optionExplanations": [
+      "妥善壓實有助減少基底差異沉降。",
+      "PE 膜為阻汽措施，不是題問直接防龜裂。",
+      "地盤改良可降低不均勻沉陷導致的裂縫。",
+      "分段、隔離可控制相鄰構造拘束與變形需求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "99-construction-28",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工地安全",
     "question": "有關鋼管做為模板之支撐柱,下列敘述何者正確?",
     "options": [
       "水平繫條之垂直間距不得超過2 公尺",
@@ -1497,7 +1628,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1508,13 +1639,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼管支柱水平繫條",
+    "explanationSummary": "以鋼管作模板支柱時規定按高度每隔二公尺以內設水平繫條。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "營造安全衛生設施標準對鋼管模板支柱規定水平繫條縱橫布置並妥實連結，以限制移位及挫曲；模架還需按施工圖配置其他必要穩定措施。不可把可調式支柱任意接長或改造，也不可拿二公尺單一數字取代專業設計。",
+    "optionExplanations": [
+      "二公尺是題目所問的水平繫條垂直間隔上限。",
+      "任意截鋸、銲接會改變承載及應力路徑。",
+      "斜撐是否需要按系統設計，不能一律免設。",
+      "不得任意搭接加長，尤其可調鋼管支柱不得連接。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜營造安全衛生設施標準",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060014"
+      }
+    ]
   },
   {
     "id": "99-construction-29",
@@ -1913,7 +2071,7 @@
     "id": "99-construction-35",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "有關摩擦型高張力螺栓的敘述,下列何者正確?",
     "options": [
       "在工地施工時,此種螺栓應分二階段鎖固",
@@ -1933,7 +2091,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1944,13 +2102,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "摩擦型螺栓與兩階段鎖固",
+    "explanationSummary": "高強摩擦接合以先緊密貼合、再依工法施預拉作為兩階段施工。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "摩擦型接合靠預緊壓力與認可的摩擦面傳剪力。先確保板片緊密接觸，再使用核定方法達到規定預拉力並查驗。表面若有油漆、浮鏽或污物，須檢核摩擦面類型與處理方式，不可單憑漆膜附著力放行。",
+    "optionExplanations": [
+      "先貼合後正式施鎖，符合題問程序。",
+      "非任何漆膜都可留，只有經驗證或規定允許的面處理。",
+      "硬墊圈按螺栓組件及規範使用，不是一律兩片。",
+      "安裝面、孔及螺栓軸線仍須滿足構造與施工公差。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼結構施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/157"
+      }
+    ]
   },
   {
     "id": "99-construction-36",
@@ -2508,7 +2693,7 @@
     "id": "99-construction-45",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土",
     "question": "梁上層鋼筋之錨定位置與邊柱之關係,下列何者正確?",
     "options": [
       "位於柱中心線",
@@ -2528,7 +2713,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2539,13 +2724,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁上主筋在邊柱的錨定",
+    "explanationSummary": "上層受拉鋼筋不能只到柱中線，題設彎鉤需跨越中心並滿足握裹。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "邊柱梁端的上主筋承受彎矩拉力，須由跨接至柱核心的長度及彎鉤把力傳入節點。到中線或只做彎鉤都不足以證明有足夠錨定，還要核對伸展長度、鉤位、圍束和鋼筋細部與混凝土設計規範。",
+    "optionExplanations": [
+      "只停於柱中心不能達到題設的錨定位置。",
+      "低估進入柱核心之深度。",
+      "跨過柱中線是題目正確的配置，仍需達其他規範。",
+      "有鉤不等於位置、尺寸及長度都合格。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物混凝土結構設計規範，第25章",
+        "url": "https://www.nlma.gov.tw/uploads/files/011d9249cac7d6c5547786aa348e352a.pdf#page=442"
+      }
+    ]
   },
   {
     "id": "99-construction-46",
@@ -2730,7 +2942,7 @@
     "id": "99-construction-49",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地工與基礎",
     "question": "開挖面發生隆起現象時較為合適的緊急處理措施為何?",
     "options": [
       "立即增設點井,盡速將水抽乾",
@@ -2750,7 +2962,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2761,13 +2973,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "立即停止開挖與回壓保護",
+    "explanationSummary": "開挖底面異常隆起時，停止開挖和穩定地盤比擴大抽水優先。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "底隆起可能源於軟土剪力不足或承壓水上舉等不同機理。選項 B 的第一步是停止加深開挖，並由專業緊急計畫考慮以適當受控的回壓穩定。實案先隔離、監測及通報，不可擅自對不明機理一律灌水或抽乾。",
+    "optionExplanations": [
+      "未診斷就快速抽乾可能擴大水頭差及外側沉陷。",
+      "先停止並依核准應變方案減少兩側不平衡，是題正解。",
+      "新增整批板樁既需技術驗證，也不是最直接的初步穩定。",
+      "凍土施工準備時間長，不是常態緊急首步。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "99-construction-50",
@@ -3182,7 +3421,7 @@
     "id": "99-construction-57",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地工與基礎",
     "question": "逆打工法在標準層有1梁版施工 2開挖 3柱施工,三個主要工項,下列何種為正確的施工排序?",
     "options": [
       "1→2→3",
@@ -3202,7 +3441,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3213,13 +3452,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "逆打標準層局部作業次序",
+    "explanationSummary": "已有逆打臨時承重系統時，局部先開挖至作業面，再依次完成當層版梁和後續柱作。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "題目的尺度是標準層三工項，不是整場工程自基地開挖前的完整排程。既有逆打鋼柱及支撐先導力，當層開挖有了操作空間，施工樓版及梁可作為擋土水平支撐，後續才做題目所列的該層柱工程。",
+    "optionExplanations": [
+      "先做同層版梁再挖至其作業面，與題設局部依存不合。",
+      "把挖土放最後，沒有當層施工空間。",
+      "②開挖→①梁版→③柱作，符合考題。",
+      "把最後的該層柱工放在先行完成的版梁之前。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "99-construction-58",
@@ -3295,7 +3561,7 @@
     "id": "99-construction-59",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "環境性能",
     "question": "有關構造對熱的控制,下列敘述何者最不適當?",
     "options": [
       "鋼筋混凝土構造之外牆,牆愈厚在熱的控制上愈佳",
@@ -3315,7 +3581,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3326,13 +3592,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "天窗玻璃面積與熱負荷",
+    "explanationSummary": "增大採光天窗可增加日照，也可能提升得熱及冷房耗能，非愈大愈好。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "天窗同時影響自然採光、可見光眩光、太陽輻射和夜間失熱。台灣熱濕環境應配合方向、遮陽、玻璃性能與氣密取捨，不能從採光收益直接推論玻璃面積愈大愈能控制熱量；構築連續隔熱可改善表面溫度。",
+    "optionExplanations": [
+      "同材質同構造增加厚度會增加熱阻和蓄熱量，效果還取決於整體。",
+      "把更大的天窗面積一律視為熱性能更好，是錯誤絕對化。",
+      "控制非預期滲風可降低熱及濕輸送，仍要保留計畫換氣。",
+      "適當的連續隔熱可減少冷表面結露，但也需考量防潮層配置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜窗戶 U值、SHGC 與遮陽",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "99-construction-60",
@@ -4267,7 +4560,7 @@
     "id": "99-construction-75",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "修復工程",
     "question": "有關古蹟修復原則之敘述,下列何者錯誤?",
     "options": [
       "應保存原有形貌及工法",
@@ -4287,7 +4580,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4298,13 +4591,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "古蹟原有形貌保存",
+    "explanationSummary": "毀損嚴重不會自動授權改造原有形貌，應按文化資產保存原則報審。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "古蹟修復重在原有形貌、工法及構造材料所代表的文化價值。遇損傷先調查能否保留原件及原形，再送主管機關審查；可依核准計畫部分補強、採適當科技或再利用，不等於工程單位可以自行改造。",
+    "optionExplanations": [
+      "原貌及工法是保存重點。",
+      "單憑毀損重就變更形貌，不符合修復原則。",
+      "適當的現代科技需符合保存目標且經核准，可用於補強。",
+      "可提出核准後的再利用，仍須維護文化價值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜文化資產保存法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170001"
+      }
+    ]
   },
   {
     "id": "99-construction-76",
@@ -4408,7 +4728,7 @@
     "id": "99-construction-78",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "裝修工程",
     "question": "擬於地坪鋪貼10 cm× 10 cm× 1 cm 瓷質地磚,下列施工方式何者容易發生白華現象?",
     "options": [
       "鋪貼前應先進行鋪貼計畫,並在現場放樣",
@@ -4428,7 +4748,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4439,13 +4759,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地磚白華與濕式砂漿",
+    "explanationSummary": "濕式厚砂漿含較多水分與可溶鹽，若有水分遷移可在接縫處析出白華。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "漿砌軟底法使用水泥砂漿。水分可溶解砂漿及基層鹽分並沿開放孔道往磚面接縫，蒸發後形成白色結晶。風險與基層含水、砂漿配比、灌縫及封閉時機相關，不是凡用濕式就必然發生。",
+    "optionExplanations": [
+      "放樣主要控制排磚與尺寸，不直接提供可溶鹽或水分。",
+      "濕式較多含水砂漿，提高鹽分傳輸、析晶的可能。",
+      "薄層黏結系統也須控水，但在比較中並不是最明顯的誘因。",
+      "勾縫工具影響表面形狀，不是水源與鹽源主因。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 8,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國國家公園署｜砌體耐候與白華",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-01-cleaning-masonry.pdf#page=13"
+      }
+    ]
   },
   {
     "id": "99-construction-79",

@@ -1923,7 +1923,7 @@
     "id": "106-law-38",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "依都市更新條例規定,實施者依法自行劃定更新單元獲准後,應自獲准之日起最長多少個月內,擬具都市更新事業計畫報核?",
     "options": [
       "3",
@@ -1943,7 +1943,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；以詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1954,13 +1954,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "事業計畫的通常報核期限",
+    "explanationSummary": "通常從獲准起算一年；可申請展期不是本題選項。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "106 年舊《都市更新條例》第 54 條第一項要求獲准起一年內擬具事業計畫報核，逾期得撤銷；不可歸責的遲誤期間扣除。第二項另有展期機制，每次至多六個月、最多兩次。現行第 78 條沒有直接承接此題條號，廣義舊題「最長」應理解為未展期通常期限，勿套作現行規定。",
+    "optionExplanations": [
+      "3 個月不是通常報核期限。",
+      "6 個月是舊法單次展期上限，不是初次報核期限。",
+      "8 個月不是第一項期限。",
+      "12 個月等於一般期限一年。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市更新條例現行法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070008"
+      },
+      {
+        "title": "99 年生效舊版都市更新條例",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003598?date=20100512"
+      }
+    ]
   },
   {
     "id": "106-law-39",
@@ -2754,7 +2785,7 @@
     "id": "106-law-54",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "營造業承攬工程,一定期間承攬總額不得超過淨值之多少倍?",
     "options": [
       "10",
@@ -2774,7 +2805,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；以詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2785,13 +2816,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "期間承攬總額與淨值",
+    "explanationSummary": "一定期間承攬總額不得超過淨值 20 倍。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "106 年及現行《營造業法》第 23 條區分單一工程造價和規模限制、一定期間的承攬總額。後者看淨值 20 倍，不可挪用部分類別單案以資本額 10 倍計算的規定。",
+    "optionExplanations": [
+      "10 倍可能是單案資本額限制，非本題。",
+      "15 倍不是淨值總額上限。",
+      "20 倍符合第 23 條。",
+      "25 倍高於法定上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      },
+      {
+        "title": "總統府公報營造業法制定全文",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      }
+    ]
   },
   {
     "id": "106-law-55",
@@ -2949,7 +3011,7 @@
     "id": "106-law-57",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "丙等綜合營造業承攬工程規模在建築物高度之限制,最高為多少公尺以下?",
     "options": [
       "12",
@@ -2969,7 +3031,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；以詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2980,13 +3042,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "丙等綜合營造業建築物高度",
+    "explanationSummary": "丙等綜合營造業的建築物高度限制為 21 公尺以下。",
+    "explanationBatch": "2026-12-07-109",
+    "solution": "106 年地方主管機關的淨值申報說明及現行《營造業承攬工程造價限額工程規模範圍申報淨值及一定期間承攬總額認定辦法》第 4 條均列丙等建築物高度 21 公尺以下。這只是工程規模一項，還須另查造價、開挖等條件。",
+    "optionExplanations": [
+      "12 公尺不是丙等高度上限。",
+      "15 公尺也非本項。",
+      "21 公尺吻合當年的丙等標準。",
+      "36 公尺是乙等高度標準，不是丙等。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "承攬限額與規模認定辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070161"
+      },
+      {
+        "title": "新北市 106 年營造業淨值申報說明",
+        "url": "https://www.publicwork.ntpc.gov.tw/userfiles/1061400/files/106%E5%B9%B4%E6%B7%A8%E5%80%BC%E7%94%B3%E5%A0%B1%E5%AE%A3%E5%B0%8E%E6%84%B7%E5%88%9D%E7%89%88%28%E5%89%8D%E6%AE%B5%29%E4%B8%8A%E5%82%B3%E7%89%88106_5_31.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "106-law-58",
