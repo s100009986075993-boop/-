@@ -1344,7 +1344,7 @@
     "id": "114-structure-20",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架力學",
     "question": "圖示桁架A、I 點為鉸支承,在D 點受向下4 kN 荷重,下列關於構件內力與方向的敘述何者錯誤?",
     "options": [
       "HB 桿=4 kN(拉)",
@@ -1363,7 +1363,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1376,7 +1376,7 @@
     "extractionIssues": [
       "數學排版需對照附圖"
     ],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-20.webp",
@@ -1388,13 +1388,40 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "懸臂桁架由自由端求桿力",
+    "explanationSummary": "HG為約5.33 kN拉力，而非4.8 kN。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "從D點起算：CD=0，DE=4 kN拉力。斜桿每格方向比2:3；在E平衡得 CE=4√13/3≈4.81 kN壓力、GE=8/3 kN拉力。依序由C、G、B解得CG與HB各為4 kN拉力，HG=16/3 kN拉力、AB=16/3 kN壓力。",
+    "optionExplanations": [
+      "從B點垂直平衡得HB=4 kN拉力。",
+      "CE斜桿垂直分力抵衡4 kN，故約4.8 kN壓力。",
+      "AB壓力=16/3 kN，約5.3 kN。",
+      "HG須平衡兩格的累加水平分力，實為5.33 kN拉力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW・桁架節點平衡",
+        "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/3727c43985b09ce1601dc18850441542_05_trusses.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "114-structure-21",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架力學",
     "question": "下圖桁架結構中C、D 為鉸支承,BC 桿之受力狀況,下列何者正確(T 為張力,C 為壓力)?",
     "options": [
       "FBC=2.25 kN(T)",
@@ -1413,7 +1440,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1426,7 +1453,7 @@
     "extractionIssues": [
       "數學排版需對照附圖"
     ],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-21.webp",
@@ -1438,7 +1465,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "以整體力矩求端部水平桿",
+    "explanationSummary": "BC=9.25 kN，受拉。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "節點C只有BC一根水平桿，所以C豎向反力為零。整體以D取矩，A及E的向下載重臂分別為7與4 m；C的水平反力作用線距D為4 m，得 Cx×4=3×7+4×4=37 kN·m。Cx向右，BC在C點向左拉住節點，所以為9.25 kN拉力。",
+    "optionExplanations": [
+      "2.25 kN只相當於部分力矩的換算，未納入兩個荷重對D的總矩。",
+      "4 kN是E點外力，不是BC內力。",
+      "6.75 kN未滿足取D點的總力矩，受力性質也不符。",
+      "兩個荷重的總矩為37 kN·m，除4 m即得9.25 kN拉力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW・桁架節點平衡",
+        "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/3727c43985b09ce1601dc18850441542_05_trusses.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "114-structure-22",

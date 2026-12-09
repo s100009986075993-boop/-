@@ -89,7 +89,7 @@
     "id": "102-construction-03",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "有關於混凝土水灰比的敘述,下列何者錯誤?",
     "options": [
       "水灰比越高,混凝土工作性越高",
@@ -109,7 +109,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -120,19 +120,46 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水灰比與水密性",
+    "explanationSummary": "其他條件相同，提高水灰比通常使毛細孔隙增加，不會提高水密性。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "多出的自由水會使漿體乾燥後留下較多毛細孔隙，形成較容易連通的水路。即使拌合物流動較容易，硬化體強度與水密性未必改善；水灰比要在指定性能、施工性與養護條件下判讀，不能離開配比一概而論。",
+    "optionExplanations": [
+      "在膠材及材料相同時，加水通常提升流動性，但不代表施工品質提升。",
+      "較高水灰比通常伴隨較低抗壓強度。",
+      "與毛細孔隙機理相反，為本題錯項。",
+      "多水的漿體一般更易有收縮問題，仍受骨材及養護影響。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "102-construction-04",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土耐久",
     "question": "俗稱「海砂屋」之瑕疵建築物,下列敘述何者正確?",
     "options": [
       "發生在使用鋼筋及混凝土材料的構造",
@@ -152,7 +179,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -163,19 +190,42 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "氯離子侵蝕與中性化",
+    "explanationSummary": "海砂屋所問是鋼筋混凝土中氯離子過高造成鋼筋腐蝕等問題。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "鋼筋在鹼性混凝土中通常有鈍化膜；足量氯離子可破壞局部鈍化並發生鏽蝕，鏽蝕產物膨脹可能使保護層裂開剝落。中性化是二氧化碳使鹼度下降的另一機理。氯的來源可有多種，不能只以水泥或鈉離子概括。",
+    "optionExplanations": [
+      "現象涉及鋼筋與混凝土的保護及腐蝕互作用。",
+      "中性化不等於氯侵蝕。",
+      "有害成分是混凝土內過量氯離子，不限來源於水泥。",
+      "骨材中的鈉並非本題鋼筋氯侵蝕成因。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-05",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "混凝土若正確使用緩凝摻料,其初期強度與末期強度之變化為何?",
     "options": [
       "初期強度與末期強度均降低",
@@ -195,7 +245,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -206,13 +256,36 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緩凝劑及不同齡期強度",
+    "explanationSummary": "適當緩凝主要延後凝結和早期強度發展，未必犧牲最終強度。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "緩凝劑使拌合物在部分施工條件下較久保持可施工，早齡期水化與強度發展可能延後。適量且正常養護時，後期設計強度通常可維持；是否有增減還看產品、摻量及配比，題目不是說每批混凝土的最終值完全一樣。",
+    "optionExplanations": [
+      "早期可能慢，不必然造成末期也減弱。",
+      "不是為同時拉高早晚期強度而設。",
+      "初期水化可能延後，不宜說完全不變。",
+      "早期偏低，長齡期一般可維持，符合題意。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-06",
@@ -401,7 +474,7 @@
     "id": "102-construction-09",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火設備",
     "question": "周圍溫度上升率超過一定限度時,即會動作之火警探測器,係指下列何種探測器?",
     "options": [
       "定溫式",
@@ -421,7 +494,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -432,13 +505,36 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "差動式與定溫式",
+    "explanationSummary": "題幹判斷的是溫升速率，而非當下絕對溫度。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "差動式探測器以一段時間內的升溫快慢觸發；定溫式在達到指定溫度時動作。光電式與離子式則是偵煙的不同原理，分別觀察光學效果或電離狀態變化。讀題先分熱訊號與煙訊號，再分熱訊號的數值或變化率。",
+    "optionExplanations": [
+      "固定溫度門檻不是給定的溫升速率。",
+      "差動式根據溫升率動作，為本題答案。",
+      "光電式主要偵測煙對光線的影響。",
+      "離子式主要偵測煙改變電離室電流，不是量溫升速率。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-10",
@@ -796,7 +892,7 @@
     "id": "102-construction-18",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋頂隔熱",
     "question": "鋼浪板下有一層夾板的輕鋼架屋頂,下列何者不屬於通風方式隔熱的構法?",
     "options": [
       "屋脊折板與鋼浪板間不密封形成出氣口",
@@ -816,7 +912,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -827,13 +923,36 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通風降熱與材料熱阻",
+    "explanationSummary": "貼隔熱發泡材增加熱阻，本身不是依空氣流動降熱的做法。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "通風屋頂須讓空氣能由入口進入、穿過連續空腔並由出口排出。以簷口及屋脊配置形成氣流，有助帶走部分太陽曬後的熱；發泡隔熱材是增加熱傳阻力。兩者可同時採用，但功能應分開辨認。",
+    "optionExplanations": [
+      "屋脊間隙可作高處排氣口，仍要處理風雨。",
+      "連續通道有利空氣從入口流到出口。",
+      "簷口可作低處進氣口。",
+      "發泡材靠材料熱阻，並非通風路徑。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-19",
@@ -882,7 +1001,7 @@
     "id": "102-construction-20",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "玻璃外牆",
     "question": "有關建築物外殼構造之DPG(dot point glazing)系統,下列構法何者正確?\n①以特殊鐵具點支撐玻璃的系統 \n②玻璃採用強化玻璃 \n③支撐鐵具以迴轉鉸對應變形 \n④以耐候密封材料將玻璃埋入窗框",
     "options": [
       "①②③",
@@ -902,7 +1021,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -913,20 +1032,43 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "點支承玻璃的特徵",
+    "explanationSummary": "DPG 用離散點支承及適當的轉動細部，不把玻璃周邊埋進窗框。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "點支承玻璃常由專用五金在鑽孔或指定部位固定並傳力；支承可按系統配置轉動能力以減少玻璃的附加應力。玻璃及孔位須成品前核定，強化和安全組合依設計；周邊密封不是用窗框包埋玻璃的支承機制。",
+    "optionExplanations": [
+      "①②③符合題例點支承系統的特徵。",
+      "加入④混淆周邊窗框支承，也漏掉①。",
+      "不應把玻璃埋入窗框分類為點支承。",
+      "有④，且漏掉協調轉動的③。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-21",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆面磚",
     "question": "為避免外牆面磚剝落,下列何者為錯誤之對策?",
     "options": [
       "採用純水泥漿黏著面磚",
@@ -946,7 +1088,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -957,13 +1099,36 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "黏著層及變位處理",
+    "explanationSummary": "不應把純水泥漿當外牆面磚的可靠通用接著材料。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "外牆面磚受雨濕及溫度作用，黏著工程須依基面、產品及核准工法控制貼合、灰漿背覆與養護。純水泥漿並不等同設計黏著砂漿；背溝、妥善填縫與合理的變位縫，可分別改善接觸條件、防護界面及容許變位。",
+    "optionExplanations": [
+      "純水泥漿不宜代替適用的面磚黏著系統。",
+      "合宜背溝有助接觸或機械咬合，仍須填實。",
+      "依工法填縫可減少未控制的入水路徑。",
+      "留設合理縫線可減少溫濕變形拘束。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-22",
@@ -1012,7 +1177,7 @@
     "id": "102-construction-23",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌體施工",
     "question": "有關加強磚造建築物的構法敘述,下列何者正確?",
     "options": [
       "磚牆端部不可配置加強柱",
@@ -1032,7 +1197,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1043,19 +1208,46 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "加強磚造與框架填充牆",
+    "explanationSummary": "加強磚造先砌牆，後澆牆端加強柱；不是先有完整框架才填磚。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "此處辨識的是帶拘束構件的砌體做法。先完成磚牆後，以端部加強柱與水平構件圍束並銜接砌體；若先完成可獨立承重的梁柱再填牆，則是框架加填充牆的另一類施作路徑，受力與接頭也不能當成相同。",
+    "optionExplanations": [
+      "牆端可為布設加強柱的典型位置。",
+      "先立柱後填砌不是本題加強磚造的標準次序。",
+      "是框架填充牆的次序，不等同加強磚牆。",
+      "先砌牆後澆加強柱，選 D。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署施工規範第04211章，砌磚",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/04211.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "102-construction-24",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆密封",
     "question": "下列何者為帷幕牆施工,填縫材料應具備的條件?\n①施工簡便,表面乾固所需時間短,且不沾灰塵 \n②乾固後仍具橡膠般之彈性 \n③乾固後須有優良的耐候性 \n④耐用年限必須超過建築物本身的壽命",
     "options": [
       "①②③",
@@ -1075,7 +1267,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1086,14 +1278,37 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "彈性與可維護性",
+    "explanationSummary": "填縫材料要施工相容、耐候和容變位；壽命不必超過整棟建物。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "外牆縫材需在指定環境能形成穩定表皮並妥善固化，服役時接受變位、曝曬及水分。即使材料性能符合規格，也要安排定期檢查及更換，不能把「比整棟建物耐用」當成施工驗收條件。",
+    "optionExplanations": [
+      "①施工適應、②彈性、③耐候，三項符合題問。",
+      "加入④，把可更換材料當永久免維護。",
+      "加入④且漏掉容許位移的彈性。",
+      "加入④且漏掉外牆暴露需要的耐候。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-25",
@@ -1422,7 +1637,7 @@
     "id": "102-construction-32",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基地鋪面",
     "question": "室外透水鋪面之剖面,宜採下列何種組合?\n①連通多孔質地磚層 \n②水泥砂漿層 \n③細砂層 \n④級配層",
     "options": [
       "①②③",
@@ -1442,7 +1657,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1453,14 +1668,37 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "面層、墊層與儲排水",
+    "explanationSummary": "連通孔隙面層下應維持透水路徑，避免用通常的不透水砂漿切斷。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "題設組合把雨水由透水地磚引至透水墊層，再由級配層暫存、滲排。若使用一般密實砂漿整面封住下方，會阻礙垂直入滲。實案不能照名目亂用細砂；應選具指定透水性、不會沖入較粗底層的材料與級配。",
+    "optionExplanations": [
+      "含一般砂漿層，且缺漏級配層。",
+      "沒有連通多孔質面層，亦有密實砂漿。",
+      "具備面層、透水墊層及級配層，最符合題設。",
+      "砂漿仍可能形成阻水層，非題示透水組合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-33",
@@ -1838,7 +2076,7 @@
     "id": "102-construction-41",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "混凝土乾縮為導致龜裂主要原因之一,下列何種方法無助於混凝土龜裂之減少?",
     "options": [
       "提高水灰比,提升工作度,使澆置作業更容易",
@@ -1858,7 +2096,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1869,19 +2107,46 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "乾縮裂縫控制",
+    "explanationSummary": "提高水灰比不是控制乾縮的手段，反可能增加不必要的水分和孔隙。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "混凝土失水而收縮，在拘束下可能產生拉裂。以適當配比避免過量拌合水、維持早期養護、配置適度鋼筋與規劃收縮縫，可分別從減少收縮、限制裂縫寬度或控制裂縫位置著手。混凝土也有其他種類裂縫，須依成因處理。",
+    "optionExplanations": [
+      "提高水灰比可能更不利於乾縮及品質，非減裂手段。",
+      "溫度與收縮鋼筋主要限制裂縫開口及分布。",
+      "保濕養護有助避免早期快速失水。",
+      "適當收縮縫可讓裂縫優先於指定位置發生。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "102-construction-42",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "在樓層高度較大的鋼筋混凝土工程,常可看到柱或牆模板上,在高2 m 至3 m 處設置臨時開口,其主要目的為何?",
     "options": [
       "檢查鋼筋",
@@ -1901,7 +2166,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1912,13 +2177,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高模板側孔與落料",
+    "explanationSummary": "較高構件的中間側孔可分段送入混凝土，減少從頂端直接長距離自由落下。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "高柱或高牆模板若一律從頂端落料，可能使粗細材料分離且不易控制充填。經核准的中間開口可縮短導入距離，配合管槽或分段澆置並妥善封閉。模板腳部另設的清掃口，其用途與中段澆置孔不同。",
+    "optionExplanations": [
+      "鋼筋檢查可能利用可見位置，但非題設中段開口的主要功能。",
+      "清除底部雜物多靠低位清掃口。",
+      "使混凝土可以中段導入，符合此類開口目的。",
+      "不是以側孔作繫條施作的主要理由。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "102-construction-43",
@@ -2046,7 +2338,7 @@
     "id": "102-construction-45",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋識圖",
     "question": "有關鋼筋標示與用法的敘述,下列何者錯誤?",
     "options": [
       "D10@15 cm 指的是直徑10 mm 的鋼筋間距15 cm",
@@ -2066,7 +2358,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2077,13 +2369,36 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "號徑與間距標示",
+    "explanationSummary": "D後的數字是標稱直徑的常用記法，鋼筋號數增大通常直徑增大。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "D10@15 cm 是標稱約10 mm的鋼筋，中心間距15 cm；8-D25 是8支標稱約25 mm的鋼筋，對應常用 #8。這不是細鐵線的號規，應按適用國家標準與圖說核對實際名目直徑和單位。",
+    "optionExplanations": [
+      "正確讀到直徑及中心間距兩項。",
+      "數量8及 D25 是兩個不同標記。",
+      "#3約為10 mm，俗稱三分筋。",
+      "把鋼筋號數與部分線規系統混淆了。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-46",
@@ -2218,7 +2533,7 @@
     "id": "102-construction-49",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆面磚",
     "question": "有關外牆裝修磁磚,下列敘述何者最不適當?",
     "options": [
       "磁磚之模版先貼工法比傳統現場張貼工法在防止磁磚剝落上更有效",
@@ -2238,7 +2553,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2249,19 +2564,42 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "凍融環境與吸水率",
+    "explanationSummary": "寒冷凍融環境通常偏向低吸水、經該用途驗證的瓷質面磚。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "磚體進入孔隙的水在反覆凍融時會使表層劣化，故外裝應檢查吸水率、凍融試驗及安裝排水。相對高吸水的陶質磚不是此類環境較佳的通則。施工上仍要確保基層貼合、空隙控制和接縫排水。",
+    "optionExplanations": [
+      "工廠或模板先貼可改善某些貼合與生產控制，工法仍須驗證。",
+      "1比3是題考常見傳統砂漿配比，不表示現有黏著料都用它。",
+      "凍融地區不能一般性宣稱陶質比瓷質合用。",
+      "減少不應有的貼合空隙，可降低進水或脫落風險。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-50",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆檢測",
     "question": "某建築健診團隊欲針對某大樓外牆二丁掛磁磚的黏著狀況實施檢查時,不需要使用何種檢測工具 (或儀器)?",
     "options": [
       "反彈錘(Rebound Hammer)",
@@ -2281,7 +2619,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2292,13 +2630,36 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "磁磚黏著與表面強度工具",
+    "explanationSummary": "反彈錘常估測混凝土表面回彈特性，不直接檢查面磚黏著。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "面磚檢查可先敲診找空鼓區、以適當熱像篩檢疑似剝離，再按計畫做代表性拉拔。檢測工具回答的問題不同：反彈錘測的是撞擊回彈，用於評估混凝土表面性質，並非面磚與貼合層的黏接能力。",
+    "optionExplanations": [
+      "反彈值不直接代表磁磚與基面的黏著。",
+      "適當敲擊可用音色差作為空鼓初篩。",
+      "熱像可定位異常區，仍須比對環境並驗證。",
+      "拉拔可檢核黏著力並辨識破壞界面。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-51",
@@ -2391,7 +2752,7 @@
     "id": "102-construction-53",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "混凝土於施工過程中加入適量減水劑,最主要目的為何?",
     "options": [
       "提升工作性",
@@ -2411,7 +2772,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2422,19 +2783,46 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "減水劑與工作性",
+    "explanationSummary": "同一用水可提高工作性，或同一工作性下減少拌合水。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "減水劑可使膠材粒子分散，釋出原先被絮凝包住的水，在相同拌合用水下改善流動。若以固定坍度配比，也可降低用水；可能間接減少泌水或改善強度等，但不是每種產品都有早強或防縮效果。",
+    "optionExplanations": [
+      "直接目的為改善工作性或用較少水獲得相當工作性。",
+      "會不會改善乾縮取決用水、漿量及配比。",
+      "水密可受到配比改善的間接影響，非題問首要直接作用。",
+      "速凝、早強是另類作用，不同於一般減水。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "102-construction-54",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工地監測",
     "question": "工地安全監測系統中設置觀測井主要是為了解工址地下水之何種特性?",
     "options": [
       "水位變化",
@@ -2454,7 +2842,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2465,19 +2853,46 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "觀測井與水位",
+    "explanationSummary": "一般觀測井用來追蹤井內水面變化；孔壓須看量測型式及隔層。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "水位觀測井可記錄開挖、抽排或降雨引起的水位起伏。若要知道特定深度的孔隙水壓，應用依方案設置的壓力計或測壓裝置；單一水位記錄也不能反推出完整的地下水流向或化學品質。",
+    "optionExplanations": [
+      "時序的水面高程是本題觀測井主要資料。",
+      "流向須比較多個點的水頭及地層。",
+      "水質需另取樣及檢驗。",
+      "井水位能換算水頭概念，但非直接量特定深度孔壓的題問。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物基礎構造設計規範各版",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "102-construction-55",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "機電協調",
     "question": "有關建築與機電設備工程等介面問題之敘述,下列何者正確?",
     "options": [
       "每層澆置混凝土後,應進行水管試壓,避免影響後續作業",
@@ -2497,7 +2912,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2508,13 +2923,36 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水管與電氣路徑避讓",
+    "explanationSummary": "天花內水管及消防管應盡可能避開電氣匯流排及管槽上方。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "以設備介面風險判讀：管道滲漏或排水異常若落在電氣設備上，可造成故障或觸電。因此布置時優先避讓；無法避讓應有適用防護與核准細部。施工試壓時點、檢修口位置與竪井分隔也應按工程及規範另定。",
+    "optionExplanations": [
+      "不應以每層灌漿後才試壓作通則，隱蔽工程要按核准檢驗順序。",
+      "檢修設施要能到達閥件與重點位置，不是固定隔兩層。",
+      "直接避開漏水落在電氣設備的風險。",
+      "只有清楚標示不能取代空間分隔及漏水防護。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-56",
@@ -2720,7 +3158,7 @@
     "id": "102-construction-60",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "成本管理",
     "question": "吾人在基本設計完成,尚未進行詳細設計之前,可組另一專業團隊,就該專案機能深入探討,在維持原方案主要機能前提下,尋找降低成本之替代方案。此管理技術為:",
     "options": [
       "風險管理",
@@ -2740,7 +3178,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2751,13 +3189,36 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "價值工程的機能導向",
+    "explanationSummary": "保留主要機能並比較可降低全壽期成本的方案，是價值工程。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "價值工程以機能為基礎，分析系統的必須功能及成本，再發想替代方式，評估性能、工期、維護和風險。不等於單純砍預算，尤其在詳設前能用較少重工比較方案，故符合原題專業團隊介入的情境。",
+    "optionExplanations": [
+      "風險管理重點是識別及評估不確定事件。",
+      "財務分析可提供成本資料，但不是以機能找替代方案的技術。",
+      "維持機能並比較替代案，為價值工程。",
+      "專案管理為整體管理活動，非此特定機能分析。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-61",
@@ -2892,7 +3353,7 @@
     "id": "102-construction-64",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "排程管理",
     "question": "施工網圖分析時,產生作業浮時之原因為何?",
     "options": [
       "作業工期估計之誤差",
@@ -2912,7 +3373,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2923,13 +3384,36 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "作業浮時的來源",
+    "explanationSummary": "在工序依賴下，同一作業的最早與最晚允許時點不同，形成浮時。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "要徑分析先順推最早日期，再以專案完工約束逆推最晚日期；總浮時是最晚開始減最早開始，也可用最晚完成減最早完成。浮時反映網圖邏輯與限制，不是估算誤差或管理者任意多預留的天數。",
+    "optionExplanations": [
+      "估算誤差可改變結果，但不是浮時的定義。",
+      "兩種開始日期的差就是可以支配的總浮時。",
+      "預留緩衝可能另有約定，與浮時不同。",
+      "進度超前是實績狀態，不是計算浮時的原因。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 6,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-65",
@@ -2978,7 +3462,7 @@
     "id": "102-construction-66",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "契約進度",
     "question": "設計變更所造成之工期展延,主要係依據下列何種基準來計算?",
     "options": [
       "主辦單位績效的要求",
@@ -2998,7 +3482,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3009,13 +3493,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設計變更與要徑影響",
+    "explanationSummary": "判斷展延應核對變更影響的工序是否推動整體完工日期。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "用可採信的進度網圖及當時實績確定受影響作業。若延誤超出可用浮時，使原要徑或新要徑的完成日延後，才是與完工期直接相連的排程影響；展延核認仍依契約、可歸責性及相同時段其他延誤處理。",
+    "optionExplanations": [
+      "績效考核不是工期因果計算依據。",
+      "應有時序證據，而非只依個人判斷。",
+      "要徑網圖可以追查作業、浮時和完工影響。",
+      "協力廠商表現可能是事實之一，不是主要衡量基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 6,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公共工程委員會：公共工程施工品質管理制度",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2514&type=C"
+      }
+    ]
   },
   {
     "id": "102-construction-67",
@@ -3310,7 +3821,7 @@
     "id": "102-construction-73",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼焊道檢驗",
     "question": "有關鋼骨工程之各種焊接後檢查方法(焊道檢驗),下列敘述何者錯誤?",
     "options": [
       "焊道外觀目視檢查乃是主要針對焊道表面的狀態及焊接尺寸是否適當進行檢查",
@@ -3330,7 +3841,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3341,13 +3852,36 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "超音波與射線影像",
+    "explanationSummary": "超音波通常看儀器上的回波信號，不靠特殊底片判讀。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "超音波探傷以聲波反射和走時判定可能缺陷；射線檢測才常以底片或數位影像記錄穿透差異，並需要輻射防護。目視看外形及表面，磁粉可發現鐵磁材料表面及近表面不連續，不能代替深部檢測。",
+    "optionExplanations": [
+      "目視檢查包含外形、尺寸和表面狀況。",
+      "以底片為依據是把超音波與傳統射線混淆。",
+      "射線檢測必須管控人員暴露。",
+      "磁粉以表面及近表面缺陷為主，非評估深部。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-74",

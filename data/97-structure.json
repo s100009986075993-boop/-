@@ -1137,7 +1137,7 @@
       2
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-19.png",
     "sourcePage": 3,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1148,7 +1148,7 @@
     "extractionIssues": [
       "數學排版需對照附圖"
     ],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/97-19.webp",
@@ -1160,7 +1160,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鉸腳與滾支剛架的壓側彎矩圖",
+    "explanationSummary": "兩端支承處回零，剛接角兩側為直線圖。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "取 a 點矩，因水平荷重與 c 的垂直反力力臂同為 L，得 Rcy=P；a 的反力向左 P、向下 P。各桿跨內無分布橫載，彎矩由 b 的 PL 線性降至兩端零值；c 的向上反力令梁近 b 上側受壓，柱近 b 左側受壓。",
+    "optionExplanations": [
+      "a 處彎矩仍非零，不符合鉸支承。",
+      "兩側畫為常值且支承不回零，不符端部平衡。",
+      "兩個支承回零、轉角最大，並畫在正確壓側。",
+      "將受 c 反力的梁畫成無彎矩，且柱腳不回零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW 固體力學・梁及剛架內力",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/readings/"
+      }
+    ]
   },
   {
     "id": "97-structure-20",

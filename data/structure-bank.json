@@ -1137,7 +1137,7 @@
       2
     ],
     "explanation": "答案依使用者提供的標準答案更正表；觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-19.png",
     "sourcePage": 3,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1148,7 +1148,7 @@
     "extractionIssues": [
       "數學排版需對照附圖"
     ],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/97-19.webp",
@@ -1160,7 +1160,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鉸腳與滾支剛架的壓側彎矩圖",
+    "explanationSummary": "兩端支承處回零，剛接角兩側為直線圖。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "取 a 點矩，因水平荷重與 c 的垂直反力力臂同為 L，得 Rcy=P；a 的反力向左 P、向下 P。各桿跨內無分布橫載，彎矩由 b 的 PL 線性降至兩端零值；c 的向上反力令梁近 b 上側受壓，柱近 b 左側受壓。",
+    "optionExplanations": [
+      "a 處彎矩仍非零，不符合鉸支承。",
+      "兩側畫為常值且支承不回零，不符端部平衡。",
+      "兩個支承回零、轉角最大，並畫在正確壓側。",
+      "將受 c 反力的梁畫成無彎矩，且柱腳不回零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW 固體力學・梁及剛架內力",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/readings/"
+      }
+    ]
   },
   {
     "id": "97-structure-20",
@@ -5911,7 +5938,7 @@
     "id": "99-structure-11",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "圖中何種剛架之桿件,不會因為受到支承下陷而產生額外之應力?",
     "options": [
       "圖a",
@@ -5930,7 +5957,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -5940,7 +5967,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-11.webp",
@@ -5952,7 +5979,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三鉸剛架與支承沉陷",
+    "explanationSummary": "三鉸剛架可在小位移模型中藉鉸轉動容許支承位移，不生附加內力。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "圖 c 由兩個柱腳鉸及梁中鉸組成；兩個剛體可在支承沉陷時各旋轉並保持在中鉸相接。理想一階分析下，支承位移本身不造成構件額外應力，不代表原載重不會產生應力。",
+    "optionExplanations": [
+      "兩柱腳均固定，支承沉陷造成相容條件與附加彎矩。",
+      "僅釋放右柱腳轉角，整體仍有贅餘拘束。",
+      "三鉸系統為靜定，可用鉸轉動相容支承位移。",
+      "左腳固定，右側兩端鉸柱仍拘束豎向位移，並非全無附加內力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Michigan・三鉸拱結構分析",
+        "url": "https://structures1.tcaup.umich.edu/lectures/2022/Lec13/314F22_13_3H_Arches.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "99-structure-12",
@@ -11196,7 +11250,7 @@
     "id": "101-structure-10",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震力學",
     "question": "圖示為一棟5 層樓RC 結構之標準層結構平面,則在水平地震力作用下,下列何者正確?",
     "options": [
       "此結構不會有偏心扭轉現象",
@@ -11215,7 +11269,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -11226,7 +11280,7 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/101-10.webp",
@@ -11238,7 +11292,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "剪力牆偏心與樓板扭轉",
+    "explanationSummary": "沿Y方向看，牆集中在A側，遠側D的位移較B大是圖示意圖。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "按題目定性判讀，剛性樓板承受沿Y的水平地震作用，沿Y配置的牆主要置於A軸一側，使抗側剛度中心偏向A。樓板平移疊加扭轉後，較柔且距A側更遠的D通常比B有較大側移。對任意激振方向或質量分布不能只靠平面圖證明位移排序。",
+    "optionExplanations": [
+      "Y向剛度集中一側，有產生扭轉的可能。",
+      "再加同側牆通常使抗側剛度更偏向A，不能直接保證減少偏心。",
+      "依題圖Y向假定，遠端D比B放大位移。",
+      "題圖1與5的橫向牆接近對應，沒有足夠條件推出5一定大於1。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物耐震設計規範及解說・偏心扭轉",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "101-structure-11",
@@ -11661,7 +11742,7 @@
     "id": "101-structure-17",
     "year": 101,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下列結構中,何者為不穩定結構?",
     "options": [
       "圖示 A",
@@ -11680,7 +11761,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -11691,7 +11772,7 @@
     "originalQuestionLabel": "101 年建築結構｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/101-17.webp",
@@ -11703,7 +11784,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "從鉸支承及滾支辨認機構",
+    "explanationSummary": "外反力夠多不等於穩定；D的內鉸可側移且右滾支不提供水平約束。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "圖D的柱頭是內鉸，柱腳鉸轉動時柱頭可側向移動；橫梁右滾支也容許其水平平移，故有一階機構。比較B時，B的角部是剛接，橫梁不能在柱傾斜時仍任意保持水平。",
+    "optionExplanations": [
+      "A左腳固定，單靠該支承已可限制整體剛體運動。",
+      "柱腳鉸與不同垂線上的滾支配合剛角，能限制剛體轉動。",
+      "兩腳皆為鉸，內鉸左右各自的構件及支承形成穩定幾何。",
+      "內鉸柱頭可側移且右滾支容許水平位移，屬不穩定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築結構原題",
+        "url": "assets/101-structure/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "University of Michigan・三鉸拱結構分析",
+        "url": "https://structures1.tcaup.umich.edu/lectures/2022/Lec13/314F22_13_3H_Arches.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "101-structure-18",
@@ -19037,7 +19145,7 @@
     "id": "104-structure-06",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構力學",
     "question": "下圖圓木桿件於受下列何種外力作用下,可能產生圖中所示之縱向劈裂: y x z",
     "options": [
       "繞x 軸扭矩",
@@ -19056,7 +19164,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -19067,7 +19175,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-06.webp",
@@ -19079,7 +19187,38 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "圓木縱軸受扭與順紋劈裂",
+    "explanationSummary": "圖中沿桿身劈裂可由繞桿軸x的扭矩引起。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "扭矩繞圓桿長軸，在表面形成互補剪應力，其中有沿桿軸剪切的成分。木材有方向性，沿纖維界面可能形成順紋裂縫，因此A符合圖示的可能機理。縱裂單靠外觀不能判定唯一荷載，實構還須考慮含水率、缺陷及其他剪力。",
+    "optionExplanations": [
+      "繞長軸扭轉可引起與沿纖維分離相關的剪應力。",
+      "純繞y彎矩會主要造成沿桿身的彎曲正應力，不是題示扭轉。",
+      "純繞z彎矩也主要是另一平面的彎曲正應力。",
+      "y向剪力可伴隨剪應力，但圖考的是圓桿受軸向扭矩的劈裂模式，不能說所有剪力都不可能劈木。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA・Wood Handbook 機械性質",
+        "url": "https://research.fs.usda.gov/treesearch/62244"
+      },
+      {
+        "title": "USDA・Wood Handbook 結構分析公式",
+        "url": "https://research.fs.usda.gov/treesearch/37423"
+      }
+    ]
   },
   {
     "id": "104-structure-07",
@@ -26166,7 +26305,7 @@
     "id": "106-structure-30",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下圖門形構架在B 點承受一水平載重P,則下列何處有最大彎矩值?",
     "options": [
       "A 點 B C",
@@ -26185,7 +26324,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -26196,7 +26335,7 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/106-30.webp",
@@ -26208,7 +26347,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不對稱支承門架的最大端彎矩",
+    "explanationSummary": "斜率撓度法所得端彎矩比，固定柱腳A最大。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "忽略軸伸長，以順時針柱弦轉角 ψ 表示水平側移，等 EI、L 下節點轉角 θB=9ψ/13、θC=3ψ/13、θD=18ψ/13。代入斜率撓度式，端彎矩的絕對值 A:B:C:D=30:21:15:0（共同因子為2EIψ/13L）。桿內無橫向分布載重，最大值必在某桿端。",
+    "optionExplanations": [
+      "A固定柱腳的彎矩絕對值30份為最大。",
+      "B梁柱剛接，但彎矩為21份。",
+      "C剛接端為15份，低於A和B。",
+      "D為鉸支承，端彎矩為零。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 7,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Purdue University・斜率撓度法剛架算例",
+        "url": "https://engineering.purdue.edu/~ce371/Docs/Slope-deflection_examples%20REVISED%202014.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "106-structure-31",
@@ -26987,7 +27153,7 @@
     "id": "107-structure-02",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "圖示各結構物之彎矩圖中,何者錯誤?",
     "options": [
       "甲乙丙丁",
@@ -27006,7 +27172,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -27017,7 +27183,7 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/107-02.webp",
@@ -27029,7 +27195,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "四種錯誤彎矩圖的邊界與形狀",
+    "explanationSummary": "甲乙丙丁四圖皆不符基本平衡或邊界。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "甲右端簡支，末跨無荷載時應線性回零，不能維持正矩平台。乙右側自由端只有集中力，端點彎矩為零，水平臂應線性變化。丙有均布荷載的半段應呈拋物線。丁有集中力偶，荷載點左右的彎矩必跳變，不能連成尖而連續的折線。",
+    "optionExplanations": [
+      "四圖各包含一項足以排除的平衡或端點錯誤。",
+      "遺漏乙，自由端不能保有圖示非零彎矩。",
+      "遺漏丙，均布載重段的彎矩不是直線。",
+      "遺漏甲與丁，簡支端不能非零、集中力偶處不可連續。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 1,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW 固體力學・梁及剛架內力",
+        "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/readings/"
+      }
+    ]
   },
   {
     "id": "107-structure-03",
@@ -29036,7 +29229,7 @@
     "id": "107-structure-32",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震力學",
     "question": "耐震設計規範有關最小設計水平總橫力計算式中,結構系統地震力折減係數 Fu 值是反應圖示中那一個區段間的折減行為?",
     "options": [
       "A-B 區段",
@@ -29055,7 +29248,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -29066,7 +29259,7 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/107-32.webp",
@@ -29078,7 +29271,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地震力折減係數Fu的對應區段",
+    "explanationSummary": "Fu對比完全彈性力與理想化降伏力；圖中是C到E。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "圖E對應若維持完全彈性時的力 Veu，圖C對應理想彈塑性結構的降伏力 Vy。以系統可用的非彈性變形能力，降低所需的力水準，概念為 Veu/Vy，即圖示C–E的比較。實務 Fu 依規範、週期及容許韌性求值。",
+    "optionExplanations": [
+      "A–B是最小設計力到實際起始降伏，非完全彈性需求折減。",
+      "B–C比較實際起始降伏和理想化降伏。",
+      "C–D為理想彈塑性平台，位移增加但理想力近不變。",
+      "C、E分別是理想降伏力與完全彈性力水準，符合Fu概念。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署・建築物耐震設計規範第2章",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130104-1.pdf#page=11"
+      }
+    ]
   },
   {
     "id": "107-structure-33",
@@ -47209,7 +47429,7 @@
     "id": "114-structure-20",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架力學",
     "question": "圖示桁架A、I 點為鉸支承,在D 點受向下4 kN 荷重,下列關於構件內力與方向的敘述何者錯誤?",
     "options": [
       "HB 桿=4 kN(拉)",
@@ -47228,7 +47448,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -47241,7 +47461,7 @@
     "extractionIssues": [
       "數學排版需對照附圖"
     ],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-20.webp",
@@ -47253,13 +47473,40 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "懸臂桁架由自由端求桿力",
+    "explanationSummary": "HG為約5.33 kN拉力，而非4.8 kN。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "從D點起算：CD=0，DE=4 kN拉力。斜桿每格方向比2:3；在E平衡得 CE=4√13/3≈4.81 kN壓力、GE=8/3 kN拉力。依序由C、G、B解得CG與HB各為4 kN拉力，HG=16/3 kN拉力、AB=16/3 kN壓力。",
+    "optionExplanations": [
+      "從B點垂直平衡得HB=4 kN拉力。",
+      "CE斜桿垂直分力抵衡4 kN，故約4.8 kN壓力。",
+      "AB壓力=16/3 kN，約5.3 kN。",
+      "HG須平衡兩格的累加水平分力，實為5.33 kN拉力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW・桁架節點平衡",
+        "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/3727c43985b09ce1601dc18850441542_05_trusses.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "114-structure-21",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "桁架力學",
     "question": "下圖桁架結構中C、D 為鉸支承,BC 桿之受力狀況,下列何者正確(T 為張力,C 為壓力)?",
     "options": [
       "FBC=2.25 kN(T)",
@@ -47278,7 +47525,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -47291,7 +47538,7 @@
     "extractionIssues": [
       "數學排版需對照附圖"
     ],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-21.webp",
@@ -47303,7 +47550,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "以整體力矩求端部水平桿",
+    "explanationSummary": "BC=9.25 kN，受拉。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "節點C只有BC一根水平桿，所以C豎向反力為零。整體以D取矩，A及E的向下載重臂分別為7與4 m；C的水平反力作用線距D為4 m，得 Cx×4=3×7+4×4=37 kN·m。Cx向右，BC在C點向左拉住節點，所以為9.25 kN拉力。",
+    "optionExplanations": [
+      "2.25 kN只相當於部分力矩的換算，未納入兩個荷重對D的總矩。",
+      "4 kN是E點外力，不是BC內力。",
+      "6.75 kN未滿足取D點的總力矩，受力性質也不符。",
+      "兩個荷重的總矩為37 kN·m，除4 m即得9.25 kN拉力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OCW・桁架節點平衡",
+        "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/3727c43985b09ce1601dc18850441542_05_trusses.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "114-structure-22",

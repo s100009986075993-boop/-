@@ -314,7 +314,7 @@
     "id": "104-structure-06",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構力學",
     "question": "下圖圓木桿件於受下列何種外力作用下,可能產生圖中所示之縱向劈裂: y x z",
     "options": [
       "繞x 軸扭矩",
@@ -333,7 +333,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -344,7 +344,7 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/104-06.webp",
@@ -356,7 +356,38 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "圓木縱軸受扭與順紋劈裂",
+    "explanationSummary": "圖中沿桿身劈裂可由繞桿軸x的扭矩引起。",
+    "explanationBatch": "2026-12-07-103",
+    "solution": "扭矩繞圓桿長軸，在表面形成互補剪應力，其中有沿桿軸剪切的成分。木材有方向性，沿纖維界面可能形成順紋裂縫，因此A符合圖示的可能機理。縱裂單靠外觀不能判定唯一荷載，實構還須考慮含水率、缺陷及其他剪力。",
+    "optionExplanations": [
+      "繞長軸扭轉可引起與沿纖維分離相關的剪應力。",
+      "純繞y彎矩會主要造成沿桿身的彎曲正應力，不是題示扭轉。",
+      "純繞z彎矩也主要是另一平面的彎曲正應力。",
+      "y向剪力可伴隨剪應力，但圖考的是圓桿受軸向扭矩的劈裂模式，不能說所有剪力都不可能劈木。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA・Wood Handbook 機械性質",
+        "url": "https://research.fs.usda.gov/treesearch/62244"
+      },
+      {
+        "title": "USDA・Wood Handbook 結構分析公式",
+        "url": "https://research.fs.usda.gov/treesearch/37423"
+      }
+    ]
   },
   {
     "id": "104-structure-07",
