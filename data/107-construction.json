@@ -3130,7 +3130,7 @@
     "id": "107-construction-53",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "依據建築物無障礙設施設計規範,無障礙樓梯兩端扶手應水平延伸最小多少 A 公分以上,並作端部防勾撞處理,扶手水平延伸,不得突出於走道上?",
     "options": [
       "10",
@@ -3150,7 +3150,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3161,7 +3161,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-53.webp",
@@ -3173,13 +3173,44 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓梯扶手延伸尺寸判圖",
+    "explanationSummary": "圖示 A 對應扶手端部的水平延伸至少 30 公分。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "107 年考題所用的 304.2，樓梯兩端扶手的水平延伸最少 30 公分，且端部須避免勾撞、不得突入走道；後續規範同樣應依樓梯扶手條款及附圖檢核。A 是水平的延伸長度，不是握持直徑，也不是高度。",
+    "optionExplanations": [
+      "10 公分不足以達到題問的延伸下限。",
+      "20 公分仍低於 30 公分。",
+      "30 公分就是題示兩端水平延伸的最低數值。",
+      "40 公分可能大於下限，但不是規範所問的最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，104 年施行版",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範後續版本與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "107-construction-54",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "依據建築物無障礙設施設計規範,無障礙汽車相鄰停車位得共用下車區,寬度最小為多少 A 公分, 包括寬為多少B 公分之下車區?",
     "options": [
       "A最小為550 B",
@@ -3199,7 +3230,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3210,7 +3241,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-54.webp",
@@ -3222,7 +3253,38 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "相鄰車位共用下車區",
+    "explanationSummary": "雙車位共用下車區：整組寬至少 550 公分，中間下車區 150 公分。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "對照規範 804.2 及原圖，A 量跨整組雙車位，B 量中間斜線區。相鄰車位可共用下車區，整組寬至少 550 公分、長至少 600 公分，寬度中包含 150 公分的共用下車區；107 年考題及後續版此數值一致。",
+    "optionExplanations": [
+      "整組淨寬 A 最小 550 公分。",
+      "500 公分小於整組所需最低 550 公分。",
+      "120 公分不是圖示共用下車區 B 的表定寬度。",
+      "B 表定為 150 公分；160 公分不是題問規定值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 7,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，104 年施行版",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範後續版本與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "107-construction-55",
@@ -3368,7 +3430,7 @@
     "id": "107-construction-57",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "依據無障礙設計技術規範,下列敘述何者錯誤?",
     "options": [
       "設置無障礙通路時,若高低差在0.5 公分至3 公分者,應作1/2 之斜角處理",
@@ -3388,7 +3450,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3399,13 +3461,44 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通路高差、樓梯警示及平台階梯扶手",
+    "explanationSummary": "戶外平台階梯中間加裝扶手的門檻是寬 6 m 以上，不是 5 m。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "107 年考題版本在一般無障礙通路就 0.5–3 公分高差作斜角處理，超過 3 公分按適用規定處理。樓梯終端警示與戶外平台階梯另有專條；考年 306、後續 307 的戶外平台階梯中間扶手門檻均是寬度 6 公尺以上。終端警示不等於所有中間平台都必須設置。",
+    "optionExplanations": [
+      "0.5–3 公分是 1/2 斜角處理的一般適用區間。",
+      "高差超過 3 公分，須另按坡道、昇降設備或輪椅昇降台等相應規範檢核。",
+      "樓梯終端警示位置 30 公分、深度 30–60 公分，並須與地板表面有色質區別。",
+      "把法定寬度門檻由 6 公尺降成 5 公尺，故為錯誤。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 8,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，104 年生效的考年版",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範後續版本與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "107-construction-58",

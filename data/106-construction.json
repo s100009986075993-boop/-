@@ -3,7 +3,7 @@
     "id": "106-construction-01",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "有關無障礙通路之坡道規定,下列敘述何者錯誤?",
     "options": [
       "坡道淨寬不得小於90 公分;若坡道為取代樓梯者(即未另設樓梯),則淨寬不得小於150 公分",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,44 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坡道寬度、坡度與高差防護",
+    "explanationSummary": "100 公分護欄不足；考年一般要求至少 110 公分。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "106 年有效之規範 206.2–206.4：一般坡道淨寬至少 90 公分，取代樓梯者至少 150 公分；6 公分高差落在得酌放寬至 1/10 的級距；端點平台長寬各至少 150 公分，坡度至多 1/50。原題把高差防護欄最低高度改成 100 公分；考年通常至少 110 公分，原版本十層以上另有 120 公分要求。今案應讀後續版規範及建築設計施工編欄杆條文，勿直接替代審查。",
+    "optionExplanations": [
+      "一般 90 公分、取代樓梯 150 公分為兩種不同適用寬度。",
+      "6 公分高差落在酌放寬至 1/10 的表列區間。",
+      "坡道起訖平台長與寬各至少 150 公分，且坡度不大於 1/50。",
+      "100 公分不是考年防護欄的最低值，且不可與扶手或防護緣高度混淆。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，104 年施行版",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範後續版本與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "106-construction-02",
@@ -533,7 +564,7 @@
     "id": "106-construction-11",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "依建築物無障礙設施設計規範,室內通路走廊兩邊之牆壁,除需設置警示或其他防撞設施之必要突出物外,由地面起60 公分至190 公分以內不得有幾公分以上之懸空突出物?",
     "options": [
       "10",
@@ -553,7 +584,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -564,13 +595,44 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "走廊懸空突出物",
+    "explanationSummary": "考年室內走廊離地 60–190 公分範圍，禁止未防護的 10 公分以上懸空突出物。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "106 年規範 204.2.4 區分兩種尺寸：60–190 公分是受管制的離地高度帶，10 公分則是由側牆量出的懸空突出深度。若突出物確屬必要，仍應設警示或防撞設施。後續版移列 204.2.3，室內同樣可查到 10 公分門檻；別套用室外高度帶。",
+    "optionExplanations": [
+      "10 公分即考年條文所列突出深度門檻。",
+      "20 公分已大於管制門檻，不是條文數字。",
+      "30 公分不等於本條深度門檻。",
+      "40 公分同樣不是本條下限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，104 年生效的考年版",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範後續版本與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "106-construction-12",
@@ -916,7 +978,7 @@
     "id": "106-construction-18",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "依據建築物無障礙設施設計規範,淋浴間之水龍頭位置應距地板面多少公分之區域?",
     "options": [
       "60 公分至100 公分",
@@ -936,7 +998,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -947,19 +1009,50 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "淋浴間水龍頭可操作高度",
+    "explanationSummary": "適用的高度帶為距完成地板 80–120 公分。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "106 年適用規範 604.3.4 對移位式淋浴間將水龍頭設於入口側牆，在牆面中心線左右各 38 公分、距地板面 80–120 公分之區域；同版 604.4.4 也以該高度帶描述無座位的輪椅進入式情形，有座位時另檢討側距。後續案應按淋浴間型式及現行圖文核對，不只看一項高度。",
+    "optionExplanations": [
+      "60–100 公分的下限和上限均低於題考高度帶。",
+      "70–110 公分把整個區間下移了 10 公分。",
+      "80–120 公分是本題所問的垂直區域。",
+      "90–130 公分把整個區間上移了 10 公分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，104 年施行版",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範後續版本與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "106-construction-19",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "有關建築物無障礙設施設計規範之廁所規定,下列敘述何者錯誤?",
     "options": [
       "廁所盥洗室空間應採用橫向拉門",
@@ -979,7 +1072,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -990,13 +1083,44 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙廁所馬桶側扶手",
+    "explanationSummary": "馬桶側牆若設固定扶手，指定型式為 L 型，非 U 型。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "106 年適用版中，504.1 是 150 公分迴轉空間，504.2 是橫向拉門，506.1 是一般廁所設有小便器時的無障礙小便器位置；505.5 明定馬桶側牆扶手採 L 型，另由 505.6 檢討移位側可動扶手。現行案應另讀後續圖文，不混用小便器與馬桶的扶手。",
+    "optionExplanations": [
+      "橫向拉門符合考年 504.2。",
+      "直徑 150 公分的迴轉要求符合考年 504.1。",
+      "無障礙小便器設於入口便捷處，符合考年 506.1 的前提及位置要求。",
+      "馬桶側牆裝扶手時應是 L 型，非本項說的 U 型。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，104 年生效的考年版",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範後續版本與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "106-construction-20",
@@ -1088,7 +1212,7 @@
     "id": "106-construction-22",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火構造",
     "question": "有關防火門之設計,下列敘述何者錯誤?\n①防火門之門扇寬度應在75 公分以上 \n②為建築物安全維護,防火門於火災發生時應需用鑰匙方可開啟 \n③常閉式防火門應裝設經開啟後可自行關閉之裝置 \n④常開式防火門應於火災發生時保持開啟",
     "options": [
       "①②",
@@ -1108,7 +1232,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1119,14 +1243,41 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "常閉與常開防火門",
+    "explanationSummary": "常閉式免鑰匙並可自行關閉，常開式火災發生時則須自動關閉。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "依考年與現行建築設計施工編第 76 條，通常防火門門扇寬度至少 75 公分；常時關閉式免鑰匙開啟且設自行關閉裝置。常時開放式平時可開，不代表火災時應保持開啟，其須藉煙感應器連動或其他方式自動關閉。因此錯的是②及④。",
+    "optionExplanations": [
+      "①正確；②錯。只列此組還漏掉④，且包含正確敘述。",
+      "③是常閉式要求；④才錯，不能將③列為錯誤。",
+      "①與③都是第 76 條所規定，均非錯誤。",
+      "②把免鑰匙反寫，④把火災時自動關閉反寫。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：建築技術規則建築設計施工編第 76 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=76"
+      }
+    ]
   },
   {
     "id": "106-construction-23",
@@ -4142,7 +4293,7 @@
     "id": "106-construction-77",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築工程管理",
     "question": "下列建築管理作業,何者需由設計人會同申請,或於申請書中簽章?\n①建造執照申請 \n②申請開工備查 \n③申報勘驗 \n④申請使用執照",
     "options": [
       "僅①",
@@ -4162,7 +4313,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4173,14 +4324,45 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "設計人、監造人及承造人簽章",
+    "explanationSummary": "題列四項，只有建造執照申請書依法須記載設計人資料及簽章。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "考年《建築法》第 31 條將設計人資料及簽章列為建造執照或雜項執照申請書應記載事項。第 54 條開工備查及第 70 條使用執照是起造人會同承造人與監造人；第 56 條施工勘驗由承造人會同監造人申報。若同一建築師兼任設計與監造，後續程序簽章時也應辨其是以哪個法定身分出具。",
+    "optionExplanations": [
+      "只有①屬設計人法定簽章事項。",
+      "②涉及起造人、承造人及監造人，不是設計人法定簽章。",
+      "③是施工勘驗中的承造與監造權責，不能併入。",
+      "④由起造人會同承造人及監造人申請，非因設計人身分簽章。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：建築法第 31 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=31"
+      },
+      {
+        "title": "臺北市法規查詢系統：建築法（含第 54、56、70 條）",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL003824"
+      }
+    ]
   },
   {
     "id": "106-construction-78",

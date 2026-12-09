@@ -1492,7 +1492,7 @@
     "id": "104-construction-30",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "磚構造",
     "question": "依建築物磚構造設計及施工規範,磚造建築物高度不得超過:",
     "options": [
       "12 m",
@@ -1512,7 +1512,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1523,13 +1523,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "磚造與加強磚造高度",
+    "explanationSummary": "一般磚造的建築物高度上限為 9 m，與加強磚造的 12 m 不同。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "依考年適用《建築物磚構造設計及施工規範》1.3.2，一般磚造建築物高度不得超過 9 m、簷高不得超過 7 m。1.3.3 另訂加強磚造建築物高度 12 m、簷高 10 m 且不超過三層。條文使用不同結構類型與量測基準，不能看到磚牆就套同一上限。",
+    "optionExplanations": [
+      "12 m 是加強磚造的總高度上限，不是本題一般磚造。",
+      "9 m 為 1.3.2 的建築物高度上限。",
+      "15 m 超過本題類型的 9 m 上限。",
+      "規範明訂總高度、簷高等限制，並非無限制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物磚構造設計及施工規範第 1.3 節",
+        "url": "https://www.nlma.gov.tw/uploads/files/594fa89a355ab42226138d38c2c47762.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "104-construction-31",

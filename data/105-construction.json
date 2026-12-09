@@ -3,7 +3,7 @@
     "id": "105-construction-01",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "依建築物無障礙設施設計規範,門把不得使用何種型式?",
     "options": [
       "喇叭鎖",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,44 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "門把的操作方式",
+    "explanationSummary": "喇叭鎖需要抓握並扭轉，屬規範明列不得使用的型式。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "105 年適用規範 205.4.3 已要求門把易操作並排除喇叭鎖。後續版將門把與門鎖分項檢核，門把須易操作且不得為扭轉型式，門鎖亦明列不得使用喇叭鎖或扭轉型式。單看把手水平或垂直、長或短，不能直接判定不合格，仍要看實際操作及安裝。",
+    "optionExplanations": [
+      "喇叭鎖為明列的排除型式，通常需抓握並扭轉。",
+      "水平短把手未因方向或長度被一律禁止，仍須易於操作。",
+      "水平長把手不等於扭轉型式，不因長度而被禁止。",
+      "垂直長把手方向本身不在禁止項目，仍須符合安裝及操作要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，104 年施行版",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範後續版本與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "105-construction-02",
@@ -985,7 +1016,7 @@
     "id": "105-construction-18",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "依建築物無障礙設施設計規範,考慮急救及空間使用,廁所的門應採用何種型式?",
     "options": [
       "向內推開門",
@@ -1005,7 +1036,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1016,19 +1047,50 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "廁所門扇形式",
+    "explanationSummary": "考年條文要求無障礙廁所盥洗室採用橫向拉門。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "依 105 年適用《建築物無障礙設施設計規範》504.2，無障礙廁所及盥洗室採用橫向拉門，出入口淨寬至少 80 公分；後續版仍要求橫向拉門並連結相關門把及防夾手規定。本題所說的廁所應在無障礙條文的適用範圍理解，不是所有廁所的門型。",
+    "optionExplanations": [
+      "向內推的門扇占用室內轉身空間，也不是本條指定型式。",
+      "旋轉門不是廁所盥洗室允許的本題型式。",
+      "向外推門可能不占室內空間，但仍非條文所定的橫向拉門。",
+      "水平推拉門即題目所指橫向拉門，並應另檢核開啟淨寬。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，104 年生效的考年版",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範後續版本與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "105-construction-19",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "無障礙通路之避難層出入口前設置平台之規定,下列敘述何者錯誤?",
     "options": [
       "平台淨寬應小於出入口寬度",
@@ -1048,7 +1110,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1059,19 +1121,50 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避難層出入口平台",
+    "explanationSummary": "避難層入口平台淨寬與入口同寬且不得小於 150 公分，淨深也至少 150 公分。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "105 年及後續版規範 205.2.2 均要求入口前設平台，淨寬不得小於 150 公分並須與出入口相應，淨深也不得小於 150 公分，坡度上限 1/50。平台是開門與通過時的操作空間，不是入口寬度的縮口。",
+    "optionExplanations": [
+      "淨寬不能依此規定縮到小於出入口，故錯誤。",
+      "150 公分是平台淨寬的最低限制。",
+      "與淨寬不同方向的淨深也不得小於 150 公分。",
+      "最大 1/50 是平台坡度，不應與坡道段的坡度混用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，104 年施行版",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範後續版本與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "105-construction-20",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "下列何者非為建築物無障礙設施設計規範之樓梯扶手水平延伸規定?",
     "options": [
       "樓梯兩端扶手應水平延伸20 至25 cm",
@@ -1091,7 +1184,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1102,19 +1195,50 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓梯扶手端部與平台",
+    "explanationSummary": "一般樓梯兩端扶手水平延伸至少 30 公分，不是 20–25 公分。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "105 年適用規範 304.2 要求兩端扶手作 30 公分以上水平延伸及防勾撞處理，延伸不能突入走道；中間連續扶手在平台可不水平延伸。後續版移至 305.2，仍維持至少 30 公分及不得突出於走廊等要求。依設置位置區分樓梯端部與中間平台，不把中間段例外移到兩端。",
+    "optionExplanations": [
+      "20–25 公分低於 30 公分下限。",
+      "端部防勾撞是另一項要求，不能只做延伸。",
+      "水平延伸不應成為走道障礙，符合條文。",
+      "中間連續扶手在平台確有不水平延伸的例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，104 年施行版",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範後續版本與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "105-construction-21",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "避難動線",
     "question": "依建築技術規則建築設計施工編第39 條規定,建築物內規定應設置之樓梯可以坡道代替之,其坡道之坡度不得超過多少?",
     "options": [
       "1/6",
@@ -1134,7 +1258,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1145,13 +1269,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "替代樓梯坡道",
+    "explanationSummary": "依第 39 條，建築物內以坡道代替樓梯，坡度不得超過 1/8。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "105 年答題指定建築設計施工編第 39 條，條文規定坡度上限 1:8、淨寬依第 33 條，且表面須防滑。這是一條替代樓梯的一般規定；該坡道若同時是無障礙通路，仍需滿足無障礙規範的適用要求，不能把 1:8 普遍用在無障礙坡道。",
+    "optionExplanations": [
+      "1/6 較 1/8 陡，不符本條上限。",
+      "1/8 即本題指名條文給出的上限。",
+      "1/10 較平緩，但不是第 39 條所問的最大坡度。",
+      "1/15 也較平緩，不能當作本題上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築技術規則建築設計施工編第 39 條",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      }
+    ]
   },
   {
     "id": "105-construction-22",
@@ -2125,7 +2276,7 @@
     "id": "105-construction-41",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "下列敘述有關建築物設有固定座椅席位者,其輪椅觀眾席位數量,何者錯誤?",
     "options": [
       "固定座椅席50 個以下者,其輪椅觀眾席位不得少於1 個",
@@ -2145,7 +2296,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2156,13 +2307,44 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輪椅觀眾席位數量",
+    "explanationSummary": "前三個級距數值正確；超過 2,000 的增設級距不是 250 席。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "105 年適用規範 702.2 逐級查表：50 席以下至少 1 個、351–450 席至少 5 個、1,001–1,250 席至少 10 個，1,751–2,000 席至少 13 個；超過 2,000 的超出部分，每增加 500 個固定座席才對應再增 1 個輪椅席，非題示 250。大型多廳場所還應分廳檢討，不用全館座席合併查表。",
+    "optionExplanations": [
+      "50 席以下的最低數為 1。",
+      "351–450 席的最低數為 5。",
+      "1,001–1,250 席的最低數為 10。",
+      "超額席位的級距是 500，非 250。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 6,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，104 年施行版",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範後續版本與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "105-construction-42",
@@ -3389,7 +3571,7 @@
     "id": "105-construction-65",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "有關無障礙昇降設備之昇降機廂規定,下列敘述何者正確?",
     "options": [
       "昇降機門的淨寬度不得小於90 cm;但集合住宅昇降機門的淨寬度不得小於80 cm",
@@ -3409,7 +3591,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3420,19 +3602,50 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "昇降機門與機廂",
+    "explanationSummary": "當年門淨寬原則至少 90 公分，集合住宅例外至少 80 公分。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "105 年適用之 406.1 原則門淨寬至少 90 公分，集合住宅至少 80 公分；機廂深度為至少 135 公分（不扣扶手所占空間）。同版 406.2 須至少兩側設扶手；點字星號對應避難層。做現案應查有效版本的尺寸、扶手及操作盤各條，不能只抄考年的單一數字。",
+    "optionExplanations": [
+      "90／80 公分是一般與集合住宅在考年條文的門淨寬下限。",
+      "機廂深度下限是 135 公分，不是 130 公分。",
+      "考年機廂至少兩側設置扶手，不是只有一側。",
+      "星號代表避難層，不是屋頂層。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 9,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，104 年生效的考年版",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範後續版本與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "105-construction-66",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "依建築物無障礙設施設計規範,如通路寬度為90 cm 者,輪椅在轉彎處所需之空間應為多少cm?",
     "options": [
       "120",
@@ -3452,7 +3665,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3463,13 +3676,44 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輪椅轉角與迴轉",
+    "explanationSummary": "90 公分通路中的題示一般轉角空間，舊版參考附錄給出至少 120 公分。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "105 年有效版規範的參考附錄 A102.2.5 圖示，兩側通路淨寬 90 公分時，輪椅轉彎處的相關淨空以 120 公分為基準。此圖說明轉角通行，勿與同附錄 A102.2.6 原地轉 360° 所用直徑 150 公分的圓形淨空混同。附錄的空間示意也不取代個別設施條文。",
+    "optionExplanations": [
+      "120 公分是題目所指輪椅轉角的參考空間值。",
+      "110 公分比附錄轉彎示意少 10 公分。",
+      "100 公分亦小於圖示所需淨空。",
+      "90 公分是本題直通段給定寬度，不是轉角尺寸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 9,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範，104 年生效的考年版",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf"
+      },
+      {
+        "title": "國土管理署：建築物無障礙設施設計規範後續版本與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      }
+    ]
   },
   {
     "id": "105-construction-67",
@@ -3966,7 +4210,7 @@
     "id": "105-construction-77",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程管理",
     "question": "驗收成果與圖說不符者,主辦機關應通知承包商限期改善;前項限期,契約未規定者,由誰定之?",
     "options": [
       "承包人員",
@@ -3986,7 +4230,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3997,13 +4241,44 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "驗收不符之改善期限",
+    "explanationSummary": "契約沒寫改善期限，由主驗人定之。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "考年及現行《政府採購法施行細則》第 97 條均規定，機關依採購法第 72 條通知廠商限期改善等，期限若未由契約先定，由主驗人定之；屆限內完成，機關應再行辦理驗收。先查契約，再查法定主驗權責，不與監驗或會驗混同。",
+    "optionExplanations": [
+      "承包人是改善執行者，不是契約未定時的期限決定者。",
+      "條文明定由主驗人決定未約定之限期。",
+      "監驗屬監督驗收，非此期限之法定決定者。",
+      "會驗可以協辦，但不因參與就取得此權限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 10,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法務部：政府採購法施行細則第 97 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030058&flno=97"
+      },
+      {
+        "title": "法務部：政府採購法第 72 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=72"
+      }
+    ]
   },
   {
     "id": "105-construction-78",

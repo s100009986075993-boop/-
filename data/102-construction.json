@@ -1834,7 +1834,7 @@
     "id": "102-construction-36",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "樁基施工",
     "question": "有關離心式鋼筋混凝土樁(centrifugal R.C. pile)的特性,下列敘述何者錯誤?",
     "options": [
       "樁體在工廠製造,採用離心機高速迴轉將混凝土中的水分以離心力原理析出,使混凝土密度增大而提高樁體強度",
@@ -1854,7 +1854,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1865,13 +1865,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預鑄離心樁的打設風險",
+    "explanationSummary": "預鑄離心樁遇較硬地層仍可能損傷，不能保證打入、拔出皆容易。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "離心成形可改善樁身密實，仍須考量打設中波動應力、不利接頭及樁頭壓力。硬夾層下所需打擊能與阻力可能提高，若工法、錘墊或地層反應不適當，樁頭與樁身可能裂損。單一 N 值不能代替樁設計及打設紀錄。",
+    "optionExplanations": [
+      "離心可使混凝土組成更密實，成品性能仍依品管。",
+      "接合件會影響力傳遞，是否需折減依標準及詳細設計。",
+      "「不會損壞」是無依據的保證。",
+      "壓力及拉力反射可造成裂損，外露破壞會影響耐久。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物基礎構造設計規範各版",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "102-construction-37",
@@ -3532,7 +3559,7 @@
     "id": "102-construction-67",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "成本管理",
     "question": "下列何者為建築物興建工程的直接成本?\n①假設工程費 \n②材料費 \n③機電設備費 \n④規劃、設計、 監造費",
     "options": [
       "①②③",
@@ -3552,7 +3579,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3563,14 +3590,37 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "興建直接成本與專業費",
+    "explanationSummary": "先界定興建工程的直接工項，再區分業主的規劃設計及監造費。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "題問的是工程製作、安裝或支援工項直接支出。施工架、模板等假設工項若按題意編列為直接施工成本，材料與機電設備也直接進入實體工程；規劃設計與監造是業主專業服務費。不同契約估價架構須另看編列口徑。",
+    "optionExplanations": [
+      "①②③屬題設直接工程成本。",
+      "把另列的專業費④併入，且漏列假設工程。",
+      "含④又遺漏材料費。",
+      "含④，且未納入機電設備費。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 6,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-68",
@@ -3973,7 +4023,7 @@
     "id": "102-construction-76",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地工開挖",
     "question": "有關基礎施工災害之敘述,下列何者錯誤?",
     "options": [
       "開挖面底部若為淺薄之黏土層,且其下為受壓水層,則可能因黏土層自重不足,而造成開挖面隆起",
@@ -3993,7 +4043,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4004,19 +4054,46 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "塑性隆起與砂湧區分",
+    "explanationSummary": "塑性流動型的坑底隆起典型是軟黏土；砂土較須辨識砂湧或管湧。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "從失效機理判斷：坑周及坑底軟黏土不排水剪力強度不足，可能向開挖面塑性擠入。砂層遇高水力梯度可流砂或管湧；隔水黏土下若有受壓水層，也可能因浮力頂起，這是與塑性流隆起不同的機理。",
+    "optionExplanations": [
+      "受壓水頭可能克服上覆自重造成底部失穩。",
+      "砂質地盤在不利水力梯度下可發生砂湧。",
+      "題目所問塑性流動不是典型砂層失效機制。",
+      "滲流帶出砂粒可能發生管湧。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物基礎構造設計規範各版",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "102-construction-77",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地盤改良",
     "question": "有關土壤改良工法,下列敘述何者錯誤?",
     "options": [
       "砂墊法乃是將軟弱黏土替換或加填砂層壓實的工法,施工可能深度較其他地盤改良工法為淺",
@@ -4036,7 +4113,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4047,13 +4124,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "排水板適用低透水地盤",
+    "explanationSummary": "紙帶或排水板縮短軟黏土的排水距離，不是主要用於砂質地盤排水。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "在軟黏土等透水慢土層，排水板提供短距離排水通道，配合荷載加速固結。鬆砂通常優先看有無適合的密實法。淺層換填與砂井同樣依土質選法，不能把看似都是「把水排出去」當作可互換。",
+    "optionExplanations": [
+      "砂墊或換填較適合淺層處理。",
+      "砂井縮短細粒黏土孔隙水排出距離。",
+      "把典型適用的低透水土寫成砂質土，為錯項。",
+      "適當砂性地盤可藉振動重排粒料。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：Ground Modification Methods Reference Manual, Vol. I",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi16027.pdf"
+      }
+    ]
   },
   {
     "id": "102-construction-78",
@@ -4102,7 +4206,7 @@
     "id": "102-construction-79",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲學",
     "question": "有關浮式地板(floating floor system),下列構造之敘述何者最適當?",
     "options": [
       "樓版上先鋪厚20 mm 泡棉等緩衝材,其上鋪設厚25 mm 合板後,表面裝修10 mm 木質地板",
@@ -4122,7 +4226,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4133,13 +4237,36 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "浮式地板的周邊隔離",
+    "explanationSummary": "地板不僅隔離下方樓板，也要隔離四周牆體，避免形成聲橋。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "浮式地板以彈性墊層承托較重面層，周邊垂直隔離將上層地板與牆體分開，可降低衝擊振動沿硬接觸路徑傳遞。離散支撐也可專業設計為浮式，但題列未交待周邊連續隔離，原卷 B 在這點較完整。",
+    "optionExplanations": [
+      "有底墊，但沒有交待牆邊聲橋控制。",
+      "底部與四周都有隔離，且有質量層。",
+      "有橡膠支點仍應檢查周邊與剛性橋接。",
+      "木架與樓板若硬接，不能從加高直接推論隔振。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      }
+    ]
   },
   {
     "id": "102-construction-80",

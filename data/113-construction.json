@@ -326,7 +326,7 @@
     "id": "113-construction-06",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "有一棟三層樓木造建築物欲以防火構造物進行設計,已知建築師預定選用歐洲赤松集成材進行木構造樑柱結構的防火設計,並參考我國木構造建築物設計及施工技術規範第九章之炭化層深度建議,則樑柱結構所需要的燃燒炭化深度為何?",
     "options": [
       "46 mm",
@@ -346,7 +346,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -359,7 +359,7 @@
     "extractionIssues": [
       "數學排版需對照附圖"
     ],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/113-06.webp",
@@ -371,7 +371,38 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "集成材炭化深度",
+    "explanationSummary": "三層建築梁柱按一小時檢討；歐洲赤松未單列，讀其他材種集成材的 50 mm。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "《建築技術規則》建築設計施工編第 70 條按自頂層起算，各樓層均在前四層，梁與柱為一小時。題附實驗表中，歐洲赤松集成材未列入五個單列材種，故取其他材種集成材 60 分鐘欄 50 mm。未設防火被覆時，扣去規定受火面之炭化深度後，還應另檢核殘餘安全斷面；答題數值不是任意木材的通用炭化深度。",
+    "optionExplanations": [
+      "46 mm 為杉木試體 60 分鐘底部炭化深度。",
+      "49 mm 為臺灣杉試體 60 分鐘底部炭化深度。",
+      "60 分鐘、未單列材種的集成材，對應 50 mm。",
+      "60 mm 是題附表中非集成材的 60 分鐘值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：木構造建築物設計及施工技術規範第九章",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/rule9.pdf#page=8"
+      },
+      {
+        "title": "法務部：建築技術規則建築設計施工編第 70 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=70"
+      }
+    ]
   },
   {
     "id": "113-construction-07",
@@ -1948,7 +1979,7 @@
     "id": "113-construction-30",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋頂與防水",
     "question": "有關屋頂合成輕質混凝土板隔熱材之施工方式,下列敘述何者錯誤?",
     "options": [
       "合成輕質混凝土板材料之組合,外側面層板材應為重型木絲水泥板,中間層為輕質發泡水泥混合PS 發泡粒蛭石、飛灰、黏土保麗龍發泡粒等及內襯0.8 mm 厚不銹鋼擴張金屬網片或沖孔鋼片及∮=8 mm,[25 cm×30 cm]之點銲鋼絲網及化學劑合成",
@@ -1968,7 +1999,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1979,13 +2010,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "多層隔熱板接縫",
+    "explanationSummary": "板材鋪平與上下層接縫錯開並不矛盾。",
+    "explanationBatch": "2026-12-07-105",
+    "solution": "多層隔熱板若讓上下兩層接縫位於同一斷面，會形成連續的弱點，也不利隔熱層連續。公共工程施工規範的隔熱層施工明列相鄰各層接縫錯開；題中的平整與板邊整齊，不等於上下層縫線應對齊。其餘材料、固定及填縫描述以本題指定板型與契約設計為前提，不能推給所有隔熱板。",
+    "optionExplanations": [
+      "題給構造描述針對指定合成板，不是在定義全部屋頂隔熱板。",
+      "上下層接縫應相互錯開，不應落在同一斷面。",
+      "垂直交界依實際收邊切配與固定，與縫線錯開原則不衝突。",
+      "板面平整與按圖預留填縫位置，與上下層錯縫亦不衝突。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市政府施工規範：防水層及隔熱板多層接縫錯開",
+        "url": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/581fd1a6-357c-4cf6-b2fb-ddca42ef4393.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "113-construction-31",

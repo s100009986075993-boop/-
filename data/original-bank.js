@@ -38188,5 +38188,893 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-243",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 243,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內聲場",
+    "question": "機房出風口的聲功率與方向不變。某遠處測點可近似只受擴散殘響聲控制，吸音改造使指定頻帶的室常數由 20 增至 80 m²。題設殘響聲強與室常數成反比，預期該頻帶聲壓級改變多少？",
+    "options": [
+      "下降約 6 dB",
+      "下降約 12 dB",
+      "上升約 6 dB",
+      "改造不會改變測點的聲壓級"
+    ],
+    "answer": 0,
+    "solution": "設備本身聲功率不變，不代表室內各點的聲壓不變。室常數增加四倍使擴散殘響分量的聲強變為四分之一，聲級差為 10log₁₀(1/4)≈−6.02 dB。這個結果限於題設的殘響主導點，不能直接拿去判定靠近聲源的直達聲。",
+    "explanation": "設備本身聲功率不變，不代表室內各點的聲壓不變。室常數增加四倍使擴散殘響分量的聲強變為四分之一，聲級差為 10log₁₀(1/4)≈−6.02 dB。這個結果限於題設的殘響主導點，不能直接拿去判定靠近聲源的直達聲。",
+    "optionExplanations": [
+      "正確：正確使用聲能比及對數",
+      "對聲強比誤用振幅換算的 20 倍因子",
+      "室常數變大使殘響聲減小而非增加",
+      "聲功率不變不代表殘響分量不變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Fundamentals (2025) Ch.8 — Direct Versus Reverberant Fields",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch08/F25_Ch08_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-244",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 244,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "多頻帶吸音選材",
+    "question": "兩種天花板的型錄 NRC 都是 0.75；實測各頻帶曲線顯示，125 Hz 吸音係數甲為 0.20、乙為 0.55，安裝方式和鋪設面積與測試條件相當。要優先降低指定低頻的室內反射，何者合理？",
+    "options": [
+      "只比較 NRC，兩者的 125 Hz 必定相同",
+      "直接比較 125 Hz 吸音係數，題設下乙較有利",
+      "把兩者 NRC 加總即可得到 125 Hz 的吸音係數",
+      "比較 125 Hz 的吸音係數即可斷定外壁隔音改善量"
+    ],
+    "answer": 1,
+    "solution": "NRC 是幾個頻帶吸音係數的單值摘要，常用計算頻帶不含 125 Hz；相同 NRC 不保證低頻曲線相同。針對已知的 125 Hz 應檢查該頻帶在相應裝法下的數據，乙較高。吸音是室內聲能耗散，並非外壁傳透損失。",
+    "explanation": "NRC 是幾個頻帶吸音係數的單值摘要，常用計算頻帶不含 125 Hz；相同 NRC 不保證低頻曲線相同。針對已知的 125 Hz 應檢查該頻帶在相應裝法下的數據，乙較高。吸音是室內聲能耗散，並非外壁傳透損失。",
+    "optionExplanations": [
+      "NRC 不限制單一低頻的數值",
+      "正確：與指定低頻和相同安裝條件相符",
+      "總和不能逆推摘要以外的頻帶",
+      "吸音與隔音是不同性能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CGC Construction Handbook — Noise Reduction Coefficient",
+        "url": "https://www.usg.com/content/dam/USG_Marketing_Communications/canada/product_promotional_materials/finished_assets/cgc-construction-handbook-appendix-can-en.pdf#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-245",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 245,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱回收與能量平衡",
+    "question": "一不漏混的顯熱回收器，排風入口 26°C、外氣入口 6°C。排風及外氣熱容量流率分別為 0.50、1.00 kW/K。題設有效度定義為實際換熱率除以小熱容量流率乘入口溫差，且有效度 0.70。外氣出口溫度多少？",
+    "options": [
+      "10°C",
+      "20°C",
+      "13°C",
+      "19°C"
+    ],
+    "answer": 2,
+    "solution": "理論最大換熱率由熱容量流率較小的排風決定，是 0.50×(26−6)＝10 kW；實際換熱 7 kW。外氣容量流率為 1.00 kW/K，所以升溫 7 K，由 6°C 成為 13°C。不能將外氣的溫度有效比例直接設為 0.70，因兩側流率並不平衡。",
+    "explanation": "理論最大換熱率由熱容量流率較小的排風決定，是 0.50×(26−6)＝10 kW；實際換熱 7 kW。外氣容量流率為 1.00 kW/K，所以升溫 7 K，由 6°C 成為 13°C。不能將外氣的溫度有效比例直接設為 0.70，因兩側流率並不平衡。",
+    "optionExplanations": [
+      "未滿足外氣取得 7 kW 的熱平衡",
+      "把兩側不等的熱容量流率當作同一值",
+      "正確：先選對 Cmin，再以外氣側數值反求出口",
+      "19°C 會要求 13 kW，已超過題設最大換熱率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory LBNL-6660E — Heat Exchanger Effectiveness (Appendix B)",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/data_center_economizer_coolingf.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-246",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 246,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水系統換熱",
+    "question": "兩種水側熱媒比較同一運轉點，質量流量均 2.0 kg/s，實測供回溫差均為 4.0 K。純水與一種防凍溶液的實測比熱分別為 4.20 與 3.70 kJ/(kg·K)。只問伴隨熱媒流動的水側熱量，何者正確？",
+    "options": [
+      "溶液 33.6 kW，與水相同",
+      "溶液 16.8 kW，約為水的一半",
+      "溶液 37.0 kW，高於純水",
+      "溶液 29.6 kW，約為純水的 88%"
+    ],
+    "answer": 3,
+    "solution": "固定質量流量與供回溫差時，熱量與比熱成正比。純水為 2.0×4.20×4.0＝33.6 kW，溶液為 2.0×3.70×4.0＝29.6 kW，約 88.1%。實際更換熱媒也涉及黏度、泵功率與盤管能力，但不能與題設固定條件下的熱平衡混為一談。",
+    "explanation": "固定質量流量與供回溫差時，熱量與比熱成正比。純水為 2.0×4.20×4.0＝33.6 kW，溶液為 2.0×3.70×4.0＝29.6 kW，約 88.1%。實際更換熱媒也涉及黏度、泵功率與盤管能力，但不能與題設固定條件下的熱平衡混為一談。",
+    "optionExplanations": [
+      "把溶液的比熱當成水",
+      "題設沒有一半的質量流量或溫差",
+      "比熱較低不能在同質量流量與溫差下多帶熱",
+      "正確：熱量與同比例換算均符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Systems and Equipment — Hydronic Heating and Cooling, Effect on Heat Transfer and Flow",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/IP/S24_Ch13/S24_Ch13_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-247",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 247,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度均勻性",
+    "question": "夜間步道樣板以等權重的四個代表點評估，照度分別為 8、12、20、24 lx。專案規定以「最小／平均」表示均勻度，最低允收為 0.55，並且只問該指標。此方案如何判定？",
+    "options": [
+      "均勻度 0.50，不合格",
+      "均勻度 0.67，合格",
+      "均勻度 0.33，不合格",
+      "均勻度 2.00，合格"
+    ],
+    "answer": 0,
+    "solution": "平均照度為 (8＋12＋20＋24)÷4＝16 lx，最小照度為 8 lx，依本專案定義計算 8÷16＝0.50，低於 0.55。不同規範可用平均／最小的逆比或其他形式，因此先讀本案定義，而非看到平均照度便判定均勻度。",
+    "explanation": "平均照度為 (8＋12＋20＋24)÷4＝16 lx，最小照度為 8 lx，依本專案定義計算 8÷16＝0.50，低於 0.55。不同規範可用平均／最小的逆比或其他形式，因此先讀本案定義，而非看到平均照度便判定均勻度。",
+    "optionExplanations": [
+      "正確：最小分子、平均分母及不等式皆正確",
+      "0.67 是平均與最大比值，非題定比值",
+      "0.33 是最小與最大比值",
+      "2.00 為本題均勻度的倒數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA — Design Criteria for Adaptive Roadway Lighting: Uniformity",
+        "url": "https://www.fhwa.dot.gov/publications/research/safety/14051/003.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-248",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 248,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱舒適",
+    "question": "辦公區 PMV 模型估得某配置的全身熱感 PMV＝0；題設用 Fanger 的 PPD＝100−95e^(−0.03353 PMV⁴−0.2179 PMV²)。空調顧問認為此結果代表每位員工都一定舒適，何者正確？",
+    "options": [
+      "PPD＝0%，且沒有任何局部不舒適",
+      "模型 PPD＝5%，全身平均中性也不表示無局部不舒適",
+      "PPD＝95%，因群體全不適",
+      "PPD＝100%，因未考慮衣著"
+    ],
+    "answer": 1,
+    "solution": "將 PMV＝0 代入已給公式，指數等於零，故 PPD＝100−95＝5%。PMV 是群體平均熱感的估計，平均中性不代表每人相同；冷風、局部輻射不對稱等局部不舒適也不能由這一個群體全身指標否定。",
+    "explanation": "將 PMV＝0 代入已給公式，指數等於零，故 PPD＝100−95＝5%。PMV 是群體平均熱感的估計，平均中性不代表每人相同；冷風、局部輻射不對稱等局部不舒適也不能由這一個群體全身指標否定。",
+    "optionExplanations": [
+      "群體中性時模型仍留 5% 預測不滿意",
+      "正確：公式代入及指標解讀皆符合",
+      "95 為公式扣除值，不是結果",
+      "公式不能以資訊缺少為由直接改報 100%"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Fundamentals (2025) Ch.9 — Thermal Comfort",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-249",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 249,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "動態玻璃",
+    "question": "西側展廳比較被動熱致變色玻璃與可接收室內眩光控制訊號的電致變色玻璃。館方想在玻璃尚不熱、但室內已觀察到不合適的直射眩光時，依控制訊號提前切換。只比較題述觸發方式，何者正確？",
+    "options": [
+      "熱致變色本身可即時讀取室內照度控制訊號",
+      "兩者都一定在固定日落時刻切換",
+      "電致變色方案可按相容控制器訊號切換；被動熱致方案主要由材料溫度觸發",
+      "被動熱致變色就是表面孔隙吸水變暗"
+    ],
+    "answer": 2,
+    "solution": "題設的被動熱致材料主要由溫度跨越材料的工作範圍而改變光學狀態，不是由室內光感訊號直接命令。電致變色有電氣驅動，可由相容感測及控制策略指令提前切換；是否滿足展廳需求，還應比對光學性能與反應時間。",
+    "explanation": "題設的被動熱致材料主要由溫度跨越材料的工作範圍而改變光學狀態，不是由室內光感訊號直接命令。電致變色有電氣驅動，可由相容感測及控制策略指令提前切換；是否滿足展廳需求，還應比對光學性能與反應時間。",
+    "optionExplanations": [
+      "被動材料的溫度響應不是電子控制輸入",
+      "兩者均非固定日落時刻必然改變",
+      "正確：符合各方案的驅動機制及控制需求",
+      "題設的機制與液態水吸收無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE — Grid-interactive Efficient Buildings Technical Report: Windows and Opaque Envelope",
+        "url": "https://www1.eere.energy.gov/buildings/pdfs/75387.pdf#page=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-250",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 250,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "暖房度日",
+    "question": "小型建物以 18°C 為暖房基準溫度。只取三天日平均室外溫度 12°C、17°C、21°C，按逐日 max(18−日平均室外溫度,0) 估算暖房度日。總暖房度日是多少？",
+    "options": [
+      "4 K·d",
+      "6 K·d",
+      "10 K·d",
+      "7 K·d"
+    ],
+    "answer": 3,
+    "solution": "暖房度日應逐日計算不足基準溫度的差值。三天分別為 6、1、0 K·d；第三天高於基準，不以負值抵銷先前寒冷日。加總為 7 K·d。度日是氣候與負荷估算指標，不等於本案的暖房用電量。",
+    "explanation": "暖房度日應逐日計算不足基準溫度的差值。三天分別為 6、1、0 K·d；第三天高於基準，不以負值抵銷先前寒冷日。加總為 7 K·d。度日是氣候與負荷估算指標，不等於本案的暖房用電量。",
+    "optionExplanations": [
+      "將第三天的高溫當成負暖房需求扣回",
+      "漏掉第二天的 1 K·d",
+      "誤把第三天高於基準也算進暖房度日",
+      "正確：逐日截斷負值後加總正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE Building America — Optimizing Hydronic System Performance, Heating Degree Day Calculations",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/optimizing_hydronic_system_perf.pdf#page=38"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-251",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 251,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "植物補光計量",
+    "question": "玻璃溫室在不計日光的夜間補光試驗中，冠層量得指定波段的 PPFD 恆為 250 μmol/(m²·s)，連續照明 10.0 小時。只計這段人工補光，每平方公尺的日光積量貢獻為多少？",
+    "options": [
+      "9.0 mol/m²",
+      "2.5 mol/m²",
+      "25.0 mol/m²",
+      "90.0 mol/m²"
+    ],
+    "answer": 0,
+    "solution": "PPFD 是面積及每秒的光子通量。應將十小時先換成 36,000 秒，再乘 250 得 9,000,000 μmol/m²，換成 9.0 mol/m²。這對應的是人工光子的積量，不能從同點的人眼照度或不明光譜的照度換算而直接獲得。",
+    "explanation": "PPFD 是面積及每秒的光子通量。應將十小時先換成 36,000 秒，再乘 250 得 9,000,000 μmol/m²，換成 9.0 mol/m²。這對應的是人工光子的積量，不能從同點的人眼照度或不明光譜的照度換算而直接獲得。",
+    "optionExplanations": [
+      "正確：時間與微莫耳換算均吻合",
+      "直接用小時乘每秒速率，未完整換算",
+      "不符合已給時間及通量積分",
+      "把微莫耳進位成莫耳時多移一位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE — Horticultural Lighting Value Metrics: PPFD and DLI",
+        "url": "https://www.energy.gov/sites/prod/files/2021/02/f82/ssl-rd21-radetsky-metrics.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-252",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 252,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "衛生器具漏水定位",
+    "question": "辦公室閉館後仍有連續補水。查驗員在未沖水時將示蹤色劑加入一具水箱式馬桶的水箱，觀察到便盆出現同色；水箱液位一直低於溢流管口，周圍無外漏。最合理的定位為何？",
+    "options": [
+      "一般用水支管外漏已獲確認",
+      "水箱水可能經沖水閥密封處滲入便盆",
+      "補水閥超水位溢流是唯一可能",
+      "只可能是馬桶外部接頭滲出後流回水箱"
+    ],
+    "answer": 1,
+    "solution": "在不沖水且液位低於溢流口的條件下，示蹤色由水箱進便盆表示兩者間存在非預期水路。應先查沖水閥閥瓣或密封部位是否關不嚴，這可造成便盆微流及補水閥反覆補水；條件不足以證明其他支管均無漏。",
+    "explanation": "在不沖水且液位低於溢流口的條件下，示蹤色由水箱進便盆表示兩者間存在非預期水路。應先查沖水閥閥瓣或密封部位是否關不嚴，這可造成便盆微流及補水閥反覆補水；條件不足以證明其他支管均無漏。",
+    "optionExplanations": [
+      "測試所定位的是器具內部的水路",
+      "正確：符合示蹤色流向且已排除經溢流口",
+      "液位低於溢流口，不支持此推論",
+      "沒有周圍外漏且示蹤色原本就在水箱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA WaterSense — Toilets: leak dye testing",
+        "url": "https://www.epa.gov/system/files/documents/2023-06/ws-commercial-watersense-at-work_Section_3.1_Toilets.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-253",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 253,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "景觀滯留設施",
+    "question": "一座景觀池的低流量出水口高於池底 0.40 m，池體與底面不滲水，也沒有更低的排空口。暴雨後水面高於出水口，隨後停止入流；暫不計蒸發與取水。為何池底仍會長期保留一層水？",
+    "options": [
+      "孔口一定會把池底抽乾",
+      "是池底下滲太快所致",
+      "水面降至低流量出口高程附近後，池底至出口間無重力排水路徑",
+      "出口越低越會形成更深的永久水池"
+    ],
+    "answer": 2,
+    "solution": "高於池底的出口只可供入口高程以上的水自行流出。暴雨額外蓄水逐步退去，但在沒有下滲、蒸發或其他低位出水路徑的理想條件下，較低部位仍保留一個水池；永久水量與暴雨時額外調蓄容量要分開理解。",
+    "explanation": "高於池底的出口只可供入口高程以上的水自行流出。暴雨額外蓄水逐步退去，但在沒有下滲、蒸發或其他低位出水路徑的理想條件下，較低部位仍保留一個水池；永久水量與暴雨時額外調蓄容量要分開理解。",
+    "optionExplanations": [
+      "孔口不是能把低位水抽走的泵",
+      "題設已排除池底下滲",
+      "正確：正確辨識高程控制與兩種容量",
+      "出口降低通常會使保留水深減少"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA — Stormwater Management Technologies: Flow Control Devices",
+        "url": "https://www.epa.gov/emergency-response-research/stormwater-management-technologies-flow-control-devices"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-254",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 254,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外殼點熱橋",
+    "question": "一外牆有 24 處互不重疊的點熱橋支座，已知每處點熱傳係數 χ＝0.050 W/K，常規面積熱傳 U×A 已排除支座的增量。只算均勻室內外溫差 15 K 下，點熱橋新增多少熱流？",
+    "options": [
+      "0.75 W",
+      "1.20 W",
+      "12.0 W",
+      "18.0 W"
+    ],
+    "answer": 3,
+    "solution": "點熱橋的 χ 已含局部三維傳熱效果，單位為 W/K，無須再乘面積或長度。24 處合計額外傳熱係數為 24×0.050＝1.20 W/K，乘 15 K 得 18.0 W。在工程計算中仍須留意重複熱橋是否已納入基準 U 值，以免重算。",
+    "explanation": "點熱橋的 χ 已含局部三維傳熱效果，單位為 W/K，無須再乘面積或長度。24 處合計額外傳熱係數為 24×0.050＝1.20 W/K，乘 15 K 得 18.0 W。在工程計算中仍須留意重複熱橋是否已納入基準 U 值，以免重算。",
+    "optionExplanations": [
+      "只是一個支座在此溫差下的熱流",
+      "是全部支座的附加熱傳係數而非熱流",
+      "不符合係數與溫差相乘所得值",
+      "正確：數量、係數及溫差均已計入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "BC Housing — Building Envelope Thermal Bridging Guide v1.6",
+        "url": "https://www.bchousing.org/sites/default/files/rcg-documents/2022-04/Building-Envelope-Thermal-Bridging-Guide-v1.6.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-255",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 255,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "既有砌體保溫",
+    "question": "寒冷且常受迎風雨的地區，一棟無空腔實心砌體老屋擬從室內加厚保溫。題設外牆確有雨水潤濕，冬季也可能冰凍。哪項是選材及評估施工前合理的判斷？",
+    "options": [
+      "節能外仍須檢核外層砌體較冷且累積含水後的耐久性",
+      "增加內保溫能保證整片舊砌牆冬季更暖",
+      "只要室內濕度下降，就必無雨水與凍融問題",
+      "任何牆增厚內保溫均必然提升乾燥能力"
+    ],
+    "answer": 0,
+    "solution": "室內保溫會降低冬季室內暖量進入原砌體，原牆可因而更冷，原來向室內的乾燥能力也可能改變。在迎風雨和冰凍並存時，應了解雨水控制、砌體含水及凍融敏感性，再決定構造。提高保溫並不保證外部耐久性改善。",
+    "explanation": "室內保溫會降低冬季室內暖量進入原砌體，原牆可因而更冷，原來向室內的乾燥能力也可能改變。在迎風雨和冰凍並存時，應了解雨水控制、砌體含水及凍融敏感性，再決定構造。提高保溫並不保證外部耐久性改善。",
+    "optionExplanations": [
+      "正確：合理融合溫度變動與雨水耐久風險",
+      "內保溫隔開室內暖量，原牆未必變暖",
+      "進入砌體的雨水不會被室內除濕自動消除",
+      "乾燥能力依材料、構造及氣候而異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Building Science Corporation — Interior Insulation Retrofits of Load-Bearing Masonry Walls In Cold Climates",
+        "url": "https://buildingscience.com/documents/digests/bsd-114-interior-insulation-retrofits-of-load-bearing-masonry-walls-in-cold-climates"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-256",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 256,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風機串聯",
+    "question": "兩台不同風機於固定測試風量 1.2 m³/s 時，單獨量得全壓增量分別為 180 和 240 Pa。題設理想串聯，空氣密度不變、轉接損失忽略，維持同一測試風量；串聯全壓增量為何？",
+    "options": [
+      "210 Pa",
+      "420 Pa",
+      "240 Pa",
+      "840 Pa"
+    ],
+    "answer": 1,
+    "solution": "串聯表示同一路徑的空氣依次經過兩台風機。在題設共同流量下，兩台對每單位體積空氣提供的能量用全壓增加表達，可相加為 180＋240＝420 Pa。若未指定測試風量，實際工作點則要另與系統阻力曲線相交求得。",
+    "explanation": "串聯表示同一路徑的空氣依次經過兩台風機。在題設共同流量下，兩台對每單位體積空氣提供的能量用全壓增加表達，可相加為 180＋240＝420 Pa。若未指定測試風量，實際工作點則要另與系統阻力曲線相交求得。",
+    "optionExplanations": [
+      "把兩台的加壓作用做了沒有依據的平均",
+      "正確：同一流量下兩台全壓增量相加",
+      "只保留了其中一台的全壓",
+      "又把已相加的結果乘兩台，屬重複計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Systems and Equipment — Fans in Series",
+        "url": "https://handbook.ashrae.org/handbooks/S24/IP/S24_Ch21/S24_Ch21_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-257",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 257,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣齡診斷",
+    "question": "同一辦公區穩態送入的總外氣量已達專案要求，但示蹤測試得到一處使用者呼吸區局部平均空氣齡 35 分鐘；另一處為 16 分鐘。只問這種測量可支持何結論？",
+    "options": [
+      "因總外氣量達標，任何局部結果都必定相同",
+      "較大空氣齡直接證明該點有更高的每人新風量",
+      "較大空氣齡表示依該指標，新鮮空氣到達更新該處較慢",
+      "兩個數字可直接換算出當地任何污染物的濃度"
+    ],
+    "answer": 2,
+    "solution": "空氣齡反映送入的新鮮空氣在到達或更新局部測點前在系統中所經過的代表性時間。即使總外氣量足夠，局部分布仍可不同。本試驗支持兩點氣流更新時間的差異，不足以單獨推得其他污染物濃度，後者還取決於污染源和移除途徑。",
+    "explanation": "空氣齡反映送入的新鮮空氣在到達或更新局部測點前在系統中所經過的代表性時間。即使總外氣量足夠，局部分布仍可不同。本試驗支持兩點氣流更新時間的差異，不足以單獨推得其他污染物濃度，後者還取決於污染源和移除途徑。",
+    "optionExplanations": [
+      "總量不保證局部的氣流分布相同",
+      "較長時間並非該點每人風量較高的直接證據",
+      "正確：保留局部指標的合理物理意義",
+      "污染物濃度需另納入源項與控制條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Fundamentals (2025) — Ventilation and Infiltration, Age of Air",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/IP/F25_Ch16/F25_Ch16_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-258",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 258,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部熱舒適",
+    "question": "大廳冬季暖房時，空氣溫控器位置與平均輻射溫度綜合示意均接近設計值。使用者抱怨頭部暖、踝部冷，題設已排除局部高速吹風。要查證是否有垂直空氣溫度分層，最直接的補測為何？",
+    "options": [
+      "只提高頭部位置的相對濕度設定",
+      "量不同位置的屋外熱像就能判斷",
+      "只增加天花板上方一支溫度感測器",
+      "在同一使用位置同時量踝部與頭部等代表高度的空氣溫度"
+    ],
+    "answer": 3,
+    "solution": "局部不舒適不一定會在中央單一溫控器留下明顯異常。題述頭部與踝部的差異可由垂直空氣溫度梯度檢查，故應在同一代表位置、同時量測不同人體高度，並比較在穩定工況下是否持續存在。這與輻射面溫度或濕度監測並不相同。",
+    "explanation": "局部不舒適不一定會在中央單一溫控器留下明顯異常。題述頭部與踝部的差異可由垂直空氣溫度梯度檢查，故應在同一代表位置、同時量測不同人體高度，並比較在穩定工況下是否持續存在。這與輻射面溫度或濕度監測並不相同。",
+    "optionExplanations": [
+      "濕度無法量出垂直乾球溫差",
+      "屋外熱像不測室內各高度空氣溫度",
+      "單一新增測點仍不能代表頭踝差異",
+      "正確：直接比較使用者兩個代表高度的同時空氣溫度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Fundamentals (2025) — Measurement and Instruments: Thermal Comfort",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/IP/f25_ch38/f25_ch38_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-259",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 259,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "氣密測試模型",
+    "question": "在同一氣密測試邊界，風門量得 50 Pa 時漏風 1,200 m³/h。題設對此測試範圍適用 Q＝CΔp⁰·⁵；C 不變。求維持 12.5 Pa 時的預測漏風量，不用來估實際天候下滲風。",
+    "options": [
+      "600 m³/h",
+      "300 m³/h",
+      "850 m³/h",
+      "1,200 m³/h"
+    ],
+    "answer": 0,
+    "solution": "同一邊界漏風係數相同，相除可消去 C。壓差降至 12.5÷50＝0.25 倍，但流量按平方根，只降至 0.50 倍，得到 600 m³/h。這是給定模型和測試壓差下的預測，不等於建物在任意風速及室內外溫差下的自然滲透率。",
+    "explanation": "同一邊界漏風係數相同，相除可消去 C。壓差降至 12.5÷50＝0.25 倍，但流量按平方根，只降至 0.50 倍，得到 600 m³/h。這是給定模型和測試壓差下的預測，不等於建物在任意風速及室內外溫差下的自然滲透率。",
+    "optionExplanations": [
+      "正確：正確套用壓差比的平方根",
+      "把冪次關係誤當正比",
+      "接近把壓差誤認為減半的結果",
+      "忽略壓差變化會改變漏風量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NISTIR 6921 — Power Law Model for Airflow",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6921.pdf#page=152"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-260",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 260,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "調光節能估算",
+    "question": "一室整組 LED 燈全亮實測 600 W，0–10 V 送出 5 V 時實測 360 W。每日 3 h 全亮、5 h 維持該調光，其他時間切斷電源。相比同樣八小時全亮，日節電多少？",
+    "options": [
+      "0.60 kWh",
+      "1.20 kWh",
+      "1.50 kWh",
+      "3.00 kWh"
+    ],
+    "answer": 1,
+    "solution": "八小時全亮的基準耗電是 0.600×8＝4.8 kWh；調光後為 0.600×3＋0.360×5＝3.6 kWh，節電 1.2 kWh。也可直接算調光期間減少 0.240 kW 持續 5 h；控制電壓的比例不是此設備輸入功率的比例。",
+    "explanation": "八小時全亮的基準耗電是 0.600×8＝4.8 kWh；調光後為 0.600×3＋0.360×5＝3.6 kWh，節電 1.2 kWh。也可直接算調光期間減少 0.240 kW 持續 5 h；控制電壓的比例不是此設備輸入功率的比例。",
+    "optionExplanations": [
+      "不是五小時的實測功率差積分",
+      "正確：正確採實測功率而非 5 V 的名目比例",
+      "把 5 V 簡化為半功率會高估節電",
+      "3.00 kWh 是五小時全亮電量，並非差額"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE — The Energy and Operational Impacts of Using 0–10V Control for LED Streetlights",
+        "url": "https://www.energy.gov/sites/default/files/2024-01/ssl-impacts-010v-led-streetlights_dec2023.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-261",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 261,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風管端部聲學",
+    "question": "低頻設備聲沿一支風管傳至直通大房間的出口。量測顯示部分聲能在管口返回風管；末端沒有新增吸音材。哪項最能解釋這個現象？",
+    "options": [
+      "空氣聲速在出口變為零",
+      "所有聲能只可能被吸音材料吸收",
+      "管內到大空間的聲阻抗突變可造成端部反射",
+      "這必定證明管壁漏風"
+    ],
+    "answer": 2,
+    "solution": "風管內的聲波傳播條件與接入較大的空間不同。管口聲阻抗變化會使部分入射聲能反射回管內，而不是全部輻射進房間；某些條件下低頻特別明顯。這不是把聲能全吸收，也不須先假設有漏風。",
+    "explanation": "風管內的聲波傳播條件與接入較大的空間不同。管口聲阻抗變化會使部分入射聲能反射回管內，而不是全部輻射進房間；某些條件下低頻特別明顯。這不是把聲能全吸收，也不須先假設有漏風。",
+    "optionExplanations": [
+      "通向房間的空氣仍可傳聲",
+      "反射與材料吸收是不同物理作用",
+      "正確：符合管口阻抗差與量測方向",
+      "反射在完整而不漏風的管口亦可發生"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Applications — Noise and Vibration Control: Duct End Reflection Loss",
+        "url": "https://handbook.ashrae.org/handbooks/A23/IP/a23_ch49/a23_ch49_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-262",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 262,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "光電年績效",
+    "question": "屋頂光電系統額定直流容量 50 kWp，全年交付交流電量 55,000 kWh；同期間模組平面累積日射 1,375 kWh/m²，參考輻照度 1 kW/m²。題設績效比 PR＝（發電量÷額定容量）÷（累積日射÷參考輻照度）。PR 為何？",
+    "options": [
+      "0.625",
+      "0.727",
+      "1.250",
+      "0.800"
+    ],
+    "answer": 3,
+    "solution": "最終發電產率為 55,000÷50＝1,100 h 的等效滿載量；參考產率為 1,375÷1＝1,375 h。相除得 0.800。PR 將發電產率相對於入射日射做正規化，並非只靠容量計算的容量因數，也不是光伏電池的光電轉換效率。",
+    "explanation": "最終發電產率為 55,000÷50＝1,100 h 的等效滿載量；參考產率為 1,375÷1＝1,375 h。相除得 0.800。PR 將發電產率相對於入射日射做正規化，並非只靠容量計算的容量因數，也不是光伏電池的光電轉換效率。",
+    "optionExplanations": [
+      "1,375×0.625 無法回推出 1,100 h",
+      "約等於把 1,100 h 的實際產率誤列成 1,000 h",
+      "是正確 PR 的倒數",
+      "正確：55,000 kWh 等於 50×1,375×0.800"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NREL — Understanding Solar Photovoltaic System Performance: Performance Ratio",
+        "url": "https://www.nrel.gov/docs/fy22osti/80881.pdf#page=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-263",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 263,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "暖房整機效率",
+    "question": "某低溫時段，熱泵單獨可供 6.0 kW 熱，當時供熱 COP＝2.4；房間需要 8.0 kW，由電阻備援補足 2.0 kW，題設其 COP＝1.0，無其他耗電。合併供熱 COP 約多少？",
+    "options": [
+      "1.78",
+      "2.40",
+      "1.70",
+      "2.05"
+    ],
+    "answer": 0,
+    "solution": "把熱泵和電阻的有效供熱及輸入分別相加。熱泵電輸入 6.0÷2.4＝2.5 kW，備援電輸入 2.0÷1.0＝2.0 kW；合併為 8.0÷4.5≈1.78。不能平均兩個 COP，也不能忽略備援電力。",
+    "explanation": "把熱泵和電阻的有效供熱及輸入分別相加。熱泵電輸入 6.0÷2.4＝2.5 kW，備援電輸入 2.0÷1.0＝2.0 kW；合併為 8.0÷4.5≈1.78。不能平均兩個 COP，也不能忽略備援電力。",
+    "optionExplanations": [
+      "正確：完整計入供熱量與兩項輸入",
+      "只採熱泵自身的 COP",
+      "不加權地平均兩個設備的 COP",
+      "按供熱量直接加權 COP，分母定義錯誤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE Heat Pump Data — Heat Pump Balance Points and Electric Resistance Heating",
+        "url": "https://heatpumpdata.energy.gov/system/files/files/cchp-2026-09/2026-hphchp-finalreport_web.pdf#page=92"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-264",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 264,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冷卻水塔飄散",
+    "question": "水塔在相同散熱量及近似氣象條件下加裝有效除水器，實測隨排氣夾帶的液滴明顯降低。只問水耗分類，不由題設推算蒸發量。何者正確？",
+    "options": [
+      "證明蒸發損失全為零",
+      "主要針對飄散液滴，不能據此認定蒸發或排污損失消失",
+      "等同把排污閥永久關閉",
+      "液滴減少表示循環水溶鹽被全數蒸發帶走"
+    ],
+    "answer": 1,
+    "solution": "濕式水塔的蒸發損失是水由液態轉入氣相；飄散則是液滴隨氣流夾帶離開。除水器能捕集液滴但不抽除已成水蒸氣的分量，也不替代為管理鹽分而控制的排污。故只能據題設確認飄散降低。",
+    "explanation": "濕式水塔的蒸發損失是水由液態轉入氣相；飄散則是液滴隨氣流夾帶離開。除水器能捕集液滴但不抽除已成水蒸氣的分量，也不替代為管理鹽分而控制的排污。故只能據題設確認飄散降低。",
+    "optionExplanations": [
+      "蒸發是散熱機制，不能由液滴下降推為零",
+      "正確：明確區隔飄散、蒸發與排污三類水損",
+      "除水器不是排污控制裝置",
+      "液滴與水蒸氣的溶鹽攜帶機制不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA AP-42 13.4 — Wet Cooling Towers: Drift",
+        "url": "https://www.epa.gov/sites/default/files/2020-10/documents/13.4_wet_cooling_towers.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-265",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 265,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調加濕狀態",
+    "question": "冬季暖房的室內送風偏乾。比較理想直接蒸汽加濕，及不另加熱的絕熱蒸發加濕。兩者皆可給氣流增加水蒸氣，只問乾球溫度的典型趨勢。何者正確？",
+    "options": [
+      "兩者都必使乾球降同樣幅度",
+      "蒸汽加濕只能除去水蒸氣",
+      "直接加蒸汽常近似等溫，絕熱蒸發加濕的乾球通常下降",
+      "絕熱蒸發使乾球上升，且含濕量不變"
+    ],
+    "answer": 2,
+    "solution": "直接蒸汽加濕的水分已由外部能量轉為蒸汽，引入後可近似視為乾球溫度不變，但不是任何工況都完全等溫。絕熱蒸發則由空氣供應部分液水蒸發的熱量，典型為含濕量增加而乾球下降，兩者的處理過程不可混同。",
+    "explanation": "直接蒸汽加濕的水分已由外部能量轉為蒸汽，引入後可近似視為乾球溫度不變，但不是任何工況都完全等溫。絕熱蒸發則由空氣供應部分液水蒸發的熱量，典型為含濕量增加而乾球下降，兩者的處理過程不可混同。",
+    "optionExplanations": [
+      "蒸汽不是靠送風供應全部蒸發潛熱",
+      "送入蒸汽是增加水分",
+      "正確：符合兩種路徑的典型乾球變化",
+      "把絕熱蒸發的乾球與含濕量趨勢都說反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Systems and Equipment — Humidifiers: Isothermal and Adiabatic",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/IP/S24_Ch22/S24_Ch22_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-266",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 266,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "燈具色溫控制",
+    "question": "一間餐廳希望晚上燈調暗時同步變得偏暖，但白天以不同的較亮任務設定照明。只問產品控制方式：何者指最直接的暖調光功能？",
+    "options": [
+      "只降光通量且宣告 CCT 在全程固定",
+      "維持照度，手動改水平感測器位置",
+      "不用電氣控制，靠牆面反射色自行變暖",
+      "光輸出降低時，燈具按設計同步降低相關色溫"
+    ],
+    "answer": 3,
+    "solution": "暖調光模仿傳統白熾燈調暗時光色趨暖的表現，其設計特徵是亮度調整帶動相關色溫變化，而不是普通定色溫調光，也不是可獨立設定任意色溫的必然同義詞。採購時應確認最低亮度、可達色溫及控制相容性。",
+    "explanation": "暖調光模仿傳統白熾燈調暗時光色趨暖的表現，其設計特徵是亮度調整帶動相關色溫變化，而不是普通定色溫調光，也不是可獨立設定任意色溫的必然同義詞。採購時應確認最低亮度、可達色溫及控制相容性。",
+    "optionExplanations": [
+      "固定相關色溫不具隨調光轉暖的特徵",
+      "更動感測位置不是產品的色溫控制機制",
+      "牆面反射也不是燈具調暗同步轉暖的功能",
+      "正確：正確指明調光與相關色溫的連動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-09",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE — Understanding LED Color-Tunable Products: Dim-to-Warm",
+        "url": "https://www.energy.gov/cmei/ssl/understanding-led-color-tunable-products"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
