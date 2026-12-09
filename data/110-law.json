@@ -5069,7 +5069,7 @@
     "id": "110-law-71",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物無障礙",
     "question": "某一新建之H 類老人福利機構建築物,依法設有100 個停車位,依建築技術規則規定,其無障礙停車位至少應設置幾個?",
     "options": [
       "1",
@@ -5089,7 +5089,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -5100,13 +5100,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "老人福利機構無障礙車位",
+    "explanationSummary": "100 個法定車位，至少設兩個無障礙車位。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "110 年 10 月版第 167 條之 6 把 H-2 住宅集合住宅與其他建築分表，老人福利機構不能直接套 H-2。其他類的 51 至 100 輛級距為兩輛，100 尚未到下一級；現行個案也須先查用途與當期表。",
+    "optionExplanations": [
+      "一個只滿足更低的級距。",
+      "100 正好在 51 至 100 這一列，最少兩個。",
+      "三個不是此級距法定最低。",
+      "四個是更高級距，不能把 100 進到下一列。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 7,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：110 年 10 月第 167 條之 6 修正表",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg027190/ch02/type1/gov10/num1/images/Eg01.pdf"
+      },
+      {
+        "title": "全國法規：現行第 167 條之 6",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167-6"
+      }
+    ]
   },
   {
     "id": "110-law-72",
@@ -5560,7 +5591,7 @@
     "id": "110-law-78",
     "year": 110,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "危老重建",
     "question": "依都市危險及老舊建築物加速重建條例規定申請重建時,下列敘述何者錯誤?",
     "options": [
       "申請建築容積獎勵者,不得同時適用其他法令規定之建築容積獎勵項目",
@@ -5580,7 +5611,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 110 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 110 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/110-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5591,13 +5622,44 @@
     "originalQuestionLabel": "110 年營建法規與實務｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建造執照申請期限",
+    "explanationSummary": "細則只准主管機關同意延長一次，延長最長180日。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依危老條例第5條及其施行細則，重建計畫核准後應於180日內依建築法令申請建造執照，期限得經地方主管機關同意延一次，最長180日。不能把原本申請期限與展延期合成「可延一年兩次」。",
+    "optionExplanations": [
+      "危老容積獎勵不能與其他法令的容積獎勵重複適用",
+      "「兩次、一年」均不符細則",
+      "所有權人委託中央主管機關評定之共同供應契約機構辦理評估",
+      "住宅區基地可酌放寬建蔽率，但不逾原值"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年營建法規與實務原題",
+        "url": "assets/110-law/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-law/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "危老條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070249"
+      },
+      {
+        "title": "危老條例施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070256"
+      }
+    ]
   },
   {
     "id": "110-law-79",

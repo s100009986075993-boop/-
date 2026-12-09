@@ -1133,7 +1133,7 @@
     "id": "113-law-16",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "既有建築改善",
     "question": "依原有合法建築物公共安全改善辦法規定,直通樓梯之設置及步行距離,增設之直通樓梯,下列敘述何者錯誤?",
     "options": [
       "應為安全梯,且寬度應為90 公分以上",
@@ -1153,7 +1153,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1164,13 +1164,40 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "增設直通樓梯",
+    "explanationSummary": "增設直通樓梯面積限制為原建築面積1/10或30㎡，不是1/5或100㎡。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依原有合法建築物公共安全改善辦法，題示增設直通樓梯不計入建築面積及各層樓地板面積，但仍有增加面積上限。「不計」不是任意擴增。另須採安全梯，寬至少90cm，高度不超過原建築加3m，並有條文明列的間隔、院落、開口與容積例外。",
+    "optionExplanations": [
+      "安全梯形式和90cm最小寬度正確",
+      "不計入的敘述對，但1/5及100㎡皆錯",
+      "為促成改善設有明文間隔與院落等例外",
+      "高度放寬限原高度加3m，並不受容積率限制"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 2,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "原有合法建築物公共安全改善辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070150"
+      }
+    ]
   },
   {
     "id": "113-law-17",
@@ -1964,7 +1991,7 @@
     "id": "113-law-29",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,有關特別安全梯之構造,下列敘述何者錯誤?",
     "options": [
       "樓梯間及排煙室之四周牆壁應具有1 小時以上防火時效",
@@ -1984,7 +2011,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1995,19 +2022,46 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特別安全梯材料",
+    "explanationSummary": "特別安全梯天花板及牆面裝修須耐燃一級，非耐燃三級。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "考期及現行第 97 條第三款分牆體時效、裝修耐燃、維修孔與窗戶。耐燃一級是指定用材要求，不同於牆體的一小時防火時效。",
+    "optionExplanations": [
+      "除外牆依相關規定外，四周牆壁須一小時以上。",
+      "裝修法定材料為耐燃一級。",
+      "管道間維修孔不得開向樓梯間。",
+      "樓梯與排煙室之間若設窗應為固定窗。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築設計施工編安全梯第 97 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=97"
+      }
+    ]
   },
   {
     "id": "113-law-30",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物安全維護",
     "question": "依建築技術規則規定,下列何種空間無設置建築物安全維護裝置之規定?",
     "options": [
       "停車空間",
@@ -2027,7 +2081,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -2038,19 +2092,50 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "安全維護設備表的適用空間",
+    "explanationSummary": "昇降機間非題示第 116 條之 2 表的空間項目。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "考期先辨認安全維護裝置的空間及裝置種類，再另查昇降設備本身、無障礙昇降機或消防規定；本題說表內未列，不表示該空間任何裝置都不需要。",
+    "optionExplanations": [
+      "停車空間是表列，細分室內與室外。",
+      "安全梯間是表列，須依裝置欄別檢核。",
+      "避難層出入口是表列。",
+      "昇降機間不在該表，故選此。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：考期建築設計施工編第 116 條之 2 表",
+        "url": "https://www.nlma.gov.tw/uploads/files/b900e8541e7bf949c03f44d1fa2add27.pdf#page=135"
+      },
+      {
+        "title": "全國法規：建築技術規則第 116 條之 2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=116-2"
+      }
+    ]
   },
   {
     "id": "113-law-31",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,有關安全梯構造之敘述,下列何者錯誤?",
     "options": [
       "特別安全梯自陽臺進入樓梯間之出入口之防火門應具半小時以上防火時效",
@@ -2070,7 +2155,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2081,13 +2166,40 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "戶外安全梯門防火時效",
+    "explanationSummary": "戶外安全梯一般入口門須一小時防火時效，阻熱至少半小時。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依考期及現行第 97 條按入口位置查表述，戶外一般入口防火不是半小時；以室外走廊連接者另有免設門規定。陽臺或排煙室通往特別安全梯是不同位置。",
+    "optionExplanations": [
+      "特別安全梯自陽臺進樓梯間至少半小時防火。",
+      "戶外入口的阻熱半小時正確，防火時效應是一小時。",
+      "室內安全梯入口須一小時防火、半小時阻熱及遮煙。",
+      "室外走廊連接依法有免裝設門的例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築設計施工編安全梯第 97 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=97"
+      }
+    ]
   },
   {
     "id": "113-law-32",
@@ -2303,7 +2415,7 @@
     "id": "113-law-35",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "依建築技術規則規定,下列何種建築物在新建時,不需要檢討建築物節約能源項目?",
     "options": [
       "學校類",
@@ -2323,7 +2435,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2334,13 +2446,40 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "建築外殼節能適用範圍",
+    "explanationSummary": "作業廠房是題年外殼節能適用範圍的列舉例外。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "本題指設計施工編第298條第3款的建築物節約能源，並非問所有設備或能源規則是否免除。學校、大型空間和住宿類是條文列入的類型，仍可按具體使用分區檢視例外；作業廠房屬明列例外，另有混合使用時不能把廠房例外套給其他空間。",
+    "optionExplanations": [
+      "學校類是原則適用類型",
+      "大型空間類是原則適用類型",
+      "住宿類屬原則適用類型",
+      "作業廠房是條文明列例外"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "113-law-36",
@@ -2486,7 +2625,7 @@
     "id": "113-law-38",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "SRC施工",
     "question": "依建築技術規則建築構造編,有關鋼骨鋼筋混凝土構造施工之規定,下列敘述何者錯誤?",
     "options": [
       "鋼骨鋼筋混凝土構造之施工,應依施工規範規定",
@@ -2506,7 +2645,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2517,13 +2656,40 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼骨穿孔及補強",
+    "explanationSummary": "結構編要求需在鋼骨斷面穿孔時，穿孔和補強先於工廠完成。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "第518至520條依序處理施工規範及階段穩定、鋼骨穿孔補強與混凝土澆置。第519條指定先行在工廠作業，不能把「先於工廠」改作「現場內完成」；並非僅完工時檢查結構，施工前也要評估各施工階段。",
+    "optionExplanations": [
+      "施工須依施工規範",
+      "澆置需顧及填充與防止骨材析離",
+      "施工前須評估各階段強度和穩定",
+      "把工廠預作誤成現場施工"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築構造編，第518至520條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070116"
+      }
+    ]
   },
   {
     "id": "113-law-39",

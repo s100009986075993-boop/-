@@ -3058,7 +3058,7 @@
     "id": "103-construction-52",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋面防水",
     "question": "有關屋頂柏油油毛氈防水施工,下列敘述何者錯誤?",
     "options": [
       "油毛氈搭接處之寬度,縱橫各為10cm 以上",
@@ -3078,7 +3078,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3089,13 +3089,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "油毛氈搭接方向",
+    "explanationSummary": "由低向高鋪設，使上幅覆在下幅順著水流",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "在斜面上先由屋簷或較低部位開始，再讓上方片材覆於低處已鋪的片材，可減少水流進入搭接。若從高往低安裝又把後鋪片壓在上方，會有逆水接縫。搭接寬度與修補方式應依本題材料系統及適用圖規。",
+    "optionExplanations": [
+      "搭接要有足夠寬度，題中採傳統10厘米基準",
+      "起皺和夾氣須依工法切開修補並重作搭接",
+      "折角要確保轉折貼合與連續覆蓋",
+      "由高往低容易形成逆水搭接，並非本題正常鋪序"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 9,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築施工規範章次",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/bizupdates/4740"
+      }
+    ]
   },
   {
     "id": "103-construction-53",
@@ -3550,7 +3577,7 @@
     "id": "103-construction-61",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "石材施工",
     "question": "有關建築外牆石材之設計與施工,下列敘述何者錯誤?",
     "options": [
       "除特殊規定外,石材顏色變化及明暗對比強烈者,應作分類選取",
@@ -3570,7 +3597,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3581,13 +3608,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆石材選料",
+    "explanationSummary": "供應來源控制有助材料外觀與工程性能一致",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "外牆天然石材的色澤、層理、孔隙和強度會因礦源而變化。按本題施工規格，應控制同一來源並先排色，不能概說不同礦區礦脈一概可混用。卸料儲存須隔離濕氣和污染，外露側邊亦須配合可見面加工，避免成品突兀。",
+    "optionExplanations": [
+      "先分選顏色可避免不合核定樣板的色差",
+      "不控制礦源不符合本題選料要求",
+      "離地、離牆可減少濕氣污染和碰損",
+      "外露邊通常應與相鄰可見面協調"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 10,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會建築工程施工查核參考",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2588&lang=1&type=C"
+      }
+    ]
   },
   {
     "id": "103-construction-62",

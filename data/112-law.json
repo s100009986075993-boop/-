@@ -557,7 +557,7 @@
     "id": "112-law-08",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "用語定義",
     "question": "下列何者非屬建築技術規則規定之無窗戶居室?",
     "options": [
       "可直接開向戶外或可通達戶外之有效防火避難構造開口,其高度為1.1 公尺,寬度為70 公分",
@@ -577,7 +577,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -588,13 +588,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無窗戶居室開口",
+    "explanationSummary": "圓形有效避難開口直徑1.2m達最低1m，不因這項條件成為無窗戶居室。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "第1條判斷無窗戶居室列多個獨立條件，符合任一項即可。一般採光是有效面積達5%；避難開口看直徑或矩形尺寸；大型居室另看天花板附近有效通風。C只表示該圓形開口條件未觸發無窗戶定義，不能證明其他項也合格。",
+    "optionExplanations": [
+      "矩形1.1m高、70cm寬皆低於1.2m與75cm",
+      "4÷100＝4%，低於5%",
+      "圓形直徑1.2m已達1m，不觸發該項",
+      "大於50㎡時頂部有效通風未達2%符合該項"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "112-law-09",
@@ -674,7 +701,7 @@
     "id": "112-law-10",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工廠類建築",
     "question": "依建築技術規則工廠類建築物專章之規定,下列敘述何者正確?",
     "options": [
       "工廠類建築物每一樓層之衛生設備應分散設置,以方便使用",
@@ -694,7 +721,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -705,13 +732,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "作業廠房淨高",
+    "explanationSummary": "作業廠房扣掉上層樓板厚、樑深後，淨高至少2.7m。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依工廠類建築物章第274條，讀數須扣除直上層樓板厚及樑深；樓層高度本身有2.7m並不保證淨高度達標。其他選項分別混淆衛生設備集中、附屬空間比例和裝卸位起算面積。",
+    "optionExplanations": [
+      "每樓層衛生設備以集中為原則",
+      "附屬空間面積合計上限為廠房的2/5",
+      "對應淨高度的正確扣除與2.7m門檻",
+      "首處裝卸位由1500㎡起算，3000㎡太晚"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "112-law-11",
@@ -931,7 +985,7 @@
     "id": "112-law-14",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,防火門分為常時關閉式及常時開放式兩種,下列有關防火門之敘述,何者錯誤?",
     "options": [
       "常時關閉式之防火門,單一門扇面積不得超過3 平方公尺",
@@ -951,7 +1005,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -962,13 +1016,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火門組件",
+    "explanationSummary": "開關五金屬防火門窗的整組構件，不得任意替換。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依考期及現行第 76 條，門扇、門樘、五金、嵌裝玻璃等均屬組件。防火性能須配合整體型式與認可條件，不能因更換不涉及門扇而視為無影響。",
+    "optionExplanations": [
+      "常閉式單一門扇面積上限 3 m²。",
+      "門扇或門樘應標明常時關閉。",
+      "門扇最小寬 75 cm、高 180 cm。",
+      "開關五金有列，不能隨意替換。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築設計施工編防火門窗第 76 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=76"
+      }
+    ]
   },
   {
     "id": "112-law-15",
@@ -1249,7 +1330,7 @@
     "id": "112-law-19",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則,有關緩衝區之設置規定,下列敘述何者錯誤?",
     "options": [
       "緩衝區位於地下建築物或地下運輸系統與建築物地下層之連接處",
@@ -1269,7 +1350,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1280,13 +1361,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下連接緩衝區",
+    "explanationSummary": "緩衝區及專用直通樓梯得不計建築面積及容積總樓地板面積。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "考期及現行地下建築物專章對緩衝區的連接位置、避難樓梯及區劃分隔有明文，另給緩衝區與專用直通樓梯的面積免計規定。免計並非免設，也非一概免計任何共用樓梯。",
+    "optionExplanations": [
+      "位於地下建築或地下運輸系統與建築物地下層的連接處。",
+      "應有專用直通樓梯供避難。",
+      "須依法設置至少一小時防火時效之區劃分隔。",
+      "本章允許免計，不能說一定要計入兩種面積。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築技術規則建築設計施工編地下建築物章",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "112-law-20",
@@ -1510,7 +1618,7 @@
     "id": "112-law-23",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則,有關建築物之防火及防火避難設施相關規定,下列敘述何者正確?",
     "options": [
       "耐燃等級是用來描述建築物主要結構構件、防火設備及防火區劃構造遭受火災時可耐火之時間",
@@ -1530,7 +1638,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1541,19 +1649,46 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "遮煙性能定義",
+    "explanationSummary": "遮煙是規定壓差及試驗溫度下的漏煙量不得超標。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依考期及現行建築設計施工編第 1 條，將材料對燃燒的耐燃、構造耐火時間、防火構造背火面升溫、裝置漏煙四個概念分開。C 的常溫中溫試驗、壓差及漏量上限指遮煙。",
+    "optionExplanations": [
+      "描述結構、設備等耐火時間的是防火時效。",
+      "非受火面的升溫限制是阻熱性，不是防焰。",
+      "壓差下漏煙量合標描述遮煙性能。",
+      "題述內裝材料的反應與耐燃相關，不是防火時效。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築技術規則用語定義第 1 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "112-law-24",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "既有建築",
     "question": "為協助老舊公寓增設昇降機,以解決高齡者上下樓層的障礙問題。依現行建築技術規則修訂放寬的法規內容,不包含下列何者?",
     "options": [
       "建築面積及各層樓地板面積之限制",
@@ -1573,7 +1708,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1584,13 +1719,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "五層以下增設昇降機",
+    "explanationSummary": "屋頂突出物高度不在這組舊建築增設昇降機的放寬範圍。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依112年題示制度，對法定修正生效日以前已申請建造執照並於興建完成後取得使用執照的五層以下既有建築，增設昇降機可適用設計施工編列舉的例外。放寬受該條內容限制，不能從增設需求推導可一併突破屋突高度。",
+    "optionExplanations": [
+      "法定條件下不計建築面積與各層樓地板面積",
+      "鄰棟間隔及前後院屬明列例外",
+      "避難層向外出口寬度與開口距離涉及明示放寬項目",
+      "不能把屋頂突出物高度擴充到本條放寬範圍"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 3,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "112-law-25",
@@ -4091,7 +4253,7 @@
     "id": "112-law-59",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "依非都市土地使用管制規則規定,依原奬勵投資條例等相關規定開發之工業區或其他政府機關設置開發之園區,其擴大投資或產業升級轉型之興辦計畫,得依擴大新增投資金額取得增加法定容積後,其為提升能源使用效率及設置再生能源發電設備,得再予增加法定容積。其規定下列何者正確?",
     "options": [
       "設置能源管理系統:百分之二",
@@ -4111,7 +4273,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4122,13 +4284,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工業區能源容積加成",
+    "explanationSummary": "設置能源管理系統，題年規則給予法定容積2%加成。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依第9條之1，擴大投資或轉型先取得增額，才進一步檢查能源管理或再生能源的加成項目。題示能源管理2%正確；屋頂光電達可設範圍50%以上者為3%。應依條文指定之主管機關及實際項目認定，不是自行增加容積率。",
+    "optionExplanations": [
+      "設置能源管理系統對應法定容積2%",
+      "達屋頂覆蓋條件是3%，不是10%",
+      "不能逕以中央內政部或地方政府的敘述取代條文所定審查分工",
+      "整合型光電不得直接套用題示5%額度"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 7,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      }
+    ]
   },
   {
     "id": "112-law-60",
@@ -4890,7 +5079,7 @@
     "id": "112-law-70",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購",
     "question": "機關委託廠商辦理技術服務,非屬特殊情形或需要高度技術之服務案件,其服務費用採建造費用百分比法計費者,下列敘述何者正確?",
     "options": [
       "同幢建築物用途分屬市場與宿舍者,依各用途樓地板面積所占比率較大者之服務費率統一計算",
@@ -4910,7 +5099,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4921,13 +5110,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "技術服務費百分比法",
+    "explanationSummary": "建造費用各金額級距應分段計價，再加總各段服務費。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "題年機關委託技術服務廠商評選及計費辦法第29條把服務費率與各金額級距相連：各段金額分別乘上其費率，不把某一段的單一費率套用全數。用途與裝修另外按法規及招標文件計費，且申辦證書不能一概視為原設計監造費內。",
+    "optionExplanations": [
+      "同棟用途不同，不能僅用面積較大用途統算",
+      "條文允許按要件比照同類建築物，非不得比照",
+      "逐段計費才保留各費率級距",
+      "題年規定下申辦指定公有建築智慧建築證書另行給付"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託技術服務廠商評選及計費辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030077"
+      }
+    ]
   },
   {
     "id": "112-law-71",
@@ -5116,7 +5332,7 @@
     "id": "112-law-74",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物無障礙",
     "question": "有關室外通路防護設施之規定,下列何者錯誤?",
     "options": [
       "室外通路與鄰近地面高差未達20 公分者,無設置邊緣防護之必要",
@@ -5136,7 +5352,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5147,13 +5363,48 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室外通路高差防護",
+    "explanationSummary": "大於 20 cm 時邊緣防護至少 5 cm，非 3 cm。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "考期第 203.3.1、203.3.2 節分低矮邊緣防護與高差較大的防護設施；高差超過 75 cm 者須檢討 110 cm，地面層十層以上又有 120 cm。C 雖沿用題面的「邊緣防護」字樣，法規正式稱防護設施。",
+    "optionExplanations": [
+      "未達 20 cm 不觸發此款的邊緣防護。",
+      "高度至少 5 cm，故題述 3 cm 錯。",
+      "高差超過 75 cm 須作至少 110 cm 的防護設施。",
+      "十層以上適用至少 120 cm。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：考期無障礙規範沿革，108 年 7 月施行版",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      },
+      {
+        "title": "桃園市政府：無障礙設施設計規範全文",
+        "url": "https://free.tycg.gov.tw/wp-content/uploads/2023/06/3e801736-4776-46a6-b9f1-fc6429579b91.pdf"
+      },
+      {
+        "title": "全國法規：建築技術規則第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "112-law-75",

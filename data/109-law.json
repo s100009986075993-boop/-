@@ -484,7 +484,7 @@
     "id": "109-law-08",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物無障礙",
     "question": "無障礙昇降設備之昇降機廂規定,下列敘述何者錯誤?",
     "options": [
       "昇降機門的淨寬度不得小於90 公分,機廂之深度不得小於135 公分",
@@ -504,7 +504,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -515,13 +515,48 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "機廂深與門淨寬",
+    "explanationSummary": "集合住宅例外只把門淨寬放到 80 cm，機廂仍至少 135 cm 深。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依考期設計規範第 406 節，先區分門淨寬與機廂深。集合住宅特例僅適用於門，其餘依通則，不能把操作盤的高度數字借作機廂深度。",
+    "optionExplanations": [
+      "一般門淨寬 90 cm、機廂深 135 cm。",
+      "80 cm 的門規定對，120 cm 的機廂深錯。",
+      "操作盤包括求救通報、樓層及開關門功能。",
+      "語音報知涵蓋樓層、方向及門開關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 1,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：考期無障礙規範沿革，108 年 7 月施行版",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      },
+      {
+        "title": "桃園市政府：無障礙設施設計規範全文",
+        "url": "https://free.tycg.gov.tw/wp-content/uploads/2023/06/3e801736-4776-46a6-b9f1-fc6429579b91.pdf"
+      },
+      {
+        "title": "全國法規：建築技術規則第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "109-law-09",
@@ -610,7 +645,7 @@
     "id": "109-law-10",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物無障礙",
     "question": "有關獨棟或連棟建築物免設無障礙室外通路之規定,下列敘述何者錯誤?",
     "options": [
       "位於山坡地者",
@@ -630,7 +665,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -641,13 +676,48 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "獨棟連棟室外通路例外",
+    "explanationSummary": "考期戶數門檻是未達 10 個住宅單位，非未達 15 個。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "第 202.4.4 節適用於符合第 202.4.1 節條件的獨棟或連棟住宅，並列戶數、山坡地、室內停車及兩項淹水高程條件。各類不能擴充到所有建築物，個案查適用版本。",
+    "optionExplanations": [
+      "在山坡地屬列舉例外。",
+      "地面層有室內停車位屬列舉例外。",
+      "應為未達 10 戶，不能擴為未達 15 戶。",
+      "臨路淹水潛勢與地面須抬高兩者均達 50 cm，合題示例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：考期無障礙規範沿革，108 年 7 月施行版",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      },
+      {
+        "title": "桃園市政府：無障礙設施設計規範全文",
+        "url": "https://free.tycg.gov.tw/wp-content/uploads/2023/06/3e801736-4776-46a6-b9f1-fc6429579b91.pdf"
+      },
+      {
+        "title": "全國法規：建築技術規則第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "109-law-11",
@@ -1561,7 +1631,7 @@
     "id": "109-law-24",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "既有建築安全",
     "question": "請就原有合法建築物垂直區劃之昇降機間部分,應以具有幾小時以上防火時效之牆壁、防火設備與該處防火構造之樓板形成區劃分隔?",
     "options": [
       "0.5 小時",
@@ -1581,7 +1651,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1592,13 +1662,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "昇降機間垂直防火區劃",
+    "explanationSummary": "原有合法建築的昇降機間，應以至少一小時防火時效區劃。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依考期及現行原有合法建築物公共安全改善辦法，電扶梯及昇降機間垂直區劃是牆壁、防火設備與防火構造樓板共同分隔，不是只在開口裝一片門。",
+    "optionExplanations": [
+      "半小時不符本項。",
+      "一小時是法定最低值。",
+      "一個半小時不是所問最低值。",
+      "兩小時亦非法定最低值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：原有合法建築物公共安全改善辦法及歷史沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070150"
+      }
+    ]
   },
   {
     "id": "109-law-25",
@@ -2405,7 +2502,7 @@
     "id": "109-law-37",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "容積設計",
     "question": "依建築技術規則規定有關住宅、集合住宅等類似用途建築物樓板挑空設計,下列敘述何者正確?",
     "options": [
       "挑空部分每住宅單位限設一處,且應設於客廳或客餐廳之上方,但其面向道路寬度或法定空地並無限制",
@@ -2425,7 +2522,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2436,13 +2533,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅挑空",
+    "explanationSummary": "住宅挑空有位置、面積和高度限制；經預審同意得依審定結果。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依第164條之1，以每住宅單位一處並設在客廳或客餐廳上方為原則，尚須符合面向道路或法定空地條件。每處挑空至少15㎡，各處總和不超過允建總容積樓地板面積的1/10。挑空樓層上限6m，地面層未設挑空時上限為4.2m。經當地建造執照預審小組審查同意者，依其針對本條挑空設計的審定結果辦理；不是概括免除其他法規。",
+    "optionExplanations": [
+      "漏掉面向道路或法定空地限制",
+      "正確數值是15㎡與1/10",
+      "地面層未挑空上限為4.2m",
+      "符合題年預審同意的例外程序"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "109-law-38",
@@ -2522,7 +2646,7 @@
     "id": "109-law-39",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關建築物樓梯及平臺之寬度,下列敘述何者錯誤?",
     "options": [
       "小學校舍等供兒童使用之樓梯,樓梯及平臺寬度需1.20 公尺以上",
@@ -2542,7 +2666,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2553,13 +2677,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樓梯及平臺寬度",
+    "explanationSummary": "小學等供兒童使用的樓梯及平臺至少 1.40 m，不是 1.20 m。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依考期及現行第 33 條樓梯尺度表按用途查列。此題屬一般樓梯設計標準，不能把原有合法建築提具改善計畫時的替代標準混用。",
+    "optionExplanations": [
+      "小學兒童使用者至少 1.40 m，故題示錯。",
+      "題示居室面積級距對應 1.20 m。",
+      "戲院屬 1.40 m 使用類別。",
+      "醫院亦屬 1.40 m 使用類別。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築設計施工編樓梯尺寸第 33 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=33"
+      }
+    ]
   },
   {
     "id": "109-law-40",
@@ -2678,7 +2829,7 @@
     "id": "109-law-42",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物安全維護",
     "question": "依建築技術規則規定,有關建築物安全維護設計,下列供公眾使用之公共空間,何者非屬必須至少設置一處緊急求救裝置之場所?",
     "options": [
       "室內停車空間",
@@ -2698,7 +2849,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2709,19 +2860,50 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "求救裝置適用空間",
+    "explanationSummary": "屋頂避難平臺出入口非第 116 條之 2 緊急求救裝置必設列。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "考期區分安全維護照明、監視攝影、緊急求救及警戒探測；不能因某空間須一種安全維護裝置，就推定其他欄也必設。現行個案仍應查當期完整表。",
+    "optionExplanations": [
+      "室內停車空間的求救欄為應設。",
+      "公共廁所的求救欄為應設。",
+      "室內公共通路走廊的求救欄為應設。",
+      "屋頂避難平臺出入口不在所問必設欄。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：考期建築設計施工編第 116 條之 2 表",
+        "url": "https://www.nlma.gov.tw/uploads/files/b900e8541e7bf949c03f44d1fa2add27.pdf#page=135"
+      },
+      {
+        "title": "全國法規：建築技術規則第 116 條之 2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=116-2"
+      }
+    ]
   },
   {
     "id": "109-law-43",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "建築技術規則中防火門分為常時關閉式及常時開放式兩種,有關防火門之規定,下列何者錯誤?",
     "options": [
       "常時關閉式防火門單一門扇面積不得超過3 平方公尺",
@@ -2741,7 +2923,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2752,19 +2934,46 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火捲門與附設門",
+    "explanationSummary": "規則容許使用防火捲門，但須附設符合尺度的防火門，不能只有捲門。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "考期及現行第 76 條在常時開放式防火門規範中明列採防火捲門的配套。C 的絕對禁止不符合該規定；兩者型式不同，仍不能說捲門單獨等同人員避難用的門。",
+    "optionExplanations": [
+      "三平方公尺為常閉式單門扇上限。",
+      "常開式須有可連動或其他控制的自動關閉裝置。",
+      "法定條件下可採防火捲門，並須附設防火門，並非一概禁用。",
+      "周邊 15 cm 牆壁須用不燃材料。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築設計施工編防火門窗第 76 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=76"
+      }
+    ]
   },
   {
     "id": "109-law-44",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列何者建築物申請建築執照,無須辦理防火避難綜合檢討評定?",
     "options": [
       "總樓層數為35 層樓的旅館",
@@ -2784,7 +2993,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2795,13 +3004,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高層防火避難評定",
+    "explanationSummary": "僅供 H-2 的 90 m 住宅符合用途例外。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "考期及現行總則第 3-4 條按 25 層或 90 m、B-2 面積及地下街連接等不同條件核對。H-2 特例須「僅供」，混用店鋪不能自行用住宅部分豁免整棟。",
+    "optionExplanations": [
+      "35 層旅館達層數門檻，非純 H-2。",
+      "題示為 H-2 住宅，按專用住宅例外。",
+      "50,000 m² 百貨達 B-2 的 30,000 m² 門檻。",
+      "達 25 層且含店鋪，不是僅供 H-2。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築技術規則總則編第 3-4 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070114"
+      }
+    ]
   },
   {
     "id": "109-law-45",
@@ -2881,7 +3117,7 @@
     "id": "109-law-46",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "依建築技術規則施工安全措施之規定,挖土深度在多少公尺以上者,除地質良好無安全之慮者外,應設置適當之擋土設備?",
     "options": [
       "1.2",
@@ -2901,7 +3137,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2912,13 +3148,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開挖擋土門檻",
+    "explanationSummary": "題問設計施工編的開挖深度門檻：1.5m以上。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依題年建築技術規則的擋土設備安全措施，挖土達1.5m即進入本款門檻，除地質良好且無安全之虞，應設適當擋土設備。「以上」包含1.5m本身。未達這個數字並非工程安全免責，仍須視地質、鄰房及其他適用規範判斷。",
+    "optionExplanations": [
+      "1.2m不是本款明定數字",
+      "1.5m正是門檻，含等於",
+      "1.8m本身已超門檻，並非起點",
+      "2.0m本身也超門檻，不可等到此深度才依本款處理"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "109-law-47",
@@ -3068,7 +3331,7 @@
     "id": "109-law-49",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工廠類建築",
     "question": "依建築技術規則工廠類建築規定,下列敘述何者錯誤?",
     "options": [
       "陽臺面積於工廠類建築物應計入該層樓地板面積",
@@ -3088,7 +3351,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3099,19 +3362,46 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "直通樓梯分散",
+    "explanationSummary": "直通樓梯口距離不得小於區劃對角線的1/2，不是1/3。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "建築設計施工編工廠專章分列陽臺、樓梯、衛生設備與裝卸位。兩座以上直通樓梯的樓梯口，相互間直線距離須達區劃範圍對角線一半，以保持避難出口分散；不能把其他用途或情境的比例直接套入。",
+    "optionExplanations": [
+      "工廠陽臺不適用一般免計樓地板面積規定",
+      "衛生設備原則集中，超過500㎡部分依規定增設",
+      "裝卸位由1500㎡起算，超出後每增4000㎡加設",
+      "條文要求至少二分之一，不是三分之一"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      }
+    ]
   },
   {
     "id": "109-law-50",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,下列何者出入口之防火設備應同時具有防火時效、阻熱性及遮煙性能?",
     "options": [
       "進入室內安全梯之出入口",
@@ -3131,7 +3421,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3142,19 +3432,46 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "安全梯入口防火門",
+    "explanationSummary": "進入室內安全梯的防火門同時具防火時效、阻熱及遮煙。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "考期及現行第 97 條分室內、戶外及特別安全梯不同門位，不能把某處防火門規格套用全部。室內安全梯入口為一小時防火、半小時阻熱並具遮煙。",
+    "optionExplanations": [
+      "室內安全梯入口三項皆要求。",
+      "戶外安全梯入口條文列防火與阻熱，另有室外走廊例外。",
+      "排煙室進入樓梯間第 97 條列半小時防火時效，非三項。",
+      "室內進排煙室條文列防火與阻熱，不同於直接進室內安全梯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築設計施工編安全梯第 97 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=97"
+      }
+    ]
   },
   {
     "id": "109-law-51",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關高層建築物之防災中心,下列敘述何者錯誤?",
     "options": [
       "防災中心應設於避難層或其直上層或直下層",
@@ -3174,7 +3491,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3185,13 +3502,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防災中心樓地板面積",
+    "explanationSummary": "第 259 條規定高層建築物防災中心至少 40 m²。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "考期與現行條文須合併檢討設置樓層、面積、區劃及室內用材。題目把面積門檻降成 30 m²，其餘是該條所列要求。面積應先對照專屬高層規定，不能用一般機房或其他管理空間標準替代。",
+    "optionExplanations": [
+      "可設避難層或直上層、直下層。",
+      "最低 40 m²，非 30 m²。",
+      "用二小時以上牆壁及防火設備等形成區劃。",
+      "室內牆面、天花板含底材應為耐燃一級。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：建築設計施工編防災中心第 259 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=259"
+      }
+    ]
   },
   {
     "id": "109-law-52",
@@ -4843,7 +5187,7 @@
     "id": "109-law-76",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "為配合「工業區更新立體化發展方案」,非都市土地工業區丁種建築用地得有條件增加容積率,下列何者錯誤?",
     "options": [
       "為擴大投資或產業升級轉型得增加法定容積,其上限為法定容積之20%",
@@ -4863,7 +5207,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4874,13 +5218,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工業區增額法定容積",
+    "explanationSummary": "擴大投資或產業轉型的第一階段增加上限為原法定容積15%，不是20%。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "按題年非都市土地使用管制規則第9條之1，先檢查核定開發計畫、產業用途、新增投資額與主管機關同意。第一階段加成上限是法定容積15%，再依能源條件或產業空間捐贈、回饋金機制逐項計算；400%是合併後容積率上限，不是可加成400%。",
+    "optionExplanations": [
+      "20%不是第一階段上限",
+      "取得第一階段加成後得按能源條件再計",
+      "仍有需求得循捐贈或回饋金規定",
+      "合計各機制後的總容積率受400%限制"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      }
+    ]
   },
   {
     "id": "109-law-77",

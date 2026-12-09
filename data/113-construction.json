@@ -2887,7 +2887,7 @@
     "id": "113-construction-44",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆石材",
     "question": "張貼石材若以水泥砂漿為黏著材料,日後經雨水浸淋易產生游離石灰水滲出施工勾縫,乾燥後形成白色碳酸鈣污斑之吐白現象。關於防止吐白現象的方法,下列施工方式何者錯誤?",
     "options": [
       "勾縫以矽酯膠填縫,以防滲水入侵",
@@ -2907,7 +2907,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2918,13 +2918,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "洞石填孔與白華",
+    "explanationSummary": "洞石開孔可成補水路徑，不能一概以孔保持開放防白華",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "水從接縫、毛孔滲入，可溶成分再隨水移到外表析出。題意所指多孔洞石的防護須控制孔洞、水源及砂漿均勻性：與工法相容的填孔、背塗或防水層會降低水路，有通氣排水空腔的乾掛系統是另一個層級，不可混為一談。",
+    "optionExplanations": [
+      "相容填縫可減少雨水由接縫進入",
+      "適當防水砂漿可減少基層傳水",
+      "開放石面孔隙不能保證排濕且會讓水進入",
+      "避免乾拌後澆水亦可減少基層不均與孔隙"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會建築工程施工查核參考",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2588&lang=1&type=C"
+      }
+    ]
   },
   {
     "id": "113-construction-45",
