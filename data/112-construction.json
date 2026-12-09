@@ -193,7 +193,7 @@
     "id": "112-construction-05",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "SRC施工",
     "question": "SRC 矩形柱,若主筋間距過大時須加配軸向輔助筋,下列敘述何者錯誤?",
     "options": [
       "軸向輔助筋須為D13 以上",
@@ -213,7 +213,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -224,19 +224,46 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "矩形柱的軸向輔助筋",
+    "explanationSummary": "D13以上的輔助筋可不錨定，且不計入柱強度。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "按SRC施工規範第4.3.1節解說與圖C4.3.4，矩形柱主筋間距大於300 mm時，須加配D13以上的軸向輔助筋。輔助筋滿足配置需求，但不同於承擔設計內力的主筋；它可不錨定，也不計入柱強度，不能因已配置輔助筋便減少設計所需主筋。",
+    "optionExplanations": [
+      "A：題述輔助筋的規格下限為D13。",
+      "B：可不錨定，把它寫成必須錨定錯誤。",
+      "C：強度計算不能把輔助筋當作主筋。",
+      "D：主筋間距大於300 mm為題考條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署｜鋼骨鋼筋混凝土構造施工規範第4.3.1節解說與圖C4.3.4",
+        "url": "https://www.nlma.gov.tw/uploads/files/75c5b25e4b4075d353c5c5f5b59f674a.pdf#page=12"
+      }
+    ]
   },
   {
     "id": "112-construction-06",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土施工",
     "question": "有關鋼筋混凝土外牆設計及施工規範,下列敘述何者錯誤?",
     "options": [
       "牆內若有門窗開孔者,開孔之四周須加置不少於2 根D16 之鋼筋",
@@ -256,7 +283,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -267,13 +294,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非承重牆厚度與門窗開孔",
+    "explanationSummary": "考時非承重牆絕對厚度下限10 cm，不是7 cm。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "112年考時使用的混凝土結構設計規範第7.7節，非承重牆取10 cm和側向支承構材間最小距離除以30的較大值。門窗開孔周圍的附加筋、牆筋間距和孔角外延伸則看第7.4節；新版自113年起施行，不用現行版本反推原卷選項。",
+    "optionExplanations": [
+      "A：考時第7.4節開孔周邊不少於2根D16。",
+      "B：距離除以30正確，絕對下限應為10 cm。",
+      "C：間距同時不得大於三倍牆厚及45 cm，取小值。",
+      "D：孔角外至少60 cm且不小於伸展長度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 1,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署｜混凝土結構設計規範版本索引（110年版第7.4、7.7節）",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "112-construction-07",
@@ -2053,7 +2107,7 @@
     "id": "112-construction-36",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎與基樁施工",
     "question": "關於場鑄混凝土樁,下列敘述何者錯誤?",
     "options": [
       "場鑄混凝土樁之混凝土規定抗壓強度不得小於210 kgf/cm²",
@@ -2073,7 +2127,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2084,13 +2138,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "場鑄樁最低配筋與水中灌置",
+    "explanationSummary": "考時版場鑄樁主筋至少6支，不是9支。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "依112年考試仍有效的建築物基礎構造設計規範第5.6.3節，場鑄樁混凝土規定抗壓強度至少210 kgf/cm²；在水或泥水中澆置另加35 kgf/cm²。主筋至少6支、每支至少19 mm，總面積至少樁斷面千分之五，淨保護層至少7.5 cm。112年發布的新版自113年起才生效。",
+    "optionExplanations": [
+      "A：210 kgf/cm²是考年版的最低規定抗壓強度。",
+      "B：水中或泥水中灌置須按題考條文提高35 kgf/cm²。",
+      "C：直徑、總面積所述正確，但不是至少9支。",
+      "D：淨保護層下限為7.5 cm。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署｜考時建築物基礎構造設計規範第5.6.3節",
+        "url": "https://www.nlma.gov.tw/uploads/files/eae780dc06eb6f461525004a032b5401.pdf#page=128"
+      }
+    ]
   },
   {
     "id": "112-construction-37",
@@ -2634,7 +2715,7 @@
     "id": "112-construction-47",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造施工",
     "question": "木構造框組壁式工法之設計原則,下列何種做法較不恰當?",
     "options": [
       "構框組壁式2×4 工法之最小間柱斷面為38 mm×89 mm,牆間柱之中心距不得超過455 mm",
@@ -2654,7 +2735,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2665,13 +2746,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "間柱與耐火牆組合",
+    "explanationSummary": "單一15 mm結構用合板或OSB不能認定整面牆具一小時防火時效。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "考時木構造技術規範第9.3.1節及解說，就框組壁列出間柱斷面及間距、可用岩棉等構造條件。牆體的防火時效仍須依完整組合判定，包括骨架、耐火被覆、固定和接縫，不能把為構造作用配置的覆面板厚度當成唯一的耐火依據。",
+    "optionExplanations": [
+      "A：2×4為38×89 mm、中心距不超過455 mm，符合考時解說。",
+      "B：2×6為38×140 mm、中心距不超過610 mm，符合考時解說。",
+      "C：所列厚度及密度的岩棉是解說中的填充作法。",
+      "D：沒交代完整構法，不能只靠合板或OSB厚度定一小時。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署｜木構造設計及施工技術規範第9.3.1節及解說",
+        "url": "https://www.nlma.gov.tw/uploads/files/2cb156590aa9f522cd30630f578f1cf8.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "112-construction-48",
@@ -2903,7 +3011,7 @@
     "id": "112-construction-52",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "既有建築耐震補強",
     "question": "既有房屋結構進行結構耐震補強時,下列何者並非有效補強工法?",
     "options": [
       "擴增鋼筋混凝土柱尺寸",
@@ -2923,7 +3031,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2934,13 +3042,44 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "新增隔間與設計補強",
+    "explanationSummary": "單靠加砌無開口普通磚牆，不能直接視為已完成有效的耐震補強。",
+    "explanationBatch": "2026-12-07-86",
+    "solution": "耐震補強須以評估及設計確認新增部位能把力傳到既有構架與基礎。適當擴柱、增設RC翼牆或鋼框架斜撐都可改善耐震能力；普通磚牆雖會改變勁度與力流，未檢核便加砌可能造成剛度不均、脆性或短柱問題。這與經設計的加強磚造補強不是同一回事。",
+    "optionExplanations": [
+      "A：擴柱在新舊構材能共同受力時可改善柱性能。",
+      "B：RC翼牆可在設計不足方向強化抗側能力。",
+      "C：只增加未檢核的普通磚牆不等同可靠耐震補強。",
+      "D：框架所在方向可由適當設計的斜撐補足抗側能力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜RC既有建築耐震補強技術",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39387"
+      },
+      {
+        "title": "國家地震工程研究中心｜既有結構耐震補強手法",
+        "url": "https://www.ncree.org/files/publications/10000805.pdf#page=14"
+      }
+    ]
   },
   {
     "id": "112-construction-53",
