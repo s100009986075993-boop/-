@@ -1759,7 +1759,7 @@
     "id": "98-construction-32",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆防水",
     "question": "有關雨水入侵的機制與其對策的配對,下列何者正確?",
     "options": [
       "表面張力;設滴水線",
@@ -1779,7 +1779,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1790,13 +1790,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "滴水線",
+    "explanationSummary": "在外挑下緣中斷水膜可避免水回爬",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "沿突出窗台或掛板的水膜可因表面張力黏貼在構件下方而向內回流；滴水溝使水膜中斷並在外端滴落。毛細進水靠斷開窄縫、重力靠外排坡度及搭接、內外壓差靠接縫等壓與排水構造。",
+    "optionExplanations": [
+      "滴水線的主要機理就是斷掉附著水膜",
+      "毛細問題是狹縫內水被吸入",
+      "重力主要靠連續排水坡度及適當搭接",
+      "僅把縫加大不保證降低壓差"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會營建工程施工查核參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2588&lang=1&type=C"
+      }
+    ]
   },
   {
     "id": "98-construction-33",
@@ -2126,7 +2153,7 @@
     "id": "98-construction-40",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "有關地層及基礎,下列敘述何者錯誤?",
     "options": [
       "淺基礎以基礎版承載其自身及以上建築物各種載重",
@@ -2146,7 +2173,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2157,13 +2184,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "群樁沉陷與接頭",
+    "explanationSummary": "基樁接頭不可設在基礎版面下二公尺",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "樁位上部通常受剪與彎曲作用較大，當規範要求基礎版面下三公尺以內不得設接頭時，二公尺處即落入禁限範圍。地層若相對樁身下沉，沿樁面附加向下摩擦力；其他沉陷也應依土層和載重方式估算。",
+    "optionExplanations": [
+      "淺基礎利用底版擴散上部及自重載重",
+      "沉陷可依試驗、壓縮或壓密方法計算",
+      "二公尺在三公尺禁設範圍",
+      "樁外土層向下位移可能附加負摩擦力"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《建築技術規則》建築構造編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "98-construction-41",
@@ -2493,7 +2547,7 @@
     "id": "98-construction-46",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "油漆工程",
     "question": "有關油漆之材料與施工,下列敘述何者錯誤?",
     "options": [
       "鋼料之表面溫度低於露點時,致塗布表面凝結水氣,不得塗布油漆",
@@ -2513,7 +2567,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2524,13 +2578,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "溶劑氣味與施工環境",
+    "explanationSummary": "耐候或硬度高不表示溶劑漆無危害",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "塗漆前表面需乾燥，鋼材接近或低於露點會有凝水；基面過熱會使溶劑或水揮發過快，影響附著及外觀。溶劑型產品可能有揮發性溶劑，須依安全資料表通風及防護，不可概稱對人體無害。",
+    "optionExplanations": [
+      "鋼面低於露點時會凝水，不能直接塗裝",
+      "基層過熱可能導致起泡，實際上限依產品",
+      "溶劑暴露可能有害，要看SDS與施工通風",
+      "水性乳膠漆可按規格用於室內"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會建築工程施工查核作業參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2518&type=C"
+      }
+    ]
   },
   {
     "id": "98-construction-47",
@@ -2692,7 +2773,7 @@
     "id": "98-construction-50",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土樓板",
     "question": "有關鋼筋混凝土單向版之鋼筋排置方式,下列敘述何者正確?",
     "options": [
       "長向鋼筋應排置於較接近構材外表面",
@@ -2712,7 +2793,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2723,13 +2804,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單向版主筋位置",
+    "explanationSummary": "短跨度方向是主受力方向，宜接近受拉面",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "一般四邊支承而按短向作單向跨的樓版，主筋沿短向傳遞邊跨彎矩，應放在該斷面的外排並保留保護層以增加有效深度。跨中為版底受拉；在連續支承的負彎矩區則是版頂受拉，不是所有短向主筋都放在同一高度。",
+    "optionExplanations": [
+      "若採短向單向跨，長向通常為分布筋",
+      "互換會改變主筋有效深度",
+      "沒有必要讓主筋與分布筋交錯成最外排",
+      "短向主筋接近受拉表面符合一般配置"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《結構混凝土施工規範》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "98-construction-51",
@@ -2865,7 +2973,7 @@
     "id": "98-construction-54",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地下施工",
     "question": "當開挖面在地下水位以下,且所選擇之擋土設施具有擋水功能時,有關背側之水壓力的評估敘述, 下列何者錯誤?",
     "options": [
       "當擋土設施底部貫入不透水地層時,背側水壓力的主要評估項目是靜態水壓力",
@@ -2885,7 +2993,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2896,13 +3004,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開挖水壓與監測",
+    "explanationSummary": "地層透水並不是免觀測水壓的理由",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "擋土壁貫入不透水層時，可依水頭差估靜水作用；滲透地層則要考慮流線及孔隙水壓。地震時的附加動態作用是另一項檢核。高透水砂礫層遇抽水、降雨與地下水補注易改變水位，監測方式不能只由地層透水性排除。",
+    "optionExplanations": [
+      "隔水條件下可先按靜水壓評估",
+      "有壁底滲流時宜按水頭分布計算",
+      "動態水壓可與地震等作用相關",
+      "不能從砂礫透水性推論不須觀測或評估"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《建築物基礎構造設計規範》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      }
+    ]
   },
   {
     "id": "98-construction-55",
@@ -3048,7 +3183,7 @@
     "id": "98-construction-57",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "吊裝機具",
     "question": "有關現場吊裝作業所用機械,下列敘述何者錯誤?",
     "options": [
       "設置鋼軌的定腳起重桿(Stiff Leg Derrick)適用於低層建築或平面較為細長建築物的施工",
@@ -3068,7 +3203,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3079,13 +3214,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "作業半徑與額定荷重",
+    "explanationSummary": "吊起同一重量時半徑增加會提高起重力矩",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "塔式起重機臂長或小車位置改變，應按載重表核對允許吊重，不存在半徑增加就更能吊重的一般規則。對同一懸吊荷重，半徑加大使力矩增加，常令額定吊重下降。支撐地基及設備構成亦須符合核定作業計畫。",
+    "optionExplanations": [
+      "定腳式設備視軌道與場地配置可供相應的工地",
+      "具外伸支腳機具需有足夠的地基支承",
+      "頂索機具的迴轉能力受張索配置和設備規格控制",
+      "增加半徑通常使額定吊重降低，不是增加"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部起重升降機具安全規則",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDAT0202.aspx?id=FL015025"
+      }
+    ]
   },
   {
     "id": "98-construction-58",
@@ -3367,7 +3529,7 @@
     "id": "98-construction-63",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "在製作完成的模板中先行放置粗粒料並安裝灌漿管,再將水泥砂漿利用壓力灌入粗粒料孔隙間製成之混凝土,是屬下列何種混凝土?",
     "options": [
       "輕質混凝土",
@@ -3387,7 +3549,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3398,13 +3560,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預置骨材再灌漿",
+    "explanationSummary": "先裝粗粒料，再灌砂漿填孔是預壘混凝土",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "預壘作法先在模板內安排粗粒料骨架及灌漿管，水泥砂漿填入骨材間空隙形成整體。它和拌合後再送入模板的普通混凝土不同；本題也未指定使用輕粒料、張拉鋼束或用真空脫水。",
+    "optionExplanations": [
+      "輕質是談密度，不是題述施工法",
+      "預力須先引入內部應力抵抗外載",
+      "真空混凝土用真空移除多餘水分",
+      "粗粒料先入模後灌漿正是預壘工法"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《結構混凝土施工規範》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "98-construction-64",
@@ -3480,7 +3669,7 @@
     "id": "98-construction-65",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基地調查",
     "question": "依建築技術規則,地下探勘調查點應均勻分布於基地內。每一基地至少兩孔,基地面積每多少平方公尺應設一調查點?",
     "options": [
       "300",
@@ -3500,7 +3689,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3511,13 +3700,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "探勘量的兩個面積基準",
+    "explanationSummary": "基地面積每600平方公尺，基礎面積另有基準",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "依題期地基調查條件，基地面積每600平方公尺應設一調查點，且同一基地至少兩點。要把基地面積與基礎所涵蓋的面積標準分開；後者在本類規定中使用300平方公尺。特大基地、探查差異或地質敏感區須依個案加密或增設。",
+    "optionExplanations": [
+      "這個數字用於基礎涵蓋面積，不是基地",
+      "題目所依基地面積量不是400",
+      "500亦非該基地規定門檻",
+      "600符合基地面積每一調查點的考期基準"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《建築技術規則》建築構造編",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "98-construction-66",

@@ -2537,7 +2537,7 @@
     "id": "101-construction-44",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼骨施工",
     "question": "下列有關鋼構造表面處理工法之敘述,何者錯誤?",
     "options": [
       "塗裝前之表面處理,其工作環境之表面濕度宜在85%以下",
@@ -2557,7 +2557,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2568,13 +2568,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "SRC鋼骨與表面塗裝",
+    "explanationSummary": "混凝土包覆的鋼骨不可一律照露明鋼構全塗裝",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "SRC鋼骨外有混凝土保護，組合界面還涉及握裹及受力傳遞。圖說可能要求局部防蝕或針對暴露鋼面塗裝，不能把一般露明鋼構的塗裝要求不分部位一概套用。噴砂粗糙度、塗膜厚度、環境濕度和表面溫度須配合材料規定。",
+    "optionExplanations": [
+      "濕度會影響結露及附著，須按規格控管",
+      "較大的粗糙度可能有利附著但會增加膜厚需求",
+      "混凝土包覆段不可不分界面功能直接套用",
+      "過熱可能造成揮發過快或塗膜缺陷"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 8,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《鋼骨鋼筋混凝土構造設計規範》",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/977"
+      }
+    ]
   },
   {
     "id": "101-construction-45",

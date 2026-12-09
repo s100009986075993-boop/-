@@ -2450,7 +2450,7 @@
     "id": "101-law-51",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用",
     "question": "下列那一種非都市土地,其建蔽率為40%,容積率120%?",
     "options": [
       "乙種建築用地",
@@ -2470,7 +2470,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2481,13 +2481,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "交通用地強度",
+    "explanationSummary": "交通用地一般建蔽率上限 40%，容積率上限 120%。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期與現行管制規則第 9 條所列比率是基本上限，不是個案必可取滿，地方依法可能酌降；本題在四類選項辨識中央法定表。",
+    "optionExplanations": [
+      "乙種一般為 60%、240%。",
+      "丁種一般為 70%、300%。",
+      "交通用地符合題示 40%、120%。",
+      "窯業一般為 60%、120%，建蔽率不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：非都市土地法規彙編",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_NLSC/uploadfile/3643186.pdf#page=865"
+      },
+      {
+        "title": "全國法規：非都市土地使用管制規則第 9 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=9"
+      }
+    ]
   },
   {
     "id": "101-law-52",
@@ -2579,7 +2610,7 @@
     "id": "101-law-54",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用",
     "question": "依區域計畫法施行細則之相關規定,非都市土地得劃定之使用分區,下列何者錯誤?",
     "options": [
       "森林區",
@@ -2599,7 +2630,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2610,13 +2641,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "區域計畫的分區名稱",
+    "explanationSummary": "獨稱「保護區」不是該題列的非都市使用分區名稱。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "區域計畫法施行細則考期條文及現行名目有森林、工業、風景等；不能把「山坡地保育區」簡稱為考題的「保護區」，也不能挪用都市計畫分區名稱。",
+    "optionExplanations": [
+      "森林區有明列。",
+      "工業區有明列。",
+      "風景區有明列。",
+      "非都市分區未以單稱「保護區」列一類。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 6,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：區域計畫法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070031"
+      },
+      {
+        "title": "全國法規：非都市土地使用管制規則第 2、3 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      }
+    ]
   },
   {
     "id": "101-law-55",

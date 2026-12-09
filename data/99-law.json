@@ -87,7 +87,7 @@
     "id": "99-law-03",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用",
     "question": "除依產業升級條例外,非都市土地申請開發需辦理土地使用分區變更時,下列何者正確?",
     "options": [
       "設立學校之土地面積達五公頃以上者,應變更為特定專用區",
@@ -107,7 +107,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -117,13 +117,44 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開發規模與分區",
+    "explanationSummary": "遊憩設施達 5 公頃以上變更為特定專用區。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期規則第 11 條分事業類型，不得只記單一門檻：一般工業及學校為 10 公頃，遊憩為 5 公頃，社區為 50 戶或 1 公頃。產業法另有程序時依當期特別規定，本題不問該例外。",
+    "optionExplanations": [
+      "學校應達 10 公頃，非 5。",
+      "社區應變更為鄉村區，不是都市計畫的住宅區。",
+      "一般工業達規模變更為工業區，不是特定專用區。",
+      "遊憩設施達 5 公頃，分區為特定專用區。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 1,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部：考期非都市土地法規彙編",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_NLSC/uploadfile/3643186.pdf#page=866"
+      },
+      {
+        "title": "全國法規：非都市土地使用管制規則第 11 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=11"
+      }
+    ]
   },
   {
     "id": "99-law-04",
@@ -1322,7 +1353,7 @@
     "id": "99-law-28",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關法人或團體必須依政府採購法辦理採購的規定,下列何者正確?\n①受機關補助\n②補助金額在公告金額以上\n③採購項目的執行限於國土範圍內\n④補助金額占採購金額半數以上",
     "options": [
       "①②③",
@@ -1342,7 +1373,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1352,20 +1383,51 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "補助採購適用",
+    "explanationSummary": "符合①受機關補助、②達公告金額及④占採購金額至少一半。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期及現行第 4 條要同時檢查補助來源、補助絕對額與占採購金額比率，二個金額條件都是看補助；其後由補助機關監督。沒有第③所述國土範圍條件。",
+    "optionExplanations": [
+      "加入非法定的③，漏掉④。",
+      "①②④為本條必要條件。",
+      "漏掉受機關補助，且加上非法定的③。",
+      "漏掉達公告金額，且加上非法定的③。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會：政府採購法 108 年修法前後對照",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=MTA4MDUyMuaOoeizvOazleS%2Fruato%2BaineaWh%2Be4veiqquaYjuiIh%2BWwjeeFp%2BihqF%2FlhazplovntrLnq5nniYhfLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9mYjE1NjBjNi04OWJjLTRmMGQtYTUxOS1lNGQ0NjdhMDZiNjIucGRm#page=3"
+      },
+      {
+        "title": "全國法規：政府採購法第 4 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=4"
+      }
+    ]
   },
   {
     "id": "99-law-29",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "有關營造業法之規定,下列敘述何者錯誤?",
     "options": [
       "工地主任應加入全國營造業工地主任公會",
@@ -1385,7 +1447,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1395,13 +1457,48 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "勘驗當場說明與簽章",
+    "explanationSummary": "勘驗時兩人都應在場說明，文件由專任工程人員簽章。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期第 41 條將到場說明與文件簽章分為兩件事，不能把工地主任的到場義務當作其負責簽章。公會與評鑑限制另見第 7、31、44 條；現行另有適用改制情形的公會例外。",
+    "optionExplanations": [
+      "考期工地主任應加入全國營造業工地主任公會。",
+      "考期技師型專任工程人員須加入營造業所在地各該技師公會。",
+      "簽章是專任工程人員，非工地主任，因此錯。",
+      "採購法辦理的營繕工程不得交給第三級綜合或專業營造業。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "總統府公報：營造業法原始條文及基本架構",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      },
+      {
+        "title": "內政部國土管理署：營造業法歷史沿革含 95、99 年修正",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/1144"
+      },
+      {
+        "title": "全國法規：現行營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "99-law-30",
@@ -3180,7 +3277,7 @@
     "id": "99-law-66",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造業法",
     "question": "有關營造業法專任工程人員之敘述,下列何者錯誤?",
     "options": [
       "除綜合營造業外,專業營造業亦應設置專任工程人員",
@@ -3200,7 +3297,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3210,13 +3307,48 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "專任的聘僱關係",
+    "explanationSummary": "專任工程人員應是繼續性從業人員，不是定期契約勞工。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "依考期及現行第 34 條，先判斷聘僱性質，再看資格與公會；不因定期契約到期可以再辦登記就讓定期聘僱合法。專業營造業的對應專業應查第 9 條。",
+    "optionExplanations": [
+      "綜合及專業營造業均有專任工程人員配置規定。",
+      "法律禁止定期契約勞工，是錯項。",
+      "題示適格技師科目或建築師證書屬資格類型，另須檢討從業條件。",
+      "技師型專任人員依公會規定加入公會後受聘，現行另有縣市改制例外。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "總統府公報：營造業法原始條文及基本架構",
+        "url": "https://www.president.gov.tw/Page/294/33406"
+      },
+      {
+        "title": "內政部國土管理署：營造業法歷史沿革含 95、99 年修正",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/1144"
+      },
+      {
+        "title": "全國法規：現行營造業法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110"
+      }
+    ]
   },
   {
     "id": "99-law-67",

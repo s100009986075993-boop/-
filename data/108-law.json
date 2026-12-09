@@ -266,7 +266,7 @@
     "id": "108-law-05",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物公共安全",
     "question": "依建築物公共安全檢查簽證及申報辦法規定,辦公、服務類(G-1)組樓地板面積在500 平方公尺以上者,應每幾年申報1 次?",
     "options": [
       "1 年",
@@ -286,7 +286,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -297,13 +297,44 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "G-1 申報頻率",
+    "explanationSummary": "辦公服務類 G-1 達 500 m²，查表為每兩年一次。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期按 107 年 2 月版第 5 條附表一，先定位 G-1 組，再查面積達 500 m² 的那列；未達 500 m² 的列為每四年。實務須檢核現行附表及使用類組。",
+    "optionExplanations": [
+      "一年不是本類組及面積所列週期。",
+      "兩年符合達 500 m² 的列。",
+      "三年不是本列。",
+      "四年是同組未達 500 m² 的週期，不能倒用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：107 年 2 月 21 日公安申報辦法及附表",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg024033/ch02/type1/gov10/num2/images/AA.pdf"
+      },
+      {
+        "title": "全國法規：現行公安簽證申報辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070149"
+      }
+    ]
   },
   {
     "id": "108-law-06",
@@ -3001,7 +3032,7 @@
     "id": "108-law-49",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫",
     "question": "有關國土計畫法規定有關公開展覽及公聽會之敘述,下列何者正確?",
     "options": [
       "國土計畫擬訂後送審議前,應公開展覽40 日及舉行公聽會",
@@ -3021,7 +3052,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3032,13 +3063,48 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公開展覽時程",
+    "explanationSummary": "一般使用許可符合受理條件，審議前公開展覽 30 日並舉行公聽會。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期國土計畫法第 12、13、25 條分開用：計畫送審前 30 日、計畫核定後展覽至少 90 日、使用許可審議前 30 日。C 講的是有意排出票示特殊案件的地方審議流程；不是指填海造地免公展，依考期第 25 條仍須在核轉中央後辦理。",
+    "optionExplanations": [
+      "擬訂送審前是 30 日，不是 40 日。",
+      "核定後展覽不少於 90 日，不是 60 日。",
+      "一般地方受理案件的 30 日及公聽會正確，不能將題示限定讀成免除中央審議案公展。",
+      "展期屆滿後的彙整期是 30 日，不是 15 日。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規：105 年制定國土計畫法",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20160106"
+      },
+      {
+        "title": "行政院公報：105 年國土計畫法施行細則",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg022112/ch02/type1/gov10/num1/Eg.pdf"
+      },
+      {
+        "title": "全國法規：現行國土計畫法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070230"
+      }
+    ]
   },
   {
     "id": "108-law-50",
@@ -3192,7 +3258,7 @@
     "id": "108-law-52",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫",
     "question": "國土計畫法有關國土功能分區之規定,下列敘述何者正確?",
     "options": [
       "國土功能分區依土地資源特性劃分為國土保育地區、農業發展地區、城鄉發展地區及環境敏感地區等四種",
@@ -3212,7 +3278,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3223,13 +3289,48 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "功能分區圖變更",
+    "explanationSummary": "為加強保育，可依上位計畫隨時將分區或分類改成較嚴格者。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期按原國土計畫法第 22 條與施行細則第 9 條。保育的分區圖檢討變更是單獨程序；一定規模或性質特殊的使用許可須先符合分區原則，本身不會變更功能分區。",
+    "optionExplanations": [
+      "第四類之一應為海洋資源地區；環境敏感地區不是取代它的功能分區。",
+      "既有計畫劃設內容下，為保育可調整為更嚴格分區或分類。",
+      "第 24 條許可以符合既有使用原則為前提，非變更原則。",
+      "使用許可不得變更功能分區或分類。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規：105 年制定國土計畫法",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL079242?date=20160106"
+      },
+      {
+        "title": "行政院公報：105 年國土計畫法施行細則",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg022112/ch02/type1/gov10/num1/Eg.pdf"
+      },
+      {
+        "title": "全國法規：現行國土計畫法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070230"
+      }
+    ]
   },
   {
     "id": "108-law-53",

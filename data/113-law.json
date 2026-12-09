@@ -5257,7 +5257,7 @@
     "id": "113-law-76",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "住宅法",
     "question": "依住宅法規定之經濟或社會弱勢者身分,係指家庭總收入平均分配全家人口之金額及家庭財產,未超過主管機關公告之一定標準,且應符合特定身分規定者,所稱特定身分不包含下列何者?",
     "options": [
       "65 歲以上之老人",
@@ -5277,7 +5277,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5288,13 +5288,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "弱勢身分與婚育保留",
+    "explanationSummary": "弱勢身分中的育兒認定為未成年子女至少 2 人，非 1 人。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期適用 112 年 12 月修正版第 4 條，仍須過收入與財產門檻，並具列舉身分。115 年 3 月增設婚育家庭保留比例，與同條第 2 項弱勢身分的二人門檻是不同制度。",
+    "optionExplanations": [
+      "65 歲以上老人是列舉身分。",
+      "低收入戶是列舉身分。",
+      "災民是列舉身分。",
+      "考期未成年子女須二人以上；只說一人以上太寬。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 8,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規：112 年 12 月 6 日住宅法",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawExport/FL063805?date=20231206&type=2#page=1"
+      },
+      {
+        "title": "全國法規：115 年修正版住宅法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070195"
+      }
+    ]
   },
   {
     "id": "113-law-77",

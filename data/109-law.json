@@ -1664,7 +1664,7 @@
     "id": "109-law-27",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物公共安全",
     "question": "有關現行建築物公共安全檢查簽證及申報制度,下列敘述何者錯誤?",
     "options": [
       "建築物公共安全檢查申報範圍有防火避難設施標準檢查、設備安全標準檢查及耐震能力評估檢查三大項",
@@ -1684,7 +1684,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1695,19 +1695,50 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "展期與免報",
+    "explanationSummary": "考期都更事業計畫報核可申請展期，並非免報。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "109 年適用 107 年 2 月版，分第 8 條展期與第 9 條提出完成證明等免報；都更事業計畫已報核仍在展期類，與完成補強的結果證明不同。後續展期程序有修正，現行案件須再查。",
+    "optionExplanations": [
+      "第 3 條列防火避難及設備安全標準檢查，以及耐震能力評估檢查。",
+      "合格人員補強設計及簽證文件屬考期展期事由，以一次為限。",
+      "報核加證明只是考期展期事由，非永久免申報。",
+      "依法檢具補強成果報告書並送備查，符合第 9 條免報路徑。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：107 年 2 月 21 日公安申報辦法及附表",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg024033/ch02/type1/gov10/num2/images/AA.pdf"
+      },
+      {
+        "title": "全國法規：現行公安簽證申報辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070149"
+      }
+    ]
   },
   {
     "id": "109-law-28",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法、都市計畫法及區域計畫法的規定,有關依建築法實施建築管理之敘述,下列何者錯誤?",
     "options": [
       "都市計畫範圍內土地實施建築管理之法定起始日,依都市計畫法第 40 條規定,係為當地都市計畫發布實施之日期",
@@ -1727,7 +1758,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1738,13 +1769,52 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非都市建築管理起始日",
+    "explanationSummary": "區域計畫公告日不等於個別地區實施建築管理之日。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期《實施區域計畫地區建築管理辦法》第 2 條所指，是區域計畫範圍內已依法劃定分區並編定使用地的地區，不是單憑區域計畫發布日。個案要查使用地編定公告及其他適用時點；供公眾使用或公有建物另受建築法管制。",
+    "optionExplanations": [
+      "都市計畫法第 40 條以都市計畫發布後實施建築管理。",
+      "區域計畫本身發布不是第 2 條所指定的實施建管日期，故選此。",
+      "實施建管前已完工，屬認定舊有合法建物的時點基準；仍應檢具證明。",
+      "公眾使用及公有建物另受建築法第 3 條管制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：實施區域計畫地區建築管理辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070123"
+      },
+      {
+        "title": "全國法規：建築法第 3 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=3"
+      },
+      {
+        "title": "全國法規：都市計畫法第 40 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=40"
+      },
+      {
+        "title": "彰化縣政府：實施建築管理日期判定說明",
+        "url": "https://www.chcg.gov.tw/TSO/tianzhong/07other/main.aspx?main_id=43618"
+      }
+    ]
   },
   {
     "id": "109-law-29",
@@ -2711,7 +2781,7 @@
     "id": "109-law-47",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則有關都市計畫地區設置雨水貯集滯洪設施之規定,下列何者錯誤?",
     "options": [
       "建築基地面積在1000 平方公尺以上者才須檢討設置",
@@ -2731,7 +2801,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2742,13 +2812,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雨水貯集滯洪",
+    "explanationSummary": "中央規則的一般基地免設門檻為 300 m² 以下，不是滿 1,000 m² 才檢討。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期及現行第 4 條之 3 另設山坡地已設滯洪、個別農舍及未增加建築面積的增改建等免設條件。無其他合法建物的新建案，最小容量用基地面積乘 0.045 m³/m²；還須核對個案適用的地方規定。",
+    "optionExplanations": [
+      "把基地面積門檻誤寫為 1,000 m²。",
+      "題設新建且基地無既有合法建物採此容量公式。",
+      "條文准許與基地保水或雨水貯留系統合併設計。",
+      "法定空地、地面層或筏基均是列舉可設位置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署：考期法規彙編第 4 條之 3",
+        "url": "https://www.nlma.gov.tw/uploads/files/e56a67b8bc08a4d7ecdf436ce39ae476.pdf#page=50"
+      },
+      {
+        "title": "全國法規：建築設計施工編第 4 條之 3",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=4-3"
+      }
+    ]
   },
   {
     "id": "109-law-48",
@@ -3125,7 +3226,7 @@
     "id": "109-law-56",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "依都市計畫定期通盤檢討實施辦法規定,都市計畫發布實施後,應即辦理通盤檢討之情形,不包含下列何者?",
     "options": [
       "區域計畫公告實施後,原已發布實施之都市計畫不能配合者",
@@ -3145,7 +3246,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3156,13 +3257,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "應即辦理通盤檢討",
+    "explanationSummary": "計畫實施滿一年、人民提出變更，不是立即通盤檢討事由。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "考期通盤檢討辦法第 14 至 16 條區分立即事由、兩年內限制與人民建議彙整。現行第 14 條增加與國土計畫等制度的銜接，本題 D 仍非應即事由。",
+    "optionExplanations": [
+      "原都市計畫不能配合已公告區域計畫，是考期列舉事由。",
+      "行政界線調整且原計畫無法配合，是考期列舉事由。",
+      "內政部指示以配合實際發展需要檢討，屬考期列舉事由。",
+      "一般民眾建議彙集為檢討參考，不因滿一年立即辦。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "高雄市政府：考期都市計畫定期通盤檢討實施辦法",
+        "url": "https://urbandesign.kcg.gov.tw/UD/web_upload/UDA005/000000017_20211223133147.pdf"
+      },
+      {
+        "title": "全國法規：現行都市計畫定期通盤檢討實施辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070004"
+      }
+    ]
   },
   {
     "id": "109-law-57",
@@ -3612,7 +3744,7 @@
     "id": "109-law-63",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國土計畫",
     "question": "關於全國國土計畫,下列敘述何者正確?",
     "options": [
       "全國國土計畫之計畫年期以不超過25 年為原則",
@@ -3632,7 +3764,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3643,13 +3775,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "全國計畫部門策略",
+    "explanationSummary": "部門空間發展策略包括住宅、產業、運輸、重要公共設施等。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "依考期 108 年 2 月修正的國土計畫法施行細則第 4 條，細分計畫年期、全國空間發展策略、成長管理及部門策略；縣市計畫內容另看第 6 條，不能混用層級。",
+    "optionExplanations": [
+      "計畫年期以不超過 20 年為原則。",
+      "題述環境品質與公共設施提供是地方層級內容，非全國第 4 條所列空間策略。",
+      "第 4 條第 4 款列舉題示各部門。",
+      "全國成長管理講城鄉總量與型態、未來發展地區和順序；題述農地區位屬地方層級。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 7,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報：108 年國土計畫法施行細則修正",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg025033/ch02/type1/gov10/num2/Eg.htm"
+      },
+      {
+        "title": "全國法規：國土計畫法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070241"
+      }
+    ]
   },
   {
     "id": "109-law-64",
@@ -4565,7 +4728,7 @@
     "id": "109-law-78",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "住宅法",
     "question": "依住宅法第 28 條規定,民間興辦之社會住宅係以新建建築物辦理者,其建築基地應符合之規定,下列何者錯誤?",
     "options": [
       "在實施都市計畫地區達500 平方公尺以上,且依都市計畫規定容積核算總樓地板面積達600 平方公尺以上",
@@ -4585,7 +4748,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4596,13 +4759,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 78 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "民間社宅新建基地",
+    "explanationSummary": "非都市例只列甲種、乙種各達 500 m²，未列丙種。",
+    "explanationBatch": "2026-12-07-113",
+    "solution": "109 年及現行住宅法第 28 條針對「民間興辦且新建」，都市計畫地區與非都市採不同要件；都市面積與容積換算樓地板面積兩門檻皆須符合。",
+    "optionExplanations": [
+      "都市計畫地區須基地至少 500 m² 且核算總樓地板至少 600 m²。",
+      "甲種基地認列，以達 500 m² 為門檻。",
+      "乙種基地認列，也須達 500 m²。",
+      "丙種不在第 28 條第 2 款內，面積達 500 m² 也不成立。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：住宅法及歷次沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regunu/1285"
+      },
+      {
+        "title": "全國法規：住宅法第 28 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070195&flno=28"
+      }
+    ]
   },
   {
     "id": "109-law-79",
