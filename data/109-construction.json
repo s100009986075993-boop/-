@@ -2181,7 +2181,7 @@
     "id": "109-construction-36",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工機具",
     "question": "起重機為工地不可或缺之機具,下列敘述何者錯誤?",
     "options": [
       "吊裝作業規劃需考慮建築材料的大小及作業範圍",
@@ -2201,7 +2201,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2212,19 +2212,46 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "塔式起重機迴轉及變幅",
+    "explanationSummary": "吊臂式塔吊能以臂架俯仰調整作業半徑",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "起重臂的迴轉與變幅是不同動作，俯仰式可改變吊臂角度以縮放半徑，水平臂式通常靠小車移動。吊裝規劃要核對物料、半徑、支承條件和該機具額定表，不能把吊臂式說成只能用水平固定撐梁迴轉。",
+    "optionExplanations": [
+      "物料大小重量與作業範圍是先決資訊",
+      "迴轉與變幅混淆，俯仰吊臂不是只能用水平臂",
+      "有外伸支腳的膠輪機須按核定工況架設",
+      "塔機可按方案內爬、外爬或利用結構支承"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部《起重升降機具安全規則》",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDAT0202.aspx?id=FL015025"
+      }
+    ]
   },
   {
     "id": "109-construction-37",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地盤改良",
     "question": "灌漿補強工法係利用藥液或灌漿材料,由建築物外部灌注至基礎底部以增加土壤支持能力。下列各種灌漿補強工法中,何者僅適用於乾淨砂土地盤的注入方式?",
     "options": [
       "滲透注入式",
@@ -2244,7 +2271,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2255,13 +2282,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "滲透灌漿與土層",
+    "explanationSummary": "滲透注入要求漿材能進入足夠開放的孔道",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "滲透灌漿依靠壓差讓漿材沿孔隙進入土層，而不以破裂、切削或整體推擠土體為主要方式。細料少而孔隙可連通的乾淨砂最符合本題假設；實作仍需比較土粒、漿粒、材料黏度與注入試驗，不表示只有某一種砂可用。",
+    "optionExplanations": [
+      "以孔隙滲透機理最符合乾淨砂題設",
+      "脈狀式以裂隙成脈，不靠等量原生孔隙",
+      "噴射以高能流切削和攪拌，可用在較多土型",
+      "擠壓注入主要推出並密實周圍土體"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國聯邦公路總署《地盤改良手冊》滲透灌漿",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi16028.pdf#page=174"
+      }
+    ]
   },
   {
     "id": "109-construction-38",

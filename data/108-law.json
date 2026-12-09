@@ -1548,7 +1548,7 @@
     "id": "108-law-23",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物安全維護",
     "question": "依建築技術規則建築設計施工編規定,供公眾使用建築物的何種空間至少應設置一處以上之緊急求救裝置?\n①室內停車空間 \n②車道 \n③安全梯間 \n④電梯車廂內",
     "options": [
       "①②",
@@ -1568,7 +1568,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1579,14 +1579,45 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "緊急求救裝置表",
+    "explanationSummary": "第 116 條之 2 表列室內停車空間及題示車道應設緊急求救裝置。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "考期須在安全維護裝置表按空間逐列，並只看緊急求救裝置欄。車道是表列汽車進出口至道路間通路；安全梯間按該表檢討的是其他裝置。另有設備本身求救規定不能混入。",
+    "optionExplanations": [
+      "①②皆在求救欄標示應設。",
+      "③不是求救欄的應設項目。",
+      "③④均非本表所問必設項。",
+      "④不是本條安全維護裝置表的空間列。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：考期建築設計施工編第 116 條之 2 表",
+        "url": "https://www.nlma.gov.tw/uploads/files/b900e8541e7bf949c03f44d1fa2add27.pdf#page=135"
+      },
+      {
+        "title": "全國法規：建築技術規則第 116 條之 2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=116-2"
+      }
+    ]
   },
   {
     "id": "108-law-24",
@@ -1823,7 +1854,7 @@
     "id": "108-law-28",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "老人住宅",
     "question": "依建築技術規則規定,有關老人住宅之設置,下列敘述何者錯誤?",
     "options": [
       "老人住宅之浴室含廁所者,每一處之樓地板面積應為4 平方公尺以上",
@@ -1843,7 +1874,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1854,13 +1885,44 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "交誼室門檻",
+    "explanationSummary": "交誼室門檻為超過 14 戶或受服務老人超過 20 人。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依考期及現行建築設計施工編第 294、295 條，戶數、人數為二擇一的觸發條件。達條件時至少一間交誼室為 40 m² 且須附設廁所，C 的錯在戶數與人數。",
+    "optionExplanations": [
+      "含廁所之浴室每處至少 4 m²。",
+      "公共服務空間合計至少每位居住者 2 m²。",
+      "正確為超過 14 戶或超過 20 人，不是 10 戶及 15 人。",
+      "臥室最多二人且至少 9 m²。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 3,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規：老人住宅第 294 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=294"
+      },
+      {
+        "title": "全國法規：第 295 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=295"
+      }
+    ]
   },
   {
     "id": "108-law-29",
@@ -4605,7 +4667,7 @@
     "id": "108-law-72",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物無障礙",
     "question": "有關供行動不便者使用之無障礙昇降設備相關規定,下列敘述何者正確?",
     "options": [
       "無障礙昇降機與群管理控制下之一般昇降機之呼叫按鈕必須合併設置",
@@ -4625,7 +4687,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4636,19 +4698,54 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "昇降機觸覺引導",
+    "explanationSummary": "點字呼叫鈕前方 30 cm 處，應設長 60、寬 30 cm 的異材質地面。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依 108 年 7 月生效規範第 403.2 節，觸覺可辨又不能妨礙輪椅通行。呼叫鈕、方向標誌及關門另依各節，不能誤讀最低開門時間為上限。",
+    "optionExplanations": [
+      "無障礙機的呼叫不能以必須與一般機合併設置為原則。",
+      "須提供沿路指引，不能只標在主要入口。",
+      "尺寸及位置同第 403.2 節，且不得形成輪椅障礙。",
+      "梯廳到達時至少五秒，不是不得多於五秒。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：考期無障礙規範沿革，108 年 7 月施行版",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      },
+      {
+        "title": "桃園市政府：無障礙設施設計規範全文",
+        "url": "https://free.tycg.gov.tw/wp-content/uploads/2023/06/3e801736-4776-46a6-b9f1-fc6429579b91.pdf"
+      },
+      {
+        "title": "全國法規：建築技術規則第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "108-law-73",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築物無障礙",
     "question": "有關無障礙停車位的設置規範,下列敘述何者正確?\n①無障礙停車位應設於最靠近建築物無障礙出入口或無障礙昇降機之位置 \n②停車空間之入口引導標誌應與行進方向平行,以利辨識 \n③在車道入口處及車道沿路轉彎處應設置明顯之指引標誌 \n④汽車停車位長度不得小於 550 公分、寬度不得小於300 公分",
     "options": [
       "②④",
@@ -4668,7 +4765,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4679,14 +4776,49 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "停車位位置與標誌",
+    "explanationSummary": "正確為①最靠近無障礙入口或電梯，及③入口和轉彎有指引。",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "依考期 108 年 7 月版第 802 至 804 節，先檢討位置與動線再檢尺寸。引導標誌須垂直行進方向；單一汽車位至少 600×350 cm，寬度含 150 cm 下車區。",
+    "optionExplanations": [
+      "②方向與④尺寸皆不符。",
+      "③正確，②應改為垂直。",
+      "①③兩項皆符合考期規定。",
+      "③正確，但④的長寬不足。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：考期無障礙規範沿革，108 年 7 月施行版",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      },
+      {
+        "title": "桃園市政府：無障礙設施設計規範全文",
+        "url": "https://free.tycg.gov.tw/wp-content/uploads/2023/06/3e801736-4776-46a6-b9f1-fc6429579b91.pdf"
+      },
+      {
+        "title": "全國法規：建築技術規則第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "108-law-74",

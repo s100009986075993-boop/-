@@ -2409,7 +2409,7 @@
     "id": "108-construction-41",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "塗裝施工",
     "question": "有關各種塗裝缺陷之現象與原因,下列敘述何者錯誤?",
     "options": [
       "白化:呈現塗膜發白混濁,原因之一為空氣濕度過高,空氣中之水分凝集於塗面而發白混濁",
@@ -2429,7 +2429,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2440,13 +2440,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "塗膜缺陷辨識",
+    "explanationSummary": "砂皮多先查外來粗粒及施工狀況，而非只怪木面油水",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "塗膜出現突起粗粒時，應檢查漆料沉澱、未濾除雜質、粉塵、過乾噴塗或塗布條件等。底材油水更常直接影響附著或潤濕，產生剝落、縮孔、局部發白等現象。實際查驗要依缺陷位置與多項施工記錄判定。",
+    "optionExplanations": [
+      "高濕使水氣凝聚，是塗膜白化可能成因",
+      "油脂或樹脂影響黏著可能剝離",
+      "不合適稀釋劑可影響流平與失光",
+      "砂皮應優先查污染顆粒與施工流平條件"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會工程施工查核參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2518&type=C"
+      }
+    ]
   },
   {
     "id": "108-construction-42",

@@ -1115,7 +1115,7 @@
     "id": "99-construction-18",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "隔震構造",
     "question": "使用中間樓層隔震工法的高層建築,隔震層通往上層的樓梯,其構法下列何者最為適當?",
     "options": [
       "樓梯懸吊於上方樓層,和下方樓層結構分離",
@@ -1135,7 +1135,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1146,13 +1146,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "跨隔震層樓梯",
+    "explanationSummary": "上部樓梯與下部獨立，避免跨層剛性短接",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "地震時隔震面上下可能有很大相對水平位移。由上方支承且與下方構造分離，可以避免梯體跨隔震面成為意外支撐；在可能接觸處要留可容納位移的空間，兼顧平時通行及震後疏散。其他構法須有等效的位移措施。",
+    "optionExplanations": [
+      "以上方為支承並與下方分離，能順應題示上部樓梯",
+      "僅把上端斷開不保證上層到達口的通行與避撞",
+      "側牆是否跨層及其力路未交代",
+      "欄杆不是承重梯體的合理支承系統"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物耐震設計規範及解說",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "99-construction-19",
@@ -1210,7 +1237,7 @@
     "id": "99-construction-20",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土品管",
     "question": "拆模後混凝土表面呈鐵銹般的黃褐色污染,一般稱為水垢,其成因與下列何者有關?",
     "options": [
       "水灰比過高",
@@ -1230,7 +1257,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1241,13 +1268,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "黃褐色表面沉積",
+    "explanationSummary": "含礦物的養護用水可能留黃褐色鏽狀污跡",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "含鐵或其他礦物質的水接觸混凝土後，水分蒸發、成分氧化或沉積，可能形成題述水垢。水灰比不直接提供特定色素，脫模劑和飛灰也可能造成成色不一但與題示機理不同。實案可查水源、表面分布及污染物成分。",
+    "optionExplanations": [
+      "水灰比高不直接解釋黃褐色礦物沉積",
+      "拌合或養護水的礦物質可留下該類污漬",
+      "脫模劑不當常影響色差或表層，不是本題水垢解釋",
+      "飛灰常造成整體色澤差異，不等於水垢"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "99-construction-21",

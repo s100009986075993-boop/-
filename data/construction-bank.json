@@ -6709,7 +6709,7 @@
     "id": "98-construction-28",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地坪裝修",
     "question": "有關內裝工程,下列敘述何者最不恰當?",
     "options": [
       "混凝土樓版張貼塑膠地磚時,必須確保基底材料充分乾燥狀態",
@@ -6729,7 +6729,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -6740,13 +6740,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "機械油與地材相容",
+    "explanationSummary": "不能一概將一般橡膠地磚用於油污場所",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "普通橡膠對部分礦物油或溶劑敏感，油污可能造成膨潤、軟化或黏著失效。機房有滴油風險時，要選具有相應耐油、耐磨與防滑數據的系統。既非所有橡膠都不能用，也不可不看耐油型號便指定。",
+    "optionExplanations": [
+      "混凝土地坪含水會妨礙塑膠地材黏著",
+      "普遍指定普通橡膠無法保證抗油",
+      "普通石膏板進水後可能降強度和變形",
+      "木地板與潮濕混凝土間常需隔潮"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會工程施工查核參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2518&type=C"
+      }
+    ]
   },
   {
     "id": "98-construction-29",
@@ -11004,7 +11031,7 @@
     "id": "99-construction-18",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "隔震構造",
     "question": "使用中間樓層隔震工法的高層建築,隔震層通往上層的樓梯,其構法下列何者最為適當?",
     "options": [
       "樓梯懸吊於上方樓層,和下方樓層結構分離",
@@ -11024,7 +11051,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -11035,13 +11062,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "跨隔震層樓梯",
+    "explanationSummary": "上部樓梯與下部獨立，避免跨層剛性短接",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "地震時隔震面上下可能有很大相對水平位移。由上方支承且與下方構造分離，可以避免梯體跨隔震面成為意外支撐；在可能接觸處要留可容納位移的空間，兼顧平時通行及震後疏散。其他構法須有等效的位移措施。",
+    "optionExplanations": [
+      "以上方為支承並與下方分離，能順應題示上部樓梯",
+      "僅把上端斷開不保證上層到達口的通行與避撞",
+      "側牆是否跨層及其力路未交代",
+      "欄杆不是承重梯體的合理支承系統"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築物耐震設計規範及解說",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "99-construction-19",
@@ -11099,7 +11153,7 @@
     "id": "99-construction-20",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土品管",
     "question": "拆模後混凝土表面呈鐵銹般的黃褐色污染,一般稱為水垢,其成因與下列何者有關?",
     "options": [
       "水灰比過高",
@@ -11119,7 +11173,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -11130,13 +11184,40 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "黃褐色表面沉積",
+    "explanationSummary": "含礦物的養護用水可能留黃褐色鏽狀污跡",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "含鐵或其他礦物質的水接觸混凝土後，水分蒸發、成分氧化或沉積，可能形成題述水垢。水灰比不直接提供特定色素，脫模劑和飛灰也可能造成成色不一但與題示機理不同。實案可查水源、表面分布及污染物成分。",
+    "optionExplanations": [
+      "水灰比高不直接解釋黃褐色礦物沉積",
+      "拌合或養護水的礦物質可留下該類污漬",
+      "脫模劑不當常影響色差或表層，不是本題水垢解釋",
+      "飛灰常造成整體色澤差異，不等於水垢"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署結構混凝土施工規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/932"
+      }
+    ]
   },
   {
     "id": "99-construction-21",
@@ -32743,7 +32824,7 @@
     "id": "103-construction-52",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋面防水",
     "question": "有關屋頂柏油油毛氈防水施工,下列敘述何者錯誤?",
     "options": [
       "油毛氈搭接處之寬度,縱橫各為10cm 以上",
@@ -32763,7 +32844,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -32774,13 +32855,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "油毛氈搭接方向",
+    "explanationSummary": "由低向高鋪設，使上幅覆在下幅順著水流",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "在斜面上先由屋簷或較低部位開始，再讓上方片材覆於低處已鋪的片材，可減少水流進入搭接。若從高往低安裝又把後鋪片壓在上方，會有逆水接縫。搭接寬度與修補方式應依本題材料系統及適用圖規。",
+    "optionExplanations": [
+      "搭接要有足夠寬度，題中採傳統10厘米基準",
+      "起皺和夾氣須依工法切開修補並重作搭接",
+      "折角要確保轉折貼合與連續覆蓋",
+      "由高往低容易形成逆水搭接，並非本題正常鋪序"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 9,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署建築施工規範章次",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/bizupdates/4740"
+      }
+    ]
   },
   {
     "id": "103-construction-53",
@@ -33235,7 +33343,7 @@
     "id": "103-construction-61",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "石材施工",
     "question": "有關建築外牆石材之設計與施工,下列敘述何者錯誤?",
     "options": [
       "除特殊規定外,石材顏色變化及明暗對比強烈者,應作分類選取",
@@ -33255,7 +33363,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -33266,13 +33374,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆石材選料",
+    "explanationSummary": "供應來源控制有助材料外觀與工程性能一致",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "外牆天然石材的色澤、層理、孔隙和強度會因礦源而變化。按本題施工規格，應控制同一來源並先排色，不能概說不同礦區礦脈一概可混用。卸料儲存須隔離濕氣和污染，外露側邊亦須配合可見面加工，避免成品突兀。",
+    "optionExplanations": [
+      "先分選顏色可避免不合核定樣板的色差",
+      "不控制礦源不符合本題選料要求",
+      "離地、離牆可減少濕氣污染和碰損",
+      "外露邊通常應與相鄰可見面協調"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 10,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會建築工程施工查核參考",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2588&lang=1&type=C"
+      }
+    ]
   },
   {
     "id": "103-construction-62",
@@ -44390,7 +44525,7 @@
     "id": "106-construction-06",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木質建材",
     "question": "在厚度相同的條件下,結構承載力最強的加工木作板材是:",
     "options": [
       "夾板",
@@ -44410,7 +44545,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -44421,13 +44556,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "夾板的層間配向",
+    "explanationSummary": "同厚度比較，結構用夾板的交錯木單板能有效傳力",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "夾板由多層單板交錯膠合，能讓面內不同方向分攤變形，減少天然木材單向弱點。在題列各板材採一般常用品質下，夾板最常用作結構覆面。實際承載須參考使用等級、木種、鋪設方向、跨度和濕度，不可只由厚度斷定。",
+    "optionExplanations": [
+      "交錯單板形成有承載能力的連續板",
+      "鑽泥類常強調防火、吸音等性質",
+      "木心板多用家具基材，承載依其構造",
+      "甘蔗板多作非結構裝修或隔熱"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林務署《Wood Handbook》",
+        "url": "https://research.fs.usda.gov/treesearch/37440"
+      }
+    ]
   },
   {
     "id": "106-construction-07",
@@ -47921,7 +48083,7 @@
     "id": "106-construction-64",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造施工",
     "question": "木料有多種接合方式,下列何者不屬於工地現場木料的接合方式?",
     "options": [
       "榫接",
@@ -47941,7 +48103,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -47952,13 +48114,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木料現場接合方式",
+    "explanationSummary": "壓接較不是一般工地木作的接合分類",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "現場木材依構造可能用榫卯、搭接或對接，並以合格五金、螺栓或其他方法固定。工廠製造膠合木時有加壓黏合的製程，但不能因此把「壓接」當成與搭、對、榫並列的常規工地木料接頭。真正可承載的接合仍須有力學設計。",
+    "optionExplanations": [
+      "榫卯可在現場組裝並傳力",
+      "搭接讓構件重疊並以合適方式固定",
+      "對接兩端也可配夾板、五金作接合",
+      "壓合屬材料製造概念或其他材料工法，非一般現場木接頭分類"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 7,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林務署《Wood Handbook》",
+        "url": "https://research.fs.usda.gov/treesearch/37440"
+      }
+    ]
   },
   {
     "id": "106-construction-65",
@@ -56442,7 +56631,7 @@
     "id": "108-construction-41",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "塗裝施工",
     "question": "有關各種塗裝缺陷之現象與原因,下列敘述何者錯誤?",
     "options": [
       "白化:呈現塗膜發白混濁,原因之一為空氣濕度過高,空氣中之水分凝集於塗面而發白混濁",
@@ -56462,7 +56651,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -56473,13 +56662,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "塗膜缺陷辨識",
+    "explanationSummary": "砂皮多先查外來粗粒及施工狀況，而非只怪木面油水",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "塗膜出現突起粗粒時，應檢查漆料沉澱、未濾除雜質、粉塵、過乾噴塗或塗布條件等。底材油水更常直接影響附著或潤濕，產生剝落、縮孔、局部發白等現象。實際查驗要依缺陷位置與多項施工記錄判定。",
+    "optionExplanations": [
+      "高濕使水氣凝聚，是塗膜白化可能成因",
+      "油脂或樹脂影響黏著可能剝離",
+      "不合適稀釋劑可影響流平與失光",
+      "砂皮應優先查污染顆粒與施工流平條件"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 5,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會工程施工查核參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2518&type=C"
+      }
+    ]
   },
   {
     "id": "108-construction-42",
@@ -61113,7 +61329,7 @@
     "id": "109-construction-36",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工機具",
     "question": "起重機為工地不可或缺之機具,下列敘述何者錯誤?",
     "options": [
       "吊裝作業規劃需考慮建築材料的大小及作業範圍",
@@ -61133,7 +61349,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -61144,19 +61360,46 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "塔式起重機迴轉及變幅",
+    "explanationSummary": "吊臂式塔吊能以臂架俯仰調整作業半徑",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "起重臂的迴轉與變幅是不同動作，俯仰式可改變吊臂角度以縮放半徑，水平臂式通常靠小車移動。吊裝規劃要核對物料、半徑、支承條件和該機具額定表，不能把吊臂式說成只能用水平固定撐梁迴轉。",
+    "optionExplanations": [
+      "物料大小重量與作業範圍是先決資訊",
+      "迴轉與變幅混淆，俯仰吊臂不是只能用水平臂",
+      "有外伸支腳的膠輪機須按核定工況架設",
+      "塔機可按方案內爬、外爬或利用結構支承"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部《起重升降機具安全規則》",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDAT0202.aspx?id=FL015025"
+      }
+    ]
   },
   {
     "id": "109-construction-37",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地盤改良",
     "question": "灌漿補強工法係利用藥液或灌漿材料,由建築物外部灌注至基礎底部以增加土壤支持能力。下列各種灌漿補強工法中,何者僅適用於乾淨砂土地盤的注入方式?",
     "options": [
       "滲透注入式",
@@ -61176,7 +61419,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -61187,13 +61430,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "滲透灌漿與土層",
+    "explanationSummary": "滲透注入要求漿材能進入足夠開放的孔道",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "滲透灌漿依靠壓差讓漿材沿孔隙進入土層，而不以破裂、切削或整體推擠土體為主要方式。細料少而孔隙可連通的乾淨砂最符合本題假設；實作仍需比較土粒、漿粒、材料黏度與注入試驗，不表示只有某一種砂可用。",
+    "optionExplanations": [
+      "以孔隙滲透機理最符合乾淨砂題設",
+      "脈狀式以裂隙成脈，不靠等量原生孔隙",
+      "噴射以高能流切削和攪拌，可用在較多土型",
+      "擠壓注入主要推出並密實周圍土體"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國聯邦公路總署《地盤改良手冊》滲透灌漿",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi16028.pdf#page=174"
+      }
+    ]
   },
   {
     "id": "109-construction-38",
@@ -82409,7 +82679,7 @@
     "id": "113-construction-44",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆石材",
     "question": "張貼石材若以水泥砂漿為黏著材料,日後經雨水浸淋易產生游離石灰水滲出施工勾縫,乾燥後形成白色碳酸鈣污斑之吐白現象。關於防止吐白現象的方法,下列施工方式何者錯誤?",
     "options": [
       "勾縫以矽酯膠填縫,以防滲水入侵",
@@ -82429,7 +82699,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -82440,13 +82710,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "洞石填孔與白華",
+    "explanationSummary": "洞石開孔可成補水路徑，不能一概以孔保持開放防白華",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "水從接縫、毛孔滲入，可溶成分再隨水移到外表析出。題意所指多孔洞石的防護須控制孔洞、水源及砂漿均勻性：與工法相容的填孔、背塗或防水層會降低水路，有通氣排水空腔的乾掛系統是另一個層級，不可混為一談。",
+    "optionExplanations": [
+      "相容填縫可減少雨水由接縫進入",
+      "適當防水砂漿可減少基層傳水",
+      "開放石面孔隙不能保證排濕且會讓水進入",
+      "避免乾拌後澆水亦可減少基層不均與孔隙"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 6,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會建築工程施工查核參考",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2588&lang=1&type=C"
+      }
+    ]
   },
   {
     "id": "113-construction-45",

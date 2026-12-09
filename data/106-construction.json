@@ -281,7 +281,7 @@
     "id": "106-construction-06",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木質建材",
     "question": "在厚度相同的條件下,結構承載力最強的加工木作板材是:",
     "options": [
       "夾板",
@@ -301,7 +301,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -312,13 +312,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "夾板的層間配向",
+    "explanationSummary": "同厚度比較，結構用夾板的交錯木單板能有效傳力",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "夾板由多層單板交錯膠合，能讓面內不同方向分攤變形，減少天然木材單向弱點。在題列各板材採一般常用品質下，夾板最常用作結構覆面。實際承載須參考使用等級、木種、鋪設方向、跨度和濕度，不可只由厚度斷定。",
+    "optionExplanations": [
+      "交錯單板形成有承載能力的連續板",
+      "鑽泥類常強調防火、吸音等性質",
+      "木心板多用家具基材，承載依其構造",
+      "甘蔗板多作非結構裝修或隔熱"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林務署《Wood Handbook》",
+        "url": "https://research.fs.usda.gov/treesearch/37440"
+      }
+    ]
   },
   {
     "id": "106-construction-07",
@@ -3812,7 +3839,7 @@
     "id": "106-construction-64",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造施工",
     "question": "木料有多種接合方式,下列何者不屬於工地現場木料的接合方式?",
     "options": [
       "榫接",
@@ -3832,7 +3859,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3843,13 +3870,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木料現場接合方式",
+    "explanationSummary": "壓接較不是一般工地木作的接合分類",
+    "explanationBatch": "2026-12-07-115",
+    "solution": "現場木材依構造可能用榫卯、搭接或對接，並以合格五金、螺栓或其他方法固定。工廠製造膠合木時有加壓黏合的製程，但不能因此把「壓接」當成與搭、對、榫並列的常規工地木料接頭。真正可承載的接合仍須有力學設計。",
+    "optionExplanations": [
+      "榫卯可在現場組裝並傳力",
+      "搭接讓構件重疊並以合適方式固定",
+      "對接兩端也可配夾板、五金作接合",
+      "壓合屬材料製造概念或其他材料工法，非一般現場木接頭分類"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 7,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林務署《Wood Handbook》",
+        "url": "https://research.fs.usda.gov/treesearch/37440"
+      }
+    ]
   },
   {
     "id": "106-construction-65",
