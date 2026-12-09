@@ -358,7 +358,7 @@
     "id": "103-law-06",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,防空避難設備之附建標準,下列何者正確?",
     "options": [
       "五層以上非供公眾使用之建築物,按建築面積全部附建",
@@ -378,7 +378,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -389,13 +389,44 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "演藝場附建避難設備",
+    "explanationSummary": "題年演藝場屬按建築面積全數附建的指定用途，二層並不排除。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "按指定適用地區的第141條附建表，先核對用途，再看樓層及計算基準。對戲院、電影院、歌廳、舞廳、演藝場等指定場所，不可將一般建築物層數門檻或半數附建標準套用。",
+    "optionExplanations": [
+      "非供公眾使用建築的全數門檻是六層，不是五層。",
+      "演藝場屬當年按建築面積全數附建的用途。",
+      "工廠不能從四層直接推出全數附建。",
+      "圖書館三層並非題年全數附建的對應條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 1,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "現行建築技術規則建築設計施工編第141條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=141"
+      },
+      {
+        "title": "國土署第六章歷史條文及解釋",
+        "url": "https://www.nlma.gov.tw/uploads/files/007510e91d9efc570983499915d579fd.pdf#page=72"
+      }
+    ]
   },
   {
     "id": "103-law-07",
@@ -628,7 +659,7 @@
     "id": "103-law-11",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列何者為無窗戶居室?",
     "options": [
       "50 m² 以下之居室,天花板下方80 cm 內,有效通風面積達百分之三",
@@ -648,7 +679,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -659,13 +690,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無窗戶居室的採光比例",
+    "explanationSummary": "200平方公尺居室有效採光6平方公尺，僅3%，低於法定5%。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "第1條分採光和通風判斷。採光設計先按有效面積與所在位置計算，再除以居室樓地板。低於5%即符合該款，恰達5%不算未達；通風另看題列小於、等於或超過50平方公尺的級距。",
+    "optionExplanations": [
+      "50平方公尺以下達3%通風，未落入此項低於門檻。",
+      "100平方公尺以上按超過50級距，若有效通風達2%則不低於該項門檻。",
+      "5／100恰為5%，並非未達。",
+      "6／200＝3%，低於5%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "103-law-12",
@@ -1511,7 +1569,7 @@
     "id": "103-law-24",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "建築物依建築法得「強制拆除」之情況,不包含下列何者?",
     "options": [
       "未依規定辦理建築物公共安全檢查簽證或申報者",
@@ -1531,7 +1589,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1542,19 +1600,50 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "未報勘驗與強制拆除",
+    "explanationSummary": "單純未依法按時申報施工勘驗，依第87條主要是罰鍰並得停工或補辦，不是題問強拆事由。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "題目區分建築法明定的裁罰種類：施工程序違反須按第56及87條處置，不能直接類推其他法條的拆除權。若同時存在用地、違建或公共安全違規，自另依適用條文，並非完全免責。",
+    "optionExplanations": [
+      "公共安全檢查未辦，在第91條所定條件及程序下可有後續拆除處置。",
+      "擅自變更使用也列於第91條管理，涉及必要處置須依法辦理。",
+      "違反法定退讓有專門裁處與拆除依據。",
+      "未按時報勘驗是施工程序違反，不能單據此套用強拆。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第87條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=87"
+      },
+      {
+        "title": "建築法第91條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=91"
+      }
+    ]
   },
   {
     "id": "103-law-25",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "某建造執照案申請,於103 年7 月1 日建造執照核准,起造人於103 年7 月16 日接獲通知領取建造執照,起造人於103 年8 月1 日領得建造執照,包括開工展期期程,起造人最晚應於何時開工?",
     "options": [
       "103 年12 月31 日",
@@ -1574,7 +1663,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1585,13 +1674,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開工期限起算與展期",
+    "explanationSummary": "題年從103年8月1日領得建照起算，通常六個月加一次三個月展期，對應104年4月30日。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "建築法第54條用「領得」起算，不以核准日或接獲通知日為準。依本題日曆月份計算，原期限至104年1月底，依法辦妥一次三個月展期後到104年4月底。展期須敘明理由提出，不是自動取得。",
+    "optionExplanations": [
+      "把較早的核准日期混作起點，且未依題意算展期。",
+      "接獲領照通知不等於領得，且只算較短期間。",
+      "若以核准日錯算月份，會提前到3月底。",
+      "領得日正確，加足依法可申請的三個月後為4月底。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第54條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=54"
+      }
+    ]
   },
   {
     "id": "103-law-26",
@@ -1882,7 +1998,7 @@
     "id": "103-law-30",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,下列何者應全部計入容積總樓地板面積?",
     "options": [
       "安全梯之梯間",
@@ -1902,7 +2018,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1913,13 +2029,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般昇降機機道計容積",
+    "explanationSummary": "可依第162條例外處理的是緊急昇降機機道；一般昇降機機道不在本題例外。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "對每個選項判斷是否具有免計條款，而不是問它可否在任意情況下全免。安全梯、管委會空間與依法設置的停車可能按條文附帶條件免計；一般昇降機道不能靠相同名稱誤套緊急用的規定。",
+    "optionExplanations": [
+      "安全梯梯間屬條列可有限免計的項目。",
+      "依法設置的管理委員會使用空間有免計條件。",
+      "自行增設的停車空間可按題年規範條件計算，非全部當然計入。",
+      "未限定為緊急用機道，不能套免計條款。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第162條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=162"
+      }
+    ]
   },
   {
     "id": "103-law-31",
@@ -2580,7 +2723,7 @@
     "id": "103-law-40",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫",
     "question": "依全國區域計畫,下列何者非屬第2 級環境敏感地區?",
     "options": [
       "古蹟保存區",
@@ -2600,7 +2743,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2611,13 +2754,44 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "古蹟保存區的敏感分級",
+    "explanationSummary": "依題年全國區域計畫的清單，古蹟保存區為第一級，不是第二級。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "環境敏感地區分級取決於各類查詢項目，而不是將任何文資、地質或交通限制一律歸同一級。題目應按103年全國區域計畫的分類表，工程實案則須核對所在地最新公告及個別管制。",
+    "optionExplanations": [
+      "古蹟保存區是第一級的項目。",
+      "嚴重地層下陷列入題年的第二級項目。",
+      "國家級重要濕地須按題年所分的具體範圍判別，不能與核心保育、復育分區不加區分。",
+      "大眾捷運系統兩側禁限建範圍是題列的第二級類型。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "區域計畫法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070030"
+      },
+      {
+        "title": "國土署全國區域計畫環境敏感地區名單",
+        "url": "https://eland.nlma.gov.tw/seportal/Web_Payment"
+      }
+    ]
   },
   {
     "id": "103-law-41",
@@ -4020,7 +4194,7 @@
     "id": "103-law-61",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築",
     "question": "按建築技術規則山坡地建築專章,砂礫層河岸高度超過 5 m 的山坡地,在退讓不得開發建築的範圍後,下列何者在有適當的邊坡穩定之處理,得有條件開發建築?",
     "options": [
       "圖示 A",
@@ -4040,7 +4214,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4051,7 +4225,7 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-law/103-61.webp",
@@ -4063,7 +4237,38 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "砂礫層河岸退讓距離",
+    "explanationSummary": "河岸高超過5公尺時，砂礫層30°至未達45°級距需避開岸高一半的管制範圍。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "第262條第1項第6款第1目的表按地質和邊坡角度分列。砂礫層θ小於45°的範圍為H/2；45°至未達60°則為2H/3。題問具適當邊坡穩定後的有條件開發，仍須在相應管制範圍外。",
+    "optionExplanations": [
+      "較陡級距退H/2不能保證超過所需的2H/3。",
+      "H/3也低於較陡砂礫層級距的2H/3。",
+      "30°至未達45°的砂礫層，X超過H/2才在表列範圍外。",
+      "H/4不足以避開H/2範圍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第262條表",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=262"
+      },
+      {
+        "title": "內政部建築研究所：考期前山坡地建築專章檢討所附河岸退讓表",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMzA3LzE0NDc5Mjk5NjUxLnBkZg%3D%3D#page=86"
+      }
+    ]
   },
   {
     "id": "103-law-62",

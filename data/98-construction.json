@@ -1121,7 +1121,7 @@
     "id": "98-construction-18",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆防火",
     "question": "有關鋁合金帷幕牆建築物之外周構造,下列何者最易成為火災時外牆開口向上層延燒的途徑?",
     "options": [
       "鋁合金帷幕牆系統單元中,高90 cm 之玻璃層窗間牆(Spandrel)",
@@ -1141,7 +1141,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1152,13 +1152,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "層間阻隔不能只看玻璃帶高度",
+    "explanationSummary": "圖示90公分玻璃層間帶，不等同已驗證的防火阻隔。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "帷幕牆層間防火須檢核樓板端與外牆之間的連續阻隔。普通玻璃的層間帶就算高90公分，也不能由高度推定具備足夠的耐火能力；應依整套構造、樓板邊緣填塞和經核定的耐火性能比較，而非只量玻璃露出尺寸。",
+    "optionExplanations": [
+      "正確：玻璃帶的幾何高度本身不能代替耐火及層間封堵。",
+      "鍍鋅鐵板可作墊背部分，仍需依整套組合確認性能。",
+      "連續防火填塞用來處理牆板與樓板邊緣的縫隙，不是題設最薄弱項。",
+      "實體砌體可成為阻隔的一部分，但厚度及接點仍依防火設計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：帷幕牆防火性能與層間封堵",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMjkzLzE0NDc5MzAxMzMxLnBkZg%3D%3D#page=36"
+      }
+    ]
   },
   {
     "id": "98-construction-19",

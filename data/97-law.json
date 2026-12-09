@@ -1581,7 +1581,7 @@
     "id": "97-law-24",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "防空避難室之附建規定,以下何者為正確?",
     "options": [
       "非供公眾使用之建築物,其層數在六層以上者,應按建築面積全部附建",
@@ -1601,7 +1601,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1611,13 +1611,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "指定區域非供公眾使用避難設備",
+    "explanationSummary": "依考期標準，指定適用地區內非供公眾使用建築六層以上者按建築面積全部附建。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "解題前先判斷是否在第140條的指定適用地區，再依第141條區分非供公眾使用和實際用途。第142條的200平方公尺是兼用限制的分界，不是附建比率或適用樓層。",
+    "optionExplanations": [
+      "六層以上且符合適用條件時，按建築面積全數附建。",
+      "供公眾使用仍須按用途、樓層等標準，不是一律全數。",
+      "未達200平方公尺依法得兼作他種用途，仍須符合地方規定。",
+      "達200平方公尺不得因此任意兼作其他使用，題年原則限停車。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "現行建築技術規則建築設計施工編第141條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=141"
+      },
+      {
+        "title": "國土署第六章歷史條文及解釋",
+        "url": "https://www.nlma.gov.tw/uploads/files/007510e91d9efc570983499915d579fd.pdf#page=72"
+      }
+    ]
   },
   {
     "id": "97-law-25",
@@ -2551,7 +2582,7 @@
     "id": "97-law-38",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "依非都市土地管制規則規定,於原使用分區內申請使用地變更編定,或因興辦事業計畫變更,達開發許可之申請規模,仍須依開發許可之相關程序辦理。下列非都市土地開發許可分區及用地變更規模條件,何者有誤?",
     "options": [
       "申請開發社區計畫達50 戶土地面積在1 公頃以上者,應變更為特定專用區",
@@ -2571,7 +2602,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2581,13 +2612,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅社區與特定專用區門檻",
+    "explanationSummary": "達規模的住宅社區在本條歸鄉村區，不能把學校、高爾夫球場等的特定專用區套用。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "土地使用管制規則第11、30條應連讀。原分區內的變更達規模仍可能須走開發許可；規模與變更後分區要按用途分別認定。住宅社區是50戶或1公頃的門檻，不宜誤讀為兩個皆須達。",
+    "optionExplanations": [
+      "應變更為鄉村區，並非特定專用區。",
+      "題年一般10公頃工業開發歸工業區；後來另有其他工業專案門檻。",
+      "申請設校達10公頃是特定專用區。",
+      "高爾夫球場達10公頃是特定專用區。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=11"
+      }
+    ]
   },
   {
     "id": "97-law-39",
@@ -3565,7 +3623,7 @@
     "id": "97-law-53",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,主管建築機關審查建築物工程圖樣及說明書,應就規定項目為之,其餘項目由建築師或建築師及專業工業技師依建築法規定簽證負責。下列何者非屬主管建築機關應審查之規定項目?",
     "options": [
       "建築物結構設計",
@@ -3585,7 +3643,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3595,13 +3653,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "規定項目查核與結構簽證",
+    "explanationSummary": "通常實質結構設計是專業簽證項目，不是地方建管的規定項目清單。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "建築法第34條區分地方機關列管項目與建築師、技師簽證。機關可依法抽查、審查特殊結構或鑑定；不能將有權查核或要求報告等同機關代負一般詳細結構設計。",
+    "optionExplanations": [
+      "一般實質結構設計在專業簽證範圍。",
+      "土地權利文件是建照申請和查核基礎。",
+      "地基調查作為應檢文件可由機關查核，內容仍由專業人員負責。",
+      "建築用途須核對土地使用及管理規定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第34條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=34"
+      },
+      {
+        "title": "國土署公布審查和簽證抽查作業要點沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/188"
+      }
+    ]
   },
   {
     "id": "97-law-54",
@@ -3734,7 +3823,7 @@
     "id": "97-law-56",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關「防空避難設備」之設計及構造準則規定,下列敘述何者錯誤?",
     "options": [
       "天花板高度或地板至梁底之高度不得小於二‧一公尺",
@@ -3754,7 +3843,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3764,19 +3853,50 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "避難設備構造不能只看名稱",
+    "explanationSummary": "考期的避難設備構造須依條文的部位、厚度及使用條件，不能概括說成加強磚造或鋼筋混凝土二選一。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "舊第144條按露出地面之外牆及頂板等部位訂規格，並分淨高、進出口等要求；構造形式不能抹去各部位的條件。115年7月起有新版，考古題仍以適用考期為準。",
+    "optionExplanations": [
+      "考期天花板或梁下高度最低2.1公尺。",
+      "未達240平方公尺仍為兩處要求，其中一處可採題列的戶外爬梯式出口。",
+      "這個一概二選一的說法不符合當期分部位構造規定。",
+      "達200平方公尺時兼用原則限停車。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "現行建築技術規則建築設計施工編第144條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=144"
+      },
+      {
+        "title": "行政院公報舊版第144條修正資料",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg027012/ch02/type1/gov10/num1/Eg.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "97-law-57",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "建築物外殼耗能量計算係以外牆中心線多少公尺內的空間做為檢討外周區熱負荷之計算標準?",
     "options": [
       "三公尺",
@@ -3796,7 +3916,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3806,13 +3926,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外周區計算深度",
+    "explanationSummary": "外殼耗能外周區由外牆中心線向內取5公尺作為計算深度。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "這是用於外周區熱負荷模型的定義，取中心線向室內的深度；不是一般每面牆的幾何退縮，也不是計算整層室內面積。後來的節能規範仍可見這個定義，實案另按適用類型、版本及其他參數檢討。",
+    "optionExplanations": [
+      "3公尺不是本題外周區的深度。",
+      "5公尺符合耗能計算定義。",
+      "6公尺會把較深內區錯併為外周區。",
+      "8公尺不是規範深度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編綠建築節能規定",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "國土署：耗能計算法外周區定義",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1120522-9.pdf#page=142"
+      }
+    ]
   },
   {
     "id": "97-law-58",
@@ -5254,7 +5405,7 @@
     "id": "97-law-80",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "下列那一項不符現行法令規定?",
     "options": [
       "台北市之主要計畫由台北市政府自行核定,並由內政部備查",
@@ -5274,7 +5425,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5284,12 +5435,39 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "首都主要計畫核定權",
+    "explanationSummary": "臺北市主要計畫由內政部核定，轉報行政院備案，並非由臺北市自行核定。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "區分主要與細部計畫，以及擬定、核定與備案。在題年第20條首都規則下，核定層級不能與細部計畫的地方核定混用；立樁及第一期開發另分別看第23、17條。",
+    "optionExplanations": [
+      "把市府、內政部與行政院的權責順序弄錯。",
+      "細部計畫發布後一年內豎立都市計畫樁，為第23條規定。",
+      "題年都市計畫定期通盤檢討適用三年或五年的檢討制度。",
+      "第一期發展地區主要計畫發布實施後，最長二年完成細部計畫。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 8,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第20條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=20"
+      }
+    ]
   }
 ]

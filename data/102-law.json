@@ -2421,7 +2421,7 @@
     "id": "102-law-36",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "按都市計畫公共設施用地多目標使用辦法,停車場用地類別,擬作商場空間使用,其面臨之道路寬度至少應在多少公尺以上?",
     "options": [
       "8",
@@ -2441,7 +2441,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2452,13 +2452,44 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "停車場用地兼作商場臨路",
+    "explanationSummary": "按題年多目標使用的停車場用地附表，兼作商場時面臨道路至少12公尺。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "這個尺度是道路寬度，不是車行出入口或場內坡道寬。申請多目標使用還須符合現行適用的使用項目、原停車功能與其他限制；題目僅問附表門檻。",
+    "optionExplanations": [
+      "8公尺未達本用途門檻。",
+      "10公尺仍不足。",
+      "12公尺為此用途的題年附表尺度。",
+      "15公尺可以大於門檻，但不是法定最小值。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第30條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=30"
+      },
+      {
+        "title": "政府公開報告附停車場用地多目標使用表",
+        "url": "https://www.economic.taichung.gov.tw/media/344452/%E5%8F%AF%E8%A1%8C%E6%80%A7%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%91%8A_%E6%B5%AE%E6%B0%B4%E5%8D%B0.pdf#page=158"
+      }
+    ]
   },
   {
     "id": "102-law-37",
@@ -3881,7 +3912,7 @@
     "id": "102-law-57",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依行政院公共工程委員會制定之「公共工程技術服務契約範本」,建造費用百分比法派駐之監造人力,源自下列何者?",
     "options": [
       "公共工程品質管理作業要點",
@@ -3901,7 +3932,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3912,13 +3943,44 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "百分比法的監造派駐人力",
+    "explanationSummary": "範本以公共工程施工品質管理作業要點所要求的人力作為基本值。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "費用採建造費用百分比法不代表人力得只由百分比反推。應先查作業要點對工程規模、性質的派駐要求，之後再按契約處理追加人力與費用。",
+    "optionExplanations": [
+      "此作業要點為範本指向的派駐基準。",
+      "評選及計費辦法管服務費制度，並非本題範本所引用的人力直接來源。",
+      "採購契約要項是一般契約原則。",
+      "採購法施行細則不是本題派駐人力直接來源。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 6,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "機關委託技術服務廠商評選及計費辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030077"
+      },
+      {
+        "title": "工程會公共工程技術服務契約範本監造人力",
+        "url": "https://www.pcc.gov.tw/DL.aspx?icon=.pdf&n=54G95b6M5b6p5bu65bel56iL6Kit6KiI55uj6YCg5oqA6KGT5pyN5YuZ6ZaL5Y%2Bj5aWR57SE56%2BE5pysLeS%2Fruato%2BW%2BjC5wZGY%3D&nodeid=2712&sitessn=297&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8xZDNmYTYyZC1lODdjLTQzMzctYTQ5Ni01N2Y2ZDgwYzE1NzEucGRm#page=5"
+      }
+    ]
   },
   {
     "id": "102-law-58",
@@ -4088,7 +4150,7 @@
     "id": "102-law-61",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關政府採購法之法條敘述,下列何者正確?",
     "options": [
       "採購異議申訴審議委員會委員組成,由主管機關及直轄市、縣(市)政府聘請社會賢達之公正人士擔任",
@@ -4108,7 +4170,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4119,13 +4181,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "履約爭議調解與仲裁",
+    "explanationSummary": "廠商申請調解時機關不得拒絕；工程及技術服務採購符合第85條之1條件時，廠商提付仲裁機關亦不得拒絕。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "第二層非所有採購都一概適用。限工程及技術服務採購，且採購申訴審議委員會已提出建議或方案而因機關不同意不成立。另區分查核金額以上驗收減價收受須上級事前核准，而非事後備查。",
+    "optionExplanations": [
+      "委員須具法律或採購相關專門知識等條件，不能泛稱社會賢達即可。",
+      "按題年工程或技術服務採購爭議的適用脈絡，程序正確。",
+      "查核金額以上須事前報經上級機關核准，不是隨後備查。",
+      "100萬元不是題年勞務採購的查核金額。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 6,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法第85條之1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=85-1"
+      }
+    ]
   },
   {
     "id": "102-law-62",
@@ -5098,7 +5187,7 @@
     "id": "102-law-75",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關行政院公共工程委員會頒布之勞務採購契約範本,明訂招標機關及得標廠商雙方共同遵守之條款,下列敘述何者正確?",
     "options": [
       "契約包括決標及契約本文各階段文件附件及其變更或補充,而不含招標、投標階段文件及其補充",
@@ -5118,7 +5207,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5129,13 +5218,44 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "契約文件牴觸時的順位",
+    "explanationSummary": "一般由招標文件內契約條款優先；其他附記有特別聲明時另作處理。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "依勞務採購契約範本第1條，先確認何種文件已納入，再檢查適用的明定或例外，不能一概採投標文件。複數文件中標示細節較明確的圖件通常是大比例尺圖，不是小比例尺圖。",
+    "optionExplanations": [
+      "招標、投標及其變更補充亦可屬契約文件。",
+      "範本的圖面一般順位不是小比例尺優於大比例尺。",
+      "契約條款優先的規則及特別聲明例外均有依據。",
+      "原則不能倒過來一律以投標文件優先於招標。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+      },
+      {
+        "title": "工程會勞務採購契約範本",
+        "url": "https://www.pcc.gov.tw/content/Download.ashx?icon=.pdf&n=5Yue5YuZ5o6h6LO85aWR57SE56%2BE5pysLTExMjExMjTniYgt5Yue5YuZ5om%2F5pSs5Y%2BD6ICD5Y6f5YmHLeS4iue2si5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS80M2Y1ZDdjMC0zZmYzLTRmODktYmM1MC0yYjcxZjVjNzk2NGUucGRm#page=1"
+      }
+    ]
   },
   {
     "id": "102-law-76",

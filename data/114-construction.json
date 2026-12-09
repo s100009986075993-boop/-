@@ -4339,7 +4339,7 @@
     "id": "114-construction-64",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌磚施工",
     "question": "混凝土空心磚造在砌造上應注意的事項中,下列何者最不適當?",
     "options": [
       "混凝土空心磚應待其乾縮後再行使用,並應定期澆濕養護避免後續乾縮裂縫的產生",
@@ -4359,7 +4359,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4370,13 +4370,44 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混凝土空心磚入牆前不得預先浸濕",
+    "explanationSummary": "先讓成品狀態符合規範，砌造時不把空心磚預先澆濕。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "混凝土磚章規定砌造時應保持乾燥，不得浸濕；與部分吸水率較高泥磚的預濕作法不同。磚材製造階段的養護、砌後牆體按規定養護，與砌前對磚塊定期澆濕是三件事，不能用預濕當作減少後續乾縮的通用方法。",
+    "optionExplanations": [
+      "正確選項：把製磚及砌後養護錯接為對待砌磚反覆澆濕。",
+      "砌體接縫須滿實並按圖修整，外露面不留易滲水的縫。",
+      "過梁細部可按核定圖指定作法，須能承傳其上荷載。",
+      "需要配筋及灌漿的位置須按牆體等級和圖說執行，不可省略。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 10,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：施工規範第04220章，混凝土磚保持乾燥",
+        "url": "https://www.nlma.gov.tw/uploads/files/a5dff520f941050ec9f9a7694fd70fd1.pdf#page=3"
+      },
+      {
+        "title": "國土署：砌磚規範第7.7節，砌築後養護",
+        "url": "https://www.nlma.gov.tw/uploads/files/321c9592a72ac9f03555f42daa323378.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "114-construction-65",

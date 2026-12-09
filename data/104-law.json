@@ -3312,7 +3312,7 @@
     "id": "104-law-49",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "辦理非都市土地變更,申請人應擬具興辦事業計畫,其範圍有夾雜限制發展地區之零星土地者,下列何種情況不得納入申請範圍?",
     "options": [
       "基於整體開發之需要",
@@ -3332,7 +3332,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3343,13 +3343,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "限制發展零星土地的10%上限",
+    "explanationSummary": "題年夾雜的限制發展零星土地逾基地開發面積十分之一，不得依該例外納入。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "依第30條之2，以不可避免的整體規劃為前提，比例未超過10%，另須維持原分區及使用地，或同意改作國土保安，並提出維護措施。現行對應條文採第一級環境敏感地區用語，不能將納入理解為可開發。",
+    "optionExplanations": [
+      "整體規劃必要是考量條件，不是單獨的禁止事由。",
+      "同意改編國土保安用地是可採的處理方式。",
+      "維持原分區及使用地類別可符合該款。",
+      "超過開發基地面積10%已逾例外上限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第30條之2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=30-2"
+      }
+    ]
   },
   {
     "id": "104-law-50",

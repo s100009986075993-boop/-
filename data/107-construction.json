@@ -2228,7 +2228,7 @@
     "id": "107-construction-34",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "有關鋼構工程作業中須設置之安全母索,下列敘述何者正確?",
     "options": [
       "安全母索得由鋼索、尼龍繩索或合成纖維之材質構成,其最小斷裂強度應在210 公斤以上",
@@ -2248,7 +2248,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2259,19 +2259,46 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "安全母索的使用人數與錨固",
+    "explanationSummary": "原題條件下，每條安全母索只供一名勞工。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "營造安全衛生設施標準第23條把安全母索的材料強度、設置高度、人數及錨定分別規定。考題正確是每條限一名，不能因繩索外觀粗或護欄牢固便多掛人或任意當成錨點；實作須由負責人依使用系統驗證。",
+    "optionExplanations": [
+      "210公斤並非第23條所列最低斷裂強度門檻。",
+      "條文的水平安全母索設置高度逾3.8公尺，不是3公尺。",
+      "正確：每條安全母索僅提供一名勞工使用。",
+      "不能把一般護欄桿件當作當然可用的母索錨點。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 5,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部：營造安全衛生設施標準第23條",
+        "url": "https://laws.mol.gov.tw/flaw/FLAWDOC01.aspx?flno=23&id=FL015026"
+      }
+    ]
   },
   {
     "id": "107-construction-35",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "垂直移動為建築物中不可或缺的設備構造,下列敘述何者正確?",
     "options": [
       "由於電扶梯式相當於挑空空間,故必須依挑空空間相關規定設置防火區劃",
@@ -2291,7 +2318,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2302,13 +2329,44 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "電扶梯開口及昇降設備管理",
+    "explanationSummary": "防火構造內的電扶梯間通常按垂直開口區劃檢核。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "依設計施工編第79條之2，防火構造建築物內的電扶梯間屬應檢討的垂直開口；法規另列挑空及可用的過渡或例外條件。昇降設備用途、容許乘載和定期檢查是另一組規則，不能因私人住宅用途就直接認為不必檢查。",
+    "optionExplanations": [
+      "正確：電扶梯間是可能連通樓層的垂直部位，須檢核適用區劃規定。",
+      "60公尺／分鐘是其他特定昇降機常見門檻，不是電扶梯通用最低速度。",
+      "昇降機須按核定用途、載重及設備類型使用。",
+      "個人住宅用昇降機仍有依空間及設備類型定期安全檢查的要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 5,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：建築設計施工編第79條之2修正對照",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/09908073052.pdf#page=20"
+      },
+      {
+        "title": "建築物昇降設備設置及檢查管理辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070147"
+      }
+    ]
   },
   {
     "id": "107-construction-36",

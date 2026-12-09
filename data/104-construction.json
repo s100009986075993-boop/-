@@ -1094,7 +1094,7 @@
     "id": "104-construction-19",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "RC 工程",
     "question": "有關管線穿梁位置,下列圖說何者正確?",
     "options": [
       "2h 1.5D 大梁樓版 h h2 /1 穿孔位置 3h 2D",
@@ -1114,7 +1114,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1125,7 +1125,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-19.webp",
@@ -1137,7 +1137,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁腹管線孔位置判讀",
+    "explanationSummary": "比較兩孔淨距、孔位高度和至柱面的距離。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "依本題各圖給的尺寸，h 為梁深、D 為孔徑。正解圖第一個孔離柱近側面標 2h，同列兩孔間的箭頭沿近側孔邊標 2D，孔列約在腹部半深。A 的間隔在圖中更小，B 把兩孔垂直疊放，D 靠柱較近。這些是本題圖式比較，不是實案自行開孔的依據；梁端、鋼筋、耐震及補強須由設計者檢核。",
+    "optionExplanations": [
+      "同列孔的圖示間隔只有 1.5D。",
+      "其中兩孔垂直排列，集中削弱同一腹部斷面。",
+      "柱面距離、梁腹高度和同列開孔間隔均符合此題所比較的配置。",
+      "柱面到第一孔圖示只有 1.5h。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "高雄市政府：建築設備管線與結構協調資料",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/411/relfile/74337/283655/30436d30-575b-44f1-9d2c-e67111dce8c7.pdf#page=72"
+      }
+    ]
   },
   {
     "id": "104-construction-20",
@@ -2833,7 +2860,7 @@
     "id": "104-construction-47",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌磚施工",
     "question": "磚造平拱之砌築原則,下列敘述何者錯誤?",
     "options": [
       "平拱之開孔寬度以不超過120 cm 為原則",
@@ -2853,7 +2880,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2864,13 +2891,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "平拱拱底可預留微拱度",
+    "explanationSummary": "「平拱」不等於施工時拱底絕對沒有拱度。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "平拱外觀接近水平，仍由楔形的砌縫及兩側支承形成壓力傳遞。砌築時通常可使中央略微抬高，留出拆模及初期下沉的餘裕。不能以拱底絕對施工水平作為平拱成立的必要條件；跨長與支承另依構造設計。",
+    "optionExplanations": [
+      "開孔寬度依題目舊工法所用尺度及構造條件控制，不宜無限制加大。",
+      "中央微微抬高是本題認可的砌築作法。",
+      "拱端斜向入牆有助將推力傳進拱肩，角度不能照搬到每案。",
+      "正確選項：說底部必須絕對水平，忽略了微拱度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：砌紅磚施工綱要規範第 04211 章",
+        "url": "https://www.nlma.gov.tw/uploads/files/5828f355262208aedf50727b2c615d8e.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "104-construction-48",
@@ -3913,7 +3967,7 @@
     "id": "104-construction-63",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "RC 工程",
     "question": "在鋼筋混凝土建築中有關樓版鋼筋的組立(如圖示),下列圖示何者較為正確?",
     "options": [
       "圖示 A",
@@ -3933,7 +3987,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3944,7 +3998,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-63.webp",
@@ -3956,7 +4010,34 @@
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙向樓板主筋層次",
+    "explanationSummary": "短向主筋在本圖宜貼近各自受拉面，並保有保護層。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "先分清上層與下層，再找短向主筋：在題示配置，短向上筋應比同層長向筋更靠近上表面，短向下筋應更靠近下表面。兩面都是讓對應受拉方向的主筋有合宜有效深度，不是將短向筋都疊到同一側。圖中墊塊用來維持設計保護層，實案上下層次仍依結構圖。",
+    "optionExplanations": [
+      "上短向筋在上層外側、下短向筋在下層外側，與本圖主次方向配置相符。",
+      "上層把短向放在長向內側，下層也倒置。",
+      "上層短向位置合理，但下層短向在長向內側。",
+      "下層短向位置合理，但上層短向在長向內側。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 10,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則建築構造編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070116"
+      }
+    ]
   },
   {
     "id": "104-construction-64",

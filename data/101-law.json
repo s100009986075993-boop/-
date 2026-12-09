@@ -1517,7 +1517,7 @@
     "id": "101-law-24",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關防空避難設備規定之敘述,下列何者正確?",
     "options": [
       "學校建築之防空避難設備之步行距離為200 公尺",
@@ -1537,7 +1537,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1548,13 +1548,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "集中附建的步行距離",
+    "explanationSummary": "按考期第141條，集中附建時最遠步行距離上限300公尺。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "300公尺是從校舍或居室任一點至最近避難設備的步行路線，不是直線半徑。不要把設置數量、場址或達一定面積後的兼用規則混同。",
+    "optionExplanations": [
+      "200公尺不是學校集中附建的考期步行上限。",
+      "題列機械式立體停車塔並非按停車數換算避難人數的規定。",
+      "300公尺為題問集中附建的步行上限。",
+      "達200平方公尺者當年以兼作停車為限，不得另兼作其他用途。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "現行建築技術規則建築設計施工編第141條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=141"
+      },
+      {
+        "title": "國土署第六章歷史條文及解釋",
+        "url": "https://www.nlma.gov.tw/uploads/files/007510e91d9efc570983499915d579fd.pdf#page=72"
+      }
+    ]
   },
   {
     "id": "101-law-25",
@@ -2064,7 +2095,7 @@
     "id": "101-law-32",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "依建築師法第4 及45 條之規定,下列有關建築師懲戒之敘述,何者錯誤?",
     "options": [
       "受撤銷開業證書處分者之建築師證書亦應予以撤銷",
@@ -2084,7 +2115,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2095,13 +2126,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "申誡、警告與停業層級",
+    "explanationSummary": "第45條的法定累計是申誡達三次、停業累計滿五年，不是三次警告即自動申誡。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "按題年建築師法，警告、申誡、停止執行業務與廢止開業證書是不同處分。停業累計五年時應廢止開業證書；處分及能否請證應與第4條證書資格規定合查。",
+    "optionExplanations": [
+      "題列開業證書處分涉及第4條的建築師證書資格，不可將兩者完全隔離。",
+      "停止執行業務累計滿五年，依法廢止開業證書。",
+      "申誡三次以上，另有停止執業期限處分。",
+      "法條未設定警告三次就當然轉申誡。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築師法第45條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=45"
+      }
+    ]
   },
   {
     "id": "101-law-33",
@@ -3078,7 +3136,7 @@
     "id": "101-law-47",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫",
     "question": "按都市計畫公共設施用地多目標使用辦法,面積在 5 公頃以下的公園用地類別,其地面作各項使用項目之建築面積至多不得超過多少%?",
     "options": [
       "5",
@@ -3098,7 +3156,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3109,13 +3167,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公園用地地面多目標使用",
+    "explanationSummary": "面積五公頃以下的公園用地，地面作附表各項使用的建築面積上限15%。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "依公共設施用地多目標使用辦法附表，此量是地面各項使用的建築面積上限。超過五公頃的超過部分另有比例；與個別地方都市計畫的容積率不是同一件事。",
+    "optionExplanations": [
+      "5%不是這一級距上限。",
+      "10%不是此題公園用地比例。",
+      "15%符合五公頃以下的表列值。",
+      "20%超過本題的限額。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "都市計畫法第30條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=30"
+      },
+      {
+        "title": "國土署都市計畫公共設施用地多目標使用辦法附表",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1090821400.pdf#page=10"
+      }
+    ]
   },
   {
     "id": "101-law-48",
@@ -3479,7 +3568,7 @@
     "id": "101-law-53",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地",
     "question": "非都市土地工廠及工業設施在編定為國土保安用地後,有關原土地及建築物使用之敘述,下列何者錯誤?",
     "options": [
       "可繼續使用至政府令其變更使用或拆除建築物",
@@ -3499,7 +3588,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3510,13 +3599,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "新編定後原合法建物的修繕限制",
+    "explanationSummary": "原有使用依法延續時，原有建物得修繕，但不得增建或改建。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "管制規則第8條保留一定的原合法使用，不表示永久免於新編定或公共安全處置。原有建築物能否保留與能做何種工程是兩件事；修繕不等於改建，更不能增建。",
+    "optionExplanations": [
+      "題設原合法使用可持續至依法命變更或拆除。",
+      "有重大公共安全妨礙時，地方政府可在法定程序中要求改善。",
+      "將「可修繕」擴成可改建，錯誤。",
+      "依法可就重大妨礙限期命停止、遷移或拆除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 6,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "非都市土地使用管制規則第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060013&flno=8"
+      }
+    ]
   },
   {
     "id": "101-law-54",
@@ -4770,7 +4886,7 @@
     "id": "101-law-71",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關政府採購之「上級機關」的敘述,下列何者錯誤?",
     "options": [
       "公營事業之上級機關為其所隸屬的政府機關",
@@ -4790,7 +4906,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4801,13 +4917,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "採購監辦與機關隸屬",
+    "explanationSummary": "不是所有學校的採購上級機關都為教育部，應查學校隸屬關係。",
+    "explanationBatch": "2026-12-07-126",
+    "solution": "政府採購法第9條及其施行細則區別採購機關、上級機關與無上級機關者。教育部不是各地方公立學校及其他隸屬體系一律的採購監辦單位。題列國民大會是施行細則歷史文字，不能據此認為目前還有該機關運作。",
+    "optionExplanations": [
+      "公營事業依其隸屬政府機關判斷。",
+      "查核金額以上等法定情形有上級機關監辦制度，非每案一律派員。",
+      "忽略各校隸屬和適用情形，錯。",
+      "題年施行細則列中央無上級機關的歷史名單，應依當年制度理解。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "政府採購法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030058"
+      }
+    ]
   },
   {
     "id": "101-law-72",
