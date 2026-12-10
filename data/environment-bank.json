@@ -1866,7 +1866,7 @@
     "id": "97-environment-29",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "設備與垂直運輸",
     "question": "關於電梯設備,下列敘述何者錯誤?",
     "options": [
       "辦公大樓電梯之出發間隔評價標準以25 秒以下為良好",
@@ -1886,7 +1886,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1897,13 +1897,48 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "電梯分區、專用動線與發車間隔",
+    "explanationSummary": "官方採 C。服務人口、搬運與消防用途不同，不能只靠集中設置再做標示。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "出發間隔是一組電梯在指定尖峰，自主要大廳相鄰兩車離開的時間，不能直接等同住戶實際等候。辦公的流量集中，通常採較短間隔；住宅交通較分散，容許目標可較寬。超高層可用快梯至空中梯廳轉乘區間梯，但是否划算要看服務分區、交通量及核心筒。緊急梯還應符合相關消防及防火區劃，貨梯可按卸貨動線另規劃。",
+    "optionExplanations": [
+      "A：25秒是偏嚴的辦公設計目標之一，不是適用各建築的法定發車上限。",
+      "B：60秒可作住宅的服務目標，仍要和搬運能力、實際等候分開檢討。",
+      "C：一般、緊急及貨運電梯的需求不同，不能一律集中，標示也不能替代消防與動線要求。",
+      "D：多分區的高樓確可評估空中梯廳，60層不是固定啟用門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國公共建築署｜P100 垂直交通尖峰間隔及載運能力定義",
+        "url": "https://origin-www.gsa.gov/system/files/P100%202024%20Final%2010012024.pdf#page=97"
+      },
+      {
+        "title": "ISO｜ISO 8100-32 電梯選型與交通分析依建築用途",
+        "url": "https://www.iso.org/standard/73084.html"
+      },
+      {
+        "title": "Otis｜高樓電梯分群與轉乘選型",
+        "url": "https://www.otis.com/zh-TW/products-services/products/supergroup"
+      }
+    ]
   },
   {
     "id": "97-environment-30",
@@ -3347,7 +3382,7 @@
     "id": "98-environment-11",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調節能與外殼",
     "question": "有關ENVLOAD 的敘述,下列何者錯誤?",
     "options": [
       "ENVLOAD 可以預測建築物的全年耗能量",
@@ -3367,7 +3402,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -3378,13 +3413,44 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "ENVLOAD與冷暖房度時",
+    "explanationSummary": "官方錯誤項為 D。考期建研所公式允許依冷房或暖房度時及相應日射資料估算外殼耗能。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "ENVLOAD 是外殼耗能的年化指標，常以 Wh／(m²·年) 表達。模型會採外殼熱損失係數、室內發熱、氣候和日射輸入，依冷房或暖房使用相應的回歸係數與度時，所以「不能評估暖房」的說法過度絕對。但不能把初估的外殼／空調負荷當照明、插座、電梯等全棟實際用電；不同使用分區要按適用規範加權。",
+    "optionExplanations": [
+      "A：可估外殼相關的年化耗能，不等於不分用途預測整棟電費。",
+      "B：這是針對空調耗能的指標，不是無空調建築的通用舒適分數。",
+      "C：混合空調使用分區依各區規定及樓地板面積加權，不應把全部時段混成一種。",
+      "D：建研所考期公式明列暖房度時及暖房日射項，不能一概排除暖房估算。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜考期外殼耗能簡式、冷暖房度時",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMjM2LzE0NDc5Mjk5NDUxLnBkZg%3D%3D#page=28"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第314條分區加權",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=314"
+      }
+    ]
   },
   {
     "id": "98-environment-12",
@@ -10161,7 +10227,7 @@
     "id": "100-environment-31",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "照明光源",
     "question": "下列何者屬於高輝(強)度放電燈(HID 燈)?\n①水銀燈 \n②複金屬(金屬鹵化物)燈 \n③低壓鈉燈 \n④螢光燈",
     "options": [
       "①②③",
@@ -10181,7 +10247,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -10192,14 +10258,45 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "HID廣義族群與法規定義",
+    "explanationSummary": "考選部採 A（①②③）。早期廣義分類可含低壓鈉燈；以美國 DOE 的法定窄義則不含。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "水銀燈與複金屬燈屬典型 HID，螢光燈是另一類放電光源。美國能源部 2015 年官方文件明說低壓鈉燈常被歸入廣義族群，但依其能源政策法，HID 電弧管壁負載須超過 3 W/cm²，低壓鈉燈不符，所以法規統計不算。兩種語境分清便能理解考選部為何接受含 ③ 的組合，也不能將「爾後技術標準都算」當成結論。",
+    "optionExplanations": [
+      "A：為本題採用的廣義分類；窄義法規下需排除③。",
+      "B：④螢光燈不屬此題的 HID 類，且漏典型的②。",
+      "C：①②屬典型 HID，但④螢光燈不適合。",
+      "D：含④又漏典型的①。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜Federal Register 第80卷，廣義與法規定義的低壓鈉燈差別",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2015-12-09/html/2015-30992.htm"
+      },
+      {
+        "title": "美國能源部｜現行高輝度放電燈範圍",
+        "url": "https://www.energy.gov/cmei/buildings/high-intensity-discharge-lamps"
+      }
+    ]
   },
   {
     "id": "100-environment-32",
@@ -13844,7 +13941,7 @@
     "id": "102-environment-05",
     "year": 102,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲環境",
     "question": "下列何者不是屋內噪音量之影響因素?",
     "options": [
       "外牆之隔音能力",
@@ -13864,7 +13961,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -13875,13 +13972,44 @@
     "originalQuestionLabel": "102 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內噪音的傳播路徑",
+    "explanationSummary": "官方答案 C。考題區分外牆隔音、室內吸音和傳播距離，不宜理解成高度永遠無關。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "同樣室外聲源下，外牆及開口的傳聲損失會改變入室聲能；地毯改變室內吸音與混響；接收點和聲源的距離影響幾何傳播衰減。試題把「高低」當作未指定其他條件的座標，而不是獨立的一般因子，所以採 C。實際測量若提高音源造成與接收點距離、遮蔽物、地面反射或入射角改變，聲級仍可能變，不可省略路徑建模。",
+    "optionExplanations": [
+      "A：外牆隔音量影響傳進室內的聲能。",
+      "B：有無地毯會改變吸音；影響程度取決於頻率及其他表面。",
+      "C：官方採此項；單一高度數字不能確定室內噪音，若路徑因高度而變則仍會影響。",
+      "D：聲源近遠會影響傳播衰減。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築環境控制原題",
+        "url": "assets/102-environment/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國聯邦公路管理局｜傳播距離、地形與屏障衰減",
+        "url": "https://www.fhwa.dot.gov/Environment/noise/regulations_and_guidance/analysis_and_abatement_guidance/polguide01.cfm"
+      },
+      {
+        "title": "美國聯邦公路管理局｜測試位置高度及距離控制",
+        "url": "https://www.fhwa.dot.gov/Environment/noise/measurement/handbook.cfm"
+      }
+    ]
   },
   {
     "id": "102-environment-06",
@@ -17702,7 +17830,7 @@
     "id": "103-environment-24",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防警報設備",
     "question": "下列何場所必須設置火災探測器?",
     "options": [
       "外氣流通而無法有效探測火災之場所",
@@ -17722,7 +17850,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -17733,13 +17861,40 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "火災探測器法定免設項目",
+    "explanationSummary": "本題答案 B。只說沒有處理或儲藏可燃物，不足以取得免設例外。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "按當年《各類場所消防安全設備設置標準》第 116 條，外氣流通而無法有效探測處、洗手間廁所浴室、以及室內游泳池水面或溜冰場冰面上方，明列得免設。在屬應設自動火警警報設備的前提下，未處理或儲藏可燃物並不使任何空間當然免設；例如第七款還限定不燃性石材或金屬等加工場。先判斷場所整體適用，再看個別免設位置，不是所有建築一律設置。",
+    "optionExplanations": [
+      "A：外氣流通且有效探測確有困難，對應該條第二款。",
+      "B：僅憑未處理或儲藏可燃物，沒有通用免設規定；本題選 B。",
+      "C：洗手間、廁所、浴室列於第三款。",
+      "D：水面或冰面正上方列於第六款，不代表整座場館皆免設。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜民國102年各類場所消防安全設備設置標準第116條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0120029&lnndate=20130501&lser=001#116"
+      }
+    ]
   },
   {
     "id": "103-environment-25",
@@ -19043,7 +19198,7 @@
     "id": "104-environment-04",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築熱環境",
     "question": "有關雙層屋頂中空層的熱阻,下列何者最高?",
     "options": [
       "無通風、厚度10 cm",
@@ -19063,7 +19218,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -19074,13 +19229,44 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通風雙層屋頂的散熱與熱阻別混淆",
+    "explanationSummary": "官方答案 D，可把它理解為有利夏季排熱的配置；不能由題面斷言其材料層穩態熱阻一定最大。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "雙層屋頂的外皮遮陽，空腔若有進出口，氣流可移走部分吸收的熱量，減少下層屋面得熱。在夏季且其他條件相同、通道有效時，考題採較寬且通風的方案。穩態 R 值是另一個指標，封閉與強通風空氣層在 ISO 計算法下處理不同；熱流方向、開口、風、空腔幾何與表面放射率都會改變結果，厚度兩倍不等於熱阻兩倍。",
+    "optionExplanations": [
+      "A：封閉薄空腔有一定熱阻，但沒有考題所重視的通風排熱。",
+      "B：封閉變厚不表示 R 會等比例增加，內部對流與輻射也在傳熱。",
+      "C：有通風可排熱，不代表 10 cm 在所有工況一定比 20 cm 差。",
+      "D：是官方採用的夏季概念答案；沒有完整條件不能換算成固定 R。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ISO｜ISO 6946，建築組構穩態熱阻與熱傳計算",
+        "url": "https://www.iso.org/standard/65708.html"
+      },
+      {
+        "title": "Building and Environment｜通風斜屋頂實測及模型，空腔浮力帶走部分日照熱",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360132314002339"
+      }
+    ]
   },
   {
     "id": "104-environment-05",
@@ -25685,7 +25871,7 @@
     "id": "106-environment-21",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "給水系統",
     "question": "關於給水方式之敘述,下列何者錯誤?",
     "options": [
       "外部自來水直接接管方式適合於三樓以下建築物使用",
@@ -25705,7 +25891,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -25716,13 +25902,44 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高層重力給水與分區加壓",
+    "explanationSummary": "官方答案 D。高樓不是一概就採單一直接泵給水；規範明定特定條件下也可採分區加壓。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "低樓層可在市管壓力足夠時直接供水；壓力水槽和直接加壓可避免設高架水塔。高樓須按不同高度的最低及最高器具壓力規劃，常以屋頂或中間水槽分區，也可在無法重力供水的區域設加壓泵。考題把 D 的不加條件說法視為錯誤。建研所既有報告及後來正式技術規範均列明分區直接加壓可行，因此不能反說高層禁止用泵。",
+    "optionExplanations": [
+      "A：三層以下是低樓層常見情境，是否直接接管必須查當地供水壓力。",
+      "B：若不需屋頂高架水槽，屋頂可少一項突出設施。",
+      "C：重力給水確是常用方式；高樓需留意低區過壓。",
+      "D：官方排除此無條件敘述；按規範設妥分區時，也可能採用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜高層建築分區的給水系統例",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMjQyLzE0NDc5Mjk5NDYxLnBkZg%3D%3D#page=77"
+      },
+      {
+        "title": "國土管理署｜給排水設備設計技術規範第3章，重力與泵給水",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1090811791a.pdf#page=11"
+      }
+    ]
   },
   {
     "id": "106-environment-22",
@@ -36679,7 +36896,7 @@
     "id": "110-environment-25",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築衛生設備",
     "question": "關於大便器的敘述,下列何者錯誤?",
     "options": [
       "採用沖水閥式大便器時,可連續沖水且不占水箱空間",
@@ -36699,7 +36916,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -36710,13 +36927,48 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "馬桶沖水原理與用水上下限",
+    "explanationSummary": "本題答案 C。虹吸與洗出是排污機制，不能單以機制判定虹吸式必定耗水較多。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "虹吸式利用排污彎管形成虹吸，洗出式主要靠沖洗水流推送污物；總用水量還與型號、沖水閥和試驗條件有關。沖水閥型無須等待水箱回補，但須符合器具流量、水壓、管徑，防止污水回流也仍須依逆流防止細節。水利署的普級雙段標章大號 6 L、小號 3 L 是每次沖水的上限；金級大號 4.8 L。",
+    "optionExplanations": [
+      "A：在供水能力足夠時，沖水閥式不靠水箱儲水，可連續沖水。",
+      "B：水量及供水壓力須配合閥具；防逆流另靠合規設計，不是單把水壓加高。",
+      "C：沖水量由實測與型號決定，不能將虹吸式概括成比洗出式耗水。",
+      "D：普級雙段沖水量的 6 L／3 L 是最高限值，原題「至少」勿理解成最低耗水。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部水利署｜金級與普級馬桶測試條件及水量",
+        "url": "https://www.wra.gov.tw/epaper/Article_Detail.aspx?n=30173&s=5342&sms=9942"
+      },
+      {
+        "title": "經濟部水利署｜機關學校節約用水教材，雙段耗水上限",
+        "url": "https://www.wra.gov.tw/cp.aspx?n=18796"
+      },
+      {
+        "title": "TOTO｜廠商原始規格 CT705ELN(G)，虹吸噴射與配套沖水量",
+        "url": "https://pimmedia.winsupplyinc.com/pim/CUT/082017/TOTO-CHINA_CT705ELN-03_1008CT705ELN03_CUT.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "110-environment-26",

@@ -787,7 +787,7 @@
     "id": "108-construction-12",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗與施工測試",
     "question": "依據 CNS7477(鋁合金製門)進行鋁門的推門扇之開啟力試驗時,先依標準方法將門的試體垂直安裝後,試問於門扇全關的狀態下,於門扇把手與門扇面呈直角的方向,需施加多少質量的重錘,以檢查門扇是否圓滑開啟?",
     "options": [
       "3 kg",
@@ -807,7 +807,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -818,13 +818,44 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋁合金推門扇的開啟力",
+    "explanationSummary": "官方答案 B、5 kg。本題給的是試驗重錘質量，不是把門做成 5 kg，也不是 5 N。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "試體依規定垂直安裝，從門扇全關時開始，在把手處沿垂直門扇面的方向施力，查是否圓滑開啟。5 kg 重錘在標準重力下約給 49 N，與同類 JIS 門扇試驗常用 50 N 的量級相近；兩套標準不可互相替代。108 年考題所引為 CNS 7477 鋁合金製門，檢驗仍以契約指定有效版本及試驗裝置條件為準。",
+    "optionExplanations": [
+      "A：3 kg 約29.4 N，低於題目標準荷重。",
+      "B：5 kg 約49 N，為考選部核定值。",
+      "C：8 kg 約78.5 N，增加載重不是本題的合格試驗條件。",
+      "D：10 kg 約98.1 N，近題目指定值的兩倍，不能用來替換。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部標檢局｜國家標準目錄，CNS 7477 鋁合金製門",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Data/f1371797660987.pdf#page=70"
+      },
+      {
+        "title": "日本建築總合試驗所｜門組開閉力 50N（比較標準，非 CNS）",
+        "url": "https://www.gbrc.or.jp/assets/test_series/documents/cl_15.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "108-construction-13",

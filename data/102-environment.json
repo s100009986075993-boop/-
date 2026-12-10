@@ -271,7 +271,7 @@
     "id": "102-environment-05",
     "year": 102,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築聲環境",
     "question": "下列何者不是屋內噪音量之影響因素?",
     "options": [
       "外牆之隔音能力",
@@ -291,7 +291,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -302,13 +302,44 @@
     "originalQuestionLabel": "102 年建築環境控制｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內噪音的傳播路徑",
+    "explanationSummary": "官方答案 C。考題區分外牆隔音、室內吸音和傳播距離，不宜理解成高度永遠無關。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "同樣室外聲源下，外牆及開口的傳聲損失會改變入室聲能；地毯改變室內吸音與混響；接收點和聲源的距離影響幾何傳播衰減。試題把「高低」當作未指定其他條件的座標，而不是獨立的一般因子，所以採 C。實際測量若提高音源造成與接收點距離、遮蔽物、地面反射或入射角改變，聲級仍可能變，不可省略路徑建模。",
+    "optionExplanations": [
+      "A：外牆隔音量影響傳進室內的聲能。",
+      "B：有無地毯會改變吸音；影響程度取決於頻率及其他表面。",
+      "C：官方採此項；單一高度數字不能確定室內噪音，若路徑因高度而變則仍會影響。",
+      "D：聲源近遠會影響傳播衰減。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築環境控制原題",
+        "url": "assets/102-environment/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國聯邦公路管理局｜傳播距離、地形與屏障衰減",
+        "url": "https://www.fhwa.dot.gov/Environment/noise/regulations_and_guidance/analysis_and_abatement_guidance/polguide01.cfm"
+      },
+      {
+        "title": "美國聯邦公路管理局｜測試位置高度及距離控制",
+        "url": "https://www.fhwa.dot.gov/Environment/noise/measurement/handbook.cfm"
+      }
+    ]
   },
   {
     "id": "102-environment-06",

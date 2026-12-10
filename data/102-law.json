@@ -2392,7 +2392,7 @@
     "id": "102-law-34",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新與權利變換",
     "question": "政府劃定為實施更新地區,且涉及權利變換方式時,申請辦理都市更新的重要步驟與先後順序為何? \n①權利變換階段 \n②更新事業概要階段 \n③實施者階段 \n④更新事業計畫階段 \n⑤公開展覽 \n⑥更新審議委員會議",
     "options": [
       "②③④①⑤⑥",
@@ -2412,7 +2412,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；解說區分考題版本與現行適用規定。",
     "image": "assets/102-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2423,14 +2423,49 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "辦理角色、計畫及公開審議順序",
+    "explanationSummary": "官答 C：③②④①⑤⑥。關鍵是公開展覽在送審議前，以及兩種計畫不是同一份。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "依考期《都市更新條例》，概要原則由土地及合法建物所有權人等申請人提出；實施者擬事業計畫。試題的「實施者階段」列在概要前，可理解為流程最初先釐清推動主體，不等於法律要求正式更新會一定在概要前成立。權利變換計畫原在事業計畫核定後擬具，當時也可一併報核；依第 19、29 條，所問流程的公開展覽在審議前。",
+    "optionExplanations": [
+      "A：⑤⑥順序正確，但它將試題所列推動主體辨識放到概要後，不是官答採用的流程。",
+      "B：除③②順序外，也把審議排到公開展覽之前。",
+      "C：符合官答的六階段排列；③不能直接等同正式更新會已依法成立。",
+      "D：末段次序顛倒；法定公開展覽原則先於主管機關審議。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜民國99年都市更新條例第10、19、29條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070008&lnndate=20100512&lser=001#19"
+      },
+      {
+        "title": "總統府公報｜99年都市更新條例第19、29條修正",
+        "url": "https://www.president.gov.tw/PORTALS/0/BULLETINS/PAPER/PDF/6921-8.PDF#page=1"
+      },
+      {
+        "title": "新北市政府｜民國102年資訊揭露要點區分概要申請人與實施者",
+        "url": "https://uract.nlma.gov.tw/uploads/rule/B3102102105400000.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "102-law-35",
@@ -4215,7 +4250,7 @@
     "id": "102-law-59",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購與契約",
     "question": "服務費用在特殊情況且不可歸責於廠商之事由前提下得予另加,但不包含下列何者?",
     "options": [
       "超出契約規定施工期限所須增加之監造及相關費用",
@@ -4235,7 +4270,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；解說區分考題版本與現行適用規定。",
     "image": "assets/102-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4246,19 +4281,50 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "額外技服費：舊第19條與考期第31條",
+    "explanationSummary": "官方採 C。選項排列貼近舊版第 19 條；考期可查的第 31 條已沒有單列法律服務，不可混用。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "民國 91 年 12 月版《機關委託技術服務廠商評選及計費辦法》第 19 條，非可歸責於廠商時，可另加超出施工期限的監造費、重行招標服務費及法律服務費等，未列通常的參與驗收。民國 101 年底與 102 年 11 月版第 31 條則保留超期監造及修改文件重行招標等項目，已未單列法律服務，另要求機關審查同意。照官方採 C；考試口訣不能直接用於契約請款。",
+    "optionExplanations": [
+      "A：超期監造在新舊條文均有適用條件。",
+      "B：曾列於舊第 19 條，不是考期第 31 條的單列項目。",
+      "C：一般驗收參與不是上述兩版列舉的當然另加費項，官方採 C。",
+      "D：新版進一步寫明修改招標文件重行招標，須按具體範圍與機關審查。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 6,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜民國91年技服評選及計費辦法第19條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=A0030077&lnndate=20021211&lser=001#19"
+      },
+      {
+        "title": "全國法規資料庫｜民國102年技服評選及計費辦法第31條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=A0030077&lnndate=20131101&lser=001#31"
+      }
+    ]
   },
   {
     "id": "102-law-60",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購與契約",
     "question": "依行政院公共工程委員會制定之「公共工程技術服務契約範本」,甲方及乙方因豪雨致未能依時履約者,得展延履約期限,所謂豪雨是指降雨量達何標準?",
     "options": [
       "48 小時累積雨量達130 毫米以上",
@@ -4278,7 +4344,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；解說區分考題版本與現行適用規定。",
     "image": "assets/102-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4289,13 +4355,48 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "豪雨舊分級與展延判斷",
+    "explanationSummary": "民國 102 年考題答案 B：當時豪雨是 24 小時累積雨量達 130 mm；後來氣象分級已修訂。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "當年氣象局對豪雨的舊定義，以 24 小時累積達 130 mm 作為門檻；同期工程展延案件的仲裁也確認 102、103 年適用舊級距。中央氣象局自 104 年 9 月 1 日改採 24 小時 200 mm 或 3 小時 100 mm 等新級距。這題只問考期何謂豪雨；實際申請展延仍須檢核契約約定、是否真的影響履約與證據，不能一遇到雨量門檻就直接加日數。",
+    "optionExplanations": [
+      "A：130 mm 數值相同，但時間窗應為 24 小時。",
+      "B：24 小時累積 130 mm 是題設時期採用的標準。",
+      "C：舊標準不是 24 小時 100 mm；新規的 100 mm 對應 3 小時。",
+      "D：48 小時 200 mm 不是考期的豪雨組合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 6,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第63條（範本一般規定）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=63"
+      },
+      {
+        "title": "中華民國仲裁協會｜105年台仲聲字第5號仲裁判斷，102、103年適用的豪雨定義",
+        "url": "https://www.tcaa.org.tw/data/data2/105%E5%B9%B4%E5%8F%B0%E4%BB%B2%E8%81%B2%E5%AD%97%E7%AC%AC5%E8%99%9F%E4%BB%B2%E8%A3%81%E5%88%A4%E6%96%B7%E6%9B%B8.pdf#page=40"
+      },
+      {
+        "title": "中央氣象署｜災害性天氣作業要點",
+        "url": "https://www.cwa.gov.tw/Data/service/notice/download/Notice_catalog_20250204105038.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "102-law-61",

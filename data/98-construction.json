@@ -996,7 +996,7 @@
     "id": "98-construction-15",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "以冰水加入拌和的混凝土之中,藉以降低凝結過程產生之大量水化熱,其目的是:",
     "options": [
       "減少乾縮裂縫",
@@ -1016,7 +1016,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1027,13 +1027,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預冷與裂縫成因",
+    "explanationSummary": "官方 A。本題以減少裂縫為目的；冰水直接控制的是拌合溫度與溫度應力，不等於防止所有乾燥收縮。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "加入配比內的冰水可降低混凝土初始溫度；大型構件內部水化升溫且散熱慢，降溫與內外溫差會在受拘束時造成拉應力，預冷能降低峰值與後續冷卻幅度。官方 A 的「乾縮裂縫」是選項中最接近抑制裂縫的文字，嚴格區分則是溫度裂縫；失水造成的乾燥收縮仍須靠配比、養護及適當接縫處理。",
+    "optionExplanations": [
+      "A：官方答案，考點是控制裂縫；本工法直接針對溫度效應。",
+      "B：蜂窩常與填充、過密鋼筋、澆置與振實有關。",
+      "C：降低初始溫度通常不是縮短凝結時間的方法。",
+      "D：預冷並非為直接提高抗壓強度，也不應額外提高用水量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部｜結構混凝土施工規範部分修正總說明，巨積混凝土預冷",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1100809581.pdf#page=39"
+      }
+    ]
   },
   {
     "id": "98-construction-16",
@@ -2482,7 +2509,7 @@
     "id": "98-construction-37",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎與地工施工",
     "question": "有關擋土牆的構造特性,下列敘述何者正確?",
     "options": [
       "重力式擋土牆構造的牆面與牆跟須配置抗拉鋼筋補強",
@@ -2506,7 +2533,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第37題答C或D者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2517,13 +2544,48 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "扶壁式擋土牆與施工縫剪力榫",
+    "explanationSummary": "考選部最終接受 C 或 D。比較扶壁位置和施工縫傳剪，不要把牆身加腋當作底面防滑榫。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "後撐扶壁布置於牆背填土側，前撐扶壁在牆前。內政部建研所的擋土工法調查在常見配置下指前撐穩定性較差、且占用牆前空間；實際仍應依土壓、牆體尺寸與基底條件驗算。分段澆置的牆身與基腳接縫可能需要傳遞剪力，可按設計配剪力榫。D 是本題另給分的典型作法，不是一切施工縫都只能使用剪力榫。",
+    "optionExplanations": [
+      "A：重力牆主要靠自重抵抗滑動及傾覆，不能概括要求像鋼筋混凝土懸臂式擋土牆那樣配置受拉筋。",
+      "B：牆身與底版轉角的填角或加腋主要改善局部斷面傳力，非增加地盤接觸摩擦的底面剪力榫。",
+      "C：常用後撐配置有牆後覆土與扶壁共同作用的優點；不同配置仍須驗算，不能只由名稱保證安全。",
+      "D：傳剪接縫可依圖設剪力榫，亦可能採剪力筋或其他設計；原卷本項與 C 分別給分，不加列 CD。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜邊坡穩定工法調查，前撐與後撐扶壁式",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC82My8xNDQ3OTI5NzY1MS5wZGY%3D#page=26"
+      },
+      {
+        "title": "經濟部水利署｜結構用混凝土第03310章，施工縫傳力",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748&sms=9191"
+      },
+      {
+        "title": "考選部｜98年修正答案",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=801&code=098220&q=1&s=3001&t=M"
+      }
+    ]
   },
   {
     "id": "98-construction-38",
@@ -3142,7 +3204,7 @@
     "id": "98-construction-47",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土與鋼筋施工",
     "question": "下列何者是RC 預力梁最主要破壞的原因?",
     "options": [
       "混凝土的潛變",
@@ -3162,7 +3224,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3173,13 +3235,44 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預力鋼腱錨定滑移與預力損失",
+    "explanationSummary": "本題選 C。錨座或夾片異常滑脫，可使有效預力迅速喪失；這與估算時納入的小量錨定滑移不同。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "後拉預力構件靠錨定系統把鋼腱的拉力傳入混凝土。施拉轉換時，錨具就位造成的有限滑移是應估算的瞬時預力損失；若錨定異常，鋼腱可能繼續滑脫而失去原先要傳的力，甚至引發斷裂。施工規範要求校核容許滑動量、鋼腱伸長及端部施作。這是依題目四項比較突然失效的高風險，不表示錨定滑動是所有預力梁事故的統計第一。",
+    "optionExplanations": [
+      "A：混凝土潛變會逐漸減少預力，設計時一般已把時間效應納入。",
+      "B：乾縮亦使預力逐漸損失，主要屬長期相容變形問題。",
+      "C：失常滑移會破壞錨定傳力，使預壓在短時間內下降，故考題選此項。",
+      "D：鋼腱腐蝕可造成嚴重耐久劣化甚至斷裂，不宜忽略；但不同於題目聚焦的直接錨定失效。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範，錨定器承壓、夾片滑脫與預估滑動量",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=130"
+      },
+      {
+        "title": "國土管理署｜混凝土結構設計規範第20章，瞬時及長期預力損失",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120815.pdf#page=356"
+      }
+    ]
   },
   {
     "id": "98-construction-48",
@@ -3395,7 +3488,7 @@
     "id": "98-construction-51",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地下開挖",
     "question": "有關深基礎開挖產生隆起現象(Heaving)之敘述,下列何者錯誤?",
     "options": [
       "開挖面為黏土層",
@@ -3415,7 +3508,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3426,13 +3519,48 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開挖底隆起、承壓水與土壓的差別",
+    "explanationSummary": "官方錯誤項 D。主動與被動土壓的相對大小，不能拿來判定底面會不會隆起。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "底部軟黏土的隆起，典型機制是開挖卸載後外側土體向坑底塑性流動，須看不排水抗剪強度、開挖幾何、外側載重和擋土支撐。深層承壓水造成的底板上舉或砂湧屬另一檢核，不應把各機制混成單一土壓係數。增加擋土壁入土深可改善一些情境的抗隆起能力，但不能取代整體驗算。",
+    "optionExplanations": [
+      "A：軟弱黏土是典型底部塑性隆起條件之一。",
+      "B：承壓水可能使開挖底上舉；與黏土隆起機制要分開。",
+      "C：增加入土深可起改善作用，不等於一定完全避免。",
+      "D：主被動土壓關係是側向土壓概念，不能當成底面隆起成因或安全判據。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築構造編，斜坡與擋土式開挖",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070116"
+      },
+      {
+        "title": "經濟部地質調查及礦業管理中心｜工程施工可能的地質災害",
+        "url": "https://twgeoref.gsmma.gov.tw/GipOpenWeb/wSite//ct?ctNode=319&idPath=318_319&mp=104&xItem=141317"
+      },
+      {
+        "title": "內政部建築研究所｜開挖施工安全與底面隆起研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=37384"
+      }
+    ]
   },
   {
     "id": "98-construction-52",

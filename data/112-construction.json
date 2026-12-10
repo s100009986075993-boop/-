@@ -3415,7 +3415,7 @@
     "id": "112-construction-49",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "補強、維護與品質檢查",
     "question": "關於建築物隔震工法的施作說明,下列何者錯誤?",
     "options": [
       "將隔震橡膠設置於建築物中間層時,考慮到地震及火災的影響,應以不設置在柱頭為原則",
@@ -3435,7 +3435,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3446,13 +3446,48 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "中間層柱頭隔震與位移淨空",
+    "explanationSummary": "本題選 A。中間層隔震可把隔震橡膠裝在柱頭；應檢查耐火包覆與位移餘度，不是原則上排除。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "柱頂設隔震器是中間層隔震的實際方案之一，上下結構可沿柱軸傳力。設計分開校核地震位移與火害防護：隔震結構周邊留淨空避免碰撞，耐火保護也要不妨礙移動及檢修。間隔依計算位移、擋土變形及施工公差決定；安裝定位屬毫米級，具體容許依支承種類、設計與製造商文件。",
+    "optionExplanations": [
+      "A：把常見柱頭形式說成應避開，錯；是否適用要按工程條件和防火性能檢討。",
+      "B：底部隔震的結構體需與周邊擋土牆保有設計位移空間，不能用不可移動構件跨接。",
+      "C：較深地下室需更注意擋土壁實際變形、施工誤差和各標高的碰撞風險；不能僅靠地下層深度直接套用淨空。",
+      "D：±3～5 mm 是題目描述的定位精度量級，工程仍需套用自身的支承設計及現場允差。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 6,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "普利司通｜隔震支承製造商：中間階柱頭隔震",
+        "url": "https://www.bridgestone.co.jp/sc/menshin-web/study/02/"
+      },
+      {
+        "title": "內政部建築研究所｜建築材料實驗群隔震工程實錄，定位公差",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMjk4LzE0NDc5MzAxMzMxLnBkZg%3D%3D#page=45"
+      },
+      {
+        "title": "國土管理署｜耐震設計規範第九章隔震防火",
+        "url": "https://www.nlma.gov.tw/uploads/files/a6dca7d73b02bfbf1a4bdc876ff6eb6d.pdf#page=20"
+      }
+    ]
   },
   {
     "id": "112-construction-50",

@@ -2753,7 +2753,7 @@
     "id": "98-law-40",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫與土地使用",
     "question": "依都市計畫法之規定,有關地區應擬定鄉街計畫之敘述,下列何者正確?",
     "options": [
       "人口集居5 年前已達三千,且近5 年已增加五分之一之地區",
@@ -2773,7 +2773,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；解說區分考題版本與現行適用規定。",
     "image": "assets/98-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2783,13 +2783,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鄉街計畫門檻和分母",
+    "explanationSummary": "官方答案 B，但題目把分母寫成總人口；第 11 條真正採就業總人口，考試宜記精確字義。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "依《都市計畫法》第 11 條，工商業型的鄉街計畫門檻是人口集居達三千，且工商業人口占就業總人口百分之五十以上。另有按五年人口成長幅度及縣級指定等途徑。官方 B 明顯指向工商業型門檻，但不能照抄選項的「占總人口」；例如 1,000 名工商業人口、2,000 名就業人口，該比例是 50%，不能以全體居民作分母。",
+    "optionExplanations": [
+      "A：五年前達三千只是第一條件；近五年要增加三分之一以上，不是五分之一。",
+      "B：考選部採此項對應三千人與五成；正確分母是就業總人口。",
+      "C：五千及二成不是第 11 條的工商業型門檻。",
+      "D：鄉街計畫的此項指定是縣級政府，不是中央一律指定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 4,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "總統府公報｜都市計畫法第11條歷史條文",
+        "url": "https://www.president.gov.tw/Page/294/33480"
+      },
+      {
+        "title": "全國法規資料庫｜都市計畫法第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070001&flno=11"
+      }
+    ]
   },
   {
     "id": "98-law-41",
@@ -4156,7 +4187,7 @@
     "id": "98-law-60",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營造安全與法規",
     "question": "依現行法令規定,下列何種工程之興建不屬於危險性工作場所?",
     "options": [
       "建築物頂樓樓地板高度在50 公尺以上之建築工程",
@@ -4176,7 +4207,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；解說區分考題版本與現行適用規定。",
     "image": "assets/98-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4186,13 +4217,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "危險性工作場所丁類的考期條件",
+    "explanationSummary": "官方答案 C。步道寬度 4 m、淨高 6 m 都不是考期的橋墩跨距門檻。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "民國 98 年適用民國 94 年修正版本。丁類包含頂樓樓板達 50 m 的建築工程、橋墩中心距達 50 m 的橋梁工程，以及符合深度、地下層數、面積或高模板條件的營造工程。C 只給橋寬及高度，沒有橋墩中心距達門檻的資訊。B、D 提供的是出題者意欲比較的地下多層及高支撐類型，實案仍須查工程面積、實際支撐高度及範圍，且新舊門檻不同。",
+    "optionExplanations": [
+      "A：題面明列考期的頂樓樓板 50 m 以上條件。",
+      "B：題面地下四層對應舊制地下工程類型，仍須核對開挖面積。",
+      "C：寬及高不等於跨距，題示條件不能直接落入橋梁門檻。",
+      "D：樓高 8 m 是高模板考點的線索，不等於已證明實際支撐高度、面積及占比。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "法規資料庫｜民國94年危險性工作場所審查及檢查辦法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=N0070019&lnndate=20050610&lser=001#2"
+      },
+      {
+        "title": "全國法規資料庫｜同辦法現行第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0070019&flno=2"
+      }
+    ]
   },
   {
     "id": "98-law-61",
@@ -4851,7 +4913,7 @@
     "id": "98-law-70",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購與契約",
     "question": "行政院公共工程委員會頒布之工程、勞務採購契約範本,有關明訂機關及廠商雙方共同遵守之條款, 下列敘述何者正確?",
     "options": [
       "勞務採購契約列有保固條款,而工程採購契約則無所謂的保固條款",
@@ -4871,7 +4933,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；解說區分考題版本與現行適用規定。",
     "image": "assets/98-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4881,13 +4943,48 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工程與勞務範本的歷史差異與陷阱",
+    "explanationSummary": "官方採 B；但工程會民國 96 年 12 月版勞務範本已列連帶保證，不能把 B 的文字當成普遍規則。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "解題時應分開官方考試計分及可查的範本文字。工程會官方歷史清單同時列有 98 年的工程範本及 96 年的勞務範本；後者第 11、14 條明載在特定規定下可由其他廠商連帶保證及代履行，因此 B 的「勞務無」與可查版本有衝突，資料並不足以確定出題所依版本。實案以招標文件、機關勾選的條款及契約為準，標準範本也不代表條件一律採用。",
+    "optionExplanations": [
+      "A：工程範本有保固安排，不能倒稱工程無保固。",
+      "B：考選部採此項；但官方保存的 96 年勞務範本確有相關條款，答題之外不可沿用此絕對結論。",
+      "C：例如勞務範本第 11 條由機關擇定，並非每案都收取保證金；保險也須檢視契約。",
+      "D：勞務的履約管理並不等於工程合約的工程管理或災害處理專節。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第63條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=63"
+      },
+      {
+        "title": "工程會｜98年4月版招標範本目錄",
+        "url": "https://www.pcc.gov.tw/content/cp.aspx?lang=1&n=522907605A1042E0"
+      },
+      {
+        "title": "工程會｜96.12.10勞務採購契約範本第11、14條",
+        "url": "https://www.pcc.gov.tw/upload/Upload/old/oldupload/upload/article/em4.pdf#page=14"
+      }
+    ]
   },
   {
     "id": "98-law-71",

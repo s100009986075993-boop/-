@@ -3274,7 +3274,7 @@
     "id": "107-construction-47",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎與基樁",
     "question": "臺灣目前基樁工程,依材料分類不包括下列何者?",
     "options": [
       "預鑄鋼筋混凝土基樁",
@@ -3294,7 +3294,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3305,13 +3305,48 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "常見建築樁材與仍有規範的木樁",
+    "explanationSummary": "官方答案 D，應理解為目前一般建築基礎主流比較，不是木樁從臺灣工程分類消失。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "題目列出預鑄鋼筋混凝土樁、場鑄混凝土樁及鋼管樁，對應現代建築常用系統。木樁仍是實際的樁材，官方基礎規範、地方工程的木樁施工章均有列載；可能用於某些地盤、臨時工程或水工，承載、腐朽及水位變化須另檢討。題幹的「不包括」不宜照字面擴大成臺灣沒有木樁。",
+    "optionExplanations": [
+      "A：預製後打入或植入的混凝土樁是常見方案。",
+      "B：現地鑽掘、成孔與灌置的鋼筋混凝土樁亦常見。",
+      "C：鋼管樁為常見鋼樁類型，有公共工程施工章。",
+      "D：是官方對一般建築主流的排除項；水工等工程仍有木樁規範。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 6,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部｜建築物基礎構造設計規範，基樁分類",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029115/ch02/type2/gov10/num4/images/BB.pdf#page=94"
+      },
+      {
+        "title": "桃園市政府工務局｜鋼管樁第02460與木樁第02461章",
+        "url": "https://pwb.tycg.gov.tw/cp.aspx?n=5079"
+      },
+      {
+        "title": "經濟部水利署｜第02457章預力混凝土基樁",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10546&sms=9191"
+      }
+    ]
   },
   {
     "id": "107-construction-48",

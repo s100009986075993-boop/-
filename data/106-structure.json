@@ -67,7 +67,7 @@
     "id": "106-structure-02",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統與案例",
     "question": "有關高雄世運主場館之建築設計,下列敘述何者錯誤?",
     "options": [
       "主場館頂部採用太陽能板構造達節能減碳指標",
@@ -98,7 +98,7 @@
     ],
     "allAward": true,
     "explanation": "第2題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -109,13 +109,48 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "世運主場館：上看台、鋼屋頂與開口",
+    "explanationSummary": "官方最終將此題列為一律給分，不以任何單一選項判錯。構造上可分辨 RC 看台支撐與上方鋼構屋頂。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "依承建方工程紀錄，上看台由曲面的鋼筋混凝土馬鞍構造支撐，屋頂則包括管狀鋼構及螺旋鋼管，外層整合太陽能模組。高雄市當年 工程說明另指出看台外側為開口型，使自然氣流可進入。題目原列的各說法應拆成上下部系統核對；考選部未在更正表說明一律給分的原因，不宜推測原因或據描述另設唯一答案。",
+    "optionExplanations": [
+      "A：屋面確有整合太陽能發電，可確認此設計特徵。",
+      "B：把看台本體一概稱作鋼結構不符合承建方所述的 RC 上看台支撐，應與外部鋼屋頂區分。",
+      "C：屋頂有鋼桁架及螺旋鋼管；考試描述可與正式工程文件的分項對照。",
+      "D：場館開口設計有利通風；本題一律給分，無須猜官方設定哪項是錯誤。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "互助營造｜高雄世運會主場館統包工程構造說明",
+        "url": "https://www.futsu.com.tw/representative_01_2009.html"
+      },
+      {
+        "title": "高雄市政府｜世運雙星：主場館設計與構造",
+        "url": "https://takao.kcg.gov.tw/article/1725"
+      },
+      {
+        "title": "高雄市政府｜伊東豊雄世運主場館開口及通風",
+        "url": "https://takao.kcg.gov.tw/article/1648"
+      }
+    ]
   },
   {
     "id": "106-structure-03",

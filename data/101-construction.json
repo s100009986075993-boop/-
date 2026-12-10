@@ -1406,7 +1406,7 @@
     "id": "101-construction-21",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "石材與外牆施工",
     "question": "高層建築物若採用帷幕牆構造做為外牆,下列的層間變位量(層變位/層高)要求,在一般實務上何者最恰當?",
     "options": [
       "1/2",
@@ -1426,7 +1426,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1437,13 +1437,44 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "帷幕牆層間變位與性能試驗",
+    "explanationSummary": "本題選 C。1/200 等於 0.5%，可見於工程規範示例；實際仍以結構計算與試驗計畫的設計位移為準。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "把相鄰兩層的水平相對位移 Δ 除以層高 h，不是把屋頂位移除以總高度，也不同於帷幕牆直料受風時相對自身跨度的面外變形。當 h＝3.6 公尺，Δ＝h/200＝18 毫米。桃園公共工程預鑄混凝土帷幕牆章節以 h/200 檢查部材不脫落等性能；建研所也說明實際試驗由各案設計值及性能要求決定，不把此比值當所有外牆通用法定許容。",
+    "optionExplanations": [
+      "A：h/2 等於50%，對幕牆隨一般樓層變位的量級遠不適合。",
+      "B：h/20 等於5%，比本例0.5%大10倍，不能當題問一般實務值。",
+      "C：h/200 等於0.5%，符合題目量級並有公共工程預鑄帷幕牆規範示例。",
+      "D：h/2000 等於0.05%，不是此例的抗層間位移要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市政府｜第03455章預鑄混凝土帷幕牆版，h/200條件",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=56ysMDM0NTXnq6Ag6aCQ6ZGE5re35Yed5Zyf5bi35bmV54mGIFY1LjAgMjAxMjEyMTMucGRm&u=LzAwMS9VcGxvYWQvNjkvcmVsZmlsZS85OTQ2LzEwNTIvZTIxMmE2MWEtOTVjOS00NWY5LTg1MTItNTBlNWE5ZTQ3MzBhLnBkZg%3D%3D#page=3"
+      },
+      {
+        "title": "內政部建築研究所｜帷幕牆實驗項目，依設計值與要求試驗",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=57&n=861&s=1366"
+      }
+    ]
   },
   {
     "id": "101-construction-22",
@@ -3621,7 +3652,7 @@
     "id": "101-construction-53",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "機電設備與施工",
     "question": "下列有關現場施工之敘述,何者最不適當?",
     "options": [
       "雨水排水管不得已需排入污水排水管時,雨水管應設置水封",
@@ -3641,7 +3672,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3652,13 +3683,52 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急昇降機道防火及排水細部",
+    "explanationSummary": "本題選 C。緊急昇降機道與其他垂直管道的防火區劃，不能一律只設半小時防火牆。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "題目比較的是昇降機道的豎穴區劃，不是某些樓梯門的半小時數值。設計施工編第79條之2的垂直區劃通常以一小時以上防火時效的牆體與防火設備為基準；緊急用昇降機機間還另依第107條檢查。給、排水配管不應借用昇降機道；用戶雨水陰井底設沉砂槽可避免泥砂直接進入橫管。雨污分流應優先遵守，不可把題目舊情境的水封當成私接許可。",
+    "optionExplanations": [
+      "A：水封能阻臭及防病媒；不得據此任意把雨水排入污水下水道，實際應遵守雨污分流及核定接管。",
+      "B：昇降機道不得供無關管線使用，機道與設備管道應分開處理。",
+      "C：將豎穴防火牆一概縮到半小時不妥，應查第79條之2及緊急用昇降機專項要求。",
+      "D：雨水陰井井底留沉砂空間有其依據；用戶排水設備標準的沉砂槽以十五公分以上為門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 9,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜102年垂直豎穴區劃解釋，附第79條之2一小時規定",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/1376"
+      },
+      {
+        "title": "全國法規資料庫｜建築設備編昇降機道，禁兼用無關管道",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070117"
+      },
+      {
+        "title": "全國法規資料庫｜下水道用戶排水設備標準第42條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070066"
+      },
+      {
+        "title": "國土管理署｜93年函：排水應雨污分流",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/8267"
+      }
+    ]
   },
   {
     "id": "101-construction-54",
@@ -4135,7 +4205,7 @@
     "id": "101-construction-61",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "石材與外牆施工",
     "question": "下列有關外牆石材貼掛工法之敘述,何者最不恰當?",
     "options": [
       "避免產生白華上,乾式工法優於濕式工法",
@@ -4155,7 +4225,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4166,13 +4236,44 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 61 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "石材乾掛與濕式背填",
+    "explanationSummary": "本題選 B。乾掛沒有砂漿背填，不能單因為使用金屬固定件，就推論其耐局部衝擊優於濕式。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "分清白華、衝擊、完成面精度及固定件四件事。濕式背填水泥砂漿可能因水分遷移出現白華；乾掛以固定件將板材固定到結構，不使用全面砂漿背填，對局部碰撞時板面彎曲與固定點受力有不同要求。耐衝擊還要看石材品種、板厚、跨度、背襯和錨件細節，不能由工法名稱直接列優劣。",
+    "optionExplanations": [
+      "A：乾掛不依賴砂漿背填，可減少由背填砂漿引起的白華；並非排除所有污染源。",
+      "B：局部衝擊傳力取決於背襯、板厚及錨固，乾掛沒有全面砂漿支承，不能保證較耐撞。",
+      "C：工法不同不直接決定完成精度，應依圖說查樣板、公差、垂直度及勾縫。",
+      "D：固定點附近須有足夠邊距及厚度，太薄容易使開槽或錨件周圍局部失效。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 10,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜建築物外牆石材施工規範研擬，濕式白華與乾式固定件",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/2747/1521443099x19bc1.pdf#page=116"
+      },
+      {
+        "title": "桃園市政府｜石材工程施工規範，工法及完成面檢查",
+        "url": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/44886f47-4c6b-4b8f-9555-b84fd32be452.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "101-construction-62",
@@ -4810,7 +4911,7 @@
     "id": "101-construction-71",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理與安全",
     "question": "茲有建築工程相關資料如下: \n①基地附近地質鑽探報告 \n⑥施工詳圖 \n②建蔽率及容積率 \n⑦主要材料規範 \n③功能需求及設計標準 \n⑧預算及期程 \n④基本設計圖說 \n⑨監造計畫書 \n⑤詳細設計圖說就統包工程而言,上列何種資料必須全部包含於招標文件中:",
     "options": [
       "②③④⑥⑦⑨",
@@ -4830,7 +4931,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4841,14 +4942,45 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "統包招標文件與得標後設計",
+    "explanationSummary": "本題選 D。先分機關提供的條件、需求與限制，和廠商得標後要完成的細部設計與施工圖。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "按題目的工程發包情境，①地質資料、②建蔽率與容積率、③功能及設計標準、④基本設計圖說、⑦主要材料規範、⑧預算與期程，可界定基地條件及投標方案的需求；⑤詳細設計和⑥施工詳圖通常是履約成果。統包實施辦法第3條明定工程統包含細部設計與施工，基本設計僅是「得」納入，工程會手冊也區分完成綜合規劃或已辦基本設計兩種招標情形。考題的「必須」不能解為任何案型機關都要先給完整基本設計圖。",
+    "optionExplanations": [
+      "A：納入履約深化會用的⑥施工詳圖，且少列地質資料與預算工期。",
+      "B：納入⑤詳細設計和⑨監造計畫書，混淆已知招標條件與設計履約、機關查驗。",
+      "C：⑤⑥皆不能視為一般統包案機關招標前先完成的必要圖說。",
+      "D：符合考題把基地、法定規模、功能、基本圖、材料及預算工期當成前端條件的分類。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 11,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜統包實施辦法第3、6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030063"
+      },
+      {
+        "title": "行政院公共工程委員會｜統包招標作業參考手冊，附錄四兩種機關出圖階段",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=57Wx5YyF5oub5qiZ5YmN572u5L2c5qWt5Y%2BD6ICD5omL5YaKXzEwNTA0MDHmoLjlrprnmbzmlocucGRm&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8wOTM3ODc5Yy1hOGE2LTRkZmEtOTc3MC1mMTk5ZGY2NjRlMDIucGRm#page=30"
+      }
+    ]
   },
   {
     "id": "101-construction-72",

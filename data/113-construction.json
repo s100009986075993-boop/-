@@ -1289,7 +1289,7 @@
     "id": "113-construction-19",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地下開挖",
     "question": "關於基礎開挖時之敘述,下列何者錯誤?",
     "options": [
       "順打工法為基礎開挖最常用之工法",
@@ -1309,7 +1309,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1320,13 +1320,48 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "擋土式開挖的法規檢核與坡面安全",
+    "explanationSummary": "官方採 B。法規明列底面隆起、砂湧及上舉的項目在擋土式開挖款；並不表示斜坡式可忽略實際地工風險。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "《建築技術規則》構造編基礎開挖分斜坡式及擋土式。斜坡式重點是分析安全坡度、坡地穩定及必要維護；擋土式明列牆體變形、支撐與底面隆起、砂湧、上舉。選 B 是辨認條款的出題分類。地下水位、軟土、滲流或承壓水仍可能使開挖有風險，實案由設計和施工安全一起檢查，不能依題目文字免做地工檢核。",
+    "optionExplanations": [
+      "A：順打是常見地下室施工流程；適用仍依規模、工期與環境決定。",
+      "B：題目的明文檢核列在擋土式，並非斜坡式欄的列述。",
+      "C：低於地下水位應檢討水位控制及對周邊的影響。",
+      "D：設監測可掌握擋土、支撐及鄰近地層、構造的反應，按風險選項目。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築構造編，斜坡與擋土式開挖",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070116"
+      },
+      {
+        "title": "經濟部地質調查及礦業管理中心｜工程施工可能的地質災害",
+        "url": "https://twgeoref.gsmma.gov.tw/GipOpenWeb/wSite//ct?ctNode=319&idPath=318_319&mp=104&xItem=141317"
+      },
+      {
+        "title": "內政部建築研究所｜開挖施工安全與底面隆起研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=37384"
+      }
+    ]
   },
   {
     "id": "113-construction-20",

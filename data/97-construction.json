@@ -2323,7 +2323,7 @@
     "id": "97-construction-34",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構施工與檢驗",
     "question": "鋼構造建築物焊接的品質甚為重要,其內部缺陷一般而言下列數種檢驗方法均可應用,試問以何者最具信賴度?",
     "options": [
       "超音波檢驗法",
@@ -2343,7 +2343,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2354,13 +2354,44 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "銲道內部檢測與缺陷方向",
+    "explanationSummary": "官方選 D。放射線可記錄一部分內部缺陷的透射影像，但整體可靠度仍依缺陷形狀、方向及檢測條件。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "按無損檢測機制，放射線對氣孔及夾渣等改變透射厚度或密度的缺陷能形成可覆核影像；超音波同樣用於內部檢測，對適當取向的未熔合、裂紋可能更靈敏。磁粉與液滲主要查表面或近表面。考試官答 D 不等於所有銲道內部缺陷都首選放射線，實際仍依驗收規範與幾何條件選方法。",
+    "optionExplanations": [
+      "A：超音波能檢出內部缺陷，在合適取向下對平面型缺陷有效，並非一般都不如放射線。",
+      "B：磁粉主要用於可磁化材料的表面及近表面缺陷。",
+      "C：液滲靠滲入開口，不能探測封閉的內部缺陷。",
+      "D：官方採此項；透射影像便於判讀與留存，尤其常用於體積型缺陷。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國際原子能總署｜無損檢測的體積法與表面法",
+        "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB2028_web.pdf#page=99"
+      },
+      {
+        "title": "國際原子能總署｜非破壞性檢測訓練指引，銲道放射線檢測",
+        "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TE-628-REV3_web.pdf#page=49"
+      }
+    ]
   },
   {
     "id": "97-construction-35",
@@ -4340,7 +4371,7 @@
     "id": "97-construction-63",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土與鋼筋施工",
     "question": "下列與模板有關的陳述,何者不正確?",
     "options": [
       "模板工程費占鋼筋混凝土結構物總工程費的比例相當高",
@@ -4360,7 +4391,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4371,13 +4402,44 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "模板面處理與澆置前查驗",
+    "explanationSummary": "本題選 B。澆置前不是所有模板一律噴水；應按吸水性及指定表面作法處理，並避免積水。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "國土管理署施工規範把模板面清潔、脫模劑及無吸水襯料列為表面處理；若使用可能吸收新拌混凝土水分的吸水性模板，另有先適度預濕的做法。因此關鍵是選材和處理條件，不是把噴水寫成每一種模板必須做。支撐用的鋼架與斜撐、澆置時側壓及構件保護另須按設計及安全規定查驗。",
+    "optionExplanations": [
+      "A：模板、支撐與組拆工料常占 RC 結構工程相當成本，但比例會隨規模和週轉次數變。",
+      "B：吸水性模板可能要預濕；不吸水模板不必為阻止模板吸水而一律噴水，不得有積水。",
+      "C：較高板面可考慮穩定的框式模板支撐系統；須驗算荷重與側向穩定，不能把一般作業架任意當支撐。",
+      "D：先組柱筋通常便於綁紮、量保護層及查預埋物，確認後再封柱模。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範4.5模板面處理",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=41"
+      },
+      {
+        "title": "國土管理署｜同規範第15章吸水性模板先預濕",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=149"
+      }
+    ]
   },
   {
     "id": "97-construction-64",
@@ -4453,7 +4515,7 @@
     "id": "97-construction-65",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土與鋼筋施工",
     "question": "有關鋼筋混凝土結構體中預埋設備管作業應注意事項,下列陳述何者不正確?",
     "options": [
       "柱內預埋管內徑不得大於5 cm",
@@ -4473,7 +4535,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4484,13 +4546,44 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "混凝土內埋設備管的接頭與試壓",
+    "explanationSummary": "官方選 C。題目對照規則曾要求預埋管以整支為原則，必要接頭用焊接或等效方式，而非優先採螺絲接頭。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "對照舊構造編第360條的三個面向：結構截面限度、管路試壓及接頭。埋入澆置後很難檢修，管料應儘量整支，接頭須可靠，且不得為埋管臨時彎切或移動已排紮鋼筋。舊條對柱中管及配件另列面積比例 4%，內徑 5 公分出現在版、梁、牆那段，A 把它直接說成柱的規範條文並不精確。此處保留正式答案 C，實務應按適用版規範和核定設備、結構圖說檢查。",
+    "optionExplanations": [
+      "A：比較柱與梁板牆時，舊條文字有不同適用範圍；不要只背柱「內徑五公分」取代截面積限度。",
+      "B：整支埋管減少包覆後不可檢修的接縫，符合舊條的接管原則。",
+      "C：原條明列不得以螺絲接頭為接合方法，這正對應官方 C；不同專業管系仍查其適用細節。",
+      "D：澆置前先做需試壓的給水管試驗，可在封埋前發現漏失；壓力及時間依適用標準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 7,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜歷史建築技術規則構造編第360條埋管",
+        "url": "https://www.nlma.gov.tw/uploads/files/3ff6b74a98f6df6d0256c368e75d09f4.pdf#page=189"
+      },
+      {
+        "title": "工程會｜工程施工查核作業參考基準",
+        "url": "https://www.pcc.gov.tw/content/index?eid=2518&type=C"
+      }
+    ]
   },
   {
     "id": "97-construction-66",

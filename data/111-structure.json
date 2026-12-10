@@ -1199,7 +1199,7 @@
     "id": "111-structure-19",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土結構",
     "question": "關於無梁版(flat slab)結構系統,下列敘述何者錯誤?",
     "options": [
       "無梁版與柱子交接處必須設置柱帽(柱冠)或剪力接頭",
@@ -1218,7 +1218,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1229,13 +1229,44 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無梁板的地震變形與衝切",
+    "explanationSummary": "官方答案 B；無梁板不能用「僅略差」概括與耐震抗彎矩構架的性能差異。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "地震側移在板柱接頭產生不平衡彎矩；重力剪力與地震作用共同增加柱周衝切破壞風險。常見做法是由另設的耐震構架或剪力牆承擔側力，板柱接頭按變形相容及衝切檢核，不能只比樓板重量。題內 A 的「必須設柱帽或剪力接頭」亦不能一般化：何種增強措施，乃至是否需要，仍取決於板柱有無柱帽、計算需求與規範。",
+    "optionExplanations": [
+      "A：柱帽或剪力補強是典型防衝切手段，不是所有經檢核的平板一定要設柱帽。",
+      "B：抗彎矩構架有明確耐震延性與設計要求，不能以重量偏輕即認定等效或僅略差。",
+      "C：取消下凸梁可增加淨高、簡化模板；工期仍與工法有關。",
+      "D：柱位可較自由，但仍應驗算跨距、柱周衝切、荷載路徑與變形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ACI｜PRC-421.2，平板的耐震衝切補強",
+        "url": "https://www.concrete.org/store/productdetail.aspx?Format=PROTECTED_PDF&ItemID=421221&Language=English&Units=US_AND_METRIC"
+      },
+      {
+        "title": "ACI Foundation｜板柱接頭與地震反覆變形研究",
+        "url": "https://www.acifoundation.org/Portals/12/Files/PDFs/CRC_80.pdf#page=22"
+      }
+    ]
   },
   {
     "id": "111-structure-20",

@@ -2587,7 +2587,7 @@
     "id": "99-construction-38",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地下開挖",
     "question": "地下室開挖施工過程之排水工法,下列何者不屬於重力排水?",
     "options": [
       "集水井",
@@ -2607,7 +2607,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2618,13 +2618,44 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "按地下水進入集水系統的方式分類",
+    "explanationSummary": "答案 B。典型點井是在濾管施加負壓抽取水，與水由水頭差流入深井再泵出不同。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "此題分類依「水如何先進入集水構造」，而不是看系統中有沒有泵。明渠利用坡度導水，集水井由坑面導流集中後再抽出。一般重力深井由地下水因水頭差進入濾料和井管，再用沉水泵移出；點井系統則以真空吸引並匯入集水管。另有真空深井變型，不能拿所有深井一概分類。",
+    "optionExplanations": [
+      "A：滲水靠明溝或坡度進入集水井；井後可再用泵。",
+      "B：典型點井運用真空吸引，是本題非重力選項。",
+      "C：明渠主要靠沿程高差輸送水。",
+      "D：在一般無真空型深井，地層水靠水頭差流入井，最後用泵抽出。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜真空點井及重力深井的工地分類",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=5bu656%2BJ5bel5Zyw5pa95bel6YGO56iL5Zyw5LiL5rC05YaN5Yip55So57SN5YWl57ag5bu656%2BJ6KmV5Lyw57O757Wx5LmL5Y%2Bv6KGM5oCn56CU56m25oiQ5p6c5aCx5ZGKMTExMTIyNy5wZGY%3D&u=LzAwMS9VcGxvYWQvNDA0L3JlbGZpbGUvOTQ4OS8yNzkzOTAvYTUxMTQ5MDEtMjZjNS00MjVlLWJhY2QtMjQwMGVkZDM5MGE0LnBkZg%3D%3D#page=41"
+      },
+      {
+        "title": "國土管理署｜施工規範第02240章排水第1.2節",
+        "url": "https://www.nlma.gov.tw/uploads/files/ef99c198700a3330f9c688b280b0c2aa.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "99-construction-39",
@@ -2883,7 +2914,7 @@
     "id": "99-construction-43",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "有關各種樁的性能敘述,下列何者正確?\n①木樁適用於地下水位較淺,且水位無降低之虞,載重不太大的構造物基礎 \n②預鑄樁的長度不受限制,而接合施工的處理不直接影響樁的支承能力 \n③鋼樁的自重較輕,約為混凝土樁的1/3 左右,且搬運容易 \n④有殼式現場灌注樁的外殼留在地中,可增加載重能力",
     "options": [
       "①②③",
@@ -2903,7 +2934,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2914,14 +2945,45 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "木樁、鋼樁、預鑄樁與灌注樁",
+    "explanationSummary": "先排除②：預鑄樁的節長有運輸吊裝限制，接頭也必須可靠傳力。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "考選部標準答案C，無更正紀錄。①常水位以下木樁較容易降低腐朽風險；③是特定斷面比較下的自重描述，不能把1/3當成通則；④只有留置外殼按設計參與受力，才可計入其對結構承載的貢獻，並不代表任何留殼均額外增加地盤承載。",
+    "optionExplanations": [
+      "含②。製造、運輸與吊裝會限制單節長度，接頭也可能控制承載，不能忽略。",
+      "含②。拼接是傳力路徑，不是單純延長外形，即使③④可成立也不能選。",
+      "正確。依題意選①③④；鋼樁自重比及留殼效益須按實際斷面與設計條件判定。",
+      "含②。①④所述條件不會讓預鑄樁的節長無限或消除接頭影響。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國聯邦公路署《Design and Construction of Driven Pile Foundations》",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf#page=228"
+      },
+      {
+        "title": "美國聯邦公路署《Drilled Shafts》永久套管",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/nhi18024.pdf#page=124"
+      }
+    ]
   },
   {
     "id": "99-construction-44",

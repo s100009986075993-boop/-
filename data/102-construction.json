@@ -617,7 +617,7 @@
     "id": "102-construction-10",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火構造",
     "question": "為使主要結構能達到防火構造要求,有關被覆材料的敘述,何者最不恰當?",
     "options": [
       "高溫下熱傳導率愈小,熱容量愈小者為佳",
@@ -637,7 +637,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -648,13 +648,44 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐火被覆的傳熱與性能完整性",
+    "explanationSummary": "本題選 A。低熱傳導率與低熱容量不是必須同時追求；單位體積儲熱較高，常有助拖慢短時間溫升。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "熱傳導率 k 表示熱多容易通過材料，體積熱容量 ρc 表示升高同溫度需要儲存多少熱。若先看均質材料簡化模型，熱擴散率 α＝k／(ρc)；降低 k 或提高 ρc 都可降低熱擴散率。構造耐火仍看厚度、附著、材料高溫變化與整體試驗。某些反應型被覆遇火形成絕熱碳化層，但局部碳化不是對持續燃燒的通用許可。",
+    "optionExplanations": [
+      "A：低 k 有助隔熱，卻不能據此主張熱容量也越小越好。",
+      "B：高溫維持完整、少裂隙和不剝離，有利維持保護層連續及有效厚度。",
+      "C：低落塵和不含石綿是施工衛生與環境安全的重要條件，與耐火性能須分別查證。",
+      "D：若指某些反應型系統會受熱膨脹碳化，應以整體認可和試驗判定；不代表可任由被覆燃燒或火焰擴散。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜填充混凝土箱型鋼柱防火被覆，低導熱與高熱容量案例",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=315719&sms=9489"
+      },
+      {
+        "title": "經濟部標準檢驗局｜塗料的防火機制、膨脹碳化",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Data/f1291877039698.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "102-construction-11",
@@ -2055,7 +2086,7 @@
     "id": "102-construction-33",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "圍護構造與防潮",
     "question": "下列敘述何者不屬於建築物防止結露之方法?",
     "options": [
       "利用通風換氣而將室內之水蒸氣予以排除",
@@ -2075,7 +2106,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -2086,13 +2117,44 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "露點、壁面溫度與防濕層",
+    "explanationSummary": "官方錯誤項 D。不應只按厚薄或盡可能提高水蒸氣阻力來選防濕層。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "當表面溫度低於相鄰空氣的露點就可能結露；去除水蒸氣可降低露點，提高冷表面溫度同樣有效。適當位置的防濕層主要控制壁內水蒸氣擴散，但材料須看合適的透濕率、季節性蒸氣驅動與構造乾燥方向；單純選最厚、最不透濕可能反而困住水。通風也要看室外露點是否較低，不是所有條件愈通風愈乾。",
+    "optionExplanations": [
+      "A：在補入空氣較乾或可適當除濕時，換氣可帶走室內水蒸氣。",
+      "B：提高表面溫度至露點以上可降低表面結露。",
+      "C：在適當位置設防濕層可降低壁體擴散積濕。",
+      "D：一概要求厚且透濕阻力最大忽略氣候、材料及乾燥方向。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國環保署｜建築防潮指引，露點與表面溫度",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100HF07.TXT"
+      },
+      {
+        "title": "美國能源部｜防濕層性質、氣候及構造適用條件",
+        "url": "https://bsesc.energy.gov/energy-basics/vapor-barriers"
+      }
+    ]
   },
   {
     "id": "102-construction-34",
@@ -2383,7 +2445,7 @@
     "id": "102-construction-38",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土與鋼筋施工",
     "question": "當建築工程之柱、牆、梁、板一體澆置時,下列敘述何者正確?",
     "options": [
       "快速一次澆置到頂",
@@ -2403,7 +2465,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2414,13 +2476,44 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱牆與梁板的一體澆置順序",
+    "explanationSummary": "本題選 D。先澆支承柱牆，確認其混凝土已不再處於塑性狀態，再澆上部梁板。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "柱、牆先澆時會泌水及塑性沉陷；若梁板太早接著澆，兩者沉陷差可能使柱牆頂和梁板交界開裂。舊構造編第361條已述同一原則，現行設計規範第26.5.7.2(a)也保留。判斷依實際混凝土狀態、核定程序與規範，不是固定等幾分鐘，也不是任意等到硬化後才另行施工；梁板仍按設計以一體澆置為原則。",
+    "optionExplanations": [
+      "A：快速直接澆到頂未處理竪向構件沉陷，且可能使模板負擔增加。",
+      "B：分段及搗實對品質有助，但沒有交代梁板何時才能銜接柱牆。",
+      "C：理解先柱牆再梁板，卻只說稍停，沒有指定應確認垂直構件塑性已消失。",
+      "D：同時掌握澆置次序、停頓目的及續澆判斷條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜歷史建築技術規則構造編第361條",
+        "url": "https://www.nlma.gov.tw/uploads/files/3ff6b74a98f6df6d0256c368e75d09f4.pdf#page=189"
+      },
+      {
+        "title": "國土管理署｜混凝土結構設計規範第26.5.7.2及解說",
+        "url": "https://www.nlma.gov.tw/uploads/files/011d9249cac7d6c5547786aa348e352a.pdf#page=516"
+      }
+    ]
   },
   {
     "id": "102-construction-39",
@@ -4702,13 +4795,13 @@
     "id": "102-construction-72",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火構造",
     "question": "如圖所示高層建築進行垂直豎穴防火區劃設計時,下列有關各開口部位防火性能之敘述,何者最適當?",
     "options": [
-      "部位1、2、3、4 均應具有防火時效緊急昇降機",
-      "部位2 及部位3 應具有遮煙性一般昇降機",
-      "部位1 應具有防火時效性能,可以不具阻熱性",
-      "部位4 應具有防火時效性能,可以不具阻熱性 3 2 1 4 down up"
+      "部位 1、2、3、4 均應具有防火時效",
+      "部位 2 及部位 3 應具有遮煙性",
+      "部位 1 應具有防火時效性能，可以不具阻熱性",
+      "部位 4 應具有防火時效性能，可以不具阻熱性"
     ],
     "answer": 3,
     "acceptedAnswers": [
@@ -4722,7 +4815,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4733,7 +4826,7 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/102-72.webp",
@@ -4745,7 +4838,43 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "特別安全梯排煙室前後門",
+    "explanationSummary": "本題選 D。④是由排煙室進入特別安全梯樓梯間的門，和①由室內進入排煙室的門，阻熱要求不同。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "按原圖將開口對到防火區劃：①從走廊進入兩座昇降機前、與安全梯相連的排煙空間；②③是機廂層門；④才是排煙空間進樓梯間。設計施工編第97條特別安全梯規定自室內進入排煙室處須有一小時防火時效及半小時阻熱，自排煙室進樓梯間處則明定半小時以上防火時效，沒有同款阻熱要求。高層昇降機道與昇降機間的區劃要按第242條併檢；個案還須確認是否另受其他規定。",
+    "optionExplanations": [
+      "A：不能把區劃邊界的要求套到四處門，併同梯廳區劃時②③位於區劃內。",
+      "B：②③不是當然同時須遮煙，應先查機道、梯廳的實際區劃與適用版本；103年7月施行的新版遮煙規定不可直接回推本題。",
+      "C：①是進入排煙室的外側門，按第97條不能省略半小時阻熱。",
+      "D：④位在排煙室通樓梯間的內側，該款要求防火時效，並未加列阻熱性。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 7,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則設計施工編第97條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=97"
+      },
+      {
+        "title": "全國法規資料庫｜同編第242條，高層昇降機道併同昇降機間區劃",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=242"
+      },
+      {
+        "title": "國土管理署｜103年7月施行之遮煙規定函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12527"
+      }
+    ]
   },
   {
     "id": "102-construction-73",

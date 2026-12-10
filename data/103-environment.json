@@ -1546,7 +1546,7 @@
     "id": "103-environment-24",
     "year": 103,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防警報設備",
     "question": "下列何場所必須設置火災探測器?",
     "options": [
       "外氣流通而無法有效探測火災之場所",
@@ -1566,7 +1566,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1577,13 +1577,40 @@
     "originalQuestionLabel": "103 年建築環境控制｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "火災探測器法定免設項目",
+    "explanationSummary": "本題答案 B。只說沒有處理或儲藏可燃物，不足以取得免設例外。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "按當年《各類場所消防安全設備設置標準》第 116 條，外氣流通而無法有效探測處、洗手間廁所浴室、以及室內游泳池水面或溜冰場冰面上方，明列得免設。在屬應設自動火警警報設備的前提下，未處理或儲藏可燃物並不使任何空間當然免設；例如第七款還限定不燃性石材或金屬等加工場。先判斷場所整體適用，再看個別免設位置，不是所有建築一律設置。",
+    "optionExplanations": [
+      "A：外氣流通且有效探測確有困難，對應該條第二款。",
+      "B：僅憑未處理或儲藏可燃物，沒有通用免設規定；本題選 B。",
+      "C：洗手間、廁所、浴室列於第三款。",
+      "D：水面或冰面正上方列於第六款，不代表整座場館皆免設。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築環境控制原題",
+        "url": "assets/103-environment/questions.pdf",
+        "page": 3,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜民國102年各類場所消防安全設備設置標準第116條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0120029&lnndate=20130501&lser=001#116"
+      }
+    ]
   },
   {
     "id": "103-environment-25",

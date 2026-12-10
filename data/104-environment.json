@@ -209,7 +209,7 @@
     "id": "104-environment-04",
     "year": 104,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築熱環境",
     "question": "有關雙層屋頂中空層的熱阻,下列何者最高?",
     "options": [
       "無通風、厚度10 cm",
@@ -229,7 +229,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -240,13 +240,44 @@
     "originalQuestionLabel": "104 年建築環境控制｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通風雙層屋頂的散熱與熱阻別混淆",
+    "explanationSummary": "官方答案 D，可把它理解為有利夏季排熱的配置；不能由題面斷言其材料層穩態熱阻一定最大。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "雙層屋頂的外皮遮陽，空腔若有進出口，氣流可移走部分吸收的熱量，減少下層屋面得熱。在夏季且其他條件相同、通道有效時，考題採較寬且通風的方案。穩態 R 值是另一個指標，封閉與強通風空氣層在 ISO 計算法下處理不同；熱流方向、開口、風、空腔幾何與表面放射率都會改變結果，厚度兩倍不等於熱阻兩倍。",
+    "optionExplanations": [
+      "A：封閉薄空腔有一定熱阻，但沒有考題所重視的通風排熱。",
+      "B：封閉變厚不表示 R 會等比例增加，內部對流與輻射也在傳熱。",
+      "C：有通風可排熱，不代表 10 cm 在所有工況一定比 20 cm 差。",
+      "D：是官方採用的夏季概念答案；沒有完整條件不能換算成固定 R。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築環境控制原題",
+        "url": "assets/104-environment/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ISO｜ISO 6946，建築組構穩態熱阻與熱傳計算",
+        "url": "https://www.iso.org/standard/65708.html"
+      },
+      {
+        "title": "Building and Environment｜通風斜屋頂實測及模型，空腔浮力帶走部分日照熱",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360132314002339"
+      }
+    ]
   },
   {
     "id": "104-environment-05",

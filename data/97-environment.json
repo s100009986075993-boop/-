@@ -1866,7 +1866,7 @@
     "id": "97-environment-29",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "設備與垂直運輸",
     "question": "關於電梯設備,下列敘述何者錯誤?",
     "options": [
       "辦公大樓電梯之出發間隔評價標準以25 秒以下為良好",
@@ -1886,7 +1886,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1897,13 +1897,48 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "電梯分區、專用動線與發車間隔",
+    "explanationSummary": "官方採 C。服務人口、搬運與消防用途不同，不能只靠集中設置再做標示。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "出發間隔是一組電梯在指定尖峰，自主要大廳相鄰兩車離開的時間，不能直接等同住戶實際等候。辦公的流量集中，通常採較短間隔；住宅交通較分散，容許目標可較寬。超高層可用快梯至空中梯廳轉乘區間梯，但是否划算要看服務分區、交通量及核心筒。緊急梯還應符合相關消防及防火區劃，貨梯可按卸貨動線另規劃。",
+    "optionExplanations": [
+      "A：25秒是偏嚴的辦公設計目標之一，不是適用各建築的法定發車上限。",
+      "B：60秒可作住宅的服務目標，仍要和搬運能力、實際等候分開檢討。",
+      "C：一般、緊急及貨運電梯的需求不同，不能一律集中，標示也不能替代消防與動線要求。",
+      "D：多分區的高樓確可評估空中梯廳，60層不是固定啟用門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國公共建築署｜P100 垂直交通尖峰間隔及載運能力定義",
+        "url": "https://origin-www.gsa.gov/system/files/P100%202024%20Final%2010012024.pdf#page=97"
+      },
+      {
+        "title": "ISO｜ISO 8100-32 電梯選型與交通分析依建築用途",
+        "url": "https://www.iso.org/standard/73084.html"
+      },
+      {
+        "title": "Otis｜高樓電梯分群與轉乘選型",
+        "url": "https://www.otis.com/zh-TW/products-services/products/supergroup"
+      }
+    ]
   },
   {
     "id": "97-environment-30",
