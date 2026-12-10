@@ -1069,7 +1069,7 @@
     "id": "105-law-16",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築",
     "question": "建築物應使用綠建材,其適用範圍為供公眾使用建築物及經內政部認定有必要之非供公眾使用建築物,下列敘述何者正確?",
     "options": [
       "資源回收再利用建材係指經窯燒而回收料摻配比率超過一定比率製成之產品",
@@ -1089,7 +1089,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1100,13 +1100,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "使用率與材料構成的兩條規定",
+    "explanationSummary": "用第321條判比例、用第322條判材料，不混用窯燒分類。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考期第321條室內及適用窗面為至少45%，扣除題列區域的戶外地面為至少10%；若窗未使用綠材有排除條件。第322條的資源化磚類包含需經窯燒的陶、瓷、磚、瓦，混合廢料的總摻配須達單一廢料的相應門檻，與同條不經窯燒的回收再利用類不同。",
+    "optionExplanations": [
+      "第322條另列不經窯燒的資源回收再利用建材，不能寫成一律窯燒。",
+      "考期第321條對題列室內範圍是45%，不是15%。",
+      "資源化磚類窯燒及混合廢料摻配門檻條文所列。",
+      "考期在扣除道路與救災等面積後採10%，不是5%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期設計施工編第321、322條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20160607&lser=001#321"
+      }
+    ]
   },
   {
     "id": "105-law-17",
@@ -4190,7 +4217,7 @@
     "id": "105-law-59",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關政府採購法及相關規定中,對於工程驗收之敘述,下列何者錯誤?",
     "options": [
       "廠商於竣工當日將竣工日期書面通知監造單位及機關",
@@ -4218,7 +4245,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第59題答C或D或CD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4229,13 +4256,40 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "竣工確認、初驗及正式驗收",
+    "explanationSummary": "按施行細則第92、93條切開7、30、20日的不同起算點。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考期施行細則第92條允許預定竣工日前或竣工當日書面通知，機關通常收通知後7日內確認。有初驗時，應自收受全部規定資料日起30日內辦初驗；初驗合格後，第93條通常要求20日內辦驗收。官方接受 C、D 或 C與D，不能只把兩段時限都記作30日。",
+    "optionExplanations": [
+      "竣工當日是可通知時點之一，也可於預定竣工日前通知",
+      "未另約定時收書面通知後七日內核對確定，有通知代表而未到場的處理規定",
+      "30日這個數字用在初驗；條文前提是有初驗程序並收受全部資料，原選項沒有完整交代",
+      "初驗合格到正式驗收一般是20日，除契約另有規定"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 6,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜105年政府採購法施行細則第92、93條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=A0030058&lnndate=20161118&lser=001#92"
+      }
+    ]
   },
   {
     "id": "105-law-60",
@@ -5281,7 +5335,7 @@
     "id": "105-law-74",
     "year": 105,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "無障礙坡道之坡度,依規定至大不得大於多少斜率?",
     "options": [
       "1:5",
@@ -5313,7 +5367,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第74題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 105 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 105 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/105-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5324,13 +5378,44 @@
     "originalQuestionLabel": "105 年營建法規與實務｜測驗第 74 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙坡道一般規定與例外",
+    "explanationSummary": "辨認一般坡度不超過 1:12 與短高差例外的層次。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考期無障礙設施設計規範第206.2.3點的一般規定是坡度不大於1:12。規範另對短高差有例外表，必須先認定垂直高差並對表，不能互換坡度。題幹未列高差，以下分的是一般與例外；官方成績依更正為一律給分。",
+    "optionExplanations": [
+      "1:5 不是一般限值，須檢查短高差例外",
+      "1:8 不是第206.2.3點的一般上限",
+      "1:10 不能套用所有無障礙坡道，須看例外的高差條件",
+      "1:12 是規範明列的一般坡度上限"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年營建法規與實務原題",
+        "url": "assets/105-law/questions.pdf",
+        "page": 8,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜考期無障礙設施設計規範第 206.2.3 點",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf#page=15"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "105-law-75",

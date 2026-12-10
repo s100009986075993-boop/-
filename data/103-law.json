@@ -3306,7 +3306,7 @@
     "id": "103-law-47",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地開發",
     "question": "非都市土地開發為了保育與利用並重所劃設之保育區,以下敘述何者錯誤?",
     "options": [
       "保育區需連貫,並盡量集中且具完整性",
@@ -3326,7 +3326,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3337,13 +3337,48 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保育區劃設與坡度門檻",
+    "explanationSummary": "基地保育區不要把山坡地章其他30%規則誤用成優先劃設基準。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "非都市土地開發審議作業規範要求保育區兼顧連續與完整，對已有不當整地之範圍應檢具補充的保育或復育內容。原始地貌維持以七成為題設通則，得依規審定的例外不等於可任意改地。總編優先劃設之陡坡類型用40%門檻，不能套入其他章節的30%。",
+    "optionExplanations": [
+      "避免破碎、保持連貫集中，符合保育區劃設原則。",
+      "先行違規整地不等於現況可獲認；符合區位或功能且補提交復育計畫可作審議。",
+      "題年原貌維持的通則為至少70%；符合例外仍須專門認定。",
+      "優先劃設的陡坡條件原則是40%以上，非30%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 5,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期非都市土地使用管制規則之審議法源",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0060013&lnndate=20130919&lser=001#13"
+      },
+      {
+        "title": "行政院公報：非都市開發總編保育區與復育條文",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg018138/ch02/type3/gov10/num2/Eg.pdf#page=3"
+      },
+      {
+        "title": "國土管理署：總編第18點坡度分類",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regush/10"
+      }
+    ]
   },
   {
     "id": "103-law-48",
@@ -4557,7 +4592,7 @@
     "id": "103-law-64",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "各類空間屋頂平均熱傳透率應低於多少瓦/(平方公尺.度)?",
     "options": [
       "1.0",
@@ -4589,7 +4624,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第64題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4600,13 +4635,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂平均熱傳透率",
+    "explanationSummary": "考期受節能管制的屋頂一般門檻低於0.8 W/(m²·K)，選項未列。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "依考期第308-1條，受建築節約能源管制者，屋頂平均熱傳透率須低於0.8 W/(m²·K)，外牆透空二分之一以上的空間有條文例外。勿把此規範套用所有空間，也不能拿接近的選項代替法定數字。官方本題一律給分。",
+    "optionExplanations": [
+      "1.0 並非考期條文明列之一般門檻",
+      "1.2 不是受管制屋頂的考期門檻",
+      "1.5 不符考期屋頂門檻，也不能混用不同外殼構件數值",
+      "1.7 同樣不符考期條文所列0.8"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜103 年考期建築設計施工編第308-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20131128&lser=001#308-1"
+      }
+    ]
   },
   {
     "id": "103-law-65",
@@ -5174,7 +5236,7 @@
     "id": "103-law-73",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "國民住宅歷史法規",
     "question": "依獎勵投資興建國民住宅辦法之規定,下列敘述何者錯誤?",
     "options": [
       "基地須位於都市計畫之住宅區內或實施區域計畫地區甲種、乙種或丙種建築用地",
@@ -5194,7 +5256,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5205,13 +5267,44 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "獎勵投資國宅的戶數、面積與貸款",
+    "explanationSummary": "題年貸款額度按售價七成，不是八成，也不是目前購屋貸款標準。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "本題按當時的獎勵投資興建國民住宅辦法。准予申請的基地有分區、權利條件；集中興建規模為50至350戶，每戶自用不超過112平方公尺。第14條的額度基準是售價70%，實際售價若低於核定價則採實際。該辦法已廢止，學習時不要當現行貸款方案。",
+    "optionExplanations": [
+      "都市計畫住宅區或生效的非都市甲乙丙種建築用地為題年准許類型，仍須可建住宅。",
+      "題年集中興建戶數限50到350戶。",
+      "當時每戶自用面積上限112平方公尺。",
+      "第14條是售價70%，不是80%。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：已廢止的獎勵投資興建國民住宅辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070088"
+      },
+      {
+        "title": "國土管理署：考期國民住宅投資資格與第14條貸款比率",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/121"
+      }
+    ]
   },
   {
     "id": "103-law-74",

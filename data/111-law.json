@@ -162,7 +162,7 @@
     "id": "111-law-03",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用管制",
     "question": "非都市土地申請開發達一定規模以上者,應辦理土地使用分區變更,下列敘述何者正確?",
     "options": [
       "申請開發高爾夫球場之土地面積達5 公頃以上,應變更為特定專用區",
@@ -182,7 +182,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -193,13 +193,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "各種用地的分區變更啟動門檻",
+    "explanationSummary": "題問門檻及分區配對，不將較大數字也應申請誤當門檻。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "民國111年《非都市土地使用管制規則》第11條，學校達10公頃變更為特定專用區，高爾夫也是10公頃，遊憩設施則是5公頃。社區達50戶或1公頃，應變更為鄉村區。遊憩設施達10公頃當然也超過門檻，但選項不能把10公頃當起算標準。",
+    "optionExplanations": [
+      "高爾夫球場考期起算10公頃，非5。",
+      "遊憩設施5公頃即啟動，不宜將10公頃表述為本條門檻。",
+      "學校土地達10公頃應辦理變更為特定專用區。",
+      "戶數或面積條件吻合，但題年的分區是鄉村區，不是都市計畫住宅區。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 1,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期非都市土地使用管制規則第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0060013&lnndate=20220720&lser=001#11"
+      }
+    ]
   },
   {
     "id": "111-law-04",
@@ -4768,7 +4795,7 @@
     "id": "111-law-67",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "依政府採購法規定,追繳押標金之請求權,至多幾年不行使而消滅?",
     "options": [
       "3 年",
@@ -4800,7 +4827,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第67題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/111-law/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4811,13 +4838,40 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "押標金追繳時效",
+    "explanationSummary": "五年的不行使時效，與法定事件起算的十五年最長界線不同。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考期適用的第31條第4項規定追繳請求權因五年間不行使而消滅，第5項另決定由開標、發還或原因發生或可知悉之時起算。第6項的十五年，是自不予開標、不予決標、廢標或決標日起算的最外層界線。題幹同時問『至多』及『不行使而消滅』，應回到兩段不同文字理解；考選部本題一律給分。",
+    "optionExplanations": [
+      "3 年不是這兩種法定期間",
+      "5 年是請求權因不行使而消滅的法定時效",
+      "10 年不是這兩種法定期間；最外層規定為15年",
+      "條文已明訂兩種期間，並非無限制"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 9,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜政府採購法第 31 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=31"
+      }
+    ]
   },
   {
     "id": "111-law-68",

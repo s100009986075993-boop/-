@@ -2037,7 +2037,7 @@
     "id": "101-environment-31",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調工程",
     "question": "開窗率50%的一般辦公室,其合理的空調冷凍主機設備量應為多少?",
     "options": [
       "3~4 坪/USRT",
@@ -2057,7 +2057,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2068,13 +2068,40 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "冷凍主機概估",
+    "explanationSummary": "依官方答案辨識辦公室7至8坪每冷凍噸這項歷年概估，不當作設計公式。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考選部答案為 B，對一般辦公室採 7 至 8 坪／USRT 的概估。1 USRT 約為 3.517 kW 冷量，以每坪約3.306 m²換算，約為133至152 W/m²冷量密度，不是耗電功率。實案仍須由室外條件、日射、玻璃性能、換氣、人員及設備做負荷計算，不能從開窗率單獨決定。",
+    "optionExplanations": [
+      "每冷凍噸只涵蓋 3 至 4 坪，容量密度比題用概估高",
+      "為公告答案對應的單位面積概估",
+      "每冷凍噸涵蓋坪數較大，概估冷量密度比題意低",
+      "涵蓋坪數更大，概估冷量密度更低"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "新北市政府｜公開空調設備規劃參考資料",
+        "url": "https://ppp.ntpc.gov.tw/uploaddowndoc?file=news%2F202412161400391.pdf&filedisplay=%E9%99%84%E4%BB%B62-%E6%8A%95%E8%B3%87%E5%A5%91%E7%B4%84%E8%8D%89%E6%A1%88.pdf&flag=doc#page=98"
+      }
+    ]
   },
   {
     "id": "101-environment-32",

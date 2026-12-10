@@ -1629,7 +1629,7 @@
     "id": "97-construction-25",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆工程",
     "question": "老舊建築原有貼面磚外牆,更新時在原牆面外再作一層金屬面板之帷幕牆,設計圖中同時出現下列四者,請問何者最不合理?",
     "options": [
       "帷幕牆與原牆面間留設空隙保持空氣流通,以發揮隔熱效用",
@@ -1649,7 +1649,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1660,7 +1660,7 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/97-25.webp",
@@ -1672,7 +1672,34 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "通風雨屏的保溫層位置",
+    "explanationSummary": "通風空氣層外側的面板不是主體外牆的有效連續隔熱面。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "依題意，外覆金屬面板採開放接縫，板後空隙又與外氣流通。若只在最外金屬板背面貼隔熱材，空氣仍可經接縫進入隔熱層內側，不能推論主體外牆熱傳已降低；主保溫層應按整體牆身的連續熱流路徑配置。開縫雨屏亦要與背後排水、氣密和防水層共同工作，並非開縫就能單獨防水。",
+    "optionExplanations": [
+      "A 通風夾層可協助排熱，特別是排散外面板所得的日射熱。",
+      "B 隔熱材位在通風夾層的外側，若只靠它不足以改善主體外牆熱傳。",
+      "C 開縫雨屏可配合背後空腔排水及內層氣密防水構造。",
+      "D 移除既有面磚可減重，也能處理舊貼面掉落顧慮，但現場仍須評估原牆與固定點。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：帷幕牆雨屏、空氣層、氣密層及排水機制",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMjk3LzE0NDc5MzAxMzMxLnBkZg%3D%3D#page=20"
+      }
+    ]
   },
   {
     "id": "97-construction-26",

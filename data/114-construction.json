@@ -1074,7 +1074,7 @@
     "id": "114-construction-17",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建材標章",
     "question": "一建材商欲針對單元式高壓透水鋪面(例如使用於地坪的透水磚)申請綠建材標章之「高性能透水綠建材」,下列何者不屬於評定要項?",
     "options": [
       "耐磨性能",
@@ -1106,7 +1106,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第17題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1117,13 +1117,48 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高性能透水鋪面材料的試驗項目",
+    "explanationSummary": "正式更正一律給分；114 年新施行版對單元透水磚列入防滑性。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考選部第 17 題更正一律給分。2024 年版《綠建材解說與評估手冊》自 114 年 7 月 1 日實施，其表 7-6 在單元透水磚項下列有抗彎與防滑，另在鋪面耐久性項下列耐磨與氯離子。2020 年版表中沒有同樣的單元透水磚防滑項，不能按舊表把 C 當新表的排除項。",
+    "optionExplanations": [
+      "A 新版耐久性仍列耐磨性能，高壓混凝土磚有相應測法。",
+      "B 氯離子含量在鋪面材料耐久性項下。",
+      "C 新版單元透水磚的安全性試驗列有防滑；舊表未同樣列入。",
+      "D 新版單元透水磚列抗彎強度並依用途分級。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：2024 年版手冊自 114 年 7 月 1 日施行",
+        "url": "https://www.abri.gov.tw/News_Content.aspx?n=745&s=322471"
+      },
+      {
+        "title": "2024 年版綠建材手冊表 7-6：高性能透水鋪面",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9451/322471/45e7f463-8060-4dd5-bd9f-fa008b45c3bb.pdf"
+      },
+      {
+        "title": "2020 年版手冊表 7-6（比較用）",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/280285/87865001-d0c7-4bf4-8b21-63dc000973d9.pdf"
+      }
+    ]
   },
   {
     "id": "114-construction-18",

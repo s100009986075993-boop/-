@@ -762,7 +762,7 @@
     "id": "100-law-12",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則建築設計施工編第9 章容積管制之規定,下列何者可不計入總樓地板面積?",
     "options": [
       "非居室之地下室",
@@ -794,7 +794,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第12題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -805,13 +805,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "容積免計的列舉及例外",
+    "explanationSummary": "是否免計不取決於樓層名稱，停車、機電及梯間各有條件。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "對照民國100年版第162條，停車空間依設置種類及臨路連棟情況適用，機電和特定安全梯等受項目及合計上限限制，梯廳另有淨深及面積條件。非居室的地下室也沒有全面免計的規定。題項使用『所有』過廣；考選部依更正一律給分。",
+    "optionExplanations": [
+      "只說非居室和地下室，不足以成立免計項目",
+      "符合列舉的停車空間可免計，但臨逾12公尺道路的一棟一戶連棟地面層停車有例外",
+      "受範圍與合計上限限制，公寓大廈專有或約定專用部分的機電亦不能全免",
+      "梯廳與安全梯有各自條件，一般電梯機道不等同緊急機道"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜100年建築設計施工編第162條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20110630&lser=001#162"
+      }
+    ]
   },
   {
     "id": "100-law-13",
@@ -2826,7 +2853,7 @@
     "id": "100-law-42",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "保護區之土地應禁止的行為是:",
     "options": [
       "綠化",
@@ -2846,7 +2873,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2857,13 +2884,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保護區土地禁止行為",
+    "explanationSummary": "區分保護區的土石採取禁止與須另依主管規定檢討的保育工程。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考期《都市計畫法臺灣省施行細則》第28條明列保護區禁止採取土石。第27條另從保護區劃定目的檢討可核准使用，不得把未列入禁止清單的行為視為可逕行施工。疏濬或堤防仍須依水利、保育等個案規定審核。",
+    "optionExplanations": [
+      "綠化不屬第28條明列禁止項目",
+      "河川疏濬不等同一律禁止的採取土石；具體行為仍須依法審查",
+      "採取土石是第28條第4款列明的禁止行為",
+      "堤防不是第28條列出的禁止行為，仍屬須依法審查的工程"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜考期都市計畫法臺灣省施行細則第27、28條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070012&lnndate=20100201&lser=001#28"
+      }
+    ]
   },
   {
     "id": "100-law-43",

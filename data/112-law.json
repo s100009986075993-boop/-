@@ -1275,7 +1275,7 @@
     "id": "112-law-18",
     "year": 112,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依據建築技術規則建築設計施工編規定,新建建築物於計算容積總樓地板面積時,下列何種項目無論面積大小,其所占面積均不可以扣除?",
     "options": [
       "一般昇降機的機道",
@@ -1307,7 +1307,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第18題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 112 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 112 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/112-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1318,13 +1318,40 @@
     "originalQuestionLabel": "112 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "容積計算與昇降機道",
+    "explanationSummary": "區分普通電梯機道與第162條列舉的逃生或救災設施。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "就本題的列舉項目，第162條將緊急昇降機機道、安全梯梯間、特別安全梯排煙室列在可按條件計算的項目；一般昇降機機道不是此列舉下的項目。讀題時要再查合計面積及其他限制，而不是看到列舉就整塊扣除。考選部對本題一律給分。",
+    "optionExplanations": [
+      "一般昇降機道不是這項扣除列舉中的緊急昇降機道",
+      "緊急昇降機機道為明列設施，並非一律不能扣",
+      "安全梯梯間為明列設施，須看條文計算限制",
+      "特別安全梯排煙室為明列設施，不能選作一律禁止"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年營建法規與實務原題",
+        "url": "assets/112-law/questions.pdf",
+        "page": 2,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜考期建築設計施工編第 162 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20210719&lser=001#162"
+      }
+    ]
   },
   {
     "id": "112-law-19",

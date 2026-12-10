@@ -1715,7 +1715,7 @@
     "id": "104-law-25",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則之規定,有關屋頂避難平臺設置之敘述,下列何者錯誤?",
     "options": [
       "設置於五層以上之樓層,邊長至少為6 m,面積至少200 m²",
@@ -1760,7 +1760,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第25題答A或B或D或AB或AD或BD或ABD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1771,13 +1771,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂避難平台的尺寸與防火時效",
+    "explanationSummary": "區分平台合計、分層各處與其中一處，並分開外牆和門窗時效。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考期第99條規定設於五層以上，任一邊至少6 m，合計至少達該棟五層以上最大樓板面積的一半。分層才有各處200 m²且其中一處達三分之一的條件。特別安全梯通達淨寬至少4 m；連接外牆至少一小時、門窗至少半小時。官方接受 A、B、D 各項或其公告合選。",
+    "optionExplanations": [
+      "把分層各處的200 m²寫成所有情況的唯一面積門檻，漏掉合計要求",
+      "至少三分之一是其中一處，不是每處都要達到",
+      "通達特別安全梯至少4 m，符合條文",
+      "外牆一小時、門窗半小時，不是同一門檻"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜104年考期建築設計施工編第99條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20141126&lser=001#99"
+      }
+    ]
   },
   {
     "id": "104-law-26",
@@ -2403,7 +2430,7 @@
     "id": "104-law-35",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "某十層樓高之企業總部大樓,擬於屋頂上樹立高度達 5 m 高之廣告牌塔,依據招牌廣告及樹立廣告管理辦法應辦理:",
     "options": [
       "建築執照",
@@ -2431,7 +2458,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第35題答B或C或BC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2442,13 +2469,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋頂樹立廣告的執照與許可",
+    "explanationSummary": "5公尺屋頂樹立廣告跨過3公尺免辦線，應併同辦理雜項執照及設置許可。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "屋頂豎立的獨立牌塔屬樹立廣告。依辦法第3條，屋頂型高度未超過3公尺才可免雜項執照；題設5公尺已超過。第5、6條另要求申請審查許可，須辦雜項執照者併同申請，不是兩流程擇一。官方給分接受單選 B、單選 C 或 B與C。",
+    "optionExplanations": [
+      "不是本辦法點名的建造執照程序",
+      "逾屋頂型免照尺度，應申請雜項執照",
+      "設置要取得主管機關許可，依第5條併同申請",
+      "題設不因牌塔高度直接變成臨時建築許可"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜招牌廣告及樹立廣告管理辦法第2、3、5、6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070140"
+      }
+    ]
   },
   {
     "id": "104-law-36",

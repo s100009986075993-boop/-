@@ -1330,7 +1330,7 @@
     "id": "112-structure-21",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "關於隔震系統,下列敘述何者錯誤?",
     "options": [
       "天然橡膠隔震墊阻尼小於鉛心橡膠隔震墊",
@@ -1361,7 +1361,7 @@
     ],
     "allAward": true,
     "explanation": "第21題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1372,13 +1372,40 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "隔震元件與適用條件",
+    "explanationSummary": "比較橡膠與鉛心元件的耗能，並區分摩擦單擺理想式與建物整體適用性。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "一般低阻尼天然橡膠支承以彈性回復為主，鉛心則藉降伏增加遲滯耗能。理想單曲面滑動支承的名目週期受曲率半徑控制，真實等效週期仍受摩擦及位移等影響。超高層、軟弱地盤或近斷層案例須依週期與位移需求分析，不可一概判為有利或適用。官方本題一律給分。",
+    "optionExplanations": [
+      "普通低阻尼天然橡膠與鉛心支承相比，後者有額外遲滯耗能；非指所有配方橡膠",
+      "理想式週期為2π√(R／g)，不能忽略實際反應中的摩擦及位移",
+      "超高層不是通用適用判準；需逐案分析，既非一律可也非一律不可",
+      "地盤和地震條件會改變隔震位移及分析適用性"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜111年耐震規範第9章：隔震建築物設計",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law2/111061509.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "112-structure-22",

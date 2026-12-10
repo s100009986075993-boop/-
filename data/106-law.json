@@ -353,7 +353,7 @@
     "id": "106-law-06",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關避難層以外之樓層,通達供避難使用之走廊或直通樓梯間,其出入口寬度之計算值,下列敘述何者錯誤?",
     "options": [
       "集會堂用途不得小於觀眾席樓地板合計面積每10 平方公尺寬17 公分",
@@ -381,7 +381,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第6題答A或C或AC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -392,13 +392,40 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非避難層避難出入口寬度",
+    "explanationSummary": "區分A-1觀眾席範圍與商場類地上27、地下36公分每百平方米。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考期第91條對A-1限定自觀眾席開向兩側及後側走廊的出入口，每10 m²計17 cm；不能把此公式一概給所有帶有『集會』名稱的出入口。B-2等地上按每100 m² 27 cm、地下36 cm；每處至少1.2 m。官方接受 A、C 或兩者，不推定其他命題原因。",
+    "optionExplanations": [
+      "17 cm數值有來源，但應限定A-1觀眾席開向兩側及後側走廊的出入口",
+      "B-2等適用類組地面層以上為每100 m² 27 cm",
+      "考期規定地下36 cm，不是60 cm",
+      "前二類設計每處至少1.2 m，並有防火門要求"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜106年考期建築設計施工編第91條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20160607&lser=001#91"
+      }
+    ]
   },
   {
     "id": "106-law-07",
@@ -1486,7 +1513,7 @@
     "id": "106-law-22",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則山坡地建築專章,山坡地建築物至建築線間的通路設置戶外階梯,下列敘述何者錯誤? \n①階梯高度每 4 公尺應設置平台一處 \n②平台深度大於 2 公尺得免再增加其寬度 \n③階梯寬度不得小於1.3 公尺 \n④階梯級高應小於18 公分 \n⑤階梯的級深加二倍級高應大於或等於60 公分",
     "options": [
       "①③⑤",
@@ -1514,7 +1541,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第22題答A或B或AB者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1525,14 +1552,41 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "山坡地戶外階梯尺寸",
+    "explanationSummary": "核對每3公尺平台、1.2公尺寬、R≤18 及 2R＋T≥64。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考期第266條一般每3 m高度設平台，深度不小於階梯寬度，超過2 m得免再增加；一般階梯寬至少1.2 m，作私設或基地內通路另查寬。級高 R 不大於18 cm，且2R＋踏深T至少64 cm。③寫1.3，④寫嚴格小於；官方接受 A、B 或 A與B。",
+    "optionExplanations": [
+      "①與⑤數字不符，③把一般最小寬1.2寫成1.3",
+      "①與⑤數字不符，④未含准許等於18的邊界",
+      "②符合平台深度例外，不能列為錯誤",
+      "②不是錯誤；③與⑤則不符合一般條文"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜106年考期建築設計施工編第266條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20160607&lser=001#266"
+      }
+    ]
   },
   {
     "id": "106-law-23",

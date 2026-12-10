@@ -2802,7 +2802,7 @@
     "id": "110-construction-42",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "建築物施工場所除利用電梯孔、管道間清運垃圾外,應設置夾板或金屬板之垃圾清除滑落孔道,並應防止垃圾自上落下時四處飛散。滑落孔道至少為:",
     "options": [
       "50 公分見方以上",
@@ -2834,7 +2834,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第42題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2845,13 +2845,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工垃圾滑落孔道",
+    "explanationSummary": "題幹可對照臺北市地方改善方案，見方的邊長基準為60公分。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "這段字句可對照考期臺北市建築物施工中妨礙交通及公共安全改善方案。當未利用電梯孔或管道間清運時，地方條文明訂夾板或金屬板封設之孔道至少60公分見方，且要防飛散。題目未指定管轄區，不能把同一數值當全國通則；考選部本題一律給分。",
+    "optionExplanations": [
+      "50小於上述臺北市最低基準",
+      "60為上述地方規定的最小方形邊長",
+      "70大於此最低基準，但非條文最小值",
+      "80也大於此最低基準，非最小值"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市法規查詢系統｜施工妨礙交通及公共安全改善方案第13點",
+        "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL004127"
+      }
+    ]
   },
   {
     "id": "110-construction-43",
@@ -3067,7 +3094,7 @@
     "id": "110-construction-46",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建材標章",
     "question": "下列何者不是「高性能節能玻璃綠建材」規範範圍?",
     "options": [
       "遮蔽係數Sc 值≦0.35",
@@ -3095,7 +3122,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第46題答B或C或BC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3106,13 +3133,44 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "節能玻璃的三個評定指標",
+    "explanationSummary": "正式更正接受 B、C 或 BC；2020 年版反射率門檻為 0.20，並無題示 U 值。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考試時適用《綠建材解說與評估手冊》2020 年版表 7-7。節能玻璃評定為遮蔽係數 Sc ≤0.35、可見光反射率 ≤0.20、可見光穿透率 ≥0.50。反射率是評定項目，但 B 所寫數值不對；C 同時混淆 U 值與材料的 k 值，也不是該表的評定項目。考選部最終接受答 B、C 或 BC。",
+    "optionExplanations": [
+      "A ≤0.35 是題該版節能玻璃正確的遮蔽係數上限。",
+      "B 可見光反射率的門檻是 0.20，不是 0.25。",
+      "C U 是熱傳透率，不是材料熱傳導係數，題列 0.25 不屬該表。",
+      "D ≥0.50 是可見光穿透率門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 6,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：2020 年版綠建材解說與評估手冊（第 7 章表 7-7）",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/280285/87865001-d0c7-4bf4-8b21-63dc000973d9.pdf"
+      },
+      {
+        "title": "建研所：2020 年評估手冊公告及印刷本",
+        "url": "https://www.abri.gov.tw/News_Content.aspx?n=20916&s=323048"
+      }
+    ]
   },
   {
     "id": "110-construction-47",
@@ -5197,7 +5255,7 @@
     "id": "110-construction-77",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造施工",
     "question": "依我國現況,下列對於木質材料或構造的敘述,何者錯誤?",
     "options": [
       "有FSC(Forest Stewardship Council)認證的結構材屬於環境友善的材料",
@@ -5217,7 +5275,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -5228,13 +5286,48 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "國產結構木材與供應鏈",
+    "explanationSummary": "木料產地不直接決定採購成本，不能把國產較便宜視為常態。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "國產結構材成本受伐採地形、出材量、運輸、乾燥、分等及供應規模影響。臺灣林業研究已有便宜進口料帶來競爭的記錄，後續對照亦顯示國內伐採成本可較高，故 B 斷言不足成立。這不等於每種國產材都較貴；市場價格仍須比較同樹種或相當規格、強度級別與供貨條件。",
+    "optionExplanations": [
+      "A FSC 可佐證森林管理或產銷監管來源，並非結構強度或個別產品碳排數值。",
+      "B 國產不能概括為成本通常更低，本題錯項。",
+      "C 國產結構材使用增加有助於建立伐採、加工、乾燥分等及販售的供應鏈。",
+      "D 建築構造編第 171 條之 1 對非居住的公共用途木構造經認可者有簷高例外，不是所有木構造一律放寬。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 10,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "農業部林試所：如何提高國產間伐材供應量",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/107%E5%B0%88%E8%A8%8A_%E5%B0%88%E9%A1%8C%E8%AB%96%E8%BF%B010.pdf#page=1"
+      },
+      {
+        "title": "林業保育署：國產材與進口材成本比較",
+        "url": "https://www.forest.gov.tw/File.aspx?fno=88944#page=42"
+      },
+      {
+        "title": "建築技術規則建築構造編第 171 條之 1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=171-1"
+      }
+    ]
   },
   {
     "id": "110-construction-78",

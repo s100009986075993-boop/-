@@ -213,7 +213,7 @@
     "id": "98-construction-04",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "木材1 m3等於多少材積?",
     "options": [
       "420.00 才",
@@ -245,7 +245,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第4題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -256,13 +256,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木料體積的才與立方公尺",
+    "explanationSummary": "考選部本題一律給分；依臺灣木工材積單位，1 m³ 約為 359.37 才。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "更正答案表註明第 4 題一律給分，沒有可照背的單一選項。依勞動部勞動力發展署教材，木材 1 才是 1 台尺 × 1 台尺 × 1 台寸。以 1 台尺約 0.30303 m、1 台寸約 0.030303 m 計，每才約 0.00278265 m³，取倒數約 359.37 才。木材的才是體積，不能與面積的坪或英制板呎混算。",
+    "optionExplanations": [
+      "A 的 420.00 才不等於台制公式；考試仍依一律給分。",
+      "B 的 350.37 才與台制約 359.37 才不同；不得當成官方指定正解。",
+      "C 的 425.72 才大於台制換算，不可用英制體積關係混算。",
+      "D 的 370.26 才也不符教材換算；本題給分和單位正誤是兩回事。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "勞動部勞動力發展署家具木工教材：單位換算與計算第 22 頁",
+        "url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E5%AE%B6%E5%85%B7%E6%9C%A8%E5%B7%A5/%E6%88%90%E6%9C%AC%E8%A8%88%E7%AE%97/%E5%96%AE%E4%BD%8D%E6%8F%9B%E7%AE%97%E8%88%87%E8%A8%88%E7%AE%97PCF-CBM1901.pdf#page=22"
+      }
+    ]
   },
   {
     "id": "98-construction-05",
@@ -2502,7 +2529,7 @@
     "id": "98-construction-38",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火區劃",
     "question": "高層建築的低層部之層間塞及防煙填縫劑組合,依建築技術規則之要求防火時效為多少小時?",
     "options": [
       "0.5",
@@ -2522,7 +2549,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2533,13 +2560,44 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高層帷幕牆與樓板交接處的時效",
+    "explanationSummary": "低層樓板的區劃時效是兩小時，不是以屋頂或梁柱時效取代。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "按 98 年前後建築技術規則設計施工編第 70 條，防火構造的樓地板從頂層往下計，第五層起即要求兩小時。第 79 條之 3 將帷幕牆與樓板交接處納入樓板區劃連續性，故題示低層部的層間塞與填縫材料要看整組交接構造，不是個別膠料標示。樓板時效和遮煙性能亦不能互相代替。",
+    "optionExplanations": [
+      "A 半小時在表內可見於屋頂，不是這裡的低區樓板。",
+      "B 頂部不超過四層的樓板需求是一小時，非題示低區。",
+      "C 自頂層算第五層及以下的樓板為兩小時，交接處應維持區劃。",
+      "D 三小時在表內為特定層段的梁柱時效，不能移作樓板。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部營建署考試年代《建築技術規則》設計施工編第 70 條及第 79 條之 3",
+        "url": "https://www.ncpd.gov.tw/df_ufiles/h/%E5%BB%BA%E7%AF%89%E6%8A%80%E8%A1%93%E8%A6%8F%E5%89%87%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E6%96%BD%E5%B7%A5%E7%B7%A8.pdf#page=26"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則設計施工編第 79 條之 3",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=79-3"
+      }
+    ]
   },
   {
     "id": "98-construction-39",
@@ -4685,7 +4743,7 @@
     "id": "98-construction-71",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工排程",
     "question": "有關箭線式施工網圖繪製,下列敘述何者正確?",
     "options": [
       "箭線至少有一段為水平",
@@ -4705,7 +4763,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4716,13 +4774,40 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "箭線式網圖的圖面慣例",
+    "explanationSummary": "箭線表示活動與先後，不以畫出的長短代表工期。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "箭線式施工網圖以箭線表示作業、節點表示作業開始或完成的事件。按本題所用傳統畫法，會保留至少一段水平箭線方便左至右讀圖；這是製圖慣例而非排程成立的數學條件。活動工期應以標註記錄，結點可匯集多個前置作業；相交線若沒有共用節點，不自動建立依存關係。",
+    "optionExplanations": [
+      "A 傳統工程網圖畫法以水平段使箭線走向易辨，符合題意。",
+      "B 線交叉易造成誤讀，且不是必須安排的圖面條件。",
+      "C 普通箭線式網圖並未按時間比例繪製，工期由數值決定。",
+      "D 一個事件可接收多個進入箭線，以表示數項前置活動均完成。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公共工程委員會工程管理處：工程網圖排程管理及期程預測",
+        "url": "https://esvc.fnp.gov.tw/download/d2c70cbe-ac88-11ea-83a3-3822e21f500c#page=4"
+      }
+    ]
   },
   {
     "id": "98-construction-72",

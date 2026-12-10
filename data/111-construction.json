@@ -1385,7 +1385,7 @@
     "id": "111-construction-21",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地工與基礎",
     "question": "下列四種土質之建築基礎工程承載力,依「最佳、好、一般、不可取」之排序為何?\n①砂和礫石 \n②普通黏土與重黏土 \n③有機淤泥和黏土 \n④淤泥和軟黏土",
     "options": [
       "①②③④",
@@ -1405,7 +1405,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1416,14 +1416,41 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "基礎土層的概略支持能力",
+    "explanationSummary": "常態比較取砂礫、普通或重黏土、軟弱土、有機淤泥黏土。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "按題給的類型做定性比較：具適當密度的砂礫通常較有好的支持能力；普通黏土與重黏土的典型表現優於軟黏土。淤泥與軟黏土應特別考量壓密沉陷，有機淤泥、黏土不可在沒有可靠調查的情況下預設承載值。密度、含水量、地下水、應力歷史與基礎深度都可能改變結果，四項排序不等於可直接採用的地工參數。",
+    "optionExplanations": [
+      "A 把有機淤泥與黏土放在非有機的軟弱土之前，不合題設典型比較。",
+      "B 除了對調砂礫和黏土，也沒有將有機組放到最後。",
+      "C 按題意依序選 ①②④③，並以現場調查查核。",
+      "D 最後放砂礫，與一般適度密實砂礫的情況不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ICC《2021 International Building Code》第 1806.2：推估承載及有機土限制",
+        "url": "https://codes.iccsafe.org/s/IBC2021P1/chapter-18-soils-and-foundations/IBC2021P1-Ch18-Sec1806.2"
+      }
+    ]
   },
   {
     "id": "111-construction-22",
