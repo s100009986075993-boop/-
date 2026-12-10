@@ -188880,5 +188880,3709 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1388",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1388,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內牆面防撞｜撞擊帶判定",
+    "question": "圖面將水平防撞條設於購物推車的接觸高度。樣板防撞條中心在 880 mm，實測推車最先碰牆處是 810 mm，且防撞條有效保護為中心上、下各 45 mm。只按本案接觸高度怎麼看？",
+    "options": [
+      "兩者中心相差 70 mm，故防撞條向任何方向移都一樣",
+      "有效範圍 835 至 925 mm，未涵蓋 810 mm 的碰觸點",
+      "中心高 880 mm，高於 810 mm 就代表可保護下方",
+      "有效範圍 790 至 970 mm，已保護"
+    ],
+    "answer": 1,
+    "solution": "防護作用取決於實際碰撞所在高度，不是防撞條中心是否高於推車。中心八百八十向下、向上各四十五得到八百三十五與九百二十五，推車接觸點八百十低於下緣，須用共同完成地坪基準複核並協調核准位置。",
+    "explanation": "防護作用取決於實際碰撞所在高度，不是防撞條中心是否高於推車。中心八百八十向下、向上各四十五得到八百三十五與九百二十五，推車接觸點八百十低於下緣，須用共同完成地坪基準複核並協調核准位置。",
+    "optionExplanations": [
+      "調整方向必須讓實際撞擊點落入防護帶。",
+      "正確：以實際接觸對照防護帶而非中心線。",
+      "中心較高不表示防護條能覆蓋下方全部。",
+      "把上下各四十五誤當各九十。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 26 00：牆面及門的防撞保護、端件與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2026%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1389",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1389,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內牆面防撞｜高度起算面",
+    "question": "走廊圖面要求防撞條距完成地坪 900 mm，本樓層尚未作 24 mm 地坪面層，複核時從結構頂向上量得 906 mm 至防撞條控制線。相對設計實際偏差為何？",
+    "options": [
+      "高 30 mm",
+      "高 6 mm",
+      "低 18 mm",
+      "低 24 mm"
+    ],
+    "answer": 2,
+    "solution": "九百毫米是從未來完成地坪往上量，不可直接和結構頂量測的九百零六比較。完成面比結構頂高二十四，實際相對完成面高度為八百八十二，與九百相比低十八毫米。施工與查驗都應注明用哪一條高程基準。",
+    "explanation": "九百毫米是從未來完成地坪往上量，不可直接和結構頂量測的九百零六比較。完成面比結構頂高二十四，實際相對完成面高度為八百八十二，與九百相比低十八毫米。施工與查驗都應注明用哪一條高程基準。",
+    "optionExplanations": [
+      "把完成面變高誤加到防撞條淨高。",
+      "未扣完成地坪比結構頂升高的量。",
+      "正確：九百零六扣二十四後，比設計少十八。",
+      "二十四是地坪構造厚，不是最後偏差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 26 00：牆面及門的防撞保護、端件與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2026%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1390",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1390,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內牆面防撞｜末端帽功能",
+    "question": "護牆水平軌末端靠一般教室門口，核准樣板有相容的圓弧端帽遮住型材及防止勾碰，施工圖未另有開放式收頭。因有一只端帽遺失，怎麼處置？",
+    "options": [
+      "只把裸端磨亮，外觀平整即驗收",
+      "補核准端帽，或以經審查的等效收頭處理後查末端",
+      "省略靠門端帽，把另側端帽移過來重複計數",
+      "用相同色號的膠帶當作永久端部"
+    ],
+    "answer": 1,
+    "solution": "端帽不單供配色，還把型材切端、空腔及突角收在核准的圓整外形內。靠門位置容易接觸衣物及移動器具，裸端看似光滑也未必符合用途。應補齊相容配件，確認與軌身的固定和平順，非核准替代須審查。",
+    "explanation": "端帽不單供配色，還把型材切端、空腔及突角收在核准的圓整外形內。靠門位置容易接觸衣物及移動器具，裸端看似光滑也未必符合用途。應補齊相容配件，確認與軌身的固定和平順，非核准替代須審查。",
+    "optionExplanations": [
+      "研磨不一定能封住斷面或消除突出幾何。",
+      "正確：恢復題設端部外形與組件。",
+      "移用另一端配件又造成另一處漏裝。",
+      "膠帶不能證明是耐久核准端帽。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 26 00：牆面及門的防撞保護、端件與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2026%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1391",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1391,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內牆面防撞｜外角角度配合",
+    "question": "完成牆外角按同一量法實測 94°。核准直角角護的適配範圍是 89° 至 92°，且要求兩翼平貼，不准以任意現場扭折改角。哪項判讀正確？",
+    "options": [
+      "已超出配件核准適配上限 2°，須調查牆角或重新取得相容配件",
+      "直接拉緊螺絲把兩翼壓貼可免審",
+      "合格，取兩翼角度的平均即可",
+      "恰合格，因只比標稱 90° 多 4°"
+    ],
+    "answer": 0,
+    "solution": "角護兩翼要配合實際牆角並獲得正確支承，拿緊固件強拉會使材料變形、局部懸空或留下應力。題設核准型式上限為九十二度，實體九十四超出兩度，應先判定牆角和產品的相容方式。",
+    "explanation": "角護兩翼要配合實際牆角並獲得正確支承，拿緊固件強拉會使材料變形、局部懸空或留下應力。題設核准型式上限為九十二度，實體九十四超出兩度，應先判定牆角和產品的相容方式。",
+    "optionExplanations": [
+      "正確：上限九十二，實測九十四，差兩度。",
+      "強制扭折違反核准作法。",
+      "題目已有同一量法的實體外角值。",
+      "不能以和標稱角度相差少作為自訂公差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 26 00：牆面及門的防撞保護、端件與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2026%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1392",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1392,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內牆面防撞｜基底與抗衝擊證據",
+    "question": "防撞產品試作固定在實心砌體；正式區將同款防撞條固定到輕隔間，在損傷較頻繁的路徑。哪份追加資料最有價值？",
+    "options": [
+      "只有用砌牆的效果照片",
+      "只列各走廊長度，不列固定配置",
+      "核對輕隔間背部補強、固定形式與對應完整構造的查驗資料",
+      "只有防撞條的外罩色票"
+    ],
+    "answer": 2,
+    "solution": "抗碰撞構造需把外罩接收的作用傳回底部支承。實心牆與輕隔間的固定方式及局部承載未必相同，須查輕隔間內的補強與核准配套，再依合約查驗該完整組合；不能只用防撞條本體或異基底樣板作證。",
+    "explanation": "抗碰撞構造需把外罩接收的作用傳回底部支承。實心牆與輕隔間的固定方式及局部承載未必相同，須查輕隔間內的補強與核准配套，再依合約查驗該完整組合；不能只用防撞條本體或異基底樣板作證。",
+    "optionExplanations": [
+      "砌牆不是本區輕隔間構造。",
+      "長度可核對數量，不能證明配套。",
+      "正確：證據能連接防撞件、固定件與實際牆體。",
+      "色票不能證明固定或承載。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 26 00：牆面及門的防撞保護、端件與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2026%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1393",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1393,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內牆面防撞｜轉彎折段清冊",
+    "question": "護牆軌一側沿牆長 4.60 m，另一側沿牆長 3.10 m，兩段在一個轉角組件連接。該配件在每段沿牆方向占 0.18 m，兩段自由端帽各占 0.06 m。忽略料損，直線軌總下料長多少？",
+    "options": [
+      "7.34 m",
+      "7.64 m",
+      "7.58 m",
+      "7.22 m"
+    ],
+    "answer": 3,
+    "solution": "兩段牆等尺度相加本有七點七零公尺；轉角組件各伸入一段，兩段共扣零點三六公尺，兩個自由端帽再扣零點一二公尺。剩七點二二公尺為直軌總量，配件另計，不能把其實體占位加算成直線料。",
+    "explanation": "兩段牆等尺度相加本有七點七零公尺；轉角組件各伸入一段，兩段共扣零點三六公尺，兩個自由端帽再扣零點一二公尺。剩七點二二公尺為直軌總量，配件另計，不能把其實體占位加算成直線料。",
+    "optionExplanations": [
+      "扣轉角但沒有扣自由端帽。",
+      "漏扣轉角及大部分端帽占位。",
+      "只扣兩個端帽而沒有扣轉角。",
+      "正確：扣兩側轉角與兩個自由端帽。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 26 00：牆面及門的防撞保護、端件與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2026%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1394",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1394,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內牆面防撞｜模組更換界面",
+    "question": "可換外罩的防撞軌被碰撞後，外罩已裂，但查得下方連續金屬承托軌有一段永久凹陷。工班希望只換外罩後報完整修復。怎麼記錄？",
+    "options": [
+      "罩殼可換即一定不用查底軌",
+      "在凹陷上覆較寬外罩，將下構件狀況從圖上刪除",
+      "只量外罩原色，不看凹陷",
+      "保留凹陷紀錄並評估底軌是否仍能固定與傳力，必要時換受損下構件"
+    ],
+    "answer": 3,
+    "solution": "可換罩的構想只表示外罩可獨立維護，不意味下方軌件也一定完好。碰撞若留下永久凹陷，可能使扣合或受力方式不符核准，應按產品要求檢驗基座、固定與需換範圍，而不是僅把可見破損蓋起來。",
+    "explanation": "可換罩的構想只表示外罩可獨立維護，不意味下方軌件也一定完好。碰撞若留下永久凹陷，可能使扣合或受力方式不符核准，應按產品要求檢驗基座、固定與需換範圍，而不是僅把可見破損蓋起來。",
+    "optionExplanations": [
+      "外罩受損沒有證明下方無變形。",
+      "較寬罩殼不會讓底軌回復原狀。",
+      "配色不能顯示扣固連續性。",
+      "正確：把已知變形列為應查的支承問題。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 26 00：牆面及門的防撞保護、端件與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2026%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1395",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1395,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內牆面防撞｜保護定位的用途差別",
+    "question": "牆角有供牆面保護用的狹幅角護。室內改裝時，施工方提議把該角護當成供使用者抓扶的終端扶手。何者對？",
+    "options": [
+      "同在走廊所以用途一定相同",
+      "保護角護與扶手分別驗證抓握及受力、使用條件，不能逕行替代",
+      "外表圓滑就能兼作扶手",
+      "只要換色加入標示即可兼用"
+    ],
+    "answer": 1,
+    "solution": "防撞角護主要在保護完成面的局部碰撞，扶手則服務使用者抓握及支撐，對幾何、連續和受力條件有特定的設計用途。即使同一走廊看來相似，也不可直接把只核准為裝修保護的構件當成另有功能的設施。",
+    "explanation": "防撞角護主要在保護完成面的局部碰撞，扶手則服務使用者抓握及支撐，對幾何、連續和受力條件有特定的設計用途。即使同一走廊看來相似，也不可直接把只核准為裝修保護的構件當成另有功能的設施。",
+    "optionExplanations": [
+      "空間相同不會讓用途變相同。",
+      "正確：把功能及查驗範圍分開。",
+      "圓滑不代表合於握持和承載。",
+      "標示可傳達位置，不能提升構件能力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 26 00：牆面及門的防撞保護、端件與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2026%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1396",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1396,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內牆面防撞｜護板貼合界面",
+    "question": "電梯廳低位護牆板採核准黏貼型。背牆經過另外施工後殘留一層鬆動的保護紙；黏貼分包認為紙面仍乾淨可以直接貼板。應如何安排？",
+    "options": [
+      "依核准說明去除未許可夾層並查接著基面後再做",
+      "先貼上去，紙乾淨代表接著一定可靠",
+      "只加多膠，保護紙是否牢固不需查",
+      "把保護紙折厚取代基層找平"
+    ],
+    "answer": 0,
+    "solution": "黏貼型牆板的作用需經核准膠材與基面傳遞。即使保護紙表面乾淨，它與牆體的接著及與新膠的相容均未驗證，鬆動本身亦可能成為分離層。應依規格恢復正確基面及必要檢驗，再交付黏貼。",
+    "explanation": "黏貼型牆板的作用需經核准膠材與基面傳遞。即使保護紙表面乾淨，它與牆體的接著及與新膠的相容均未驗證，鬆動本身亦可能成為分離層。應依規格恢復正確基面及必要檢驗，再交付黏貼。",
+    "optionExplanations": [
+      "正確：拆除不明分離層並查核實際接合面。",
+      "乾淨不是基材牢固或材料相容的證據。",
+      "加膠不能恢復原保護紙對牆的連結。",
+      "紙材不是核准找平層。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 26 00：牆面及門的防撞保護、端件與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2026%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1397",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1397,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內牆面防撞｜成品分段防熱動",
+    "question": "同款護牆板的兩段接頭使用核准的伸縮收邊件。因試作冬季縫線肉眼清楚，班組要把兩端硬填成緊密連續。哪個處理合理？",
+    "options": [
+      "表面光澤一樣即可任意更改縫",
+      "先核對接頭允許位移與完成外觀，保留核准的活動空間",
+      "提高黏著用量便可取消預留縫",
+      "用不具彈性的填材封掉所有活動量"
+    ],
+    "answer": 1,
+    "solution": "核准的接頭活動量用來容納尺寸變化，冬季或夏季觀察到的縫寬只是一個狀態，不能用當時外觀把原有功能封死。應把產品文件及實際縫定位與設計允許外觀一起查核，若需改美觀細部，先保證活動路徑仍存在。",
+    "explanation": "核准的接頭活動量用來容納尺寸變化，冬季或夏季觀察到的縫寬只是一個狀態，不能用當時外觀把原有功能封死。應把產品文件及實際縫定位與設計允許外觀一起查核，若需改美觀細部，先保證活動路徑仍存在。",
+    "optionExplanations": [
+      "同光澤不會解決位移。",
+      "正確：外觀和允許活動量都須確認。",
+      "加膠更可能限制需要保留的活動。",
+      "硬封會把題設活動機制取消。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 26 00：牆面及門的防撞保護、端件與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2026%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1398",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1398,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內牆面防撞｜與牆面端縫關係",
+    "question": "走廊兩種牆板的交界有 14 mm 高差凸階，防撞軌需橫跨該處；核准固定要求底托連續平靠。供應商建議把看不見的一小段托槽留空跨越。何者適當？",
+    "options": [
+      "提出可經核准的基座找合及固定細部，確認連續支承",
+      "把高差改記為零，縮短查驗工序",
+      "罩板能扣上就當作已連續平靠",
+      "底托不外露，留空不影響重擊傳力"
+    ],
+    "answer": 0,
+    "solution": "底托連續平靠是指定的固定條件，若跨在凸階上使一段懸空，碰撞荷重會改變傳遞，還可能壓迫罩件。應先複核牆面高差和底托可行配合，經設計或原廠核准調整，不應只靠外罩遮住未提供的支承。",
+    "explanation": "底托連續平靠是指定的固定條件，若跨在凸階上使一段懸空，碰撞荷重會改變傳遞，還可能壓迫罩件。應先複核牆面高差和底托可行配合，經設計或原廠核准調整，不應只靠外罩遮住未提供的支承。",
+    "optionExplanations": [
+      "正確：需鞏固接續界面的實體條件。",
+      "改紀錄不能改變現況。",
+      "罩件扣合不是底托與牆的接觸。",
+      "隱蔽不會消除碰撞造成的跨中作用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 26 00：牆面及門的防撞保護、端件與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2026%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1399",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1399,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內牆面防撞｜收料分型標牌",
+    "question": "同案有照護推車常碰的走廊與一般輕碰的書房，核准兩種外觀同色的護牆料分別用在兩區，但現場外箱已拆，兩批板背型號仍可查。最合理做法是？",
+    "options": [
+      "拿同色板試裝後不必標註位置",
+      "只按顏色分放，不需核准型號",
+      "只秤一片重量，據此認定所有板同款",
+      "按板背可追溯型號核對與區位分放，對無法證明者隔離待查"
+    ],
+    "answer": 3,
+    "solution": "外觀同色不代表兩種產品有相同耐碰撞條件及構造。既然板背仍有可比的型號，應和核准使用表、來料清冊及實際存放位置串起來，恢復兩區分料。缺資料者應留待證明，不宜按重量或視覺直接推定。",
+    "explanation": "外觀同色不代表兩種產品有相同耐碰撞條件及構造。既然板背仍有可比的型號，應和核准使用表、來料清冊及實際存放位置串起來，恢復兩區分料。缺資料者應留待證明，不宜按重量或視覺直接推定。",
+    "optionExplanations": [
+      "不標示會讓已分好的用途在安裝時再混。",
+      "顏色不足以辨認受驗證的產品型式。",
+      "一片重量不能證明其他每片的特性。",
+      "正確：藉可追溯資料做收料例外管理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 26 00：牆面及門的防撞保護、端件與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2026%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1400",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1400,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內牆面防撞｜局部清潔保養交接",
+    "question": "走廊護牆產品有原廠核准日常擦拭及較重污處清潔兩套方式；施工完成後留有輕微墨痕，業主指定避免變更整體光澤。管理組先做哪項？",
+    "options": [
+      "直接把整片用研磨劑磨掉厚度",
+      "按實際產品識別與核准方式進行小範圍確認，再處理可見污處",
+      "一律以強烈清洗劑處理所有牆面",
+      "再貼有色膜遮住墨痕，不核對保養保養"
+    ],
+    "answer": 1,
+    "solution": "清潔方式除了要去除污漬，也不應改變表面光澤或造成擦傷。應找出實際產品及核准的較重污處處理資料，在代表或不顯眼範圍確認效果和色漬，再按相同標準處理；不能用未經核准的研磨或貼膜替代。",
+    "explanation": "清潔方式除了要去除污漬，也不應改變表面光澤或造成擦傷。應找出實際產品及核准的較重污處處理資料，在代表或不顯眼範圍確認效果和色漬，再按相同標準處理；不能用未經核准的研磨或貼膜替代。",
+    "optionExplanations": [
+      "研磨可能永久改變表面。",
+      "正確：使清潔結果與外觀維護同時受控。",
+      "過度或不明化學方式可能損面。",
+      "貼膜不是清潔，還會改變完成構造。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 26 00：牆面及門的防撞保護、端件與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2026%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1401",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1401,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內牆面防撞｜目視稽核區劃",
+    "question": "防撞條查驗按核准明細應覆蓋 5 段走廊，其中 2 段的左右牆都要查，另外 3 段只查一側。巡查先完成了雙側的那 2 段及 1 段單側。以查驗牆側為單位，完成多少？",
+    "options": [
+      "完成 5/5，100%",
+      "完成 3/5，60%",
+      "完成 3/7，約 42.9%",
+      "完成 5/7，約 71.4%"
+    ],
+    "answer": 3,
+    "solution": "兩段雙側合計四個牆側，再加三段單側共七個受查牆側。先做的雙側兩段是四側，加一段單側為五側，因此完成比為七分之五約七十一點四。題目指定的是牆側數而非走廊數，仍應在清冊中註明尚待查的兩側位置。",
+    "explanation": "兩段雙側合計四個牆側，再加三段單側共七個受查牆側。先做的雙側兩段是四側，加一段單側為五側，因此完成比為七分之五約七十一點四。題目指定的是牆側數而非走廊數，仍應在清冊中註明尚待查的兩側位置。",
+    "optionExplanations": [
+      "把分母換成全部走廊段，忽略雙側。",
+      "把走廊段當成牆側，而非題目計量。",
+      "將已查的走廊段數放到不同的分母。",
+      "正確：分母七側、分子五側正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 26 00：牆面及門的防撞保護、端件與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2026%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1402",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1402,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "教室展示板｜投影與乾擦規格",
+    "question": "一間教室同時重視強光下投影與每天乾擦板書。型錄甲為高光乾擦書寫板，乙為低光澤專用投影板但指定濕擦。規格要求兩項皆達，如何決定？",
+    "options": [
+      "看兩塊板何者更白，不需查產品使用限制",
+      "先取代表的板書與投影條件作功能樣板，不能讓符合任一項的板材自動代替兩項",
+      "選低光乙，因投影好就必符合指定日常乾擦",
+      "選高光甲，因書寫擦除容易就必然適合各視角投影"
+    ],
+    "answer": 1,
+    "solution": "高光表面易擦除不保證投影不眩，降低反射高光的專用投影面也可能有不同清潔要求。不能從單一產品標籤假設功能兼得。應按本場地投影照明、座位視角及板書習慣安排樣板，必要時對不同用途選已核准的分區配套。",
+    "explanation": "高光表面易擦除不保證投影不眩，降低反射高光的專用投影面也可能有不同清潔要求。不能從單一產品標籤假設功能兼得。應按本場地投影照明、座位視角及板書習慣安排樣板，必要時對不同用途選已核准的分區配套。",
+    "optionExplanations": [
+      "白度不代表表面反射性或清潔方式。",
+      "正確：以真實用途同時驗證兩種功能。",
+      "指定濕擦不等於本案需乾擦。",
+      "容易乾擦和投影低眩光是不同目標。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Polyvision CeramicSteel：瓷釉板之書寫、投影與產品表面",
+        "url": "https://polyvision.com/products/ceramicsteel/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1403",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1403,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "教室展示板｜書寫與磁性分欄",
+    "question": "採購規格要求某教室板需接受磁吸教具且可用白板筆。到貨資料只寫可使用白板筆，對磁吸沒有說明。正確判斷是？",
+    "options": [
+      "另核對產品磁性規格及核准教具在實品的對應功能，不以書寫能力推定",
+      "只在資產表新增「磁吸」便可當已驗收",
+      "靠近板面量框的長度即可判定磁性",
+      "既然是白板，就必然有可用磁力"
+    ],
+    "answer": 0,
+    "solution": "可書寫是表面與筆及清潔作用的要求，磁吸則須板面及內部構造與對應磁性教具相容。產品可能只有其中一種用途，不能從顏色、名字或書寫結果直接推出磁吸能力。兩項驗收應各自對照核准實物與製造商資料。",
+    "explanation": "可書寫是表面與筆及清潔作用的要求，磁吸則須板面及內部構造與對應磁性教具相容。產品可能只有其中一種用途，不能從顏色、名字或書寫結果直接推出磁吸能力。兩項驗收應各自對照核准實物與製造商資料。",
+    "optionExplanations": [
+      "正確：分開驗證不同用途，並對照真正使用配件。",
+      "紀錄須有實際證據支持。",
+      "框長和板面對磁體的反應無關。",
+      "白板一詞不指定每一款都有磁性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 11 00：展示板、掛圖軌與核准安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2011%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1404",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1404,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "教室展示板｜面板表面分區",
+    "question": "活動展示面板一側是瓷釉書寫面，一側是可針固定的布面。核准圖要求進門時可見布面，而完工檢驗報告只記白板筆可擦淨。最應追加何項？",
+    "options": [
+      "把兩面都塗成同色即可",
+      "改以投影清晰度代替翻轉裝配測試",
+      "另在瓷釉面用圖釘試穿",
+      "查翻轉前後的定位與使用面朝向，並依兩側規格分別驗功能"
+    ],
+    "answer": 3,
+    "solution": "雙面產品每一側有相應用途，須在實際裝設方向確認入口看見的面、翻轉定位以及兩側功能。單在瓷釉側擦筆跡只說明其中一側的書寫使用，並不證明布面朝對位置或能正常展示。應在現場試轉，核對每一面的核准使用。",
+    "explanation": "雙面產品每一側有相應用途，須在實際裝設方向確認入口看見的面、翻轉定位以及兩側功能。單在瓷釉側擦筆跡只說明其中一側的書寫使用，並不證明布面朝對位置或能正常展示。應在現場試轉，核對每一面的核准使用。",
+    "optionExplanations": [
+      "顏色相同不會改變定位與功能。",
+      "投影不能驗證翻轉機構及布面。",
+      "瓷釉面不是用圖釘的材料。",
+      "正確：同時檢查安裝方向與雙面各自用途。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Polyvision CeramicSteel：瓷釉板之書寫、投影與產品表面",
+        "url": "https://polyvision.com/products/ceramicsteel/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1405",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1405,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "教室展示板｜實際書寫高度",
+    "question": "圖定白板可寫的下緣須距完成地坪 850 mm，施工由完成地坪量到外框底 821 mm。下框及筆槽共同使可寫下緣較框底高 21 mm；本題不另計公差。哪項正確？",
+    "options": [
+      "可寫下緣 850 mm，完全相符",
+      "可寫下緣 842 mm，低 8 mm",
+      "可寫下緣 800 mm，低 50 mm",
+      "可寫下緣 821 mm，低 29 mm"
+    ],
+    "answer": 1,
+    "solution": "量到下框只得到整組設備的外框底部，不是本案指定可寫表面的起點。須把二十一毫米的占位高度加到八百二十一，得到八百四十二，再和八百五十相比低八。應把查驗起點標清楚，以免裝框高程與功能高程混用。",
+    "explanation": "量到下框只得到整組設備的外框底部，不是本案指定可寫表面的起點。須把二十一毫米的占位高度加到八百二十一，得到八百四十二，再和八百五十相比低八。應把查驗起點標清楚，以免裝框高程與功能高程混用。",
+    "optionExplanations": [
+      "設計值不等於現測功能高程。",
+      "正確：加上占位後比設計低八毫米。",
+      "把可寫下緣的上移量錯做減法。",
+      "未計下框與筆槽的遮占。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 11 00：展示板、掛圖軌與核准安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2011%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1406",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1406,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "教室展示板｜加裝導軌時點",
+    "question": "教室牆面預留掛圖軌，在工廠報告列有最大建議掛件長。正式裝修增加突出櫃門，按配置圖會掃過掛件所在位置。已固定的軌道保持正常，是否足以放行？",
+    "options": [
+      "只看兩件設備正面顏色是否相同",
+      "增加圖紙厚度即可免除櫃門干涉",
+      "須在實際配置核對櫃門開啟時是否與掛件相交，再依規格協調位置",
+      "導軌已固定，便等於所有掛件可正常用"
+    ],
+    "answer": 2,
+    "solution": "軌道本身能承掛資料不代表與相鄰可動構件無干涉。應把核准掛件的實際突出及櫃門開啟包絡放在同一配置核對，先找重疊的位置，再按產品及設計程序調整，不可只用軌道安裝強度的證明替代使用中的幾何檢查。",
+    "explanation": "軌道本身能承掛資料不代表與相鄰可動構件無干涉。應把核准掛件的實際突出及櫃門開啟包絡放在同一配置核對，先找重疊的位置，再按產品及設計程序調整，不可只用軌道安裝強度的證明替代使用中的幾何檢查。",
+    "optionExplanations": [
+      "顏色與使用空間無關。",
+      "圖紙更厚不會消除碰撞，還可能擴大突出。",
+      "正確：核對兩個正常功能能否同時使用。",
+      "固定正常不代表在櫃門開啟時仍沒有碰撞。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 11 00：展示板、掛圖軌與核准安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2011%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1407",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1407,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "教室展示板｜地面視線調整",
+    "question": "原展示板採可移動支架，核准條件包括投影前使用腳輪鎖定。現場想為便利移動而永久拆除鎖定組件。哪個選擇合理？",
+    "options": [
+      "維持既有鎖定部件，實際測試移動和定位兩種使用狀態",
+      "只改腳輪顏色表示固定狀態，不需查機件",
+      "移動方便最重要，鎖定只是包裝配件",
+      "只把板面調低，就可免除鎖定要求"
+    ],
+    "answer": 0,
+    "solution": "活動支架要能在換位置時移動，又要在工作或投影時穩定停留。鎖定部件在後一狀態有明確功能，移除會使整體用途不同。應按原廠資料檢查腳輪釋放、定位與鎖定，確認兩個使用情境都有有效的安裝功能。",
+    "explanation": "活動支架要能在換位置時移動，又要在工作或投影時穩定停留。鎖定部件在後一狀態有明確功能，移除會使整體用途不同。應按原廠資料檢查腳輪釋放、定位與鎖定，確認兩個使用情境都有有效的安裝功能。",
+    "optionExplanations": [
+      "正確：保留指定機件並依兩種工況查驗。",
+      "顏色不能讓腳輪停止滾動。",
+      "便利移動不能取消使用中定位要求。",
+      "降高度不等於解決滑動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 11 00：展示板、掛圖軌與核准安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2011%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1408",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1408,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "教室展示板｜導軌嵌件厚度",
+    "question": "核准展示軌的插槽可容納自 2 至 4 mm 的資料板；美工交付的插片為 3.7 mm，又要在背面永久黏 0.6 mm 保護片，兩片同一區疊合。題設不另計膠層厚度。何者正確？",
+    "options": [
+      "不合格，總厚 4.3 mm，較上限厚 0.6 mm",
+      "合格，因原插片只有 3.7 mm",
+      "合格，總厚為 4.0 mm",
+      "不合格，總厚 4.3 mm，較上限厚 0.3 mm"
+    ],
+    "answer": 3,
+    "solution": "插槽面對的是組裝後實際送入的兩層材料，而非單讀插片的工廠厚度。三點七加零點六得到四點三毫米，已超過核准最大四毫米，差零點三。應選核准較薄配件或相容導軌，而非把偏厚件硬擠入。",
+    "explanation": "插槽面對的是組裝後實際送入的兩層材料，而非單讀插片的工廠厚度。三點七加零點六得到四點三毫米，已超過核准最大四毫米，差零點三。應選核准較薄配件或相容導軌，而非把偏厚件硬擠入。",
+    "optionExplanations": [
+      "零點六是新增厚度，並非比上限多出的量。",
+      "少計永久附加的保護片。",
+      "三點七加零點六不等於四。",
+      "正確：實際疊厚與超限量正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 11 00：展示板、掛圖軌與核准安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2011%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1409",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1409,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "教室展示板｜板面留白與位置",
+    "question": "展示板有效寬 1,600 mm。圖面要求中央 950 mm 作板書、兩側各留 80 mm 作操作空白，其餘同分成左右兩塊可掛提示紙的側區。每個可掛側區為何？",
+    "options": [
+      "405 mm",
+      "245 mm",
+      "285 mm",
+      "325 mm"
+    ],
+    "answer": 1,
+    "solution": "先從整體有效寬扣掉中央不可掛的九百五十毫米和兩側各八十毫米的操作空白，尚有四百九十毫米。左右均分後每側二百四十五毫米，指定操作空白不可再算進可掛區，因為此題問的是未被其他功能占用的淨區域。",
+    "explanation": "先從整體有效寬扣掉中央不可掛的九百五十毫米和兩側各八十毫米的操作空白，尚有四百九十毫米。左右均分後每側二百四十五毫米，指定操作空白不可再算進可掛區，因為此題問的是未被其他功能占用的淨區域。",
+    "optionExplanations": [
+      "兩側空白不屬於可掛區，不應加回。",
+      "正確：扣兩側操作空白後等分，得到有效寬二百四十五。",
+      "僅扣掉一側的操作空白。",
+      "只扣中央板書區，漏掉兩側空白。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 11 00：展示板、掛圖軌與核准安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2011%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1410",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1410,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "教室展示板｜不同擦拭效應",
+    "question": "普通白板乾擦後有淡痕。班組以先前已確認適用的乾淨乾擦工具重新試擦後，淡痕可去除；原驗收工具上有明顯殘墨。如何記錄比較妥當？",
+    "options": [
+      "直接把所有同批板列製造缺陷",
+      "先區分工具污染與板面不良，留兩次條件與結果，再依原廠方式交付保養",
+      "以鹽水或研磨劑統一重作，不用留紀錄",
+      "使用滿墨工具所得結果必較真實，應忽略乾淨工具結果"
+    ],
+    "answer": 1,
+    "solution": "同一面板在控制差異只換為乾淨工具後可去除殘痕，表示原工具污染是需要考慮的原因，不能立即認定面材有永久缺陷。應保留試擦介質與結果，按製品保養方式查代表面，必要時用可重複的條件復驗。",
+    "explanation": "同一面板在控制差異只換為乾淨工具後可去除殘痕，表示原工具污染是需要考慮的原因，不能立即認定面材有永久缺陷。應保留試擦介質與結果，按製品保養方式查代表面，必要時用可重複的條件復驗。",
+    "optionExplanations": [
+      "尚無證明支持類推至全部板材。",
+      "正確：以對照試驗縮小原因，並保存證據。",
+      "不明清潔方式可能改變表面且不利追溯。",
+      "帶殘墨可能把污染移回新板面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Polyvision：書寫白板原廠清潔保養",
+        "url": "https://polyvision.com/products/cleaning-care-markerboard/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1411",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1411,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "教室展示板｜筆槽獨立受力",
+    "question": "白板筆槽同時被使用方當成桌面置放厚書，型錄只列其可承置白板筆和板擦。本工程未要求筆槽承重，點交時如何處理？",
+    "options": [
+      "以外觀不彎作為不限載重證明",
+      "確認並交底產品用途，不把未驗證的載重列成使用能力",
+      "只要是金屬型材可承任何書重",
+      "把筆槽長度換算成公斤即有載重資料"
+    ],
+    "answer": 1,
+    "solution": "筆槽的長度和材料外觀不代表其與展示板或牆的連接可承受額外的集中荷重。原核准用途是在指定位置收納筆與擦拭用具，應據此交底並維持功能。若業主需要置書設備，應另選有證據的配套或提出正式變更。",
+    "explanation": "筆槽的長度和材料外觀不代表其與展示板或牆的連接可承受額外的集中荷重。原核准用途是在指定位置收納筆與擦拭用具，應據此交底並維持功能。若業主需要置書設備，應另選有證據的配套或提出正式變更。",
+    "optionExplanations": [
+      "當下沒有肉眼可見變形不證明可任意載重。",
+      "正確：使實際用途與核准配件對應。",
+      "材質名稱不能代替完整連接承載。",
+      "長度與可承重量不能如此直接換算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 11 00：展示板、掛圖軌與核准安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2011%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1412",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1412,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "教室展示板｜圖釘板與纖維飾面",
+    "question": "走廊展示面板有圖釘固定用板及同色纖維護牆兩種。包商完成裝配後只交同一張面料色樣，未能分辨展示面可否反覆插取公告。哪個查驗充分？",
+    "options": [
+      "只量兩板的外框寬度",
+      "在整面護牆都試插細釘，不管是否核准",
+      "依位置與核准產品證明逐類查對可針固定的構造及實品",
+      "色澤相同就可默認都能插釘"
+    ],
+    "answer": 2,
+    "solution": "可插釘與拔取是特定板芯及表層組合的使用功能，色樣只能證明外觀與面料條件，不代表護牆亦屬圖釘板。應用定位清冊分出兩種完成面，對展示區以核准針件和實物取樣確認，避免破壞其他禁止插釘的牆面。",
+    "explanation": "可插釘與拔取是特定板芯及表層組合的使用功能，色樣只能證明外觀與面料條件，不代表護牆亦屬圖釘板。應用定位清冊分出兩種完成面，對展示區以核准針件和實物取樣確認，避免破壞其他禁止插釘的牆面。",
+    "optionExplanations": [
+      "尺寸不說明任何可固定功能。",
+      "任意穿刺可能損壞不允許插釘的飾面。",
+      "正確：以實際用途、板芯與設置位置互相驗證。",
+      "同色不代替板芯構造。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 11 00：展示板、掛圖軌與核准安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2011%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1413",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1413,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "教室展示板｜標示計數拆分",
+    "question": "專案交付三類展示組件：4 面固定單板，每面需 1 個資產識別；3 座雙面活動板，每座只需 1 個底座識別、不需為兩面分別編號；另 3 條掛圖軌每條需 1 識別。按題設要製作幾個識別？",
+    "options": [
+      "7 個",
+      "13 個",
+      "10 個",
+      "14 個"
+    ],
+    "answer": 2,
+    "solution": "依本案分類逐項點數，固定單板共四個識別，雙面活動設備是按底座算三個而不是按兩面六個，三條掛圖軌再加三個，合計十個。驗收清冊列明用途及區位可核對總量，避免把有兩個使用面的同一座設備重複登記。",
+    "explanation": "依本案分類逐項點數，固定單板共四個識別，雙面活動設備是按底座算三個而不是按兩面六個，三條掛圖軌再加三個，合計十個。驗收清冊列明用途及區位可核對總量，避免把有兩個使用面的同一座設備重複登記。",
+    "optionExplanations": [
+      "未計掛圖軌三條。",
+      "把雙面活動板按六個面重複查牌。",
+      "正確：四、三、三合計十個。",
+      "不符合任一正確項目組合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 11 00：展示板、掛圖軌與核准安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2011%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1414",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1414,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "教室展示板｜書寫筆相容",
+    "question": "新型白板具原廠書寫和清潔說明。採購已送來塗寫外觀相似、但標示永久性墨水的筆，安裝已合格。最合理的移交是？",
+    "options": [
+      "用展示板測一整片永久筆來檢驗是否防污",
+      "把核准白板用具及清潔限制納入交底，分開收存不可用筆",
+      "永久筆顏色鮮艷就可當作原廠指定白板筆",
+      "只留下板尺寸，不必留使用方式"
+    ],
+    "answer": 1,
+    "solution": "一般教室板的耐擦寫是對應指定書寫介質及清潔方法，外觀相似的永久筆可能留下難除墨痕，也可能導致不合適的篩檢或清潔措施。應以原廠文件、實際用具及人員指引共同交付，避免把耗材誤用當成面材缺陷。",
+    "explanation": "一般教室板的耐擦寫是對應指定書寫介質及清潔方法，外觀相似的永久筆可能留下難除墨痕，也可能導致不合適的篩檢或清潔措施。應以原廠文件、實際用具及人員指引共同交付，避免把耗材誤用當成面材缺陷。",
+    "optionExplanations": [
+      "不必要的污染會破壞未使用的成品。",
+      "正確：同時管理可用品與日常使用條件。",
+      "筆跡顏色不能證明可乾擦。",
+      "尺寸不提供維護使用限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Polyvision：書寫白板原廠清潔保養",
+        "url": "https://polyvision.com/products/cleaning-care-markerboard/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1415",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1415,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "展示板施工與查驗",
+    "question": "教室的兩段拼接白板按核准圖須形成連續書寫面。查驗人員量得跨縫高差在圖定限值內，但白板筆實測跨縫時會被一小段凸出的硬質填料勾住。此時哪個結論較適合？",
+    "options": [
+      "一律加厚所有拼縫以減少跨縫不順",
+      "只保留數值結果即可，不必記錄功能問題",
+      "應把該位置改成不允許書寫來視為通過",
+      "數值和實際寫用須分開記錄，依核准接縫細部整修後再試寫"
+    ],
+    "answer": 3,
+    "solution": "高差量測管的是所選測點的相對位置，無法單獨證明全長沒有局部凸脊。既然核准圖要求連續書寫面，應把跨縫實測另列，查明局部填料並依原細部處理，避免拿數值合格代替使用檢查。",
+    "explanation": "高差量測管的是所選測點的相對位置，無法單獨證明全長沒有局部凸脊。既然核准圖要求連續書寫面，應把跨縫實測另列，查明局部填料並依原細部處理，避免拿數值合格代替使用檢查。",
+    "optionExplanations": [
+      "加厚可能使凸脊更明顯，也沒有核准依據。",
+      "隱去實際勾筆不能證明已做到連續書寫。",
+      "改變使用要求需另行審查，不能用於本次判定。",
+      "正確：保存兩類證據並回到原核准功能複驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 11 00：展示板、掛圖軌與核准安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2011%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1236",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1236,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "某垂直窗的水平外挑板需依垂直剖面遮蔽角設計。太陽實際高度角為30°，水平面投影與立面正外法線相差60°，太陽在立面前方。該垂直剖面的日射角約為多少？",
+    "options": [
+      "16°",
+      "49°",
+      "30°",
+      "60°"
+    ],
+    "answer": 1,
+    "solution": "立面法向垂直剖面保留光線的垂直分量，但將水平分量投影到牆面法線。正切為 tan30°÷cos60°＝1.155，反正切約49.1°。因此斜向入射時不能直接用真實高度角。",
+    "explanation": "立面法向垂直剖面保留光線的垂直分量，但將水平分量投影到牆面法線。正切為 tan30°÷cos60°＝1.155，反正切約49.1°。因此斜向入射時不能直接用真實高度角。",
+    "optionExplanations": [
+      "將分母的方位角投影誤當作乘數。",
+      "正確：由水平法向分量與垂直分量之比得出。",
+      "忽略了立面斜向入射。",
+      "這是方位差，不是垂直剖面角。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cornell University｜Sun Paths and Shading",
+        "url": "https://es.aap.cornell.edu/ESCourseReader/sun-paths-shading.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1237",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1237,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "一面垂直窗旁的垂直翼牆從窗面法向伸出0.80 m。太陽方位在翼牆所在一側，與立面朝向相差35°；忽略翼牆上下端漏光。窗平面上的橫向影寬最接近多少？",
+    "options": [
+      "1.14 m",
+      "0.46 m",
+      "0.80 m",
+      "0.56 m"
+    ],
+    "answer": 3,
+    "solution": "翼牆造成的橫向遮蔭以平面投影判斷。光線每沿法向前進0.80 m，便橫向偏移 0.80×tan35°＝0.560 m；條件已排除有限高度的端部效應。",
+    "explanation": "翼牆造成的橫向遮蔭以平面投影判斷。光線每沿法向前進0.80 m，便橫向偏移 0.80×tan35°＝0.560 m；條件已排除有限高度的端部效應。",
+    "optionExplanations": [
+      "將 tan35°放在分母，倒置橫向與法向比。",
+      "此值來自深度乘以正弦而非法向投影比。",
+      "只有方位差45°時等於翼牆深度。",
+      "正確：正是伸出深度乘方位差的正切。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cornell University｜Sun Paths and Shading",
+        "url": "https://es.aap.cornell.edu/ESCourseReader/sun-paths-shading.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1238",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1238,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "要讓水平外遮陽在某個太陽位置完全遮住高1.60 m的垂直玻璃，遮陽板底比玻璃上緣高0.30 m，剖面日射角50°，不計側方漏光。最小外挑深度約為多少？",
+    "options": [
+      "1.34 m",
+      "1.09 m",
+      "2.26 m",
+      "1.59 m"
+    ],
+    "answer": 3,
+    "solution": "從遮陽板底量至玻璃下緣的垂直距離是1.90 m，不是單純窗高。外挑深度乘 tan50°需達1.90 m，故最小深度約1.59 m。",
+    "explanation": "從遮陽板底量至玻璃下緣的垂直距離是1.90 m，不是單純窗高。外挑深度乘 tan50°需達1.90 m，故最小深度約1.59 m。",
+    "optionExplanations": [
+      "只用1.60 m窗高，忘了板底留空。",
+      "錯把兩者差1.30 m當成需要跨越的高度。",
+      "這是把應除的正切誤乘進去。",
+      "正確：以完整垂直距離除以剖面角正切。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cornell University｜Sun Paths and Shading",
+        "url": "https://es.aap.cornell.edu/ESCourseReader/sun-paths-shading.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1239",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1239,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "某時刻窗面經投影後，上部水平遮板覆蓋恰好40%玻璃面積，左側垂直翼牆覆蓋30%；兩片影區的交集為12%。忽略其他遮擋。玻璃的直射日照面積占比為何？",
+    "options": [
+      "58%",
+      "42%",
+      "18%",
+      "30%"
+    ],
+    "answer": 1,
+    "solution": "兩片影區須以聯集計算，遮住40%＋30%－12%＝58%。未被兩片遮住的部分是42%。若把兩片面積直接相加會將左上重疊區計兩次。",
+    "explanation": "兩片影區須以聯集計算，遮住40%＋30%－12%＝58%。未被兩片遮住的部分是42%。若把兩片面積直接相加會將左上重疊區計兩次。",
+    "optionExplanations": [
+      "這是遮蔭比例，不是直射日照比例。",
+      "正確：是遮蔭聯集的補集。",
+      "少於實際可照面積，未正確處理交集。",
+      "由遮住70%而來，忽略重疊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 25.2 Engineering Reference｜Shading Module",
+        "url": "https://bigladdersoftware.com/epx/docs/25-2/engineering-reference/shading-module.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1240",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1240,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "某垂直窗在指定時刻的太陽高度角為30°、方位相對窗外法線差45°，直達法向輻照度為800 W/m²。無遮擋，不計散射及反射。入射到窗面的直射輻照度最接近多少？",
+    "options": [
+      "490 W/m²",
+      "283 W/m²",
+      "693 W/m²",
+      "400 W/m²"
+    ],
+    "answer": 0,
+    "solution": "垂直窗外法線在水平面，需把太陽方向先投影到水平面，再投到窗法線，因此投影係數是 cos30°×cos45°，800乘上後約490 W/m²。",
+    "explanation": "垂直窗外法線在水平面，需把太陽方向先投影到水平面，再投到窗法線，因此投影係數是 cos30°×cos45°，800乘上後約490 W/m²。",
+    "optionExplanations": [
+      "正確：同時考慮高度角及方位投影。",
+      "把高度角誤用 sin30°，等於取了垂直分量。",
+      "只考慮高度角、忘記窗不是正對太陽。",
+      "垂直分量800×sin30°是水平面上的直射量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 25.2 Engineering Reference｜Shading Module",
+        "url": "https://bigladdersoftware.com/epx/docs/25-2/engineering-reference/shading-module.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1241",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1241,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "上午模型顯示太陽仍在地平線上方，但相對一面豎直東向玻璃的外法線，入射方向夾角已為110°。周圍有可見天空與明亮地坪。該窗外側的短波分項何者正確？",
+    "options": [
+      "既然背陽，全部短波分項一律歸零",
+      "直射取投影係數絕對值",
+      "直射為零，散射及地面反射可能仍存在",
+      "直射成負值並抵銷散射"
+    ],
+    "answer": 2,
+    "solution": "此幾何條件表示太陽在窗外法線的背面，窗外側不收直射束，負投影應截成零。天空及地面是其他入射來源，是否為零須看視域與輻射條件。",
+    "explanation": "此幾何條件表示太陽在窗外法線的背面，窗外側不收直射束，負投影應截成零。天空及地面是其他入射來源，是否為零須看視域與輻射條件。",
+    "optionExplanations": [
+      "背陽不代表天空或地面不可見。",
+      "取絕對值會把窗背面的太陽錯算到外側。",
+      "正確：正確區分三條不同的輻射路徑。",
+      "負的點積表示背向，並不是負熱通量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 25.2 Engineering Reference｜Shading Module",
+        "url": "https://bigladdersoftware.com/epx/docs/25-2/engineering-reference/shading-module.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1242",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1242,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "無遮擋測試中，窗外平面收到直射500及漫射150 W/m²。裝設外遮陽後，直射日照面積比0.40，且漫射平均為原來的0.80。只算到達玻璃的短波，窗面平均輻照度為何？",
+    "options": [
+      "350 W/m²",
+      "260 W/m²",
+      "320 W/m²",
+      "520 W/m²"
+    ],
+    "answer": 2,
+    "solution": "直射分項以未遮住面積比折算為200 W/m²，漫射分項以題給的折減係數折為120 W/m²。兩項應分別計算再相加，得到320 W/m²，不共用同一個係數。",
+    "explanation": "直射分項以未遮住面積比折算為200 W/m²，漫射分項以題給的折減係數折為120 W/m²。兩項應分別計算再相加，得到320 W/m²，不共用同一個係數。",
+    "optionExplanations": [
+      "這相當於假設漫射完全不減。",
+      "把0.40誤套到全部短波。",
+      "正確：將不同係數分別套到直射及漫射後相加。",
+      "把漫射係數0.80錯套到兩個分項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 25.2 Engineering Reference｜Shading Module",
+        "url": "https://bigladdersoftware.com/epx/docs/25-2/engineering-reference/shading-module.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1243",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1243,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "兩種外遮陽的玻璃透光、外窗面積與窗外日射相同。某小時甲未遮直射面積比0.30、漫射保留率0.90；乙分別是0.50、0.40。假設兩者到達窗面短波相同時，未遮蔽基準的直射與漫射輻照度之比為何？",
+    "options": [
+      "0.4",
+      "1.25",
+      "4.0",
+      "2.5"
+    ],
+    "answer": 3,
+    "solution": "設基準直射為B、漫射為D，短波相等條件為0.30B＋0.90D＝0.50B＋0.40D，移項得0.20B＝0.50D，因此 B÷D＝2.5。只比較題設小時，不代表全年表現。",
+    "explanation": "設基準直射為B、漫射為D，短波相等條件為0.30B＋0.90D＝0.50B＋0.40D，移項得0.20B＝0.50D，因此 B÷D＝2.5。只比較題設小時，不代表全年表現。",
+    "optionExplanations": [
+      "是正確比值的倒數。",
+      "差額間的係數比不是此值。",
+      "若比值達4，直射控制較好的甲總量已更低。",
+      "正確：用兩方案分項差額建立平衡所得。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 25.2 Engineering Reference｜Shading Module",
+        "url": "https://bigladdersoftware.com/epx/docs/25-2/engineering-reference/shading-module.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1244",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1244,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "甲玻璃的太陽透射分率、反射分率及吸收分率是0.30、0.35、0.35。額外假設吸收量中的40%最終傳到室內，其餘散向室外。只由這兩條太陽得熱路徑估計，有效得熱分率為何？",
+    "options": [
+      "0.14",
+      "0.65",
+      "0.30",
+      "0.44"
+    ],
+    "answer": 3,
+    "solution": "直接經玻璃到室內的分率是0.30；玻璃吸收後再傳入室內的是0.35×0.40＝0.14。相加得0.44。反射份額沒有進入這兩條題設路徑。",
+    "explanation": "直接經玻璃到室內的分率是0.30；玻璃吸收後再傳入室內的是0.35×0.40＝0.14。相加得0.44。反射份額沒有進入這兩條題設路徑。",
+    "optionExplanations": [
+      "只算了玻璃吸收後向內流的部分。",
+      "等於把吸收份額全部算入室內。",
+      "只算直透而遺漏二次散熱。",
+      "正確：同時保留直透與吸收後向內流。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部｜Building Energy Data Exchange Specification：SHGC",
+        "url": "https://www.energy.gov/sites/default/files/2013/12/f5/doe_building_energy_data_exchange_specification_02-15-13.pdf#page=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1245",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1245,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "鄰棟女兒牆頂比某窗觀測點高4.0 m，沿正對窗的水平方位相距10 m。只看此垂直剖面，太陽在鄰棟後方，忽略端部。日光剛好能越過牆頂的高度角最接近多少？",
+    "options": [
+      "68°",
+      "24°",
+      "22°",
+      "45°"
+    ],
+    "answer": 2,
+    "solution": "遮蔽物在剖面上的遮蔽角是牆頂相對眼窗點的高差除以水平距離後取反正切，atan(4÷10)約21.8°；高於此角才會越過牆頂。",
+    "explanation": "遮蔽物在剖面上的遮蔽角是牆頂相對眼窗點的高差除以水平距離後取反正切，atan(4÷10)約21.8°；高於此角才會越過牆頂。",
+    "optionExplanations": [
+      "是以垂直方向為基準的餘角。",
+      "把斜率0.4直接視作角度再換單位，與取反正切不同。",
+      "正確：由高差對水平距離的正切關係得到。",
+      "需高差等於距離才是45°。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cornell University｜Sun Paths and Shading",
+        "url": "https://es.aap.cornell.edu/ESCourseReader/sun-paths-shading.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1246",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1246,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "設計遮陽時把太陽位置畫在同一張立面日照圖上。有一個秋日下午與春日上午的太陽高度角恰好相同，但太陽方位角不同。對同一片固定翼牆應如何判斷？",
+    "options": [
+      "只將窗U值換算即可判定是否遮住",
+      "相同高度必得相同陰影",
+      "比較窗外法線與兩次太陽方位，再評估陰影",
+      "只用兩次室外氣溫差就可判斷影寬"
+    ],
+    "answer": 2,
+    "solution": "翼牆在平面上截光，和太陽相對立面的水平角有關。僅知道高度相同不能得知入射在翼牆哪一側，也不足以求影寬；需要立面方位及太陽方位。",
+    "explanation": "翼牆在平面上截光，和太陽相對立面的水平角有關。僅知道高度相同不能得知入射在翼牆哪一側，也不足以求影寬；需要立面方位及太陽方位。",
+    "optionExplanations": [
+      "U值描述溫差傳熱，不給陰影方向。",
+      "忽略翼牆主要受水平入射幾何影響。",
+      "正確：先確認相對方向才能畫兩個遮蔭投影。",
+      "氣溫與這項光路幾何並無直接換算關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cornell University｜Sun Paths and Shading",
+        "url": "https://es.aap.cornell.edu/ESCourseReader/sun-paths-shading.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1247",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1247,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "一面厚牆的矩形窗洞在水平剖面中等寬，玻璃退縮至洞口內0.45 m。某一時刻太陽由窗左側斜入，與外牆法線差45°；忽略遮陽板與垂直剖面的上下遮擋。寬1.50 m的玻璃水平未被側壁擋住約多少？",
+    "options": [
+      "1.05 m",
+      "0.45 m",
+      "0.75 m",
+      "1.50 m"
+    ],
+    "answer": 0,
+    "solution": "外牆洞口和退縮玻璃之間，光束橫移0.45×tan45°＝0.45 m。僅光線入射的一側邊壁形成橫向影條，留在玻璃上的未遮寬度為1.50－0.45＝1.05 m。",
+    "explanation": "外牆洞口和退縮玻璃之間，光束橫移0.45×tan45°＝0.45 m。僅光線入射的一側邊壁形成橫向影條，留在玻璃上的未遮寬度為1.50－0.45＝1.05 m。",
+    "optionExplanations": [
+      "正確：以窗寬減去迎光側側壁影寬。",
+      "是影條寬，而不是其餘開口。",
+      "相當於多扣了0.30 m，題給幾何不支持。",
+      "錯把玻璃與牆外表面視為齊平。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cornell University｜Sun Paths and Shading",
+        "url": "https://es.aap.cornell.edu/ESCourseReader/sun-paths-shading.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1248",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1248,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "比較兩種西向遮陽控制。時段一長2小時，甲比乙少入室0.9 kW日射熱；時段二長1小時，甲比乙多入室1.1 kW。其餘時段相同，且各時段差值恆定。甲全天相較乙的日射熱量差為何？",
+    "options": [
+      "多0.2 kWh",
+      "少1.8 kWh",
+      "少2.9 kWh",
+      "少0.7 kWh"
+    ],
+    "answer": 3,
+    "solution": "以甲減乙計，時段一差為−0.9×2＝−1.8 kWh，時段二為＋1.1×1＝＋1.1 kWh，全天差−0.7 kWh。這是太陽熱量差，並未換算成空調用電。",
+    "explanation": "以甲減乙計，時段一差為−0.9×2＝−1.8 kWh，時段二為＋1.1×1＝＋1.1 kWh，全天差−0.7 kWh。這是太陽熱量差，並未換算成空調用電。",
+    "optionExplanations": [
+      "直接加功率差，忽略時段一有兩小時。",
+      "漏計第二時段較多的熱量。",
+      "把兩段差值誤當作同一方向。",
+      "正確：以時間加權加總兩個時段得到。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 25.2 Engineering Reference｜Shading Module",
+        "url": "https://bigladdersoftware.com/epx/docs/25-2/engineering-reference/shading-module.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1249",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1249,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "同一玻璃外裝電動遮陽。甲規則偵測太陽是否在立面可遮蔽角域；乙規則只依室外總水平輻照度超過一固定值而閉合。若任務指定只擋會直射該窗的光束，乙容易產生哪個錯判？",
+    "options": [
+      "窗外法線方向會被量測改變",
+      "擋光會使水平探頭變成直射法向探頭",
+      "室外輻照度高必代表每一朝向都直射",
+      "烈日但太陽在該窗背面時仍可能閉合"
+    ],
+    "answer": 3,
+    "solution": "水平總輻照度包含水平面收到的直射投影及天空散射，不能指出光束是否落到特定朝向的窗。以立面相對角域及特定入射條件判斷，才能分開背日與迎日。",
+    "explanation": "水平總輻照度包含水平面收到的直射投影及天空散射，不能指出光束是否落到特定朝向的窗。以立面相對角域及特定入射條件判斷，才能分開背日與迎日。",
+    "optionExplanations": [
+      "量測並不會改變建築物幾何。",
+      "換探頭的受光定義需要不同配置，而非遮陽動作。",
+      "不同立面的方向性讓此推論失效。",
+      "正確：這正是以水平值代替立面受光幾何的錯判。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 25.2 Engineering Reference｜Shading Module",
+        "url": "https://bigladdersoftware.com/epx/docs/25-2/engineering-reference/shading-module.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1250",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1250,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "玻璃及遮陽板不變，室內觀察者在離窗不同的位置拍照片，其中一張看不見天空。用照片評估同一扇窗的天空漫射時，何者必要？",
+    "options": [
+      "由玻璃受光面看向外部的天空可視範圍並參考亮度分布",
+      "只使用觀察者照片中的視域",
+      "量地坪反射率即可排除天空漫射",
+      "只確認玻璃中心所在樓層即可"
+    ],
+    "answer": 0,
+    "solution": "窗接收的漫射輻射由外窗位置朝外的天空可視方向與其亮度決定。人由室內不同位置觀測到的視野還受窗框、距離等限制，不能直接代替玻璃受光條件。",
+    "explanation": "窗接收的漫射輻射由外窗位置朝外的天空可視方向與其亮度決定。人由室內不同位置觀測到的視野還受窗框、距離等限制，不能直接代替玻璃受光條件。",
+    "optionExplanations": [
+      "正確：受光位置與方向分布都納入了。",
+      "相機位置與外窗受光面的視域不同。",
+      "地坪是不同的反射路徑，不控制所有天空光。",
+      "同樓層的窗也可能有不同朝向及遮陽。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 25.2 Engineering Reference｜Shading Module",
+        "url": "https://bigladdersoftware.com/epx/docs/25-2/engineering-reference/shading-module.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1251",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1251,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "東窗的監測報表顯示某日上午09:00遮陽未動。晴天原始紀錄標成UTC，模型的設計時段使用臺灣標準時間；原始紀錄遮陽實際動作標為同一天01:00 UTC。要比對這筆觸發紀錄，哪個操作正確？",
+    "options": [
+      "換成台灣09:00再比",
+      "保留時間數字01:00直接比台灣時標",
+      "換成台灣17:00再比",
+      "把每筆時間改成當天正午再比"
+    ],
+    "answer": 0,
+    "solution": "臺灣標準時間比UTC早八小時，原始01:00 UTC就是同一天09:00臺灣時標。遮陽與太陽位置的訊號比對須先統一時區；此題不要求把標準時再換成真太陽時。",
+    "explanation": "臺灣標準時間比UTC早八小時，原始01:00 UTC就是同一天09:00臺灣時標。遮陽與太陽位置的訊號比對須先統一時區；此題不要求把標準時再換成真太陽時。",
+    "optionExplanations": [
+      "正確：UTC加八小時後為09:00。",
+      "直接比較不同時標會製造八小時假偏差。",
+      "額外多加了八小時。",
+      "改成正午會刪掉事件實際發生的時間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "國家時間與頻率標準實驗室｜國際時刻標準及臺灣時間換算",
+        "url": "https://www.stdtime.gov.tw/chrono/index_1_4.html"
+      },
+      {
+        "title": "Cornell University｜Sun Paths and Shading",
+        "url": "https://es.aap.cornell.edu/ESCourseReader/sun-paths-shading.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1252",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1252,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "以同一日射邊界來比較玻璃製品，甲和乙在垂直入射時的整窗SHGC恰相同。模型擬估兩者在斜向入射時的差異，最可靠的下一步為何？",
+    "options": [
+      "用兩者整窗空氣洩漏率替代光學資料",
+      "把兩者的斜向SHGC一律設為零",
+      "只看兩者是否為同一玻璃厚度",
+      "依兩者的角度相關光學資料比較，不從單一角度值外推相等"
+    ],
+    "answer": 3,
+    "solution": "光束以不同角度通過玻璃時，反射、穿透及吸收分率可能改變。產品在一個角度的整窗數值恰等，不足以斷定整條角度反應曲線相等；須以適用光學資料或模型比較。",
+    "explanation": "光束以不同角度通過玻璃時，反射、穿透及吸收分率可能改變。產品在一個角度的整窗數值恰等，不足以斷定整條角度反應曲線相等；須以適用光學資料或模型比較。",
+    "optionExplanations": [
+      "氣密性與光學性能是兩個不同量。",
+      "沒有理由讓非正入射時的一切得熱消失。",
+      "同厚度也可能有不同鍍膜與層構成。",
+      "正確：正確區分單一條件評級與角度依賴。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 25.2 Engineering Reference｜Window Calculation Module",
+        "url": "https://bigladdersoftware.com/epx/docs/25-2/engineering-reference/window-calculation-module.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1253",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1253,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "比較兩種外遮陽網。受單一方向直射照射時，甲的直透分率0.18、向內散透分率0.22；乙分別為0.32及0.08。若只問送往玻璃的短波總量與其中維持原方向的光束，何者正確？",
+    "options": [
+      "總透過量相同，因此直射光斑強度也必相同",
+      "甲總透過量較低，兩者光束透過量相同",
+      "乙沒有漫射成分，只剩直透",
+      "兩者總透過量相同，甲維持原方向的部分較少"
+    ],
+    "answer": 3,
+    "solution": "兩者向內總透過分率皆為0.40，但保留原入射方向的分率是甲0.18、乙0.32。將散透與直透合在一個總數會漏掉方向資訊，不能據此判定兩者產生相同直射光斑。",
+    "explanation": "兩者向內總透過分率皆為0.40，但保留原入射方向的分率是甲0.18、乙0.32。將散透與直透合在一個總數會漏掉方向資訊，不能據此判定兩者產生相同直射光斑。",
+    "optionExplanations": [
+      "總量相同不代表它們分布於相同方向。",
+      "兩者總量各為0.40，光束分率反而不同。",
+      "乙仍有0.08的散透部分。",
+      "正確：總透過相等且甲的直透確實更小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 25.2 Engineering Reference｜Window Calculation Module",
+        "url": "https://bigladdersoftware.com/epx/docs/25-2/engineering-reference/window-calculation-module.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1254",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1254,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "街廓有同高的陰影遮擋。甲窗前換成高反射淺色鋪面，乙窗前為低反射鋪面；地坪受同樣輻照、有相同幾何且假設理想漫反射。兩窗都不受直射，但能看見地坪。何者成立？",
+    "options": [
+      "只要玻璃面積一致就沒有差別",
+      "甲窗可接收較多由地坪反射的短波",
+      "兩窗都不可能接收來自地坪的短波",
+      "乙必因鋪面吸收較多而收到較多地面反射"
+    ],
+    "answer": 1,
+    "solution": "地面反射的短波獨立於陽光是否直接照到窗面。地坪同樣受光且其幾何、散射模式相同時，較大反射率會使窗面收到更多由地面反射來的短波。",
+    "explanation": "地面反射的短波獨立於陽光是否直接照到窗面。地坪同樣受光且其幾何、散射模式相同時，較大反射率會使窗面收到更多由地面反射來的短波。",
+    "optionExplanations": [
+      "面積相同也無法抵銷外部邊界條件不同。",
+      "正確：同等受光與幾何時，反射率差異會表現在該分項。",
+      "背陰只讓直接光束分項消失。",
+      "吸收增加不等於反射增加，且長波是另一分項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 25.2 Engineering Reference｜Shading Module",
+        "url": "https://bigladdersoftware.com/epx/docs/25-2/engineering-reference/shading-module.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1255",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1255,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築外殼與日射",
+    "question": "採固定外遮陽做年度比較。模型甲只記錄每月正午結果；模型乙以逐時現地氣象資料、太陽位置與使用時段計算窗面入射，再加總。要比較西向窗有使用時段的日射熱，選哪項判斷？",
+    "options": [
+      "因為用平均月，模型甲自然包含西曬",
+      "只要把甲的正午結果乘每天時數便等同乙",
+      "建築固定不動，所以每個時段的影區都一樣",
+      "有逐時氣象與幾何的乙能識別下午日曬是否落在使用時段"
+    ],
+    "answer": 3,
+    "solution": "西向窗的直射常在下午出現，遮陽成效也隨太陽方位和高度改變。乙能同時區別各時的天況、入射幾何及占用，故在輸入可信時較適合做年度的使用時段積分。",
+    "explanation": "西向窗的直射常在下午出現，遮陽成效也隨太陽方位和高度改變。乙能同時區別各時的天況、入射幾何及占用，故在輸入可信時較適合做年度的使用時段積分。",
+    "optionExplanations": [
+      "日期代表性不能補足少掉的每日時段。",
+      "乘以時數等於假設每小時受光相同。",
+      "移動的是太陽，不需建築移動就會改變影區。",
+      "正確：能把下午的受光事件與占用重疊比對。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EnergyPlus 25.2 Engineering Reference｜Shading Module",
+        "url": "https://bigladdersoftware.com/epx/docs/25-2/engineering-reference/shading-module.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1306",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1306,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "一株社區老樹生長在都市廣場而非森林內。只依《森林法》第 3-1 條，團隊應把森林外樹木保護事項對應到哪裡？",
+    "options": [
+      "不適用森林法任何部分",
+      "森林登記規定，且只能登記完成後處理",
+      "森林法第五章之一",
+      "森林刑責章，無需查其他規定"
+    ],
+    "answer": 2,
+    "solution": "本法不是只規範成片森林。第 3-1 條明定森林以外的樹木保護事項依第五章之一辦理。先確認可適用的章別，再另看樹木是否具法定身分，不能因位在都市廣場就排除整章規定。",
+    "explanation": "本法不是只規範成片森林。第 3-1 條明定森林以外的樹木保護事項依第五章之一辦理。先確認可適用的章別，再另看樹木是否具法定身分，不能因位在都市廣場就排除整章規定。",
+    "optionExplanations": [
+      "森林之外仍有本法明文處理的案件。",
+      "森林登記不是本條指向的章節。",
+      "正確：正是本條所指的樹木保護專章。",
+      "本條規範的不只處罰，先適用保護專章。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "森林法 第 3-1 條（民國 110/5/5 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040001&flno=3-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1307",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1307,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "地方園管單位完成轄內樹木普查，並已認定某一株具有重要社區景觀意義的樹為受保護樹木。依《森林法》第 38-2 條第 1 項，應接續哪項作業？",
+    "options": [
+      "移交中央後即不需公布",
+      "只在工程圖上註記",
+      "由周邊住戶投票後才能編臨時編號",
+      "造冊並公告"
+    ],
+    "answer": 3,
+    "solution": "地方普查是掌握樹木基本資料的階段，地方主管機關認定具法定價值而為受保護樹木後，依法尚須造冊及公告。內部圖說或臨時編號可以協助管理，但兩者都不能取代法定對外公告。",
+    "explanation": "地方普查是掌握樹木基本資料的階段，地方主管機關認定具法定價值而為受保護樹木後，依法尚須造冊及公告。內部圖說或臨時編號可以協助管理，但兩者都不能取代法定對外公告。",
+    "optionExplanations": [
+      "是地方依法造冊公告，不因移轉行政資料而免除。",
+      "工程圖只供專案查閱，不能履行公告。",
+      "本項未要求住戶表決作為造冊前提。",
+      "正確：造冊和公告是認定後的兩項法定動作。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "森林法 第 38-2 條（民國 110/5/5 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040001&flno=38-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1308",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1308,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "某私人開發基地內有已依《森林法》公告的受保護樹木，設計者主張是私人土地所以可把搬遷列為預設方案。依第 38-3 條第 1 項，何者正確？",
+    "options": [
+      "原地保留只適用樹木所在的公有公園",
+      "原地保留是土地開發利用的原則，非經地方主管機關許可不得任意處置",
+      "私有基地不受本項規定",
+      "只要標在配置圖即可任意移植"
+    ],
+    "answer": 1,
+    "solution": "第 38-3 條以開發利用範圍內有已公告受保護樹木為要件，不是先按公有、私有劃分適用範圍。基地配置應理解原地保留的法律原則；如要移植或進行受管制處置，配置圖不能取代地方主管機關許可。",
+    "explanation": "第 38-3 條以開發利用範圍內有已公告受保護樹木為要件，不是先按公有、私有劃分適用範圍。基地配置應理解原地保留的法律原則；如要移植或進行受管制處置，配置圖不能取代地方主管機關許可。",
+    "optionExplanations": [
+      "公告樹木不以位於公園才受本項保護。",
+      "正確：依受保護身分辨認原地保留原則及地方許可。",
+      "條文未對私人基地一律排除。",
+      "繪圖記載不等於主管機關同意。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "森林法 第 38-3 條（民國 110/5/5 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040001&flno=38-3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1309",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1309,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "《森林法》受保護樹木移植案已完成開發利用者主持的公開說明會。就第 38-4 條第 1 項所定書面意見，一位當地居民在會後第 12 日打算提出，應送何處？",
+    "options": [
+      "只送中央主管機關",
+      "向開發利用單位提出並副知主管機關",
+      "等地方公聽會結束後再交",
+      "只送施工廠商現場工務所"
+    ],
+    "answer": 1,
+    "solution": "本項公眾參與從公開說明會後起算十五日。當地居民於第十二日仍在期間內，應將書面意見交開發利用單位，同時副知主管機關；這與之後地方主管機關另行舉行公聽會是不同階段。",
+    "explanation": "本項公眾參與從公開說明會後起算十五日。當地居民於第十二日仍在期間內，應將書面意見交開發利用單位，同時副知主管機關；這與之後地方主管機關另行舉行公聽會是不同階段。",
+    "optionExplanations": [
+      "本項的主要送達對象是開發利用單位。",
+      "正確：同時符合書面收件對象、副知及十五日期間。",
+      "等待下一場公聽會可能錯過本項意見期限。",
+      "施工廠商並不當然就是開發利用單位，亦未副知機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "森林法 第 38-4 條（民國 110/5/5 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040001&flno=38-4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1310",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1310,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "經地方依法許可移植公告受保護樹木，設計說明稱「移植成功就不再有生態補償」。依《森林法》第 38-5 條，何者正確？",
+    "options": [
+      "可由開發者以辦理一次公開說明會取代",
+      "只要樹仍存活，地方不能要求任何補償",
+      "地方應命開發利用者提供土地或資金供補植",
+      "只容許捐贈木料，不可提供土地"
+    ],
+    "answer": 2,
+    "solution": "第 38-5 條把移植許可與補植補償分開。地方主管機關審議許可後，仍應命開發利用者提供土地或資金，供主管機關進行補植；因此保存原植株與補償其遷離造成的環境影響，並非同一件事。",
+    "explanation": "第 38-5 條把移植許可與補植補償分開。地方主管機關審議許可後，仍應命開發利用者提供土地或資金，供主管機關進行補植；因此保存原植株與補償其遷離造成的環境影響，並非同一件事。",
+    "optionExplanations": [
+      "公開說明會是程序參與，不等同補植補償。",
+      "移植樹木存活不是免除法定補償的條件。",
+      "正確：提供土地或資金是本條列舉的補償途徑。",
+      "木料捐贈並非本條所定的替代方式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "森林法 第 38-5 條（民國 110/5/5 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040001&flno=38-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1311",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1311,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "某地方政府自行興辦樹木保護工程，已達中央所指定的規模。依《森林法》第 38-6 條第 1 項，何種方式可適用機關自辦的例外？",
+    "options": [
+      "由未具相關證書的主管蓋章",
+      "只由施工單位提供樹木清冊即可",
+      "交由本機關內依法取得相當類科技師證書的人員辦理",
+      "一律委員表決，直接免除專業辦理"
+    ],
+    "answer": 2,
+    "solution": "第 38-6 條原則上要求指定規模以上工作由符合資格的專業技師或聘用其技師的技術顧問機關處理。各級政府等自行興辦時雖有例外，仍須由機關內依法持有相當類科技師證書者辦理。",
+    "explanation": "第 38-6 條原則上要求指定規模以上工作由符合資格的專業技師或聘用其技師的技術顧問機關處理。各級政府等自行興辦時雖有例外，仍須由機關內依法持有相當類科技師證書者辦理。",
+    "optionExplanations": [
+      "機關主管職稱不能補足相當類科技師證書。",
+      "樹木清冊是資料，不等於具資格者執行工作。",
+      "正確：同時符合機關自行興辦及內部人員依法具證兩個條件。",
+      "投票不能取代專業資格或規劃監造責任。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "森林法 第 38-6 條（民國 110/5/5 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040001&flno=38-6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1312",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1312,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "某縣依法撥用公有林地，原指定作為必要公園用地，後被改為與指定公園用途無關的使用。只依《森林法》第 8 條，如何處理該林地？",
+    "options": [
+      "違反指定用途，應收回該撥用林地",
+      "可因撥用人是機關而當然永不收回",
+      "可只要換招牌即視為符合",
+      "保留撥用，原指定用途無拘束力"
+    ],
+    "answer": 0,
+    "solution": "第 8 條容許基於特定公共設施等需要使用國、公有林地，但這項容許以指定用途為限。已出租、讓與或撥用的土地違反指定用途，或在指定期間未依指定使用，條文明定應收回，不是一次取得即可永久變更。",
+    "explanation": "第 8 條容許基於特定公共設施等需要使用國、公有林地，但這項容許以指定用途為限。已出租、讓與或撥用的土地違反指定用途，或在指定期間未依指定使用，條文明定應收回，不是一次取得即可永久變更。",
+    "optionExplanations": [
+      "正確：即使原本合法撥用，後續違反指定用途仍應收回。",
+      "條文沒有因撥用對象是政府機關而免除。",
+      "需判斷實際用途，換招牌不能改變違反事實。",
+      "指定用途是本條的核心限制，不是參考文字。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "森林法 第 8 條（民國 110/5/5 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040001&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1313",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1313,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市某私有受保護老樹權屬複雜，難以履行維護責任。文化局依《臺北市樹木保護自治條例》第 2 條認有協助必要，應通知哪個市府機關處理相關養護工作？",
+    "options": [
+      "地政局",
+      "都市發展局",
+      "工務局",
+      "警察局"
+    ],
+    "answer": 2,
+    "solution": "修正後第 2 條按實際工作分配不同權責。題設是私有受保護樹木權屬複雜且維護困難，文化局認有必要時，通知工務局協助樹木修剪及病蟲害救治，而不是由地政登記或都市計畫單位替代養護。",
+    "explanation": "修正後第 2 條按實際工作分配不同權責。題設是私有受保護樹木權屬複雜且維護困難，文化局認有必要時，通知工務局協助樹木修剪及病蟲害救治，而不是由地政登記或都市計畫單位替代養護。",
+    "optionExplanations": [
+      "地政事務不等於條文明列的養護協助。",
+      "都市發展局在本條主要承辦都市計畫配合事項。",
+      "正確：工務局為條文明定的受通知協助機關。",
+      "警方得依所定情形協助勘查處理，非本題被通知的養護機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市樹木保護自治條例 第 2 條（民國 114/12/30 修正公布，公布後六個月施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL024478"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1314",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1314,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市一株未依森林法公告的桑科榕屬樹木，在離地 1.3 m 處的胸高直徑 1.04 m、胸圍 3.35 m；樹齡經確認 50 年。依《臺北市樹木保護自治條例》第 3 條量化條件及認定程序，何者正確？",
+    "options": [
+      "只可採尺寸，樹齡不在本條規定",
+      "尺寸未達榕屬門檻，但樹齡達標，仍須經認定及公告",
+      "尺寸已達榕屬門檻，因此自動具有法定身分",
+      "直徑、胸圍、樹齡須全部達標才可認定"
+    ],
+    "answer": 1,
+    "solution": "桑科榕屬的胸高直徑及胸圍門檻分別為 1.1 m、3.4 m；題數據均低於對應標準，但 50 年已符合樹齡以上的條件。各款是擇一符合，仍要由主管機關認定且公告，達門檻不代表自動完成程序。",
+    "explanation": "桑科榕屬的胸高直徑及胸圍門檻分別為 1.1 m、3.4 m；題數據均低於對應標準，但 50 年已符合樹齡以上的條件。各款是擇一符合，仍要由主管機關認定且公告，達門檻不代表自動完成程序。",
+    "optionExplanations": [
+      "滿五十年是條文列出的獨立條件。",
+      "正確：兩個尺寸皆不足，樹齡符合，且保留認定與公告。",
+      "錯判榕屬尺寸，且混淆量化資格與公告身分。",
+      "各款並非同時具備，樹齡可單獨滿足一款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市樹木保護自治條例 第 3 條（民國 114/12/30 修正公布，公布後六個月施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL024478"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1315",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1315,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市某樹尚未進入認定程序，但情況緊急，來不及進行通常的現場會勘。依《臺北市樹木保護自治條例》第 3-1 條的逕列途徑，何項正確？",
+    "options": [
+      "逕列期間一律三個月，期滿永續",
+      "只要承攬商自行掛牌，即成立逕列",
+      "須待完整認定後才會有任何暫定身分",
+      "主管機關得派員立即逕列，期間以一個月為限，並通知相關人且於現場公告"
+    ],
+    "answer": 3,
+    "solution": "第 3-1 條把常規認定期間的暫定保護與緊急逕列分開。未進入認定程序且無法及時會勘時，主管機關可立即派員逕列，期間以一個月為限，另須通知所有人、管理人或占有人，並於樹木現場適當位置公告。",
+    "explanation": "第 3-1 條把常規認定期間的暫定保護與緊急逕列分開。未進入認定程序且無法及時會勘時，主管機關可立即派員逕列，期間以一個月為限，另須通知所有人、管理人或占有人，並於樹木現場適當位置公告。",
+    "optionExplanations": [
+      "三個月是常規認定的期間上限，不是緊急逕列期間。",
+      "承攬方的告示不能替代主管機關逕列。",
+      "暫定保護的功能正是讓保護可先於最終認定。",
+      "正確：符合緊急條件、機關權限、期限及對內對外通知。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市樹木保護自治條例 第 3-1 條（民國 114/12/30 修正公布，公布後六個月施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL024478"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1316",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1316,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市私人新建案基地有受市自治條例保護的樹，設計擬原地保留，也須申請建築執照。依《臺北市樹木保護自治條例》第 6 條，何種先後正確？",
+    "options": [
+      "原地保留即不用在建照前送樹籍",
+      "先發建築執照，完工後補送樹木資料",
+      "只需將保留樹木畫進立面，不須審查同意",
+      "先備樹籍及保護計畫等資料送主管機關審查同意，再由都市發展局核發建築執照"
+    ],
+    "answer": 3,
+    "solution": "本題不涉及移植，而是按照市自治條例在建照核發前完成保護審查。原地保留並不拿掉開發人備齊樹籍及保護計畫的義務，主管機關審查同意後，都市發展局才可核發所申請的建築執照。",
+    "explanation": "本題不涉及移植，而是按照市自治條例在建照核發前完成保護審查。原地保留並不拿掉開發人備齊樹籍及保護計畫的義務，主管機關審查同意後，都市發展局才可核發所申請的建築執照。",
+    "optionExplanations": [
+      "原地保留仍有樹籍及保護計畫的申報審查。",
+      "把法定的先後順序倒置。",
+      "立面標註不能替代資料提送及審查同意。",
+      "正確：說明適用資料與建照核發之前置程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市樹木保護自治條例 第 6 條（民國 114/12/30 修正公布，公布後六個月施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL024478"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1317",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1317,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市一位受保護樹木占有人不確定如何進行一般養護，想依《臺北市樹木保護自治條例》第 8 條申請技術援助。受理及提供援助的路徑為何？",
+    "options": [
+      "向樹所在地區公所申請，由區公所轉請工務局",
+      "直接向警察局要求養護施工",
+      "只能請所有權人申請，占有人不能申請",
+      "先向地政事務所登記再由民間承包商提供"
+    ],
+    "answer": 0,
+    "solution": "第 8 條把門口設在樹木所在地的區公所，由區公所轉請工務局提供養護技術援助。所有人與占有人均可申請；本題只辨認養護技術援助路徑，不把這一程序視為修剪、移植或施工的許可。",
+    "explanation": "第 8 條把門口設在樹木所在地的區公所，由區公所轉請工務局提供養護技術援助。所有人與占有人均可申請；本題只辨認養護技術援助路徑，不把這一程序視為修剪、移植或施工的許可。",
+    "optionExplanations": [
+      "正確：入口機關與實際提供援助機關均正確。",
+      "警察協助勘查與工務提供養護是不同職掌。",
+      "條文明列所有人或占有人，不限登記地主。",
+      "地政登記非本條申請養護技術援助的步驟。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市樹木保護自治條例 第 8 條（民國 114/12/30 修正公布，公布後六個月施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL024478"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1318",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1318,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市工務局與區公所在排定山坡地及社區受保護樹木的定期追蹤。依《臺北市樹木保護自治條例》第 9 條，年度例行資料提報與即時提報如何搭配？",
+    "options": [
+      "每年 12 月向主管機關提報，並可依實際需要即時提報",
+      "每五年才輪流提報，不需定期追蹤",
+      "只管每年 1 月一次，不得追加通報",
+      "有即時提報機制就可以停止年度提報"
+    ],
+    "answer": 0,
+    "solution": "本條授予持續追蹤任務給工務局及區公所，例行資料須於每年十二月送給主管機關。其功能是讓樹況有固定更新節點；遇到需要即時反映的狀況，還要依實際需要即時提報，而非兩者二選一。",
+    "explanation": "本條授予持續追蹤任務給工務局及區公所，例行資料須於每年十二月送給主管機關。其功能是讓樹況有固定更新節點；遇到需要即時反映的狀況，還要依實際需要即時提報，而非兩者二選一。",
+    "optionExplanations": [
+      "正確：定期追蹤的例行月份及即時提報的機制都相符。",
+      "條文要求定期追蹤及每年資料提報。",
+      "例行月份為十二月，且並未排除即時報告。",
+      "即時回報不能取消年度例行提報。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市樹木保護自治條例 第 9 條（民國 114/12/30 修正公布，公布後六個月施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL024478"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1319",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1319,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市某建築立面前的喬木位在市府所屬學校管理基地內、依法退縮留設的 3.64 m 無遮簷人行道上，且已由公園處接管。依《臺北市行道樹管理維護自治條例》第 3 條，這株樹如何認定？",
+    "options": [
+      "符合條例所列行道樹的一種",
+      "不在道路中心線上，必然不是行道樹",
+      "學校管理的任何盆栽都自動是行道樹",
+      "一律視為已公告的受保護老樹"
+    ],
+    "answer": 0,
+    "solution": "第 3 條的行道樹範圍不只已開闢道路。市府機關學校管理的建築基地依法留設 3.64 m 無遮簷人行道，其喬木經公園處接管，亦屬條文列舉。此認定不等同公告為受保護樹木。",
+    "explanation": "第 3 條的行道樹範圍不只已開闢道路。市府機關學校管理的建築基地依法留設 3.64 m 無遮簷人行道，其喬木經公園處接管，亦屬條文列舉。此認定不等同公告為受保護樹木。",
+    "optionExplanations": [
+      "正確：基地管理身分、退縮空間性質、喬木及接管要件均符合。",
+      "條文並未以道路中心線判別。",
+      "盆栽未必是喬木且不當然位於指定空間或經接管。",
+      "行道樹身分不自動產生受保護樹木身分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市行道樹管理維護自治條例 第 3 條（民國 113/10/21 修正公布施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004003"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1320",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1320,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市某更新工程須依公園處許可，將公共管線設於既有行道樹植栽帶。依《臺北市行道樹管理維護自治條例》第 6 條，除了取得許可，設計套圖還需要核對什麼？",
+    "options": [
+      "距離由管線承商自行宣布，無須核對公告",
+      "所有樹木一律與管線緊貼",
+      "與行道樹保持公園處公告的適當距離，避免影響生長",
+      "只核對管線與基地界，不需看樹木"
+    ],
+    "answer": 2,
+    "solution": "第 6 條沒有把「已經取得設置許可」和「符合與樹木間距」看成同一條件。公共管線設於植穴或植栽帶時，配置仍須避免影響行道樹生長，適當距離由公園處另行公告，不能從本條自行推定統一數字。",
+    "explanation": "第 6 條沒有把「已經取得設置許可」和「符合與樹木間距」看成同一條件。公共管線設於植穴或植栽帶時，配置仍須避免影響行道樹生長，適當距離由公園處另行公告，不能從本條自行推定統一數字。",
+    "optionExplanations": [
+      "公告機關是公園處，不是施工承商。",
+      "貼樹設置不能保證符合保護距離，且非條文原則。",
+      "正確：正確涵蓋設置許可之外仍須維持當地公告距離。",
+      "基地界尺寸不等於公共管線與樹木的距離。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市行道樹管理維護自治條例 第 6 條（民國 113/10/21 修正公布施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004003"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1321",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1321,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市人行道改鋪工程範圍內有一般行道樹，預定原地保留，且不擬修剪、斷根或移植。依《臺北市行道樹管理維護自治條例》第 8 條第 1 項，施工單位應如何辦理？",
+    "options": [
+      "經設計單位同意即可代替公園處核准",
+      "只要保留就不需任何保護計畫",
+      "工後才附拍照紀錄供存查",
+      "施工前向公園處送保護措施計畫，核准後按內容施工"
+    ],
+    "answer": 3,
+    "solution": "適用第 8 條第 1 項的關鍵是工程施工範圍內已有行道樹，而不是工程有沒有修剪或移植。即使打算原地保留，施工單位仍要在開工前申請核准樹木保護措施計畫，並按核准內容施作。",
+    "explanation": "適用第 8 條第 1 項的關鍵是工程施工範圍內已有行道樹，而不是工程有沒有修剪或移植。即使打算原地保留，施工單位仍要在開工前申請核准樹木保護措施計畫，並按核准內容施作。",
+    "optionExplanations": [
+      "設計單位和依法核准的公園處不是同一角色。",
+      "保留並不免除施工範圍內的保護計畫。",
+      "照片收存不能替代開工前的核准。",
+      "正確：符合施工範圍、送件時點、核准機關及按核准施工的要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市行道樹管理維護自治條例 第 8 條（民國 113/10/21 修正公布施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004003"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1322",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1322,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市店面外整修擬把既有行道樹的植穴永久縮小以增加鋪面，尚未取得許可，也沒有要移除樹木。依《臺北市行道樹管理維護自治條例》第 9 條，哪一項正確？",
+    "options": [
+      "只要保留樹幹位置便必然容許",
+      "沒更動道路車行部分，就不受植穴規定約束",
+      "未經許可縮小植穴即屬禁止行為",
+      "店家出資就不必取得許可"
+    ],
+    "answer": 2,
+    "solution": "第 9 條除了規範行道樹本身，也直接規範植穴和植栽帶。未經許可封閉或縮小其範圍即為禁止行為，無須等到樹木真的被移除或損毀；故本案不能只用樹幹仍在原位判斷。",
+    "explanation": "第 9 條除了規範行道樹本身，也直接規範植穴和植栽帶。未經許可封閉或縮小其範圍即為禁止行為，無須等到樹木真的被移除或損毀；故本案不能只用樹幹仍在原位判斷。",
+    "optionExplanations": [
+      "樹幹是否位移不是植穴尺寸規範的要件。",
+      "植穴保護不以車行路面一併受改動為前提。",
+      "正確：直接適用未經許可縮小植穴的條款。",
+      "出資來源不會產生放寬植穴的法律效果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市行道樹管理維護自治條例 第 9 條（民國 113/10/21 修正公布施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004003"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1323",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1323,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市某一般行道樹經查僅根群喪失 40%，不另有其他毀損情形。題給每年維護費 6,000 元、一次安全評估費 3,000 元。依《臺北市行道樹管理維護自治條例》第 10 條如何計算賠償？",
+    "options": [
+      "極嚴重，僅以 3,000 元計",
+      "重度，18,000 元",
+      "重度，21,000 元",
+      "輕度，6,000 元"
+    ],
+    "answer": 2,
+    "solution": "根群喪失四分之一以上但未及二分之一，屬重度。題給的 40% 落在 25% 至未達 50% 的區間；按三年維護費與一次安全評估費合算，6,000 × 3 ＋ 3,000＝21,000 元。",
+    "explanation": "根群喪失四分之一以上但未及二分之一，屬重度。題給的 40% 落在 25% 至未達 50% 的區間；按三年維護費與一次安全評估費合算，6,000 × 3 ＋ 3,000＝21,000 元。",
+    "optionExplanations": [
+      "40% 未達該情形的極嚴重門檻，亦不只計評估費。",
+      "列對分類，但漏掉一次安全評估費。",
+      "正確：分類與三年維護加一次評估的數額都正確。",
+      "40% 已超出輕度，不能只計一年。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市行道樹管理維護自治條例 第 10 條（民國 113/10/21 修正公布施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004003"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1324",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1324,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市某株喬木同時是公園處管理的行道樹與依《臺北市樹木保護自治條例》公告的受保護樹木。只辨認《臺北市行道樹管理維護自治條例》第 11 條的轉介，下列何者正確？",
+    "options": [
+      "行道樹一律只適用行道樹條例",
+      "由承攬人任選較容易的規則",
+      "一經認定受保護即完全不具行道樹身分",
+      "應依臺北市樹木保護自治條例辦理"
+    ],
+    "answer": 3,
+    "solution": "第 11 條處理行道樹同時具有受保護身分的案件，並指定依臺北市樹木保護自治條例辦理。這是法規上的轉介，而不是由開發或施工單位自行挑選，亦不必推論它原有的行道樹身分當然消失。",
+    "explanation": "第 11 條處理行道樹同時具有受保護身分的案件，並指定依臺北市樹木保護自治條例辦理。這是法規上的轉介，而不是由開發或施工單位自行挑選，亦不必推論它原有的行道樹身分當然消失。",
+    "optionExplanations": [
+      "忽略行道樹另具受保護身分時的轉介規定。",
+      "適用法規由明文決定，不由承攬方任選。",
+      "條文明定雙重身分時如何辦理，未命取消原有身分。",
+      "正確：正是第 11 條指定的市自治條例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市行道樹管理維護自治條例 第 11 條（民國 113/10/21 修正公布施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004003"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1325",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1325,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市一處場地隨公共工程興建，現由市府所屬學校依法管理並供公眾遊憩，但沒有被劃成一般都市計畫公園用地。依《臺北市公園管理自治條例》第 2 條，哪個結論正確？",
+    "options": [
+      "學校管理即當然排除",
+      "只准城市公園用地納入",
+      "供公眾遊憩且配合公共工程興建，可納入本條所稱公園",
+      "不是收費場地即不得納入"
+    ],
+    "answer": 2,
+    "solution": "本市公園管理條例採設置及管理實況分類，並非只看土地使用分區的名稱。由市府所屬機關或學校管理，配合公共工程興建並供公眾遊憩的場地，也在本條列舉範圍內。",
+    "explanation": "本市公園管理條例採設置及管理實況分類，並非只看土地使用分區的名稱。由市府所屬機關或學校管理，配合公共工程興建並供公眾遊憩的場地，也在本條列舉範圍內。",
+    "optionExplanations": [
+      "條文原本就涵蓋市府所屬機關學校的管理。",
+      "條文另納入配合公共工程興建的場地，非只公園用地。",
+      "正確：題設的設置背景、管理者與公眾遊憩條件均相符。",
+      "收費不是本條定義的判準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市公園管理自治條例 第 2 條（民國 113/1/12 修正公布施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1326",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1326,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市配合公共工程新設一處供公眾遊憩的場地，題設未移撥，市府也未另公告指定管理機關。依《臺北市公園管理自治條例》第 3 條，預設管理機關為誰？",
+    "options": [
+      "所在區里辦公室一律接管",
+      "該公共工程的主辦機關",
+      "都發局無條件接管",
+      "工程承包商"
+    ],
+    "answer": 1,
+    "solution": "第 3 條先區分市政府為主管機關，再按公園類型決定管理機關。配合公共工程興建的公開遊憩場地以工程主辦機關為管理機關；移撥或特別公告會影響分工，因此題幹已明確排除這兩種情形。",
+    "explanation": "第 3 條先區分市政府為主管機關，再按公園類型決定管理機關。配合公共工程興建的公開遊憩場地以工程主辦機關為管理機關；移撥或特別公告會影響分工，因此題幹已明確排除這兩種情形。",
+    "optionExplanations": [
+      "所在里的地理位置不產生本條所定管理權。",
+      "正確：在本題排除移撥及特別指定後，工程主辦機關正確。",
+      "條文未把這類場地直接交都市發展局。",
+      "施工承攬與公園的法定管理權責不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市公園管理自治條例 第 3 條（民國 113/1/12 修正公布施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1327",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1327,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市某公園計畫設服務設施，題設該設施依法須領建築執照。依《臺北市公園管理自治條例》第 5 條，管理機關可否把自治條例容許的設施類別當作建照豁免？",
+    "options": [
+      "可以，公園由市府管理即免申請",
+      "可以，只要該設施日後免費開放",
+      "不可以，仍須依都市計畫法及建築法相關法令辦理",
+      "不可以，但向活動場地的管理員申請即是建照"
+    ],
+    "answer": 2,
+    "solution": "公園設施可以按公園性質與環境需要設置，不等於可以忽略該工程本來須遵守的建築程序。第 5 條直接規定，設施依法須領建築執照時，管理機關仍須依都市計畫法及建築法相關法令辦理。",
+    "explanation": "公園設施可以按公園性質與環境需要設置，不等於可以忽略該工程本來須遵守的建築程序。第 5 條直接規定，設施依法須領建築執照時，管理機關仍須依都市計畫法及建築法相關法令辦理。",
+    "optionExplanations": [
+      "公有公園管理並非建照免除理由。",
+      "是否收費不是本條建築程序的免除條件。",
+      "正確：符合本題已設定依法須領照的前提及適用法令。",
+      "活動場地申請與建築執照各有法定程序，不能互代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市公園管理自治條例 第 5 條（民國 113/1/12 修正公布施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1328",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1328,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市一個未具法人身分的社區團體希望捐贈公園設施，並未要求取得公園土地或經營權。依《臺北市公園管理自治條例》第 7 條，何者正確？",
+    "options": [
+      "未具法人身分者不能捐贈",
+      "管理機關得接受非法人團體捐贈的公園設施",
+      "主管機關必須接受任何版本的設施設計",
+      "只有自然人可捐贈"
+    ],
+    "answer": 1,
+    "solution": "第 7 條處理管理機關可接受哪些對象捐贈的公園設施，名單涵蓋自然人、法人、非法人團體和政府機關或機構。條文用的是「得」，因此有資格成為捐贈來源，不等於管理機關必須接受個別方案。",
+    "explanation": "第 7 條處理管理機關可接受哪些對象捐贈的公園設施，名單涵蓋自然人、法人、非法人團體和政府機關或機構。條文用的是「得」，因此有資格成為捐贈來源，不等於管理機關必須接受個別方案。",
+    "optionExplanations": [
+      "非法人團體是條文另外明列的類別。",
+      "正確：題設的社區團體身分類型在列，管理機關可接受。",
+      "條文不是無條件受贈義務，也不代替設施設置審查。",
+      "自然人只是容許來源之一，不是唯一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市公園管理自治條例 第 7 條（民國 113/1/12 修正公布施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1329",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1329,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "民間團體想在臺北市公園辦免費的公共空間設計展及定時導覽，確認屬條文中的展覽使用。依《臺北市公園管理自治條例》第 8 條，何時可使用場地？",
+    "options": [
+      "只通知參展者就有權進場",
+      "應依場地相關規定向管理機關申請並獲許可後",
+      "活動後再提供照片即可",
+      "免費即可以先占用"
+    ],
+    "answer": 1,
+    "solution": "第 8 條列舉展覽、表演等使用型態，對場地使用採事前申請和許可。題設免費並不改變其為展覽的事實，管理機關依規許可後才能使用，不能把公園平時對公眾開放當成活動許可。",
+    "explanation": "第 8 條列舉展覽、表演等使用型態，對場地使用採事前申請和許可。題設免費並不改變其為展覽的事實，管理機關依規許可後才能使用，不能把公園平時對公眾開放當成活動許可。",
+    "optionExplanations": [
+      "通知活動參與人不是向有權機關申請。",
+      "正確：申請對象與可開始用地的時點均符合本條。",
+      "事後活動紀錄不具事前許可的效力。",
+      "免費對本條的展覽申請義務沒有豁免效果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市公園管理自治條例 第 8 條（民國 113/1/12 修正公布施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1330",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1330,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市一處公園因特殊情形，部分區域需在特定時段停止供公眾使用。僅依《臺北市公園管理自治條例》第 10 條，管理機關應如何處理？",
+    "options": [
+      "可限制使用時間及區域，並公告",
+      "只和現場管理人員口頭交代，不需公告",
+      "公園開放為絕對原則，任何特殊情形均不可限制",
+      "限制時間或區域須由土地所有權人私人決定"
+    ],
+    "answer": 0,
+    "solution": "第 10 條以開放公眾使用為原則，同時保留特殊情形下的管理彈性。管理機關可就需要限制的使用時間和區域作成限制並公告，讓民眾能辨明可以進出的時段、範圍，而非默認全園永久關閉。",
+    "explanation": "第 10 條以開放公眾使用為原則，同時保留特殊情形下的管理彈性。管理機關可就需要限制的使用時間和區域作成限制並公告，讓民眾能辨明可以進出的時段、範圍，而非默認全園永久關閉。",
+    "optionExplanations": [
+      "正確：區域、時間及對外公告均符合本條。",
+      "只做內部告知未履行公告要求。",
+      "忽略條文明文容許的特殊情形。",
+      "條文權限歸於管理機關，而非民間地主私人決定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市公園管理自治條例 第 10 條（民國 113/1/12 修正公布施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1331",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1331,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "一位遊客在臺北市公園短時間休憩，使用可快速開闔的非固定式小棚，未影響場地原有功能，且題設不涉及另有的公告限制。只依《臺北市公園管理自治條例》第 11 條第 1 項第 14 款的但書，如何判斷？",
+    "options": [
+      "題設符合這一款的短期休憩例外",
+      "只要短期使用，固定搭建也一律例外",
+      "有快速開闔構造就可排除影響場地功能的要件",
+      "任何棚都必然是固定式設施"
+    ],
+    "answer": 0,
+    "solution": "第 14 款但書對短期休憩的棚帳採合併條件：能快速開闔、非固定式，且不影響原場地功能。本案三項皆符合，故落入本款例外；但不宜把這一個別結論延伸為不受其他公園使用規範。",
+    "explanation": "第 14 款但書對短期休憩的棚帳採合併條件：能快速開闔、非固定式，且不影響原場地功能。本案三項皆符合，故落入本款例外；但不宜把這一個別結論延伸為不受其他公園使用規範。",
+    "optionExplanations": [
+      "正確：三個限制都具備，且僅問本款。",
+      "短期休憩仍須符合非固定式等要求。",
+      "快速開闔不能取代場地原有功能不受影響的條件。",
+      "題設明示是可快速開闔的非固定式小棚。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市公園管理自治條例 第 11 條（民國 113/1/12 修正公布施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1332",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1332,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市公園地下新設管線，施工使原有無障礙步道受損。只依《臺北市公園管理自治條例》第 12 條，誰對這次施工造成的步道損壞負修復及損害賠償責任？",
+    "options": [
+      "該管線工程施工單位",
+      "附近鄰里一律平均負擔",
+      "步道的所有使用者",
+      "與工程無關的場地活動申請人"
+    ],
+    "answer": 0,
+    "solution": "第 12 條既處理地上、地下管線設置所應遵循的市有公用房地使用程序，也另定施工造成設施現狀改變、受損或侵害他人權益時的責任。本案係施工使原公園步道損壞，依本條由施工單位負修復及損害賠償責任。",
+    "explanation": "第 12 條既處理地上、地下管線設置所應遵循的市有公用房地使用程序，也另定施工造成設施現狀改變、受損或侵害他人權益時的責任。本案係施工使原公園步道損壞，依本條由施工單位負修復及損害賠償責任。",
+    "optionExplanations": [
+      "正確：施工單位正是本條指定的修復及賠償責任主體。",
+      "鄰里居住事實並不產生施工損害的共同分擔義務。",
+      "一般設施使用者不是本條指定的施工責任人。",
+      "活動申請和管線施工的因果關係不能混為一談。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市公園管理自治條例 第 12 條（民國 113/1/12 修正公布施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1333",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1333,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "都市樹木及公共綠地",
+    "question": "臺北市公園管理員核實一輛廢棄車已留置 31 日。就公園管理自治條例第 18 條的期限與程序，應如何判讀？",
+    "options": [
+      "逾三十日可依法移置，相關費用、保管及拍賣再準用所列規定",
+      "條文只處理停放違規車，完全排除廢棄車",
+      "只可張貼公告，永遠不能移置車輛",
+      "必須留置逾六十日才可移置"
+    ],
+    "answer": 0,
+    "solution": "第 18 條在處理未依公告停放的車輛外，也把公園內留置逾三十日的廢棄車輛納入公園管理。三十一日大於三十日，符合本項期間；移置費用、保管及後續拍賣則依條文指向的自治條例準用辦理。",
+    "explanation": "第 18 條在處理未依公告停放的車輛外，也把公園內留置逾三十日的廢棄車輛納入公園管理。三十一日大於三十日，符合本項期間；移置費用、保管及後續拍賣則依條文指向的自治條例準用辦理。",
+    "optionExplanations": [
+      "正確：門檻、移置權限與後續準用程序均符合規定。",
+      "廢棄車逾期留置是條文明列的適用對象。",
+      "條文授權移置，不只形式上的告知。",
+      "把法定三十日誤讀成六十日。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫或臺北市法規查詢系統版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "臺北市公園管理自治條例 第 18 條（民國 113/1/12 修正公布施行）",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004002"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1115",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1115,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構疲勞作用",
+    "question": "某理想化活動設備每分鐘完成4次完整操作。題定同一銲接細節在每次操作會出現兩次彼此獨立且等量的完整應力循環；每天運轉6小時，每年250天。只求每年該細節循環數。",
+    "options": [
+      "360,000",
+      "720,000",
+      "1,440,000",
+      "2,880,000"
+    ],
+    "answer": 1,
+    "solution": "疲勞循環應以指定位置的應力歷時來計，不必等於設備操作次數。全年為6×60×250＝90,000分鐘，每分鐘有4×2＝8次該細節的完整循環，因此每年720,000次；此處兩次完整循環是題設，不必另作半循環計數。",
+    "explanation": "疲勞循環應以指定位置的應力歷時來計，不必等於設備操作次數。全年為6×60×250＝90,000分鐘，每分鐘有4×2＝8次該細節的完整循環，因此每年720,000次；此處兩次完整循環是題設，不必另作半循環計數。",
+    "optionExplanations": [
+      "360,000是每年操作次數，漏了每操作兩循環。",
+      "正確：每分鐘8循環乘全年90,000分鐘。",
+      "相當於把每次操作再重複乘兩次。",
+      "再多乘一次運轉頻率，和題設工作節奏不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1049《Standard Practices for Cycle Counting in Fatigue Analysis》",
+        "url": "https://store.astm.org/standards/e1049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1116",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1116,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構疲勞作用",
+    "question": "某銲接細節的設備載重試驗給出兩個典型交通時段。甲於每小時出現120次75 MPa的應力範圍；乙同時間有160次55 MPa。題給同斜率 S–N 區間，單一循環名義損傷與應力範圍三次方成正比。每小時甲／乙相對使用量約多少？",
+    "options": [
+      "1.90",
+      "0.75",
+      "2.54",
+      "1.15"
+    ],
+    "answer": 0,
+    "solution": "相同細節、相同斜率區內，應將應力範圍的效應與循環數一起比較。甲／乙為(120／160)×(75／55)³，約1.90；甲的循環數較少卻因每次幅度更大而在此模型中使用量更高，不能單看循環總數。",
+    "explanation": "相同細節、相同斜率區內，應將應力範圍的效應與循環數一起比較。甲／乙為(120／160)×(75／55)³，約1.90；甲的循環數較少卻因每次幅度更大而在此模型中使用量更高，不能單看循環總數。",
+    "optionExplanations": [
+      "正確：同時使用題給次數和三次方關係，得到約1.90。",
+      "0.75只比較循環數，漏掉應力範圍。",
+      "2.54近似只比較應力範圍的三次方。",
+      "它把應力範圍的高階影響低估。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA NHI 16-016《Design and Evaluation of Steel Bridges for Fatigue and Fracture》",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/nhi16016.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1117",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1117,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構疲勞作用",
+    "question": "題定兩批營運紀錄的應力轉折點及循環已核實。甲先出現大範圍循環再小範圍，乙反順序，但每類範圍的循環次數一樣。使用題設的線性 Miner 模型和相同的參考循環壽命，哪個判讀正確？",
+    "options": [
+      "線性指標相同，但此模型沒有表示可能的實際序列效應",
+      "只要兩類不同的應力合併，兩批指標都必為零",
+      "乙的指標一定較大，因幅度上升末期更不利",
+      "甲的指標一定較大，因大循環先出現"
+    ],
+    "answer": 0,
+    "solution": "線性累積指標把各應力範圍的實際循環數除以參考壽命再相加，其輸入沒有循環先後排序。兩類次數與參考壽命在此相同，所以出現同一指標；這不表示真實裂紋對過載、閉合等序列相關的現象也一律無差。",
+    "explanation": "線性累積指標把各應力範圍的實際循環數除以參考壽命再相加，其輸入沒有循環先後排序。兩類次數與參考壽命在此相同，所以出現同一指標；這不表示真實裂紋對過載、閉合等序列相關的現象也一律無差。",
+    "optionExplanations": [
+      "正確：區分同一預測值與真實序列機制。",
+      "正的疲勞使用量不因類別不同就互相抵銷。",
+      "末期施載較大不能改變本題的線性總和。",
+      "循環排序不是題定線性指標的獨立變量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA NHI 16-016《Design and Evaluation of Steel Bridges for Fatigue and Fracture》",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/nhi16016.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1118",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1118,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構疲勞作用",
+    "question": "某鋼梁經核實的正常循環相隔很長，但現有記錄器每次只保存1分鐘的最大應力值。報表據以把相鄰分鐘最大值差作為全部疲勞循環範圍。哪項力學與資料判斷較妥？",
+    "options": [
+      "若無最小值及轉折順序，可能漏掉實際應力循環，應用有代表性的時間歷程並採核定計數方法",
+      "最大值差的計法一定包含每分鐘內的所有反轉",
+      "只要樣本涵蓋全年，沒有轉折點也可必然重建各幅度",
+      "需把最大應力取負號，就自動得到缺少的最小應力"
+    ],
+    "answer": 0,
+    "solution": "疲勞循環範圍要從適當取樣的應力轉折點估計；每分鐘最大值會抹掉該分鐘內的谷值與反轉次數，即使逐分鐘的最高線幾乎水平也可能存在大量循環。需要回到具時間解像度的資料，按相符的規則計數。",
+    "explanation": "疲勞循環範圍要從適當取樣的應力轉折點估計；每分鐘最大值會抹掉該分鐘內的谷值與反轉次數，即使逐分鐘的最高線幾乎水平也可能存在大量循環。需要回到具時間解像度的資料，按相符的規則計數。",
+    "optionExplanations": [
+      "正確：恢復有代表性的歷時與轉折資料才可辨識範圍。",
+      "壓縮成單個最大值已遺失分鐘內時序。",
+      "監測時間長無法彌補每個時段的資訊損失。",
+      "谷值不等於峰值取負，除非額外證明正負對稱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1049《Standard Practices for Cycle Counting in Fatigue Analysis》",
+        "url": "https://store.astm.org/standards/e1049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1119",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1119,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構疲勞作用",
+    "question": "某細節須在兩種名義材料承載設計中選擇。兩案沿同一焊接細節類別、同樣名義應力範圍與循環數；乙以同幾何的較高降伏強度材料代替甲。題定疲勞抗力僅依已核實的相同細節曲線。哪個結果符合題意？",
+    "options": [
+      "乙的疲勞名義使用量必較小，因降伏強度較高",
+      "甲的循環數在輸入中會自動翻倍",
+      "兩案名義疲勞使用量相同，靜力餘裕則可能不同",
+      "乙的靜力要求完全消失，因改用高強度鋼"
+    ],
+    "answer": 2,
+    "solution": "在題設同一疲勞細節曲線、同名義應力歷時之下，損傷輸入與參考值並未改變，所以名義疲勞評估結果相同。提高母材降伏強度可改變某些靜態極限狀態，但不必然提升特定銲接細節的設計疲勞性能。",
+    "explanation": "在題設同一疲勞細節曲線、同名義應力歷時之下，損傷輸入與參考值並未改變，所以名義疲勞評估結果相同。提高母材降伏強度可改變某些靜態極限狀態，但不必然提升特定銲接細節的設計疲勞性能。",
+    "optionExplanations": [
+      "材料降伏強度不是這個已指定疲勞曲線的變量。",
+      "更換母材強度不會直接改變已量到的循環數。",
+      "正確：正確分開疲勞細節與靜力承載強度。",
+      "高強度不會取消靜力或其他構造檢核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC《Fatigue of Welded Connections》",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?productid=548"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1120",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1120,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構疲勞作用",
+    "question": "一個設備支架細節在交替運轉下，題定合格分析把附件處局部名義應力分為彎曲和軸向兩項。兩個極端同時值：t₁彎曲＋40 MPa、軸向−20 MPa；t₂彎曲−30 MPa、軸向＋25 MPa。只用這兩個同步時刻，求所定的總應力範圍。",
+    "options": [
+      "70 MPa",
+      "115 MPa",
+      "45 MPa",
+      "25 MPa"
+    ],
+    "answer": 3,
+    "solution": "對所選同一位置與方向的正應力，先在每個同步時刻將兩貢獻帶號相加。t₁為＋20，t₂為−5 MPa，因此這兩點間的範圍為20−(−5)＝25 MPa。不能把彎曲與軸向各自的範圍假定為同向而加總。",
+    "explanation": "對所選同一位置與方向的正應力，先在每個同步時刻將兩貢獻帶號相加。t₁為＋20，t₂為−5 MPa，因此這兩點間的範圍為20−(−5)＝25 MPa。不能把彎曲與軸向各自的範圍假定為同向而加總。",
+    "optionExplanations": [
+      "70是彎曲分量自己的範圍。",
+      "115將兩個彼此反相的分量範圍誤作正向疊加。",
+      "45是軸向分量自己的範圍。",
+      "正確：先求兩個同步總值，再取最大與最小的差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC《Fatigue of Welded Connections》",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?productid=548"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1121",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1121,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構疲勞作用",
+    "question": "某設計方法的 S–N 細節曲線係用特定控制截面的名義應力範圍校準。另一模型輸出直接包含銲趾格點幾何集中後的峰值；題定尚無峰值型曲線。將這個峰值直接餵回原名義方法是否適當？",
+    "options": [
+      "適當，峰值越大就一定更可靠",
+      "把峰值與名義值平均，便可不理會曲線所用度量",
+      "適當，因有限元素永遠比名義方法更合規",
+      "應先確認應力度量與疲勞曲線配對，避免把原分類已含的集中效應重複計入"
+    ],
+    "answer": 3,
+    "solution": "疲勞曲線與校準的應力度量是一組。名義分類可能已經用試驗反映特定焊接幾何造成的集中；若使用含相同集中的格點峰值而仍用名義曲線，結果可能重複計入幾何效應，且網格尖端峰值也未必穩定。",
+    "explanation": "疲勞曲線與校準的應力度量是一組。名義分類可能已經用試驗反映特定焊接幾何造成的集中；若使用含相同集中的格點峰值而仍用名義曲線，結果可能重複計入幾何效應，且網格尖端峰值也未必穩定。",
+    "optionExplanations": [
+      "大數不意味技術上正確或已知保守範圍。",
+      "沒有依據的平均值不是正確的曲線輸入。",
+      "有限元素輸出的分量仍受所用校準方法與模型限制。",
+      "正確：應把定義相符的應力輸入對應校準曲線。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA NHI 16-016《Design and Evaluation of Steel Bridges for Fatigue and Fracture》",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/nhi16016.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1122",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1122,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構疲勞作用",
+    "question": "兩個相同重量的設備在同一個鋼架細部造成可線性疊加的週期應力。題設其波形完全同頻，幅值分別20與10 MPa。甲裝配下兩分量同相，乙裝配下改為反相。只比較甲、乙各自的總應力範圍，背景應力不變。",
+    "options": [
+      "甲30、乙10 MPa",
+      "兩者皆60 MPa",
+      "甲40、乙20 MPa",
+      "甲60、乙20 MPa"
+    ],
+    "answer": 3,
+    "solution": "正弦振幅是中心至峰值的單向距離，循環範圍為振幅兩倍。同相時總振幅20＋10＝30 MPa，範圍60 MPa；反相時總振幅20−10＝10 MPa，範圍20 MPa。不能把兩套實際時相不同的分量範圍無條件相加。",
+    "explanation": "正弦振幅是中心至峰值的單向距離，循環範圍為振幅兩倍。同相時總振幅20＋10＝30 MPa，範圍60 MPa；反相時總振幅20−10＝10 MPa，範圍20 MPa。不能把兩套實際時相不同的分量範圍無條件相加。",
+    "optionExplanations": [
+      "此為兩工況的振幅，不是峰谷差。",
+      "乙反相，不能與甲一樣把兩者同方向加。",
+      "甲只用到一個分量的兩倍，沒有把同相的次要量加入。",
+      "正確：正確計入相位的向量疊加及範圍相對振幅的兩倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC《Fatigue of Welded Connections》",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?productid=548"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1123",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1123,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "裂紋力學與疲勞試驗",
+    "question": "兩個教學鋼板試片只比較小裂紋線彈性開口模式。相同名義應力範圍與幾何係數，甲裂紋4 mm、乙9 mm。題給 ΔK＝YΔσ√(πa)。乙／甲的應力強度因子範圍為何？",
+    "options": [
+      "1.00",
+      "2.25",
+      "1.50",
+      "0.67"
+    ],
+    "answer": 2,
+    "solution": "兩試片施力範圍及幾何修正相同，在比例中消去，剩下裂長平方根比√(9／4)＝1.50。這是裂紋尖端驅動量的比例，不能直接用它當作裂紋長大速率或實際構件承載倍數。",
+    "explanation": "兩試片施力範圍及幾何修正相同，在比例中消去，剩下裂長平方根比√(9／4)＝1.50。這是裂紋尖端驅動量的比例，不能直接用它當作裂紋長大速率或實際構件承載倍數。",
+    "optionExplanations": [
+      "裂長不同，所以尖端量不必相同。",
+      "2.25為裂長之比，未開根號。",
+      "正確：同一模型的裂長用平方根比較，得到1.50。",
+      "這是甲／乙的比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E647-24《Measurement of Fatigue Crack Growth Rates》",
+        "url": "https://store.astm.org/standards/e647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1124",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1124,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "裂紋力學與疲勞試驗",
+    "question": "同一材料的兩個小裂紋試驗在題給的中速擴展區內，da/dN＝C(ΔK)³。只比較一個當下狀態，甲與乙的 ΔK 分別為8與12同單位。乙／甲的當下每循環裂紋擴展速率比為何？",
+    "options": [
+      "5.00",
+      "1.50",
+      "2.25",
+      "3.375"
+    ],
+    "answer": 3,
+    "solution": "常數C相同而題給指數是3，因此速率比為(12／8)³＝1.5³＝3.375。這只比較當下速率，裂紋長度之後會影響ΔK，不能無條件把這個倍數沿用到整段剩餘使用時間，也不能外推到曲線端點。",
+    "explanation": "常數C相同而題給指數是3，因此速率比為(12／8)³＝1.5³＝3.375。這只比較當下速率，裂紋長度之後會影響ΔK，不能無條件把這個倍數沿用到整段剩餘使用時間，也不能外推到曲線端點。",
+    "optionExplanations": [
+      "此倍數不符合題定的速率律。",
+      "1.50是ΔK的倍率，未按題設取立方。",
+      "2.25是平方而非立方。",
+      "正確：按中速區指定模型得3.375。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST CT CMS《Fatigue crack propagation》研究資料",
+        "url": "https://www.ctcms.nist.gov/~powell/green/10-15-98.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1125",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1125,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "裂紋力學與疲勞試驗",
+    "question": "理想試片甲的開口應力強度因子在每循環為0至12 MPa√m，乙是8至20 MPa√m。單就這組數值，哪個敘述正確？",
+    "options": [
+      "Kmax是最大值扣掉最小值，因此兩者皆12",
+      "兩者ΔK相同，所以瞬間開口破壞的風險也必相同",
+      "乙的ΔK為20，甲為12",
+      "兩者ΔK相同，乙的Kmax較大，仍須分開理解循環擴展和最大值控制"
+    ],
+    "answer": 3,
+    "solution": "甲與乙的K範圍均為12，但乙有更大的最大K值及不同的最小／最大比。循環擴展與接近快速不穩定擴展的檢核並非同一件事，不能由ΔK相同就省去最大應力強度及適用材料資料的確認。",
+    "explanation": "甲與乙的K範圍均為12，但乙有更大的最大K值及不同的最小／最大比。循環擴展與接近快速不穩定擴展的檢核並非同一件事，不能由ΔK相同就省去最大應力強度及適用材料資料的確認。",
+    "optionExplanations": [
+      "把K的振幅範圍當成最大值了。",
+      "最大值及載重比不同，不能保證等效。",
+      "20是乙的最大值，其範圍須扣掉8。",
+      "正確：區分ΔK、Kmax與載重比，才符合兩組數據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E647-24《Measurement of Fatigue Crack Growth Rates》",
+        "url": "https://store.astm.org/standards/e647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1126",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1126,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "裂紋力學與疲勞試驗",
+    "question": "教學試片的已驗證裂紋擴展曲線有三個區域：低驅動量的近門檻區、中速近直線區、最大K接近材料斷裂韌性的加速區。設計者只在中速區擬合Paris指數，卻擬外推全區。哪項合理？",
+    "options": [
+      "低驅動量下所有裂紋都必定以和高速一樣的速率增加",
+      "Paris公式的中速區擬合不應未查證便套到近門檻和快速擴展區",
+      "三區只要同一材料就保證一條冪律可覆蓋",
+      "用一個任意常數即可證明兩端行為"
+    ],
+    "answer": 1,
+    "solution": "中速區斜率只是某一範圍內的經驗擬合。近門檻可能有閉合與非穩定資料效應，而高K端會接近快速不穩定擴展；若將一條中段式子無管制外推，會失去兩個區域不同的物理反應與適用限制。",
+    "explanation": "中速區斜率只是某一範圍內的經驗擬合。近門檻可能有閉合與非穩定資料效應，而高K端會接近快速不穩定擴展；若將一條中段式子無管制外推，會失去兩個區域不同的物理反應與適用限制。",
+    "optionExplanations": [
+      "低範圍不等於高範圍的裂紋速率。",
+      "正確：先核對被應用資料是在該公式的適用區域。",
+      "相同材料也可在不同驅動區表現不同機制。",
+      "兩個端點要適當試驗或可信的模型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E647-24《Measurement of Fatigue Crack Growth Rates》",
+        "url": "https://store.astm.org/standards/e647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1127",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1127,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "裂紋力學與疲勞試驗",
+    "question": "兩個鋼材試片在相同快速開口載重下，題定用同一厚度適用性已確認的線彈性比較。甲的裂尖最大K為24 MPa√m、材料韌性36 MPa√m；乙為30及60 MPa√m。以 Kmax/Kc 比較指定工況的名義接近程度，何者較接近？",
+    "options": [
+      "乙，因最大K較大便必然接近",
+      "兩者相同，因都沒有超過韌性",
+      "乙，約0.500",
+      "甲，約0.667"
+    ],
+    "answer": 3,
+    "solution": "相對材料分母比較才表示距各自參考韌性的接近程度。本題甲的24／36約0.667，乙的30／60＝0.500。雖乙的最大K絕對數較大，甲反而有較高比例；這只是指定試片指標，不是實際結構安全宣告。",
+    "explanation": "相對材料分母比較才表示距各自參考韌性的接近程度。本題甲的24／36約0.667，乙的30／60＝0.500。雖乙的最大K絕對數較大，甲反而有較高比例；這只是指定試片指標，不是實際結構安全宣告。",
+    "optionExplanations": [
+      "絕對值不包含材料可供比較的分母。",
+      "均未超過不等於相對接近程度相同。",
+      "0.500是乙的比值，但小於甲。",
+      "正確：甲需求相對自己的韌性比值較高。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA NHI 16-016《Design and Evaluation of Steel Bridges for Fatigue and Fracture》",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/nhi16016.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1128",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1128,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "裂紋力學與疲勞試驗",
+    "question": "材料簡報同時列出 Charpy V缺口吸收能量，單位為J，及線彈性平面應變斷裂韌性，單位為MPa√m。對同一鋼材擬做題定線彈性開口韌性比對，何者合理？",
+    "options": [
+      "兩量在不同的試驗條件描述不同結果，不可把吸收能量直接當裂尖臨界K",
+      "兩試驗只要試片重量相同就會有相同數值",
+      "應取數值較大者作兩類作用共用韌性",
+      "兩量用不同單位，所以需直接用1000作系統換算"
+    ],
+    "answer": 0,
+    "solution": "Charpy 吸收能量是指定的擺錘衝擊試驗在缺口試片上耗掉的能量。線彈性斷裂韌性則是以裂尖強度因子表達的裂紋失穩條件，還要符合相應試片幾何及適用性。不能把二者當單純單位換算後通用的相同物性。",
+    "explanation": "Charpy 吸收能量是指定的擺錘衝擊試驗在缺口試片上耗掉的能量。線彈性斷裂韌性則是以裂尖強度因子表達的裂紋失穩條件，還要符合相應試片幾何及適用性。不能把二者當單純單位換算後通用的相同物性。",
+    "optionExplanations": [
+      "正確：應使用符合所問機制與試驗條件的韌性資料。",
+      "重量一致不能消除缺口、加載方式與量綱差別。",
+      "不同物理量不得取最大數字後套用。",
+      "不是同一物理量以不同制式表示。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA NHI 16-016《Design and Evaluation of Steel Bridges for Fatigue and Fracture》",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/nhi16016.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1129",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1129,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "裂紋力學與疲勞試驗",
+    "question": "某薄試片按試驗規程得到開口型條件值KQ，報告同時指出厚度不足以證明平面應變韌性所需的有效性。若欲將KQ直接標為同一材質的有效KIC，是否適當？",
+    "options": [
+      "可，用與強度同一單位的屈服應力替代KIC即可",
+      "不可；應保留條件值重新核對有效性，不能把試片拘束不足忽略",
+      "可，厚度小時平面應變更容易保證",
+      "可，只要測試機台力值精準"
+    ],
+    "answer": 1,
+    "solution": "條件值KQ是依試驗載重與幾何取得的候選韌性。若厚度、裂長或塑性等有效性條件未滿足，就不能將它標成符合平面應變條件的KIC，轉用在其他拘束狀態之前需有相應試驗或專業依據。",
+    "explanation": "條件值KQ是依試驗載重與幾何取得的候選韌性。若厚度、裂長或塑性等有效性條件未滿足，就不能將它標成符合平面應變條件的KIC，轉用在其他拘束狀態之前需有相應試驗或專業依據。",
+    "optionExplanations": [
+      "屈服應力與斷裂韌性不具相同量綱。",
+      "正確：如實標示條件量並檢查所需限制。",
+      "薄試片的自由表面往往更容易接近平面應力。",
+      "量測精度是必要條件之一，但不能取代幾何有效性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E399-24《Linear-Elastic Plane-Strain Fracture Toughness of Metallic Materials》",
+        "url": "https://store.astm.org/standards/e399"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1130",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1130,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "裂紋力學與疲勞試驗",
+    "question": "某模型用當前裂長、外力和幾何求 ΔK。實驗發現同一負荷程式不改，但從較小裂紋演變到較大裂紋時，ΔK會增大。若設計者只以初始的裂紋速率乘全程循環數，怎樣判讀？",
+    "options": [
+      "結果一定精確，因環境與峰值應力都固定",
+      "裂紋越長必然擴展更慢，因此初始速率一律最保守",
+      "只要單次循環名義應力未變，任何局部裂尖量也不會改變",
+      "需要隨裂長更新裂尖驅動量及擴展速率，不能把初期速率詮釋成整段固定常數"
+    ],
+    "answer": 3,
+    "solution": "裂尖驅動量不只由外部名義應力決定，也依裂長及構件幾何而變。一旦已確認裂長增加讓ΔK上升，就應依適用速率律逐步或積分估長，不應用最初的速率覆蓋後續已不同的裂尖狀態。",
+    "explanation": "裂尖驅動量不只由外部名義應力決定，也依裂長及構件幾何而變。一旦已確認裂長增加讓ΔK上升，就應依適用速率律逐步或積分估長，不應用最初的速率覆蓋後續已不同的裂尖狀態。",
+    "optionExplanations": [
+      "外部載重固定也不保證裂紋局部條件固定。",
+      "本題確認ΔK增加，不能無條件推論速率下降。",
+      "名義應力和局部應力強度不是同一量。",
+      "正確：裂長變化時更新驅動量，是此類增量模型的必要步驟。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E647-24《Measurement of Fatigue Crack Growth Rates》",
+        "url": "https://store.astm.org/standards/e647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1131",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1131,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "疲勞接頭與查核",
+    "question": "一既有銲接附件的疲勞裂紋在維修後已由影像證明表面不再看見；原先長期反覆反力、格架偏心及相對變形卻完全未改。只問如何判斷復發風險。",
+    "options": [
+      "只比較修補前後顏色，顏色不同即使疲勞風險為零",
+      "應分開確認修補結果與造成週期應力的路徑是否仍存在",
+      "裂紋表面消失就證明所有受力成因消失",
+      "任何曾疲勞的部件都不需要再做設計及檢查"
+    ],
+    "answer": 1,
+    "solution": "查驗表面狀態可支持局部修補是否去除可見缺陷，卻不能直接證明反覆應力來源已排除。若設備運轉與使細部變形的路徑都未改，仍應由合格專業人員評估新增或殘餘週期作用的復發可能。",
+    "explanation": "查驗表面狀態可支持局部修補是否去除可見缺陷，卻不能直接證明反覆應力來源已排除。若設備運轉與使細部變形的路徑都未改，仍應由合格專業人員評估新增或殘餘週期作用的復發可能。",
+    "optionExplanations": [
+      "表面顏色無法反映實際應力歷時。",
+      "正確：兩類證據都需確認，不能互代。",
+      "缺陷是否可見及受力機制是否改變是兩個問題。",
+      "既有疲勞跡象使查驗及成因評估更有理由。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA NHI 16-016《Design and Evaluation of Steel Bridges for Fatigue and Fracture》",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/nhi16016.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1132",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1132,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "裂紋力學與疲勞試驗",
+    "question": "一個教學裂紋循環的Kmax＝14、Kmin＝2 MPa√m。題定量測開口門檻Kop＝6 MPa√m；小於該處時裂面閉合。在只估「裂面已張開的有效範圍」且用Kmax−max(Kmin,Kop)的模型下，結果？",
+    "options": [
+      "12 MPa√m",
+      "16 MPa√m",
+      "6 MPa√m",
+      "8 MPa√m"
+    ],
+    "answer": 3,
+    "solution": "名義循環範圍是14−2＝12，但裂紋在K小於6的區間按題設尚未開口。有效範圍從max(2,6)＝6起算至最大值14，所以等於8 MPa√m。實際閉合應以適用的材料、機制與量測核實，不能直接猜開口門檻。",
+    "explanation": "名義循環範圍是14−2＝12，但裂紋在K小於6的區間按題設尚未開口。有效範圍從max(2,6)＝6起算至最大值14，所以等於8 MPa√m。實際閉合應以適用的材料、機制與量測核實，不能直接猜開口門檻。",
+    "optionExplanations": [
+      "未使用給定開口門檻，只得到名義範圍。",
+      "把最大與最小值相加無法表示有效範圍。",
+      "6是開口門檻本身。",
+      "正確：扣除閉合區後，從6而非2起算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E647-24《Measurement of Fatigue Crack Growth Rates》",
+        "url": "https://store.astm.org/standards/e647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1133",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1133,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "疲勞接頭與查核",
+    "question": "某結構細部依初次表面檢測未發現可辨識裂紋。題定在指定材料、厚度和方向下，該方法只對表面長度約3 mm以上的缺陷有已知可靠辨識度。實際欲比較1 mm內部裂紋的可能性。報告何者合理？",
+    "options": [
+      "以可辨識尺度3 mm直接宣告內部 1 mm必存在",
+      "未檢出必可視為構造無限疲勞壽命",
+      "沒有指示即證明所有1 mm內部裂紋為零",
+      "初次結果不能排除該尺度或位置的裂紋，應如實限定檢出範圍"
+    ],
+    "answer": 3,
+    "solution": "未檢出代表在本次施作條件及方法的可辨識區間內，沒有得到足夠指示。題目所問1 mm內部裂紋同時超出台面尺度及位置的已驗證範圍，不能由這個陰性結果推成確定不存在，也不能反向證明它存在。",
+    "explanation": "未檢出代表在本次施作條件及方法的可辨識區間內，沒有得到足夠指示。題目所問1 mm內部裂紋同時超出台面尺度及位置的已驗證範圍，不能由這個陰性結果推成確定不存在，也不能反向證明它存在。",
+    "optionExplanations": [
+      "試驗限制不是內部問題存在的證據。",
+      "檢測結果也不能單獨判定時間與承載。",
+      "方法沒有證明可檢得此種問題，所以無法排除。",
+      "正確：明確標示本次陰性結果的適用範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA NHI 16-016《Design and Evaluation of Steel Bridges for Fatigue and Fracture》",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/nhi16016.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1134",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1134,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "疲勞接頭與查核",
+    "question": "某教學鋼細節的兩週檢測標記同一表面裂紋。第一週量長10.0 mm，第二週10.4 mm；兩次的總量測誤差界限各為±0.3 mm，且最不利偏差可能不同方向。不另用模型時能否確定真的變長？",
+    "options": [
+      "可以，因0.4超過單次0.3 mm",
+      "一定變短0.2 mm",
+      "一定變長1.0 mm",
+      "不可，真實差值區間可能包含零"
+    ],
+    "answer": 3,
+    "solution": "第一週真長可在9.7至10.3 mm，第二週在10.1至10.7 mm。取最不利差可得−0.2至＋1.0 mm，包含零，所以觀測的0.4 mm尚無法確定實際變長。不宜只與一次誤差界限比較，因兩次都有可能偏差。",
+    "explanation": "第一週真長可在9.7至10.3 mm，第二週在10.1至10.7 mm。取最不利差可得−0.2至＋1.0 mm，包含零，所以觀測的0.4 mm尚無法確定實際變長。不宜只與一次誤差界限比較，因兩次都有可能偏差。",
+    "optionExplanations": [
+      "兩次極端誤差可朝相反方向發生。",
+      "−0.2是可能的最小差值，不是必然。",
+      "1.0是可能的最大差值，不是確定變化。",
+      "正確：真實差值上下界包含零，不能保證成長。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA NHI 16-016《Design and Evaluation of Steel Bridges for Fatigue and Fracture》",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/nhi16016.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1135",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1135,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "疲勞接頭與查核",
+    "question": "一條疲勞裂紋尖端在鋼架一處開口邊。有人擬沿照片上的平面長度報告，並用同一值當成貫穿板厚深度；題定尚未做相應深度檢測。哪個評估合理？",
+    "options": [
+      "試片是鋼所以裂紋表面長度一律等於深度",
+      "深度不明時應從裂紋寬度直接相乘求固定深度",
+      "表面可見長度與進入板厚的深度屬不同幾何量，不宜互相代用",
+      "照片放大兩倍即可把長度換算成深度"
+    ],
+    "answer": 2,
+    "solution": "表面裂紋的可見長度只量到它沿觀察面的展開，裂面可能向板內傾斜或彎曲，未有深度資料便不能指派同一數值。若要用於裂尖模型，仍須釐清缺陷各尺寸、位置與方向，以及相應測量的能力。",
+    "explanation": "表面裂紋的可見長度只量到它沿觀察面的展開，裂面可能向板內傾斜或彎曲，未有深度資料便不能指派同一數值。若要用於裂尖模型，仍須釐清缺陷各尺寸、位置與方向，以及相應測量的能力。",
+    "optionExplanations": [
+      "相同材料不決定裂面的幾何形狀。",
+      "裂紋口寬不直接等於深入程度。",
+      "正確：分開兩個幾何量再由適當證據評估。",
+      "平面影像放大不能提供厚度方向資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E647-24《Measurement of Fatigue Crack Growth Rates》",
+        "url": "https://store.astm.org/standards/e647"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1136",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1136,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "疲勞接頭與查核",
+    "question": "同一鋼架已有反覆作用。試驗甲在附件上單獨標定，乙在附件與相鄰梁板組裝後量測；兩者的平均軸力相同，但乙因裝配相對變形有附加彎曲。要比較控制截面疲勞應力範圍，哪項適當？",
+    "options": [
+      "應在實際組裝工況看指定位置帶號軸向與彎曲歷時；單件標定結果不能證明構架細部範圍相同",
+      "既然兩案平均軸力相同，就不必記錄彎曲",
+      "應直接把兩試驗的平均應力作差當作疲勞範圍",
+      "只要附件沒有整體塑性彎曲，就不會有交變彎應力"
+    ],
+    "answer": 0,
+    "solution": "疲勞判讀是控制位置在實際裝配與反覆運作下的應力變化。單件測試不一定含組裝導致的局部彎曲，平均軸力相等也不會固定循環高低點；需以實際邊界及同步歷時核對兩類作用。",
+    "explanation": "疲勞判讀是控制位置在實際裝配與反覆運作下的應力變化。單件測試不一定含組裝導致的局部彎曲，平均軸力相等也不會固定循環高低點；需以實際邊界及同步歷時核對兩類作用。",
+    "optionExplanations": [
+      "正確：按真實裝配取得與疲勞機制相符的反應。",
+      "平均值未涵蓋反覆的彎曲分量。",
+      "平均差是兩狀態中心值之差，不是同一週期的最大最小差。",
+      "彈性彎曲也可能反覆進行而造成疲勞。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC《Fatigue of Welded Connections》",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?productid=548"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1137",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1137,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "疲勞接頭與查核",
+    "question": "某鋼製吊框的材料證明顯示抗拉強度高，但指定疲勞細部的裂紋檢查發現有一處新增銲接附件的焊道端點落在高拉應力帶內。計算尚未確認此改件的細節類別。何者適當？",
+    "options": [
+      "應核對實際焊道端點、力流與相應疲勞細節分類，不能只看母材證明",
+      "直接用母材強度認為新增附件必提升疲勞壽命",
+      "只比較增加的重量，若很小就可沿用原疲勞細節",
+      "新增附件不在主梁全長，所以不影響局部評估"
+    ],
+    "answer": 0,
+    "solution": "銲接附件會改變局部幾何與應力集中，終止位置若落在反覆受拉區域，需要按相應細節與實際力流確認評估方法。母材靜力強度及附件重量雖有各自用途，都不代表指定焊道端點已經以適用的疲勞類別檢查。",
+    "explanation": "銲接附件會改變局部幾何與應力集中，終止位置若落在反覆受拉區域，需要按相應細節與實際力流確認評估方法。母材靜力強度及附件重量雖有各自用途，都不代表指定焊道端點已經以適用的疲勞類別檢查。",
+    "optionExplanations": [
+      "正確：按改裝後的端點位置及形態選擇對應驗證。",
+      "材料合格不能取代特定接頭類型的疲勞依據。",
+      "質量增加量不能量出局部應力集中。",
+      "局部細節即使短也可能成為疲勞薄弱處。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA NHI 16-016《Design and Evaluation of Steel Bridges for Fatigue and Fracture》",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/nhi16016.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1138",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1138,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "疲勞接頭與查核",
+    "question": "兩種荷載紀錄的壓縮演算法都只保存充分可測的轉折資料。甲演算法對原始歷時去掉固定的平均偏移，不改各差值與轉折次序；乙演算法另把在總長不變下的較密集反轉合併成一個高點。題定目標是以循環振幅和計數輸入同一模型。哪項合理？",
+    "options": [
+      "甲的固定平移不改循環差值；乙合併反轉可能改變計數與幅度",
+      "只保留平均後，兩者對全部疲勞模型都是等價紀錄",
+      "甲、乙都必在完全沒有事件時創造循環",
+      "兩個演算法都會完整保留循環數和幅度"
+    ],
+    "answer": 0,
+    "solution": "給所有歷時點減固定常數，不改差值、排序或配對，這個只依振幅計數的模型不受影響。把若干反轉壓成一個事件則不只是移動基準，可能刪除循環或改變每個峰谷配對，不能任意用於相同模型。",
+    "explanation": "給所有歷時點減固定常數，不改差值、排序或配對，這個只依振幅計數的模型不受影響。把若干反轉壓成一個事件則不只是移動基準，可能刪除循環或改變每個峰谷配對，不能任意用於相同模型。",
+    "optionExplanations": [
+      "正確：固定平移與反轉合併對循環資料是不同操作。",
+      "若模型還含平均量，甲也未必和原紀錄等效。",
+      "均非必然創造事件，甲的固定平移更不會。",
+      "乙丟失了部分時序，不一定保留原循環。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1049《Standard Practices for Cycle Counting in Fatigue Analysis》",
+        "url": "https://store.astm.org/standards/e1049"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
