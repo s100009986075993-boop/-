@@ -73152,5 +73152,1041 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-492",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 492,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工測量與查驗",
+    "question": "全站儀由架站點到反射稜鏡量得斜距25.000 m，已換算兩點視線的垂直高差為7.000 m。現須把同一對點標在水平放樣圖上，忽略折光及平面化誤差。兩點水平距離是多少？",
+    "options": [
+      "18.000 m",
+      "24.000 m",
+      "25.000 m",
+      "32.000 m"
+    ],
+    "answer": 1,
+    "solution": "圖上的水平距離是斜距的水平投影，已知斜邊與垂直分量，可由平方差求得。平方根 √(25²−7²)＝√576＝24 m；不能把高差作為一段水平距離從斜距直接加減。",
+    "explanation": "圖上的水平距離是斜距的水平投影，已知斜邊與垂直分量，可由平方差求得。平方根 √(25²−7²)＝√576＝24 m；不能把高差作為一段水平距離從斜距直接加減。",
+    "optionExplanations": [
+      "18是把高差從斜距直接相減。",
+      "正確：24²＋7²＝25²，符合正確分量。",
+      "25是視線斜距，不是水平投影。",
+      "32只是把不共線距離直接相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1005：Traditional Horizontal Control Survey Techniques",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1005.pdf#page=59"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-493",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 493,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工測量與查驗",
+    "question": "施工班把全站儀的原反射稜鏡換成另一型式，仍保留舊稜鏡常數。各點連續讀值穩定，但以固定控制線驗證發現距離存在不合理偏差。最直接的檢查是什麼？",
+    "options": [
+      "用多次平均將偏差去掉",
+      "只修改現場坐標原點，維持原稜鏡設定",
+      "核對新稜鏡型式與適用常數、儀器／軟體的修正方式，改正後重測控制線",
+      "把核准控制線座標改成與現場讀值一致"
+    ],
+    "answer": 2,
+    "solution": "全站儀資料須採用與目標匹配的光學稜鏡設定，才能正確處理距離及相關垂直角修正。現象在更換稜鏡後出現，應優先核對設定與修正由何處套用，避免重複改正，再以獨立控制線確認，不能用平均或修改已知基準掩蓋。",
+    "explanation": "全站儀資料須採用與目標匹配的光學稜鏡設定，才能正確處理距離及相關垂直角修正。現象在更換稜鏡後出現，應優先核對設定與修正由何處套用，避免重複改正，再以獨立控制線確認，不能用平均或修改已知基準掩蓋。",
+    "optionExplanations": [
+      "重複平均不會修掉錯誤的目標設定。",
+      "把坐標原點平移並不能驗證或修掉測距偏差。",
+      "正確：對應更換稜鏡的變因，正確設定後再以基線查驗。",
+      "已知控制值是外部檢核，不可為了湊讀值而修改。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trimble Access General Survey User Guide：Prism type and constant",
+        "url": "https://help.fieldsystems.trimble.com/trimble-access-pdfs/2025.20/en/TA_General_Survey.pdf#page=330"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-494",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 494,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工測量與查驗",
+    "question": "整建通道須往右側偏移，其圖上平面方位向量朝東3、朝北4。測量站以東向X、北向Y，朝線段前進方向看向右。若平面正交偏移2.00 m，偏移點相對原點的(X,Y)變化為何？",
+    "options": [
+      "(+1.60,−1.20) m",
+      "(−1.60,+1.20) m",
+      "(+1.20,+1.60) m",
+      "(+2.00,+2.00) m"
+    ],
+    "answer": 0,
+    "solution": "向右以東北坐標系表示是把方向向量順時針轉90°：(3,4)轉成(4,−3)。其長度為5，正規化後乘偏距2得到(+1.60,−1.20) m；用點積檢查可確認與原線正交。",
+    "explanation": "向右以東北坐標系表示是把方向向量順時針轉90°：(3,4)轉成(4,−3)。其長度為5，正規化後乘偏距2得到(+1.60,−1.20) m；用點積檢查可確認與原線正交。",
+    "optionExplanations": [
+      "正確：往右正交且合成偏距為2.00 m。",
+      "這是朝前進方向的左側。",
+      "這是向原線方向前進，而非向右側。",
+      "分量同為2時，距離已大於2且不正交。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1005：Traditional Horizontal Control Survey Techniques",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1005.pdf#page=59"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-495",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 495,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "量測品質與儀器",
+    "question": "工地把同一把卡尺用在穩定且可追溯的20.00 mm標準塊，正確操作下連讀20.19、20.20、20.21 mm。另有一把適用且已校驗的備用尺。何種判讀有理？",
+    "options": [
+      "三值集中，表示準確度足夠",
+      "固定偏差會因重複讀值而消失",
+      "量測解析度是0.20 mm，實物尺寸可能有跳動",
+      "重複性看似好但平均值有正偏差，應先用備用尺並查正原尺"
+    ],
+    "answer": 3,
+    "solution": "讀值只散在0.02 mm內，提示短期重複性不差；但是其平均20.20比標準20.00高0.20 mm，顯示在該點可能有系統偏差。繼續平均只能降低不規則散布，不能把未查正的量具平均回標準值。",
+    "explanation": "讀值只散在0.02 mm內，提示短期重複性不差；但是其平均20.20比標準20.00高0.20 mm，顯示在該點可能有系統偏差。繼續平均只能降低不規則散布，不能把未查正的量具平均回標準值。",
+    "optionExplanations": [
+      "重複性好不表示偏差小。",
+      "固定偏差不會由增加重複量測自動消除。",
+      "偏差不是最小顯示增量，標準塊在題設下穩定。",
+      "正確：區分重複散布與相對標準的偏差，並暫用合適備用尺。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST/SEMATECH：Analysis of bias and gauge resolution",
+        "url": "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc45.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-496",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 496,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "量測品質與儀器",
+    "question": "某儀器在相同條件下每次讀值的標準不確定度為0.40 mm。題設只存在零平均、互不相關的隨機量測分量，另對平均值不作四捨五入。重複4次取算術平均後，其標準不確定度約多少？",
+    "options": [
+      "0.10 mm",
+      "0.20 mm",
+      "0.40 mm",
+      "0.80 mm"
+    ],
+    "answer": 1,
+    "solution": "獨立變量相加時變異數相加，取平均又須除以次數平方。因此 u²＝4×0.40²/4²，標準不確定度為0.40/√4＝0.20 mm。本題刻意排除固定偏差和相關分量，現場若存在此類分量，不能全部照樣降低。",
+    "explanation": "獨立變量相加時變異數相加，取平均又須除以次數平方。因此 u²＝4×0.40²/4²，標準不確定度為0.40/√4＝0.20 mm。本題刻意排除固定偏差和相關分量，現場若存在此類分量，不能全部照樣降低。",
+    "optionExplanations": [
+      "0.10是把標準差直接除以4。",
+      "正確：獨立隨機分量按平方根律縮小。",
+      "原單次不確定度不是四次平均的不確定度。",
+      "0.80是加總而非平均的隨機標準不確定度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST TN 1297：Type A evaluation and independent observations",
+        "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-3-type-evaluation-standard-uncertainty"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-497",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 497,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "BIM施工協調",
+    "question": "送風管本體與旁邊梁沒有相交，但機電設備的檢修門在該處需保留150 mm開啟操作空間。整合人員只跑「實體硬碰撞」就結案。哪一項最適當？",
+    "options": [
+      "應另建檢修空間的檢核方式，例如檢查淨距或以檢修空間體積測碰撞",
+      "硬碰撞沒有結果就自動符合檢修淨空",
+      "改成只看二維平面，不再保留門的高度資訊",
+      "忽略檢修門，只有管線實體才可建查核規則"
+    ],
+    "answer": 0,
+    "solution": "硬碰撞回答模型實體有沒有幾何重疊，不會自動知道設備需要多少操作空間。把實際門扇掃掠與操作區域納入空間規則，或在有明確最小間距時另查淨距，才能檢核使用和維護；不能以無重疊代替可使用。",
+    "explanation": "硬碰撞回答模型實體有沒有幾何重疊，不會自動知道設備需要多少操作空間。把實際門扇掃掠與操作區域納入空間規則，或在有明確最小間距時另查淨距，才能檢核使用和維護；不能以無重疊代替可使用。",
+    "optionExplanations": [
+      "正確：將維護空間轉為可量或可檢查的條件。",
+      "不碰撞只表示實體未重疊。",
+      "門的開啟方向與高度可能都是淨空條件。",
+      "檢修需求可透過另外建模或條件檢核，不應捨去。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autodesk Navisworks：Select Clash Test Options",
+        "url": "https://help.autodesk.com/cloudhelp/2022/ENU/Navisworks/files/GUID-B13377D4-8AFA-4E95-8435-C6DC4DF26AF4.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-498",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 498,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "BIM施工協調",
+    "question": "機電模型已使用 Copy/Monitor 監視建築連結模型的某一樓層，建築師調整樓層標高後，機電模型出現協調警告。何者最恰當？",
+    "options": [
+      "立即將機電全棟升高相同數值，無須核對",
+      "刪除建築連結避免警告再出現",
+      "先以 Coordination Review 檢視變動並判斷受影響元件和需協調的處置",
+      "接受警告就會自動校完所有施工標高"
+    ],
+    "answer": 2,
+    "solution": "監視關係的功用是把跨專業的重要變更暴露出來，不是代替所有相關設計判斷。由協調檢視逐項定位警告、確認變更版次與影響，再處理本模型元件及向相關專業協調，不宜只消除警示。",
+    "explanation": "監視關係的功用是把跨專業的重要變更暴露出來，不是代替所有相關設計判斷。由協調檢視逐項定位警告、確認變更版次與影響，再處理本模型元件及向相關專業協調，不宜只消除警示。",
+    "optionExplanations": [
+      "警告涉及特定監視元素，不能推斷應全棟平移。",
+      "刪除連結只是失去比對資料，沒有處理設計差異。",
+      "正確：先辨識警告的實際變更及影響，符合協調檢視流程。",
+      "接受警示不保證所有出圖與施工定位自動調整。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autodesk Revit：Coordination Review",
+        "url": "https://help.autodesk.com/cloudhelp/2025/ENU/Revit-Collaborate/files/GUID-7B75C74B-2B56-4CF4-8FF7-3C1535993AD7.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-499",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 499,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "BIM施工協調",
+    "question": "某施工套圖平面未顯示一個可在同一模型剖面中定位的元件，剖面確認該元件在平面檢視的上界之外。發圖前何者合適？",
+    "options": [
+      "立即重建一個同位置元件使平面有符號",
+      "認定已刪除元件，無須再檢查",
+      "把模型的元件標高任意移到平面內",
+      "檢查該平面視圖範圍及顯示需求，勿把視圖漏顯當作模型缺件"
+    ],
+    "answer": 3,
+    "solution": "同一幾何可在不同視圖具有不同可見性。平面的上界、剖切面、下界與深度共同影響顯示；題設剖面已證實存在，應依圖面意圖核對視圖設定或用其他適合表達來補充，而非挪動實物幾何。",
+    "explanation": "同一幾何可在不同視圖具有不同可見性。平面的上界、剖切面、下界與深度共同影響顯示；題設剖面已證實存在，應依圖面意圖核對視圖設定或用其他適合表達來補充，而非挪動實物幾何。",
+    "optionExplanations": [
+      "新增一件會造成模型重複而非修正視圖。",
+      "模型剖面已有正面存在證據。",
+      "任改實體標高會破壞設計協調。",
+      "正確：正確區分元素存在與平面視圖的顯示邊界。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autodesk Revit：About the View Range",
+        "url": "https://help.autodesk.com/cloudhelp/2025/ENU/Revit-DocumentPresent/files/GUID-58711292-AB78-4C8F-BAA1-0855DDB518BF.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-500",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 500,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "BIM施工協調",
+    "question": "統包團隊希望跨不同BIM軟體標註「設備上方檢修孔與次梁衝突」，需保留議題內容、建議視角與元件對應；不希望傳送一份假裝含完整修改後幾何的檔案。何者最適當？",
+    "options": [
+      "建立 BCF 議題並保留對應模型版本；實體修改仍由責任模型處理",
+      "只傳一張裁切截圖並省略樓層與模型版本",
+      "把 BCF 當作可重建全案三維實體的模型檔",
+      "直接在聯合參考模型任意改原設計幾何，再僅用口頭告知"
+    ],
+    "answer": 0,
+    "solution": "BCF著重協調議題、視點及元件參考，讓使用不同平台的人可回到相關位置。它不等於完整幾何模型；實體變更應由有權責的作者回到來源模型處理，再重新核對議題並維持版本資訊。",
+    "explanation": "BCF著重協調議題、視點及元件參考，讓使用不同平台的人可回到相關位置。它不等於完整幾何模型；實體變更應由有權責的作者回到來源模型處理，再重新核對議題並維持版本資訊。",
+    "optionExplanations": [
+      "正確：使用專為議題互通設計的格式，保留責任與版本。",
+      "截圖可能缺少可重現的位置及來源版本。",
+      "BCF有元件參考，不是完整模型幾何的替代。",
+      "私改聯合參考檔不等於各責任模型也完成變更。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "buildingSMART：BIM Collaboration Format XML specification",
+        "url": "https://github.com/buildingSMART/BCF-XML"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-501",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 501,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "BIM施工協調",
+    "question": "某樓層電纜架與風管在平面上重疊。兩者外包幾何的垂直占用分別為標高3.05–3.20 m與3.26–3.56 m，題設已含保溫和支架，不計其他物件；專案規定兩者間垂直最少80 mm。這一交會的幾何判斷何者正確？",
+    "options": [
+      "有硬碰撞且重疊60 mm",
+      "沒有硬碰撞，但淨距60 mm低於門檻",
+      "沒有硬碰撞且淨距80 mm正好通過",
+      "應採兩系統中心距求淨距而判定合格"
+    ],
+    "answer": 1,
+    "solution": "平面位置重合僅表示需再查垂直關係。低側外包頂標高是3.20 m，高側外包底標高是3.26 m，淨距為0.06 m即60 mm；這是正間隙，故沒有幾何相交，但仍比專案要求少20 mm。",
+    "explanation": "平面位置重合僅表示需再查垂直關係。低側外包頂標高是3.20 m，高側外包底標高是3.26 m，淨距為0.06 m即60 mm；這是正間隙，故沒有幾何相交，但仍比專案要求少20 mm。",
+    "optionExplanations": [
+      "兩個高度區間不相交，60 mm是間隙非重疊。",
+      "正確：正確區分實體相交及最少淨距通過與否。",
+      "80 mm是要求下限，不是本案資料所求的實值。",
+      "中心距沒有扣兩系統半厚，不能當成外緣淨距。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autodesk Navisworks：Select Clash Test Options",
+        "url": "https://help.autodesk.com/cloudhelp/2022/ENU/Navisworks/files/GUID-B13377D4-8AFA-4E95-8435-C6DC4DF26AF4.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-502",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 502,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工測量與查驗",
+    "question": "現場兩個放樣檔標示相同公尺單位，卻分別記錄格網北與專案北。團隊已確認原點位置一致，但某遠點方向系統有固定的小角度校差、近原點不明顯。何種排查合理？",
+    "options": [
+      "因原點相同，只需再加固定的平移就能全域吻合",
+      "依圖框文字判斷兩者一定相同",
+      "用兩個以上相隔足夠的已核定控制位置核對方位轉換，再獨立複核",
+      "把遠點坐標取整數以消除坐標系差異"
+    ],
+    "answer": 2,
+    "solution": "共用原點只排除部分平移問題，不能證明基準方向一致。若遠離原點時偏差增加，需比較至少兩個分離控制位置所定方向、核對坐標轉換，再用獨立控制量測複核。不要直接使用不明來源的平移或四捨五入掩蓋旋轉。",
+    "explanation": "共用原點只排除部分平移問題，不能證明基準方向一致。若遠離原點時偏差增加，需比較至少兩個分離控制位置所定方向、核對坐標轉換，再用獨立控制量測複核。不要直接使用不明來源的平移或四捨五入掩蓋旋轉。",
+    "optionExplanations": [
+      "純平移無法修好以同一原點為心的方位旋轉。",
+      "圖框文字不是實地控制點驗證。",
+      "正確：分離控制位置可用以辨識方向轉換，另點複核更可靠。",
+      "四捨五入不會修正坐標系的角度問題。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1005：Traditional Horizontal Control Survey Techniques",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1005.pdf#page=59"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-503",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 503,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "量測品質與儀器",
+    "question": "查驗規格要求記錄0.1 mm級的長度差異，現場唯一未校核的舊尺只能以1 mm為刻度讀數。工班重複讀到相同刻度，想加寫一位小數當成確認達0.1 mm。何者合理？",
+    "options": [
+      "改用解析度與不確定度適合、且經校核的量具；重複同一粗刻度不能證明細差異",
+      "添寫小數零就可提高量測解析度",
+      "把相同整毫米讀值重複十次，必定驗證到0.1 mm",
+      "只要讀值落在要求範圍中央，無須確認量具能力"
+    ],
+    "answer": 0,
+    "solution": "記錄位數不是儀器的實際分辨能力。若刻度、校核及整體量測不確定度不支援需辨識的0.1 mm差異，重複得到同一顯示只表示結果落在相同可辨區間。驗收前應換用能力足夠且經核對的量具。",
+    "explanation": "記錄位數不是儀器的實際分辨能力。若刻度、校核及整體量測不確定度不支援需辨識的0.1 mm差異，重複得到同一顯示只表示結果落在相同可辨區間。驗收前應換用能力足夠且經核對的量具。",
+    "optionExplanations": [
+      "正確：依量測需求選擇儀器，並檢查能力與可追溯性。",
+      "增加小數位只是改書寫，不會改儀器。",
+      "數次同碼讀值仍無法識別刻度以下差異。",
+      "表面看似居中不構成量具適用性的證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST/SEMATECH：Analysis of bias and gauge resolution",
+        "url": "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc45.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-504",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 504,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "BIM施工協調",
+    "question": "門料訂購前，Revit 門表依型式合併列，不逐一列出實例。畫面只有A、B、C三列，而 Count 欄分別顯示15、12、3；已確認篩選涵蓋全部待下單門件。型式C每樘需兩組特規配件。何者正確？",
+    "options": [
+      "共三樘門、C需兩組",
+      "共30樘門、C需六組",
+      "共30樘門、C需三組",
+      "共三樘門、C需六組"
+    ],
+    "answer": 1,
+    "solution": "合併列是一個分組，不是一樘實體。Count 指每組元素數，總門數15＋12＋3＝30；C組三樘且每樘2組，配件需6組。若要對個別洞口核對，則可切回逐一列實例。",
+    "explanation": "合併列是一個分組，不是一樘實體。Count 指每組元素數，總門數15＋12＋3＝30；C組三樘且每樘2組，配件需6組。若要對個別洞口核對，則可切回逐一列實例。",
+    "optionExplanations": [
+      "誤用分組列數當總樘數，也低估特規配件。",
+      "正確：按每組實際數量及單樘配件需求得到正確結果。",
+      "總樘數正確，但漏乘每樘需要的兩組。",
+      "配件正確，總門樘數誤以列數呈現。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autodesk Revit：Sort and Group Fields in a Schedule",
+        "url": "https://help.autodesk.com/cloudhelp/2024/ENU/Revit-DocumentPresent/files/GUID-3ED9C7F0-C340-4317-BCE6-327638ED4A39.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-505",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 505,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "BIM施工協調",
+    "question": "改造案同一模型已設定既有牆的拆除相位，也建立同樓層新牆。發圖時要求平面呈現施工完成後的狀態：留下未拆既有牆及新牆，不顯示本期拆除的牆。視圖相位已設本期改造。最合適的工作方式？",
+    "options": [
+      "刪除模型裡所有有拆除記錄的牆",
+      "把新牆的建立相位改到原始既有階段",
+      "選能表達完成狀態的相位篩選，再核對圖面及拆除相位",
+      "將拆除牆移到別的樓層，不使用相位資料"
+    ],
+    "answer": 2,
+    "solution": "相位保存元件何時建立和何時拆除；相位篩選則決定某視圖想揭露哪些狀態。同一模型可保留拆除資料供拆除圖使用，並在完成圖不顯示已拆元件。題設視圖相位已正確，下一步應處理顯示篩選。",
+    "explanation": "相位保存元件何時建立和何時拆除；相位篩選則決定某視圖想揭露哪些狀態。同一模型可保留拆除資料供拆除圖使用，並在完成圖不顯示已拆元件。題設視圖相位已正確，下一步應處理顯示篩選。",
+    "optionExplanations": [
+      "會讓其他施工階段失去記錄。",
+      "把新牆改成既有會讓模型的時序不真實。",
+      "正確：用呈現規則達成完成圖需求而不改施工時序。",
+      "移動樓層只是扭曲幾何，並非協調施工階段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autodesk Revit：About Phase Filters",
+        "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Revit-DocumentPresent/files/GUID-DB104358-4D5A-494E-ACAE-BB8B4E72E572.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-506",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 506,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "BIM施工協調",
+    "question": "事務所將建築隔間放於連結模型，主檔建立房間和明細表。主檔房間範圍跨過幾道已看得到的連結隔間，沒有照設計分間。已確認連結方位正確。以下哪一項可先查？",
+    "options": [
+      "畫面上看到的牆一定會切分房間，無須看設定",
+      "把所有原有隔間複製一份實牆到主檔而不協調",
+      "僅調整明細表排序，房間幾何自然會縮回",
+      "核對連結的 Room Bounding 及相關隔間能否成為房間邊界，再檢查相位、閉合與結果"
+    ],
+    "answer": 3,
+    "solution": "連結可見性與主檔房間可用邊界是兩回事。應先確認連結允許在主檔作房間邊界，以及牆的相關邊界屬性與相位符合，並檢查實際是否閉合；最後以房間圖及明細表重核，而非靠排序修補幾何。",
+    "explanation": "連結可見性與主檔房間可用邊界是兩回事。應先確認連結允許在主檔作房間邊界，以及牆的相關邊界屬性與相位符合，並檢查實際是否閉合；最後以房間圖及明細表重核，而非靠排序修補幾何。",
+    "optionExplanations": [
+      "可見只代表顯示，不證明測算邊界有效。",
+      "複製實體可能重疊並破壞模型責任界線。",
+      "排序控制資料呈現，不會補上平面邊界。",
+      "正確：依模型運算的條件排查，並保留驗證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Autodesk Revit LT：Use Room Boundaries in a Linked Model",
+        "url": "https://help.autodesk.com/cloudhelp/2027/ENU/RevitLT-ArchDes/files/GUID-64AF3A48-C121-4F26-B0BF-CDF93B389F75.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-507",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 507,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工測量與查驗",
+    "question": "一條鋼尺在20°C校準，現場尺帶均勻為35°C，題給鋼尺線膨脹係數12×10⁻⁶/K。量兩個已固定的點讀得10.0000 m；其他修正忽略。就此尺帶熱膨脹修正，兩點實際距離約為何？",
+    "options": [
+      "10.0018 m",
+      "9.9982 m",
+      "10.0000 m",
+      "10.0180 m"
+    ],
+    "answer": 0,
+    "solution": "溫度較高時鋼尺刻度實際拉長，同一顯示長度代表更長的實際距離。修正值為10×12×10⁻⁶×(35−20)＝0.0018 m，故實距為10.0018 m；本題修正的是量具，不是已固定兩點的設計長度。",
+    "explanation": "溫度較高時鋼尺刻度實際拉長，同一顯示長度代表更長的實際距離。修正值為10×12×10⁻⁶×(35−20)＝0.0018 m，故實距為10.0018 m；本題修正的是量具，不是已固定兩點的設計長度。",
+    "optionExplanations": [
+      "正確：尺帶在題定條件下增長，改正應加回1.8 mm。",
+      "強行採負號，與尺帶刻度隨溫度拉長的物理方向相反。",
+      "題中有溫差，不能直接用名義刻度。",
+      "把1.8 mm多換算一個十倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NISTIR 8028：Steel tape length and temperature correction",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2014/NIST.IR.8028.pdf#page=44"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-480",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 480,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "能源監測與節能驗證",
+    "question": "一棟辦公樓的日用電基準模型已驗證適用於題設的室外條件：基載為 280 kWh/日，每冷房度日再加 22 kWh。照明改造後某日有 8 冷房度日、總表讀值 418 kWh，使用時段與其他負荷無變動。用該日實際天氣估算當日節電是多少？",
+    "options": [
+      "38 kWh",
+      "138 kWh",
+      "176 kWh",
+      "456 kWh"
+    ],
+    "answer": 0,
+    "solution": "把改造後實際天氣代入未改造的基準，得到 280＋22×8＝456 kWh。這是同一天若沒有改造的估計用電；再扣掉實際 418 kWh，差額為 38 kWh。基載本來就在總表邊界內，不是從實測再扣一次的獨立分表。",
+    "explanation": "把改造後實際天氣代入未改造的基準，得到 280＋22×8＝456 kWh。這是同一天若沒有改造的估計用電；再扣掉實際 418 kWh，差額為 38 kWh。基載本來就在總表邊界內，不是從實測再扣一次的獨立分表。",
+    "optionExplanations": [
+      "正確：同天氣基準 456、實測 418，兩者相差 38。",
+      "138 是實測扣掉基載所得，不是基準減實測。",
+      "176 只是基準模型的天氣相關用電。",
+      "456 是估計未改造用電，尚未扣掉實測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：《節能量測與驗證指引 5.0》",
+        "url": "https://www.energy.gov/sites/default/files/2024-10/mv_guide_5_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-481",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 481,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "能源監測與節能驗證",
+    "question": "節能改造前後天氣條件已對齊。改造後同期一整層辦公區永久改成週日才開的庫房，原辦公文具設備也搬走。若目標是只估算原定設備改造的全棟可歸因節電，下一步何者最合理？",
+    "options": [
+      "直接把總表降幅全算為改造節能",
+      "只做更多天氣校正",
+      "記錄用途及運轉時數變化，另外估算這項變動對基準的影響",
+      "移除這層的改造後讀數，但保留改造前的同樓層用電"
+    ],
+    "answer": 2,
+    "solution": "整層用途變更使使用時數與插座負載出現原先未預期的改變。這是應紀錄並適當做非例行調整的情形；必要時重定義一致的量測邊界或補充分表，若無法可靠分離就回報不確定性，不能把降幅全部歸功於設備。",
+    "explanation": "整層用途變更使使用時數與插座負載出現原先未預期的改變。這是應紀錄並適當做非例行調整的情形；必要時重定義一致的量測邊界或補充分表，若無法可靠分離就回報不確定性，不能把降幅全部歸功於設備。",
+    "optionExplanations": [
+      "把用途變化造成的用電差額也算進去。",
+      "氣象一致不能替代占用與使用方式的調整。",
+      "正確：先掌握獨立變因，守住量測邊界及歸因。",
+      "前後排除口徑不同，不能直接相減。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：《節能量測與驗證指引 5.0》",
+        "url": "https://www.energy.gov/sites/default/files/2024-10/mv_guide_5_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-482",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 482,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "電表與量測邊界",
+    "question": "某展館同一個月向電網購入 200 MWh，屋頂太陽能產出 60 MWh，其中 15 MWh 輸回電網。假定無儲能與其他電源，忽略邊界損失。只問展館末端同月實際用電量，而非電網淨購電。何者正確？",
+    "options": [
+      "185 MWh",
+      "200 MWh",
+      "260 MWh",
+      "245 MWh"
+    ],
+    "answer": 3,
+    "solution": "現地發電中留在館內使用的是 60−15＝45 MWh，加上購入的 200 MWh，末端用電為 245 MWh。也可按能量守恆用總電源 260 減外送 15。若問淨向電網取電，才是購入減外送的 185。",
+    "explanation": "現地發電中留在館內使用的是 60−15＝45 MWh，加上購入的 200 MWh，末端用電為 245 MWh。也可按能量守恆用總電源 260 減外送 15。若問淨向電網取電，才是購入減外送的 185。",
+    "optionExplanations": [
+      "185 是電網淨流入，未代表館內負荷。",
+      "200 只計購電，遺漏現地自用。",
+      "260 包含輸回電網的 15 MWh。",
+      "正確：200＋60−15＝245 MWh。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國環保署 ENERGY STAR：現地發電、自用與回售",
+        "url": "https://www.energystar.gov/buildings/about-us/datatrends-research/renewable-report"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-483",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 483,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "電表與量測邊界",
+    "question": "一棟無光電、無儲能的商場總表讀得同週 82 MWh。冷凍機房分表 31 MWh、全館照明分表 18 MWh，且兩分表互不重疊，都在總表之內。配電損失忽略。若尚未量測的所有末端要合計，正確數值為何？",
+    "options": [
+      "49 MWh",
+      "33 MWh",
+      "131 MWh",
+      "64 MWh"
+    ],
+    "answer": 1,
+    "solution": "總表的邊界涵蓋兩個分表與其他用電。量測期間相同且不重疊時，以 82−31−18＝33 MWh 表示其餘末端，不能把已包含的分表再加回總表。實務若差額因期間不一致變成負值，應先查分表與資料口徑。",
+    "explanation": "總表的邊界涵蓋兩個分表與其他用電。量測期間相同且不重疊時，以 82−31−18＝33 MWh 表示其餘末端，不能把已包含的分表再加回總表。實務若差額因期間不一致變成負值，應先查分表與資料口徑。",
+    "optionExplanations": [
+      "49 是兩只分表合計，並非未量測量。",
+      "正確：兩只分表都要扣除，剩下 33。",
+      "分表在總表之內，加回會重複計量。",
+      "64 只扣照明，仍含已量測的冷凍機房。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：建物量測、分表與計量原則",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/solutions-at-a-glance/metering-best-practices-guide-achieving-utility-resource-efficiency-federal"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-484",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 484,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "電表監測資料品質",
+    "question": "某建物分鐘通訊中斷，兩個完整的等時段電力區間資料消失；累計電表也沒有留存跨越缺漏區間的有效邊界讀數。設備在同一期間可能持續運轉。能源週報對這兩段資料怎麼做最可信？",
+    "options": [
+      "先找可追溯的備援讀值；找不到便標明缺測，若做估算另標方法與不確定性",
+      "將消失資料都換成原有最高值並標成實測",
+      "填成 0 kWh 並視為停機實測",
+      "補上鄰近期間的值且不註記"
+    ],
+    "answer": 0,
+    "solution": "通訊遺失不代表耗電為零。在沒有累計電表示值可作差時，先用電表緩存、後台或備援量測回填；找不到便區分實測與估算，並留下資料品質標記。不應把估算值偽裝成實測，尤其不能據此判斷是否停機。",
+    "explanation": "通訊遺失不代表耗電為零。在沒有累計電表示值可作差時，先用電表緩存、後台或備援量測回填；找不到便區分實測與估算，並留下資料品質標記。不應把估算值偽裝成實測，尤其不能據此判斷是否停機。",
+    "optionExplanations": [
+      "正確：保留可追溯性，便於日後更正及核算。",
+      "全用最高值會強行高估，且並未量測。",
+      "缺資料不能推出耗電零或設備停機。",
+      "鄰段可作假設依據，不能不註明與實測的差別。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：能源管理資訊系統的量測與缺測資料",
+        "url": "https://www.energy.gov/cmei/femp/energy-management-information-system-capabilities"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-485",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 485,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "電表監測資料品質",
+    "question": "某水表顯示從 00000 到 99999 m³，之後依序回到 00000。查核日誌確定昨晚至今只回捲一次，並非換表或逆流。昨晚讀 99996，今早讀 00009。該段用水量為何？",
+    "options": [
+      "12 m³",
+      "13 m³",
+      "9 m³",
+      "99,987 m³"
+    ],
+    "answer": 1,
+    "solution": "顯示周期是 100,000 m³，包含 99999 走到 00000 的一個增量。把今早讀數視為 100009 再減 99996，得到 13 m³。只有在確定這是單次回捲而非換表或資料錯位時，才可直接用這個計算。",
+    "explanation": "顯示周期是 100,000 m³，包含 99999 走到 00000 的一個增量。把今早讀數視為 100009 再減 99996，得到 13 m³。只有在確定這是單次回捲而非換表或資料錯位時，才可直接用這個計算。",
+    "optionExplanations": [
+      "把 99999 到 00000 的一步漏掉，才會少算 1。",
+      "正確：100000＋9−99996＝13 m³。",
+      "9 只考慮回捲後的量。",
+      "直接取未校正讀值之差的絕對值，忽略週期。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：建物量測、分表與計量原則",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/solutions-at-a-glance/metering-best-practices-guide-achieving-utility-resource-efficiency-federal"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-486",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 486,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備試運轉與趨勢資料",
+    "question": "設備趨勢紀錄把房間感測值、送風機啟停與閥位畫在同張圖上。比對既有事件紀錄後，確認閥位那套裝置的時鐘固定快 10 分鐘；現場想判斷閥位跟風機哪個先改變。第一步應做什麼？",
+    "options": [
+      "在保留原值的前提把閥位時間戳扣回 10 分鐘，再求先後",
+      "把閥位百分比乘上 10",
+      "只比較不同裝置的每日峰值",
+      "忽略固定的時間差，按原圖直接判斷控制延遲"
+    ],
+    "answer": 0,
+    "solution": "不同系統的時鐘如果沒對齊，即使每個數值都測得正確，事件相對時間仍會被誤讀。已知閥位時鐘快 10 分鐘，就把該來源時間戳向前修正 10 分鐘到共同比較軸，再引用事件先後；保留原始紀錄與調整理由。",
+    "explanation": "不同系統的時鐘如果沒對齊，即使每個數值都測得正確，事件相對時間仍會被誤讀。已知閥位時鐘快 10 分鐘，就把該來源時間戳向前修正 10 分鐘到共同比較軸，再引用事件先後；保留原始紀錄與調整理由。",
+    "optionExplanations": [
+      "正確：校正固定的時間偏移，才有合理的先後順序。",
+      "改幅值不是校時，還會破壞單位。",
+      "每日峰值不能重建兩事件的時序。",
+      "觀察到的延遲可能只是時鐘偏差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：能源管理資訊系統的量測與缺測資料",
+        "url": "https://www.energy.gov/cmei/femp/energy-management-information-system-capabilities"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-487",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 487,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備試運轉與趨勢資料",
+    "question": "同棟博物館兩套空調箱顯示相同的室外風門開度 25%，且已知送風量及兩風門特性不同。要確認兩套都達到各自外氣量設計值，哪項結論最可靠？",
+    "options": [
+      "量測各台實際外氣流量並對照各自的設計值",
+      "開度相同，所以外氣流量必相同",
+      "以 25% 直接乘各台風機額定最大風量",
+      "直接以同一天的室外乾球溫度代替外氣流量"
+    ],
+    "answer": 0,
+    "solution": "風門開度只是控制或回授的行程比例；外氣質量或體積流量還受風門特性、壓差與設備當下流量影響。兩台需各自用適當的實測方法校核，並在題設的操作條件下與設計外氣流量比較。",
+    "explanation": "風門開度只是控制或回授的行程比例；外氣質量或體積流量還受風門特性、壓差與設備當下流量影響。兩台需各自用適當的實測方法校核，並在題設的操作條件下與設計外氣流量比較。",
+    "optionExplanations": [
+      "正確：直接比較實測量與各自設計值，口徑一致。",
+      "相同行程不能推出相同流量。",
+      "相對最大風量的比例不一定是風門行程比例。",
+      "同溫度可能對應很多不同風量，不能替代量測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：通風評估與行動指南",
+        "url": "https://www.energy.gov/sites/default/files/2025-09/ventilation-assessment-and-action-guide_september-2025.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-488",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 488,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "能源監測與節能驗證",
+    "question": "以日最高室外氣溫建立的能源基準模型，建模與驗證只涵蓋 15–32°C。新年度 39°C 連續數日，且未取得相近溫度的既往觀測。把舊模型直接套用並把估計差當成確定節能值，最值得指出哪個問題？",
+    "options": [
+      "這是在未驗證範圍外外插，需標明不確定性或補資料另驗",
+      "應把 39°C 無條件改成 32°C，並視為觀測資料",
+      "基準模型曾通過驗證，因此對任意溫度都一樣準",
+      "應刪除所有改造前的觀測，只比較熱浪中的兩天"
+    ],
+    "answer": 0,
+    "solution": "既有驗證只能支持已覆蓋的使用條件。在 39°C 外插時，冷房負荷曲線可能轉折，設備也可能達容量上限。應明確標示範圍外推與不確定性，補資料或用可驗證方法後再作為節能歸因，不能宣稱舊模型在極端氣候一樣準。",
+    "explanation": "既有驗證只能支持已覆蓋的使用條件。在 39°C 外插時，冷房負荷曲線可能轉折，設備也可能達容量上限。應明確標示範圍外推與不確定性，補資料或用可驗證方法後再作為節能歸因，不能宣稱舊模型在極端氣候一樣準。",
+    "optionExplanations": [
+      "正確：說明適用範圍，是避免把假設當成結果的關鍵。",
+      "把實測溫度擅改為上限會隱藏起點問題。",
+      "範圍內準確不等於範圍外可靠。",
+      "兩個改造後時點不能重建未改造基準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：《節能量測與驗證指引 5.0》",
+        "url": "https://www.energy.gov/sites/default/files/2024-10/mv_guide_5_0.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-489",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 489,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "電表與量測邊界",
+    "question": "同一棟樓的兩張不重疊電力分表分別用表內累計差輸出。甲表的畫面已內建 CT 變比，增量 36 kWh；乙表尚未套用製造商明定的整體計量乘數 20，原始增量 1.2，套用後單位為 kWh。兩路合算是多少？",
+    "options": [
+      "37.2 kWh",
+      "60 kWh",
+      "24 kWh",
+      "744 kWh"
+    ],
+    "answer": 1,
+    "solution": "先辨識各表輸出是在一次側實際量或仍要乘比。甲 36 kWh 已是實際量，不重複乘；乙換算 1.2×20＝24 kWh。兩表期間及邊界一致又不重疊，因此合計為 36＋24＝60 kWh。",
+    "explanation": "先辨識各表輸出是在一次側實際量或仍要乘比。甲 36 kWh 已是實際量，不重複乘；乙換算 1.2×20＝24 kWh。兩表期間及邊界一致又不重疊，因此合計為 36＋24＝60 kWh。",
+    "optionExplanations": [
+      "直接相加漏套乙表乘數。",
+      "正確：兩路先統一量測基準，再作 36＋24。",
+      "24 只有乙表，漏掉甲表。",
+      "把乙表的乘數套到甲表，甲被重複擴大。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：建物量測、分表與計量原則",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/solutions-at-a-glance/metering-best-practices-guide-achieving-utility-resource-efficiency-federal"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-490",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 490,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備試運轉與趨勢資料",
+    "question": "市民活動中心平日傍晚後只有演講廳有預約。工程團隊確認演講廳具獨立空調，其他區域無特殊持續換氣或安全用電需求。整棟空調目前均運轉到深夜。最直接兼顧使用需求與節能的控制是什麼？",
+    "options": [
+      "讓演講廳與其他區域都提前關閉，不設使用中例外",
+      "按實際預約控制演講廳，其他區域按需求提早停機並驗證各自時程",
+      "全棟維持夜間運轉，只調亮演講廳設備指示燈",
+      "將兩個區域時程接成演講廳開啟時其他區域一定同步開啟"
+    ],
+    "answer": 1,
+    "solution": "通風空調運轉時段可對齊各區的使用時段；題設的兩區可獨立控制，且非使用區沒有額外安全運轉需求。演講廳保留預約所需條件，其他區域在停止使用後退出正常運轉，並由趨勢確認預約覆寫及恢復流程。",
+    "explanation": "通風空調運轉時段可對齊各區的使用時段；題設的兩區可獨立控制，且非使用區沒有額外安全運轉需求。演講廳保留預約所需條件，其他區域在停止使用後退出正常運轉，並由趨勢確認預約覆寫及恢復流程。",
+    "optionExplanations": [
+      "會影響晚間正在使用的演講廳。",
+      "正確：區域化時程避免沒用到的空間為已使用空間陪跑。",
+      "沒有消除不必要的設備運轉。",
+      "把不相干區域綁在一起，保留額外耗能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：依使用時段調整空調的設施能源檢查清單",
+        "url": "https://www.energy.gov/cmei/femp/facility-energy-checklist"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-491",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 491,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "電表監測資料品質",
+    "question": "某建物空調每 15 分鐘記錄一次，資料對齊。週報統計營業時間 40 小時中有 4 小時資料中斷。剩下 36 小時中，有 32 小時符合溫度目標。若只報告可觀測時段的達標率，同時揭露資料涵蓋率，應報多少？",
+    "options": [
+      "80.0% 達標，100% 涵蓋",
+      "90.0% 達標，80% 涵蓋",
+      "88.9% 達標，90% 涵蓋",
+      "88.9% 達標，100% 涵蓋"
+    ],
+    "answer": 2,
+    "solution": "可觀測的達標率是 32÷36≈88.9%；資料涵蓋率是 36÷40＝90%。其餘 4 小時沒有觀察值，不應被擅自歸類為符合或不符合。報告分開呈現，有助於判斷達標率是否可能受缺測影響。",
+    "explanation": "可觀測的達標率是 32÷36≈88.9%；資料涵蓋率是 36÷40＝90%。其餘 4 小時沒有觀察值，不應被擅自歸類為符合或不符合。報告分開呈現，有助於判斷達標率是否可能受缺測影響。",
+    "optionExplanations": [
+      "把缺測當作未達標並把涵蓋率寫滿，兩者都不符。",
+      "把不同分母與比率混在一起。",
+      "正確：已知部分的命中率與觀測覆蓋率用各自分母。",
+      "得出可觀測達標率，但誤認缺測也有有效資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 FEMP：能源管理資訊系統的量測與缺測資料",
+        "url": "https://www.energy.gov/cmei/femp/energy-management-information-system-capabilities"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
