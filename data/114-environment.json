@@ -111,15 +111,15 @@
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "空氣線圖",
-    "explanationSummary": "只做顯熱升溫時，空氣線圖上的狀態點沿等含濕量線向右，會落到較低相對濕度。",
+    "chapterDetail": "濕空氣線圖：水平顯熱、垂直等溫加濕",
+    "explanationSummary": "選 C。固定含濕比只加熱，蒸氣分壓不變、飽和分壓上升，相對濕度必下降。",
     "explanationBatch": "2026-12-07-02",
-    "solution": "固定壓力下，含濕量不變時水蒸氣分壓不變，乾球升高使飽和蒸氣壓增加，RH 下降。濕空氣熱焓則隨乾球溫度升高或含濕量增加而升高。",
+    "solution": "在同總壓的空氣線圖上，本題的「絕對濕度」應依縱軸讀為含濕比 W（每公斤乾空氣的水汽量），不是每立方公尺水汽量。濕空氣比焓約為 h＝1.006T＋W(2501＋1.86T)，T 用 °C、h 為 kJ/kg 乾空氣。固定 W 水平向右加熱，h 會升而 RH＝pᵥ/pₛₐₜ(T) 會下降；固定 T 垂直向上加濕，pᵥ 上升而 pₛₐₜ 不變，所以 h、RH 都上升，直到飽和線。",
     "optionExplanations": [
-      "固定含濕量加熱，熱焓增加。",
-      "固定乾球加濕，新增的水蒸氣帶入焓。",
-      "只升溫沒有加水時，相對濕度減少。",
-      "固定乾球加濕使水蒸氣分壓上升。"
+      "固定 W 且提高 T，空氣及其中水蒸氣的顯熱上升，所以 h 增加。",
+      "固定 T 時，增加 W 使 W(2501＋1.86T) 增加，h 上升。",
+      "錯。固定 W 與總壓 P 時水蒸氣分壓不變；較高乾球溫度提高飽和蒸氣壓，RH 下降。",
+      "固定 T 時飽和蒸氣壓不變，增加 W 會提高水蒸氣分壓與 RH。"
     ],
     "explanationSources": [
       {
@@ -136,6 +136,10 @@
       {
         "title": "ASHRAE Handbook：Psychrometrics",
         "url": "https://handbook.ashrae.org/Handbooks/F17/IP/F17_Ch01/f17_ch01_ip.aspx"
+      },
+      {
+        "title": "ASHRAE Handbook：濕空氣、露點、含濕比與焓",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_ch01/f25_ch01_si.aspx"
       }
     ]
   },
@@ -331,15 +335,15 @@
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "結露的兩條改善路徑",
-    "explanationSummary": "增加水蒸氣會抬高露點，不能用來防止冷牆結露。",
+    "chapterDetail": "防結露的兩條路：提高內表面溫度、降低室內露點",
+    "explanationSummary": "選 A。增加室內水蒸氣會提高露點，讓冷牆更容易結露。",
     "explanationBatch": "2026-12-07-04",
-    "solution": "降低結露風險可提高表面溫度或降低室內露點。增加水蒸氣恰好反向；通風換氣是否有幫助，須看引進的外氣含濕量是否比室內低。",
+    "solution": "比較室內側牆溫 Tₛ 與接觸空氣的露點 Tᵈ。只要 Tₛ 低於 Tᵈ，表面便可能出現凝結。連續保溫可提高冷牆內表面溫度；除濕或引入含濕比較低的外氣可降低露點。冬季外氣是不是較乾要比較含濕比或露點，不能只比相對濕度：冷外氣就算 RH 高，帶進室內加熱後仍可能適合排濕。牆角、窗框等熱橋位置也要單獨檢查。",
     "optionExplanations": [
-      "水蒸氣分壓提高，露點上升，結露反而容易。",
-      "適當連續保溫可維持室內側表面溫度。",
-      "除濕會移除水分，使露點降低。",
-      "冬季外氣較乾時，換氣可降低室內含濕量；外氣更潮時不保證。"
+      "室內水蒸氣增多使露點升高，縮小牆溫與露點間的安全差。",
+      "合適且連續的保溫提高室內側表面溫度；仍要留意熱橋及牆內水汽問題。",
+      "除濕機實際移走水分，含濕比與露點都下降。",
+      "當外氣含濕比較低時，換氣可排出水氣；若外氣更潮則不能保證。"
     ],
     "explanationSources": [
       {
@@ -356,6 +360,14 @@
       {
         "title": "ASHRAE Handbook：構造濕熱基礎",
         "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_Ch25/f25_Ch25_si.aspx"
+      },
+      {
+        "title": "ASHRAE Handbook：濕空氣、露點、含濕比與焓",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_ch01/f25_ch01_si.aspx"
+      },
+      {
+        "title": "國土署住宅修繕手冊：除濕防潮與冷表面結露",
+        "url": "https://www.nlma.gov.tw/uploads/files/30dd218ada7d1c50f335f05e3e47853a.pdf#page=26"
       }
     ]
   },
@@ -1195,15 +1207,15 @@
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "沙賓公式",
-    "explanationSummary": "T₆₀＝0.161V/A＝0.161×7000÷1127＝1.0 秒。",
+    "chapterDetail": "以500 Hz的等效吸音面積代入 Sabine 式",
+    "explanationSummary": "選 A。T₆₀＝0.161×7000÷1127＝1.00 秒。",
     "explanationBatch": "2026-12-07-02",
-    "solution": "在公制沙賓式中，V 是空間容積，A 是該頻帶的等效總吸音面積，不是室內總表面積。題目已給 500 Hz 的 A，直接代入即可。",
+    "solution": "T₆₀ 代表聲源停止後，聲壓級衰減 60 dB 所需的時間。公制 Sabine 近似 T₆₀＝0.161V/A；題目給室容積 V＝7000 m³、500 Hz 的 A＝1127 m²，所以結果約 1.00 秒。A 是這個頻帶下的等效總吸音面積，已納入裝修與題定座椅吸音，不再乘座位數。單一頻帶的殘響時間不能單獨保證語音清晰度，還要看背景噪音、反射與擴聲。",
     "optionExplanations": [
-      "1.0 秒吻合計算。",
-      "1.5 秒比計算值長 50%。",
-      "1.8 秒不符合該頻帶的總吸音量。",
-      "2.0 秒約為正解兩倍，不能再乘座位或頻率係數。"
+      "0.161×7000＝1127，除以題目給的 1127 正得約 1.0 秒。",
+      "在同一容積下，1.5 秒需將有效吸音減至約 751 m²，與題目不合。",
+      "要有 1.8 秒需有效吸音約 626 m²，並不是題定 1127 m²。",
+      "2.0 秒需有效吸音約 564 m²，約題定的一半；不可另將座數或頻率乘進公式。"
     ],
     "explanationSources": [
       {
@@ -1216,6 +1228,14 @@
         "title": "官方標準答案／更正表",
         "url": "assets/114-environment/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "標準檢驗局研究：Sabine 式與面積加權吸音率",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Attachment/f1524207995954.pdf#page=60"
+      },
+      {
+        "title": "建研所《吸音材吸音係數檢測範例之探討》：餘響定義及空氣吸收修正",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMzA3LzE0NDc5MzAxMzMxLnBkZg%3D%3D#page=21"
       }
     ]
   },

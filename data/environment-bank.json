@@ -41175,15 +41175,15 @@
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "聲級疊加",
-    "explanationSummary": "三組等聲級且按聲能疊加，總聲級為 80＋10 log₁₀3 ≈ 84.77 dB。",
+    "chapterDetail": "同量級互不相干聲源：先加均方聲壓，再換 dB",
+    "explanationSummary": "選 B。三組各 80 dB 的不相干聲源，在同一測點合成約 84.77 dB。",
     "explanationBatch": "2026-12-07-02",
-    "solution": "先把分貝轉成相對能量，再相加取對數。在考題的分散聲源假設下，三組互不相干；若是完全同相的相干聲源，不能直接套這個能量加總式。",
+    "solution": "用 L總＝10 log₁₀(Σ10^(Lᵢ/10))。每組的相對均方聲壓為 10⁸，合計 3×10⁸；L總＝80＋10 log₁₀3≈84.77 dB，單選取 85。原題把所求寫成「總聲能」，但已知的是 dB 聲壓級，實際要算的是同一測點的合成聲壓級，而不是聲源聲功率或焦耳值。分散擺放本身不保證不相干；若同訊號形成明顯相干干涉，實測值還取決於該點相位，此為依官方鍵採用的常見近似。",
     "optionExplanations": [
-      "80 dB 只算單組。",
-      "三組的能量比為 3，增加約 4.77 dB。",
-      "增加 10 dB 需要 10 倍能量。",
-      "增加 15 dB 需要約 31.6 倍能量。"
+      "80 dB 是單一聲源在測點的等級，漏加另外兩組。",
+      "三組均方聲壓比為 3:1，增加 10 log₁₀3≈4.77 dB。",
+      "90 dB 比 80 dB 多 10 dB，要有 10 倍的均方聲壓；三組不相干聲源僅 3 倍。",
+      "95 dB 要約 31.6 倍，與本題三組相加不符。"
     ],
     "explanationSources": [
       {
@@ -41200,6 +41200,10 @@
       {
         "title": "NBS：聲壓級與聲能疊加",
         "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/RPT/nbsreport10316.pdf#page=39"
+      },
+      {
+        "title": "OSHA Technical Manual：聲壓級相加與相對能量",
+        "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
       }
     ]
   },
@@ -41752,15 +41756,15 @@
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "露點與結露",
-    "explanationSummary": "在相同大氣壓下，空氣水蒸氣含量愈高，露點通常愈高，而非愈低。",
+    "chapterDetail": "露點由水蒸氣分壓決定，近壁飽和才結露",
+    "explanationSummary": "選 B。題意以較高含濕量代表較高水蒸氣分壓，露點應上升，不是下降。",
     "explanationBatch": "2026-12-07-02",
-    "solution": "露點是空氣在不改變水蒸氣含量下，冷卻至飽和的溫度。水蒸氣分壓愈大，需要在較高溫度才與飽和蒸氣壓相等。因此潮濕空氣接觸冷牆時更容易凝水。",
+    "solution": "固定總壓時，水蒸氣質量比 W＝0.622 pᵥ/(P−pᵥ)，所以 W 上升會使水蒸氣分壓 pᵥ 上升。露點 Tᵈ 滿足 pₛₐₜ(Tᵈ)＝pᵥ；飽和水蒸氣壓隨溫度上升，因此分壓愈高，露點愈高。例如同為 24°C，從 50% RH 升至 70% RH，露點約由 13°C 升至 18°C，同一面 16°C 的牆就可能從乾燥轉為結露。反潮一詞在題內指暖濕氣遇冷表面，不代表所有牆面潮濕都由凝結造成。",
     "optionExplanations": [
-      "表面降到露點以下，近壁空氣便可能凝水。",
-      "本項把含濕量與露點的方向顛倒。",
-      "題目指暖濕空氣遇冷表面形成水珠的反潮，並非地下水滲漏。",
-      "持續潮濕利於黴菌生長。"
+      "以牆面的溫度和鄰近空氣露點比較，不是拿牆溫和室內乾球溫直接比較。",
+      "錯。水蒸氣分壓增加，必須在更高溫才具備同樣的飽和蒸氣壓。",
+      "暖濕空氣遇仍冷的地坪或牆面會凝結；若有地下水、雨水或管線漏水，則另需診斷。",
+      "反覆結露可持續提供水分，增加黴菌等生長機會；並非單次結露必定污染。"
     ],
     "explanationSources": [
       {
@@ -41777,6 +41781,14 @@
       {
         "title": "ASHRAE Handbook：Psychrometrics",
         "url": "https://handbook.ashrae.org/Handbooks/F17/IP/F17_Ch01/f17_ch01_ip.aspx"
+      },
+      {
+        "title": "ASHRAE Handbook：濕空氣、露點、含濕比與焓",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_ch01/f25_ch01_si.aspx"
+      },
+      {
+        "title": "國土署住宅修繕手冊：除濕防潮與冷表面結露",
+        "url": "https://www.nlma.gov.tw/uploads/files/30dd218ada7d1c50f335f05e3e47853a.pdf#page=26"
       }
     ]
   },
@@ -44629,15 +44641,15 @@
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "面積加權吸音率",
-    "explanationSummary": "平均吸音率為（2.4×0.1＋12.6×0.2）÷15＝0.184，最接近 0.18。",
+    "chapterDetail": "同頻率的平均吸音率要按面積加權",
+    "explanationSummary": "選 C。玻璃窗與其餘牆面的等效吸音面積合計 2.76 m²，除以整面 15 m² 得 0.184。",
     "explanationBatch": "2026-12-07-02",
-    "solution": "先扣窗面積求其餘牆面 12.6 m²。各材的面積乘吸音率，得到 500 Hz 的等效吸音面積，再除以包含窗的整面牆面積。",
+    "solution": "將 15 m² 分為 2.4 m² 玻璃與 12.6 m² 不透明牆。在 500 Hz，A＝2.4×0.1＋12.6×0.2＝0.24＋2.52＝2.76 m²；平均吸音率 ᾱ＝A/15＝0.184，四個選項最接近 0.18。也可以用玻璃占 16% 複核：玻璃比其餘牆少吸收 0.10，所以從 0.20 扣除 0.16×0.10＝0.016。不可把不同頻帶的係數混算。",
     "optionExplanations": [
-      "0.12 假設低吸音材占大部分，與面積比例不符。",
-      "0.15 是兩個吸音率直接平均，忽略面積不同。",
-      "0.18 最接近面積加權值 0.184。",
-      "0.20 等同沒有扣除低吸音率的玻璃影響。"
+      "0.12 若其餘條件相同，等於把玻璃比例視為 80%，而實際玻璃僅占 16%。",
+      "0.15 是 0.10 和 0.20 的算術平均，只有兩種材料各占一半才適用。",
+      "等效吸音面積 2.76 m² 除以 15 m²，得 0.184，最接近 0.18。",
+      "0.20 等於把窗也當作與牆相同，漏掉玻璃造成的 0.016 差值。"
     ],
     "explanationSources": [
       {
@@ -44650,6 +44662,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/113-environment/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "標準檢驗局研究：Sabine 式與面積加權吸音率",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Attachment/f1524207995954.pdf#page=60"
       }
     ]
   },
@@ -46566,15 +46582,15 @@
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "空氣線圖",
-    "explanationSummary": "只做顯熱升溫時，空氣線圖上的狀態點沿等含濕量線向右，會落到較低相對濕度。",
+    "chapterDetail": "濕空氣線圖：水平顯熱、垂直等溫加濕",
+    "explanationSummary": "選 C。固定含濕比只加熱，蒸氣分壓不變、飽和分壓上升，相對濕度必下降。",
     "explanationBatch": "2026-12-07-02",
-    "solution": "固定壓力下，含濕量不變時水蒸氣分壓不變，乾球升高使飽和蒸氣壓增加，RH 下降。濕空氣熱焓則隨乾球溫度升高或含濕量增加而升高。",
+    "solution": "在同總壓的空氣線圖上，本題的「絕對濕度」應依縱軸讀為含濕比 W（每公斤乾空氣的水汽量），不是每立方公尺水汽量。濕空氣比焓約為 h＝1.006T＋W(2501＋1.86T)，T 用 °C、h 為 kJ/kg 乾空氣。固定 W 水平向右加熱，h 會升而 RH＝pᵥ/pₛₐₜ(T) 會下降；固定 T 垂直向上加濕，pᵥ 上升而 pₛₐₜ 不變，所以 h、RH 都上升，直到飽和線。",
     "optionExplanations": [
-      "固定含濕量加熱，熱焓增加。",
-      "固定乾球加濕，新增的水蒸氣帶入焓。",
-      "只升溫沒有加水時，相對濕度減少。",
-      "固定乾球加濕使水蒸氣分壓上升。"
+      "固定 W 且提高 T，空氣及其中水蒸氣的顯熱上升，所以 h 增加。",
+      "固定 T 時，增加 W 使 W(2501＋1.86T) 增加，h 上升。",
+      "錯。固定 W 與總壓 P 時水蒸氣分壓不變；較高乾球溫度提高飽和蒸氣壓，RH 下降。",
+      "固定 T 時飽和蒸氣壓不變，增加 W 會提高水蒸氣分壓與 RH。"
     ],
     "explanationSources": [
       {
@@ -46591,6 +46607,10 @@
       {
         "title": "ASHRAE Handbook：Psychrometrics",
         "url": "https://handbook.ashrae.org/Handbooks/F17/IP/F17_Ch01/f17_ch01_ip.aspx"
+      },
+      {
+        "title": "ASHRAE Handbook：濕空氣、露點、含濕比與焓",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_ch01/f25_ch01_si.aspx"
       }
     ]
   },
@@ -46786,15 +46806,15 @@
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "結露的兩條改善路徑",
-    "explanationSummary": "增加水蒸氣會抬高露點，不能用來防止冷牆結露。",
+    "chapterDetail": "防結露的兩條路：提高內表面溫度、降低室內露點",
+    "explanationSummary": "選 A。增加室內水蒸氣會提高露點，讓冷牆更容易結露。",
     "explanationBatch": "2026-12-07-04",
-    "solution": "降低結露風險可提高表面溫度或降低室內露點。增加水蒸氣恰好反向；通風換氣是否有幫助，須看引進的外氣含濕量是否比室內低。",
+    "solution": "比較室內側牆溫 Tₛ 與接觸空氣的露點 Tᵈ。只要 Tₛ 低於 Tᵈ，表面便可能出現凝結。連續保溫可提高冷牆內表面溫度；除濕或引入含濕比較低的外氣可降低露點。冬季外氣是不是較乾要比較含濕比或露點，不能只比相對濕度：冷外氣就算 RH 高，帶進室內加熱後仍可能適合排濕。牆角、窗框等熱橋位置也要單獨檢查。",
     "optionExplanations": [
-      "水蒸氣分壓提高，露點上升，結露反而容易。",
-      "適當連續保溫可維持室內側表面溫度。",
-      "除濕會移除水分，使露點降低。",
-      "冬季外氣較乾時，換氣可降低室內含濕量；外氣更潮時不保證。"
+      "室內水蒸氣增多使露點升高，縮小牆溫與露點間的安全差。",
+      "合適且連續的保溫提高室內側表面溫度；仍要留意熱橋及牆內水汽問題。",
+      "除濕機實際移走水分，含濕比與露點都下降。",
+      "當外氣含濕比較低時，換氣可排出水氣；若外氣更潮則不能保證。"
     ],
     "explanationSources": [
       {
@@ -46811,6 +46831,14 @@
       {
         "title": "ASHRAE Handbook：構造濕熱基礎",
         "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_Ch25/f25_Ch25_si.aspx"
+      },
+      {
+        "title": "ASHRAE Handbook：濕空氣、露點、含濕比與焓",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_ch01/f25_ch01_si.aspx"
+      },
+      {
+        "title": "國土署住宅修繕手冊：除濕防潮與冷表面結露",
+        "url": "https://www.nlma.gov.tw/uploads/files/30dd218ada7d1c50f335f05e3e47853a.pdf#page=26"
       }
     ]
   },
@@ -47650,15 +47678,15 @@
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "沙賓公式",
-    "explanationSummary": "T₆₀＝0.161V/A＝0.161×7000÷1127＝1.0 秒。",
+    "chapterDetail": "以500 Hz的等效吸音面積代入 Sabine 式",
+    "explanationSummary": "選 A。T₆₀＝0.161×7000÷1127＝1.00 秒。",
     "explanationBatch": "2026-12-07-02",
-    "solution": "在公制沙賓式中，V 是空間容積，A 是該頻帶的等效總吸音面積，不是室內總表面積。題目已給 500 Hz 的 A，直接代入即可。",
+    "solution": "T₆₀ 代表聲源停止後，聲壓級衰減 60 dB 所需的時間。公制 Sabine 近似 T₆₀＝0.161V/A；題目給室容積 V＝7000 m³、500 Hz 的 A＝1127 m²，所以結果約 1.00 秒。A 是這個頻帶下的等效總吸音面積，已納入裝修與題定座椅吸音，不再乘座位數。單一頻帶的殘響時間不能單獨保證語音清晰度，還要看背景噪音、反射與擴聲。",
     "optionExplanations": [
-      "1.0 秒吻合計算。",
-      "1.5 秒比計算值長 50%。",
-      "1.8 秒不符合該頻帶的總吸音量。",
-      "2.0 秒約為正解兩倍，不能再乘座位或頻率係數。"
+      "0.161×7000＝1127，除以題目給的 1127 正得約 1.0 秒。",
+      "在同一容積下，1.5 秒需將有效吸音減至約 751 m²，與題目不合。",
+      "要有 1.8 秒需有效吸音約 626 m²，並不是題定 1127 m²。",
+      "2.0 秒需有效吸音約 564 m²，約題定的一半；不可另將座數或頻率乘進公式。"
     ],
     "explanationSources": [
       {
@@ -47671,6 +47699,14 @@
         "title": "官方標準答案／更正表",
         "url": "assets/114-environment/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "標準檢驗局研究：Sabine 式與面積加權吸音率",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Attachment/f1524207995954.pdf#page=60"
+      },
+      {
+        "title": "建研所《吸音材吸音係數檢測範例之探討》：餘響定義及空氣吸收修正",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMzA3LzE0NDc5MzAxMzMxLnBkZg%3D%3D#page=21"
       }
     ]
   },

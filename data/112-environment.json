@@ -395,15 +395,15 @@
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "聲級疊加",
-    "explanationSummary": "三組等聲級且按聲能疊加，總聲級為 80＋10 log₁₀3 ≈ 84.77 dB。",
+    "chapterDetail": "同量級互不相干聲源：先加均方聲壓，再換 dB",
+    "explanationSummary": "選 B。三組各 80 dB 的不相干聲源，在同一測點合成約 84.77 dB。",
     "explanationBatch": "2026-12-07-02",
-    "solution": "先把分貝轉成相對能量，再相加取對數。在考題的分散聲源假設下，三組互不相干；若是完全同相的相干聲源，不能直接套這個能量加總式。",
+    "solution": "用 L總＝10 log₁₀(Σ10^(Lᵢ/10))。每組的相對均方聲壓為 10⁸，合計 3×10⁸；L總＝80＋10 log₁₀3≈84.77 dB，單選取 85。原題把所求寫成「總聲能」，但已知的是 dB 聲壓級，實際要算的是同一測點的合成聲壓級，而不是聲源聲功率或焦耳值。分散擺放本身不保證不相干；若同訊號形成明顯相干干涉，實測值還取決於該點相位，此為依官方鍵採用的常見近似。",
     "optionExplanations": [
-      "80 dB 只算單組。",
-      "三組的能量比為 3，增加約 4.77 dB。",
-      "增加 10 dB 需要 10 倍能量。",
-      "增加 15 dB 需要約 31.6 倍能量。"
+      "80 dB 是單一聲源在測點的等級，漏加另外兩組。",
+      "三組均方聲壓比為 3:1，增加 10 log₁₀3≈4.77 dB。",
+      "90 dB 比 80 dB 多 10 dB，要有 10 倍的均方聲壓；三組不相干聲源僅 3 倍。",
+      "95 dB 要約 31.6 倍，與本題三組相加不符。"
     ],
     "explanationSources": [
       {
@@ -420,6 +420,10 @@
       {
         "title": "NBS：聲壓級與聲能疊加",
         "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/RPT/nbsreport10316.pdf#page=39"
+      },
+      {
+        "title": "OSHA Technical Manual：聲壓級相加與相對能量",
+        "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
       }
     ]
   },
@@ -972,15 +976,15 @@
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "露點與結露",
-    "explanationSummary": "在相同大氣壓下，空氣水蒸氣含量愈高，露點通常愈高，而非愈低。",
+    "chapterDetail": "露點由水蒸氣分壓決定，近壁飽和才結露",
+    "explanationSummary": "選 B。題意以較高含濕量代表較高水蒸氣分壓，露點應上升，不是下降。",
     "explanationBatch": "2026-12-07-02",
-    "solution": "露點是空氣在不改變水蒸氣含量下，冷卻至飽和的溫度。水蒸氣分壓愈大，需要在較高溫度才與飽和蒸氣壓相等。因此潮濕空氣接觸冷牆時更容易凝水。",
+    "solution": "固定總壓時，水蒸氣質量比 W＝0.622 pᵥ/(P−pᵥ)，所以 W 上升會使水蒸氣分壓 pᵥ 上升。露點 Tᵈ 滿足 pₛₐₜ(Tᵈ)＝pᵥ；飽和水蒸氣壓隨溫度上升，因此分壓愈高，露點愈高。例如同為 24°C，從 50% RH 升至 70% RH，露點約由 13°C 升至 18°C，同一面 16°C 的牆就可能從乾燥轉為結露。反潮一詞在題內指暖濕氣遇冷表面，不代表所有牆面潮濕都由凝結造成。",
     "optionExplanations": [
-      "表面降到露點以下，近壁空氣便可能凝水。",
-      "本項把含濕量與露點的方向顛倒。",
-      "題目指暖濕空氣遇冷表面形成水珠的反潮，並非地下水滲漏。",
-      "持續潮濕利於黴菌生長。"
+      "以牆面的溫度和鄰近空氣露點比較，不是拿牆溫和室內乾球溫直接比較。",
+      "錯。水蒸氣分壓增加，必須在更高溫才具備同樣的飽和蒸氣壓。",
+      "暖濕空氣遇仍冷的地坪或牆面會凝結；若有地下水、雨水或管線漏水，則另需診斷。",
+      "反覆結露可持續提供水分，增加黴菌等生長機會；並非單次結露必定污染。"
     ],
     "explanationSources": [
       {
@@ -997,6 +1001,14 @@
       {
         "title": "ASHRAE Handbook：Psychrometrics",
         "url": "https://handbook.ashrae.org/Handbooks/F17/IP/F17_Ch01/f17_ch01_ip.aspx"
+      },
+      {
+        "title": "ASHRAE Handbook：濕空氣、露點、含濕比與焓",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_ch01/f25_ch01_si.aspx"
+      },
+      {
+        "title": "國土署住宅修繕手冊：除濕防潮與冷表面結露",
+        "url": "https://www.nlma.gov.tw/uploads/files/30dd218ada7d1c50f335f05e3e47853a.pdf#page=26"
       }
     ]
   },

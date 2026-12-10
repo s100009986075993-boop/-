@@ -1709,15 +1709,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "深度加倍，強軸 I 變成八倍。",
-    "chapterDetail": "斷面性質",
-    "explanationSummary": "矩形強軸慣性矩 I＝bh³/12，寬度 b 固定時與深度 h 的三次方成正比。",
+    "chapterDetail": "矩形斷面的 I、S 與面積尺度不能混用",
+    "explanationSummary": "選 C。以固定寬 b、對平行於 b 的形心強軸而言，I＝bh³/12。",
     "explanationBatch": "2026-12-07",
-    "solution": "從中立軸量 y，I＝∫y²dA＝b∫[-h/2,h/2]y²dy＝bh³/12。重點是相對彎曲軸選哪一個尺寸為垂直距離。",
+    "solution": "沿深度取水平薄片，形心到薄片的垂直距離為 y，面積 dA＝b dy。因此 I＝∫y² dA＝b∫ y²dy（由 −h/2 積分至 h/2）＝bh³/12。深度變兩倍時，固定寬度下 I 變 8 倍；形心到最外纖維的距離 c 同時變兩倍，所以斷面模數 S＝I/c 只變 4 倍。題問的是慣性矩 I；若寬、高同倍率放大，兩種尺寸都變動才會得到四次方。",
     "optionExplanations": [
-      "一次方對應 b 固定時的面積，不是 I。",
-      "二次方是同條件下斷面模數 S 的尺度。",
-      "三次方由 y² 積分得出。",
-      "若 b 與 h 同比放大才是四次方；本題比較 h。"
+      "面積 A＝bh 在固定 b 下隨 h 一次方變化，沒有 y² 權重。",
+      "斷面模數 S＝bh²/6 才是固定 b 下的二次方關係。",
+      "固定 b 時，形心軸的慣性矩等於 bh³/12。",
+      "b 與 h 同比放大才有四次方；只把 h 改變不成立。"
     ],
     "explanationSources": [
       {
@@ -1730,6 +1730,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/101-structure/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Statics §10.2：矩形慣性矩積分與軸向",
+        "url": "https://engineeringstatics.org/MOI-common-shapes.html"
       }
     ]
   },
