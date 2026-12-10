@@ -136833,5 +136833,3705 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-983",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 983,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內配電設備交貨定位",
+    "question": "兩台外型相同的低壓配電盤分別供一般及備援系統，進場後其中一台的臨時房號標籤脫落。哪個方式可最可靠地恢復設備定位？",
+    "options": [
+      "由銘牌序號、設備清冊與核准接線圖交叉確認，必要時向供應端查原始出貨資料",
+      "靠盤面顏色或外殼大小認定",
+      "任意編房號後再修改單線圖以配合",
+      "視搬運順序為唯一來源，不比對銘牌"
+    ],
+    "answer": 0,
+    "solution": "兩台設備的外觀即使相同，實際額定、內部用途及承接的電路仍可能有差異。應使用永久銘牌與原始出貨、核准圖說逐項建立身分與安裝位置，再處理臨時標籤缺失。無原始對照時應暫停認定，不得由外觀、位置或搬運順序猜測。",
+    "explanation": "兩台設備的外觀即使相同，實際額定、內部用途及承接的電路仍可能有差異。應使用永久銘牌與原始出貨、核准圖說逐項建立身分與安裝位置，再處理臨時標籤缺失。無原始對照時應暫停認定，不得由外觀、位置或搬運順序猜測。",
+    "optionExplanations": [
+      "正確：使用可追溯的設備識別與核准文件",
+      "外殼一致不能確認設備服務對象",
+      "核准文件不是用來掩蓋實物身分不明",
+      "搬運先後可能改變，並非可靠證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 26 23 00 Low Voltage Switchgear：低壓開關盤",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-26-23-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-984",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 984,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "配電設備盤體運入查核",
+    "question": "一台待進場低壓盤以固定運輸姿態不能傾斜，含不可拆底座的最高外包為 2,080 mm。沿路最低門框淨高 2,140 mm，題定須額外保留上下合計 80 mm 的搬運包絡。只按此項檢核，何者正確？",
+    "options": [
+      "高差有 60 mm，符合 80 mm 淨空",
+      "少 20 mm，須先協調核准路徑或運輸方式",
+      "少 60 mm",
+      "多了 20 mm"
+    ],
+    "answer": 1,
+    "solution": "在指定姿態可用的高度裕度為 2,140−2,080＝60 mm。包絡條件還要留 80 mm，所以不足 20 mm。不能為了讓算式合格擅自扣去不可拆底座或假定能改變姿態。",
+    "explanation": "在指定姿態可用的高度裕度為 2,140−2,080＝60 mm。包絡條件還要留 80 mm，所以不足 20 mm。不能為了讓算式合格擅自扣去不可拆底座或假定能改變姿態。",
+    "optionExplanations": [
+      "60 毫米小於要求的 80 毫米。",
+      "正確：同口徑比較最小現有裕度與必要裕度。",
+      "將既有裕度誤認成缺額。",
+      "差值的方向弄反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 26 23 00 Low Voltage Switchgear：低壓開關盤",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-26-23-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-985",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 985,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "電纜架分區標識",
+    "question": "同一吊頂內有外觀相似的兩條電纜架，分別供指定不同的系統使用。跨越轉角後有一段標示漏裝。封板前哪項做法最妥？",
+    "options": [
+      "只在總機房掛一張系統圖，不處理現場終點及分段標示",
+      "利用核准路徑對照兩端、轉折與分支，補齊有疑義區的可辨識標示",
+      "看架體顏色，把較深色的一律判為備援",
+      "依最近的分支名稱命名，但不查電纜架實際續接"
+    ],
+    "answer": 1,
+    "solution": "吊頂封閉後，維修往往由有限的開口追查路徑；斷續標示或只看外觀，容易辨錯不同系統的架體。封板前宜沿實際路徑核對兩端及分支，將核准的識別資訊補到需要辨識的部位，並更新和現場連通一致的圖說及交接資料。",
+    "explanation": "吊頂封閉後，維修往往由有限的開口追查路徑；斷續標示或只看外觀，容易辨錯不同系統的架體。封板前宜沿實際路徑核對兩端及分支，將核准的識別資訊補到需要辨識的部位，並更新和現場連通一致的圖說及交接資料。",
+    "optionExplanations": [
+      "機房圖不能完全取代現地識別",
+      "正確：查路徑連續性後補標，比目測更可追溯",
+      "題設沒有以顏色認定的核准規則",
+      "未查續接可能把分支接續方向判錯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 26 20 00 Interior Distribution System：室內配電施工",
+        "url": "https://www.wbdg.org/dod/ufgs/ufgs-26-20-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-986",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 986,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "電纜架彎轉段的空間包絡",
+    "question": "主走廊電纜架直線段已查過淨空，端部新改為轉彎引下。工地只用原直架的寬度來驗證轉彎可施工。何者合理？",
+    "options": [
+      "有直線淨空就必定有轉彎淨空",
+      "轉彎改小即可，不論電纜及附件限制",
+      "只看電纜架外觀深度即可",
+      "應另外核對轉彎配件、電纜彎曲包絡及固定或穿越位置的限制"
+    ],
+    "answer": 3,
+    "solution": "架體能容納直線通過，不代表電纜與彎轉配件能於同樣空間內轉向。改圖後應查核核准的轉彎型式、纜線所需的彎曲空間、固定位置及附近設備是否干涉。應以包含接頭及引出段的實際包絡檢查，不能只量直線架體的一個寬度。",
+    "explanation": "架體能容納直線通過，不代表電纜與彎轉配件能於同樣空間內轉向。改圖後應查核核准的轉彎型式、纜線所需的彎曲空間、固定位置及附近設備是否干涉。應以包含接頭及引出段的實際包絡檢查，不能只量直線架體的一個寬度。",
+    "optionExplanations": [
+      "直線與彎轉的需求包絡不同",
+      "任意縮彎可能違反設計和產品限制",
+      "架深無法涵蓋平面方向轉彎需求",
+      "正確：同時確認架體及其中電纜的實際條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 26 20 00 Interior Distribution System：室內配電施工",
+        "url": "https://www.wbdg.org/dod/ufgs/ufgs-26-20-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-987",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 987,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "電氣箱體進場與保護",
+    "question": "某批電纜拉線箱依核准方案用於經常清洗的機電區。替代箱體外尺寸完全相同，但安裝人員還沒確認現場穿線開口與門蓋密封能否維持原核准防護。封板前何者合宜？",
+    "options": [
+      "以箱體長寬相同視為已合格",
+      "只查箱門上材料厚度，不檢查安裝後界面",
+      "核對箱體、現場開口的配件和門蓋密封，依核准用途查驗實際組合",
+      "待正式運轉有進水再判定"
+    ],
+    "answer": 2,
+    "solution": "外形尺寸可以相同，防護能力仍取決於完整的組合及其實際開口。新增的進線孔或不同的門封均可能改變整體，應在隱蔽前按核准規格對照實裝配套。",
+    "explanation": "外形尺寸可以相同，防護能力仍取決於完整的組合及其實際開口。新增的進線孔或不同的門封均可能改變整體，應在隱蔽前按核准規格對照實裝配套。",
+    "optionExplanations": [
+      "外形一致不能證明防護適用性一致。",
+      "單一構件厚度不能回答整個箱體的連續防護。",
+      "正確：核對實裝界面而非只比一個型錄尺寸。",
+      "需要在查驗階段釐清，不宜把使用後進水當測試。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 26 23 00 Low Voltage Switchgear：低壓開關盤",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-26-23-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-988",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 988,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "電纜架分隔件與設計用途",
+    "question": "同一金屬電纜架經核准以隔板形成兩個專用區，施工端把隔板拆掉以容納較寬的既有束線，兩側仍未見任何電纜交叉。如何評估？",
+    "options": [
+      "只要外觀沒有交叉，就永久不需隔板",
+      "把一側纜線加貼色帶即等同原隔板",
+      "核對指定分隔的目的和核准設計，不能以暫時排列整齊代替所需物理界線",
+      "只比較兩種纜線的外徑，不看原核准安排"
+    ],
+    "answer": 2,
+    "solution": "隔板可能為了保持系統分隔、保留各自的敷設區，或配合其他設計條件而設置。某一時刻束線看似整齊，不代表後續擴充、轉折或操作時仍可維持原有界線。應依核准圖說查明功能與實際占用，再辦理修正或有依據的替代。",
+    "explanation": "隔板可能為了保持系統分隔、保留各自的敷設區，或配合其他設計條件而設置。某一時刻束線看似整齊，不代表後續擴充、轉折或操作時仍可維持原有界線。應依核准圖說查明功能與實際占用，再辦理修正或有依據的替代。",
+    "optionExplanations": [
+      "外觀排列只是當下狀態，不能取代核准構造",
+      "色帶用於辨識，不具有物理分隔作用",
+      "正確：依實際設計用途評估並保留分隔",
+      "外徑只是檢討量之一，不能代替用途與性能判斷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 26 20 00 Interior Distribution System：室內配電施工",
+        "url": "https://www.wbdg.org/dod/ufgs/ufgs-26-20-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-989",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 989,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "電纜路徑利用量與保留空間",
+    "question": "題設電纜架分區容量以核准可用面積 6,000 mm² 為基礎，且最多可占 60%。既設電纜占 2,550 mm²，擬新增 1,230 mm²。只按這項題定占用法判斷，何者正確？",
+    "options": [
+      "占 63%，超出 180 mm²",
+      "占 60%，剛好符合",
+      "占約 43%，只需查既有部分",
+      "尚有 2,220 mm²，新增一定合格"
+    ],
+    "answer": 0,
+    "solution": "核准最大占用量為六千的百分之六十，即三千六百平方毫米。既有加新增為三千七百八十平方毫米，除以可用面積為百分之六十三，且比最大容許量多一百八十平方毫米。題目只檢查這項面積規則，未涵蓋支架荷重或其他專案限制。",
+    "explanation": "核准最大占用量為六千的百分之六十，即三千六百平方毫米。既有加新增為三千七百八十平方毫米，除以可用面積為百分之六十三，且比最大容許量多一百八十平方毫米。題目只檢查這項面積規則，未涵蓋支架荷重或其他專案限制。",
+    "optionExplanations": [
+      "正確：既有、新增及題定上限都正確帶入",
+      "把最大可用比例誤當實際比率",
+      "只算既有，忽略計畫新增",
+      "把物理總面積剩餘量誤當核准占用餘裕"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 26 20 00 Interior Distribution System：室內配電施工",
+        "url": "https://www.wbdg.org/dod/ufgs/ufgs-26-20-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-990",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 990,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "電纜端接識別與成對追查",
+    "question": "工程竣工查核時，配電盤端導線有回路號碼，負載端只留下施工過程的臨時貼紙。為避免後續改線辨錯，何者合理？",
+    "options": [
+      "只要一端永久標籤已存在，另一端可保持無法對照",
+      "由合格人員依核准程序核對並建立兩端的回路對應，再更新永久識別和竣工圖",
+      "把所有負載端改成同一個回路號以便管理",
+      "只能依當日的通電與否推測是不是同一條線"
+    ],
+    "answer": 1,
+    "solution": "同一電纜從電源端到用電端都要能被可靠辨認；單側標記無法讓施工或維修者直接證明另一端所見的線就是指定回路。應由具資格人員依核准安全程序確認對應，補足永久標示與現況圖；不宜把臨時記號或暫時的運轉狀態當成最終記錄。",
+    "explanation": "同一電纜從電源端到用電端都要能被可靠辨認；單側標記無法讓施工或維修者直接證明另一端所見的線就是指定回路。應由具資格人員依核准安全程序確認對應，補足永久標示與現況圖；不宜把臨時記號或暫時的運轉狀態當成最終記錄。",
+    "optionExplanations": [
+      "單端資訊未閉合兩端識別關係",
+      "正確：建兩端可追溯的回路對照",
+      "共用號碼會破壞可區別性",
+      "暫時工作狀態不能唯一辨別回路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 26 20 00 Interior Distribution System：室內配電施工",
+        "url": "https://www.wbdg.org/dod/ufgs/ufgs-26-20-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-991",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 991,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "電纜架金屬連續性與塗裝",
+    "question": "金屬電纜架按核准系統須形成指定的電氣連續性。現場維修對接合處重新上漆後，只有橋架螺栓外觀照片，沒有該處查驗紀錄。哪項適當？",
+    "options": [
+      "螺栓判定無鬆動，就能確認所有接合部的電氣連續性",
+      "只要整條電纜架外觀同色，就不會影響跨接",
+      "以增加塗層厚度確保連續性",
+      "由合格人員依核准的跨接與查驗計畫，確認該處實際電氣連續性"
+    ],
+    "answer": 3,
+    "solution": "機械鎖合與電氣連續性相關卻不是同一種查驗。塗層覆蓋、接觸狀況及跨接配件都可能影響指定的電氣路徑。應依核准系統和安全查驗程序確認接合確實完成，留下應有記錄，不能以外觀照片代替對指定電氣功能的證據。",
+    "explanation": "機械鎖合與電氣連續性相關卻不是同一種查驗。塗層覆蓋、接觸狀況及跨接配件都可能影響指定的電氣路徑。應依核准系統和安全查驗程序確認接合確實完成，留下應有記錄，不能以外觀照片代替對指定電氣功能的證據。",
+    "optionExplanations": [
+      "外觀鎖合不能單獨證明所需電氣功能",
+      "顏色與接觸效果無法直接對應",
+      "增漆可能改變接觸條件，非指定的確認方法",
+      "正確：由適格人員確認核准路徑及結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 26 20 00 Interior Distribution System：室內配電施工",
+        "url": "https://www.wbdg.org/dod/ufgs/ufgs-26-20-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-992",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 992,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "母線槽段落與彎頭接配",
+    "question": "配電母線槽以多段直件和彎頭組合。施工替代提供相同額定電流的彎頭，但其接頭方向和原段不同，現場擬先固定再驗證。何項作法合理？",
+    "options": [
+      "先比對同系統的接頭、方向、配對關係及圖面，再核准替代或重配",
+      "額定電流相同即可與任何系列直接拼接",
+      "只需比外殼顏色，接頭方向可現場任意改",
+      "固定後若不合就把原廠接頭現場切修"
+    ],
+    "answer": 0,
+    "solution": "母線槽由廠製段件組成，相同額定電流不表示接頭機械配合、導體方向或防護型式相同。應核對核准系統配對、轉角位置和廠商文件，讓替代審查在固定前完成。現地任意裁修可能改變完整系統的機械與電氣性能，不能當作一般互換方式。",
+    "explanation": "母線槽由廠製段件組成，相同額定電流不表示接頭機械配合、導體方向或防護型式相同。應核對核准系統配對、轉角位置和廠商文件，讓替代審查在固定前完成。現地任意裁修可能改變完整系統的機械與電氣性能，不能當作一般互換方式。",
+    "optionExplanations": [
+      "正確：先確認系統等效及實際方向",
+      "額定是單一指標，不等於接口通用",
+      "外殼顏色不能代表內部適配",
+      "未核准切修不能代替相容性審查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Eaton｜Low Voltage Busway：母線槽元件及安裝選用",
+        "url": "https://bidmanager.eaton.com/BidManager/Help/Sales/en-US/TakeOff_Help_Files/BuswayHelp/BuswayHelp/BuswayHelp.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-993",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 993,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "母線槽插接位置與側邊保養空間",
+    "question": "某教室配電母線槽穿過機房。規劃只核對母線槽本體能通過，但施工後預定的分接盒開啟方向面向新增管架，已無空間安裝與檢視。何者合理？",
+    "options": [
+      "本體能穿過就算整套可施工",
+      "所有分接盒可不查規格，任意移到另一側",
+      "須連同核准分接位置、方向和操作包絡做介面協調",
+      "只保留漂亮的外觀線形，即可證明可維修"
+    ],
+    "answer": 2,
+    "solution": "母線本體的通過空間只是一部分，分接盒還有指定的配合位置、插接方向以及安全檢視和維修所需空間。圖面需把這些外部設備的實際包絡一併納入，未完成協調前不宜封閉管道或固定障礙，否則本體裝得下而系統仍無法依核准方式交付。",
+    "explanation": "母線本體的通過空間只是一部分，分接盒還有指定的配合位置、插接方向以及安全檢視和維修所需空間。圖面需把這些外部設備的實際包絡一併納入，未完成協調前不宜封閉管道或固定障礙，否則本體裝得下而系統仍無法依核准方式交付。",
+    "optionExplanations": [
+      "漏查分接件的安裝與操作包絡",
+      "分接方向及設備型式未必可任意變更",
+      "正確：以完整系統及維護位置檢核",
+      "外觀不能保證可安全操作"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Eaton｜Low Voltage Busway：母線槽元件及安裝選用",
+        "url": "https://bidmanager.eaton.com/BidManager/Help/Sales/en-US/TakeOff_Help_Files/BuswayHelp/BuswayHelp/BuswayHelp.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-994",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 994,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "母線槽跨建物變位界面",
+    "question": "核准母線槽詳圖在建物分離界面採專用可變位配件。支架安裝完成後，未經核准另用剛性短件把界面兩側外殼跨固，使配件所需行程受阻。哪個判讀最恰當？",
+    "options": [
+      "專用配件還在就必定仍有完整變位能力",
+      "應確認新增連接與支架是否限制核准行程，不能僅點算配件數量",
+      "剛性跨固一定能改善所有變位相容",
+      "外殼不會受母線配件的運動影響，無須核對"
+    ],
+    "answer": 1,
+    "solution": "可變位配件只有在兩側其他構件允許相對運動時，才可能提供原設計行程。即使配件沒有被拆除，新增跨固外殼的短件仍可能把它旁路鎖住或改變受力。應按核准的支承、界面及製造商說明確認可用行程，不能只驗收零件的存在。",
+    "explanation": "可變位配件只有在兩側其他構件允許相對運動時，才可能提供原設計行程。即使配件沒有被拆除，新增跨固外殼的短件仍可能把它旁路鎖住或改變受力。應按核准的支承、界面及製造商說明確認可用行程，不能只驗收零件的存在。",
+    "optionExplanations": [
+      "配件存在與行程仍可發揮是兩回事",
+      "正確：直接檢驗可能拘束變位的新路徑",
+      "把界面鎖住反而可能破壞位移相容",
+      "外殼與附件都可能干涉實際變位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Eaton｜Low Voltage Busway：母線槽元件及安裝選用",
+        "url": "https://bidmanager.eaton.com/BidManager/Help/Sales/en-US/TakeOff_Help_Files/BuswayHelp/BuswayHelp/BuswayHelp.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-995",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 995,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "母線槽外殼防護與界面方向",
+    "question": "某一核准的母線槽分接位置未來才會裝設備，承商遺留打開的原廠分接開口，並以後續分包即將進場為由要求放行。怎樣處理合理？",
+    "options": [
+      "未立即使用就可永久保持開口",
+      "用一般紙膠帶覆蓋代表原防護等級已恢復",
+      "只確認原產品型錄有防護等級，不看在位組裝狀況",
+      "由適格人員按核准配置確認未用開口的配套遮護與查驗狀態"
+    ],
+    "answer": 3,
+    "solution": "產品外殼的防護性能要與實際組裝狀態一致，原設有開口蓋或配套元件時，空出的分接位置不能因未投入使用而任意敞開。應依核准系統確認遮護件已到位、介面完整，並由具有資格的人員按程序查驗；型錄並不能證明安裝後維持原級別。",
+    "explanation": "產品外殼的防護性能要與實際組裝狀態一致，原設有開口蓋或配套元件時，空出的分接位置不能因未投入使用而任意敞開。應依核准系統確認遮護件已到位、介面完整，並由具有資格的人員按程序查驗；型錄並不能證明安裝後維持原級別。",
+    "optionExplanations": [
+      "空置仍屬設備外殼完整的一部分",
+      "臨時膠帶不代表核准配套與性能",
+      "型錄描述的是符合配套的狀態",
+      "正確：以核准產品和實際開口狀態判斷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Eaton｜Low Voltage Busway：母線槽元件及安裝選用",
+        "url": "https://bidmanager.eaton.com/BidManager/Help/Sales/en-US/TakeOff_Help_Files/BuswayHelp/BuswayHelp/BuswayHelp.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-996",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 996,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "配電盤檢測報告的工況辨識",
+    "question": "某配電盤同一回路先在未接末端設備時查驗，後續加上末端設備與控制附件。交接表未註明哪個報告是哪一階段取得。哪個動作最有助避免誤放行？",
+    "options": [
+      "把測試範圍、當時設備配置及相應回路編碼逐項對照，缺失部分按程序補驗",
+      "只要日期較新，就視為最終配置完整通過",
+      "把兩份報告中較好數值放在同一張表當正式結果",
+      "把查驗報告原始回路號碼刪除以免混淆"
+    ],
+    "answer": 0,
+    "solution": "不同裝配階段的測試邊界會改變，未接設備所得到的結果，不能自動代表後續附件與接線均已涵蓋。交接前應比對實測範圍、配置及回路識別，保留有意義的原始對照。若無證據證明最終狀態完成必要的查驗，應依程序重做相應部分。",
+    "explanation": "不同裝配階段的測試邊界會改變，未接設備所得到的結果，不能自動代表後續附件與接線均已涵蓋。交接前應比對實測範圍、配置及回路識別，保留有意義的原始對照。若無證據證明最終狀態完成必要的查驗，應依程序重做相應部分。",
+    "optionExplanations": [
+      "正確：使報告與實際配置和範圍對得起來",
+      "較新日期不能單獨證明附件納入",
+      "採較佳數值會掩飾階段及範圍差異",
+      "移除回路號會失去必要的證據連結"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 26 23 00 Low Voltage Switchgear：低壓開關盤",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-26-23-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-997",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 997,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "配電盤增設模組後的記錄與銘牌",
+    "question": "配電盤已核准追加一組功能元件，但送審圖、現場回路表和竣工手冊只有一處反映這項變更。移交前何者較適當？",
+    "options": [
+      "只保留未改的原設計回路表",
+      "用設備外觀照片取代全部回路資料",
+      "確認核准改動後同步更新現地標識、查驗資料及對應竣工版本",
+      "筆記一個口頭交代而不連結任何設備編號"
+    ],
+    "answer": 2,
+    "solution": "設備變更應從核准文件一路追蹤到現地標識與日後維修使用的資料。若回路表和竣工手冊不同，維管人員可能誤判實際配置或找不到正確的查驗範圍。應以實裝核對為依據同步更新，保留設備編號、變更文件和已核准結果之間的對照。",
+    "explanation": "設備變更應從核准文件一路追蹤到現地標識與日後維修使用的資料。若回路表和竣工手冊不同，維管人員可能誤判實際配置或找不到正確的查驗範圍。應以實裝核對為依據同步更新，保留設備編號、變更文件和已核准結果之間的對照。",
+    "optionExplanations": [
+      "原始配置無法支援現在的使用與維修",
+      "外觀照片無法正確取代回路資訊",
+      "正確：統一版本與實裝紀錄可維持追溯",
+      "口頭交代無法提供穩定的設備對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 26 23 00 Low Voltage Switchgear：低壓開關盤",
+        "url": "https://www.wbdg.org/ffc/dod/unified-facilities-guide-specifications-ufgs/ufgs-26-23-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-998",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 998,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "配管導向支架與受力方向",
+    "question": "一長條熱水配管設計有挨近直管補償段的導向支架。查驗時發現支架縱向可以滑動，但兩側留了過大空隙，無法維持核准的橫向位置。判斷為何？",
+    "options": [
+      "縱向能動就符合所有導向目的",
+      "應確認軸向行程與橫向限制兩功能均達核准條件",
+      "穩定做法是一律將任何導向都改成完全固定",
+      "導向支架只為施工時排列整齊，不涉及運轉"
+    ],
+    "answer": 1,
+    "solution": "導向支架不應任意阻止設計中的縱向行程，也不能把橫向定位功能省略。若兩側空隙使管線無法依核准方向移動，可能把變位或彎曲送到不應承受的附件。應按圖查核不同方向的約束及容差，不能只證實某一自由度未被鎖住。",
+    "explanation": "導向支架不應任意阻止設計中的縱向行程，也不能把橫向定位功能省略。若兩側空隙使管線無法依核准方向移動，可能把變位或彎曲送到不應承受的附件。應按圖查核不同方向的約束及容差，不能只證實某一自由度未被鎖住。",
+    "optionExplanations": [
+      "只查到可滑動，未查定位作用",
+      "正確：正確辨認導向支架的不同方向功能",
+      "完全固定會失去指定滑動功能",
+      "使用階段的位移與力流也仰賴導向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 22 00 00 §3.1.8：管架、固定及導向",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2022%2000%2000.pdf#page=81"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-999",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 999,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "配管滑座行程與安裝基準",
+    "question": "滑動管座可用的總行程為 50 mm，安裝時因位置偏向左端，左側可行 12 mm、右側可行 38 mm。設計工況從安裝點可能向左 17 mm、向右 26 mm。何者正確？",
+    "options": [
+      "總需求 43 mm 小於 50 mm，兩側均合格",
+      "右側 38 mm 低於需求，故右側不足",
+      "兩方向最大需求均可由總行程分攤，無須調整",
+      "左側缺 5 mm，右側足夠，須查安裝基準"
+    ],
+    "answer": 3,
+    "solution": "滑座的總行程不能在任意方向共同取用，因安裝位置已把左右可用量分開。左側只有十二毫米但需求十七毫米，短少五毫米；右側可用三十八毫米大於需求二十六毫米。勘驗需逐向比較軸向空間，必要時依圖面程序重新定位，再確認極端工況都不會碰限位。",
+    "explanation": "滑座的總行程不能在任意方向共同取用，因安裝位置已把左右可用量分開。左側只有十二毫米但需求十七毫米，短少五毫米；右側可用三十八毫米大於需求二十六毫米。勘驗需逐向比較軸向空間，必要時依圖面程序重新定位，再確認極端工況都不會碰限位。",
+    "optionExplanations": [
+      "只看總和掩蓋了左側短缺",
+      "三十八毫米大於二十六毫米，右側足夠",
+      "安裝後的行程不能自動跨越兩端轉分配",
+      "正確：兩方向依安裝基準逐一比較正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 22 00 00 §3.1.8：管架、固定及導向",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2022%2000%2000.pdf#page=81"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1000",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1000,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "配管補償段與施工階段溫度",
+    "question": "自由滑動的直管在 20°C 安裝，工作溫度 65°C，從固定點到自由端長 12 m。題取線膨脹係數 12×10⁻⁶/°C，忽略其他效應。自由端因升溫伸長多少？",
+    "options": [
+      "6.48 mm",
+      "0.648 mm",
+      "9.36 mm",
+      "12.0 mm"
+    ],
+    "answer": 0,
+    "solution": "自由伸長以線膨脹係數乘長度和溫差估算，溫差是六十五減二十等於四十五度。長度十二公尺轉成一萬二千毫米，代入得六點四八毫米。這是題定沒有軸向拘束時的幾何行程，不能從這個結果直接推論實際支架反力大小。",
+    "explanation": "自由伸長以線膨脹係數乘長度和溫差估算，溫差是六十五減二十等於四十五度。長度十二公尺轉成一萬二千毫米，代入得六點四八毫米。這是題定沒有軸向拘束時的幾何行程，不能從這個結果直接推論實際支架反力大小。",
+    "optionExplanations": [
+      "正確：正確使用溫差與公尺至毫米換算",
+      "十倍的長度單位換算錯誤",
+      "錯用工作溫度當成溫差",
+      "把管長公尺的數值直接當成伸長毫米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 22 00 00 Plumbing：給排水、支架及導向",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2022%2000%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1001",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1001,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管束支承的單管跨距查驗",
+    "question": "管道間有兩根不同規格的管同掛在橫擔上。核准最大跨距：甲 2.4 m、乙 1.8 m。現場兩根管共用一組支架，實際相鄰支距 2.0 m；不另計局部附載。如何判讀？",
+    "options": [
+      "兩根皆通過，取甲的 2.4 m 作共同上限",
+      "均不通過，兩個上限須取其平均後再減半",
+      "甲符合，乙不符合，須依核准調整支承",
+      "乙符合，因較小的跨距上限代表支承能力更高"
+    ],
+    "answer": 2,
+    "solution": "共用橫擔不會讓不同管線的許可跨距自動變成相同。二公尺小於甲的二點四公尺，但大於乙的一點八公尺，所以就這項限值而言，只有甲符合。調整方案須同時驗證各支管在自己的規定內，不可用跨距較寬鬆者覆蓋另一支。",
+    "explanation": "共用橫擔不會讓不同管線的許可跨距自動變成相同。二公尺小於甲的二點四公尺，但大於乙的一點八公尺，所以就這項限值而言，只有甲符合。調整方案須同時驗證各支管在自己的規定內，不可用跨距較寬鬆者覆蓋另一支。",
+    "optionExplanations": [
+      "採較寬鬆上限會讓乙超距",
+      "兩個分別的上限不是用平均值決定",
+      "正確：逐一對照各自上限，處理乙的超距",
+      "較小上限代表更嚴的布置條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 22 00 00 §3.1.8：管架、固定及導向",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2022%2000%2000.pdf#page=81"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1002",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1002,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "保溫配管的滑座高度協調",
+    "question": "冷水管核准使用有承壓托座的保溫支架。工地為節省高度，把普通窄金屬夾直接鎖在保溫材外並壓扁局部保溫。現場查驗何者較好？",
+    "options": [
+      "只要鋼夾的鋼材強度足夠即可",
+      "查明局部承壓、保溫連續性及支承型式是否保持核准性能",
+      "壓扁的保溫越薄就一定越不易結露",
+      "僅將變形外觀拍照，不必檢查冷水運行界面"
+    ],
+    "answer": 1,
+    "solution": "支架不只要傳遞配管重量，也須與冷水管保溫及隔汽介面相容。窄夾集中施壓可壓縮材料、破壞外側連續性，並改變熱與水氣路徑。應依核准的托座和保溫細部核對實裝，不能只以金屬件的強度合格推論整個支承界面符合。",
+    "explanation": "支架不只要傳遞配管重量，也須與冷水管保溫及隔汽介面相容。窄夾集中施壓可壓縮材料、破壞外側連續性，並改變熱與水氣路徑。應依核准的托座和保溫細部核對實裝，不能只以金屬件的強度合格推論整個支承界面符合。",
+    "optionExplanations": [
+      "鋼材夠強不代表保溫及隔汽未受損",
+      "正確：同時處理設備支承和維持外殼性能",
+      "保溫減薄可能增加表面凝結風險",
+      "照片只留狀態，不能取代介面查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 22 00 00 §3.1.8：管架、固定及導向",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2022%2000%2000.pdf#page=81"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1003",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1003,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "重力排水配管標高基準",
+    "question": "兩端均為同種圓形排水管，核准圖要求以下游端管底較低來判定坡向。工地上游測到管底 +180 mm，下游因不易接近只能量管頂 +232 mm；題設兩端內徑 75 mm，管頂指內緣。下游內管底與落差為何？",
+    "options": [
+      "+232 mm，向下 52 mm",
+      "+307 mm，向下 127 mm",
+      "+157 mm，向上 23 mm",
+      "+157 mm，向下 23 mm"
+    ],
+    "answer": 3,
+    "solution": "要比較坡向，兩端的高程應選相同的管壁基準。下游既已量到內管頂，就扣除七十五毫米內徑，換算內管底為正一百五十七毫米；比上游的正一百八十毫米低二十三毫米。直接拿下游管頂和上游管底相減會把管徑差當成高程落差。",
+    "explanation": "要比較坡向，兩端的高程應選相同的管壁基準。下游既已量到內管頂，就扣除七十五毫米內徑，換算內管底為正一百五十七毫米；比上游的正一百八十毫米低二十三毫米。直接拿下游管頂和上游管底相減會把管徑差當成高程落差。",
+    "optionExplanations": [
+      "未換成管底，而且方向不對",
+      "應從管頂扣除內徑，不能往上加",
+      "換算的高程對，但下游是下降不是升高",
+      "正確：統一管底基準且正確判斷落差方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 22 00 00 Plumbing：給排水、支架及導向",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2022%2000%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1004",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1004,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "立管重量與分層支承介面",
+    "question": "立管圖指定於若干樓層設垂直承重支架，另有連續的側向定位環。工地漏做一處承重座，認為相鄰定位環看起來牢固可代替。何者合理？",
+    "options": [
+      "核對立管重量的受力路徑與定位環的額定功能，不可逕以側向定位代替承重座",
+      "任何環型構件能定位就一定能承豎向重量",
+      "漏一處支架可不檢查，因立管水平淨空不變",
+      "只提高立管的表面塗層厚度即可彌補重量支承"
+    ],
+    "answer": 0,
+    "solution": "垂直承重與側向定位需要的反力方向、固定方式和可動條件不一定相同。漏做承重座會改變哪些樓層承擔管及其內容物重量，不能只看鄰近環件鎖得牢就借用其未驗證的能力。應依原核准力流或正式替代詳圖查驗。",
+    "explanation": "垂直承重與側向定位需要的反力方向、固定方式和可動條件不一定相同。漏做承重座會改變哪些樓層承擔管及其內容物重量，不能只看鄰近環件鎖得牢就借用其未驗證的能力。應依原核准力流或正式替代詳圖查驗。",
+    "optionExplanations": [
+      "正確：區分支架功能並確認重力傳到結構",
+      "環形外觀不能證明其可承豎向荷載",
+      "淨空沒變不能代替承重驗算",
+      "塗層不會提供缺少的豎向傳力路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 22 00 00 §3.1.8：管架、固定及導向",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2022%2000%2000.pdf#page=81"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1005",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1005,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "穿管套管的基準尺寸與保溫",
+    "question": "穿樓板的套管核准內徑 150 mm。管本體外徑 90 mm，兩側均有 20 mm 厚的連續保溫。假設完全同心，題定密封構造要求從完成保溫外緣至套管內壁的單側環隙至少 12 mm。何者正確？",
+    "options": [
+      "單側 30 mm，符合",
+      "單側 20 mm，符合",
+      "單側 10 mm，不符合",
+      "單側 40 mm，符合"
+    ],
+    "answer": 2,
+    "solution": "管的實際外包尺寸要加上兩邊各二十毫米保溫，外徑共一百三十毫米。套管內徑與保溫外徑的差是二十毫米，因同心置入，單側環隙只剩十毫米，小於題定最低值。忽略管上永久保溫會高估可留給密封介面的空間。",
+    "explanation": "管的實際外包尺寸要加上兩邊各二十毫米保溫，外徑共一百三十毫米。套管內徑與保溫外徑的差是二十毫米，因同心置入，單側環隙只剩十毫米，小於題定最低值。忽略管上永久保溫會高估可留給密封介面的空間。",
+    "optionExplanations": [
+      "使用裸管外徑，漏掉保溫厚度",
+      "直徑方向的總差不能當作單側環隙",
+      "正確：用完成後外徑計算徑向單側環隙正確",
+      "誤用尺寸差且未核對單側與兩側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 22 00 00 Plumbing：給排水、支架及導向",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2022%2000%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1006",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1006,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓地板套管標高與鋪面變更",
+    "question": "濕區套管頂標高固定。原完成面估算後，套管頂可突出 38 mm，後續地坪構造增厚 12 mm。新完工面相對套管頂會留多少突出高度？不作法規或標準值判定。",
+    "options": [
+      "50 mm",
+      "26 mm",
+      "38 mm",
+      "12 mm"
+    ],
+    "answer": 1,
+    "solution": "套管頂沒有升降，新增地坪厚度使完成面提高十二毫米。相對該完成面量取的突出量必減少同樣的高度，所以由三十八降為二十六毫米。現場應使用最終完成面基準對照核准的止水和收邊做法，而不能繼續使用底層的原估值。",
+    "explanation": "套管頂沒有升降，新增地坪厚度使完成面提高十二毫米。相對該完成面量取的突出量必減少同樣的高度，所以由三十八降為二十六毫米。現場應使用最終完成面基準對照核准的止水和收邊做法，而不能繼續使用底層的原估值。",
+    "optionExplanations": [
+      "把地坪提升當突出量增加",
+      "正確：原突出量減去完成面增高正確",
+      "漏掉後續完成面變更",
+      "只是地坪增量，不是剩餘突出量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 22 00 00 Plumbing：給排水、支架及導向",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2022%2000%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1007",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1007,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地下室穿牆套管與密封範圍",
+    "question": "穿牆管線已妥善固定，但查驗發現套管外緣與牆體間另有連通空隙，工地只展示內管與套管之間密封已完成。何者適當？",
+    "options": [
+      "內側環隙封完就可自行證明外側空隙也已阻水",
+      "只要內管外徑正確，套管與牆間空隙無關",
+      "塗裝管表即可取代牆體介面的查驗",
+      "分別核對內管到套管及套管到牆體的防護界面，不能以其一替代另一條漏水路徑"
+    ],
+    "answer": 3,
+    "solution": "穿牆區可能存在不只一條連續的水路，內管與套管間填塞合格，並不代表套管外側與牆體的防護也完整。應依核准詳圖逐段查驗材料、位置與連續性，確認沒有繞過內圈密封的隱藏路徑，才能把各個施工證據組成完整的阻水證明。",
+    "explanation": "穿牆區可能存在不只一條連續的水路，內管與套管間填塞合格，並不代表套管外側與牆體的防護也完整。應依核准詳圖逐段查驗材料、位置與連續性，確認沒有繞過內圈密封的隱藏路徑，才能把各個施工證據組成完整的阻水證明。",
+    "optionExplanations": [
+      "兩個界面不是同一圈密封",
+      "管外徑不會封閉外側連通縫",
+      "表面塗裝不能代表界面已連續封閉",
+      "正確：依實際可能的兩條水路逐一確認"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 22 00 00 Plumbing：給排水、支架及導向",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2022%2000%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1008",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1008,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "閥件推拉行程與保溫占用",
+    "question": "一處閥件的服務端沿同一直線須保留 160 mm 拔出行程。裸管架至連接端最近障礙 185 mm，但完成後的保溫加防護罩沿同一方向占 35 mm。何項合理？",
+    "options": [
+      "最終剩 150 mm，距題定需求少 10 mm",
+      "最終剩 185 mm，原裸管查驗已足",
+      "最終剩 220 mm，所以充足",
+      "只要目視能見到閥門，拔出行程可不計"
+    ],
+    "answer": 0,
+    "solution": "維修拔出量要從完成狀態的障礙物內緣起算，不是採裸管架階段的斷面。原有一百八十五毫米扣除新增遮罩與保溫的三十五毫米，實際行程只有一百五十毫米，比題定的一百六十毫米少十毫米，需在交付前協調保留足夠作業空間。",
+    "explanation": "維修拔出量要從完成狀態的障礙物內緣起算，不是採裸管架階段的斷面。原有一百八十五毫米扣除新增遮罩與保溫的三十五毫米，實際行程只有一百五十毫米，比題定的一百六十毫米少十毫米，需在交付前協調保留足夠作業空間。",
+    "optionExplanations": [
+      "正確：以完成配置正確核對有效維修行程",
+      "忽略後續構件侵入的範圍",
+      "把占去的長度錯當增加空間",
+      "看得到閥與能做拆裝是不同需求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 22 00 00 Plumbing：給排水、支架及導向",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2022%2000%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1009",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1009,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "溝槽接頭與配管熱變位試作",
+    "question": "工地擬用某款溝槽接頭取代核准計畫的指定型式，同事看到兩者外殼形狀相同，就認定都具有相同的縱向伸縮與轉角能力。何者合理？",
+    "options": [
+      "所有溝槽接頭都具有完全相同的位移能力",
+      "只按外殼形狀就可確認運轉路徑",
+      "需核實接頭系列及核准能力，並比對支承、工作壓力與運轉變位整體配置",
+      "用產品的最大標稱直徑就能推算允許轉角"
+    ],
+    "answer": 2,
+    "solution": "不同系列接頭可能為剛性連接或可容許特定變位，即使外形與管徑相似，也不表示行程、承載與配管反力相同。應查正式產品資料及核准配管配置，將替代接頭和支承、導向與工作條件一起檢討。不能只憑外殼幾何作功能等效認定。",
+    "explanation": "不同系列接頭可能為剛性連接或可容許特定變位，即使外形與管徑相似，也不表示行程、承載與配管反力相同。應查正式產品資料及核准配管配置，將替代接頭和支承、導向與工作條件一起檢討。不能只憑外殼幾何作功能等效認定。",
+    "optionExplanations": [
+      "不同接頭系列可能有不同功能",
+      "外形不足以代表內部機構或設計值",
+      "正確：查核配套與系統相容性，可避免任意替代",
+      "直徑不能決定允許轉角或行程"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 22 00 00 Plumbing：給排水、支架及導向",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2022%2000%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1010",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1010,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "配管附件附重與獨立固定",
+    "question": "一大型控制閥比同長管配件重許多。核准圖指定閥兩旁有附加支承，施工端以相鄰直管支距未超限為由省略。何者較合理？",
+    "options": [
+      "直管跨距合規即證明大型閥的集中荷重被正確支承",
+      "應另外查閥件的集中附重、受力和拆裝工況，不以一般跨距取代局部支承",
+      "附重只會改變管色，不影響支撐",
+      "只要保溫同厚便能忽略附重差"
+    ],
+    "answer": 1,
+    "solution": "普通直管的最大支距是依其分布荷重及一般安裝條件選定，不能一律涵蓋大型設備的集中重量或維修拆裝時所需支承。省略核准的閥兩側支架會改變接頭及鄰近管段的受力，應依實際重量、結構附件和使用工況確認局部支承。",
+    "explanation": "普通直管的最大支距是依其分布荷重及一般安裝條件選定，不能一律涵蓋大型設備的集中重量或維修拆裝時所需支承。省略核准的閥兩側支架會改變接頭及鄰近管段的受力，應依實際重量、結構附件和使用工況確認局部支承。",
+    "optionExplanations": [
+      "分布載重的跨距條件不能覆蓋集中荷重",
+      "正確：以閥件和相應拆裝狀態檢查局部傳力",
+      "附重會增加支架與接頭作用",
+      "保溫同厚不代表整套管件重量一樣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 22 00 00 §3.1.8：管架、固定及導向",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2022%2000%2000.pdf#page=81"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1011",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1011,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "架空管架樓層結構固定界面",
+    "question": "原核准吊架固定於樓板，現場因設備相碰改固定在非承重隔間頂框，圖面未核認頂框承受此重量。哪項合宜？",
+    "options": [
+      "隔間頂框能定位板材，就必能承所有管重",
+      "只要吊架中心對正，就不需查承載母體",
+      "多用幾支相同螺絲即可代替結構認可",
+      "核對替代固定母體、荷載路徑與設計批准，不可用非承重頂框私自代替"
+    ],
+    "answer": 3,
+    "solution": "管線的重量需經吊件和固定母體送到可承載的主體結構。原來釘在樓板的接合不能原封不動套到功能不同的隔間頂框；外觀有吊起來也不代表母材具承載能力。應先確認現況與干涉原因，再按核准替代位置及連接細部施工。",
+    "explanation": "管線的重量需經吊件和固定母體送到可承載的主體結構。原來釘在樓板的接合不能原封不動套到功能不同的隔間頂框；外觀有吊起來也不代表母材具承載能力。應先確認現況與干涉原因，再按核准替代位置及連接細部施工。",
+    "optionExplanations": [
+      "能固定隔間板不代表能承受外加管重",
+      "位置對正不能證明所依附的母體適用",
+      "增加螺絲不能解決未知的整體承載路徑",
+      "正確：從固定母體及整條傳力路徑查核變更"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 22 00 00 §3.1.8：管架、固定及導向",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2022%2000%2000.pdf#page=81"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1012",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1012,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "露明管線支座與表面防護修整",
+    "question": "同一路露明配管已完成防護塗層，追加支座時使夾具旁局部露出基材。原保護漆膜要求在該環境維持連續，查驗如何處理？",
+    "options": [
+      "只要是支座旁邊，露出基材永久不須處理",
+      "先記錄損傷與位置，依核准配套修整，並確認隱蔽接觸處也有適當防護",
+      "以任意同色筆塗過即可證明原防護恢復",
+      "保留照片即可替代塗裝修整及品質記錄"
+    ],
+    "answer": 1,
+    "solution": "新增支座可能在安裝時磨破管面的防護層，露出的基材即成為局部耐久弱點。不能因表面顏色相近就視為原防護功能恢復。應依核准的材料與工法確認可用修整方案，特別關注之後重疊、遮蔽或難以再接近的部位，並保留追蹤紀錄。",
+    "explanation": "新增支座可能在安裝時磨破管面的防護層，露出的基材即成為局部耐久弱點。不能因表面顏色相近就視為原防護功能恢復。應依核准的材料與工法確認可用修整方案，特別關注之後重疊、遮蔽或難以再接近的部位，並保留追蹤紀錄。",
+    "optionExplanations": [
+      "所在位置不能免除腐蝕或耐久風險",
+      "正確：處理的是防護連續性，不只外觀",
+      "同色不表示塗膜與原系統相容",
+      "照片只能記錄，不會替代修整與查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC｜UFGS 22 00 00 Plumbing：給排水、支架及導向",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2022%2000%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-940",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 940,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱環境量測",
+    "question": "閱覽區兩個方案量得空氣溫度均為 20°C、平均輻射溫度均為 26°C。題設甲的對流及輻射熱傳係數比為 1:1，乙為 2:1。按熱傳係數加權，甲乙作用溫度依序為何？",
+    "options": [
+      "23°C、22°C",
+      "23°C、24°C",
+      "26°C、20°C",
+      "23°C、23°C"
+    ],
+    "answer": 0,
+    "solution": "甲等權平均為 23°C；乙以對流權重 2、輻射權重 1 計算，為 (2×20＋26)／3＝22°C。氣溫較低時，對流比重增加會讓作用溫度更接近氣溫，而不是更接近較暖的輻射環境。",
+    "explanation": "甲等權平均為 23°C；乙以對流權重 2、輻射權重 1 計算，為 (2×20＋26)／3＝22°C。氣溫較低時，對流比重增加會讓作用溫度更接近氣溫，而不是更接近較暖的輻射環境。",
+    "optionExplanations": [
+      "正確：各依題給熱傳係數比加權。",
+      "把乙較高權重放在輻射。",
+      "忽略一種同時存在的熱交換。",
+      "乙的對流權重不是一半。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE：作用溫度定義",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/55_2010_i_k_l_m_n_r_final_07092013.pdf#page=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-941",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 941,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱環境量測",
+    "question": "取暖展牆旁甲位面向、背向的平面輻射溫度為 29°C、21°C，乙位為 25°C、25°C。這兩組的簡單對向平均恰相同。只問對向不對稱幅度，何者正確？",
+    "options": [
+      "兩處均為 4°C",
+      "甲 8°C，乙 0°C",
+      "兩處均為 0°C",
+      "甲小於乙"
+    ],
+    "answer": 1,
+    "solution": "局部方向性指標比較同位置相反方向的差值，不是其簡單平均。甲為 29−21＝8°C、乙為零。同樣的對向平均無法表示從相反方向施於人體的輻射狀況相同。",
+    "explanation": "局部方向性指標比較同位置相反方向的差值，不是其簡單平均。甲為 29−21＝8°C、乙為零。同樣的對向平均無法表示從相反方向施於人體的輻射狀況相同。",
+    "optionExplanations": [
+      "將甲的差再除二，而且乙並沒有差。",
+      "正確：保留對向差再比較兩處。",
+      "平均先消掉了題目要看的方向差。",
+      "甲的對向差實際上較大。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Thermal Comfort",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-942",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 942,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱環境量測",
+    "question": "黑球溫度計被調整後的新氣流直吹，房內表面輻射狀態沒有變。見球溫讀數更接近氣溫，管理員便認定輻射場也已下降。下一步應做哪項？",
+    "options": [
+      "不測氣流，黑球只受輻射",
+      "調黑球影像白平衡",
+      "量黑球附近空氣溫度及流速，依熱平衡重估平均輻射溫度",
+      "將黑球包覆後沿用原換算"
+    ],
+    "answer": 2,
+    "solution": "球體同時作輻射及對流熱交換。送風提高時即使周遭輻射固定，讀數也可能向空氣溫度靠近。推算平均輻射溫度時須使用該位置有代表性的空氣溫度與風速，而不是直接沿用球溫。",
+    "explanation": "球體同時作輻射及對流熱交換。送風提高時即使周遭輻射固定，讀數也可能向空氣溫度靠近。推算平均輻射溫度時須使用該位置有代表性的空氣溫度與風速，而不是直接沿用球溫。",
+    "optionExplanations": [
+      "近旁空氣也會帶走或供給顯熱。",
+      "影像色彩不是熱傳校準。",
+      "正確：納入被改變的對流條件，才能推論輻射。",
+      "改變感測器外殼就改變其傳熱特性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Measurement and Instruments",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_ch38/f25_ch38_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-943",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 943,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱環境量測",
+    "question": "把原讀 16°C 的溫度探頭放到固定 26°C 的室內，授課採一階響應模型。過一個時間常數後，尚未反應的差值是原差的 37%；讀值為何？",
+    "options": [
+      "16.0°C",
+      "19.7°C",
+      "26.0°C",
+      "22.3°C"
+    ],
+    "answer": 3,
+    "solution": "初始差值為 26−16＝10°C。經過一個時間常數後還差 10×0.37＝3.7°C，探頭由低溫側接近終值，因此是 26−3.7＝22.3°C。縮短取樣間隔並不會讓探頭當下已平衡。",
+    "explanation": "初始差值為 26−16＝10°C。經過一個時間常數後還差 10×0.37＝3.7°C，探頭由低溫側接近終值，因此是 26−3.7＝22.3°C。縮短取樣間隔並不會讓探頭當下已平衡。",
+    "optionExplanations": [
+      "忽略探頭已從原溫度上升。",
+      "把未反應量誤作已反應量。",
+      "一個時間常數不代表完全平衡。",
+      "正確：用終值扣除尚未追上的差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Measurement and Instruments",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_ch38/f25_ch38_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-944",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 944,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱環境量測",
+    "question": "紅外線儀掃描亮面鋁收邊，移動角度後顯示溫度大變，但同處接觸式測點相對穩定。最先查什麼？",
+    "options": [
+      "發射率設定、環境反射與量測幾何",
+      "只看最亮的單一像素",
+      "只量鋁厚度",
+      "以角度平均取代所有驗證"
+    ],
+    "answer": 0,
+    "solution": "亮面金屬的發射率較低時，儀器可能收到不可忽視的周圍反射，而且角度改變會變換反射源。應核對發射率設定、背景與觀看角度，再選合適參考量測做交叉確認。",
+    "explanation": "亮面金屬的發射率較低時，儀器可能收到不可忽視的周圍反射，而且角度改變會變換反射源。應核對發射率設定、背景與觀看角度，再選合適參考量測做交叉確認。",
+    "optionExplanations": [
+      "正確：對準輻射收訊可能的主要偏差。",
+      "影像更亮不等於表面真溫度更高。",
+      "厚度不是此項輻射讀值的直接校正數據。",
+      "未知的反射偏差不會保證互相抵銷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Measurement and Instruments",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_ch38/f25_ch38_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-945",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 945,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部熱不適",
+    "question": "甲乙座位平均的空氣溫度皆 23°C。甲的坐姿頭部 25°C、腳踝 21°C；乙兩高度皆 23°C。只比頭至足踝間的實際垂直溫差，何者正確？",
+    "options": [
+      "兩座均為零，因平均相同",
+      "甲頭較暖 4°C，乙無差",
+      "須先查服裝才有溫差",
+      "乙因頭部溫度較低，溫差較大"
+    ],
+    "answer": 1,
+    "solution": "垂直溫差由同座位的頭部與足踝兩點相減，甲為 4°C，乙為 0°C。服裝等輸入會影響某人對差異的接受程度，但不會改變已量到的溫度剖面，故不能用兩座空氣平均替代。",
+    "explanation": "垂直溫差由同座位的頭部與足踝兩點相減，甲為 4°C，乙為 0°C。服裝等輸入會影響某人對差異的接受程度，但不會改變已量到的溫度剖面，故不能用兩座空氣平均替代。",
+    "optionExplanations": [
+      "均值相同，個別高度仍可能不同。",
+      "正確：指出垂直差及方向，沒有外推到合規結論。",
+      "衣著不是溫度差的計算變數。",
+      "乙兩高度相同，這項差值為零。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Standard 55：人員熱環境條件",
+        "url": "https://www.ashrae.org/technical-resources/bookstore/standard-55-thermal-environmental-conditions-for-human-occupancy"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-946",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 946,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部熱不適",
+    "question": "兩處平均風速同為 0.20 m/s 且氣溫相同；風速標準差甲 0.02、乙 0.08 m/s。題定擾動強度＝標準差除平均風速。何者正確？",
+    "options": [
+      "甲 40%、乙 10%",
+      "皆 20%",
+      "甲 10%、乙 40%，乙較波動",
+      "甲 2%、乙 8%，均值已足夠"
+    ],
+    "answer": 2,
+    "solution": "將各自的風速標準差除以同樣的 0.20，得到甲 10%、乙 40%。平均速度不能呈現風速的短時變動；哪處人員較不適還需考慮其實際暴露及適用的舒適條件。",
+    "explanation": "將各自的風速標準差除以同樣的 0.20，得到甲 10%、乙 40%。平均速度不能呈現風速的短時變動；哪處人員較不適還需考慮其實際暴露及適用的舒適條件。",
+    "optionExplanations": [
+      "顛倒兩處。",
+      "誤將平均風速當成是在計的比值。",
+      "正確：保留測得風速波動的差異。",
+      "直接將原標準差變成百分數，未除平均。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Measurement and Instruments",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_ch38/f25_ch38_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-947",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 947,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部熱不適",
+    "question": "冬季冷玻璃旁的坐席感到小腿冷風，試查窗周接縫未發現外氣滲入，玻璃內表面溫度很低。尚應比較哪種氣流機制？",
+    "options": [
+      "氣密沒漏就沒有任何室內流動",
+      "低表面溫度只影響建物外部",
+      "只有室外風大才可能有地面流",
+      "室內近窗空氣遇冷變密下沉後，沿近地面流動"
+    ],
+    "answer": 3,
+    "solution": "低溫玻璃即使不漏氣，也可能冷卻室內相鄰空氣使其因浮力差下降。沿腳踝高度查風速、溫度與窗面可區分由室內自然對流造成的問題；氣密試驗排除不了這條路徑。",
+    "explanation": "低溫玻璃即使不漏氣，也可能冷卻室內相鄰空氣使其因浮力差下降。沿腳踝高度查風速、溫度與窗面可區分由室內自然對流造成的問題；氣密試驗排除不了這條路徑。",
+    "optionExplanations": [
+      "把氣密與室內空氣運動混為一談。",
+      "室內側玻璃與室內有熱交換。",
+      "室內密度差也足以形成局部流動。",
+      "正確：不需穿縫外氣也可解釋冷風感。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Thermal Comfort",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-948",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 948,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部熱不適",
+    "question": "更衣室木面與石面的地面表溫相同，均低於足底。為何赤腳剛接觸石面可能更冰？",
+    "options": [
+      "材料熱物性不同，初始接觸時由腳流出的熱量不必相同",
+      "石面必然漏測至少 3°C",
+      "石材當下把室內濕度降到零",
+      "等溫就不可能有任何觸感差別"
+    ],
+    "answer": 0,
+    "solution": "初期熱流除溫差外，還受材料傳導、蓄熱及接觸條件影響。石面若能更快速吸收足底熱量，會使人暫感較冷；這並不表示兩種地材表面實際有溫差。",
+    "explanation": "初期熱流除溫差外，還受材料傳導、蓄熱及接觸條件影響。石面若能更快速吸收足底熱量，會使人暫感較冷；這並不表示兩種地材表面實際有溫差。",
+    "optionExplanations": [
+      "正確：區分地面溫度與接觸熱通量。",
+      "題設已確認兩者表溫相同。",
+      "短時肢體接觸並不靠改變室內濕度解釋。",
+      "熱流不同仍可造成觸感差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Thermal Comfort",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-949",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 949,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部熱不適",
+    "question": "同一辦公工位上午受低溫氣流、下午受直射陽光。兩段都有不適，但整天平均作用溫度符合計畫。哪種資料最能對應後續改善措施？",
+    "options": [
+      "保留全天一個平均值",
+      "保留占用時序，分時查低溫氣流與直接輻射暴露",
+      "改用整日最低乾球",
+      "將早晚的冷熱票抵銷不再處理"
+    ],
+    "answer": 1,
+    "solution": "局部氣流的對流與直射日光的輻射可在同一位置不同時段引起不適，日平均可能掩蓋兩者。保留時序、座位及感測條件，才能判斷需要調送風還是查遮陽。",
+    "explanation": "局部氣流的對流與直射日光的輻射可在同一位置不同時段引起不適，日平均可能掩蓋兩者。保留時序、座位及感測條件，才能判斷需要調送風還是查遮陽。",
+    "optionExplanations": [
+      "平均把成因及時間特徵掩蓋。",
+      "正確：讓措施對得到實際發生的環境及時段。",
+      "最低乾球也無法指出下午的日照負擔。",
+      "平均接近中性不代表兩段都沒有問題。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Thermal Comfort",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-950",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 950,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間熱環境",
+    "question": "每隔 10 分鐘得到四筆作用溫度，甲為 22、24、22、24°C，乙為 21、23、24、25°C。僅描述觀察段的變化模式。",
+    "options": [
+      "甲乙均單向漂移",
+      "甲乙均呈重複週期",
+      "甲反覆升降，乙逐筆上升",
+      "用第一筆可單獨確定週期"
+    ],
+    "answer": 2,
+    "solution": "甲在同樣的兩個溫度間交替升降，乙在這幾筆觀測中始終朝同一方向升高。可先區別往返與單向變動，但未量到的時段不能由短序列推成永久固定週期。",
+    "explanation": "甲在同樣的兩個溫度間交替升降，乙在這幾筆觀測中始終朝同一方向升高。可先區別往返與單向變動，但未量到的時段不能由短序列推成永久固定週期。",
+    "optionExplanations": [
+      "甲有多次反向。",
+      "乙沒有往復。",
+      "正確：依觀察到的方向分類，不假定更長期行為。",
+      "週期辨識需要時間序列而不只第一筆。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE：室內熱環境時間變動概念",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/55_2010_f_published.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-951",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 951,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間熱環境",
+    "question": "測得已占用的 30 分鐘中，5 分鐘作用溫度 27°C，其餘 25 分鐘為 23°C。專案要求另列高於 25°C 的時間比例，不問法規。怎樣報？",
+    "options": [
+      "報平均 23.7°C 即可",
+      "超出 83.3%",
+      "超出 5%",
+      "超出約 16.7%，平均約 23.7°C"
+    ],
+    "answer": 3,
+    "solution": "等時間加權平均為 (5×27＋25×23)／30＝23.67°C；高於 25°C 的比例則為 5／30＝16.67%。一個是時間均值，一個是超過門檻的時間占比，不能相互代替。",
+    "explanation": "等時間加權平均為 (5×27＋25×23)／30＝23.67°C；高於 25°C 的比例則為 5／30＝16.67%。一個是時間均值，一個是超過門檻的時間占比，不能相互代替。",
+    "optionExplanations": [
+      "平均對但漏掉題目特別要求的超出比例。",
+      "誤用低於門檻的 25 分鐘。",
+      "五分鐘不是百分比，須除總分鐘數。",
+      "正確：平均和超時比例分開計算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE：室內熱環境時間變動概念",
+        "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/55_2010_f_published.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-952",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 952,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "時間熱環境",
+    "question": "櫃檯人員從冷儲藏室進入暖前場。顧問以穩態模型比較已停留一小時的工位，哪種結論可支持？",
+    "options": [
+      "能比較穩定情境，但不可直接拿該結果預測剛進門幾分鐘的感覺",
+      "室溫固定就能保證人隨時感受相同",
+      "只量走廊溫度足以判斷工位",
+      "剛進入的反應可直接定前場長時舒適"
+    ],
+    "answer": 0,
+    "solution": "穩態分析假設人員和熱環境的輸入相對穩定，適合在明確條件下比較。剛從不同熱環境進入時，生理狀態與感覺仍可能受先前暴露影響，不應未經處理直接沿用穩態結論。",
+    "explanation": "穩態分析假設人員和熱環境的輸入相對穩定，適合在明確條件下比較。剛從不同熱環境進入時，生理狀態與感覺仍可能受先前暴露影響，不應未經處理直接沿用穩態結論。",
+    "optionExplanations": [
+      "正確：限定在方法可支持的工況。",
+      "空氣溫度相同仍可能有轉換與調節效應。",
+      "走廊環境不等同前場工位。",
+      "短時適應不能單獨證明長時表現。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Thermal Comfort",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-953",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 953,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風與個人控制",
+    "question": "一辦公樓上午可由人員開窗且不供機械冷房，下午冷房運轉且窗鎖閉。若用自適應舒適模型，哪個理由不能單獨支持全天適用？",
+    "options": [
+      "分開核對兩時段設備開關",
+      "建築有可開窗，所以不論模式都能採用",
+      "窗可操作的時段需另確認使用條件",
+      "檢核住用者有否實際調節的機會"
+    ],
+    "answer": 1,
+    "solution": "自適應條件與作業模式和占用者的實際調節能力相關，而不是圖面上窗戶型式。下午機械冷房且不許開窗，應就該時段確認適用方法，不能用上午狀態代替。",
+    "explanation": "自適應條件與作業模式和占用者的實際調節能力相關，而不是圖面上窗戶型式。下午機械冷房且不許開窗，應就該時段確認適用方法，不能用上午狀態代替。",
+    "optionExplanations": [
+      "分段驗證可防止誤用模型。",
+      "正確：只靠建物有可開窗就套全天，忽略題設實況。",
+      "確認可操作時段是適當步驟。",
+      "核對使用者的調節機會與限制是相關條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE：Thermal Comfort Tool",
+        "url": "https://cbe.berkeley.edu/research/cbe-thermal-comfort-tool/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-954",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 954,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風與個人控制",
+    "question": "兩週的室內作用溫度同為 26°C。A 週近期外氣持續偏涼，B 週持續偏熱。其他自適應模式適用前提均符合。何以不必然得到相同舒適判斷？",
+    "options": [
+      "此法完全不會使用外部環境",
+      "同室溫永遠有相同舒適目標",
+      "近期外氣代表值可以移動舒適帶",
+      "要把當天室外最高溫直接當室內溫度"
+    ],
+    "answer": 2,
+    "solution": "自適應模型會依近期室外熱環境的代表值調整期望溫度和舒適範圍。兩週的室內數字雖同，位置相對於各自的舒適帶可能不同；仍應依所選方法定義計取室外量。",
+    "explanation": "自適應模型會依近期室外熱環境的代表值調整期望溫度和舒適範圍。兩週的室內數字雖同，位置相對於各自的舒適帶可能不同；仍應依所選方法定義計取室外量。",
+    "optionExplanations": [
+      "模型運用了室外天氣的代表輸入。",
+      "需比較室內狀態相對於各自基準的位置。",
+      "正確：指出外部熱經驗與舒適帶的關聯。",
+      "外氣最高值不等同室內作用溫度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Thermal Comfort",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch09/F25_Ch09_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-955",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 955,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風與個人控制",
+    "question": "共享研習室的風扇有同一總開關，由管理員操作；部分座位怕吹、另一組想加速。哪個調查可區別個人選擇及局部暴露？",
+    "options": [
+      "只問覺得熱的人",
+      "量房間正中心並當所有人相同",
+      "有風扇便視為每一位有個人控制",
+      "各座位測風速，另問誰可控制、速度可如何調"
+    ],
+    "answer": 3,
+    "solution": "局部風速取決於氣流分布及所在位置，設備存在並不等於每人都能調整它。應同時盤點各座位的風速分布與控制可及性，才能區分個人的暴露及能否自己改變。",
+    "explanation": "局部風速取決於氣流分布及所在位置，設備存在並不等於每人都能調整它。應同時盤點各座位的風速分布與控制可及性，才能區分個人的暴露及能否自己改變。",
+    "optionExplanations": [
+      "忽略另一組使用者及其空間條件。",
+      "中心測值不能代表邊緣、正下方等區位。",
+      "設備與控制權是不同事實。",
+      "正確：並行核對物理量和可操作性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE：可開窗與個人控制研究",
+        "url": "https://cbe.berkeley.edu/research/operable-windows-personal-control-thermal-comfort/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-956",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 956,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱舒適現場調查",
+    "question": "館舍評估按計畫每季巡查。原資料在冬季開館前，無人可回答；驗證目標卻是滿座午後的空調舒適。怎麼選下一次測試條件？",
+    "options": [
+      "配對實際占用時段，記錄空調模式並同時取得物理量和人員回饋",
+      "用開館前數據直接推為滿座",
+      "只在室外量風速",
+      "問工作人員猜測午後使用者的投票即可"
+    ],
+    "answer": 0,
+    "solution": "人員活動、設備與遮陽狀態可以隨時段變動，空館的物理量也無法替代在席者回饋。做舒適驗證應把實際要回答的占用、運轉條件、量測與問卷的時空對在一起。",
+    "explanation": "人員活動、設備與遮陽狀態可以隨時段變動，空館的物理量也無法替代在席者回饋。做舒適驗證應把實際要回答的占用、運轉條件、量測與問卷的時空對在一起。",
+    "optionExplanations": [
+      "正確：使證據與要驗證的使用情境匹配。",
+      "空館和滿座的環境負載及人員反應不同。",
+      "室外風速不能替代受評工位熱環境。",
+      "推測不等於從當時占用者取得回饋。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE：熱舒適現場量測與調查方法",
+        "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/Standards%20and%20Guidelines/Standards%20Addenda/55_2010_opq_Final_08012013.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-957",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 957,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱感模型的輸入",
+    "question": "方案報告掌握夏衣、冬衣各一組模型結果，個別分別偏涼與偏暖。專案部門想平均兩組服裝熱阻，只呈現一個結果並稱兩組均可接受。建議怎麼修？",
+    "options": [
+      "平均熱阻可保證每組都舒適",
+      "各穿著條件分別列結果，不以單一平均值代替兩組",
+      "只按服裝顏色分類熱阻",
+      "兩組同濕度即同熱感"
+    ],
+    "answer": 1,
+    "solution": "服裝熱阻改變人體散熱；較厚或較薄的衣著各有其對應的熱反應。平均輸入可能掩蓋某組經歷的偏差，不能保證兩組的預測都合格；應分別報出假設與結果。",
+    "explanation": "服裝熱阻改變人體散熱；較厚或較薄的衣著各有其對應的熱反應。平均輸入可能掩蓋某組經歷的偏差，不能保證兩組的預測都合格；應分別報出假設與結果。",
+    "optionExplanations": [
+      "平均值無法揭示兩端是否都符合。",
+      "正確：保留模型各組服裝差異及對應結果。",
+      "顏色不等於服裝系統的熱阻。",
+      "即使相對濕度相同，衣著仍改變散熱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE：Thermal Comfort Tool",
+        "url": "https://cbe.berkeley.edu/research/cbe-thermal-comfort-tool/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-958",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 958,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱舒適現場調查",
+    "question": "一間教室的 12 個人各投一票熱感：6 人投 −2，6 人投 ＋2。問卷沒有任何中性票。哪種資料摘要正確？",
+    "options": [
+      "平均零，所以人人都選零",
+      "平均 2，因負票要先取絕對值",
+      "平均零，但無人投中性，另報分布與座位資訊",
+      "兩組答案抵銷後樣本為零"
+    ],
+    "answer": 2,
+    "solution": "一般平均取代數總和，六張 −2 跟六張 ＋2 抵消，均值是零票；樣本仍有十二人，且沒有任何中性票。呈現分布、時間和座位等有助區分相反的熱感來源。",
+    "explanation": "一般平均取代數總和，六張 −2 跟六張 ＋2 抵消，均值是零票；樣本仍有十二人，且沒有任何中性票。呈現分布、時間和座位等有助區分相反的熱感來源。",
+    "optionExplanations": [
+      "平均為零不能判為個別為零。",
+      "絕對偏離均值不是一般平均。",
+      "正確：同時保留平均與兩群分布。",
+      "票值總和不會使真實樣本數消失。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE：熱舒適現場量測與調查方法",
+        "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/Standards%20and%20Guidelines/Standards%20Addenda/55_2010_opq_Final_08012013.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-959",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 959,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "自然通風與個人控制",
+    "question": "教室有兩面可開口，但老師座位只可操作一側，另一側開口在管制區且現行時段鎖著。報告假定所有人可自行同時開兩側。審查先做何事？",
+    "options": [
+      "按圖面開口數認定必有穿堂風",
+      "把可開窗面積當成個人權限",
+      "用室外風速推知誰可開窗",
+      "查實際氣流路徑、開口控制權及操作時段"
+    ],
+    "answer": 3,
+    "solution": "通風模式要同時取決於實體路徑和設備操作情境。只有圖上的兩個可開口，不代表它們日常能同時打開，也不能認定使用者有權調整兩個開口，應按現實條件另做情境。",
+    "explanation": "通風模式要同時取決於實體路徑和設備操作情境。只有圖上的兩個可開口，不代表它們日常能同時打開，也不能認定使用者有權調整兩個開口，應按現實條件另做情境。",
+    "optionExplanations": [
+      "開口數不代表實際開啟和壓差。",
+      "幾何面積不可能證明操作權。",
+      "外風可提供動力但不代表可操作。",
+      "正確：核對實際運轉和物理路徑後再採合理模式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE：可開窗與個人控制研究",
+        "url": "https://cbe.berkeley.edu/research/operable-windows-personal-control-thermal-comfort/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-960",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 960,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱環境量測",
+    "question": "顧問想分辨兩房約 0.4°C 的平均輻射溫差，但同位置並置的兩台儀器穩定相差 0.6°C，尚未校正。如何最有證據？",
+    "options": [
+      "交叉校正或同器交換位置重測，報量測不確定性",
+      "憑肉眼推溫差",
+      "固定將讀值較高的儀器放到假定較暖的房",
+      "顯示器能讀小數就證明足以分辨"
+    ],
+    "answer": 0,
+    "solution": "已有的儀器差比欲分辨的訊號還大，不能把日後觀察到的小差值直接歸因於房間。校對基準、交換量測設備和記錄布點及不確定性，可避免量測誤差與真差異混淆。",
+    "explanation": "已有的儀器差比欲分辨的訊號還大，不能把日後觀察到的小差值直接歸因於房間。校對基準、交換量測設備和記錄布點及不確定性，可避免量測誤差與真差異混淆。",
+    "optionExplanations": [
+      "正確：先確認能否在所需尺度量清楚。",
+      "肉眼不是適合的溫度比較量測。",
+      "固定挑表會把儀器與房間差綁在一起。",
+      "顯示位數本身不能證明準確度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：Measurement and Instruments",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_ch38/f25_ch38_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-961",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 961,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱環境量測",
+    "question": "窗邊坐席被直射陽光命中，但現有乾球探頭設在無直射的大廳內牆。哪個追加量測切合人員輻射暴露？",
+    "options": [
+      "只看內牆氣溫即可",
+      "記錄窗位日照、受照人體位置和遮陽狀態，引入太陽輻射分析",
+      "用室內照度直接換算作用溫度",
+      "把人員受到的日照排除為儀器偏差"
+    ],
+    "answer": 1,
+    "solution": "短波輻射可增加人體熱負荷，且在同一房間內對不同坐席可能不同。額外證據應描述陽光是否照到人、什麼時段及遮陽是否生效，而不是只依無直射位置的乾球數值。",
+    "explanation": "短波輻射可增加人體熱負荷，且在同一房間內對不同坐席可能不同。額外證據應描述陽光是否照到人、什麼時段及遮陽是否生效，而不是只依無直射位置的乾球數值。",
+    "optionExplanations": [
+      "乾球值沒有包含窗邊人體的輻射負擔。",
+      "正確：按人體位置和日照狀態補齊相關熱負荷資訊。",
+      "照度是視覺加權，不可直接等同熱環境量。",
+      "日照到達人員是本題想量的訊號，不是誤差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UC Berkeley CBE：Thermal Comfort Tool",
+        "url": "https://cbe.berkeley.edu/research/cbe-thermal-comfort-tool/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-916",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 916,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災害防救計畫",
+    "question": "建築與土木團隊準備把兩類事件分列中央災害防救業務主管機關：甲為地震導致土壤液化，乙為單純河川溢淹水災。只依《災害防救法》第3條第1項，分別是哪個機關？",
+    "options": [
+      "甲內政部、乙經濟部",
+      "甲經濟部、乙內政部",
+      "兩者均農業部",
+      "兩者均環境部"
+    ],
+    "answer": 0,
+    "solution": "災害別決定本題所問的中央業務主管機關。震災明列包括土壤液化，由內政部負責；水災列在經濟部。這只是法條所列分工，不表示緊急應變時地方政府或其他機關不必參與。",
+    "explanation": "災害別決定本題所問的中央業務主管機關。震災明列包括土壤液化，由內政部負責；水災列在經濟部。這只是法條所列分工，不表示緊急應變時地方政府或其他機關不必參與。",
+    "optionExplanations": [
+      "正確：兩項各按災種對應正確",
+      "互換了兩個災種分工",
+      "農業部的列舉災害不含本題二者",
+      "環境部不主管這兩類法定災種"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "災害防救法 第3條（114 年 5 月 28 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-917",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 917,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災害防救計畫",
+    "question": "某依法認定的公共事業擬定了自己掌理事項的災害防救業務計畫，依循全國基本計畫。只依《災害防救法》第19條第1項，應送何機關核定？",
+    "options": [
+      "送鄉鎮市災害防救會報核定",
+      "送中央目的事業主管機關核定",
+      "公共事業自行簽署即完成核定",
+      "送所在地建築師公會核定"
+    ],
+    "answer": 1,
+    "solution": "公共事業的業務計畫須依全國基本計畫擬訂，但核定不是由自己也非由該案所在地核定。第19條第1項指定中央目的事業主管機關，與中央災害防救業務主管機關自己訂業務計畫的規定不同。",
+    "explanation": "公共事業的業務計畫須依全國基本計畫擬訂，但核定不是由自己也非由該案所在地核定。第19條第1項指定中央目的事業主管機關，與中央災害防救業務主管機關自己訂業務計畫的規定不同。",
+    "optionExplanations": [
+      "誤用地區性會報層級",
+      "正確：依法由中央目的事業主管機關核定",
+      "擬訂主體不是其核定主體",
+      "公會沒有這個核定權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "災害防救法 第19條（114 年 5 月 28 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-918",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 918,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災害防救計畫",
+    "question": "縣政府已核定地區災害防救計畫，依調查發現部分土地使用安排須隨新規劃調整。只問《災害防救法》第20條第3項對縣政府的義務。何者適當？",
+    "options": [
+      "防救計畫和土地使用計畫完全無關",
+      "可把防救計畫視作一律直接變更地籍",
+      "應配合地區災害防救計畫調整土地使用計畫",
+      "只需請公共事業自行畫避難地圖"
+    ],
+    "answer": 2,
+    "solution": "第20條第3項明定直轄市及縣市政府應配合地區的災害防救計畫調整土地使用計畫。這是計畫銜接義務，不表示核定防救計畫便等於各土地已完成法定分區變更或地籍登記。",
+    "explanation": "第20條第3項明定直轄市及縣市政府應配合地區的災害防救計畫調整土地使用計畫。這是計畫銜接義務，不表示核定防救計畫便等於各土地已完成法定分區變更或地籍登記。",
+    "optionExplanations": [
+      "否定法文明定的計畫連動",
+      "把上位調整義務誤為直接完成地籍程序",
+      "正確：符合地方政府的規劃義務",
+      "個別地圖不代替土地使用計畫調整"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "災害防救法 第20條（114 年 5 月 28 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-919",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 919,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災害防救計畫",
+    "question": "兩個地區災害防救計畫的交界配置有實質牴觸，彼此協商仍無法解決。僅依《災害防救法》第21條，應報哪一機關協調？",
+    "options": [
+      "兩地地政事務所共同協調即可",
+      "以較早公布計畫自行取代其餘計畫",
+      "通知公共工程委員會即完成該法程序",
+      "報請中央災害防救委員會協調"
+    ],
+    "answer": 3,
+    "solution": "第21條涵蓋不同業務計畫或不同地區計畫間的衝突，前提是牴觸無法解決。此時法律規定報請中央災害防救委員會協調，而不是按發布時間自動讓某一計畫優先，也不等於另送會報核定。",
+    "explanation": "第21條涵蓋不同業務計畫或不同地區計畫間的衝突，前提是牴觸無法解決。此時法律規定報請中央災害防救委員會協調，而不是按發布時間自動讓某一計畫優先，也不等於另送會報核定。",
+    "optionExplanations": [
+      "地政機關不取代本條協調主體",
+      "無先公布者當然優先規則",
+      "不是該法指定機關",
+      "正確：符合牴觸無解時的報請途徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "災害防救法 第21條（114 年 5 月 28 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-920",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 920,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "減災與整備",
+    "question": "市府編列地區年度計畫，內容之一是委託檢查與補強重要公共建築，並改善城市的防救災功能。只依《災害防救法》第22條，哪項判斷合適？",
+    "options": [
+      "屬平時減災且應納入該級防救計畫",
+      "屬災害發生時才能做的臨時應變",
+      "只有民間自發活動能立項",
+      "法律把重要公共建築的補強排除在外"
+    ],
+    "answer": 0,
+    "solution": "第22條將重要公共建築等的檢查、補強與維護及都市防救災機能改善列為平時減災，地方政府依單位權責執行，並依法列進自己的防救計畫，而非等災害發生後才建立需求。",
+    "explanation": "第22條將重要公共建築等的檢查、補強與維護及都市防救災機能改善列為平時減災，地方政府依單位權責執行，並依法列進自己的防救計畫，而非等災害發生後才建立需求。",
+    "optionExplanations": [
+      "正確：所列工作和入計畫義務均相符",
+      "混同先期減災與即時應變",
+      "法條規定政府依權責實施",
+      "本項正有該類工作"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "災害防救法 第22條（114 年 5 月 28 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-921",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 921,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "減災與整備",
+    "question": "地方政府在梅雨季前清點救災物資，檢查災害防救設備是否能用，並調查政府與民間專業人力及機具建立資料庫。只問《災害防救法》第23條第1項，此組工作屬何範疇？",
+    "options": [
+      "地區受災居民重建貸款",
+      "災害緊急應變整備",
+      "災後都市更新審議",
+      "重大災區公告"
+    ],
+    "answer": 1,
+    "solution": "物資器材儲備與檢查、設施設備整備及特定人力機具資料庫均屬第23條第1項的先期整備。這些行動是為讓事後能迅速動員，並非對已發生的個案提供貸款或辦理法定災區公告。",
+    "explanation": "物資器材儲備與檢查、設施設備整備及特定人力機具資料庫均屬第23條第1項的先期整備。這些行動是為讓事後能迅速動員，並非對已發生的個案提供貸款或辦理法定災區公告。",
+    "optionExplanations": [
+      "工作發生在災前且不涉融資",
+      "正確：三類活動均可對應該條",
+      "不涉災後土地或都市更新",
+      "不是劃定災區範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "災害防救法 第23條（114 年 5 月 28 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=23"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-922",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 922,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後復原重建",
+    "question": "地方政府把風災後受損校舍與其附屬公共設施的復原重建、可疑危險建築的安全評估列入工作表。依《災害防救法》第37條何者正確？",
+    "options": [
+      "只有校舍室內設備可列，附屬公共設施不得列",
+      "受損建築評估屬民間事項，政府一律不能列",
+      "這兩類均為列舉的災後復原重建事項，各級政府應按權責列入計畫",
+      "工作表只能列清運而不能列校舍或評估"
+    ],
+    "answer": 2,
+    "solution": "第37條把校舍及附屬公共設施的復原、受損建築的安全評估與後續處置分列為政府按權責執行事項。第2項另要求將災後復原重建工作納入各級政府的計畫，不應只做清運。",
+    "explanation": "第37條把校舍及附屬公共設施的復原、受損建築的安全評估與後續處置分列為政府按權責執行事項。第2項另要求將災後復原重建工作納入各級政府的計畫，不應只做清運。",
+    "optionExplanations": [
+      "條文明列校舍附屬公共設施",
+      "受損建築安全評估是列舉項目",
+      "正確：工作性質及納入計畫皆正確",
+      "清運是一類但非唯一可列"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "災害防救法 第37條（114 年 5 月 28 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-923",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 923,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後復原重建",
+    "question": "市府依法組成重建推動委員會，其中道路修復已完成，但同一計畫的住宅重建與受災者安置尚未全部完成。只依《災害防救法》第38條，何者正確？",
+    "options": [
+      "可在首件工程完工即解散",
+      "其餘由工程廠商負責，不必指定主管機關",
+      "一經成立就永久存在",
+      "全部重建完成才解散，解散時分別指定後續檢討及變更的目的主管機關"
+    ],
+    "answer": 3,
+    "solution": "重建推動委員會是依需要組成的任務編組，不能把一個工程完工當作整體任務完成。必須待災後復原重建全部完成才能解散，並按計畫事項的性質，指定日後檢討或變更的業務目的主管機關。",
+    "explanation": "重建推動委員會是依需要組成的任務編組，不能把一個工程完工當作整體任務完成。必須待災後復原重建全部完成才能解散，並按計畫事項的性質，指定日後檢討或變更的業務目的主管機關。",
+    "optionExplanations": [
+      "第一項完工不等於全部完成",
+      "後續法定指定不能用承包商替代",
+      "任務編組並非永久機關",
+      "正確：正確描述解散時點與後續指定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "災害防救法 第38條（114 年 5 月 28 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=38"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-924",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 924,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後復原重建",
+    "question": "水災後聯絡道路中斷，政府須立即搶通，路段穿越都市計畫區及河川範圍。依《災害防救法》第39條，哪個理解較準確？",
+    "options": [
+      "可按該條及其授權辦法簡化特定程序，非任何私人施工都免法令",
+      "只要居民口頭同意所有區域規範永久失效",
+      "第39條只有日後住宅貸款，無搶通規定",
+      "道路跨法定區域就絕對禁止緊急搶通"
+    ],
+    "answer": 0,
+    "solution": "本條以聯絡交通中斷或公設毀壞可能危及民眾等情形為前提，各級政府為即時搶通與重建可依法簡化行政程序。具體如何簡化應查各中央災害防救業務主管機關訂定的辦法，不能延伸為私人施工通用豁免。",
+    "explanation": "本條以聯絡交通中斷或公設毀壞可能危及民眾等情形為前提，各級政府為即時搶通與重建可依法簡化行政程序。具體如何簡化應查各中央災害防救業務主管機關訂定的辦法，不能延伸為私人施工通用豁免。",
+    "optionExplanations": [
+      "正確：保留法定主體事由及授權界線",
+      "不以口頭同意解除範圍或時間限制",
+      "混同重建融資與行政程序",
+      "條文正處理跨特定區域的搶通需要"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "災害防救法 第39條（114 年 5 月 28 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-925",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 925,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後復原重建",
+    "question": "災害造成正常居住生活中斷，地方政府辦理受災者安置，須處理安置用地的劃定和建物的評估。不問道路搶通，依《災害防救法》第40條何者正確？",
+    "options": [
+      "該條只管通訊設備",
+      "得按該條及適用簡化辦法處理，但不是所有建案一律免審",
+      "安置只能要求民眾自己找新住處，不及土地或建物",
+      "所有使用分區由受災戶單方重畫即可"
+    ],
+    "answer": 1,
+    "solution": "第40條以災害影響當地正常居住生活為前提，授權政府為受災者安置或重建，簡化特定土地或建物事項程序。適用仍須看主管機關所定辦法及適用事實，不等於普遍取消審查與安全要求。",
+    "explanation": "第40條以災害影響當地正常居住生活為前提，授權政府為受災者安置或重建，簡化特定土地或建物事項程序。適用仍須看主管機關所定辦法及適用事實，不等於普遍取消審查與安全要求。",
+    "optionExplanations": [
+      "把安置程序誤認為設施整備",
+      "正確：涵蓋用地建築範圍並指出適用條件",
+      "排除了條文明定土地建物事項",
+      "行政程序不是個人自行畫改"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "災害防救法 第40條（114 年 5 月 28 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-926",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 926,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後復原重建",
+    "question": "受災住戶要籌住宅修繕費用，工作小組在分配中央機關協調任務。只依《災害防救法》第41條第1項，何者正確？",
+    "options": [
+      "由地政機關直接無條件發給房價",
+      "由建築師公會統一核發現金貸款",
+      "中央災害防救委員會應協調金融機構提供重建或修繕所需低利貸款",
+      "所有貸款改由市府免審代償"
+    ],
+    "answer": 2,
+    "solution": "法條安排的是中央災害防救委員會協調金融機構，針對受災地區民眾的重建或修繕資金提供低利貸款。這與直接贈與現金或政府替貸款人無條件清償不同；額度及補貼程序仍須另行核定。",
+    "explanation": "法條安排的是中央災害防救委員會協調金融機構，針對受災地區民眾的重建或修繕資金提供低利貸款。這與直接贈與現金或政府替貸款人無條件清償不同；額度及補貼程序仍須另行核定。",
+    "optionExplanations": [
+      "地政非此項協調主體且不是贈與",
+      "建築師公會不是該項貸款機構",
+      "正確：符合協調機關、資金用途及辦理模式",
+      "低利貸款不等於政府代償"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "災害防救法 第41條（114 年 5 月 28 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=41"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-927",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 927,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後復原重建",
+    "question": "災區一戶居民的自購自用住宅仍有購屋貸款，政府已依法認定災後不堪使用。依《災害防救法》第42條第1項，屋主如果要以房地抵償原貸款，何者正確？",
+    "options": [
+      "只寫切結書給里長即可抵償",
+      "災害認定後原貸款人不得表示意見",
+      "只能以建物不含土地抵償",
+      "仍須原貸款金融機構同意，抵償標的為該房屋及土地"
+    ],
+    "answer": 3,
+    "solution": "符合官方不堪使用認定並不使原貸款當然消滅。法條允許受災居民在取得原貸款金融機構同意之後，以該自用房屋和土地抵償原貸款債務；另有利息補貼規定，不是本題的付款途徑。",
+    "explanation": "符合官方不堪使用認定並不使原貸款當然消滅。法條允許受災居民在取得原貸款金融機構同意之後，以該自用房屋和土地抵償原貸款債務；另有利息補貼規定，不是本題的付款途徑。",
+    "optionExplanations": [
+      "切結不能代替金融機構同意",
+      "行政認定只是前提之一",
+      "明文包含土地",
+      "正確：題定對象與必要同意正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "災害防救法 第42條（114 年 5 月 28 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=42"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-928",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 928,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後復原重建",
+    "question": "某區因災有嚴重建物損毀，同一新聞報導的範圍和地方初步統計不同。只為適用《災害防救法》第42條至第50條，要確認第51條法律所稱災區時，何者是必要核對的依據？",
+    "options": [
+      "行政院在政府公報刊登的公告範圍",
+      "地方商會的統計圖",
+      "工程離現場最近承包商的工區圖",
+      "新聞刊出的行政區著色地圖"
+    ],
+    "answer": 0,
+    "solution": "第51條對特定復建及救濟條款設定災區範圍的認定方式。即使新聞或地方統計能呈現受災情況，仍應回到行政院公告且刊登政府公報的法定範圍，避免把媒體報導和適用資格混同。",
+    "explanation": "第51條對特定復建及救濟條款設定災區範圍的認定方式。即使新聞或地方統計能呈現受災情況，仍應回到行政院公告且刊登政府公報的法定範圍，避免把媒體報導和適用資格混同。",
+    "optionExplanations": [
+      "正確：符合公告權限及發布方式",
+      "可供參考但不作法定公告",
+      "私人圖面不具公告效力",
+      "不是法定範圍的認定程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "災害防救法 第51條（114 年 5 月 28 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=51"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-929",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 929,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "災後復原重建",
+    "question": "一項災後住宅由公有土地管理機關免費提供土地使用權，政府認可的民間單位興建後，免費移轉給受災地區的受災居民。只問《災害防救法》第52條該住宅的效果，何者正確？",
+    "options": [
+      "該土地改為私人無限期所有",
+      "該住宅不得作為強制執行標的",
+      "居民一旦受贈就不得居住",
+      "此條保障所有災區的市場買賣住宅"
+    ],
+    "answer": 1,
+    "solution": "第52條針對特定無償安置住宅設定執行限制。須同時考慮無償土地使用權、興建者資格及無償移轉給受災居民；題設均有交代，法律效果限於此住宅不得作強制執行標的，並非普及所有災區房屋。",
+    "explanation": "第52條針對特定無償安置住宅設定執行限制。須同時考慮無償土地使用權、興建者資格及無償移轉給受災居民；題設均有交代，法律效果限於此住宅不得作強制執行標的，並非普及所有災區房屋。",
+    "optionExplanations": [
+      "無償提供使用權不等於所有權移轉",
+      "正確：直接對應符合條件後的效果",
+      "法律未禁止受贈居民住用",
+      "市場住宅不因位於災區就當然受此條保障"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "災害防救法 第52條（114 年 5 月 28 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=52"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-930",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 930,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "水災安置與簡化程序",
+    "question": "水災發生時中央災害應變中心僅二級開設，直到該災害已結束均未升一級。僅問《水災受災地區民眾安置或重建簡化行政程序辦法》第2條適用前提，何者正確？",
+    "options": [
+      "只要有水災就適用",
+      "不符合須是一級開設期間發生之水災的前提",
+      "二級發生災害只要居民達特定戶數就當然適用",
+      "地方只要開會送件即可替代一級開設"
+    ],
+    "answer": 1,
+    "solution": "本辦法不是所有水災都能啟動的簡化制度。第2條把發生時段綁定中央災害應變中心一級開設，本案事件全程只有二級，不符合題問這一法定前提；也不代表完全沒有其他災害制度。",
+    "explanation": "本辦法不是所有水災都能啟動的簡化制度。第2條把發生時段綁定中央災害應變中心一級開設，本案事件全程只有二級，不符合題問這一法定前提；也不代表完全沒有其他災害制度。",
+    "optionExplanations": [
+      "忽略中央一級開設的限制",
+      "正確：正確對照水災發生時間與等級",
+      "戶數不能替代本條開設級別",
+      "地方會議不等於中央一級開設"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "水災受災地區民眾安置或重建簡化行政程序辦法 第2條（112 年 1 月 4 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110079&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-931",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 931,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "水災安置與簡化程序",
+    "question": "依法適用水災安置簡化辦法，縣府急需借一處公有非公用建物作臨時安置，管理機關已同意先使用，尚未完成借用文書。只依該辦法第3條何者正確？",
+    "options": [
+      "未辦書面不得先使用，完全沒有特例",
+      "管理機關同意無關，任何人都可無條件先進駐",
+      "可在管理機關同意後先使用，再補辦借用手續",
+      "只要先使用就永久不必補手續"
+    ],
+    "answer": 2,
+    "solution": "第3條處理政府為安置受災戶而借用公有非公用財產的急迫需求。取得管理機關同意後可以先行使用，再完成借用；簡化的是先後次序，不是讓私人逕行使用或把所有借用手續永久免除。",
+    "explanation": "第3條處理政府為安置受災戶而借用公有非公用財產的急迫需求。取得管理機關同意後可以先行使用，再完成借用；簡化的是先後次序，不是讓私人逕行使用或把所有借用手續永久免除。",
+    "optionExplanations": [
+      "忽略法規所設先使用特例",
+      "欠缺法定主體及同意",
+      "正確：符合管理機關同意及補辦順序",
+      "只是後辦而非全免"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "水災受災地區民眾安置或重建簡化行政程序辦法 第3條（112 年 1 月 4 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110079&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-932",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 932,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "水災安置與簡化程序",
+    "question": "依法適用水災安置簡化辦法，政府要在非都市土地做臨時住宅。專案表示取得臨時使用後可以永久不還原、土地參考資訊也不用更新。只依辦法第4條第1項何者正確？",
+    "options": [
+      "換一屆政府就不必再管",
+      "不論方案只要施工快即取得永久使用權",
+      "土地資料不進行任何登錄才符合簡化",
+      "仍應函請地方登錄臨時用途和期限，並依期限拆除恢復原狀"
+    ],
+    "answer": 3,
+    "solution": "本規定給政府特定安置與救災臨時使用彈性，同時要求將臨時用途和期限循程序登在土地參考資訊檔。期滿應按期限拆除並還原，不能把對暫時任務的程序例外延伸成永久使用資格。",
+    "explanation": "本規定給政府特定安置與救災臨時使用彈性，同時要求將臨時用途和期限循程序登在土地參考資訊檔。期滿應按期限拆除並還原，不能把對暫時任務的程序例外延伸成永久使用資格。",
+    "optionExplanations": [
+      "主管機關任期不解除期滿義務",
+      "辦法只提供臨時使用安排",
+      "簡化沒有排除明定登錄事項",
+      "正確：同時涵蓋資訊登錄與復原義務"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "水災受災地區民眾安置或重建簡化行政程序辦法 第4條（112 年 1 月 4 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110079&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-933",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 933,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "水災安置與簡化程序",
+    "question": "依法適用水災安置簡化辦法，災後重建須變更都市計畫，題設採第5條主要與細部計畫合併案件。哪個程序符合條文？",
+    "options": [
+      "草案公開展覽十五日並辦理說明會，後逕送內政部審議",
+      "主要與細部計畫絕不可合併，本辦法只管建照",
+      "不公告，直接由設計顧問核定",
+      "展覽十五日後不用說明會也不用送中央"
+    ],
+    "answer": 0,
+    "solution": "第5條讓因重建需擬定或調整的都市計畫可以合併處理主要與細部計畫。仍須安排草案公開展覽十五日及說明會，再送內政部審議，由其召集相關都市計畫委員會聯席辦理。",
+    "explanation": "第5條讓因重建需擬定或調整的都市計畫可以合併處理主要與細部計畫。仍須安排草案公開展覽十五日及說明會，再送內政部審議，由其召集相關都市計畫委員會聯席辦理。",
+    "optionExplanations": [
+      "正確：同時包含兩種參與程序與送審機關",
+      "與條文明許合併相反",
+      "顧問不具法定核定權且不能省略展覽",
+      "忽略說明會與審議程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "水災受災地區民眾安置或重建簡化行政程序辦法 第5條（112 年 1 月 4 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110079&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-934",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 934,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "水災安置與簡化程序",
+    "question": "依法適用水災安置簡化辦法，某受災合法建物已有原使用執照，且仍符合土地使用分區，主管認定須原地重建。原執照同一層許可面積 248 m²，其他規模用途等皆合規，擬依第7條第1項免請領原地程序重建該層 252 m²。只問面積要件。",
+    "options": [
+      "多四平方公尺仍如同原許可",
+      "該層超過原許可，不符合此簡化路徑的面積限制",
+      "只審總預算，不看原執照面積",
+      "增加面積必然使土地自動改分區"
+    ],
+    "answer": 1,
+    "solution": "第7條第1項的原地簡化路徑受原使用執照所許可的各層面積等條件約束，不是以差額很小就省略。題給新面積 252 大於原 248，超過 4 平方公尺，因此不符合此條按原許可範圍建造的要件。",
+    "explanation": "第7條第1項的原地簡化路徑受原使用執照所許可的各層面積等條件約束，不是以差額很小就省略。題給新面積 252 大於原 248，超過 4 平方公尺，因此不符合此條按原許可範圍建造的要件。",
+    "optionExplanations": [
+      "法無面積增加的題設容許額",
+      "正確：須逐層查核原執照上限",
+      "經費不能替代建築量體控制",
+      "增建數值不自動生土地分區效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "水災受災地區民眾安置或重建簡化行政程序辦法 第7條（112 年 1 月 4 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110079&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-935",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 935,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "水災安置與簡化程序",
+    "question": "依法適用水災安置簡化辦法，非都市土地內受災的合法農舍，已符合主管認定及第8條其他前提。甲擬原地重建為二層無地下層，乙同為二層但加一地下層。誰可依第8條第1款免在申報開工時檢附施工計畫書？",
+    "options": [
+      "兩者皆可，地下層不用列入條件",
+      "僅乙，因地下層提供上下部連接",
+      "僅甲，須二層以下且無地下層",
+      "兩者都不可，只有一層能免"
+    ],
+    "answer": 2,
+    "solution": "第8條第1款在其他適用條件都已滿足時，仍把本項免繳文件限定在二層以下並且不興建地下層的案件。甲恰好符合樓層數上限又沒有地下層，乙因增設地下層不符合本款。",
+    "explanation": "第8條第1款在其他適用條件都已滿足時，仍把本項免繳文件限定在二層以下並且不興建地下層的案件。甲恰好符合樓層數上限又沒有地下層，乙因增設地下層不符合本款。",
+    "optionExplanations": [
+      "漏看禁止興建地下層的條件",
+      "地下層不是適用的加分項",
+      "正確：兩項限制均核對正確",
+      "二層也在條文包括的範圍內"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "水災受災地區民眾安置或重建簡化行政程序辦法 第8條（112 年 1 月 4 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110079&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-936",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 936,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "水災安置與簡化程序",
+    "question": "依法適用水災安置簡化辦法，天災造成土地界址的相對位置也變形。只依第9條第2項，地政機關開始處理時須如何安排土地所有權人與時限？",
+    "options": [
+      "用原有基地面積平均分配，不問權利人",
+      "先讓設計單位逕改都市計畫",
+      "等到任何所有人申請出售才調查",
+      "先通知所有權人三十日內相互協議、調整及埋設界標，逾期未完成再依規定辦理"
+    ],
+    "answer": 3,
+    "solution": "相對位置變形和單純地籍圖經界偏移有所區別。第9條第2項先給土地所有權人三十日協議與實作的機會，仍未完成時才按前項程序調整及測量，不是最初即忽略所有人。",
+    "explanation": "相對位置變形和單純地籍圖經界偏移有所區別。第9條第2項先給土地所有權人三十日協議與實作的機會，仍未完成時才按前項程序調整及測量，不是最初即忽略所有人。",
+    "optionExplanations": [
+      "土地權利與界標不能任意以面積均分",
+      "本題是地籍界址而非都市計畫變更",
+      "處理不以日後出售為起點",
+      "正確：包含先協議期限及後續替代程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "水災受災地區民眾安置或重建簡化行政程序辦法 第9條（112 年 1 月 4 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110079&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-937",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 937,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "水災生活救助",
+    "question": "兩棟都有實際居住的住宅且各一門牌，受同一依法認定水災，室內住屋依法測得水深甲 50 cm、乙 49 cm；無其他地方特別救助且只問《水災災害救助種類及標準》第4條第1項第5款深度。哪個達標？",
+    "options": [
+      "僅甲，門檻包含剛好 50 cm",
+      "甲乙均未達，必須超過 50 cm",
+      "兩棟皆達，一律把 49 cm 湊整",
+      "兩棟皆達，直接合計淹水深度"
+    ],
+    "answer": 0,
+    "solution": "條文以實際居住住屋淹水達五十公分以上為門檻，五十公分本數已包含。甲剛好達標，乙少一公分。這只判斷國家標準的深度部分，不代替就住屋範圍、戶別等事項的完整審查。",
+    "explanation": "條文以實際居住住屋淹水達五十公分以上為門檻，五十公分本數已包含。甲剛好達標，乙少一公分。這只判斷國家標準的深度部分，不代替就住屋範圍、戶別等事項的完整審查。",
+    "optionExplanations": [
+      "正確：按照五十公分以上的包含界線",
+      "把以上誤認為必須超過",
+      "沒有任意提高實測深度的依據",
+      "不同住屋不是疊加計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "水災災害救助種類及標準 第4條（114 年 12 月 10 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110032&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-938",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 938,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "水災生活救助",
+    "question": "水災使兩戶不同住屋的屋頂受損，兩屋各總屋頂 90 m²。甲損害 30 m²，乙 31 m²，均無樓板橫梁龜裂、牆壁損害或其他不堪居住認定。只就《水災災害救助種類及標準》第6條第1項第1款首段屋頂面積條件，何者合格？",
+    "options": [
+      "甲乙都達，等於三分之一也算",
+      "僅乙，屋頂損害面積須超過三分之一",
+      "僅甲，必須不大於三分之一",
+      "甲乙均不達，依法必須超過一半"
+    ],
+    "answer": 1,
+    "solution": "兩屋的三分之一均為 30 平方公尺。條文首段使用超過，甲只有正好 30 平方公尺，乙為 31 平方公尺，故僅乙滿足屋頂面積條件。題設已排除該條其他可供認定不堪居住的判準。",
+    "explanation": "兩屋的三分之一均為 30 平方公尺。條文首段使用超過，甲只有正好 30 平方公尺，乙為 31 平方公尺，故僅乙滿足屋頂面積條件。題設已排除該條其他可供認定不堪居住的判準。",
+    "optionExplanations": [
+      "等於門檻不符超過用字",
+      "正確：乙確實比門檻多一平方公尺",
+      "倒轉大小比較",
+      "一半不是本款門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "水災災害救助種類及標準 第6條（114 年 12 月 10 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110032&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-939",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 939,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "水災生活救助",
+    "question": "為確認住宅實際淹水狀況，公所已按水災救助規定就勘查必要性兩度通知受災戶配合，兩次均未配合，事實已確定。只問《水災災害救助種類及標準》第5條第2項，何者正確？",
+    "options": [
+      "被通知兩次即自動獲得兩倍救助",
+      "仍須支付全額，未配合與救助無關",
+      "依該項不予水災生活救助",
+      "只能由新聞曝光後才處理"
+    ],
+    "answer": 2,
+    "solution": "水災生活救助查報需要以勘查佐證。當勘災有其必要，公所得通知受災戶配合；依法兩次通知都沒有配合，條文規定不予水災生活救助。這不涉及民事損害或其他社會福利是否適用。",
+    "explanation": "水災生活救助查報需要以勘查佐證。當勘災有其必要，公所得通知受災戶配合；依法兩次通知都沒有配合，條文規定不予水災生活救助。這不涉及民事損害或其他社會福利是否適用。",
+    "optionExplanations": [
+      "通知是配合查驗，不是核發依據",
+      "忽略第二項明定的效果",
+      "正確：符合題定兩次未配合的結果",
+      "新聞報導不是這項要件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "水災災害救助種類及標準 第5條（114 年 12 月 10 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110032&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-940",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 940,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "天然災害經費",
+    "question": "縣府在天然災害方歇之際搶通受阻聯絡道路並修築施工便橋，題設尚非恢復公路原有功能的永久復原工程。只依《中央對各級地方政府重大天然災害救災經費處理辦法》第2條，如何歸類？",
+    "options": [
+      "屬日常修繕，不算災後措施",
+      "屬完整復建，凡道路便橋必是永久工程",
+      "屬災民生活現金補助",
+      "屬所列搶修，屬於緊急搶救範圍"
+    ],
+    "answer": 3,
+    "solution": "第2條定義搶修時列入受阻聯絡道路的搶通，以及便道或便橋的緊急措施。它的目的是先恢復臨時通行，和事後公共設施恢復原功能的復建不能僅因標的都在道路上就混為同類。",
+    "explanation": "第2條定義搶修時列入受阻聯絡道路的搶通，以及便道或便橋的緊急措施。它的目的是先恢復臨時通行，和事後公共設施恢復原功能的復建不能僅因標的都在道路上就混為同類。",
+    "optionExplanations": [
+      "題情是緊急搶通不是正常保養",
+      "便橋未因此自動變為永久復建",
+      "經費項目不是生活救助金",
+      "正確：在搶修列舉且搶修包含於緊急搶救"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "中央對各級地方政府重大天然災害救災經費處理辦法 第2條（111 年 12 月 16 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=T0020059&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-941",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 941,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "天然災害經費",
+    "question": "某縣當年度總預算歲出預算總額為 90 億元，已編列災害準備金 8,700 萬元。只依《中央對各級地方政府重大天然災害救災經費處理辦法》第3條第2款，至少還差多少？",
+    "options": [
+      "300 萬元",
+      "30 萬元",
+      "900 萬元",
+      "已達最低額"
+    ],
+    "answer": 0,
+    "solution": "縣政府災害準備金最低額為年度歲出預算總額的百分之一。本題 90 億 × 1%＝9,000 萬元，已編 8,700 萬元，缺額 300 萬元。不得改用歲入預算或只用其中某項工程經費作分母。",
+    "explanation": "縣政府災害準備金最低額為年度歲出預算總額的百分之一。本題 90 億 × 1%＝9,000 萬元，已編 8,700 萬元，缺額 300 萬元。不得改用歲入預算或只用其中某項工程經費作分母。",
+    "optionExplanations": [
+      "正確：先算最低額再扣既編額",
+      "億與萬換算後少一個十倍",
+      "錯估準備金基準或差額",
+      "8,700 萬仍低於 9,000 萬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "中央對各級地方政府重大天然災害救災經費處理辦法 第3條（111 年 12 月 16 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=T0020059&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-942",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 942,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "天然災害經費",
+    "question": "地方政府估列豪雨後緊急搶救與復建工程經費，工作人員擬跳過現勘與書面審查，直接全數動支準備金。只依《中央對各級地方政府重大天然災害救災經費處理辦法》第4條，何者適當？",
+    "options": [
+      "只要其他縣市曾補助就無須本案審查",
+      "建立書面與派員現勘等審查機制，再依結果依法支應",
+      "只能看承包商口頭報價決定",
+      "只能等中央每一施工日直接核給"
+    ],
+    "answer": 1,
+    "solution": "第4條要求就相關救助、搶救及復建經費建立書面與派員現勘等審查機制。應依結果動支災害準備金，或循移緩濟急等規定調整年度預算支應；不能只因屬緊急就免該經費審查。",
+    "explanation": "第4條要求就相關救助、搶救及復建經費建立書面與派員現勘等審查機制。應依結果動支災害準備金，或循移緩濟急等規定調整年度預算支應；不能只因屬緊急就免該經費審查。",
+    "optionExplanations": [
+      "其他案件的處理不是本案審查",
+      "正確：同時符合審查種類及結果的用途",
+      "只有口頭報價不能替代法定機制",
+      "條文前段主體及資金是地方政府"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "中央對各級地方政府重大天然災害救災經費處理辦法 第4條（111 年 12 月 16 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=T0020059&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-943",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 943,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "天然災害經費",
+    "question": "某直轄市依法先以準備金及移緩濟急調整預算支應，復建經費仍不足，準備就不足款向上請求協助。依《中央對各級地方政府重大天然災害救災經費處理辦法》第5條第3項，擬對同一不足額同時函報中央主管機關及行政院，何者適當？",
+    "options": [
+      "同時送件為法定必要程序",
+      "市府只能向鄰縣函報",
+      "中央政府主管機關或行政院擇一函報，不得重複提報",
+      "由施作廠商以自己名義直接對兩機關申請"
+    ],
+    "answer": 2,
+    "solution": "本案已履行地方先行籌措預算的前提，問題只在同一不足額的函報方式。第5條第3項要求向中央政府主管機關或行政院擇一，不得重複提出；施工廠商不是代替直轄市辦理該程序的機關。",
+    "explanation": "本案已履行地方先行籌措預算的前提，問題只在同一不足額的函報方式。第5條第3項要求向中央政府主管機關或行政院擇一，不得重複提出；施工廠商不是代替直轄市辦理該程序的機關。",
+    "optionExplanations": [
+      "兩向併送剛好違反規定",
+      "依法不是向鄰近地方政府為此案申報",
+      "正確：直接依該條選一途徑",
+      "民間廠商不是條文所定函報主體"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題列全國法規資料庫現行條文及版本（2026-12-10 查核）；僅供建築師考試練習。",
+    "explanationSources": [
+      {
+        "title": "中央對各級地方政府重大天然災害救災經費處理辦法 第5條（111 年 12 月 16 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=T0020059&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-806",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 806,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構可靠度與極限狀態",
+    "question": "同一構件的抗力R和需求S為獨立常態量，平均500、350 kN，標準差30、40 kN。定義安全裕度G＝R−S，可靠度指標取其平均除以標準差。β是多少？",
+    "options": [
+      "2.14",
+      "3.00",
+      "5.00",
+      "15.00"
+    ],
+    "answer": 1,
+    "solution": "獨立時，兩變數相減的變異數是兩者變異數相加，故裕度標準差＝√(30²＋40²)＝50 kN。平均裕度是150 kN，除以50得無因次指標3；用標準差直接相加不成立。",
+    "explanation": "獨立時，兩變數相減的變異數是兩者變異數相加，故裕度標準差＝√(30²＋40²)＝50 kN。平均裕度是150 kN，除以50得無因次指標3；用標準差直接相加不成立。",
+    "optionExplanations": [
+      "誤把標準差相加得70",
+      "正確：裕度平均除以由變異數計得的標準差",
+      "只用了抗力不確定性",
+      "誤把標準差直接相減取10"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：Structural reliability limit states and reliability indices",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2026/NIST.GCR.26-072.pdf#page=82"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-807",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 807,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構可靠度與極限狀態",
+    "question": "題設要估同一組樓面評估的剩餘承載裕度G＝R−S。R與S標準差各為40、30 kN，共變異數為+600 kN²；不求均值。G的標準差約為多少？",
+    "options": [
+      "36.1 kN",
+      "50.0 kN",
+      "60.8 kN",
+      "70.0 kN"
+    ],
+    "answer": 0,
+    "solution": "兩變量的差之變異數為40²＋30²−2×600＝1300 kN²。因為此項是差，正共變異要減掉，得到標準差約36.1 kN；若兩量本來獨立才會得到50.0 kN。",
+    "explanation": "兩變量的差之變異數為40²＋30²−2×600＝1300 kN²。因為此項是差，正共變異要減掉，得到標準差約36.1 kN；若兩量本來獨立才會得到50.0 kN。",
+    "optionExplanations": [
+      "正確：保留相關對差的減項再開根號",
+      "把正共變異忽略了",
+      "把減法的共變異號誌寫成加",
+      "只將兩邊標準差線性相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：Structural reliability limit states and reliability indices",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2026/NIST.GCR.26-072.pdf#page=82"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-808",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 808,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構可靠度與極限狀態",
+    "question": "同一梁在同一使用期間有強度失效事件A與不符撓度事件B。估算P(A)=0.02、P(B)=0.06，其中同時發生P(A且B)=0.01。至少一項不符合的機率為何？",
+    "options": [
+      "0.06",
+      "0.08",
+      "0.01",
+      "0.07"
+    ],
+    "answer": 3,
+    "solution": "至少一項不符合是A、B的聯集，先加兩個邊際機率會把同時發生的部分算兩次。扣回交集一次，得到0.02＋0.06−0.01＝0.07，沒有必要再假設事件獨立。",
+    "explanation": "至少一項不符合是A、B的聯集，先加兩個邊際機率會把同時發生的部分算兩次。扣回交集一次，得到0.02＋0.06−0.01＝0.07，沒有必要再假設事件獨立。",
+    "optionExplanations": [
+      "只採較常見的B，漏掉只發生A的情況",
+      "重複計入兩項同時發生",
+      "只是交集而非聯集",
+      "正確：兩邊相加再扣重複"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：Reliability-based performance indicators for structural systems and networks",
+        "url": "https://www.nist.gov/publications/reliability-based-performance-indicators-structural-systems-and-networks"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-809",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 809,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構可靠度與極限狀態",
+    "question": "某外挑設備架的力路只有依序串接的兩個非冗餘構件，任一失效即不再服務。題設兩者失效獨立，機率為3%與4%。整條力路失效機率？",
+    "options": [
+      "0.12%",
+      "7.00%",
+      "6.88%",
+      "93.12%"
+    ],
+    "answer": 2,
+    "solution": "力路維持需要兩個構件都成功，因此成功率是0.97×0.96＝0.9312。失效是其補事件，為0.0688，也就是6.88%。直接加成7%會把兩項一起失效的情形重計。",
+    "explanation": "力路維持需要兩個構件都成功，因此成功率是0.97×0.96＝0.9312。失效是其補事件，為0.0688，也就是6.88%。直接加成7%會把兩項一起失效的情形重計。",
+    "optionExplanations": [
+      "只算兩者一起失效",
+      "未扣同時失效的重複計算",
+      "正確：用兩件都成功之補事件",
+      "報的是成功率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST/SEMATECH：Series model",
+        "url": "https://www.itl.nist.gov/div898/handbook/apr/section1/apr182.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-810",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 810,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構可靠度與極限狀態",
+    "question": "雨遮兩根替代吊桿各自足以承受全部題設荷載，兩根皆失效才會失去服務。兩桿用同一具錨座；僅知各桿邊際失效機率各1%，未交代共因。如何判讀直接以1%×1%估風險？",
+    "options": [
+      "必然正確，因兩吊桿外觀相同",
+      "缺獨立性證據且有共用錨座，不能直接相乘",
+      "必將結果改為兩機率相加",
+      "總風險一定為零"
+    ],
+    "answer": 1,
+    "solution": "兩路冗餘只有在其失效獨立時，才能直接用邊際機率相乘估計同時失效。共享錨座可能是單一故障點，在模型中應查清共因失效風險及個別荷載路徑，不能由吊桿數目判斷。",
+    "explanation": "兩路冗餘只有在其失效獨立時，才能直接用邊際機率相乘估計同時失效。共享錨座可能是單一故障點，在模型中應查清共因失效風險及個別荷載路徑，不能由吊桿數目判斷。",
+    "optionExplanations": [
+      "外觀相同不能證明獨立",
+      "正確：辨識共用構件與共同失效",
+      "相加是聯集近似，非本題共同失效",
+      "冗餘不是失效率為零的保證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST/SEMATECH：Parallel or redundant model",
+        "url": "https://www.itl.nist.gov/div898/handbook/apr/section1/apr183.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-811",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 811,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構可靠度與極限狀態",
+    "question": "一批材料抗力R具有正偏分布，另一批近對稱。兩批估計的平均值及標準差相同，需求不隨材料變化且已給失效門檻R＜250 kN。若沒有額外分布假設，兩批低於該門檻的機率是否必然一樣？",
+    "options": [
+      "不一定，還要看兩個抗力分布的左尾",
+      "一定一樣，同均值與標準差即可唯一決定分布",
+      "一定正偏批次機率為零",
+      "只需比較兩批最大的試件抗力"
+    ],
+    "answer": 0,
+    "solution": "平均值描述中心位置，標準差描述散布，並不足以決定非指定族群機率分布的形狀。抗力落在固定需求以下的機率要看該點左尾累積量；正偏也不意味左尾沒有資料。",
+    "explanation": "平均值描述中心位置，標準差描述散布，並不足以決定非指定族群機率分布的形狀。抗力落在固定需求以下的機率要看該點左尾累積量；正偏也不意味左尾沒有資料。",
+    "optionExplanations": [
+      "正確：探討低抗力尾端的累積機率",
+      "只有先固定分布族且可由參數識別時才可這樣做",
+      "正偏不代表低尾為空",
+      "最大試件反映高尾而非本題低尾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：Structural reliability limit states and reliability indices",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2026/NIST.GCR.26-072.pdf#page=82"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-812",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 812,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構可靠度與極限狀態",
+    "question": "某樓層挫屈失效機率為P(F|低缺陷)=0.001、P(F|高缺陷)=0.020；兩類互斥而涵蓋全部狀態，機率分別90%、10%。隨機取一層估計失效機率是多少？",
+    "options": [
+      "2.10%",
+      "1.05%",
+      "0.09%",
+      "0.29%"
+    ],
+    "answer": 3,
+    "solution": "要用全機率將條件機率以各缺陷狀態的盛行率加權：0.9×0.001＋0.1×0.020＝0.0029，即0.29%。把兩狀態當同樣普遍，或只算低缺陷類別，都不符合題設。",
+    "explanation": "要用全機率將條件機率以各缺陷狀態的盛行率加權：0.9×0.001＋0.1×0.020＝0.0029，即0.29%。把兩狀態當同樣普遍，或只算低缺陷類別，都不符合題設。",
+    "optionExplanations": [
+      "未依各類盛行率加權",
+      "把兩類視為各占一半",
+      "只計低缺陷部分",
+      "正確：兩種條件失效概率正確加權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：Reliability-based performance indicators for structural systems and networks",
+        "url": "https://www.nist.gov/publications/reliability-based-performance-indicators-structural-systems-and-networks"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-813",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 813,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構可靠度與極限狀態",
+    "question": "兩個忽略不良交互影響的構件同為滿足一種極限狀態，甲採荷載效應放大係數、乙採抗力折減係數。有人看到兩案的係數數字一個大於一、一個小於一，就想直接用係數倒數排序失效機率。哪項判讀較恰當？",
+    "options": [
+      "只看係數誰離一較遠即能排序",
+      "把抗力係數取倒數必等於更安全",
+      "係數是設計校準的工具；須有需求抗力的分布與相關才能比較實際失效概率",
+      "各方案係數不同，代表不得比較任何標準"
+    ],
+    "answer": 2,
+    "solution": "係數作用在不同的名義量，可能透過校準反映多種安全情境，不能任取數字或倒數當失效率。比兩個實際方案的失效機率，應先定義同一極限狀態並檢視其需求、抗力、分布與共同變因。",
+    "explanation": "係數作用在不同的名義量，可能透過校準反映多種安全情境，不能任取數字或倒數當失效率。比兩個實際方案的失效機率，應先定義同一極限狀態並檢視其需求、抗力、分布與共同變因。",
+    "optionExplanations": [
+      "係數不是機率的同一尺度",
+      "數字倒數無法給出失效概率",
+      "正確：分清處方式設計與風險評估",
+      "仍可用共同可靠度模型做比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：Risk Assessment for Forward-Looking Building Standards",
+        "url": "https://www.nist.gov/programs-projects/risk-assessment-forward-looking-building-standards"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-814",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 814,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構可靠度與抽樣",
+    "question": "構件載重試驗的同批12個獨立觀測全數未超限。題設真實單件超限率若為10%，則看到12件皆未超限的機率約多少？",
+    "options": [
+      "28.24%",
+      "10.00%",
+      "71.76%",
+      "0%"
+    ],
+    "answer": 0,
+    "solution": "單件未超限概率是0.9，假定各試件獨立，12件全未超限概率是0.9的12次方，約0.2824。零次超限觀察並不能證明母體超限機率為零，樣本量小時更需留意。",
+    "explanation": "單件未超限概率是0.9，假定各試件獨立，12件全未超限概率是0.9的12次方，約0.2824。零次超限觀察並不能證明母體超限機率為零，樣本量小時更需留意。",
+    "optionExplanations": [
+      "正確：正確計算零超限次數",
+      "這是單件超限率",
+      "這是至少一次超限的補事件",
+      "獨立全通過機率非零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：Exact Binomial Confidence Limits",
+        "url": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/exacbici.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-815",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 815,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構可靠度與抽樣",
+    "question": "抽樣估既有混凝土特定區域平均強度。假定各樣相互獨立、來源同質且母體標準差已知。維持同一信賴水準，取樣數由9增為36，平均值信賴區間的半寬約如何變化？",
+    "options": [
+      "不變",
+      "減為四分之一",
+      "減為原來二分之一",
+      "增加為兩倍"
+    ],
+    "answer": 2,
+    "solution": "已知母體標準差時，平均值信賴區間的半寬為臨界值乘以σ/√n。取樣數增加四倍，標準誤除以二，半寬也除以二；這只縮小平均值估計的不確定性，並未改善個別構件的材料散布。",
+    "explanation": "已知母體標準差時，平均值信賴區間的半寬為臨界值乘以σ/√n。取樣數增加四倍，標準誤除以二，半寬也除以二；這只縮小平均值估計的不確定性，並未改善個別構件的材料散布。",
+    "optionExplanations": [
+      "增加獨立觀測會降低平均標準誤",
+      "錯將半寬當成反比於樣本數",
+      "正確：平方根比例減半",
+      "變化方向與標準誤相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST/SEMATECH：Confidence Limits for the Mean",
+        "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-816",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 816,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "既有建築無損調查",
+    "question": "既有鋼筋混凝土樓板上要規劃取樣點。目的只是先在平面上找出鋼筋走向與可能位置，避免壁厚和既有圖說誤差造成誤判。下列方法及用法何者最合適？",
+    "options": [
+      "用半電池電位直接繪出每支鋼筋直徑",
+      "敲擊異音即可量出每支鋼筋深度",
+      "用探地雷達掃描比對反射圖樣，必要時在允許的局部位置驗證",
+      "只測表面溫度便可判定端部錨定"
+    ],
+    "answer": 2,
+    "solution": "探地雷達以電磁反射定位板內介電特性不同的物體，可用來輔助辨識鋼筋位置及保護層。受配筋密度、含水及介電條件影響，應用既有圖說和必要的局部查證支持，不宜直接宣稱容量或尺寸已完全確認。",
+    "explanation": "探地雷達以電磁反射定位板內介電特性不同的物體，可用來輔助辨識鋼筋位置及保護層。受配筋密度、含水及介電條件影響，應用既有圖說和必要的局部查證支持，不宜直接宣稱容量或尺寸已完全確認。",
+    "optionExplanations": [
+      "半電池電位不直接提供幾何",
+      "敲擊主要協助找局部分層",
+      "正確：符合定位目的並保留查證",
+      "溫度圖不能解讀錨定長度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA InfoTechnology：Ground Penetrating Radar—Locating Reinforcement",
+        "url": "https://infotechnology.fhwa.dot.gov/ground-penetrating-radar-locating-reinforcement/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-817",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 817,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "既有建築無損調查",
+    "question": "既有實心樓板以衝擊回波作理想化厚度判讀。題給同材質同點速度及幾何修正維持不變，整體厚度模態對應頻率12 kHz，已知板厚180 mm。另一處反射訊號若已獨立確認是近似平行表面的內部分離界面，主頻率為18 kHz，依同一反比模型，其深度約為何？",
+    "options": [
+      "120 mm",
+      "270 mm",
+      "180 mm",
+      "60 mm"
+    ],
+    "answer": 0,
+    "solution": "在題給固定波速與幾何係數的簡化條件，反射深度與頻率成反比。第二處深度＝180×12/18＝120 mm。現場除量頻率，還要確認訊號確實對應缺陷介面，不能把任意頻譜峰值一律換算。",
+    "explanation": "在題給固定波速與幾何係數的簡化條件，反射深度與頻率成反比。第二處深度＝180×12/18＝120 mm。現場除量頻率，還要確認訊號確實對應缺陷介面，不能把任意頻譜峰值一律換算。",
+    "optionExplanations": [
+      "正確：同波速下頻率較高對應較淺反射面",
+      "把反比例用成正比",
+      "忽略頻率的差異",
+      "用相減的頻率作錯誤比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA InfoTechnology：Impact Echo",
+        "url": "https://infotechnology.fhwa.dot.gov/impact-echo-ie/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-818",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 818,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "既有混凝土紅外檢測",
+    "question": "兩次以被動熱像調查同一段外露混凝土露台。第一次晴天後有清楚的局部溫差，第二次經整天陰天且表面溫度近乎均勻。能否單據第二次結果宣稱第一次的疑似異常不存在？",
+    "options": [
+      "不能；第二次缺少可辨識的熱梯度或熱激發條件，需比較環境並在合宜條件按計畫復驗",
+      "可以；陰天一定能讓任何脫層對比最大",
+      "可以；熱像相機解析度足夠就不受日照或風影響",
+      "可以；把首輪熱像的對比數字減半就能確定無異常"
+    ],
+    "answer": 0,
+    "solution": "被動熱像法需要待檢區與周圍形成可量到的表面熱對比，而自然加熱及冷卻條件的強度和時序會影響對比。沒有訊號不等於沒有缺陷，亦不能由第一次有訊號直接斷定損傷種類。應保存兩次條件並依合適時段及其他方法核對。",
+    "explanation": "被動熱像法需要待檢區與周圍形成可量到的表面熱對比，而自然加熱及冷卻條件的強度和時序會影響對比。沒有訊號不等於沒有缺陷，亦不能由第一次有訊號直接斷定損傷種類。應保存兩次條件並依合適時段及其他方法核對。",
+    "optionExplanations": [
+      "正確：有區分檢測可見性與缺陷真實存在。",
+      "陰天非絕對較能檢出，實際須看熱對比形成。",
+      "影像解析度無法補足物理上沒有形成的熱梯度。",
+      "任意處理色階不能讓異常得到驗證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA InfoTechnology：Infrared thermography and thermal contrast",
+        "url": "https://infotechnology.fhwa.dot.gov/infrared-ir-thermography/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-819",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 819,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "既有建築無損調查",
+    "question": "一處混凝土平台新舊面層的導電性顯著不同。調查員要依面層表面的半電池讀數比較各處腐蝕風險，且已知一種面層電性隔絕了量測路徑。哪項正確？",
+    "options": [
+      "必可用同一分界值比較全部區域",
+      "須確認有效電路及面層可否適用該方法；必要時選替代法交叉驗證",
+      "電性隔絕就表示板內無腐蝕",
+      "只要擴大取樣數便能消除絕緣造成的系統性問題"
+    ],
+    "answer": 1,
+    "solution": "半電池量測依賴可用電性量測路徑。表面隔絕可能令某些讀數無法代表鋼筋電位，樣本再多也不會讓測不到的訊號自行變可靠。應先核對面層與方法相容性，再用同條件或其他證據比對。",
+    "explanation": "半電池量測依賴可用電性量測路徑。表面隔絕可能令某些讀數無法代表鋼筋電位，樣本再多也不會讓測不到的訊號自行變可靠。應先核對面層與方法相容性，再用同條件或其他證據比對。",
+    "optionExplanations": [
+      "不同面層有適用性的先決問題",
+      "正確：先確認方法可用，必要時以其他技術覆核",
+      "不能取得訊號不等於沒有腐蝕",
+      "增樣數主要處理隨機性，不能補救量測原理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Nondestructive Evaluation of Concrete Bridge Decks With Overlays",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/21023/index.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-820",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 820,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "既有建築無損調查",
+    "question": "地下室梁區已收集照片及異常分布圖。平面掃描發現潮濕區反射幅度比其他區弱，尚未有任何局部取芯或其他試驗。能否直接把弱區都設定為相同低強度來評估剩餘承載？",
+    "options": [
+      "可以，回波幅度等於抗壓強度",
+      "可以，只要圖面看起來一致",
+      "不宜，反射也受含水與材料變異影響，須先區分異常原因並校核模型",
+      "不宜，因無損資料完全不能輔助調查"
+    ],
+    "answer": 2,
+    "solution": "雷達等無損檢查反映材料及介面物理性質，不是單獨測得構件抗壓能力。潮濕、保護層及其他材料差異皆可改變訊號，較合理做法是分區比對可疑模式，並由相關檢驗支持力學模型。",
+    "explanation": "雷達等無損檢查反映材料及介面物理性質，不是單獨測得構件抗壓能力。潮濕、保護層及其他材料差異皆可改變訊號，較合理做法是分區比對可疑模式，並由相關檢驗支持力學模型。",
+    "optionExplanations": [
+      "兩個物理量不相同",
+      "圖面一致不建立可靠轉換",
+      "正確：保留訊號的用途並核實力學輸入",
+      "無損資料可做定位與優先排序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA InfoTechnology：Ground Penetrating Radar—Locating Reinforcement",
+        "url": "https://infotechnology.fhwa.dot.gov/ground-penetrating-radar-locating-reinforcement/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-821",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 821,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地基與施工監測",
+    "question": "深開挖鄰房沉陷監測，把可能一同下沉的人行道標釘作高程基準。同時發現兩者相對標高差長期幾乎不變。何者合理？",
+    "options": [
+      "鄰房絕對沉陷已證明為零",
+      "只可說相對基準讀數近於不變，須查外部穩定基準才能判定絕對位移",
+      "兩者一定同時上升",
+      "提高報表的小數位數即可確認"
+    ],
+    "answer": 1,
+    "solution": "相對水準量測只能看到監測點與基準之間的差值。如果基準本身和鄰房一起下移，差值可能保持不變。要辨認絕對沉陷，需連測到開挖影響區外穩定而可追溯的基準網。",
+    "explanation": "相對水準量測只能看到監測點與基準之間的差值。如果基準本身和鄰房一起下移，差值可能保持不變。要辨認絕對沉陷，需連測到開挖影響區外穩定而可追溯的基準網。",
+    "optionExplanations": [
+      "同沉陷可能被相減消掉",
+      "正確：正確辨別基準的共同移動",
+      "無法確定方向",
+      "顯示精度不能解決基準移動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA Tunnel Manual：Instrumentation and monitoring",
+        "url": "https://www.fhwa.dot.gov/bridge/tunnel/pubs/nhi09010/tunnel_manual.pdf#page=463"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-822",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 822,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地基與施工監測",
+    "question": "側移量測的傾斜管底端固著於穩定地層。自底向上兩段長各2 m，兩段相對初始方向的小角度變化依序+1.5與−0.5 mrad。以傾角近似水平增量除以段長，兩段上端相對管底累積側移為何？",
+    "options": [
+      "+2 mm",
+      "+4 mm",
+      "−2 mm",
+      "+1 mm"
+    ],
+    "answer": 0,
+    "solution": "每段微小傾角相乘段長可得相對側移：底段2×0.0015＝0.003 m、上段2×(−0.0005)＝−0.001 m。以管底為零基準，沿兩段累加為+0.002 m，即+2 mm。",
+    "explanation": "每段微小傾角相乘段長可得相對側移：底段2×0.0015＝0.003 m、上段2×(−0.0005)＝−0.001 m。以管底為零基準，沿兩段累加為+0.002 m，即+2 mm。",
+    "optionExplanations": [
+      "正確：正確加兩段有號增量",
+      "把上段反向位移誤讀為同向",
+      "把整體量測方向顛倒",
+      "只計部分增量或錯用平均"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA NHI：Soils and Foundations；Foundation instrumentation",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf#page=460"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-823",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 823,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地基與施工監測",
+    "question": "兩個深度的孔壓計分別埋在不連通的砂層與黏土層，試圖觀察地下室抽水引起的地層變化。若希望在孔壓資料之外另建立一套反映地層變形的監測，哪組目標應增配位移儀器才能取得？",
+    "options": [
+      "感測器所處位置的孔水壓力",
+      "校核後各點孔壓隨時間的變化",
+      "用已知位置與孔壓可換算的點壓力水頭",
+      "土層總沉陷與連續地層水平位移剖面"
+    ],
+    "answer": 3,
+    "solution": "孔壓計量測的是指定位置的孔隙水壓，藉此可分層比較抽水造成的時間變化，或換算壓力水頭。它不會直接輸出土層沉陷或水平位移剖面，後者應配合沉陷或測斜等儀器。",
+    "explanation": "孔壓計量測的是指定位置的孔隙水壓，藉此可分層比較抽水造成的時間變化，或換算壓力水頭。它不會直接輸出土層沉陷或水平位移剖面，後者應配合沉陷或測斜等儀器。",
+    "optionExplanations": [
+      "正是儀器直接物理量",
+      "一系列量測可得時間變化",
+      "由題設點位可換算而非位移量",
+      "正確：必須用其他監測方法取得"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA NHI：Soils and Foundations；Foundation instrumentation",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf#page=460"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-824",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 824,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地基與施工監測",
+    "question": "地基分層伸縮計用同一穩定基準得到淺、中、深三錨點累積下沉20、9、3 mm。假定錨點可靠反映土體，哪兩個層段的垂向縮短量可直接比較？",
+    "options": [
+      "淺至中11 mm，中至深6 mm",
+      "淺至中20 mm，中至深9 mm",
+      "淺至中29 mm，中至深12 mm",
+      "淺至中17 mm，中至深3 mm"
+    ],
+    "answer": 0,
+    "solution": "同一垂直線上的淺錨點比中錨多下沉11毫米，表示兩點距離縮短相同量；中錨比深錨多下沉6毫米。可用同基準位移作差來定位變形集中層，錨點下沉原值不是上下一段的縮短。",
+    "explanation": "同一垂直線上的淺錨點比中錨多下沉11毫米，表示兩點距離縮短相同量；中錨比深錨多下沉6毫米。可用同基準位移作差來定位變形集中層，錨點下沉原值不是上下一段的縮短。",
+    "optionExplanations": [
+      "正確：各段由其兩端的位移差得到",
+      "把絕對位移當成分層縮量",
+      "位移應作差不應相加",
+      "用錯比較的錨點組合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA Tunnel Manual：Fixed Borehole Extensometers Installed from Ground Surface",
+        "url": "https://www.fhwa.dot.gov/bridge/tunnel/pubs/nhi09010/tunnel_manual.pdf#page=467"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-825",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 825,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地基與施工監測",
+    "question": "土方分期階段，沉陷計顯示累積沉陷又增加，但同步孔壓資料的額外孔隙水壓逐步消散。題設荷載保持不變，儀器都已驗證且是飽和可壓縮土層。最合乎觀察的解釋？",
+    "options": [
+      "可能是有效應力漸轉到土骨架的固結過程，需要搭配趨勢判讀",
+      "孔壓降低，因此土骨架有效應力一定降低",
+      "沉陷必須等到孔壓開始上升才會發生",
+      "孔壓讀數等於沉陷讀數，二者必同增同減"
+    ],
+    "answer": 0,
+    "solution": "在總荷載維持相同且額外孔隙水壓消散過程中，較多荷載轉由土骨架承擔，使其有效應力增加並發生固結沉陷。兩種儀器量到不同物理量，所以一個增加、另一個有下降趨勢並不矛盾。",
+    "explanation": "在總荷載維持相同且額外孔隙水壓消散過程中，較多荷載轉由土骨架承擔，使其有效應力增加並發生固結沉陷。兩種儀器量到不同物理量，所以一個增加、另一個有下降趨勢並不矛盾。",
+    "optionExplanations": [
+      "正確：符合固結下孔壓和沉陷可相反變化",
+      "總應力固定時孔壓降使有效應力增",
+      "沉陷可伴隨孔壓逐步下降",
+      "壓力與位移不可視為同一物理量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Ground Modification Methods Reference Manual",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi16027.pdf#page=121"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
