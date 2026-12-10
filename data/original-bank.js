@@ -192585,5 +192585,3741 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1416",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1416,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內捲簾｜成品與布幅定義",
+    "question": "採購表的窗簾尺寸欄指定支架外至外的成品寬，設計控制的另一個數值是可遮光的布幅淨寬。收料只量了 1,320 mm 的成品寬，兩側支架與系統間隙都在此尺寸內。怎麼驗收？",
+    "options": [
+      "按製造商尺寸定義分別查成品寬與布幅，不能將量得的成品寬直接填到布幅欄",
+      "放下底桿並量其重量，足以推定布幅",
+      "成品寬合格就保證布幅等於成品",
+      "只比安裝照片中窗扇中心是否對齊"
+    ],
+    "answer": 0,
+    "solution": "捲簾成品寬通常包含兩側支架及配件，能遮蔽的布幅寬則不包含沒有布的邊間隙。兩個尺寸量測對象不同，須分別按產品圖定義與現場實物查核，再用布幅核對遮光搭覆，不應由成品總寬直接認定有效覆蓋。",
+    "explanation": "捲簾成品寬通常包含兩側支架及配件，能遮蔽的布幅寬則不包含沒有布的邊間隙。兩個尺寸量測對象不同，須分別按產品圖定義與現場實物查核，再用布幅核對遮光搭覆，不應由成品總寬直接認定有效覆蓋。",
+    "optionExplanations": [
+      "正確：兩個欄位各用相應的量測對象。",
+      "重量並不提供布料兩邊的位置。",
+      "把有硬體的整組寬誤當布料寬。",
+      "置中不能證明遮光幅寬足夠。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron 598：捲簾洞口與支架定位量測、工廠尺寸扣減",
+        "url": "https://assets.lutron.com/a/documents/048598.pdf"
+      },
+      {
+        "title": "UFGS 12 24 13：捲簾製品、安裝及區位清冊",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2024%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1417",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1417,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內捲簾｜訂單扣減避免重複",
+    "question": "本案特定內裝捲簾的製造商指定訂單填實量內寬，由工廠自動扣 4 mm 一次。開口實量 1,504 mm，承商先手扣 4 mm 後才輸入。其他條件不變，可能收到什麼成品寬？",
+    "options": [
+      "1,496 mm，較正確成品少 4 mm",
+      "1,500 mm，兩次扣減會抵銷",
+      "1,508 mm，手扣會變成補足公差",
+      "1,504 mm，因工廠不讀輸入值"
+    ],
+    "answer": 0,
+    "solution": "原先應將一千五百零四毫米填入，工廠扣一次後成品一千五百毫米。承商手扣後把一千五百交給工廠再扣四毫米，於是得到一千四百九十六。先釐清下單欄標的是原洞口還是希望成品尺寸，可避免在兩個環節重複扣減。",
+    "explanation": "原先應將一千五百零四毫米填入，工廠扣一次後成品一千五百毫米。承商手扣後把一千五百交給工廠再扣四毫米，於是得到一千四百九十六。先釐清下單欄標的是原洞口還是希望成品尺寸，可避免在兩個環節重複扣減。",
+    "optionExplanations": [
+      "正確：兩處共扣八毫米，比正確成品再少四。",
+      "兩次同向扣減並不抵銷。",
+      "沒有任何一步把尺寸加回。",
+      "工廠按規則會從已填訂單扣減。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron 598：捲簾洞口與支架定位量測、工廠尺寸扣減",
+        "url": "https://assets.lutron.com/a/documents/048598.pdf"
+      },
+      {
+        "title": "UFGS 12 24 13：捲簾製品、安裝及區位清冊",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2024%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1418",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1418,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內捲簾｜固定支架實地量測",
+    "question": "裝修詳圖要求支架位在窗頂凹槽中央。現場洞口中段寬 1,420 mm，支架預定所在頂部為 1,405 mm，差異已複測。尚未訂製，哪組資料應作為直接查核？",
+    "options": [
+      "量窗臺深度替代上方支架尺寸",
+      "只填中段的較大開口，裝不下再擴",
+      "以全窗寬度的平均定支架寬",
+      "在實際支架高度量其可容空間，另查整個放簾路徑的干涉及產品公差"
+    ],
+    "answer": 3,
+    "solution": "捲簾支架安裝在指定高度，該高度實際可用的寬度直接控制硬體能否就位。中段數值不應移作支架尺寸；此外下放的布還要穿過完整開口，因此需另查窗框、把手等突出及實際使用行程，不能只用單點尺寸結案。",
+    "explanation": "捲簾支架安裝在指定高度，該高度實際可用的寬度直接控制硬體能否就位。中段數值不應移作支架尺寸；此外下放的布還要穿過完整開口，因此需另查窗框、把手等突出及實際使用行程，不能只用單點尺寸結案。",
+    "optionExplanations": [
+      "窗臺深度是另一個分量。",
+      "較大中段值可能造成上方無法就位。",
+      "平均值掩蓋支架位置實際較窄。",
+      "正確：分別查上方固定與布面運動空間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron 598：捲簾洞口與支架定位量測、工廠尺寸扣減",
+        "url": "https://assets.lutron.com/a/documents/048598.pdf"
+      },
+      {
+        "title": "UFGS 12 24 13：捲簾製品、安裝及區位清冊",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2024%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1419",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1419,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內捲簾｜底桿與側槽方向",
+    "question": "遮光捲簾首件使用兩側槽及指定位於槽內的底桿。簾布能下放，卻在最後一段被右下方夾住，輕推時又可以通過。查驗時何者優先？",
+    "options": [
+      "更換更不透光的布即可",
+      "把底桿隨意磨薄直到通過",
+      "核對兩側槽沿行程的平行與位置及底桿對應型號",
+      "只看兩側牆面顏色一致就能排除施工問題"
+    ],
+    "answer": 2,
+    "solution": "側槽是底桿和下放簾布運動的界面，局部失準或底桿型號不合會造成末段受夾，不必立即判定是布本身有缺陷。應沿完整行程檢查槽的定位和平行及底桿型式，再按核准方法校正後複驗，不擅磨零件。",
+    "explanation": "側槽是底桿和下放簾布運動的界面，局部失準或底桿型號不合會造成末段受夾，不必立即判定是布本身有缺陷。應沿完整行程檢查槽的定位和平行及底桿型式，再按核准方法校正後複驗，不擅磨零件。",
+    "optionExplanations": [
+      "遮光率和側槽幾何是兩個問題。",
+      "任意切削可能失去原核准配合。",
+      "正確：從實際受阻位置核查支承及相容性。",
+      "顏色不能排除機械阻力來源。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron：底桿與側槽之配套及對準",
+        "url": "https://assets.lutron.com/a/documents/048736.pdf"
+      },
+      {
+        "title": "UFGS 12 24 13：捲簾製品、安裝及區位清冊",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2024%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1420",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1420,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內捲簾｜遮光驗收範圍",
+    "question": "核准的遮光布本體合格，現場在夜間開啟窗外照明測試，看到兩側及簾盒頂仍有明顯光縫，而本案驗收條件針對整個窗簾完成組合。宜如何記錄？",
+    "options": [
+      "只查室外照度與窗玻璃顏色即可放行",
+      "布料遮光即表示周邊看到的光應忽略",
+      "在簾中間增加相同布層即可消除所有周邊光縫",
+      "另查側槽、簾盒收頭與搭覆，不把布料證書當整組遮光合格"
+    ],
+    "answer": 3,
+    "solution": "布面遮光僅描述光線透過布材的情況，光線仍可能沿兩側、底部或簾盒的接頭穿入。題設驗的是裝妥後完整構造，應定位漏光路徑並查相對應的側槽、搭接及頂部收頭，不能拿樣布合格值代替整組性能。",
+    "explanation": "布面遮光僅描述光線透過布材的情況，光線仍可能沿兩側、底部或簾盒的接頭穿入。題設驗的是裝妥後完整構造，應定位漏光路徑並查相對應的側槽、搭接及頂部收頭，不能拿樣布合格值代替整組性能。",
+    "optionExplanations": [
+      "外照度與玻璃外觀不足以證明收頭合格。",
+      "周邊光縫正是整組查驗的一部分。",
+      "只加厚布面未擋兩側及簾盒漏光。",
+      "正確：查具體光路及相應施工接口。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron 736：捲簾周邊完整遮光細節及實務樣板",
+        "url": "https://assets.lutron.com/a/documents/048736.pdf"
+      },
+      {
+        "title": "UFGS 12 24 13：捲簾製品、安裝及區位清冊",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2024%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1421",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1421,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內捲簾｜轉角順捲與逆捲",
+    "question": "直角轉角有兩組室內捲簾。設計樣板考慮逆捲減少兩簾交會亮縫，但樣板若使用逆捲，簾面會較原方向伸入室內且旁側搭覆可能改變。何者最妥當？",
+    "options": [
+      "只把轉角亮縫較小當成全面驗收",
+      "同時核對轉角與兩端光縫、室內淨空及相鄰簾的外觀再確認樣板",
+      "逆捲一定能增加所有部位遮光",
+      "簾進深不受捲向影響，不必複核窗旁設備"
+    ],
+    "answer": 1,
+    "solution": "捲向改變會移動布料離開捲筒的平面，對轉角交會可能有利，卻也有可能改變另一端遮蔽及室內空間。驗收應按完整轉角樣板確認各邊光縫、設備干涉與同立面外觀，不能用局部改善證明所有界面都不同時變差。",
+    "explanation": "捲向改變會移動布料離開捲筒的平面，對轉角交會可能有利，卻也有可能改變另一端遮蔽及室內空間。驗收應按完整轉角樣板確認各邊光縫、設備干涉與同立面外觀，不能用局部改善證明所有界面都不同時變差。",
+    "optionExplanations": [
+      "只看一處忽略同時改變的其他界面。",
+      "正確：覆蓋捲向改變的不同影響。",
+      "不同側搭覆一增一減均有可能。",
+      "簾面平面改變，可能接近室內設備。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron：轉角捲簾選型及順捲、逆捲的取捨",
+        "url": "https://assets.lutron.com/a/documents/sivoia_qed_trg_d.pdf#page=24"
+      },
+      {
+        "title": "UFGS 12 24 13：捲簾製品、安裝及區位清冊",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2024%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1422",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1422,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內捲簾｜手別圖示定義",
+    "question": "同案方向表指定室內面向窗簾時判定操作端左右，工廠三視圖的第一張卻從建物外側觀察。供料人員打算直接用該張圖右側填入「右操作」。最合適的處理是什麼？",
+    "options": [
+      "兩種視角左右總是相同",
+      "先轉換到契約定義的室內觀察方向，再查型號及各窗編號",
+      "將所有窗聯動，便可忽略操作端",
+      "只要電箱位在圖面右側即可，不需看觀察方向"
+    ],
+    "answer": 1,
+    "solution": "左右手別以契約及製造商約定的觀察點定義。從反面看同一窗，圖紙左與右會互換；若不先轉換，可能收到操作端相反的部件。應以室內面向窗的立面把窗號、操作端及相鄰條件一起核對後才確定下單。",
+    "explanation": "左右手別以契約及製造商約定的觀察點定義。從反面看同一窗，圖紙左與右會互換；若不先轉換，可能收到操作端相反的部件。應以室內面向窗的立面把窗號、操作端及相鄰條件一起核對後才確定下單。",
+    "optionExplanations": [
+      "外側和內側的左右不能直接等同。",
+      "正確：先建立共同的觀察方向並逐窗驗證。",
+      "聯動不能修正實體組件位置不符。",
+      "圖樣旁邊的設備不能替代手別定義。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 24 13：捲簾製品、安裝及區位清冊",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2024%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1423",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1423,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內捲簾｜窗框把手操作包絡",
+    "question": "完工捲簾在窗把手鎖閉時可上下；長把手打開轉至另一個位置，會切入已放下簾布的平面。圖定要求窗把手在可使用的角度不妨礙捲簾。如何交接？",
+    "options": [
+      "用簾布顏色掩護把手和布面接觸",
+      "只從把手鎖閉狀態測一遍，即符合",
+      "先把窗把手永久禁用，免查交互作用",
+      "用兩項設施的指定操作全域做聯合檢查並核准可行接口，不僅測分開操作"
+    ],
+    "answer": 3,
+    "solution": "把手和捲簾各自可以動作，不代表同一時間的空間沒有重疊。應把可用的把手角度、簾面下放平面及實際接觸位置視為一組，依已核准用途做實地測試。需要改支架、窗把手或側槽時，應先核對責任邊界再取得核准。",
+    "explanation": "把手和捲簾各自可以動作，不代表同一時間的空間沒有重疊。應把可用的把手角度、簾面下放平面及實際接觸位置視為一組，依已核准用途做實地測試。需要改支架、窗把手或側槽時，應先核對責任邊界再取得核准。",
+    "optionExplanations": [
+      "色澤不能消除對布料的磨擦干涉。",
+      "鎖閉是單一狀態，未覆蓋題設其他位置。",
+      "擅自取消窗的正常操作不是題定解法。",
+      "正確：按兩個工項的實際使用範圍交接。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron 598：捲簾洞口與支架定位量測、工廠尺寸扣減",
+        "url": "https://assets.lutron.com/a/documents/048598.pdf"
+      },
+      {
+        "title": "UFGS 12 24 13：捲簾製品、安裝及區位清冊",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2024%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1424",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1424,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內捲簾｜盒內可維護空間",
+    "question": "捲簾藏在裝潢盒內，驗收者可以在下方看見完整外觀，但取下捲軸需有核准的前方退件空間。木作更換完成飾板後已封住該空間。怎麼做較合理？",
+    "options": [
+      "只查窗簾能正常捲起就當作可維護",
+      "按相同色票換飾板即可恢復退件路徑",
+      "在完整飾板狀態查退件路徑及可拆收頭，依原核准維護功能調整",
+      "平時用不到退件，交屋再叫使用者破壞飾板"
+    ],
+    "answer": 2,
+    "solution": "窗簾可以升降代表運轉正常，不等同可取出捲軸或更換布材。藏式捲簾與裝潢盒交接要確認在全部完成面就位後，仍可依指定步驟接近和退出組件，不能把正常維護改成拆毀鄰近飾面。",
+    "explanation": "窗簾可以升降代表運轉正常，不等同可取出捲軸或更換布材。藏式捲簾與裝潢盒交接要確認在全部完成面就位後，仍可依指定步驟接近和退出組件，不能把正常維護改成拆毀鄰近飾面。",
+    "optionExplanations": [
+      "運轉行程不同於卸軸的所需包絡。",
+      "色票不描述開口位置或尺寸。",
+      "正確：驗證完工狀態下的實際拆換功能。",
+      "破壞性維護未符合題設的核准用途。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 24 13：捲簾製品、安裝及區位清冊",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2024%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1425",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1425,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內捲簾｜同窗雙層布驗收",
+    "question": "多用途空間核准同一窗裝一層透光簾及一層遮光簾，各有分開的用途。試裝確認兩卷可以上捲，但兩簾交疊時其中一支底桿摩擦另一層布。最適當判斷為何？",
+    "options": [
+      "單卷能上捲，代表整組正常",
+      "把外側布換成深色即可",
+      "將兩組底桿用束帶綁在一起，作永久修正",
+      "查兩組簾在核准組合狀態的離距與完整行程，先排除交互磨擦"
+    ],
+    "answer": 3,
+    "solution": "雙捲簾各自通過單獨動作不能證明同時下放、交疊及回收時也無干涉，不處理磨擦可能傷布或使捲收不平。應按現場相對位置與核准間距復核，包含底桿、捲軸及盒的界面，再於各種規定的使用狀態複驗。",
+    "explanation": "雙捲簾各自通過單獨動作不能證明同時下放、交疊及回收時也無干涉，不處理磨擦可能傷布或使捲收不平。應按現場相對位置與核准間距復核，包含底桿、捲軸及盒的界面，再於各種規定的使用狀態複驗。",
+    "optionExplanations": [
+      "忽略實際同時使用的狀態。",
+      "更換色澤不會增加間距。",
+      "綁住會取消兩層獨立的使用功能。",
+      "正確：按雙簾完整行程查磨擦位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 24 13：捲簾製品、安裝及區位清冊",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2024%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1426",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1426,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內捲簾｜下限位置複驗",
+    "question": "核准條件要求捲簾底桿在完全放下時仍比窗臺高 8 至 12 mm。試放原距為 16 mm，工班按核准調整讓底桿下移 5 mm，其他基準不動。複驗預期結果是？",
+    "options": [
+      "剩 11 mm，在核准範圍內，仍應實測確認",
+      "剩 5 mm，低於下限",
+      "剩 21 mm，不合格",
+      "剩 16 mm，調整不影響淨距"
+    ],
+    "answer": 0,
+    "solution": "下移底桿是向窗臺靠近，不是把兩者拉開。以原十六毫米減去五毫米，預期剩十一毫米，介於本案八及十二之間。這是依調整量的推算，完工還要在指定終點以實物量測，確認手段沒有造成偏斜或另外的碰觸。",
+    "explanation": "下移底桿是向窗臺靠近，不是把兩者拉開。以原十六毫米減去五毫米，預期剩十一毫米，介於本案八及十二之間。這是依調整量的推算，完工還要在指定終點以實物量測，確認手段沒有造成偏斜或另外的碰觸。",
+    "optionExplanations": [
+      "正確：修正方向及新淨距都合規。",
+      "五是調整量，並非剩餘距離。",
+      "把移近誤作增加間隙。",
+      "底桿尾端的位置已改變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 24 13：捲簾製品、安裝及區位清冊",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2024%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1427",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1427,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內捲簾｜排程與遮擋終點",
+    "question": "樣板窗下方新增一段固定展示臺，定案圖只要求簾布遮到展示臺上緣，不應蓋住其功能面。供應商仍把窗簾終點設定到原窗臺。導入量產前怎樣查核？",
+    "options": [
+      "改用更厚的底桿讓末端看起來齊",
+      "更新各窗表的有效下限，按完成展示臺標高試做一樘確認再量產",
+      "繼續用原窗臺當下限，現場將簾布打結",
+      "只確認窗洞高度仍相同"
+    ],
+    "answer": 1,
+    "solution": "終點需對應實際使用界面。當窗下多了固定展示臺，即使同一窗洞，受控的下放高度也可能從窗臺變成展示臺上緣。應把新基準寫進各窗清冊與送審圖，先以已完成的實際界面做首件，確保不遮住展示功能。",
+    "explanation": "終點需對應實際使用界面。當窗下多了固定展示臺，即使同一窗洞，受控的下放高度也可能從窗臺變成展示臺上緣。應把新基準寫進各窗清冊與送審圖，先以已完成的實際界面做首件，確保不遮住展示功能。",
+    "optionExplanations": [
+      "厚底桿不一定移動終點至設計基準。",
+      "正確：以改版後界面核對實際行程並查首件。",
+      "打結不是核准調整，可能損壞布料。",
+      "窗洞尺寸沒變不代表可用下放界面沒變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 24 13：捲簾製品、安裝及區位清冊",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2024%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1428",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1428,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內捲簾｜面布正反面辨識",
+    "question": "一款捲簾面布室內側呈淺色、外窗側有另指定的表面處理，料卷包裝已拆但面材標記仍可追溯。施工能否憑看起來較亮的一面朝外？",
+    "options": [
+      "面布透光率一樣便可任意翻面",
+      "用整排的窗號順序作為布面方向的唯一證明",
+      "以較亮面一律朝外，不查產品",
+      "依面材核准型號及正反識別試裝，在規格方向確認後再作批量"
+    ],
+    "answer": 3,
+    "solution": "正反面可能有不同顏色、表面處理或設計用途，所看到的亮度還受光線及視角影響。可以從原廠產品方向資料、實際布邊標記和核准樣板確認安裝朝向，再查室內與室外立面是否符合。不可用單一外觀印象替代。",
+    "explanation": "正反面可能有不同顏色、表面處理或設計用途，所看到的亮度還受光線及視角影響。可以從原廠產品方向資料、實際布邊標記和核准樣板確認安裝朝向，再查室內與室外立面是否符合。不可用單一外觀印象替代。",
+    "optionExplanations": [
+      "透光率相同不代表表面用途能互換。",
+      "窗號識別位置，並未指明布面正反。",
+      "亮度不是可靠的布面辨識。",
+      "正確：以實際型號及核准成品方向驗證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 12 24 13：捲簾製品、安裝及區位清冊",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2024%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1429",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1429,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內捲簾｜自備面材與捲軸配合",
+    "question": "室內設計提供一款外觀已核准的自備布，和原廠面材同色，但較厚且較重。捲簾盒與配套是既有核准型式。承商想不試裝就換布，何者妥當？",
+    "options": [
+      "未經核准任意拆除軸內配件以騰空",
+      "同色即代表捲收後外徑相同",
+      "只需增加布幅，不用管捲起後空間",
+      "先查厚度、面重及核准捲軸和簾盒組合的相容，再以首件確認"
+    ],
+    "answer": 3,
+    "solution": "較厚布料在全捲起時可能占據更多簾盒空間，面重也會影響原已核准的支架及操作配套。顏色相同並不表示幾何、負荷或捲收特性相同。應由廠商核對實際布料和整組配套，確認放下與上捲的首件表現後才可替代。",
+    "explanation": "較厚布料在全捲起時可能占據更多簾盒空間，面重也會影響原已核准的支架及操作配套。顏色相同並不表示幾何、負荷或捲收特性相同。應由廠商核對實際布料和整組配套，確認放下與上捲的首件表現後才可替代。",
+    "optionExplanations": [
+      "擅改內部會使原核准構造不再相同。",
+      "顏色與滿捲尺寸沒有直接對應。",
+      "增加布寬不會縮小滿捲所需空間。",
+      "正確：以實際厚重條件查驗完工組合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron：自備捲簾面布的相容審查與訂購資料",
+        "url": "https://assets.lutron.com/a/documents/086106.pdf"
+      },
+      {
+        "title": "UFGS 12 24 13：捲簾製品、安裝及區位清冊",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2024%2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1430",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1430,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內導視｜岔路視線驗證",
+    "question": "圖示的會議室方向牌掛在走廊交會後 1.8 m 的牆上，從主入口走近時，未到岔口前被既有折牆遮住；繞過折牆才看得見。該牌本來須讓訪客在岔路前決定方向。哪項處理妥當？",
+    "options": [
+      "只把箭頭改大即可穿過遮蔽牆",
+      "牌面內容正確，訪客繞到背後再找就可",
+      "用實際來向查牌面可讀與岔點的前後關係，依設計移位或補必要導視",
+      "從岔路後方拍一張正面清楚照片即可驗收"
+    ],
+    "answer": 2,
+    "solution": "導視的有效性取決於使用者在需要選路的時點能否看到，不只看站在牌前時資訊是否正確。應以動線來向查一段連續視野、判斷點與可閱讀距離，再依擬定方案調整到能及早辨識的位置，不能用後側清楚的照片代替。",
+    "explanation": "導視的有效性取決於使用者在需要選路的時點能否看到，不只看站在牌前時資訊是否正確。應以動線來向查一段連續視野、判斷點與可閱讀距離，再依擬定方案調整到能及早辨識的位置，不能用後側清楚的照片代替。",
+    "optionExplanations": [
+      "放大仍無法去除牆體遮擋。",
+      "資訊晚於岔點才出現，功能未達本案。",
+      "正確：查驗位置與實際做決定的時機。",
+      "反向拍照避開了題目的遮蔽來向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 14 00.20：室內導視標牌、資訊、表面與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2014%2000.20.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1431",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1431,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內導視｜訊息與室名版本",
+    "question": "原會議室在臨時變更單上叫「討論室」。核准房名表其後定稿為「共創室」，雕刻件與平面導視已各收到不同版本。準備安裝前如何處理？",
+    "options": [
+      "依較新的紙張油墨深淺挑一個名稱",
+      "只改門口牌，不必理會起點索引表",
+      "確認核准定稿及房間識別碼，更新牌件與路線資料並追回舊版",
+      "先裝兩種版本，使用者自然能推斷是同一室"
+    ],
+    "answer": 2,
+    "solution": "同一室在門牌、走廊索引和轉向導視都應具一致標識，否則訪客可能把一空間當成兩空間。應以可追溯的核准版號和房間代碼確認訊息，辨識受影響的各個牌件並回收錯誤件，不能用外觀、先到貨或放兩套來處理版次。",
+    "explanation": "同一室在門牌、走廊索引和轉向導視都應具一致標識，否則訪客可能把一空間當成兩空間。應以可追溯的核准版號和房間代碼確認訊息，辨識受影響的各個牌件並回收錯誤件，不能用外觀、先到貨或放兩套來處理版次。",
+    "optionExplanations": [
+      "紙張外觀不是受控版本證據。",
+      "起點索引也必須和目的地一致。",
+      "正確：把訊息與位置的唯一識別在各處串起。",
+      "混用會製造新的理解問題。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 14 00.20：室內導視標牌、資訊、表面與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2014%2000.20.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1432",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1432,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內導視｜觸覺與編號拆牌",
+    "question": "專案在同一房間門口要求觸覺房牌位置，另有高處可視房號。高處房號已按圖完成且符合可視辨識要求；承包商據此想省去觸覺房牌。何者合理？",
+    "options": [
+      "以高處房號的照片就可證明觸覺功能",
+      "在高處牌面加一層亮膜便可省去牌件",
+      "兩項分別有視覺與近距觸讀用途，按契約完成並各自查驗",
+      "只要高處字體加粗即可替代"
+    ],
+    "answer": 2,
+    "solution": "以眼目視的高處房號，和供接近後用手觸讀的房牌不是可互換的資訊介面。本案既指定兩類，就必須分別查觸讀位置與構造，以及目視辨識性。若要整合成同一牌，仍須證明兩類要求都能達到再辦變更。",
+    "explanation": "以眼目視的高處房號，和供接近後用手觸讀的房牌不是可互換的資訊介面。本案既指定兩類，就必須分別查觸讀位置與構造，以及目視辨識性。若要整合成同一牌，仍須證明兩類要求都能達到再辦變更。",
+    "optionExplanations": [
+      "照片只證明能看見，不證明觸覺介面存在。",
+      "亮膜不具觸覺字面功能。",
+      "正確：保持兩種使用情境的核准功能。",
+      "字體加粗仍不能從指定位置用手觸讀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 Access Board：無障礙標示的視覺、觸覺和可達性說明（技術參考）",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1433",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1433,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內導視｜核准可達站位",
+    "question": "本案觸覺標示需在門側有足以站定的淨空，且不可被指定門扇開啟掃掠區吃掉。完工現地標示高度合格，但站位與該掃掠區重疊。哪項正確？",
+    "options": [
+      "標示距牆不遠，預設站位可任意改",
+      "把觸覺字做更大即可修正站位",
+      "已符合高度，其他條件不必看",
+      "位置仍不符合本案；應按核准門扇行程和可達站位重新協調"
+    ],
+    "answer": 3,
+    "solution": "觸覺標示需要人靠近並停留讀取，核准站位若與門扇開啟區重疊，可能在正常開門時不能安全占用。安裝高度與清楚站位是並行要求，不應互相替代。應同時復核門向、核准開啟範圍與真正可停留的空間。",
+    "explanation": "觸覺標示需要人靠近並停留讀取，核准站位若與門扇開啟區重疊，可能在正常開門時不能安全占用。安裝高度與清楚站位是並行要求，不應互相替代。應同時復核門向、核准開啟範圍與真正可停留的空間。",
+    "optionExplanations": [
+      "現場不得任意降低合約使用條件。",
+      "放大字不會改變門扇範圍。",
+      "合格的高度不能恢復站位淨空。",
+      "正確：按兩項並行條件解決空間衝突。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 Access Board：無障礙標示的視覺、觸覺和可達性說明（技術參考）",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1434",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1434,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內導視｜圖符與文字欄位",
+    "question": "房牌的本案核准樣本有上方圖符專區，下方另外配置觸覺字與點字。現場將點字移到圖符區內，以讓整牌更短；未經變更。如何查驗？",
+    "options": [
+      "依核准版面比對圖符與觸讀欄位的相對位置，不以內容都有印就放行",
+      "把點字改成不同顏色即可容許移位",
+      "只量牌面總高度，縮小就等於位置合格",
+      "內容都印到就不需校對版面"
+    ],
+    "answer": 0,
+    "solution": "觸讀標示不只是有沒有印上某個訊息，圖符區與觸覺文字及點字的相對位置會影響辨識和閱讀路徑。題設已有核准樣本，應照其分區核對實物，若想縮小牌件要先證明替代版面仍滿足功能並完成必要審查。",
+    "explanation": "觸讀標示不只是有沒有印上某個訊息，圖符區與觸覺文字及點字的相對位置會影響辨識和閱讀路徑。題設已有核准樣本，應照其分區核對實物，若想縮小牌件要先證明替代版面仍滿足功能並完成必要審查。",
+    "optionExplanations": [
+      "正確：直接核對版面及其觸讀意義。",
+      "顏色不能處理觸摸時的相對位置。",
+      "縮短總高不能說明文字已在正確區域。",
+      "有字不代表分區定位符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 Access Board：無障礙標示的視覺、觸覺和可達性說明（技術參考）",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1435",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1435,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內導視｜點字與凸字的語意查對",
+    "question": "樣板房牌的凸字經確認是核准房號，點字由製造商直接沿用另一房型的舊檔。兩者使用同一個板型，成品外觀工整。施工前最重要的查驗是什麼？",
+    "options": [
+      "點陣排列整齊即可當成文字正確",
+      "依實際語言及本案核准點字稿與房號逐一校對，再檢查位置與成品狀態",
+      "凸字和點字大小不一樣，資料一定正確",
+      "只測凸字總高，不再校核點字語意"
+    ],
+    "answer": 1,
+    "solution": "凸字和點字是兩種呈現同一用途資訊的系統。凸字正確不代表複用的點字檔也對應本案房間，幾何整齊更不能驗證語意。應依專案使用的正確語言和點字規則核對批准稿與成品內容，再查安裝位置和接觸表面。",
+    "explanation": "凸字和點字是兩種呈現同一用途資訊的系統。凸字正確不代表複用的點字檔也對應本案房間，幾何整齊更不能驗證語意。應依專案使用的正確語言和點字規則核對批准稿與成品內容，再查安裝位置和接觸表面。",
+    "optionExplanations": [
+      "排版整齊不等於可以正確解讀房號。",
+      "正確：逐件核對資訊、語言及成品，恢復正確對應。",
+      "兩種訊息的尺寸差異不能證實內容相同。",
+      "只驗凸字不會查出點字舊檔。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 Access Board：無障礙標示的視覺、觸覺和可達性說明（技術參考）",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1436",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1436,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內導視｜色澤與反光可讀性",
+    "question": "公共大廳的裝飾金屬導視牌用暗色文字配淺背景，室內近距可讀，但核准日常的側光一照，鏡面反射遮住關鍵箭頭。哪項查驗適用？",
+    "options": [
+      "改為全透明板必然消除反光",
+      "只在所有燈關閉後拍照即可",
+      "在實際預期照明和來向檢查必要可讀性，研議並核准低反光或其他調整",
+      "顏色明暗對比達標即可忽略反光"
+    ],
+    "answer": 2,
+    "solution": "色對比是可讀性的因素之一，鏡面反射等眩光可能使清楚的色差到某一角度就看不見。應在已知來向與使用中的光源狀態確認牌面，並和核准樣板與文字內容一併評估，不能用不具代表性的熄燈狀態驗收。",
+    "explanation": "色對比是可讀性的因素之一，鏡面反射等眩光可能使清楚的色差到某一角度就看不見。應在已知來向與使用中的光源狀態確認牌面，並和核准樣板與文字內容一併評估，不能用不具代表性的熄燈狀態驗收。",
+    "optionExplanations": [
+      "透明材仍可能有表面反射。",
+      "熄燈避開了已知造成問題的光源。",
+      "正確：使用條件和畫面可讀性都有被驗證。",
+      "對比正常不能消除特定視角的鏡面反光。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 Access Board：無障礙標示的視覺、觸覺和可達性說明（技術參考）",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1437",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1437,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內導視｜雙面箭頭辨向",
+    "question": "吊掛牌兩面分別供相反方向的訪客閱讀；公共服務台的實際方位固定。廠商把同一面箭頭向右的圖稿雙面印刷。驗收須做何事？",
+    "options": [
+      "箭頭對稱看起來整齊即可",
+      "只站在最常用來向確定其正面",
+      "於兩個實際來向各確認指向目的地；需更正時分別核對兩面圖稿",
+      "牌面雙面同色即可驗收"
+    ],
+    "answer": 2,
+    "solution": "雙面吊牌的兩個觀看方向相反，同一絕對方位對兩個觀者可能是不同的左右方向。不能把一側讀圖結果直接複製到另一面；應在兩來向按核准路線圖實走，分辨每面的箭頭意義和實體所指，避免把另一側訪客導向錯邊。",
+    "explanation": "雙面吊牌的兩個觀看方向相反，同一絕對方位對兩個觀者可能是不同的左右方向。不能把一側讀圖結果直接複製到另一面；應在兩來向按核准路線圖實走，分辨每面的箭頭意義和實體所指，避免把另一側訪客導向錯邊。",
+    "optionExplanations": [
+      "版式正反對稱不保證訊息方向。",
+      "未查另一面會漏掉相反來向的問題。",
+      "正確：用實際來向核對兩面各自的導視正確。",
+      "同色與箭頭所指方位無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 14 00.20：室內導視標牌、資訊、表面與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2014%2000.20.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1438",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1438,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內導視｜訊息可替換範圍",
+    "question": "更換頻繁的教室使用課程插片，房間號須保留為固定資訊。「把整塊觸覺房牌一起移除才換得了插片」的首件是否適當？",
+    "options": [
+      "應依核准系統分開固定房號與活動插片，查驗替換時永久資訊保持可用",
+      "活動課程資訊應焊死以維護房號位置",
+      "把房號也改寫在紙插片即可，不需查變更",
+      "只要整塊能拆，便符合指定替換"
+    ],
+    "answer": 0,
+    "solution": "房號是相對固定的識別，課程插片則按題意需要常態替換。首件若換片時連帶取走固定房號，會讓永久訊息在日常操作中不可用，也可能影響觸覺介面。應按經核准的分件方式和實作順序，使兩用途可獨立維持。",
+    "explanation": "房號是相對固定的識別，課程插片則按題意需要常態替換。首件若換片時連帶取走固定房號，會讓永久訊息在日常操作中不可用，也可能影響觸覺介面。應按經核准的分件方式和實作順序，使兩用途可獨立維持。",
+    "optionExplanations": [
+      "正確：確認管理操作不借用或破壞固定房牌。",
+      "焊死插片正好不能頻繁更換。",
+      "把固定房號改成紙夾會改變原功能。",
+      "整組可拆不是題設需要的獨立換片。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 14 00.20：室內導視標牌、資訊、表面與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2014%2000.20.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1439",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1439,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內導視｜對比分值與表面方向",
+    "question": "本案指定目視預檢用題定對比分值「較亮面讀值減較暗面讀值，再除以較亮面讀值」。近照讀得背景 80、字形 24；從常用來向受反光時，同一牌面的背景讀值降為 60，字形仍為 24。近照與常用來向的對比分值分別為何？",
+    "options": [
+      "70%、60%；常用來向較低",
+      "56%、36%；把差值直接當百分比即可",
+      "60%、70%；常用來向較高",
+      "30%、40%；常用來向較高"
+    ],
+    "answer": 0,
+    "solution": "依題定算式，近照是八十減二十四再除八十，等於百分之七十。常用來向的背景只剩六十，同一文字讀值下是六十減二十四再除六十，百分之六十，下降十個百分點。這是示範題的計算規則，不宣稱可取代實際的法規或視讀查驗。",
+    "explanation": "依題定算式，近照是八十減二十四再除八十，等於百分之七十。常用來向的背景只剩六十，同一文字讀值下是六十減二十四再除六十，百分之六十，下降十個百分點。這是示範題的計算規則，不宣稱可取代實際的法規或視讀查驗。",
+    "optionExplanations": [
+      "正確：依兩種條件各用自己的較亮值作分母。",
+      "差額沒有經對應基準正規化。",
+      "交換了兩種條件的結果。",
+      "只算較暗值占較亮值的比例，非題定對比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 Access Board：無障礙標示的視覺、觸覺和可達性說明（技術參考）",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1440",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1440,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內導視｜固定孔與成品底材",
+    "question": "固定式導視牌核准原來用螺件裝在實牆，廳處改為可更換的薄面飾層。承包商仍想把同樣的螺絲直接鎖進可更換飾片。應先做哪項？",
+    "options": [
+      "換成更長螺絲便必然固定",
+      "只查牌面大小及字樣，不查牆體",
+      "把固定件從照片修掉，當成無孔式裝設",
+      "核對飾層後方可承載基面及牌件拆裝要求，修改細部須核准"
+    ],
+    "answer": 3,
+    "solution": "安裝牌件的作用應由實際可承載的基材及相容固定件承擔。改成可更換飾片後，原實牆固定條件並未隨之保留。應核對下方補強及日後拆換路徑，確認飾片是否僅作表面，再按核准細部辦理。",
+    "explanation": "安裝牌件的作用應由實際可承載的基材及相容固定件承擔。改成可更換飾片後，原實牆固定條件並未隨之保留。應核對下方補強及日後拆換路徑，確認飾片是否僅作表面，再按核准細部辦理。",
+    "optionExplanations": [
+      "更長不一定能碰到或固定於正確基面。",
+      "內容合格不能證明固定可靠。",
+      "照片修改不是成品查驗。",
+      "正確：先確認受力與維護兩項界面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 14 00.20：室內導視標牌、資訊、表面與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2014%2000.20.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1441",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1441,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內導視｜圖文製程首件",
+    "question": "圖規要求上方印刷文字為平面，下方凸字具有觸覺高度。首件兩處文字都已清楚印好，但下方仍是平貼墨色，沒有凸出。如何處理？",
+    "options": [
+      "找一人閉眼背出文字即可補驗",
+      "所有文字能看懂即表示兩項都合格",
+      "凸字印黑一點可代替觸感",
+      "以核准觸覺構造檢查字形實際突出，重做或辦核准變更"
+    ],
+    "answer": 3,
+    "solution": "平印和凸起不是同一製作結果。兩處資訊可見，只能表示視覺圖文明確，不能證明使用者可以依題意觸讀下方字符。應按設計指定的凸字材質和高度查實物，必要時重製首件並留存供正式批量比對的紀錄。",
+    "explanation": "平印和凸起不是同一製作結果。兩處資訊可見，只能表示視覺圖文明確，不能證明使用者可以依題意觸讀下方字符。應按設計指定的凸字材質和高度查實物，必要時重製首件並留存供正式批量比對的紀錄。",
+    "optionExplanations": [
+      "背字不是接觸牌面的驗收。",
+      "能看懂不等於觸覺可讀。",
+      "顏色不能替代凸出幾何。",
+      "正確：按不同功能查真實製作資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 Access Board：無障礙標示的視覺、觸覺和可達性說明（技術參考）",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1442",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1442,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內導視｜臨時覆貼維持訊息",
+    "question": "搬家期間管理單位在固定門牌上貼膜標臨時房號，膜無法透出原凸字。開放後永久房號未改，施工方說移除標膜等下次例行保養即可。何者合理？",
+    "options": [
+      "使正式房號及觸讀表面在開放前恢復，查未殘留會阻礙辨識的膜或膠",
+      "等標膜褪色後就會自動恢復觸覺",
+      "舊房號還可在平面圖查到，所以可封住標牌",
+      "在標膜上再貼紙重複寫原號即可恢復觸覺"
+    ],
+    "answer": 0,
+    "solution": "永久牌面的功能應在空間正式開放時可用，臨時膜可能遮住正確資訊及凸點，使實質觸讀表面失效。進場交接應移除已失去用途的膜，檢查殘膠或牌面損傷，再確認正式定位和資訊可辨，不能靠另一張平面印刷替代。",
+    "explanation": "永久牌面的功能應在空間正式開放時可用，臨時膜可能遮住正確資訊及凸點，使實質觸讀表面失效。進場交接應移除已失去用途的膜，檢查殘膠或牌面損傷，再確認正式定位和資訊可辨，不能靠另一張平面印刷替代。",
+    "optionExplanations": [
+      "正確：恢復原定可用狀態並查表面。",
+      "顏色褪去不會保證膜及膠自行消失。",
+      "可查另一份圖不替代門口的觸覺功能。",
+      "平面印刷不會把原本凸點提供出來。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 14 00.20：室內導視標牌、資訊、表面與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2014%2000.20.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1443",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1443,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內導視｜查驗樣本的視距",
+    "question": "核准導視牌字樣的主要使用距離是站前大廳的 8 m。現場驗收人員只在 0.5 m 近距用手機放大確認字形無缺。最有意義的補驗是什麼？",
+    "options": [
+      "只量字牌厚度以推估看得多遠",
+      "拍高解析近照就等同遠距辨識",
+      "從核准典型來向和距離目視查重要訊息，再分開記錄近距製作缺點",
+      "將目的地現場平面圖給驗收員，知道答案就算容易辨識"
+    ],
+    "answer": 2,
+    "solution": "製作品質可用近距看字形及表面缺點，但目的地指引應在實際動線的指定視距可辨。手機放大改變了可視角大小，不能替代使用者真實視野。應兩項分開查證，一項看製作是否正確，另一項看安裝後是否可讀且未受遮擋。",
+    "explanation": "製作品質可用近距看字形及表面缺點，但目的地指引應在實際動線的指定視距可辨。手機放大改變了可視角大小，不能替代使用者真實視野。應兩項分開查證，一項看製作是否正確，另一項看安裝後是否可讀且未受遮擋。",
+    "optionExplanations": [
+      "牌厚不描述字的視角與對比。",
+      "照片解析提高不等同路徑上自然辨識。",
+      "正確：分別用適合的條件查製作與使用。",
+      "預先知道答案並非客觀辨識證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 10 14 00.20：室內導視標牌、資訊、表面與安裝",
+        "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2010%2014%2000.20.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1256",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1256,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱泵與除霜",
+    "question": "某空氣源熱泵在兩個時段的室外乾球溫度均為4°C，戶外盤管表面也都維持−2°C。甲的戶外霜點為0°C，乙的戶外霜點為−7°C。只比較空氣水氣直接在低於冰點的盤管表面形成霜的條件，何者合理？",
+    "options": [
+      "乾球均高於冰點，兩者都不可能結霜",
+      "甲的盤管低於霜點，較有利於結霜",
+      "盤管溫度相同即可推定結霜量相同",
+      "乙的霜點較低，所以一定先結霜"
+    ],
+    "answer": 1,
+    "solution": "霜點是水氣對冰面達飽和的溫度。甲的盤管比霜點低2 K，具水氣向冰霜轉移的條件；乙盤管比霜點高5 K，僅憑已低於0°C不能推定有相同的結霜條件。",
+    "explanation": "霜點是水氣對冰面達飽和的溫度。甲的盤管比霜點低2 K，具水氣向冰霜轉移的條件；乙盤管比霜點高5 K，僅憑已低於0°C不能推定有相同的結霜條件。",
+    "optionExplanations": [
+      "盤管表面可比戶外乾球冷且低於冰點。",
+      "正確：用盤管表面溫度和該時段霜點比較。",
+      "還需比較水氣狀態，無法由表面溫度單獨推定。",
+      "霜點低代表需讓表面降得更低，不能反向解讀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. National Weather Service｜Dew and Frost Development",
+        "url": "https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/Dew_Frost/Dew_Frost.htm"
+      },
+      {
+        "title": "US DOE／NREL｜Field Validation of Air-Source Heat Pumps for Cold Climates",
+        "url": "https://docs.nlr.gov/docs/fy23osti/84745.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1257",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1257,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣對水熱泵與水側控制",
+    "question": "在教學水路裡，熱泵一次側由獨立循環泵推動，兩個末端區各有會開關的閥。規格指定一次側所需的最小流量，且原水路已有核准的水力分離。題問兩區同時關閥時，應在哪裡驗證這項流量條件？",
+    "options": [
+      "只看二次側兩區流量相加",
+      "一次側流量計，並比對區閥關閉時的熱泵運轉狀態",
+      "只量水力分離器外表溫度",
+      "把熱泵額定流量當作所有時刻的現場流量"
+    ],
+    "answer": 1,
+    "solution": "水力分離的目的在允許一次與二次回路具有不同的流量。兩區關閉只直接說明二次需求低，仍須於一次側量實際流量並對照熱泵工況，才能確認設定的最小流量條件。",
+    "explanation": "水力分離的目的在允許一次與二次回路具有不同的流量。兩區關閉只直接說明二次需求低，仍須於一次側量實際流量並對照熱泵工況，才能確認設定的最小流量條件。",
+    "optionExplanations": [
+      "二次流量不一定等於一次流量。",
+      "正確：量測邊界與熱泵水側條件直接相符。",
+      "外表溫度不是流量證據。",
+      "額定值不會自動證明現場各狀態達標。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sustainable Energy Authority of Ireland｜Heat Pumps Implementation Guide",
+        "url": "https://www.seai.ie/sites/default/files/grants/business-grants/support-scheme-renewable-heat/Heat-Pump-Implementation-Guide.pdf#page=41"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1258",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1258,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱泵與除霜",
+    "question": "測試中，室外盤管已乾燥，固定計時的設備依然在每滿一段壓縮機運轉時間後進入化霜。選擇具需求判定的對照組時，應比較何者以辨認是否減少不必要化霜？",
+    "options": [
+      "兩組接觸盤管的外殼是否同色",
+      "相近的天候與運轉時間下，分別記錄化霜前盤管狀態和化霜次數",
+      "只比設計製冷額定功率",
+      "只記錄年度室外最低氣溫"
+    ],
+    "answer": 1,
+    "solution": "本題欲判斷的不是設備有沒有化霜，而是無霜或輕霜時是否啟動過多。對照時要控制天候與暖房運轉量，建立每次化霜前有無霜及觸發次數的證據。",
+    "explanation": "本題欲判斷的不是設備有沒有化霜，而是無霜或輕霜時是否啟動過多。對照時要控制天候與暖房運轉量，建立每次化霜前有無霜及觸發次數的證據。",
+    "optionExplanations": [
+      "外殼顏色不能說明控制有沒有辨認盤管狀態。",
+      "正確：把觸發次數和盤管需求狀態一起比較。",
+      "製冷額定功率不是實際化霜觸發依據。",
+      "單一極值不能重建每次化霜的環境或時間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE FEMP｜Purchasing Energy-Efficient Residential Air-Source Heat Pumps",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-air-source-heat-pumps"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1259",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1259,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱泵與除霜",
+    "question": "一小時量測中，氣源熱泵有暖房40分鐘、待機15分鐘、化霜5分鐘，各段總電功率依序為1.5、0.08、2.4 kW。題給三段內各自恆定。化霜占這小時總用電的比例最接近多少？",
+    "options": [
+      "16%",
+      "40%",
+      "5%",
+      "8%"
+    ],
+    "answer": 0,
+    "solution": "先算各段用電：暖房1.00 kWh、待機0.02 kWh、化霜0.20 kWh，三段合計1.22 kWh。化霜比例0.20÷1.22約16.4%，與其占時間5÷60不同。",
+    "explanation": "先算各段用電：暖房1.00 kWh、待機0.02 kWh、化霜0.20 kWh，三段合計1.22 kWh。化霜比例0.20÷1.22約16.4%，與其占時間5÷60不同。",
+    "optionExplanations": [
+      "正確：依化霜耗電與該小時全部耗電比較。",
+      "大幅高估，整體時數及各段功率均未支持。",
+      "把題給分鐘數當成能耗比例。",
+      "約為化霜時間比例，沒有加權各段功率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE／NREL｜Field Validation of Air-Source Heat Pumps for Cold Climates",
+        "url": "https://docs.nlr.gov/docs/fy23osti/84745.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1260",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1260,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱泵與除霜",
+    "question": "教學測試以室內側為舒適輸出邊界。10分鐘化霜中，反向冷媒循環從室內取走0.6 kWh熱；同時有輔助電熱向室內送入0.9 kWh熱。只算對室內的淨熱輸出，為多少？",
+    "options": [
+      "−0.3 kWh",
+      "＋1.5 kWh",
+      "＋0.3 kWh",
+      "−1.5 kWh"
+    ],
+    "answer": 2,
+    "solution": "以輸入室內作正方向，反向循環從室內取熱是−0.6 kWh；輔助電熱補入是＋0.9 kWh，故合計＋0.3 kWh。兩項都是已知熱量，並未涉及設備用電除以熱量。",
+    "explanation": "以輸入室內作正方向，反向循環從室內取熱是−0.6 kWh；輔助電熱補入是＋0.9 kWh，故合計＋0.3 kWh。兩項都是已知熱量，並未涉及設備用電除以熱量。",
+    "optionExplanations": [
+      "把題設熱流正方向反轉。",
+      "把室內失去的熱量也當作供熱相加。",
+      "正確：由補入熱量扣除取走熱量所得。",
+      "把輔助送熱與冷媒取熱都當成負值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE／NREL｜Field Validation of Air-Source Heat Pumps for Cold Climates",
+        "url": "https://docs.nlr.gov/docs/fy23osti/84745.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1261",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1261,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱泵與除霜",
+    "question": "為估計化霜事件的平均電耗，操作紀錄每5秒同步保存實際功率與運轉標記。某分析者把標記從早一分鐘開始併入功率資料。預期造成哪種問題？",
+    "options": [
+      "一定不影響，因為全日總用電仍相同",
+      "事件用電可能錯分到一般暖房，事件資料要先對齊時間",
+      "功率資料本身會因此改變電流方向",
+      "只能用每月電費來修補每次事件標記"
+    ],
+    "answer": 1,
+    "solution": "事件分類靠同時的運轉標記和功率資料。雖然總電量不因移動標記而變，化霜起訖附近的高功率或暖房功率會被分到錯的類別，特別會扭曲短事件。",
+    "explanation": "事件分類靠同時的運轉標記和功率資料。雖然總電量不因移動標記而變，化霜起訖附近的高功率或暖房功率會被分到錯的類別，特別會扭曲短事件。",
+    "optionExplanations": [
+      "總用電正確不代表各運轉模式的分帳正確。",
+      "正確：這指出分類效度依賴時間同步。",
+      "資料處理不會改變設備實際電流。",
+      "合計帳單缺少辨認短事件的時間解析度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE／NREL｜Field Validation of Air-Source Heat Pumps for Cold Climates",
+        "url": "https://docs.nlr.gov/docs/fy23osti/84745.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1262",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1262,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣對水熱泵與水側控制",
+    "question": "教學案例的外氣補償曲線在室外0°C時要求供水47°C，室外12°C時要求35°C。兩點間採直線，曲線上限及下限都未動作。室外7°C時的供水設定值是多少？",
+    "options": [
+      "42°C",
+      "35°C",
+      "47°C",
+      "40°C"
+    ],
+    "answer": 3,
+    "solution": "從0到12°C，外氣每高1°C，供水設定值降低1°C。比室外0°C高7°C時，47°C減去7°C等於40°C。外氣補償設定值不等於室內空氣溫度。",
+    "explanation": "從0到12°C，外氣每高1°C，供水設定值降低1°C。比室外0°C高7°C時，47°C減去7°C等於40°C。外氣補償設定值不等於室內空氣溫度。",
+    "optionExplanations": [
+      "47−5得到42，實際從0°C升高7°C。",
+      "是室外12°C的端點水溫，不適用7°C。",
+      "是室外0°C的端點，未沿補償曲線調降。",
+      "正確：用線性曲線的斜率和對應外氣溫差求得。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sustainable Energy Authority of Ireland｜Heat Pumps Technology Guide",
+        "url": "https://www.seai.ie/sites/default/files/grants/business-grants/support-scheme-renewable-heat/Heat-Pump-Technology-Guide.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1263",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1263,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣對水熱泵與水側控制",
+    "question": "散熱器在教學測試的平均水溫65°C、室內20°C時放熱1.8 kW。題給該散熱器本工況的熱率正比於平均水溫與室溫差的1.3次方。改以平均水溫50°C、室內仍20°C時，放熱約多少？",
+    "options": [
+      "1.38 kW",
+      "1.20 kW",
+      "0.80 kW",
+      "1.06 kW"
+    ],
+    "answer": 3,
+    "solution": "舊溫差65−20＝45 K，新溫差50−20＝30 K。改用題給次方關係，新的出力為1.8×(30÷45)^1.3，約1.06 kW，不是以水溫本身的比值計算。",
+    "explanation": "舊溫差65−20＝45 K，新溫差50−20＝30 K。改用題給次方關係，新的出力為1.8×(30÷45)^1.3，約1.06 kW，不是以水溫本身的比值計算。",
+    "optionExplanations": [
+      "未改用相對室溫的實際水側驅動溫差。",
+      "這是忽略1.3次方，採線性假設的結果。",
+      "相當於把新舊溫差比過度放大為平方。",
+      "正確：採用題給溫差冪次律算出的出力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sustainable Energy Authority of Ireland｜Heat Pumps Technology Guide",
+        "url": "https://www.seai.ie/sites/default/files/grants/business-grants/support-scheme-renewable-heat/Heat-Pump-Technology-Guide.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1264",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1264,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱泵與除霜",
+    "question": "兩戶冬季在同類氣源熱泵上各裝一只電表。甲量到含輔助電熱及送風機的整機輸入；乙只量主壓縮機，但兩者都記錄全部室內供熱量。直接比較兩份COP最應注意什麼？",
+    "options": [
+      "乙的分母較完整，所以無須校正",
+      "暖房天數相同即可忽略分表方式",
+      "兩份分母的用電邊界不同，須先統一後再比",
+      "把供熱量除以壓縮機運轉分鐘就能替代COP"
+    ],
+    "answer": 2,
+    "solution": "乙的熱量包含輔助與送風系統所關聯的整體室內輸出，但用電分母漏掉相關負載。因此即使兩戶設備同型，原始比值仍不可直接視為同口徑整機效率。",
+    "explanation": "乙的熱量包含輔助與送風系統所關聯的整體室內輸出，但用電分母漏掉相關負載。因此即使兩戶設備同型，原始比值仍不可直接視為同口徑整機效率。",
+    "optionExplanations": [
+      "省略輔助電熱和送風並不是更完整。",
+      "天數相同不能修補量測邊界差異。",
+      "正確：熱量和用電比較必須用一致邊界。",
+      "除以時間得到熱功率，不是耗電效率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE／NREL｜Field Validation of Air-Source Heat Pumps for Cold Climates",
+        "url": "https://docs.nlr.gov/docs/fy23osti/84745.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1265",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1265,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱泵與除霜",
+    "question": "氣源熱泵末端的室內送風溫度甲為34°C、乙為38°C，室內回風皆為22°C，空氣性質近同。甲、乙體積風量分別為0.65及0.42 m³/s。只比較同時的顯熱量，哪個較高？",
+    "options": [
+      "只有室外溫度已知才有辦法比較",
+      "甲較高，因風量乘供回風溫差較大",
+      "乙較高，因出風只要較熱就有較大供熱量",
+      "兩者相同，因回風溫度相同"
+    ],
+    "answer": 1,
+    "solution": "顯熱率可用空氣密度、比熱、體積流量與供回風溫差相乘。前兩者近同，甲的風量和溫差乘積7.8大於乙的6.72，所以雖然送風較不熱，顯熱率仍較高。",
+    "explanation": "顯熱率可用空氣密度、比熱、體積流量與供回風溫差相乘。前兩者近同，甲的風量和溫差乘積7.8大於乙的6.72，所以雖然送風較不熱，顯熱率仍較高。",
+    "optionExplanations": [
+      "題目已提供兩端所需顯熱比較量。",
+      "正確：將風量和溫差同時納入，而不是只看出風溫度。",
+      "忽略甲輸送的暖空氣體積較多。",
+      "回風相同不會讓不同送風量和溫差抵銷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE／NREL｜Field Validation of Air-Source Heat Pumps for Cold Climates",
+        "url": "https://docs.nlr.gov/docs/fy23osti/84745.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1266",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1266,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱泵與除霜",
+    "question": "比較兩週氣源熱泵的化霜控制。週一含有較多潮濕近冰點時段；週二較乾燥。兩週外氣乾球平均相同，週二每小時化霜較少。何種分析較能排除天候差異？",
+    "options": [
+      "依濕球或霜點與暖房運轉量分組，再比各組化霜頻率",
+      "直接以兩週平均乾球相同視為同一負荷",
+      "從每週各選1個整點比較",
+      "不看天候，改比差異出現時的室內照度"
+    ],
+    "answer": 0,
+    "solution": "化霜受到室外水氣與盤管條件影響，不只是平均乾球。把氣象條件及運轉暴露量相近的樣本分組比較，較能區別控制策略差異與兩週冷濕條件分布的改變。",
+    "explanation": "化霜受到室外水氣與盤管條件影響，不只是平均乾球。把氣象條件及運轉暴露量相近的樣本分組比較，較能區別控制策略差異與兩週冷濕條件分布的改變。",
+    "optionExplanations": [
+      "正確：此法用相近的冷濕條件與暖房時間標準化。",
+      "平均乾球不能描述水氣或兩週各溫度的分布。",
+      "兩筆整點讀值不足以比較重複事件。",
+      "照度不提供化霜對應的外氣條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE／NREL｜Field Validation of Air-Source Heat Pumps for Cold Climates",
+        "url": "https://docs.nlr.gov/docs/fy23osti/84745.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1267",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1267,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱泵與除霜",
+    "question": "某教學測試的熱泵溫控器設定白天21°C，夜間調低。清晨排程立即恢復設定時，本來有能力獨立供熱的壓縮機仍運轉，但輔助電熱也因大設定差一下投入。要辨認控制策略的差異，最有用的同期測點為何？",
+    "options": [
+      "只記每月帳單，不記恢復段",
+      "溫度設定值、室溫、壓縮機與電熱分段功率",
+      "只看室內機外觀標籤的電壓",
+      "只看出風格柵的開口大小"
+    ],
+    "answer": 1,
+    "solution": "此情形要區別是設定回復方式觸發補熱，或因房間負載確實超過壓縮機能力。同期的設定與實際溫差、各裝置分段功率，可還原何時及由哪個加熱途徑供熱。",
+    "explanation": "此情形要區別是設定回復方式觸發補熱，或因房間負載確實超過壓縮機能力。同期的設定與實際溫差、各裝置分段功率，可還原何時及由哪個加熱途徑供熱。",
+    "optionExplanations": [
+      "整月合計無法分辨清晨的觸發。",
+      "正確：同時量到控制需求及各能耗來源。",
+      "額定電壓不能顯示何時開啟電熱。",
+      "格柵尺寸無法識別溫控設定與補熱階段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE FEMP｜Purchasing Energy-Efficient Residential Air-Source Heat Pumps",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-air-source-heat-pumps"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1268",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1268,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣對水熱泵與水側控制",
+    "question": "一棟示範建築在同一偏冷日，空氣對水熱泵還有供熱容量餘裕。三區末端已按各負載核對；其中既設散熱器區需要較高平均水溫才達房間熱負載，地板暖房區不需要。若希望全棟共用較低供水設定，第一個設計查核應是？",
+    "options": [
+      "先按地板暖房需要改全棟，不查散熱器",
+      "只要熱泵容量足夠，任何水溫都能等量輸入所有房間",
+      "查限制全系統降溫的散熱器區，核對低水溫下的末端能力",
+      "只比兩區的地坪材料顏色"
+    ],
+    "answer": 2,
+    "solution": "熱泵有餘裕代表熱源可產生足量熱，不代表每一末端在較低溫差就能將熱交付房間。宜先找低水溫下最受限的散熱器區，核對它能否在較低設定達到題給的房間負載。",
+    "explanation": "熱泵有餘裕代表熱源可產生足量熱，不代表每一末端在較低溫差就能將熱交付房間。宜先找低水溫下最受限的散熱器區，核對它能否在較低設定達到題給的房間負載。",
+    "optionExplanations": [
+      "用較低溫末端作基準可能讓散熱器區不足。",
+      "混淆熱源容量與末端傳熱容量。",
+      "正確：先處理決定共同供水溫度的限制端。",
+      "地坪顏色不提供散熱器熱輸出曲線。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sustainable Energy Authority of Ireland｜Heat Pumps Technology Guide",
+        "url": "https://www.seai.ie/sites/default/files/grants/business-grants/support-scheme-renewable-heat/Heat-Pump-Technology-Guide.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1269",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1269,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣對水熱泵與水側控制",
+    "question": "教學緩衝槽有250 L水，題定有效水量全部均勻降溫4 K才能完成一次釋熱；水的體積等效熱容為4.18 kJ/(L·K)。忽略損失，槽能釋出的熱量約多少？",
+    "options": [
+      "4.18 kWh",
+      "0.29 kWh",
+      "11.6 kWh",
+      "1.16 kWh"
+    ],
+    "answer": 3,
+    "solution": "水槽可釋熱量為250×4.18×4＝4,180 kJ。1 kWh等於3,600 kJ，故結果約1.16 kWh。題設只計可用溫差，不把槽內水相對零度的熱量全算進來。",
+    "explanation": "水槽可釋熱量為250×4.18×4＝4,180 kJ。1 kWh等於3,600 kJ，故結果約1.16 kWh。題設只計可用溫差，不把槽內水相對零度的熱量全算進來。",
+    "optionExplanations": [
+      "把4.18 MJ的數字直接當成kWh。",
+      "只換算1 K的有效溫差。",
+      "比實際值多一個十倍換算因子。",
+      "正確：水量、熱容、可用溫差和單位換算都符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sustainable Energy Authority of Ireland｜Heat Pumps Implementation Guide",
+        "url": "https://www.seai.ie/sites/default/files/grants/business-grants/support-scheme-renewable-heat/Heat-Pump-Implementation-Guide.pdf#page=41"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1270",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1270,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣對水熱泵與水側控制",
+    "question": "報表將暖房補償曲線固定設定在室外負5°C的高供水值，即使短時示範遇到室外10°C，末端仍能滿足負載。操作紀錄要檢查能否用更低水溫達同一室內條件，下列哪種證據最有說服力？",
+    "options": [
+      "量到機房最大電流就宣告可降",
+      "只在水龍頭量生活熱水溫度",
+      "兩次在相近外氣與房間負載下，記錄供回水、房間溫度與熱泵用電",
+      "兩場測試一場晴天占用、一場寒夜無人，不做修正就直接比實耗"
+    ],
+    "answer": 2,
+    "solution": "比較補償策略要在接近的外氣和室內需求下，確認低溫水設定仍維持所需室溫，再檢查能耗差。只量設備一項電力，或把不同冬季邊界條件混在一起，無法區分控制效益。",
+    "explanation": "比較補償策略要在接近的外氣和室內需求下，確認低溫水設定仍維持所需室溫，再檢查能耗差。只量設備一項電力，或把不同冬季邊界條件混在一起，無法區分控制效益。",
+    "optionExplanations": [
+      "瞬時最大電流不反映較低水溫時的實際室內交付。",
+      "生活熱水是另一系統邊界，不能證明暖房末端可降溫。",
+      "正確：同時看暖房服務與用電，且比較條件接近。",
+      "外氣、日射和人員得熱不同，不能直接歸因於供水設定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sustainable Energy Authority of Ireland｜Heat Pumps Technology Guide",
+        "url": "https://www.seai.ie/sites/default/files/grants/business-grants/support-scheme-renewable-heat/Heat-Pump-Technology-Guide.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1271",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1271,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱泵與除霜",
+    "question": "氣源熱泵兩份日誌都適用同一台帶送風與電熱的設備。壓縮機開關只分兩態；工程助理準備用「壓縮機開」單一訊號區分各模式。哪兩種狀態最容易被這個方法混成同一類？",
+    "options": [
+      "沒有風的關機和已標記為關機的同一筆紀錄",
+      "關機和正常壓縮機暖房",
+      "正常壓縮機暖房和無任何動作",
+      "正常壓縮機暖房和反向循環化霜"
+    ],
+    "answer": 3,
+    "solution": "一般暖房與反向化霜都可能使同一壓縮機運轉，然而冷媒在室內外兩端的放熱與吸熱方向不同。應增加溫度、換向或控制標記等資料，不能只以開關作單一分類依據。",
+    "explanation": "一般暖房與反向化霜都可能使同一壓縮機運轉，然而冷媒在室內外兩端的放熱與吸熱方向不同。應增加溫度、換向或控制標記等資料，不能只以開關作單一分類依據。",
+    "optionExplanations": [
+      "這不是兩種不同的運轉模式。",
+      "壓縮機開關不同，本題這兩類能被分開。",
+      "正常暖房的壓縮機開，無任何動作時壓縮機關。",
+      "正確：兩者都可保持壓縮機開，單一訊號不含模式資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE／NREL｜Field Validation of Air-Source Heat Pumps for Cold Climates",
+        "url": "https://docs.nlr.gov/docs/fy23osti/84745.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1272",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1272,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣對水熱泵與水側控制",
+    "question": "某教學熱泵同一時段只改一項設定：出水溫度由相同外氣下的40°C提高至50°C，其餘假設相同，且仍在正常暖房運轉區。若要從熱泵做功的方向解釋效率變化，最接近何者？",
+    "options": [
+      "提升水溫只改熱泵表盤，與暖房循環無關",
+      "較高送水通常需要較高放熱溫度，增加熱泵溫度提升的難度",
+      "出水越高，冷媒蒸發端越一定接近室溫",
+      "熱源與熱沉溫度差越大，理想供熱COP越高"
+    ],
+    "answer": 1,
+    "solution": "在室外熱源相近且給水溫度更高時，熱泵須在較高溫端放熱。常見循環較難有效跨越更大的溫差，所以不能以更高水溫當成熱泵效率必提高的理由。",
+    "explanation": "在室外熱源相近且給水溫度更高時，熱泵須在較高溫端放熱。常見循環較難有效跨越更大的溫差，所以不能以更高水溫當成熱泵效率必提高的理由。",
+    "optionExplanations": [
+      "水溫要求直接影響放熱端條件。",
+      "正確：符合放熱端溫度變高所需的循環條件。",
+      "固定外氣並不提供蒸發端必接近室溫的理由。",
+      "這與理想暖房效率隨升溫要求增大而下降的方向相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sustainable Energy Authority of Ireland｜Heat Pumps Technology Guide",
+        "url": "https://www.seai.ie/sites/default/files/grants/business-grants/support-scheme-renewable-heat/Heat-Pump-Technology-Guide.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1273",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1273,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣對水熱泵與水側控制",
+    "question": "題設緩衝槽控制以單一已校正的溫度點判斷：低於36°C啟動熱泵，達42°C停機；中間保持前一狀態。不考慮最短啟停時間，某次停機後第一、二、三個讀數依序為39、35、38°C。第三次讀值時應處於何狀態？",
+    "options": [
+      "運轉，因35觸發後尚未達停機值",
+      "停機，因最後的38已高於36",
+      "停機，因38未達42",
+      "每次讀值都重新啟停"
+    ],
+    "answer": 0,
+    "solution": "停機後的39位於兩門檻中間，保持停機；下一次35低於啟動界限，熱泵轉為運轉。第三次38仍低於42且介於兩界限之間，故沿用前一個運轉狀態。",
+    "explanation": "停機後的39位於兩門檻中間，保持停機；下一次35低於啟動界限，熱泵轉為運轉。第三次38仍低於42且介於兩界限之間，故沿用前一個運轉狀態。",
+    "optionExplanations": [
+      "正確：依序使用兩個溫度門檻與中間保留規則。",
+      "36是啟動界限，不是運轉後的停止界限。",
+      "低於42在已運轉時不會觸發停機。",
+      "位於中間的讀值需要保留狀態，不逐次切換。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sustainable Energy Authority of Ireland｜Heat Pumps Implementation Guide",
+        "url": "https://www.seai.ie/sites/default/files/grants/business-grants/support-scheme-renewable-heat/Heat-Pump-Implementation-Guide.pdf#page=41"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1274",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1274,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱泵與除霜",
+    "question": "某週局部監測：規格清楚的暖房及化霜紀錄完整，但資料漏了兩段各6小時的寒夜。缺資料前後都看到輔助電熱進入，報告擬用其餘天的平均模式占比直接填成精確周值。最佳處置為何？",
+    "options": [
+      "保留缺口並考慮有偏漏失，以有代表性的同條件記錄補查或報範圍",
+      "使用週總時數把所有模式比率提高一樣的百分比",
+      "把漏失一律算正常暖房，因為已知是寒夜",
+      "將兩段都填零，因為電表沒有數字"
+    ],
+    "answer": 0,
+    "solution": "寒夜可能集中在高負荷及輔助電熱頻繁的條件，不宜假設和已記錄時段隨機相同。報告應呈現缺口，嘗試找同條件的獨立量測，否則只提供假設清楚的區間。",
+    "explanation": "寒夜可能集中在高負荷及輔助電熱頻繁的條件，不宜假設和已記錄時段隨機相同。報告應呈現缺口，嘗試找同條件的獨立量測，否則只提供假設清楚的區間。",
+    "optionExplanations": [
+      "正確：保留不確定性並避免把有偏缺值當成普通平均。",
+      "同率補正沒有對應各模式在寒夜的分布。",
+      "寒夜不能提供各模式在每分鐘的實際狀況。",
+      "沒有資料不等於沒有能耗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE／NREL｜Field Validation of Air-Source Heat Pumps for Cold Climates",
+        "url": "https://docs.nlr.gov/docs/fy23osti/84745.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1275",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1275,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調熱泵與除霜",
+    "question": "比較儲熱配合的氣源熱泵控制。題設僅問能否避開17:00–20:00的高電力需求，且兩方案全天供熱及用電量恰相同。甲在午間預熱儲槽，乙在晚間直接以熱泵補足。最關鍵的成果欄應是？",
+    "options": [
+      "只有全天供熱量",
+      "晚間目標窗的逐時電力或峰值，不只看全天電量",
+      "只有設備型錄額定COP",
+      "只有室外最低氣溫"
+    ],
+    "answer": 1,
+    "solution": "目標是用電在時間上的集中程度，因此全天電量相同仍可有不同的晚間峰值。應比較17:00–20:00各時段負載或依定義計算的需求峰值，並確認儲槽策略沒有把峰值留在目標窗。",
+    "explanation": "目標是用電在時間上的集中程度，因此全天電量相同仍可有不同的晚間峰值。應比較17:00–20:00各時段負載或依定義計算的需求峰值，並確認儲槽策略沒有把峰值留在目標窗。",
+    "optionExplanations": [
+      "全天供熱可核對服務量，但無法顯示晚間用電。",
+      "正確：直接測量指定時窗的電力負荷及尖峰。",
+      "設備評級不是儲熱時移效果的實測。",
+      "最低氣溫單獨不能重建兩方案逐時運轉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US DOE｜Ice Storage for Efficient and Flexible Decarbonization of Hydronic Space Heating",
+        "url": "https://www.energy.gov/cmei/buildings/articles/ice-storage-efficient-and-flexible-decarbonization-hydronic-space-heating"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1334",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1334,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "某商場每年舉辦一次兩週的收費展售活動，展後即撤場，不從事典藏管理，亦非非營利常設機構。只依《博物館法》第 3 條的定義，何者正確？",
+    "options": [
+      "既有公開展覽即屬博物館",
+      "不能只因有公開展出就認定為博物館",
+      "只要掛上博物館招牌即可成立",
+      "每年重複同一活動即符合常設機構條件"
+    ],
+    "answer": 1,
+    "solution": "博物館的法律概念並非任何展示場所。第 3 條以從事文化或自然證物相關專業工作、定常開放供民眾利用的非營利常設機構為核心。題設只是臨時商業展售，欠缺非營利、常設等要件，不能單靠公開展示認定。",
+    "explanation": "博物館的法律概念並非任何展示場所。第 3 條以從事文化或自然證物相關專業工作、定常開放供民眾利用的非營利常設機構為核心。題設只是臨時商業展售，欠缺非營利、常設等要件，不能單靠公開展示認定。",
+    "optionExplanations": [
+      "把單一服務方式當成完整法律定義。",
+      "正確：公開展示只是服務方式之一，不會補足其他要件。",
+      "招牌是名稱資訊，不是實質營運身分證明。",
+      "週期重複活動不等於設立非營利常設機構。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "博物館法 第 3 條（民國 104/7/1 公布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170101&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1335",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1335,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "某公立大學擬設常設博物館，並符合《博物館法》對博物館的定義。第三方資助大部分室內展示經費，但設立者仍是該校。依第 5 條，館的類別為何？",
+    "options": [
+      "民間出資一元即無法歸類",
+      "須有文化部直接出資才屬公立",
+      "私立，因民間出資超過半數",
+      "公立，因設立者是公立學校"
+    ],
+    "answer": 3,
+    "solution": "第 5 條按依法設立的主體區分公私立，而非按單筆展示工程的出資來源。公立學校明列在公立博物館的設立主體中，第三方提供展示經費不會使學校失去設立者身分，也不會把博物館改認為私立。",
+    "explanation": "第 5 條按依法設立的主體區分公私立，而非按單筆展示工程的出資來源。公立學校明列在公立博物館的設立主體中，第三方提供展示經費不會使學校失去設立者身分，也不會把博物館改認為私立。",
+    "optionExplanations": [
+      "民間捐助不會使設立者不明。",
+      "中央政府只是公立設立者之一，不是唯一。",
+      "經費比例不是本法該條所採的分類要件。",
+      "正確：以公立學校設立這一事實判斷，符合法條。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "博物館法 第 5 條（民國 104/7/1 公布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170101&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1336",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1336,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "公立博物館有一座獨立典藏庫，正在研擬長期管理規則。依《博物館法》第 9 條，哪項可同時滿足計畫內容及報備對象？",
+    "options": [
+      "將庫房管理等列入典藏管理計畫，由公立館報目的事業主管機關備查",
+      "只有展示輪替時程，送交通主管機關備查",
+      "只做出入口管理規則，無須計畫",
+      "有庫房建造執照即不用制定計畫"
+    ],
+    "answer": 0,
+    "solution": "第 9 條的典藏管理計畫涵蓋入藏、保存、修復、盤點、出借及庫房管理等，不只是建築本身的維護。公立博物館還要把這份整體典藏管理計畫報目的事業主管機關備查，不能用建築許可或展覽時程代替。",
+    "explanation": "第 9 條的典藏管理計畫涵蓋入藏、保存、修復、盤點、出借及庫房管理等，不只是建築本身的維護。公立博物館還要把這份整體典藏管理計畫報目的事業主管機關備查，不能用建築許可或展覽時程代替。",
+    "optionExplanations": [
+      "正確：內容及報備機關都符合公立館的法定要件。",
+      "展示排程不是典藏管理計畫，報備機關也不符。",
+      "門禁可為庫房措施之一，但不能取代完整計畫。",
+      "建造執照審查與典藏管理計畫用途不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "博物館法 第 9 條（民國 104/7/1 公布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170101&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1337",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1337,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "某公立博物館依法設作業基金，年度基金總收入 5,000 萬元，其中自籌收入 1,200 萬元。僅按《博物館法》第 12 條編制外人員人事支出上限，可列多少？",
+    "options": [
+      "1,500 萬元",
+      "500 萬元",
+      "1,200 萬元",
+      "360 萬元"
+    ],
+    "answer": 3,
+    "solution": "第 12 條對編制外人員人事支出採自籌收入百分之三十為限，而非基金所有收入的比例。故以 1,200 萬元乘 0.30，得到 360 萬元；此上限不等於可忽略將相關權利義務明定於契約的要求。",
+    "explanation": "第 12 條對編制外人員人事支出採自籌收入百分之三十為限，而非基金所有收入的比例。故以 1,200 萬元乘 0.30，得到 360 萬元；此上限不等於可忽略將相關權利義務明定於契約的要求。",
+    "optionExplanations": [
+      "誤用全部基金收入 5,000 萬乘三成。",
+      "既非自籌收入法定比例，也不是本條明列定額。",
+      "誤把自籌收入全額當成人事支出上限。",
+      "正確：選對自籌收入基數並乘法定三成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "博物館法 第 12 條（民國 104/7/1 公布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170101&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1338",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1338,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "某私立博物館受補助修復一件重要典藏品，現在擬以買賣移轉，不涉及繼承。依《博物館法》第 13 條，哪項流程正確？",
+    "options": [
+      "不論補助情形，公立館都能用任意低價強制購買",
+      "直接將該典藏品無償送給補助機關",
+      "買賣完成後再以口頭知會即可",
+      "移轉前書面通知補助機關，其得轉請協調同類公立館依相同條件優先購買"
+    ],
+    "answer": 3,
+    "solution": "第 13 條針對受修復或維護補助的私立館典藏品，在所有權移轉前設書面通知。非繼承案件中，補助機關可循協調程序安排性質相同的公立館依相同條件優先購買；既非當然移轉，也不是補助機關直接沒收。",
+    "explanation": "第 13 條針對受修復或維護補助的私立館典藏品，在所有權移轉前設書面通知。非繼承案件中，補助機關可循協調程序安排性質相同的公立館依相同條件優先購買；既非當然移轉，也不是補助機關直接沒收。",
+    "optionExplanations": [
+      "優先購買須同等條件，也不適用所有館藏。",
+      "取得補助不構成法律上的強制無償移轉。",
+      "口頭和事後通知都不符合本條。",
+      "正確：同時符合移轉前書面通知及同等條件優先購買程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "博物館法 第 13 條（民國 104/7/1 公布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170101&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1339",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1339,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "中央博物館評鑑會準備評鑑一座專門蒐藏設計史資料的博物館。依《博物館法》第 16 條，何種做法能反映該館專業特質？",
+    "options": [
+      "納入受評館自行研提指標，並邀請相關博物館領域學者專家協助",
+      "只用前一年度門票營收作為評鑑",
+      "由受評館自行公布評分，不必評鑑會審查",
+      "不納入該館指標，只照一般建物維護分數"
+    ],
+    "answer": 0,
+    "solution": "第 16 條不是要求只使用一套通用分數。為了反映不同館的蒐藏與服務方式，評鑑時須納入受評館自行研提之指標，並邀請與其館類相關的學者專家協助；評鑑會仍須依制度進行，結果應敘明理由並公開。",
+    "explanation": "第 16 條不是要求只使用一套通用分數。為了反映不同館的蒐藏與服務方式，評鑑時須納入受評館自行研提之指標，並邀請與其館類相關的學者專家協助；評鑑會仍須依制度進行，結果應敘明理由並公開。",
+    "optionExplanations": [
+      "正確：同時納入自提指標與邀請相關領域專家。",
+      "單一票房數字不能替代法定評鑑方式。",
+      "受評館提供資料並不取代評鑑會的職能。",
+      "排除了受評館的指標，與程序要求相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "博物館法 第 16 條（民國 104/7/1 公布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170101&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1340",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1340,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "某申請設立的私立博物館人員和功能皆合規，原擬每年開放 188 個日曆天，再增加 11 個互不重疊的開放日。依《私立博物館設立及獎勵辦法》第 2 條，開放日門檻仍差幾日？",
+    "options": [
+      "已超過 1 日",
+      "年度門檻為 180 日，無差額",
+      "仍差 1 日",
+      "仍差 11 日"
+    ],
+    "answer": 2,
+    "solution": "第 2 條的營運開放門檻是每年不少於 200 個日曆天。題中增加的日期沒有與原日程重疊，故 188＋11＝199 日，距 200 日差一日；不是按活動場次、週數或工作日重新換算。",
+    "explanation": "第 2 條的營運開放門檻是每年不少於 200 個日曆天。題中增加的日期沒有與原日程重疊，故 188＋11＝199 日，距 200 日差一日；不是按活動場次、週數或工作日重新換算。",
+    "optionExplanations": [
+      "199 日未超過 200 日。",
+      "法定門檻是 200 日，不是 180 日。",
+      "正確：算出的 199 日少於 200 日一日。",
+      "增加十一日後只剩一日差額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "私立博物館設立及獎勵辦法 第 2 條（民國 107/6/27 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170104&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1341",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1341,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "甲為自然人，擬將自己所有土地上的他人建築改作私立博物館，並以已公證、申請日起尚餘四年十個月的建築借用契約證明使用權。依《私立博物館設立及獎勵辦法》第 4 條，該文件是否足夠？",
+    "options": [
+      "不足；非自有建築的公證使用權文件須從申請日起有效至少五年",
+      "有公證即足夠，剩餘期間不管",
+      "有土地所有權即不用證明房屋使用權",
+      "應只查借用契約最初簽訂的總期間"
+    ],
+    "answer": 0,
+    "solution": "第 4 條分別處理土地及建物是否自有。題設申請人雖擁有土地，但建物不屬其所有，仍須提出從申請日起有效五年以上且經公證之所定文件。四年十個月少於五年，不能由土地所有權或先前經過的租借期間補足。",
+    "explanation": "第 4 條分別處理土地及建物是否自有。題設申請人雖擁有土地，但建物不屬其所有，仍須提出從申請日起有效五年以上且經公證之所定文件。四年十個月少於五年，不能由土地所有權或先前經過的租借期間補足。",
+    "optionExplanations": [
+      "正確：借用可作證明，但本案有效剩餘期間不足五年。",
+      "公證是必要條件之一，並不是唯一條件。",
+      "地權與建物使用權須分開查核。",
+      "起算點是申請日，不能拿簽約以來的已過期間併計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "私立博物館設立及獎勵辦法 第 4 條（民國 107/6/27 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170104&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1342",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1342,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "某私立學校係以符合條件的財團法人申請私立博物館設立登記。依《私立博物館設立及獎勵辦法》第 5 條，除該條通用法人申請文件之外，哪項證明需額外附上？",
+    "options": [
+      "所有教職員的個人財務申報書",
+      "教育目的事業主管機關核准其辦理博物館的證明",
+      "展覽承包商的會員名冊",
+      "公立學校的設校許可"
+    ],
+    "answer": 1,
+    "solution": "第 5 條先列財團法人及公益性社團法人通用的館址、法人資料、館舍圖、使用權等申請內容，再就屬於私立學校的財團法人增列一項文件：教育目的事業主管機關核准該校辦理博物館之證明。",
+    "explanation": "第 5 條先列財團法人及公益性社團法人通用的館址、法人資料、館舍圖、使用權等申請內容，再就屬於私立學校的財團法人增列一項文件：教育目的事業主管機關核准該校辦理博物館之證明。",
+    "optionExplanations": [
+      "全體教職員個人財務資料不屬增加項目。",
+      "正確：是條文明示私立學校須額外附具的核准文件。",
+      "展示承攬廠商與設立主體的教育主管機關證明無關。",
+      "題設為私校，且請求的證明是辦理博物館的核准。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "私立博物館設立及獎勵辦法 第 5 條（民國 107/6/27 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170104&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1343",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1343,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "私立博物館設立申請第一次送件有欠件，之後才補齊；地方主管機關屆三個月無法作成准駁。依《私立博物館設立及獎勵辦法》第 6 條，何者正確？",
+    "options": [
+      "從收到齊備文件次日起算；得通知理由延長一次，最長三個月",
+      "從首次欠件日算，不得延長",
+      "受理後期限可無限展延，無須通知",
+      "從實地勘查完成之日才開始算"
+    ],
+    "answer": 0,
+    "solution": "第 6 條將作成決定的三個月期間繫於齊備文件次日，避免把補件等待混作實質准駁期間。未能如期決定時可以延長，但須通知申請人事由，且限一次、最長不得逾三個月；實地勘查並不另創起算點。",
+    "explanation": "第 6 條將作成決定的三個月期間繫於齊備文件次日，避免把補件等待混作實質准駁期間。未能如期決定時可以延長，但須通知申請人事由，且限一次、最長不得逾三個月；實地勘查並不另創起算點。",
+    "optionExplanations": [
+      "正確：起算點、通知義務及一次三個月上限都正確。",
+      "不完整初送並非該條起算依據。",
+      "展延受次數與期間限制，並非無限。",
+      "實地勘查是必要時可採的審查手段，不影響所定起算點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "私立博物館設立及獎勵辦法 第 6 條（民國 107/6/27 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170104&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1344",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1344,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "設立決定已核准，承辦人正準備發給新的私人館舍登記證。私立博物館設立及獎勵辦法第 7 條如何分配公告、發證與備查工作？",
+    "options": [
+      "事後補辦建照，即不用核發設立登記證明",
+      "中央在未經地方核准時直接替代核發",
+      "地方公告並核發證明，將該證明報中央主管機關備查",
+      "由申請者自行簽發證明並留存"
+    ],
+    "answer": 2,
+    "solution": "第 7 條區分核准後的對外公告、對申請人核發證明，與向中央備查三件事。地方主管機關核准私立館設立後，應公告並核發載有館名、館址等指定事項的證明文件，再把該證明報中央主管機關備查。",
+    "explanation": "第 7 條區分核准後的對外公告、對申請人核發證明，與向中央備查三件事。地方主管機關核准私立館設立後，應公告並核發載有館名、館址等指定事項的證明文件，再把該證明報中央主管機關備查。",
+    "optionExplanations": [
+      "建照與博物館登記證明各自依不同程序處理。",
+      "中央備查不是跳過地方核准的中央核發。",
+      "正確：對外公告、核發與中央備查三步均符合。",
+      "依法核發的主體是地方主管機關，不是申請人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "私立博物館設立及獎勵辦法 第 7 條（民國 107/6/27 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170104&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1345",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1345,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "售票及教育活動結帳有盈餘，館務會議提議分紅給出資成員。若此機構是已登記的私立博物館，依其設立及獎勵辦法第 8 條，收支及盈餘如何處理？",
+    "options": [
+      "每年政府依法當然收回盈餘",
+      "開設專用帳戶處理平日收支，盈餘用於館務，不分配個人或組織成員",
+      "可按會員出席次數分配",
+      "可與負責人的日常收支合用個人帳戶"
+    ],
+    "answer": 1,
+    "solution": "第 8 條以專用帳戶區隔博物館日常收支，並把盈餘用途限定在博物館運作所需。非營利不表示館內不能有收入或盈餘，但不能將盈餘按會員、股分或其他方式分給個人與組織成員。",
+    "explanation": "第 8 條以專用帳戶區隔博物館日常收支，並把盈餘用途限定在博物館運作所需。非營利不表示館內不能有收入或盈餘，但不能將盈餘按會員、股分或其他方式分給個人與組織成員。",
+    "optionExplanations": [
+      "條文要求用於館務，不是政府逐年當然收取。",
+      "正確：同時維持帳戶獨立及盈餘不得分配。",
+      "成員分配不因採出席次數計算而合法。",
+      "混用個人帳戶不符合專用帳戶要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "私立博物館設立及獎勵辦法 第 8 條（民國 107/6/27 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170104&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1346",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1346,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "私立博物館擬由甲址遷至同縣乙址，館名與負責人皆不變。依《私立博物館設立及獎勵辦法》第 9 條，已確認的是地址登記事項異動，如何辦理？",
+    "options": [
+      "因館名不變，改官方網站就完成",
+      "向地方主管機關辦變更登記；地方同意後公告並報中央備查",
+      "將所有權移轉登記當作博物館地址變更登記",
+      "只向原場地所有權人報備"
+    ],
+    "answer": 1,
+    "solution": "第 9 條列出的變更事項包括地址，而不限於人員、館名或設立宗旨變更。遷館應檢具相關資料向地方主管機關辦理變更；地方同意後再公告及報中央備查。只更新地圖資訊或地政資料並不能代替。",
+    "explanation": "第 9 條列出的變更事項包括地址，而不限於人員、館名或設立宗旨變更。遷館應檢具相關資料向地方主管機關辦理變更；地方同意後再公告及報中央備查。只更新地圖資訊或地政資料並不能代替。",
+    "optionExplanations": [
+      "網站資料可另更新，但不具行政登記效力。",
+      "正確：地址屬應變更登記項目，且主管機關公告及備查分工相符。",
+      "建物所有權與博物館登記地址是不同資料。",
+      "向房東通知是私法安排，不是本條主管機關程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "私立博物館設立及獎勵辦法 第 9 條（民國 107/6/27 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170104&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1347",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1347,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "私立博物館已合法停辦，計畫在核准停辦期限屆滿時重新開館。依《私立博物館設立及獎勵辦法》第 10 條，最晚應於何時採取哪項行動？",
+    "options": [
+      "等停辦屆滿後半年再向中央報備",
+      "屆滿日通告會員即自動恢復",
+      "屆滿後自行重開，月底補營運報告即可",
+      "期限屆滿二個月前向地方送復辦計畫等文件申請，經核准才復辦"
+    ],
+    "answer": 3,
+    "solution": "停辦期限與復辦許可是不同事項。第 10 條規定復辦要預留申請時間：館方須於停辦期限屆滿二個月前，向地方主管機關提出申請書、復辦計畫及相關文件，並在取得核准後才可復辦。",
+    "explanation": "停辦期限與復辦許可是不同事項。第 10 條規定復辦要預留申請時間：館方須於停辦期限屆滿二個月前，向地方主管機關提出申請書、復辦計畫及相關文件，並在取得核准後才可復辦。",
+    "optionExplanations": [
+      "屆滿後半年錯過期限，且不是向中央辦報備。",
+      "通知會員不構成主管機關核准。",
+      "營運報告不能補成事前的復辦核准。",
+      "正確：申請期限、機關、文件和核准要件全部相符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "私立博物館設立及獎勵辦法 第 10 條（民國 107/6/27 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170104&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1348",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1348,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "某民間法人設館，以社會大眾而非該法人員工為主要服務對象，提供圖書資訊查詢和終身學習活動。依《圖書館法》第 4 條的類別，何者最符合？",
+    "options": [
+      "國家圖書館",
+      "公共圖書館",
+      "大專校院圖書館",
+      "專門圖書館"
+    ],
+    "answer": 1,
+    "solution": "第 4 條依設立者、服務對象及宗旨共同分類。公共圖書館可由法人或團體設立，重點是服務社會大眾、提供圖書資訊並推廣終身學習；並非看到由民間法人設立，就一律認定為服務特定對象的專門圖書館。",
+    "explanation": "第 4 條依設立者、服務對象及宗旨共同分類。公共圖書館可由法人或團體設立，重點是服務社會大眾、提供圖書資訊並推廣終身學習；並非看到由民間法人設立，就一律認定為服務特定對象的專門圖書館。",
+    "optionExplanations": [
+      "國家圖書館的設立者與任務是另定的。",
+      "正確：服務對象、工作內容及設立主體皆符合。",
+      "並非由大專校院為支援師生等需求而設。",
+      "題設主要服務普羅民眾，不是法人所屬或特定讀者。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "圖書館法 第 4 條（民國 104/2/4 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0010008&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1349",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1349,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "圖書館規劃閱讀服務櫃台，館方認為只須辦一般閱覽，任何視覺、聽覺或其他閱讀困難者所需的特殊讀者服務都無法規依據。依《圖書館法》第 9 條，何者正確？",
+    "options": [
+      "特殊讀者服務僅可辦理一次",
+      "僅可展示一般印刷版，特殊版本依法不得提供",
+      "特殊讀者服務只能由學校提供",
+      "特殊讀者服務屬法定館務，特殊版本之徵集、轉製與提供另由中央定相關辦法"
+    ],
+    "answer": 3,
+    "solution": "第 9 條把視覺、聽覺、學習及其他閱讀困難者的特殊讀者服務納入館務，並授權中央訂定特殊版本的徵集、轉製、提供等規則。這與館舍是否有輪椅坡道是不同層次，不宜僅以一般閱覽取代。",
+    "explanation": "第 9 條把視覺、聽覺、學習及其他閱讀困難者的特殊讀者服務納入館務，並授權中央訂定特殊版本的徵集、轉製、提供等規則。這與館舍是否有輪椅坡道是不同層次，不宜僅以一般閱覽取代。",
+    "optionExplanations": [
+      "條文沒有只能提供一次的限制。",
+      "法律把特殊版本的提供列為可訂定規則的服務。",
+      "第 9 條並未把特殊讀者服務限定在校園圖書館。",
+      "正確：兼顧了法定業務及特定版本另有技術與程序規則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "圖書館法 第 9 條（民國 104/2/4 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0010008&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1350",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1350,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "某地方圖書館採固定委員 12 人組成《圖書館法》第 11 條所稱諮詢會，題設性別人數為 3 人與 9 人。若總數不變，僅為符合任一性別不得低於三分之一，較少一方至少須增加幾人？",
+    "options": [
+      "0 人",
+      "3 人",
+      "1 人",
+      "2 人"
+    ],
+    "answer": 2,
+    "solution": "第 11 條以全體委員為分母，不是以某個性別原有人數計算。十二人的三分之一是四，題設較少一方只三人，總數固定時需把一席調整給其一方，使兩方為四及八人，才符合該條比例。",
+    "explanation": "第 11 條以全體委員為分母，不是以某個性別原有人數計算。十二人的三分之一是四，題設較少一方只三人，總數固定時需把一席調整給其一方，使兩方為四及八人，才符合該條比例。",
+    "optionExplanations": [
+      "三除以十二為四分之一，低於三分之一。",
+      "不必做到兩方各半，本條下限為三分之一。",
+      "正確：四減三等於一。",
+      "調整兩席可能也達標，但不是題問的最少缺額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "圖書館法 第 11 條（民國 104/2/4 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0010008&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1351",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1351,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "某館館藏量為 72,000 冊，今年尚未報廢；清點確認 2,400 冊已不堪使用。只看《圖書館法》第 14 條的一般年度報廢額度，最多可辦理多少冊？",
+    "options": [
+      "2,160 冊",
+      "7,200 冊",
+      "720 冊",
+      "2,400 冊"
+    ],
+    "answer": 0,
+    "solution": "館藏毀損滅失、無保存價值或不堪使用，符合申辦報廢的事由，但同時受每年不超過館藏量百分之三的限制。72,000 × 0.03＝2,160 冊，低於符合事由的 2,400 冊，應取較少者。",
+    "explanation": "館藏毀損滅失、無保存價值或不堪使用，符合申辦報廢的事由，但同時受每年不超過館藏量百分之三的限制。72,000 × 0.03＝2,160 冊，低於符合事由的 2,400 冊，應取較少者。",
+    "optionExplanations": [
+      "正確：先確定合資格量，再受 2,160 冊年度上限約束。",
+      "誤採館藏量的百分之十。",
+      "誤採館藏量的百分之一。",
+      "這是符合事由數，不是本年度依法可報廢的數量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "圖書館法 第 14 條（民國 104/2/4 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0010008&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1352",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1352,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "某民間建築設計協會以出版人身分發行非政府出版品的設計年刊。依《圖書館法》第 15 條，發行時的法定送存對象如何安排？",
+    "options": [
+      "只留在協會自己的閱覽室",
+      "國家圖書館與立法院國會圖書館各一份",
+      "只送離印刷廠最近的公共分館一份",
+      "兩份皆送國家圖書館即可"
+    ],
+    "answer": 1,
+    "solution": "第 15 條為完整保存國家圖書文獻設計法定送存，對題設的非政府出版品，出版人發行時須向國家圖書館及立法院國會圖書館各送一份。給其他地方圖書館或自己館藏的副本並非本項送存的替代。",
+    "explanation": "第 15 條為完整保存國家圖書文獻設計法定送存，對題設的非政府出版品，出版人發行時須向國家圖書館及立法院國會圖書館各送一份。給其他地方圖書館或自己館藏的副本並非本項送存的替代。",
+    "optionExplanations": [
+      "自留年刊不符合國家送存要求。",
+      "正確：完整列出兩個指定機關並分別各一份。",
+      "法律未按印刷地的就近分館指定送存。",
+      "兩份都給國家圖書館仍漏送國會圖書館。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "圖書館法 第 15 條（民國 104/2/4 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0010008&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1353",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1353,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "某公共圖書館有工作人員 14 人，不涉及其他任用例外。按《圖書館設立及營運標準》第 4 條，若至少有三分之一須為圖書館專業人員，應配置至少幾人？",
+    "options": [
+      "3 人",
+      "5 人",
+      "4 人",
+      "1 人"
+    ],
+    "answer": 1,
+    "solution": "公共圖書館的專業人員比例是三分之一，且各類圖書館並有至少一人的共同門檻。14 ÷ 3 約為 4.67，人數須整數且不得以捨去造成比例偏低，因此至少五人，五除以十四可達規定比率。",
+    "explanation": "公共圖書館的專業人員比例是三分之一，且各類圖書館並有至少一人的共同門檻。14 ÷ 3 約為 4.67，人數須整數且不得以捨去造成比例偏低，因此至少五人，五除以十四可達規定比率。",
+    "optionExplanations": [
+      "三人的比例明顯少於三分之一。",
+      "正確：五是使專業人員比例至少為三分之一的最小整數。",
+      "四人的比例仍低於三分之一，不能向下捨去。",
+      "共同最少一人的規定不能取代公共館比例要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "圖書館設立及營運標準 第 4 條（民國 110/4/8 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0080093&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1354",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1354,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "某公共圖書館全年四項經費為業務支出 800 萬元、財產購置 200 萬元、人事費 400 萬元、新建館舍 600 萬元；題設無重複計算。依《圖書館設立及營運標準》第 6 條，圖書資訊購置原則經費至少為何？",
+    "options": [
+      "300 萬元",
+      "150 萬元",
+      "210 萬元",
+      "240 萬元"
+    ],
+    "answer": 1,
+    "solution": "第 6 條的公共館原則比率為百分之十五；計算年度預算時排除人事與新建館舍經費。因此基數是 800＋200＝1,000 萬元，所需圖書資訊購置經費原則上不低於 1,000×0.15＝150 萬元。",
+    "explanation": "第 6 條的公共館原則比率為百分之十五；計算年度預算時排除人事與新建館舍經費。因此基數是 800＋200＝1,000 萬元，所需圖書資訊購置經費原則上不低於 1,000×0.15＝150 萬元。",
+    "optionExplanations": [
+      "將四項全部納入基數，漏掉法定排除項目。",
+      "正確：排除人事及新建後，按適用比例算得 150 萬。",
+      "把應排除的人事費誤納入。",
+      "把應排除的新建館舍經費誤納入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "圖書館設立及營運標準 第 6 條（民國 110/4/8 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0080093&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1355",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1355,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "公共圖書館規劃調整新館的地方資料與多語閱讀蒐藏方向。依《圖書館設立及營運標準》第 7 條，擬定館藏發展政策時，使用者代表應如何納入？",
+    "options": [
+      "由工務單位自行決定，無須館方公告",
+      "只在政策完成後得知，不用參與",
+      "邀請參與選書機制及館藏發展政策訂定，並公告周知",
+      "只能購買圖書，不得對館藏政策提供意見"
+    ],
+    "answer": 2,
+    "solution": "第 7 條要求選擇採訪應契合設館目的與社區等需求，政策也應包含蒐藏範圍及館藏評鑑等事項。形成政策的過程應邀請使用者代表參與選書機制及政策訂定，並公告周知，不只是完成後給予知會。",
+    "explanation": "第 7 條要求選擇採訪應契合設館目的與社區等需求，政策也應包含蒐藏範圍及館藏評鑑等事項。形成政策的過程應邀請使用者代表參與選書機制及政策訂定，並公告周知，不只是完成後給予知會。",
+    "optionExplanations": [
+      "公共工程設計單位不能替代圖書館的參與及公告義務。",
+      "完成後通知並未實現制定階段的參與。",
+      "正確：參與的兩個環節及公告要求齊全。",
+      "讀者代表可依法參與機制和政策訂定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "圖書館設立及營運標準 第 7 條（民國 110/4/8 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0080093&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1356",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1356,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "某圖書館初步規劃把所有館內面積編為閱覽服務區，未安排典藏或行政工作空間，也未說明這些需求如何在館內滿足。依《圖書館設立及營運標準》第 9 條，何者正確？",
+    "options": [
+      "只要閱覽面積達標，館內分配不限用途",
+      "每類空間法定必須剛好各占三分之一",
+      "館內分配應同時滿足典藏、服務及行政工作等需求",
+      "行政工作空間一律只能設於地下樓層"
+    ],
+    "answer": 2,
+    "solution": "第 9 條的要求是館內空間分配須對應功能，明列典藏、服務及行政工作等需求。配置不能只顯示一般讀者面積而不處理其他館務需求；該條也沒有固定各區三等分，仍應按館的業務與長期使用評估。",
+    "explanation": "第 9 條的要求是館內空間分配須對應功能，明列典藏、服務及行政工作等需求。配置不能只顯示一般讀者面積而不處理其他館務需求；該條也沒有固定各區三等分，仍應按館的業務與長期使用評估。",
+    "optionExplanations": [
+      "閱覽服務是必要的一環，但不是條文列的唯一館內功能。",
+      "條文要求滿足需求，未訂固定三等分比例。",
+      "正確：直接對應三類功能，且不預設固定比例或樓層。",
+      "行政空間的功能需求不等於樓層限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "圖書館設立及營運標準 第 9 條（民國 110/4/8 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0080093&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1357",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1357,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "某縣立公共圖書館基本館舍每週一至週五合計開放 55 小時，已含夜間時段，但週六、週日均不開放，亦無主管機關同意的例外。只依《圖書館設立及營運標準》第 10 條，何種單一調整即可同時達到兩項欠缺？",
+    "options": [
+      "週六增加對讀者開放 2 小時",
+      "週六辦不對讀者開放的員工內訓 2 小時",
+      "將一個夜間時段搬到平日中午，維持總時數",
+      "週三延長 1 小時"
+    ],
+    "answer": 0,
+    "solution": "縣立公共圖書館每週至少須開放五十六小時，且週六或週日至少開放一日，另有午間或夜間至少一時段。原表已有夜間，缺總時數及週末開放；若週六對讀者開放兩小時，合計五十七小時並滿足週末要求。",
+    "explanation": "縣立公共圖書館每週至少須開放五十六小時，且週六或週日至少開放一日，另有午間或夜間至少一時段。原表已有夜間，缺總時數及週末開放；若週六對讀者開放兩小時，合計五十七小時並滿足週末要求。",
+    "optionExplanations": [
+      "正確：一次補足總時數及週末開放，保留已符合的夜間時段。",
+      "不供讀者使用的員工內訓不是基本館舍對外開放。",
+      "原已有夜間，搬移時段既不增時數也不補週末。",
+      "總數可至五十六，但週末仍無開放。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "圖書館設立及營運標準 第 10 條（民國 110/4/8 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0080093&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1358",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1358,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "某圖書館每年編年度工作計畫，並年年辦理一次績效考評，但沒有中程發展計畫，也從不調查讀者滿意度。依《圖書館設立及營運標準》第 11 條，尚須補哪些工作？",
+    "options": [
+      "不必補，績效考評可代替滿意度調查",
+      "中程發展計畫，並每年至少一次滿意度調查",
+      "只補五年一次建築物評價",
+      "只要調查讀者意見，中程發展與年度工作計畫可全部取消"
+    ],
+    "answer": 1,
+    "solution": "營運管理在第 11 條包含規劃與回饋兩部分：中程發展及年度工作計畫要研擬；績效考評和滿意度調查都要至少每年辦理一次。題設已有年度計畫及績效考評，缺的是中程發展計畫和每年的滿意度調查。",
+    "explanation": "營運管理在第 11 條包含規劃與回饋兩部分：中程發展及年度工作計畫要研擬；績效考評和滿意度調查都要至少每年辦理一次。題設已有年度計畫及績效考評，缺的是中程發展計畫和每年的滿意度調查。",
+    "optionExplanations": [
+      "績效考評和滿意度調查並列，彼此不能取代。",
+      "正確：準確指出既有流程缺漏的兩項義務。",
+      "建築物評價並不是該條所要求的第二份計畫或調查。",
+      "調查不能取消法定的中程及年度規劃。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "圖書館設立及營運標準 第 11 條（民國 110/4/8 修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0080093&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1359",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1359,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "在現行《圖書館設立及營運標準》發布後新規劃興建的一座直轄市立公共圖書館分館，原方案總樓地板面積為 1,620 m²。在不重複計算的前提下再增 180 m²。只依附表三面積門檻，何者正確？",
+    "options": [
+      "原方案已超過 1,800 m²",
+      "仍短缺 180 m²",
+      "必須達 3,000 m² 才適用任何直轄市立分館",
+      "增加後恰達分館面積門檻"
+    ],
+    "answer": 3,
+    "solution": "附表三將直轄市立總館與分館分列，直轄市立分館總樓地板面積須在 1,800 m² 以上。本案增加後為 1,620＋180＝1,800 m²，恰好符合；不能錯用國立分館或縣市立分館的不同基數。",
+    "explanation": "附表三將直轄市立總館與分館分列，直轄市立分館總樓地板面積須在 1,800 m² 以上。本案增加後為 1,620＋180＝1,800 m²，恰好符合；不能錯用國立分館或縣市立分館的不同基數。",
+    "optionExplanations": [
+      "1,620 m² 低於 1,800 m²，原案未達。",
+      "增加之前短少 180 m²，增加後已補足。",
+      "3,000 m² 是表中另一類分館的基準。",
+      "正確：1,800 m² 等於分館適用下限，以上包括等於。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "圖書館設立及營運標準 附表三（民國 110/4/8 修正；公立公共圖書館館舍）",
+        "url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000182971&lan=C"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1360",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1360,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "一所高級中等學校共有 900 名學生，新建圖書館只就附表三的普通閱覽席位數及每席面積之基準估算，不含資訊檢索席和其他空間。最少需多少閱覽席及其面積？",
+    "options": [
+      "30 席、84 m²",
+      "30 席、69 m²",
+      "23 席、69 m²",
+      "90 席、207 m²"
+    ],
+    "answer": 1,
+    "solution": "附表三的高級中等學校普通閱覽席位以全校學生每三十人一席，面積每席至少 2.3 m²。900 ÷ 30＝30 席，合計 30 × 2.3＝69 m²。每席 2.8 m² 是另一類資訊檢索席位的數值。",
+    "explanation": "附表三的高級中等學校普通閱覽席位以全校學生每三十人一席，面積每席至少 2.3 m²。900 ÷ 30＝30 席，合計 30 × 2.3＝69 m²。每席 2.8 m² 是另一類資訊檢索席位的數值。",
+    "optionExplanations": [
+      "席次正確，但誤用了資訊檢索席面積。",
+      "正確：依序算出學生人數對應席位與每席面積。",
+      "按學生數除以每席服務的 30 人，必須設 30 席，不是 23 席。",
+      "把席位密度近似成每十人一席，與表列不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "圖書館設立及營運標準 附表三（民國 110/4/8 修正；高中閱覽席位）",
+        "url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000182971&lan=C"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1361",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1361,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "博物館與圖書館設施設立",
+    "question": "適用《圖書館設立及營運標準》附表三的高中圖書館，有 3,690 冊開架圖書與 4,960 冊閉架圖書；題設均為非裝訂期刊的圖書，只核算表列兩類書庫所需樓地板面積。合計多少？",
+    "options": [
+      "30 m²",
+      "50 m²",
+      "40 m²",
+      "45 m²"
+    ],
+    "answer": 1,
+    "solution": "附表三分別以開架每平方公尺 123 冊及閉架每平方公尺 248 冊估算一般圖書。開架需 3,690 ÷ 123＝30 m²；閉架需 4,960 ÷ 248＝20 m²，兩者相加為 50 m²，未含行政、讀者座位等面積。",
+    "explanation": "附表三分別以開架每平方公尺 123 冊及閉架每平方公尺 248 冊估算一般圖書。開架需 3,690 ÷ 123＝30 m²；閉架需 4,960 ÷ 248＝20 m²，兩者相加為 50 m²，未含行政、讀者座位等面積。",
+    "optionExplanations": [
+      "只計開架，未納閉架。",
+      "正確：按各自適用密度分開換算再相加。",
+      "若先保留開架的 30 m²，只剩 10 m² 給閉架，無法容納 4,960 冊。",
+      "即使先保留開架所需的 30 m²，45 m² 也只剩 15 m² 給閉架，少於所需 20 m²。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依各題所列全國法規資料庫版本，僅供考題演練，不代替個案審查。",
+    "explanationSources": [
+      {
+        "title": "圖書館設立及營運標準 附表三（民國 110/4/8 修正；高中書庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000182971&lan=C"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1139",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1139,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼穩定",
+    "question": "一槽型立柱模型沿長度每100 mm取一斷面。檢核要追蹤板件局部翹曲，但量測截面整體同時平移和扭轉。如何將原始座標用於局部變形判讀？",
+    "options": [
+      "忽略折角讀值",
+      "把共同平移直接都算成局部翹曲",
+      "只取單點對地最大值",
+      "先移除各截面的剛體平移與轉動"
+    ],
+    "answer": 3,
+    "solution": "先把量測換到剖面的共同局部座標，分離整個剖面的平移與轉動。剩餘各點相對於原剖面輪廓的變化，可以再辨識局部薄板變形或截面畸變；單點對地位移不能區別這些機制。",
+    "explanation": "先把量測換到剖面的共同局部座標，分離整個剖面的平移與轉動。剩餘各點相對於原剖面輪廓的變化，可以再辨識局部薄板變形或截面畸變；單點對地位移不能區別這些機制。",
+    "optionExplanations": [
+      "折角量值有助於辨識剖面輪廓變化。",
+      "局部變形可以相對於移動的剖面存在。",
+      "單點對地位移包含整體側移。",
+      "正確：剛體分量與剩餘板形分開，對正目標。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI《Direct Strength Method Design Guide》",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/AISI-CF061E-Direct-Strength-Method-DSM-Design-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1140",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1140,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼穩定",
+    "question": "一道有唇邊的 C 形柱，題給彈性挫屈候選值為局部110、畸變90、整體100 kN。中間新增剛性側撐，題定只使整體候選提高至140 kN，其他兩項不變。只問這三個彈性候選中最先出現的模式。",
+    "options": [
+      "整體，140 kN",
+      "整體，100 kN",
+      "局部，110 kN",
+      "畸變，90 kN"
+    ],
+    "answer": 3,
+    "solution": "只需在修改後的三個數值中選最小，但要先區分側撐實際改善的是哪一種模式。變更後整體為140、局部110、畸變90 kN，故仍由畸變控制這組理想特徵值；這不等於用90直接宣告實體設計承載。",
+    "explanation": "只需在修改後的三個數值中選最小，但要先區分側撐實際改善的是哪一種模式。變更後整體為140、局部110、畸變90 kN，故仍由畸變控制這組理想特徵值；這不等於用90直接宣告實體設計承載。",
+    "optionExplanations": [
+      "140是修改後整體值，並非最早候選。",
+      "100是原整體候選，且原也不是最小。",
+      "110較90大，局部不是題定第一模式。",
+      "正確：畸變未被側撐改動，140及110均較大。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI《Direct Strength Method Design Guide》",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/AISI-CF061E-Direct-Strength-Method-DSM-Design-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1141",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1141,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼穩定",
+    "question": "一有唇邊槽鋼扭轉具偏心。題定薄腹板上的中點交叉撐只防該點平移；原有另類小裝置則針對受壓翼板到腹板折線的局部轉動提供彈性限制。若要把第一裝置直接改用來代表第二裝置的畸變約束，何者適當？",
+    "options": [
+      "需要比較兩裝置限制的自由度及勁度；限制一點平移不等於限制截面畸變",
+      "同一構件任何一個點限位都有相同畸變約束",
+      "只看兩裝置的鋼材強度，不需比較作用點和幾何",
+      "薄腹板已限位，所有截面折點的相對轉動必為零"
+    ],
+    "answer": 0,
+    "solution": "截面畸變牽涉薄板折線與翼板、唇邊的相對運動；在腹板限制一點平移，仍可能容許翼板相對轉動。能否認列原局部轉動約束，應有裝置作用位置、勁度及實際能限制的變形證據。",
+    "explanation": "截面畸變牽涉薄板折線與翼板、唇邊的相對運動；在腹板限制一點平移，仍可能容許翼板相對轉動。能否認列原局部轉動約束，應有裝置作用位置、勁度及實際能限制的變形證據。",
+    "optionExplanations": [
+      "正確：按真實自由度與剛度評估能否互換。",
+      "位置與作用方向不同，不可假定等效。",
+      "材料強度不直接給出這兩個裝置的約束功能。",
+      "一個點的平移受限並不足以消除全部截面變形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI RP13-1《Sheathed Cold-Formed Steel Studs in Compression》研究報告",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP13-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1142",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1142,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼穩定",
+    "question": "有唇邊柱甲模型限制端部各點軸向相對移動，乙模型端部允許翹曲；兩者中點側向位移拘束一致。扭曲型挫屈的計算結果不同，何者合理？",
+    "options": [
+      "中點一致即可證明端部也一致",
+      "翹曲與開口剖面扭轉一律無關",
+      "端部翹曲約束可改變開口剖面的扭曲模式及臨界值",
+      "端部差只可能影響材料降伏強度"
+    ],
+    "answer": 2,
+    "solution": "開口剖面扭曲可能伴隨不同板點沿柱軸的相對位移。端部若約束這些翹曲量，與另一端部自由的模型可得不同反應；中點側向限位只代表另一個位置及自由度，不能證明此項邊界相同。",
+    "explanation": "開口剖面扭曲可能伴隨不同板點沿柱軸的相對位移。端部若約束這些翹曲量，與另一端部自由的模型可得不同反應；中點側向限位只代表另一個位置及自由度，不能證明此項邊界相同。",
+    "optionExplanations": [
+      "中點與端點是不同位置。",
+      "二者可存在耦合，不能一律忽略。",
+      "正確：應依真實翹曲約束比對結果。",
+      "邊界改動不會改鋼材本身的降伏強度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI《Direct Strength Method Design Guide》",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/AISI-CF061E-Direct-Strength-Method-DSM-Design-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1143",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1143,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼穩定",
+    "question": "一有唇邊冷成形樑在試驗前均勻量得高於原需求的母材降伏強度。荷載上升時，翼板與唇邊先出現截面畸變，而觀測不到材料普遍降伏。升級材質但不改截面，何者適當？",
+    "options": [
+      "只要材料降伏強度較高，薄板不可能先失穩",
+      "較高降伏強度不能直接證明畸變不先發生，仍要以適用薄板穩定模型檢查",
+      "材料尚未普遍降伏，所以觀察到的變形不是結構現象",
+      "改材後所有幾何缺陷必消失"
+    ],
+    "answer": 1,
+    "solution": "薄板可因幾何與邊界而在材料普遍降伏前產生局部或畸變失穩。只提高材料靜強度而不證明對幾何、初始缺陷與支承有改善，不能排除同一失穩機制；應依實際幾何及已確認的模型評估。",
+    "explanation": "薄板可因幾何與邊界而在材料普遍降伏前產生局部或畸變失穩。只提高材料靜強度而不證明對幾何、初始缺陷與支承有改善，不能排除同一失穩機制；應依實際幾何及已確認的模型評估。",
+    "optionExplanations": [
+      "彈性失穩可早於降伏。",
+      "正確：材料強度與構件穩定是不同檢核。",
+      "未見普遍降伏不代表無失穩。",
+      "材料等級改變不會讓幾何或安裝偏差必然消失。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI《Direct Strength Method Design Guide》",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/AISI-CF061E-Direct-Strength-Method-DSM-Design-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1144",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1144,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼穩定",
+    "question": "有限條帶分析以相同構件截面求得兩個分離的最低點：局部半波長250 mm、畸變半波長600 mm。施工構件有效長1.8 m。有人擬將兩個特徵半波長直接各寫成「整支無支撐長度」。何者適當？",
+    "options": [
+      "曲線上的候選半波長描述模式尺度，不能取代構件長度、支承及可形成波形的檢查",
+      "把兩者相加即為唯一物理無支撐長度",
+      "所有特徵半波長都等於實際柱高",
+      "畸變波長就是支承間距，不論接頭如何"
+    ],
+    "answer": 0,
+    "solution": "特徵半波長是某失穩模式沿構件長度發展的空間尺度，不是據此就重新指定實體支點間距。能否形成相應波形還要看可用構件長度、接頭與實際側撐等條件，應分開辨識截面模式和整體支承。",
+    "explanation": "特徵半波長是某失穩模式沿構件長度發展的空間尺度，不是據此就重新指定實體支點間距。能否形成相應波形還要看可用構件長度、接頭與實際側撐等條件，應分開辨識截面模式和整體支承。",
+    "optionExplanations": [
+      "正確：依實體長度與邊界檢查哪些模式可以形成。",
+      "兩個模式並不是首尾相接的支承長度。",
+      "局部模式可在一根構件中有多個短波。",
+      "接頭對位移或轉角的限制會影響模式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI《Direct Strength Method Design Guide》",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/AISI-CF061E-Direct-Strength-Method-DSM-Design-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1145",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1145,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼穩定",
+    "question": "一教學用薄翼板的收斂分析中，將唇邊折完整後，模型量到局部最低彈性應力從85增到110 MPa；同時較長波的畸變最低點從130降到105 MPa。只比較這兩個候選，最低值及控制模式如何改變？",
+    "options": [
+      "從85升至105，改為畸變控制",
+      "從130降至105，均畸變控制",
+      "從85升至110，仍局部控制",
+      "從85降至25，兩變化相減"
+    ],
+    "answer": 0,
+    "solution": "原最小值為min(85,130)＝85 MPa，由局部模式控制；改版為min(110,105)＝105 MPa，轉為畸變。雖兩種分量的變動方向不同，但不應把兩變化直接相抵；各候選需對同配置重新排序。",
+    "explanation": "原最小值為min(85,130)＝85 MPa，由局部模式控制；改版為min(110,105)＝105 MPa，轉為畸變。雖兩種分量的變動方向不同，但不應把兩變化直接相抵；各候選需對同配置重新排序。",
+    "optionExplanations": [
+      "正確：原值和新值各取同工況較小者。",
+      "130不是原配置的較小值。",
+      "新畸變值105已小於局部值110。",
+      "失穩模式互相競爭，不能將其應力差相減為容量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI《Direct Strength Method Design Guide》",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/AISI-CF061E-Direct-Strength-Method-DSM-Design-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1146",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1146,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼穩定",
+    "question": "冷成形薄槽梁的檢核模型讓兩邊腹板的局部板形相同。檢測發現一側折角附近有長向凸痕，而另一側沒有；模型若只以兩板形的平均初始偏差，剛好接近零。對穩定檢核較妥？",
+    "options": [
+      "只取兩側厚度平均就充分描寫這個凸痕",
+      "應記錄體現在各板面及折角的局部偏差，平均相消不能表示局部缺陷消失",
+      "平均趨零說明兩側沒有初始缺陷",
+      "局部凸痕只關外觀，題定不會影響薄板變形"
+    ],
+    "answer": 1,
+    "solution": "薄壁構件的初始幾何偏差在於哪個板件、位置及方向，可能影響局部屈曲或截面畸變。把兩側的帶號值作平均可以消掉整體讀值，但並沒讓某處實際凸起消失；應以可代表局部形狀的資料檢核。",
+    "explanation": "薄壁構件的初始幾何偏差在於哪個板件、位置及方向，可能影響局部屈曲或截面畸變。把兩側的帶號值作平均可以消掉整體讀值，但並沒讓某處實際凸起消失；應以可代表局部形狀的資料檢核。",
+    "optionExplanations": [
+      "厚度平均無法描述一個平面外凸痕。",
+      "正確：保留缺陷的空間分布與方向才有物理意義。",
+      "正負平均可掩蓋兩板面的真實局部偏差。",
+      "薄板穩定可受初始幾何影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI《Direct Strength Method Design Guide》",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/AISI-CF061E-Direct-Strength-Method-DSM-Design-Guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1147",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1147,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼承壓",
+    "question": "短承座試片有相同總反力，模型甲的集中反力位在構件端部；乙改至構件中段，反力左右都尚有薄腹板材料。題定尚未對兩種接觸長度與端距做試驗。哪項恰當？",
+    "options": [
+      "端部或內部反力的可擴散區與邊界不同，須採相符的構造分類和驗證",
+      "移到中段即排除一切局部失穩",
+      "只比總反力相同，就能沿用同一腹板壓潰容量",
+      "腹板中段與端部的外側翼板顏色相同就足以證明兩配置等效"
+    ],
+    "answer": 0,
+    "solution": "集中作用進入薄腹板時，有效承壓區及相鄰板件的拘束受端部位置與承壓長度影響。中段有兩側材料不等同於任意提高能力，應將實際的接觸位置、跨度、支承長度與案型比對，不以總力相同當同一試驗。",
+    "explanation": "集中作用進入薄腹板時，有效承壓區及相鄰板件的拘束受端部位置與承壓長度影響。中段有兩側材料不等同於任意提高能力，應將實際的接觸位置、跨度、支承長度與案型比對，不以總力相同當同一試驗。",
+    "optionExplanations": [
+      "正確：按端部及內部相符的承壓模式確認。",
+      "內部集中力仍可能使薄板局部壓潰。",
+      "反力相同但傳力擴散幾何不同。",
+      "視覺外觀無法證明實際受力分類。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CFSEI F104-24《Design of Cold-Formed Steel Bearing Stiffeners》",
+        "url": "https://www.cfsei.org/index.php?catid=22%3Alatest-news&id=643%3Anew-tech-note--design-of-cold-formed-steel-bearing-stiffeners&option=com_content&view=article"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1148",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1148,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼承壓",
+    "question": "某冷成形構件的試件已有另設承壓加勁片。預計直承的設計資料要求加勁片端部直接接觸托座，現場探查卻確認在題定的檢核位移內一直有間隙；該片沒有可認列的替代傳力接合。應如何處理原本欲認列的承壓路徑？",
+    "options": [
+      "有加勁片即表示腹板永遠不受壓",
+      "不能認列未接觸路徑，應按可查實的配件與腹板力流評估",
+      "即使未接觸仍可沿用全部壓力",
+      "只要加勁片緊鄰托座，力會自己跨過空隙"
+    ],
+    "answer": 1,
+    "solution": "要用加勁片把反力直接導向托座，該片端部必須能建立真實接觸，或有另經證明的接合。若題定仍有淨空且無替代路徑，不能假設力自動走加勁片，應查原腹板及其他實際配件所承擔的需求。",
+    "explanation": "要用加勁片把反力直接導向托座，該片端部必須能建立真實接觸，或有另經證明的接合。若題定仍有淨空且無替代路徑，不能假設力自動走加勁片，應查原腹板及其他實際配件所承擔的需求。",
+    "optionExplanations": [
+      "加勁片失去接觸時尤其不能把腹板完全排除。",
+      "正確：先以有效傳力機制作受力評估。",
+      "不接觸就沒有題定直接承壓反力。",
+      "空隙本身無法提供接觸壓力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CFSEI F104-24《Design of Cold-Formed Steel Bearing Stiffeners》",
+        "url": "https://www.cfsei.org/index.php?catid=22%3Alatest-news&id=643%3Anew-tech-note--design-of-cold-formed-steel-bearing-stiffeners&option=com_content&view=article"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1149",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1149,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼承壓",
+    "question": "同一截面在腹板壓潰對比試驗中，甲以端部夾板刻意保持翼板不分離，乙放在托座而未驗證翼板端部轉角拘束。若甲所量容量較高，能否直接沿用在乙？",
+    "options": [
+      "能，因母材截面相同",
+      "能，用構件重量比校正即可",
+      "不能，因翼板端部一律不會提供拘束",
+      "不能，兩組實際翼板邊界不同"
+    ],
+    "answer": 3,
+    "solution": "腹板集中受力會伴隨相鄰翼板的轉角和局部變形。甲試體以夾板改變端部拘束，而乙沒有證明相同作用，不能把一組較高的容量直接搬用；應用與現況相符的接觸和固定條件選擇驗證。",
+    "explanation": "腹板集中受力會伴隨相鄰翼板的轉角和局部變形。甲試體以夾板改變端部拘束，而乙沒有證明相同作用，不能把一組較高的容量直接搬用；應用與現況相符的接觸和固定條件選擇驗證。",
+    "optionExplanations": [
+      "同材料不等於同端部拘束。",
+      "重量比不能反映相鄰板的轉動限制。",
+      "經確認的夾持仍可提供拘束。",
+      "正確：應找相符的試驗邊界。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CFSEI F104-24《Design of Cold-Formed Steel Bearing Stiffeners》",
+        "url": "https://www.cfsei.org/index.php?catid=22%3Alatest-news&id=643%3Anew-tech-note--design-of-cold-formed-steel-bearing-stiffeners&option=com_content&view=article"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1150",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1150,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼局部承壓",
+    "question": "兩個教學短托座的接觸面均為矩形，寬都為25 mm。甲有效接觸長度40 mm，乙因題設托座被截短只剩30 mm。兩座各承受6 kN均布反力；只比較有效面上的平均壓力，不推定壓潰容量。乙／甲平均接觸壓力比最接近何值？",
+    "options": [
+      "1.00",
+      "1.78",
+      "0.75",
+      "1.33"
+    ],
+    "answer": 3,
+    "solution": "兩座的平均壓力分別為6,000÷(25×40)＝6 N/mm²及6,000÷(25×30)＝8 N/mm²，故乙除以甲約1.33。這個平均壓力比較沒有引入薄鋼局部挫屈模型，不能直接換成構件壓潰強度。",
+    "explanation": "兩座的平均壓力分別為6,000÷(25×40)＝6 N/mm²及6,000÷(25×30)＝8 N/mm²，故乙除以甲約1.33。這個平均壓力比較沒有引入薄鋼局部挫屈模型，不能直接換成構件壓潰強度。",
+    "optionExplanations": [
+      "兩者承受同樣反力，但有效面積不同。",
+      "將應採一次方的長度反比又平方。",
+      "取了甲除乙，方向相反。",
+      "正確：用相同荷載除以各有效面積後取比值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CFSEI F104-24《Design of Cold-Formed Steel Bearing Stiffeners》",
+        "url": "https://www.cfsei.org/index.php?catid=22%3Alatest-news&id=643%3Anew-tech-note--design-of-cold-formed-steel-bearing-stiffeners&option=com_content&view=article"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1151",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1151,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼承壓",
+    "question": "一冷成形梁兩個襯架原同時核實夾住上下翼板。改造後上襯架仍在梁面壓入集中力，但下襯架不再接觸、兩者之間有空隙。要選用原「兩翼板均接觸加載」的腹板承壓試驗值時，何者適當？",
+    "options": [
+      "下襯架仍在附近，因此等效為有接觸",
+      "逐步把總反力除二，就可同時想到下翼板荷載",
+      "上、下實體接觸情形已改，應依新的單側加載及反力路徑選相符資料",
+      "只要上側有力，兩翼板試驗界線就一定等效"
+    ],
+    "answer": 2,
+    "solution": "冷成形腹板在集中力下的局部壓潰與真正承受接觸力的翼板配置相關。上翼板有壓力並不會跨過間隙把下側接觸重建，故需依實際作用與托架邊界核對，不能套回不同的兩翼板受力證據。",
+    "explanation": "冷成形腹板在集中力下的局部壓潰與真正承受接觸力的翼板配置相關。上翼板有壓力並不會跨過間隙把下側接觸重建，故需依實際作用與托架邊界核對，不能套回不同的兩翼板受力證據。",
+    "optionExplanations": [
+      "相鄰不等於已接觸或有效承壓。",
+      "總力除二不會在實體空隙建立反力。",
+      "正確：依題定新傳力狀態選用適用查核。",
+      "單側接觸不一定有相同載入條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CFSEI F104-24《Design of Cold-Formed Steel Bearing Stiffeners》",
+        "url": "https://www.cfsei.org/index.php?catid=22%3Alatest-news&id=643%3Anew-tech-note--design-of-cold-formed-steel-bearing-stiffeners&option=com_content&view=article"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1152",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1152,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼連接",
+    "question": "薄鋼連接拉力試驗已觀察到螺絲仍扣住外片，內片孔周有套圈狀變形。若要區分螺絲桿伸長與板件局部順應，追加哪種資料較有用？",
+    "options": [
+      "只量原板重量",
+      "只看螺頭表面顏色",
+      "單一跨整組的總位移",
+      "分別量頭部至外片、內片孔邊至遠場板的位移，並另查桿材應變"
+    ],
+    "answer": 3,
+    "solution": "總接頭變形可由桿身伸長、外片壓陷與孔緣板形改變等共同累計。建立有物理意義的相對基準，加上桿材應變，較能釐清各段實際變形，不能唯一從已量到的一個總位移拆出所有分量。",
+    "explanation": "總接頭變形可由桿身伸長、外片壓陷與孔緣板形改變等共同累計。建立有物理意義的相對基準，加上桿材應變，較能釐清各段實際變形，不能唯一從已量到的一個總位移拆出所有分量。",
+    "optionExplanations": [
+      "幾何和受力讀值不由重量決定。",
+      "顏色並非應力變形量。",
+      "總值無法區分各段機制。",
+      "正確：分段讀值及桿應變有助辨識不同來源。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI《Test Standards (S900-Series)》",
+        "url": "https://www.buildusingsteel.org/aisi-test-standards-s900-series/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1153",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1153,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼連接",
+    "question": "薄鋼覆板在一轉角處，甲有可見開縫但背後設計以角件跨接螺固；乙外表連續，背後卻只有不傳剪的乾接。跨轉角的剪力何者可認？",
+    "options": [
+      "核實甲跨接和兩側固定能力；乙不能由外觀認列剪傳",
+      "兩者只依覆板總鋼量判定相同",
+      "乙外表較平順所以一定傳剪",
+      "甲有縫就一定不能傳剪"
+    ],
+    "answer": 0,
+    "solution": "跨轉角傳剪必在兩側接入並傳出結構力，判定依據為真實跨接，而非外表視覺連續。甲具有可供檢核的跨接路徑；乙若題定其接面不傳剪，就不能把外觀平順等同結構連續。",
+    "explanation": "跨轉角傳剪必在兩側接入並傳出結構力，判定依據為真實跨接，而非外表視覺連續。甲具有可供檢核的跨接路徑；乙若題定其接面不傳剪，就不能把外觀平順等同結構連續。",
+    "optionExplanations": [
+      "正確：應查甲角件本體和兩端螺固的實際路徑。",
+      "同材積不表示接合方式相同。",
+      "外觀無法提供越縫構件。",
+      "有經核實的跨接構件仍能越過縫口。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI《Test Standards (S900-Series)》",
+        "url": "https://www.buildusingsteel.org/aisi-test-standards-s900-series/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1154",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1154,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼連接",
+    "question": "題設兩組自鑽螺絲的細部有相同總鋼量。甲的相鄰螺絲在母材孔處距離足，乙在同一很窄金屬帶內密集排列，且尚未檢查是否形成共用的拔出剪裂面。能否以單件值乘支數判定乙合格？",
+    "options": [
+      "乙螺絲距離更近可直接保證受力更平均",
+      "能，螺絲支數相同就不可能形成不同母材破壞",
+      "能，只要螺絲鑽得到就證明母材連接韌性足",
+      "不能先驗，要檢視孔距、邊距、群組破壞與荷載分配"
+    ],
+    "answer": 3,
+    "solution": "連接群的承載可能由同一條孔群附近的母材破壞面控制，並非所有螺絲都有彼此獨立的可用材料與相同內力。螺絲數目或額定值均相同，也應依實際孔距、邊距、板材與群組路徑檢核。",
+    "explanation": "連接群的承載可能由同一條孔群附近的母材破壞面控制，並非所有螺絲都有彼此獨立的可用材料與相同內力。螺絲數目或額定值均相同，也應依實際孔距、邊距、板材與群組路徑檢核。",
+    "optionExplanations": [
+      "近距離不能自動消除偏心、滑移或局部破壞。",
+      "增加相鄰孔相互影響的可能，不可先宣告獨立。",
+      "可鑽入只表示可施工，並不證明適用承載。",
+      "正確：群組共用母材及力分配需各自確認。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI《Test Standards (S900-Series)》",
+        "url": "https://www.buildusingsteel.org/aisi-test-standards-s900-series/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1155",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1155,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼牆體",
+    "question": "輕鋼架牆豎向受壓由有承壓額定的底槽送地面，另有房間側覆板能藉螺絲提供抗扭拘束。裝修在一側留了整段不可接近的設備帶，使該段缺覆板；牆豎向反力仍有人沿用原穩定模型。應如何處理？",
+    "options": [
+      "若牆重未變，去除覆板不影響結構",
+      "應就缺覆板區查立柱可用扭轉限制與是否需要替代支撐，不能只比豎向反力",
+      "覆板缺項只影響表面裝修，不需回到原設計假定",
+      "支承豎向反力存在即可證明原抗扭拘束維持"
+    ],
+    "answer": 1,
+    "solution": "底槽承壓是把豎向合力送到底部，覆板連接則可在分段位置限制立柱轉動和平移。中間一段失去這套連接不會被底槽的竪向能力替代，應依實體缺口長度與剩餘支點檢核立柱穩定或另驗真實拘束。",
+    "explanation": "底槽承壓是把豎向合力送到底部，覆板連接則可在分段位置限制立柱轉動和平移。中間一段失去這套連接不會被底槽的竪向能力替代，應依實體缺口長度與剩餘支點檢核立柱穩定或另驗真實拘束。",
+    "optionExplanations": [
+      "移除局部覆板會改變受力邊界，即使恆重相同。",
+      "正確：回到當地有效的覆板、固定件與替代路徑。",
+      "若覆板原被認列為拘束，不是純外觀元件。",
+      "豎向反力與中段穩定拘束是兩條不同機制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI RP13-1《Sheathed Cold-Formed Steel Studs in Compression》研究報告",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP13-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1156",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1156,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼牆體",
+    "question": "輕鋼牆以連續覆板固定立柱。題定局部迴轉試驗得板面和螺固之間的位移合計在第一工況 0.8 mm，第二工況 1.6 mm；兩工況線力均為每支螺絲0.4 kN。若取試驗點力／位移的等效約束勁度，新／舊比？",
+    "options": [
+      "1",
+      "4",
+      "0.5",
+      "2"
+    ],
+    "answer": 2,
+    "solution": "在題給等力比較中，第二工況的相對位移加倍，表示以力除位移所得的等效約束勁度減半。第一為0.4／0.8＝0.5 kN/mm，第二為0.4／1.6＝0.25 kN/mm，新／舊是0.5；這不是任何工況通用的固定材料值。",
+    "explanation": "在題給等力比較中，第二工況的相對位移加倍，表示以力除位移所得的等效約束勁度減半。第一為0.4／0.8＝0.5 kN/mm，第二為0.4／1.6＝0.25 kN/mm，新／舊是0.5；這不是任何工況通用的固定材料值。",
+    "optionExplanations": [
+      "同力下位移不同，測得勁度不相同。",
+      "此比沒有必要再取平方。",
+      "正確：以兩工況的等效勁度相除，第二只有第一的一半。",
+      "2是位移比，把力除位移的關係顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI RP13-1《Sheathed Cold-Formed Steel Studs in Compression》研究報告",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP13-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1157",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1157,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼牆體",
+    "question": "某覆板的局部約束試驗在螺絲兩側有一對可校正量測點。題定立柱在該截面相對遠方有＋1.1 mm側移，覆板同位置因跟隨相鄰立柱同向移＋0.7 mm。問螺絲接合實際讀到的相對剪移，而不是立柱總位移。",
+    "options": [
+      "1.8 mm",
+      "0.7 mm",
+      "0.4 mm",
+      "1.1 mm"
+    ],
+    "answer": 2,
+    "solution": "兩筆位移都採同方向且在同一時刻。已知螺絲位於連結兩個均可動的構件之間，剪移以它兩端的帶號運動之差為準，即1.1−0.7＝0.4 mm。立柱對遠場的1.1 mm包括整體共同位移部分。",
+    "explanation": "兩筆位移都採同方向且在同一時刻。已知螺絲位於連結兩個均可動的構件之間，剪移以它兩端的帶號運動之差為準，即1.1−0.7＝0.4 mm。立柱對遠場的1.1 mm包括整體共同位移部分。",
+    "optionExplanations": [
+      "兩側同向，不是把兩個位移量值相加。",
+      "0.7 mm是覆板對遠方的位移。",
+      "正確：螺接變形看連接兩側之差。",
+      "1.1 mm是立柱的總位移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI RP13-1《Sheathed Cold-Formed Steel Studs in Compression》研究報告",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP13-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1158",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1158,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼牆體",
+    "question": "某立柱頂端的長孔槽原用意是讓上層樓板在竪向撓動時不壓到非承重牆，仍可經槽孔側面提供面外拘束。施工中螺絲鎖到長孔盡端，使題給同方向位移自由量為零。哪項風險需評估？",
+    "options": [
+      "長孔名義存在就算有效可滑，實際位置無關",
+      "螺絲不動代表完工依圖，所有受力自由度保證未變",
+      "固定到盡端只是增加立柱鋼材降伏強度",
+      "原來未打算讓牆承受的樓板豎向作用可能被傳入立柱，需重查實際自由度"
+    ],
+    "answer": 3,
+    "solution": "非承重牆頂的長孔特別用於保留題定方向的相對位移，同時可能穩定另一個方向。若螺絲在盡端卡住預定移動方向，上層樓板撓動可把原不認列的竪向力傳入牆柱；應檢查真實行程和力路徑。",
+    "explanation": "非承重牆頂的長孔特別用於保留題定方向的相對位移，同時可能穩定另一個方向。若螺絲在盡端卡住預定移動方向，上層樓板撓動可把原不認列的竪向力傳入牆柱；應檢查真實行程和力路徑。",
+    "optionExplanations": [
+      "孔內位置和可用路徑直接決定真正行程。",
+      "螺絲卡住反而可能破壞原設計要的可移動性。",
+      "接頭改變拘束，並不改材料降伏強度。",
+      "正確：位移自由度被封住後，出現新反力是可能的。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI RP13-1《Sheathed Cold-Formed Steel Studs in Compression》研究報告",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP13-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1159",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1159,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼牆體",
+    "question": "兩個非承重輕鋼牆試件均有可滑頂槽。甲檢驗樓板對牆的指定豎向運動；乙只在牆自身重力下驗托承。能否以乙完全代替甲？",
+    "options": [
+      "非承重牆沒有任何力，所以都不必驗",
+      "能，因只要有外力就會驗到頂槽全部行程",
+      "能，頂槽一定消去任何上方運動",
+      "不能，兩案檢驗不同輸入及反應，間隙接觸不由自重試驗自動驗到"
+    ],
+    "answer": 3,
+    "solution": "自重試驗所檢查的是牆體自重在支承中的力路徑，不必造成樓板對牆頭的相對移動。施加指定運動才可能使可滑槽靠近盡端、觸發接觸或新增反力，因此這兩種證據要分別對應欲查的作用。",
+    "explanation": "自重試驗所檢查的是牆體自重在支承中的力路徑，不必造成樓板對牆頭的相對移動。施加指定運動才可能使可滑槽靠近盡端、觸發接觸或新增反力，因此這兩種證據要分別對應欲查的作用。",
+    "optionExplanations": [
+      "非承重也有自重及與周邊結構相容的問題。",
+      "自重不一定驅動頂槽到任何指定位置。",
+      "頂槽有實際安裝條件和可用行程，不一定無限制。",
+      "正確：自重承托與樓板變位相容可能各自控制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI RP13-1《Sheathed Cold-Formed Steel Studs in Compression》研究報告",
+        "url": "https://buildusingsteel.org/wp-content/uploads/2020/12/CFSD-Report-RP13-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1160",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1160,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼牆體",
+    "question": "輕鋼牆立柱底部，題定只有兩個等剛度水平相距80 mm的墊承可以向上承壓。某工況底部總壓力16 kN，力作用線相對中線向右偏20 mm。忽略其他荷載與力矩，且無接觸面打滑。左右支承壓力各為何？",
+    "options": [
+      "12、4 kN",
+      "4、12 kN",
+      "8、8 kN",
+      "0、16 kN"
+    ],
+    "answer": 1,
+    "solution": "兩個反力先須合計16 kN。取左接觸點力矩，右反力乘80 mm等於16 kN乘(40＋20) mm，故右方12，左方4 kN。兩值都是正壓力，符合本題只受壓；這是兩點力平衡，不是對整個鋼槽薄板的局部承壓驗證。",
+    "explanation": "兩個反力先須合計16 kN。取左接觸點力矩，右反力乘80 mm等於16 kN乘(40＋20) mm，故右方12，左方4 kN。兩值都是正壓力，符合本題只受壓；這是兩點力平衡，不是對整個鋼槽薄板的局部承壓驗證。",
+    "optionExplanations": [
+      "偏心往右，不能得左反力大於右。",
+      "正確：外力距左60 mm，右反力12 kN。",
+      "偏心會改變分配，不能平均。",
+      "負荷線未到最右點，左支承尚有正反力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CFSEI F104-24《Design of Cold-Formed Steel Bearing Stiffeners》",
+        "url": "https://www.cfsei.org/index.php?catid=22%3Alatest-news&id=643%3Anew-tech-note--design-of-cold-formed-steel-bearing-stiffeners&option=com_content&view=article"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1161",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1161,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼牆體",
+    "question": "冷軋鋼牆的板片螺固失敗後擬在同一位置補查。甲試件保持覆板厚度、固定件頭部與骨架相同但更換板材類型；乙只比較骨架單件的抗拉曲線，不包含任何覆板或螺接。只問哪個證據更直接辨識整個覆板固定點的剛度及破壞。",
+    "options": [
+      "只要測到任一螺絲頭硬度，就不用看兩組試驗",
+      "乙較直接，單件抗拉曲線就是全部組合能力",
+      "甲的相符組合試驗較直接，因呈現螺絲與兩側材料共同變形",
+      "兩案都只要試片鋼材重量相同就可互相代替"
+    ],
+    "answer": 2,
+    "solution": "固定點實際的位移及破壞可來自螺絲、覆板孔緣和骨架之間的共同作用。含新板、實物螺絲與骨架的試驗能直接觀察這套組合的力位移及先破壞部位；單測骨架材料不提供覆板接合相容或穿出能力。",
+    "explanation": "固定點實際的位移及破壞可來自螺絲、覆板孔緣和骨架之間的共同作用。含新板、實物螺絲與骨架的試驗能直接觀察這套組合的力位移及先破壞部位；單測骨架材料不提供覆板接合相容或穿出能力。",
+    "optionExplanations": [
+      "頭部硬度不能代表覆板與骨架的接合強度。",
+      "單件材料曲線不包含實物接合路徑。",
+      "正確：有必要參與傳力的構件都在甲試體中。",
+      "重量相同不表示局部接觸幾何和強度機制相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISI《Test Standards (S900-Series)》",
+        "url": "https://www.buildusingsteel.org/aisi-test-standards-s900-series/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1162",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1162,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷成形鋼牆體",
+    "question": "某承重輕鋼框牆頂部有新室內牆的小設備支座。圖上只有完整無孔冷成形截面的強度證明，現場柱在擬接入集中荷載處另有連續穿孔及開槽，還已沖掉一角唇邊。哪項合適？",
+    "options": [
+      "應按現況開孔、缺唇和荷載引入位置，確認局部傳力和穩定，再決定能否認列原能力",
+      "設備重量若小於立柱自重，孔洞可不做任何幾何檢核",
+      "將鋼柱外觀塗成原顏色，就可使用證明中的完整剖面",
+      "可繼續用完好截面數據，因孔和唇邊不能影響受力"
+    ],
+    "answer": 0,
+    "solution": "冷成形薄壁截面的局部受力與折角、唇邊、腹板及荷載位置相連。開孔不只減去面積，也可能改變力流、受壓板件尺寸與邊緣支持，因此系統現況不同時，完好截面的強度文件不能直接用作全部證據。",
+    "explanation": "冷成形薄壁截面的局部受力與折角、唇邊、腹板及荷載位置相連。開孔不只減去面積，也可能改變力流、受壓板件尺寸與邊緣支持，因此系統現況不同時，完好截面的強度文件不能直接用作全部證據。",
+    "optionExplanations": [
+      "正確：應以實際截面與荷載路徑作檢核。",
+      "局部應力與承壓不能只比總自重判斷。",
+      "表面顏色無法恢復失去的實體及拘束。",
+      "孔洞及唇邊變更會改變截面的真實受力方式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CFSEI G501-25《Evaluation and Remediation of Cold-Formed Steel Members and Connections》",
+        "url": "https://www.cfsei.org/index.php?id=719%3Anew-tech-note--evaluation-and-remediation-of-cold-formed-steel-members-and-connections&option=com_content&view=article"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
