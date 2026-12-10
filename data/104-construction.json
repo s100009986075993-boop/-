@@ -1283,7 +1283,7 @@
     "id": "104-construction-22",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與隔熱",
     "question": "下列圖示陽台之構造何者正確?",
     "options": [
       "室內側陽台側鋁門窗框水泥崁補塞水路塗膜防水層磚砌門檻保護混凝土5cmTH",
@@ -1303,7 +1303,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1314,7 +1314,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-22.webp",
@@ -1326,7 +1326,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "陽台門檻降板與連續防水",
+    "explanationSummary": "圖 C 把外陽台降板，並讓防水跨越門框高差維持連續。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "圖 C 的外側貼磚和樓板低於室內側，防水沿高差上翻到門框周邊，並沿陽台及外緣轉角延續。題圖高差只是原圖辨識點，非現行無障礙出入口的一律要求。",
+    "optionExplanations": [
+      "圖 A 主要靠磚砌門檻，未呈現整體連續的降板作法。",
+      "圖 B 樓板近同高，防水延入室內不能取代室外降板。",
+      "圖 C 外側降板，防水沿室內外交界與外緣連續。",
+      "圖 D 門框下僅畫小型止水作法，無圖 C 的降板。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市政府：公有建築物結構體防水工項注意事項",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNjkvUmVsRmlsZS8xMDUwMS81NjQ2MzQv5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D#page=16"
+      }
+    ]
   },
   {
     "id": "104-construction-23",
@@ -2270,7 +2297,7 @@
     "id": "104-construction-37",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗工程",
     "question": "如圖所示窗戶剖面,為防雨水侵入,具有減弱毛細管作用之部位為: 1 2 3 4",
     "options": [
       "部位1",
@@ -2290,7 +2317,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2301,7 +2328,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-37.webp",
@@ -2313,7 +2340,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "構造縫的毛細截斷",
+    "explanationSummary": "不是只有防雨的位置就能減弱毛細力，關鍵是中斷連續狹縫。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "雨水可沿兩材料間的窄縫被毛細作用帶往內側。題圖②位於窗扇與下框承接面的接縫附近，該處的截斷細節使狹窄貼合面不再一路連續。外側滴水與窗臺坡面也可以導水，但要區分重力導流與削弱接縫毛細吸水兩個機制。",
+    "optionExplanations": [
+      "①指上側構件，非圖問的下部毛細路徑截斷。",
+      "②所在扇、框接合段有中斷密貼縫的細部，對應毛細作用。",
+      "③外側邊緣可有遮滴雨水功能，非本題要找的接合縫截斷。",
+      "④屬下方較大的框座／窗臺部位，不是圖標的小尺度毛細截斷。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：門窗防水工法研究",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=MTA36ZaA56qX6Ziy5rC05bel5rOV5o6iKiO56CU56m26Ieq6L6m5qGI5oiQ5p6c5aCx5ZGK5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yODcwLzE1NjQwMTk3ODZ4NTgzMTMucGRm#page=49"
+      }
+    ]
   },
   {
     "id": "104-construction-38",

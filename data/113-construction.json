@@ -4440,7 +4440,7 @@
     "id": "113-construction-65",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "鋼構造接合工法中,關於高拉力螺栓的敘述何者錯誤?",
     "options": [
       "可以減少螺栓的使用數量",
@@ -4460,7 +4460,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4471,13 +4471,40 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高強螺栓預拉與螺栓數",
+    "explanationSummary": "高拉力螺栓不會只因帶預拉力就自動減少螺栓數；仍須完成接頭強度、滑移及其他設計檢核。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "適當預拉可增進接合面的夾緊及接頭穩定；所需數量仍受荷載、承壓或滑移極限、孔型及排列影響。現場可以選擇經驗證的扭力控制方法，但扭矩不是預拉力的直接等值，仍要校正並依程序驗證。",
+    "optionExplanations": [
+      "螺栓數由各設計極限決定，不能由「使用高拉力品」單獨推出較少。",
+      "在適用的預拉接頭有助降低反覆荷載引發的鬆動。",
+      "選用適當連接與安裝檢驗有助提高可靠度。",
+      "可使用規範認可、事前驗證的校正扳手法，但非憑固定扭矩一律判定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 11,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "RCSC Specification for Structural Joints Using High-Strength Bolts",
+        "url": "https://boltcouncil.org/files/2014RCSCSpecification-withErrata.pdf"
+      }
+    ]
   },
   {
     "id": "113-construction-66",

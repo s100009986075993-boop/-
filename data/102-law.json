@@ -2046,7 +2046,7 @@
     "id": "102-law-30",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關居室任一點至直通樓梯口之步行距離之規定,下列何者錯誤?",
     "options": [
       "商場不得超過30 公尺",
@@ -2066,7 +2066,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -2077,13 +2077,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高樓層用途的疏散距離縮減",
+    "explanationSummary": "五十公尺是一般用途的出發值，高樓層仍須套縮距規定。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "依題年設計施工編第93條，先看用途所屬30、50或70公尺，再確認相關高樓層加嚴。一般辦公用途的50公尺，到了第15層以上要縮減為40公尺，因此選項用50公尺概括高層辦公錯誤。地下停車空間是否適用其他避難或防火區劃另檢討。",
+    "optionExplanations": [
+      "題設商場屬對應30公尺的用途，但仍要看樓層是否加嚴。",
+      "工廠一般 C 類取70公尺，條文另對具現場觀眾的攝影場等區分。",
+      "一般辦公50公尺到第15層以上要縮為40公尺，不可只記一般值。",
+      "本條所問由居室開始的步行距離不能直接把純停車空間當居室；其他規範仍可能有要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期建築技術規則設計施工編第93條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20130117&lser=001#93"
+      }
+    ]
   },
   {
     "id": "102-law-31",

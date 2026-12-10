@@ -1143,7 +1143,7 @@
     "id": "101-law-18",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關走廊寬度之規定,下列何者錯誤?",
     "options": [
       "補習班兩側有居室者──1.8 公尺以上",
@@ -1163,7 +1163,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1174,13 +1174,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不同用途雙側走廊的最低寬度",
+    "explanationSummary": "教育類室間雙側的標準寬度比單側更大，按表不能倒用。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "第92條表格要讀兩個維度：建築類組與居室是否分布在走廊兩側。補習班供教室的 D-5 使用，兩側有居室的欄是至少2.4公尺；1.8公尺適用相同用途的其他走廊。另有醫院與 A-1 觀眾席專門檢核，不能一概照教室表。",
+    "optionExplanations": [
+      "補習班教室兩側有居室最少2.4公尺，不是1.8。",
+      "題列 F-1 醫院有病房之雙側走廊，表列基準1.6公尺。",
+      "學校作為題設的教室用途，單側走廊基本1.8公尺。",
+      "A-1 觀眾席小規模且設走廊時，第92條所列基準是1.2公尺；可免設情形另檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：題年建築技術規則設計施工編第 92 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20120511&lser=001#92"
+      }
+    ]
   },
   {
     "id": "101-law-19",
@@ -1260,7 +1287,7 @@
     "id": "101-law-20",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築許可程序",
     "question": "申請建築執照,須經都市設計審議者,下列程序何者正確?",
     "options": [
       "先送建築執照申請,待通過再送都市設計審議,最後再送建築線申請",
@@ -1280,7 +1307,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1291,13 +1318,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "須都市設計審議時的建照前置",
+    "explanationSummary": "先明確用地界面及應納入建照的核定設計條件。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "建築線作為基地界面與道路的檢核依據，都市設計審議則處理依法須審的整體配置與都市景觀。題設的正式建造執照申請應以已確認的建築線與審定方案辦理。各地方可能開放早送、併審或預審，不能把彈性程序等同一般都可同時核准。",
+    "optionExplanations": [
+      "把建照排在都審與建築線前面，欠缺正式審查依據。",
+      "建築線先做可以，但都審不是這類建照核准後才處理。",
+      "除有明定併審流程，三項程序不能以同時核准取代前置條件。",
+      "建築線及應辦都審先取得適用的確認或核定，再辦理建造執照。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法有關建築線與建造執照",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=32"
+      },
+      {
+        "title": "臺南市政府：都市設計審議後於核定期間申請建造執照",
+        "url": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=GL002096"
+      }
+    ]
   },
   {
     "id": "101-law-21",

@@ -1776,7 +1776,7 @@
     "id": "98-law-27",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則建築設計施工編之定義,下列何者不得視為道路?",
     "options": [
       "依都市計畫之道路",
@@ -1796,7 +1796,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1806,13 +1806,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "道路和基地私設通路",
+    "explanationSummary": "通路可通行，並不意味當然屬於設計施工編所稱道路。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "按設計施工編第1條，依法公布的道路，或依法定程序被指定建築線的現有巷道，與供基地主要出入口連到道路的私設通路性質不同。認定既成巷道要有既成道路等法定或主管機關依據；不能把任一可通行的巷弄、建築基地的私設通路都當法定道路。",
+    "optionExplanations": [
+      "都市計畫依法公布之道路在定義內。",
+      "已依法認定的既成巷道可以作道路檢討，非僅憑現況名稱。",
+      "私設通路通常是基地連到道路的通行空間，依本條除另有規定外不算道路。",
+      "經指定建築線的現有巷道屬條文所列範圍。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則設計施工編第1條道路與私設通路定義",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      },
+      {
+        "title": "國土管理署：建築線及道路疑義整理",
+        "url": "https://www.nlma.gov.tw/uploads/files/28f94ac4aed2f70f39f307ac04e2db7a.pdf#page=76"
+      }
+    ]
   },
   {
     "id": "98-law-28",
@@ -3373,7 +3404,7 @@
     "id": "98-law-52",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫法",
     "question": "依區域計畫法之規定,下列敘述何者正確?",
     "options": [
       "區域計畫內之國家公園範圍,建築管制由營建署國家公園管理處執行",
@@ -3393,7 +3424,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3403,13 +3434,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "國家公園土地的專法與管制機關",
+    "explanationSummary": "位於區域計畫範圍與依國家公園專法管理，可以同時成立。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "考期施行細則第12條將區域土地分都市及非都市，同時規定其中依法劃設的國家公園土地依國家公園計畫管制。題列的營建署國家公園管理處是題年管理機關的組織語境，個別執行權依公告或核定；不能把舊機關名稱套到目前案件。",
+    "optionExplanations": [
+      "區域計畫所涵蓋的國家公園仍按其計畫與核定的管理機關執行。",
+      "依考期施行細則第2條，一般使用地編定和管制在中央屬地政司主辦，並非營建署。",
+      "裁處須看區域計畫法授權及有權的縣市等機關，非所有案件由營建署處罰。",
+      "國家風景區並非國家公園，管理依其目的事業法規與指定機關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期區域計畫法施行細則第2、12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070031&lnndate=20010504&lser=001#12"
+      },
+      {
+        "title": "司法機關：國家公園內特定管理機關與核定年代的實例",
+        "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=KSBA%2C109%2C%E8%A8%B4%2C346%2C20220215%2C1"
+      }
+    ]
   },
   {
     "id": "98-law-53",
@@ -4085,7 +4147,7 @@
     "id": "98-law-63",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "公共工程契約",
     "question": "工程竣工圖及結算資料之繪製及製作屬於下列何者之職責?",
     "options": [
       "業主(機關)",
@@ -4105,7 +4167,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4115,13 +4177,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "竣工文件的製作與審查",
+    "explanationSummary": "實際施工者先提供竣工成果，監造則核對是否與現場及契約相符。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "把工地文件分成兩步：承商依完工實際位置、尺寸、施工變更繪製竣工圖與契約要求的結算資料，監造依契約和檢驗紀錄查證；機關再依程序驗收或交付。即使法定使用執照申請由起造人會同承造人、監造人提出，也不表示圖表製作者改成業主或監造。",
+    "optionExplanations": [
+      "機關辦理契約管理及驗收，不等於逐張繪製施工竣工圖。",
+      "範本所列監造工作是審查這些資料，不是取代承商製作。",
+      "承商掌握實際完成內容，按契約編製後送審。",
+      "題設標準分工並無第三方作為當然製作者。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法第 70 條的竣工圖及申領文件",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=70"
+      },
+      {
+        "title": "文化部：早期公共工程技術服務契約範本，監造審查竣工文件",
+        "url": "https://file.moc.gov.tw/Download.ashx?n=5aWR57SE5pu4KOeovykucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL21vY2hpc3RvcnkvY2NhSW1hZ2VzL25vdGljZS8wLzEwMjA3MTU4LnBkZg%3D%3D#page=29"
+      }
+    ]
   },
   {
     "id": "98-law-64",
@@ -4541,7 +4634,7 @@
     "id": "98-law-71",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購技術服務",
     "question": "因建築師計算數量錯誤或項目漏列,致該採購結算之總採購金額較採購契約價金總額增減逾百分之十者,違約金之計算,應就超過百分之十部分,其增減採購金額與下列何者之比率,乘以規劃設計酬金?",
     "options": [
       "採購契約價金總額",
@@ -4561,7 +4654,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4571,13 +4664,44 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 71 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "數量錯誤違約金的分母",
+    "explanationSummary": "計算比率，要把超門檻部分除以同一基準的工程契約總價。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "題設已定門檻為10%；先把符合約款的結算增減金額與工程採購契約價金總額的10%比較，只取超額作分子，以該工程契約價金總額為分母，再乘技術服務的規劃設計酬金。這是本題條件，不表示全部招標或各版契約都採同一門檻。",
+    "optionExplanations": [
+      "工程採購的總價同時是門檻與超額比率的基準。",
+      "不是將工作項目各自取總額作為比率的分母。",
+      "約款不是在比較個別材料的變動百分比。",
+      "不只涉及材料，工程總價才是題設所用基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：機關委託技術服務廠商評選及計費辦法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030077"
+      },
+      {
+        "title": "工程會：設計監造契約另一範本中10%門檻的計算方式",
+        "url": "https://www.pcc.gov.tw/content/Download.ashx?icon=.pdf&n=54G95b6M5b6p5bu65bel56iL6Kit6KiI44CB55uj6YCg5oqA6KGT5pyN5YuZ6ZaL5Y%2Bj5aWR57SE56%2BE5pysLeaPreW8iuiAheS%2Fneitty5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS80ZjQ3ODExNS1lMzI3LTQ1MWUtYTFhNy1kNzE3NDg5ZjcwYmQucGRm#page=19"
+      }
+    ]
   },
   {
     "id": "98-law-72",
@@ -5120,7 +5244,7 @@
     "id": "98-law-80",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修管理",
     "question": "室內裝修之專業技術人員無正當理由拒不參加內政部主辦之訓練者,可依情節輕重處以最高下列何種處分?",
     "options": [
       "3 個月以上停止執行職務",
@@ -5140,7 +5264,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5150,12 +5274,39 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "專業技術人員拒訓的處分",
+    "explanationSummary": "舊第34條是對執業的警告或停職，不能套登記證的其他處分。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "民國 98 年考期適用的室內裝修管理辦法第34條，事實由當地主管機關查明，報內政部視情節警告，或停止執行職務六個月以上一年以下。廢止業或個人登記證另有不同事由；後續修法移動條號及處分架構，不能拿現行條次倒填舊題。",
+    "optionExplanations": [
+      "題年的停職區間下限是六個月，不是三個月。",
+      "符合舊第34條對本項行為的停職範圍，最高一年。",
+      "個人廢止登記證另有法定事由，不能單憑拒訓立即套用。",
+      "撤銷業的登記證涉及例如辦理登記檢附不實文件，非題設人員拒訓。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期適用室內裝修管理辦法第 34 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070148&lnndate=20030624&lser=001#34"
+      }
+    ]
   }
 ]

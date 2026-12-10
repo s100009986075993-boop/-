@@ -61349,5 +61349,1115 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-394",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 394,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼與合成結構",
+    "question": "某合成邊梁的跨度 8.0 m。梁中心距外側板自由邊 0.40 m，往內側距相鄰梁中心 1.60 m。題採每側有效寬為跨度八分之一、至鄰梁中心間距的一半、至板邊距離等適用限制中的最小值。板的總有效寬多少？",
+    "options": [
+      "1.20 m",
+      "1.80 m",
+      "2.00 m",
+      "2.40 m"
+    ],
+    "answer": 0,
+    "solution": "跨距限制每側 1.0 m，外側只能取自由邊距離 0.40 m；內側鄰梁的共享寬度限制為 0.80 m。兩側逐一取小值後再加總，所以有效寬為 1.20 m，不用兩側都放成對稱寬度。",
+    "explanation": "跨距限制每側 1.0 m，外側只能取自由邊距離 0.40 m；內側鄰梁的共享寬度限制為 0.80 m。兩側逐一取小值後再加總，所以有效寬為 1.20 m，不用兩側都放成對稱寬度。",
+    "optionExplanations": [
+      "正確：分側受限後相加",
+      "外側按 1.0 m 忽略板邊限制",
+      "直接兩倍跨度八分之一，兩側幾何都漏掉",
+      "將適用於單側的限額錯誤累加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal｜合成梁有效板寬準則",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/451/450#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-395",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 395,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木構造",
+    "question": "膠合木梁以鋼托座支承，工地量到橫紋實際貼合僅梁寬 120 mm、沿梁長 60 mm。比較加長托座後能均勻貼合 120×90 mm；反力固定為 54 kN。只算平均橫紋承壓，新值為何？",
+    "options": [
+      "7.5 MPa",
+      "5.0 MPa",
+      "3.0 MPa",
+      "0.50 MPa"
+    ],
+    "answer": 1,
+    "solution": "平均承壓應用真正受力的接觸面積。原面積 7,200 mm² 得 7.5 MPa；加長後 10,800 mm²，在同一反力 54,000 N 下得 5.0 MPa。這不代表已檢核木材容許值、塑性變形或座板局部應力。",
+    "explanation": "平均承壓應用真正受力的接觸面積。原面積 7,200 mm² 得 7.5 MPa；加長後 10,800 mm²，在同一反力 54,000 N 下得 5.0 MPa。這不代表已檢核木材容許值、塑性變形或座板局部應力。",
+    "optionExplanations": [
+      "是加長前的平均值",
+      "正確：用新的有效接觸面積計算",
+      "用了更大、題設不存在的有效面積",
+      "換算力或面積量級有誤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks｜木梁落在鋼托座上之直接承壓細部",
+        "url": "https://www.woodworks.org/cad-revit/mass-timber/beam-bears-on-steel-bearing-seat-with-knife-plate/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-396",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 396,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構造與連接",
+    "question": "支架連接薄壁矩形鋼管柱的一個管面。焊道抗力足，分析仍顯示鋼管正面被拉出明顯面外變形，柱整體軸力與長細比都在範圍內。哪一項應另查？",
+    "options": [
+      "只檢核焊道熔深即可",
+      "把鋼管面當成永不變形的剛面",
+      "另外檢核鋼管面局部的屈服或塑化與相關破壞模式",
+      "只減小柱總長即可證明局部合格"
+    ],
+    "answer": 2,
+    "solution": "力先由支架和焊道傳到閉口鋼管的薄壁，管壁仍可能作為局部薄板彎曲或塑化。整體柱強度與焊道容量都不替代連接附近的局部檢核；必要時需依分析結果調整傳力細節。",
+    "explanation": "力先由支架和焊道傳到閉口鋼管的薄壁，管壁仍可能作為局部薄板彎曲或塑化。整體柱強度與焊道容量都不替代連接附近的局部檢核；必要時需依分析結果調整傳力細節。",
+    "optionExplanations": [
+      "焊道通過不能保證壁板承載",
+      "實測的局部位移即違反剛面假設",
+      "正確：指出不同於整體挫屈的局部破壞途徑",
+      "總柱長主要影響整體穩定性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC｜HSS 受集中力的接頭模式",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary_june-2019_linked.pdf#page=525"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-397",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 397,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震與載重路徑",
+    "question": "兩相鄰抗側線間的樓板有縫，僅靠一段核准連接跨縫。題設兩側沿分析方向要傳遞的界面剪力為 120 kN，而跨縫接頭僅能傳 90 kN。兩側板各自平面內強度均足。判斷何者合理？",
+    "options": [
+      "板各自合格，兩段自然合格",
+      "跨縫界面強度是 210 kN",
+      "把承載不足視為零，兩側仍可當整體剛性樓板",
+      "若仍以聯合受力模型設計，跨縫路徑至少短少 30 kN，須重新設計或分析"
+    ],
+    "answer": 3,
+    "solution": "聯合分析所依賴的界面剪力須經已知唯一接頭傳過去。需求 120 大於抗力 90，短少 30 kN，不可用兩側板片自身強度替代連接；若不補足接頭，必須用合理的分離或部分聯結模型重查。",
+    "explanation": "聯合分析所依賴的界面剪力須經已知唯一接頭傳過去。需求 120 大於抗力 90，短少 30 kN，不可用兩側板片自身強度替代連接；若不補足接頭，必須用合理的分離或部分聯結模型重查。",
+    "optionExplanations": [
+      "把分段強度誤當作已連通",
+      "把需求和抗力錯誤相加",
+      "失去傳力不能仍假定理想共同運動",
+      "正確：判斷荷重路徑缺口並保持模型與實體一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜混凝土樓板橫隔膜、弦材與集力構件",
+        "url": "https://www.nist.gov/publications/seismic-design-cast-place-concrete-diaphragms-chords-and-collectors-guide-practicing-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-398",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 398,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木構造",
+    "question": "兩層木框住宅每層有合計 360 mm 的橫紋木材高度跨在外牆立面控制線上，按題設乾縮率 2.5%；柱的縱向收縮忽略。相鄰立面鋼塔不縮，若兩層都由同一基礎量起，木構二樓上方的連接應預留多少累積相對降量？",
+    "options": [
+      "9 mm",
+      "18 mm",
+      "36 mm",
+      "72 mm"
+    ],
+    "answer": 1,
+    "solution": "每層橫紋堆疊縮短 360×0.025＝9 mm，兩層都在共同基礎與測點之間，所以累計 18 mm。立面連接需容許這項相對豎向移動，同時依設計保持應傳的面外力，不能用單層值代替累積。",
+    "explanation": "每層橫紋堆疊縮短 360×0.025＝9 mm，兩層都在共同基礎與測點之間，所以累計 18 mm。立面連接需容許這項相對豎向移動，同時依設計保持應傳的面外力，不能用單層值代替累積。",
+    "optionExplanations": [
+      "少算下面另一層的橫紋堆疊",
+      "正確：兩個串接層間縮短相加",
+      "相當於把給定收縮率加倍",
+      "相當於每層縮約 36 mm，超出題設比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks｜多層木框構造的累積收縮",
+        "url": "https://www.woodworks.org/resources/accommodating-shrinkage-in-multi-story-wood-frame-projects/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-399",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 399,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震與鋼構架",
+    "question": "某理想交叉拉索斜撐跨，兩斜索會因層間側移一條變長、一條變短。假設索僅受拉且無初拉力，分析者想以線彈性桿讓兩索同時擔任一拉一壓。何者合理？",
+    "options": [
+      "不能給縮短的索抗壓剛度，反向側移時有效索互換",
+      "兩索均應各分擔同方向等額壓力",
+      "無初拉力表示兩個方向都沒有抗側作用",
+      "只要樓高不變，兩索長度皆不改變"
+    ],
+    "answer": 0,
+    "solution": "層間側移使其中一條斜線拉長、另一條縮短。理想拉索不能維持壓縮，所以縮短的一支鬆弛；反向時工作的斜索互換。用雙向線彈性桿件會把實際不存在的壓桿作用計入剛度。",
+    "explanation": "層間側移使其中一條斜線拉長、另一條縮短。理想拉索不能維持壓縮，所以縮短的一支鬆弛；反向時工作的斜索互換。用雙向線彈性桿件會把實際不存在的壓桿作用計入剛度。",
+    "optionExplanations": [
+      "正確：吻合拉索張力單向性與循環變向",
+      "理想柔索不能承受壓力",
+      "拉長的斜索仍可提供恢復力",
+      "即使樓高固定，斜線的水平投影會改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC｜支撐機制與系統",
+        "url": "https://steeltools.aisc.org/bracing.asp"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-400",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 400,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎與土壤結構互制",
+    "question": "一座單層門架屋頂的作用高度 5.0 m。荷載作用下，屋頂相對基礎頂位移 14 mm，基礎水平平移 3 mm，且同方向的基礎旋轉 0.001 rad。假設小轉角、三項相加，屋頂相對遠處地盤移動多少？",
+    "options": [
+      "17 mm",
+      "19 mm",
+      "22 mm",
+      "24 mm"
+    ],
+    "answer": 2,
+    "solution": "先把基礎轉角乘作用高度以換成屋頂額外位移：5.0×0.001 m＝5 mm。另有地基水平平移 3 mm，與架體本身相對變形 14 mm 同方向，因此屋頂相對遠處地盤的位移是 22 mm。",
+    "explanation": "先把基礎轉角乘作用高度以換成屋頂額外位移：5.0×0.001 m＝5 mm。另有地基水平平移 3 mm，與架體本身相對變形 14 mm 同方向，因此屋頂相對遠處地盤的位移是 22 mm。",
+    "optionExplanations": [
+      "少算基礎轉動",
+      "少算基礎水平平移",
+      "正確：分辨結構自身變形與兩種基礎剛體運動",
+      "題給轉角造成的是 5 mm，不可任意提高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Building Soil–Structure Interaction",
+        "url": "https://www.nist.gov/publications/soil-structure-interaction-building-structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-401",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 401,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震與結構動力",
+    "question": "兩原型側力系統在完全對稱穩定循環內，每循環的理想力－位移封閉迴圈面積分別為 5、8 kN·m；兩者峰值力與位移相同。若各重複三次且不退化，乙較甲共多耗散多少能量？",
+    "options": [
+      "3 kJ",
+      "15 kJ",
+      "24 kJ",
+      "9 kJ"
+    ],
+    "answer": 3,
+    "solution": "一完整往返循環對應的遲滯耗能為封閉力－位移軌跡的面積，kN·m 等於 kJ。乙每圈比甲多 3 kJ，三圈累積差為 9 kJ；峰值一樣也可有不同的回線形狀。",
+    "explanation": "一完整往返循環對應的遲滯耗能為封閉力－位移軌跡的面積，kN·m 等於 kJ。乙每圈比甲多 3 kJ，三圈累積差為 9 kJ；峰值一樣也可有不同的回線形狀。",
+    "optionExplanations": [
+      "只是單圈差值",
+      "是甲的三圈總值",
+      "是乙的三圈總值",
+      "正確：比較兩系統同樣三圈的累積面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜以能量評估結構表現",
+        "url": "https://www.nist.gov/publications/assessing-structural-performance-using-energy"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-402",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 402,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構造與連接",
+    "question": "工字形吊掛構架的一道集中壓力施加在上翼板。該處上下翼板可相對側移，腹板未設阻止此模式的加勁；驗算跨中橫扭挫屈與腹板局部降伏皆通過。還應特別留意哪項？",
+    "options": [
+      "集中力區橫斷面內的腹板側移挫屈模式",
+      "只要上翼板板面不漏水即可不驗算",
+      "只另外評估遠跨樓承板的乾縮",
+      "梁整體檢核通過即可否定任何集中力失效"
+    ],
+    "answer": 0,
+    "solution": "集中力作用的翼板若可相對未載翼板橫移，腹板可能產生特定的側移失穩，與整支梁的橫扭挫屈或單純局部降伏不相同。應按詳細拘束及截面條件確認此模式是否適用。",
+    "explanation": "集中力作用的翼板若可相對未載翼板橫移，腹板可能產生特定的側移失穩，與整支梁的橫扭挫屈或單純局部降伏不相同。應按詳細拘束及截面條件確認此模式是否適用。",
+    "optionExplanations": [
+      "正確：對應題述相對側移與集中荷載條件",
+      "防水不影響此力學檢核是否適用",
+      "遠處乾縮不是局部翼板與腹板的機制",
+      "整體強度不能替代集中作用區的局部穩定性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC｜集中力下的翼板與腹板，J10 解說",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary.pdf#page=510"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-403",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 403,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震與結構動力",
+    "question": "兩座模型結構的服務風力峰值內力均未超過強度設計值，但高樓上部輕型辦公區被預測有可感的晃動。若現在要檢查使用者舒適而非材料破壞，較適當的是什麼？",
+    "options": [
+      "只檢查混凝土是否在壓碎前",
+      "另檢查使用樓層在適用風事件中的加速度等服務性能指標",
+      "只把風壓與固定荷重相加看重量",
+      "過了強度檢核就等於人體感受合格"
+    ],
+    "answer": 1,
+    "solution": "高樓即使未達構件破壞，也可能在風中出現使用上不接受的加速度。舒適性需按風事件與使用用途確認相應指標及方法，與構件承載力是不同判斷，且不應把設備或其他議題的門檻當成人的舒適指標。",
+    "explanation": "高樓即使未達構件破壞，也可能在風中出現使用上不接受的加速度。舒適性需按風事件與使用用途確認相應指標及方法，與構件承載力是不同判斷，且不應把設備或其他議題的門檻當成人的舒適指標。",
+    "optionExplanations": [
+      "僅涉及強度失效判斷",
+      "正確：符合題意的樓層動態服務性能",
+      "靜重不能代表人體感知的動態量",
+      "強度達標無法推出舒適性達標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜資料庫輔助高樓風反應設計",
+        "url": "https://www.nist.gov/publications/wind-effects-tall-buildings-database-assisted-design-approach"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-404",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 404,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震與載重路徑",
+    "question": "同一棟的底層主要抗側剛架沒有改柱筋，但裝修取消大部分經實測具有明顯初始側向剛度的填充牆；上層填充配置維持原狀。不宣稱把填充牆當正式抗側構件，模擬上最應留意何者？",
+    "options": [
+      "填充牆非正式構件，因此對任何階段剛度都必為零",
+      "底層剛度降低必然讓樓層變位均勻",
+      "底層初始側向剛度與上部落差可能擴大，需檢查變形集中及填充互制",
+      "只需比較建築高度是否改變"
+    ],
+    "answer": 2,
+    "solution": "構件在核准抗側系統的身份和實際對剛度的貢獻不同。已有資料顯示原填充具有剛度，取消底層填充可能使樓層間剛度更不均，與上層互制也可能改變。實際漂移仍須透過合宜模型及假設判斷。",
+    "explanation": "構件在核准抗側系統的身份和實際對剛度的貢獻不同。已有資料顯示原填充具有剛度，取消底層填充可能使樓層間剛度更不均，與上層互制也可能改變。實際漂移仍須透過合宜模型及假設判斷。",
+    "optionExplanations": [
+      "和題給實測剛度直接矛盾",
+      "剛度不均可能放大變形集中，而非保證均勻",
+      "正確：區分法定系統角色與實際力學影響",
+      "高度不變不能推論樓層剛度不變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜非線性耐震評估模型參數與適用性",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-45.pdf#page=179"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-405",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 405,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎與土壤結構互制",
+    "question": "某柔性基礎的線彈性模型給兩種耗能概念：近基礎土受反覆剪變形的材料耗能，以及向較遠土域傳出的彈性波能量。若把土壤材料改成完全無遲滯，但遠域仍讓波散出且不反射，如何判定？",
+    "options": [
+      "土材料耗能消失，但輻射阻尼仍可能存在",
+      "兩種類型都一定消失",
+      "材料遲滯仍維持原量，而且遠域波能必為零",
+      "輻射阻尼只是一種接頭摩擦"
+    ],
+    "answer": 0,
+    "solution": "輻射阻尼表示振動能經由傳播波離開近域，並不是靠材料內部遲滯才成立。把材料理想化為彈性而無內部循環耗能，仍可有向遠域傳走的能量；模型可分別描述這兩種機制。",
+    "explanation": "輻射阻尼表示振動能經由傳播波離開近域，並不是靠材料內部遲滯才成立。把材料理想化為彈性而無內部循環耗能，仍可有向遠域傳走的能量；模型可分別描述這兩種機制。",
+    "optionExplanations": [
+      "正確：題設保留了向外傳能途徑",
+      "零材料耗能並不排除振動輻射",
+      "將兩個題設條件完全顛倒",
+      "不需接頭摩擦也能發生遠域波能傳播"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Building Soil–Structure Interaction",
+        "url": "https://www.nist.gov/publications/soil-structure-interaction-building-structures"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-406",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 406,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎與擋土",
+    "question": "地錨試驗某次卸載，已扣除儀器與支座變形，量得彈性回復 4.0 mm。相應荷重差為 80 kN，鋼腱 EA＝160,000 kN。只用等斷面彈性關係估算表觀自由長，數值為何？",
+    "options": [
+      "2.0 m",
+      "8.0 m",
+      "20 m",
+      "32 m"
+    ],
+    "answer": 1,
+    "solution": "由 Δ＝ΔP L／EA 反解 L＝0.004×160,000÷80＝8.0 m。表觀自由長取自卸載可回復變形，不能直接等同全孔實際幾何長，也不能單憑本值跳過核准的其他試驗判據。",
+    "explanation": "由 Δ＝ΔP L／EA 反解 L＝0.004×160,000÷80＝8.0 m。表觀自由長取自卸載可回復變形，不能直接等同全孔實際幾何長，也不能單憑本值跳過核准的其他試驗判據。",
+    "optionExplanations": [
+      "少算了彈性回復的相對比例",
+      "正確：用荷重差和彈性回復正確反算",
+      "使用了比題給更大的回復位移",
+      "把荷重或位移比例錯誤放大"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC 4｜地錨與錨固系統：表觀自由長度",
+        "url": "https://highways.fhwa.dot.gov/sites/fhwa.dot.gov/files/FHWA-IF-99-015.pdf#page=171"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-407",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 407,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎與擋土",
+    "question": "某既有擋土構造被地下室多層樓板牢固側向支撐，估算顯示牆幾乎不能向開挖側移動。工程師擬以自由變形牆的主動側壓力當全部設計基礎。哪項合理？",
+    "options": [
+      "主動壓力適用性須核對，位移受約束時可能維持較接近靜止土壓",
+      "不動的牆理論土壓一定為零",
+      "土壤風乾之後不論牆怎麼位移都會是完整主動態",
+      "支撐效果是讓全部水平撐桿力折半，無須看土壓模式"
+    ],
+    "answer": 0,
+    "solution": "主動極限代表土體能因牆體向外讓開而充分變形。若側移被樓板拘束，這個條件不一定成立，應依施工階段和地盤互制選用合理壓力；壓力也可能受到施工、壓實或水位影響。",
+    "explanation": "主動極限代表土體能因牆體向外讓開而充分變形。若側移被樓板拘束，這個條件不一定成立，應依施工階段和地盤互制選用合理壓力；壓力也可能受到施工、壓實或水位影響。",
+    "optionExplanations": [
+      "正確：指出與有無足夠位移相關的關鍵前提",
+      "不動正是可能保有側向壓力的狀況",
+      "乾燥不會自動提供所需牆體位移",
+      "沒有固定折半關係可替代土壓模型"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜靜止與極限土壓模式",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/bridge/14094/005.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-408",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 408,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構造與連接",
+    "question": "90° 接合的等腳角焊兩道各有已確認的有效長 120 mm，腳長皆 6.0 mm。忽略根部額外熔深，題給有效喉厚 0.707 倍腳長；若兩道均分總剪力 48 kN，平均名義剪應力約為何？",
+    "options": [
+      "33.3 MPa",
+      "47.1 MPa",
+      "66.7 MPa",
+      "94.3 MPa"
+    ],
+    "answer": 1,
+    "solution": "6×0.707＝4.242 mm；兩道總有效喉面積 2×120×4.242＝1018.08 mm²。48,000 N 除以此面積約 47.1 MPa。這是題設均分後的平均值，不是偏心焊群的局部應力。",
+    "explanation": "6×0.707＝4.242 mm；兩道總有效喉面積 2×120×4.242＝1018.08 mm²。48,000 N 除以此面積約 47.1 MPa。這是題設均分後的平均值，不是偏心焊群的局部應力。",
+    "optionExplanations": [
+      "把焊腳當喉厚，面積估過大",
+      "正確：按兩道有效喉面總面積算平均",
+      "可能把一道焊腳面積誤當全部",
+      "只用了其中一道有效喉面但承擔全部荷載"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC｜角焊與部分滲透焊之研究",
+        "url": "https://www.aisc.org/media/rp2pj0bm/fillet-and-pjp-welds-final-report-rev1.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-409",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 409,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼與合成結構",
+    "question": "拉力沿一對長焊縫進入槽鋼，但焊縫只接合腹板，而翼板未直接連接。若評估遠離接頭的均勻應力與接頭靠近處的截面有效程度，何者合理？",
+    "options": [
+      "只接腹板便可假定接頭旁全截面均勻參與",
+      "有焊道就一定完全沒有剪力滯後",
+      "未直接接合部分可能靠鄰板傳力，靠接頭的應力分布因此不均",
+      "翼板從此完全不可能在任何遠處截面受拉"
+    ],
+    "answer": 2,
+    "solution": "荷力先經直接接合部位進入截面，再由材料內部剪力重新分布到其餘部分。接頭附近翼板的應力可能落後於腹板，設計常透過有效淨面積等方式考慮剪力滯後；不能把它當永久不傳力。",
+    "explanation": "荷力先經直接接合部位進入截面，再由材料內部剪力重新分布到其餘部分。接頭附近翼板的應力可能落後於腹板，設計常透過有效淨面積等方式考慮剪力滯後；不能把它當永久不傳力。",
+    "optionExplanations": [
+      "局部受載的傳力路徑不符合均勻假設",
+      "是否有滯後取決於接合部位與傳力長度等",
+      "正確：區分直接受力與沿板重新分配",
+      "重新分配後的遠端仍可形成不同於接頭的分布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC｜縱向焊接拉力構件的剪力滯後",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?lang=en_us&productid=627"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-410",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 410,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "耐震與結構動力",
+    "question": "一個理想雙線性側力系統於側移 20 mm、剪力 200 kN 屈服，屈服後切線剛度為初始值 5%。單調位移增到 60 mm，題設無峰後軟化，力為何？",
+    "options": [
+      "200 kN",
+      "210 kN",
+      "600 kN",
+      "220 kN"
+    ],
+    "answer": 3,
+    "solution": "初始剛度 200／20＝10 kN/mm，屈服後為 0.5 kN/mm。只把新增的 40 mm 乘屈服後剛度，得到增力 20 kN，再加屈服的 200 kN 為 220 kN，不應整段都用其中一種勁度。",
+    "explanation": "初始剛度 200／20＝10 kN/mm，屈服後為 0.5 kN/mm。只把新增的 40 mm 乘屈服後剛度，得到增力 20 kN，再加屈服的 200 kN 為 220 kN，不應整段都用其中一種勁度。",
+    "optionExplanations": [
+      "忽略題給的正向屈服後硬化",
+      "只計算 20 mm 的硬化段，而非 40 mm",
+      "把全部 60 mm 都按初始勁度",
+      "正確：把已屈服力和後段增量加總"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜耐震非線性分析模型及驗收準則",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-45.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-411",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 411,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料力學",
+    "question": "理想各向同性材料的薄板遠離邊緣，拉應力正向 σx＝80 MPa，σy＝40 MPa，z 面無力。E＝200,000 MPa、ν＝0.25。線彈性下厚度方向應變為何？",
+    "options": [
+      "−150 με",
+      "0 με",
+      "−100 με",
+      "＋150 με"
+    ],
+    "answer": 0,
+    "solution": "厚度方向雖因自由面而無正應力，平面方向兩個拉應力仍藉泊松效應引起縮薄。用 εz＝−ν(σx＋σy)／E＝−0.25×120／200,000＝−0.00015，即 −150 με。",
+    "explanation": "厚度方向雖因自由面而無正應力，平面方向兩個拉應力仍藉泊松效應引起縮薄。用 εz＝−ν(σx＋σy)／E＝−0.25×120／200,000＝−0.00015，即 −150 με。",
+    "optionExplanations": [
+      "正確：計入雙方向引起的泊松收縮",
+      "把平面應力誤作厚度方向無應變",
+      "只納入 σx 的效果",
+      "大小正確，但厚度實為縮減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT｜Mechanics of Deformable Structures",
+        "url": "https://learn.mit.edu/courses/course-v1%3AMITxT%2B2.02.2x"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-412",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 412,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋混凝土與錨定",
+    "question": "原試算未塗層受拉主筋需 460 mm 發展長度。改用塗層筋後，本題核准模型只改一個係數，把原值乘 1.25；實際可錨長 550 mm。只就這項長度何者正確？",
+    "options": [
+      "足足多 90 mm",
+      "剛好合格",
+      "尚短 25 mm",
+      "尚短 115 mm"
+    ],
+    "answer": 2,
+    "solution": "按題定係數，發展長度改為 460×1.25＝575 mm，與可用 550 比，少 25 mm。是否可調整彎鉤、機械錨或其他細部仍須另審；此處不把題給係數當成普遍法規值。",
+    "explanation": "按題定係數，發展長度改為 460×1.25＝575 mm，與可用 550 比，少 25 mm。是否可調整彎鉤、機械錨或其他細部仍須另審；此處不把題給係數當成普遍法規值。",
+    "optionExplanations": [
+      "用舊長度比較而漏掉塗層調整",
+      "需要長度與現場長度並不相等",
+      "正確：用更新後需要長度扣除可用長度",
+      "115 mm 是乘係數增加量，不是現場缺額"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI｜受拉鋼筋發展與搭接長度研究",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?ID=14798&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-413",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 413,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎與支承",
+    "question": "架空連通橋的普通橡膠支承底面只靠壓接觸，沒有抗拉連結。核准荷載組合的線性模型出現端支承向下拉住上部 20 kN。應如何解讀？",
+    "options": [
+      "按原樣核算，普通壓接觸會提供 20 kN 拉力",
+      "改用不傳拉力的接觸重查可能離座及重分配；若需要拉力則設經驗證的抗拔路徑",
+      "把結果改成 20 kN 壓力而其餘反力維持不變",
+      "能容許剪變形即可保證任何抗拔能力"
+    ],
+    "answer": 1,
+    "solution": "壓接觸支承沒有經設計的拉力路徑；線性反力出現拉力表示模型要求實體不能提供的作用。要以可分離的邊界重新檢查荷重平衡、穩定和其他支承，或增加適當的抗拔措施再核對。",
+    "explanation": "壓接觸支承沒有經設計的拉力路徑；線性反力出現拉力表示模型要求實體不能提供的作用。要以可分離的邊界重新檢查荷重平衡、穩定和其他支承，或增加適當的抗拔措施再核對。",
+    "optionExplanations": [
+      "無抗拉連結不能以普通壓墊傳拉",
+      "正確：使接觸假設符合實體或補足受力路徑",
+      "翻轉單一反力會破壞原本的平衡與相容",
+      "剪切變形能力與拉力承載不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Bearing Design Example",
+        "url": "https://www.fhwa.dot.gov/bridge/Lrfd/fc_7.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-414",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 414,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木構造",
+    "question": "一膠合木梁支承附近的底緣為設備增加尖角缺口。驗算新截面平均剪應力仍低於限值，但設計方仍要求檢查角部。何者最合理？",
+    "options": [
+      "增加覆面漆可以把橫紋強度回復至未切狀態",
+      "木材縱向剛度高，任何橫紋破壞都不可能",
+      "削切量很小就能直接當成整截面無缺口",
+      "缺口可能引起橫紋拉應力集中與沿紋劈裂，平均剪應力不能替代檢核"
+    ],
+    "answer": 3,
+    "solution": "幾何突變會把內力重新集中於凹角，尤其木材的橫紋抗拉特性不能用順紋性質取代。即使平均剪應力低，仍可能發生沿紋擴展的劈裂；支承細部及補強方式需針對此破壞途徑。",
+    "explanation": "幾何突變會把內力重新集中於凹角，尤其木材的橫紋抗拉特性不能用順紋性質取代。即使平均剪應力低，仍可能發生沿紋擴展的劈裂；支承細部及補強方式需針對此破壞途徑。",
+    "optionExplanations": [
+      "外觀漆膜通常無法傳遞所需的橫紋內力",
+      "縱向高剛度不代表垂直木紋高抗拉",
+      "局部角部效應不必隨削切量比例線性變小",
+      "正確：辨認支承附近的局部破壞機制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks｜木結構重力連接設計與細部",
+        "url": "https://www.woodworks.org/wp-content/uploads/presentation_slides_Rogers_Gravity_Connections_10.2024.pdf#page=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-415",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 415,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料力學",
+    "question": "同材質自由伸展的條板厚度 100 mm，上下表面溫差 20 K，板厚內呈線性溫度梯度，α＝10×10⁻⁶/K。無外力，不受軸向與轉角拘束。只估自由熱變形曲率大小，何者正確？",
+    "options": [
+      "0 m⁻¹",
+      "0.0002 m⁻¹",
+      "0.020 m⁻¹",
+      "0.0020 m⁻¹"
+    ],
+    "answer": 3,
+    "solution": "上下自由熱應變差為 αΔT＝0.0002；這個厚度方向的線性差可由曲率相容提供。除以厚度 0.10 m，得到 0.0020 m⁻¹。無支承拘束不表示無變形，而是此理想線性梯度能以自由伸長及彎曲因應。",
+    "explanation": "上下自由熱應變差為 αΔT＝0.0002；這個厚度方向的線性差可由曲率相容提供。除以厚度 0.10 m，得到 0.0020 m⁻¹。無支承拘束不表示無變形，而是此理想線性梯度能以自由伸長及彎曲因應。",
+    "optionExplanations": [
+      "把無拘束誤認為無曲率",
+      "0.0002 是兩面應變差，尚未除距離",
+      "將板厚誤當成 0.01 m",
+      "正確：以相對應變差除厚度得到曲率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare｜結構分析技術講義",
+        "url": "https://ocw.mit.edu/courses/16-21-techniques-for-structural-analysis-and-design-spring-2005/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-416",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 416,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "預力混凝土",
+    "question": "先拉預鑄梁在傳力端內側很短距離處，鋼絞線已切離台座，且無另外的機械端錨。若用跨中全傳遞的有效預力直接套到自由端截面，哪個問題被忽略？",
+    "options": [
+      "混凝土重度會沿梁長必然增加",
+      "鋼絞線主要靠端部一定距離的黏結傳力，不是到自由端立刻形成跨中有效值",
+      "預力鋼材任一點彈性模數一定為零",
+      "只要剪力筋足，預力端部可以視為垂直均布荷載"
+    ],
+    "answer": 1,
+    "solution": "先拉法釋放後鋼絞線藉與混凝土的黏結，在有限端部區間逐步傳遞預力。靠近自由端的局部混凝土壓力一般不宜直接套跨中完全發展值；設計須按傳遞長度等相關條件檢核。",
+    "explanation": "先拉法釋放後鋼絞線藉與混凝土的黏結，在有限端部區間逐步傳遞預力。靠近自由端的局部混凝土壓力一般不宜直接套跨中完全發展值；設計須按傳遞長度等相關條件檢核。",
+    "optionExplanations": [
+      "密度不是傳遞長度形成的原因",
+      "正確：說明沿端區逐步傳力的機制",
+      "鋼材彈性不因截面位置消失",
+      "橫向剪力筋不能使軸向預力瞬間傳完"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜先拉預力梁發展與傳遞長度",
+        "url": "https://www.fhwa.dot.gov/bridge/Lrfd/pscus06.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-417",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 417,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料力學",
+    "question": "拉力試驗最大荷重當刻為 81 kN，原截面積 300 mm²；攝影對同截面當下估測面積 250 mm²。用題設「工程應力以原面積、真應力以當下面積」計算，兩者各多少？",
+    "options": [
+      "270、324 MPa",
+      "324、270 MPa",
+      "270、270 MPa",
+      "324、324 MPa"
+    ],
+    "answer": 0,
+    "solution": "同一力 81,000 N 除以原 300 mm² 得 270 MPa，除以當下 250 mm² 得 324 MPa。後者較高並非試驗力變大，而是所採分母縮小。題目只比較這個時刻，不作材料破壞推論。",
+    "explanation": "同一力 81,000 N 除以原 300 mm² 得 270 MPa，除以當下 250 mm² 得 324 MPa。後者較高並非試驗力變大，而是所採分母縮小。題目只比較這個時刻，不作材料破壞推論。",
+    "optionExplanations": [
+      "正確：使用兩種定義所指定的不同面積",
+      "把原與當下面積順序顛倒",
+      "都採原始面積，漏計截面縮小",
+      "都採縮小後面積，無法代表工程應力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT｜Mechanics of Deformable Structures",
+        "url": "https://learn.mit.edu/courses/course-v1%3AMITxT%2B2.02.2x"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-418",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 418,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼構造與連接",
+    "question": "柱在同一組合下的軸壓利用率為 0.30，兩正交方向彎矩利用率各 0.40。題設要求用 U＝軸壓利用率＋(8/9)×兩彎矩利用率和，U≤1.00 才合格。何者正確？",
+    "options": [
+      "U 約 0.66，合格",
+      "U 約 0.70，合格",
+      "U 約 1.01，不合格",
+      "U 約 1.10，且因是近似可視同合格"
+    ],
+    "answer": 2,
+    "solution": "兩軸彎矩比合計 0.80，乘 8/9 約得 0.7111，再加軸壓比 0.30，得到 1.0111。雖每一項單獨皆未到 1，題設同時作用的組合仍略超過，不能以單項通過代替。",
+    "explanation": "兩軸彎矩比合計 0.80，乘 8/9 約得 0.7111，再加軸壓比 0.30，得到 1.0111。雖每一項單獨皆未到 1，題設同時作用的組合仍略超過，不能以單項通過代替。",
+    "optionExplanations": [
+      "只可能使用一方向彎曲而漏另一方向",
+      "把彎矩比當單項報告且忽略題設加權",
+      "正確：按題定組合全部同時作用，略超限",
+      "忽略彎矩加權，且不得因近似視為合格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC｜軸力與彎矩共同作用 H 章",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a360-16-spec-and-commentary_march-2021.pdf#page=414"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-419",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 419,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋混凝土與樓板",
+    "question": "兩均質各向同性薄板的面積、支承、E 和 ν 相同。乙厚度 150 mm，甲 120 mm。線彈性下板彎曲剛度 D 正比於厚度的三次方。若只比較 D，乙是甲幾倍？",
+    "options": [
+      "1.25 倍",
+      "1.56 倍",
+      "2.44 倍",
+      "約 1.95 倍"
+    ],
+    "answer": 3,
+    "solution": "薄板理論 D＝Eh³／〔12(1−ν²)〕，在 E、ν 一樣時可以相消。僅厚度比 150／120＝1.25，故剛度比 1.25³＝1.953125。這不等於新板自重、裂後剛度或極限承載也必按該比例。",
+    "explanation": "薄板理論 D＝Eh³／〔12(1−ν²)〕，在 E、ν 一樣時可以相消。僅厚度比 150／120＝1.25，故剛度比 1.25³＝1.953125。這不等於新板自重、裂後剛度或極限承載也必按該比例。",
+    "optionExplanations": [
+      "只是厚度及同材面積下自重的比例",
+      "使用平方而非立方",
+      "較接近錯乘第四次方",
+      "正確：符合彈性板彎曲剛度的立方關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT｜Plates and Shells 薄板與殼力學",
+        "url": "https://dspace.mit.edu/entities/publication/6ce2fa40-11e4-48cc-aa13-f952a4a9dd34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-420",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 420,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "基礎與擋土",
+    "question": "兩相鄰基腳單獨計算都符合近地表承載力。深層壓縮層中的觀測點，在線性簡化假設下估得甲腳引起 18 kPa、乙腳另引起 12 kPa 垂直應力增量。兩腳同時受原試算荷重的長期沉陷分析應採何值？",
+    "options": [
+      "30 kPa，因兩組擴散應力在該點重疊",
+      "18 kPa，只取較近或較大項",
+      "6 kPa，兩基礎受力相反",
+      "15 kPa，因同層以平均代表"
+    ],
+    "answer": 0,
+    "solution": "一個深層點可能同時落入兩基礎的應力影響區。在題設線性可疊加且兩增量同向條件下，垂直應力增量為 18＋12＝30 kPa。承載面短期合格也不能省略共同受載造成的深層變形評估。",
+    "explanation": "一個深層點可能同時落入兩基礎的應力影響區。在題設線性可疊加且兩增量同向條件下，垂直應力增量為 18＋12＝30 kPa。承載面短期合格也不能省略共同受載造成的深層變形評估。",
+    "optionExplanations": [
+      "正確：按同一點的同向應力疊加",
+      "會漏掉乙的非零增量",
+      "題設兩者均為向下作用所致的增量",
+      "平均不是同時載入的疊加規則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC 6｜淺基礎與土層應力增量",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/010943.pdf#page=80"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-421",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 421,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋼筋混凝土與樓板",
+    "question": "預鑄樓板接頭材料性能報告分別給出在接縫無張開時的最大剪力，以及無剪力時的最大拉力。分析顯示控制地震會同時作用兩者。何者較適當？",
+    "options": [
+      "分開兩項不到各自最大值就必定合格",
+      "評估拉剪共同作用及循環變形，不自行把兩個單項極值當同時可用",
+      "把最大拉力與剪力加起來當共同承載標準",
+      "接縫受拉後就不可能還有剪力需求"
+    ],
+    "answer": 1,
+    "solution": "單項試驗的最大值通常代表各自有特定邊界條件。接縫開啟可能改變剪力途徑、局部變形或接頭失效模式，若兩力同時存在，應依共同作用和位移能力查核，不應從單項峰值自動外推。",
+    "explanation": "單項試驗的最大值通常代表各自有特定邊界條件。接縫開啟可能改變剪力途徑、局部變形或接頭失效模式，若兩力同時存在，應依共同作用和位移能力查核，不應從單項峰值自動外推。",
+    "optionExplanations": [
+      "單項通過無法保證共同作用合格",
+      "正確：同時考慮荷重路徑、循環和變形相容",
+      "不同作用的峰值不能直接合成為可用容量",
+      "題設分析明示剪力與拉力可同時出現"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜預鑄橫隔板與接頭設計",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2017/NIST.GCR.17-917-47.pdf#page=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-422",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 422,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構動力",
+    "question": "同一台機組的轉速不變，設備一個擾動源每轉重複兩次。量得轉速 900 rpm；另一原樣支架主頻為 15 Hz，改後支架主頻 29 Hz。只看與題設擾動頻率接近程度，哪個更可能接近共振？",
+    "options": [
+      "原樣 15 Hz，因 900 rpm 除 60 就是全部擾動",
+      "兩者等距",
+      "改後 29 Hz，因主要擾動在 30 Hz",
+      "兩者都不可能，因激振只在 900 Hz"
+    ],
+    "answer": 2,
+    "solution": "軸轉頻為 900／60＝15 Hz，但題定每轉出現兩次同型擾動，所問的激振頻率為 30 Hz。29 Hz 與它相差 1 Hz，比原 15 Hz 更接近；實際振幅尚與阻尼與激振大小有關。",
+    "explanation": "軸轉頻為 900／60＝15 Hz，但題定每轉出現兩次同型擾動，所問的激振頻率為 30 Hz。29 Hz 與它相差 1 Hz，比原 15 Hz 更接近；實際振幅尚與阻尼與激振大小有關。",
+    "optionExplanations": [
+      "只算一轉一次，漏掉題設頻率階次",
+      "兩種支架距 30 Hz 的差不同",
+      "正確：辨認每轉兩次的二倍頻",
+      "rpm 要換為每秒，不能直接稱為 Hz"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW｜外力振動與共振",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-6/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-423",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 423,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料力學",
+    "question": "兩理想線彈性材料的 E 都是 180 GPa、截面和長度也相同，且無挫屈。甲的拉降伏應力 250 MPa，乙 400 MPa。在各自開始降伏前的單位體積最大彈性應變能之比（乙／甲）是多少？",
+    "options": [
+      "1.00",
+      "1.60",
+      "0.625",
+      "2.56"
+    ],
+    "answer": 3,
+    "solution": "線彈性單軸拉伸時，每單位體積的儲能是應力－應變圖下三角面積 σ²／(2E)。兩材料 E 相同，最大彈性應變能密度之比即 (400／250)²＝2.56，並不代表到破壞的總韌性之比。",
+    "explanation": "線彈性單軸拉伸時，每單位體積的儲能是應力－應變圖下三角面積 σ²／(2E)。兩材料 E 相同，最大彈性應變能密度之比即 (400／250)²＝2.56，並不代表到破壞的總韌性之比。",
+    "optionExplanations": [
+      "勁度相同也可在不同應力處才開始降伏",
+      "只算降伏應力比，未平方",
+      "取了相反的應力比且未平方",
+      "正確：以降伏前的線彈性應變能公式比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW｜Mechanics of Materials，彈性應力、應變與儲能",
+        "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/pages/syllabus/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]

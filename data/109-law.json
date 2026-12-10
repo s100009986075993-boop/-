@@ -2377,7 +2377,7 @@
     "id": "109-law-34",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列何種情形非「無窗戶居室」?",
     "options": [
       "有效採光面積未達該居室樓地板面積5%者",
@@ -2397,7 +2397,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2408,13 +2408,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無窗戶居室的通風比率",
+    "explanationSummary": "房間逾50平方公尺時要比較2%通風門檻，不可改成3%。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "第1條的無窗戶居室不是日常字面。法規分別規定有效採光比例、直接開向戶外或可通達戶外的有效防火避難開口及上部有效通風。這題的常見混淆是把大於50平方公尺居室的通風門檻寫成3%；正確為未達2%。未達3%的集合含2%到未滿3%，不構成該款。",
+    "optionExplanations": [
+      "有效採光未達5%符合無窗戶居室的判準之一。",
+      "矩形防火避難開口未達規定的高度、寬度，落在題設的判準內。",
+      "圓形有效開口直徑不到一公尺時，未達此項開口尺度。",
+      "逾50平方公尺看2%，選項的3%不是法定界線，其他判準仍各自檢討。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 4,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：題年建築技術規則設計施工編第 1 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "109-law-35",
@@ -3774,7 +3801,7 @@
     "id": "109-law-54",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫與防災",
     "question": "對於已劃定範圍並公告之活動斷層線(帶)通過地區,有關其建築管理方式,下列敘述何者錯誤?",
     "options": [
       "如位於實施都市計畫地區,得依都市計畫法相關規定迅行變更為不可建築用地",
@@ -3794,7 +3821,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3805,13 +3832,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "公告活動斷層範圍與山坡地",
+    "explanationSummary": "先看公告適用範圍，其後按各法制處理，山坡地沒有一律200公尺。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "題年要區分都市計畫用地變更、實施區域計畫地區公告的建築管制，以及指定山坡地專章第262條的開發限制。山坡地條文依歷史最大地震規模分級，斷層帶兩外側分別有100、50或30公尺的管制值；不能把公告活動斷層一概換算為兩側200公尺。",
+    "optionExplanations": [
+      "都市計畫內依相應計畫法規處理，必要時變更用地。",
+      "依考期實施區域計畫地區建築管理辦法，公告範圍內不興建公有建築物。",
+      "既得建築的非都市土地，題設公告範圍依考期規定有2層、簷高7公尺及自用用途限制。",
+      "山坡地範圍的第262條按地震規模級距判讀，並非任何活動斷層一律200公尺。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則設計施工編第 262 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=262"
+      },
+      {
+        "title": "國土管理署：活動斷層線管制函釋及區域計畫地區的建築管理",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12982"
+      }
+    ]
   },
   {
     "id": "109-law-55",

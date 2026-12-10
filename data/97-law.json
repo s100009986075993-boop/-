@@ -4042,7 +4042,7 @@
     "id": "97-law-59",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "甲君購買 12 樓公寓大廈之 2 樓與 3 樓,擬將 2 樓頂板打通,並新作室內樓梯直通 3 樓,請問甲君不需辦理下列那一項手續?",
     "options": [
       "使用執照變更",
@@ -4062,7 +4062,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4072,13 +4072,40 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "既有樓板開孔涉及變更",
+    "explanationSummary": "改動必要構造與整棟拆除是不同的主管機關程序。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "本題是在已有使用執照的建物內局部開洞、增加室內樓梯；直接改變樓板構造，不能當作單純換飾面。應由主管機關就變更使用、圖說及裝修適用程序核處；本題不是拆除整棟建物，故不以另領拆除執照為答案。實案是否需分別送件，仍以施工實質及所在地審查為準。",
+    "optionExplanations": [
+      "變動原核准的主要構造等事項時，不能因同一人擁有兩層便略過變更使用檢查。",
+      "開洞及新樓梯都要提出修改圖說、構造與防火避難檢討；程序名稱依執照狀況判定。",
+      "涉及法定室內裝修的項目，應依適用範圍併同查核，非有產權即可以跳過。",
+      "局部樓板與室內樓梯變更，不是題設所問拆除建築物的獨立拆照案件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法第 9、28、39、73 及 78 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      }
+    ]
   },
   {
     "id": "97-law-60",
@@ -5363,7 +5390,7 @@
     "id": "97-law-79",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "下列那一種法令非依建築技術規則授權訂定?",
     "options": [
       "建築物防火避難性能設計計畫書申請認可要點",
@@ -5383,7 +5410,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5393,13 +5420,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "授權規範與規劃設計指導",
+    "explanationSummary": "查每份文件的發布與授權依據，不能凡是防災文件就視為同一類。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "依題年，性能設計認可、耐風及磚構造有可對照的建築技術規則授權；大型空間暫時避難據點的文件是規劃設計指導原則。指導原則可被其他審查文件要求參照，與該文件本身是否屬依建築技術規則直接授權訂定，是兩個不同問題。",
+    "optionExplanations": [
+      "性能設計認可程序可由總則編的授權對照。",
+      "耐風設計規範可從構造編的風力設計條文追溯。",
+      "磚構造設計施工規範可從構造編的磚構造條文追溯。",
+      "題問非直接授權訂定者，此一暫時避難據點文件是規劃指導原則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 8,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築技術規則總則編沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070114"
+      },
+      {
+        "title": "國土管理署：大型空間暫時避難據點規劃設計指導原則",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/7184"
+      }
+    ]
   },
   {
     "id": "97-law-80",

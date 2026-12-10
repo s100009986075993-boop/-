@@ -3151,7 +3151,7 @@
     "id": "103-law-46",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "都市更新計畫經審議通過核定實施後,應公告時間為:",
     "options": [
       "10 日",
@@ -3171,7 +3171,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3182,13 +3182,44 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "事業計畫核定公布的公告期間",
+    "explanationSummary": "本題問都市更新計畫核定後的公告，和報核前公開展覽不同。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "依題年都市更新條例第19條的程序，事業計畫經主管機關審議後核定發布實施，並即公告三十日及通知權利關係人。住戶應分清這是核定發布後的公告，不把公聽會、核定前公開展覽或其他申報期限代入；後續條次已有調整。",
+    "optionExplanations": [
+      "十日不是題年核定後公告期。",
+      "十五日可能出現在其他行政期限，但不能替代此處專條。",
+      "二十日亦不是所問的核定後公告期。",
+      "題年規定核定發布實施後公告三十日。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 5,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：都市更新條例沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0070008"
+      },
+      {
+        "title": "國土管理署都市更新法令查詢：舊都市更新條例第19條歷次條文",
+        "url": "https://uract.nlma.gov.tw/rule/detail/9?mode=history"
+      }
+    ]
   },
   {
     "id": "103-law-47",
@@ -3995,7 +4026,7 @@
     "id": "103-law-58",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "山坡地建築",
     "question": "有關山坡地建築設計之退縮原則,下列何者錯誤?",
     "options": [
       "人行步道退縮",
@@ -4015,7 +4046,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4026,13 +4057,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "專章三種退縮基準",
+    "explanationSummary": "本題的三種基準落在通路邊及擋土設施，沒有通用的地界線一項。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "題年山坡地專章第263條是從建築線或基地通路邊退縮設步道；第264條以建物外牆到擋土牆坡腳的水平距離檢核；第265條以一定高度的擋土設施查與外牆距離。地界線仍可能有其他法源的退縮，但不能當本題所問專章的共同原則。",
+    "optionExplanations": [
+      "第263條明列人行步道的起算及最低尺度。",
+      "第264條所列公式用至擋土牆坡腳的水平距離。",
+      "第265條以1.5公尺以上的擋土設施作為相關退縮檢核起點。",
+      "專章這些條文並未一概規定從各地界線退縮，須依個案其他法源。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 6,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期設計施工編第263–265條山坡地退縮",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20131128&lser=001#263"
+      }
+    ]
   },
   {
     "id": "103-law-59",

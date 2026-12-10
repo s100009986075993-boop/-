@@ -1210,7 +1210,7 @@
     "id": "109-construction-19",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "有關基地地質承載力之大小,下列排序何者正確?",
     "options": [
       "岩石>砂土>礫石>黏土",
@@ -1230,7 +1230,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1241,13 +1241,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地質材料的一般承載排序",
+    "explanationSummary": "辨認完整岩盤、礫石、砂與黏土的典型次序，不拿來直接選定設計值。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "本題比較的是常見條件下的相對排序：完整岩石在前，典型礫石比砂土高，黏土組相對較低。規範表的假定值可用於說明此趨勢，但實案的容許承載力須依土層密實度、強度、地下水、岩體破裂情況、基礎載重及沉陷檢核，不能只依土名代入。",
+    "optionExplanations": [
+      "把典型砂土排在典型礫石之前，不合本題比較條件。",
+      "完整岩石→礫石→砂土→黏土，為本題的參考排序。",
+      "把黏土排在砂礫之前，不是一般假定條件下的比較。",
+      "把典型礫石排在完整岩體前，不合本題前提；風化岩個案另論。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築構造編與基礎設計要求",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      },
+      {
+        "title": "美國俄亥俄州住宅法規：表401.4.1分類參考承壓",
+        "url": "https://dam.assets.ohio.gov/image/upload/com.ohio.gov/documents/bbst_ResidentialCodeofOhioEffectiveJuly1%2C2019.pdf#page=215"
+      }
+    ]
   },
   {
     "id": "109-construction-20",
@@ -2631,7 +2662,7 @@
     "id": "109-construction-40",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "一般室內設計衣櫃常用深度為多少公分?",
     "options": [
       "30~35",
@@ -2651,7 +2682,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2662,13 +2693,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "標準側掛衣櫃的常見深度",
+    "explanationSummary": "傳統衣櫃須容納橫向衣架、衣物和門片，不是只看櫃體板材厚度。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "一般吊衣桿平行櫃門時，衣架從前向後占去主要深度，還要留厚外套、背板、門扇五金等空間，題示常用的成品深度以60至65公分較合適。深度是常用配置並非硬性標準；淺櫃可以改用正面掛或只收折衣，不等於與一般側掛使用同樣便利。",
+    "optionExplanations": [
+      "30至35公分多用於淺層收納或正面掛，不是常用側掛衣櫃。",
+      "40至45公分通常較難兼顧衣架與關門的餘量。",
+      "50至55公分可能用在較淺的特製配置，但不是題設的常見成品範圍。",
+      "60至65公分可容納傳統吊衣架、衣物厚度及門片餘量。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "IKEA 台灣：含標準吊衣桿、完成深度60公分的衣櫃實例",
+        "url": "https://www.ikea.com.tw/zh/products/wardrobes/system-wardrobes/pax-tyssedal-spr-19610020"
+      }
+    ]
   },
   {
     "id": "109-construction-41",
@@ -2912,7 +2970,7 @@
     "id": "109-construction-45",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與隔熱",
     "question": "地下室永久性擋土牆防水層之防水處理,下圖何者正確?",
     "options": [
       "外防水排水管導流滲水內防水",
@@ -2932,7 +2990,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2943,7 +3001,7 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/109-45.webp",
@@ -2955,7 +3013,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下外防水及迎土側保護",
+    "explanationSummary": "選 C：緩衝保護在外防水迎土側。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "原圖 C 從土側到牆體依序為緩衝保護、外防水，室內側另畫內防水。保護層位於回填可能摩擦的一側，減少覆土施工時戳破或磨傷面層；導流設置須保持防水完整，不應在原圖未有交代時自行穿牆。",
+    "optionExplanations": [
+      "圖 A 外防水未畫外層保護，導流則穿過牆身。",
+      "圖 B 畫有穿牆導流，且外防水、緩衝保護的相對次序不同。",
+      "圖 C 緩衝放外防水的迎土側，室內另設內防水。",
+      "圖 D 雖有同名材料，但圖中緩衝及外防水的位置對調。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市公有建築物結構體防水工項：明挖地下室外防水",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNjkvUmVsRmlsZS8xMDUwMS81NjQ2MzQv5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D#page=11"
+      }
+    ]
   },
   {
     "id": "109-construction-46",

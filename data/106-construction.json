@@ -238,7 +238,7 @@
     "id": "106-construction-05",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "下列那一項施用於木材之防腐高壓灌注劑在臺灣已經禁止使用?",
     "options": [
       "CCA(Chromated Copper Arsenate)",
@@ -258,7 +258,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -269,13 +269,44 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "CCA 木材防腐限制",
+    "explanationSummary": "本題所指是鉻化砷酸銅 CCA。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "標準檢驗局於配合主管機關禁用木材防腐用 CCA 時，說明修訂 CNS 3000 與 CNS 14495 移除該藥劑；建研所並指建築物木質構材自 105 年 1 月 1 日起禁用此類處理材。民國 106 年考題因此選 A；不要延伸成其餘選項在任何用途都可使用。",
+    "optionExplanations": [
+      "CCA 為本題所述禁用的鉻化砷酸銅。",
+      "ACQ 為標準修訂所說明的不同防腐材料，高壓處理並不表示是 CCA。",
+      "CuAz 為銅、唑化合物系，和 CCA 不同。",
+      "Creosote 是不同類型的材料；不是本題主管機關公告所指的 CCA。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "標準檢驗局：防腐相關國家標準修正",
+        "url": "https://fsms.bsmi.gov.tw/cat/epaper/0502.html"
+      },
+      {
+        "title": "內政部建研所：建材蟲害、黴菌防制研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39290"
+      }
+    ]
   },
   {
     "id": "106-construction-06",
@@ -3371,7 +3402,7 @@
     "id": "106-construction-53",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "受風雨侵蝕之RC 構造物,有關鋼筋保護層之敘述下列何者正確?",
     "options": [
       "柱保護層至少應達40 mm",
@@ -3391,7 +3422,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3402,13 +3433,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "受風雨構造的保護層",
+    "explanationSummary": "題列風雨暴露條件下，柱保護層至少40毫米；更嚴格的暴露、鋼筋規格或設計要求另查。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "保護層從最外層鋼筋外表量至混凝土表面，不能從主筋中心量。室外風雨構件不得把室內乾燥條件的數字拿來用；依暴露、構件及筋徑採適用值。",
+    "optionExplanations": [
+      "40毫米是本題外氣暴露下柱的正確選項。",
+      "30毫米不能作受風雨梁的通用最低值。",
+      "20毫米是誤把較輕暴露情境移來。",
+      "10毫米不足以作受風雨板的保護層。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 5,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署鋼筋施工規範第03210章",
+        "url": "https://www.nlma.gov.tw/uploads/files/427ee0128ba7744b84ecd0a7e48d27d8.pdf#page=16"
+      }
+    ]
   },
   {
     "id": "106-construction-54",
@@ -3697,7 +3755,7 @@
     "id": "106-construction-58",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與隔熱",
     "question": "施工構造上,材料間經常會用到矽酸樹脂(silicone)作為材料交接的填縫劑,下列施作圖何者正確?",
     "options": [
       "發泡海綿條",
@@ -3717,7 +3775,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3728,7 +3786,7 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/106-58.webp",
@@ -3740,13 +3798,40 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "彈性填縫與雙面黏著",
+    "explanationSummary": "選 A：發泡背襯在下，填縫材在上。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "發泡背襯用來控制密封材深度、避免底面黏結。圖 A 密封材留在接縫外側並黏兩側槽壁，底面由背襯隔開，有較好的伸縮變位能力；原題 silicone 泛指此處的矽酮填縫。",
+    "optionExplanations": [
+      "圖 A 將圓形背襯置下、填縫置上，有利形成兩面黏著。",
+      "圖 B 發泡圓條在上，把填縫材留在深處。",
+      "圖 C 背襯也在外層，未把外露縫口封在最外側。",
+      "圖 D 填縫材灌到底，沒有圖 A 的深度控制與底面隔黏。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 6,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Sika 原廠：密封縫兩面黏著和背襯",
+        "url": "https://usa.sika.com/dms/getdocument.get/5fcb818f-692a-4c4e-9f90-b1db10508d70/Water-Management-Webinar.pdf#page=56"
+      }
+    ]
   },
   {
     "id": "106-construction-59",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與隔熱",
     "question": "有關屋頂花園防水工法,下列何者正確?",
     "options": [
       "客土防水層抗根層碎石填料不織布",
@@ -3766,7 +3851,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3777,7 +3862,7 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/106-59.webp",
@@ -3789,13 +3874,40 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "綠屋頂防水至過濾層",
+    "explanationSummary": "選 D：防水、保護、抗根、排水、過濾、客土。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "原圖 D 由下往上依序為防水層、保護混凝土、抗根層、碎石填料、不織布、客土。不織布位於客土和碎石之間過濾細粒；抗根層則位於排水層下方、保護防水系統。現代複合材可整合功能，題目是辨識其畫出的分層。",
+    "optionExplanations": [
+      "圖 A 把名為不織布的過濾層置於碎石下，沒有在進入碎石前截留細土。",
+      "圖 B 保護混凝土位於碎石排水層上方，不是用來直接保護下部防水層的圖示順序。",
+      "圖 C 有土下過濾安排，但缺少圖 D 標出的防水層保護混凝土。",
+      "圖 D 從屋頂基面到客土的防水、抗根及排濾功能順序完整。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 6,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部《屋頂綠化技術手冊》",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218796/d46e820b-9f85-44cf-be34-c1af7ed273af.pdf#page=37"
+      }
+    ]
   },
   {
     "id": "106-construction-60",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗與玻璃",
     "question": "下列圖示玻璃窗框施作何者正確?",
     "options": [
       "圖示 A",
@@ -3815,7 +3927,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3826,7 +3938,7 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/106-60.webp",
@@ -3838,7 +3950,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "玻璃墊塊與填縫背襯",
+    "explanationSummary": "選 B：底部有墊塊，PE 棒在填縫材下方做背襯。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "圖 B 玻璃底部坐在墊塊，側槽上部為填縫材、下部為發泡 PE 棒。墊塊將玻璃自重傳給框並避免觸底，背襯支定位填縫材並控制其深度。",
+    "optionExplanations": [
+      "圖 A 只有側邊 PE 棒，未畫底部支承墊塊。",
+      "圖 B 同時有承重墊塊及正確的填縫料、背襯順序。",
+      "圖 C 有墊塊，但未以背襯控制填縫深度。",
+      "圖 D 把 PE 棒放在填縫材外側，未形成圖 B 的外側封縫。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 7,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國陸軍工兵團 JES 08 81 00 玻璃與填縫",
+        "url": "https://www.poj.usace.army.mil/Portals/33/docs/JAPAN%20EDITED%20SPECIFICATIONS%20%28JES%29%20Ver%201.1.pdf?ver=NiitawLlZaoAL-DFzaligA%3D%3D#page=954"
+      }
+    ]
   },
   {
     "id": "106-construction-61",
