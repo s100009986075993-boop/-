@@ -5191,7 +5191,7 @@
     "id": "100-law-73",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購與契約",
     "question": "依行政院公共工程委員會制定之「公共工程技術服務契約範本」,因乙方計算數量錯誤或項目漏列, 致該採購結算之總採購金額較採購契約價金總額增減(不得互抵)逾百分之幾時,應就超過部分, 計算違約金?",
     "options": [
       "10",
@@ -5211,7 +5211,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第73題答B給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5222,13 +5222,48 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "技術服務範本數量漏列",
+    "explanationSummary": "考選部更正表明列 B 給分。這一考題的門檻是 5%，且增加與減少的金額不得互抵。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "以工程採購契約價金總額為基準，分別算出因技服廠商數量錯誤或項目漏列而增加及減少的結算金額，取絕對值後相加。合計逾 5% 時，以超過 5% 的部分作為違約金計算基礎。例如增 4%、減 3%，不是淨增 1%，而是合計 7%，超出門檻 2 個百分點。工程會後續函釋也以範本的規劃設計價金說明計算；實案仍應看已簽契約及對應版本。",
+    "optionExplanations": [
+      "A：此考題官方採計的門檻不是 10%。",
+      "B：5% 為官方更正答案與本題適用的範本門檻。",
+      "C：15% 不是這題的觸發門檻。",
+      "D：20% 不是這題的觸發門檻，不宜拿其他契約或履約條款的比例替代。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 8,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "公共工程委員會工程企字第10400147950號函｜技術服務契約範本第14條第9款",
+        "url": "https://www.treca-tn.org.tw/File/2015061506.pdf#page=1"
+      },
+      {
+        "title": "公共工程委員會工程企字第1120004477號函｜不得互抵和違約金計算",
+        "url": "https://ws.yunlin.gov.tw/Download.ashx?n=MTEyMDUyMDQ0NC5QREY%3D&u=LzAwMS9VcGxvYWQvNDE4L3JlbGZpbGUvOTM5Ny80MTE5ODUvNGJjNDNiNmEtMDg3ZC00ZWExLWJkMjEtNmE5NGM4MDYxNjIxLnBkZg%3D%3D#page=1"
+      },
+      {
+        "title": "政府採購法第63條｜範本及契約責任的一般規定",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=63"
+      }
+    ]
   },
   {
     "id": "100-law-74",

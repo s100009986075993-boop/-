@@ -1942,13 +1942,13 @@
     "id": "100-construction-28",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造與屋架",
     "question": "圖示之日式木地檻,其續接(缺口對接)方式,一般作法皆採何者?",
     "options": [
-      "1",
-      "2",
-      "3 4",
-      "4 日式木構造立柱 3 2 1 木地檻 (土台) 擱柵墊木 (大引)"
+      "①",
+      "②",
+      "③",
+      "④"
     ],
     "answer": 3,
     "acceptedAnswers": [
@@ -1962,7 +1962,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1973,7 +1973,7 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/100-28.webp",
@@ -1985,7 +1985,39 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "日式木地檻缺口對接",
+    "explanationSummary": "本題選 D、④。題圖中長向交疊、兩端互嵌且保留固定孔的構造，對應此處木地檻的續接。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "先找到立柱下、連續基座上的木地檻（土台），不要和承托擱柵的室內大引混淆。本題是兩根同方向木構件因長度不足而接長，不是柱立在土台上的垂直接合。④呈長段相反方向的階形缺口和可固定位置，有別於其餘三個短接頭。臺灣古蹟實測報告查到日式木地檻採缺口對接之例，也有其他土台繼手傳統；不能從本題答案推論實務只有一種土台接法。",
+    "optionExplanations": [
+      "A：①顯示兩端簡單的一階短缺口，沒有④所示的長向互嵌及固定孔。",
+      "B：②是短榫頭與對應端槽，在圖中沒有與土台構件同軸延伸的長交搭段。",
+      "C：③的端部開口、榫舌比②複雜，但接合仍集中在較短的端榫處，並非題示採認的長向組合。",
+      "D：④兩件沿木材長向有較長的階形互嵌，圖上另有固定孔；可作圖示木地檻續接的辨識點。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺南市後壁區新東國小｜日式木造校長宿舍構造調查及修復計畫 §4.2",
+        "url": "https://schoolweb.tn.edu.tw/~sdes_www/uploads/tad_evaluation/%E7%AC%AC14%E5%B1%86%E5%85%AC%E5%85%B1%E5%B7%A5%E7%A8%8B%E9%87%91%E8%B3%AA%E7%8D%8E%E5%85%AC%E5%85%B1%E5%B7%A5%E7%A8%8B%E5%93%81%E8%B3%AA%E5%84%AA%E8%89%AF%E7%8D%8E/02%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%89%E5%BE%8C%E5%A3%81%E6%96%B0%E6%9D%B1%E5%9C%8B%E5%B0%8F%E6%9C%A8%E9%80%A0%E8%BE%A6%E5%85%AC%E5%AE%A4%E5%8F%8A%E6%A0%A1%E9%95%B7%E5%AE%BF%E8%88%8D%E8%AA%BF%E6%9F%A5%E7%A0%94%E7%A9%B6%E6%9A%A8%E4%BF%AE%E5%BE%A9%E8%A8%88%E7%95%AB/02.4%E7%AC%AC%E5%9B%9B%E7%AB%A0%E6%96%B0%E6%9D%B1%E5%9C%8B%E5%B0%8F%E6%9C%A8%E9%80%A0%E8%BE%A6%E5%85%AC%E5%AE%A4%E5%8F%8A%E6%A0%A1%E9%95%B7%E5%AE%BF%E8%88%8D%E6%A7%8B%E9%80%A0%E8%AA%BF%E6%9F%A5.pdf#page=18"
+      },
+      {
+        "title": "高知縣｜木構造設計圖（土台繼手不同形式）",
+        "url": "https://www.pref.kochi.lg.jp/doc/2021062300134/file_contents/file_20216233141920_7.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "100-construction-29",
@@ -2497,13 +2529,13 @@
     "id": "100-construction-36",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造與屋架",
     "question": "如圖之木造屋架,在屋面靜載重下,那些構件在結構行為上可以鋼棒來取代木材?",
     "options": [
-      "構件13",
-      "構件23 3",
-      "構件45 5",
-      "構件56 2 4 6 1"
+      "構件①③",
+      "構件②③",
+      "構件④⑤",
+      "構件⑤⑥"
     ],
     "answer": 3,
     "acceptedAnswers": [
@@ -2517,7 +2549,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2528,7 +2560,7 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 36 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/100-36.webp",
@@ -2540,7 +2572,39 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "屋架零力桿與受拉鋼棒",
+    "explanationSummary": "本題選 D，⑤是中垂桿，⑥在只考慮屋面靜載重的理想桁架中為零力桿；其他三組均包括受壓桿。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "把屋架視為接頭鉸接、屋面載重傳到上弦節點的桁架。⑥下端無外力，左右下弦共線，豎向平衡即知⑥為零力桿。兩側上弦節點受向下載重，斜腹桿向中間下節點呈受壓；其於中間下節點的分力向下，須由中垂桿⑤向上拉住。上弦③④為受壓桿，不適合直接換成只作受拉使用的細鋼棒。⑥是這個載重組合下不受軸力，不意味可刪或在風吸力、吊掛載重下免於查核。",
+    "optionExplanations": [
+      "A：①下弦可承拉，但③是承受屋面載重的上弦壓桿，整組不符。",
+      "B：右側腹斜桿②遇該側上節點向下載重時受壓，③也為上弦壓桿。",
+      "C：⑤可以按受拉構件考慮，④則是外側上弦壓桿，不可照搬。",
+      "D：⑤受拉，⑥在假設下為零力；四組中只有這組不需要細鋼棒承壓。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 6,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Duke University｜H. P. Gavin，靜定桁架節點法與零力桿",
+        "url": "https://people.duke.edu/~hpgavin/egr201/CourseNotes/HPG_truss_analysis_scan.pdf#page=1"
+      },
+      {
+        "title": "MIT OpenCourseWare｜桁架分析與零力桿",
+        "url": "https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec06lec07.pdf#page=15"
+      }
+    ]
   },
   {
     "id": "100-construction-37",

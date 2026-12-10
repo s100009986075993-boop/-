@@ -357,7 +357,7 @@
     "id": "102-law-06",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則之規定,六層以上集合住宅應設置的行動不便者使用設施最少須包含之項目為何? \n①室外通路 \n②避難層坡道及扶手 \n③避難層出入口 \n④室內出入口 \n⑤室內通路走廊 \n⑥樓梯 \n⑦昇降設備 \n⑧停車空間",
     "options": [
       "②③④⑤",
@@ -389,7 +389,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第6題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -400,14 +400,45 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "集合住宅的舊附表與102年無障礙新規則",
+    "explanationSummary": "六層集合住宅的舊表列要求與102年新條文分立要求不能混讀。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "舊版第170條H-2表的六層以上集合住宅，必設勾記是①室外通路、②避難層坡道及扶手、③避難層出入口、⑦昇降設備；其他表列符號另有含義。101年公布並跨至102年施行的第167系列改用個別要求，如設直通樓梯時至少一座無障礙、依法設停車時再檢討無障礙位。官方本題一律給分，不以舊表作為現行答案。",
+    "optionExplanations": [
+      "包含舊表自由設項④⑤，少了必設①⑦",
+      "對應舊表四個勾記，不代表可略過後續新規定",
+      "少列舊表的①②，舊表樓梯欄不是勾記",
+      "舊表未勾定⑥⑧且少①③；新制的樓梯與車位須分別按條文檢討"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 1,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜101年舊第170條表 H-2",
+        "url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000220287&lan=C"
+      },
+      {
+        "title": "全國法規資料庫｜101年11月7日公布新第167至167-6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20121107&lser=001#167"
+      }
+    ]
   },
   {
     "id": "102-law-07",
@@ -2849,7 +2880,7 @@
     "id": "102-law-41",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用管制",
     "question": "有關「非都市土地使用管制規則」之敘述,下列何者正確?",
     "options": [
       "特定農業區供觀光旅館使用,經交通部目地事業主管機關審查符合行政院核定觀光旅館業總量管制內,且臨接道路符合建築法相關規定,得申請變更編定為遊憩用地",
@@ -2869,7 +2900,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2880,13 +2911,44 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特定農業區旅館及修法過渡",
+    "explanationSummary": "官方答案 A 對應舊第44-1條；102年9月刪除後舊案依過渡條款。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "100年版第44-1條允許特定農業區觀光旅館在交通部審查、總量管制與臨接道路條件下申請遊憩用地；102年9月21日刪除後，第44-2條只讓此前已申請且未終結者續辦，不能作一般新案依據。第44條保育用地不得再作他案基地；第22條及36條分別規範計畫變更及道路用地。",
+    "optionExplanations": [
+      "對應舊法文字；在102年修後僅視第44-2條過渡案是否適用",
+      "第44條對列明作保育的國土保安用地，禁止另作其他開發案基地",
+      "配置變更達一定規模或涉及其他條件須審議；不需變更審議者仍可能須備查",
+      "第36條允許供道路使用的土地申請編為交通用地"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜102年9月前非都市土地管制第22、36、44及44-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0060013&lnndate=20110502&lser=001#44-1"
+      },
+      {
+        "title": "全國法規資料庫｜102年9月修正及第44-2條過渡規定",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0060013&lnndate=20130919&lser=001#44-2"
+      }
+    ]
   },
   {
     "id": "102-law-42",
@@ -2966,7 +3028,7 @@
     "id": "102-law-43",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫與非都市土地",
     "question": "有關非都市土地開發土地辦理開發許可之相關書圖及審查審議單位之敘述,下列何者錯誤?",
     "options": [
       "工商綜合區興辦事業計畫由經濟部工業局審查",
@@ -2986,7 +3048,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2997,13 +3059,48 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開發許可書圖與分工",
+    "explanationSummary": "本題問錯誤項，答案 A。當年工商綜合區興辦事業計畫是向經濟部申請推薦，並非由工業局單獨審查。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "依當年適用的民國 90 年要點第七至九點，開發人把興辦事業計畫等文件送經濟部，經濟部邀集相關機關及專家審查推薦；取得推薦後再向地方政府申請開發許可。非都市土地流程另由地方政府查核書圖與基本資料並初審，送有管轄權的區域計畫委員會審議。水保規劃則送有權水保主管機關；題中農委會指當時的中央層級，並非所有案件都由中央直接審查。",
+    "optionExplanations": [
+      "A：錯在把經濟部的綜合推薦審查指定給工業局。",
+      "B：以題設中央案件而言可採；仍應依水保分工確認管轄，不能延伸到所有案件。",
+      "C：題指由中央擬定機關管轄的程序，由其區域計畫委員會審議；非任何規模都由中央審。",
+      "D：基礎資料查核與提出初審意見是直轄市或縣市政府的工作。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部（90）經商字第09002061690號｜工商綜合區設置方針及申請作業要點第七至九點",
+        "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%EF%BC%8890%EF%BC%89%E7%B6%93%E5%95%86&ecode=J00800&eno=09002061690&rtype=E"
+      },
+      {
+        "title": "全國法規資料庫｜非都市土地使用管制規則民國102年版第14、17條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0060013&lnndate=20130919&lser=001#14"
+      },
+      {
+        "title": "農業部農村發展及水土保持署｜水土保持計畫審核監督辦法與沿革",
+        "url": "https://www.ardswc.gov.tw/Home/Laws/laws_more?id=797fcb9d6be0462f9a2d545addda59cb"
+      }
+    ]
   },
   {
     "id": "102-law-44",

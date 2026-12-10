@@ -2306,7 +2306,7 @@
     "id": "99-environment-35",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "有關綠建築之敘述,下列何者錯誤?",
     "options": [
       "隔熱及遮陽設計良好的金屬玻璃帷幕牆,亦不易得到節能功效",
@@ -2326,7 +2326,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2337,13 +2337,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "玻璃帷幕牆的可見光、日射熱與熱傳",
+    "explanationSummary": "隔熱、遮陽與適合的玻璃規格能改變冷暖房需求，不是玻璃帷幕必然無法節能。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "本題官方選 A：金屬玻璃帷幕並非不可能節能，選對 U 值、SHGC、窗牆比、框材熱橋及外遮陽就能影響年度能耗。反射玻璃的反光影響需看方位與鄰里；寒帶亦要兼顧冬季失熱。選項中的節能百分比宜理解為特定基準下的可能結果，不是任何設計都保證達成。",
+    "optionExplanations": [
+      "一概否定已做好隔熱與遮陽之帷幕的節能可能，不能成立",
+      "外反射可造成眩光，是否嚴重仍要看材料、反射角及鄰居位置",
+      "寒冷地日射有利用可能，並不代表全面玻璃一定適合，夜間失熱同樣要算",
+      "30%可當特定設計情境，不是不同用途都能複製的定額"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜窗戶放射、U 值、SHGC及遮陽的節能選擇",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "99-environment-36",

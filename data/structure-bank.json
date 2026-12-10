@@ -1504,7 +1504,7 @@
     "id": "97-structure-25",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "結構動力與耐震",
+    "chapter": "耐震設計",
     "question": "從事建築物耐震設計時,震區係以何者為劃分單位?",
     "options": [
       "縣(市)",
@@ -1518,7 +1518,7 @@
       2
     ],
     "explanation": "官方更正備註：第 25 題答 B 或 C 者均給分。觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-25.png",
     "sourcePage": 3,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1527,13 +1527,40 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般震區與臺北盆地微分區",
+    "explanationSummary": "一般按鄉鎮市區；臺北盆地再依村里微分區，兩者不衝突。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "考期適用的95年版耐震規範第2章，以鄉鎮市等行政區查一般震區水平譜加速度係數；臺北盆地另依表2-8(a)把村里分到臺北一至四區。故作答須辨認題幹是否指一般震區或盆地微分區。考選部更正為 B 或 C 個別作答均給分，不能因此用村里取代全島的一般分區。",
+    "optionExplanations": [
+      "縣市只是較大的行政單位，不是一般係數表最細層級",
+      "一般震區查鄉鎮市區",
+      "臺北盆地95年版微分區表列村里，官方也接受此項",
+      "規範使用行政區和對應圖表，但特定區域另有地盤及近斷層規則"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜95年施行耐震規範第2章及臺北盆地表2-8(a)",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg011246/ch02/type2/gov10/num1/Eg.pdf"
+      }
+    ]
   },
   {
     "id": "97-structure-26",
@@ -6419,7 +6446,7 @@
     "id": "99-structure-17",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "某半圓拱橋跨越在一處會產生錯動之斷層上,試問若以固定拱(fixed arch)、二鉸拱(two-hinged arch)、三鉸拱(three-hinged arch)來設計時,則下列何者正確?",
     "options": [
       "固定拱、二鉸拱、三鉸拱皆為超靜定結構",
@@ -6438,7 +6465,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -6448,13 +6475,44 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "半圓三鉸、二鉸及固定拱的跨頂彎矩",
+    "explanationSummary": "在均勻EI並忽略軸變形的半圓拱模型，二鉸跨頂彎矩大於固定拱與三鉸。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "以R為半徑，w按水平投影均佈，等斷面時以M＝M₀−Hy＋M端求相容，其中M₀＝wy²/2。二鉸令M端＝0並令兩拱腳水平相對變位為零，得到H＝4wR/(3π)，拱頂約0.0756wR²。固定拱另須滿足端部相對轉角零，得到頂彎矩約0.0465wR²；三鉸頂鉸矩為零。斷層錯動的實際工程影響不能由這個簡模型直接判斷。",
+    "optionExplanations": [
+      "三鉸拱在適當幾何與支承下為靜定，不是超靜定",
+      "支承受限較多的固定拱可產生次應力，不能說一定受錯動較小",
+      "小位移一階且允許鉸轉動的理想靜定模型不因支承沉陷本身被強制產生次內力；大錯動另當別論",
+      "在題型慣用、同半徑及等EI條件下，以相容方程可得二鉸跨頂值最大"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "密西根大學｜三鉸拱之靜定分析與支承",
+        "url": "https://structures1.tcaup.umich.edu/recitation/Rec24_3H-Arch_VB.pdf#page=3"
+      },
+      {
+        "title": "Vidyalankar 工程教學｜二鉸半圓拱水平推力與相容方程",
+        "url": "https://www.vidyalankar.org/infinite/assets/docs/study-material/ce-module-10.pdf#page=69"
+      }
+    ]
   },
   {
     "id": "99-structure-18",
@@ -45223,7 +45281,7 @@
     "id": "113-structure-21",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "下列四種開口牆,其材料、外周尺寸、開口面積均相同,但開口位置或方式不同,何者抗震強度最佳?",
     "options": [
       "圖示 A",
@@ -45246,7 +45304,7 @@
     ],
     "allAward": false,
     "explanation": "第21題答A或B者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -45257,7 +45315,7 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/113-21.webp",
@@ -45269,7 +45327,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開口位置與剪力牆的抗震傳力",
+    "explanationSummary": "同開口面積不等於同抗震強度；要看保留壁段、邊界構材及反覆荷載。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "A開口居中，有相對對稱的兩側壁段；B把開口移到側邊，留下一塊較寬的連續壁段，但正反向反應可能不同。C的橫向開口連續切斷中間大部分牆帶；D須檢核中間窄壁段與洞口上下的耦合。臺灣足尺反覆側力實驗也指出大小、位置、形狀皆影響結果，圖面不能定量決定何者一律最強。官方接受A或B個別作答。",
+    "optionExplanations": [
+      "中央洞口留下對稱側壁與越洞口的傳力機會，是官方給分選項之一",
+      "邊緣洞口保留一側寬牆，仍須檢核不對稱與連接，也是官方給分選項",
+      "大幅橫向開口中斷較多連續牆帶；不能只用空洞面積相同視為一樣",
+      "兩孔會產生多個壁肢及連梁，性能按其尺寸與細部計算，不可直接判定最佳"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Structures｜臺灣低矮鋼筋混凝土開口牆足尺反覆載重試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029618339269"
+      }
+    ]
   },
   {
     "id": "113-structure-22",

@@ -399,7 +399,7 @@
     "id": "106-environment-07",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築熱環境",
     "question": "日射量對下列不同長寬比(N 值)之辦公型建築物,全年冷氣熱負荷之影響,何者最小?",
     "options": [
       "0.25",
@@ -419,7 +419,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -430,13 +430,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "相同面積之矩形周長與外殼負荷",
+    "explanationSummary": "固定面積下，長寬比1.0給出最小周長；實際日射須另外考慮方位。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "固定矩形樓地板面積S及層高、以外牆周長作比較，若長寬比為N，周長是2√S（√N＋1/√N），N＝1時最小。若外牆各向取相同條件、開窗率相當，受外殼日射的比較通常偏向較緊密平面。特定坐向、窗面、遮陽、日程及全年氣象未給，不能以比例獨自推導所有設計的冷房負荷。",
+    "optionExplanations": [
+      "N＝0.25時係數5√S，比正方形大",
+      "N＝0.5時周長約4.243√S，比正方形大",
+      "N＝1時周長4√S，在相同面積下最小",
+      "若同面積，N＝2的周長等於N＝0.5，只是長短邊對換；實際坐向仍可能有差"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜建築外殼節能設計相關技術規範之熱傳與日射條件",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1080807172.pdf"
+      }
+    ]
   },
   {
     "id": "106-environment-08",

@@ -752,7 +752,7 @@
     "id": "103-construction-12",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木材與室內裝修",
     "question": "在室內裝修工程中,下列圖示符號所代表之意思為何?",
     "options": [
       "1細鋸面 2粗鋸面 3細磨光 4細鉋面",
@@ -772,7 +772,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -783,7 +783,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-12.webp",
@@ -795,7 +795,38 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木作表面加工圖例判讀",
+    "explanationSummary": "本題選 B。從波浪符號、一個、兩個到三個倒三角形，按題圖對應粗鋸、細鋸、細鉋、細磨光。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "先看符號的尖端所指向的表面，不把下方的一般木材剖面線當作鋸痕。題圖的波浪符號對應保留較粗製材表面；一倒三角標細鋸，兩倒三角標細鉋，三倒三角標細磨光，可用加工程度逐步提高來記。類似的舊式工程圖符號也會用三角數量來區分粗細，但本題的木材工序名稱只適用題圖圖例，不是所有施工圖或現行機械表面粗糙度的通用換算。",
+    "optionExplanations": [
+      "A：把①與②的粗細次序倒轉，又將③鉋削和④細磨互換。",
+      "B：按原圖從粗鋸至細磨，四個對應都正確。",
+      "C：①和④對，但②是細鋸、③是細鉋，不能交換。",
+      "D：③和④對，但波浪線所示①較粗，不是細鋸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國家教育研究院典藏｜圖25舊式 JIS 表面加工符號（比較粗細圖示）",
+        "url": "https://teric.naer.edu.tw/wSite/PDFReader?fileName=1400769356452&format=pdf&xmlId=1759372#page=18"
+      },
+      {
+        "title": "宜蘭縣立蘭陽博物館｜傳統木作技藝，鋸割、鉋削及磨光工具",
+        "url": "https://www.lym.gov.tw/ch/collection/epaper/epaper-detail/Page1760000664008/"
+      }
+    ]
   },
   {
     "id": "103-construction-13",
@@ -5475,13 +5506,13 @@
     "id": "103-construction-80",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "景觀與環境施工",
     "question": "依公共工程製圖手冊,於景觀設計圖5 個符號中任選4 個符號並標示名稱,下列何者完全正確?",
     "options": [
-      "2移至現地之中喬木 3現地保留之大喬木 4地被植物 5蔓籐植物",
-      "1移至現地之中喬木 3中灌木 4地被植物 5蔓籐植物",
-      "1移至現地之中喬木 22現地保保留之之大喬木木 4蔓蔓籐植物 55地被植物",
-      "2移至至現地之中喬木 33中灌木木 4地被植物 55蔓籐植物"
+      "②移至現地之中喬木　③現地保留之大喬木　④地被植物　⑤蔓籐植物",
+      "①移至現地之中喬木　③中灌木　④地被植物　⑤蔓籐植物",
+      "①移至現地之中喬木　②現地保留之大喬木　④蔓籐植物　⑤地被植物",
+      "②移至現地之中喬木　③中灌木　④地被植物　⑤蔓籐植物"
     ],
     "answer": 1,
     "acceptedAnswers": [
@@ -5495,7 +5526,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -5506,7 +5537,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-80.webp",
@@ -5518,6 +5549,38 @@
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "景觀植栽圖例與編號",
+    "explanationSummary": "本題選 B。①是移至現地的中喬木，③中灌木，④地被植物，⑤蔓藤植物。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "按題目指定的《公共工程製圖手冊》景觀圖例核對，不只見到圓圈就判成喬木。原卷①是密細斜線填紋圓，③是雙圈；④採外廓不規則的區塊，⑤為交織枝蔓狀。圖中央 No 是用來對照植栽表的編號，不是植物分類本身；「移至現地」和「現地保留」也是不同施工狀態。實務看圖仍以該案核定圖例和植栽編號為準。",
+    "optionExplanations": [
+      "A：②不是移至現地的中喬木，且③是中灌木，不是現地保留大喬木。",
+      "B：①③④⑤四個對應都正確，滿足題目要求。",
+      "C：即使認出①，也把④地被與⑤蔓藤互換，整組不成立。",
+      "D：③④⑤對，但把①的移植中喬木錯配給②。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 12,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公共工程委員會｜公共工程製圖手冊標準圖例 Ch.14-46（原文轉載）",
+        "url": "https://studylib.net/doc/27987675/all"
+      },
+      {
+        "title": "經濟部水利署館藏｜公共工程製圖手冊，行政院公共工程委員會二版",
+        "url": "https://web.wra.gov.tw/wralib/WraLib/wSite/books_45491"
+      }
+    ]
   }
 ]

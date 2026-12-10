@@ -1335,7 +1335,7 @@
     "id": "114-construction-20",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "場鑄樁之施工,在完成裝設抓斗於樁心後,尚包含下列步驟,其施工順序何者正確?\n①清除底部淤泥 \n②鑽挖,穩定液隨著鑽挖深度注入鑽口 \n③吊放鋼筋籠 \n④套管埋設 \n⑤拔除套管 \n⑥放置特密管澆置混凝土",
     "options": [
       "②④①③⑥⑤",
@@ -1367,7 +1367,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第20題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1378,14 +1378,45 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "套管護壁、清底與特密管澆置",
+    "explanationSummary": "考選部本題一律給分；施工時不能把護壁拔管排在灌注前。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "114 年更正答案註明第 20 題一律給分，沒有指定唯一順序。全套管工法先以套管護壁並配合取土；孔底在澆置前須清理，置入鋼筋籠與特密管後連續澆置，施工套管隨混凝土澆置按規定逐段拔出。各工法可有不同護壁方式，不能把靠鋼套管護壁與另用穩定液的作法排成同一通用工序。",
+    "optionExplanations": [
+      "A 有先澆置後完成拔管的概念，但不能把先無套管鑽挖當成全套管工法。",
+      "B 混凝土未澆置即拔施工套管，失去孔壁保護。",
+      "C 樁底淤泥不得等拔管及澆置完再清除。",
+      "D 尚未鑽掘先清底並且灌注前先拔管，順序不符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部水利署：第 02469 章全套管式鑽掘混凝土基樁",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10374&sms=9191"
+      },
+      {
+        "title": "交通部高速公路局：全套管基樁施工與底泥清除",
+        "url": "https://www.freeway.gov.tw/Upload/Html/2016114150/page07.html"
+      }
+    ]
   },
   {
     "id": "114-construction-21",

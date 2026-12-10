@@ -1335,7 +1335,7 @@
     "id": "113-structure-21",
     "year": 113,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "下列四種開口牆,其材料、外周尺寸、開口面積均相同,但開口位置或方式不同,何者抗震強度最佳?",
     "options": [
       "圖示 A",
@@ -1358,7 +1358,7 @@
     ],
     "allAward": false,
     "explanation": "第21題答A或B者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1369,7 +1369,7 @@
     "originalQuestionLabel": "113 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/113-21.webp",
@@ -1381,7 +1381,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開口位置與剪力牆的抗震傳力",
+    "explanationSummary": "同開口面積不等於同抗震強度；要看保留壁段、邊界構材及反覆荷載。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "A開口居中，有相對對稱的兩側壁段；B把開口移到側邊，留下一塊較寬的連續壁段，但正反向反應可能不同。C的橫向開口連續切斷中間大部分牆帶；D須檢核中間窄壁段與洞口上下的耦合。臺灣足尺反覆側力實驗也指出大小、位置、形狀皆影響結果，圖面不能定量決定何者一律最強。官方接受A或B個別作答。",
+    "optionExplanations": [
+      "中央洞口留下對稱側壁與越洞口的傳力機會，是官方給分選項之一",
+      "邊緣洞口保留一側寬牆，仍須檢核不對稱與連接，也是官方給分選項",
+      "大幅橫向開口中斷較多連續牆帶；不能只用空洞面積相同視為一樣",
+      "兩孔會產生多個壁肢及連梁，性能按其尺寸與細部計算，不可直接判定最佳"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築結構原題",
+        "url": "assets/113-structure/questions.pdf",
+        "page": 5,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Engineering Structures｜臺灣低矮鋼筋混凝土開口牆足尺反覆載重試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029618339269"
+      }
+    ]
   },
   {
     "id": "113-structure-22",

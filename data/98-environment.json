@@ -1206,7 +1206,7 @@
     "id": "98-environment-19",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "玻璃與節能",
     "question": "熱帶氣候區之建築開窗,採用low-e 玻璃替代反射玻璃做為節能設計之原因,下列何者錯誤?",
     "options": [
       "降低太陽遮蔽係數",
@@ -1226,7 +1226,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1237,13 +1237,44 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱帶冷房的日射與Low-E長波作用",
+    "explanationSummary": "分辨低日射取得、透光率及低長波放射率，不能用保暖一詞代替。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "考選部答案 B。題意是熱帶的冷房導向，宜先比較實際玻璃的遮蔽係數或 SHGC、長波放射率及可見光透過率，而不是為冬季保存室內熱量選材。Low-E 確可改變長波交換，某些組合也降低 U 值；在開冷氣時隔熱仍可能有益，因此 B 不宜解作 Low-E 不能保溫，也不能假定每種 Low-E 都比任何反射玻璃擋熱。",
+    "optionExplanations": [
+      "低SHGC的特定系統可降低日射熱取得，但須比較兩種玻璃的實測規格",
+      "若『保溫』指保留屋內熱量，並非本題熱帶冷房的主要用意；U值改善仍是可能結果",
+      "光譜選擇性玻璃可能保留較高可見光，不能只由Low-E名稱保證",
+      "低放射率鍍膜可降低長波輻射交換；這與短波太陽熱取得不能混成同一指標"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所｜不同玻璃之光熱實測與低輻射鍍膜",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=MjLnjrvnkoPmgKfog73lsI3lrqTlhaflhYnjgIHnhrHnkrDlooPlkoznr4Dog73mlYjmnpzlvbHpn7%2FkuYvlr6bmuKznoJTnqbYucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yNTkxLzE0ODcxMzc4MDB4NGE3NGEucGRm#page=30"
+      },
+      {
+        "title": "美國能源部｜暖氣候用窗的 U 值及 SHGC",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "98-environment-20",

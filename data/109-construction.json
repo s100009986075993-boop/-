@@ -560,7 +560,7 @@
     "id": "109-construction-09",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌磚與砌體構造",
     "question": "依據CNS382R2,承重牆壁必須用一等磚,其抗壓強度至少需大於多少 kg/cm²?",
     "options": [
       "100",
@@ -580,7 +580,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -591,13 +591,48 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "普通磚舊分級與結構牆現行規定",
+    "explanationSummary": "本題依較早「一等磚」用語考 150 kgf/cm²，官方判 C；不得把此答案當作設計用結構牆紅磚的門檻。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "內政部建築研究所引述舊建築構造編第133條及 CNS 382.R2，「一等品」最小抗壓力是 150 kgf/cm²，約 14.7 MPa。109 年 CNS 382 修訂公告改以用途區分 1 種磚、2 種磚與 3 種磚；「一等」不能直接等同「1 種」。且內政部自 97 年生效的建築物磚構造設計及施工規範第2.1節另要求結構牆用紅磚最低 300 kgf/cm²（規範標示 30.0 MPa）。原題舊術語與工程適用規範務必分開。",
+    "optionExplanations": [
+      "A：100 是較早常見二等磚抗壓門檻，不是題問一等品。",
+      "B：125 介於舊分級兩值，並非相關舊條文的等級分界。",
+      "C：150 符合舊「一等品」及官方考題答案，不能代用於結構牆紅磚工程設計。",
+      "D：175 雖高於 150，卻不是題問舊制「至少」的門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜隔音牆法規檢討，舊構造編第133條引述",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMTc2LzE0NDc5MzAwODUxLnBkZg%3D%3D#page=17"
+      },
+      {
+        "title": "國土管理署｜建築物磚構造設計及施工規範第2章",
+        "url": "https://www.nlma.gov.tw/uploads/files/5f5098f5a1153402e25318e7d283004a.pdf#page=1"
+      },
+      {
+        "title": "經濟部｜109年6月12日國家標準修訂公告（建築師公會轉載公文）",
+        "url": "https://www.arch.org.tw/Content/Files/Laws/182d5f4667ad4f89bb979ddedc858144.pdf#page=11"
+      }
+    ]
   },
   {
     "id": "109-construction-10",

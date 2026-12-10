@@ -924,7 +924,7 @@
     "id": "111-construction-14",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木材與室內裝修",
     "question": "木材經乾燥處理後,其功能可以:\n①呈現木紋增加美觀 \n②增加木材結構強度 \n③防止真菌生長 \n④減少白蟻攻擊",
     "options": [
       "僅①②③",
@@ -944,7 +944,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -955,14 +955,49 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "木材乾燥與使用性能",
+    "explanationSummary": "本題選 D、②③④。乾燥是控制含水率，不是表面裝飾；對白蟻只能降低部分風險，不可當成防蟲處理。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "木材乾到纖維飽和點以下，細胞壁失水，許多常見強度性質會隨含水率下降而提高，但仍須依材種、分級、缺陷和使用條件驗證。維持低含水率也能抑制腐朽真菌；對喜濕白蟻可減少有利條件，但台灣亦有能侵害乾材的種類，且受潮後風險會再上升。呈現木紋主要和材種、鋸切方向、研磨及塗裝有關，不是乾燥處理本身的功能。",
+    "optionExplanations": [
+      "A：①把顯紋當成乾燥功能，且未計入④所說的條件式風險降低。",
+      "B：同樣把①算入，並漏掉含水率降低可抑制腐朽真菌的③。",
+      "C：③④是含水率管理的耐久面向，但漏列纖維飽和點以下許多強度性質的②。",
+      "D：②③④符合本題，實務讀成強度與病蟲風險的條件性改善，不能解作乾透即永不發霉、無蟲害。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 2,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國林務局林產品實驗室｜Wood Handbook：木材含水率與物性",
+        "url": "https://research.fs.usda.gov/treesearch/62243"
+      },
+      {
+        "title": "環境部｜居家防白蟻：保持乾燥與通風",
+        "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/11506"
+      },
+      {
+        "title": "環境部｜白蟻種類及生態，截頭堆砂白蟻",
+        "url": "https://topic.moenv.gov.tw/evsu/cp-272-7954-8bcb8-8.html"
+      }
+    ]
   },
   {
     "id": "111-construction-15",
