@@ -75224,5 +75224,967 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-518",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 518,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "送審與工程界面",
+    "question": "原指定的風機停產，廠商提出風量、外形尺寸相同的新型號，功率及電源規格卻不同。題設契約要求替代品事先獲准。不影響交貨期限的情況下，哪項送審策略妥當？",
+    "options": [
+      "只提供型錄封面並先訂貨",
+      "做原指定與替代品逐項比較，標示供電、支架及控制介面影響，先完成核准",
+      "以風量相同認定為同品，電源細節待安裝後處理",
+      "只請採購估降價幅度，免覆核其他專業"
+    ],
+    "answer": 1,
+    "solution": "兩台整體性能是否等同，不能只看風量或外尺寸。送審須明確揭露改了哪些要求，並確認電力設備、結構支承、控制信號及後續維護等介面；題定的事先核准也不可由後續查驗取代。",
+    "explanation": "兩台整體性能是否等同，不能只看風量或外尺寸。送審須明確揭露改了哪些要求，並確認電力設備、結構支承、控制信號及後續維護等介面；題定的事先核准也不可由後續查驗取代。",
+    "optionExplanations": [
+      "封面看不出差異，先訂貨有未獲同意風險。",
+      "正確：跨專業比較及依約核准都已納入。",
+      "風量相同不表示供電與控制能無縫銜接。",
+      "價格比較不會驗證其他介面和性能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC UFGS 01 33 00：Variations and substitutions",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2001%2033%2000.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-519",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 519,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "送審與工程界面",
+    "question": "承包商重提編號 S-18 的設備固定架送審圖。上次退回理由是漏列管線避讓，但此次修訂同時加大一個錨座孔，未在送件說明中提及。圖原本尚未核准，本次哪種送法合理？",
+    "options": [
+      "沿用舊版日期，避免系統有兩份圖",
+      "只回覆管線問題，錨座孔修訂不必提及",
+      "以有識別的重送件處理，標明本次兩項變更及相關頁次，讓審查能辨識",
+      "只用口頭通知，不留隨送修訂資料"
+    ],
+    "answer": 2,
+    "solution": "重送不是只銷去上一次的意見；審查者也需要辨識申請人自行新增的修改。保留件號與修訂識別、逐項標出變更及位置，讓管線與錨座相關專業在同一正確版次覆核，可避免以舊結論誤認新圖。",
+    "explanation": "重送不是只銷去上一次的意見；審查者也需要辨識申請人自行新增的修改。保留件號與修訂識別、逐項標出變更及位置，讓管線與錨座相關專業在同一正確版次覆核，可避免以舊結論誤認新圖。",
+    "optionExplanations": [
+      "版次模糊使現場和審查難以判明生效文件。",
+      "新增的錨座孔可能影響構件或施工，須明示。",
+      "正確：可追溯的重送件和完整逐項變更都已涵蓋。",
+      "先送口頭通知，不隨本次送審文件留下修訂資料，仍難追溯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC UFGS 01 33 00：Transmittals and resubmission identification",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2001%2033%2000.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-520",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 520,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "品質管理與查驗",
+    "question": "品質計畫採準備、初始、後續三階段查驗。某新工項下一週才開工，各工班尚未完成材料文件、試作判準與量測工具確認。就準備階段的目的，哪個安排合理？",
+    "options": [
+      "先比對圖說、核准送審件、查驗與安全要求，確認條件後才展開初始工區",
+      "完工後才召集各方補填準備紀錄",
+      "只看初始樣板是否漂亮，其他資料無關",
+      "以材料到場表作為每一階段的合格證明"
+    ],
+    "answer": 0,
+    "solution": "準備階段是開工前的工作條件核對，重點在要求、材料、查驗方式、受檢狀態及施工方法一致。初始查驗再以首段成果驗證程序，後續觀察是否維持；到場紀錄不等同三階段都完成。",
+    "explanation": "準備階段是開工前的工作條件核對，重點在要求、材料、查驗方式、受檢狀態及施工方法一致。初始查驗再以首段成果驗證程序，後續觀察是否維持；到場紀錄不等同三階段都完成。",
+    "optionExplanations": [
+      "正確：把發現問題的時間提前到首次施工前。",
+      "事後紀錄不能取代開工前確認。",
+      "外觀不涵蓋材料、試驗與施工條件。",
+      "材料到貨只證明有料，不等同其施工成果符合要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WBDG：UFGS 01 45 00 Quality Control",
+        "url": "https://legacy.wbdg.org/dod/ufgs/ufgs-01-45-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-521",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 521,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "拆除與移交紀錄",
+    "question": "整修範圍緊鄰繼續營業的展館。館方擔心完工時難以判斷部分石材破角是原有情形或工程造成。哪個最有助於留下可核對紀錄？",
+    "options": [
+      "只在完工當日由施工班拍局部特寫",
+      "開工前與相關方確認現況，以可定位、有日期的全景及缺陷照片建立基線，完工後對照",
+      "開工前拍地面遠景但不要留樓層位置",
+      "等發生爭議再找施工監視畫面即可"
+    ],
+    "answer": 1,
+    "solution": "施工前的現況紀錄將既有破損、磨耗與位置固定成可核對的證據。全景能辨識所在、特寫能辨識損傷，配合對照表、日期與共同確認，完工後才能比較，不致把原有狀況誤當新生缺失。",
+    "explanation": "施工前的現況紀錄將既有破損、磨耗與位置固定成可核對的證據。全景能辨識所在、特寫能辨識損傷，配合對照表、日期與共同確認，完工後才能比較，不致把原有狀況誤當新生缺失。",
+    "optionExplanations": [
+      "只有事後畫面無法建立原始基線。",
+      "正確：有基線、清楚位置和事後比對，具可追溯性。",
+      "只有遠景且無位置不足以對應特定破角。",
+      "監視錄影未必有合適畫角、清晰度或完整歷程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC UFGS 02 41 00：Record of existing conditions",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2002%2041%2000.pdf#page=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-522",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 522,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "試運轉與交付",
+    "question": "既有辦公樓改造已執行功能測試；發現二氧化碳感測輸入與畫面標籤對調，現場校正後承包商要求把原缺失列刪掉，結案文件只留一句「已修」。何者合理？",
+    "options": [
+      "刪除較乾淨，不需任何發現日期及複驗",
+      "只保留設備型錄即可重建實際處置",
+      "留原缺失、原因、修正內容及相關複驗證據／狀態，讓交付後仍可追溯",
+      "改以保固年限替代功能測試結果"
+    ],
+    "answer": 2,
+    "solution": "問題清單應建立從發現到查證結案的軌跡。把原缺失、影響範圍、修正及實際複驗連在一起，接管人才能判斷該項是已證實關閉或仍待處理；不應靠刪列讓報告看起來乾淨。",
+    "explanation": "問題清單應建立從發現到查證結案的軌跡。把原缺失、影響範圍、修正及實際複驗連在一起，接管人才能判斷該項是已證實關閉或仍待處理；不應靠刪列讓報告看起來乾淨。",
+    "optionExplanations": [
+      "刪掉紀錄也刪除了處置可追溯性。",
+      "型錄不能證明特定設備的接線與重測。",
+      "正確：忠實呈現發現、修正與複驗結果。",
+      "保固和功能驗證是不同的交付資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WBDG Commissioning Committee：Commissioning Documents，Issue and Resolution Log",
+        "url": "https://legacy.wbdg.org/building-commissioning/commissioning-documents"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-523",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 523,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "試運轉與交付",
+    "question": "某電動泵送達交付里程碑，契約指定需移交六個備用相容密封組。施工方只交設備清冊和製造商零件料號，現場倉內備品未點收。下列何者正確？",
+    "options": [
+      "料號可以直接抵作六件庫存",
+      "先記為庫存到位，若日後真的需要再向施工方索取",
+      "因主機可以運轉，備品移交可一律取消",
+      "零件資料和實物交付分開核對，依要求核驗數量及相容型號後才能記為已收"
+    ],
+    "answer": 3,
+    "solution": "設備清冊和料號是識別、維修及補購用資料，與契約要求的實物移交是兩件事。需核對密封相容性、數量及實際交付證據，依收到狀況登記，免得接管後發現關鍵備品不存在。",
+    "explanation": "設備清冊和料號是識別、維修及補購用資料，與契約要求的實物移交是兩件事。需核對密封相容性、數量及實際交付證據，依收到狀況登記，免得接管後發現關鍵備品不存在。",
+    "optionExplanations": [
+      "料號只證明能識別零件，不代表已有庫存。",
+      "先登收到會使倉儲紀錄與事實不符。",
+      "設備功能與備品移交並非同一驗收內容。",
+      "正確：逐項比對資料、實物與點收紀錄，符合交付目的。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC UFGS 01 78 00：Closeout Submittals",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2001%2078%2000.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-524",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 524,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工排程與工作包",
+    "question": "專案要求應在第35工作日可開始裝設客製控制盤。排程約定送審審查8日、核准後製造19日、製造後運送5日，三項不能重疊，工作日連續編號、完成當日即可交給下一工作包。最晚須於第幾工作日提交？",
+    "options": [
+      "第3日",
+      "第8日",
+      "第11日",
+      "第16日"
+    ],
+    "answer": 0,
+    "solution": "從可安裝時點倒推審查、製造及運輸的連續工作總長：8＋19＋5＝32工作日。按題目時間座標，第35日減32日是第3日。排程應反映核准之前不得進製造的關係，而非只放一項現場安裝。",
+    "explanation": "從可安裝時點倒推審查、製造及運輸的連續工作總長：8＋19＋5＝32工作日。按題目時間座標，第35日減32日是第3日。排程應反映核准之前不得進製造的關係，而非只放一項現場安裝。",
+    "optionExplanations": [
+      "正確：32日連續前置工期，從第35日倒退到第3日。",
+      "相當於漏計5日的運輸。",
+      "相當於漏計8日的審查。",
+      "只倒推19日，漏計其他串聯工作。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WBDG：UFGS 01 32 01.00 10 Project Schedule",
+        "url": "https://legacy.wbdg.org/dod/ufgs/ufgs-01-32-01-00-10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-525",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 525,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "品質管理與查驗",
+    "question": "外包件孔位容許範圍4.90–5.10 mm。契約自行約定的量測判定規則是：讀值加減擴充不確定度所形成的整個區間都要在容許範圍內，才可宣告合格。測得5.07 mm、不確定度0.05 mm。依此規則何者正確？",
+    "options": [
+      "可合格，因讀值小於5.10",
+      "目前不得宣告合格，因區間上端5.12超過上限",
+      "應直接確定實物超出上限0.02 mm",
+      "應將5.07無條件改記為5.02便合格"
+    ],
+    "answer": 1,
+    "solution": "先得到量測區間5.02–5.12 mm，再按題定判定規則與4.90–5.10 mm比較。上端越過上限，所以不能宣告合格；這和確知實際尺寸已超標不同。可依核准程序用不確定度較小的量測重新評估。",
+    "explanation": "先得到量測區間5.02–5.12 mm，再按題定判定規則與4.90–5.10 mm比較。上端越過上限，所以不能宣告合格；這和確知實際尺寸已超標不同。可依核准程序用不確定度較小的量測重新評估。",
+    "optionExplanations": [
+      "本案須比較全區間而不是僅中心讀值。",
+      "正確：上限無法被完整包在允許範圍，故不得確認合格。",
+      "5.12是區間上端，並非真實尺寸證明。",
+      "不能任選區間端點來改寫讀值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：Assessment of Conformity, Decision Rules and Risk Analysis",
+        "url": "https://www.nist.gov/publications/assessment-conformity-decision-rules-and-risk-analysis"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-526",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 526,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "尺寸與界面協調",
+    "question": "地坪剖面要求走廊完成標高11.250 m，題定找平層與面層合計厚度70 mm，兩層鋪設在同一結構面上。實測結構頂11.195 m。若面層厚度均按詳圖，完工將比目標高或低多少？",
+    "options": [
+      "低15 mm",
+      "高70 mm",
+      "高15 mm",
+      "低55 mm"
+    ],
+    "answer": 2,
+    "solution": "現測值為結構基層，須將70 mm換成0.070 m後加回表面構造厚度，得到完工預測11.265 m。對照11.250 m標高，預測高出0.015 m即15 mm，需在施工前協調而非混用兩個基準面。",
+    "explanation": "現測值為結構基層，須將70 mm換成0.070 m後加回表面構造厚度，得到完工預測11.265 m。對照11.250 m標高，預測高出0.015 m即15 mm，需在施工前協調而非混用兩個基準面。",
+    "optionExplanations": [
+      "符號倒過來，預測完成面是較高。",
+      "70是層次厚度，不是完工偏差。",
+      "正確：結構頂加上層次厚度後，比目標高15 mm。",
+      "55是目前結構頂比目標完成面的差，不是完工偏差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI 117.1R：Guide for Tolerance Compatibility in Concrete Construction",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/117.1R-14_preview.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-527",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 527,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "尺寸與界面協調",
+    "question": "樓梯鋼構依同一個核定起算點有連續踏步前緣控制線。初始查驗時，左側由各前緣各自對同一起算基準放樣；右側工班擬從第一級開始，每級都以已裝的前一級作為唯一基準。較穩健的做法為何？",
+    "options": [
+      "只要單級尺寸接近，累積後一定正確",
+      "優先從共同基準檢核各控制位置，再另查相鄰間距",
+      "不必查水平位置，只看踏板顏色",
+      "若最後一級落對，中間全部必合格"
+    ],
+    "answer": 1,
+    "solution": "逐級傳遞會把前面微小位置誤差帶入後續級數，最後可能有明顯累積，且難追溯誤差來源。由共同基準逐一核對絕對位置，另查相鄰間距與局部差，可識別漸進偏差及單個踏階的不一致。",
+    "explanation": "逐級傳遞會把前面微小位置誤差帶入後續級數，最後可能有明顯累積，且難追溯誤差來源。由共同基準逐一核對絕對位置，另查相鄰間距與局部差，可識別漸進偏差及單個踏階的不一致。",
+    "optionExplanations": [
+      "單級偏差持同方向時可以逐步累加。",
+      "正確：兼查共同基準及局部間距，可以避免漏掉兩種差異。",
+      "塗裝顏色不證明幾何位置。",
+      "終點吻合不排除中間級出現不同方向的誤差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ACI 117.1R：Guide for Tolerance Compatibility in Concrete Construction",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/117.1R-14_preview.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-528",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 528,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工排程與工作包",
+    "question": "某站房屋頂標示設備區支架由包A負責，包B負責防水。界面圖只說兩包各依各自圖施工，沒有明列誰提交整合細部、誰確認支架基座防水收頭在覆蓋前可查。最合理的風險控制？",
+    "options": [
+      "等漏水後才決定界面屬哪個包",
+      "只要求每包各提交通用施工手冊即可",
+      "在施工前建立界面責任、受檢項目與交接時點，核對雙方核准細部",
+      "刪掉其中一個專業的詳圖以避免文字不一致"
+    ],
+    "answer": 2,
+    "solution": "單包圖說接得上不代表兩個包在同一界面沒有缺項。基座的位置、施作順序、防水收頭及覆蓋前查驗都需指派明確提交與確認責任，使界面不是等最後由無人認領的剩餘工作。",
+    "explanation": "單包圖說接得上不代表兩個包在同一界面沒有缺項。基座的位置、施作順序、防水收頭及覆蓋前查驗都需指派明確提交與確認責任，使界面不是等最後由無人認領的剩餘工作。",
+    "optionExplanations": [
+      "出現滲漏後追究不能代替事前整合。",
+      "通用手冊不會界定本案具體連接及交接責任。",
+      "正確：整合責任、證據、時點與圖說，能直接降低界面遺漏。",
+      "刪圖不會讓實體矛盾消失，也會失去職責追溯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WBDG：UFGS 01 45 00 Quality Control",
+        "url": "https://legacy.wbdg.org/dod/ufgs/ufgs-01-45-00"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-529",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 529,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "試運轉與交付",
+    "question": "機電操作員培訓被契約列為移交項目；承包商交了完整操作手冊，但操作員尚未看過如何在故障模式切換人工操作。訓練計畫題定須示範並留完成紀錄。何者合理？",
+    "options": [
+      "書面手冊與實際訓練是互補，依計畫示範並記錄完成狀態",
+      "手冊齊備即可把所有人填為已完訓",
+      "只播放設備品牌宣傳即可代替本案訓練",
+      "系統平時能自動運轉，故故障人工模式必無須訓練"
+    ],
+    "answer": 0,
+    "solution": "操作手冊是隨時可用的參考，訓練則把本案系統的正確程序與操作人員能力建立並留下紀錄。既然契約訓練含故障下的人工接管示範，就應按計畫執行，再記錄完成，不宜用文件傳閱自動結案。",
+    "explanation": "操作手冊是隨時可用的參考，訓練則把本案系統的正確程序與操作人員能力建立並留下紀錄。既然契約訓練含故障下的人工接管示範，就應按計畫執行，再記錄完成，不宜用文件傳閱自動結案。",
+    "optionExplanations": [
+      "正確：正確區分交付文件與人員操作訓練兩項工作。",
+      "有手冊不代表人員已接受或完成訓練。",
+      "品牌宣傳無法證明本案實際控制序列與接管操作。",
+      "正常自動運轉不能替代對異常或人工操作的準備。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WBDG Commissioning Committee：Commissioning Documents，Issue and Resolution Log",
+        "url": "https://legacy.wbdg.org/building-commissioning/commissioning-documents"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-530",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 530,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "拆除與移交紀錄",
+    "question": "某局部拆除案清運廢料共24 t；其中清運單中17 t進入再生處理廠，處理結果實證只有14 t完成材料回收，另3 t殘渣最終掩埋。其餘7 t直接掩埋。題定轉用率以最終完成回收重量除全部產出質量。轉用率約為何？",
+    "options": [
+      "29.2%",
+      "41.7%",
+      "58.3%",
+      "70.8%"
+    ],
+    "answer": 2,
+    "solution": "不能把送到處理廠和實際回收視為相同。按題目口徑，分子是確認完成回收的14 t，分母則是24 t總產出，不可扣除經二次分選掩埋的尾渣；14/24約0.5833。",
+    "explanation": "不能把送到處理廠和實際回收視為相同。按題目口徑，分子是確認完成回收的14 t，分母則是24 t總產出，不可扣除經二次分選掩埋的尾渣；14/24約0.5833。",
+    "optionExplanations": [
+      "7/24只是直接掩埋比率。",
+      "10/24是直接及間接掩埋合計，不是轉用率。",
+      "正確：14/24才是最終回收比率。",
+      "17/24反映送進處理廠，未扣最終掩埋殘渣。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. EPA：Sustainable Management of Construction and Demolition Materials",
+        "url": "https://www.epa.gov/smm/sustainable-management-construction-and-demolition-materials"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-531",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 531,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "拆除與移交紀錄",
+    "question": "校園新增埋地連通管遇既有障礙改成核准曲線路徑，回填前要留下日後能重新定位的竣工資訊。哪項紀錄最適當？",
+    "options": [
+      "只存拍攝角度不明的一張管線照片",
+      "只在圖上描原設計路徑不填深度",
+      "僅以工地將拆的臨時圍籬作定位基準",
+      "記錄實測路徑、轉折與標高，並連結可長期辨認的固定地面控制點"
+    ],
+    "answer": 3,
+    "solution": "地下管線回填後看不到，因此實測位置、方向變化及深度等應能在未來由可靠控制點復現。可再附照片與欄位識別，但照片不能代替定位和標高；本題變更已核准，只處理記錄品質。",
+    "explanation": "地下管線回填後看不到，因此實測位置、方向變化及深度等應能在未來由可靠控制點復現。可再附照片與欄位識別，但照片不能代替定位和標高；本題變更已核准，只處理記錄品質。",
+    "optionExplanations": [
+      "缺尺度、位置和方向，重定位價值有限。",
+      "原設計不能代表已核准變更後的實際位置。",
+      "臨時圍籬一拆，定位關係無法重建。",
+      "正確：多項必要資訊加上耐久基準，支持未來定位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC UFGS 01 78 00：Record drawings，subsurface utilities",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/01%2078%2000.pdf#page=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-532",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 532,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "試運轉與交付",
+    "question": "某室溫控制順序已通過功能試驗，但之後工程方更新了控制程式，明確變更佔用切換及夜間回復的時間邏輯。其餘溫度感測器及設備實體未變。對舊報告的適用範圍，何者合理？",
+    "options": [
+      "保留舊報告作歷史記錄，依變更影響複驗相關控制邏輯並記錄版本",
+      "硬體沒變，所以舊報告足以證明新程式所有功能",
+      "只改舊報告封面的程式版本，不需重測",
+      "必須銷毀所有舊報告，否則不能再測"
+    ],
+    "answer": 0,
+    "solution": "功能報告的證據只對應當時組態和測試條件。更新的時間邏輯實際改變要驗證的功能，即使感測器沒變也應識別受影響的狀態轉換、重測並連結新版本；舊報告則保留變更前的紀錄。",
+    "explanation": "功能報告的證據只對應當時組態和測試條件。更新的時間邏輯實際改變要驗證的功能，即使感測器沒變也應識別受影響的狀態轉換、重測並連結新版本；舊報告則保留變更前的紀錄。",
+    "optionExplanations": [
+      "正確：保存歷史證據，對改變的程序取得新證據。",
+      "功能除了硬體外，還取決於程式與組態。",
+      "換封面等於把未曾測試的新配置錯標為通過。",
+      "舊紀錄有助追溯，不必刪毀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GSA Commissioning Guide：Functional performance testing and final report",
+        "url": "https://www.wbdg.org/FFC/GSA/gsa_commissioning_guide_2020.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-533",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 533,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "品質管理與查驗",
+    "question": "某工程查驗計畫把操作查驗分配給兩人。同一儀器量同一件穩定樣件，兩人各自重複量測時數值都很集中，但甲平均比乙高0.35 mm；標準件核對尚未做。何者最恰當？",
+    "options": [
+      "只因一人自己的數值很一致，就可認定兩人均準確",
+      "應先檢查操作者之間的重現差異，如施力、位置與操作程序，並用標準件確認",
+      "把兩人平均直接宣告真值，不必知道操作原因",
+      "一律把較高平均算作真值"
+    ],
+    "answer": 1,
+    "solution": "每位操作者內的讀值集中代表各自重複性可能不差，並不等於由不同操作者取得的結果一致，也不證明任一人的無偏。應標準化接觸位置與操作方式，評估操作者差異，並與可追溯標準量塊比對。",
+    "explanation": "每位操作者內的讀值集中代表各自重複性可能不差，並不等於由不同操作者取得的結果一致，也不證明任一人的無偏。應標準化接觸位置與操作方式，評估操作者差異，並與可追溯標準量塊比對。",
+    "optionExplanations": [
+      "各自散布小無法排除固定差異或偏差。",
+      "正確：區分跨操作者重現性與個人重複性，並查真實基準。",
+      "平均不同偏差不保證變成真值，也未定位差異來源。",
+      "較高讀值不是可追溯基準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST/SEMATECH Engineering Statistics Handbook：Measurement Process Characterization",
+        "url": "https://www.itl.nist.gov/div898/handbook/mpc/mpc.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-534",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 534,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "送審與工程界面",
+    "question": "同一批工廠加工的預製面板需以加工單位標示板號和對應的柱網位置。施工示意圖同一節點要用兩種長度且長度差僅12 mm。統包提出送審時只給一張無板號的通用剖面。從文件目的判斷何者合理？",
+    "options": [
+      "只要示意足夠美觀，現場可依形狀猜測",
+      "送審後每塊都做成較長版，無須協調",
+      "加工／安裝圖應能把各板的規格與實際安裝位置連結，並與核准細部核對",
+      "正式板號可留到封閉後再補，不影響追溯"
+    ],
+    "answer": 2,
+    "solution": "通用剖面只能說明共通作法，不能證明不同尺寸面板會交付到正確位置。以板號、尺寸、柱網和圖版互相對應，施工與工廠便可使用同一資訊，減少兩個外觀相近型號混裝。",
+    "explanation": "通用剖面只能說明共通作法，不能證明不同尺寸面板會交付到正確位置。以板號、尺寸、柱網和圖版互相對應，施工與工廠便可使用同一資訊，減少兩個外觀相近型號混裝。",
+    "optionExplanations": [
+      "外觀近似使現場猜測尤其不可靠。",
+      "都加長會改變安裝界面及尺寸，不是文件補正。",
+      "正確：建立唯一識別並對應現場位置，滿足加工及安裝用途。",
+      "太晚補號會使受檢面板缺少可追溯的定位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC UFGS 01 33 00：Transmittals and resubmission identification",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2001%2033%2000.pdf#page=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-535",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 535,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工排程與工作包",
+    "question": "某案遵循開始前的核准程序。原排程中客製件場外製造尚有3天總浮時，其他工作沒有變動。提案把開始製造往後移5天，題設可先全數使用該3天浮時、不改施工歷時、也沒有可用趕工或重疊調整。預測完工日期會怎樣？",
+    "options": [
+      "提早2天",
+      "完全不變",
+      "延後5天",
+      "延後2天"
+    ],
+    "answer": 3,
+    "solution": "總浮時是在題定現有網路及工期條件下，不推遲完工的可用延遲量。把開工往後移5天，先消耗3天浮時，剩2天就會推遲專案完工。並非所有場外製造延誤會逐日等量反映在總完工。",
+    "explanation": "總浮時是在題定現有網路及工期條件下，不推遲完工的可用延遲量。把開工往後移5天，先消耗3天浮時，剩2天就會推遲專案完工。並非所有場外製造延誤會逐日等量反映在總完工。",
+    "optionExplanations": [
+      "延後開工不會因此創造提早完工。",
+      "5天已超過可用3天。",
+      "忽略了先吸收3天的浮時。",
+      "正確：超出原總浮時5−3＝2天。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WBDG：UFGS 01 32 01.00 10 Project Schedule",
+        "url": "https://legacy.wbdg.org/dod/ufgs/ufgs-01-32-01-00-10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-492",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 492,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日光模擬與視覺舒適",
+    "question": "同一最小日光自主率門檻下，模擬取樣點代表的面積不全相等。三個達標點各代表 8 m²，一個未達標點代表 16 m²，這四塊剛好覆蓋且不重疊。按達標面積計算的空間日光自主率是多少？",
+    "options": [
+      "40%",
+      "60%",
+      "75%",
+      "150%"
+    ],
+    "answer": 1,
+    "solution": "空間日光自主率按受評面積而非單純點數。達標面積為 3×8＝24 m²，全部代表面積為 24＋16＝40 m²，所以結果是 60%。只有各點代表面積相同時，才能直接以達標點數比例代替面積比。",
+    "explanation": "空間日光自主率按受評面積而非單純點數。達標面積為 3×8＝24 m²，全部代表面積為 24＋16＝40 m²，所以結果是 60%。只有各點代表面積相同時，才能直接以達標點數比例代替面積比。",
+    "optionExplanations": [
+      "40% 是未達標的面積比例。",
+      "正確：以各點的代表面積加權得到 24/40。",
+      "3÷4 只是點數；此題各點代表面積不同。",
+      "24/16 的分母只含未通過區域。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES LM-83-23：sDA 與 ASE 的年度採光評估方法",
+        "url": "https://www.ies.org/wp-content/uploads/2023/04/LM-83-23.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-493",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 493,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日光模擬與視覺舒適",
+    "question": "同一座位的水平桌面照度約相同。方案甲的高亮日照斑正落在使用者視線附近的大塊牆面；方案乙的視野亮度分布較均勻。若要區分日光不舒適眩光，哪項資料最有用？",
+    "options": [
+      "只收集各燈具的額定流明",
+      "只看整間房的年平均耗電",
+      "從適當觀察位置與視線方向取得校準的亮度影像及眼位垂直照度",
+      "以桌面的水平照度認定兩案眩光相同"
+    ],
+    "answer": 2,
+    "solution": "不舒適日光眩光和眼位垂直照度、視野內的高亮區亮度及位置有關。桌面水平照度相同，並不表示兩個視野有相同亮度分布。可從實際坐姿及看向做相同的測量或眩光分析，再判斷局部高亮是否影響這個座位。",
+    "explanation": "不舒適日光眩光和眼位垂直照度、視野內的高亮區亮度及位置有關。桌面水平照度相同，並不表示兩個視野有相同亮度分布。可從實際坐姿及看向做相同的測量或眩光分析，再判斷局部高亮是否影響這個座位。",
+    "optionExplanations": [
+      "額定流明不能還原日光斑在視野的位置。",
+      "能耗不描述使用者看見的亮度分布。",
+      "正確：從眼位和視線取得資料，才能比較兩方案的眩光條件。",
+      "水平照度是工作面受光量，不等同眼位條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory：日光眩光機率與視野亮度",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/lbnl1005094.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-494",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 494,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "展示採光與曝光",
+    "question": "美術館的某布面展示品，上午 2 小時平均照度 75 lx、下午 5 小時為 30 lx，其餘時間完全遮光。只用照度乘時間核算這天累積可見光曝露，是多少？",
+    "options": [
+      "300 lx·h",
+      "105 lx·h",
+      "525 lx·h",
+      "150 lx·h"
+    ],
+    "answer": 0,
+    "solution": "把各段照度先乘持續時間再加總，75×2＝150 lx·h，30×5＝150 lx·h，合計 300 lx·h。相同平均照度若維持更久，劑量更大；是否適合展示仍要另看藏品敏感度、頻譜及全年曝露上限。",
+    "explanation": "把各段照度先乘持續時間再加總，75×2＝150 lx·h，30×5＝150 lx·h，合計 300 lx·h。相同平均照度若維持更久，劑量更大；是否適合展示仍要另看藏品敏感度、頻譜及全年曝露上限。",
+    "optionExplanations": [
+      "正確：兩段曝露各 150 lx·h，加總為 300。",
+      "把兩段照度相加，既未乘時間也不是曝露劑量。",
+      "相當於整天 7 小時都採上午照度，忽略下午較低。",
+      "這只計到其中一段；本例兩段剛好各是 150。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文化資產保存研究所 CCI：光曝露劑量與展示時間",
+        "url": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/light.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-495",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 495,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日光與遮陽幾何",
+    "question": "太陽光與外牆法線構成的垂直剖面中，太陽剖面角為 45°。一片水平外挑遮陽板從垂直玻璃向外挑 0.90 m，板底緊貼玻璃上緣高度，忽略厚度與兩端漏光。直射光在玻璃上從上緣向下被截去約多深？",
+    "options": [
+      "0.64 m",
+      "1.27 m",
+      "1.80 m",
+      "0.90 m"
+    ],
+    "answer": 3,
+    "solution": "在題設垂直剖面，板端到牆面的陰影邊界構成直角三角形。垂直遮蔽深度＝水平挑出 0.90 m×tan(45°)＝0.90 m。採用的是相對立面垂直剖面的剖面角；太陽不在立面法向的垂直平面時，不應直接把太陽高度當剖面角。",
+    "explanation": "在題設垂直剖面，板端到牆面的陰影邊界構成直角三角形。垂直遮蔽深度＝水平挑出 0.90 m×tan(45°)＝0.90 m。採用的是相對立面垂直剖面的剖面角；太陽不在立面法向的垂直平面時，不應直接把太陽高度當剖面角。",
+    "optionExplanations": [
+      "0.64 接近 0.90×sin45°，錯把水平尺寸當斜邊。",
+      "1.27 約是 0.90/cos45°，求到光線斜段而非垂直高度。",
+      "本例沒有前後雙層遮陽的加倍條件。",
+      "正確：剖面角 45° 時，直角三角形的水平與垂直兩股等長。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部建築教育：投影遮陽和太陽剖面角",
+        "url": "https://bsesc.energy.gov/sites/default/files/2022-08/Lec%2013%20%26%2014%20-%20Fenestration.pdf#page=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-496",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 496,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日光模擬與視覺舒適",
+    "question": "甲、乙兩種窗及遮陽方案，在三月晴天正午的單點桌面日光照度剛好相同。建築師擬據此宣稱兩案整年不用開燈的時段相同。哪個檢查最有說服力？",
+    "options": [
+      "同樣天空與作息假設下逐時比較日光與必要的人工照明，再查位置分布",
+      "再把該點正午量測值乘以 365",
+      "把兩案窗的照片改成同一個色溫",
+      "只對照兩案正午日照時的戶外最高氣溫"
+    ],
+    "answer": 0,
+    "solution": "單一時刻只反映當時的太陽位置、天空和該點幾何；兩種窗與遮陽的差異可能在其他時段或其他位置顯現。應固定氣象資料、使用時段、日光門檻與控制規則，逐時比較不同評估位置達標與補光情形。",
+    "explanation": "單一時刻只反映當時的太陽位置、天空和該點幾何；兩種窗與遮陽的差異可能在其他時段或其他位置顯現。應固定氣象資料、使用時段、日光門檻與控制規則，逐時比較不同評估位置達標與補光情形。",
+    "optionExplanations": [
+      "正確：用可比較的全年條件和空間採樣，才能檢核原主張。",
+      "乘天數不會補足一年中天空、位置和時段變化。",
+      "白平衡改變圖片外觀，不會從單點推得年表。",
+      "氣溫不是室內自然光的等值輸入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory：採光逐時計算、太陽位置與雲量",
+        "url": "https://eta-publications.lbl.gov/publications/daylighting-calculation-doe-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-497",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 497,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日光模擬與視覺舒適",
+    "question": "沿同一立面的三個窗模組正向受相同均勻光照。降階估算只取可見光透射比乘玻璃淨面積，不含框面、方向分布或反射。可見光透射比分別為 0.40、0.60、0.50，玻璃淨面積分別為 2、3、4 m²。以總玻璃淨面積為分母，等效平均透射比約多少？",
+    "options": [
+      "44.4%",
+      "50.0%",
+      "51.1%",
+      "60.0%"
+    ],
+    "answer": 2,
+    "solution": "相同入射條件下，透過量的面積權重合計為 0.40×2＋0.60×3＋0.50×4＝4.60 m² 等效透光面積。總玻璃淨面積 9 m²，等效平均為 4.60/9≈0.511。若要求實際桌面照度，還須處理位置、入射角和室內反射。",
+    "explanation": "相同入射條件下，透過量的面積權重合計為 0.40×2＋0.60×3＋0.50×4＝4.60 m² 等效透光面積。總玻璃淨面積 9 m²，等效平均為 4.60/9≈0.511。若要求實際桌面照度，還須處理位置、入射角和室內反射。",
+    "optionExplanations": [
+      "低估了三個模組效率與面積合計。",
+      "50% 是三個透射比直接平均，只有等面積可用。",
+      "正確：以 2、3、4 m² 分別加權，再除以 9 m²。",
+      "60% 僅是單一模組的透射比，其他模組仍占面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：立面開口、玻璃與採光設計",
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-building-envelope-architectural-considerations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-498",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 498,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日光模擬與視覺舒適",
+    "question": "一間閱覽室窗頂改用方向性導光膜。滿尺寸試驗顯示深處桌面的照度提高，但一些朝窗坐的讀者仍不舒服。排除人工電燈故障後，哪項判斷合理？",
+    "options": [
+      "只要後區照度提高，就能排除日光眩光",
+      "採光改善與視覺舒適是不同檢核，應在代表性視點看亮度來源及必要遮陽",
+      "立刻用遮陽遮住所有窗，才可判定哪片窗造成眩光",
+      "只量靠窗桌面正上方的照度，就能證明所有座位舒適"
+    ],
+    "answer": 1,
+    "solution": "方向性導光可把更多光分到房間深處，但不能保證從所有位置看向窗都柔和。評估時應同時保留照度改善的證據，另針對朝窗、視線穿過高亮區等情境檢核眩光，再比較能保留日光效益的控制或遮陽方式。",
+    "explanation": "方向性導光可把更多光分到房間深處，但不能保證從所有位置看向窗都柔和。評估時應同時保留照度改善的證據，另針對朝窗、視線穿過高亮區等情境檢核眩光，再比較能保留日光效益的控制或遮陽方式。",
+    "optionExplanations": [
+      "深處照度與看窗視野的亮度對比不是同一量。",
+      "正確：兩者並行量測，才能在不損及日光效益的前提下檢查舒適。",
+      "一律遮掉所有窗會失去辨識不同窗作用及比較的機會。",
+      "一個固定工作面無法代表不同方位與座位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lawrence Berkeley National Laboratory：採光導光膜的全尺寸房間實測",
+        "url": "https://eta-publications.lbl.gov/publications/empirical-assessment-prismatic"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-499",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 499,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "日光與照明聯動",
+    "question": "一間教室的自動捲簾可解西曬眩光，電照明有日光調光。晴天某時段檢查發現簾落下後日光立刻變弱，但燈一直以落簾前的低輸出運轉，工作面低於專案目標。哪項驗證最有針對性？",
+    "options": [
+      "只換更深色的簾布，不檢查燈光",
+      "重新核對落簾後量測與控制反應，確認照度不足時能及時補光",
+      "只記錄落簾前的照度，作為整天合格證明",
+      "永久鎖定電燈輸出在落簾前的低設定"
+    ],
+    "answer": 1,
+    "solution": "簾幕動作改變可用日光，燈具的調光控制需在這項變化後追蹤目標照度。以同一實際使用情境觀察簾位、控制感測值及工作面，再核對是否補光、調光延遲及回復；不必放棄簾幕的眩光功能。",
+    "explanation": "簾幕動作改變可用日光，燈具的調光控制需在這項變化後追蹤目標照度。以同一實際使用情境觀察簾位、控制感測值及工作面，再核對是否補光、調光延遲及回復；不必放棄簾幕的眩光功能。",
+    "optionExplanations": [
+      "更深的簾可能進一步降低日光，不處理補光。",
+      "正確：直接驗證落簾、感測及補光之間的聯動。",
+      "落簾前的量測無法反映落簾後條件。",
+      "鎖定低輸出會維持題設不足，且喪失控制功能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部 Better Buildings：遮陽與人工照明控制聯動",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/resources/beyond-widgets-automated-shading-integrated-lighting-controls"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]

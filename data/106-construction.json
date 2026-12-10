@@ -3739,15 +3739,15 @@
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "受風雨構造的保護層",
-    "explanationSummary": "題列風雨暴露條件下，柱保護層至少40毫米；更嚴格的暴露、鋼筋規格或設計要求另查。",
+    "chapterDetail": "鋼筋保護層先分曝露，再分筋徑與構件",
+    "explanationSummary": "選 A。題設受風雨，40 mm是可成立的最低下界，不表示所有室外柱的保護層都只需40 mm。",
     "explanationBatch": "2026-12-07-127",
-    "solution": "保護層從最外層鋼筋外表量至混凝土表面，不能從主筋中心量。室外風雨構件不得把室內乾燥條件的數字拿來用；依暴露、構件及筋徑採適用值。",
+    "solution": "保護層為混凝土表面至最外層鋼筋外緣的淨距，有箍筋的柱通常量到箍筋外表，不從主筋中心量。近題年國土署03210（2018/02）表：受風雨的柱列，D16以下40 mm，D19以上50 mm；考題未限定筋徑，所以先排除把較薄保護層套於風雨梁、牆、版的選項。現行自113年施行的《建築物混凝土結構設計規範》表20.5.1.3.1對場鑄無預力構材另以暴露、筋徑及所有構材列值；不能將題目當現場全部工況統一規格。",
     "optionExplanations": [
-      "40毫米是本題外氣暴露下柱的正確選項。",
-      "30毫米不能作受風雨梁的通用最低值。",
-      "20毫米是誤把較輕暴露情境移來。",
-      "10毫米不足以作受風雨板的保護層。"
+      "正確的下界說法。有較大筋徑或其他更嚴曝露及防火要求時，要再增加。",
+      "30 mm不符合此一般受風雨梁的表列條件。",
+      "20 mm常見於部分不受大氣暴露的板牆，不可轉用到本題。",
+      "10 mm不能作為本題受風雨場鑄構件的保護層最低要求。"
     ],
     "explanationSources": [
       {
@@ -3764,6 +3764,14 @@
       {
         "title": "國土署鋼筋施工規範第03210章",
         "url": "https://www.nlma.gov.tw/uploads/files/427ee0128ba7744b84ecd0a7e48d27d8.pdf#page=16"
+      },
+      {
+        "title": "國土署03210章 §3.2.4 近題年鋼筋最小保護層表",
+        "url": "https://www.nlma.gov.tw/uploads/files/427ee0128ba7744b84ecd0a7e48d27d8.pdf#page=16"
+      },
+      {
+        "title": "國土署《建築物混凝土結構設計規範》表20.5.1.3.1",
+        "url": "https://www.nlma.gov.tw/uploads/files/011d9249cac7d6c5547786aa348e352a.pdf#page=359"
       }
     ]
   },
@@ -4250,15 +4258,15 @@
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "玻璃墊塊與填縫背襯",
-    "explanationSummary": "選 B：底部有墊塊，PE 棒在填縫材下方做背襯。",
+    "chapterDetail": "窗玻璃剖面分辨承重墊塊、背襯和填縫材",
+    "explanationSummary": "選 B。沿剖面由上至下先見填縫材、再見兩側 PE 背襯；玻璃底下另設承重墊塊。",
     "explanationBatch": "2026-12-07-127",
-    "solution": "圖 B 玻璃底部坐在墊塊，側槽上部為填縫材、下部為發泡 PE 棒。墊塊將玻璃自重傳給框並避免觸底，背襯支定位填縫材並控制其深度。",
+    "solution": "原圖的三種材料不可互相替代。底部墊塊把玻璃自重傳給窗框，避免玻璃邊直接碰到底槽；側縫的 PE 棒提供填縫材的背襯、限制填縫深度，並有助避免不必要的三面接著；表面由與玻璃及框相容的填縫材封閉。施工規範另可指定墊塊實際縱向位置與邊緣間隙；此圖是剖面，不用它推論立面實際墊塊間距。",
     "optionExplanations": [
-      "圖 A 只有側邊 PE 棒，未畫底部支承墊塊。",
-      "圖 B 同時有承重墊塊及正確的填縫料、背襯順序。",
-      "圖 C 有墊塊，但未以背襯控制填縫深度。",
-      "圖 D 把 PE 棒放在填縫材外側，未形成圖 B 的外側封縫。"
+      "有側邊 PE 棒，但玻璃底與槽底之間沒畫承重墊塊。",
+      "承重墊塊在玻璃底部，兩側 PE 棒在表面填縫材背後，三者功能分明。",
+      "雖有承重墊塊，圖內側縫沒有 PE 背襯控制填縫深度。",
+      "雖有承重墊塊，圖內 PE 棒放在外口、填縫材在裡面，與背襯的功能關係相反。"
     ],
     "explanationSources": [
       {
@@ -4275,6 +4283,14 @@
       {
         "title": "美國陸軍工兵團 JES 08 81 00 玻璃與填縫",
         "url": "https://www.poj.usace.army.mil/Portals/33/docs/JAPAN%20EDITED%20SPECIFICATIONS%20%28JES%29%20Ver%201.1.pdf?ver=NiitawLlZaoAL-DFzaligA%3D%3D#page=954"
+      },
+      {
+        "title": "桃園市106年施工規範08810 §3.2.3–4：玻璃底部墊塊與填縫",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=56ysMDg4MTDnq6Ag546755KDIFYxLjAgMTA2MDYwMS5wZGY%3D&u=LzAwMS9VcGxvYWQvNjkvcmVsZmlsZS85OTQ2LzEwNTIvMWM2OGM4ZjYtMzc5ZS00NDQyLThkYWMtNjUyYmVmZDM2M2I1LnBkZg%3D%3D#page=5"
+      },
+      {
+        "title": "Sika 建築外殼填縫技術手冊：背襯和封膠之功能",
+        "url": "https://www.sika.com/content/dam/dms/corporate/w/glo-sika-joint-sealants-for-building-envelope-waterproofing.pdf"
       }
     ]
   },
