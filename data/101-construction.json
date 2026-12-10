@@ -3117,7 +3117,7 @@
     "id": "101-construction-46",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "下列有關混凝土工程之敘述,何者正確?",
     "options": [
       "供混凝土強度試驗之試體,每組至少有2 個試體",
@@ -3145,7 +3145,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第46題答A或C或AC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3156,13 +3156,44 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "試體最低件數與巨積混凝土溫控",
+    "explanationSummary": "考選部接受 A、C 或 AC；試體組平均與心表溫差控制分屬不同品質要求。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 46 題正式更正接受 A、C 及合選 AC。抗壓強度一組至少需要同次取樣的兩個試體，有些規範或試體尺度另要求三個；巨積混凝土升溫後亦須繼續控制心表溫差，防止表面驟冷開裂，不能只到達峰值便撤除保護。振動搗實則應按設備有效作用範圍及混凝土狀況，不是讓粗骨材沉降。",
+    "optionExplanations": [
+      "A 同組至少兩個試體符合題意；具體數量由工程規範與試體尺寸定。",
+      "B 粗骨材沉下及出漿顯著可能是過振析離，插距也非一律一公尺。",
+      "C 在內部達峰溫後仍以保溫避免表層急冷，有助於降低裂縫風險。",
+      "D 中性化主要使鋼筋保護環境的鹼度下降，不能據此判定混凝土抗壓必然下降。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 8,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：結構混凝土施工規範（巨積溫控）",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/1100809581.pdf#page=117"
+      },
+      {
+        "title": "國土署：公共工程混凝土試體每組至少兩件",
+        "url": "https://www.nlma.gov.tw/uploads/files/43681e122246768c7451d6a381cf1ef8.pdf#page=413"
+      }
+    ]
   },
   {
     "id": "101-construction-47",

@@ -563,7 +563,7 @@
     "id": "97-construction-09",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土構造",
     "question": "下列何者為柱箍筋最主要功能?",
     "options": [
       "承受構件所受的軸向力",
@@ -587,7 +587,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第9題答B或D者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -598,13 +598,40 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 9 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱箍筋對縱筋的拘束與握裹",
+    "explanationSummary": "考選部接受 B 或 D，各別作答；在柱中直接的構造作用之一是側向支撐縱筋。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 9 題更正接受 B 或 D，未列 BD 合選。箍筋是橫向鋼筋，可側向扶持受壓縱筋、限制其沿柱長的挫屈，亦可拘束核心混凝土、限制沿著鋼筋劈裂，因而在特定接合或錨定情況有利於維持握裹作用。不是由箍筋直接承擔主要軸力，也不會改變鋼材本身的抗拉強度。",
+    "optionExplanations": [
+      "A 主軸向力由混凝土及柱縱筋共同承受，不由箍筋直接承擔。",
+      "B 橫向拘束可抑制劈裂並有利於維持握裹，且此選項列入正式給分。",
+      "C 構件有箍筋不會提高縱筋材料本身的抗拉強度。",
+      "D 箍筋直接提供縱筋側向支撐，避免受壓筋過早挫屈。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物混凝土結構設計規範》第十八章：地震柱橫向鋼筋",
+        "url": "https://www.nlma.gov.tw/uploads/files/34f8103d5ef2b7f82dde347c52758207.pdf#page=285"
+      }
+    ]
   },
   {
     "id": "97-construction-10",
@@ -952,7 +979,7 @@
     "id": "97-construction-15",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程估價",
     "question": "同規模、同性質的鋼骨構造(SS)、鋼骨鋼筋混凝土構造(SRC)及鋼筋混凝土構造(RC)工程, 造價最高者為:",
     "options": [
       "SS 造最貴",
@@ -976,7 +1003,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第15題答A或B者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -987,13 +1014,44 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼構、SRC 與 RC 造價比較",
+    "explanationSummary": "考選部接受 A 或 B；比較構造造價要固定樓層、規格、計價範圍及物價基準。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考選部第 15 題接受 A 或 B，沒有指明唯一費用排名。政府都更估算表有同一樓層及建材設備等級的案例顯示鋼骨高於 SRC 與 RC，但那是特定估算基準，不等於工程發包的全國排序。鋼骨構造有製造、吊裝及防火被覆成本，SRC 還有鋼骨與鋼筋混凝土的介面和工序，須依實際數量及單價估算。",
+    "optionExplanations": [
+      "A 部分政府估算表以鋼骨列最高；正式給分也接受 A。",
+      "B SRC 介面複雜且可能增加鋼材、配筋及工序，費用須實算；正式給分接受 B。",
+      "C RC 不能據此推定一定最高，參考同級估算表也未呈現此排序。",
+      "D 構造別會改變工料與設備需求，不是完全無關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署收錄建築工程造價基準單價表（民國 100 年物價基期）",
+        "url": "https://uract.nlma.gov.tw/uploads/rule/B31151001017000020.pdf?ver=1770688073#page=1"
+      },
+      {
+        "title": "都市更新共同負擔提列：不同構造別之工程估算例",
+        "url": "https://uract.nlma.gov.tw/uploads/rule/B265-11401-17398469461.pdf?ver=1747025589#page=11"
+      }
+    ]
   },
   {
     "id": "97-construction-16",
@@ -2308,7 +2366,7 @@
     "id": "97-construction-35",
     "year": 97,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構與機電介面",
     "question": "RC 構造,遇到水電空調消防等管線必須穿梁時,下列何處為最適位置?",
     "options": [
       "接近跨距中央處",
@@ -2332,7 +2390,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第35題答A或B者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2343,13 +2401,44 @@
     "originalQuestionLabel": "97 年建築構造與施工｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "管線穿梁位置與結構檢核",
+    "explanationSummary": "正式接受 A 或 B 其一；不能因是跨中或四分點便省略開孔補強設計。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考選部第 35 題更正接受 A 或 B，未列 AB 合選。梁柱接頭和梁端附近經常是剪力及耐震細部關鍵區，通常優先避開。跨中或四分點是否適合，仍依受力、梁上荷重、開孔尺寸與上下位置而定，宜檢討有效梁腹、主筋及箍筋是否受影響和需否補強。設計時最好先整合各專業管線，不得由現場逕自切斷鋼筋。",
+    "optionExplanations": [
+      "A 跨中對通常的梁端剪力而言較有利，仍須檢查跨中彎矩及上下開孔位置。",
+      "B 四分點可位於一些設計的可考慮穿梁區，但不能跳過剪力及局部補強檢核。",
+      "C 梁柱接頭是力傳遞與耐震配筋區，不應列為優先。",
+      "D 梁版接頭並未指定安全的縱向梁段與垂直孔位，不能只憑此認定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築構造與施工原題",
+        "url": "assets/97-construction/questions.pdf",
+        "page": 4,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "高雄市政府：RC 構造梁穿孔範圍及補強",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/411/relfile/74337/319203/9907c098-b96e-4572-b7e2-cbb58d65fd5b.pdf#page=72"
+      },
+      {
+        "title": "國土署：鋼骨鋼筋混凝土構造設備管線跨專業協調及梁孔補強",
+        "url": "https://www.nlma.gov.tw/uploads/files/d5379a671495190301c8cf82c2279245.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "97-construction-36",

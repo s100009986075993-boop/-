@@ -2906,7 +2906,7 @@
     "id": "98-law-43",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "申請實施都市更新事業之人數與土地及建築物所有權比例之計算,包括下列何者?",
     "options": [
       "計畫內之公有土地及建築物",
@@ -2938,7 +2938,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第43題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2948,13 +2948,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "同意比例的排除項與私有門檻",
+    "explanationSummary": "考期舊第12條的排除清單與第10、22條的私有同意門檻不能視為同一問題。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期第12條明列不計古蹟、政府代管及法院囑託查封等，未把公有土地寫在該條排除清單中。但第10、22條實際法定同意門檻以私有土地及私有合法建築物為基礎，不能由未列於第12條反推所有公產都計入私有比例。先分清事業參與和同意比例。考選部本題一律給分。",
+    "optionExplanations": [
+      "不在第12條排除清單，但仍非第10及22條所稱私有同意基礎",
+      "依法保存古蹟及聚落列於第12條第1款排除",
+      "查封、假扣押等列於第12條第4款排除",
+      "政府代管或地政機關列冊管理者列於第12條第3款排除"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜97年版都市更新條例第10、12、22條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070008&lnndate=20080116&lser=001#12"
+      }
+    ]
   },
   {
     "id": "98-law-44",
@@ -4217,7 +4244,7 @@
     "id": "98-law-62",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產保存法",
     "question": "有關文化資產保存法第二章古蹟、歷史建築及聚落之敘述,下列何者錯誤?",
     "options": [
       "政府機關辦理古蹟、歷史建築及聚落之修復或再利用有關之採購,應受政府採購法限制,但不得違反我國締結之條約及協定",
@@ -4241,7 +4268,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第62題答A或D者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4251,13 +4278,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "採購例外、開放參觀及古蹟遷移",
+    "explanationSummary": "以考期第25、27、32條及附則第103條分開查證，官方只接受A或D個別作答。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "當年的第25條要求按文化資產主管機關的辦法辦理，不受政府採購法限制，仍不得違反條約協定；第27條規定適度開放，第32條限制遷移拆除。D 所述會同訂定在當年確有法源，但位於附則第103條而非題幹指定第二章。考選部公告 A或D 各自給分，沒有列合選。",
+    "optionExplanations": [
+      "把修復採購寫成受政府採購法限制，與第25條相反；條約限制仍在",
+      "符合第27條對公有及接受補助私有個案的原則",
+      "符合第32條所列國防、重大建設及法定審議與核定例外",
+      "第103條附則有此舊制文字，但不屬第二章；不把現行主管機關回填舊題"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜94年版文化資產保存法第25、27、32、103條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=H0170001&lnndate=20050205&lser=001#25"
+      }
+    ]
   },
   {
     "id": "98-law-63",

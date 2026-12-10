@@ -2537,7 +2537,7 @@
     "id": "100-law-37",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關無障礙廁所盥洗室內之敘述,下列何者正確?",
     "options": [
       "應設置一處按鈕之緊急求助鈴",
@@ -2569,7 +2569,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第37題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2580,13 +2580,48 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙廁所門、鏡子、回轉與求助鈴",
+    "explanationSummary": "考期門淨寬至少80公分；迴轉、求助鈴、鏡面不能套用門寬的數字。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "依100年考期適用的97年規範及12月修正，第504.2點的廁所門出入口淨寬至少80公分；一般迴轉直徑至少150公分，鏡面底端與地板的基準為不大於90公分或依規設傾斜鏡，緊急求助按鈕另有兩處可達的位置要求。考選部本題一律給分，不把四項當皆是規範。",
+    "optionExplanations": [
+      "要求兩處可及的求助按鈕，不能讀為一處",
+      "迴轉直徑不得小於150公分，不是120",
+      "80公分為考期橫拉門的最小出入口淨寬",
+      "90公分才是一般鏡面底緣高度上限，不是80"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜97年無障礙設施設計規範第504點",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014068/ch02/type2/gov10/num1/Eg.pdf"
+      },
+      {
+        "title": "澎湖縣政府｜97年12月修正規範及第504.2點",
+        "url": "https://www.penghu-land.gov.tw/warehouse/%7B2EAA00E6-470E-47F9-9DEE-8B2DD2112C85%7D/970809360.pdf"
+      },
+      {
+        "title": "全國法規資料庫｜100年建築設計施工編第167條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20110630&lser=001#167"
+      }
+    ]
   },
   {
     "id": "100-law-38",
@@ -4626,7 +4661,7 @@
     "id": "100-law-66",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "公共工程若因可歸責於業主之緣故,致使工程停工、建築執照過期,若要完成本工程,下列敘述何者正確?",
     "options": [
       "建築師可要求承造廠商繼續施工,直到申請使用執照時補辦相關程序",
@@ -4646,7 +4681,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4657,13 +4692,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "停工後確認建照效期再辦復工",
+    "explanationSummary": "工程契約與建照效期是兩件事；先由主管機關確認可展期或須重新申請。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第53條規定建築期限及展期，逾法定展期條件仍未完工時執照失效。題目B是四項中同時處理法規手續與履約變更的作法，但若題言過期已達法定失效，不能當然補辦一般展期，而應確認合法重新申請等途徑並取得有效許可。業主可歸責性另影響契約，不會延長主管機關執照。",
+    "optionExplanations": [
+      "不可無有效許可先續建而在使用執照階段再補",
+      "先確認可依法展期、否則辦妥有效許可，再依工程契約變更及復工，是題意",
+      "重新招標本身不恢復建照效力，也不能從題設直接推定可終止",
+      "工程契約指示權不能取代建築許可"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 7,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜100年建築法第25、53條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070109&lnndate=20110105&lser=001#53"
+      }
+    ]
   },
   {
     "id": "100-law-67",

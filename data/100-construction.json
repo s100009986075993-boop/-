@@ -2622,13 +2622,13 @@
     "id": "100-construction-38",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
-    "question": "超過三十五公尺以上之建築物,考慮耐風壓性能,開口裝設平板玻璃,計算玻璃面積A之公式以何者為宜?",
+    "chapter": "玻璃構造",
+    "question": "超過三十五公尺以上之建築物，考慮耐風壓性能，開口裝設平板玻璃，計算玻璃面積 A 之公式以何者為宜？（p：風壓（kgf/m²），t：玻璃板厚（mm），α：板玻璃種別係數）",
     "options": [
       "A ≤ 30α/p",
       "A ≤ p/30α(t+t/4)",
-      "A ≤ 30α(t+t 2/4)/p",
-      "A ≤ p/30α(t+t 2/4)"
+      "A ≤ 30α(t+t²/4)/p",
+      "A ≤ p/30α(t+t²/4)"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -2642,7 +2642,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2653,13 +2653,41 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "玻璃面積、板厚與風壓的關係",
+    "explanationSummary": "注意原題風壓用 kgf/m² 且厚度項有平方，不宜混用以Pa定義的係數。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "原卷令 p 為風壓（kgf/m²）、t 為板厚（mm）、α 為種類係數；題用的容許面積關係為 A≤30α(t＋t²/4)/p，風壓升高時面積上限降低、板厚增加時上限增加。廠家技術資料以Pa表示相同形式，常數及玻璃構成係數依該文件定義，不可拿300直接代進本題kgf/m²。實際外牆另依支承、玻璃品項及適用風載規範驗算。",
+    "optionExplanations": [
+      "未含板厚項，不能表達題設的板厚效應",
+      "把風壓放在分子，且板厚括號少了平方項",
+      "符合題用單位和公式方向，保留板厚平方項",
+      "雖有厚度平方，但把風壓置於分子，與容許面積關係相反"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 6,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "日本板硝子｜平板玻璃容許風壓計算：公式結構及SI單位",
+        "url": "https://glass-wonderland.jp/cms/wp-content/themes/httpdocs/assets/pdf/g42-010.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "100-construction-39",
@@ -3029,7 +3057,7 @@
     "id": "100-construction-44",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋頂防水工程",
     "question": "下列有關油毛氈防水工法之現場作業,何者最不適當?",
     "options": [
       "屋頂版與女兒牆之角隅處以水泥砂漿粉刷成半徑5 公分之圓弧",
@@ -3053,7 +3081,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第44題答B或D者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3064,13 +3092,44 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "傳統油毛氈搭接與保護層伸縮縫",
+    "explanationSummary": "更正分別接受 B 或 D；周邊留縫與氈材搭接是不同細部。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 44 題正式接受 B 或 D，未列 BD。防水層上方的保護層需處理分割與周邊位移，但女兒牆完成面固定留六公分不是可套用的一般尺寸。傳統多層油毛氈的搭接須足夠且各層錯縫，不能憑「長邊 10、短邊 5」的通用口訣；桃園市政府的屋頂防水工規可核對該地的傳統油毛氈搭接作法，較新的改質卷材也有自己的接縫要求。",
+    "optionExplanations": [
+      "A 陰角做圓弧是為避免片材在銳角折損，圓弧尺寸須按工法規範。",
+      "B 周邊縫的尺寸與位置應依設計，固定取六公分不是通則。",
+      "C 保護層分區配網可配合伸縮分隔，鋼絲網不宜無控制地跨越位移縫。",
+      "D 短邊只有五公分不能當作一般符合工規的搭接尺寸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 8,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市工程施工規範：第 07505 章屋頂防水層",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=56ysMDc1MDXnq6Ag5bGL6aCC6Ziy5rC05bGkIFYxLjAgMjAxNzA2MDEucGRm&u=LzAwMS9VcGxvYWQvNjkvcmVsZmlsZS85OTQ2LzEwNTIvNzg4NWExOTctZWUxMi00NThjLWIyNTctMGFmYTQ5NDBiNDdjLnBkZg%3D%3D#page=4"
+      },
+      {
+        "title": "桃園市改質瀝青屋頂防水施工自主檢查",
+        "url": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/e0427f7e-3612-4a8e-8a56-58af5c08db37.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "100-construction-45",

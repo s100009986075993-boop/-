@@ -845,12 +845,12 @@
     "id": "103-construction-14",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築熱環境",
     "question": "材料的導熱係數k 值愈低者隔熱效益愈佳,下列隔熱材料之k 值何者最低?",
     "options": [
       "玻璃纖維",
       "保麗龍板",
-      "纖維隔隔音板",
+      "纖維隔音板",
       "岩棉"
     ],
     "answer": 0,
@@ -877,7 +877,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第14題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -888,13 +888,41 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "隔熱材料熱傳導係數的範圍與比較",
+    "explanationSummary": "本題一律給分；厚度相同時 k 值越低越好，但材料名稱無法決定 k 值排名。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "確定厚度及穩態傳熱條件時，單層熱阻 R＝d／k。不同玻璃纖維、發泡聚苯乙烯及岩棉的產品密度、溫度、含水與製程不同，表列 k 值不能由材料類名唯一推定；「纖維隔音板」也不指特定成分。建研所的隔熱資料庫會分列樣品、密度及比對值。原題未指定產品及試驗條件，考選部第 14 題最終一律給分。",
+    "optionExplanations": [
+      "A 玻璃纖維為低熱傳導材料類型，但不同產品不能當作同一 k 值。",
+      "B 保麗龍板常可提供良好隔熱，僅憑名稱不能一律排最低。",
+      "C 隔音板名稱側重用途，沒有指定纖維種類、厚密條件或 k 值。",
+      "D 岩棉的熱傳導率會隨密度及條件變化，產品規格與測試值比類名可靠。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：單一建築材料隔熱性能資料庫之建立",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC83NjYvMTQ0NzkyOTg0MzEucGRm#page=41"
+      }
+    ],
+    "manualTranscription": true
   },
   {
     "id": "103-construction-15",
@@ -2626,7 +2654,7 @@
     "id": "103-construction-40",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土試驗",
     "question": "有關直徑15cm 高30cm 之混凝土試體,下列敘述何者正確?",
     "options": [
       "脫模時間,不得早於15 小時,亦不得遲於30 小時,且須於溫度20°C至26°C之潮濕狀況下養護",
@@ -2658,7 +2686,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第40題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2669,13 +2697,44 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "標準圓柱試體的初期保護與正式養護",
+    "explanationSummary": "本題一律給分；脫模時間、運送時點和各養護階段的溫濕條件不可互相替代。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 40 題更正一律給分。15×30 公分只規定試體尺寸，不能單憑尺寸決定脫模時間和養護溫度。水利署工規要求工地製作試體先集中放置、靜置與保護，至少二十四小時後再運往實驗室，並依 CNS 1231 養護；其中「運送」不是「脫模」的同一條件。初期現場保護、拆模及實驗室標準養護需分別依相應版本執行。",
+    "optionExplanations": [
+      "A 15–30 小時與 20–26°C 的組合不能由試體尺寸推出。",
+      "B 工規所述至少二十四小時後運送，不能直接推為二十四至四十八小時的脫模窗。",
+      "C 不能把初養或其他試驗的溫度設定當成一切試體的脫模條件。",
+      "D 20–48 小時與 18–24°C 的組合，也不是只知直徑與高度即可確定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "水利署 03310 章結構用混凝土（民國 100 年版本：圓柱試體）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?attyear=100%E5%B9%B4&n=9334&s=10748"
+      },
+      {
+        "title": "美國 FHWA 材料試驗手冊：標準與現場養護、初期與最終階段",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/docs/federal-lands/materials/14216/field-materials-manual-2021.pdf#page=139"
+      }
+    ]
   },
   {
     "id": "103-construction-41",
@@ -3806,7 +3865,7 @@
     "id": "103-construction-57",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "預鑄外牆",
     "question": "PC 帷幕牆版片尺寸及接縫大小都應予以精確規劃設計,在容許誤差範圍內,一般接縫大小應在:",
     "options": [
       "5-15mm 之間",
@@ -3826,7 +3885,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3837,13 +3896,44 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 57 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預鑄混凝土帷幕板接縫的寬度與容差",
+    "explanationSummary": "題示一般接縫採約 20 至 30 mm；設計仍應由容差與封膠位移能力決定。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "預鑄板的接縫要同時吸收製造、安裝定位誤差及溫度或結構位移，並留出正確的背襯、填膠施工空間。PCI 建築預鑄混凝土資料的參考名義寬為約十九毫米，足以說明題目 B 約二十毫米量級的用意；亦有實尺度試驗以二十至三十毫米的接縫取得實際製造與安裝條件。這是一般規劃區間，不是臺灣所有 PC 帷幕牆的法定寬度。",
+    "optionExplanations": [
+      "A 5 至 15 mm 較窄，容差易把有效填縫寬度吃掉，不是本題的一般尺寸。",
+      "B 預鑄板常以約 20 mm 或附近量級規劃，與題示 20 至 30 mm 相符。",
+      "C 35 至 40 mm 可能是有較大位移需求的設計，不是題目問的一般區間。",
+      "D 45 至 50 mm 更寬，專案需另辦收邊、防水及接縫填充設計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 9,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "PCI：Architectural Precast FAQs 建築預鑄板的推薦名義接縫",
+        "url": "https://www.pci.org/GCPCI/GCPCI/Technical_Resources/FAQs/Architectural-Precast.aspx"
+      },
+      {
+        "title": "預鑄混凝土外牆實尺度試驗：板間安裝容差與 20–30 mm 縫寬",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/13632469.2026.2677799"
+      }
+    ]
   },
   {
     "id": "103-construction-58",
@@ -3915,7 +4005,7 @@
     "id": "103-construction-59",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土與鋼筋施工",
     "question": "有關鋼筋混凝土工程梁柱搭接及施工縫規劃原則,下列何者錯誤?",
     "options": [
       "建築物柱主筋搭接採用續接器時,最好採用跳層續接,若無法跳層續接時至少錯開75 cm 以上",
@@ -3943,7 +4033,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第59題答A或B或AB者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3954,19 +4044,50 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼筋續接位置及施工縫",
+    "explanationSummary": "官方更正接受 A、B 或同選 AB；受拉鋼筋搭接及續接器須看設計，不可套用固定錯開值及跨中位置。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "搭接把鋼筋力透過握裹傳給混凝土再回到另一支鋼筋，而機械續接由接頭傳力。續接規格、位置與錯開應依系統種類、圖說、受力與相關耐震限制，不能只記跳層或一律 75 cm。簡支梁在重力下跨中正彎矩通常最大，下層筋在該區域受拉，不能將梁中央概括為低應力搭接處。一般非預力梁、板施工縫取跨度中央三分之一以避開典型高剪力區，並核對實際設計與施工規定。",
+    "optionExplanations": [
+      "A：採機械續接器要按續接器種類及設計，不是所有不能跳層的柱筋一律錯開 75 cm。",
+      "B：把下層鋼筋搭在簡支梁中央會落到重力正彎矩最大區附近；上層筋也應看彎矩包絡。",
+      "C：懸臂固定端附近上層主筋是重要受拉筋，不可任意在危險區搭接；原句不宜當成一切施工情境的通用禁令。",
+      "D：原文只寫「跨度 1/3 範圍內」，一般非預力規定說的是「中央」三分之一，並非任取一段。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 10,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜結構物鋼筋機械式續接性能研究，續接配置",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xOTU5LzE0NDc5MzAwNjAxLnBkZg%3D%3D#page=8"
+      },
+      {
+        "title": "國土管理署｜結構混凝土施工規範，6.2.2施工縫",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=58"
+      }
+    ]
   },
   {
     "id": "103-construction-60",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "混凝土澆置無法在一天內完成,需要設置施工縫時,其設置原則,下列說明何者錯誤?",
     "options": [
       "版或梁之施工縫應設置於其跨度中央1/3 範圍內",
@@ -3994,7 +4115,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第60題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4005,13 +4126,44 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 60 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "大梁施工縫的梁寬基準與方向",
+    "explanationSummary": "正式接受 B、D 或 BD；大梁離相交小梁按梁寬，不是跨度中央的兩倍深寬。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 60 題最終更正接受 B、D 或合選。一般樓板及梁施工縫在跨度中央三分之一；遇大梁與小梁交會，施工縫應離相交小梁至少兩倍梁寬。不能把基準點改成大梁跨度中央，也不能把梁寬寫成深寬。縫面通常與主要縱筋垂直，稱成 180 度無法表達此要求；實際仍按設計與監造指示。",
+    "optionExplanations": [
+      "A 中央三分之一是梁板施工縫的一般位置。",
+      "B 大梁基準是相交小梁位置，距離使用梁寬，不是跨度中央的深寬。",
+      "C 考題指柱牆與上下樓板、梁或基礎相接的水平接縫位置。",
+      "D 180 度表示平行反向，不是施工縫面與縱筋通常應採的垂直關係。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 10,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部水利署：第 03310 章結構用混凝土（施工縫）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748&sms=9191"
+      },
+      {
+        "title": "國土署《結構混凝土施工規範》",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf"
+      }
+    ]
   },
   {
     "id": "103-construction-61",

@@ -1948,7 +1948,7 @@
     "id": "114-law-27",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則有關基地內通路之規定,下列敘述何者錯誤?",
     "options": [
       "以基地內通路為進出道路之建築物,其總樓地板面積合計在 1000 平方公尺以上者,通路寬度為 6 公尺",
@@ -1976,7 +1976,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第27題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1987,13 +1987,44 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基地內通路、私設通路與法定空地",
+    "explanationSummary": "大型案的6公尺、一般10至未滿20公尺長的3公尺，以及穿越深度15公尺是不同門檻。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第163條第2項把一般10至未滿20 m的通路寬設3 m，服務合計樓地板面積達1,000 m²的案件則查6 m門檻。通路為連通建築線而穿越同基底建築物地面層，深度上限15 m。第163條的容積管制章與第2-1條私設通路可計入35 m範圍各有條件，不能互相取代。考選部接受 B、D 或 B與D。",
+    "optionExplanations": [
+      "以通路進出且服務的建築合計面積達門檻時查6 m",
+      "第163條本身有可計法定空地文字；若適用第2-1條私設通路則另有35 m範圍，仍保留官方給分",
+      "一般10至未滿20 m的通路查3 m，但先排除附加放寬或加寬條件",
+      "兩處相關條文的穿越深度均以15 m為上限，不是12 m"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築設計施工編第163條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=163"
+      },
+      {
+        "title": "全國法規資料庫｜建築設計施工編第2-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=2-1"
+      }
+    ]
   },
   {
     "id": "114-law-28",

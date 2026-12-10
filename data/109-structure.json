@@ -1422,7 +1422,7 @@
     "id": "109-structure-22",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土構造",
     "question": "關於鋼筋混凝土預鑄工法之敘述,下列何者最不適當?",
     "options": [
       "預鑄工法的優點為,於工廠內進行混凝土澆置及養護,可製造出高品質、高強度之混凝土構材",
@@ -1453,7 +1453,7 @@
     ],
     "allAward": true,
     "explanation": "第22題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1464,13 +1464,44 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預鑄製造、運輸與接合是三個品質階段",
+    "explanationSummary": "以各階段的條件判斷，不能把工廠製造、縮工期或續接器視為無例外。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "工廠環境便於管制澆置與養護，但不保證每一構材達到高強。搬運支點、綁紮及吊裝會改變構材作用與可能損傷，不能把混凝土材料強度等同運輸後構件承載性能。預鑄常可重疊製造與現場工序；接合形式仍按結構設計、施工與容差選擇。考選部本題一律給分。",
+    "optionExplanations": [
+      "工廠能改善一致性，高強仍需配比、養護、檢驗共同達成",
+      "運輸可能使構件損傷或影響其承載，不代表完好混凝土的材料強度必然改變",
+      "可縮短現場施工期，但仍受產製、交運與吊裝排程制約",
+      "機械續接器可用，但尚有不同接合方式，不能泛指所有預鑄項目"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜混凝土設計規範 4.12 節預鑄各工況技術參考",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130219-1.pdf#page=60"
+      },
+      {
+        "title": "國土管理署｜預鑄構件不同接合及鋼筋續接例",
+        "url": "https://www.nlma.gov.tw/uploads/files/c3966af832c2949155554e6ee3f50c7d.pdf#page=40"
+      }
+    ]
   },
   {
     "id": "109-structure-23",

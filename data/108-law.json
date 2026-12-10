@@ -1251,7 +1251,7 @@
     "id": "108-law-18",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法及其相關子法,有關免由建築師設計監造或營造業承造,及免申請建築執照等事宜,下列敘述何者錯誤?",
     "options": [
       "建築物及雜項工作物造價在一定金額以下或規模在一定標準以下者,得免由營造業承造",
@@ -1279,7 +1279,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第18題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1290,13 +1290,44 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "免專業設計、免承造與免請照的界線",
+    "explanationSummary": "法第16條是免專業工作的授權，第25條原則仍須領照；農舍另查適用規則。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "小型建築或雜項工作物在第16條及地方標準下得免由建築師或營造業辦理，不等於免申請執照。第19條政府標準圖樣可免建築師設計與簽章。原有農舍45 m²以下平房的免照另見實施區域計畫地區建築管理辦法第7條，仍受區域、建蔽率及樓地板面積限制。官方接受 B、D 或 B與D。",
+    "optionExplanations": [
+      "符合第16條及地方自治標準者可免由營造業承建",
+      "建造執照原則不能由第16條直接免除",
+      "依法選用政府制訂標準圖樣申請時，可依第19條免建築師設計及簽章",
+      "只有明確落入第7條的適用範圍並滿足後半條件才可能免，不能推成全國所有農舍一律免照"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第16、19及25條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=16"
+      },
+      {
+        "title": "全國法規資料庫｜實施區域計畫地區建築管理辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070123&flno=7"
+      }
+    ]
   },
   {
     "id": "108-law-19",
@@ -4014,7 +4045,7 @@
     "id": "108-law-56",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用",
     "question": "依非都市土地開發審議作業規範規定,有關非都市土地開發後基地內之透水面積,下列敘述何者正確?",
     "options": [
       "住宅社區開發後基地內之透水面積,山坡地不得小於扣除不可開發區及保育區面積後剩餘基地面積的60%,平地不得小於35%",
@@ -4096,7 +4127,7 @@
     "allAward": false,
     "excludeFromAccuracy": true,
     "explanation": "第56題答A或B或C或D或AB或AC或AD或BC或BD或CD或ABC或ABD或ACD或BCD或ABCD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4107,13 +4138,48 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "審議作業規範總編透水面積",
+    "explanationSummary": "總編一般山坡地基準為扣除後剩餘面積50%，平地為30%，特殊條件另列。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期內政部彙整的作業規範總編第32點，一般山坡地透水面積以扣掉不可開發區及保育區後剩餘面積的50%為最低；平地一般30%。委員會認定無礙安全及特定地下水補注敏感區另按規定判斷，實際也須確認適用專編。考選部接受四個選項的任何非空組合，給分不等於四組比例均法定。",
+    "optionExplanations": [
+      "60%及35%並非第32點一般基準",
+      "40%及25%並非第32點一般基準，不能以設施類別自行套值",
+      "平地30%與總編相同；山坡地總編是50%，不是60%",
+      "50%及30%符合總編數值，但仍應先辨認特殊適用範圍與條件"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 6,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部｜108年法規彙編所載非都市土地開發審議作業規範總編第32點",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/%E5%AE%97%E6%95%99%E6%B3%95%E4%BB%A4%E5%BD%99%E7%B7%A8%E7%AC%AC6%E7%89%88%E5%85%A8_2.pdf#page=682"
+      },
+      {
+        "title": "國土管理署｜非都市土地開發審議作業規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/10"
+      },
+      {
+        "title": "全國法規資料庫｜非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      }
+    ]
   },
   {
     "id": "108-law-57",

@@ -1456,7 +1456,7 @@
     "id": "111-construction-22",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材與鋼構施工",
     "question": "有關鋼結構構件製作與加工之敘述,下列何者錯誤?",
     "options": [
       "一般鋼材加熱整型或彎曲加工之溫度不得超過攝氏750 度",
@@ -1484,7 +1484,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第22題答A或D或AD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1495,13 +1495,44 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼材熱整型、開槽與冷彎",
+    "explanationSummary": "官方接受 A、D 或同選 AD；一般鋼材的考題規範上限不是 750°C，冷彎後相關處理也不是只顧外側。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "依考題對應的鋼構造建築物鋼結構施工規範第三章，一般鋼材加熱整型或彎曲加工不得超過 650°C；特殊鋼種和特定工序另核其溫度限制。鋼板機械冷彎通常檢查內側彎曲半徑大於兩倍板厚，原規範文字並要求內外側適當加熱處理。另有公共工程個別章節採不同冷彎細節，實作須查適用版圖說與規範，不能以考題溫度代替施工程序。",
+    "optionExplanations": [
+      "A：將該規範一般鋼材熱加工上限寫成 750°C，超出原文 650°C。",
+      "B：板件開槽可用機械方法或合適熱切割，依圖說維持開槽形狀及切割面品質。",
+      "C：預拱可見機械冷壓或熱加工整型，依構件、設計及允差選擇。",
+      "D：內半徑 2 倍板厚有依據，但題列只提外側，與該條寫內外側的處理範圍不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構施工規範，第三章第3頁",
+        "url": "https://www.nlma.gov.tw/uploads/files/182fbd64201ebdf567f657ebff75b232.pdf#page=3"
+      },
+      {
+        "title": "行政院公報｜公布鋼結構施工規範，第三章",
+        "url": "https://gazette.nat.gov.tw/egFront/fileView.do?fileName=c6a92ac4629e47c67a77ea04b02a320b6e9f562848ef917e3d38302887adc2537d145786744089a8&fileType=fileroot#page=11"
+      }
+    ]
   },
   {
     "id": "111-construction-23",
@@ -3459,13 +3490,13 @@
     "id": "111-construction-52",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙樓梯",
     "question": "下列樓梯扶手細部詳圖,何者不符合無障礙設計規範?",
     "options": [
-      "木製扶手 0金屬欄杆 588 止滑條 5",
-      "3 木製扶手 5玻璃欄杆 587 止滑條 01",
-      "8.5 木製扶手金屬欄杆 58 止滑條",
-      "3 木製扶手玻璃欄杆 508 8 止滑條 5"
+      "圖示 A",
+      "圖示 B",
+      "圖示 C",
+      "圖示 D"
     ],
     "answer": 1,
     "acceptedAnswers": [
@@ -3487,7 +3518,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第52題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3498,7 +3529,7 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/111-52.webp",
@@ -3510,7 +3541,43 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "扶手握持淨間隔與高度基準",
+    "explanationSummary": "官方接受 B、D 或 BD；兩圖扶手與玻璃欄板所示的間隔只有 3 公分。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 52 題更正接受 B、D 或 BD。第 207.3.2 節規定扶手鄰近牆壁時，與壁面間隔至少五公分，扶手上緣也需留淨空。原圖 B、D 為近接連續的玻璃欄板，手指握持側間隔標 3 公分，其手部空間受限；A 和 C 的構造並非同一個 3 公分玻璃間距情形。量高度須從梯級鼻端到扶手上緣，不以欄板頂部取代。",
+    "optionExplanations": [
+      "A 圖為金屬欄杆和木扶手，從踏面的高度是圖示 85 公分，未見玻璃側三公分限制。",
+      "B 原圖玻璃欄板與扶手僅三公分；高度的局部 75 並非本題主要間距錯誤。",
+      "C 圖列的近側尺寸為八點五公分，高度 85 公分，沒有 B、D 的問題。",
+      "D 原圖也在玻璃欄板與木扶手位置標示三公分，握持淨空不足。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：建築物無障礙設施設計規範沿革與勘誤",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/927"
+      },
+      {
+        "title": "內政部國土署：第 207 節扶手與第 304 節樓梯梯級",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1070820550.pdf#page=30"
+      },
+      {
+        "title": "國土署：樓梯欄杆裝設扶手之技術規則與無障礙條件",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6726"
+      }
+    ]
   },
   {
     "id": "111-construction-53",
@@ -5057,7 +5124,7 @@
     "id": "111-construction-75",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "構造選型",
     "question": "規模相同時,SRC、SS、RC 構造施工之特性比較,下列何者錯誤?",
     "options": [
       "SS 構造工期較SRC、RC 構造工期短",
@@ -5085,7 +5152,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第75題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5096,13 +5163,44 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 75 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼構、SRC、RC 的造價、工期、自重及耐震性",
+    "explanationSummary": "正式接受 B、D 或 BD；構造材料不能直接決定造價或耐震排名。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 75 題正式更正接受 B、D 或其合選。政府同等樓層級距的造價表有鋼骨高於 SRC 的案例，因此 B 的固定排名不成立。鋼構可透過工廠製作與現場組裝減少濕式作業，常能減少自重；整體工期、自重仍取決於構件數量、樓版、工序等。耐震則須核對構架、節點延性、傳力路徑，不能以構造名稱斷定鋼骨一定較好。",
+    "optionExplanations": [
+      "A 鋼骨工廠製造與現場組立可提高速度，但是否全工程較短仍要看進度關鍵。",
+      "B SRC 可能工序多但造價受配置與單價影響，政府估算有鋼骨更高情形。",
+      "C 較多濕式混凝土的 RC 常較重；若要和 SRC 比較，仍須核算總構材、外牆與樓版。",
+      "D 能滿足目標的耐震設計取決於系統和細部，鋼骨標籤不是性能排序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署收錄各樓層及構造別工程造價標準單價表",
+        "url": "https://uract.nlma.gov.tw/uploads/rule/B31151001017000020.pdf?ver=1770688073#page=1"
+      },
+      {
+        "title": "內政部建研所構造別性能比較",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=5bu656%2BJ54mp6aCQ6ZGE546H5oiQ5p6c5aCx5ZGK5pu477yI5YWo77yL6ZmE6YyE77yJLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDA0L3JlbGZpbGUvOTQ4OS8zMTU2MzUvZGM0MjQ1ZjMtMzYyOC00MTE3LWE3ZTAtOWVlYTYwMThkMDlhLnBkZg%3D%3D#page=16"
+      }
+    ]
   },
   {
     "id": "111-construction-76",

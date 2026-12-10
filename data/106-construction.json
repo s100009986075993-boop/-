@@ -77,7 +77,7 @@
     "id": "106-construction-02",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火建材",
     "question": "有關耐燃材料之敘述,下列何者錯誤?",
     "options": [
       "玻璃可以視為耐燃一級材料",
@@ -109,7 +109,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第2題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -120,13 +120,44 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "以實際材料及試驗判定耐燃等級",
+    "explanationSummary": "正式更正一律給分；材料名稱、耐燃分級與組合構造耐火時效不是同一件事。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 2 題考選部最終一律給分。建築技術規則列玻璃為不燃材料之一，耐燃一、二、三級的試驗要求則由 CNS 標準判定。矽酸鈣板確可用作耐燃建材，但不同板材、飾面和複合構造不能只看主材料名稱，應查檢驗等級。耐燃並不等於技術規則認定的整體構件防火時效，也不等於在任何條件下完全不燃燒。",
+    "optionExplanations": [
+      "A 普通玻璃列在不燃材料項下，含膜或有機飾面複合製品仍須看適用認定。",
+      "B 耐燃三級表示特定試驗條件下達成一定性能，不表示永不燃燒。",
+      "C 木質材料可經製程或處理使特定產品達到耐燃要求，須按試驗認定。",
+      "D 矽酸鈣板是常見候選材料，但「均為」耐燃一級不能從材料名稱直接推出。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部標準檢驗局：耐燃建材分級及試驗方法問答",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Data/f1457513222050.pdf#page=1"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 1 條：不燃材料",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=1"
+      }
+    ]
   },
   {
     "id": "106-construction-03",
@@ -1912,13 +1943,13 @@
     "id": "106-construction-29",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "景觀工程",
     "question": "基地上現有大樹如因規劃設計需要必須整地時,下列圖示何者正確?",
     "options": [
-      "斷根溝原高程整地高程整地高程 3m",
-      "斷根溝原高程整地高程整地高程 3m",
-      "直接整地原高程整地高程整地高程",
-      "斷根溝原高程整地高程整地高程"
+      "圖示 A",
+      "圖示 B",
+      "圖示 C",
+      "圖示 D"
     ],
     "answer": 1,
     "acceptedAnswers": [
@@ -1932,7 +1963,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1943,7 +1974,7 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/106-29.webp",
@@ -1955,7 +1986,35 @@
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "保留樹木的根域與原地盤高程",
+    "explanationSummary": "以樹冠投影判讀根域，不宜把保護範圍套用成樹幹旁固定三公尺。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "原圖 B 以樹冠寬為判斷範圍，將整地高差留在根域周邊，盡量保留樹木原生地盤高程，較能避免樹幹旁直接切根或覆土。這是相對比較，不表示只保留至樹冠邊就一定符合地方規範。臺北市受保護樹木的規定還要考量樹冠水平投影外圍，並依條件提送保護計畫；適用範圍須另行核對。",
+    "optionExplanations": [
+      "A 圖定三公尺且靠近樹幹開斷根溝，未考量較寬的根域。",
+      "B 以整個樹冠寬控制整地邊界，四圖中最能保全根域與原高程。",
+      "C 定三公尺且直接整地，圖示切入左側根域。",
+      "D 兩側斷根空間仍很靠近主幹，不能以固定三公尺取代根域調查。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 3,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市受保護樹木保護作業要點：樹冠水平投影",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL029831"
+      }
+    ]
   },
   {
     "id": "106-construction-30",

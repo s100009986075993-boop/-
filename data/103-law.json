@@ -5185,7 +5185,7 @@
     "id": "103-law-72",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產保存法",
     "question": "依古蹟土地容積移轉辦法,有關古蹟土地與移轉容積之敘述,下列何者錯誤?",
     "options": [
       "送出基地可移出之容積,經內政部都市計畫委員會審議通過後,以移轉至同一都市主要計畫地區或區域計畫地區之同一直轄市、縣(市)內之其他任何一宗可建築土地建築使用為限",
@@ -5213,7 +5213,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第72題答A或D或AD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5224,13 +5224,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "古蹟土地容積移轉範圍、審議與分次上限",
+    "explanationSummary": "普通移轉與跨主要計畫需審議有別，分次移入仍受法定上限。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期古蹟土地容積移轉辦法第5條的通常範圍是同一都市主要計畫地區，或區域計畫地區同一直轄市、縣市；經內政部都市計畫委員會審議，例外可移到同縣市其他主要計畫地區。第4條扣非古蹟已建容積；第9條准送出分次及接受分次，但接受仍受第7條上限。考選部接受A、D或兩者。",
+    "optionExplanations": [
+      "把第5條的一般地理限制與另需審議的例外寫成同一個必經程序",
+      "符合第4條要求扣掉非古蹟的既有建築容積",
+      "是第4及第9條的送出定義與得分次移出原則",
+      "第9條許分次接收，但明有第7條上限；官方列為給分項，不把它讀成無上限"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜103年考期適用古蹟土地容積移轉辦法第4至9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070029&lnndate=20120517&lser=001#4"
+      }
+    ]
   },
   {
     "id": "103-law-73",

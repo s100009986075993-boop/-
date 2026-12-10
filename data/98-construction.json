@@ -2928,7 +2928,7 @@
     "id": "98-construction-44",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材與鋼構施工",
     "question": "有關鋼構造施作精度,下列敘述何者最不適當?",
     "options": [
       "鋼骨工程精度檢討,有豎立精度(水平精度)與組立累積精度(層級精度)",
@@ -2948,7 +2948,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2959,13 +2959,44 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "組立測量及日照溫差",
+    "explanationSummary": "本題選 B。傍晚氣溫下降，不代表受日照鋼材兩側已達熱平衡；量測應選構件溫度均勻的時段並確認基準。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "鋼材均勻升溫會伸長，單側日照造成的不均勻升溫更會使構件暫時彎曲。精度檢查宜選受日照前的清晨等溫度較均勻時段；若以溫差修正長度，應量構件本身溫度，而不只看氣溫。公路工程實測紀錄以清晨作直線、垂直與拱度的參考，並非所有鋼構案的法定時刻。施工仍須看核定測量計畫、設計公差及安裝條件。",
+    "optionExplanations": [
+      "A：豎立偏差可用各樓層柱控制點對同一垂直基準的水平偏移表達；另量測組立後累積標高偏差。",
+      "B：傍晚可能仍保留早先不均勻受熱，固定在此時量測不能排除日照熱變形。",
+      "C：載重使鋼柱彈性縮短，焊接也有收縮，兩者與製作偏差均可能逐層累積。",
+      "D：較多跨可分區做定位、量測及調整，但各區仍應以一致控制網閉合，避免累積誤差。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 6,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "公路局｜《臺灣公路工程》第40卷第10期：鋼橋預裝實測與溫差修正",
+        "url": "https://ws.thb.gov.tw/001/Upload/OldFile/resource/html/doc/%E5%87%BA%E7%89%88%E5%93%81-%E5%8F%B0%E7%81%A3%E5%85%AC%E8%B7%AF%E5%B7%A5%E7%A8%8B/%E7%AC%AC40%E5%8D%B7%E7%AC%AC10%E6%9C%9F.pdf#page=36"
+      },
+      {
+        "title": "國土管理署｜鋼構造建築物鋼結構施工規範，第九章安裝及精度",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/157"
+      }
+    ]
   },
   {
     "id": "98-construction-45",
@@ -4128,7 +4159,7 @@
     "id": "98-construction-62",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "一般牆或柱之混凝土施工縫應設置於:",
     "options": [
       "梁之底面",
@@ -4160,7 +4191,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第62題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4171,13 +4202,44 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "牆柱施工縫的水平位置",
+    "explanationSummary": "本題正式一律給分；依一般規範應區分上方梁板底及下方樓板或基腳頂。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考選部第 62 題最終註明一律給分。結構混凝土施工規範對牆柱的典型施工縫位置為上方樓板或梁底，或下方基腳、樓板頂面；要維持結構整體、受力連續與止水要求，不可按班次或固定樓高比例任意停工。梁底是選項中與規範所列直接對應的位置，但不能據此改回單一答案。",
+    "optionExplanations": [
+      "A 上方梁底是一般牆柱施工縫可對應的位置。",
+      "B 梁下固定一公尺並非此類施工縫的一般標準。",
+      "C 樓高一半以下不是規範的判斷方法。",
+      "D 樓高三分之一以下亦不是固定條件，梁跨區間規則不宜移用至柱高。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部水利署：第 03310 章結構用混凝土（施工縫）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748&sms=9191"
+      },
+      {
+        "title": "國土署《結構混凝土施工規範》",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf"
+      }
+    ]
   },
   {
     "id": "98-construction-63",
@@ -4883,7 +4945,7 @@
     "id": "98-construction-73",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "工程估價",
     "question": "下列何者屬於建築工程發包的直接成本?",
     "options": [
       "保險費",
@@ -4915,7 +4977,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第73題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4926,13 +4988,44 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "直接工程成本與業主前置費用",
+    "explanationSummary": "本題一律給分；在公共工程參考估價架構中，施工安全衛生屬直接工程成本。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 73 題正式一律給分。依工程會估算架構，工地安全衛生支出可列工程建造費的直接工程成本，如為獨立的勞安分項仍可能由契約另列；設計監造與前期鑽探則要看是否列為業主委託或另發包，保險通常另見於相應項目。題目只說建築工程發包，未指定契約分項和估價架構，不宜把給分當成通用分類約定。",
+    "optionExplanations": [
+      "A 工程保險可單列或依契約納入費用，不能一律等同直接施工工料。",
+      "B 設計、監造通常是另列業主技術服務，不是施工分項的材料或工資。",
+      "C 業主前期鑽探屬調查；若鑽探另作專案工作，其契約當然可有直接費。",
+      "D 工程會估算架構明列施工中工地安全衛生費為直接工程成本。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 8,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公共工程委員會公共建設工程經費估算編列手冊",
+        "url": "https://www.pcc.gov.tw/content/index?eid=5202&lang=1&type=C"
+      },
+      {
+        "title": "高雄市政府水利局：工程經費按直接工程、前置作業等編列案例",
+        "url": "https://wrb.kcg.gov.tw/FileDownLoad/FileUpload/20220417112820756571.pdf#page=133"
+      }
+    ]
   },
   {
     "id": "98-construction-74",

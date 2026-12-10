@@ -805,7 +805,7 @@
     "id": "99-law-12",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "承包商無特殊理由逾期完工,依公共工程契約範本,被業主處以逾期罰款時,對監造建築師的服務費,下列敘述何者正確?",
     "options": [
       "依相同比率,扣罰建築師之服務費",
@@ -829,7 +829,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第12題答B或D者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -839,13 +839,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工程逾期違約金與監造延長服務費",
+    "explanationSummary": "分清工程契約承商的違約金與技術服務契約的延長費用。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "承造廠商的逾期違約金依工程契約計，不會自動依同一費率轉扣另一份監造契約。假如延長的監造工作不可歸責於該監造服務廠商，且機關核可，技術服務計費辦法容許另加超期監造的相關費。是否已有履約遲延或監造疏失另看責任與契約。官方只接受B或D個別作答。",
+    "optionExplanations": [
+      "沒有以承造契約同一比率自動扣監造費的通則",
+      "兩份契約的費用與責任基礎不同，不能因承商有罰款即認監造受同一罰款",
+      "不能僅憑承商逾期即推定監造有可扣的責任或已作成約定",
+      "無可歸責監造方且機關核可時，可按超期必要工作議計"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜99年機關委託技術服務廠商評選及計費辦法第31條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=A0030077&lnndate=20100115&lser=001#31"
+      }
+    ]
   },
   {
     "id": "99-law-13",
@@ -3752,7 +3779,7 @@
     "id": "99-law-54",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "某聯合建築師事務所,建築師甲簽訂設計監造契約,建築師乙負責簽證。如有違法情節並被交付懲戒時,下列敘述何者正確?",
     "options": [
       "簽約建築師甲應交付懲戒",
@@ -3772,7 +3799,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3782,13 +3809,48 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "聯合事務所簽約角色與專業簽證責任",
+    "explanationSummary": "懲戒針對承辦人的違反職務行為，非僅看契約簽名或合夥名冊。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "若本題違法情節是乙承辦並違法簽證的事項，移付懲戒對象是該簽證建築師。建築法第34條把部分技術項目交由建築師或專業技師簽證負責，建築師法第21條則按承辦行為負責。若甲另有實際承辦或監造違規，仍應按事實與法定要件另行判斷，不能解成甲一律無責。",
+    "optionExplanations": [
+      "只簽設計監造契約沒有當然證明甲涉入這次違規簽證",
+      "依題設作為違規簽證的承辦者，乙是懲戒對象",
+      "不因兩人同事務所即自動對兩人同時移付",
+      "合夥關係不等於每人都作出違法簽證"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築師法第21條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=21"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第34條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=34"
+      },
+      {
+        "title": "新北市法規資料庫｜101年度訴字第330號，簽證責任與移送懲戒",
+        "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC02.aspx?RCODE2=B0000054&RNO=1&rtype=J2"
+      }
+    ]
   },
   {
     "id": "99-law-55",

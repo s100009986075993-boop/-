@@ -2911,7 +2911,7 @@
     "id": "109-construction-43",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "智慧建築",
     "question": "智慧建築中各項設施之整合管理以確保系統的可靠性、安全性、使用方便性,係屬下列何種指標?",
     "options": [
       "綜合佈線",
@@ -2939,7 +2939,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第43題答C或D或CD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2950,13 +2950,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "系統整合與設施管理指標",
+    "explanationSummary": "考選部接受 C、D 或 CD；題幹同時描述了技術整合與營運管理。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "109 年考試可參照 2016 年版智慧建築評估手冊。系統整合指標著重各控制系統的介面、資料互通與整合平台；設施管理指標著重管理者對各項設備的使用、維護及營運績效。題幹只寫「整合管理」又要求可靠安全及方便，沒有把技術平台與營運管理限定開來，最終給分接受 C、D 或合選 CD。",
+    "optionExplanations": [
+      "A 綜合佈線是語音、資料、控制訊號等物理傳輸架構，不專指跨系統管理。",
+      "B 資訊通信著重通信網路與服務能力，並非把各設施納入管理的指標。",
+      "C 控制系統、介面及平台統合，符合題幹技術面，列入正式給分。",
+      "D 使設施可操作、持續可靠且易於維護歸入設施管理，也列入正式給分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 6,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所《智慧建築評估手冊》2016 年版",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/news_file/%E6%99%BA%E6%85%A7%E5%BB%BA%E7%AF%89%E8%A9%95%E4%BC%B0%E6%89%8B%E5%86%8A2016%E5%B9%B4%E7%89%88-%E5%88%8A%E7%99%BB%E7%B6%B2%E7%AB%99.pdf"
+      },
+      {
+        "title": "建研所研究：2016 年版八項指標及評估內容",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/327830/6f5d7900-fe2f-42b8-ad5e-fab4532077ed.pdf#page=23"
+      }
+    ]
   },
   {
     "id": "109-construction-44",
@@ -5021,7 +5052,7 @@
     "id": "109-construction-73",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "模板工程",
     "question": "下列何種木材是工地木模板中,散模的主要材料來源?",
     "options": [
       "柚木",
@@ -5049,7 +5080,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第73題答C或D或CD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -5060,13 +5091,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "杉木和柳安木作為散模材料",
+    "explanationSummary": "正式接受 C、D 或 CD；工程會及地方施工規範均列杉木或柳安。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 73 題更正答 C、D 或 CD 均給分。工程會 109 年模板教材會把杉木、柳安等列為典型木模板材料；臺北市工程規格對模板條也舉杉木或柳安。使用何種木料仍需確認規格、強度、缺陷及濕度，並依模板受力與支撐設計，不是產地或木種的名字一樣即可任意替換。",
+    "optionExplanations": [
+      "A 柚木不是引用規格列舉的典型散模用木料。",
+      "B 桃花心木常見於家具或木作，不是規格例列之工地模板條材料。",
+      "C 杉木有工程文件可佐證為典型材料，列在正式給分。",
+      "D 柳安亦在相同施工資料列舉，故官方可單選 D 或與 C 合選。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 10,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公共工程委員會 109 年《鋼筋、模板、混凝土施工》教材",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5LiD56ugLemLvOeti%2BOAgeaooeadv%2BOAgea3t%2BWHneWcn%2BaWveW3pV8xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8yZDA4YTA3YS0yM2M4LTQwNDUtYmVlZi1kMzQxNzdhZGVkNzUucGRm#page=55"
+      },
+      {
+        "title": "臺北市施工技術規範：模板條杉木或柳安",
+        "url": "https://laws.gov.taipei/Law/File/0000365587#page=59"
+      }
+    ]
   },
   {
     "id": "109-construction-74",

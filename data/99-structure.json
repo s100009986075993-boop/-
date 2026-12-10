@@ -941,7 +941,7 @@
     "id": "99-structure-14",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "圖示為一懸過梁承受向下載重,則下列抗拉筋配置何者正確?",
     "options": [
       "圖示 A",
@@ -972,7 +972,7 @@
     ],
     "allAward": true,
     "explanation": "第14題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -982,7 +982,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-14.webp",
@@ -994,7 +994,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "懸出梁之彎矩正負與受拉鋼筋",
+    "explanationSummary": "有向下懸端力，左支承上側一定受拉；右跨是否有正彎矩還要看載重大小。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "令左懸端向下力為 F、懸長 a，則左支承截面彎矩為 −Fa，所以上側須有受拉鋼筋及適當錨定。右跨向下力若足以使支承右端反力為正，會有區域正彎矩與下側拉力；題未給兩力大小，不能讀出確切反曲點。考選部一律給分，以下只比圖示鋼筋走向而非施工詳設。",
+    "optionExplanations": [
+      "左支承畫成下側主筋，與懸端力造成的負彎矩受拉側相反",
+      "左支承一帶仍以底筋表示，不能承擔圖示負彎矩的上側受拉需求",
+      "支承近旁有上筋，但懸出段部分下折；是否仍充分或可截斷，不能只以圖判定",
+      "上筋連續覆蓋懸出段及左支承，併有跨內下筋；若右跨確有正彎矩則較合相應機制"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "伊利諾大學 Shi Lab｜懸出梁反力、剪力及彎矩示例",
+        "url": "https://www.shitaoshi.web.illinois.edu/resources/tools/05-overhanging-beams.html"
+      }
+    ]
   },
   {
     "id": "99-structure-15",

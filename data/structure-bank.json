@@ -6187,7 +6187,7 @@
     "id": "99-structure-14",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "圖示為一懸過梁承受向下載重,則下列抗拉筋配置何者正確?",
     "options": [
       "圖示 A",
@@ -6218,7 +6218,7 @@
     ],
     "allAward": true,
     "explanation": "第14題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -6228,7 +6228,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-14.webp",
@@ -6240,7 +6240,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "懸出梁之彎矩正負與受拉鋼筋",
+    "explanationSummary": "有向下懸端力，左支承上側一定受拉；右跨是否有正彎矩還要看載重大小。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "令左懸端向下力為 F、懸長 a，則左支承截面彎矩為 −Fa，所以上側須有受拉鋼筋及適當錨定。右跨向下力若足以使支承右端反力為正，會有區域正彎矩與下側拉力；題未給兩力大小，不能讀出確切反曲點。考選部一律給分，以下只比圖示鋼筋走向而非施工詳設。",
+    "optionExplanations": [
+      "左支承畫成下側主筋，與懸端力造成的負彎矩受拉側相反",
+      "左支承一帶仍以底筋表示，不能承擔圖示負彎矩的上側受拉需求",
+      "支承近旁有上筋，但懸出段部分下折；是否仍充分或可截斷，不能只以圖判定",
+      "上筋連續覆蓋懸出段及左支承，併有跨內下筋；若右跨確有正彎矩則較合相應機制"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "伊利諾大學 Shi Lab｜懸出梁反力、剪力及彎矩示例",
+        "url": "https://www.shitaoshi.web.illinois.edu/resources/tools/05-overhanging-beams.html"
+      }
+    ]
   },
   {
     "id": "99-structure-15",
@@ -13724,7 +13751,7 @@
     "id": "102-structure-05",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "圖示桁架系統之穩定與可定性質為何?",
     "options": [
       "不穩定",
@@ -13747,7 +13774,7 @@
     ],
     "allAward": false,
     "explanation": "第5題答C或D者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -13758,7 +13785,7 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/102-05.webp",
@@ -13770,7 +13797,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "平面桁架內外超靜定及支承辨識",
+    "explanationSummary": "先讀鉸與滾輪，再以桿數、反力分量與節點數核算。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "圖示兩端若均讀為鉸支承，則有4個反力分量；不將無接點符號的斜桿交叉讀作接點時，8根桿、5節點，超靜定度為8＋4−2×5＝2，且各部分以三角構成。若將其中一端另解為一向滾支，模型會得1，不能把假設混在同一計算中。考選部接受 C 或 D 的單獨作答，未公告理由。",
+    "optionExplanations": [
+      "按圖形的三角形剛化配置，不是只因有交叉就有機構",
+      "以兩鉸或一鉸一滾的兩種模型，皆比獨立平衡式多",
+      "一端若依另一種支承解讀僅提供一分量，則得1；官方給分",
+      "兩端鉸、4反力分量時，代入得2；官方亦給分"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "密西西比州立大學｜靜定及超靜定桁架計數與幾何條件",
+        "url": "https://www.ae.msstate.edu/vlsm/truss/statically_det_indet_trusses/statically_det_indet_trusses.htm"
+      }
+    ]
   },
   {
     "id": "102-structure-06",
@@ -23642,7 +23696,7 @@
     "id": "105-structure-28",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "下圖兩組平面構架中,所有構件EI 皆相同,若a、b 點皆位於構件中點,則下列敘述何者正確?",
     "options": [
       "兩者皆為靜不定結構",
@@ -23669,7 +23723,7 @@
     ],
     "allAward": false,
     "explanation": "第28題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -23680,7 +23734,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-28.webp",
@@ -23692,7 +23746,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙鉸斜桿與剛接構架的內力與變位",
+    "explanationSummary": "①斜桿是二力構件；以忽略軸變形的彈性分析比較位移。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "構架①的右斜桿兩端鉸且桿身無外載，所以 a 點只有軸力，剪力和彎矩均為零；構架②右端滾支不提供水平力，直柱 b 點有水平剪力 P。按圖以各桿 EI 相同、忽略軸變形進行線彈性分析，水平位移約為 δa＝0.134PL³/EI、δb＝0.0573PL³/EI。含顯著軸變形時須另外給 EA，不能只由 EI 外推。考選部接受 B、D 或 B與D。",
+    "optionExplanations": [
+      "①兩端外鉸並加內鉸可用分體靜力式求解；②有固定端及滾支，是一次超靜定",
+      "a 點為二力桿中點剪力零，b 柱身承擔 P，按大小比較較小",
+      "a 點彎矩零；b 點須按剛架分析，不以代數符號當絕對值大小",
+      "以題型慣用的忽略軸變形模型，a 的水平位移較大；實際剛度尚須看 EA"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 6,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "密西西比州立大學｜剛架與二力構件",
+        "url": "https://www.ae.msstate.edu/vlsm/truss/frames_and_machines/frames_and_machines.htm"
+      }
+    ]
   },
   {
     "id": "105-structure-29",
@@ -23849,7 +23930,7 @@
     "id": "105-structure-31",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依據我國混凝土結構設計規範,鋼筋混凝土構材相鄰主筋之淨間距,不得小於多少公分?",
     "options": [
       "1.5",
@@ -23876,7 +23957,7 @@
     ],
     "allAward": false,
     "explanation": "第31題答B或C或BC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -23887,13 +23968,44 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼筋淨間距按構件與排筋方式不同",
+    "explanationSummary": "同層平行鋼筋常見最低2.5公分，受壓構材主筋下限常見4公分；仍須比較其他限制。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "題幹未指定梁柱與配筋方向，不能用單一固定值涵蓋所有構件。工程會施工參考手冊依相關混凝土設計條文，區分一般同層平行鋼筋2.5公分的絕對下限及受壓構材主筋4公分的絕對下限；鋼筋直徑與骨材尺寸可能控制更大值。實務應查同期正式設計規範及工程圖說，不能照下限免算。考選部接受B、C或B與C。",
+    "optionExplanations": [
+      "1.5是常見倍數寫法的一部分，不能直接當本題公分下限",
+      "2.5公分是一般同層平行鋼筋須檢討的絕對下限之一",
+      "4公分是受壓構材主筋配置的絕對下限之一",
+      "6公分可能符合特定圖說，並非兩典型條文的固定下限"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公共工程委員會｜結構混凝土參考手冊第2.5節與規範條名",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5LiD56ugLemLvOeti%2BOAgeaooeadv%2BOAgea3t%2BWHneWcn%2BaWveW3pV8xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8yZDA4YTA3YS0yM2M4LTQwNDUtYmVlZi1kMzQxNzdhZGVkNzUucGRm#page=35"
+      },
+      {
+        "title": "國土管理署｜混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "105-structure-32",
@@ -34256,7 +34368,7 @@
     "id": "109-structure-22",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土構造",
     "question": "關於鋼筋混凝土預鑄工法之敘述,下列何者最不適當?",
     "options": [
       "預鑄工法的優點為,於工廠內進行混凝土澆置及養護,可製造出高品質、高強度之混凝土構材",
@@ -34287,7 +34399,7 @@
     ],
     "allAward": true,
     "explanation": "第22題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -34298,13 +34410,44 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 22 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預鑄製造、運輸與接合是三個品質階段",
+    "explanationSummary": "以各階段的條件判斷，不能把工廠製造、縮工期或續接器視為無例外。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "工廠環境便於管制澆置與養護，但不保證每一構材達到高強。搬運支點、綁紮及吊裝會改變構材作用與可能損傷，不能把混凝土材料強度等同運輸後構件承載性能。預鑄常可重疊製造與現場工序；接合形式仍按結構設計、施工與容差選擇。考選部本題一律給分。",
+    "optionExplanations": [
+      "工廠能改善一致性，高強仍需配比、養護、檢驗共同達成",
+      "運輸可能使構件損傷或影響其承載，不代表完好混凝土的材料強度必然改變",
+      "可縮短現場施工期，但仍受產製、交運與吊裝排程制約",
+      "機械續接器可用，但尚有不同接合方式，不能泛指所有預鑄項目"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 5,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜混凝土設計規範 4.12 節預鑄各工況技術參考",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130219-1.pdf#page=60"
+      },
+      {
+        "title": "國土管理署｜預鑄構件不同接合及鋼筋續接例",
+        "url": "https://www.nlma.gov.tw/uploads/files/c3966af832c2949155554e6ee3f50c7d.pdf#page=40"
+      }
+    ]
   },
   {
     "id": "109-structure-23",
@@ -40638,7 +40781,7 @@
     "id": "111-structure-35",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構",
     "question": "關於螺栓接合的相關敘述何者錯誤?",
     "options": [
       "承壓型接合允許接合母材間發生相對滑動",
@@ -40665,7 +40808,7 @@
     ],
     "allAward": false,
     "explanation": "第35題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -40676,13 +40819,40 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "螺栓剪力面、摩阻及承壓極限",
+    "explanationSummary": "承壓型仍有螺紋可能位於剪力面；摩阻型也非免查孔壁承壓。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "承壓型接合能有相對滑移至螺栓桿承壓，設計時須分辨剪力面是否落在螺紋處。摩阻接合靠預拉力與接合面摩擦抗滑，但仍須依法檢核螺栓剪力與孔壁承壓等破壞，不能把使用抗滑驗算當作全部強度驗算。考選部接受 B、D 或 B與D。",
+    "optionExplanations": [
+      "承壓型可容許接合部滑動以使螺栓接觸孔壁，仍須滿足使用限制",
+      "設計可有包含螺紋及不包含螺紋兩種剪力面，不能一律排除",
+      "接合面摩擦是抗滑機制；不排斥另做極限破壞檢核",
+      "摩阻接合的抗滑條件不取代孔壁等承壓檢核"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼結構容許應力設計法第10章表10.3-2及承壓條件",
+        "url": "https://www.nlma.gov.tw/uploads/files/929c321bf62f8ff02a47c4ade411ab58.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "111-structure-36",

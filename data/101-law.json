@@ -2335,7 +2335,7 @@
     "id": "101-law-33",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築標章",
     "question": "有關公有建築物綠建築標章推動使用作業要點之敘述,下列何者錯誤?",
     "options": [
       "「綠建築標章」指取得使用執照建築物,經審查合於綠建築評估指標標準,報內政部核定取得之標章",
@@ -2367,7 +2367,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第33題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2378,13 +2378,48 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "101年標章、候選證書與級數",
+    "explanationSummary": "已完工標章和候選證書不同；101年制有五級且適用門檻含五千萬元整。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期內政部101年版申請認可要點第2點將綠建築評估分為合格、銅、銀、黃金、鑽石五級；標章與候選證書依建築進度及資格分別申請。第3點的公有新建門檻是工程總造價五千萬元以上，含恰等於五千萬元。考選部本題一律給分。",
+    "optionExplanations": [
+      "已取得使用執照是標章的一種情況；尚有認定合法房屋、完工特種建築物或社區等法定範圍",
+      "漏掉合格級；當時按規定是五級",
+      "候選證書仍須具規定身分與評定認可，不能只以有圖或未完工即認定",
+      "門檻是以上、包含等值，不能寫成嚴格大於；並非唯一適用類型"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜101年版綠建築標章申請與分級認可第2、3點",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg018041/ch02/type2/gov10/num2/OEg.pdf"
+      },
+      {
+        "title": "臺中市政府｜101年公有建築物評定執行初版",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001320&media=print"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編綠建築基準",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20120511&lser=001#298"
+      }
+    ]
   },
   {
     "id": "101-law-34",

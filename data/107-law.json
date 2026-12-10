@@ -2185,7 +2185,7 @@
     "id": "107-law-31",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "位於依都市更新條例第 6 條規定劃定之更新地區且採重建方式辦理之更新單元,實施者於擬訂都市更新事業計畫及權利變換計畫經主管機關核定前,其應辦理之行政程序項目,下列何者正確?",
     "options": [
       "公聽會、公開展覽、審議、審議核復",
@@ -2205,7 +2205,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2216,13 +2216,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "核定前的公聽會、公開展覽、審議與聽證",
+    "explanationSummary": "公聽會供蒐集意見，公開聽證是核定前另一種正當程序，不互相取代。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "依107年考期舊條例第19、29條，事業計畫與權利變換涉及公開展覽、公聽會及審議；司法院釋字709號指出僅有公聽會等程序不足以替代公開聽證與核定理由。107年官方案例已有核定前聽證。題目是在辨認四個節點，不能拿審議結果核復取代聽證；現行應另查明文例外。",
+    "optionExplanations": [
+      "列審議核復未列聽證，漏掉核定前正當程序",
+      "四者各自具有功能，涵蓋題意所問行政程序",
+      "漏公開展覽，核復亦不替代公開展覽",
+      "漏公聽會，不能用核復補代"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜107年考期舊都市更新條例第19、29條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070008&lnndate=20100512&lser=001#19"
+      },
+      {
+        "title": "憲法法庭｜釋字第709號",
+        "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=100&id=310890&rn=-11593"
+      }
+    ]
   },
   {
     "id": "107-law-32",

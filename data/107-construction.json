@@ -650,7 +650,7 @@
     "id": "107-construction-10",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "有關玻璃性質之敘述,下列何者正確?",
     "options": [
       "鐵絲網玻璃為唯一可用於防火門窗的玻璃",
@@ -682,7 +682,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第10題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -693,13 +693,44 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "膠合玻璃與強化處理、表面結露的區別",
+    "explanationSummary": "本題一律給分；膠合是玻璃以中間層接著，與防火認證或表面結露不同。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 10 題正式更正一律給分。經濟部將膠合玻璃定義為兩片以上玻璃經中間膜接著；強化是另一種處理，不能把熱強化當成防露措施，結露應比較表面溫度與露點。玻璃能否用於防火門窗取決於整樘防火設備測試及認可，不由有無金屬網單獨決定。纖維強化塑膠的耐熱耐寒亦要看樹脂及產品等級。",
+    "optionExplanations": [
+      "A 防火玻璃不是限於鐵絲網玻璃，應看組合應用的防火認可。",
+      "B 兩片以上玻璃以有接著作用的中間層組合，符合膠合玻璃的基本概念。",
+      "C 熱強化提高機械和熱衝擊性能，不必然改善表面溫度或除濕。",
+      "D FRP 不是單一配方，不宜由耐熱推得一般不耐寒。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部工業產品分類：膠合玻璃、複層玻璃的定義",
+        "url": "https://www.moea.gov.tw/MNS/DOS/content/wHandMenuFile.ashx?file_id=10779#page=183"
+      },
+      {
+        "title": "內政部國土署：建築技術規則設計施工編防火設備",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      }
+    ]
   },
   {
     "id": "107-construction-11",

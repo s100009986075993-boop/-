@@ -81,6 +81,7 @@ FIXES.update(json.loads((ROOT/'data/transcription-repairs-20261207-109.json').re
 FIXES.update(json.loads((ROOT/'data/transcription-repairs-20261207-124.json').read_text()))
 # .129: original diagrams confirm each option's circled symbol or figure reference.
 FIXES.update(json.loads((ROOT/'data/transcription-repairs-20261207-129.json').read_text()))
+FIXES.update(json.loads((ROOT/'data/transcription-repairs-20261207-130.json').read_text()))
 
 curated=json.loads((ROOT/'data/curated-explanations.json').read_text());summary={}
 for slug,var in [('structure','officialBank'),('environment','environmentBank'),('law','lawBank'),('construction','constructionBank')]:
