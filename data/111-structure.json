@@ -1535,7 +1535,7 @@
     "id": "111-structure-24",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "如圖所示桿件受軸向外力作用,F1 = 100 kN,F2 = 500 kN,則A、B 處反力大小為何?",
     "options": [
       "RA = 250 kN, RB = 350 kN",
@@ -1566,7 +1566,7 @@
     ],
     "allAward": true,
     "explanation": "第24題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1577,7 +1577,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-24.webp",
@@ -1589,7 +1589,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "兩端拘束軸向桿之變形相容",
+    "explanationSummary": "由力平衡及兩端拘束的相容條件求解，等 EA 得到 330、270 kN。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "兩端軸向位移固定，若依均勻同一桿件假設 EA 一致，分段長度 1、1.5、2.5 m 的軸向變形代數和為零。因此 R_A×1＋(R_A−100)×1.5＋(R_A−600)×2.5＝0，得 A 端 330、B 端 270 kN，均向上；無選項符合。若 EA 分段不同，須另給剛度。考選部本題一律給分。",
+    "optionExplanations": [
+      "雖總和600，但代入相容式不為零",
+      "總和600，但把兩端正確的反力大小對調了",
+      "雖總和600，但不滿足等 EA 變形相容",
+      "雖總和600，但 A 端偏大且不滿足變形相容"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "伊利諾大學｜軸向受力超靜定與相容條件",
+        "url": "https://courses.physics.illinois.edu/tam251/su2021/TAM251_Chapter4_AxialLoad_postlecture_Johnson.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "111-structure-25",

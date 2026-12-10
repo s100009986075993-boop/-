@@ -77,7 +77,7 @@
     "id": "105-construction-02",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火與防煙",
     "question": "有關玻璃材料之敘述,下列何者正確?",
     "options": [
       "建築物北面外牆使用玻璃帷幕構造時,必須採用反射玻璃",
@@ -97,7 +97,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -108,13 +108,44 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防煙垂壁、遮焰與阻熱",
+    "explanationSummary": "遮焰不等於阻熱；僅作防煙垂壁不必然等同防火區劃。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "民國 105 年考題應區分防煙與防火：防煙垂壁的用途是阻止上層煙流橫向擴張，依防煙壁規定以不燃材料構成，並非以防火區劃的耐火時間判定。若同一構件兼作應具防火時效的區劃，仍須滿足該區劃要求。玻璃可遮焰而不一定有足夠的阻熱性能，不能用單一性能代替另一項。",
+    "optionExplanations": [
+      "A 朝北帷幕牆沒有一律採反射玻璃的材料選擇規則。",
+      "B 外牆清玻璃不能概括為對各頻段電磁波有良好反射，更不是反射型玻璃的同義詞。",
+      "C 可控制火焰穿越不代表能限制背火面溫升，遮焰與阻熱不同。",
+      "D 僅作防煙區劃的垂壁與有耐火時效要求的防火設備用途不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編第 100 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=100"
+      },
+      {
+        "title": "內政部建築研究所 103 年研究：防煙區劃及防火設備區分",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xODIyLzE0NDc5MzAwNDkxLnBkZg%3D%3D#page=26"
+      }
+    ]
   },
   {
     "id": "105-construction-03",
@@ -1519,7 +1550,7 @@
     "id": "105-construction-23",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "有關無障礙通路之室外通路規定,下列敘述何者錯誤?",
     "options": [
       "無遮蓋戶外通路洩水坡度為1/50 至1/100",
@@ -1551,7 +1582,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第23題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1562,13 +1593,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室外通路縱坡與橫向排水",
+    "explanationSummary": "室外通路的1:15縱坡限度，與1–2%的洩水坡度要各自適用。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考期203.2.1 要在室外主要通路入口標示分開的無障礙通路方向；203.2.2 一般地面坡度不大於1/15，適用202.4者另按1/10；203.2.4 無遮蓋戶外通路可往路拱兩邊排水，洩水1%至2%。A 倒序表達但數值區間相同；本題依官方一律給分。",
+    "optionExplanations": [
+      "1/50至1/100的端點等於2%及1%，倒序不改變區間",
+      "1/15是一般縱坡門檻，仍有202.4例外",
+      "須確認是室外主要通路入口，不泛指任意出入口",
+      "這是考期規範所允許的洩水作法"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 3,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜104年版無障礙設施設計規範第203.2點",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "105-construction-24",
@@ -2197,12 +2255,12 @@
     "id": "105-construction-33",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "大地與基礎",
     "question": "如下列參考圖示,有關隔震工法的敘述,何者錯誤?",
     "options": [
-      "基礎下方裝設橡膠隔震墊的建築物1,與一般建築物2相較,地震來襲時的搖動方式不同",
-      "3、2均為有效的隔震裝置安裝方式",
-      "如2的做法,於中間層安裝隔震裝置,不能達到良好隔震效果",
+      "基礎下方裝設橡膠隔震墊的建築物①，與一般建築物②相較，地震來襲時的搖動方式不同",
+      "③、④均為有效的隔震裝置安裝方式",
+      "如④的做法，於中間層安裝隔震裝置，不能達到良好隔震效果",
       "隔震裝置須做適當的防火包覆"
     ],
     "answer": 2,
@@ -2217,7 +2275,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2228,7 +2286,7 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/105-33.webp",
@@ -2240,7 +2298,39 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "基礎隔震與中間層隔震",
+    "explanationSummary": "圖④的中間層隔震可以有效，並非一定無效。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "圖①為隔震層使地震水平變形較集中於隔震位置，圖②是一般未隔震構造；圖③和圖④分別示底部及中間層的隔震元件。中間層方案須同時檢核上下部結構、間隙及防火，但不是因設在中層就無效。",
+    "optionExplanations": [
+      "隔震處變形與一般結構各層變形分布不同。",
+      "圖③為底部隔震、圖④為中間層隔震，兩者均可有效。",
+      "中間層隔震在適當設計下可降低上部需求，題述一概否定故錯。",
+      "必要的防火保護按隔震層位置及構件要求設計。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所《隔震建築應用與使用管理通俗化手冊》中間層隔震",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC85OTAvMTQ0NzkyOTkwODEucGRm%3D%3D#page=42"
+      },
+      {
+        "title": "國土署《建築物耐震設計規範及解說》第九章",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      }
+    ]
   },
   {
     "id": "105-construction-34",
@@ -2496,7 +2586,7 @@
     "id": "105-construction-38",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "機電與裝修施工",
     "question": "有關天花板之規劃與施工,下列敘述何者較不適當?",
     "options": [
       "偵煙感知器裝設於遠離回風口之處",
@@ -2516,7 +2606,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2527,13 +2617,44 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "天花板偵煙器的回風口與出風口",
+    "explanationSummary": "不得混淆回風口和出風口：題示把偵煙器遠離回風口並不適當。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考試年代《各類場所消防安全設備設置標準》第 115 條區分氣流方向：天花板有排氣口或回風口時，偵煙式探測器應設在其周圍一公尺範圍內；出風口的另有退距及探測器類型例外。施工時也要分開風管及天花承載系統，預留風管通過梁底所需的空間並協調電氣設備。",
+    "optionExplanations": [
+      "A 法規要求天花板回風或排氣口周圍一公尺內設偵煙式探測器，不能一概遠離。",
+      "B 風管角鐵應承載本身管系，不應兼當無獨立設計的天花吊架。",
+      "C 淨空不足會造成管線與梁衝突，應先協調。",
+      "D 應避免風管與照明或電管直接碰觸，降低振動及維修相互影響。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 6,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "考試年代《各類場所消防安全設備設置標準》探測器裝置位置",
+        "url": "https://www.health.taichung.gov.tw/media/198149/1920327_1%E5%90%84%E9%A1%9E%E5%A0%B4%E6%89%80%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E8%A8%AD%E5%82%99%E8%A8%AD%E7%BD%AE%E6%A8%99%E6%BA%96.pdf#page=43"
+      },
+      {
+        "title": "全國法規資料庫：第 115 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120029&flno=115"
+      }
+    ]
   },
   {
     "id": "105-construction-39",

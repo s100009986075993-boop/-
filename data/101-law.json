@@ -73,7 +73,7 @@
     "id": "101-law-02",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關天花板淨高之敘述,下列何者錯誤?",
     "options": [
       "作業廠房不得小於2.7 公尺",
@@ -93,7 +93,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -104,13 +104,44 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不同空間的淨高度",
+    "explanationSummary": "依第32、62及274條分別判別教室、辦公室、停車空間及作業廠房。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "學校教室依第32條至少3公尺，其他居室的一般規定是2.1公尺，天花有高低時另按同條後段，普通辦公室不是全面2.4公尺。停車樓層依第62條至少2.1公尺；適用工廠章的作業廠房依第274條，樓層高度扣除上層樓板厚度與梁深後至少2.7公尺。",
+    "optionExplanations": [
+      "適用工廠章時，扣掉樓板厚度及梁深後淨高度不得小於2.7公尺",
+      "學校教室的條文明定3公尺",
+      "其他居室的一般條文未訂辦公室一律2.4公尺",
+      "停車空間樓層淨高依第62條至少2.1公尺"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜101 年建築設計施工編第32、62、274條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20120511&lser=001#32"
+      },
+      {
+        "title": "行政院公報｜作業廠房樓層淨高",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg016093/ch02/type1/gov10/num2/OEg.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "101-law-03",
@@ -1115,7 +1146,7 @@
     "id": "101-law-17",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則之規定,達何種條件就必須設置緊急用昇降機?",
     "options": [
       "高度36 公尺以上之建築物",
@@ -1147,7 +1178,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第17題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1158,13 +1189,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急用昇降機設置",
+    "explanationSummary": "區分高度超過十層樓與第106條的適用除外條件。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "第55條把超過十層樓的建築物導向第106條；不能單把樓層數讀成絕對命令。第106條還檢查十層以上的樓層用途及面積等除外情形，例如僅供樓梯間等指定用途，或超過十層樓部分的樓地板面積合計未滿 500 m²。官方本題一律給分，不代表四種說法都是一般條件。",
+    "optionExplanations": [
+      "36 公尺不是這兩條給的通用門檻",
+      "是第55條的檢查入口，仍應確認第106條但書",
+      "危險物品使用不能取代本題高度及例外檢查",
+      "住商混合不是本條一概設置的門檻"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 2,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜101 年建築設計施工編第 55、106 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20120511&lser=001#55"
+      }
+    ]
   },
   {
     "id": "101-law-18",
@@ -1750,7 +1808,7 @@
     "id": "101-law-26",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關防火構造建築物必須設置兩座以上之直通樓梯之規定,下列何者錯誤?",
     "options": [
       "8 層以上之建築物",
@@ -1782,7 +1840,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第26題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1793,13 +1851,40 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "兩座直通樓梯的樓層與用途",
+    "explanationSummary": "考期第95條按各樓層與使用類組認定，病房以超過100平方公尺為門檻。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "第95條的八層條件原文是八層以上之樓層；防火或不燃構造的相應條件則對照避難層以外各用途，例如集合住宅該層超過240 m²、F-1病房超過100 m²，以及A-1類組。不可把門檻寫成200 m²或把整幢樓層和各層要求混為一談。官方本題一律給分。",
+    "optionExplanations": [
+      "八層門檻有條文依據，但判斷是各該八層以上樓層",
+      "集合住宅此處是該層超過240 m²，另確認樓層及構造條件",
+      "F-1病房門檻為超過100 m²；200 m²另見地下層一般條件",
+      "需正式判為A-1且適用該項樓層條件，不能只憑口語場所名稱判定"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 3,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜101年建築設計施工編第95條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20120511&lser=001#95"
+      }
+    ]
   },
   {
     "id": "101-law-27",
@@ -2815,7 +2900,7 @@
     "id": "101-law-41",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫法",
     "question": "按都市計畫公共設施用地多目標使用辦法,位於一般市區內,且周圍未設有車站用地之廣場用地類別,下列何種使用項目可設於其地下空間?\n①停車場 \n②休閒運動設施 \n③商店街 \n④民眾活動中心 \n⑤社會福利機構",
     "options": [
       "①②③",
@@ -2835,7 +2920,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2846,14 +2931,45 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "廣場地下多目標使用",
+    "explanationSummary": "對照考期附表的廣場地下使用與車站前商店街特別條件。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "101年9月27日附表的廣場項目列有地下停車、休閒運動及民眾活動中心等；商店街僅限車站前廣場用地，題幹排除此條件，社會福利機構亦未列在該廣場項目下。實際申請仍須檢查道路、出入口、通風及消防等條件，考題只選項目。",
+    "optionExplanations": [
+      "①②可列，但③商店街欠缺車站前之條件",
+      "①②④均為廣場地下所列可申請的項目",
+      "④可列，但③商店街不符題設",
+      "③不符車站條件，⑤不能從其他用地類別搬入"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜101年9月版公共設施用地多目標使用附表",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg018186/ch02/type1/gov10/num3/Eg.pdf#page=7"
+      },
+      {
+        "title": "全國法規資料庫｜101年9月版辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070013&lnndate=20120927&lser=001#3"
+      }
+    ]
   },
   {
     "id": "101-law-42",

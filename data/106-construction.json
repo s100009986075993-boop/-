@@ -727,7 +727,7 @@
     "id": "106-construction-12",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "裝修板材",
     "question": "室內裝修工程中,目前坊間常用的防火材料,其防潮性最差的是:",
     "options": [
       "矽酸鈣板",
@@ -747,7 +747,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -758,13 +758,40 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "氧化鎂板的高濕吸水風險",
+    "explanationSummary": "題目指市售含氯化鎂類板材，防潮性不應由防火性能推定。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "含有氯化鎂類膠結系統的氧化鎂板在相對濕度高的環境可能大量吸濕，甚至析出含鹽液體。實測研究記錄過隨後的金屬腐蝕與鄰接材料受潮，這是題目以 C 為典型弱點的理由。不同鎂質板的配方和製品性能並不相同；石膏板也不是不怕水，設計應使用符合該環境條件的實際產品。",
+    "optionExplanations": [
+      "A 矽酸鈣板仍應選適合濕度環境的等級，但不是題目指的含氯類板材吸濕析鹽。",
+      "B 普通石膏板可能水損，仍與含氯鎂板高濕析液的典型機制不同。",
+      "C 含氯化鎂料的常見氧化鎂板有吸潮返鹵風險，符合題意。",
+      "D 纖維水泥板仍有吸水率與施工限制，不能與返鹵特性混為一談。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Hansen 等：丹麥高濕環境氧化鎂板受潮的檢測研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1876610217349378"
+      }
+    ]
   },
   {
     "id": "106-construction-13",
@@ -1055,7 +1082,7 @@
     "id": "106-construction-17",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "無障礙設施",
     "question": "依建築物無障礙設施設計規範,下列何種材料不符合無障礙坡道鋪面之要求?",
     "options": [
       "水泥整體粉光",
@@ -1075,7 +1102,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1086,13 +1113,44 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坡道地面平整防滑及通行",
+    "explanationSummary": "導盲磚凸紋不宜設在無障礙坡道路徑上。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考題所測的是坡道表面應平整、堅固、防滑，且不得設置導盲磚或其他妨礙輪椅行進之鋪面。這項規定不是合格材質名稱清單，粉光水泥、地磚或石材視表面處理而定，光滑易滑者也不能只憑材質名判定可用。平坦場域的視障引導設施則依其所在位置及需求另行設計。",
+    "optionExplanations": [
+      "A 整體水泥面可以做出平整、耐用且防滑的表面，須檢核完成面。",
+      "B 地磚可選防滑種類，並控制接縫平整，不是類型本身禁止。",
+      "C 石材須做合適的防滑處理，光面不得視為當然合格。",
+      "D 導盲磚有凸紋，題示的坡道鋪面規定明確排除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所：無障礙坡道地面防滑與禁設導盲磚",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=50&n=861&s=1168"
+      },
+      {
+        "title": "內政部國土署：導盲磚之功能需求與設置釋示",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/13687"
+      }
+    ]
   },
   {
     "id": "106-construction-18",
@@ -4837,7 +4895,7 @@
     "id": "106-construction-73",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造施工",
     "question": "鋼構造建築物施工圖,英文字母(GT)為何?",
     "options": [
       "角梁",
@@ -4857,7 +4915,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4868,13 +4926,44 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼結構施工圖構材簡碼",
+    "explanationSummary": "題示縮寫 GT 為圍梁；依各工程圖例辨認構件。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "鋼結構規範的製圖符號解說列有「GT：代表圍梁」，並另以 G 表大梁、B 代表梁、C 代表柱。這些是構材辨識與照圖下料的標記，不代表截面或鋼材等級，也不能把施工圖的構件標記當成國際統一縮寫。實務讀圖仍以該工程的圖例、構件表和規範為準。",
+    "optionExplanations": [
+      "A 角梁不是 GT 所指。",
+      "B 製圖符號解說明列 GT 為圍梁。",
+      "C 大梁在同一圖例範例寫作 G，不是 GT。",
+      "D 柵梁字樣不是規範列給 GT 的定義，不能以英文拼字猜測。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 8,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：鋼結構設計技術規範沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/7176"
+      },
+      {
+        "title": "內政部鋼結構設計規範及解說：第一章施工圖簡碼例",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/279356/e0f7f0b6-db90-4767-8753-0c663043eed8.pdf#page=121"
+      }
+    ]
   },
   {
     "id": "106-construction-74",

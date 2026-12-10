@@ -3298,7 +3298,7 @@
     "id": "103-construction-50",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造施工",
     "question": "如左圖之銲接標示,下列敘述何者正確?",
     "options": [
       "背面角銲,銲長50mm,間距150mm",
@@ -3318,7 +3318,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3329,7 +3329,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 50 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-50.webp",
@@ -3341,7 +3341,38 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙側並列間斷角銲",
+    "explanationSummary": "圖上左右的表示相同，50 是銲長、150 是同側各銲段中心距。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "原圖的示意符號跨於基準線兩側，兩側採相同規格，讀為雙側並列的間斷角銲。標記 50－150 中的 50 mm 指每段實際銲長，150 mm 是同一側相鄰銲段的中心對中心間距，不是兩段銲縫端部的淨距。並列與交錯須另看兩側銲段是否互相對正。",
+    "optionExplanations": [
+      "A 背面單側未說明雙側並列，即使兩個數字次序正確仍不符。",
+      "B 並列對，但把銲長和間距互換。",
+      "C 前側單側亦未交代基準線另一側的銲段。",
+      "D 雙側並列且每段 50 mm、同側節距 150 mm，與官方 D 相符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國焊接學會 AWS A2.4 銲接符號標準",
+        "url": "https://pubs.aws.org/p/1999/a242020-standard-symbols-for-welding-brazing-and-nondestructive-examination"
+      },
+      {
+        "title": "公營職訓機構公開之 AWS A2.4 圖 33 間斷角銲中心距與銲長",
+        "url": "https://dl.ojocv.gov.et/admin_/book/Field%20Welding%20Procedures%20Manual.pdf#page=153"
+      }
+    ]
   },
   {
     "id": "103-construction-51",
@@ -4312,7 +4343,7 @@
     "id": "103-construction-66",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理",
     "question": "工程開工前,施工廠商在處理各分項工程間的界面時,應做何項準備工作?",
     "options": [
       "製作施工網狀圖",
@@ -4357,7 +4388,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第66題答A或B或D或AB或AD或BD或ABD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4368,13 +4399,44 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開工前應釐清各分項的時間、空間及工法介面",
+    "explanationSummary": "更正答案接受 A、B、D 單選及其合選，施工查核不等同開工前的介面整合。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考選部第 66 題更正接受 A、B、D，以及 AB、AD、BD、ABD。施工網圖安排先後及工序銜接；套繪處理圖說空間、穿孔及設備衝突；分項施工計畫明定工法、交接與管控。以上都可能是開工前的介面準備，而施工查核是主管或督導體系的查核機制，和廠商主動整合不是同一工作。",
+    "optionExplanations": [
+      "A 排程網圖檢查各分項的先後與同步條件，是正確準備。",
+      "B 套繪可在開工前找出若未協調將衝突的構造或管線。",
+      "C 查核不是承攬廠商用來完成開工前介面整合的直接作業。",
+      "D 分項施工計畫可安排工序、品質及各工種交付條件，也屬準備。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 11,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "公共工程委員會：公共工程施工階段監造與開工計畫",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=NTDnrKzkvI3nq6DmnKzmlodfMTA3MDQwMl%2FmoLjlrppfXzc36aCBLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9iNDAyMTRjMS1jODg5LTQ5ZTQtODMzYi1iYzgyMjNhMTY4MmQucGRm#page=35"
+      },
+      {
+        "title": "公共工程委員會：工程網圖排程管理",
+        "url": "https://esvc.fnp.gov.tw/download/d2c70cbe-ac88-11ea-83a3-3822e21f500c#page=4"
+      }
+    ]
   },
   {
     "id": "103-construction-67",

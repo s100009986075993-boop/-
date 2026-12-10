@@ -3555,7 +3555,7 @@
     "id": "107-law-51",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "建築技術規則有關緊急用昇降機之規定,下列何者錯誤?",
     "options": [
       "建築物高度超過10 層樓之各層樓地板面積之未達500 平方公尺者,得不設置緊急用昇降機",
@@ -3583,7 +3583,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第51題答A或D或AD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3594,13 +3594,40 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "緊急用昇降機的機間、機道及除外",
+    "explanationSummary": "區分樓板面積合計、機間排煙設備、以及機道分隔的時效。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "依107年條文，第106條看超過十層樓的各層樓板面積之和是否未達500 m²，不是每層各自判別。第107條要求每座機間至少10 m²、機間有排煙設備，不能直接改寫成另設專用排煙室；每二部機道分隔的一般要求為至少一小時，並有開口等例外。官方給分為 A、D 或兩者。",
+    "optionExplanations": [
+      "漏掉面積之和；逐層未達500不是除外標準",
+      "符合第107條機間最小面積",
+      "條文用語是應設排煙設備，不宜推及一律另設獨立房間；官方未公告給分於此項",
+      "半小時不足，條文一般基準是一小時"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 6,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜107 年建築設計施工編第106、107條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20180614&lser=001#106"
+      }
+    ]
   },
   {
     "id": "107-law-52",
@@ -3816,7 +3843,7 @@
     "id": "107-law-55",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有一山坡地建築,其基地面積為200 平方公尺,建蔽率為40%,容積率為100%,請問此建築地下各層最大樓地板面積為多少平方公尺?",
     "options": [
       "120 平方公尺",
@@ -3848,7 +3875,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第55題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3859,13 +3886,40 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "山坡地地下各層開挖面積",
+    "explanationSummary": "以考期第267條代數式檢查140平方米是嚴格不等式的邊界。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "一般情形條文以 A₀＜(1＋Q)A／2 控制；Q 是建蔽率、不是容積率。帶入 A＝200、Q＝0.40，得到 A₀＜140 m²，等於 140 並未嚴格小於。另有依條文向主管機關提具資料審查的例外，題目並未提供適用事實。題目一律給分；詳解以考期條文原式為準。",
+    "optionExplanations": [
+      "120 小於界線，但不是公式得到的上界",
+      "140 是公式邊界，按原式不能直接取等號",
+      "160 超過未適用例外時的界線",
+      "180 同樣超界，不能用題示容積率放寬"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 6,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜107 年建築設計施工編第 267 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20180614&lser=001#267"
+      }
+    ]
   },
   {
     "id": "107-law-56",

@@ -73,7 +73,7 @@
     "id": "100-construction-02",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築設備",
     "question": "一般建築工程之水電施工圖上標示之水管管徑,係指下列何者?",
     "options": [
       "管壁內側直徑",
@@ -93,7 +93,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -104,13 +104,40 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水管管徑與標稱尺寸",
+    "explanationSummary": "本題以管內通水直徑為概念；圖面標稱值不等於實測內徑。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "水電管徑在題意下指管內通水的直徑，與水力截面及流速計算相關，故四選項中 A 較合題意。實際採購、配置及水力計算要分清規格表的公稱徑、實際內徑、外徑與壁厚。政府管材表會分列這些欄位，某些管材標示還可能以外徑系列命名，不宜把本題的管徑慣稱當成所有材料的量測定義。",
+    "optionExplanations": [
+      "A 內側直徑是題目所問的管內通水尺寸。",
+      "B 內側半徑只有內徑的一半。",
+      "C 外徑還包含兩側壁厚，常供接頭及套管等配合使用。",
+      "D 外半徑不是一般供水施工圖上所稱管徑。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部下水道工程設施標準規格：設計管徑、標稱、近似內徑及外徑分列",
+        "url": "https://www.nlma.gov.tw/uploads/files/5ff556116f0b61bdd7b122d97cb45ea0.pdf#page=81"
+      }
+    ]
   },
   {
     "id": "100-construction-03",
@@ -625,7 +652,7 @@
     "id": "100-construction-10",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火隔間",
     "question": "三明治式隔間牆構造,在面材相同,心材厚度相同條件下,何種心材之防火性能較佳?",
     "options": [
       "玻璃棉",
@@ -645,7 +672,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -656,13 +683,44 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防火夾心牆心材的高溫行為",
+    "explanationSummary": "同面板與同厚度的材料比較下，岩棉是典型較耐高溫的心材。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "這題以心材的典型高溫行為比較，不是在替完整牆體評定耐火時效。岩棉與玻璃棉同屬無機纖維，但一般石質岩棉適合較高溫條件；保麗龍為聚苯乙烯泡材，鑽泥板為木絲水泥板，兩者與石質岩棉的組成不同。選擇具防火時效的隔間須看整套測試，包括面材、心材密度、固定方式及接縫。",
+    "optionExplanations": [
+      "A 玻璃棉同為無機纖維，但不能據此認為它與常用岩棉同等承受高溫。",
+      "B 在題示的材料比較下選岩棉；實際耐火時效仍是組合體性能。",
+      "C 保麗龍是高分子發泡，受熱行為與岩棉不同。",
+      "D 鑽泥板是木絲水泥板，可具防火性能，但不應因含水泥就推定心材耐熱性高於岩棉。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 2,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：防火遮煙門輕量化材料性能研究",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=6Ziy54Gr6YGu54WZ6ZaA6LyV6YeP5YyW5oqA6KGT6ZaL55m85Y%2BK5oCn6IO96amX6K2JKOizh%2BaWmeiSkOmbhuWIhuaekOWgseWRiikucGRm&u=LzAwMS9VcGxvYWQvNDA0L3JlbGZpbGUvOTQ4OS8yNzkzNTAvYWRhZTVlYjYtMmE5ZC00YTk4LWIyYjEtY2E5N2E4NjI1MTYzLnBkZg%3D%3D#page=47"
+      },
+      {
+        "title": "SINTEF研究機構：玻璃棉與石質岩棉等隔熱材料防火試驗",
+        "url": "https://www.sintef.no/en/publications/publication/10285480/"
+      }
+    ]
   },
   {
     "id": "100-construction-11",
@@ -2488,7 +2546,7 @@
     "id": "100-construction-37",
     "year": 100,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造施工",
     "question": "下列有關圖示木造偶柱式(Queen-post)桁架之敘述,何者錯誤?",
     "options": [
       "1結點所示螺栓係為防止屋架人字木與下弦梁產生相對滑動",
@@ -2508,7 +2566,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2519,7 +2577,7 @@
     "originalQuestionLabel": "100 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/100-37.webp",
@@ -2531,7 +2589,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "偶柱式屋架支承及榫接",
+    "explanationSummary": "辨認圖①螺栓與支承相接，並非直接穿接人字木及下弦梁。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "原圖①的人字木在下弦梁上以缺口處咬合，正下方另畫有下弦梁與下部支承之連結。不能把圖①的螺栓說成直接用來阻止兩桿沿缺口相滑，故 A 錯。圖④雖有人字木連接下弦梁，但未畫把支承接合向下方構材鎖定的措施。屋架的平面內連結及下部錨定是不同的傳力環節。",
+    "optionExplanations": [
+      "A ①所畫螺栓位置在下弦梁支承端的下部連結，不是圖④穿越斜、水平兩桿的螺栓。",
+      "B ②斜撐將跨間分為三角形，可加強桿件及節點的穩定。",
+      "C ③畫的是屋脊節點，頂部中脊桁與兩側人字木會合。",
+      "D ④並未畫出可靠的向下部支承之水平傳力錨定，不能單憑咬合與斜螺栓承擔側力。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築構造與施工原題",
+        "url": "assets/100-construction/questions.pdf",
+        "page": 6,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "基隆市政府古蹟修復資料：木造偶柱式桁架構件及接合",
+        "url": "https://www.klcg.gov.tw/wSite/public/Attachment/02103/f1701688682129.pdf#page=46"
+      }
+    ]
   },
   {
     "id": "100-construction-38",

@@ -1256,7 +1256,7 @@
     "id": "108-construction-19",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎開挖",
     "question": "有關國內常用的擋土設施,下列何者不適用於水密性要求高的土層?",
     "options": [
       "鋼板樁",
@@ -1284,7 +1284,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第19題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1295,13 +1295,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "擋土與止水功能的區分",
+    "explanationSummary": "官方更正接受 B、D 或 BD；排樁及兵樁不是天然連續的止水屏障。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考選部第 19 題更正為答 B、D 或 BD 均給分。按基礎構造設計規範解說，預壘排樁水密性不良；H 型鋼通常是配置在一定間距的兵樁，樁間以橫板擋土，接縫無法自然水密。鋼板樁以鎖口形成連續面，連續壁亦可形成較完整的壁面，但現場止水仍取決於接縫、嵌入深度和施工品質。",
+    "optionExplanations": [
+      "A 鎖口使鋼板樁較能形成止水面，並不保證無滲漏。",
+      "B 預壘排樁相鄰樁身與接頭難自然連成嚴密止水面。",
+      "C 連續壁可兼作止水構造，仍須處理單元接頭與壁底滲流。",
+      "D H 型鋼兵樁主要擋土，樁間橫板及接縫一般不能單獨滿足高水密性。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《建築物基礎構造設計規範》表解 8.5-1：擋土設施比較",
+        "url": "https://www.nlma.gov.tw/uploads/files/53651dae74223e6599e20838bb8c4f2a.pdf#page=256"
+      }
+    ]
   },
   {
     "id": "108-construction-20",

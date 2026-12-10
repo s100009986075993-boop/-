@@ -24878,7 +24878,7 @@
     "id": "106-structure-07",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "高層建築結構常採用核心結構(core structure)系統,當核心尺度不足,可增加外伸穩定架(outrigger) 及外圈桁架(belt-truss)連接外柱以提高整體結構之水平載重抵抗能力。當此系統承受水平載重時, 下列敘述何者正確?",
     "options": [
       "無外伸穩定架與外圈桁架時,核心頂部之應力較大",
@@ -24909,7 +24909,7 @@
     ],
     "allAward": true,
     "explanation": "第7題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -24920,13 +24920,40 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外伸穩定架與外柱共同抗傾覆",
+    "explanationSummary": "外伸桁架限制核心轉角，在對側外柱引入拉壓軸力，而非一律配置到頂。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "核心隨側力彎曲轉動時，外伸架把轉動傳給兩側外柱，使兩側柱產生相反的軸力，對核心提供抵抗傾覆的力偶。位置要根據負載、剛度、結構與機電配置合併分析，沒有越頂越佳的通則。管中管與外伸系統則是不同結構概念；考選部本題一律給分。",
+    "optionExplanations": [
+      "有無支援會改變彎矩分布，不能不給模型就斷言核心頂部應力較大",
+      "外柱是此系統傳遞力偶路徑的一部分，不可用懸吊樓層推論它們不必接至基礎",
+      "抑制核心轉角是機制，並不能推出一律放在核心頂端",
+      "管中管依外圍筒體與內筒共同作用，並非同名系統"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "CTBUH 工程研究｜外伸穩定架的核心轉角、外柱耦合及高度配置",
+        "url": "https://global.ctbuh.org/resources/papers/download/1977-outrigger-system-design-considerations.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "106-structure-08",
@@ -39821,7 +39848,7 @@
     "id": "111-structure-24",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "材料力學",
     "question": "如圖所示桿件受軸向外力作用,F1 = 100 kN,F2 = 500 kN,則A、B 處反力大小為何?",
     "options": [
       "RA = 250 kN, RB = 350 kN",
@@ -39852,7 +39879,7 @@
     ],
     "allAward": true,
     "explanation": "第24題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -39863,7 +39890,7 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/111-24.webp",
@@ -39875,7 +39902,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "兩端拘束軸向桿之變形相容",
+    "explanationSummary": "由力平衡及兩端拘束的相容條件求解，等 EA 得到 330、270 kN。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "兩端軸向位移固定，若依均勻同一桿件假設 EA 一致，分段長度 1、1.5、2.5 m 的軸向變形代數和為零。因此 R_A×1＋(R_A−100)×1.5＋(R_A−600)×2.5＝0，得 A 端 330、B 端 270 kN，均向上；無選項符合。若 EA 分段不同，須另給剛度。考選部本題一律給分。",
+    "optionExplanations": [
+      "雖總和600，但代入相容式不為零",
+      "總和600，但把兩端正確的反力大小對調了",
+      "雖總和600，但不滿足等 EA 變形相容",
+      "雖總和600，但 A 端偏大且不滿足變形相容"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 5,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "伊利諾大學｜軸向受力超靜定與相容條件",
+        "url": "https://courses.physics.illinois.edu/tam251/su2021/TAM251_Chapter4_AxialLoad_postlecture_Johnson.pdf#page=7"
+      }
+    ]
   },
   {
     "id": "111-structure-25",
@@ -42298,7 +42352,7 @@
     "id": "112-structure-21",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震設計",
     "question": "關於隔震系統,下列敘述何者錯誤?",
     "options": [
       "天然橡膠隔震墊阻尼小於鉛心橡膠隔震墊",
@@ -42329,7 +42383,7 @@
     ],
     "allAward": true,
     "explanation": "第21題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -42340,13 +42394,40 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "隔震元件與適用條件",
+    "explanationSummary": "比較橡膠與鉛心元件的耗能，並區分摩擦單擺理想式與建物整體適用性。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "一般低阻尼天然橡膠支承以彈性回復為主，鉛心則藉降伏增加遲滯耗能。理想單曲面滑動支承的名目週期受曲率半徑控制，真實等效週期仍受摩擦及位移等影響。超高層、軟弱地盤或近斷層案例須依週期與位移需求分析，不可一概判為有利或適用。官方本題一律給分。",
+    "optionExplanations": [
+      "普通低阻尼天然橡膠與鉛心支承相比，後者有額外遲滯耗能；非指所有配方橡膠",
+      "理想式週期為2π√(R／g)，不能忽略實際反應中的摩擦及位移",
+      "超高層不是通用適用判準；需逐案分析，既非一律可也非一律不可",
+      "地盤和地震條件會改變隔震位移及分析適用性"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 5,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜111年耐震規範第9章：隔震建築物設計",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law2/111061509.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "112-structure-22",

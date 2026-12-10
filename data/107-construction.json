@@ -1932,7 +1932,7 @@
     "id": "107-construction-29",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水工程",
     "question": "有關屋頂瀝青防水施工法之敘述,下列何者錯誤?",
     "options": [
       "油毛氈之四邊重疊接合長度應在9 公分以上",
@@ -1952,7 +1952,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1963,13 +1963,44 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱瀝青油毛氈的底面處理",
+    "explanationSummary": "底油作用在基層界面；用於黏鋪油毛氈的另有熱瀝青。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "區分「底油」和「熱瀝青」。接近考試年代的桃園市屋頂防水工規，先清理混凝土底層，於基面施作瀝青底塗，再配合熱瀝青分層黏鋪油毛氈。將底油說成瀝青層和油毛氈之間的主要黏著料，混淆了兩個施工界面，故選 C。搭接尺寸、面氈是否砂粒出面及加熱作業，仍以工程指定系統為準。",
+    "optionExplanations": [
+      "A 重疊是使卷材接縫連續的基本做法，實際尺寸按圖說及施工規範。",
+      "B 不供步行的外露系統可以用可外露的砂粒面卷材保護表層。",
+      "C 底油先處理、封固基層，層間黏鋪使用另行施作的熱瀝青。",
+      "D 題指傳統熱瀝青施工，應控制熔解及餘料管理，不能擅自反覆隔日加熱使用。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市政府 106 年第 07505 章屋頂防水層",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=56ysMDc1MDXnq6Ag5bGL6aCC6Ziy5rC05bGkIFYxLjAgMjAxNzA2MDEucGRm&u=LzAwMS9VcGxvYWQvNjkvcmVsZmlsZS85OTQ2LzEwNTIvNzg4NWExOTctZWUxMi00NThjLWIyNTctMGFmYTQ5NDBiNDdjLnBkZg%3D%3D#page=4"
+      },
+      {
+        "title": "朝陽科大屋頂防水案例研究：熱瀝青油毛氈工序",
+        "url": "https://ir.lib.cyut.edu.tw/bitstream/310901800/39548/1/109CYUT0512007-002.pdf#page=29"
+      }
+    ]
   },
   {
     "id": "107-construction-30",
@@ -4687,7 +4718,7 @@
     "id": "107-construction-68",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料試驗",
     "question": "從工地隨機取出紅磚樣本,尺寸為21×10×6 cm,依CNS 規範測試出荷重值為12600 kgf,則抗壓強度為:",
     "options": [
       "60 kgf/cm²",
@@ -4707,7 +4738,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4718,13 +4749,44 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "普通磚半磚試體抗壓強度",
+    "explanationSummary": "按題意以半磚受壓面計，12,600 ÷ 105 = 120 kgf/cm²。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "題列 21 × 10 × 6 cm 是原磚尺寸，依本題普通磚試驗的半磚試體做法，受壓面採半長 10.5 cm × 原寬 10 cm，面積 105 cm²。最大荷重 12,600 kgf 除以受壓面積，得 120 kgf/cm²，故選 D。實際試驗按適用版規範製備試體並量測受壓面，不能替換成整磚的長寬或體積。",
+    "optionExplanations": [
+      "A 60 是採整磚 21 × 10 cm 為承壓面所得。",
+      "B 80 相當於假設承壓面為 157.5 cm²，非半磚。",
+      "C 100 相當於採 126 cm²，即誤用整磚長 × 厚。",
+      "D 以半磚 10.5 × 10 cm 實際受壓面積換算，符合題意。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 9,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部標準檢驗局：CNS 382 普通磚及改版記錄",
+        "url": "https://www.bsmi.gov.tw/wSite/public/Data/f1760428453946.pdf#page=4"
+      },
+      {
+        "title": "國立臺灣科學教育館收錄：CNS 382 半磚抗壓試驗實施案例",
+        "url": "https://sciexplore2024.colife.org.tw/work/2024/D0027/pdf#page=5"
+      }
+    ]
   },
   {
     "id": "107-construction-69",
@@ -4800,7 +4862,7 @@
     "id": "107-construction-70",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築工程",
     "question": "臺灣EEWH 綠建築中認為優良的草皮種類,不包含下列那一項特質?",
     "options": [
       "省水",
@@ -4820,7 +4882,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4831,13 +4893,44 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "草皮選擇與養護水量",
+    "explanationSummary": "草皮是否細緻偏向外觀；耐旱、減少用水及低維護更具環境效益。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "比較草種時，要看當地氣候、土壤、灌溉條件與養護需求。建研所的綠建築基地保水研究建議在下凹綠地優先考量草皮耐旱、耐濕，並指出灌溉節水是綠建築的評估重點。細葉或外觀細緻不保證較耐旱、較省水或較易照顧，故本題的排除項是 B。",
+    "optionExplanations": [
+      "A 節省灌溉用水符合水資源效率目標。",
+      "B 細緻外觀不能當成水資源或管理績效的證明。",
+      "C 耐旱使草皮較能因應灌溉間隔及乾季。",
+      "D 易於養護通常可減少日常的維護負擔。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 9,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：綠建築基地保水設施規劃設計（見下凹式綠地）",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=57ag5bu656%2BJ5Z%2B65Zyw5L%2Bd5rC06Kit5pa95LmL6KaP5YqD6Kit6KiI5oyH5byV5LmL56CU56m25oiQ5p6c5aCx5ZGKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDA0L3JlbGZpbGUvOTQ4OS8yNjE1NDYvMjRhMzJmNzgtNzBkZS00ZDZkLWJkOWYtZGMzMmVhYTRlYTMyLnBkZg%3D%3D#page=76"
+      },
+      {
+        "title": "內政部建研所：綠建築雨水貯集利用系統研究",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39539"
+      }
+    ]
   },
   {
     "id": "107-construction-71",

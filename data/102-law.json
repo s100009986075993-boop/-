@@ -4668,7 +4668,7 @@
     "id": "102-law-67",
     "year": 102,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "有關政府採購法第三章決標之規定,下列敘述何者錯誤?",
     "options": [
       "最有利標決標,應依招標規定之評審項目,就廠商投標標的,作序位或計數之綜合評選",
@@ -4700,7 +4700,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第67題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 102 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 102 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/102-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4711,13 +4711,40 @@
     "originalQuestionLabel": "102 年營建法規與實務｜測驗第 67 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "最有利標評選、協商與決標公告",
+    "explanationSummary": "評選按招標文件、協商有程序；決標公告的適用範圍不是所有採購。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "考期政府採購法第56條允許按招標文件的評審標準作序位或計數評選，未能依法評定時得協商，再無法評定則廢標。第60條規範通知後逾限視同放棄；第61條的決標公告及書面通知有公告金額與特殊情形的適用條件。考選部本題一律給分，不代為推定理由。",
+    "optionExplanations": [
+      "序位或計數及依招標文件，符合第56條一般原則",
+      "協商及廢標有第56條依據；還須區分適法決定主體與程序",
+      "在第60條涵蓋的通知情境，未於期限辦理視同放棄",
+      "漏寫公告金額以上及特殊情形的限制，不宜說所有採購均適用"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年營建法規與實務原題",
+        "url": "assets/102-law/questions.pdf",
+        "page": 7,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜102年考期政府採購法第56、60、61條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=A0030057&lnndate=20110126&lser=001#56"
+      }
+    ]
   },
   {
     "id": "102-law-68",

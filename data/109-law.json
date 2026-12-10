@@ -754,7 +754,7 @@
     "id": "109-law-11",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "建築物室內寬度小於150 公分之走廊,通路走廊盡頭或距盡頭350 公分以內,應設置直徑至少幾公分以上之迴轉空間?",
     "options": [
       "90",
@@ -786,7 +786,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第11題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -797,13 +797,44 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙通路迴轉空間",
+    "explanationSummary": "淨寬不足150公分的室內通路走廊須留150公分直徑迴轉空間。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "依考期無障礙設施設計規範第204.2.4點，室內通路走廊寬度小於150公分時，每隔10公尺及走廊盡頭或距盡頭350公分以內應設置直徑至少150公分的迴轉空間。350公分是距離限制，不是迴轉空間大小。這是條文觀念；官方本題一律給分。",
+    "optionExplanations": [
+      "90 小於迴轉直徑門檻",
+      "120 小於迴轉直徑門檻",
+      "150 是該規範要求的至少直徑",
+      "180 符合足夠空間，但不是所問最小值"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜108 年版無障礙設施設計規範第 204.2.4 點",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/lawdata/1070820550.pdf#page=15"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第 167 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=167"
+      }
+    ]
   },
   {
     "id": "109-law-12",
@@ -1254,7 +1285,7 @@
     "id": "109-law-18",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法第13 條規定,建築師受託辦理一棟12 層商業大樓的設計業務時,應交由專業工業技師負責辦理且建築師負連帶責任的項目,不包括下列何種項目?",
     "options": [
       "地質構造分析",
@@ -1274,7 +1305,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1285,13 +1316,52 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定專業技師指定簽證項目",
+    "explanationSummary": "依建築法第13條及指定項目對照，不能只看一般建築物設備的定義。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "十二層商業建築須使用第13條之專業分工。題列地質構造分析屬地基調查，電力負載統計與電流計算及空調風管工程皆有相應指定項目；普通給水系統設計不等同本題指定的結構、電氣或空調項目。實案若供水有自來水、其他專業執業或契約要求，仍須各別遵循。",
+    "optionExplanations": [
+      "地質構造分析關聯結構專業的地基調查指定要求。",
+      "電力工程指定項目明列用電負載統計及電流計算。",
+      "本題普通給水不是所列指定簽證事項；不表示給水方面任何案件均無須專業設計或審查。",
+      "空調設備指定項目直接有風管工程計算、配置和圖面。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：建築法第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=13"
+      },
+      {
+        "title": "臺北市建管：結構簽證項目及地質鑽探",
+        "url": "https://www.dbaweb.tcg.gov.tw/TempRules/rules/front/Rule_show.aspx?entry=874"
+      },
+      {
+        "title": "行政院工程會：建築物電氣設備專業簽證項目",
+        "url": "https://www.pcc.gov.tw/DL.aspx?icon=.pdf&n=NDDnrKzogobnq6BfMTA3MDQwOV%2FmoLjlrppfXzEwNumggS5wZGY%3D&nodeid=2744&sitessn=297&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS81YjFhYjUxNC01NWE1LTQxMDMtOGNiNS1jNWI5MjZlZmRhZDMucGRm#page=80"
+      },
+      {
+        "title": "臺北市建管：空氣調節設備簽證項目",
+        "url": "https://www.dbaweb.tcg.gov.tw/TempRules/rules/front/Rule_show.aspx?entry=118"
+      }
+    ]
   },
   {
     "id": "109-law-19",
@@ -2033,7 +2103,7 @@
     "id": "109-law-29",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法規定,下列那一項屬雜項工作物?",
     "options": [
       "圍牆",
@@ -2061,7 +2131,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第29題答A或C或AC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -2072,13 +2142,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雜項工作物與建築物設備",
+    "explanationSummary": "以第7條法定清單與第10條設備清單區分同名或近名項目。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "第7條明列圍牆，也列完成建築後增設的污物處理設施；第10條則將敷設於建築物的污水、消雷及電信等列作建築物設備。題目 C 只寫『污水』，未交代設施與增設情境，不能概括成污水設備均屬雜項。官方給分接受 A、C 或 A與C，分類仍要看個案內容。",
+    "optionExplanations": [
+      "圍牆為第7條明列的雜項工作物",
+      "敷設於建築物的消雷是第10條列出的設備",
+      "作為建築物設備與完工後另增污物處理設施是不同情境；須保留官方給分",
+      "敷設於建築物的電信屬第10條設備"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第7、10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109#7"
+      }
+    ]
   },
   {
     "id": "109-law-30",
@@ -5641,7 +5738,7 @@
     "id": "109-law-79",
     "year": 109,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "危老重建",
     "question": "依都市危險及老舊建築物建築容積獎勵辦法規定,建築物無障礙環境設計之容積獎勵額度為基準容積百分之幾?",
     "options": [
       "七",
@@ -5669,7 +5766,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第79題答C或D或CD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 109 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 109 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/109-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5680,13 +5777,40 @@
     "originalQuestionLabel": "109 年營建法規與實務｜測驗第 79 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙環境的兩種容積獎勵途徑",
+    "explanationSummary": "無障礙住宅建築標章5%，新建住宅性能評估第一級4%、第二級3%。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "依考期容積獎勵辦法第9條，取得無障礙住宅建築標章時給基準容積5%；另依住宅性能評估實施辦法辦理新建住宅無障礙環境，第一級4%、第二級3%，兩途不得重複申請。題目未指途徑，官方接受 C、D 或 C與D。",
+    "optionExplanations": [
+      "7%不是第9條此項獎勵率",
+      "6%也不在所列無障礙獎勵",
+      "5%適用取得無障礙住宅建築標章的途徑",
+      "4%適用新建住宅性能評估無障礙第一級"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年營建法規與實務原題",
+        "url": "assets/109-law/questions.pdf",
+        "page": 8,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜109年危老容積獎勵辦法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070258&lnndate=20201110&lser=001#9"
+      }
+    ]
   },
   {
     "id": "109-law-80",

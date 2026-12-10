@@ -2681,7 +2681,7 @@
     "id": "104-construction-42",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "有關柱、梁、斜屋頂樓版之混凝土澆置,下列澆置方法何者皆正確?",
     "options": [
       "甲丙",
@@ -2701,7 +2701,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2712,7 +2712,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 42 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-42.webp",
@@ -2724,7 +2724,38 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱、深牆及斜板的澆置方法",
+    "explanationSummary": "有落料引導的甲、丁較適當；斜板應從坡底往坡頂澆置。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "甲的漏斗和下料管將柱內混凝土送近澆置處；丁利用下料及滯溜設施送入深牆底部，兩者可控制落距、減少撞擊鋼筋與粗細粒料析離。丙直接由柱頂撒落，乙由斜板高端向低端放料，均不是本題的正確作法。按《結構混凝土施工規範》斜面由下而上，落料也應儘可能接近預定位置。",
+    "optionExplanations": [
+      "A 雖然甲有漏斗和下料管，丙由柱頂直接落入鋼筋網內。",
+      "B 甲和丁均圖示引導混凝土至低處，再由下方逐步填滿。",
+      "C 乙和丙都有問題，前者從坡頂下料，後者落距未控制。",
+      "D 甲適當，但乙不應由坡頂向下讓混凝土流動。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 7,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《結構混凝土施工規範》第 9.3 節",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=84"
+      },
+      {
+        "title": "水利署第 03310 章：結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ]
   },
   {
     "id": "104-construction-43",
@@ -3782,7 +3813,7 @@
     "id": "104-construction-58",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎開挖",
     "question": "礫石層剪力強度高,針對此種地質狀況,下列那一種擋土措施比較適合地下一層地上五層之建築物的開挖作業?",
     "options": [
       "鋼軌樁",
@@ -3802,7 +3833,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3813,13 +3844,40 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "卵礫石地盤的擋土工法",
+    "explanationSummary": "淺開挖的密實卵礫石案例可考慮擋土柱，但須先檢查地下水等條件。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "臺灣公路工程的卵礫石開挖案例指出，密實卵礫石使鋼樁打設和連續壁開挖較困難；題示僅地下一層，若礫石地盤穩定，採分段成孔的擋土柱可避免強行貫入，與 D 的比較結論相符。選工法還須考慮地下水、臨房與施工安全；不能用此題推論應允許人員下孔，現場應評估機械成孔及其他更安全方法。",
+    "optionExplanations": [
+      "A 打設鋼軌樁在硬實卵礫石可能遇到較大貫入阻力。",
+      "B 鋼板樁同樣可能受大卵石干擾，貫入及接合完整度須評估。",
+      "C 連續壁有剛度和止水優點，但在題示淺開挖不必然最經濟，也可能較難施作。",
+      "D 若淺開挖且地盤、水位、鄰房及安全條件許可，案例認為擋土柱是可比較的配置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 10,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "交通部《臺灣公路工程》：卵礫石層擋土設施及開挖工法案例研討",
+        "url": "https://www.thb.gov.tw/FileResource.axd?path=html%2Fdoc%2F%E5%87%BA%E7%89%88%E5%93%81-%E8%87%BA%E7%81%A3%E5%85%AC%E8%B7%AF%E5%B7%A5%E7%A8%8B%2F%E7%AC%AC34%E5%8D%B7%E7%AC%AC6%E6%9C%9F.pdf#page=31"
+      }
+    ]
   },
   {
     "id": "104-construction-59",
@@ -4231,13 +4289,13 @@
     "id": "104-construction-65",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工計畫與管理",
     "question": "下列圖示室內裝修符號代表「加工痕跡方向與木理方向」之關係為何?",
     "options": [
-      "1平行 1垂直 1斜交 1多方向",
-      "1多方向 1斜交 1垂直 1平行",
-      "1垂直 1平行 1多方向 1斜交",
-      "1平行 1垂直 1多方向 1斜交"
+      "①平行 ②垂直 ③斜交 ④多方向",
+      "①多方向 ②斜交 ③垂直 ④平行",
+      "①垂直 ②平行 ③多方向 ④斜交",
+      "①平行 ②垂直 ③多方向 ④斜交"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -4251,7 +4309,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4262,7 +4320,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 65 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-65.webp",
@@ -4274,7 +4332,39 @@
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "製圖的加工痕跡方向",
+    "explanationSummary": "①平行、②垂直、③斜交、④多方向。",
+    "explanationBatch": "2026-12-07-129",
+    "solution": "讀每個符號右上方的小記號：雙線是平行、垂直記號是垂直、X 表示兩方向斜交，M 表示多方向。這一題讀的是加工紋路走向，不是用三角形數目讀加工表面等級。",
+    "optionExplanations": [
+      "四個符號的加註依序為平行、垂直、斜交、多方向。",
+      "把 M 當平行，並將第一個雙線誤作多方向。",
+      "第一、第二個被對調，而且 X 並不是多方向。",
+      "前兩項雖正確，但把 X 與 M 的含義換錯。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 11,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ISO 1302:2002 表面紋路符號",
+        "url": "https://www.skolarium.com/wp-content/uploads/2021/12/ISO_1302_2002_Indication_of_surface_texture_in_technical_product_documentation.pdf#page=19"
+      },
+      {
+        "title": "ISO：1302:2002 版次及更新說明",
+        "url": "https://www.iso.org/standard/28089.html"
+      }
+    ]
   },
   {
     "id": "104-construction-66",
