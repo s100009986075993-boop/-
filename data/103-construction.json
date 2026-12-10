@@ -867,7 +867,7 @@
     "id": "103-construction-13",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆石材",
     "question": "有關石材的敘述,下列何者錯誤?\n①蛇紋岩、大理石、板岩是變質岩。花崗石、安山岩是火成岩 \n②應儘量避免選擇抗壓強度小於15,000psi 之花崗石 \n③建築物外牆採用花崗石作為外飾,其最常使用的厚度為15~18mm \n④石材之暗裂係指裂縫寬度小於0.2mm,可以仿石材同色系環氧樹脂修補",
     "options": [
       "①④",
@@ -887,7 +887,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -898,14 +898,49 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "石材分類、抗壓、掛板厚度及暗裂",
+    "explanationSummary": "官方採 D（③④）。厚度及修補方式都須由外牆系統與材性安全確認，不能用單一經驗值。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "①為常見岩石分類；蛇紋岩是岩石名稱，勿和蛇紋石礦物混稱。②強度門檻須在指定材料規格裡核對。③外牆石板厚度要連同風載、板跨、固定方式、剩餘有效厚度及石材變異評估，15～18 mm 不可概稱最常用通則。④暗裂未必由表面裂寬可辨，不能僅憑小於 0.2 mm 與同色膠宣告安全；先識別是否可修補及是否涉及安全。",
+    "optionExplanations": [
+      "①按通常地質分類可接受；④的單一裂寬及修補主張有問題，所以不是這組。",
+      "③有問題，但②是本題未被列作錯誤的比較基準；其數值不能泛用於各工程。",
+      "①未被列錯，配對不合。",
+      "③④均將多因素的外牆安全簡化成一個尺寸或一種修補法，為官方組合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：外牆石材施工規範研擬與安全條件",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39487"
+      },
+      {
+        "title": "內政部建研所：外牆乾式石材及物性試驗比較",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/2747/1521443099x19bc1.pdf#page=123"
+      },
+      {
+        "title": "經濟部地質調查及礦業管理中心：岩石分類",
+        "url": "https://www.gsmma.gov.tw/nss/p/I001k"
+      }
+    ]
   },
   {
     "id": "103-construction-14",
@@ -2283,7 +2318,7 @@
     "id": "103-construction-33",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "有關普通型水泥(I 型)混凝土澆築24 小時後,下列敘述何者正確?",
     "options": [
       "強度可達28 天強度之10-35%,視水灰比而定,7 天後可達28 天強度45%以上",
@@ -2303,7 +2338,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2314,13 +2349,44 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "普通水泥混凝土的齡期與強度",
+    "explanationSummary": "官方採 B（24 小時 10～30%、7 日 50%以上）。這是考題選擇的近似描述，非驗收標準。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "齡期百分比應由同配比、同養護條件的早齡期強度和 28 日強度相比；只知道水泥為 I 型，不足以給一個固定比率。水膠比、溫濕養護、摻料、粗細骨材和試體製作都會改變曲線。若要拆模或施力，應依工程核准的試驗及標準按實測判定，不可引用本題預估值當保證。",
+    "optionExplanations": [
+      "範圍 10～35% 與 45% 是不同經驗數值，非本題給分選擇。",
+      "正是官方採計的兩個比率，僅供考題比對。",
+      "24 小時 5～15% 與 7 日 45% 不是本題採計；低溫可能使個別試體更慢。",
+      "7 日值與官方選項近似，但 24 小時起始範圍不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 5,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：早期混凝土強度發展、材料與養護條件",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/04122/05.cfm"
+      },
+      {
+        "title": "ACI 原始試驗：不同水泥、溫度及齡期的混凝土強度",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=2381&m=details"
+      }
+    ]
   },
   {
     "id": "103-construction-34",
@@ -4504,7 +4570,7 @@
     "id": "103-construction-64",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋面防水與排水",
     "question": "屋頂落水頭施作如用4 吋落水管,該管與女兒牆面之最小距離L(如圖示)為何?",
     "options": [
       "15cm",
@@ -4524,7 +4590,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4535,7 +4601,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-64.webp",
@@ -4547,7 +4613,38 @@
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "落水頭距女兒牆及防水施工空間",
+    "explanationSummary": "本題官方以選項 C（35 cm）計分，只對應原圖的 4 吋落水頭細部。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "沿原圖的水平尺寸線讀 L，起點在牆腳磚／飾面突緣的面線，終點在落水管中心。這不是拿 4 吋直接換成厘米，也不是用管徑乘一個固定倍數。落水頭離牆要能留出防水上翻、法蘭／收頭、局部凹槽、清理和洩水坡。桃園公有建築參考注意事項另舉以離牆線 30 cm 以上為原則；實務查圖說、防水系統及適用規定，不把 35 cm 變成所有屋頂的法定間距。",
+    "optionExplanations": [
+      "15 cm 不是該圖的考題指定值；不能只把管外徑加少量邊距。",
+      "25 cm 與本題指定值不同；需讀尺寸線而非猜接頭大小。",
+      "35 cm 為考選部答案，應和圖中的標註基準一起記。",
+      "20 cm 非官方值；屋面規則中的其他距離不可直接套來。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 11,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市：《公有建築物全生命週期防水工項參考注意事項》",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNjkvUmVsRmlsZS8xMDUwMS81NjQ2MzQv5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D#page=25"
+      },
+      {
+        "title": "NRCA：屋面坡度、排水與積水",
+        "url": "https://www.nrca.net/roofingguidelines/Library/Detail?id=xRQuF-qwRh4%3D"
+      }
+    ]
   },
   {
     "id": "103-construction-65",

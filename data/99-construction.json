@@ -1415,7 +1415,7 @@
     "id": "99-construction-21",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土與鋼筋施工",
     "question": "某樓層柱淨高300 公分,下列有關柱主筋續接器位置,何者最佳?",
     "options": [
       "緊鄰樓版面",
@@ -1435,7 +1435,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1446,13 +1446,44 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱端塑性鉸與續接器位置",
+    "explanationSummary": "官方採 D（距樓板面 75～150 cm），相當於柱淨高 300 cm 的 1/4 到 1/2 這一段。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "耐震構架柱端在往復側移時常承受較大的彎矩、應變和可能的塑鉸；題目在給定選項中偏好遠離梁柱接點並提供範圍的 D。75 或 150 cm 並不因此是一般續接器的法定界線。實務看設計系統、塑鉸區、續接性能等級、搭接或機械接頭的適用規定，及圖說對錯開或圍束的要求。",
+    "optionExplanations": [
+      "樓板面緊鄰接點，不是本題較佳的選擇。",
+      "十公分仍接近端部，避免端部的效果有限。",
+      "200 cm 已落入柱中段範圍的一部分，未必不能用；題目資料不足以用單點否決所有設計。",
+      "列出的 75～150 cm 是本題的官方較佳位置，不是所有柱件統一施工帶。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：鋼筋續接器規範研修及柱塑性鉸試驗",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38286"
+      },
+      {
+        "title": "國土署：《建築物混凝土結構設計規範》第十章與第25.5節",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130219-1.pdf#page=148"
+      }
+    ]
   },
   {
     "id": "99-construction-22",
@@ -2801,7 +2832,7 @@
     "id": "99-construction-41",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "土壤改良與基樁",
     "question": "有關地層與基礎工程,下列敘述何者錯誤?",
     "options": [
       "易液化之軟弱砂質地層改良上較黏性土質更適合於採用排水砂樁",
@@ -2821,7 +2852,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2832,13 +2863,44 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "垂直排水、抗液化與樁孔清理",
+    "explanationSummary": "官方選 A；用於軟黏土固結的排水砂井，與用於砂土液化改善的加密或礫石排水，不等同一種判定。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "軟細粒土可設垂直排水以減短排水路徑，配合預壓加速固結。對易液化砂層，地震超額孔壓須看地層級配、排水效率、加密效果及施工條件；砂／礫石排水可能有用，但不能僅由「砂質較黏性適合排水砂樁」下結論。全套管樁施工則須清孔並保持特密管適當埋入混凝土以連續澆置。",
+    "optionExplanations": [
+      "為官方錯誤項；把兩種土的改良目的和不同排水、加密工法混成一項。",
+      "由內向外是避免部分擠土問題的施工安排之一，仍須依地層、鄰地與施工計畫。",
+      "孔底應清除沉積物、濕孔可用循環等核准法；不只一種吸抽工具。",
+      "管端需要持續埋入新拌混凝土；2 m 為題述近似，實作依工法規範與澆置紀錄。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA《Ground Modification Methods》：粒料柱、砂樁及液化排水限制",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi16027.pdf#page=336"
+      },
+      {
+        "title": "經濟部水利署第02469章：全套管鑽掘樁清孔與特密管",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10374&sms=9191"
+      }
+    ]
   },
   {
     "id": "99-construction-42",
