@@ -88705,5 +88705,3705 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-602",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 602,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統試運轉與驗證",
+    "question": "空調箱驗收的自動復歸測試中，核准序列要求異常訊號解除後仍須由授權人員按復歸，不能自動重啟；測試確認警報解除時風機在無人按復歸下已轉。只按題設功能判斷，何者合理？",
+    "options": [
+      "風機只要能啟動就符合",
+      "功能不符，須修正異常解除與人工復歸的連鎖並重測",
+      "警報燈已滅等同人工確認",
+      "只需改註明復歸按鈕位置，不必更改程序"
+    ],
+    "answer": 1,
+    "solution": "功能試驗驗證的是所給異常前後的操作序列，而不是單看設備可啟動。此處故障狀態消失和人員復歸是兩個獨立事件，設備提前動作代表人工復歸條件未實現，應依核准邏輯修復及重測。",
+    "explanation": "功能試驗驗證的是所給異常前後的操作序列，而不是單看設備可啟動。此處故障狀態消失和人員復歸是兩個獨立事件，設備提前動作代表人工復歸條件未實現，應依核准邏輯修復及重測。",
+    "optionExplanations": [
+      "能轉不能證明只在允許條件中才轉。",
+      "正確：按題設重啟條件判失敗並確認改善。",
+      "警報解除不等於人員許可。",
+      "文字或按鈕位置不會修正程式聯鎖。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook，Fundamentals of Control：Operational modes, I/O and functional performance tests",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_Ch07/F25_Ch07_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-603",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 603,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統試運轉與驗證",
+    "question": "某二通閥的畫面顯示0%、50%、100%三道命令都已送出。現場指示桿只在0%與100%處跳動，中間停不住，而核准控制要求調節而非二位開關。何者合理？",
+    "options": [
+      "命令成功等於閥門的實際位置符合",
+      "應把中間命令視為可用因零點及滿點正確",
+      "應檢查驅動器組態、實際行程與反饋，再依調節測試確認中間位置",
+      "直接把畫面所有50%改寫為100%即可維持原功能"
+    ],
+    "answer": 2,
+    "solution": "控制器呼叫是一種輸出，並不直接證明最終致動器採正確控制型式或完成中間行程。調節型設備應在核准條件下驗證命令與實際反應的對應，並排除二位配置或行程異常。",
+    "explanation": "控制器呼叫是一種輸出，並不直接證明最終致動器採正確控制型式或完成中間行程。調節型設備應在核准條件下驗證命令與實際反應的對應，並排除二位配置或行程異常。",
+    "optionExplanations": [
+      "只有信號送出，未證明機件照指令動作。",
+      "端點正常也可能只是二位機構。",
+      "正確：核對兩端與中間反應及相關設定，才能驗證調節功能。",
+      "改顯示值不會讓致動器具備所需行程。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook，Fundamentals of Control：Operational modes, I/O and functional performance tests",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_Ch07/F25_Ch07_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-604",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 604,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統試運轉與驗證",
+    "question": "受控測試測量告警時間。控制器與監控工作站已對時，14:26:10達到觸發門檻；控制器14:26:14記錄告警成立，工作站14:26:21才出現。規格把「門檻到工作站顯示」限定10秒以內。何者正確？",
+    "options": [
+      "4秒，符合",
+      "7秒，符合",
+      "11秒，符合",
+      "11秒，不符合"
+    ],
+    "answer": 3,
+    "solution": "題目要的是整條通知路徑，不僅控制器的4秒判定或後續7秒傳送。用工作站出現時刻扣門檻時刻，21−10＝11秒；比核准10秒高1秒。若要追因再比較兩段各用了多少時間。",
+    "explanation": "題目要的是整條通知路徑，不僅控制器的4秒判定或後續7秒傳送。用工作站出現時刻扣門檻時刻，21−10＝11秒；比核准10秒高1秒。若要追因再比較兩段各用了多少時間。",
+    "optionExplanations": [
+      "4秒僅是控制器生成事件所需時間。",
+      "7秒只算控制器成立後的路徑。",
+      "11秒超過10秒，不可以因差距小便改判。",
+      "正確：完整端對端時序超過所定門檻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook，Fundamentals of Control：Operational modes, I/O and functional performance tests",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_Ch07/F25_Ch07_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-605",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 605,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統試運轉與驗證",
+    "question": "結案前某試運轉人員曾依核准程序以臨時測試覆寫，使送風設備短暫維持指定轉速。測試證據已存；交付前發現該點仍受覆寫，自動序列不再能調速。何者合理？",
+    "options": [
+      "按核准程序解除試驗覆寫、確認正常權限和回到自動控制，再記錄最後狀態",
+      "既然取得資料，覆寫可不告知就持續留著",
+      "只把畫面上狀態字樣從手動改成自動",
+      "將風機運轉紀錄刪除便會恢復自動"
+    ],
+    "answer": 0,
+    "solution": "測試覆寫是暫時建立測試條件，不是設備的正常運轉狀態。結束時須核對點位恢復權限與序列主導，必要時驗證回復動作，交付紀錄也應如實註明，不可以畫面外觀代替。",
+    "explanation": "測試覆寫是暫時建立測試條件，不是設備的正常運轉狀態。結束時須核對點位恢復權限與序列主導，必要時驗證回復動作，交付紀錄也應如實註明，不可以畫面外觀代替。",
+    "optionExplanations": [
+      "正確：恢復系統真實控制狀態並留下證據。",
+      "保留覆寫會持續破壞自動調節。",
+      "畫面標籤改動不等於控制權限已還原。",
+      "刪紀錄不能解除仍生效的指令。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GSA Commissioning Guide：Functional performance test and documentation",
+        "url": "https://www.wbdg.org/FFC/GSA/gsa_commissioning_guide_2020.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-606",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 606,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統試運轉與驗證",
+    "question": "核准的兩台設備停電重啟驗證，要求重來電後先啟動甲，達指定穩態條件才允許乙投入。廠商只把兩台分別在不同日期以手動啟停一遍，就報「重啟序列合格」。何者合理？",
+    "options": [
+      "手動測試足以證明自動排序",
+      "應依核准安全測試腳本驗證同一復電情境和連鎖條件，不以分開手動代替",
+      "只證明乙能轉就可免測甲",
+      "核准條件由施測者在報告上事後補填即等同切換"
+    ],
+    "answer": 1,
+    "solution": "手動啟停只能證明個別設備的基本運轉能力，不能證明在共同復電事件下甲先行、條件成立後才投入乙。應依核准測試安排確認狀態轉換與兩設備時間關係，並保留證據。",
+    "explanation": "手動啟停只能證明個別設備的基本運轉能力，不能證明在共同復電事件下甲先行、條件成立後才投入乙。應依核准測試安排確認狀態轉換與兩設備時間關係，並保留證據。",
+    "optionExplanations": [
+      "個別手動試驗無法檢查整體自動排序。",
+      "正確：測試共同情境、動作順序與間接連鎖。",
+      "甲是允許乙啟動的必要先行項。",
+      "事後寫條件不等於實際發生並驗證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook，Fundamentals of Control：Operational modes, I/O and functional performance tests",
+        "url": "https://handbook.ashrae.org/handbooks/F25/SI/f25_Ch07/F25_Ch07_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-607",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 607,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統試運轉與驗證",
+    "question": "兩台冷房設備串聯測試前，規格要求先穩定水量再記錄溫差。承包商取了啟泵後立即的溫差，水流紀錄仍快速改變；試驗當時沒有硬體故障。對這組數據何者合適？",
+    "options": [
+      "用瞬時最高溫差當成穩定冷房能力",
+      "只要兩個溫度計都有校驗，試驗條件便無關",
+      "將啟動過渡資料另錄，達題定穩態準則後再取同時的流量和溫差作性能評估",
+      "把原資料刪除並假填為已穩定"
+    ],
+    "answer": 2,
+    "solution": "啟動期存水、管壁與設備本體都可能交換或儲存熱量，流量也尚未到基準。核准性能程序指定穩定狀態時，應保存過渡記錄但不能替代穩態驗證；流量與溫度須屬同一實況。",
+    "explanation": "啟動期存水、管壁與設備本體都可能交換或儲存熱量，流量也尚未到基準。核准性能程序指定穩定狀態時，應保存過渡記錄但不能替代穩態驗證；流量與溫度須屬同一實況。",
+    "optionExplanations": [
+      "最高瞬間溫差不代表持續交換能力。",
+      "儀表校驗與測試狀態有效性不同。",
+      "正確：分開記錄啟動與穩態，並按指定條件量測。",
+      "改寫資料不能補足缺少的真實證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GSA Commissioning Guide：Functional performance test and documentation",
+        "url": "https://www.wbdg.org/FFC/GSA/gsa_commissioning_guide_2020.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-608",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 608,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工進度與實獲值",
+    "question": "風機區工作包預算80萬元，核准實獲值法為三個里程碑各按權重記取：安裝50%、平衡30%、功能驗收20%。目前安裝已完成，其後兩者未完成，雖發票已付60萬元。本工作包的EV是多少？",
+    "options": [
+      "40萬元",
+      "60萬元",
+      "64萬元",
+      "80萬元"
+    ],
+    "answer": 0,
+    "solution": "EV按已完成的核准工作取得預算價值，不直接照已付款額。在本例只有安裝里程碑完成，故是預算80萬元的50%，即40萬元；平衡及功能驗收的權重分別留到達成時。",
+    "explanation": "EV按已完成的核准工作取得預算價值，不直接照已付款額。在本例只有安裝里程碑完成，故是預算80萬元的50%，即40萬元；平衡及功能驗收的權重分別留到達成時。",
+    "optionExplanations": [
+      "正確：已完成權重50%乘工作包預算。",
+      "60萬元是已付款，不是依完成量紀錄的價值。",
+      "這是前兩個里程碑都達成才會取得的值。",
+      "全部已完成才會取得整包預算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE Earned Value Management Gold Card：EV, variance, EAC and TCPI",
+        "url": "https://www.energy.gov/sites/prod/files/maprod/documents/0EVM_GoldCard2020060621.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-609",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 609,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工進度與實獲值",
+    "question": "工項A實獲值45萬元、實際成本50萬元；工項B實獲值90萬元、實際成本150萬元。需要將兩項合併後判成本績效指數，題定CPI＝總EV／總AC。何者正確？",
+    "options": [
+      "0.675",
+      "0.750",
+      "0.900",
+      "1.500"
+    ],
+    "answer": 0,
+    "solution": "相加後 EV＝135萬元，AC＝200萬元，所以合併CPI為0.675。個別CPI約0.90及0.60，不能以簡單平均做總值，因兩工項實際成本不同，總比值隱含按成本加權。",
+    "explanation": "相加後 EV＝135萬元，AC＝200萬元，所以合併CPI為0.675。個別CPI約0.90及0.60，不能以簡單平均做總值，因兩工項實際成本不同，總比值隱含按成本加權。",
+    "optionExplanations": [
+      "正確：按合併實際成本正確加權後的總比。",
+      "是個別比值作不加權平均。",
+      "僅為工項A的指標。",
+      "把個別比值直接相加，沒有意義。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE Earned Value Management Gold Card：EV, variance, EAC and TCPI",
+        "url": "https://www.energy.gov/sites/prod/files/maprod/documents/0EVM_GoldCard2020060621.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-610",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 610,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工進度與實獲值",
+    "question": "某裝修專案原完工預算 BAC＝100萬元，現累計EV＝45萬元、AC＝60萬元。若仍須以原BAC內完成，題設定義所需餘程成本效率＝(BAC−EV)／(BAC−AC)。何值？",
+    "options": [
+      "0.73",
+      "1.00",
+      "1.38",
+      "2.22"
+    ],
+    "answer": 2,
+    "solution": "尚須完成價值55萬元，但原預算僅餘40萬元可支出，因此餘程每花一元須取得約55/40＝1.375元的價值。這是為了達到特定期末預算的所需效率，並非已達成的歷史效率。",
+    "explanation": "尚須完成價值55萬元，但原預算僅餘40萬元可支出，因此餘程每花一元須取得約55/40＝1.375元的價值。這是為了達到特定期末預算的所需效率，並非已達成的歷史效率。",
+    "optionExplanations": [
+      "把可支出的40與剩餘價值55倒置。",
+      "未計已花60但只取得45所面臨的差額。",
+      "正確：用剩餘工作價值除剩餘可支出額，約1.38。",
+      "把BAC和已完成價值直接相除，未用餘程量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE Earned Value Management Gold Card：EV, variance, EAC and TCPI",
+        "url": "https://www.energy.gov/sites/prod/files/maprod/documents/0EVM_GoldCard2020060621.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-611",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 611,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工進度與實獲值",
+    "question": "專案儀表板顯示目前進度差異 EV−PV＝−12萬元。主管想直接對外寫「延後12天」；尚未檢查重要驗收里程碑、實際網路或剩餘工期。何者合理？",
+    "options": [
+      "可以，進度差異金額和工期天數一對一",
+      "可把所有實績圖表的縱軸改為天即可得延誤",
+      "只需把負數取絕對值就得到天數",
+      "應把該值保留為計畫預算價值差，實際延誤時間另用時程網路和里程碑判讀"
+    ],
+    "answer": 3,
+    "solution": "EV−PV的差異以與預算相同的價值單位呈現；它顯示在此時點完成的預算工作量少於計畫，不告訴你控制路徑或延誤天數。工期影響應查網路依賴、基準對照及里程碑。",
+    "explanation": "EV−PV的差異以與預算相同的價值單位呈現；它顯示在此時點完成的預算工作量少於計畫，不告訴你控制路徑或延誤天數。工期影響應查網路依賴、基準對照及里程碑。",
+    "optionExplanations": [
+      "不同單位不會自動對應。",
+      "改標籤不能從金額得到時間。",
+      "絕對值仍以萬元計。",
+      "正確：區分實獲值指標及可操作的日期預測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE Earned Value Management Gold Card：EV, variance, EAC and TCPI",
+        "url": "https://www.energy.gov/sites/prod/files/maprod/documents/0EVM_GoldCard2020060621.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-612",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 612,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工進度與實獲值",
+    "question": "監造用今天的進度快照比對，某區工作包EV以週五截止計，AC卻只抓到該週三，而且後兩天有實際支出尚待入帳。若拿兩數直接做週報，何者較適當？",
+    "options": [
+      "直接比較，可預期AC只少兩天不會影響結果",
+      "核對資料截止與成本界線，先對齊範圍、適當補計或明註未對齊限制",
+      "把整區EV一律改為零來抵銷",
+      "自動將任何尚未入帳的工作視為沒有發生"
+    ],
+    "answer": 1,
+    "solution": "成本績效比較要求進度與相符的實際成本採相同期間及工作範圍。支出認列時差可能把成本效率暫時抬高；應依核准流程取得同截止日資料或可靠估計，仍缺資料就清楚標記限制。",
+    "explanation": "成本績效比較要求進度與相符的實際成本採相同期間及工作範圍。支出認列時差可能把成本效率暫時抬高；應依核准流程取得同截止日資料或可靠估計，仍缺資料就清楚標記限制。",
+    "optionExplanations": [
+      "不能假定缺少的兩天成本無關。",
+      "正確：以可稽核的同期間資料避免績效失真。",
+      "將真實完成量任意歸零會產生另一個錯誤。",
+      "付款系統延遲不表示現場支出未發生。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. GAO Cost Estimating and Assessment Guide：Earned value management and actual cost alignment",
+        "url": "https://www.gao.gov/products/gao-20-195g"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-613",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 613,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "施工進度與實獲值",
+    "question": "拆除後發現需要特殊修補。現時AC已支出38萬元，核准重估剩餘實作須54萬元（由未完數量和現行單價逐項估算，已包含可見新增成本）。若題定採「已花＋剩餘由下而上估算」的方式，預測完工成本為何？",
+    "options": [
+      "54萬元",
+      "76萬元",
+      "92萬元",
+      "100萬元"
+    ],
+    "answer": 2,
+    "solution": "題目不要求歷史績效持續，也不要求把原總預算當上限。用已經發生的38萬元加重新估算的剩餘54萬元，完工預測為92萬元。54只估未完部分，不是全案預計開支。",
+    "explanation": "題目不要求歷史績效持續，也不要求把原總預算當上限。用已經發生的38萬元加重新估算的剩餘54萬元，完工預測為92萬元。54只估未完部分，不是全案預計開支。",
+    "optionExplanations": [
+      "只是重新估算的餘程。",
+      "把已花費的38萬元錯加兩次而未用新估算。",
+      "正確：本次題定將實際成本與重新估得餘程相加。",
+      "沒有證據須以原整數預算作預測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE Earned Value Management Gold Card：EV, variance, EAC and TCPI",
+        "url": "https://www.energy.gov/sites/prod/files/maprod/documents/0EVM_GoldCard2020060621.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-614",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 614,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "抽樣與檢驗判定",
+    "question": "預鑄件抽檢明定以「不合格件數」判定，抽12件允收不合格件至多2件。查見第一件有兩項缺失、第二件有一項，其餘皆無。依此計畫只問該批是否通過抽樣判定。",
+    "options": [
+      "不通過，因共有3項缺失",
+      "通過，因有2件不合格，達允收上限",
+      "不通過，因等於上限即判超標",
+      "通過，因只有最嚴重的一件須計數"
+    ],
+    "answer": 1,
+    "solution": "抽樣單位是件而非缺失類別。第一件有兩項缺失仍只算一件不合格，第二件再算一件，合計二件正好落在允收範圍。這不意味可省略已見到缺失的處置，只是依題定抽樣規則分類該批。",
+    "explanation": "抽樣單位是件而非缺失類別。第一件有兩項缺失仍只算一件不合格，第二件再算一件，合計二件正好落在允收範圍。這不意味可省略已見到缺失的處置，只是依題定抽樣規則分類該批。",
+    "optionExplanations": [
+      "將缺失數誤當不合格件數。",
+      "正確：兩件未超出容許上限。",
+      "至多包括等於上限。",
+      "另一件雖只有一項缺失，仍是不合格件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：Choosing a Single Sampling Plan, n and c",
+        "url": "https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc23.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-615",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 615,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "抽樣與檢驗判定",
+    "question": "簡化目視巡查，假設各抽件彼此獨立、單件為不合格機率10%，不合格時能被確實辨認。任抽3件，發現至少1件不合格的機率為何？",
+    "options": [
+      "10%",
+      "27.1%",
+      "30.0%",
+      "72.9%"
+    ],
+    "answer": 1,
+    "solution": "利用互補事件較簡單：三件都合格的機率是0.9³＝0.729，所以至少一件不合格為1−0.729＝0.271。把三次的10%直接相加會重複計入同時發現兩件或三件的事件。",
+    "explanation": "利用互補事件較簡單：三件都合格的機率是0.9³＝0.729，所以至少一件不合格為1−0.729＝0.271。把三次的10%直接相加會重複計入同時發現兩件或三件的事件。",
+    "optionExplanations": [
+      "這是只抽一件的檢出機率。",
+      "正確：依題給獨立假設用互補事件計算。",
+      "加總時忽略事件重疊。",
+      "該值是全部未發現不合格的機率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：Operating-characteristic curve and binomial sampling",
+        "url": "https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc232.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-616",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 616,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "抽樣與檢驗判定",
+    "question": "某外殼零件採二階段抽樣。第一批10件，第一階段不合格數0可直接接受、達3應直接拒絕，其餘抽第二批10件；到第二階段兩批合計至多2可接受。首批有1件、次批有2件不合格。依題定最終結果？",
+    "options": [
+      "首批已可接受，無須第二批",
+      "次批不超過2，直接接受",
+      "合計3件，應拒絕",
+      "兩批應用平均數1.5判為合格"
+    ],
+    "answer": 2,
+    "solution": "首批1件落在需繼續抽樣的範圍，沒有首批結論。第二階段明定將兩批的壞件數合計，1＋2＝3，超過累計至多2的接受條件。不能只拿第二批結果，也不能用平均每批壞件數取代總數。",
+    "explanation": "首批1件落在需繼續抽樣的範圍，沒有首批結論。第二階段明定將兩批的壞件數合計，1＋2＝3，超過累計至多2的接受條件。不能只拿第二批結果，也不能用平均每批壞件數取代總數。",
+    "optionExplanations": [
+      "首批接受門檻是零件不合格。",
+      "次批不能單獨判定整批。",
+      "正確：按二階段核准總數判斷為拒絕。",
+      "計畫用件數總和，不是每批平均。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：Double Sampling Plans",
+        "url": "https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc24.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-617",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 617,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "抽樣與檢驗判定",
+    "question": "同一鋪面混合樣按核准程序分樣，由工地組與獨立查證組用各自儀器同步測試，出現超過題定比對容差的差距。工地主任想重抓兩處分散位置，避開原始不一致。較合適？",
+    "options": [
+      "核對兩套儀器、取樣與測試操作差異並保留分樣結果，不以重抓兩處掩蓋原比對",
+      "把兩套數值平均即作校正",
+      "只用較高數值代表真實結果",
+      "以另一位置值的自然變異證明兩組原結果沒有問題"
+    ],
+    "answer": 0,
+    "solution": "分樣目的在讓兩組比較盡可能對同一材料，減少地點變異以便追查測試差異。超過規定比較容差時應檢討儀器與程序，不應任意改成兩個不同地點，否則會把材料自然差異又帶入。",
+    "explanation": "分樣目的在讓兩組比較盡可能對同一材料，減少地點變異以便追查測試差異。超過規定比較容差時應檢討儀器與程序，不應任意改成兩個不同地點，否則會把材料自然差異又帶入。",
+    "optionExplanations": [
+      "正確：符合分樣檢核的原目的與資料追溯。",
+      "平均值不能找出儀器或程序差異。",
+      "較高者不一定更接近真值。",
+      "不同位置的變異不證明同一分樣的結果差距合理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA：Independent Assurance Program, split samples and calibration",
+        "url": "https://www.fhwa.dot.gov/publications/focus/12mar/12mar05.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-618",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 618,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "抽樣與檢驗判定",
+    "question": "品管依核准計畫抽取某一明確批次的成品。結果接近拒絕界線，施工方擬一直新增方便取得的樣品並每次重算，到數字剛好好看才結案；沒有計畫允許額外重抽。何者合理？",
+    "options": [
+      "只要增加樣本，結論必更具代表性",
+      "依核准抽樣與允收規則處理；任意停在第一次合格會改變原判定風險",
+      "全部重抽直到合格是所有單次抽樣的標準",
+      "把原先不利試樣全數保留但不計，即能消除偏差"
+    ],
+    "answer": 1,
+    "solution": "樣本數、位置選法、接受門檻與停止條件共同決定抽樣的風險。看到不理想結果後以方便樣本追加並在首度通過時停止，不再是原來計畫；需要附加抽驗時應使用經核准的處置方式。",
+    "explanation": "樣本數、位置選法、接受門檻與停止條件共同決定抽樣的風險。看到不理想結果後以方便樣本追加並在首度通過時停止，不再是原來計畫；需要附加抽驗時應使用經核准的處置方式。",
+    "optionExplanations": [
+      "方便追加不保證代表性，也改變原停止規則。",
+      "正確：保留核准規則完整性及結論可稽核性。",
+      "不在原計畫的任意重抽不是單次抽樣的一部分。",
+      "保存不採計的數字也不能讓結論回到原抽樣。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：Choosing a Single Sampling Plan, n and c",
+        "url": "https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc23.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-619",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 619,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "抽樣與檢驗判定",
+    "question": "同一面板外觀驗收只看裂痕的分類。作業前給兩位檢查員一組有已確認分類的盲樣。兩位對彼此結果的一致率高，但都漏判同一類細裂，應怎麼解讀？",
+    "options": [
+      "兩人一致就等於已驗證所有判斷的正確性",
+      "既然有錯，就所有樣板一律報不合格",
+      "須把一致性與對已確認基準的正確性分開，找出共同漏判的類型並調整訓練或查檢條件",
+      "只要增加兩人聊天時間，不用看參考分類"
+    ],
+    "answer": 2,
+    "solution": "兩人有可能共享相同的觀察盲點，因此互相吻合只代表結果重現，不等於和基準一致。盲樣應用來找類型別的漏判、辨識與修正檢查尺度；不能用兩人一致率取代對已知分類的準確度。",
+    "explanation": "兩人有可能共享相同的觀察盲點，因此互相吻合只代表結果重現，不等於和基準一致。盲樣應用來找類型別的漏判、辨識與修正檢查尺度；不能用兩人一致率取代對已知分類的準確度。",
+    "optionExplanations": [
+      "兩人共同錯誤仍可讓一致率看似很好。",
+      "整批全判不合格並未改善分類能力。",
+      "正確：用已知基準辨認共同偏差，與一致性分開處理。",
+      "不和基準比對便看不出共同漏判。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST：Measurement Process Characterization, repeatability and bias",
+        "url": "https://www.itl.nist.gov/div898/handbook/mpc/mpc.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-620",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 620,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製施工與物流",
+    "question": "兩個預製管架各自在工廠獨立通過壓力試驗。吊裝到同一樓層後，以新接頭相接；這個連接從未承受工廠試壓。若契約要求證明完成管網的嚴密性，何者正確？",
+    "options": [
+      "工廠報告證明原受試段，不含新現場接合；應按核准範圍驗證完成管網及連接",
+      "工廠兩張報告既通過，現場接合自動算已測",
+      "只查新接頭外觀與油漆色即可",
+      "要求先退回工廠全部重做，不能在現場驗證"
+    ],
+    "answer": 0,
+    "solution": "試驗結果的有效邊界限於曾經受試的管段與接頭。工廠測試可保留為資料，但新組裝介面是組合後系統的一部分，仍需納入現場合格測試或其他已核准驗證，不能以兩個已測的模組加總成完整證明。",
+    "explanation": "試驗結果的有效邊界限於曾經受試的管段與接頭。工廠測試可保留為資料，但新組裝介面是組合後系統的一部分，仍需納入現場合格測試或其他已核准驗證，不能以兩個已測的模組加總成完整證明。",
+    "optionExplanations": [
+      "正確：分開確認廠內驗證及現場新出現的接點。",
+      "新接點未出現在既有工廠試驗中。",
+      "外觀檢查不能證明在指定壓力下的嚴密。",
+      "核准的現場查驗亦可證明現作介面，不必直接推定全拆。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1210：Off-site construction MEP and modular connections",
+        "url": "https://codes.iccsafe.org/content/ICCMBIOSCS2023P1/foreword-3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-621",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 621,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製施工與物流",
+    "question": "預製衛浴箱提到樓板後需從側面的指定檢修孔對接排水套管。建築牆片預定先封，現況顯示封後雖仍可看見端頭，卻沒有讓工具到達接頭的足夠空間。何者合理？",
+    "options": [
+      "看得到就等於能接合，不需改工序",
+      "先核對接合工具空間、操作路徑和查驗時點，必要時調整封牆順序",
+      "等封牆後以快速膠從遠處噴入即可",
+      "只要模組可進樓版孔，任何現場接合都適用"
+    ],
+    "answer": 1,
+    "solution": "模組就位與模組介面可組裝是不同條件。構件要接合時需要工具、視野、施力路徑與查驗空間，不能用單純視線評估可施工性。可在關閉界面前安排測試與查驗，再完成封牆，或採核准設計調整。",
+    "explanation": "模組就位與模組介面可組裝是不同條件。構件要接合時需要工具、視野、施力路徑與查驗空間，不能用單純視線評估可施工性。可在關閉界面前安排測試與查驗，再完成封牆，或採核准設計調整。",
+    "optionExplanations": [
+      "視覺可見不是施工工具可到達的證據。",
+      "正確：同時考慮組裝、檢驗及工種交接。",
+      "未核准處理不能代替指定接合。",
+      "外形通過入口不代表接口可實際施工。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1200–2021：Off-site construction planning, Chapter 7 transportation and storage, site assembly",
+        "url": "https://codes-conv.iccsafe.org/content/ICC12002021P1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-622",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 622,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製施工與物流",
+    "question": "預製外牆板加運輸框後總外高3.54 m，方案中的架車承載面離行走路面0.55 m。模擬路線某控制高度4.20 m，專案自訂需保留0.20 m作動態淨空，忽略其他值。只按題意何者正確？",
+    "options": [
+      "可通過，因4.20大於3.54",
+      "可通過，現況有0.11m，已超0.20m",
+      "不可依此方案，因合成高度4.09m後僅餘0.11m",
+      "可通過，因預留尚有0.66m"
+    ],
+    "answer": 2,
+    "solution": "路線控制淨高由路面算，模組含框高必須加上車載平臺標高，得3.54＋0.55＝4.09 m。實際靜態余高4.20−4.09＝0.11 m，小於題設保留0.2 m。不問當地運輸許可。",
+    "explanation": "路線控制淨高由路面算，模組含框高必須加上車載平臺標高，得3.54＋0.55＝4.09 m。實際靜態余高4.20−4.09＝0.11 m，小於題設保留0.2 m。不問當地運輸許可。",
+    "optionExplanations": [
+      "未把車載平台的高度加進去。",
+      "0.11低於不是高於0.20。",
+      "正確：使用同一基準算實際總外高與剩餘淨空。",
+      "0.66是忽略車台高度後的餘量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1200–2021：Off-site construction planning, Chapter 7 transportation and storage, site assembly",
+        "url": "https://codes-conv.iccsafe.org/content/ICC12002021P1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-623",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 623,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製施工與物流",
+    "question": "四組模組按A、B、C、D次序安裝。現場只可從同側卸載、無臨時轉放位置；運輸車的可先卸端目前堆序D、C、B、A。假設不得臨時換工序，從工地協調看何者合理？",
+    "options": [
+      "因總數一致，可依車序D先裝",
+      "到場後任意把D掛在起重機下等待另件",
+      "先要求校對裝車及卸車順序，依核准工序及現場可達性修正",
+      "靠改模組序號就能改變所需的安裝位置"
+    ],
+    "answer": 2,
+    "solution": "無暫存且只能一側卸貨時，運輸順序會限制安裝的可執行順序。單看模組件數不能發現最先可卸與最先需要不相同，應在發運前按實際卸料面及現場次序作可施工性的安排。",
+    "explanation": "無暫存且只能一側卸貨時，運輸順序會限制安裝的可執行順序。單看模組件數不能發現最先可卸與最先需要不相同，應在發運前按實際卸料面及現場次序作可施工性的安排。",
+    "optionExplanations": [
+      "與題設不得換安裝工序抵觸。",
+      "安排無核准懸吊等待不是解決物流衝突。",
+      "正確：使工廠裝車與現場卸載、就位邏輯一致。",
+      "標籤不能更換構件的實際用途和位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1200–2021：Off-site construction planning, Chapter 7 transportation and storage, site assembly",
+        "url": "https://codes-conv.iccsafe.org/content/ICC12002021P1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-624",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 624,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製施工與物流",
+    "question": "模組吊裝前確認現場固定底座的外形符合圖說，但首次試配發現穿套孔偏移集中同一方向；重新核對工廠與現場圖，兩邊量了相同數值的尺寸，起算邊卻不同。何者最直接？",
+    "options": [
+      "提高螺栓強度以代替幾何對位",
+      "在擴孔或切割前先以共同控制基準核對兩邊實測位置及允差，再依核准細部處理",
+      "把兩個讀值直接平均當成孔位",
+      "只因尺寸標稱相同，就可判定所有界面合格"
+    ],
+    "answer": 1,
+    "solution": "界面能否對位首先取決於位置、方向及基準，而非各自一組無共同起點的距離數字。把資料轉回一致實體基準後，才可判斷偏移與可接受範圍，避免以未核准的現場擴孔掩蓋真正的系統性誤差。",
+    "explanation": "界面能否對位首先取決於位置、方向及基準，而非各自一組無共同起點的距離數字。把資料轉回一致實體基準後，才可判斷偏移與可接受範圍，避免以未核准的現場擴孔掩蓋真正的系統性誤差。",
+    "optionExplanations": [
+      "材料強度不能對正不同起點量出的孔位。",
+      "正確：先解決共同基準，再由權責者依實況處置。",
+      "不同基點的兩讀值無法直接平均得到真實點。",
+      "尺寸值同名不保證位置和方向一致。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1200–2021：Off-site construction planning, Chapter 7 transportation and storage, site assembly",
+        "url": "https://codes-conv.iccsafe.org/content/ICC12002021P1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-625",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 625,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "預製施工與物流",
+    "question": "預製模組的製造檢查報告出廠前一切通過；抵達工地後，運輸架上的一次性衝擊指示器已觸發。外表沒有明顯掉漆，產品內部是否有變位尚未查明。交運驗收應怎麼處理？",
+    "options": [
+      "以外觀沒掉漆直接排除運輸損傷",
+      "把指示器更換為未觸發再拍照",
+      "只依出廠報告確認現況即可",
+      "保存到貨證據及運輸指示，依核准驗收範圍確認受影響介面、固定與內部狀態"
+    ],
+    "answer": 3,
+    "solution": "出廠合格只代表運輸前，衝擊標記顯示後來需進一步查驗，但本身不一定證明已損壞。驗收應保存原始狀態並依指示門檻、產品連接與實際檢查決定是否放行，不能以外表無破損跳過。",
+    "explanation": "出廠合格只代表運輸前，衝擊標記顯示後來需進一步查驗，但本身不一定證明已損壞。驗收應保存原始狀態並依指示門檻、產品連接與實際檢查決定是否放行，不能以外表無破損跳過。",
+    "optionExplanations": [
+      "外漆沒有損壞不排除內部固定件移動。",
+      "替換會破壞量測／物流事件紀錄。",
+      "出廠只能說明未受本次運輸時的狀態。",
+      "正確：留存證據，按到貨狀態完成針對性驗證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ICC/MBI 1200–2021：Off-site construction planning, Chapter 7 transportation and storage, site assembly",
+        "url": "https://codes-conv.iccsafe.org/content/ICC12002021P1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-626",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 626,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "機電平衡與性能查驗",
+    "question": "同一風網的測試報告，主管流量在全開測試時測為7,500 m³/h；末端總合在調節過程中另一時段量為6,800 m³/h，當時有數個風門正在調整。工程師將700 m³/h差額直接判成風管漏量。何者合理？",
+    "options": [
+      "因數字有差即可確定為漏風",
+      "先在同一穩定運轉點、同一邊界與可比較方法下複測，不把差額直接歸因",
+      "通風系統無流量差時永遠不會漏風",
+      "只查兩次報告使用的計量單位，不必核對工況"
+    ],
+    "answer": 1,
+    "solution": "質量平衡只有對同一系統邊界、同一穩態與一致的量測基礎才可解釋。風門改動會改變主管流量和各端分配；不同時段的表觀差異不能作專用漏風試驗的替代。",
+    "explanation": "質量平衡只有對同一系統邊界、同一穩態與一致的量測基礎才可解釋。風門改動會改變主管流量和各端分配；不同時段的表觀差異不能作專用漏風試驗的替代。",
+    "optionExplanations": [
+      "不同工況的流量差不一定來自同一漏氣量。",
+      "正確：控制比較邊界、工況和方法後再追查原因。",
+      "即使差額小，也可能受儀表誤差或其他取樣影響。",
+      "單位相同只是可比的必要條件之一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Chapter 39：Testing, Adjusting, and Balancing, test setup and equipment performance",
+        "url": "https://handbook.ashrae.org/handbooks/A19/IP/A19_Ch39/a19_ch39_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-627",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 627,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "機電平衡與性能查驗",
+    "question": "某風網做比例平衡。支路甲設計450 m³/h、實測315；乙設計750、實測600；丙設計300、實測285。按「實測／設計」由低到高比對，哪支為目前的最低比例支路？",
+    "options": [
+      "甲，70%",
+      "乙，80%",
+      "丙，95%",
+      "丙，因實測流量數字最小"
+    ],
+    "answer": 0,
+    "solution": "實測絕對流量與達成設計的比例要分開看。甲315/450＝70%，乙600/750＝80%，丙285/300＝95%；最低是甲。絕對流量最少的丙反而最接近其自身設計需求。",
+    "explanation": "實測絕對流量與達成設計的比例要分開看。甲315/450＝70%，乙600/750＝80%，丙285/300＝95%；最低是甲。絕對流量最少的丙反而最接近其自身設計需求。",
+    "optionExplanations": [
+      "正確：甲擁有最低比例0.70。",
+      "乙是中間比例，不是最低。",
+      "丙是最接近設計值的支路。",
+      "絕對量少不能取代各自比例比較。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Chapter 39：Testing, Adjusting, and Balancing, test setup and equipment performance",
+        "url": "https://handbook.ashrae.org/handbooks/A19/IP/A19_Ch39/a19_ch39_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-628",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 628,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "機電平衡與性能查驗",
+    "question": "調風時把捕風罩罩住某格柵，設備端的另一個獨立量測證據顯示罩上後該支路流量略減；移除罩後又恢復。未發現罩邊漏縫或風門變化。若要報正常狀態的風量，何者適當？",
+    "options": [
+      "罩上後測到較低值，即可認定無罩時也一樣低",
+      "對所有格柵的讀值任意加定值即可",
+      "檢查風罩附加阻力與適用的背壓補償或替代量測法，再核對原狀態風量",
+      "把風門調到更大，讓有罩結果看起來等於設計而不再核對"
+    ],
+    "answer": 2,
+    "solution": "風罩可能成為出口額外阻力，讓系統流量在有罩和無罩時不同；封邊不漏不代表裝置沒有擾動。應按儀器核准補償程序或另一可驗證方法估原來風量，避免用受擾工況調到錯誤設定。",
+    "explanation": "風罩可能成為出口額外阻力，讓系統流量在有罩和無罩時不同；封邊不漏不代表裝置沒有擾動。應按儀器核准補償程序或另一可驗證方法估原來風量，避免用受擾工況調到錯誤設定。",
+    "optionExplanations": [
+      "題目已有獨立資料證明有罩與無罩不相同。",
+      "各格柵及系統對風罩阻力的敏感度未必一致。",
+      "正確：量測工具自身的影響需要校正或避開。",
+      "以受風罩擾動的流量直接調節，可能改變正常分配。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TSI Airflow Instruments Capture Hood Manual：Back-pressure compensation for undisturbed airflow",
+        "url": "https://tsi.com/getmedia/34fdf43f-7bd4-4d51-af1d-1edf85108ad0/PH730-731_Owners_Mnl_6005724-web.pdf?ext=.pdf#page=67"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-629",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 629,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "機電平衡與性能查驗",
+    "question": "水側熱量試驗須使用同時擷取的供回水溫差。經現場冰水循環等溫檢查，兩個探頭在同一均勻位置竟固定差0.4K；設備正常運轉時溫差也只約2K。何者最合理？",
+    "options": [
+      "各探頭都有標示型號，不需查相互偏差",
+      "差值常存在，因此視為實際水溫差",
+      "報告兩個水溫各自無效，故任意取平均當溫差",
+      "優先確認量測鏈的配對偏差與安裝，再複驗，因小差溫對相對誤差敏感"
+    ],
+    "answer": 3,
+    "solution": "水側熱量倚賴供回相減，小實際溫差時，以絕對偏差不大的一組探頭，也可能造成相對差溫誤差很大。等溫檢查已有不應出現的差異，須追溯傳感器與顯示鏈並重新比對。",
+    "explanation": "水側熱量倚賴供回相減，小實際溫差時，以絕對偏差不大的一組探頭，也可能造成相對差溫誤差很大。等溫檢查已有不應出現的差異，須追溯傳感器與顯示鏈並重新比對。",
+    "optionExplanations": [
+      "型號相同無法證明整條量測讀值相合。",
+      "已知等溫，差值就不是兩水體的真實差。",
+      "平均兩個絕對水溫不是溫差。",
+      "正確：先校核差值量測特性，防止低溫差下放大誤差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Chapter 39：Testing, Adjusting, and Balancing, test setup and equipment performance",
+        "url": "https://handbook.ashrae.org/handbooks/A19/IP/A19_Ch39/a19_ch39_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-630",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 630,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "機電平衡與性能查驗",
+    "question": "設備試運轉需每個末端在指定「全開設計」工況下驗證可達最大設定風量。某末端調節完備，但驗收當時仍處於節能最小風量模式，一直顯示小流量。何者合理？",
+    "options": [
+      "立即判風機額定容量不足",
+      "依核准程序要求指定工況，再量實際風量；原最小風量數據不能判最大流量合格或不合格",
+      "直接把最小讀值乘定倍數作為驗收最大流量",
+      "最小工況比設計工況更嚴格，所以可代替"
+    ],
+    "answer": 1,
+    "solution": "變風量末端在節能最小模式本來就可能限制風量。要判斷最大可用能力，必須將控制、風門及系統設於指定的最大工況，再量測與設計比較，不能把不同模式量值相互替代。",
+    "explanation": "變風量末端在節能最小模式本來就可能限制風量。要判斷最大可用能力，必須將控制、風門及系統設於指定的最大工況，再量測與設計比較，不能把不同模式量值相互替代。",
+    "optionExplanations": [
+      "低風量目前可能是正常控制結果，未能證明容量缺失。",
+      "正確：以同一預先指定模式的實測結果驗證目標。",
+      "沒有已知能換算的固定模式倍率。",
+      "兩種模式驗證的功能不同，不是以數值小大排序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Chapter 39：Testing, Adjusting, and Balancing, test setup and equipment performance",
+        "url": "https://handbook.ashrae.org/handbooks/A19/IP/A19_Ch39/a19_ch39_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-631",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 631,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "機電平衡與性能查驗",
+    "question": "同一風網的平衡須在甲房門關閉、乙房門開啟的正常使用配置下報告各區向走廊的壓差。施測時工班因搬運將甲房長時間敞開；儀器校驗與壓差測管沒有問題。應如何解讀？",
+    "options": [
+      "甲房開門會改變流路，保留該次條件記錄，按標準使用配置重測",
+      "門不在機房內，開閉不能影響壓差",
+      "只要儀器正確，可直接把量測當鎖門條件",
+      "把甲乙的量測資料交換即可符合門開閉的圖說"
+    ],
+    "answer": 0,
+    "solution": "建築壓差取決於送排風和不同空間的氣流連通。離開正常開口狀態時，即使同一台校驗儀器仍可準確量到當時值，那一結果不代表日常指定配置。應用正確開門狀態再次測量。",
+    "explanation": "建築壓差取決於送排風和不同空間的氣流連通。離開正常開口狀態時，即使同一台校驗儀器仍可準確量到當時值，那一結果不代表日常指定配置。應用正確開門狀態再次測量。",
+    "optionExplanations": [
+      "正確：保持驗收工況與實際設計開口狀態一致。",
+      "房門直接連通兩壓力區，可能影響平衡。",
+      "精準量到錯誤條件不能代替正確工況。",
+      "交換資料掩蓋測點與門狀態並不相符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Chapter 39：Testing, Adjusting, and Balancing, test setup and equipment performance",
+        "url": "https://handbook.ashrae.org/handbooks/A19/IP/A19_Ch39/a19_ch39_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-632",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 632,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "機電交付與維護資訊",
+    "question": "接管前承包商提供一份可讀的控制系統設計說明及初次試車時的控制器設定備份。後來功能測試已有多項校正，現場仍照最終設定運轉。甲方交付明確要求可復原竣工版本。何者最適當？",
+    "options": [
+      "只交初次試車備份與最後的紙本圖說即可",
+      "交付與實際驗證狀態吻合的完整竣工版組態與版本紀錄，按要求確認備份可用",
+      "只交最後畫面的截圖，不需可復原資料",
+      "把舊備份檔名改成「最終版」即可，不必核對內容"
+    ],
+    "answer": 1,
+    "solution": "控制說明文件讓人知道設計意圖，但實際復原得用對應最終、已驗證的組態。試車後設定已變更，舊備份不是現場可用的竣工版本；應保留版次及驗證關聯，交付可用的最終組態而非改檔名。",
+    "explanation": "控制說明文件讓人知道設計意圖，但實際復原得用對應最終、已驗證的組態。試車後設定已變更，舊備份不是現場可用的竣工版本；應保留版次及驗證關聯，交付可用的最終組態而非改檔名。",
+    "optionExplanations": [
+      "初試車備份可能缺少最後已核准調整。",
+      "正確：讓可回復的數位資料和可追溯的實際運轉狀態一致。",
+      "截圖只能觀看，不是可復原的設定資料。",
+      "改名不會把舊組態改成真的最終設定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE/NAVFAC/AFCEC UFGS 23 09 23.01：Complete, commissioned, as-built control database",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2023%2009%2023.01.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-619",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 619,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "蒸汽配管｜閃蒸回收",
+    "question": "洗衣區每小時有 2,000 kg 高壓凝結水，等焓節流到低壓閃蒸槽。進口比焓 660 kJ/kg，槽壓的飽和液與飽和蒸氣比焓分別為 420、2,670 kJ/kg。忽略散熱，約有多少低壓蒸氣可分離？",
+    "options": [
+      "107 kg/h",
+      "213 kg/h",
+      "495 kg/h",
+      "587 kg/h"
+    ],
+    "answer": 1,
+    "solution": "由入口比焓等於飽和液比焓加上蒸氣質量分率乘汽化潛熱，蒸氣分率為 (660−420)÷(2670−420)＝0.1067。乘總質量流率得到約 213 kg/h，分母不可用飽和蒸氣比焓本身。",
+    "explanation": "由入口比焓等於飽和液比焓加上蒸氣質量分率乘汽化潛熱，蒸氣分率為 (660−420)÷(2670−420)＝0.1067。乘總質量流率得到約 213 kg/h，分母不可用飽和蒸氣比焓本身。",
+    "optionExplanations": [
+      "只把蒸氣質量百分比換成每千的數值，未乘實際流量",
+      "正確：按汽化潛熱與質量守恆求得",
+      "以入口焓直接除蒸氣焓會漏掉剩餘液相能量",
+      "以全部入口比焓除以汽化潛熱，沒有扣除低壓飽和液焓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部《Steam System Survey Guide》",
+        "url": "https://www.energy.gov/sites/default/files/2014/04/f15/steam_survey_guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-620",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 620,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "蒸汽配管｜低壓蒸氣利用",
+    "question": "閃蒸槽已穩定產出可用低壓蒸氣；業主想直接接到一個用汽設備。哪個條件最能支持這條回收路徑確實取代部分原本由鍋爐供應的蒸氣？",
+    "options": [
+      "高壓蒸氣總管需汽但無加壓設備",
+      "設備全日停用但鄰近槽體",
+      "用汽設備只允許與水直接混合的液體入口",
+      "有壓力相容的同期低壓用汽負載，且具正確配管與控制"
+    ],
+    "answer": 3,
+    "solution": "回收是否有用取決於可用蒸氣與需求的品位及時間能否配合。壓力相容且有同期需求時，重新分配的低壓蒸氣才可替代原供汽；位置接近或產量足夠都不能替代壓力與時程核對。",
+    "explanation": "回收是否有用取決於可用蒸氣與需求的品位及時間能否配合。壓力相容且有同期需求時，重新分配的低壓蒸氣才可替代原供汽；位置接近或產量足夠都不能替代壓力與時程核對。",
+    "optionExplanations": [
+      "沒有壓升手段的低壓蒸氣不能視為高壓供汽",
+      "沒有同期需求，不能直接替代正在消耗的鍋爐蒸氣",
+      "設備的入口要求與回收介質不符",
+      "正確：同時核對能量品位及需求時段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部《Steam System Survey Guide》",
+        "url": "https://www.energy.gov/sites/default/files/2014/04/f15/steam_survey_guide.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-621",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 621,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "蒸汽配管｜排污顯熱",
+    "question": "某鍋爐排污液在閃蒸分離後，另有 0.40 kg/s 行經不混合換熱器，液溫由 93 降到 58°C。補水充足，取液相比熱 4.2 kJ/(kg·K)，忽略外殼散熱，補水最多可從該液流獲得多少熱功率？",
+    "options": [
+      "58.8 kW",
+      "39.1 kW",
+      "97.4 kW",
+      "147 kW"
+    ],
+    "answer": 0,
+    "solution": "此邊界只包括閃蒸後未汽化的液相，故以液相質量流率、比熱與進出溫差計算：0.40×4.2×(93−58)＝58.8 kJ/s，即 58.8 kW。上游閃蒸的潛熱未經此換熱器，不另計。",
+    "explanation": "此邊界只包括閃蒸後未汽化的液相，故以液相質量流率、比熱與進出溫差計算：0.40×4.2×(93−58)＝58.8 kJ/s，即 58.8 kW。上游閃蒸的潛熱未經此換熱器，不另計。",
+    "optionExplanations": [
+      "正確：使用排污液在換熱器中實際降溫的顯熱",
+      "只用不對應題設的換熱溫差",
+      "用液體出口絕對攝氏溫度替代溫差",
+      "只算每公斤移出的顯熱，未乘質量流率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：蒸汽鍋爐用水與能源管理",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-8-steam-boiler-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-622",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 622,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "蒸汽配管｜凝結水排放壓差",
+    "question": "一段以壓差驅動的蒸汽盤管疏水器，冷開機時正常排出凝水；負載下降後，調節閥節流至盤管端壓力不高於有壓凝結水回管。盤管隨即局部水淹，疏水器未堵塞。哪種判斷最符合題設？",
+    "options": [
+      "疏水器出口真空直接吸乾盤管",
+      "有效排水壓差消失，須評估適當的凝水輸送方式",
+      "盤管已不再凝結，不可能積水",
+      "只要增大疏水器口徑就能跨過任意反壓"
+    ],
+    "answer": 1,
+    "solution": "盤管凝水要流往有壓回管，除了克服配管損失，還需要正向可用壓差。蒸汽控制閥減壓時若壓差耗盡，疏水器正常也可能無法排水；應依壓力條件評估重力接收或經核可的泵送安排。",
+    "explanation": "盤管凝水要流往有壓回管，除了克服配管損失，還需要正向可用壓差。蒸汽控制閥減壓時若壓差耗盡，疏水器正常也可能無法排水；應依壓力條件評估重力接收或經核可的泵送安排。",
+    "optionExplanations": [
+      "題設的回管是有壓，不是出口負壓",
+      "正確：設備正常也不能在沒有有效壓差時把液體排往較高壓處",
+      "部分負載仍可有凝結水",
+      "口徑可影響阻力，不能創造淨輸送壓差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spirax Sarco：換熱器的凝結水停滯",
+        "url": "https://www.spiraxsarco.com/learn-about-steam/condensate-removal/heat-exchangers-and-stall"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-623",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 623,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "蒸汽配管｜累計耗能",
+    "question": "機房 12 個可拆閥件保溫套完成後，每個閥件的穩態散熱由 230 W 降至 55 W。其熱態時數為 1,600 h，期間工況一致。若只報熱損降低量而不換算燃料，合計約多少？",
+    "options": [
+      "280 kWh",
+      "1,056 kWh",
+      "4,416 kWh",
+      "3,360 kWh"
+    ],
+    "answer": 3,
+    "solution": "單閥散熱差為 0.175 kW，乘十二處與 1,600 小時得 3,360 kWh 熱量。結果是管路向室內少散出的熱，不等於電錶讀數或鍋爐燃料量；若估燃料節約還需供熱效率與運轉方式。",
+    "explanation": "單閥散熱差為 0.175 kW，乘十二處與 1,600 小時得 3,360 kWh 熱量。結果是管路向室內少散出的熱，不等於電錶讀數或鍋爐燃料量；若估燃料節約還需供熱效率與運轉方式。",
+    "optionExplanations": [
+      "只納入一處閥件",
+      "用保溫後剩餘散熱而非差值",
+      "使用保溫前散熱，未減去施工後基線",
+      "正確：正確使用單閥差值、數量及熱時數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：蒸汽鍋爐用水與能源管理",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-8-steam-boiler-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-624",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 624,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "蒸汽配管｜補水處理",
+    "question": "兩套燃料及壓力皆相同的蒸汽鍋爐，一套從獨立回路回收凝結水，另一套有較多經預處理的新補水。若問除氣器的核心任務，不考慮個別設備所需程序，何者最切題？",
+    "options": [
+      "移除供水中的溶解氣體以降低腐蝕風險",
+      "把硬度全部當作溶解氣體吹出",
+      "讓鍋爐排氣自動凝結成蒸汽",
+      "只靠槽體把總循環流量變成零"
+    ],
+    "answer": 0,
+    "solution": "熱力除氣器以加熱及汽水接觸協助釋放給水中的氧等氣體，並經適當排氣將其移出；核心目的是降低與溶解氣體相關的腐蝕。硬度及其他溶解固體的管理仍須使用相應水處理流程。",
+    "explanation": "熱力除氣器以加熱及汽水接觸協助釋放給水中的氧等氣體，並經適當排氣將其移出；核心目的是降低與溶解氣體相關的腐蝕。硬度及其他溶解固體的管理仍須使用相應水處理流程。",
+    "optionExplanations": [
+      "正確：符合除氣功能與腐蝕控制目的",
+      "溶解鹽類硬度不靠此機制去除",
+      "除氣器作用在進入鍋爐的給水，不是把排氣變蒸汽",
+      "給水循環量並非此項設備的目標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：蒸汽系統除氣器",
+        "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/steam18_steam_systems.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-625",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 625,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "蒸汽配管｜回收品管",
+    "question": "洗衣廠凝結水本可回鍋爐，但某製程有換熱管穿孔的疑慮，污染品質尚未核定。現場欲把原本隔離的兩條回水直接混接以提高比例。最合理的順序是什麼？",
+    "options": [
+      "先混接，再以節汽量作水質證明",
+      "暫隔離疑似污染支路，依驗證結果決定是否可回收",
+      "只測凝結水溫度，溫度高即可回收",
+      "只加大補水量，無須判別異常來源"
+    ],
+    "answer": 1,
+    "solution": "回收比例不是唯一目標，受污染凝結水可能把製程物質帶入給水與鍋爐。可先分類隔離、取得水質與設備適用條件，再評估必要的水質監測、處理或停止回收，不應把高溫當作合格證明。",
+    "explanation": "回收比例不是唯一目標，受污染凝結水可能把製程物質帶入給水與鍋爐。可先分類隔離、取得水質與設備適用條件，再評估必要的水質監測、處理或停止回收，不應把高溫當作合格證明。",
+    "optionExplanations": [
+      "節汽量不能證明污染物未進入",
+      "正確：先確認品質及回路完整性，再決定是否回收",
+      "溫度只反映熱狀態",
+      "稀釋不能替代源頭隔離與適用性檢驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spirax Sarco：受污染凝結水與回收",
+        "url": "https://www.spiraxsarco.com/learn-about-steam/condensate-recovery/lifting-condensate-and-contaminated-condensate"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-626",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 626,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "蒸汽配管｜燃燒效率定義",
+    "question": "燃料以同一低位發熱量基準計價，機房有效蒸汽熱輸出全年 680 MWh。其他條件不變，燃料到蒸汽的整體效率由 80% 提高至 85%。只比較同等輸出所需燃料熱輸入，節省多少？",
+    "options": [
+      "34 MWh",
+      "42.5 MWh",
+      "50 MWh",
+      "89.3 MWh"
+    ],
+    "answer": 2,
+    "solution": "效率定義為有效熱輸出除燃料熱輸入。舊機需 680÷0.80＝850 MWh，新機需 680÷0.85＝800 MWh，差值 50 MWh。不能直接對同一有效輸出乘效率提高的五個百分點來估燃料節省。",
+    "explanation": "效率定義為有效熱輸出除燃料熱輸入。舊機需 680÷0.80＝850 MWh，新機需 680÷0.85＝800 MWh，差值 50 MWh。不能直接對同一有效輸出乘效率提高的五個百分點來估燃料節省。",
+    "optionExplanations": [
+      "把效率差直接乘有效輸出，不符合效率定義",
+      "只取舊輸入的五個百分點，新增量的分母不對",
+      "正確：兩個輸入用各自效率反算後相減",
+      "將不同效率口徑與減量係數混用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：蒸汽鍋爐用水與能源管理",
+        "url": "https://www.energy.gov/cmei/femp/best-management-practice-8-steam-boiler-systems"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-627",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 627,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "游泳館｜蒸發潛熱",
+    "question": "一座室內訓練池的水面蒸發實測由 46 降至 28 kg/h。水及空氣溫度近似不變，取水汽化潛熱 2,450 kJ/kg。只估蒸發減少造成的池水熱流出減量，約多少？",
+    "options": [
+      "12.25 kW",
+      "19.06 kW",
+      "31.31 kW",
+      "44.10 kW"
+    ],
+    "answer": 0,
+    "solution": "減少的水汽化速率為 18 kg/h；每小時少帶出 18×2450＝44,100 kJ，除以每小時 3,600 秒為 12.25 kJ/s。這是池水少失去的熱功率，不是空調整體的電力節省。",
+    "explanation": "減少的水汽化速率為 18 kg/h；每小時少帶出 18×2450＝44,100 kJ，除以每小時 3,600 秒為 12.25 kJ/s。這是池水少失去的熱功率，不是空調整體的電力節省。",
+    "optionExplanations": [
+      "正確：扣除改造後蒸發，再把 kJ/h 換成 kW",
+      "只計改造後仍存在的蒸發負荷",
+      "只計改善前的蒸發熱流出",
+      "把每小時能量誤當每秒能量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch06/a23_ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-628",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 628,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "游泳館｜蒸發推力",
+    "question": "同一室內熱水池的室內水蒸氣分壓穩定為 2.6 kPa。水溫降低後，水面飽和蒸氣壓由 4.1 變成 3.5 kPa；其他因子不動，簡化模型假定蒸發率正比於水面與室內的蒸氣分壓差。新蒸發率為原來多少？",
+    "options": [
+      "15%",
+      "40%",
+      "60%",
+      "85%"
+    ],
+    "answer": 2,
+    "solution": "初始推力為 4.1−2.6＝1.5 kPa，調整後為 3.5−2.6＝0.9 kPa，故新率與舊率之比為 0.9÷1.5＝0.60。應比較驅動分壓差，而不是只把兩個水面飽和壓相除。",
+    "explanation": "初始推力為 4.1−2.6＝1.5 kPa，調整後為 3.5−2.6＝0.9 kPa，故新率與舊率之比為 0.9÷1.5＝0.60。應比較驅動分壓差，而不是只把兩個水面飽和壓相除。",
+    "optionExplanations": [
+      "不是相同邊界下的驅動比",
+      "40% 是減少比例，不是剩餘蒸發比例",
+      "正確：以兩工況的水面至空氣分壓差計算",
+      "接近兩個水面飽和分壓比，未扣室內分壓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch06/a23_ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-629",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 629,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "游泳館｜不同水域使用",
+    "question": "同一游泳館有三個池，水溫與環境條件相同；一個靜置，另一個經常被游泳隊使用，第三個有持續濺水的遊樂設施。若按 ASHRAE 蒸發估算的基本思路，怎樣編列各池輸入較合理？",
+    "options": [
+      "三池採單一最大活動因子，再把第三池直接忽略",
+      "只使用館內最高氣溫，三池水面不需入模",
+      "分別按各池可用面積與活動類型估算，再加總同期蒸發",
+      "只按井空氣體積平均分配，不考慮水面"
+    ],
+    "answer": 2,
+    "solution": "水面面積及活動強度都影響池區蒸發。使用情況不同時，應分別建立各水面在同一時段的活動因子和面積，不宜把全部池視為同一活動狀態，再依實際時段組合估算總水氣負荷。",
+    "explanation": "水面面積及活動強度都影響池區蒸發。使用情況不同時，應分別建立各水面在同一時段的活動因子和面積，不宜把全部池視為同一活動狀態，再依實際時段組合估算總水氣負荷。",
+    "optionExplanations": [
+      "遺漏有水面與濺水活動的池區",
+      "氣溫並非唯一輸入，也不能取代水面資訊",
+      "正確：按各水面與活動條件建模可避免錯配",
+      "室內容積無法辨識不同水面與活動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch06/a23_ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-630",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 630,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "游泳館｜乾空氣除濕量",
+    "question": "泳池閉館時機械除濕固定移除 14 kg/h 水；乾空氣外氣與排氣各 1,500 kg/h，外氣含濕比 0.006、室內排氣 0.014 kg/kg。無滲風或其他水氣儲積，穩態時總共可排除多少室內水氣？",
+    "options": [
+      "12 kg/h",
+      "14 kg/h",
+      "26 kg/h",
+      "35 kg/h"
+    ],
+    "answer": 2,
+    "solution": "通風每小時排出 1500×0.014＝21 kg 的水氣，同時帶入 9 kg，所以淨移出 12 kg/h。再加獨立除濕的 14 kg/h，總水氣排除是 26 kg/h，不能把排風的含水量當淨移除量。",
+    "explanation": "通風每小時排出 1500×0.014＝21 kg 的水氣，同時帶入 9 kg，所以淨移出 12 kg/h。再加獨立除濕的 14 kg/h，總水氣排除是 26 kg/h，不能把排風的含水量當淨移除量。",
+    "optionExplanations": [
+      "只含通風淨除濕，漏計設備",
+      "只含機械除濕，漏計通風",
+      "正確：通風淨值加獨立機械設備處理量",
+      "把排風含水總量加設備，沒扣外氣帶入水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch06/a23_ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-631",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 631,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "游泳館｜局部冷點查驗",
+    "question": "某游泳館天窗全體平均內表面溫度 21°C，邊框熱橋實測 17°C；附近室內空氣露點 19°C。未發現雨水入滲；若溫度狀態持續，哪項巡檢結論成立？",
+    "options": [
+      "平均溫度高於露點，所以各部位都排除結露",
+      "只有室外露點有意義",
+      "要以池水溫度取代空氣露點",
+      "邊框低於局部空氣露點，有表面結露條件"
+    ],
+    "answer": 3,
+    "solution": "表面結露應逐一對照局部接觸空氣露點與表面溫度。雖然天窗平均值較高，邊框只有 17°C，低於當地露點 19°C，因而仍可能先在熱橋位置凝露；不能用面積平均掩蓋小範圍冷點。",
+    "explanation": "表面結露應逐一對照局部接觸空氣露點與表面溫度。雖然天窗平均值較高，邊框只有 17°C，低於當地露點 19°C，因而仍可能先在熱橋位置凝露；不能用面積平均掩蓋小範圍冷點。",
+    "optionExplanations": [
+      "平均值會掩蓋實際的邊框冷點",
+      "比較對象是接觸該面的室內空氣",
+      "池水溫度不等於室內空氣露點",
+      "正確：局部低於露點是本案例的關鍵"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch06/a23_ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-632",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 632,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "游泳館｜回收供熱上限",
+    "question": "游泳館除濕設備在連續 4 小時都能提供 30 kW 換熱端熱量，但前 2 小時池水需求 8 kW、後 2 小時需求 42 kW。溫度品位都相容，沒有蓄熱槽、不可超量加熱，也無其他回收去處。池水可用多少回收熱？",
+    "options": [
+      "60 kWh",
+      "76 kWh",
+      "100 kWh",
+      "120 kWh"
+    ],
+    "answer": 1,
+    "solution": "每段的可用回收熱受可供量與當下需求較小者限制：前段只能用 8×2＝16 kWh，後段可用 30×2＝60 kWh，合計 76 kWh。因無蓄熱，前段未用的回收量不能移到後段。",
+    "explanation": "每段的可用回收熱受可供量與當下需求較小者限制：前段只能用 8×2＝16 kWh，後段可用 30×2＝60 kWh，合計 76 kWh。因無蓄熱，前段未用的回收量不能移到後段。",
+    "optionExplanations": [
+      "只計後兩小時",
+      "正確：分時套用供需較小者，再加總",
+      "加總電熱需求，忽略後段回收功率不足",
+      "把所有可回收熱視為都能在需求端使用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：商用建築設備節能研究",
+        "url": "https://www.energy.gov/documents/doe-bto-comml-appl-report-full-reportpdf-0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-633",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 633,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "游泳館｜供風實測位置",
+    "question": "室內池區主送風總量已達設計值，觀眾席上方回風量也達標；池畔呼吸高度卻持續空氣滯留，流場勘查發現大量送風貼天花直接短路回風。改善何者最對症？",
+    "options": [
+      "同樣短路方向再增加回風口",
+      "只把空調機面板顯示的總風量加粗",
+      "調整末端配送並在實際呼吸區複測氣流與空氣品質",
+      "只降低池水補水溫度，維持既有風場配置"
+    ],
+    "answer": 2,
+    "solution": "送風總量合格只代表設備流量達到目標，不保證實際使用區接觸足量有效氣流。短路應優先處理末端送回風位置或射流路徑，並在池畔或觀眾使用高度驗證結果，而不是只重讀空調箱總表。",
+    "explanation": "送風總量合格只代表設備流量達到目標，不保證實際使用區接觸足量有效氣流。短路應優先處理末端送回風位置或射流路徑，並在池畔或觀眾使用高度驗證結果，而不是只重讀空調箱總表。",
+    "optionExplanations": [
+      "可能加劇短路，沒有驗證使用區",
+      "顯示格式不改變空氣配送",
+      "正確：直接處理送風未到達使用區的原因",
+      "補水溫度不能直接矯正送回風短路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：室內游泳池",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch06/a23_ch06_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-634",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 634,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵｜供熱容量交點",
+    "question": "某活動中心在 0 至 8°C 的供熱估算中，室外每升高 1°C，需求以 0.75 kW 下降，熱泵最大可用輸出以 0.50 kW 上升。在 0°C，兩者分別為 13 與 8 kW。若兩曲線可按線性估算，哪個室外溫度起熱泵剛好可獨供？",
+    "options": [
+      "2°C",
+      "4°C",
+      "6.7°C",
+      "10°C"
+    ],
+    "answer": 1,
+    "solution": "建築需求線是 13−0.75T，熱泵容量線是 8＋0.50T。兩者相等時，原始缺口 5 kW 以兩斜率合計的 1.25 kW/K 縮小，故交點為 4°C。這個交點不同於建築不須供暖的溫度。",
+    "explanation": "建築需求線是 13−0.75T，熱泵容量線是 8＋0.50T。兩者相等時，原始缺口 5 kW 以兩斜率合計的 1.25 kW/K 縮小，故交點為 4°C。這個交點不同於建築不須供暖的溫度。",
+    "optionExplanations": [
+      "原有缺口尚未完全消失",
+      "正確：負荷線與設備容量線相交",
+      "只計需求隨溫度下降，漏計熱泵輸出上升",
+      "只計熱泵輸出上升，忽略負荷下降"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：建築熱系統與熱泵設計指南",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/87812.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-635",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 635,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵｜部分負載循環",
+    "question": "兩台變頻熱泵均可應付設計尖峰，且同一暖和天氣下室內平均熱需求是 1.4 kW。機型甲最低連續供熱 2.1 kW、乙 1.0 kW；可用緩衝與其餘條件相同，不要求保證效率。單就能否以連續調節配合負荷，何者合理？",
+    "options": [
+      "甲可持續維持 1.4 kW、乙不能",
+      "甲、乙因變頻都必能持續輸出任意低熱量",
+      "兩機都必須停用並改用輔熱",
+      "乙有機會在調節區間連續運轉，甲低於最低輸出需循環或另有緩衝"
+    ],
+    "answer": 3,
+    "solution": "最低連續容量決定小負荷是否能用調速直接配合。1.4 低於甲的 2.1，甲不能靠持續最小速恰好供應；1.4 高於乙下限且在可用上限內，乙可連續調節。此條件並不足以排序兩台的全年效率。",
+    "explanation": "最低連續容量決定小負荷是否能用調速直接配合。1.4 低於甲的 2.1，甲不能靠持續最小速恰好供應；1.4 高於乙下限且在可用上限內，乙可連續調節。此條件並不足以排序兩台的全年效率。",
+    "optionExplanations": [
+      "把下限高低與可調節性顛倒",
+      "變頻並不意味輸出可連續降到零",
+      "乙在適用調節範圍內沒有必停的理由",
+      "正確：以最低連續容量判讀，不外推全年效率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：寒冷氣候熱泵示範與實測報告",
+        "url": "https://heatpumpdata.energy.gov/system/files/files/cchp-2026-09/2026-hphchp-finalreport_web.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-636",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 636,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵｜雙熱源並聯",
+    "question": "同一寒冷小時需 16 kWh 供熱，熱泵最多可供 10 kWh 熱、此時 COP 2.5；其餘由電阻輔熱以 COP 1 補足，設備允許並聯。若其他負荷忽略，此小時共用多少電？",
+    "options": [
+      "6.4 kWh",
+      "10 kWh",
+      "14 kWh",
+      "16 kWh"
+    ],
+    "answer": 1,
+    "solution": "熱泵優先提供 10 kWh 熱，需 10÷2.5＝4 kWh 電；輔熱補足 6 kWh 熱，需同量 6 kWh 電。合計 10 kWh。熱泵 COP 只可套在實際由熱泵供出的部分，不可套在全棟負載。",
+    "explanation": "熱泵優先提供 10 kWh 熱，需 10÷2.5＝4 kWh 電；輔熱補足 6 kWh 熱，需同量 6 kWh 電。合計 10 kWh。熱泵 COP 只可套在實際由熱泵供出的部分，不可套在全棟負載。",
+    "optionExplanations": [
+      "將熱泵 COP 套到全部供熱，忽略容量上限",
+      "正確：依兩個設備各自承擔的熱量與 COP 累加",
+      "混用輔熱與熱泵電量或熱量口徑",
+      "相當於全由電阻加熱，忽略題給熱泵供熱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：建築熱系統與熱泵設計指南",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/87812.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-637",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 637,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵｜輸出限制判讀",
+    "question": "進行熱泵更新比較時，業主只取得型錄的 7°C 額定暖房 COP；機房卻需確認零下工況是否需要輔熱，且末端水溫比型錄試驗高。哪一種要求最能回答設計問題？",
+    "options": [
+      "要求對應室外溫度及實際供水溫度的可用輸出曲線，對照建物負荷",
+      "只把額定 COP 乘樓板面積",
+      "以較大的冷房名牌數字代替零下供熱能力",
+      "認定所有同一 COP 的機組容量相同"
+    ],
+    "answer": 0,
+    "solution": "額定暖房 COP 是特定試點的效率比值，不能直接當作其他室溫或出水溫度下的容量。應取得對應工況的可用熱輸出資料，再對照設計熱負荷、選定控制方式並決定輔熱是否必要。",
+    "explanation": "額定暖房 COP 是特定試點的效率比值，不能直接當作其他室溫或出水溫度下的容量。應取得對應工況的可用熱輸出資料，再對照設計熱負荷、選定控制方式並決定輔熱是否必要。",
+    "optionExplanations": [
+      "正確：採用實際工況容量與負荷比較",
+      "COP 無量綱，乘面積得不到可用熱流",
+      "冷房名牌值不等同特定工況的暖房容量",
+      "效率比相同不保證可用熱量相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：建築熱系統與熱泵設計指南",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/87812.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-638",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 638,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵｜零流量取樣",
+    "question": "建物用水側熱錶記錄顯示，某十分鐘循環泵完全停止，供回水溫差卻仍為 8 K。系統無旁通或自然對流，流量表已確認為零。能否按此段溫差列為實際輸送熱量？",
+    "options": [
+      "可以，換算必為 8 kWh",
+      "可以，溫差已包含流量資訊",
+      "不能，此段沒有容許穿過計量邊界的水質量流",
+      "只有室外溫度為零才能判定輸熱為零"
+    ],
+    "answer": 2,
+    "solution": "水側以質量流率、比熱與有效供回溫差積分計算輸送熱量。即使感測器有溫差，只要題設計量截面完全無質量流，就沒有由該水流跨過邊界的輸熱；溫差單位也不能自行變為能源量。",
+    "explanation": "水側以質量流率、比熱與有效供回溫差積分計算輸送熱量。即使感測器有溫差，只要題設計量截面完全無質量流，就沒有由該水流跨過邊界的輸熱；溫差單位也不能自行變為能源量。",
+    "optionExplanations": [
+      "溫差不是 kWh，且此時流量為零",
+      "溫差本身不提供流量大小",
+      "正確：水流攜帶熱量須有穿越邊界的質量流",
+      "室外氣溫不改變題設流量為零的事實"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：建築熱系統與熱泵設計指南",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/87812.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-639",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 639,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵｜啟停邊界用電",
+    "question": "機房原月報只採壓縮機電錶 1,500 kWh，熱錶輸出 4,800 kWh；緊鄰的循環泵與控制器另外用 420 kWh，全部位於本次評估的供熱機房邊界內。若無其他用電，擴大邊界後供熱效能比是多少？",
+    "options": [
+      "2.50",
+      "2.80",
+      "3.20",
+      "3.48"
+    ],
+    "answer": 0,
+    "solution": "以相同產熱為分子，改將壓縮機與為機房運轉所需的泵及控制耗電全列入，共 1,920 kWh，用 4,800 除以 1,920 得 2.50。原值 3.20 只適合原先窄的電力計量邊界。",
+    "explanation": "以相同產熱為分子，改將壓縮機與為機房運轉所需的泵及控制耗電全列入，共 1,920 kWh，用 4,800 除以 1,920 得 2.50。原值 3.20 只適合原先窄的電力計量邊界。",
+    "optionExplanations": [
+      "正確：輸出與所有題設邊界內用電口徑一致",
+      "沒有正確計入全部額外用電",
+      "仍沿用壓縮機單獨邊界",
+      "擴大分母卻得更高比值，與題設矛盾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：建築熱系統與熱泵設計指南",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/87812.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-640",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 640,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵｜兩種價格口徑",
+    "question": "某雙燃料暖房系統在給定工況可擇一運轉。電價每 kWh 電 4.8 元，燃氣每 kWh 燃料熱 2.0 元，鍋爐效率 0.90，其他費用忽略。只看同等供熱運行成本，熱泵 COP 高於多少就比燃氣便宜？",
+    "options": [
+      "1.80",
+      "2.16",
+      "2.40",
+      "2.67"
+    ],
+    "answer": 1,
+    "solution": "鍋爐每輸出 1 kWh 熱需 1÷0.9 kWh 燃料熱，單位成本 2÷0.90。熱泵單位成本為 4.8÷COP；兩式相等時 COP＝4.8×0.90÷2＝2.16。成本交點不等於容量交點。",
+    "explanation": "鍋爐每輸出 1 kWh 熱需 1÷0.9 kWh 燃料熱，單位成本 2÷0.90。熱泵單位成本為 4.8÷COP；兩式相等時 COP＝4.8×0.90÷2＝2.16。成本交點不等於容量交點。",
+    "optionExplanations": [
+      "未依兩種能源的單位有效供熱成本等式求得",
+      "正確：把兩種不同計價基準換成每單位供熱，得 2.16",
+      "只比較表面能源價格，漏計燃燒效率",
+      "將鍋爐效率放到相反位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：複合暖房熱泵經濟切換點計算",
+        "url": "https://bsesc.energy.gov/sites/default/files/2024-09/CEE_System_Design_with_Existing_Heating_TRC_02.05.24.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-641",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 641,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵｜太陽曝曬的量測",
+    "question": "某地區暖房白天常提早停機；控制器所用的室外探頭裝在日照可直射的薄金屬板後，與同時段合適遮陽通風位置的參考探頭有明顯正偏差。控制規則真室外溫度愈高、供水設定愈低。最合理的第一步是什麼？",
+    "options": [
+      "再用正偏差放大降低供水的幅度",
+      "校核探頭安裝與代表性，按正確訊號重驗控制曲線",
+      "把日照直射造成的溫升當成全年局部氣候",
+      "把負荷曲線改用室內空調噪音推算"
+    ],
+    "answer": 1,
+    "solution": "題設控制會在測得外溫偏高時不當降低供水設定，外氣探頭的位置與遮蔽是可查的原因。先用代表室外空氣的量測核對控制輸入，再驗證曲線與供熱表現，才能區分感測偏差與設備容量問題。",
+    "explanation": "題設控制會在測得外溫偏高時不當降低供水設定，外氣探頭的位置與遮蔽是可查的原因。先用代表室外空氣的量測核對控制輸入，再驗證曲線與供熱表現，才能區分感測偏差與設備容量問題。",
+    "optionExplanations": [
+      "使可疑偏差造成更大的輸出調整",
+      "正確：先確立控制的輸入可信，再調整曲線",
+      "輻射加熱探頭不代表實際室外空氣溫度",
+      "噪音無法取代室外溫度及負荷表現"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部：建築熱系統與熱泵設計指南",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/87812.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-642",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 642,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用水管理｜漏水基線扣除",
+    "question": "門診大樓的凌晨總流量平穩為 680 L/h；已核實冷卻補水按正常排程固定 210 L/h，夜班清潔支路有 90 L/h，另有一項間歇性用水只會在前三十分鐘出現，現在已關閉。假設沒有水槽充填，其他未解釋的持續流量為多少？",
+    "options": [
+      "290 L/h",
+      "380 L/h",
+      "470 L/h",
+      "680 L/h"
+    ],
+    "answer": 1,
+    "solution": "應從同一量測時段總流量扣除確實發生的已知合法用途，680−210−90＝380 L/h。這是尚未解釋的殘差，應再以分表或現地測試辨認來源，不能僅憑差值直接宣告有等量的漏水。",
+    "explanation": "應從同一量測時段總流量扣除確實發生的已知合法用途，680−210−90＝380 L/h。這是尚未解釋的殘差，應再以分表或現地測試辨認來源，不能僅憑差值直接宣告有等量的漏水。",
+    "optionExplanations": [
+      "納入未在該期間發生的用水",
+      "正確：扣除兩項確定的正常同期用途",
+      "漏扣清潔支路",
+      "把已確認正常用水也視為異常"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國環保署 WaterSense at Work：水錶與分表",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1018ST5.txt"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-643",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 643,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用水管理｜儲槽穿越邊界",
+    "question": "某棟大樓單日主表進水 53 m³；兩支末端分表量 22、26 m³，均不重疊且在導入各末端前量測。日末室內供水槽存量較期初增加 3 m³；無其他水源，不計計量誤差。該日尚未歸類的水量應是多少？",
+    "options": [
+      "2 m³",
+      "3 m³",
+      "5 m³",
+      "8 m³"
+    ],
+    "answer": 0,
+    "solution": "控制體的進水須對應已知末端流出、未知流出及淨儲量變化。先從 53 扣除 22 與 26，再扣除多留在水槽中的 3，結果為 2 m³。不能把水槽暫存的進水都判作未計末端消耗。",
+    "explanation": "控制體的進水須對應已知末端流出、未知流出及淨儲量變化。先從 53 扣除 22 與 26，再扣除多留在水槽中的 3，結果為 2 m³。不能把水槽暫存的進水都判作未計末端消耗。",
+    "optionExplanations": [
+      "正確：依質量平衡扣除水槽的正存量差",
+      "這是已知儲量增加，不是未分類水",
+      "只扣末端，沒處理儲量變化",
+      "將儲槽多留的水量加回殘差，符號相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國環保署 WaterSense at Work：水錶與分表",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1018ST5.txt"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-644",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 644,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用水管理｜率與使用人次",
+    "question": "校園 A 月用水 480 m³，註記有效使用量為 8,000 人日；B 月用水 510 m³，有效使用量 10,200 人日。兩月水量涵蓋同一類用途。只用人日正規化，比較哪項成立？",
+    "options": [
+      "B 月強度約 50 L/人日，較 A 月低",
+      "B 月強度較高，因總水量較高",
+      "兩月強度必相同",
+      "A 月約 6 L/人日，較 B 月低"
+    ],
+    "answer": 0,
+    "solution": "A 月強度為 480,000÷8000＝60 L/人日，B 月為 510,000÷10200＝50 L/人日，故 B 的單位強度較低。是否代表設備節水還需要相同比較條件，不能只由此斷定節水措施的因果。",
+    "explanation": "A 月強度為 480,000÷8000＝60 L/人日，B 月為 510,000÷10200＝50 L/人日，故 B 的單位強度較低。是否代表設備節水還需要相同比較條件，不能只由此斷定節水措施的因果。",
+    "optionExplanations": [
+      "正確：人日正規化後的比較正確",
+      "總水量變化不能替代正規化分母",
+      "兩月的比值實際不同",
+      "A 月換算漏了一個十倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國環保署 WaterSense：商用設施最佳管理實務",
+        "url": "https://www.epa.gov/watersense/best-management-practices"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-645",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 645,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用水管理｜尖峰量測解析度",
+    "question": "機房用水每 15 分鐘回傳一次區間累計。某區間記錄 120 L，這 15 分鐘內可能有短時沖洗。只拿到區間總量，哪一種解讀有證據？",
+    "options": [
+      "可確定沖洗持續 15 分鐘，每分鐘都是 8 L",
+      "可算區間平均 8 L/min，但不能重建瞬時最大流量",
+      "可確定任一分鐘都不超過 8 L",
+      "只要區間量非零即可判定有設備漏水"
+    ],
+    "answer": 1,
+    "solution": "區間總量除時間只能建立區間平均，120÷15＝8 L/min。若 120 L 集中在其中兩分鐘，瞬時流量就可能大於 8 L/min。要分辨短時沖洗及其尖峰，須用較短間隔或有尖峰記錄的儀表。",
+    "explanation": "區間總量除時間只能建立區間平均，120÷15＝8 L/min。若 120 L 集中在其中兩分鐘，瞬時流量就可能大於 8 L/min。要分辨短時沖洗及其尖峰，須用較短間隔或有尖峰記錄的儀表。",
+    "optionExplanations": [
+      "平均值不能證明各分鐘都相同",
+      "正確：保留可以從區間累計推知的量，不把平均當尖峰",
+      "在充分不均勻的用水型態下，部分分鐘可超過平均",
+      "管理上須核對用途，正常設備消耗也會產生非零表讀值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國環保署：運用智慧水錶讀值管理設施用水",
+        "url": "https://www.epa.gov/system/files/documents/2022-09/ws-commercial-ami-guide-facility-managers.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-646",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 646,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用水管理｜再利用系統邊界",
+    "question": "大樓總用水分為自來水 90 m³ 與另有獨立進水表的回收來源 30 m³。系統又同時監看回收管線的沖廁末端 28 m³（28 已含於上述 30，不是新進水）。若指標是回收來源對現有全部進水占比，約多少？",
+    "options": [
+      "20.3%",
+      "23.3%",
+      "25%",
+      "33.3%"
+    ],
+    "answer": 2,
+    "solution": "進水應對同一棟樓的外部供水及指定再利用來源各計一次，總進水為 90＋30＝120 m³；回收來源占 30÷120＝25%。沖廁表位在已量入的回收支路內，只解釋用途，不額外增加來源。",
+    "explanation": "進水應對同一棟樓的外部供水及指定再利用來源各計一次，總進水為 90＋30＝120 m³；回收來源占 30÷120＝25%。沖廁表位在已量入的回收支路內，只解釋用途，不額外增加來源。",
+    "optionExplanations": [
+      "把末端分表當成額外來源重複加入總量",
+      "將末端 28 當回收來源總進水",
+      "正確：回收主表進水除全部進水",
+      "用回收水除自來水量，並不是占整體的比值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國環保署 WaterSense at Work：水錶與分表",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1018ST5.txt"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-647",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 647,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用水管理｜跨界水錶選點",
+    "question": "學校想分辨餐廳洗滌與宿舍兩個分區的用水。兩區樓層夾雜但給水在地下機房分成兩支互不回接的幹管；每支另有多條末端。若在不改管的前提下一區只能設一個統計點，哪裡合理？",
+    "options": [
+      "分別在離開總幹進入各用途、且尚未再分流的位置",
+      "每區只裝在最末的盥洗盆給水口",
+      "把兩個分表串裝在分岔點上游的同一根管",
+      "只在各區排水最末端裝表，直接視同進水"
+    ],
+    "answer": 0,
+    "solution": "欲計某分區全部用水，量測點應跨越該區唯一進水邊界，置於用途分支之後、末端再分流之前。如此兩分表不重複且覆蓋各自負載，樓層分布不是最關鍵的表位選擇依據。",
+    "explanation": "欲計某分區全部用水，量測點應跨越該區唯一進水邊界，置於用途分支之後、末端再分流之前。如此兩分表不重複且覆蓋各自負載，樓層分布不是最關鍵的表位選擇依據。",
+    "optionExplanations": [
+      "正確：各自量入分區全部進水且不重複",
+      "只涵蓋一件器具",
+      "兩支表會量到同一總流量，無法分用途",
+      "排水量與進水量未必相等，且不符流路要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國環保署 WaterSense at Work：水錶與分表",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1018ST5.txt"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-648",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 648,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用水管理｜壓力調查取樣",
+    "question": "公寓住戶只在早晨整棟使用尖峰時反映末端流量不足，半夜靜壓紀錄正常。若要分清高峰實際壓力不足與單一器具故障，哪個採樣安排最具辨識力？",
+    "options": [
+      "只複查一次半夜無取水的靜壓",
+      "直接把整區設定提高，不先量測",
+      "在故障時段同步記錄供水端、報修端壓力與應有流量，再和非尖峰比對",
+      "只比較住戶當月用水費，推定出水壓力"
+    ],
+    "answer": 2,
+    "solution": "無取水靜壓不能反映實際流量造成的沿程與局部損失。同步收集供水端與末端在相同實際工況下的流量壓力，可辨別問題是上游壓力不足、輸送阻力增加還是局部器具問題，再進行改善。",
+    "explanation": "無取水靜壓不能反映實際流量造成的沿程與局部損失。同步收集供水端與末端在相同實際工況下的流量壓力，可辨別問題是上游壓力不足、輸送阻力增加還是局部器具問題，再進行改善。",
+    "optionExplanations": [
+      "沒有涵蓋回報的異常時段與流量",
+      "可能導致其他區域過壓且無法辨識原因",
+      "正確：工況一致的多點壓力流量資料可定位異常",
+      "用水費不足以重建高峰壓力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國環保署 WaterSense：商用設施最佳管理實務",
+        "url": "https://www.epa.gov/watersense/best-management-practices"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-649",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 649,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "用水管理｜估算容許差",
+    "question": "校園供水平衡中，主表與支路加總當日差值為 1.8 m³。已確認水槽無儲量變化，但量測計畫給這次差值的合成允許誤差為 ±2.4 m³。只用這天結果，哪個說法合理？",
+    "options": [
+      "證實漏水至少 1.8 m³",
+      "證實流量表全無誤差",
+      "正差必是所有支路共同漏水",
+      "差值未超出合成允許誤差，不能單憑此確證漏水"
+    ],
+    "answer": 3,
+    "solution": "量測差 1.8 m³ 落在零差值周圍 ±2.4 m³ 的容許比較範圍內，量測誤差足以解釋本次殘差。需以更長期趨勢、改善量測精度或分區試驗再查，而不是既武斷證實有漏，也不是證明一定無漏。",
+    "explanation": "量測差 1.8 m³ 落在零差值周圍 ±2.4 m³ 的容許比較範圍內，量測誤差足以解釋本次殘差。需以更長期趨勢、改善量測精度或分區試驗再查，而不是既武斷證實有漏，也不是證明一定無漏。",
+    "optionExplanations": [
+      "差值與可辨識的真漏量不能畫等號",
+      "允許誤差已說明有量測不確定性",
+      "正差的來源尚未由本測試確認",
+      "正確：先辨識差量是否超過本次量測能力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國環保署 WaterSense at Work：水錶與分表",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1018ST5.txt"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-550",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 550,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防設備人員｜執業機構與全國執業",
+    "question": "甲設備士合法受聘於臺中的一家執業機構，受該機構安排至彰化執行業務；另擬同時受聘第二家執業機構。只依第 7 條，何者正確？",
+    "options": [
+      "只要同一業務區域便可同時在兩家執業",
+      "出臺中須另受聘彰化機構，且可同時兩家",
+      "在同一機構執行業務可及於全國，但不能因此同時在兩個執業機構執業",
+      "只要去外縣市就必須設分事務所"
+    ],
+    "answer": 2,
+    "solution": "第 7 條最後一項規定在同一執業機構執行業務，但執行業務區域及於全國。跨縣市承接或到場，與切換或增加執業機構，是兩個不同概念。設事務所者另受一處且不得設分所限制。",
+    "explanation": "第 7 條最後一項規定在同一執業機構執行業務，但執行業務區域及於全國。跨縣市承接或到場，與切換或增加執業機構，是兩個不同概念。設事務所者另受一處且不得設分所限制。",
+    "optionExplanations": [
+      "地區相同也不改變單一機構限制。",
+      "跨縣市不當然要求換機構。",
+      "正確：同時符合單一機構及全國區域。",
+      "分事務所不是跨區執行業務的法定必要條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防設備人員法第 7 條（112 年 6 月 21 日公布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120068&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-551",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 551,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防設備人員｜換發而非初次申請",
+    "question": "甲持有效消防設備人員執業執照，距到期約 2 個月，最近 6 年內有規定的訓練證明。依第 8 條，何者正確？",
+    "options": [
+      "現可向直轄市、縣（市）主管機關申請換發執業執照",
+      "須重新考試取得人員證書，不能換發執照",
+      "應等執業執照失效滿 1 年才申請",
+      "僅向同業公會送訓練證明即視為完成換發"
+    ],
+    "answer": 0,
+    "solution": "第 8 條的六年效期是執業執照，換發窗口為屆滿日前三個月內，並須提供最近六年內的規定證明。甲已進入窗口，送件對象是地方主管機關，並非重新應考。",
+    "explanation": "第 8 條的六年效期是執業執照，換發窗口為屆滿日前三個月內，並須提供最近六年內的規定證明。甲已進入窗口，送件對象是地方主管機關，並非重新應考。",
+    "optionExplanations": [
+      "正確：期限、證明及受理者皆合。",
+      "混同專業資格證書與執業執照。",
+      "時序顛倒，不必等逾期。",
+      "公會送件不能當作受理機關依法換發。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防設備人員法第 8 條（112 年 6 月 21 日公布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120068&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-552",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 552,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防設備人員｜停業期限和歇業",
+    "question": "甲原已自行停止執業並依法報備，後續打算連續停業 14 個月。只依第 9 條，下列何者正確？",
+    "options": [
+      "既已備查，停止執業期間可以無限長",
+      "原機關不能受理歇業，需向新任職地辦理",
+      "任何停業都立即等於受懲戒且撤銷人員證書",
+      "自行停止執業以一年為限，逾一年應辦理歇業"
+    ],
+    "answer": 3,
+    "solution": "第 9 條將自行停止執業或復業列為報備，歇業則報請廢止執業執照。自行停業有一年上限，無法靠原停業備查直接延長到十四個月；自行停業也不是撤銷消防設備人員證書的懲戒。",
+    "explanation": "第 9 條將自行停止執業或復業列為報備，歇業則報請廢止執業執照。自行停業有一年上限，無法靠原停業備查直接延長到十四個月；自行停業也不是撤銷消防設備人員證書的懲戒。",
+    "optionExplanations": [
+      "原備查非無限期效力。",
+      "條文所述程序報原登記機關辦理。",
+      "自行停業不等於懲戒或撤銷專業證書。",
+      "正確：已逾一年，上限及程序正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防設備人員法第 9 條（112 年 6 月 21 日公布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120068&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-553",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 553,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防設備人員｜資料庫公開與隱私界線",
+    "question": "機關打算基於公共利益公開消防設備執業資訊。只依第 10 條的列舉範圍，下列何組可以納入此公開範圍？",
+    "options": [
+      "姓名與身分證明文件字號",
+      "姓名及執業執照字號與效期",
+      "住所與身分證明文件字號",
+      "住所與出生年月日"
+    ],
+    "answer": 1,
+    "solution": "第 10 條的資料庫登錄項目比得公開項目廣。基於增進公共利益可公開第一款的姓名、性別與第三至九款，例如執照字號及效期；住所、證件字號、出生年月日不在該條列舉範圍。",
+    "explanation": "第 10 條的資料庫登錄項目比得公開項目廣。基於增進公共利益可公開第一款的姓名、性別與第三至九款，例如執照字號及效期；住所、證件字號、出生年月日不在該條列舉範圍。",
+    "optionExplanations": [
+      "姓名可納入但身分證明文件字號不在範圍。",
+      "正確：姓名與執照資訊皆在列舉範圍。",
+      "兩項皆屬登錄不等同可公開的資料。",
+      "兩項皆未列入此款公開範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防設備人員法第 10 條（112 年 6 月 21 日公布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120068&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-554",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 554,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防設備人員｜障礙消滅後重新申請",
+    "question": "甲曾因破產尚未復權而不能取得消防設備人員執業執照，現已依法復權。題設其他申請要件均可具備。只問第 11 條，何者正確？",
+    "options": [
+      "一旦因破產未復權被拒就永久不能申請",
+      "該原因消滅後仍可依法申請執業執照，不等於自動發證",
+      "復權即自動領到執業執照，無須提出申請",
+      "復權只能恢復經驗年資，條例不允許再申請"
+    ],
+    "answer": 1,
+    "solution": "第 11 條第一項第三款所列不發照情形是破產宣告後尚未復權。第二項允許此原因消滅後依法申請，並未取消其他申請文件及資格的審查。 因此應分別核對法定資格與可辦程序。",
+    "explanation": "第 11 條第一項第三款所列不發照情形是破產宣告後尚未復權。第二項允許此原因消滅後依法申請，並未取消其他申請文件及資格的審查。 因此應分別核對法定資格與可辦程序。",
+    "optionExplanations": [
+      "與第二項可申請明文不符。",
+      "正確：區分障礙消滅、再申請及核發。",
+      "不得把仍可申請擴大成自動發照。",
+      "條文不是在處理年資復效，而直接處理發照申請。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防設備人員法第 11 條（112 年 6 月 21 日公布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120068&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-555",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 555,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防設備人員｜電子業務簿與保存",
+    "question": "消防設備人員打算改用電子檔管理業務登記簿，詳載委託者名稱、地址、辦理事項與處理情形。只依第 12 條，何者正確？",
+    "options": [
+      "只能使用裝訂紙本，電子檔明文禁止",
+      "有電子簿後製作圖說不必由本人簽名或蓋執業圖記",
+      "電子簿只須保留一年",
+      "可用電子檔，但應至少保存五年"
+    ],
+    "answer": 3,
+    "solution": "第 12 條允許紙本或電子檔，但規定詳實記載並至少保存五年。同條另就本人製作的圖說書表要求本人簽名及加蓋執業圖記，兩種紀錄制度互不替代。",
+    "explanation": "第 12 條允許紙本或電子檔，但規定詳實記載並至少保存五年。同條另就本人製作的圖說書表要求本人簽名及加蓋執業圖記，兩種紀錄制度互不替代。",
+    "optionExplanations": [
+      "條文明文允許電子檔。",
+      "簽名圖記與登記簿另行規範。",
+      "紙本與電子都沒有只保留一年的豁免。",
+      "正確：同時符合形式與保存期限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防設備人員法第 12 條（112 年 6 月 21 日公布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120068&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-556",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 556,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防設備人員｜公立學校內部人員例外",
+    "question": "公立學校為本校場所自行辦理消防安全設備檢修，校內員工已依法取得消防設備人員證書。本題只問第 12 條最後一項的人員資格安排，何者正確？",
+    "options": [
+      "本校自行辦理的前提下，得由所屬依法取得消防設備人員證書者辦理",
+      "有校長簽章，就可交任何未具資格校工",
+      "一定只能由外部廠商辦理，公立學校無例外",
+      "該員工因此當然可在校外向不特定人獨立承攬"
+    ],
+    "answer": 0,
+    "solution": "第 12 條最後一項特別處理列舉公立機構等自行辦理場所消防安全設備業務的情形，允許所屬依法取得人員證書者辦理。它不是一般外部市場執業免許可規則。",
+    "explanation": "第 12 條最後一項特別處理列舉公立機構等自行辦理場所消防安全設備業務的情形，允許所屬依法取得人員證書者辦理。它不是一般外部市場執業免許可規則。",
+    "optionExplanations": [
+      "正確：符合公立學校、自己場所、自行辦理的題設。",
+      "條文仍要求所屬人員具有所定證書。",
+      "忽略公立學校自行辦理的特別條款。",
+      "不能由校內法定例外推廣到外部承攬。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防設備人員法第 12 條（112 年 6 月 21 日公布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120068&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-557",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 557,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防設備人員｜離業後仍受保密義務",
+    "question": "甲停止執行消防設備人員業務後，擬無正當理由公開其過去辦案時知悉、至今仍屬他人的非公開秘密。只依第 14 條，何者正確？",
+    "options": [
+      "停止後立即不受保密規範",
+      "只有與本人執業證效期重疊才需保密",
+      "無正當理由之洩密禁止，在停止執行業務後仍適用",
+      "只要不收任何報酬便可公開"
+    ],
+    "answer": 2,
+    "solution": "第 14 條第一項第三款禁止無正當理由洩漏因業務知悉或持有的他人秘密，末項明定停止業務後亦同。判讀重點是資訊來源與延續義務，非是否仍收取酬金或持有效執照。",
+    "explanation": "第 14 條第一項第三款禁止無正當理由洩漏因業務知悉或持有的他人秘密，末項明定停止業務後亦同。判讀重點是資訊來源與延續義務，非是否仍收取酬金或持有效執照。",
+    "optionExplanations": [
+      "與末項繼續適用的明文相反。",
+      "法條不以執照效期判斷是否保密。",
+      "正確：正確連結適用的款次並說明義務延續。",
+      "無報酬不是正當理由的當然依據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防設備人員法第 14 條（112 年 6 月 21 日公布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120068&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-558",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 558,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防設備人員｜指定協助與費用",
+    "question": "主管機關依法指定消防設備人員協助公共安全相關消防事項。甲沒有正當理由想拒絕，並認為只要是協助就不得給費。何者符合第 15 條？",
+    "options": [
+      "任一民間單位口頭要求即等同主管機關指定",
+      "一律可拒絕，因只有私人契約能成立協助義務",
+      "不論何事均須無償協助，條文禁止給費",
+      "無正當理由不得拒絕，主管機關應酌給費用"
+    ],
+    "answer": 3,
+    "solution": "第 15 條的適用前提是主管機關指定且事項涉及公共安全、災害防救等消防事務。符合時，無正當理由不得拒絕，且主管機關應酌給費用，不是單純無償私人委託。",
+    "explanation": "第 15 條的適用前提是主管機關指定且事項涉及公共安全、災害防救等消防事務。符合時，無正當理由不得拒絕，且主管機關應酌給費用，不是單純無償私人委託。",
+    "optionExplanations": [
+      "民間請求非條文所定主體。",
+      "主管機關指定是本條的直接法律依據。",
+      "與明列得酌定費用且應給的規範相反。",
+      "正確：同時符合協助義務及酌給費用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防設備人員法第 15 條（112 年 6 月 21 日公布）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120068&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-559",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 559,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓管理｜臨時會書面請求的雙門檻",
+    "question": "社區共 80 名區分所有權人。無重大事故，僅問所有權人連署依第 25 條第 2 項請求召集臨時會；以下均以書面載明目的理由，何者達門檻？",
+    "options": [
+      "20 人且權利比例合計 19%",
+      "15 人且權利比例合計 35%",
+      "16 人且權利比例合計 20%",
+      "12 人且權利比例合計 25%"
+    ],
+    "answer": 2,
+    "solution": "一般所有權人請求召開臨時會，需人數及權利比例各至少五分之一，且書面載明目的及理由。80 人的五分之一為 16，權利比例為恰達 20% 也算。這是請求召集，不是會議出席或決議門檻。",
+    "explanation": "一般所有權人請求召開臨時會，需人數及權利比例各至少五分之一，且書面載明目的及理由。80 人的五分之一為 16，權利比例為恰達 20% 也算。這是請求召集，不是會議出席或決議門檻。",
+    "optionExplanations": [
+      "人數足，比例不足。",
+      "雖有足夠比例，人數不足。",
+      "正確：人數與比例均恰達法定下限。",
+      "人數及比例不能相互補抵。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜公寓大廈管理條例第 25 條（111 年 5 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-560",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 560,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓管理｜等同解任與召集資格",
+    "question": "原為所有權人的主任委員賣掉唯一一戶並完成移轉。社區規約未特別禁止非所有人但確為住戶者被選任。只問其原身分喪失後能否以原主任委員資格召集區權會？",
+    "options": [
+      "不能；第 25 條對該召集人身分另有明文，喪失區分所有權人資格日起視同解任",
+      "可以；非所有人原可受選任，故已任主任委員永遠不受所有權限制",
+      "可以；移轉後有六個月召集資格展延",
+      "可以；只要新所有權人口頭授權即可延續原資格"
+    ],
+    "answer": 0,
+    "solution": "第 29 條一般管理職務的當選要件與第 25 條法定會議召集資格應分別看。題設已發生原主任委員的所有權人資格喪失，第 25 條有視同解任規定，不能以非所有人住戶原可受選任為由直接沿用召集權。",
+    "explanation": "第 29 條一般管理職務的當選要件與第 25 條法定會議召集資格應分別看。題設已發生原主任委員的所有權人資格喪失，第 25 條有視同解任規定，不能以非所有人住戶原可受選任為由直接沿用召集權。",
+    "optionExplanations": [
+      "正確：正確套用喪失所有權資格之明文。",
+      "把一般選任可能性錯當喪失後召集權續存。",
+      "法條無六個月自動延續。",
+      "個人同意不能改變法定程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜公寓大廈管理條例第 25 條（111 年 5 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=25"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-561",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 561,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓管理｜危險之虞大廈的成立期限",
+    "question": "一棟尚無管委會或管理負責人的公寓大廈已遭地方主管機關認定有危險之虞，並通知限期成立及報備。因故未能如期，依法可如何展延？",
+    "options": [
+      "區分所有權人得自行延一年，不必由機關決定",
+      "直轄市、縣（市）主管機關得視情況展延一次，且不超過一年",
+      "主管機關可以每年續延，不限次數",
+      "通知之後一概不能展延"
+    ],
+    "answer": 1,
+    "solution": "第 29-1 條特別要求未成立管理組織且經認定有危險之虞者，依通知期限成立及報備。不能如期時，主管機關有一次、最多一年的展延裁量；這不是自動展延，也不改變原本的管理義務。",
+    "explanation": "第 29-1 條特別要求未成立管理組織且經認定有危險之虞者，依通知期限成立及報備。不能如期時，主管機關有一次、最多一年的展延裁量；這不是自動展延，也不改變原本的管理義務。",
+    "optionExplanations": [
+      "不是權利人自行取得展延。",
+      "正確：主體、次數及期間均符合。",
+      "有一次上限。",
+      "忽略單次展延的裁量規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜公寓大廈管理條例第 29-1 條（111 年 5 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=29-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-562",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 562,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓管理｜混合社區局部組織的雙程序",
+    "question": "某非封閉式集居社區地面層各棟獨立，住宅與商場混合使用，商場出入口獨立。商場希望依法成立區域管委會。只依第 26 條，何者足以在後續召會及報備前滿足所問的意願與制度門檻？",
+    "options": [
+      "商場主任個人同意，不必全體程序",
+      "商場部分區分所有權人過半書面同意，且全體區權會決議或規約明定共用範圍、費用及基金等法定事項",
+      "只要商場所有權人過半書面同意，無須分基金或移交文件",
+      "商場住戶群組過半留言，不須所有權人書面同意"
+    ],
+    "answer": 1,
+    "solution": "第 26 條提供特定混合社區辦公或商場部分成立管理組織的例外，但需部分所有權人過半書面同意，並由全體決議或規約定分工、共用範圍、費用、基金及文件移交等，再依程序召會、成立及報備。",
+    "explanation": "第 26 條提供特定混合社區辦公或商場部分成立管理組織的例外，但需部分所有權人過半書面同意，並由全體決議或規約定分工、共用範圍、費用、基金及文件移交等，再依程序召會、成立及報備。",
+    "optionExplanations": [
+      "個人意見不具兩層授權。",
+      "正確：符合兩層門檻，仍須完成後續召會及報備。",
+      "只完成局部意願，缺少全體決議或規約。",
+      "群組留言與所有權人法定書面同意不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜公寓大廈管理條例第 26 條（111 年 5 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-563",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 563,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓管理｜主任委員對外代表及選任",
+    "question": "社區已成立管委會，管理委員都已合法選出。只問第 29 條第 2 項的主任委員產生及對外代表一般規定，何者正確？",
+    "options": [
+      "由地方機關在所有住戶中抽籤選主任委員",
+      "管理公司派駐的總幹事依法自動代表管委會",
+      "原起造人在管委會成立後依法終身代表管委會",
+      "管理委員互推一人為主任委員，主任委員對外代表管委會"
+    ],
+    "answer": 3,
+    "solution": "第 29 條第 2 項先規定委員互推主任委員與其對外代表權，再將選解任、事務執行等依區權會決議或規約規範。受委任的管理公司並非當然有主任委員的代表權。",
+    "explanation": "第 29 條第 2 項先規定委員互推主任委員與其對外代表權，再將選解任、事務執行等依區權會決議或規約規範。受委任的管理公司並非當然有主任委員的代表權。",
+    "optionExplanations": [
+      "抽籤不是該款國家機關的法定任命方式。",
+      "派駐工作不自動取得法定代表地位。",
+      "起造人的初期管理和管委會成立後代表不同。",
+      "正確：符合主任委員的法定產生與代表方式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜公寓大廈管理條例第 29 條（111 年 5 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-564",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 564,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓管理｜管委會決議不得牴觸上位規範",
+    "question": "區分所有權人會議已作成有效決議，確定共用空間使用規則。後續一場管委會會議擬以自身決議直接改成相反內容，未變更原區權會決議。依第 37 條，何者正確？",
+    "options": [
+      "不可以；管委會決議不得違反條例、規約或區權會決議",
+      "可以；管委會更新開會就優先於先前規約與決議",
+      "可以；只要管委會出席者全數同意",
+      "必須先由私人仲裁判斷，條例本身沒有規範"
+    ],
+    "answer": 0,
+    "solution": "第 37 條明列管委會決議不得違反條例、規約或區權會決議。若有必要變更規則，須循有權主體及適用程序，不能以執行機關的新決議逕行推翻原區權會決定。",
+    "explanation": "第 37 條明列管委會決議不得違反條例、規約或區權會決議。若有必要變更規則，須循有權主體及適用程序，不能以執行機關的新決議逕行推翻原區權會決定。",
+    "optionExplanations": [
+      "正確：與明文的三種不得違反事項一致。",
+      "先後時間關係不改變規範層級。",
+      "票數全同意也不提升管委會決議位階。",
+      "條例本身已有規定，不以仲裁為啟動條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜公寓大廈管理條例第 37 條（111 年 5 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-565",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 565,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓管理｜管委會訴訟能力與通知",
+    "question": "某管委會依法在公設修繕訴訟中成為被告。只依第 38 條，本案程序地位與對住戶的通知責任何者正確？",
+    "options": [
+      "管委會一律不能列為被告，必須改列每位住戶",
+      "可列為被告，但一定要等訴訟終結才通知區權人",
+      "管委會有當事人能力，應將訴訟事件要旨速告區分所有權人",
+      "選擇當被告便不用再管理社區，也無通知義務"
+    ],
+    "answer": 2,
+    "solution": "第 38 條承認管委會有當事人能力。其為原告或被告時，都應迅速通知區權人訴訟事件要旨；此一程序能力不等於每個具體爭議都一定有實體請求權。",
+    "explanation": "第 38 條承認管委會有當事人能力。其為原告或被告時，都應迅速通知區權人訴訟事件要旨；此一程序能力不等於每個具體爭議都一定有實體請求權。",
+    "optionExplanations": [
+      "和管委會有當事人能力的明文不符。",
+      "通知時點應速告，不能一律等到判決。",
+      "正確：同時符合程序地位及資訊告知義務。",
+      "訴訟不會消滅管理職務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜公寓大廈管理條例第 38 條（111 年 5 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=38"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-566",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 566,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公寓管理｜管理負責人準用職務與訴訟",
+    "question": "小型社區未組成管委會，但已合法推選管理負責人。住戶說條例只寫管委會，管理負責人就不必管理共用設施文件、也沒有當事人能力。何者正確？",
+    "options": [
+      "完全正確；不成立管委會就無人管理文件",
+      "只有第 37 條準用，文件或訴訟皆無準用",
+      "第 40 條明定第 36、38、39 條準用於管理負責人",
+      "只準用第 38 條且不準用第 36 條"
+    ],
+    "answer": 2,
+    "solution": "第 40 條列的是職務、訴訟、向區權會負責三個條文，管理負責人不能因名稱不同就免去這些功能。核對所列條次也可避免誤把未列的第 37 條當成這個法條的準用文字。",
+    "explanation": "第 40 條列的是職務、訴訟、向區權會負責三個條文，管理負責人不能因名稱不同就免去這些功能。核對所列條次也可避免誤把未列的第 37 條當成這個法條的準用文字。",
+    "optionExplanations": [
+      "有依法推選的管理負責人，明有準用。",
+      "第 40 條未列第 37 條。",
+      "正確：正確說出準用主體及條次。",
+      "明文同時列第 36 條等三條。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜公寓大廈管理條例第 40 條（111 年 5 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070118&flno=40"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-567",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 567,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防法｜住宅用警報器的補足責任",
+    "question": "某一般住宅場所，題設確認依法不屬消防安全設備設置標準應設火警自動警報設備者。管理權人主張兩種警報都不用設。僅依消防法第 6 條應如何判斷？",
+    "options": [
+      "不用設任何警報裝置",
+      "仍應設置並維護住宅用火災警報器",
+      "應當然改列為依法必設系統式火警自動警報設備",
+      "義務直接轉由消防機關自行設置及日常維護"
+    ],
+    "answer": 1,
+    "solution": "消防法第 6 條對不須設火警自動警報設備的住宅另設補充要求。不得把免設前者推成免設兩者，管理權人仍應設置並維護住宅用火災警報器；具體安裝方式由另定辦法規範。",
+    "explanation": "消防法第 6 條對不須設火警自動警報設備的住宅另設補充要求。不得把免設前者推成免設兩者，管理權人仍應設置並維護住宅用火災警報器；具體安裝方式由另定辦法規範。",
+    "optionExplanations": [
+      "忽略第 6 條的住宅補充條款。",
+      "正確：正確辨認系統式設備與住警器的義務差異。",
+      "住警器要求不等於自動重新分類。",
+      "條文要求的是場所管理權人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防法第 6 條（113 年 11 月 29 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120001&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-568",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 568,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防法｜系統式設備的工作分工",
+    "question": "某依法設置的系統式消防安全設備，採一般規則，不適用暫行或非系統式特例。一位消防設備士想單獨負責設計、測試與檢修。只依第 7 條，何者正確？",
+    "options": [
+      "消防設備士可獨立包辦全部四種工作",
+      "只要是系統式設備，消防設備士不能從事任何工作",
+      "消防設備師只得設計，不得從事測試",
+      "設計與監造應由消防設備師辦理，測試與檢修可由消防設備師或消防設備士辦理"
+    ],
+    "answer": 3,
+    "solution": "第 7 條第一項把四類業務分成兩組。系統式設備設計及監造由設備師；測試及檢修資格還包含設備士。題目明示排除過渡和其他例外，不應把證書名稱相近就視為權限完全一樣。",
+    "explanation": "第 7 條第一項把四類業務分成兩組。系統式設備設計及監造由設備師；測試及檢修資格還包含設備士。題目明示排除過渡和其他例外，不應把證書名稱相近就視為權限完全一樣。",
+    "optionExplanations": [
+      "設備士未列入一般設計監造資格。",
+      "設備士明可測試或檢修。",
+      "條文未排除設備師測試檢修。",
+      "正確：同時辨識兩組各自的人員資格。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防法第 7 條（113 年 11 月 29 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120001&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-569",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 569,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防法｜小型非系統設備的檢修主體",
+    "question": "一處場所已確認不屬高層、地下、公告場所，也不達第 9 條其他一定規模；只設滅火器、標示設備及緊急照明燈等非系統式設備。依第 9 條可由誰檢修？",
+    "options": [
+      "可委託消防設備師或士，也可由管理權人自行辦理",
+      "所有住戶不用委任即可各自代做並免申報",
+      "只能交由中央許可的檢修專業機構，管理權人絕不能自行檢修",
+      "因沒有系統式設備，完全不用辦消防設備檢修"
+    ],
+    "answer": 0,
+    "solution": "第 9 條第 1 項第 3 款允許兩類專業人員或管理權人自行辦理，但須先排除前兩款場所，而且是僅有列舉類非系統式設備。檢修主體有彈性不等於免除定期檢修或依法報主管機關審核。",
+    "explanation": "第 9 條第 1 項第 3 款允許兩類專業人員或管理權人自行辦理，但須先排除前兩款場所，而且是僅有列舉類非系統式設備。檢修主體有彈性不等於免除定期檢修或依法報主管機關審核。",
+    "optionExplanations": [
+      "正確：符合場所分類及資格選項。",
+      "條文不是授權任何非管理權人，也非免申報。",
+      "把高層等場所的專業機構要求套錯。",
+      "非系統式仍為設備，依法檢修。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防法第 9 條（113 年 11 月 29 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120001&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-570",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 570,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防法｜地下建築物與專業檢修機構",
+    "question": "一處依法屬地下建築物的場所要辦消防設備定期檢修。管理權人已有個人消防設備士資格，但未以許可檢修專業機構身分承辦。依第 9 條何者正確？",
+    "options": [
+      "有個人證書就能以管理權人身分自行辦理",
+      "因是地下建築物，所以能免定期檢修",
+      "地下建築物應委託中央主管機關許可的消防安全設備檢修專業機構辦理",
+      "只要設備士取樣效果正常，不用委託就可申報"
+    ],
+    "answer": 2,
+    "solution": "地下建築物隸屬第 9 條第 1 項第 1 款，該款指定的是許可專業機構。具有個人消防設備士資格本身不能替代機構許可，且不能以第三款的小型非系統式場所自行檢修方式套用。",
+    "explanation": "地下建築物隸屬第 9 條第 1 項第 1 款，該款指定的是許可專業機構。具有個人消防設備士資格本身不能替代機構許可，且不能以第三款的小型非系統式場所自行檢修方式套用。",
+    "optionExplanations": [
+      "個人資格與法定合格機構不是同層次。",
+      "地下建築物恰列入明文義務。",
+      "正確：正確辨認適用場所與承辦主體。",
+      "實務抽測正常不替代法定委託程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防法第 9 條（113 年 11 月 29 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120001&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-571",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 571,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防法｜申請建築預審涉消防時",
+    "question": "主辦方依法就建築法第 34 條之 1 的事項申請預審，預審內容涉及建築物消防安全設備；並非辦理用途變更。依消防法第 10 條第 2 項，何者正確？",
+    "options": [
+      "由私人消防廠商出具預審合格章即可取代會同",
+      "因是預審，消防機關不得參與",
+      "只請消防機關在完工後複查，不必預審",
+      "主管建築機關應會同消防機關預為審查"
+    ],
+    "answer": 3,
+    "solution": "消防法第 10 條把開工前圖說審查、建築預審與用途變更分項規範。題設是辦理建築預審且涉及消防設備，依法應由主管建築機關會同消防機關預為審查，並非留待完工。",
+    "explanation": "消防法第 10 條把開工前圖說審查、建築預審與用途變更分項規範。題設是辦理建築預審且涉及消防設備，依法應由主管建築機關會同消防機關預為審查，並非留待完工。",
+    "optionExplanations": [
+      "私人出具文件不等於法定機關會同。",
+      "預審涉消防正是需會同的情形。",
+      "完工查驗及預審不能互相取代。",
+      "正確：完全對應第 2 項所定時點與分工。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防法第 10 條（113 年 11 月 29 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120001&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-572",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 572,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防法｜防焰認證、試驗與標示",
+    "question": "防焰布幕業者已取得防焰性能認證證書並申領標示，擬在一批未經法定試驗機構測試的成品直接貼標。只問消防法第 11 條之 1，下列何者符合？",
+    "options": [
+      "有認證證書就能替代物品性能試驗",
+      "須待物品或材料由中央主管機關登錄之試驗機構試驗防焰性能合格，始得附加標示",
+      "只要上架前用公司標誌註記即可",
+      "防焰標示應先附上以獲得試驗資格，無須看結果"
+    ],
+    "answer": 1,
+    "solution": "第 11 條之 1 把業者取得認證證書後申領標示，與物品或材料須經登錄試驗機構合格後附標，分成不同門檻。申領取得還不能在未試驗合格的成品上直接使用。",
+    "explanation": "第 11 條之 1 把業者取得認證證書後申領標示，與物品或材料須經登錄試驗機構合格後附標，分成不同門檻。申領取得還不能在未試驗合格的成品上直接使用。",
+    "optionExplanations": [
+      "混淆業者文件與物品試驗。",
+      "正確：正確說出可附標的必要事實及機構條件。",
+      "自家標誌不是法定防焰標示。",
+      "條文要求先試驗合格，而非先附標。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防法第 11-1 條（113 年 11 月 29 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120001&flno=11-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-573",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 573,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防法｜認可的一般順序與特殊例外",
+    "question": "一款依法公告應認可的消防設備，屬一般案件，未經中央主管機關認定可不依一般順序。只問消防法第 12 條第 2 項認可先後，何者正確？",
+    "options": [
+      "先型式認可、後個別認可，特殊免依序須中央主管機關認定",
+      "兩者任意擇一即可",
+      "先個別認可，後型式認可",
+      "先銷售陳列再回頭申請兩項認可"
+    ],
+    "answer": 0,
+    "solution": "第 12 條規定認可通常依型式、個別順序進行；只有性質特殊且經中央主管機關認定時得不依序。此處考流程先後，與既有題目所問未認可能否先裝設不同。",
+    "explanation": "第 12 條規定認可通常依型式、個別順序進行；只有性質特殊且經中央主管機關認定時得不依序。此處考流程先後，與既有題目所問未認可能否先裝設不同。",
+    "optionExplanations": [
+      "正確：兼顧通常步驟及特殊例外的認定。",
+      "一般認可不是任意二選一。",
+      "將型式、個別順序倒置。",
+      "銷售或陳列不是前置程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防法第 12 條（113 年 11 月 29 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120001&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-574",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 574,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防法｜管理權分屬與共同防火管理",
+    "question": "一棟地面 11 層的百貨與辦公混合大樓非集合住宅，各區管理權分屬不同人。各管理權人已有個別防火計畫。只依第 13 條第 5 項，何者正確？",
+    "options": [
+      "已各有計畫即絕無共同防火管理義務",
+      "各管理權人應協議遴用共同防火管理人訂定共同計畫，再共同報所在地主管機關備查",
+      "僅由樓層最多的管理權人自行備查，其他人不必參與",
+      "由消防機關直接成為共同防火管理人"
+    ],
+    "answer": 1,
+    "solution": "本案同時具非集合住宅、地面樓層十一層以上、管理權分屬三個題設前提，故適用共同防火管理。共用部分與整體避難訓練的共同計畫，不因個別分區計畫存在而當然免除。",
+    "explanation": "本案同時具非集合住宅、地面樓層十一層以上、管理權分屬三個題設前提，故適用共同防火管理。共用部分與整體避難訓練的共同計畫，不因個別分區計畫存在而當然免除。",
+    "optionExplanations": [
+      "錯把個別管理當作全棟共同管理。",
+      "正確：條文所定共同計畫及報備程序。",
+      "法律要求共同報備，不以樓層占比由一人取代。",
+      "遴選義務由管理權人協議，不是消防機關自任。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防法第 13 條（113 年 11 月 29 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120001&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-575",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 575,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "消防法｜年度防火教育與協力分工",
+    "question": "縣政府準備下年度的防火教育安排。有人建議既有學校宣導，縣政府不必再定期舉辦。只依消防法第 5 條，何者正確？",
+    "options": [
+      "每五年一場即是條文的唯一要求",
+      "只在發生大火當年才須舉辦",
+      "縣政府仍應每年定期辦理防火教育及宣導，並由相關機關、學校團體及媒體協助推行",
+      "只有媒體具法定舉辦主責，地方政府應退出"
+    ],
+    "answer": 2,
+    "solution": "第 5 條將直轄市或縣市政府列為每年定期舉辦防火教育與宣導的主體。學校等組織協助推行，而不是用其個別活動取代地方政府的法定角色。 協力名單亦非法定授權移轉。",
+    "explanation": "第 5 條將直轄市或縣市政府列為每年定期舉辦防火教育與宣導的主體。學校等組織協助推行，而不是用其個別活動取代地方政府的法定角色。 協力名單亦非法定授權移轉。",
+    "optionExplanations": [
+      "每年的規範不同於每五年。",
+      "不存在以前一年有無火災為啟動條件。",
+      "正確：主辦頻率及協力關係均符合。",
+      "媒體屬協力而非地方主辦職責替代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題目所列現行官方條文；收錄時核對 2026-12-10 法規版本及適用範圍。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜消防法第 5 條（113 年 11 月 29 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120001&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-574",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 574,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構量測｜未受載基線",
+    "question": "既有連廊的定載重測試前後，所有測點讀值都慢慢往下漂移；一具完全隔離結構載重的同型參考感測器也同時出現相同方向的讀值變化。尚未作溫度或儀器校核。此時何者合理？",
+    "options": [
+      "認定構件一定正在沉陷",
+      "先查參考與受測感測器的共同漂移與環境因素，再估載重增量",
+      "將每個測點都除以試驗車的總重即能消除漂移",
+      "立即刪除全部資料並宣布構件合格"
+    ],
+    "answer": 1,
+    "solution": "隔離載重的參考感測器同步變化，支持先檢查溫度或資料擷取系統等共同因素，但尚不證明兩者來自同一物理原因。使用校核後、與載重時序相符的增量，才能避免誤把儀器漂移當作結構變形。",
+    "explanation": "隔離載重的參考感測器同步變化，支持先檢查溫度或資料擷取系統等共同因素，但尚不證明兩者來自同一物理原因。使用校核後、與載重時序相符的增量，才能避免誤把儀器漂移當作結構變形。",
+    "optionExplanations": [
+      "共同漂移尚未排除，不能直接證明沉陷",
+      "正確：先核對不受載參考讀值及環境變數",
+      "除總重不會移除相加的漂移",
+      "缺少證據不能判定結構合格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 NIST：工程量測程序與不確定性",
+        "url": "https://www.nist.gov/publications/nistsematech-engineering-statistics-handbook-chapter-2-measurement-process"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-575",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 575,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構量測｜參考支架",
+    "question": "梁跨中位移計的刻度顯示梁相對其儀器支架向下 3.2 mm。另一獨立基準證實儀器支架同時向下移動 0.6 mm；若均以向下為正，梁本身相對獨立基準的位移是多少？",
+    "options": [
+      "2.6 mm",
+      "3.2 mm",
+      "3.8 mm",
+      "4.4 mm"
+    ],
+    "answer": 2,
+    "solution": "相對位移讀值等於梁位移減支架位移。依同一符號約定，梁相對獨立基準是 3.2＋0.6＝3.8 mm。若把支架視為固定，便會把它同步下沉的量錯誤漏掉。",
+    "explanation": "相對位移讀值等於梁位移減支架位移。依同一符號約定，梁相對獨立基準是 3.2＋0.6＝3.8 mm。若把支架視為固定，便會把它同步下沉的量錯誤漏掉。",
+    "optionExplanations": [
+      "把已向下的參考移動反向扣除",
+      "漏了支架的絕對位移",
+      "正確：帶同方向符號，將相對讀值與支架位移相加",
+      "將支架移動算入兩次"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：結構載重評級與現地試驗",
+        "url": "https://www.fhwa.dot.gov/bridge/loadrating/pubs/hif22059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-576",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 576,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構量測｜試驗加卸載",
+    "question": "樓板卸除試驗載重後，位移計暫時保留 1.5 mm 同向位移，但環境溫度變化明顯且未等到題定回復觀測時間。若只問資料應如何處理，何者最合適？",
+    "options": [
+      "立即把所有 1.5 mm 視為開裂寬度",
+      "照規定時間繼續讀值，核對基準與環境後再判讀是否為殘餘位移",
+      "只要卸載就把最後一筆手工歸零",
+      "無論回復狀況如何，大於零即直接判定極限失效"
+    ],
+    "answer": 1,
+    "solution": "卸載後立即量到的位移可能包含延遲回復、溫度或基準變化，不能直接等同最終殘餘量。應依核准試驗規則到指定時刻評估，再對照初始基線及其他量測；不應自行修改最後一筆讀值。",
+    "explanation": "卸載後立即量到的位移可能包含延遲回復、溫度或基準變化，不能直接等同最終殘餘量。應依核准試驗規則到指定時刻評估，再對照初始基線及其他量測；不應自行修改最後一筆讀值。",
+    "optionExplanations": [
+      "板位移不同於裂縫寬度",
+      "正確：保留證據、等待規定比較點並核對環境",
+      "強制歸零會抹去可能是真實的殘餘變化",
+      "服務試驗讀值不能直接判定極限狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：結構載重評級與現地試驗",
+        "url": "https://www.fhwa.dot.gov/bridge/loadrating/pubs/hif22059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-577",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 577,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構量測｜空間取樣",
+    "question": "兩根縱梁共同承載連廊，工程師想核對兩梁間荷載分擔。現只在甲梁跨中布一點應變計，而乙梁的剛度與截面尺寸資料未核實。若不另作未驗證假設，何者更適合？",
+    "options": [
+      "把甲梁的應變變化乘二即得兩梁分擔比例",
+      "把兩梁名稱重新編號即可求出分配",
+      "核對兩梁截面與支承，在相同載重下同步量測可比較的對應反應",
+      "以甲梁的跨中應變當作乙梁的極限強度"
+    ],
+    "answer": 2,
+    "solution": "荷載分擔是多條受力路徑的相對反應，只量甲梁且不了解乙梁特性時，不能獨立求出兩梁分配。應建立可比較的量測點、截面關係及同一載重紀錄，必要時再與模型及實際支承核對。",
+    "explanation": "荷載分擔是多條受力路徑的相對反應，只量甲梁且不了解乙梁特性時，不能獨立求出兩梁分配。應建立可比較的量測點、截面關係及同一載重紀錄，必要時再與模型及實際支承核對。",
+    "optionExplanations": [
+      "沒有證據顯示兩梁反應相同",
+      "編號不提供剛度或實測資料",
+      "正確：為每一條受力路徑取得同步可比較的反應",
+      "服務應變與另一梁極限強度沒有直接等號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：結構載重評級與現地試驗",
+        "url": "https://www.fhwa.dot.gov/bridge/loadrating/pubs/hif22059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-578",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 578,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構量測｜兩點間弦轉角",
+    "question": "剛性設備底座左右兩觀測點相距 2.0 m；同一時刻相對不動基準，左端向下 3 mm、右端向下 9 mm。小轉角且兩點之間取弦線，只問弦線傾斜量大小與方向。",
+    "options": [
+      "1.5 mrad，右低",
+      "3.0 mrad，右低",
+      "4.5 mrad，左低",
+      "6.0 mrad，左低"
+    ],
+    "answer": 1,
+    "solution": "弦線的相對落差是右端 9 減左端 3，為 6 mm，兩點相距 2,000 mm，小角度下斜率等於約 0.003 rad 或 3.0 mrad。兩端都向下不代表沒有轉角，右端下移較多故右低。",
+    "explanation": "弦線的相對落差是右端 9 減左端 3，為 6 mm，兩點相距 2,000 mm，小角度下斜率等於約 0.003 rad 或 3.0 mrad。兩端都向下不代表沒有轉角，右端下移較多故右低。",
+    "optionExplanations": [
+      "只取左端絕對下移，沒有用兩點落差",
+      "正確：用相對落差除相距且方向正確",
+      "只取右端絕對下移並把方向顛倒",
+      "未除以兩點距離或方向判讀錯誤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：結構載重評級與現地試驗",
+        "url": "https://www.fhwa.dot.gov/bridge/loadrating/pubs/hif22059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-579",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 579,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構量測｜無法追溯的最大值",
+    "question": "連廊測試發現資料記錄器對一支拉壓感測器超量程時只顯示 +2,000 με，原始資料沒有其他備援或更高範圍的讀值。一次峰值訊號已確認遭裁切。可如何記錄此次峰值？",
+    "options": [
+      "恰為 +2,000 με 且可作為精確最大值",
+      "用前一次同位置讀值不加註地代填",
+      "精確峰值不可得，可註明達到上限且本次峰值未能量化",
+      "將 2,000 με 當成應變時間積分的單位"
+    ],
+    "answer": 2,
+    "solution": "資料已在滿刻度裁切時，不同超量程真值可能輸出同一數字，因而不能從 2,000 με 逆推精確峰值。應保存裁切紀錄與量程限制，如仍有必要，依核准程序換合適量程重新驗證。",
+    "explanation": "資料已在滿刻度裁切時，不同超量程真值可能輸出同一數字，因而不能從 2,000 με 逆推精確峰值。應保存裁切紀錄與量程限制，如仍有必要，依核准程序換合適量程重新驗證。",
+    "optionExplanations": [
+      "滿刻度讀值不一定等於實際峰值",
+      "替代數值不是本次量測，不能當原始資料",
+      "正確：只報經證實的量程界線，不虛構尖峰",
+      "應變值與依時間累積的積分不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 NIST：工程量測程序與不確定性",
+        "url": "https://www.nist.gov/publications/nistsematech-engineering-statistics-handbook-chapter-2-measurement-process"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-580",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 580,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影響線｜單側有效均載",
+    "question": "某支承垂直反力（向上為正）的影響線在左 6 m 為正三角形（峰值 +0.8），相鄰右 4 m 為負三角形（峰值 −0.6），全部是分段直線。題設可只布一段密度 10 kN/m 的均布可變載重，問取得最大正反應應布在何處、結果為何？",
+    "options": [
+      "只在右側，+12 kN",
+      "全段，+36 kN",
+      "全段，+12 kN",
+      "只在左側，+24 kN"
+    ],
+    "answer": 3,
+    "solution": "均布載重作用的反應等於強度乘所在影響線帶符號面積。只覆蓋左側正區，可得 10×6×0.8÷2＝24；右側若同時載入，反而扣去 10×4×0.6÷2＝12，不會得到最大正值。",
+    "explanation": "均布載重作用的反應等於強度乘所在影響線帶符號面積。只覆蓋左側正區，可得 10×6×0.8÷2＝24；右側若同時載入，反而扣去 10×4×0.6÷2＝12，不會得到最大正值。",
+    "optionExplanations": [
+      "右區影響線為負，結果為 −12 kN",
+      "把負區錯當正並加上，不符定義",
+      "全段確實是 +12，但不是最大正值",
+      "正確：忽略可留空的負區，完整載入正區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IIT Kharagpur／NPTEL：梁的影響線",
+        "url": "https://nptel.ac.in/courses/105105109/lesson/148569"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-581",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 581,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "影響線｜相鄰載重位置",
+    "question": "某支承反力的影響線上，兩個集中荷載的位置縱座標分別是 +0.60 和 +0.25，兩個向下荷載各為 90 與 40 kN，其他荷載不計；定義影響線縱座標是同方向單位荷載造成的反力。其反力合計為何？",
+    "options": [
+      "46.5 kN",
+      "54 kN",
+      "64 kN",
+      "78 kN"
+    ],
+    "answer": 2,
+    "solution": "線性反應可用疊加。先將第一個荷載 90 配到自己位置的 0.60，再把第二個 40 配到 0.25，最後加總 90×0.60＋40×0.25＝54＋10＝64 kN；不能任意交換兩個位置。",
+    "explanation": "線性反應可用疊加。先將第一個荷載 90 配到自己位置的 0.60，再把第二個 40 配到 0.25，最後加總 90×0.60＋40×0.25＝54＋10＝64 kN；不能任意交換兩個位置。",
+    "optionExplanations": [
+      "把兩個荷載的位置縱座標對調，錯得 46.5 kN",
+      "只考慮第一個荷載",
+      "正確：各荷載以自身位置的縱座標加權成反力後相加",
+      "把第二個荷載誤放在第一荷載位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IIT Kharagpur／NPTEL：梁的影響線",
+        "url": "https://nptel.ac.in/courses/105105109/lesson/148569"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-582",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 582,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構量測｜力位移區間剛度",
+    "question": "承載平台分段試驗中，以同一個不動基準量測下移。載重 15、45、75 kN 時，位移分別為 1.2、2.7、5.7 mm。只問較高的 45–75 kN 區間割線剛度，不要求外推。",
+    "options": [
+      "13.3 kN/mm",
+      "10 kN/mm",
+      "16.7 kN/mm",
+      "20 kN/mm"
+    ],
+    "answer": 1,
+    "solution": "指定區間的割線剛度以該區間的力增量除相應位移增量，即 (75−45)÷(5.7−2.7)＝10 kN/mm。比較不同區段時應各用自己的兩端資料，而不是用最後一筆對原點的比。",
+    "explanation": "指定區間的割線剛度以該區間的力增量除相應位移增量，即 (75−45)÷(5.7−2.7)＝10 kN/mm。比較不同區段時應各用自己的兩端資料，而不是用最後一筆對原點的比。",
+    "optionExplanations": [
+      "用了 15–75 kN 的整段差值而非高段",
+      "正確：指定高段為 30 kN 除 3.0 mm",
+      "把 45 kN 的單點強行連至零位移原點",
+      "這是 15–45 kN 較低區間的割線值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：結構載重評級與現地試驗",
+        "url": "https://www.fhwa.dot.gov/bridge/loadrating/pubs/hif22059.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-583",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 583,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構量測｜同步與相位",
+    "question": "兩組不同記錄器記錄樓梯的一次受控踩踏，甲表顯示最大力比乙表的最大位移早 0.12 s，但開測前未校準時間戳，亦無共同觸發訊號。只問能否以這個時間差直接推論構件相位行為。",
+    "options": [
+      "可以；兩個時間軸的秒數一定同起點",
+      "可以；取二者平均後相位會與時基無關",
+      "不能；須先量測或消除記錄器時基差異，另核對取樣與事件時序",
+      "不能；因任何構件的力和位移在所有動態條件都同相"
+    ],
+    "answer": 2,
+    "solution": "兩路資料的峰值時間差同時包含事件自身的反應差與記錄器時基差。在沒有共同觸發或可核對的時間基準時，不能分辨兩者，應先建立同步，再確認取樣解析度能否支撐所需判讀。",
+    "explanation": "兩路資料的峰值時間差同時包含事件自身的反應差與記錄器時基差。在沒有共同觸發或可核對的時間基準時，不能分辨兩者，應先建立同步，再確認取樣解析度能否支撐所需判讀。",
+    "optionExplanations": [
+      "相同時間單位不代表共同時基",
+      "平均不會消除未知時差",
+      "正確：同步及取樣是先於動態解讀的證據",
+      "動態相位並非所有構件恆定為零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 NIST：工程量測程序與不確定性",
+        "url": "https://www.nist.gov/publications/nistsematech-engineering-statistics-handbook-chapter-2-measurement-process"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-584",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 584,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構量測｜地盤分層沉降",
+    "question": "某試樁有三個同步量測點，樁頂對穩定外部水準點下沉 12 mm，中間埋設點下沉 8 mm，樁端下沉 3 mm。假設各讀值同一基準，問由中間點到樁端這段樁身沿軸縮短多少？",
+    "options": [
+      "3 mm",
+      "4 mm",
+      "5 mm",
+      "9 mm"
+    ],
+    "answer": 2,
+    "solution": "同一根樁內一段軸向長度的縮短取該段上端下移減下端下移。在中間測點到樁端之間為 8−3＝5 mm，既不是樁體剛體式下沉，也不需把樁頂測量再帶入此子區段。",
+    "explanation": "同一根樁內一段軸向長度的縮短取該段上端下移減下端下移。在中間測點到樁端之間為 8−3＝5 mm，既不是樁體剛體式下沉，也不需把樁頂測量再帶入此子區段。",
+    "optionExplanations": [
+      "這是樁端絕對下沉",
+      "這是樁頂至中間測點這一段縮短",
+      "正確：取中間與樁端兩點的位移差",
+      "這是樁頂至樁端的全長縮短"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：結構健康監測的位移及應變觀測",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/09040/002.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-585",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 585,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構量測｜線性量測界線",
+    "question": "位移計的線性校準證明只涵蓋 0–8 mm，資料擷取畫面在試驗中顯示 9.0 mm 且沒有飽和告警。若用此實測值作為重要結論，何者合理？",
+    "options": [
+      "沒有飽和告警便能證明 9.0 mm 在校準的線性範圍內",
+      "不應將已驗證精度直接外推，應改用有適用量程的校準設備或重新確認",
+      "所有數位輸出必定在線性範圍內",
+      "把 9.0 四捨五入到 8 即可用既有精度"
+    ],
+    "answer": 1,
+    "solution": "硬體仍會顯示數字與該數字曾被校準是兩個判斷。既有校準只涵蓋到 8 mm，不能由畫面未告警推得延伸區間的線性與精度；應指出超界，且在必要時以合適儀器或新校準確認。",
+    "explanation": "硬體仍會顯示數字與該數字曾被校準是兩個判斷。既有校準只涵蓋到 8 mm，不能由畫面未告警推得延伸區間的線性與精度；應指出超界，且在必要時以合適儀器或新校準確認。",
+    "optionExplanations": [
+      "告警門檻不是校準範圍的證明",
+      "正確：查核量程與可追溯校準再作結論",
+      "顯示器不能自行保證量測特性",
+      "數字截短不能修正量測不確定性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 NIST：工程量測程序與不確定性",
+        "url": "https://www.nist.gov/publications/nistsematech-engineering-statistics-handbook-chapter-2-measurement-process"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
