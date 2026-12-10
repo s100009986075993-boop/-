@@ -92404,5 +92404,3709 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-633",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 633,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有混凝土調查",
+    "question": "同棟停車樓板在車道、遮蔽區與開放雨淋區都出現網狀裂縫，但程度不同。已確認暫無立即危險；要比較材料性劣化是否與暴露條件相關，哪種取芯與送驗方案較合理？",
+    "options": [
+      "只在視覺最嚴重一點重複取芯",
+      "從各類暴露的代表點與近旁外觀較健全點取芯，保留方向、深度與裂縫圖",
+      "把各區鑽屑混合送驗，供岩相比較裂縫走向",
+      "只測外觀完好區的抗壓強度，再把結果外推全樓"
+    ],
+    "answer": 1,
+    "solution": "先把裂縫分布和暴露差異標到同一張圖，再取能代表各區典型病徵的完整芯，並保留鄰近對照。記錄上下、朝向與深度可讓岩相判釋與現場位置對應；一支最嚴重的芯無法描述各區的差異。",
+    "explanation": "先把裂縫分布和暴露差異標到同一張圖，再取能代表各區典型病徵的完整芯，並保留鄰近對照。記錄上下、朝向與深度可讓岩相判釋與現場位置對應；一支最嚴重的芯無法描述各區的差異。",
+    "optionExplanations": [
+      "重複同一熱點可改善該位置重複性，不能代表不同暴露區",
+      "正確：保留對照與定向可分辨區域性的材料病徵",
+      "混合鑽屑保不住裂縫形貌和位置",
+      "抗壓可答強度問題，不能單獨證明裂損機制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Petrographic Methods：General Procedures",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/040150/chapt3.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-634",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 634,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有混凝土調查",
+    "question": "送驗的硬化混凝土薄片是在研磨減薄前先以螢光樹脂浸漬。觀察到一條空裂縫切過早已螢光的微裂縫，本身沒有填物或螢光。哪個判讀最妥當？",
+    "options": [
+      "先列為製片過程可能新增的裂縫，結合其他切片與浸漬是否有效再判斷",
+      "必定是原構件最早形成的裂縫",
+      "可憑不發光直接判定為鋼筋腐蝕裂縫",
+      "可用不發光區的面積直接換算混凝土抗壓強度"
+    ],
+    "answer": 0,
+    "solution": "本題的時間線是先浸漬、後減薄。原本可進膠的裂縫在既定觀察條件下會留下螢光，浸漬後製片新形成的空裂縫則沒有樹脂；但仍應檢查是否充分滲入及其他證據，不能把任何不發光線條視為確定的製片缺陷。",
+    "explanation": "本題的時間線是先浸漬、後減薄。原本可進膠的裂縫在既定觀察條件下會留下螢光，浸漬後製片新形成的空裂縫則沒有樹脂；但仍應檢查是否充分滲入及其他證據，不能把任何不發光線條視為確定的製片缺陷。",
+    "optionExplanations": [
+      "正確：符合示蹤劑能否在製片前進入裂縫的判讀邏輯",
+      "不發光不能倒推出其在原結構中的最早形成時點",
+      "是否為腐蝕要與鋼筋位置及反應跡象比對",
+      "螢光呈像觀察微觀構造，並非抗壓試驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Petrographic Methods：Epifluorescence Microscopy",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/040150/chapt13.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-635",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 635,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有混凝土調查",
+    "question": "一面長期滲水的混凝土牆裂縫旁有白色沉積，局部另見網狀裂縫。是否能單憑白色與裂縫形貌就指定為鹼矽反應並定案？",
+    "options": [
+      "可以，白色沉積必為反應凝膠",
+      "可以，網狀裂縫只能由一種反應造成",
+      "不能；可保留沉積與完整芯樣，用岩相比較產物所在位置、裂縫與骨材的關聯",
+      "不能；但只要回彈值高，就可以永久排除材料反應"
+    ],
+    "answer": 2,
+    "solution": "肉眼所見白色沉積可能有多種來源，網裂也只是共同病徵。岩相要查裂縫是否與特定粒料的反應相連，觀察產物和裂縫的位置，並結合現場病徵；看到某種產物也不必然表示它是造成全部損傷的主因。",
+    "explanation": "肉眼所見白色沉積可能有多種來源，網裂也只是共同病徵。岩相要查裂縫是否與特定粒料的反應相連，觀察產物和裂縫的位置，並結合現場病徵；看到某種產物也不必然表示它是造成全部損傷的主因。",
+    "optionExplanations": [
+      "顏色不能鑑定成分",
+      "不同材料或乾濕機制可形成相似裂圖",
+      "正確：以完整組織與裂縫關聯查證比看表象可靠",
+      "回彈反映局部表面硬度，不能排除所有反應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜ASR Diagnosis and Mitigation，Diagnosis",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif09004/hif09004.pdf#page=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-636",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 636,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "修復設計與施工",
+    "question": "修復打除試作後，用錘敲時底面多數區域聲音清脆，近看卻有薄層微裂與壓碎痕，主要出現在重型打鑿工具的落點。下一步何者適當？",
+    "options": [
+      "立即塗更厚的界面材料，毋須檢視底面",
+      "只從尚未打除的老牆背面取一支強度芯，即驗收全部修補基面",
+      "把看得到的細屑掃去後直接蓋住，聲響清脆已足夠",
+      "檢討打除方法，必要時以較低衝擊方式移除受損薄層，再驗證基面完整性與接著條件"
+    ],
+    "answer": 3,
+    "solution": "高衝擊打除可能在看似堅實的剩餘面留下受創薄層。修補料即使抓住最表面的崎嶇，也可能連同疏弱層被拔離。宜依試作結果調整移除程序，清除受創層，再用符合專案的檢查確認基面，不把單項敲檢當成所有前處理的保證。",
+    "explanation": "高衝擊打除可能在看似堅實的剩餘面留下受創薄層。修補料即使抓住最表面的崎嶇，也可能連同疏弱層被拔離。宜依試作結果調整移除程序，清除受創層，再用符合專案的檢查確認基面，不把單項敲檢當成所有前處理的保證。",
+    "optionExplanations": [
+      "界面材料無法自動把已壓碎層恢復成健全基材",
+      "遠處抗壓試體未測到試作造成的表面損傷",
+      "清掃不會移除仍附著的受創層",
+      "正確：同時修正製程並驗證界面，直接回應可疑機制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USBR｜Surface Preparation for Concrete Repair",
+        "url": "https://www.usbr.gov/research/projects/detail.cfm?id=1137"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-637",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 637,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "修復設計與施工",
+    "question": "混凝土地面修補助劑的核准施工資料要求施工前基面達「飽和面乾（SSD）」。試做班組把沖洗後尚有明顯積水的面當作符合 SSD，應如何處理？",
+    "options": [
+      "排除明水，照配套方法確認吸水孔隙已潤濕而表面無自由水",
+      "把表面積水算作修補砂漿拌合水扣除後直接灌置",
+      "用乾水泥粉吸水，即可視為 SSD",
+      "不問核准配套系統，把基面烘至完全乾燥再做"
+    ],
+    "answer": 0,
+    "solution": "SSD 要區分兩處的水：基面孔隙內要已潤濕，接觸面的自由積水則須清除。這能減少乾基材過度吸走初期用水，又免得界面被水膜稀釋或隔開。題目已指定相容系統的核准條件，不宜外推為所有環氧或水泥材料都相同。",
+    "explanation": "SSD 要區分兩處的水：基面孔隙內要已潤濕，接觸面的自由積水則須清除。這能減少乾基材過度吸走初期用水，又免得界面被水膜稀釋或隔開。題目已指定相容系統的核准條件，不宜外推為所有環氧或水泥材料都相同。",
+    "optionExplanations": [
+      "正確：同時處理孔隙吸水與表面自由水",
+      "面上水膜的分布無法等同均勻拌合水",
+      "未核准的乾粉會增加一層性質不明的材料",
+      "完全烘乾不是題定 SSD 條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USBR｜Moisture Content Requirements for Repair",
+        "url": "https://www.usbr.gov/research/projects/detail.cfm?id=6629"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-638",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 638,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有混凝土調查",
+    "question": "在同一室內柱每天早晨記下裂縫寬度，三個月內讀值皆約 0.30 mm；檢查發現僅有空調穩定低溫且樓板空載時的量測。若要判斷裂縫是否在使用循環中活動，何者最有力？",
+    "options": [
+      "維持原量測時段加到六個月即可證明不活動",
+      "把每日固定基準的檢測擴至代表性溫度和使用荷載狀態，同記溫度、時刻及荷載資訊",
+      "用目前寬度除以三個月換算裂縫速度",
+      "依一次近拍照片看裂縫是否直線，即可判斷開合"
+    ],
+    "answer": 1,
+    "solution": "固定清晨量測能看清晨間長期趨勢，卻可能完全漏掉每日可逆變化。應在同一測點及一致量測基準下，涵蓋可能影響裂縫的高低溫及使用狀態，記錄變因，才可分辨日內張合與長期單向發展。",
+    "explanation": "固定清晨量測能看清晨間長期趨勢，卻可能完全漏掉每日可逆變化。應在同一測點及一致量測基準下，涵蓋可能影響裂縫的高低溫及使用狀態，記錄變因，才可分辨日內張合與長期單向發展。",
+    "optionExplanations": [
+      "增加同一條件的次數仍未覆蓋使用循環",
+      "正確：跨狀態且可對照的量測正對應假設",
+      "累計寬度並非三個月變化量",
+      "線形和活動性是不同特徵"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USBR｜Guide to Concrete Repair，Methodology",
+        "url": "https://www.usbr.gov/tsc/techreferences/mands/mands-pdfs/Guide2ConcreteRepair2015_Final.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-639",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 639,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋腐蝕修復",
+    "question": "停車樓側牆過去多採局部修補；新補區內部沒有再次剝落，補區外緣的舊混凝土卻反覆沿鋼筋剝離。絕不能只由位置定案，以下哪項原因及查核最值得優先納入？",
+    "options": [
+      "新補區較硬就一定擠碎全部外緣，僅重測砂漿抗壓",
+      "舊補區塗色不同，改同色後即可解決",
+      "鄰近舊混凝土仍可能支援腐蝕；應調查未移除區氯鹽與腐蝕分布，並評估修復周緣效應",
+      "確認新面層外觀乾燥後即可排除埋筋腐蝕"
+    ],
+    "answer": 2,
+    "solution": "修補中心沒再剝落，不能排除其中鋼筋與周緣舊材料形成腐蝕電化學條件，或舊材料仍受氯鹽污染。若一再只圈住可見剝落，可能留下真正作用區。應把診斷範圍外擴並確認污染與腐蝕狀況，再決定處理策略。",
+    "explanation": "修補中心沒再剝落，不能排除其中鋼筋與周緣舊材料形成腐蝕電化學條件，或舊材料仍受氯鹽污染。若一再只圈住可見剝落，可能留下真正作用區。應把診斷範圍外擴並確認污染與腐蝕狀況，再決定處理策略。",
+    "optionExplanations": [
+      "強度不直接證明外緣劣化由機械擠壓引起",
+      "色差與埋鋼腐蝕沒有必然關係",
+      "正確：跨修補邊界查污染與腐蝕，能檢驗題設模式",
+      "當下目視乾燥不代表所有時間的埋筋環境"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Underwater Bridge Repair，Embedded Anode Systems",
+        "url": "https://www.fhwa.dot.gov/BRIDGE/nbis/pubs/nhi10029.pdf#page=114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-640",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 640,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋腐蝕修復",
+    "question": "工程師已選定補區周邊的犧牲陽極系統；一個接線點安裝後被核准檢查程序確認不導通，但尚未澆置。下列判斷何者適當？",
+    "options": [
+      "陽極與鋼筋接近即可，不需要電子通路",
+      "覆蓋後只要補砂漿強度合格即視為完成陽極功能",
+      "通電不良可由增加用水量取代檢查",
+      "封閉前依核准方法恢復並查驗電氣連通，因僅把元件埋在鄰近位置不能形成指定回路"
+    ],
+    "answer": 3,
+    "solution": "犧牲陽極把電子供給受保護鋼筋，需要可靠的接線或金屬通路，並有周圍介質的離子路徑。已驗出一點不連通時，應在仍可接觸階段排除問題、留紀錄，而不是僅憑材料與位置正確放行。",
+    "explanation": "犧牲陽極把電子供給受保護鋼筋，需要可靠的接線或金屬通路，並有周圍介質的離子路徑。已驗出一點不連通時，應在仍可接觸階段排除問題、留紀錄，而不是僅憑材料與位置正確放行。",
+    "optionExplanations": [
+      "物理接近並不等同有電子通路",
+      "抗壓不能查證埋件電氣功能",
+      "拌合水不是斷線的替代接線",
+      "正確：及時確認連通是實際功能成立的前提之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Underwater Bridge Repair，Embedded Anode Systems",
+        "url": "https://www.fhwa.dot.gov/BRIDGE/nbis/pubs/nhi10029.pdf#page=114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-641",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 641,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土非破壞調查",
+    "question": "同一混凝土牆用相同四電極探頭量表面電阻率；雨後明顯較低，乾燥數日後回到接近原值。若目標比較不同區的長期劣化，應怎麼解釋？",
+    "options": [
+      "表面含水與量測條件會影響電阻率；應在可比較條件下重測並合併其他診斷",
+      "低值出現就等於鋼筋直徑在幾天內減少同樣百分比",
+      "乾後讀值回升，表示受蝕的鋼筋截面已恢復",
+      "兩次使用同一探頭可完全排除含水差異的影響"
+    ],
+    "answer": 0,
+    "solution": "混凝土孔隙水提供離子導電路徑，濕潤狀況變動可使電阻率在短時間改變；相同探頭並不能把材料狀態固定。比較區域時應管控或記錄含水與量測條件，再將結果作腐蝕環境的輔助證據，不以一個值推估金屬截面。",
+    "explanation": "混凝土孔隙水提供離子導電路徑，濕潤狀況變動可使電阻率在短時間改變；相同探頭並不能把材料狀態固定。比較區域時應管控或記錄含水與量測條件，再將結果作腐蝕環境的輔助證據，不以一個值推估金屬截面。",
+    "optionExplanations": [
+      "正確：能區分環境造成的量值差異與長期材況",
+      "電阻率不是直接量失重或截面",
+      "乾燥不會補回已失去的鋼材",
+      "探頭相同只控制部分量測變因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Electrical Resistivity",
+        "url": "https://infotechnology.fhwa.dot.gov/electrical-resistivity-er/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-642",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 642,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土非破壞調查",
+    "question": "既有實心混凝土板只能接觸頂面，背面不開放。已備妥適用的單面超音波脈波回波設備及合格人員。哪一項最合理說明它與題目的調查目的相配？",
+    "options": [
+      "使用對向直傳配置而不放置接收器即可取得穿透時間",
+      "在頂面發射並接收反射波，依剖面與校核資訊調查內部反射面",
+      "由回波儀器讀出鋼筋剩餘屈服強度",
+      "靠加大振幅直接證明所有異常都是裂縫"
+    ],
+    "answer": 1,
+    "solution": "單面回波以同一可接近側的陣列發射及接收回波，可從反射資訊定位疑似內部介面，再用已知厚度、材料條件或局部複驗辨識。反射也可能來自背面、埋設件或材料差異，不能把每一道反射都判成裂縫。",
+    "explanation": "單面回波以同一可接近側的陣列發射及接收回波，可從反射資訊定位疑似內部介面，再用已知厚度、材料條件或局部複驗辨識。反射也可能來自背面、埋設件或材料差異，不能把每一道反射都判成裂縫。",
+    "optionExplanations": [
+      "直傳配置通常需要布置對側或沿其指定路徑布置接收器",
+      "正確：單面回波正適合題設的接近限制",
+      "鋼筋屈服強度非此量測直接提供",
+      "回波振幅沒有唯一的缺陷對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Ultrasonic Pulse Echo",
+        "url": "https://www.fhwa.dot.gov/pavement/concrete/ultrasonic.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-643",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 643,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "包裝修補材料",
+    "question": "材料表規定某預拌水泥灌漿料的保存期僅適用於原封、無破損且按規定貯存。兩批尚未到標籤效期：甲放於室內完好，乙外袋有未修補的裂口並曾在潮濕地面。哪項可作收料判斷？",
+    "options": [
+      "兩批都合格，因有效日期尚未到",
+      "將乙移上棧板過夜後就視同原封",
+      "乙隔離、記錄批號及受潮狀況並走不符合處理，不以標示效期放行",
+      "把乙壓碎過篩，和甲混成同一批消除異常"
+    ],
+    "answer": 2,
+    "solution": "保存期是在包裝及環境均符合前提下的製品聲明；破袋且受潮並不符合前提。材料可能已局部水化，肉眼無法重建暴露歷程。隔離與批號追溯可防誤用，再依核准流程決定退換或其他處置，不可藉混料掩蓋。",
+    "explanation": "保存期是在包裝及環境均符合前提下的製品聲明；破袋且受潮並不符合前提。材料可能已局部水化，肉眼無法重建暴露歷程。隔離與批號追溯可防誤用，再依核准流程決定退換或其他處置，不可藉混料掩蓋。",
+    "optionExplanations": [
+      "日期只涵蓋規定儲存與封裝條件",
+      "換位置不能消除受潮及其後果",
+      "正確：隔離與追溯能避免將疑似不合格需再判定者投料",
+      "過篩混料不會逆轉變質，也使追溯失效"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sika｜SikaGrout-295 US，Storage and Mixing",
+        "url": "https://usa.sika.com/en/construction-products/grouts/cementitious-grouts/sikagrout-295-us.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-644",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 644,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "包裝修補材料",
+    "question": "核准產品資料明定本工法只能以整包為一拌，按每包量水；工班為補小區擬從袋口舀半包，並按目測袋量加水。哪項可行？",
+    "options": [
+      "舀上半包拌出半量，水倒到顏色相近即可",
+      "先倒鬆袋粉再依手感分半，視同依產品資料",
+      "在前一批失去可施工性的料中加水，補足所缺約半包",
+      "採產品所允許的整包與量具配水，少量需求時另核准適合小批的產品或做法"
+    ],
+    "answer": 3,
+    "solution": "本題控制點不是半包的算術，而是核准產品只允許整包且規定配水取量。直接舀取無法驗證預配組分比例與舀量，目測加水亦無法重現。可拌完整合格小批、妥善處置剩料，或另用經核准且允許更小批的工法。",
+    "explanation": "本題控制點不是半包的算術，而是核准產品只允許整包且規定配水取量。直接舀取無法驗證預配組分比例與舀量，目測加水亦無法重現。可拌完整合格小批、妥善處置剩料，或另用經核准且允許更小批的工法。",
+    "optionExplanations": [
+      "同時違反整包和定量配水兩項要求",
+      "自行攪袋仍未取得產品允許的分包條件",
+      "失去可用性的材料不能以回加水替代新拌",
+      "正確：遵守產品程序並對少量需求提出受控替代"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sika｜SikaGrout-295 US，Storage and Mixing",
+        "url": "https://usa.sika.com/en/construction-products/grouts/cementitious-grouts/sikagrout-295-us.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-645",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 645,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有砌體整修",
+    "question": "歷史磚牆表面可見數次不同年代的填縫，最新一層與建造期樣式明顯不同。這次要提交原作砂漿分析供修復設計。如何處理送驗試樣？",
+    "options": [
+      "把所有不同層的碎屑混合，以最大樣量求平均配方",
+      "只從外觀最新且最強硬的縫取樣",
+      "經現勘辨識可能的原作位置，分層或分區取樣並記錄深度、位置與年代判斷",
+      "以本次擬採的新料取代原作試樣"
+    ],
+    "answer": 2,
+    "solution": "砂漿化驗結果只代表送入的實際材料；把不同時期的縫混成一包，會把後期修補的性質誤判為原作。應先以現勘辨識材料層序，分開取樣並標示來源，據此讓實驗室結果與保存目標的原作對上。",
+    "explanation": "砂漿化驗結果只代表送入的實際材料；把不同時期的縫混成一包，會把後期修補的性質誤判為原作。應先以現勘辨識材料層序，分開取樣並標示來源，據此讓實驗室結果與保存目標的原作對上。",
+    "optionExplanations": [
+      "混樣會抹掉施工年代與層位差異",
+      "新層未必代表原來的成分與性能",
+      "正確：保留試樣身分才能從分析回推指定時期",
+      "新料僅能作候選比較，不能代替原作證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US NPS｜Preservation Brief 2：Repointing Mortar Joints in Historic Masonry Buildings",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-646",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 646,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有砌體整修",
+    "question": "舊磚抗壓較低且表面吸水，原縫相對軟。新砂漿有兩個配方：甲顏色接近但比舊磚硬而緻密，乙仍可配色、強度及透水氣特性與舊材料相容。何者更符合維修選料原則？",
+    "options": [
+      "甲，強度越高總能增加舊磚耐久性",
+      "甲，砂漿縫須比所有磚都不透水氣，水才能排出",
+      "用甲乙各半隨機交錯，無須複驗",
+      "乙，重點是與既有砌塊相容，不應僅以色差或高強度選料"
+    ],
+    "answer": 3,
+    "solution": "既有軟磚碰到比它更硬且更緻密的填縫材料，溫濕變形及乾燥時的負擔可能轉落在難以更換的磚。相容的砂漿縫較適合作為可維護區；顏色與質感可再用試作校對，不能用顏色掩蓋材料不相容。",
+    "explanation": "既有軟磚碰到比它更硬且更緻密的填縫材料，溫濕變形及乾燥時的負擔可能轉落在難以更換的磚。相容的砂漿縫較適合作為可維護區；顏色與質感可再用試作校對，不能用顏色掩蓋材料不相容。",
+    "optionExplanations": [
+      "高強可能加重脆弱砌塊的損傷",
+      "不透的縫可能使水分較難離開既有系統",
+      "未驗證的交錯並不能解除甲的風險",
+      "正確：乙同時處理相容性及可進一步細調外觀的需求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US NPS｜Preservation Brief 2：Repointing Mortar Joints in Historic Masonry Buildings",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-647",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 647,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有砌體整修",
+    "question": "修復一段有保存要求的舊磚牆，承商以硬質圓盤橫過直縫測試，觀察到直縫兩端磚緣被割傷。要控制試作後正式施作的結果，下一步為何？",
+    "options": [
+      "停止沿用造成傷害的工序，改用合宜的小型或手作方式移除劣化縫，再用試區確認磚邊完整",
+      "統一把其他縫也割到同樣寬，讓完成線看起來齊一",
+      "以更強填料覆蓋被切掉的磚邊並照原工序推廣",
+      "只把照片裁掉直縫兩端，再用橫縫結果驗收"
+    ],
+    "answer": 0,
+    "solution": "直縫短，轉動刀具的外形和動線可能越過既有交點而切損需保留的磚。已觀察到此損傷後，應停止擴大試作缺點，以較可控方法重作，並將清理深度、縫形和磚邊完整性納入核准樣區。",
+    "explanation": "直縫短，轉動刀具的外形和動線可能越過既有交點而切損需保留的磚。已觀察到此損傷後，應停止擴大試作缺點，以較可控方法重作，並將清理深度、縫形和磚邊完整性納入核准樣區。",
+    "optionExplanations": [
+      "正確：由已觀察的損傷回頭修正工具與驗證",
+      "把損傷普遍化並非改善，也增加不可逆損失",
+      "覆蓋無法恢復已切除的原材",
+      "排除問題位置的照片不能證明工序適用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US NPS｜Standards for the Treatment of Historic Properties：Masonry",
+        "url": "https://www.wbdg.org/FFC/NPS/nps_standards-treatment-guidelines-historic-properties_2017.pdf#page=182"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-648",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 648,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有砌體整修",
+    "question": "一段待整修的磚牆中，一些縫鬆散脫落，其他原作縫仍密實且相鄰磚保存良好。若整修目標是保留可用原材，哪些縫應先納入施工清單？",
+    "options": [
+      "以屋齡為唯一判據，所有縫全部挖除",
+      "僅列入經查有劣化或其他明確修復必要的縫，保留狀態健全的原作",
+      "只作整牆顏色最淺之處，不查病徵",
+      "不論是否有不相容舊補，只修距地面最近的一排"
+    ],
+    "answer": 1,
+    "solution": "重新填縫的挖除本身會移除原材並可能傷及磚緣。先依勘查把需要修復者逐段標出，達到修復目標即可，不為顏色統一或屋齡把健全原作一併丟掉。若有較廣泛病徵，再擴大調查並用紀錄支持增修範圍。",
+    "explanation": "重新填縫的挖除本身會移除原材並可能傷及磚緣。先依勘查把需要修復者逐段標出，達到修復目標即可，不為顏色統一或屋齡把健全原作一併丟掉。若有較廣泛病徵，再擴大調查並用紀錄支持增修範圍。",
+    "optionExplanations": [
+      "屋齡不足以支持全清除",
+      "正確：按病徵限定範圍兼顧耐久與保存",
+      "色淺可能只是風化或原色，非充分依據",
+      "位置不能替代每段實際狀況"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US NPS｜Preservation Brief 2：Repointing Mortar Joints in Historic Masonry Buildings",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-649",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 649,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "修繕介面控制",
+    "question": "一棟一半仍辦公、另一半做一般非危害性室內拆修的建物，已在走道架設完整的落地到頂防塵隔牆。巡查發現拆修區和辦公區仍接同一條可回風的既有支路。哪項最適當？",
+    "options": [
+      "把隔牆刷成不透光即可阻隔回風夾帶",
+      "增加回風量，以免粉塵在工區落下",
+      "在疑似仍可傳遞粉塵的共用回風介面停工查明，由合格人員按核准方案隔離或調整並驗證",
+      "保持共用回風不變，只要求工區出入口加厚地墊"
+    ],
+    "answer": 2,
+    "solution": "圍隔能限制跨走道的直接移動，不能切斷天花內共用回風的旁路。先確認實際回風連通和施工區、使用區的運轉需求，依核准方式隔離該路徑並實測效果，不可只看走道防塵牆完不完整。",
+    "explanation": "圍隔能限制跨走道的直接移動，不能切斷天花內共用回風的旁路。先確認實際回風連通和施工區、使用區的運轉需求，依核准方式隔離該路徑並實測效果，不可只看走道防塵牆完不完整。",
+    "optionExplanations": [
+      "不透光及表面塗層不處理旁路",
+      "增大共用回風可能加劇夾帶",
+      "正確：確認傳輸路徑後由適任人員受控隔離",
+      "地墊處理足下帶塵，不能隔開回風管路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "OSHA｜Technical Manual III.2，Isolate Renovation Areas",
+        "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-650",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 650,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有砌體整修",
+    "question": "舊牆補縫樣區才剛填完，監造看到新砂漿仍濕，顏色比乾燥的原縫深。下一步應如何確認完工外觀？",
+    "options": [
+      "立即加白色顏料至濕色與乾原縫完全相同",
+      "立即判定原牆砂有問題，重新上水泥漆",
+      "只比較水泥袋上的印刷色卡，不看樣區",
+      "讓樣區按核准程序養護至足以對比，再以代表光照比較顏色、顆粒、做縫輪廓及與磚的關係"
+    ],
+    "answer": 3,
+    "solution": "剛填的砂漿含水，加上表面整理進度，外觀可能與最終不同。試作的價值是把實際材料、壓縫工具和養護一併呈現，應在可比的觀察時點和光照下評估顏色及紋理，不以濕對乾一次判定配色。",
+    "explanation": "剛填的砂漿含水，加上表面整理進度，外觀可能與最終不同。試作的價值是把實際材料、壓縫工具和養護一併呈現，應在可比的觀察時點和光照下評估顏色及紋理，不以濕對乾一次判定配色。",
+    "optionExplanations": [
+      "濕對乾配色可能令乾後變得過淺",
+      "無法從暫時濕色鎖定原砂或指定面漆",
+      "印刷色不能代表施工面、縫形與相鄰材料",
+      "正確：提供可重現的外觀驗證條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US NPS｜Preservation Brief 2：Repointing Mortar Joints in Historic Masonry Buildings",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-651",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 651,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "塗裝與密封介面",
+    "question": "題設接縫底劑與封膠配套允許在底劑完成後 30 至 180 分鐘施工，且每區底劑施工完成時刻分別為甲 08:15、乙 09:05、丙 10:55。班組 11:00 才到現場，單區封膠需 10 分鐘，須全程在各自窗口內。若可等待，最早在何時做完三區？",
+    "options": [
+      "11:30",
+      "11:35",
+      "12:05",
+      "11:45"
+    ],
+    "answer": 1,
+    "solution": "甲可於 11:00 到 11:10 先做，以免超過 11:15；乙接做至 11:20。丙在 10:55 完成底劑，最早 11:25 開始；丙完成 11:35。此排程兼顧各區底劑施工時間，不能把全線視作同一個開始與期限。",
+    "explanation": "甲可於 11:00 到 11:10 先做，以免超過 11:15；乙接做至 11:20。丙在 10:55 完成底劑，最早 11:25 開始；丙完成 11:35。此排程兼顧各區底劑施工時間，不能把全線視作同一個開始與期限。",
+    "optionExplanations": [
+      "丙最早 11:25 開始且需 10 分鐘",
+      "正確：甲乙先做，等丙開窗後立即接做",
+      "將丙的最早開始誤延，仍非最早可行",
+      "誤把等候時間多算或在丙完成後再多放一區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sika｜Bonding and Sealing，Flash-Off Time",
+        "url": "https://usa.sika.com/dam/dms/us01/0/General-Guideline-Bonding-Sealing-1-Component-Sikaflex-US-12-25.pdf#page=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-652",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 652,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "塗裝與密封介面",
+    "question": "一批雙劑型塗料還在未開封保存期限內，按規定混合後在題定溫度的可使用時間為 45 分鐘。現在距混合已 52 分鐘，攪動後看來仍可流。這批混合物可否繼續塗？",
+    "options": [
+      "可，再加相同類型稀釋劑就可重新起算",
+      "可，既然原包裝未到效期，混合物也一樣",
+      "可改用於不易看見的部位，不影響品質紀錄",
+      "不可按原配套繼續使用；混合後可使用時間和未開封保存期是兩個判據"
+    ],
+    "answer": 3,
+    "solution": "未開封檢查的是庫存材料，混合後的時計則是成分相接觸後的可施工窗口。即便肉眼觀察仍有流動性，反應程度與成膜能力仍可能已變；應依核准程序更換或處置該拌料，不以似可攪動放行。",
+    "explanation": "未開封檢查的是庫存材料，混合後的時計則是成分相接觸後的可施工窗口。即便肉眼觀察仍有流動性，反應程度與成膜能力仍可能已變；應依核准程序更換或處置該拌料，不以似可攪動放行。",
+    "optionExplanations": [
+      "稀釋不會把已發生的化學反應逆轉",
+      "未開封效期不代表已混批次的時間",
+      "被遮蔽也須符合產品施工前提",
+      "正確：依各自適用期限處理，符合兩個不同時計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hempel｜Technical Guideline：Mixing and Thinning",
+        "url": "https://www.hempel.com/en-us/-/media/Hempel/Files/Technical-Guidelines/Application-Methods/Mixing--thinning--2026.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-653",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 653,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼材保護性塗裝",
+    "question": "鋼梯翻修規定鋼材尖邊、托座角落和銲道須加做加強塗（stripe coat）。試片的大平面乾膜厚度合格，實體凹角卻多處露底。哪種查驗結論合理？",
+    "options": [
+      "否定平面試片可替代細部加強塗的假設，依規格補整並確認局部覆蓋",
+      "只把兩個合格平面讀數平均，視為每一凹角亦合格",
+      "維持現狀，因鋼邊塗膜必然比平面厚",
+      "把未塗透處下次直接厚噴，不查既定加強塗工序或可接近性"
+    ],
+    "answer": 0,
+    "solution": "尖邊與凹角的基面形狀、噴塗遮蔽與漆膜分布不同於平面試片。加強塗是特定細部工序，用來提高難塗位置的覆蓋與保護；平面平均值並未檢驗這些位置。應先按核准方式處理細節，再作局部查驗。",
+    "explanation": "尖邊與凹角的基面形狀、噴塗遮蔽與漆膜分布不同於平面試片。加強塗是特定細部工序，用來提高難塗位置的覆蓋與保護；平面平均值並未檢驗這些位置。應先按核准方式處理細節，再作局部查驗。",
+    "optionExplanations": [
+      "正確：依真正有風險的幾何部位查驗，而非只看代表平面",
+      "平面平均值不能替未量的細部背書",
+      "尖邊並不保證塗膜厚，反是薄覆蓋常見處",
+      "不處理動線與規定工序可能再次留下陰影區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hempel｜Technical Guideline：Stripe Coating",
+        "url": "https://www.hempel.com/en-gb/-/media/Hempel/Files/Technical-Guidelines/Application-Methods/Stripe-coating-May-2020.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-654",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 654,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼材保護性塗裝",
+    "question": "鋼製蓄水構件的絕緣塗層，規格分別要求乾膜厚度檢查和按指定條件做塗層不連續檢測。膜厚讀數合格後，為何仍要做第二項？",
+    "options": [
+      "兩者量的是同一個量，只為增加測量次數",
+      "不連續檢測專門換算鋼板屈服強度",
+      "膜厚是測點的厚度；不連續檢測另查能形成導通路徑的局部針孔或破損",
+      "只要第二項合格，就可依結果直接讀出全部面平均厚度"
+    ],
+    "answer": 2,
+    "solution": "滿足乾膜厚度只能說明檢測點的厚度，不保證兩個測點間沒有連通到導電基材的細小缺陷。依規格與膜厚選用合宜不連續檢測方法，可尋找這類局部路徑；兩個結果不能互換或只以一項取代。",
+    "explanation": "滿足乾膜厚度只能說明檢測點的厚度，不保證兩個測點間沒有連通到導電基材的細小缺陷。依規格與膜厚選用合宜不連續檢測方法，可尋找這類局部路徑；兩個結果不能互換或只以一項取代。",
+    "optionExplanations": [
+      "方法測得的量不同，不是同項重測",
+      "本試驗不拉伸鋼材，不能求材料屈服值",
+      "正確：兩種檢查對應厚度與連續性不同要求",
+      "不連續檢測不能據以推回塗膜厚度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜100-Year Coating Study，Holiday Detection",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/12044/002.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-655",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 655,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼材保護性塗裝",
+    "question": "某既有塗裝大樓的新漆要局部覆塗在能保留的舊漆上，舊漆配方不十分確定。兩候選底漆各可單獨塗新鋼試片。選系統前，哪個試作最有鑑別力？",
+    "options": [
+      "只在試驗室的新鋼上比較新底漆的乾燥速度",
+      "在代表性舊塗層按擬定清理及覆塗工法試作，觀察軟化、起皺或層間接著再判斷",
+      "把兩種底漆交叉混用以兼顧風險",
+      "只比未開封產品單價，以最低價為相容"
+    ],
+    "answer": 1,
+    "solution": "本案未知條件是既有塗膜與新塗層、清理程序及養護的交互作用。試驗室裸鋼只能代表另一個基面，不能揭示舊膜被新溶劑或施工影響時的行為。選代表點以擬用現場工法試作，才直接驗證原系統上的表現。",
+    "explanation": "本案未知條件是既有塗膜與新塗層、清理程序及養護的交互作用。試驗室裸鋼只能代表另一個基面，不能揭示舊膜被新溶劑或施工影響時的行為。選代表點以擬用現場工法試作，才直接驗證原系統上的表現。",
+    "optionExplanations": [
+      "新鋼結果缺少本案的關鍵舊層",
+      "正確：將基面與工法一併納入是合理比較",
+      "混用未確認的產品又新增不受控相容變因",
+      "單價不能反映界面性能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Bridge Coatings Technical Note：Overcoating",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/overct.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-656",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 656,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼材保護性塗裝",
+    "question": "重塗之前發現底漆表面存在可擦出油脂樣的薄層，確定與核准乾淨基面條件不符。雖在覆塗時間窗內，現場哪個處理較合理？",
+    "options": [
+      "既然沒有超過時間上限，可立即覆塗",
+      "用加厚面漆把界面遮起來，無須辨識薄層",
+      "僅量底漆厚度，合格即可直接覆塗",
+      "辨識污染並按核准程序清除、複檢表面，若延遲再依適用覆塗時間處理"
+    ],
+    "answer": 3,
+    "solution": "覆塗時間窗與基面潔淨是要同時符合的兩個條件，不能用其中一個抵另一個。油脂樣膜可能降低層間附著；先依系統要求辨識清理方法及驗證清潔，後續若時間已超過，再依相關規定處理。",
+    "explanation": "覆塗時間窗與基面潔淨是要同時符合的兩個條件，不能用其中一個抵另一個。油脂樣膜可能降低層間附著；先依系統要求辨識清理方法及驗證清潔，後續若時間已超過，再依相關規定處理。",
+    "optionExplanations": [
+      "時間合格並不清除污染",
+      "厚度不能避免面塗與污染層一起脫離",
+      "膜厚不是表面化學潔淨度檢查",
+      "正確：逐一檢查時間與界面，處理已見異常"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hempel｜Explanatory Notes：Overcoating",
+        "url": "https://www.hempel.com/-/media/Files/Global/PDF/Technical-Guidelines/Explanatory-notes-to-product-datasheets-2023.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-657",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 657,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有構件整修",
+    "question": "歷史木窗扇卡住，已證實窗扇與窗框交會處的油漆厚積為主因；木材尚健全，五金與框洞方正，且已完成既有塗料安全評估。如何安排修復？",
+    "options": [
+      "依准用程序處理干涉的油漆凸層，試開閉後再決定有無其他調整需要",
+      "把全部窗扇更換成同尺寸的新品",
+      "沿可見窗件每邊固定削去 5 mm",
+      "把窗扇永久封死後裝上窗簾"
+    ],
+    "answer": 0,
+    "solution": "題目指出的卡滯源是油漆厚積，不是木材劣化及框洞變形。先針對干涉面依核准方式處置，試開閉並檢查配合，可保留健康原材；擅自刨削還可能改變間隙及防風雨功能，不應當作未經驗證的捷徑。",
+    "explanation": "題目指出的卡滯源是油漆厚積，不是木材劣化及框洞變形。先針對干涉面依核准方式處置，試開閉並檢查配合，可保留健康原材；擅自刨削還可能改變間隙及防風雨功能，不應當作未經驗證的捷徑。",
+    "optionExplanations": [
+      "正確：先去除已知干涉因素，再看是否恢復使用",
+      "同尺寸新品仍會損失可用的歷史原料",
+      "固定削量未配合實際摩擦點",
+      "封死違背恢復開閉的需求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US NPS｜Preservation Brief 9：The Repair of Historic Wooden Windows",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-09-wood-windows.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-658",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 658,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有構件整修",
+    "question": "待修木窗各扇有不完全互換的尺寸與歷史玻璃。為讓拆下一批玻璃後能原位回裝，哪項記錄最實用？",
+    "options": [
+      "只列各樓層玻璃片總數",
+      "玻璃堆在同一箱，完工時按目測顏色挑放",
+      "只標製造者，不標開口與格位",
+      "拆前編開口、窗扇及格位，在照片定位和分裝標籤建立對應"
+    ],
+    "answer": 3,
+    "solution": "若保存目標包括留住既有玻璃及其原位，紀錄須能從個別實體追到開口與所在格。拆前定位圖搭配受保護的分隔包裝，復裝時可逐項核對；即使兩片玻璃外觀看似一致，也不能預設其輪廓和裝配位置可互換。",
+    "explanation": "若保存目標包括留住既有玻璃及其原位，紀錄須能從個別實體追到開口與所在格。拆前定位圖搭配受保護的分隔包裝，復裝時可逐項核對；即使兩片玻璃外觀看似一致，也不能預設其輪廓和裝配位置可互換。",
+    "optionExplanations": [
+      "樓層總數不能定位每一片",
+      "目測可能誤配，集中堆疊還增加損傷",
+      "製造者非個別位置識別碼",
+      "正確：開口至窗格映射支援正確復裝"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US NPS｜Preservation Brief 9：The Repair of Historic Wooden Windows",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-09-wood-windows.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-659",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 659,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "歷史表面修復",
+    "question": "歷史混凝土洗石面的小修補，兩個候選配方強度合格，平滑試塊顏色也接近。原來表面有顆粒外露，且斜光質感重要。如何做最有代表性的樣板？",
+    "options": [
+      "比較未拌的乾粉色",
+      "依擬用模面與露粒製程做試板，涵蓋候選骨材粒徑與外露程度，在相近光照比對",
+      "兩個強度多做一組試體，選最高者",
+      "把原面和樣板同樣塗色，遮掉表層紋理"
+    ],
+    "answer": 1,
+    "solution": "原面視覺由漿體顏色、骨材尺寸與露粒程度共同形成。候選料依擬用養護及露粒工序做樣板，才可檢查組合與施工表面在斜射光下的效果；平滑試片或試體強度沒有呈現每一項左右外觀的因素。",
+    "explanation": "原面視覺由漿體顏色、骨材尺寸與露粒程度共同形成。候選料依擬用養護及露粒工序做樣板，才可檢查組合與施工表面在斜射光下的效果；平滑試片或試體強度沒有呈現每一項左右外觀的因素。",
+    "optionExplanations": [
+      "乾粉不呈現養護後與表面加工後效果",
+      "正確：代表性的實作樣板對應真正外觀目標",
+      "抗壓高不代表外觀相似",
+      "遮色改變了要保存與比對的表面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US NPS｜Preservation Brief 15：Historic Concrete，Matching and Repair Techniques",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-660",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 660,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "歷史表面修復",
+    "question": "歷史磚石立面有兩個清洗試區。甲當下最快且最白，乾後卻見表皮粗化；乙達成去污目標，乾後無可辨表皮損傷。如何擴大施作？",
+    "options": [
+      "以速度為唯一標準採甲",
+      "整面採甲，再用塗料填補受損表皮",
+      "相同材況採乙，保留完整試區記錄；不同材況另作代表試驗",
+      "以甲施作，並把粗化標成既有風化"
+    ],
+    "answer": 2,
+    "solution": "清洗的目標是移除指定的非保留物，不是犧牲原材表皮換取更白的顏色。既然乙有效且未觀察到傷害，可依核准程序應用於相似材況；其他材質或風化程度不能直接外推，應保留樣區資料並視需要再試。",
+    "explanation": "清洗的目標是移除指定的非保留物，不是犧牲原材表皮換取更白的顏色。既然乙有效且未觀察到傷害，可依核准程序應用於相似材況；其他材質或風化程度不能直接外推，應保留樣區資料並視需要再試。",
+    "optionExplanations": [
+      "效率不等於保存品質",
+      "塗料不能復原已移除的表皮",
+      "正確：驗證有效且較少傷害，並限制外推範圍",
+      "清洗新增粗化不能歸類為既有風化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US NPS｜Preservation Brief 1：Assessing Cleaning and Water-Repellent Treatments",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-01-cleaning-masonry.pdf#page=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-661",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 661,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木構修繕介面",
+    "question": "重木樓板雨後有滯水留在板縫。核准工序下一步要覆低透濕永久面層，縫邊監測點仍高於題定封閉含水率。何者適當？",
+    "options": [
+      "空氣濕度下降即封，無須量木料",
+      "依核准方案移除滯水、乾燥並複測高風險位置，達條件再封閉",
+      "立即覆面，因越密閉乾燥越快",
+      "只測較乾的日照板中，一點低值放行整面"
+    ],
+    "answer": 1,
+    "solution": "低透濕面層會減少木材向該側排濕的機會。既已發現板縫滯水及高含水讀值，應依計畫處理水源與乾燥路徑，重驗易積水和難乾點，核對核准封閉條件，而非用空氣讀值或一處乾區放行整面。",
+    "explanation": "低透濕面層會減少木材向該側排濕的機會。既已發現板縫滯水及高含水讀值，應依計畫處理水源與乾燥路徑，重驗易積水和難乾點，核對核准封閉條件，而非用空氣讀值或一處乾區放行整面。",
+    "optionExplanations": [
+      "空氣濕度不能代替木材含水量",
+      "正確：處理高風險區並確認工序條件",
+      "低透濕層反可能限制這一側乾燥",
+      "板中不能代表易積水的接縫處"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WoodWorks｜Mass Timber Moisture Management for Construction",
+        "url": "https://www.woodworks.org/resources/mass-timber-moisture-management-for-construction/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-662",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 662,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木構修繕介面",
+    "question": "修繕工程用烘乾法複核某木材試件乾基含水率。取回立即秤得 285 g，再烘至恆重 240 g；其他區另行查驗。試件乾基含水率為何？",
+    "options": [
+      "15.79%",
+      "45.00%",
+      "118.75%",
+      "18.75%"
+    ],
+    "answer": 3,
+    "solution": "烘前與恆重差 45 g，題設將質量差當作水。乾基定義的分母是絕乾木材 240 g，不是烘前 285 g，所以 45 除以 240 再乘 100% 是 18.75%。這是指定試件的含水率，不是用單點替整批材料背書。",
+    "explanation": "烘前與恆重差 45 g，題設將質量差當作水。乾基定義的分母是絕乾木材 240 g，不是烘前 285 g，所以 45 除以 240 再乘 100% 是 18.75%。這是指定試件的含水率，不是用單點替整批材料背書。",
+    "optionExplanations": [
+      "是以濕質量作分母的濕基結果",
+      "把水的質量直接當百分比",
+      "含木質的濕重除乾重，沒扣乾木質量",
+      "正確：以水量除以絕乾木質量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory｜Wood Handbook，Moisture Relations",
+        "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr190/chapter_04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-663",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 663,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土非破壞調查",
+    "question": "屋頂裸露混凝土板同色、同表面處理；一處在日曬升溫時較鄰近健全參考區熱，傍晚降溫後反而較冷。若想篩查淺層剝離，如何解釋這個相對溫差反轉？",
+    "options": [
+      "反轉等於兩筆報告互相抵銷，必定無剝離",
+      "只有任何時段都是熱點才可能剝離",
+      "可能是近表層熱傳路徑有異；比較可控的升降溫時段並以其他查驗確認",
+      "用兩時段表面攝氏溫差的平均值直接求剝離深度"
+    ],
+    "answer": 2,
+    "solution": "有淺層剝離時，上方薄混凝土與下層熱交換可能受阻，升溫較快、散熱時也較快冷下來。因此異常相對溫度可換號；但日影、濕潤等會影響結果，須比較適當條件並用別的證據驗證，不可只由反轉給剝離定案。",
+    "explanation": "有淺層剝離時，上方薄混凝土與下層熱交換可能受阻，升溫較快、散熱時也較快冷下來。因此異常相對溫度可換號；但日影、濕潤等會影響結果，須比較適當條件並用別的證據驗證，不可只由反轉給剝離定案。",
+    "optionExplanations": [
+      "熱反應隨時間反轉不代表沒有異常",
+      "冷卻階段可出現相對冷區",
+      "正確：能用物理機理解釋並保留驗證程序",
+      "缺陷深度不能由兩筆溫差直接平均取得"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Infrared Thermography，Heating and Cooling Response",
+        "url": "https://infotechnology.fhwa.dot.gov/infrared-ir-thermography/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-664",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 664,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "銲接耗材管制",
+    "question": "鋼梯施工用低氫銲條。交班時兩種來源不同的開封餘料被混放，其中一批超出題定允許暴露時間，個別銲條已不可追溯。適當的品質決定為何？",
+    "options": [
+      "兩批外觀相同即可照常發用",
+      "把混批從合格庫存隔離，交由核准程序查證或處置，改用可追溯的合格耗材",
+      "把銲條封回任一原罐，即重新起算暴露時間",
+      "稱混批重量，重量接近標示值便代表藥皮乾燥"
+    ],
+    "answer": 1,
+    "solution": "儲存有效性取決於銲條分類、藥皮暴露歷程及適用處理程序。混放而無法重建對應時，不能單憑外觀看似完好或補一張標籤認定合格；先隔離，補齊可驗證證據才依核准流程處置，否則另取可追溯耗材。",
+    "explanation": "儲存有效性取決於銲條分類、藥皮暴露歷程及適用處理程序。混放而無法重建對應時，不能單憑外觀看似完好或補一張標籤認定合格；先隔離，補齊可驗證證據才依核准流程處置，否則另取可追溯耗材。",
+    "optionExplanations": [
+      "外觀不能證明銲條的吸濕歷程",
+      "正確：隔離可防誤用，並以可證明資料決定處置",
+      "重新裝罐不能消除先前暴露",
+      "總重不是合規儲存或個別藥皮含水測試"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lincoln Electric｜銲條儲存及再烘乾",
+        "url": "https://ch-delivery.lincolnelectric.com/api/public/content/c9885a12d37149b985327956ca3c9e97"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-650",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 650,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電聲學｜彈性槽與固定件",
+    "question": "隔間牆採彈性金屬槽承托接收側面板，原設計沒有剛性跨接。抽查發現新裝超長螺絲穿過面板及彈性槽後，直接把面板鎖到後方立柱。已排除門縫與管路，對現場隔音有何疑慮？",
+    "options": [
+      "螺絲長度只影響耐磨，不可能影響傳聲",
+      "鎖到立柱會增加彈性隔離，無須復核",
+      "剛性連接會旁通彈性槽，應查受影響範圍與核准修正方式",
+      "增加面板塗料顏色數可平衡傳聲"
+    ],
+    "answer": 2,
+    "solution": "彈性槽的設計目的之一是隔離兩面板與骨架的機械耦合。超長螺絲若把隔離側面板直接鎖到立柱，就形成剛性聲橋，需按正確牆系統的固定細部檢查並修正，而不是只依型錄的系統隔音量驗收。",
+    "explanation": "彈性槽的設計目的之一是隔離兩面板與骨架的機械耦合。超長螺絲若把隔離側面板直接鎖到立柱，就形成剛性聲橋，需按正確牆系統的固定細部檢查並修正，而不是只依型錄的系統隔音量驗收。",
+    "optionExplanations": [
+      "貫穿後是否接到立柱會改變機械耦合",
+      "跨接削弱而非加強彈性隔離",
+      "正確：指出隔音組裝失效的指定路徑",
+      "塗裝顏色與此機械聲橋無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ClarkDietrich：彈性隔音槽組裝及安裝",
+        "url": "https://www.clarkdietrich.com/products/resilient-channel-systems"
+      },
+      {
+        "title": "ASHRAE Handbook：機電噪音與振動控制",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/SI/a19_ch49/a19_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-651",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 651,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電聲學｜管路向外輻射",
+    "question": "噪音調查已確認會議室擴散器出聲不大，聲能卻沿穿過會議室天花的支幹風管長段均勻向下輻射。聲源仍在管內，支架振動不是主因。下一步哪項最切中這條音路？",
+    "options": [
+      "評估風管壁透聲、管段包覆或隔離路徑的實際性能",
+      "只更換會議室擴散器的外觀",
+      "只增加鄰室地毯",
+      "單獨把風管末端縮徑，假定注入能量會消失"
+    ],
+    "answer": 0,
+    "solution": "題設指出沿管段分布的噪音，是管內聲經管壁向室內放射的路徑，而非單純從風口出射。應檢查適用頻帶的管壁透聲與管段處理，再選擇處理方法，不能只換出口或增加接收室局部吸音。",
+    "explanation": "題設指出沿管段分布的噪音，是管內聲經管壁向室內放射的路徑，而非單純從風口出射。應檢查適用頻帶的管壁透聲與管段處理，再選擇處理方法，不能只換出口或增加接收室局部吸音。",
+    "optionExplanations": [
+      "正確：對應管內至管外的透射路徑",
+      "只處理端點外觀，不阻止沿管輻射",
+      "鄰室地面與主要傳遞位置不合",
+      "縮徑不消除管壁傳聲，還可能改變氣流聲"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：機電噪音與振動控制",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/SI/a19_ch49/a19_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-652",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 652,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電聲學｜風管再入聲",
+    "question": "兩相鄰實驗空間已封妥牆與門的邊縫；測試證實聲音先由機房環境進入一段薄壁風管，再沿風管往遠處房間。若以聲源至接收端追蹤，第一個關鍵跨界機制是什麼？",
+    "options": [
+      "房間聲音直接穿入外牆保溫層",
+      "風管內部噪音由管壁向外放射",
+      "遠處房間只靠樓板振動接收",
+      "機房外部聲經風管壁耦合進入管內"
+    ],
+    "answer": 3,
+    "solution": "同一種薄壁風管可能有由內向外或由外向內的傳聲，須分辨聲源位於哪一邊。本題第一個界面是機房聲從管外耦合入管內，之後才由風路傳播，與向室內輻射的出管機制方向不同。",
+    "explanation": "同一種薄壁風管可能有由內向外或由外向內的傳聲，須分辨聲源位於哪一邊。本題第一個界面是機房聲從管外耦合入管內，之後才由風路傳播，與向室內輻射的出管機制方向不同。",
+    "optionExplanations": [
+      "題設已有明確管路傳輸，不是外牆",
+      "是相反方向的傳聲",
+      "沒有證據顯示樓板是第一跨界音路",
+      "正確：先辨認管外聲進入管內，才是第一個機制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：機電噪音與振動控制",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/SI/a19_ch49/a19_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-653",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 653,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電聲學｜跨室串音",
+    "question": "訪談間與等候區設有同一短直回風連通管。停掉空調風機後，等候區仍清楚聽到訪談聲；封閉測試用回風口時談話聲立即減弱。問題最對症的設計改良是哪項？",
+    "options": [
+      "只在管道入口提高風速",
+      "把風機馬達換成更高效率型",
+      "改善這兩空間的回風串音路徑，並核對所需通風與壓損",
+      "在訪談間把窗戶永久打開"
+    ],
+    "answer": 2,
+    "solution": "停風機仍有語音、封測試口即改善，支持管路本身作為跨室通道。可評估分離回風、消音或折轉配置，但改後還須符合換氣、壓降及現有防火要求，不能只對風機操作。",
+    "explanation": "停風機仍有語音、封測試口即改善，支持管路本身作為跨室通道。可評估分離回風、消音或折轉配置，但改後還須符合換氣、壓降及現有防火要求，不能只對風機操作。",
+    "optionExplanations": [
+      "提高流速不移除跨室空氣音路",
+      "主要聲源是訪談而非風機",
+      "正確：處理經試驗定位的串通風路，同時保留所需功能",
+      "開窗無法隔離題設主音路"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：機電噪音與振動控制",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/SI/a19_ch49/a19_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-654",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 654,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電聲學｜隔振短路",
+    "question": "泵組隔振基座的彈性元件已按設備條件挑選，但完工測試顯示地板仍振動。巡檢發現連接泵組與牆架的剛性管段、硬式支撐把彈性底座繞過。下一步最合理的是？",
+    "options": [
+      "把彈性基座再加一層面漆",
+      "由專業人員檢核管路與支架的旁接振動路徑和適當接續細部",
+      "單純壓緊彈簧使設備更硬",
+      "調高地板的隔音材料標示值就視同修掉旁路"
+    ],
+    "answer": 1,
+    "solution": "彈性支承只有在力不經其他剛性連接大幅旁通時，才能充分隔離設備振動。應查管線接續、支架與限位件，並核對設備安全及現有固定要求，不是只改底座表面或增加剛性。",
+    "explanation": "彈性支承只有在力不經其他剛性連接大幅旁通時，才能充分隔離設備振動。應查管線接續、支架與限位件，並核對設備安全及現有固定要求，不是只改底座表面或增加剛性。",
+    "optionExplanations": [
+      "表面施工不解除剛性旁通",
+      "正確：查驗機械力跳過隔振元件的途徑",
+      "通常會使系統更硬，不一定減少傳遞",
+      "材料額定值不代表已消除機械連通"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：機電噪音與振動控制",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/SI/a19_ch49/a19_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-655",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 655,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電聲學｜底座共振",
+    "question": "題給設備簡化為單一垂直振動自由度，運轉主激振 24 Hz。支承甲固有頻率 23 Hz、乙 6 Hz，阻尼與安全條件均可接受。只比較運轉頻率附近的隔振可能性，哪個選擇合理？",
+    "options": [
+      "乙較有利，甲接近共振，不能因裝了彈簧就當成隔振",
+      "甲較佳，激振等於固有最能隔離",
+      "兩者完全等效，因都有彈性",
+      "只比廠牌，不需要運轉及固有頻率"
+    ],
+    "answer": 0,
+    "solution": "簡化隔振的頻率比取激振頻率除固有頻率。甲的比值約 1.04，接近共振而可能放大，乙約 4 且離共振遠，較可能隔離。實案仍須校核啟停越過共振、阻尼、位移與支承條件。",
+    "explanation": "簡化隔振的頻率比取激振頻率除固有頻率。甲的比值約 1.04，接近共振而可能放大，乙約 4 且離共振遠，較可能隔離。實案仍須校核啟停越過共振、阻尼、位移與支承條件。",
+    "optionExplanations": [
+      "正確：先檢查兩個頻率關係，再比較運轉隔振",
+      "共振附近可放大，不代表最能隔離",
+      "同為彈性元件不能保證系統固有頻率相同",
+      "不看頻率關係就無法辨識共振風險"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：機電噪音與振動控制",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/SI/a19_ch49/a19_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-656",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 656,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電聲學｜消音下游新音源",
+    "question": "在同一頻帶，某消音器按題設使既有管內聲功率級由 76 降至 52 dB；同一台設備下游的獨立風口氣流另生 62 dB 聲功率級。忽略中間其他衰減，兩條聲能合成後最接近何值？",
+    "options": [
+      "52.0 dB",
+      "60.0 dB",
+      "62.4 dB",
+      "114.0 dB"
+    ],
+    "answer": 2,
+    "solution": "下游兩獨立成分能量相加。52 dB 比 62 dB 小 10 dB，能量比 0.1，因此總級為 62＋10log₁₀(1.1)，約 62.4 dB。消音器無法反向抑制已在它下游另外生成的聲。",
+    "explanation": "下游兩獨立成分能量相加。52 dB 比 62 dB 小 10 dB，能量比 0.1，因此總級為 62＋10log₁₀(1.1)，約 62.4 dB。消音器無法反向抑制已在它下游另外生成的聲。",
+    "optionExplanations": [
+      "遺漏風口重新生成的聲音",
+      "總值不會低於能量最大的成分",
+      "正確：將兩個同基準的聲能相加後換成分貝",
+      "分貝值不能作一般算術相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：機電噪音與振動控制",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/SI/a19_ch49/a19_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-657",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 657,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電聲學｜壓力級與功率級",
+    "question": "設備廠商提供某風機在相同轉速及風量下的聲功率級資料。另兩份報告在不同大小、不同吸音的機房各量到一個設備旁聲壓級。若要比較機房聲學環境，不宜作哪項推論？",
+    "options": [
+      "同設備聲功率可作為傳播分析的聲源輸入",
+      "聲壓結果會受量測位置與房間特性影響",
+      "住人區預估需考慮音路衰減及房間效應",
+      "用機房的兩個單點聲壓差，直接當成風機聲功率差"
+    ],
+    "answer": 3,
+    "solution": "聲功率描述聲源在指定工況發出的聲能率，不等於某點的聲壓。設備相同時，不同大小、吸音及位置的兩點聲壓仍可不同，因此不能把接收條件造成的落差直接解讀成聲源功率改變。",
+    "explanation": "聲功率描述聲源在指定工況發出的聲能率，不等於某點的聲壓。設備相同時，不同大小、吸音及位置的兩點聲壓仍可不同，因此不能把接收條件造成的落差直接解讀成聲源功率改變。",
+    "optionExplanations": [
+      "在工況明確時可作為模型輸入",
+      "位置及混響可影響聲壓，屬合理說法",
+      "需要聲源到接收者的條件，屬合理說法",
+      "正確：把聲源量與接收點量混為一談"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：機電噪音與振動控制",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/SI/a19_ch49/a19_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-658",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 658,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電聲學｜旋轉設備頻譜識別",
+    "question": "風機風輪有 9 片葉片，穩態轉速 1,200 rpm。只用葉片每經過同一位置一次形成一次週期擾動的假設，葉通過頻率應在哪裡查找？",
+    "options": [
+      "20 Hz",
+      "120 Hz",
+      "180 Hz",
+      "1,200 Hz"
+    ],
+    "answer": 2,
+    "solution": "每分鐘 1,200 轉換算為每秒 20 轉，每轉有九片葉片經過固定位置，故每秒 180 次，即 180 Hz。20 Hz 是旋轉基頻；機房頻譜出現 180 Hz 還應以工況和其他證據確認來源。",
+    "explanation": "每分鐘 1,200 轉換算為每秒 20 轉，每轉有九片葉片經過固定位置，故每秒 180 次，即 180 Hz。20 Hz 是旋轉基頻；機房頻譜出現 180 Hz 還應以工況和其他證據確認來源。",
+    "optionExplanations": [
+      "只計每轉一次的轉速基頻",
+      "沒有使用題給的葉片數與速度",
+      "正確：完成每分鐘至每秒換算再乘葉片數",
+      "轉速以每分鐘表示，且未計葉片數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：機電噪音與振動控制",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/SI/a19_ch49/a19_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-659",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 659,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電聲學｜倍頻帶判定",
+    "question": "閱覽室以題設的單一候選曲線判讀，125、250、500 Hz 三頻帶上限分別 46、38、32 dB，同時段實測 44、40、31 dB。規則為所有頻帶均不可超過相應上限。何者成立？",
+    "options": [
+      "三帶均符合，因實測平均低於上限平均",
+      "不符合，250 Hz 高過該頻帶上限 2 dB",
+      "只要 500 Hz 通過即全數通過",
+      "不符合，因 125 Hz 是三個實測值中最大者"
+    ],
+    "answer": 1,
+    "solution": "這是每頻帶各自比對的規則，不是平均測試。125 Hz 低 2 dB、500 Hz 低 1 dB，但 250 Hz 為 40 dB，高於該帶允許的 38 dB，單帶超標已不符合題定曲線。",
+    "explanation": "這是每頻帶各自比對的規則，不是平均測試。125 Hz 低 2 dB、500 Hz 低 1 dB，但 250 Hz 為 40 dB，高於該帶允許的 38 dB，單帶超標已不符合題定曲線。",
+    "optionExplanations": [
+      "平均值能掩蓋個別頻帶超標",
+      "正確：以相同頻帶各自判讀，正確找出超標點",
+      "規則未授權只查某一頻帶",
+      "低頻上限本身不同，不能單看實測數值最大"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：機電噪音與振動控制",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/SI/a19_ch49/a19_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-660",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 660,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電聲學｜室內頻帶合計",
+    "question": "某低頻量測的三個無重疊頻帶聲能已對齊同一基準，各帶級別 56、56、46 dB。若要合為未加權的這三帶總聲級，最接近多少？",
+    "options": [
+      "57.0 dB",
+      "58.0 dB",
+      "59.2 dB",
+      "64.3 dB"
+    ],
+    "answer": 2,
+    "solution": "把 56 dB 設為能量基準一，三帶對應的能量相對值為 1、1、0.1。合成量=56＋10log₁₀(2.1)，約 59.22 dB。直接把三頻帶的分貝平均、或把最大值當總級，均不是能量合計。",
+    "explanation": "把 56 dB 設為能量基準一，三帶對應的能量相對值為 1、1、0.1。合成量=56＋10log₁₀(2.1)，約 59.22 dB。直接把三頻帶的分貝平均、或把最大值當總級，均不是能量合計。",
+    "optionExplanations": [
+      "沒有把同等的第二個 56 dB 分量全數加入",
+      "約少算了一部分三帶合計能量",
+      "正確：三帶能量比合計 2.1，回換為 59.2 dB",
+      "相當於遠大於題定量的能量比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 OSHA 技術手冊：聲級量測與對數合成",
+        "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-661",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 661,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電聲學｜背景聲修正",
+    "question": "某設備於固定測點開機時總聲級 66 dB，關機但背景不變時 63 dB。兩者同頻帶同基準，背景與設備獨立，忽略量測不確定性。依能量相減，設備單獨貢獻約多少？",
+    "options": [
+      "3 dB",
+      "60 dB",
+      "63 dB",
+      "66 dB"
+    ],
+    "answer": 2,
+    "solution": "應以 10^(66/10) 扣除背景的 10^(63/10)，對剩餘能量取 10 倍常用對數。當總聲較背景只高約 3 dB 時，兩個來源的能量近似各半，設備單獨約 63 dB。實際報告仍須關注較小級差的量測可信度。",
+    "explanation": "應以 10^(66/10) 扣除背景的 10^(63/10)，對剩餘能量取 10 倍常用對數。當總聲較背景只高約 3 dB 時，兩個來源的能量近似各半，設備單獨約 63 dB。實際報告仍須關注較小級差的量測可信度。",
+    "optionExplanations": [
+      "直接扣分貝只能得級差，不是設備聲級",
+      "把 3 dB 降幅錯套在背景本身",
+      "正確：用總能量減背景能量後換回級別",
+      "66 dB 包含背景，不能直接代表單機"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 OSHA 技術手冊：聲級量測與對數合成",
+        "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-662",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 662,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放空間聲學｜玻璃會議間",
+    "question": "一個玻璃電話間的門開時室內殘響短、語音清晰；門關後殘響測試也達標，鄰外工位仍能聽懂電話。確認語音是從門底而不是空調管道流出。若只能先選一項，應該優先處理什麼？",
+    "options": [
+      "門底音路和符合通風門禁的封閉細部",
+      "電話間再加天花吸音材，不核對門",
+      "降低走廊照度",
+      "用室內混響達標證明鄰區語音私密"
+    ],
+    "answer": 0,
+    "solution": "混響合格只支持室內聲衰減，不等於隔絕向外傳播。已定位到門底的直接聲路，應評估適當密封以及必要的替代通風安排，再在鄰區核對效果，不宜用室內殘響代表鄰室隔音。",
+    "explanation": "混響合格只支持室內聲衰減，不等於隔絕向外傳播。已定位到門底的直接聲路，應評估適當密封以及必要的替代通風安排，再在鄰區核對效果，不宜用室內殘響代表鄰室隔音。",
+    "optionExplanations": [
+      "正確：對應已查清的漏聲位置並保留使用條件",
+      "增加吸音不必然修補門底漏聲",
+      "照度對所述聲路無直接作用",
+      "兩種性能的量測邊界不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國總務署 Sound Matters：辦公空間聲學",
+        "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_%28Dec_2011%29_508.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-663",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 663,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放空間聲學｜遮蔽聲作用邊界",
+    "question": "辦公室試作均勻的遮蔽背景聲後，隔壁座位較難聽懂談話；分開量測時，談話源到該座位的傳遞級沒有變。以下如何解讀較準確？",
+    "options": [
+      "隔牆的材料透射損失因此增加",
+      "可懂度下降可源自背景抬高與訊噪比下降，不代表阻隔本身改善",
+      "遮蔽聲把談話的絕對音能吸掉",
+      "只要加大背景音量就可保證所有人舒適"
+    ],
+    "answer": 1,
+    "solution": "在接收位置談話成分不變而背景聲提高時，談話相對背景的訊噪比降低，可能減弱可懂度與干擾。這是遮蔽效果，不會自動改變隔牆透射係數，也應控制遮蔽聲的均勻度及舒適上限。",
+    "explanation": "在接收位置談話成分不變而背景聲提高時，談話相對背景的訊噪比降低，可能減弱可懂度與干擾。這是遮蔽效果，不會自動改變隔牆透射係數，也應控制遮蔽聲的均勻度及舒適上限。",
+    "optionExplanations": [
+      "題設談話傳遞量未變",
+      "正確：正確區分相對可懂度與物理阻隔",
+      "遮蔽增加背景，並非吸收談話能量",
+      "過高或不均勻可能令人不適"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國總務署 Sound Matters：辦公空間聲學",
+        "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_%28Dec_2011%29_508.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-664",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 664,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放空間聲學｜分區分工",
+    "question": "開放辦公室正在同時服務例行安靜作業、長時間保密通話、偶爾小組討論。原案只想靠全面增加遮蔽聲解決三種需求。不要求特定私密性數值，哪種做法最合適？",
+    "options": [
+      "取消小會議室，所有工位加相同更強遮蔽聲",
+      "統一搬到表面全反射的大空間",
+      "設可封閉談話空間，按安靜與協作區分區，遮蔽聲只作適宜補助",
+      "讓工作人員在需要保密時提高說話聲量"
+    ],
+    "answer": 2,
+    "solution": "活動需求不同，涉及保密時更應有能控制傳遞路徑的可封閉空間，不能把適用於減輕普通語音干擾的遮蔽聲當保密手段。可透過分區及相鄰配置，再配合吸音、隔阻或背景聲控制。",
+    "explanation": "活動需求不同，涉及保密時更應有能控制傳遞路徑的可封閉空間，不能把適用於減輕普通語音干擾的遮蔽聲當保密手段。可透過分區及相鄰配置，再配合吸音、隔阻或背景聲控制。",
+    "optionExplanations": [
+      "單一遮蔽聲不能保障私密性",
+      "反射可促使語音傳更遠",
+      "正確：依活動分配適當空間與吸音隔音控制",
+      "提高語音量可能加重跨區干擾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國總務署 Sound Matters：辦公空間聲學",
+        "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_%28Dec_2011%29_508.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-665",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 665,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "開放空間聲學｜吸收量與材料配置",
+    "question": "同一 500 Hz 頻帶，開放辦公區天花原有 90 m²、吸音係數 0.30；片材更新後同面積的吸音係數是 0.75。另外有 20 m² 牆面由 0.50 改成 0.30，其餘不變。不求混響時間，只比等效吸音面積淨變化。",
+    "options": [
+      "增加 36.5 m²",
+      "增加 40.5 m²",
+      "增加 44.5 m²",
+      "減少 4.0 m²"
+    ],
+    "answer": 0,
+    "solution": "等效吸音面積按各表面面積乘該頻帶吸音係數。天花增加 90×(0.75−0.30)＝40.5；牆面因吸音下降減少 20×(0.50−0.30)＝4.0，淨增加 36.5 m²，這不直接等於隔音量。",
+    "explanation": "等效吸音面積按各表面面積乘該頻帶吸音係數。天花增加 90×(0.75−0.30)＝40.5；牆面因吸音下降減少 20×(0.50−0.30)＝4.0，淨增加 36.5 m²，這不直接等於隔音量。",
+    "optionExplanations": [
+      "正確：同時把天花增加與牆面降低計入",
+      "漏掉牆面係數降低的影響",
+      "把減少的吸音量錯當增加",
+      "只算牆面，漏掉天花改善"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：機電噪音與振動控制",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/SI/a19_ch49/a19_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-666",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 666,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電聲學｜機房牆面試樣",
+    "question": "設備廠聲源與牆的安裝不變。填入吸音塊後機房內的餘響衰減加快，但隔壁安靜室的低頻測點幾乎沒變。調查又發現牆面穿孔周圍未做適當密封。哪一個後續判斷最合理？",
+    "options": [
+      "既然機房的餘響改善，隔壁數據必定有問題",
+      "確認牆體及穿孔的實際傳聲通道，不把吸音改造等同隔音修補",
+      "拆掉牆即可強迫隔壁量值下降",
+      "用聲源的轉速直接替代室間隔音測試"
+    ],
+    "answer": 1,
+    "solution": "吸音材料主要改變接收或聲源房內反射，未必封閉穿孔或阻斷兩室間直接傳聲。宜對照低頻實測，確認牆孔的封閉和其他側路，再評估能同時符合法定管線與隔聲要求的改造。",
+    "explanation": "吸音材料主要改變接收或聲源房內反射，未必封閉穿孔或阻斷兩室間直接傳聲。宜對照低頻實測，確認牆孔的封閉和其他側路，再評估能同時符合法定管線與隔聲要求的改造。",
+    "optionExplanations": [
+      "兩種測量本來就不同，不構成數據錯誤",
+      "正確：抓住房間吸音與跨界傳聲的差別",
+      "移除隔牆通常會新增直接聲路",
+      "轉速不是傳聲能力的量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：機電噪音與振動控制",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/SI/a19_ch49/a19_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-667",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 667,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "機電聲學｜頻帶防治優先",
+    "question": "一處音閱空間對 125 Hz 需另降至少 9 dB，對 1000 Hz 需另降至少 2 dB。經聲學計算，在不改其他條件下四個候選細部的可驗證預估減量如下。只問哪方案同時達兩帶門檻。",
+    "options": [
+      "125 Hz 8 dB，1000 Hz 12 dB",
+      "125 Hz 10 dB，1000 Hz 1 dB",
+      "125 Hz 5 dB，1000 Hz 5 dB",
+      "125 Hz 9 dB，1000 Hz 3 dB"
+    ],
+    "answer": 3,
+    "solution": "兩個頻帶應各自比較門檻，不能把某一頻帶的多餘改善抵換另一頻帶的不足。最後一案在 125 Hz 恰達 9 dB，1000 Hz 減 3 dB 超過要求，為題內唯一兩帶都合格的方案。",
+    "explanation": "兩個頻帶應各自比較門檻，不能把某一頻帶的多餘改善抵換另一頻帶的不足。最後一案在 125 Hz 恰達 9 dB，1000 Hz 減 3 dB 超過要求，為題內唯一兩帶都合格的方案。",
+    "optionExplanations": [
+      "125 Hz 仍少 1 dB",
+      "1000 Hz 仍少 1 dB",
+      "125 Hz 不足",
+      "正確：各帶分別符合門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook：機電噪音與振動控制",
+        "url": "https://handbook.ashrae.org/Handbooks/A19/SI/a19_ch49/a19_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-668",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 668,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜櫃體漏氣率",
+    "question": "展櫃濃度追蹤的簡化模型：同一背景濃度 400 ppm，櫃內均勻示蹤氣起始 1,600 ppm，4 小時後 700 ppm。題設無內源、背景恆定、交換常數 k＝ln(起始超額／末端超額)÷時數。k 約為何？",
+    "options": [
+      "0.17 h⁻¹",
+      "0.21 h⁻¹",
+      "0.35 h⁻¹",
+      "1.39 h⁻¹"
+    ],
+    "answer": 2,
+    "solution": "自然對數須以超出櫃外背景的濃度計。初值超額 1,200 ppm，末值超額 300 ppm，比值為四；ln(4)÷4 約 0.3466 h⁻¹。不能拿兩個原始濃度直接相除，或把對數值不除經過時間。",
+    "explanation": "自然對數須以超出櫃外背景的濃度計。初值超額 1,200 ppm，末值超額 300 ppm，比值為四；ln(4)÷4 約 0.3466 h⁻¹。不能拿兩個原始濃度直接相除，或把對數值不除經過時間。",
+    "optionExplanations": [
+      "未按背景超額與時間正確換算",
+      "近似以兩原始讀值比代替扣背景後濃度比",
+      "正確：使用扣背景後的濃度比及四小時",
+      "計出 ln(4) 後漏除量測時數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所技術通報 38：展示櫃氣密量測",
+        "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/airtightness-measurement-display-cases.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-669",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 669,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜非平衡空間採樣",
+    "question": "櫃體上、下兩個測點的示蹤氣濃度在一段期間顯著不同，外部背景已保持穩定。團隊只想據上測點直接代入假設為「櫃內完全混合」的衰減公式。何者合理？",
+    "options": [
+      "不需要調整，單點可代表任何濃度分布",
+      "先核對混合與採樣是否代表整櫃，必要時重新建立合適工況再量",
+      "只使用讀值較高的一點，所得一定是精確漏氣率",
+      "用兩個時間戳的差代替濃度差"
+    ],
+    "answer": 1,
+    "solution": "完全混合模型要求用來估算的櫃內濃度可代表平均狀態。當測點顯著不同，單點讀值可能受局部氣層或流向影響；應核對測試設計和採樣代表性，確認單區模型假設後再報整櫃漏氣率。",
+    "explanation": "完全混合模型要求用來估算的櫃內濃度可代表平均狀態。當測點顯著不同，單點讀值可能受局部氣層或流向影響；應核對測試設計和採樣代表性，確認單區模型假設後再報整櫃漏氣率。",
+    "optionExplanations": [
+      "上下濃度分層就是單點未必代表整櫃的證據",
+      "正確：識別假設落空後修正量測設計",
+      "濃度較高不代表對流交換較精確",
+      "時間資料不能取代濃度狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所技術通報 38：展示櫃氣密量測",
+        "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/airtightness-measurement-display-cases.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-670",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 670,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜一日換氣率與小時",
+    "question": "兩廠展櫃的選型比較，用相同測試定義得到甲 0.6 次／日，乙 0.05 h⁻¹。只問櫃體交換率數值換成每小時後何者較低。",
+    "options": [
+      "甲為 0.025 h⁻¹，低於乙",
+      "乙較低，因 0.05 小於 0.6",
+      "甲乙完全相等",
+      "甲為 14.4 h⁻¹，於是乙較低"
+    ],
+    "answer": 0,
+    "solution": "比較前要對齊時間單位。甲每二十四小時交換率 0.6，換成每小時為 0.6÷24＝0.025 h⁻¹，乙為 0.05 h⁻¹。因測試方法相同，此處只比較交換率，不就材料老化或污染風險直接評級。",
+    "explanation": "比較前要對齊時間單位。甲每二十四小時交換率 0.6，換成每小時為 0.6÷24＝0.025 h⁻¹，乙為 0.05 h⁻¹。因測試方法相同，此處只比較交換率，不就材料老化或污染風險直接評級。",
+    "optionExplanations": [
+      "正確：甲按一天二十四小時換算後數值較低",
+      "時間基準不同，不可只看原始數字",
+      "換算後乙為甲的兩倍",
+      "時間換算方向相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所技術通報 38：展示櫃氣密量測",
+        "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/airtightness-measurement-display-cases.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-671",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 671,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜混合箱交換總量",
+    "question": "一座有效容積 1.8 m³ 的展櫃與 0.6 m³ 的資料儲櫃，測得對外換氣率分別 0.25 h⁻¹ 與 0.80 h⁻¹。兩櫃互無內部流路，且以 nV 定義等效室外空氣交換體積流率。加總兩櫃的等效流率是多少？",
+    "options": [
+      "0.55 m³/h",
+      "0.93 m³/h",
+      "1.05 m³/h",
+      "2.52 m³/h"
+    ],
+    "answer": 1,
+    "solution": "等效換氣流率以各櫃的自身空間容積乘自身換氣率，甲為 1.8×0.25＝0.45，乙為 0.6×0.80＝0.48，再加得 0.93 m³/h。不能先相加兩組換氣率再乘總容積，交換路徑並不共用。",
+    "explanation": "等效換氣流率以各櫃的自身空間容積乘自身換氣率，甲為 1.8×0.25＝0.45，乙為 0.6×0.80＝0.48，再加得 0.93 m³/h。不能先相加兩組換氣率再乘總容積，交換路徑並不共用。",
+    "optionExplanations": [
+      "沒有逐櫃取對應的容積與換氣率",
+      "正確：分別換算流率再加總",
+      "直接加的是兩櫃的時率，單位不是體積流率",
+      "把兩換氣率之和錯乘了總容積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所技術通報 38：展示櫃氣密量測",
+        "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/airtightness-measurement-display-cases.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-672",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 672,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜硅膠的濕度設定",
+    "question": "有一座穩定密封的展櫃用被動調濕，藏品要維持在既定的中間相對濕度範圍，而非一味越乾越好。新裝填的吸濕材完全乾燥，尚未調到展櫃規定狀態。應如何處置？",
+    "options": [
+      "使用最大量的全乾吸濕材，以保證不會過乾",
+      "把吸濕材全數直接接觸展品",
+      "依專案目標濕度與方法做適當調理，配合量測再確認",
+      "看場館空調設定即可免除櫃內實測"
+    ],
+    "answer": 2,
+    "solution": "被動調濕需要吸濕材與目標濕度平衡，才有適合的緩衝條件；任意裝填全乾材料可能先從櫃內抽水氣而使藏品過乾。應按材料與場館方法預調並監測，不使調濕材成為新風險。",
+    "explanation": "被動調濕需要吸濕材與目標濕度平衡，才有適合的緩衝條件；任意裝填全乾材料可能先從櫃內抽水氣而使藏品過乾。應按材料與場館方法預調並監測，不使調濕材成為新風險。",
+    "optionExplanations": [
+      "全乾且大量可能過度降低初期相對濕度",
+      "接觸擺放不代表緩衝有效，還可能造成風險",
+      "正確：與既定濕度適配並用紀錄確認",
+      "室內設定不能代替櫃內的微氣候量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所技術通報 33：被動調濕",
+        "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/silica-gel-relative-humidity.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-673",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 673,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜調濕隔艙連通",
+    "question": "設計在展櫃下方設可由外檢修的吸濕材隔艙，但剖面顯示隔艙與展品空間間做成氣密實板且完全不換氣。兩空間各自不與館內互流。何者合理？",
+    "options": [
+      "再多裝吸濕材即可穿過氣密板影響展品空間",
+      "館內相對濕度穩定即可證明隔艙調濕有效",
+      "隔艙放得越低就不需要連通",
+      "若期待它緩衝展品區，須有相容的內部水氣交換途徑並確保外界密封"
+    ],
+    "answer": 3,
+    "solution": "調濕材只能與可接觸的空氣交換水氣。若兩空間完全隔絕，材料無法作用於展品區；應在不破壞對外隔絕及藏品安全下，提供適當的內部水氣傳遞路徑，並在展品區驗證效果。",
+    "explanation": "調濕材只能與可接觸的空氣交換水氣。若兩空間完全隔絕，材料無法作用於展品區；應在不破壞對外隔絕及藏品安全下，提供適當的內部水氣傳遞路徑，並在展品區驗證效果。",
+    "optionExplanations": [
+      "增加用量無法克服零水氣交換",
+      "外部穩定不證明這個內部措施有效",
+      "高度不取代水氣傳輸通道",
+      "正確：既維持對外密封也讓材料能接觸待控制區域"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所技術通報 33：被動調濕",
+        "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/silica-gel-relative-humidity.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-674",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 674,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜日射與櫃內微環境",
+    "question": "對同一件紙質藏品，展廳中央相對濕度記錄穩定；靠窗的密閉展示盒每天仍有短時日射，薄箱內側測到溫度在日間上升。只問是否可據館中央的穩定環境代表展示盒。",
+    "options": [
+      "可以，密閉盒內外一切氣候都相同",
+      "不宜；應在盒內藏品高度同步量測溫濕度與光照，檢查日射造成的局部變動",
+      "只要盒內沒有可見水滴，就可證明沒有相對濕度變化",
+      "照明時段不影響任何展櫃溫度"
+    ],
+    "answer": 1,
+    "solution": "展廳平均環境穩定不代表密閉盒沒有局部輻射得熱。即使水氣總量變化小，溫度起伏仍可改變相對濕度；日射也可能造成高光曝露，因此需要在藏品所在微環境實測溫濕度及物件表面的照度。",
+    "explanation": "展廳平均環境穩定不代表密閉盒沒有局部輻射得熱。即使水氣總量變化小，溫度起伏仍可改變相對濕度；日射也可能造成高光曝露，因此需要在藏品所在微環境實測溫濕度及物件表面的照度。",
+    "optionExplanations": [
+      "密閉不等於等溫或同濕",
+      "正確：在實際藏品條件取樣比以廳平均值代替更合適",
+      "不結露仍可能有相對濕度變動",
+      "題設已量到日射時段的溫升"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所：文物氣候環境總覽",
+        "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/climate-guidelines/climate-guidelines-overview.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-675",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 675,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜展櫃微氣候選擇",
+    "question": "同一展廳大部分物件適合中等濕度，但少數不穩定金屬藏件需更低的相對濕度。業主擬把房間空調長期整體大幅調乾。若專案允許分開陳列且有保存專業人員，哪項通常更切合目的？",
+    "options": [
+      "先評估有專屬監測與緩衝的局部櫃體，不必把其他物件改成相同需求",
+      "把所有展品一律放到最乾角落",
+      "用展櫃外空間濕度直接代替局部檢查",
+      "一律提高房間相對濕度，不考慮物件條件"
+    ],
+    "answer": 0,
+    "solution": "保存條件取決於材質與劣化機制。只有少數物件有嚴格條件時，可由專業方規劃密封且監測的局部微環境，另保留大空間適合其他藏品的設計條件；並非用一組數值保護所有物件。",
+    "explanation": "保存條件取決於材質與劣化機制。只有少數物件有嚴格條件時，可由專業方規劃密封且監測的局部微環境，另保留大空間適合其他藏品的設計條件；並非用一組數值保護所有物件。",
+    "optionExplanations": [
+      "正確：針對不同敏感程度設局部環控",
+      "把不同保存需求混成一種",
+      "檢測應做到真實受控空間",
+      "提高全部空間濕度與少數物件需求相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所：文物氣候環境總覽",
+        "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/climate-guidelines/climate-guidelines-overview.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-676",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 676,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜藏品與櫃材相容",
+    "question": "一只新建金屬藏品展示櫃氣密測試通過，但物件隔板由剛塗覆且可能放出腐蝕性氣體的材料製成。室內污染物不高。是否可以「外氣不會進」為由直接展出？",
+    "options": [
+      "可以，所有污染都一定由櫃外進入",
+      "不宜；先辨識與處理櫃內排放源，再評估氣密或吸附",
+      "應先用更高亮度照明把所有排放趕走",
+      "只要換外部高效粒狀過濾器，內部揮發就消失"
+    ],
+    "answer": 1,
+    "solution": "良好外氣封閉能減少外源侵入，但櫃內放出氣體且排散受限，也可能讓污染累積。應檢查材料相容性、揮發或替換程序，在裝展前確認櫃內條件，不能只靠氣密通過作為保存合格證據。",
+    "explanation": "良好外氣封閉能減少外源侵入，但櫃內放出氣體且排散受限，也可能讓污染累積。應檢查材料相容性、揮發或替換程序，在裝展前確認櫃內條件，不能只靠氣密通過作為保存合格證據。",
+    "optionExplanations": [
+      "忽略了已明示的內部污染源",
+      "正確：依來源特性處理，氣密不能取代源頭控制",
+      "亮度不能可靠處理揮發源",
+      "粒狀過濾不是直接控制櫃內氣態排放的方法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所技術通報 37：污染物控制",
+        "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/pollutants-museums-archives.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-677",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 677,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜空櫃與配材測試",
+    "question": "一個展櫃在裝入木作墊件前量測氣態污染低；裝入退場再利用的墊件、沒有放藏品時，櫃內污染升高。櫃外同時平穩。下一步最具辨識力的是？",
+    "options": [
+      "只靠櫃體初次空櫃檢測放行",
+      "把新墊件視為露光所造成的外部來源，不作檢查",
+      "先比對含墊件與移除墊件下的可比取樣，並請保存方核查材料源",
+      "只延長展覽開放時間以稀釋密閉櫃"
+    ],
+    "answer": 2,
+    "solution": "測試條件新增墊件，且櫃外狀態相近，支持先做同工況的有無材料比對，並核對材質、舊塗層與清潔殘留。初次空櫃合格不代表裝入輔助材料後仍合格；應保留分階段證據。",
+    "explanation": "測試條件新增墊件，且櫃外狀態相近，支持先做同工況的有無材料比對，並核對材質、舊塗層與清潔殘留。初次空櫃合格不代表裝入輔助材料後仍合格；應保留分階段證據。",
+    "optionExplanations": [
+      "只代表沒有該新增配置時的背景",
+      "題設外部穩定，不應跳過內源查驗",
+      "正確：以控制比較分辨可疑墊件的影響",
+      "對高度封閉的櫃體，開館時間不是確定的稀釋手段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所技術通報 32：保存用材料",
+        "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/products-used-preventive-conservation.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-678",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 678,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜吸附床狀態",
+    "question": "藏品室用一段氣態污染吸附濾材，過濾器壓差仍平穩，前後濃度量測多次卻顯示去除率由高降到接近零；檢查排除了旁通與儀器異常。哪項判斷最合理？",
+    "options": [
+      "未發生壓差升高，所以效能絕對正常",
+      "只要增加風速，吸附材一定恢復原去除率",
+      "改用壓差作唯一證據，省去污染物量測",
+      "應評估吸附突破及更換週期，不能以正常壓差證明仍能吸附"
+    ],
+    "answer": 3,
+    "solution": "氣態污染吸附材可在流路阻力沒有明顯變化時逐漸耗用容量。題設排除旁路等問題，反覆的前後濃度差消失支持檢查突破或使用期限；壓差反映流動阻力，不是氣態污染去除率。",
+    "explanation": "氣態污染吸附材可在流路阻力沒有明顯變化時逐漸耗用容量。題設排除旁路等問題，反覆的前後濃度差消失支持檢查突破或使用期限；壓差反映流動阻力，不是氣態污染去除率。",
+    "optionExplanations": [
+      "把流阻指標當氣相效能指標",
+      "增速無法恢復已耗用的吸附容量",
+      "不量濃度會失去直接效能證據",
+      "正確：以氣相量測與壽期管理辨認吸附效能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所技術通報 37：污染物控制",
+        "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/pollutants-museums-archives.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-679",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 679,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜物件見光預算",
+    "question": "紙質藏品全年光曝露預算為 18,000 lx·h，先前展期已用 10,800 lx·h；新展期物件表面最多固定用 30 lx，且題設此值固定無日光與其他曝露。若在不超預算前使用此照度，可展示多久？",
+    "options": [
+      "180 h",
+      "240 h",
+      "360 h",
+      "600 h"
+    ],
+    "answer": 1,
+    "solution": "全年剩餘預算為 18,000−10,800＝7,200 lx·h。在物件固定受照為 30 lx 且無其他曝露時，最多為 7,200÷30＝240 小時；兩次展期須累計，移到新展場不會重置已有的光曝露。",
+    "explanation": "全年剩餘預算為 18,000−10,800＝7,200 lx·h。在物件固定受照為 30 lx 且無其他曝露時，最多為 7,200÷30＝240 小時；兩次展期須累計，移到新展場不會重置已有的光曝露。",
+    "optionExplanations": [
+      "未用實際的剩餘劑量與照度計算",
+      "正確：以年度餘額除固定照度",
+      "使用先前曝露而非尚餘預算",
+      "相當於把整年額度再分配，忽略既往曝露"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所：可見光、紫外線與紅外線",
+        "url": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/light.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-680",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 680,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜濾紫外不等同遮光",
+    "question": "新版庫房玻璃膜已有效濾除大部分紫外線，但仍讓漫射天光長時間照到素描原件。館方希望把該膜視為不必限時的依據。何者合理？",
+    "options": [
+      "過濾紫外後可見光不會作用於任何紙本色材",
+      "只須控溫，與照度和時間無關",
+      "可見光仍能造成敏感色材累積損傷，需按實際受照面管理光量與時數",
+      "有濾膜後就能用陽光加速恢復色彩"
+    ],
+    "answer": 2,
+    "solution": "阻擋紫外可減少特定損傷，但不會消除可見光造成的褪色風險。藏品表面仍有實際可見照度，曝露會隨時數累積，應按保存條件與政策控制日光及開放時數，而不只核查膜材。",
+    "explanation": "阻擋紫外可減少特定損傷，但不會消除可見光造成的褪色風險。藏品表面仍有實際可見照度，曝露會隨時數累積，應按保存條件與政策控制日光及開放時數，而不只核查膜材。",
+    "optionExplanations": [
+      "把兩類光譜的風險混為一談",
+      "溫度並不能代替光曝露限制",
+      "正確：同時承認紫外濾除效果及殘存可見光累積風險",
+      "日照不是褪色的回復方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所：紙質藏品保存",
+        "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/paper-objects.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-681",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 681,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜照度測值方向",
+    "question": "原畫作垂直掛放。總驗收只在其前方的一張水平桌面量照度；設計報告擬以讀值直接記入作品表面光曝露，不做換算或補測。哪項更合理？",
+    "options": [
+      "補在畫作代表點以感測面平行畫面、朝入射環境的方式量測，再按時段整合",
+      "同一室內任何方向照度必相等",
+      "改量照明電表即可得畫面照度",
+      "只用燈具色溫估算畫面光曝露"
+    ],
+    "answer": 0,
+    "solution": "照度定義為到達特定受照表面的光通量密度，會因表面方向、投射角與局部遮擋改變。對垂直作品應於作品面或可代表其位置的平行面量測，再配合開燈與日光時段計算曝露。",
+    "explanation": "照度定義為到達特定受照表面的光通量密度，會因表面方向、投射角與局部遮擋改變。對垂直作品應於作品面或可代表其位置的平行面量測，再配合開燈與日光時段計算曝露。",
+    "optionExplanations": [
+      "正確：對準實際受光平面的量測方向及位置",
+      "光場通常有方向性，兩平面讀值不必相同",
+      "電能沒有指出多少光落到指定平面",
+      "色溫不是照度，也不能表示曝露時數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所：可見光、紫外線與紅外線",
+        "url": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/light.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-682",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 682,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜已發生變色的判讀",
+    "question": "一件藏品先前因長時間受光已有確認的褪色。團隊擬把它移入全暗庫房，並稱「停止曝光可把褪色累積歸零，暗藏數月就恢復」。哪一判斷適合保存規劃？",
+    "options": [
+      "只要從展示撤回暗庫就自然恢復初始外觀",
+      "先停止非必要曝露可減少新損傷，但不應視過往褪色已逆轉",
+      "再加倍展示照度可補回褪色",
+      "原來展品的敏感性與長期照光無關"
+    ],
+    "answer": 1,
+    "solution": "保存期間應把光造成的累積劣化與後續風險分開。暗藏能降低未來曝露，也給展期輪替空間；已發生的光化學褪色一般不可藉暗藏恢復，仍需記錄並根據現況規劃光預算。",
+    "explanation": "保存期間應把光造成的累積劣化與後續風險分開。暗藏能降低未來曝露，也給展期輪替空間；已發生的光化學褪色一般不可藉暗藏恢復，仍需記錄並根據現況規劃光預算。",
+    "optionExplanations": [
+      "暗藏能預防增加，不等於恢復初始狀態",
+      "正確：明確把預防新損傷與不可逆的過往損傷分開",
+      "提高照度可能增加曝露",
+      "物件敏感性會改變可接受的長期光量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所：可見光、紫外線與紅外線",
+        "url": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/light.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-683",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 683,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜濕設備避位",
+    "question": "新建文物庫房與樓上機械層可以重排。甲案普通冷凝水排管及清潔室集中在庫房正上方；乙案移至相鄰可檢修走道上方，消防配置與使用需求相同。只比較普通水源對藏品意外下漏風險，何者合理？",
+    "options": [
+      "移至可到達且不穿越藏品上方的區域能降低直接下漏暴露",
+      "普通管線都放藏品上方，但改用深色天花即可",
+      "全靠收藏櫃防水標示，不需檢查建築水流路",
+      "兩方案相同，因營運初期室內濕度都符合"
+    ],
+    "answer": 0,
+    "solution": "收存環境的漏水風險要先看水源與物件的相對位置。把可避開的濕設備及普通水管移出收藏區正上方、並保留檢修，可降低破管或堵塞直接滴到藏品的機率；不表示可省去消防等必要系統。",
+    "explanation": "收存環境的漏水風險要先看水源與物件的相對位置。把可避開的濕設備及普通水管移出收藏區正上方、並保留檢修，可降低破管或堵塞直接滴到藏品的機率；不表示可省去消防等必要系統。",
+    "optionExplanations": [
+      "正確：從有條件可改的上游水源與流經路徑減風險",
+      "天花顏色不能降低入水風險",
+      "櫃體可能不是所有滲漏下的唯一可靠保護",
+      "平常相對濕度並非意外漏水的指標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所：藏品設施設計要點",
+        "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/design-considerations.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-684",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 684,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜單次告警反應",
+    "question": "地下展示庫房有防回流設備及機房滴水盤。計畫欲在展櫃旁另裝低處水感測器，有人擔心其與前兩項功能完全一樣而可取消。何者正確？",
+    "options": [
+      "感測器會直接阻止外水流入，所以可撤防回流",
+      "接水盤已能發簡訊，任何其餘溢水都會被同一盤接住",
+      "防回流、局部接排水與偵知水已到達脆弱區是不同層級，應依風險配置",
+      "裝了水感測器便不必定義告警與巡查責任"
+    ],
+    "answer": 2,
+    "solution": "防回流減少下游污水或外來水倒灌，滴水盤只針對特定設備下方，低處感測器則協助發現已到達藏品區的異常水。三者分別是預防、局部阻擋與偵知，須搭配清楚的通知與處置安排。",
+    "explanation": "防回流減少下游污水或外來水倒灌，滴水盤只針對特定設備下方，低處感測器則協助發現已到達藏品區的異常水。三者分別是預防、局部阻擋與偵知，須搭配清楚的通知與處置安排。",
+    "optionExplanations": [
+      "感測器本身只偵知，並不阻斷流體",
+      "設備盤不能保護與它沒有水力連通的所有位置",
+      "正確：辨認不同保護層及管理需求",
+      "沒有告警責任和反應流程不能確保及時處置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所：藏品設施設計要點",
+        "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/design-considerations.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-685",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 685,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "博物館環控｜窄範圍資料缺口",
+    "question": "藏品室整月相對濕度月平均 50%，剛好達場館管理目標；偏偏空調停機的兩天資料記錄器也斷電，無其他可信資料。報告怎樣寫較恰當？",
+    "options": [
+      "月平均 50% 代表停機兩天必然都在目標內",
+      "把空白資料全部補成月平均後宣告合格",
+      "按室外最濕的一小時替代兩天地下室全數紀錄",
+      "分開報告有資料時段和缺口，不能用月平均保證缺資料時段的環境"
+    ],
+    "answer": 3,
+    "solution": "資料缺失的期間正與設備停機重疊，並非可忽略的隨機空白。月平均只能描述已取得的部分，無法證明停機兩天的上下限；應保留缺口、說明設備與紀錄狀態，並用獨立可信佐證或改善備援。",
+    "explanation": "資料缺失的期間正與設備停機重疊，並非可忽略的隨機空白。月平均只能描述已取得的部分，無法證明停機兩天的上下限；應保留缺口、說明設備與紀錄狀態，並用獨立可信佐證或改善備援。",
+    "optionExplanations": [
+      "未觀測時段不能用現有月平均代替",
+      "填平均會把關鍵異常遮蔽掉",
+      "室外條件不能無驗證地充當室內時序",
+      "正確：呈現量測覆蓋與未知時段的限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "加拿大文物保存研究所：文物氣候環境總覽",
+        "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/climate-guidelines/climate-guidelines-overview.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-576",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 576,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "市地重劃｜所有權人申請優先實施",
+    "question": "一適當地區共有 100 位私有土地所有權人、私有土地 8 公頃，另有公有土地 2 公頃。依平均地權條例第 57 條，哪組同意同時達申請優先實施的門檻？",
+    "options": [
+      "50 人、4.1 公頃",
+      "51 人、4.0 公頃",
+      "49 人、5.2 公頃",
+      "48 人、6.0 公頃"
+    ],
+    "answer": 0,
+    "solution": "門檻是私有所有權人人數半數以上，且同意者持有的面積須超過區內私有土地面積半數。本題人數至少 50；面積須大於 4 公頃，公有 2 公頃不納入此處分母。達標仍須申請地方政府核准。",
+    "explanation": "門檻是私有所有權人人數半數以上，且同意者持有的面積須超過區內私有土地面積半數。本題人數至少 50；面積須大於 4 公頃，公有 2 公頃不納入此處分母。達標仍須申請地方政府核准。",
+    "optionExplanations": [
+      "正確：50 人恰達，4.1 大於 4。",
+      "面積恰半未超過。",
+      "面積雖足，人數低於 50。",
+      "與面積相比，人數仍是獨立門檻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜平均地權條例第 57 條（112 年 2 月 8 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060009&flno=57"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-577",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 577,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "市地重劃｜公告限制的範圍與期間",
+    "question": "重劃區已選定，但還未公告禁止或限制事項。地方政府欲以平均地權條例第 59 條限制區內土地分割兩年。哪一項正確？",
+    "options": [
+      "選定重劃區就當然可限制任意年限",
+      "土地分割是得公告限制項目，但須報上級核定且不得超過一年六個月",
+      "土地分割不在該條可限制項目中",
+      "經幾名地主同意即可跳過上級核定且不受期間限制"
+    ],
+    "answer": 1,
+    "solution": "第 59 條授權地方政府按實際需要報經上級主管機關核定並公告分別或同時限制列舉事項。土地分割屬列舉範圍，兩年卻超過一年六個月；區域選定本身不是公告限制。",
+    "explanation": "第 59 條授權地方政府按實際需要報經上級主管機關核定並公告分別或同時限制列舉事項。土地分割屬列舉範圍，兩年卻超過一年六個月；區域選定本身不是公告限制。",
+    "optionExplanations": [
+      "忽略公告、核定和期間上限。",
+      "正確：同時抓到可限制事項與法定程序及上限。",
+      "土地分割明列。",
+      "個別土地同意不替代核定且不能延長上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜平均地權條例第 59 條（112 年 2 月 8 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060009&flno=59"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-578",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 578,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "市地重劃｜共同負擔用地與原地抵充",
+    "question": "某市地重劃計畫在區內劃設供公共使用的零售市場與社區圖書館。只看平均地權條例第 60 條列舉的十項共同負擔公共用地，何者正確？",
+    "options": [
+      "兩者都屬十項，因均可供公共使用",
+      "兩者均不是十項，因都不是道路",
+      "零售市場屬十項；圖書館未列入，其他公共設施用地在交換分配時應以該區公有土地優先指配",
+      "圖書館屬十項，零售市場不屬"
+    ],
+    "answer": 2,
+    "solution": "第 60 條第一項採列舉方式，零售市場用地在十項中，圖書館不在其中。第二項對其餘公共設施用地另採區內公有土地優先指配。公共用途並不自動表示同一負擔方式。",
+    "explanation": "第 60 條第一項採列舉方式，零售市場用地在十項中，圖書館不在其中。第二項對其餘公共設施用地另採區內公有土地優先指配。公共用途並不自動表示同一負擔方式。",
+    "optionExplanations": [
+      "公共用途不是納入十項的充分條件。",
+      "十項包含道路以外的多種用地。",
+      "正確：符合零售市場列舉以及其他用地的處理。",
+      "顛倒列舉項目。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜平均地權條例第 60 條（112 年 2 月 8 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060009&flno=60"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-579",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 579,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "市地重劃｜無未建築土地時的共同負擔",
+    "question": "已確認某參與重劃者應負擔共同費用，但其在重劃區內無未建築土地可折價抵付。依第 60 條第一項，何者正確？",
+    "options": [
+      "共同負擔自動轉由鄰地所有權人承擔",
+      "只能用原地持有年數代替應繳成本",
+      "因無未建築土地所以一律免負擔",
+      "改以現金繳納，限期未繳可依法移送法院強制執行"
+    ],
+    "answer": 3,
+    "solution": "第 60 條按土地受益比例共同負擔，不是有無未建築土地才決定是否負擔。正常可用區內未建築土地折價，沒有這類土地時改繳現金；明定逾限未繳時的處理。",
+    "explanation": "第 60 條按土地受益比例共同負擔，不是有無未建築土地才決定是否負擔。正常可用區內未建築土地折價，沒有這類土地時改繳現金；明定逾限未繳時的處理。",
+    "optionExplanations": [
+      "負擔主體不因無地改換。",
+      "持有期間不是法定折價替代方法。",
+      "條文指定改繳現金，不是免除。",
+      "正確：處理方式及逾期法律效果相符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜平均地權條例第 60 條（112 年 2 月 8 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060009&flno=60"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-580",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 580,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "市地重劃｜折價抵付 45% 分母",
+    "question": "重劃區總面積 20 公頃，其中私有土地 15 公頃。按第 60 條第 3 項以土地折價抵付共同負擔之面積擬訂 9.1 公頃，未取得例外同意。何者正確？",
+    "options": [
+      "一般上限為 9 公頃，9.1 公頃超過",
+      "一般上限為私有土地面積之半，即 7.5 公頃",
+      "9.1 公頃合規，因以總面積一半為上限",
+      "面積上限只適用於區段徵收之抵價地"
+    ],
+    "answer": 0,
+    "solution": "折價抵付共同負擔的土地面積，一般不得超過重劃區總面積 45%，所以 20×0.45＝9 公頃。例外同意時才涉及私有土地相關門檻，不能把兩處分母交換。",
+    "explanation": "折價抵付共同負擔的土地面積，一般不得超過重劃區總面積 45%，所以 20×0.45＝9 公頃。例外同意時才涉及私有土地相關門檻，不能把兩處分母交換。",
+    "optionExplanations": [
+      "正確：正確採總面積乘 45% 並比較。",
+      "誤用私有面積和半數。",
+      "一般上限不是 50%。",
+      "本款是市地重劃共同負擔規則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜平均地權條例第 60 條（112 年 2 月 8 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060009&flno=60"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-581",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 581,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "市地重劃｜未繳差額地價的移轉",
+    "question": "土地所有權人重劃後實際多配土地，確有應繳差額地價，迄今未繳。只依平均地權條例第 60 條之 1 最後一項，一般買賣與因繼承移轉分別如何？",
+    "options": [
+      "兩者一律可移轉",
+      "一般買賣不得移轉，但因繼承而移轉為明文例外",
+      "兩者一律不得移轉，無任何例外",
+      "一般買賣可移轉、繼承不能"
+    ],
+    "answer": 1,
+    "solution": "實配多於應配時應繳差額地價。該地未繳納差額地價時原則不得移轉，法條但書排除因繼承移轉；但書只處理移轉限制，不表示繼承即消除原差額地價。",
+    "explanation": "實配多於應配時應繳差額地價。該地未繳納差額地價時原則不得移轉，法條但書排除因繼承移轉；但書只處理移轉限制，不表示繼承即消除原差額地價。",
+    "optionExplanations": [
+      "漏掉未繳地價的原則限制。",
+      "正確：一般移轉與繼承但書區分正確。",
+      "忽略繼承例外。",
+      "把原則和例外顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜平均地權條例第 60-1 條（112 年 2 月 8 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060009&flno=60-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-582",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 582,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "市地重劃｜分配公告異議與裁決",
+    "question": "公辦市地重劃的分配結果已依法公告，某地主在公告期間提出書面異議。主管機關調處未能達成。依第 60 條之 2，後一步為何？",
+    "options": [
+      "異議未果時由地主逕向重劃會理事會投票",
+      "主管機關可一律不調處，直接當作公告期滿無異議",
+      "調處不成，主管機關應報請上級主管機關裁決",
+      "必須立刻重新劃定整個重劃區"
+    ],
+    "answer": 2,
+    "solution": "分配完畢後公告三十日並通知權利人。期間內書面異議由主管機關先調處；調處不成才報上級主管機關裁決。這個公辦程序不要與自辦重劃會理事會的處理路徑混淆。",
+    "explanation": "分配完畢後公告三十日並通知權利人。期間內書面異議由主管機關先調處；調處不成才報上級主管機關裁決。這個公辦程序不要與自辦重劃會理事會的處理路徑混淆。",
+    "optionExplanations": [
+      "自辦理事會不是本題公辦程序的上級裁決者。",
+      "書面異議依法需要處理。",
+      "正確：時序與機關均正確。",
+      "未果不當然重劃範圍重啟。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜平均地權條例第 60-2 條（112 年 2 月 8 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060009&flno=60-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-583",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 583,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "市地重劃｜土地整理與公共工程分期",
+    "question": "一處都市發展較緩地區辦理市地重劃，地方擬先完成界址、分配、登記及交接，待發展成熟再做部分公共設施工程。只依第 61 條，何者正確？",
+    "options": [
+      "土地分配一定要等所有公共工程完竣，無例外",
+      "未興建公共設施前由各土地所有權人任意占用保留地",
+      "所有工程都必須永遠暫緩",
+      "都市發展較緩得先辦土地整理交接，設施工程可視發展另行辦理"
+    ],
+    "answer": 3,
+    "solution": "第 61 條在發展較緩情形允許先處理土地交換分合、定界、分配、登記和交接。公共設施建設可視發展另辦，興建前供公共設施保留土地由當地地方政府管理。",
+    "explanation": "第 61 條在發展較緩情形允許先處理土地交換分合、定界、分配、登記和交接。公共設施建設可視發展另辦，興建前供公共設施保留土地由當地地方政府管理。",
+    "optionExplanations": [
+      "法條設有先土地作業例外。",
+      "興建前有法定地方管理主體。",
+      "可按發展安排不等於永久凍結。",
+      "正確：正確辨認條文適用情境。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜平均地權條例第 61 條（112 年 2 月 8 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060009&flno=61"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-584",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 584,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "市地重劃｜土地改良物與墳墓的不同期限",
+    "question": "重劃區內應拆遷的合法土地改良物與墳墓已被公告並通知。只問第 62 條之 1 各自的自行拆除或遷葬期限，何者正確？",
+    "options": [
+      "土地改良物 30 日內、墳墓 3 個月內",
+      "兩者一律 30 日",
+      "土地改良物 3 個月內、墳墓 30 日內",
+      "兩者一律 6 個月"
+    ],
+    "answer": 0,
+    "solution": "第 62 條之 1 對土地改良物及墳墓分別規定期限，自行處理未完成時得代為處理。代為拆除或遷葬並非一律取消所有補償，法條另有費用扣回與特殊不補償規定。",
+    "explanation": "第 62 條之 1 對土地改良物及墳墓分別規定期限，自行處理未完成時得代為處理。代為拆除或遷葬並非一律取消所有補償，法條另有費用扣回與特殊不補償規定。",
+    "optionExplanations": [
+      "正確：兩種類型與期限精確對應。",
+      "墳墓期限是 3 個月。",
+      "兩者倒置。",
+      "6 個月不是該條法定期限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜平均地權條例第 62-1 條（112 年 2 月 8 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060009&flno=62-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-585",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 585,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "市地重劃｜非耕地租賃目的不能達成",
+    "question": "甲承租的土地不屬平均地權條例第 63 條所處理的出租耕地，因市地重劃已不能達成原租賃目的。依第 63 條之 1，何項適當？",
+    "options": [
+      "甲只能繼續照舊承租，不得終止",
+      "甲得終止租約並向出租人請求相當一年租金的補償",
+      "甲只能按公告現值三分之一向政府領取",
+      "任何租客皆可無償取得重劃後整宗土地"
+    ],
+    "answer": 1,
+    "solution": "第 63 條之 1 處理前條以外出租土地，原目的無法達成時允許承租人終止並向出租人請求相當一年租金。土地利用價值只是增減而目的仍能達成時，另有請求調租的規則。",
+    "explanation": "第 63 條之 1 處理前條以外出租土地，原目的無法達成時允許承租人終止並向出租人請求相當一年租金。土地利用價值只是增減而目的仍能達成時，另有請求調租的規則。",
+    "optionExplanations": [
+      "否定了明文可終止的權利。",
+      "正確：對象、支付人與基準皆正確。",
+      "誤用其他出租耕地情形。",
+      "租約救濟不等於移轉所有權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜平均地權條例第 63-1 條（112 年 2 月 8 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060009&flno=63-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-586",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 586,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自辦市地重劃｜分配草案與認可權限",
+    "question": "自辦市地重劃理事會已研擬重劃分配結果草案，擬自行認可結果而不送會員大會，理由是會員大會先前概括授權辦理所有事項。依辦法第 13、14 條，何者正確？",
+    "options": [
+      "草案可由理事會研擬，但認可重劃分配結果為不得以該授權交理事會的會員大會權責",
+      "會員大會只能看工程費，不能認可分配",
+      "理事會得一律自行認可所有分配結果",
+      "監事會應直接以抽籤方式認可分配"
+    ],
+    "answer": 0,
+    "solution": "第 14 條列理事會研擬分配結果草案，第 13 條列會員大會認可結果；同條授權但書明列第十款認可分配不得授權理事會。不能因理事會做出草案就跳過會員大會的實質認可。",
+    "explanation": "第 14 條列理事會研擬分配結果草案，第 13 條列會員大會認可結果；同條授權但書明列第十款認可分配不得授權理事會。不能因理事會做出草案就跳過會員大會的實質認可。",
+    "optionExplanations": [
+      "正確：分開草案製作與認可且辨識授權上限。",
+      "會員大會明列分配認可權責。",
+      "概括授權不能涵蓋明文保留事項。",
+      "監事機關不以抽籤代替認可。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜獎勵土地所有權人辦理市地重劃辦法第 13 條（108 年 4 月 9 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060012&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-587",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 587,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自辦市地重劃｜理事會法定決議門檻",
+    "question": "重劃會現任理事共 8 人，擬就一項理事會職掌投票，無其他例外。在下列出席與同意組合中，哪一組可成立？",
+    "options": [
+      "5 人出席，5 人同意",
+      "6 人出席，4 人同意",
+      "7 人出席，4 人同意",
+      "8 人出席，5 人同意"
+    ],
+    "answer": 1,
+    "solution": "第 14 條理事會決議須至少四分之三理事出席，並獲出席者三分之二以上同意。八人至少六人出席；六人出席需四人同意，七人出席需五人，八人出席則需六人。",
+    "explanation": "第 14 條理事會決議須至少四分之三理事出席，並獲出席者三分之二以上同意。八人至少六人出席；六人出席需四人同意，七人出席需五人，八人出席則需六人。",
+    "optionExplanations": [
+      "五人未達六人的最低出席數。",
+      "正確：6 人出席達門檻，4 人同意恰為三分之二。",
+      "4/7 未達三分之二。",
+      "5/8 未達三分之二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜獎勵土地所有權人辦理市地重劃辦法第 14 條（108 年 4 月 9 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060012&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-588",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 588,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自辦市地重劃｜不設監事會的監察",
+    "question": "某重劃會依法不設監事會。理事長擬因而免除監察理事業務及審核經費收支。依辦法第 15 條，下列何者正確？",
+    "options": [
+      "不設監事會就無監察或審核事項",
+      "理事長可自行決定是否審核自己的經費",
+      "不設監事會時，仍由一位監事行使第 15 條第 1 項所列職權",
+      "所有監察事務改由工程承攬廠商行使"
+    ],
+    "answer": 2,
+    "solution": "第 15 條把機關組織與監察職能區分。不設監事會時明定由監事一人行使職掌，包括審核經費收支與監察理事會執行重劃業務，而非讓監察職能消失或交工程廠商。",
+    "explanation": "第 15 條把機關組織與監察職能區分。不設監事會時明定由監事一人行使職掌，包括審核經費收支與監察理事會執行重劃業務，而非讓監察職能消失或交工程廠商。",
+    "optionExplanations": [
+      "否定職掌與條文明文不符。",
+      "法定監察不由被監察者視興趣自行處理。",
+      "正確：符合不設監事會的代行方式。",
+      "承攬廠商不是監察治理職位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜獎勵土地所有權人辦理市地重劃辦法第 15 條（108 年 4 月 9 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060012&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-589",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 589,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自辦市地重劃｜公告會址與主管機關列席",
+    "question": "重劃會召開理事會。會後行政同仁認為只要在內部系統存檔即可，會議前也不用請主管機關派員。依辦法第 17 條，何者正確？",
+    "options": [
+      "只要理事簽名就完全免對外程序",
+      "僅重劃已完工的理事會才要讓機關列席",
+      "會議紀錄只有存放於銀行才算有效",
+      "召開時應函請地方主管機關派員列席；紀錄送備查、在會址公告並通知相關地主"
+    ],
+    "answer": 3,
+    "solution": "第 17 條分別規定會議召開時的函請列席及議後紀錄程序，涵蓋會員大會和理事會。內網存檔可能有助治理，但不能替代備查、會址公告與通知等法定要求。",
+    "explanation": "第 17 條分別規定會議召開時的函請列席及議後紀錄程序，涵蓋會員大會和理事會。內網存檔可能有助治理，但不能替代備查、會址公告與通知等法定要求。",
+    "optionExplanations": [
+      "簽名不取代法定列席或紀錄程序。",
+      "條文未限完工後會議。",
+      "銀行不是法定紀錄保存程序的替代。",
+      "正確：完整說出本案的會前及會後義務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜獎勵土地所有權人辦理市地重劃辦法第 17 條（108 年 4 月 9 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060012&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-590",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 590,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自辦市地重劃｜重劃範圍審查前的陳述",
+    "question": "會員大會已通過擬辦重劃範圍並向縣政府申請。縣府受理後想僅通知同意地主，不通知登記簿所列的已知他項權利人與其餘地主。依第 20 條，何者正確？",
+    "options": [
+      "應依規定檢送套繪圖，通知全體土地所有權人及已知利害關係人陳述意見，並公告",
+      "會員大會通過後，可省略機關的陳述意見程序",
+      "只有支持申請者享有被通知權",
+      "公告一天即可，不須個別通知"
+    ],
+    "answer": 0,
+    "solution": "第 20 條將重劃會內部審議與地方機關審查分開。機關受理後須通知擬辦範圍內全體地主與已知利害關係人、送地籍套繪圖並依法公告，使未同意者同樣可陳述。",
+    "explanation": "第 20 條將重劃會內部審議與地方機關審查分開。機關受理後須通知擬辦範圍內全體地主與已知利害關係人、送地籍套繪圖並依法公告，使未同意者同樣可陳述。",
+    "optionExplanations": [
+      "正確：通知範圍與行政程序均符合。",
+      "會員大會決議不替代地方機關的通知。",
+      "不是依同意與否挑選通知對象。",
+      "法條並有至少十五日的公告規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜獎勵土地所有權人辦理市地重劃辦法第 20 條（108 年 4 月 9 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060012&flno=20"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-591",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 591,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自辦市地重劃｜公共設施負擔 20% 扣除基礎",
+    "question": "擬自辦重劃範圍 10 公頃，應提供共同負擔公共設施用地原有 2.6 公頃，其中 1 公頃按規定由原公有道路等抵充。只問第 22 條第 1 項首次計算，下一步為何？",
+    "options": [
+      "先抵充後為 1.6/10，不足但條文一律直接核定",
+      "分子剩 1.6、分母剩 9，約 17.8%，未達 20%，應通知重劃會重新調整擬辦範圍",
+      "以抵充前的 2.6/10 比較，26% 足夠",
+      "法規不能扣任何抵充土地，均應再次指定費用"
+    ],
+    "answer": 1,
+    "solution": "第 22 條第一項的分子扣除公有道路等抵充後為 1.6 公頃，分母是整範圍扣同一抵充後的 9 公頃。約 17.8% 低於二成先通知重劃會重調範圍，不能跳到後項。",
+    "explanation": "第 22 條第一項的分子扣除公有道路等抵充後為 1.6 公頃，分母是整範圍扣同一抵充後的 9 公頃。約 17.8% 低於二成先通知重劃會重調範圍，不能跳到後項。",
+    "optionExplanations": [
+      "分母漏扣，且不達先調整而非直接核定。",
+      "正確：分子分母都正確，結論是通知調整。",
+      "使用抵充前比率。",
+      "條文正要求扣除四類抵充地。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜獎勵土地所有權人辦理市地重劃辦法第 22 條（108 年 4 月 9 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060012&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-592",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 592,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自辦市地重劃｜重劃前政府已取得的設施地",
+    "question": "擬自辦重劃範圍內有一筆重劃前政府已取得的公共設施用地。只依辦法第 24 條，不考其他抵充地特例，該筆用地應如何處理？",
+    "options": [
+      "一律拆分為原面積的一半另配他處",
+      "作為普通私地列共同負擔並拍賣",
+      "免納入重劃共同負擔，原位置原面積分配",
+      "由管理公司以受益比例分得新地"
+    ],
+    "answer": 2,
+    "solution": "第 24 條直接處理重劃前政府已取得的公共設施用地，以原位置原面積分配並免納共同負擔。它與第 22 條原公有道路等抵充計算的提問不同，不能只憑公共設施四字就把規則混用。",
+    "explanation": "第 24 條直接處理重劃前政府已取得的公共設施用地，以原位置原面積分配並免納共同負擔。它與第 22 條原公有道路等抵充計算的提問不同，不能只憑公共設施四字就把規則混用。",
+    "optionExplanations": [
+      "換位置與減半皆非本條。",
+      "政府已取得的公共地不當作普通私地分配。",
+      "正確：正確適用特別處理條文。",
+      "管理公司不是該條配置對象。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜獎勵土地所有權人辦理市地重劃辦法第 24 條（108 年 4 月 9 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060012&flno=24"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-593",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 593,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "自辦市地重劃｜同意書撤銷的節點",
+    "question": "地主已簽名同意自辦市地重劃，主管機關尚未核准實施。地主擬在核准前改變決定。依辦法第 26 條，何者符合規定？",
+    "options": [
+      "同意書一經簽章即無任何撤銷機會",
+      "只能向重劃會理事長口頭說，不必向主管機關",
+      "等待重劃竣工後再口頭撤回才有效",
+      "核准實施前得以書面向地方主管機關撤銷同意書，並依規定檢附文件"
+    ],
+    "answer": 3,
+    "solution": "辦法把撤銷界線設在主管機關核准實施之前。欲撤銷應向直轄市、縣（市）主管機關提出書面，檢附文件準用第 26-1 條；不得以只告知理事長替代此程序。",
+    "explanation": "辦法把撤銷界線設在主管機關核准實施之前。欲撤銷應向直轄市、縣（市）主管機關提出書面，檢附文件準用第 26-1 條；不得以只告知理事長替代此程序。",
+    "optionExplanations": [
+      "條文明文保留核准前撤銷。",
+      "口頭對象、方式皆不同。",
+      "明定截止不是竣工。",
+      "正確：符合受理機關、截止點及書面程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜獎勵土地所有權人辦理市地重劃辦法第 26 條（108 年 4 月 9 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060012&flno=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-594",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 594,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程施工查核｜現場與書面優先順序",
+    "question": "公共工程施工查核前，機關已上傳完整的監造與施工紀錄，承辦建議此次全部改查書面、不看現場。只問工程施工查核小組作業辦法第 2 條的查核原則，何者正確？",
+    "options": [
+      "現場查核為主，書面資料審查為輔",
+      "只要上傳完整，所有查核一律書面即可",
+      "受查機關有權單方決定全面免現場",
+      "書面永遠不得作為任何輔助證據"
+    ],
+    "answer": 0,
+    "solution": "第 2 條不是二擇一，而是指定現場查核為主並用書面資料輔助，依品質管理制度、法令與契約及參考基準檢核品質與進度。現場與文件可用於互相對照，不宜只憑齊件判定。",
+    "explanation": "第 2 條不是二擇一，而是指定現場查核為主並用書面資料輔助，依品質管理制度、法令與契約及參考基準檢核品質與進度。現場與文件可用於互相對照，不宜只憑齊件判定。",
+    "optionExplanations": [
+      "正確：符合主從及互證觀念。",
+      "資料完備不是免現勘的普遍條件。",
+      "受查者不能自行改變查核原則。",
+      "書面仍有輔助用途。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜工程施工查核小組作業辦法第 2 條（112 年 8 月 9 日修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070080&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-595",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 595,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程施工查核｜三層品質責任的辨識",
+    "question": "查核小組查出三筆制度缺失：甲未保存監造計畫審查紀錄；乙未依其程序執行施工抽查；丙未在品質計畫建立不合格品管制。按辦法第 3 條的主要查核項目，哪種角色配對正確？",
+    "options": [
+      "甲廠商、乙機關、丙監造單位",
+      "甲機關、乙監造單位、丙廠商",
+      "甲監造單位、乙廠商、丙機關",
+      "三件皆只能歸施工廠商"
+    ],
+    "answer": 1,
+    "solution": "第 3 條的三層架構分別是機關之督導、監造之抽查與廠商的自主品質計畫。機關審查監造計畫，監造執行施工抽查，廠商依品質計畫管制不合格品。",
+    "explanation": "第 3 條的三層架構分別是機關之督導、監造之抽查與廠商的自主品質計畫。機關審查監造計畫，監造執行施工抽查，廠商依品質計畫管制不合格品。",
+    "optionExplanations": [
+      "三種責任皆錯置。",
+      "正確：三項分別符合相應的查核對象。",
+      "把外部督導與自主品管互換。",
+      "不應由施工廠商承接所有制度責任。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜工程施工查核小組作業辦法第 3 條（112 年 8 月 9 日修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070080&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-596",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 596,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程施工查核｜規模年度樣本與預算基礎",
+    "question": "某查核小組當年度所屬有 17 件預算均達 5,000 萬元的工程標案；其中 3 件決標價低於 5,000 萬元。題設無調整核准，僅問依辦法第 4 條該規模的件數。何者正確？",
+    "options": [
+      "僅查核決標價達門檻的 14 件",
+      "只須抽 10%，約 2 件",
+      "按預算金額分組，該規模現有不足 20 件時 17 件應全數查核",
+      "因少於 20 件所以一件也不必查核"
+    ],
+    "answer": 2,
+    "solution": "第 4 條同時有整體比例及規模別件數。5,000 萬元以上標案，年執行未達二十件時全數查核；金額指預算，不以決標價降低而移出原規模。",
+    "explanation": "第 4 條同時有整體比例及規模別件數。5,000 萬元以上標案，年執行未達二十件時全數查核；金額指預算，不以決標價降低而移出原規模。",
+    "optionExplanations": [
+      "錯把決標價當適用基礎。",
+      "整體比例不取代明列的規模別全查。",
+      "正確：17 件全數且使用正確金額定義。",
+      "不足件數反而觸發全查，而非免查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜工程施工查核小組作業辦法第 4 條（112 年 8 月 9 日修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070080&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-597",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 597,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程施工查核｜不預先通知與人員辨識",
+    "question": "查核委員依計畫不預先通知到工地查核，承辦以為不預告就可不出示任何文件。只依辦法第 5 條，何者正確？",
+    "options": [
+      "既未預先通知，整個查核一律無效",
+      "未預先通知，所以委員不用出示身分及相關文件",
+      "查核一定要由廠商先發邀請函",
+      "得不預先通知，但委員赴工地時仍應主動出示查核小組書面通知及相關證明文件"
+    ],
+    "answer": 3,
+    "solution": "第 5 條分開行前是否預告與到場身分辨識。依法可突擊赴工地，但到場仍有主動出示書面通知與證明文件的義務，不能將無預告等同無證明。 兩者應分別核對。",
+    "explanation": "第 5 條分開行前是否預告與到場身分辨識。依法可突擊赴工地，但到場仍有主動出示書面通知與證明文件的義務，不能將無預告等同無證明。 兩者應分別核對。",
+    "optionExplanations": [
+      "條文明定可不預先通知。",
+      "不預告不消滅到場出示義務。",
+      "查核不是由被查廠商邀約才得辦。",
+      "正確：同時符合法定兩個時點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜工程施工查核小組作業辦法第 5 條（112 年 8 月 9 日修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070080&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-598",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 598,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程施工查核｜契約未列拆驗費用",
+    "question": "查核小組通知針對指定工項依法辦理拆驗，結果證實符合契約。契約沒有拆驗費用負擔條款。依辦法第 6 條，該筆費用由誰負擔？",
+    "options": [
+      "由機關負擔；契約未定時按拆驗是否合約分流",
+      "只要是施工項目，一律由廠商自行負擔",
+      "由提供採樣試驗室免費吸收",
+      "由現場監造人個人固定負擔"
+    ],
+    "answer": 0,
+    "solution": "第 6 條以契約規定優先；無規定時符合契約由機關負擔，不符才由廠商負擔。判斷費用不能只看誰施作或誰提出拆驗，還要看契約是否約定與驗證結果。",
+    "explanation": "第 6 條以契約規定優先；無規定時符合契約由機關負擔，不符才由廠商負擔。判斷費用不能只看誰施作或誰提出拆驗，還要看契約是否約定與驗證結果。",
+    "optionExplanations": [
+      "正確：本案契約無約定且結果合格，法定負擔人正確。",
+      "漏掉結果合約時的機關負擔。",
+      "試驗機構提供服務不必然免費。",
+      "監造人在此不是法定負擔對象。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜工程施工查核小組作業辦法第 6 條（112 年 8 月 9 日修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070080&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-599",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 599,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程施工查核｜平均評分四捨五入後分等",
+    "question": "四位委員評分 88、89、90、91 分；題設沒有依法應直接列丙等的情形。依作業辦法第 7 條，本案最後等第為何？",
+    "options": [
+      "甲等，因原始平均 89.5 未達 90",
+      "優等，因平均 89.5 四捨五入為 90",
+      "乙等，因需刪掉最高分再平均",
+      "丙等，因不是每位委員都給 90 分以上"
+    ],
+    "answer": 1,
+    "solution": "四評分合計 358，平均 89.5 分。第 7 條不以小數值直接判等，是四捨五入後取整數 90 分，達優等。題設排除必列丙等的法定情形，不能另行刪除個別評分。",
+    "explanation": "四評分合計 358，平均 89.5 分。第 7 條不以小數值直接判等，是四捨五入後取整數 90 分，達優等。題設排除必列丙等的法定情形，不能另行刪除個別評分。",
+    "optionExplanations": [
+      "未依規定先將平均取整數。",
+      "正確：正確計算順序及等第。",
+      "沒有刪最高分的題設或法規依據。",
+      "制度以平均整數分，不要求每位均達 90。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜工程施工查核小組作業辦法第 7 條（112 年 8 月 9 日修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070080&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-600",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 600,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程施工查核｜原始高分與試驗否決",
+    "question": "混凝土結構物施工查核原始平均 86 分，鑽心試體結果尚待確認；後續按適用標準判定不合格。依辦法第 8 條，本案應如何通知與評等？",
+    "options": [
+      "立即按 86 分發甲等，報告後不影響",
+      "先暫列優等，等廠商下月申報再處理",
+      "應待試驗完成再通知；不合格時以 69 分計、列丙等",
+      "仍可用 86 分，因三分之二委員同意便可免試驗門檻"
+    ],
+    "answer": 2,
+    "solution": "第 8 條對明列不合格情形採強行丙等。原查核成績達 70 分以上，須等試驗結果判定完成再通知；結果不合格時以 69 分計，不能用其他高分平均抵銷。",
+    "explanation": "第 8 條對明列不合格情形採強行丙等。原查核成績達 70 分以上，須等試驗結果判定完成再通知；結果不合格時以 69 分計，不能用其他高分平均抵銷。",
+    "optionExplanations": [
+      "原分較高仍須待結果。",
+      "未合格判定前不能先任意定等。",
+      "正確：完成通知時點、分數、等第的全部條件。",
+      "法定丙等事由不以委員票數高低替代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜工程施工查核小組作業辦法第 8 條（112 年 8 月 9 日修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070080&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-601",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 601,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程施工查核｜改善證據與備查",
+    "question": "查核小組發現施工缺失，機關口頭通知廠商改善，擬只留完工後照片而不再審查或報備。依辦法第 9 條，何者正確？",
+    "options": [
+      "維持口頭催告，查核小組既已到場即無後續",
+      "只給廠商改善，不用督促監造",
+      "只有改完後拍照即可，前中不需留存",
+      "機關督促監造及廠商限期改善，改善前、中、後拍照留存；須檢討改善者審妥後報查核小組備查"
+    ],
+    "answer": 3,
+    "solution": "第 9 條的缺失閉合包含期限、督促對象、過程照片與後續審查。對應改善前、中、後的記錄，可確認位置與措施，應檢討改善者仍要在期限內完成並報備查。",
+    "explanation": "第 9 條的缺失閉合包含期限、督促對象、過程照片與後續審查。對應改善前、中、後的記錄，可確認位置與措施，應檢討改善者仍要在期限內完成並報備查。",
+    "optionExplanations": [
+      "查核發現缺失正是啟動後續流程。",
+      "機關應督促監造單位及廠商。",
+      "不符合三階段留證規定。",
+      "正確：符合追蹤與審妥備查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜工程施工查核小組作業辦法第 9 條（112 年 8 月 9 日修正）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070080&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-602",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 602,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地徵收｜協議價購及未達成紀錄",
+    "question": "某市需用土地，題設無公共安全急需的法定例外，欲直接申請徵收；承辦認為可先核准徵收再與地主談。依土地徵收條例第 11 條，何者正確？",
+    "options": [
+      "應先依市價協議價購或以其他方式取得；未能達成時應記明理由，且不能以其他方式取得始得申請徵收",
+      "徵收應先於任何協議",
+      "協議價格應一律等於公告土地現值，不看正常交易",
+      "協議未成的理由永遠不必書面記載"
+    ],
+    "answer": 0,
+    "solution": "第 11 條設協議價購或其他取得途徑為一般前置程序，協議依正常交易市價，內容與結果須書面。若拒絕參與或開會未達成，且其他方式無法取得，始依條例申請，並記明未達理由。",
+    "explanation": "第 11 條設協議價購或其他取得途徑為一般前置程序，協議依正常交易市價，內容與結果須書面。若拒絕參與或開會未達成，且其他方式無法取得，始依條例申請，並記明未達理由。",
+    "optionExplanations": [
+      "正確：完整呈現順序、查價依據及申請前提。",
+      "前置協議與核准徵收被顛倒。",
+      "市價不是規定一律等於公告現值。",
+      "與協議結果及理由書面要求不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜土地徵收條例第 11 條（101 年 1 月 4 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060058&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-603",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 603,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地徵收｜圍障土地勘測的預先通知",
+    "question": "依法協議不成後，需用土地人為申請徵收，洽請地方主管機關會同到有圍障的私地勘測；不涉及移除障礙。只問土地徵收條例第 12 條，何者正確？",
+    "options": [
+      "有會同人員即免通知，因私地經公告",
+      "應在七日前通知所有權人、占有人、使用人或管理人",
+      "勘測後七日內再通知",
+      "必須等徵收補償費給付完畢才能勘測"
+    ],
+    "answer": 1,
+    "solution": "第 12 條允許協議不成後為申請徵收而會同勘測，但進入建築物或有圍障土地明定七日前通知。題設只考這個前置時點，不能借用都計勘查規則中不同的文字。",
+    "explanation": "第 12 條允許協議不成後為申請徵收而會同勘測，但進入建築物或有圍障土地明定七日前通知。題設只考這個前置時點，不能借用都計勘查規則中不同的文字。",
+    "optionExplanations": [
+      "會同不能取代通知。",
+      "正確：屬明定七日前通知的場所。",
+      "時點由事前誤改事後。",
+      "勘測原是申請徵收前可能需要的工作。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜土地徵收條例第 12 條（101 年 1 月 4 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060058&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-604",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 604,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地徵收｜競合取得與性質優先",
+    "question": "兩需用土地人申請徵收同一土地，乙先送件，但中央機關確認甲提出的事業性質較重。只依土地徵收條例第 16 條，何者正確？",
+    "options": [
+      "乙永遠因較早送件優先，無須比事業性質",
+      "依兩者出價較高者核定，不比較事業",
+      "先按事業性質輕重，性質相同才比較申請先後",
+      "有兩件申請便依法不得徵收該地"
+    ],
+    "answer": 2,
+    "solution": "第 16 條採兩層排序：同一土地有兩個以上申請時先比較興辦事業性質輕重；若相同才比申請先後。乙時間在前只能在性質相同的層次發揮，不當然取得優先。",
+    "explanation": "第 16 條採兩層排序：同一土地有兩個以上申請時先比較興辦事業性質輕重；若相同才比申請先後。乙時間在前只能在性質相同的層次發揮，不當然取得優先。",
+    "optionExplanations": [
+      "跳過首要的事業性質衡量。",
+      "條文不是競標出價程序。",
+      "正確：符合兩層核定原則。",
+      "制度已有競合規則，不必全數排除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜土地徵收條例第 16 條（101 年 1 月 4 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060058&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-605",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 605,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地徵收｜核准後公告與個別通知",
+    "question": "中央核准徵收案後，地方主管機關已收到核准通知。承辦認為只要網站公告，不須通知地上建物所有權人或他項權利人。只依第 18 條，何者正確？",
+    "options": [
+      "只要公告，不須書面通知權利人",
+      "只通知土地所有權人，公告可省略",
+      "由需用土地人替代地方機關且只公告七日",
+      "地方主管機關應公告三十日，並以書面通知法定所有權人與他項權利人"
+    ],
+    "answer": 3,
+    "solution": "第 18 條把公告與個別書面通知列為並行義務，公告期間三十日，書面通知對象包括土地或土地改良物所有人及他項權利人。中央作核准，地方接手公告及通知。",
+    "explanation": "第 18 條把公告與個別書面通知列為並行義務，公告期間三十日，書面通知對象包括土地或土地改良物所有人及他項權利人。中央作核准，地方接手公告及通知。",
+    "optionExplanations": [
+      "一項不能替代另一項。",
+      "亦須公告及通知其他法定對象。",
+      "義務機關與公告期限皆不合。",
+      "正確：對應雙重義務及三十日期間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜土地徵收條例第 18 條（101 年 1 月 4 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060058&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-606",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 606,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地徵收｜公告事項與補償價額爭議的時鐘",
+    "question": "地主既認為徵收公告的權利人名單有誤，又不同意徵收補償價額。只依土地徵收條例第 22 條第 1、2 項，兩種異議期限何者正確？",
+    "options": [
+      "公告事項於公告期間內；補償價額於公告期間屆滿次日起三十日內",
+      "兩者一律從公告首日起五日內",
+      "公告事項需等期滿，補償價額反須在公告期前",
+      "兩類都沒有書面異議期間限制"
+    ],
+    "answer": 0,
+    "solution": "第 22 條須先辨認爭議標的，再分別起算。公告事項的書面異議窗口在公告期間；補償價額的書面異議窗口則是公告期滿次日起三十日。兩者皆向該管地方主管機關。",
+    "explanation": "第 22 條須先辨認爭議標的，再分別起算。公告事項的書面異議窗口在公告期間；補償價額的書面異議窗口則是公告期滿次日起三十日。兩者皆向該管地方主管機關。",
+    "optionExplanations": [
+      "正確：兩種時鐘及先後正確。",
+      "無一律五日的規定。",
+      "顛倒兩類程序，還誤提前至公告前。",
+      "條文明定期間、書面形式及受理單位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜土地徵收條例第 22 條（101 年 1 月 4 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060058&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-607",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 607,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "土地徵收｜執行前原使用與付款完成",
+    "question": "某土地已核准徵收、公告期滿，但補償費尚未發給完竣，也不符合第 27 條但書。僅依第 21 條，原土地所有權人的從來使用如何處理？",
+    "options": [
+      "公告期滿即必須停止原使用，不論補償是否完成",
+      "補償費未發給完竣前得繼續從來使用，權利義務在補償發給完竣時終止",
+      "可在補償前任意新增建築或變更地形",
+      "只要收到政府函就視為全部補償已支付"
+    ],
+    "answer": 1,
+    "solution": "第 21 條以補償費發給完竣為原權利義務的終止點，未發給前在無第 27 條但書情形可繼續從來使用。『從來使用』是延續原狀，不是授權在公告後新建或改地形。",
+    "explanation": "第 21 條以補償費發給完竣為原權利義務的終止點，未發給前在無第 27 條但書情形可繼續從來使用。『從來使用』是延續原狀，不是授權在公告後新建或改地形。",
+    "optionExplanations": [
+      "公告期滿不等於付款完成。",
+      "正確：正確抓到使用界線及終止的時點。",
+      "從來使用不包含所述新增行為。",
+      "函文收受與實際依法發給完竣不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜土地徵收條例第 21 條（101 年 1 月 4 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060058&flno=21"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
