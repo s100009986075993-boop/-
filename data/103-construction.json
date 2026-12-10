@@ -499,7 +499,7 @@
     "id": "103-construction-08",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造材料",
     "question": "一般鋼材在下列何種溫度時,鋼材的抗拉強度約略減半?",
     "options": [
       "300°C",
@@ -519,7 +519,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -530,13 +530,48 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 8 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼材受熱的強度折減",
+    "explanationSummary": "官方選500°C，屬數百度高溫下強度顯著衰減的粗略印象，不能當成通用的精確折減溫度。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "考選部更正表採B。建研所舉高溫鋼筋試驗曲線，500°C約保有60%、700°C約20%，在題示選項中500°C最接近約一半；這只能示範趨勢。結構鋼實測也呈現約500–600°C附近轉入明顯折減、隨牌號與受熱條件變動；抗拉極限、降伏、彈性模數及冷卻後殘存強度是不同指標。",
+    "optionExplanations": [
+      "300°C通常還沒進入該題所述約半數的高溫折減區間，具體曲線仍隨材料不同。",
+      "依本題選500°C；資料曲線的折減係數不一定正好0.50。",
+      "700°C時多數普通材料通常已比約一半折減更多，不能把它當成本題指定尺度。",
+      "900°C的高溫折減一般已非常顯著，並非約一半的粗略選項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "考選部103年建築構造與施工原題",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=801&code=103170&q=1&s=0103&t=Q#page=2"
+      },
+      {
+        "title": "建研所《實尺寸鋼構屋之混凝土鋼承板火害下承重行為研究》圖2.5",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=5a%2Bm5bC65a%2B46Yu85qeL5bGL5LmL5re35Yed5Zyf6Yu85om%2F5p2%2F54Gr5a6z5LiL5om%2F6YeN6KGM54K656CU56m2LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yNjA0LzE0ODc2NjIyNTJ4ZmQzZDkucGRm#page=22"
+      },
+      {
+        "title": "美國NIST結構鋼溫度模型與實測",
+        "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1907.pdf#page=40"
+      }
+    ]
   },
   {
     "id": "103-construction-09",
@@ -1674,7 +1709,7 @@
     "id": "103-construction-25",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "大地工程",
     "question": "有關建築物基礎之設計,下列敘述何者錯誤?",
     "options": [
       "構造物之基礎須在地面冰凍線以下",
@@ -1694,7 +1729,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1705,13 +1740,48 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "樁端與樁周摩擦的安全係數",
+    "explanationSummary": "考選部選C。103年適用的90年版規範，在公式推估的相同載重條件，樁端與樁周採相同係數。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "90年版表5.3所示，垂直承載若由公式推估，平時樁周與樁端皆3.0，地震時皆2.0；載重試驗的總體係數則另列。112年修訂版自113年1月1日生效已更新係數制度，不可把90年數值當現行通則。樁端與樁周是承載組成，不是按樁名套固定大小關係。",
+    "optionExplanations": [
+      "在具有季節性凍土的地區，基腳原則上須考慮凍結深度與凍脹；不把冰凍線說成所有臺灣基地一律存在。",
+      "按當時經驗，淺基礎與樁基礎可能採不同係數；工程仍應按承載推估及規範表，不能只憑型式做普遍排序。",
+      "錯。依題時90年版的同一支承力推估方法，平時端承與周面摩擦俱3.0，無端承必較高的規定。",
+      "混用深淺基礎或不同工法時剛度與沉陷可能不同，須檢核差異沉陷及接合處變形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 4,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《建築物基礎構造設計規範》90及112年版與施行日",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      },
+      {
+        "title": "臺北市捷運局叢書表3-1-2，轉列90年規範安全係數",
+        "url": "https://ebook.dorts.gov.taipei/ebook/no5/files/basic-html/page70.html"
+      },
+      {
+        "title": "國土署《建築技術規則建築構造編》第78條均勻沉陷、第90條樁承載",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6174"
+      }
+    ]
   },
   {
     "id": "103-construction-26",
@@ -4788,7 +4858,7 @@
     "id": "103-construction-69",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "大地工程",
     "question": "有關建築物地下連續壁之敘述,下列何者錯誤?",
     "options": [
       "壁體必須有側向支撑",
@@ -4808,7 +4878,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4819,13 +4889,48 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下連續壁的壁體支撐與滲流",
+    "explanationSummary": "依考選部A。連續壁可有經設計的懸臂開挖階段，是否須當期架設側向支撐須由設計決定。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "連續壁承受土水壓時，可由壁體入土後的被動土壓、側撐、錨定或永久樓板等形成抵抗。不能只因考古題選A就省略支撐；應分階段檢核變形、抗隆起、管湧、壁趾嵌入與鄰房沉陷。B、C、D較像常見的封閉型止水配置與目標，務必注意D的「可確保」並非實務保證。",
+    "optionExplanations": [
+      "A是考選部採定的錯誤敘述。「必須」設外加側向支撐並非所有工況；懸臂須事先驗算土層與壁體，不能把這項例外當現場免支撐許可。",
+      "要用閉合圍幕包住開挖區並控制側滲時，封閉很重要；連續壁作為單側擋土或部分截水時並非所有工程都一定閉合。",
+      "嵌入低透水層有助減少壁底繞流，但不能單靠這項確保結構、滲流與鄰房安全。",
+      "不在外側降水常能減少周邊因水位下降的沉陷風險；壁變形、縫漏與地層沉陷還需獨立驗算監測。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 11,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部《建築物基礎構造設計規範》開挖章，官方版本",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/962"
+      },
+      {
+        "title": "內政部建研所《山坡地社區開發邊坡穩定工法技術現況調查與分析》連續壁",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC82My8xNDQ3OTI5NzY1MS5wZGY%3D#page=38"
+      },
+      {
+        "title": "行政院《臺鐵桃園段高架化建設計畫》擋土與鄰房保護",
+        "url": "https://www.ey.gov.tw/File/3CD8814A017B3BC6#page=109"
+      }
+    ]
   },
   {
     "id": "103-construction-70",

@@ -980,7 +980,7 @@
     "id": "114-construction-15",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建材與環境效益",
     "question": "下列有關再生綠建材產品之CO2 減量效果何者最佳?",
     "options": [
       "水泥瓦",
@@ -1008,7 +1008,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第15題答C或D或CD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1019,13 +1019,44 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "每噸減碳、整體減碳與官方複選",
+    "explanationSummary": "官方更正接受 C、D 或 CD。碳減量排名取決於功能單位、基準產品與研究範圍，不宜背成材料固定排名。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "以建研所《結合 ESG 強化再生綠建材推廣應用》表 2-7 的特定情境為例，每噸減量估算裡陶瓷面磚 55.68、石膏板 12.8、透水性混凝土地磚 3.58 kgCO₂e；水泥瓦該表沒有產出資料。這不是考選部採計 C/D 的唯一依據，卻能說明未交代年份、替代原料與系統邊界時不能斷言哪種永遠最高。回收比率、廢棄物重量及 CO₂e 是不同指標。",
+    "optionExplanations": [
+      "A：水泥瓦有再生配比標準，但不能用零產出資料推論其減碳為零或最大。",
+      "B：在該研究特定每噸基準中高於 C、D，但並非本題最終給分選項。",
+      "C：石膏板可用副產石膏替代原料，且依更正可單選得分。",
+      "D：透水磚可用再生粒料替代砂礫，且依更正單選得分；與 C 同選也給分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所｜結合 ESG 強化再生綠建材推廣應用，表 2-7",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/315778/2c9fff94-7f18-4aee-b0cb-ab412f4f4fa1.pdf#page=105"
+      },
+      {
+        "title": "內政部建研所｜再生綠建材評定基準",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/280285/87865001-d0c7-4bf4-8b21-63dc000973d9.pdf#page=73"
+      }
+    ]
   },
   {
     "id": "114-construction-16",

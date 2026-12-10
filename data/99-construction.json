@@ -3546,7 +3546,7 @@
     "id": "99-construction-52",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "混凝土所使用之骨材中若含有黏土,會造成混凝土何種現象?",
     "options": [
       "減少混凝土之坍度",
@@ -3566,7 +3566,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3577,13 +3577,44 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 52 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "粒料黏土污染與混凝土體積穩定",
+    "explanationSummary": "膨脹性黏土顆粒能吸水膨潤，反覆濕乾會造成體積變動，增加局部裂紋風險。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "官方標準D且無更正。污染層會改變骨材與水泥漿的界面，含膨脹性礦物時尤其不能忽略吸水後的體積變化；實際效應看礦物、含量、含水、配比與養護。絕非所有黏土均膨脹相同，也不是把黏土污染和粉碎黏土燒成合格輕質骨材混為一談。",
+    "optionExplanations": [
+      "相同用水量下，黏土吸水可使拌合性下降甚至降低坍度；但受用水、外加劑、黏土種類影響，不是題目最佳代表性耐久病害。",
+      "骨材包泥不會可靠提高混凝土強度，反而容易損害粒料和漿體間握裹。",
+      "泥污染不會自動增加水密性；不良界面與裂紋可能降低耐久性。",
+      "正確。膨脹性礦物的含水與體積變動可能誘發局部裂紋。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 5,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "粗骨材含蒙脫石對早齡混凝土力學與收縮的實驗研究",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214509522002674"
+      },
+      {
+        "title": "Fournari與Ioannou之碎細粒料實測與礦物分析",
+        "url": "https://www.mdpi.com/2075-163X/9/2/86"
+      }
+    ]
   },
   {
     "id": "99-construction-53",
@@ -5001,7 +5032,7 @@
     "id": "99-construction-73",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造材料",
     "question": "關於「耐候鋼」的敘述,下列何者正確?",
     "options": [
       "又稱「不銹鋼」",
@@ -5021,7 +5052,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -5032,13 +5063,44 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐候鋼保護鏽層與塗裝條件",
+    "explanationSummary": "耐候鋼可在合適乾濕循環環境形成緻密的保護性鏽層；並非鋼面完全不會氧化。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "考選部採B，無更正。B應理解為適當暴露條件下可採免漆設計，不等於沿海高鹽、長期潮濕或積水處也可直接免塗裝。C與合金設計確有重疊，現行耐候鋼牌號可含Cu、Cr、Ni等；不能把C解成冶金上完全錯誤，只能說考選部未採選。",
+    "optionExplanations": [
+      "耐候低合金鋼與不銹鋼為不同材料類別，耐蝕機制、成分門檻不同。",
+      "官方答案。合宜環境可由保護鏽層減緩後續腐蝕，免漆不是任何環境的保證。",
+      "有事實成分：典型耐候鋼合金元素依牌號而異，確有銅、鉻或鎳；不是本題採定答案。",
+      "硫含量是化學成分的限制項；不能用提高硫含量作為改善鋼材焊接性的通則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA《Uncoated Weathering Steel in Structures》",
+        "url": "https://www.fhwa.dot.gov/bridge/t514022.cfm"
+      },
+      {
+        "title": "日本製鐵 COR-TEN 各牌號化學成分（英語型錄）",
+        "url": "https://www.nipponsteel.com/product/catalog_download/pdf/A006en.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "99-construction-74",

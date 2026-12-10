@@ -2593,7 +2593,7 @@
     "id": "112-structure-39",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "永續結構材料",
     "question": "下列建築材料當中,何者最不符合永續綠建材的概念?",
     "options": [
       "複合木材(如:木塑材)",
@@ -2612,7 +2612,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2623,13 +2623,44 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "環境衝擊要按相同功能及生命週期比較",
+    "explanationSummary": "官方選 C。這不是鋼筋混凝土在所有工程一定最不永續，也不是只靠能回收就能決定排序。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "題目可從傳統鋼筋混凝土同時含水泥熟料及鋼筋、不可隨意拆開重複使用來理解考點。真正的材料比較則要用相同承載功能、跨距與壽命，核算熟料比例、鋼材來源、材料量、運輸、維護及拆解去向。已有按相同框架配置對比混凝土、鋼與木材的研究，結果也依方案和假設改變，不能把官答當選材定律。",
+    "optionExplanations": [
+      "A：木塑再生料可有資源效益；聚合物、添加劑及末端處理仍需納入。",
+      "B：鋼材可以回收，能源來源與製程仍會影響排碳。",
+      "C：是本題採認的選項；水泥製造、用料與材料分離是需要留意的環境因素。",
+      "D：砌石耐用，未必在採掘、加工、運輸距離很長時就低碳。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Journal of Industrial Ecology｜相同配置鋼、混凝土、工程木結構全生命週期隱含碳研究",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jiec.13139"
+      },
+      {
+        "title": "英國皇家特許測量師學會｜全生命週期碳評估的功能單位與邊界",
+        "url": "https://www.rics.org/content/dam/ricsglobal/documents/standards/whole_life_carbon_assessment_for_the_built_environment_1st_edition_rics.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "112-structure-40",

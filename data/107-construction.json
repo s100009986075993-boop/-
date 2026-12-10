@@ -946,7 +946,7 @@
     "id": "107-construction-14",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗與玻璃",
     "question": "有關玻璃之敘述,下列何者正確?",
     "options": [
       "在製造的過程中將平板玻璃強化後得到的強化玻璃,製成後再整批加工切割需要的大小形狀",
@@ -966,7 +966,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -977,13 +977,48 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "強化、膠合、複層與鐵絲網玻璃",
+    "explanationSummary": "官方採 D，類比的是網絲對破裂碎片的拘束，不是玻璃有鋼筋混凝土的力學或防撞性能。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "強化玻璃的切割鑽孔在熱處理前完成，熱處理後再切會破壞應力平衡。膠合玻璃有中間膜，但玻璃不必全用強化玻璃。複層玻璃的密封腔內若結露，須查密封失效或水氣，不能以正常室內外溫差概括；可及表面結露可以清理。鐵絲網能拘束破裂碎片，但不可由有網絲推定符合安全玻璃的耐衝擊等級。",
+    "optionExplanations": [
+      "應先完成尺寸及孔洞加工，再送強化。",
+      "一般膠合玻璃可由退火、熱強化或強化等玻璃組成。",
+      "須分清腔內與可及表面的結露；室內外溫濕差不表示密封腔必然進水。",
+      "取其有網絲拘束碎片的類比；不表示網絲等同鋼筋受力，亦不保證防撞。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 2,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Pilkington：製造商玻璃詞彙與產品定義",
+        "url": "https://www.pilkington.com/en-us/united-states-and-canada/knowledge-hub-selection/architectural-and-technical-glass-knowledge-hub/glassary"
+      },
+      {
+        "title": "Pilkington：熱強化玻璃產品與加工",
+        "url": "https://www.pilkington.com/en-GB/gbl/architectural-and-technical-glass/product-categories/safety-and-security/pilkington-toughened-glass"
+      },
+      {
+        "title": "Pilkington：複層玻璃與結露常見問題",
+        "url": "https://www.pilkington.com/en/gbl/architectural-and-technical-glass/glass-applications/window/window-faqs"
+      }
+    ]
   },
   {
     "id": "107-construction-15",

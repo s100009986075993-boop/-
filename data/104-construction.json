@@ -739,7 +739,7 @@
     "id": "104-construction-12",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "Low-E 複層玻璃具有何種複層清玻璃所無的性能?",
     "options": [
       "抗熱的傳導率",
@@ -759,7 +759,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -770,13 +770,48 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "低輻射複層玻璃的波段性能",
+    "explanationSummary": "本題採B；許多Low-E產品可增加紫外線的衰減，但不能理解為普通清玻璃對紫外線完全沒有阻擋。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "考選部更正表仍採B。低放射率鍍膜的定義特徵是減少長波紅外輻射交換；有些複層鍍膜產品另外降低紫外線穿透，須看光譜和疊層實測。清玻璃也衰減部分波長，不應按題目「無」字解讀為零防護；隔熱用U值、可見光穿透與隔音各是不同測量。",
+    "optionExplanations": [
+      "兩種複層玻璃都對傳導有熱阻；Low-E主要減少輻射交換，整體U值可同時受中空層及氣體影響。",
+      "依本題官方答案，部分低輻射產品比同構造未鍍膜清玻璃更能衰減紫外線，但不是Low-E的充要條件。",
+      "兩者都會透射、反射並吸收部分可見光，通量差異取決於材料，不能說只有Low-E會衰減。",
+      "隔音取決於厚度、層間距、膠膜及氣密等，並非Low-E薄鍍膜所獨有的性能。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所玻璃貼膜與複層玻璃光熱實測",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=214333"
+      },
+      {
+        "title": "Vitro Architectural Glass 低放射鍍膜及紫外線性能",
+        "url": "https://glassed.vitroglazings.com/faqs"
+      },
+      {
+        "title": "Vitro 複層產品資料各波段透射率",
+        "url": "https://www.vitroglazings.com/media/ifopxngu/tech_doc_148.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "104-construction-13",
@@ -3143,7 +3178,7 @@
     "id": "104-construction-46",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "有關建築用石材,下列敘述何者錯誤?",
     "options": [
       "石灰華(Travertine)可歸類為石灰石,因屬水成岩,耐酸性弱,且為多孔質,不適合用於多雨地區的室外",
@@ -3163,7 +3198,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3174,13 +3209,44 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "石灰華、大理岩與花崗岩分類",
+    "explanationSummary": "花崗岩是岩漿在地下冷卻結晶的火成岩，常用於檯面不會把它變成沉積岩。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "官方更正表採D。石灰華是碳酸鈣沉積物一類；地質學上的大理岩是變質碳酸鹽岩，碳酸鹽受弱酸侵蝕。C把蛇紋岩俗作的商業綠色石材稱呼等同於地質大理岩，不能照單全收；A、B的戶外適用性也須按耐候試驗和細部，而非選項絕對語氣。",
+    "optionExplanations": [
+      "石灰華屬碳酸鹽沉積岩，常具孔洞；戶外使用應查孔隙、耐候及排水，不是只憑名稱即禁止。",
+      "大理岩的碳酸鹽會遇弱酸溶蝕，但長黑斑可能另含沉積污染，能否作外牆不能一概而論。",
+      "蛇紋岩（Serpentinite）與大理岩是不同岩石，商業材料名稱不等於岩石分類；適用性應看礦物、吸水及耐候試驗。",
+      "官方D。花崗岩的火成岩分類非常明確，「水成岩」錯誤，與其常見檯面用途無關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 8,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部地礦中心：岩石分類與大理岩",
+        "url": "https://www.gsmma.gov.tw/nss/p/I001k"
+      },
+      {
+        "title": "USGS：石灰岩與大理岩對弱酸的反應",
+        "url": "https://pubs.usgs.gov/gip/acidrain/3.html"
+      }
+    ]
   },
   {
     "id": "104-construction-47",

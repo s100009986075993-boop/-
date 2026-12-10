@@ -208,7 +208,7 @@
     "id": "97-environment-04",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "消防設備",
     "question": "關於消防設備,下列敘述何者錯誤?",
     "options": [
       "泡沫滅火設備於電氣室、鍋爐室等場所不適合設置",
@@ -228,7 +228,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -239,13 +239,44 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "考期飛機修理廠：泡沫與乾粉",
+    "explanationSummary": "官方錯誤項 D。考期消防設備標準對達規模的飛機修理廠、飛機庫，並未把水霧列成該欄可選設備。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "民國 97 年《各類場所消防安全設備設置標準》第 18 條舊表，飛機修理廠或飛機庫樓地板面積達 200 m² 時列泡沫或乾粉，不列水霧。水霧確是以細水滴抑制火勢，但原理不能取代場所法規。CO₂不留水漬或粉末，另有窒息危害；含溴海龍類則主要因臭氧消耗受國際管制，也可有高暖化潛勢。",
+    "optionExplanations": [
+      "A：一般泡沫不適合帶電設備；鍋爐房等仍需按油料、帶電狀態及場所標準選擇，不能推為一律禁用。",
+      "B：二氧化碳氣體滅火通常不留泡沫或粉末；人員暴露安全須另檢討。",
+      "C：傳統海龍受到限制，核心原因是平流層臭氧破壞；不同成分的暖化潛勢另行討論。",
+      "D：細水滴原理正確，但本題所指飛機修理廠不在當年表內的水霧欄。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 1,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜民國97年各類場所消防安全設備設置標準第18條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0120029&lnndate=20080515&lser=001#18"
+      },
+      {
+        "title": "美國環保署｜海龍及消耗臭氧物質的臭氧量與暖化潛勢",
+        "url": "https://www.epa.gov/ozone-layer-protection/ozone-depleting-substances"
+      }
+    ]
   },
   {
     "id": "97-environment-05",
@@ -989,7 +1020,7 @@
     "id": "97-environment-16",
     "year": 97,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "通風與室內環控",
     "question": "關於機械換氣方式,下列敘述何者錯誤?",
     "options": [
       "手術室採用機械給氣及自然排氣",
@@ -1009,7 +1040,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 97 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1020,13 +1051,44 @@
     "originalQuestionLabel": "97 年建築環境控制｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空間壓差與三類機械換氣",
+    "explanationSummary": "官方答案 B，但設備編的觀眾席通風量表同時涵蓋機械送風、自然排風，不能當作法定全面禁止。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "從空氣流向判讀，潔淨側可維持較高壓力以免外界污染倒灌，浴廁則常由機械排風形成相對負壓。影院需按人數、通風量及可控排風路徑設計；本題把影院用機械送風加自然排風列為不當的典型配置。但《建築技術規則》建築設備編第 101、102 條將第一、第二類合列，戲院、電影院觀眾席同給最小通風量，不能把官答改寫成禁止規定。手術室還要按感染控制及指定壓差持續驗證。",
+    "optionExplanations": [
+      "A：一般手術室常採有控制的正壓送風；達成正壓不代表只靠自然排風。",
+      "B：考選部採此項；現場是否能使用這種換氣方式仍要看法規、通風量、聲學及控制條件。",
+      "C：浴廁排風、從鄰接較潔淨區補氣是常見配置。",
+      "D：一般清淨區往較不潔淨區送出氣流；特殊危害製程可能另須局部抽排及不同壓差。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築環境控制原題",
+        "url": "assets/97-environment/questions.pdf",
+        "page": 2,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則設備編第101、102條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070117#102"
+      },
+      {
+        "title": "美國CDC｜手術室換氣量與正壓條件",
+        "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/air.html"
+      }
+    ]
   },
   {
     "id": "97-environment-17",

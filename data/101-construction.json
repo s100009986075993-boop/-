@@ -3,7 +3,7 @@
     "id": "101-construction-01",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土施工",
     "question": "依結構混凝土施工規範規定,混凝土粗粒料之標稱最大粒徑與模板最小間距之比值不得小於下列何者?",
     "options": [
       "1/2",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,44 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "粗粒料最大粒徑上限與原題文字",
+    "explanationSummary": "官方答案D，1/5；原卷印「不得小於」與規範方向相反，並非網站轉錄錯字。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "考選部更正表採D，未更正本題。結構混凝土施工規範第3.5節是標稱最大粒徑不得大於模板間最小寬度的1/5；不是粒徑至少要有模板間距的1/5。若模板淨寬250 mm，這一尺度給50 mm的上限；樓版厚度、鋼筋及套管淨距、實際輸送方式還可能形成更小的上限。本題保留原卷及官方計分。",
+    "optionExplanations": [
+      "1/2等於模板淨寬的一半，大於本項控制上限。",
+      "1/3是另一個以樓版厚度為分母的常見上限，不能拿來乘模板間最小寬度。",
+      "1/4大於本項1/5；另有泵管內徑的粒徑限制，分母和條件不能混用。",
+      "官方D。就模板間最小寬度這一項，實際規範把1/5當上限，而非下限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 1,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《結構混凝土施工規範》第三章，粗粒料標稱最大粒徑",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=25"
+      },
+      {
+        "title": "交通部運研所港灣高性能混凝土研究，粒料尺寸",
+        "url": "https://www.iot.gov.tw/uploads/asset/data/661a0c32367376304acd5931/%E6%B8%AF%E7%81%A3%E7%92%B0%E5%A2%83%E4%B8%8B%E9%AB%98%E6%80%A7%E8%83%BD%E7%B5%90%E6%A7%8B%E9%AB%94%E4%B9%8B%E6%80%A7%E8%B3%AA%E7%A0%94%E7%A9%B6.pdf#page=140"
+      }
+    ]
   },
   {
     "id": "101-construction-02",

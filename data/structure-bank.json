@@ -5381,7 +5381,7 @@
     "id": "99-structure-02",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統與樓板",
     "question": "下列樓版格子梁配置模式中,結構效率最佳者為:",
     "options": [
       "圖示 A",
@@ -5400,7 +5400,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -5410,7 +5410,7 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/99-02.webp",
@@ -5422,7 +5422,38 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "矩形平面的斜向格子梁傳力",
+    "explanationSummary": "官方 C。就圖示而言，規則重複的斜向交叉格子，可讓長條平面有較均勻的傳力路徑。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "先辨識原卷：A 是較方整平面上的對角網，B 的長短向直交，C 在長形平面用規則斜向交叉，D 交點及路徑不均。若比較的是長形平面、周邊能承接格梁反力且荷載分布類似，C 的斜向連繫讓兩組格梁都有機會把荷載帶往長邊支承，而不把需求集中在一組長跨梁。這是依原題幾何解讀官方判定，不是只看線條便能認定剛度或省料；支承、截面、交點連續性、長短跨和荷載都需驗算。",
+    "optionExplanations": [
+      "A：方整平面上對角格子有其作用，不是本題所選的長形平面方案。",
+      "B：正交格子可用，但在長形平面長短跨不同，兩向分擔取決於勁度，不保證相當。",
+      "C：規則斜向格梁可建立連續的多向傳力路徑，為官方圖示。",
+      "D：不規則格點的跨長、交點角度與荷載分配較不均，不能只因斜線存在就等同 C。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Buildings｜不同雙向肋梁配置的承重與環境、成本比較原始研究",
+        "url": "https://www.mdpi.com/2075-5309/16/8/1578"
+      },
+      {
+        "title": "行政院公報｜雙向版直接設計法、相對勁度與跨比條件",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg017108/ch02/type2/gov10/num2/images/Eg01.pdf#page=130"
+      }
+    ]
   },
   {
     "id": "99-structure-03",
@@ -7788,7 +7819,7 @@
     "id": "99-structure-37",
     "year": 99,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構與材料",
     "question": "鋼在銲接時不會有下列何種特性?",
     "options": [
       "晶格型態改變",
@@ -7807,7 +7838,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -7817,13 +7848,44 @@
     "originalQuestionLabel": "99 年建築結構｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熔融、熱影響區與銲接裂紋",
+    "explanationSummary": "官方答案 B。「低於600°C」不能代表一般熔融銲接區溫度；C 所說快冷也不能與所有熱裂畫上等號。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "熔融銲接的銲池在凝固前必達材料的熔化溫度範圍，遠離銲道則可能低於600°C，兩者要分開。母材熱影響區可受熱循環產生相變和晶粒改變；厚板、高拘束與含氫時依程序可能需預熱。熱裂通常指凝固或局部液化階段的裂紋，快冷還可能使某些鋼材硬化而增加冷裂風險，不能把兩種裂紋都用冷卻快慢單獨判定。",
+    "optionExplanations": [
+      "A：不同溫度範圍的相變可改變局部組織。",
+      "B：若以銲接區的特性概稱不超過600°C就不正確，熔池溫度遠高於此。",
+      "C：金屬在凝固且受拘束時可熱裂；快冷不是唯一條件，也要避免與氫致冷裂混淆。",
+      "D：厚板可能需依材料、設計與認可施工程序預熱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築結構原題",
+        "url": "assets/99-structure/questions.pdf",
+        "page": 7,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "TWI｜凝固裂紋與液化裂紋",
+        "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-hot-cracking-solidification-cracking"
+      },
+      {
+        "title": "TWI｜預熱、熱影響區和氫致裂紋",
+        "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-do-increased-preheat-and-heat-input-always-reduce-the-risk-of-hydrogen-cracking"
+      }
+    ]
   },
   {
     "id": "99-structure-38",
@@ -16349,7 +16411,7 @@
     "id": "102-structure-40",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土結構",
     "question": "鋼筋混凝土梁強度設計時,有關設計鋼筋比計算限制之敘述下列何者正確? \n①最小設計鋼筋比(ρmin)與鋼筋降伏強度成正比關係 \n②韌性設計最大鋼筋比(ρmax)不超過斷面平衡鋼筋比(ρb)之0.5 倍 \n③最小設計鋼筋比之規定主要提高軸壓應力 \n④最大設計鋼筋比之規定在避免構件發生脆性破壞",
     "options": [
       "①②",
@@ -16368,7 +16430,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -16379,14 +16441,45 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "最小配筋、平衡鋼筋比與淨拉應變",
+    "explanationSummary": "本題官方選 D（②④）。考題採高韌性近似；考期規範以應變與條件控制，不是所有梁都套 0.5ρb。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "民國100年《混凝土結構設計規範》第3.6.1節最少受撓拉筋公式中 fy 在分母，目的是避免混凝土開裂後梁的抗彎能力驟失，不是提高軸壓。第3.4.5節一般受撓梁以淨拉應變至少0.004控制，特殊大韌性情況另有更高要求。以單筋矩形截面、εcu＝0.003、εy 約0.0021、受拉控制達0.0075為例，從相似三角形 c/d＝εcu/(εcu＋εt)，配筋比約為 (0.003＋0.0021)/(0.003＋0.0075)≈0.486 倍ρb，說明題示半倍何以可作特定條件下的近似，不是所有梁法定固定上限。",
+    "optionExplanations": [
+      "A：①錯，最少鋼筋比不是與 fy 成正比。",
+      "B：④有其韌性意義，但①仍錯。",
+      "C：③把最少受撓鋼筋的目的誤說成提升軸壓。",
+      "D：考試將②當嚴格韌性下的近似，④是避免受壓混凝土先脆碎的主要目的；現行仍應按應變及適用耐震章驗算。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 8,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜民國100年混凝土結構設計規範，第3.4與3.6節",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg017108/ch02/type2/gov10/num2/images/Eg01.pdf"
+      },
+      {
+        "title": "國土管理署｜現行混凝土結構設計規範與沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6874"
+      }
+    ]
   },
   {
     "id": "103-structure-01",
@@ -19372,7 +19465,7 @@
     "id": "104-structure-04",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震與隔震",
     "question": "關於隔震結構之敘述,下列何者錯誤?",
     "options": [
       "使用天然橡膠系隔震器之隔震結構,因僅配置隔震器恐消能不足,故要配置阻尼器",
@@ -19391,7 +19484,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -19402,13 +19495,44 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "隔震上部結構的彈性設計與強柱弱梁例外",
+    "explanationSummary": "官方答案 D。不對之處在「必須檢核強柱弱梁」：符合規範條件的隔震建物並非一律要檢核。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "民國 100 年行政院公報所載第九章說明，符合 §9.2.1 並按相應靜力分析方式檢核之規則隔震建築，可使隔震層正常發揮且上部結構於設計地震保持彈性，其韌性配筋及強柱弱梁要求和一般構架並不完全相同；這條路徑明列可不檢核強柱弱梁及極限層剪力。仍應計算隔震層位移、碰撞及元件穩定，不可泛稱所有隔震建物都減免韌性細節。",
+    "optionExplanations": [
+      "A：低阻尼天然橡膠支承常需另配置耗能元件，高阻尼橡膠等其他系統仍按設計確認。",
+      "B：上、下部確會相對移動，必須依設計值檢核容量、間隙及管線容許位移。",
+      "C：中間層通常更須注意防火；確切耐火時效及保護作法依隔震層有無供使用及核准系統判定。",
+      "D：彈性目標可成立，但「一律必須檢核」不成立，為本題錯誤項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜民國100年建築物耐震設計規範第九章",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg017015/ch02/type2/gov10/num1/images/Eg01.pdf#page=64"
+      },
+      {
+        "title": "國土管理署｜民國111年耐震設計規範第九章隔震建築物",
+        "url": "https://www.nlma.gov.tw/uploads/files/a6dca7d73b02bfbf1a4bdc876ff6eb6d.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "104-structure-05",
@@ -22576,7 +22700,7 @@
     "id": "105-structure-10",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "下列那一項結構系統的構材內力不屬三維力系?",
     "options": [
       "格子梁系統",
@@ -22595,7 +22719,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -22606,13 +22730,44 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "薄殼膜力是曲面切平面內力",
+    "explanationSummary": "官方答案 D，採薄殼的理想膜力模型。它是曲面，不等於每個位置都要以完整三維厚度應力描述。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "把薄殼取一小塊，忽略彎曲及橫向剪力時，膜力在中面局部切平面內，包含兩方向正向膜力及面內剪力。因切平面的方向隨曲率改變，鄰近膜力方向的差異仍可平衡垂直於殼面的外力。所以這個考題對比的是局部內力模型，不是形體在空間裡能否放進平面；殼邊、開孔與集中力附近仍可能需考慮彎矩。",
+    "optionExplanations": [
+      "A：一般格子梁可有兩向彎曲、剪力與扭轉交互作用。",
+      "B：一般空間構架可有多軸內力；平面構架另可簡化。",
+      "C：受橫向荷重的版模型通常考慮彎曲與扭矩，與理想純膜殼不同。",
+      "D：理想薄殼膜力集中表達於局部切面內，為本題選項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "瑞士洛桑聯邦理工學院｜薄殼膜力與荷重",
+        "url": "https://graphsearch.epfl.ch/en/lecture/0_3non6c01"
+      },
+      {
+        "title": "Mechanics of Materials｜薄殼平衡、膜力及剪力推導",
+        "url": "https://doi.org/10.1016/j.mechmat.2024.104961"
+      }
+    ]
   },
   {
     "id": "105-structure-11",
@@ -28562,7 +28717,7 @@
     "id": "107-structure-15",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構材料",
     "question": "結構材料之承載效率可利用強度除以比重來評估,則在建築結構常用之鋼鐵、混凝土及木材中,三者抗拉承載效率之大小順序為何?",
     "options": [
       "鋼鐵>混凝土>木材",
@@ -28581,7 +28736,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -28592,13 +28747,48 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "抗拉強度除以比重的理解",
+    "explanationSummary": "官方選 B：以題目採用的常見建築級材料作粗略比較，鋼鐵、木材、混凝土依序。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "題目比較的是材料的抗拉效率，不是抗壓強度，也不是整根梁的彎矩能力。普通結構鋼可有數百 MPa 的抗拉強度，即使比重大，仍可有較高的強度對自重比。木材比重低且順紋能受拉，但木節、斜紋、含水率、強度分等及比較方向會改變結果；一般混凝土的抗拉遠低於抗壓，不能把鋼筋的力算作混凝土本身。若選用特定優良木種、不同鋼種或不同試驗／設計值，不能保證同一順序。",
+    "optionExplanations": [
+      "A：普通混凝土輕於鋼，但不宜把它排在一般順紋木材料之前。",
+      "B：是題目所採的一般材料排序。",
+      "C：特殊木種的實測比強度與鋼相比可能例外，非題設通例。",
+      "D：木材與混凝土可能都較鋼輕，卻不能只以密度而不看抗拉強度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA｜A36鋼材的最低抗拉強度基準",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/nhi16016.pdf#page=16"
+      },
+      {
+        "title": "美國農業部林產實驗室｜木材力學性質與比重",
+        "url": "https://research.fs.usda.gov/treesearch/62244"
+      },
+      {
+        "title": "FHWA｜一般水泥混凝土之抗拉劈裂試驗與材料關聯",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/12030/004.cfm"
+      }
+    ]
   },
   {
     "id": "107-structure-16",
@@ -37003,7 +37193,7 @@
     "id": "110-structure-17",
     "year": 110,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築結構案例與永續",
     "question": "下列那棟建築物,較合乎永續性綠結構概念?",
     "options": [
       "法國廊香教堂",
@@ -37022,7 +37212,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -37033,13 +37223,48 @@
     "originalQuestionLabel": "110 年建築結構｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "東京鐵塔的再生鋼材與耐久維護",
+    "explanationSummary": "官方答案 C，較具體能辨認的線索是部分結構鋼材使用回收鋼料，以及整座結構長期保養延用。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "自行辨認幾座著名建築只靠造型看不出全生命週期衝擊。日本宇宙航空研究開發機構的案例資料記載東京鐵塔所用鋼材包含重製的回收鋼；設計施工與長期塗裝維護亦有日本建築學會資料可查。將既有材料回到製造端並藉維護延長服役，可對應題目問的綠結構概念；這不是證明其他三個文化資產不永續，亦沒有用同一用途和系統邊界的跨案完整評比。",
+    "optionExplanations": [
+      "A：廊香教堂不具本題所辨認的東京鐵塔回收鋼案例線索。",
+      "B：落水山莊與場地整合著名，但不能靠自然意象推論結構材料減碳。",
+      "C：有部分回收鋼料及耐久維護的直接案例佐證，官方採此項。",
+      "D：聖家堂可另從結構材料與工法研究；不是題設的已確認再生鋼例。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築結構原題",
+        "url": "assets/110-structure/questions.pdf",
+        "page": 4,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "日本宇宙航空研究開發機構 JAXA｜東京鐵塔建材與延續服務",
+        "url": "https://earth.jaxa.jp/en/earthview/2009/12/09/002/index.html"
+      },
+      {
+        "title": "日本製鐵｜東京鐵塔及鋼料再生技術",
+        "url": "https://www.nipponsteel.com/company/publications/quarterly-nipponsteel/nssmc/pdf/2017_20.pdf#page=12"
+      },
+      {
+        "title": "日本建築學會｜東京鐵塔塗裝維護案例",
+        "url": "https://www.jstage.jst.go.jp/article/aijt/20/45/20_483/_article"
+      }
+    ]
   },
   {
     "id": "110-structure-18",
@@ -44029,7 +44254,7 @@
     "id": "112-structure-39",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "永續結構材料",
     "question": "下列建築材料當中,何者最不符合永續綠建材的概念?",
     "options": [
       "複合木材(如:木塑材)",
@@ -44048,7 +44273,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -44059,13 +44284,44 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "環境衝擊要按相同功能及生命週期比較",
+    "explanationSummary": "官方選 C。這不是鋼筋混凝土在所有工程一定最不永續，也不是只靠能回收就能決定排序。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "題目可從傳統鋼筋混凝土同時含水泥熟料及鋼筋、不可隨意拆開重複使用來理解考點。真正的材料比較則要用相同承載功能、跨距與壽命，核算熟料比例、鋼材來源、材料量、運輸、維護及拆解去向。已有按相同框架配置對比混凝土、鋼與木材的研究，結果也依方案和假設改變，不能把官答當選材定律。",
+    "optionExplanations": [
+      "A：木塑再生料可有資源效益；聚合物、添加劑及末端處理仍需納入。",
+      "B：鋼材可以回收，能源來源與製程仍會影響排碳。",
+      "C：是本題採認的選項；水泥製造、用料與材料分離是需要留意的環境因素。",
+      "D：砌石耐用，未必在採掘、加工、運輸距離很長時就低碳。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 8,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Journal of Industrial Ecology｜相同配置鋼、混凝土、工程木結構全生命週期隱含碳研究",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jiec.13139"
+      },
+      {
+        "title": "英國皇家特許測量師學會｜全生命週期碳評估的功能單位與邊界",
+        "url": "https://www.rics.org/content/dam/ricsglobal/documents/standards/whole_life_carbon_assessment_for_the_built_environment_1st_edition_rics.pdf#page=8"
+      }
+    ]
   },
   {
     "id": "112-structure-40",

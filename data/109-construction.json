@@ -441,7 +441,7 @@
     "id": "109-construction-07",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與衛生設備",
     "question": "有關住宅防水材料施工設計之敘述,下列何者正確?",
     "options": [
       "施作完水泥砂漿地面或是貼完地面磚後,才在完成面上施作防水以避免漏水",
@@ -461,7 +461,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -472,13 +472,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "防水層與管根、落水頭的介面",
+    "explanationSummary": "本題採 B；10～20 mm 是題用管根細部，不是所有地排、承插管都採相同高度。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "做好貫穿處套管、止水或接縫密封，讓止水層在穿越位置仍連續，再按選用的產品和管種銜接。一般有面層的室內防水應安排在飾面下，不應只在磁磚面補塗來替代系統；專用外露系統則另有要求。地排要由相容法蘭或專用接頭把防水層導入排水系統，不可在孔外任意斷開。",
+    "optionExplanations": [
+      "一般飾面下的防水先施作並按要求試驗，再做保護和飾面，不能反過來當通則。",
+      "符合考題的套接與管根高差；實務仍依管材、接頭方向、套管和收頭詳圖。",
+      "外露瀝青防水層仍會老化，須檢查接縫、收邊和使用壽命。",
+      "孔外直接斷開會留下繞流路徑，防水應與排水件連續銜接。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：給水排水設備設計技術規範 §3.5 與排水設計",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1090811791a.pdf#page=23"
+      },
+      {
+        "title": "臺中市工程施工介面手冊：土建與機水電協調",
+        "url": "https://www.construction.taichung.gov.tw/media/438068/%E5%9C%9F%E5%BB%BA%E8%88%87%E6%A9%9F%E6%B0%B4%E9%9B%BB-%E7%A9%BA%E8%AA%BF-%E7%93%A6%E6%96%AF%E5%8F%8A%E9%9B%BB%E6%A2%AF%E7%AD%89%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E4%BB%8B%E9%9D%A2%E6%95%B4%E5%90%88.pdf#page=14"
+      }
+    ]
   },
   {
     "id": "109-construction-08",
@@ -848,7 +879,7 @@
     "id": "109-construction-13",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌體材料",
     "question": "有關各種紅磚規格之敘述,下列何者錯誤?",
     "options": [
       "半磚的體積約等於半條磚的體積",
@@ -868,7 +899,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -879,13 +910,40 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "紅磚以長向或寬向分割的體積",
+    "explanationSummary": "官方錯誤項 D：小半條磚與二五磚同為約四分之一整磚；不是彼此的兩倍。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "以整磚長、寬、高 L、W、H 記。半磚取半長，半條磚取半寬，因此各約為 LWH/2；小半條再把長向取半，得 LWH/4。二五磚沿長向取 1/4，七五磚取 3/4，截面相同，所以前者約為後者的 1/3。題目比較的是概略比例，實物切口與砂漿縫另計。",
+    "optionExplanations": [
+      "半長和半寬兩種切法的形狀不同，體積都約半整磚。",
+      "整磚與半磚的體積比約 2:1。",
+      "同寬同高而長度 1/4 對 3/4，體積比約 1:3。",
+      "小半條約為半長×半寬的四分之一整磚，約等於二五磚。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 3,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市立臺中高工：《砌磚介紹》第 19 頁六種分割示意",
+        "url": "https://moodle.tcavs.tc.edu.tw/moodle/pluginfile.php/356/mod_resource/content/0/Brick.pdf#page=19"
+      }
+    ]
   },
   {
     "id": "109-construction-14",
@@ -4896,7 +4954,7 @@
     "id": "109-construction-70",
     "year": 109,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "開挖與擋土工程",
     "question": "有關地下連續壁工法,下列敘述何者錯誤?",
     "options": [
       "壁體剛性小,變形大,適用於市區內施工",
@@ -4916,7 +4974,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4927,13 +4985,44 @@
     "originalQuestionLabel": "109 年建築構造與施工｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "連續壁剛性、工法限制與止水",
+    "explanationSummary": "官方採 A；連續壁用於都會深開挖的理由之一恰是壁體剛性較大，可配合支撐控制變形。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "地中連續壁用導溝定位，穩定液支撐開挖槽壁，再以鋼筋籠和水中混凝土分段構成板牆。擋土位移由壁剛度、支撐剛度、施工順序和土水壓共同控制，接頭品質則影響止水。其可接近境界及兼作地下結構是優點，不等於幾何、配筋或地盤無任何施工限制。本題按官方鍵抓最直接顛倒核心特性的 A。",
+    "optionExplanations": [
+      "將較高壁剛性、控制變形的特性顛倒。",
+      "兼有擋土止水，但尺寸與配筋仍受機具、鋼筋籠、施工及設計限制。",
+      "合理排導溝與機具可接近邊界，不能侵界或省略施工空間。",
+      "可作地下本體；遇障礙物、特殊地層或地下水仍須評估。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築構造與施工原題",
+        "url": "assets/109-construction/questions.pdf",
+        "page": 9,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北捷運局：連續壁定義與適用背景",
+        "url": "https://ebook.dorts.gov.taipei/ebook/no8/files/basic-html/page92.html"
+      },
+      {
+        "title": "臺北捷運局：連續壁施工計畫與導溝",
+        "url": "https://ebook.dorts.gov.taipei/ebook/no8/files/basic-html/page95.html"
+      }
+    ]
   },
   {
     "id": "109-construction-71",

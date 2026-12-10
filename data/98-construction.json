@@ -1682,7 +1682,7 @@
     "id": "98-construction-25",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修施工",
     "question": "有關乾式輕隔間牆之構造方式,下列敘述何者正確?",
     "options": [
       "固定鐵件應在防火被覆施工後點焊於鋼梁上,藉以固定上部槽鐵。而點焊處須做防鏽處理",
@@ -1702,7 +1702,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1713,13 +1713,48 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輕鋼架隔間的護角與封板",
+    "explanationSummary": "陽角容易撞損，封板後以護角保護；固定螺絲頭略低於板面才能找平，又不能壓破面紙。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "考選部採D。施工品管表的加強橫桿穿過各立柱既有沖孔，並非故意將孔位錯開。題述1 mm是略凹的工法例示，不能取代板材厚度、系統耐火試驗與原廠固定要求；實際可另放完成面線，不代表一律需要B的放樣組合。",
+    "optionExplanations": [
+      "不能把完成防火被覆後點焊當標準順序；連接與被覆須協調，受損處尚須恢復設計的防火完整性。",
+      "完成面或骨架邊線可依圖說選作安裝基準，板厚線不是所有輕隔間的必做通則。",
+      "補強橫料若沿立柱沖孔橫向貫通，孔位須能相互配合；間距亦受板材、牆高及系統規定。",
+      "對。護角保護外角，螺絲頭略沉提供批土空間，不應鎖到破壞石膏板面紙。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市工務局《石膏板組裝－輕隔間乾式工程檢查程序及標準》",
+        "url": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/4304fedc-148a-4fea-b53a-9db5b761b8ad.pdf#page=5"
+      },
+      {
+        "title": "Knauf 輕隔間石膏板封板技術及護角",
+        "url": "https://knauf.com/de-DE/kunden-gruppe/diy/anleitungen/trockenbauwaende/trennwand-erstellen/gipsplatten-anbringen"
+      },
+      {
+        "title": "國土署《施工規範09260章石膏板組裝》",
+        "url": "https://www.nlma.gov.tw/uploads/files/c2fe92a550a75de72770ffd4ab23c66c.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "98-construction-26",
@@ -2665,7 +2700,7 @@
     "id": "98-construction-39",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋面施工",
     "question": "一般屋頂工程組構依性能之順序為何?\n①反射層\n②防風層\n③防水層\n④隔熱層\n⑤儲熱層",
     "options": [
       "②④③①⑤",
@@ -2685,7 +2720,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2696,14 +2731,45 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "屋頂性能分層",
+    "explanationSummary": "依本題B，從外向內為反射、防水、防風、隔熱、儲熱；這是功能層的示意，不等於所有屋頂材料的實際施工排序。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "考選部更正表B。一種理解是外端先減少日射與進水，其次控制風或空氣侵入，隔熱層減緩非穩態熱流，內側較重的結構層提供蓄熱。防水與氣密或反射可能由同一材料兼具；不同正置或倒置屋面，防水膜與保溫的位置可變，應依設計、水汽與防火條件而非只背順序。",
+    "optionExplanations": [
+      "A把反射退至防水與隔熱之內，不符本題反射層面向入射日光的功能排列。",
+      "正確。由外側先處理日曬和降雨，再防風及隔熱，儲熱層靠室內側的示意。",
+      "C先列防水又將防風放至最內，不是本題採用的次序；實際膜材可兼氣密。",
+      "D將反射層列在最內，無法按本題的外表面反射原理減少入射太陽熱。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "張源修等建築外殼研究，有關功能分層",
+        "url": "https://www.twaes.org.tw/ae/htmdata/05601084.pdf#page=4"
+      },
+      {
+        "title": "美國NIBS建築外殼技術指南：倒置屋頂的膜與保溫分層",
+        "url": "https://www.wbdg.org/FFC/NIBS/ARCHIVE/nibs_gl3_2006.pdf#page=234"
+      }
+    ]
   },
   {
     "id": "98-construction-40",

@@ -208,7 +208,7 @@
     "id": "104-structure-04",
     "year": 104,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震與隔震",
     "question": "關於隔震結構之敘述,下列何者錯誤?",
     "options": [
       "使用天然橡膠系隔震器之隔震結構,因僅配置隔震器恐消能不足,故要配置阻尼器",
@@ -227,7 +227,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -238,13 +238,44 @@
     "originalQuestionLabel": "104 年建築結構｜測驗第 4 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "隔震上部結構的彈性設計與強柱弱梁例外",
+    "explanationSummary": "官方答案 D。不對之處在「必須檢核強柱弱梁」：符合規範條件的隔震建物並非一律要檢核。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "民國 100 年行政院公報所載第九章說明，符合 §9.2.1 並按相應靜力分析方式檢核之規則隔震建築，可使隔震層正常發揮且上部結構於設計地震保持彈性，其韌性配筋及強柱弱梁要求和一般構架並不完全相同；這條路徑明列可不檢核強柱弱梁及極限層剪力。仍應計算隔震層位移、碰撞及元件穩定，不可泛稱所有隔震建物都減免韌性細節。",
+    "optionExplanations": [
+      "A：低阻尼天然橡膠支承常需另配置耗能元件，高阻尼橡膠等其他系統仍按設計確認。",
+      "B：上、下部確會相對移動，必須依設計值檢核容量、間隙及管線容許位移。",
+      "C：中間層通常更須注意防火；確切耐火時效及保護作法依隔震層有無供使用及核准系統判定。",
+      "D：彈性目標可成立，但「一律必須檢核」不成立，為本題錯誤項。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築結構原題",
+        "url": "assets/104-structure/questions.pdf",
+        "page": 2,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜民國100年建築物耐震設計規範第九章",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg017015/ch02/type2/gov10/num1/images/Eg01.pdf#page=64"
+      },
+      {
+        "title": "國土管理署｜民國111年耐震設計規範第九章隔震建築物",
+        "url": "https://www.nlma.gov.tw/uploads/files/a6dca7d73b02bfbf1a4bdc876ff6eb6d.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "104-structure-05",

@@ -996,7 +996,7 @@
     "id": "107-structure-15",
     "year": 107,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構材料",
     "question": "結構材料之承載效率可利用強度除以比重來評估,則在建築結構常用之鋼鐵、混凝土及木材中,三者抗拉承載效率之大小順序為何?",
     "options": [
       "鋼鐵>混凝土>木材",
@@ -1015,7 +1015,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-structure/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1026,13 +1026,48 @@
     "originalQuestionLabel": "107 年建築結構｜測驗第 15 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "抗拉強度除以比重的理解",
+    "explanationSummary": "官方選 B：以題目採用的常見建築級材料作粗略比較，鋼鐵、木材、混凝土依序。",
+    "explanationBatch": "2026-12-07-133",
+    "solution": "題目比較的是材料的抗拉效率，不是抗壓強度，也不是整根梁的彎矩能力。普通結構鋼可有數百 MPa 的抗拉強度，即使比重大，仍可有較高的強度對自重比。木材比重低且順紋能受拉，但木節、斜紋、含水率、強度分等及比較方向會改變結果；一般混凝土的抗拉遠低於抗壓，不能把鋼筋的力算作混凝土本身。若選用特定優良木種、不同鋼種或不同試驗／設計值，不能保證同一順序。",
+    "optionExplanations": [
+      "A：普通混凝土輕於鋼，但不宜把它排在一般順紋木材料之前。",
+      "B：是題目所採的一般材料排序。",
+      "C：特殊木種的實測比強度與鋼相比可能例外，非題設通例。",
+      "D：木材與混凝土可能都較鋼輕，卻不能只以密度而不看抗拉強度。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築結構原題",
+        "url": "assets/107-structure/questions.pdf",
+        "page": 3,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA｜A36鋼材的最低抗拉強度基準",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/nhi16016.pdf#page=16"
+      },
+      {
+        "title": "美國農業部林產實驗室｜木材力學性質與比重",
+        "url": "https://research.fs.usda.gov/treesearch/62244"
+      },
+      {
+        "title": "FHWA｜一般水泥混凝土之抗拉劈裂試驗與材料關聯",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/12030/004.cfm"
+      }
+    ]
   },
   {
     "id": "107-structure-16",
