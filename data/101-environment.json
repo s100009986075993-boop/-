@@ -2259,7 +2259,7 @@
     "id": "101-environment-34",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "通風與空調",
     "question": "空調系統與冷氣系統之間的最大差異為空氣清淨度中的何種含有量?",
     "options": [
       "二氧化碳",
@@ -2279,7 +2279,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2290,13 +2290,40 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內二氧化碳與換氣",
+    "explanationSummary": "用CO₂跟外氣補充及人員密度聯繫，不把單純冷卻當成換氣。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "人在室內呼吸會增加CO₂。若比較題意所指有足量外氣的空調系統與主要循環室內空氣的冷氣，前者可藉室內外混合稀釋CO₂；單純降溫並不移除CO₂。需按實際設備、外氣量、空間人口及監測條件判斷，不是所有稱為空調者都一定補足外氣。",
+    "optionExplanations": [
+      "CO₂是人員呼吸累積與外氣換氣的指標之一，對應題意",
+      "粉塵多取決於濾網、室內源及外氣品質，不只取決於冷卻",
+      "CO多與不完全燃燒等來源有關，非單純空調與冷氣的代表",
+      "微生物及化學物受不同污染源和處理影響，不能用一種設備名稱統稱"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國CDC/NIOSH｜CO₂作為外氣通風指標的適用限制",
+        "url": "https://www.cdc.gov/niosh/hhe/reports/pdfs/2022-0077-3422.pdf#page=31"
+      }
+    ]
   },
   {
     "id": "101-environment-35",

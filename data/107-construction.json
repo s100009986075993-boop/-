@@ -1843,7 +1843,7 @@
     "id": "107-construction-27",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土與鋼筋施工",
     "question": "下列高層公寓平面圖中,那一支梁受力情形(結構行為)與其他梁有顯著的不同,因此需要特別注意其配筋方式?",
     "options": [
       "圖中標示A 處",
@@ -1863,7 +1863,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1874,7 +1874,7 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/107-27.webp",
@@ -1886,7 +1886,34 @@
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "挑空邊梁與樓板有效翼板",
+    "explanationSummary": "本題選 A。A 的外側是建築外緣，內側又是畫叉線的挑空，與至少一側連樓板的 B、C、D 不同。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "先定位實心柱點和梁，再用挑空叉線判斷兩側樓板。對一體澆置的鋼筋混凝土梁，若與樓板連成一體，可按有效翼板規定評估 T 型或單側翼板的截面；A 兩側沒有板，不能把不存在的樓板算進抗彎截面或側向拘束。實際應由結構圖與分析確認 A 的彎、剪及必要的扭力或側向拘束細節，平面圖不能決定具體鋼筋量。",
+    "optionExplanations": [
+      "A：外緣加內側挑空，兩側均無樓板可作翼板，是圖中差異最大者。",
+      "B：圖下方左側的 B 位於樓板區內，至少不是兩側均無板的挑空外緣。",
+      "C：右側 C 是外邊梁，朝室內仍連到樓板，可依一體澆置條件檢討單側有效翼板。",
+      "D：下側 D 也是外邊梁，但樓板位於其上方圖面所示的室內，與 A 兩側都沒有板不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物混凝土結構設計規範，第9章梁：一體澆置梁的翼板及扭力截面",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120815.pdf#page=120"
+      }
+    ]
   },
   {
     "id": "107-construction-28",
@@ -5107,7 +5134,7 @@
     "id": "107-construction-73",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工管理與安全",
     "question": "有關建築施工管理之敘述,下列何者錯誤?",
     "options": [
       "起造人自領得建築執照之日起,應於 6 個月內開工,若因故不能於期限內開工時,應敘明原因申請展期一次,期限為3 個月",
@@ -5127,7 +5154,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -5138,13 +5165,48 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "施工圍籬、工地防墜與開工期限",
+    "explanationSummary": "本題選 B。建築法的兩個防墜條件以「或」連接，五層以上並不因退縮 3 公尺而免設。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "建築法第66條分兩組：二層以上且距道路或基地境界線不足 2.5 公尺，或五層以上；凡符合任一組即須設能防物體墜落的適當圍籬。五層建物即使兩處都退 3 公尺，仍符合第二組。建築技術規則第153條再分開規範施工架周圍覆蓋及高處垃圾導送；不是只看平面退縮距離。",
+    "optionExplanations": [
+      "A：第54條規定領建造執照或雜項執照後六個月內開工，得敘明理由展期一次三個月。",
+      "B：符合五層以上即須防墜圍籬，與是否不足 2.5 公尺無關。",
+      "C：有墜落風險的高處泥作、油漆應優先設工作臺；法規著眼作業高度及有效防護，不是只依梯具總長一律判定。",
+      "D：設計施工編第153條所列為自地面高度 3 公尺以上，應用導管或其他有效防飛散設施。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 9,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第54條、第66條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第153條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=153"
+      },
+      {
+        "title": "勞動部｜移動梯及合梯作業安全檢查重點及注意事項",
+        "url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=2&id=FL084984"
+      }
+    ]
   },
   {
     "id": "107-construction-74",

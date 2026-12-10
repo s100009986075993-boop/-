@@ -422,7 +422,7 @@
     "id": "98-law-07",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則第 134 條之規定,盲啞學校、益智學校(班)或傷殘教養院之教室,不得高於多少層樓?",
     "options": [
       "6",
@@ -442,7 +442,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -452,13 +452,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "特定教室樓層門檻",
+    "explanationSummary": "考選部答案為 C（4）；四樓是開始禁止的樓層，不是仍可設教室的最高樓層。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "民國 98 年適用的第 134 條用的是「不得設置在四層以上」，四樓包含在禁設範圍內。若精確地問「最高可以設在幾樓」，題列三類場所按本條應是三樓；原題「不得高於多少層樓」與法條措辭不完全相同，考選部採法條所列的四樓門檻，所以網站保留 C。條內國民小學的條件例外不能套用到題列三類場所。",
+    "optionExplanations": [
+      "A：六樓落在禁設範圍，但不是開始禁止的門檻。",
+      "B：五樓也落在禁設範圍，但不是條文明列的起點。",
+      "C：考選部採四樓；這是禁設的起點，四樓本身不允許。",
+      "D：三樓是本條下允許的最高樓層，不是官方採計的禁設門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 1,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜民國98年建築技術規則建築設計施工編第134條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20090908&lser=001#134"
+      }
+    ]
   },
   {
     "id": "98-law-08",

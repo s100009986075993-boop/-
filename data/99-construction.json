@@ -5426,13 +5426,13 @@
     "id": "99-construction-80",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木材與室內裝修",
     "question": "圖中浴室牆壁及浴缸外部以3 寸6 磁磚貼面,應以那兩條線作為磁磚分格之基準?",
     "options": [
-      "13 4",
-      "23 3",
-      "24",
-      "14 2 1"
+      "①③",
+      "②③",
+      "②④",
+      "①④"
     ],
     "answer": 1,
     "acceptedAnswers": [
@@ -5446,7 +5446,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -5457,7 +5457,7 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 80 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/99-80.webp",
@@ -5469,6 +5469,38 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "浴缸與牆面磁磚分格放樣",
+    "explanationSummary": "本題選 B、②③：以浴缸上口的水平界線與外端轉角對應的垂直線作分格基準。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "分格要同時抓一橫一豎。②沿浴缸上口標出接合標高，使可視牆面的水平磚縫和浴缸面材的上緣容易對齊；③在浴缸外端轉角上方作鉛直控制，使立面與外側可視面在轉折處共同對線。①較低且對應地面，地面還可能因排水有坡度；④較內凹，難優先照顧可見外角。這是題圖的配置判斷，不是所有浴室以浴缸上口優先的固定標準；實際須按分割圖、接縫及成品尺寸放樣。",
+    "optionExplanations": [
+      "A：③是適當的外角線，但①不能優先控制浴缸上口可見交界的水平縫。",
+      "B：②掌握浴缸上緣水平，③抓住外端垂直轉角，同時照顧兩個可見交界。",
+      "C：②的水平位置適當，但④從較內凹處起算，不先控制浴缸外端角。",
+      "D：①從低處起算且④在內部轉角，沒有優先控制題圖的浴缸上緣和外側邊界。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 8,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "金門縣政府｜建築磁磚裝修施工要領，依核定分割圖放樣查核",
+        "url": "https://ws.kinmen.gov.tw/Download.ashx?icon=..pdf&n=MTUtLeW7uuevieejgeejmuijneS%2FruaWveW3peimgemgmC5wZGY%3D&u=LzAwMS9VcGxvYWQvMzA4L3JlbGZpbGUvODE3Ny83NTY1LzE1LS3lu7rnr4nno4Hno5roo53kv67mlr3lt6XopoHpoJgucGRm#page=10"
+      },
+      {
+        "title": "內政部建築研究所｜外牆瓷磚施工技術手冊研擬，先定基準線的分割放樣原理",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=5aSW54mG55O356Oa5o6l6JGX5pa95bel5oqA6KGT5omL5YaK56CU5pOsLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yNjQ0LzE0ODg5NjAyMDB4YzNjZTkucGRm#page=64"
+      }
+    ]
   }
 ]

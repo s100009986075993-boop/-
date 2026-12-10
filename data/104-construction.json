@@ -155,7 +155,7 @@
     "id": "104-construction-03",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材與鋼構施工",
     "question": "下列關於型鋼與輕型鋼的敘述何者錯誤?",
     "options": [
       "型鋼係由煉成的鋼塊加熱軋壓成型",
@@ -175,7 +175,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -186,13 +186,44 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱軋及薄板冷成形斷面",
+    "explanationSummary": "本題選 C。冷成形薄壁構材常以斷面摺邊和有效寬度設計處理局部挫屈，不是通常另焊加勁板。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "工程上比較熱軋型鋼與輕型冷成形型鋼時，前者的典型製法是把熱鋼胚通過軋輥成形；後者常以既有厚度的薄鋼板或鋼帶在常溫彎折、滾壓。薄壁元件的寬厚比偏大，確須檢核局部挫屈；常把唇緣或摺線直接做入斷面，並依規範算有效寬度及強度。必要時可另設補強，但不是冷成形型鋼的普遍工法。",
+    "optionExplanations": [
+      "A：符合熱軋型鋼的一般製程；市場上另有銲接組合型鋼，不能用這句涵蓋所有鋼斷面。",
+      "B：冷成形主要改變薄板幾何，平直肢材可沿用同一名目板厚；彎角局部仍可能有變化。",
+      "C：工廠常以整體成形的唇緣、折邊等加勁，而非將另焊加勁板說成一般製作方式。",
+      "D：寬翼緣配置可有效分配抗彎材料；是否更輕、更經濟仍應同時比較軸向、斷面性質與可購規格。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜冷軋型鋼構造建築物結構設計規範及解說，冷成形斷面符號",
+        "url": "https://www.nlma.gov.tw/uploads/files/c70e429f08eccd2efcf881e0159b04cfb3ec8333e8e3a6b3edbccb8d5c890512.pdf#page=6"
+      },
+      {
+        "title": "國土管理署｜冷軋型鋼規範及解說，平板肢材局部挫屈",
+        "url": "https://www.nlma.gov.tw/uploads/files/0a543f70a144365bca45105b11b9dd65.pdf#page=24"
+      }
+    ]
   },
   {
     "id": "104-construction-04",
@@ -4365,13 +4396,13 @@
     "id": "104-construction-64",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火構造",
     "question": "下列五個消防符號中,任選四個符號並標示名稱,何者完全正確?",
     "options": [
-      "1室內消防栓箱 1室外消防栓箱 1懸吊自動滅火器 1手提滅火器",
-      "1室內消防栓箱 1室外消防栓箱 1懸吊自動滅火器 5水霧頭",
-      "1室外消防栓箱 1室內消防栓箱 1水霧頭 1手提滅火器",
-      "1室外消防栓箱 1室內消防栓箱 1手提滅火器 5水霧頭"
+      "①室內消防栓箱　②室外消防栓箱　③懸吊自動滅火器　④手提滅火器",
+      "①室內消防栓箱　②室外消防栓箱　③懸吊自動滅火器　⑤水霧頭",
+      "①室外消防栓箱　②室內消防栓箱　③水霧頭　④手提滅火器",
+      "①室外消防栓箱　②室內消防栓箱　④手提滅火器　⑤水霧頭"
     ],
     "answer": 2,
     "acceptedAnswers": [
@@ -4385,7 +4416,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4396,7 +4427,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-64.webp",
@@ -4408,7 +4439,39 @@
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "消防平面圖例判讀",
+    "explanationSummary": "本題選 C。水平分色箱體①、斜分色箱體②、斜線圓形③及圈 C ④，是四個需配對的圖例。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "以原卷填黑方向辨別箱體，不只看長方形輪廓。題圖①水平分色對應室外消防栓箱，②斜分黑白對應室內消防栓箱；③圓內有斜線並接水平管線，是水霧頭，不是懸吊式自動滅火器；④是圈 C 的手提滅火器。公部門機電圖例也以斜分黑白矩形、圓內斜線、圓內 C 表示相關設備。施工套圖仍應查該案圖例和設備表，不用圖示取代設置要求。",
+    "optionExplanations": [
+      "A：①與②的室內、室外順序顛倒，而且③非懸吊自動滅火器。",
+      "B：同樣顛倒消防栓箱的對應，③亦錯，不必靠⑤即可排除。",
+      "C：①室外消防栓箱、②室內消防栓箱、③水霧頭、④手提滅火器全對。",
+      "D：①②④三項對，但把⑤標為水霧頭；題圖水霧頭為③。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 11,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜國內建築資訊建模技術之機電繪圖規範研究，消防設備表7",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=5ZyL5YWn5bu656%2BJ6LOH6KiK5bu65qihKEJJTSnmioDooZPkuYvmqZ%2Fpm7vnuarlnJbopo%2Fnr4TnoJTnqbbmiJDmnpzloLHlkYoucGRm&u=LzAwMS9VcGxvYWQvNDA0L3JlbGZpbGUvOTQ4OS8yNjE0MzUvYjIxYmMwZWYtMjQ4NC00NTViLWE5ZTMtZDlmZTc4NGFiYTdjLnBkZg%3D%3D#page=151"
+      },
+      {
+        "title": "行政院公共工程委員會｜公共工程製圖手冊標準圖例 14-104 至 14-105（原文轉載）",
+        "url": "https://studylib.net/doc/27987675/all"
+      }
+    ]
   },
   {
     "id": "104-construction-65",

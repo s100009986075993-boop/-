@@ -3858,7 +3858,7 @@
     "id": "97-law-55",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,下列那一種建築物免檢討供行動不便者使用設施?",
     "options": [
       "零售市場",
@@ -3890,7 +3890,7 @@
     "allAward": false,
     "excludeFromAccuracy": true,
     "explanation": "第55題答A或B或C或D者給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3900,13 +3900,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "97年附表的場所分類、病床數及樓地板面積",
+    "explanationSummary": "97年原表可逐列核對零售市場、少床療養院、小型護理之家及幼稚園。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "97年3月公布並自7月施行的設計施工編第170條表，把零售市場列B-2、未達10床的療養院列G-3、未達500 m²的護理之家列H-1。F-3幼稚園適用列的門檻則為500 m²以上，未達不在這一列；仍不能由此推定適用其他法規也全免。官方更正是四個單選分別可得分，不是合選也不限於一個。",
+    "optionExplanations": [
+      "零售市場屬B-2的列舉公共建築物",
+      "床數未達10不是全面免除，G-3另有列項",
+      "不足500 m²的護理之家仍列H-1",
+      "未達500 m²不落入當時F-3這一列；等於500 m²與未達不同"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 6,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報原件｜97年3月13日建築設計施工編第170條附表",
+        "url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000220286&lan=C"
+      },
+      {
+        "title": "全國法規資料庫｜97年考期第170條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20080313&lser=001#170"
+      }
+    ]
   },
   {
     "id": "97-law-56",

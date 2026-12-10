@@ -3870,7 +3870,7 @@
     "id": "98-environment-19",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "玻璃與節能",
     "question": "熱帶氣候區之建築開窗,採用low-e 玻璃替代反射玻璃做為節能設計之原因,下列何者錯誤?",
     "options": [
       "降低太陽遮蔽係數",
@@ -3890,7 +3890,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -3901,13 +3901,44 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "熱帶冷房的日射與Low-E長波作用",
+    "explanationSummary": "分辨低日射取得、透光率及低長波放射率，不能用保暖一詞代替。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "考選部答案 B。題意是熱帶的冷房導向，宜先比較實際玻璃的遮蔽係數或 SHGC、長波放射率及可見光透過率，而不是為冬季保存室內熱量選材。Low-E 確可改變長波交換，某些組合也降低 U 值；在開冷氣時隔熱仍可能有益，因此 B 不宜解作 Low-E 不能保溫，也不能假定每種 Low-E 都比任何反射玻璃擋熱。",
+    "optionExplanations": [
+      "低SHGC的特定系統可降低日射熱取得，但須比較兩種玻璃的實測規格",
+      "若『保溫』指保留屋內熱量，並非本題熱帶冷房的主要用意；U值改善仍是可能結果",
+      "光譜選擇性玻璃可能保留較高可見光，不能只由Low-E名稱保證",
+      "低放射率鍍膜可降低長波輻射交換；這與短波太陽熱取得不能混成同一指標"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 3,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所｜不同玻璃之光熱實測與低輻射鍍膜",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=MjLnjrvnkoPmgKfog73lsI3lrqTlhaflhYnjgIHnhrHnkrDlooPlkoznr4Dog73mlYjmnpzlvbHpn7%2FkuYvlr6bmuKznoJTnqbYucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yNTkxLzE0ODcxMzc4MDB4NGE3NGEucGRm#page=30"
+      },
+      {
+        "title": "美國能源部｜暖氣候用窗的 U 值及 SHGC",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "98-environment-20",
@@ -7645,7 +7676,7 @@
     "id": "99-environment-35",
     "year": 99,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築節能",
     "question": "有關綠建築之敘述,下列何者錯誤?",
     "options": [
       "隔熱及遮陽設計良好的金屬玻璃帷幕牆,亦不易得到節能功效",
@@ -7665,7 +7696,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -7676,13 +7707,40 @@
     "originalQuestionLabel": "99 年建築環境控制｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "玻璃帷幕牆的可見光、日射熱與熱傳",
+    "explanationSummary": "隔熱、遮陽與適合的玻璃規格能改變冷暖房需求，不是玻璃帷幕必然無法節能。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "本題官方選 A：金屬玻璃帷幕並非不可能節能，選對 U 值、SHGC、窗牆比、框材熱橋及外遮陽就能影響年度能耗。反射玻璃的反光影響需看方位與鄰里；寒帶亦要兼顧冬季失熱。選項中的節能百分比宜理解為特定基準下的可能結果，不是任何設計都保證達成。",
+    "optionExplanations": [
+      "一概否定已做好隔熱與遮陽之帷幕的節能可能，不能成立",
+      "外反射可造成眩光，是否嚴重仍要看材料、反射角及鄰居位置",
+      "寒冷地日射有利用可能，並不代表全面玻璃一定適合，夜間失熱同樣要算",
+      "30%可當特定設計情境，不是不同用途都能複製的定額"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築環境控制原題",
+        "url": "assets/99-environment/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜窗戶放射、U 值、SHGC及遮陽的節能選擇",
+        "url": "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+      }
+    ]
   },
   {
     "id": "99-environment-36",
@@ -8041,7 +8099,7 @@
     "id": "100-environment-01",
     "year": 100,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築熱濕",
     "question": "有關傳熱、隔熱之敘述,下列何者錯誤?",
     "options": [
       "牆壁表面之熱傳遞率,一般粗糙面比平滑面大",
@@ -8061,7 +8119,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -8072,13 +8130,40 @@
     "originalQuestionLabel": "100 年建築環境控制｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "露點、漏風方向與空氣層隔熱",
+    "explanationSummary": "結露以表面溫度低於相鄰空氣露點判定，不能只從漏風多少推論。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "本題官方答案 D。若漏風將暖濕空氣送至較冷表面，會增加結露風險；若引入的空氣反而乾燥並有足夠換氣，含濕狀態可降低。結露須看含濕量、露點、表面溫度及氣流方向。低放射率鋁箔面朝空氣層會降低長波輻射交換，空氣層有通風時還須計入對流。",
+    "optionExplanations": [
+      "粗糙度能影響表面熱傳，但效果還依流速、風向與流況，不是僅由材質決定",
+      "鋁箔須朝向空氣層，其低放射率才對該空隙的輻射熱傳有用",
+      "氣密與通風會改變流動和對流，因此空氣層性能可能不同",
+      "漏風可帶入或帶走濕氣，缺乏露點與表面溫度不能斷言較易結露"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築環境控制原題",
+        "url": "assets/100-environment/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜空氣流動與牆體水氣遷移、凝結",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_airflow_water_vapor.pdf#page=13"
+      }
+    ]
   },
   {
     "id": "100-environment-02",
@@ -12992,7 +13077,7 @@
     "id": "101-environment-34",
     "year": 101,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "通風與空調",
     "question": "空調系統與冷氣系統之間的最大差異為空氣清淨度中的何種含有量?",
     "options": [
       "二氧化碳",
@@ -13012,7 +13097,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-environment/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -13023,13 +13108,40 @@
     "originalQuestionLabel": "101 年建築環境控制｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "室內二氧化碳與換氣",
+    "explanationSummary": "用CO₂跟外氣補充及人員密度聯繫，不把單純冷卻當成換氣。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "人在室內呼吸會增加CO₂。若比較題意所指有足量外氣的空調系統與主要循環室內空氣的冷氣，前者可藉室內外混合稀釋CO₂；單純降溫並不移除CO₂。需按實際設備、外氣量、空間人口及監測條件判斷，不是所有稱為空調者都一定補足外氣。",
+    "optionExplanations": [
+      "CO₂是人員呼吸累積與外氣換氣的指標之一，對應題意",
+      "粉塵多取決於濾網、室內源及外氣品質，不只取決於冷卻",
+      "CO多與不完全燃燒等來源有關，非單純空調與冷氣的代表",
+      "微生物及化學物受不同污染源和處理影響，不能用一種設備名稱統稱"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築環境控制原題",
+        "url": "assets/101-environment/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國CDC/NIOSH｜CO₂作為外氣通風指標的適用限制",
+        "url": "https://www.cdc.gov/niosh/hhe/reports/pdfs/2022-0077-3422.pdf#page=31"
+      }
+    ]
   },
   {
     "id": "101-environment-35",
@@ -24629,7 +24741,7 @@
     "id": "106-environment-07",
     "year": 106,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築熱環境",
     "question": "日射量對下列不同長寬比(N 值)之辦公型建築物,全年冷氣熱負荷之影響,何者最小?",
     "options": [
       "0.25",
@@ -24649,7 +24761,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-environment/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -24660,13 +24772,40 @@
     "originalQuestionLabel": "106 年建築環境控制｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "相同面積之矩形周長與外殼負荷",
+    "explanationSummary": "固定面積下，長寬比1.0給出最小周長；實際日射須另外考慮方位。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "固定矩形樓地板面積S及層高、以外牆周長作比較，若長寬比為N，周長是2√S（√N＋1/√N），N＝1時最小。若外牆各向取相同條件、開窗率相當，受外殼日射的比較通常偏向較緊密平面。特定坐向、窗面、遮陽、日程及全年氣象未給，不能以比例獨自推導所有設計的冷房負荷。",
+    "optionExplanations": [
+      "N＝0.25時係數5√S，比正方形大",
+      "N＝0.5時周長約4.243√S，比正方形大",
+      "N＝1時周長4√S，在相同面積下最小",
+      "若同面積，N＝2的周長等於N＝0.5，只是長短邊對換；實際坐向仍可能有差"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築環境控制原題",
+        "url": "assets/106-environment/questions.pdf",
+        "page": 1,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜建築外殼節能設計相關技術規範之熱傳與日射條件",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1080807172.pdf"
+      }
+    ]
   },
   {
     "id": "106-environment-08",

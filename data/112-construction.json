@@ -2660,7 +2660,7 @@
     "id": "112-construction-38",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "關於混凝土的成分、材料特性、以及較為特殊的混凝土製品的敘述,下列何者正確?",
     "options": [
       "飛灰、爐碴等卜作嵐材料屬於再生建材,可以應用在建築構造上,有助於提升水密性與耐久性",
@@ -2680,7 +2680,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2691,13 +2691,44 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輕質混凝土的孔隙及骨材途徑",
+    "explanationSummary": "可由發泡形成孔隙，或由低密度骨材取代一般骨材降低密度。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "建研所將輕質混凝土區分為使用低密度骨材、發泡或中空等做法。用泡沫形成大量低密度孔隙及使用陶粒等低比重粒料，都是減重的不同途徑。飛灰、爐碴在適當配比及養護下有機會改善耐久，但不是任何摻法都保證；蜂窩首先涉及拌和與澆置密實。",
+    "optionExplanations": [
+      "適量及充分養護時可能有益，較嚴謹不能把材料類別直接等同水密性達標",
+      "通常在其他條件相近時，水膠比增大使強度變低，不是變高",
+      "蜂窩主要與混凝土通過性、離析、模板漏漿或振實有關；硬化後給水不能填回蜂窩",
+      "發泡孔隙與低密度粒料都是可核對的兩種輕量化方式"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 4,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜輕質混凝土的三類減重路徑",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=37774"
+      },
+      {
+        "title": "美國聯邦公路總署｜飛灰的配比與耐久性效果",
+        "url": "https://www.fhwa.dot.gov/Pavement/recycling/fach03.cfm"
+      }
+    ]
   },
   {
     "id": "112-construction-39",

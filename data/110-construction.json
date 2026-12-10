@@ -1272,7 +1272,7 @@
     "id": "110-construction-19",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "有關鋼構造的各種柱斷面形狀與構造特性關係之敘述,下列何者錯誤?",
     "options": [
       "當柱斷面為H 或I 型鋼,斷面性能受到方向的控制",
@@ -1292,7 +1292,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1303,13 +1303,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "H型、圓管、箱形與十字柱的加工與方向性",
+    "explanationSummary": "箱形焊接成本取決於組成方式、銲縫及檢驗，不能由截面形狀假定較短。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "考選部答案 C。箱形若由鋼板組立，縱向接縫的數量、銲種與設計長度由工法決定，柱梁接頭還要算隔板與檢測；不能只從外形說銲長較短且必然便宜。H柱有強弱方向；圓管梁接合要按接頭型式設計，實務可含端板或其他合規轉接，不能讀為所有工程一律全銲。",
+    "optionExplanations": [
+      "H／I型強弱軸截面性能不同，受方向控制",
+      "全銲可用，是否採用取決於接頭細節，不可把題項當作施工通則",
+      "箱形板件通常需縱向接縫、內隔板等加工，無從僅憑其外形認定銲縫短或便宜",
+      "十字柱可提供不同向的梁接合面，但其組立和銲接品質仍需另行管控"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼結構容許應力設計法第10章：銲接與接合設計",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/803495-10.pdf#page=10"
+      }
+    ]
   },
   {
     "id": "110-construction-20",
@@ -2641,7 +2668,7 @@
     "id": "110-construction-39",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "以鋼構造柱梁系統為例,何者不是增加水平勁度(抗風或抗震)的有效方式?",
     "options": [
       "增加梁的深度或於梁的中間段銲加勁板",
@@ -2661,7 +2688,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2672,13 +2699,44 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 39 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "局部梁加勁與提高整體抗側力勁度",
+    "explanationSummary": "區別只改善梁局部穩定的加勁板，與對側向荷重提供連續傳力的系統。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "考選部答案為 A。梁中段局部加勁板主要處理該處局部屈曲、集中力或斷面性能，不是等同增加全構架抗側路徑。真正增加梁深可能借由增加 I 提高剛接構架側向勁度，因此本選項兩種手段不可概括為皆無效。剛接、有效斜撐與適當抗風柱必須符合荷重路徑才能生效。",
+    "optionExplanations": [
+      "局部加勁不一定增加整體側向勁度；增加整根梁深的效果要另看構架模型",
+      "梁柱接點剛度可減少有側移構架的相對轉角",
+      "對角斜撐可把層剪力透過軸力傳至下方結構與基礎",
+      "抗風柱若與樓板、連接及基礎建立連續路徑，可提供抗風能力"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築物耐震設計規範：耐震結構系統與側向變位",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/175"
+      },
+      {
+        "title": "國土管理署｜鋼構極限設計接合部和加勁板的功能",
+        "url": "https://www.nlma.gov.tw/uploads/files/6a36dd4ec3c2d38b8cfdddf5baee3d81.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "110-construction-40",
@@ -4083,7 +4141,7 @@
     "id": "110-construction-59",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造",
     "question": "下列針對鋼結構「全滲透開槽銲」與「填角銲」之比較,何者錯誤?",
     "options": [
       "全滲透開槽銲成本較高",
@@ -4103,7 +4161,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4114,13 +4172,40 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "全滲透開槽銲與填角銲的強度控制",
+    "explanationSummary": "銲道形式各有受力與製作要求，安全性不能用最簡單的型式比較。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "考選部答案 D。全滲透開槽銲適合需把力量穿過整個接頭厚度的設計；填角銲設計用有效喉厚與長度，與母材及荷重模式共同控制。全滲透通常需較多開槽準備、品質管制或檢驗，實際銲材量仍應比較有效尺寸、接頭配置與開槽細節。不可說填角銲一律更安全。",
+    "optionExplanations": [
+      "全滲透接頭的準備及檢驗常較多，費用也較高，但須依構造核價",
+      "全滲透通常要求嚴格的坡口與施工品質，不能以型式免除檢驗",
+      "只靠銲種無法判定用量；同等接合需求須由焊道幾何與長度比較",
+      "安全要靠正確設計、施工、受力及檢驗，不是填角銲必比全滲透安全"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 8,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼結構容許應力設計法第10章：銲接與接合設計",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/803495-10.pdf#page=10"
+      }
+    ]
   },
   {
     "id": "110-construction-60",

@@ -2379,7 +2379,7 @@
     "id": "108-construction-35",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工安全",
     "question": "在一般施工使用塔式吊車的過程中,下列那一步驟為相對較危險的階段?",
     "options": [
       "安裝過程",
@@ -2399,7 +2399,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2410,13 +2410,44 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "塔式起重機各階段風險",
+    "explanationSummary": "拆除時支承、重量與構形逐步變動；沒有忽視組立和爬升的意思。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "考選部答案 D。拆塔不只是反向吊運：吊臂、配重、塔身與附著系統的狀態逐步改變，待拆構件又需在高空移交荷重，因此對協調、臨時穩定和人員隔離很敏感。職安署也把組立、爬升、使用、拆除都列為高風險；題目是一般辨識，不是事故發生機率排名，也不是現場作業指示。",
+    "optionExplanations": [
+      "組立過程同樣是高風險，並非以題意評為相對最高",
+      "爬升影響暫時支承，也須特別管理",
+      "吊運有墜物及超載風險，但不等同於整機拆除時不斷變更受力構形",
+      "拆除同時有構形及支承改變和高空移交荷重，符合題意"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "職業安全衛生署｜起重機具作業安全管理計畫之拆除危害",
+        "url": "https://www.osha.gov.tw/media/kq5hg34c/%E8%B5%B7%E9%87%8D%E6%A9%9F%E5%85%B7%E4%BD%9C%E6%A5%AD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A8%88%E7%95%AB%E4%BF%AE-ver2.pdf?mediaDL=true#page=5"
+      },
+      {
+        "title": "職業安全衛生署｜勞動檢查方針高風險營造作業",
+        "url": "https://www.osha.gov.tw/media/vjpblat3/113%E5%B9%B4%E5%BA%A6%E5%8B%9E%E5%8B%95%E6%AA%A2%E6%9F%A5%E6%96%B9%E9%87%9D.pdf?mediaDL=true#page=7"
+      }
+    ]
   },
   {
     "id": "108-construction-36",

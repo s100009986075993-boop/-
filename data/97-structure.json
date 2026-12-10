@@ -1504,7 +1504,7 @@
     "id": "97-structure-25",
     "year": 97,
     "subject": "建築結構",
-    "chapter": "結構動力與耐震",
+    "chapter": "耐震設計",
     "question": "從事建築物耐震設計時,震區係以何者為劃分單位?",
     "options": [
       "縣(市)",
@@ -1518,7 +1518,7 @@
       2
     ],
     "explanation": "官方更正備註：第 25 題答 B 或 C 者均給分。觀念解析尚待核對。",
-    "regulation": "本題為民國 97 年歷屆試題；涉及規範時請依當年適用版本理解，現行法規尚未查核。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/97-structure/q-25.png",
     "sourcePage": 3,
     "sourcePdf": "assets/97-structure/questions.pdf",
@@ -1527,13 +1527,40 @@
     "originalQuestionLabel": "97 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "一般震區與臺北盆地微分區",
+    "explanationSummary": "一般按鄉鎮市區；臺北盆地再依村里微分區，兩者不衝突。",
+    "explanationBatch": "2026-12-07-131",
+    "solution": "考期適用的95年版耐震規範第2章，以鄉鎮市等行政區查一般震區水平譜加速度係數；臺北盆地另依表2-8(a)把村里分到臺北一至四區。故作答須辨認題幹是否指一般震區或盆地微分區。考選部更正為 B 或 C 個別作答均給分，不能因此用村里取代全島的一般分區。",
+    "optionExplanations": [
+      "縣市只是較大的行政單位，不是一般係數表最細層級",
+      "一般震區查鄉鎮市區",
+      "臺北盆地95年版微分區表列村里，官方也接受此項",
+      "規範使用行政區和對應圖表，但特定區域另有地盤及近斷層規則"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年建築結構原題",
+        "url": "assets/97-structure/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜95年施行耐震規範第2章及臺北盆地表2-8(a)",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg011246/ch02/type2/gov10/num1/Eg.pdf"
+      }
+    ]
   },
   {
     "id": "97-structure-26",
