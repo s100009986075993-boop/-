@@ -327,7 +327,7 @@
     "id": "110-construction-06",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌體與構造設計",
     "question": "針對路易士康(Louis Kahn)在印度管理大學的磚拱細部設計(如圖所示)。下列敘述何者最不適當?",
     "options": [
       "磚是形成拱圈的良好材料",
@@ -347,7 +347,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -358,7 +358,7 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/110-06.webp",
@@ -370,7 +370,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "卡恩的磚拱與混凝土繫梁",
+    "explanationSummary": "磚拱有效承壓，不代表拱腳水平推力能由拱本身消失。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "拱把上部重力以壓縮為主傳到拱腳，並產生水平分力。題圖橫向混凝土構件位於拱腳附近；學校檔案也將這一構法稱為磚拱及混凝土拉繫。這樣可藉橫向繫結承接推力需求，不必單靠增大拱腳側牆截面，同時讓橫向構件成為可視的立面細部。",
+    "optionExplanations": [
+      "磚在受壓情況下可組成拱圈，說法合理。",
+      "已有磚拱不等於可省去平衡拱腳水平推力的構件。",
+      "在本例繫梁減輕以加厚牆體抵抗外推的需要；不代表所有拱都可不檢核支座。",
+      "兼具拉繫受力與立面表達，是原圖細部的意義。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 1,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "印度管理學院艾哈邁達巴德檔案：磚拱與混凝土拉繫",
+        "url": "https://archives.iima.ac.in/public/documents/1969_Subramaniam_M_K_IIMA_Alumnus.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "110-construction-07",
@@ -2666,7 +2693,7 @@
     "id": "110-construction-41",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "下列何者不是 CNS3299-12「陶瓷面磚試驗法-第 12 部:防滑性試驗法」進行各種面磚樣品的防滑性能測試規定?",
     "options": [
       "試驗及測試原理係為測定滑片在面磚表面上,滑動時之防滑係數,以評定面磚的防滑性能",
@@ -2686,7 +2713,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2699,7 +2726,7 @@
     "extractionIssues": [
       "數學排版需對照附圖"
     ],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/110-41.webp",
@@ -2711,7 +2738,34 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "面磚防滑試驗方法",
+    "explanationSummary": "選 D：CNS 3299-12 不採 BPN 擺錘法。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "建研所依此 CNS 使用載重滑片，牽引試驗可評定穿鞋或赤足條件，室溫按 23±5°C 控制，試片須容納滑片動程。BPN 擺錘是不同測法，兩者輸出和施測方式不能直接互稱。",
+    "optionExplanations": [
+      "以滑片和面磚表面的牽引力評定，符合該法。",
+      "C.S.R 與 C.S.R·B 分別對應穿鞋及赤足。",
+      "23±5°C 符合該法實驗室條件。",
+      "擺錘法不是該 CNS 裝置，且不能讓滑片越出試片。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 5,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所《地坪防滑改善對策之研究》",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=5Zyw5Z2q6Ziy5ruR5pS55ZaE5bCN562W5LmL56CU56m2LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yNTAwLzE0NTMzNTk0MDgwLnBkZg%3D%3D#page=48"
+      }
+    ]
   },
   {
     "id": "110-construction-42",

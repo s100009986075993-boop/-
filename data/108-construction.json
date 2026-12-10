@@ -116,7 +116,7 @@
     "id": "108-construction-03",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火構造",
     "question": "下列構造何者不符合集合住宅分戶牆防火規範之要求?",
     "options": [
       "厚度12 公分鋼筋混凝土牆",
@@ -136,7 +136,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -147,13 +147,44 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 3 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "分戶牆的一小時構造",
+    "explanationSummary": "鋼骨雙面覆鐵絲網水泥粉刷，單面1.5公分未達一小時構造的表列厚度。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "分戶牆按第86條防火要求核對，第73條再按材料及組合查一小時構造。雙面包覆須看「單面」是否各達標，不能用兩面加總補足。此為條文列舉的構造，認可的等效構造另依證明。",
+    "optionExplanations": [
+      "12公分鋼筋混凝土牆高於表列7公分。",
+      "雙面鐵絲網水泥粉刷每面應至少3公分，1.5不足。",
+      "7公分磚牆達條文所列厚度。",
+      "雙面各5公分磚石或水泥空心磚達每面4公分的門檻。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 1,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "設計施工編第73條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=73"
+      },
+      {
+        "title": "同編第86條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=86"
+      }
+    ]
   },
   {
     "id": "108-construction-04",
@@ -1114,7 +1145,7 @@
     "id": "108-construction-18",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "大地與基礎",
     "question": "下圖之施工順序屬於何種樁基腳的作法?",
     "options": [
       "預壘樁",
@@ -1134,7 +1165,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1145,7 +1176,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-18.webp",
@@ -1157,7 +1188,38 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預壘樁的中空螺旋鑽",
+    "explanationSummary": "原圖是空幹螺旋鑽施工的預壘樁。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "原圖先以螺旋鑽入土，圖②退鑽同時從鑽具底端填注，圖③成樁後可置入補強材。國土署規範表列預壘排樁用空幹螺旋鑽；FHWA 的 CFA 工序可對照。",
+    "optionExplanations": [
+      "預壘樁的空幹螺旋鑽及退鑽充填和圖相符。",
+      "辛浦萊樁的辨識重點是打入套管後澆置、拔管。",
+      "百力達樁以護管及管內取土等工序區別。",
+      "法蘭基樁典型為夯擊樁管底塞及擴底，原圖沒有。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《建築物基礎構造設計規範》表解 8.5-1",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120713.pdf#page=196"
+      },
+      {
+        "title": "FHWA Continuous Flight Auger Piles §2.1",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HIF-07-03.pdf#page=26"
+      }
+    ]
   },
   {
     "id": "108-construction-19",
@@ -2020,7 +2082,7 @@
     "id": "108-construction-32",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌體工程",
     "question": "有關室內砌紅磚牆之裝修工程,下列敘述那些錯誤?\n①紅磚砌築施工前應避免溼潤以免影響水泥砂漿之固化凝結功能 \n②1B 磚牆高度超過 3 公尺時應加設補強梁柱 \n③下層砌磚高度達 1.5 公尺高度時應予暫停,剩餘次日再砌 \n④磚牆轉角處,應以相交錯開方式(交丁)砌疊",
     "options": [
       "①②",
@@ -2040,7 +2102,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2051,14 +2113,41 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "紅磚預濕與補強門檻",
+    "explanationSummary": "①不能一概避免預濕；②把1B牆的補強門檻誤寫為高度超過3公尺一律補強。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "國土署第04211章要求基材適當濕潤，紅磚不應過乾抽走砂漿水分；1B與1/2B牆的高度、長度和補強條件不同。每日砌築不得高於1.5公尺，轉角以適當錯縫交疊，避免通縫。",
+    "optionExplanations": [
+      "①②均錯，符合題意。",
+      "①錯，但④交丁原則正確。",
+      "②錯，但③符合每日砌築高度規範。",
+      "③④均為正確的施工原則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署砌紅磚施工規範第04211章",
+        "url": "https://www.nlma.gov.tw/uploads/files/5828f355262208aedf50727b2c615d8e.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "108-construction-33",
@@ -2135,7 +2224,7 @@
     "id": "108-construction-34",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工計畫與管理",
     "question": "依據CNS4750 有關鋼管施工架之規定,下列何者不屬於單管施工架的性能試驗項目?",
     "options": [
       "撓度及彎曲試驗",
@@ -2155,7 +2244,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2166,13 +2255,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 34 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單管施工架的性能試驗",
+    "explanationSummary": "選 B：耐候及抗酸鹼不是所問機械性能試驗。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "工程會函所附 CNS 4750 §4.1.2 表 1 對聯結器列有撓度及抗彎、伸長率及抗拉、抗壓。鋼件另有防鏽處理的規定，但不同於這組機械性能試驗。",
+    "optionExplanations": [
+      "表列撓度及抗彎強度，對應橫向受力及變形。",
+      "耐候及抗酸鹼不是該表所列的機械性能項目。",
+      "抗拉及伸長率測試是表列項目。",
+      "抗壓也是表列檢核，對應軸向受壓。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 4,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "工程會函附 CNS 4750 鋼管施工架 §4.1.2 表1",
+        "url": "https://www.pcc.gov.tw/DL.aspx?icon=.pdf&n=5bel56iL5oqA5a2X56ysMDk1MDAyMDkwOTDomZ%2Flh70ucGRm&nodeid=2641&sitessn=297&u=LzAwMS9VcGxvYWQvMjk3L3JlbGZpbGUvNzY5My8xODc1L2FjNzUyOTVhLTFkNWUtNDAwOS1iZTI1LTc3YWI4N2I0MzM0MC5wZGY%3D#page=6"
+      }
+    ]
   },
   {
     "id": "108-construction-35",
@@ -3745,7 +3861,7 @@
     "id": "108-construction-58",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "大地與基礎",
     "question": "填土滾壓夯實,若有地下構造物,其填土厚度未達幾公分,不得以壓路機滾壓?",
     "options": [
       "15",
@@ -3765,7 +3881,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3776,13 +3892,40 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 58 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "埋設物上方滾壓",
+    "explanationSummary": "題目所述最低覆土為 60 公分。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "水利署施工規範第 02300 章對涵管、管道及其他埋設構造物規定，要達到依現況決定的適當覆土，且不小於 60 公分；以下須改用較適當的夯實機具。這是最低門檻，不代表一達 60 公分即可不顧構造或契約直接滾壓。",
+    "optionExplanations": [
+      "15 公分沒有達到該章覆土下限。",
+      "30 公分也不是此施工條件所列下限。",
+      "45 公分尚低於 60 公分，不能當門檻。",
+      "60 公分是所問下限，實際需要的覆土可能更大。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "水利署施工規範第02300章土方",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10263&sms=9191"
+      }
+    ]
   },
   {
     "id": "108-construction-59",
@@ -4480,7 +4623,7 @@
     "id": "108-construction-69",
     "year": 108,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "昇降設備",
     "question": "下列何者為正確之鋼纜拖引式電梯昇降道剖面示意圖?",
     "options": [
       "僅甲",
@@ -4500,7 +4643,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 108 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/108-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -4511,7 +4654,7 @@
     "originalQuestionLabel": "108 年建築構造與施工｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/108-69.webp",
@@ -4523,7 +4666,34 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "傳統上置機房鋼索電梯剖面",
+    "explanationSummary": "同時看上端機房和最低停靠層以下的機坑，不只看樓層數。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "就原圖的傳統機房式鋼纜拖引系統，甲在井道上方有機房，井道往下跨過最低停靠層留出機坑，下面未畫其他可使用空間。乙、丙未呈現圖甲的頂機房配置，丙、丁的機坑端另接下部空間，不能視為具有必要的防護條件。另有經設計的無機房或特殊機坑型式，不是這題的常規剖面。",
+    "optionExplanations": [
+      "只有甲完整對應本題的上置機房和最低層下方機坑。",
+      "丙未具同樣機房，且與丁均畫出另有下部空間。",
+      "丁有上置機房，但不能忽視圖中機坑下方另有空間的條件。",
+      "乙、丙不是題示的傳統上方機房配置。"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年建築構造與施工原題",
+        "url": "assets/108-construction/questions.pdf",
+        "page": 8,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署：建築物昇降設備之昇降機道、機廂及機坑規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/6172"
+      }
+    ]
   },
   {
     "id": "108-construction-70",

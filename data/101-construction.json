@@ -1982,7 +1982,7 @@
     "id": "101-construction-30",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗與玻璃",
     "question": "下列有關地震時非結構門窗玻璃破壞之敘述,何者錯誤?",
     "options": [
       "活動窗具有軌道縫隙,容許窗扇較大的變形空間;而固定窗容易產生窗框擠壓玻璃而破壞",
@@ -2002,7 +2002,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2013,13 +2013,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "固定玻璃的地震變位",
+    "explanationSummary": "不能只憑等面積判定瘦長窗一定比低寬窗弱。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "窗框側移會使玻璃與框接觸；能容許多少變形還取決於寬高比、邊緣淨空、玻璃固定方式及框體變形。相同面積不足以斷言瘦長窗先破；活動窗也不是必然比固定窗耐震，仍要看實際框扇和裕度。",
+    "optionExplanations": [
+      "活動窗軌道若有裕度可容許一定相對位移；固定窗邊隙不足時會擠壓玻璃。",
+      "等面積只固定寬高乘積，未固定邊隙及側移需求，不能作此定論。",
+      "適當的彈性底墊可避免直接硬碰，配合邊隙讓玻璃微移和轉動。",
+      "裁切時預留框內淨空，再用合適墊材定位，可降低邊緣接觸。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 5,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FEMA P-58-2：玻璃形狀、邊距和樓層側移",
+        "url": "https://www.fema.gov/sites/default/files/documents/fema_p-58-2-se_volume2_implementation.pdf#page=68"
+      }
+    ]
   },
   {
     "id": "101-construction-31",
@@ -3539,7 +3566,7 @@
     "id": "101-construction-55",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎工程",
     "question": "有關各種地質鑽探技術之敘述,下列何者正確?",
     "options": [
       "標準貫入試驗(Standard Penetration Test)用的不鏽鋼製土壤取樣器通常裝設於鑽桿後端",
@@ -3559,7 +3586,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -3570,13 +3597,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "劈管取樣與含水量",
+    "explanationSummary": "劈管取樣進行樣品取得時不能直接通水沖洗樣品，否則含水量會遭改變。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "標準貫入試驗的取樣器裝在鑽桿前端，敲入孔底取擾動樣。鑽孔維持水頭與取出要保真含水量的樣品是不同操作；後續含水試驗應避免加水、失水及混入鑽泥。",
+    "optionExplanations": [
+      "劈管取樣器在鑽桿入土的一端，不是後端。",
+      "砂性土通常關注摩擦參數，黏土常以不排水強度等指標評估，選項顛倒。",
+      "樣品若受沖水影響，含水量不再代表原採樣狀態。",
+      "螺旋鑽探深度依設備、地層而變，沒有題列10公尺通用極限。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 10,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國聯邦公路總署地質調查指南",
+        "url": "https://highways.fhwa.dot.gov/sites/fhwa.dot.gov/files/Chapter_06-20251117.pdf#page=29"
+      }
+    ]
   },
   {
     "id": "101-construction-56",
@@ -4696,7 +4750,7 @@
     "id": "101-construction-73",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營建管理",
     "question": "下列有關建築期限之敘述,何者錯誤?",
     "options": [
       "經主管建築機關勒令停工,經查明不歸責於承造人、起造人之工程,其停工日數得不計入建築期限",
@@ -4716,7 +4770,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4727,13 +4781,44 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "期限屆滿後重新請照",
+    "explanationSummary": "逾期重新申請建照，不能指定已完成部分一律沿用原建築法規。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "施工中應分辨原建照仍有效、已於期限內實質完工、以及已逾期失效。失效後重新申請屬新案，須查申請當時法令、主管機關函釋及個別過渡規定，原有施工不能當作自動保留舊法。",
+    "optionExplanations": [
+      "非可歸責的停工日數得按法令及證明個案認定。",
+      "若可證在有效期限完工，申請時間與完工時間可分開判斷。",
+      "工程中止後有依法辦變更及核定可使用範圍的途徑，須經主管機關審查。",
+      "不能主張已完成部分必然適用原來舊法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 12,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第53條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=53"
+      },
+      {
+        "title": "國土署建築期限屆滿相關函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/10359"
+      }
+    ]
   },
   {
     "id": "101-construction-74",
@@ -4953,7 +5038,7 @@
     "id": "101-construction-77",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "營建管理",
     "question": "有關建築施工管理之敘述,何者錯誤?",
     "options": [
       "地上4 層建築物其外牆距境界線及道路均達3 公尺,施工中可不設置防止物體墜落之圍籬",
@@ -4973,7 +5058,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -4984,13 +5069,40 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "開工後建築期限展期",
+    "explanationSummary": "建築法第53條的建築期限是一次、一年展期，不是半年、可二次。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "本題區分領照後開工期限和開工後的建築完工期限；兩者法源與展期長度不同。工地圍護、鄰房挖土保護及監造改善另依各項規範執行。",
+    "optionExplanations": [
+      "題年符合距離及樓高時可有特定設施例外；不免其他防墜保護。",
+      "起算說法不影響錯誤之處：第53條准展期一年、以一次為限。",
+      "主管機關認定須拆除重建或補強時，承造責任另依法辦理。",
+      "深挖涉及鄰房時須提出安全防護檢討。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 12,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築法第53條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=53"
+      }
+    ]
   },
   {
     "id": "101-construction-78",

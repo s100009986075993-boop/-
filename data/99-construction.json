@@ -1239,7 +1239,7 @@
     "id": "99-construction-19",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "門窗與玻璃",
     "question": "以花崗石做為高層建築外牆裝修材時,下列何種工法較不適當?",
     "options": [
       "花崗石預貼PC 帷幕牆工法",
@@ -1259,7 +1259,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1273,7 +1273,7 @@
       "公式或特殊字元需對照附圖",
       "數學排版需對照附圖"
     ],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/99-19.webp",
@@ -1285,7 +1285,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高層外牆石材固定",
+    "explanationSummary": "高層外牆較不宜用背填砂漿的傳統濕式工法。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "建研所比較石材外牆工法時指出，背填水泥砂漿的傳統濕式做法受溫濕變形、黏結和層間位移影響，高層外牆逐漸以機械固定等系統替代。關鍵是有可檢核的荷重傳遞、變位容量及固定細節。",
+    "optionExplanations": [
+      "工廠預貼於預鑄混凝土帷幕板，是可另外設計石材固定的系統。",
+      "金屬框架可支承石材並提供分件及變位細部。",
+      "傳統背填砂漿不利於高層面材承受層間變形，為本題所問。",
+      "不鏽鋼鐵件乾掛提供可檢核的機械荷重途徑。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：外牆石材施工規範研究第二章",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/2747/1521443099x19bc1.pdf#page=33"
+      }
+    ]
   },
   {
     "id": "99-construction-20",

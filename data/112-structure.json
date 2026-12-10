@@ -1812,7 +1812,7 @@
     "id": "112-structure-28",
     "year": 112,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學",
     "question": "下圖為一歷史建築的結構示意圖。該建築物的外牆為磚牆,大廳柱為實心的圓形木柱,屋頂則由木造桁架所搭建。磚牆底部埋入地下 0.5 公尺,大廳柱上端為鉸接、下端為鉸支承,木造桁架屋頂兩側末端的節點直接架於磚牆上,屋頂末端節點與磚牆接觸面處的靜摩擦係數為 0.3。圖中的空心箭頭代表外部集中載重的施力點,結構構件本身的自重全部忽略。關於此建築結構,下列敘述何者正確?",
     "options": [
       "此結構在水平方向為不穩定結構",
@@ -1831,7 +1831,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -1842,7 +1842,7 @@
     "originalQuestionLabel": "112 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/112-28.webp",
@@ -1854,7 +1854,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "屋架多支承與零力桿",
+    "explanationSummary": "冗餘支承要靠變形相容；零力桿從無外力節點辨認。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "圖示屋架四個落座點，在接觸有效時光直向反力就有四個，不能僅靠平面靜力平衡求出各反力，是靜不定。兩根中間木柱在題設端鉸的理想化下以軸向承重；外牆接觸是否可提供摩擦要按正向反力檢核，不能把摩擦當無條件固定。局部零力判讀可以先看下弦兩端內一格的無荷重節點。",
+    "optionExplanations": [
+      "是否滑移要看接觸與摩擦，不能光看木柱端鉸就宣稱全結構橫向必然不穩定。",
+      "多個落座反力無法只靠整體平衡唯一求出，須另用變形與接觸條件。",
+      "例如下弦靠端部的兩個無荷重節點，各有兩根共線弦桿，其垂直腹桿為零力。",
+      "圖Ⅱ除兩端近處的垂直腹桿外，左邊無外力上弦節點尚可推出相連的斜腹桿為零力，因此不能說恰為兩根。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築結構原題",
+        "url": "assets/112-structure/questions.pdf",
+        "page": 7,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "馬里蘭大學《工程靜力學》：桁架節點平衡與零力桿",
+        "url": "https://huginn.eng.umd.edu/ebooks/staticsF2016/resources/_pdfs_/StaticsF16S17__.pdf#page=167"
+      }
+    ]
   },
   {
     "id": "112-structure-29",

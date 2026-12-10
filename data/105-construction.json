@@ -260,7 +260,7 @@
     "id": "105-construction-05",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構與SRC",
     "question": "有關下列二圖之鋼管斷面敘述,何者正確?",
     "options": [
       "圓形鋼管較能抵抗彎曲",
@@ -280,7 +280,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -291,7 +291,7 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/105-05.webp",
@@ -303,7 +303,34 @@
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "圓方鋼管的截面二次矩",
+    "explanationSummary": "同材、同外寬、同厚，取圖示主軸，方管較抗彎。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "外尺寸 D、內尺寸 d＝D−2t。通過形心且平行於方管邊的軸，方形 I＝(D⁴−d⁴)/12，圓形 I＝π(D⁴−d⁴)/64。比值 16/(3π) 約 1.70；兩者最外纖維距形心均為 D/2，方管彈性斷面模數也較大。不是等重量比較，也不取代局部挫屈驗算。",
+    "optionExplanations": [
+      "圓管各方向一致，但在題給尺寸下 I 比方管小。",
+      "方管依題示主軸的 I 和彈性斷面模數較大。",
+      "內、外尺寸相同不代表形狀係數相同。",
+      "實際方向可影響結果，但不推翻題設條件的主軸比較。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 1,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NJIT 力學教學附錄：截面性質",
+        "url": "https://web.njit.edu/~washd/cim305/download/notes/CHAPTERS/APPEND%20A.pdf#page=18"
+      }
+    ]
   },
   {
     "id": "105-construction-06",
@@ -865,7 +892,7 @@
     "id": "105-construction-14",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "室內裝修",
     "question": "辦公室以及人行流量大的空間內,使用的地毯類型何者為宜?",
     "options": [
       "圈絨或多層圈絨地毯",
@@ -885,7 +912,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -896,7 +923,7 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 14 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/105-14.webp",
@@ -908,7 +935,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高通行區的地毯表面選型",
+    "explanationSummary": "人流大的場所通常優先考慮低矮緊密的圈絨，並查商用耐磨分級。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "圖 A 的纖維成圈且排列可做得密實，與長毛剪絨等裝飾性選項相比，較適合考題的頻繁行走與維護主題。實務還要看絨面高度、纖維和背襯、抗輪椅或辦公椅滾動、污損等性能，並非只要圈絨都適合所有公共地面。",
+    "optionExplanations": [
+      "題目給的低而密的圈絨類，能以較穩定面層應付頻繁踩踏。",
+      "長毛剪絨易保留踩踏痕且較難維護，不是題設優先選擇。",
+      "一般起絨不能僅以表面手感推定商用耐磨。",
+      "混合高低剪圈可做紋理，但不是題圖四者中的首選。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 2,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Carpet and Rug Institute：高通行使用下的地毯纖維高度與維護",
+        "url": "https://carpet-rug.org/resources/faq/"
+      }
+    ]
   },
   {
     "id": "105-construction-15",
@@ -1960,7 +2014,7 @@
     "id": "105-construction-30",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "有關RC 結構體內埋設管線,下列敘述何者錯誤?",
     "options": [
       "結構柱內埋管所占面積不能超過柱斷面百分之四,內徑不得大於10 cm",
@@ -1980,7 +2034,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -1991,13 +2045,40 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 30 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱內埋管尺寸與樓板間距",
+    "explanationSummary": "柱埋管有斷面面積限制，但內徑上限不是100毫米；核對適用版混凝土結構設計規範。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "柱的埋管與配件占面積不應超過強度計算斷面4%，規範條文另列內徑上限51毫米。板內直徑限制是管外徑不超過板厚三分之一；若以中心距至少三倍外徑檢核，同徑兩管對應的淨距至少為兩倍管徑。",
+    "optionExplanations": [
+      "4%概念有依據，但把內徑放寬到100毫米錯誤。",
+      "管線與主筋過近妨礙粗粒料通過及充分澆置，實際須依粒料與配筋檢核。",
+      "穿過屋面防水處的管線須做止水及防水層銜接。",
+      "管外徑及相鄰管間距是兩道檢核，同徑可如題換算。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 5,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署混凝土結構設計規範 §20.6",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120815.pdf#page=363"
+      }
+    ]
   },
   {
     "id": "105-construction-31",

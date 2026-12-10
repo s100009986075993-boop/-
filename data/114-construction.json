@@ -1605,7 +1605,7 @@
     "id": "114-construction-25",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構與SRC",
     "question": "鋼構造建築中,關於兩個軸向(東西向、南北向)的梁的組合,下列作法何者最不合理?",
     "options": [
       "兩個軸向皆使用H 型鋼",
@@ -1625,7 +1625,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1636,13 +1636,40 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "主次梁荷重路徑",
+    "explanationSummary": "未另說明設計時，最不合理的是用一般鋼桁架主承重並承載 H 型鋼梁。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "比較的是一般配置，不是禁止特別設計的 joist girder。H 型鋼支承處會把集中反力傳給桁架；落在節點之外時，需檢核弦桿局部彎曲或設補強。若桁架特別按重力以及集中荷重位置設計，這種受力路徑並非原理上不可行。",
+    "optionExplanations": [
+      "兩方向都用 H 型鋼，可以由主、次梁依受力設計。",
+      "兩方向配置鋼桁架，若按各自荷重、節點與支承關係設計，仍可成立。",
+      "一般 joist 不能直接假定足以承受 H 型鋼集中反力，是題目比較中的最不合理。",
+      "可採單向主要受力系統，另一方向的側撐主要穩定構件；不能把側撐本身當重力梁。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 4,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Steel Joist Institute: Engineering and Design",
+        "url": "https://steeljoist.org/faqs/topic/engineering-and-design/"
+      }
+    ]
   },
   {
     "id": "114-construction-26",
@@ -4834,7 +4861,7 @@
     "id": "114-construction-71",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火構造",
     "question": "依據建築技術規則檢討各個設置場所對應的防火門性能,下列敘述何者錯誤?",
     "options": [
       "建物使用類組為H-2 組的分戶牆開口部,使用60 B 的防火門",
@@ -4854,7 +4881,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -4867,7 +4894,7 @@
     "extractionIssues": [
       "數學排版需對照附圖"
     ],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/114-71.webp",
@@ -4879,7 +4906,38 @@
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "不同防火門的時效與阻熱",
+    "explanationSummary": "高層建築防災中心須二小時以上防火區劃；60A只有一小時等級，不能替代。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "須分別看場所最低防火時效及是否另有阻熱要求。H-2分戶牆及B-3廚房查第86條；戶外安全梯依第97條一般需一小時防火、半小時阻熱；高層防災中心則依第259條看二小時的區劃。",
+    "optionExplanations": [
+      "對題列H-2分戶牆，60分鐘防火時效符合此處的基本要求。",
+      "B-3廚房開口一小時以上為基本要求。",
+      "戶外安全梯一般開口須同時有60分鐘防火、30分鐘阻熱，另有條文明列的例外。",
+      "60A不能達第259條所需的二小時防火時效。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 11,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建築技術規則建築設計施工編",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "title": "同編第259條防災中心",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=259"
+      }
+    ]
   },
   {
     "id": "114-construction-72",

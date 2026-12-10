@@ -2948,7 +2948,7 @@
     "id": "107-construction-44",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "CNS 13295 高壓混凝土地磚材料之規定,適用於中小型車道者為何?",
     "options": [
       "A級抗壓強度平均值應在(590kgf/cm²)以上",
@@ -2968,7 +2968,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2979,13 +2979,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高壓混凝土地磚分級",
+    "explanationSummary": "考題用 B 級平均 500 kgf/cm² 以上。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "建研所公開舊資料依 CNS 13295 將中小型車道列 B 級，平均抗壓強度門檻採 500 kgf/cm²。工程採用新版或契約應依所列版本與單位，不宜把不同版本數值作精確等號。",
+    "optionExplanations": [
+      "A 級適用於重型車道，不是本題所問。",
+      "B 級且平均 500 kgf/cm²，兩條件都符合。",
+      "等級雖對，450 不是本題的 B 級平均門檻。",
+      "C 級適用自行車及人行道，非題述中小型車道。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 6,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所《綠建材標章制度建立與推廣》地磚歷年分級",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMDEvMTQ0NzkyOTc3NDEucGRm%3D%3D#page=130"
+      }
+    ]
   },
   {
     "id": "107-construction-45",
@@ -4252,7 +4279,7 @@
     "id": "107-construction-63",
     "year": 107,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構與SRC",
     "question": "依公共工程施工綱要規範之內容,有關噴附式防火被覆之設計與施工,下列敘述何者錯誤?",
     "options": [
       "廠商應提出材料產品被覆厚度計算書",
@@ -4272,7 +4299,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 107 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/107-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4283,13 +4310,40 @@
     "originalQuestionLabel": "107 年建築構造與施工｜測驗第 63 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "噴附防火被覆：室內不等於不外露",
+    "explanationSummary": "選 C：並非所有室內位置都可用內部材料。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "國土署第 07811 章將有天花板或封板遮蔽的室內梁板與其餘外露處分開。外露或易受碰損處需選相應類型，不能只用室內外二分。",
+    "optionExplanations": [
+      "提送被覆厚度計算可依構件與認可系統核對防火時效。",
+      "進口材料依該章另須檢具海關進口證明。",
+      "此敘述忽略室內也有外露或易碰損情形。",
+      "先完成防火被覆後再安裝樓板下設備，可避免設備妨礙噴附品質。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年建築構造與施工原題",
+        "url": "assets/107-construction/questions.pdf",
+        "page": 9,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署第07811章噴附式防火被覆",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/07811.pdf#page=5"
+      }
+    ]
   },
   {
     "id": "107-construction-64",

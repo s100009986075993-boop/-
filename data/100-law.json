@@ -3310,7 +3310,7 @@
     "id": "100-law-49",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用管制",
     "question": "污水處理廠(設施)於非都市土地變更作業流程中,應於何時程興建完成?",
     "options": [
       "雜項執照申請前",
@@ -3330,7 +3330,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3341,13 +3341,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "住宅開發污水設施完成時點",
+    "explanationSummary": "污水設施須在住宅使用前到位，申請建造執照並非拿到使用執照。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "開發案的污水處理場與處理設施屬住宅社區公共或必要服務設施；依核定的開發及分期內容，最遲在適用的住宅使用執照階段前完成。公共設施時點表又區分全區設施與污水下水道分期管線，不能把管線分期規則擴成全區處理設施可在入住後才興建。",
+    "optionExplanations": [
+      "雜項執照申請是較早的施工程序，不是本題統一的完成事件。",
+      "雜項使用執照與住宅取得使用執照分開，不可把其中一個取代另一個的規定。",
+      "申請建築執照屬設計與施工前，非題目問的公共設施完成里程碑。",
+      "污水處理設施於對應住宅建築取得使用執照前完成。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：非都市土地使用管制規則與公共設施完工時點",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      },
+      {
+        "title": "國土管理署：住宅社區公共設施完成時點附表",
+        "url": "https://www.nlma.gov.tw/uploads/files/326736c550a09853a21ee1bbd34f1049.pdf#page=67"
+      }
+    ]
   },
   {
     "id": "100-law-50",
@@ -3423,7 +3454,7 @@
     "id": "100-law-51",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "區域計畫法施行細則",
     "question": "依據區域計畫法施行細則,非都市土地使用分區、使用地編定與使用管制,在直轄市或縣(市)政府是由那一單位主辦?",
     "options": [
       "工務",
@@ -3443,7 +3474,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -3454,13 +3485,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 51 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "非都市土地業務的地方主辦",
+    "explanationSummary": "把發展事業的督導與非都市土地分區、編定的主辦單位分開。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "考期施行細則第2條先分中央和地方，再分業務。地方政府的工務、建設或城鄉發展單位得主管區域開發建設督導與推動；非都市土地分區、使用地編定及管制則由地政單位主辦。機關組織與條文版本後續可變，實務應查目前地方分工。",
+    "optionExplanations": [
+      "工務可能負責開發建設的行政協調，不是三項土地業務主辦。",
+      "建設單位同樣非題問的土地編定主辦。",
+      "城鄉發展單位在舊條文對應事業督導、協調等。",
+      "考期條文明列地方地政主辦分區、使用地編定和使用管制。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 5,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：考期區域計畫法施行細則第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070031&lnndate=20010504&lser=001#2"
+      }
+    ]
   },
   {
     "id": "100-law-52",

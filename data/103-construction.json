@@ -2806,7 +2806,7 @@
     "id": "103-construction-44",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土與施工",
     "question": "當梁柱構材之鋼筋須以束筋方式排置時,下列何者錯誤?",
     "options": [
       "三支做正三角排列(圖1)",
@@ -2826,7 +2826,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2837,13 +2837,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "三支及四支束筋排列",
+    "explanationSummary": "選 C：三支排成一直線不算合適束筋。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "原圖①三角形、②L 形、④正方形都是規範解說列舉的典型截面。束筋須成束共同作用；圖③把三筋全部置於同一平面，違背此細節原則，且不得把合格的排列視為免除橫向圍束與伸展檢核。",
+    "optionExplanations": [
+      "圖①三筋三角形成緊密三筋束。",
+      "圖②為典型的三筋 L 形。",
+      "圖③有三根鋼筋同列，是題目所找的錯誤。",
+      "圖④為四筋正方形的典型截面。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署《建築物混凝土結構設計規範》解說 25.6",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120815.pdf#page=473"
+      }
+    ]
   },
   {
     "id": "103-construction-45",
@@ -3538,7 +3565,7 @@
     "id": "103-construction-55",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防水與隔熱",
     "question": "下列陽台作法,何者在使用功能和對室內空間的防水功能最佳?",
     "options": [
       "陽台排水孔",
@@ -3558,7 +3585,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3569,7 +3596,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 55 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-55.webp",
@@ -3581,13 +3608,40 @@
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "陽台主排水與溢流",
+    "explanationSummary": "選 D：降低陽台面、向外洩水，另留溢流。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "圖 D 有外排坡、陽台與室內高差，外緣另標溢流孔，三者處理平時及堵塞時不同的水路。平時走主排水，若阻塞，設於門檻以下的溢流可先將水排向室外。",
+    "optionExplanations": [
+      "圖 A 只有排水孔，未標向外坡與溢流。",
+      "圖 B 有向外坡，但無圖 D 的降板和溢流。",
+      "圖 C 有降板與排水坡，但無備援溢流。",
+      "圖 D 同時有高差、排水坡、主排水及溢流。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 9,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市政府：公有建築物結構體防水工項注意事項",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNjkvUmVsRmlsZS8xMDUwMS81NjQ2MzQv5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D#page=16"
+      }
+    ]
   },
   {
     "id": "103-construction-56",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "木梁固定於混凝土結構上,下列圖示何者正確?",
     "options": [
       "圖A",
@@ -3607,7 +3661,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3618,7 +3672,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-56.webp",
@@ -3630,7 +3684,34 @@
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木梁接合的木理方向",
+    "explanationSummary": "選 D：原圖的長孔垂直於順紋方向。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "原圖木理走向水平，木材含水變化引起的橫紋尺寸變動通常大於順紋；垂直長孔可讓連接細部保留此方向的調整或變位餘裕。實作仍須有獨立足夠的設計承載與限位，不能只憑長孔選擇接合。",
+    "optionExplanations": [
+      "圖 A 為同線圓孔，沒有供橫紋變位的槽孔。",
+      "圖 B 的橫向長孔平行木理，不能提供題意的主要方向餘裕。",
+      "圖 C 雖將圓孔錯開，但仍未提供橫紋槽孔。",
+      "圖 D 採垂直長孔，方向和較大的橫紋變動相符。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 9,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA Forest Products Laboratory: Wood Handbook–Fastenings",
+        "url": "https://research.fs.usda.gov/treesearch/62253"
+      }
+    ]
   },
   {
     "id": "103-construction-57",

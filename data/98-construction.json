@@ -3762,7 +3762,7 @@
     "id": "98-construction-59",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土與施工",
     "question": "圖示混凝土坍度試驗簡圖,坍度如何計算?",
     "options": [
       "①-② 1 ④",
@@ -3782,7 +3782,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3793,7 +3793,7 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/98-59.webp",
@@ -3805,7 +3805,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坍度與坍流度",
+    "explanationSummary": "坍度是提模前後的鉛垂高度差，不是試體水平擴散量。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "原圖①是坍度模標示高度，②是脫模後試樣的標示高度，因此取①−②。③和④為水平方向尺寸；量水平擴散是其他試驗的觀念，不能代替本題的高度差。",
+    "optionExplanations": [
+      "①−②比較提模前後的鉛垂高度。",
+      "若把縱、橫兩種尺度混算，並不代表下沉量。",
+      "水平寬度的差不是試體鉛垂下沉。",
+      "無論事後試體多寬，坍度不以上下兩個橫向尺寸決定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：坍度試驗法及高度差",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xNDU2LzE0NDc5Mjk5ODYxLnBkZg%3D%3D#page=41"
+      }
+    ]
   },
   {
     "id": "98-construction-60",

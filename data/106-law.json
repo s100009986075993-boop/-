@@ -4816,7 +4816,7 @@
     "id": "106-law-68",
     "year": 106,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購技術服務",
     "question": "依建築物工程技術服務建造費用百分比上限參考表,申請公有建築物候選智慧建築證書或智慧建築標章之服務費用應如何計算?",
     "options": [
       "皆已含於參考表給付百分比內",
@@ -4836,7 +4836,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 106 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 106 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/106-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -4847,13 +4847,44 @@
     "originalQuestionLabel": "106 年營建法規與實務｜測驗第 68 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "智慧建築標章申辦費",
+    "explanationSummary": "建造費用百分比的基本服務費不自動涵蓋候選證書和標章申辦。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "建築物工程技術服務費用參考表的說明將公有建築物候選智慧建築證書、智慧建築標章兩項申辦服務一起排除於表列百分比之外。機關按個案特性和實際需要另外編列；題目問的是技術服務契約的計價範圍，不是查驗機構收費標準。",
+    "optionExplanations": [
+      "兩項都不是百分比表內預設給付。",
+      "候選證書與標章申辦均須另按個案計費。",
+      "參考表並未只吸收候選證書，兩項處理相同。",
+      "不是只把取得標章的服務費算入表列百分比。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年營建法規與實務原題",
+        "url": "assets/106-law/questions.pdf",
+        "page": 6,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫：機關委託技術服務廠商評選及計費辦法與附表",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030077"
+      },
+      {
+        "title": "臺中市政府：109 年版計費辦法附表，智慧建築費用單列",
+        "url": "https://www.tanzi.taichung.gov.tw/media/627818/%E6%A9%9F%E9%97%9C%E5%A7%94%E8%A8%97%E6%8A%80%E8%A1%93%E6%9C%8D%E5%8B%99%E5%BB%A0%E5%95%86%E8%A9%95%E9%81%B8%E5%8F%8A%E8%A8%88%E8%B2%BB%E8%BE%A6%E6%B3%951090909.pdf#page=22"
+      }
+    ]
   },
   {
     "id": "106-law-69",

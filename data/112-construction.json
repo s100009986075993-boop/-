@@ -4951,7 +4951,7 @@
     "id": "112-construction-76",
     "year": 112,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "裝修工程",
     "question": "關於磁磚張貼完成後的檢查作業,下列敘述何者錯誤?",
     "options": [
       "外觀檢查",
@@ -4971,7 +4971,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 112 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/112-construction/page-10.webp",
     "imageIsFullPage": true,
     "sourcePage": 10,
@@ -4982,13 +4982,40 @@
     "originalQuestionLabel": "112 年建築構造與施工｜測驗第 76 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 10,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "磁磚完成面檢查與拉拔",
+    "explanationSummary": "外觀、敲擊及適用時的拉拔是不同檢驗；題列每100平方公尺且最少5個不是可不分規範直接套用的要求。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "外觀可檢色差、平整或破損；敲擊可找疑似空鼓，不能取代定量接著試驗。手貼式使用鑽切後的拉拔試驗量接著強度；採樣數與頻率必須依該工程規範，不能把選項的最低數字當通例。",
+    "optionExplanations": [
+      "外觀檢查是必要完成面檢核。",
+      "敲擊聽音可篩查疑似空鼓。",
+      "拉拔試驗對適用的手貼工法提供接著強度證據。",
+      "抽樣頻率及最低試體數須按契約或適用版本，題句並非通則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "112年建築構造與施工原題",
+        "url": "assets/112-construction/questions.pdf",
+        "page": 10,
+        "version": "民國112年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/112-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署磁磚施工規範第09310章",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09310.pdf#page=3"
+      }
+    ]
   },
   {
     "id": "112-construction-77",

@@ -2945,7 +2945,7 @@
     "id": "102-construction-48",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火施工",
     "question": "建築防火被覆工程中,有關成形防火板張貼工法的敘述,下列何者錯誤?",
     "options": [
       "於柱、梁斷面的角隅處配置筋條,再將既製成形防火板以釘栓固定於筋條,構成空心箱式型態的方法,稱為箱式張貼法",
@@ -2965,7 +2965,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2976,13 +2976,40 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 48 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "成形防火板的三類貼附",
+    "explanationSummary": "直接貼附的防火板未必只能用釘栓；合格的無機黏著系統可能適用。",
+    "explanationBatch": "2026-12-07-127",
+    "solution": "箱式靠支承件形成包覆空間，間接法有底層，直接法與構件面貼合。固定方式須照承認的構造組合、適用試驗與製造商規定，不能把一種固定方式等同全類工法。",
+    "optionExplanations": [
+      "角隅筋條與防火板形成獨立箱式包覆，描述合理。",
+      "間接法增加中間基材，與直接法有別。",
+      "直接法未必禁止無機黏著劑，是否可用取決於認可組合。",
+      "題列板材可作防火包覆系統的材料，耐火性能仍由整體組合決定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 5,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所鋼結構防火被覆研究",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMDY5LzE0NDc5Mjk5MTUxLnBkZg%3D%3D#page=35"
+      }
+    ]
   },
   {
     "id": "102-construction-49",
