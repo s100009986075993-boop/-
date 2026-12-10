@@ -653,7 +653,7 @@
     "id": "104-construction-10",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "天然石材",
     "question": "有關石材之敘述,下列何者錯誤?",
     "options": [
       "石材為良質之不燃材料,但花崗岩、大理石及石灰岩耐火性較差",
@@ -673,7 +673,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -684,19 +684,50 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "礦物組成、耐磨耗與耐火是不同性能",
+    "explanationSummary": "官方選 B，不能把安山岩、花崗岩和大理石的名稱直接排成所有岩樣的硬度與耐磨耗次序。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "硬度可指礦物表面抗刻劃，耐磨耗還與顆粒結合、孔隙、處理、礦物比例和試驗法有關。花崗岩常有石英及長石，大理石多以碳酸鹽為主，安山岩也有不同組成。礦物不易燃不表示高溫強度、熱裂及剝裂表現佳；石材選用應按品種及所需規格的試驗。",
+    "optionExplanations": [
+      "石材多屬不燃材料，高溫性能另看岩種、含水與細部，不能因不燃而直接判好。",
+      "把兩項不同性能綁在一條固定次序，為官方錯誤。",
+      "與較鬆軟多孔的樣品相比，一些緻密火成岩可能較耐久；不是名稱保證。",
+      "天然石材常抗壓高、對拉剪裂紋敏感，實際應看破壞面及測試。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USGS：天然規格石材應按材料種類、使用及尺寸選擇",
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/dimension-stone-statistics-and-information"
+      },
+      {
+        "title": "內政部建研所：外牆石材施工研究的物性比較",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/2747/1521443099x19bc1.pdf#page=123"
+      }
+    ]
   },
   {
     "id": "104-construction-11",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "天然石材",
     "question": "建築常用的天然石材,依其耐久性由長至短,其順序為何?",
     "options": [
       "石灰石→板石→大理石→花崗石",
@@ -716,7 +747,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -727,13 +758,48 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐久性比較與碳酸鹽飾面風化",
+    "explanationSummary": "官方採 B：花崗石、大理石、石灰石、板石。這是題目採計的排序，不是任何工地都適用的材料排名。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "耐久應先問害因：酸雨可溶蝕含方解石的大理石與石灰石；凍融敏感與孔隙、吸水相關，板石的劈理、品種和安裝方向也有影響。緻密花崗岩在常見外牆條件可能表現佳，實務設計須查試驗及曝露歷史，不能認定所有板石都比所有石灰石不耐用。",
+    "optionExplanations": [
+      "把花崗石置最末，不是此題採用比較。",
+      "符合正式答案；各石種仍有品質與曝露變異。",
+      "板石適用情形不少，但將其列第一、花崗石最後不符本題。",
+      "次序與本題官方比較不合，不能以這個表決定一個產品。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USGS：大理石、石灰岩與酸性降水的反應",
+        "url": "https://www.usgs.gov/faqs/how-does-acid-precipitation-affect-marble-and-limestone-buildings"
+      },
+      {
+        "title": "內政部建研所外牆石材報告：實際品種材料物性",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/2747/1521443099x19bc1.pdf#page=123"
+      },
+      {
+        "title": "NPS：板岩屋面長期耐久實務",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-29-slate-roofs.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "104-construction-12",
@@ -1325,7 +1391,7 @@
     "id": "104-construction-20",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與耐久",
     "question": "有關綠建築設計的敘述,下列何者錯誤?",
     "options": [
       "水電管路系統採用明管設計便於建築物的維修性,並有助於降低CO2 排放量",
@@ -1345,7 +1411,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1356,13 +1422,48 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保護層厚度、混凝土用量及更換週期",
+    "explanationSummary": "官方採 B。增加保護層不一定增加外包混凝土體積；即便增加，用料與整個壽命的碳排仍要分開評估。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "同外尺寸下的保護層變更涉及鋼筋位置、有效深度及碰撞，不等於混凝土幾何體積立即增加；若外尺寸加大，用料可能增加。保護層和混凝土品質也影響碳化、氯鹽侵入、鏽蝕及後續修繕。碳排評估要比較相同功能與壽命，不能把某項單次用量變動永遠等同於整體更差。",
+    "optionExplanations": [
+      "明管可增加可檢修性，降低拆修材料量的潛力仍看配置與實際維護。",
+      "把厚度、材料量與全生命週期碳排連成必然結論，是最不適當處。",
+      "吸水孔隙可有助局部貯水，但 30% 是題內材料條件，不能代表所有陶粒或完工地坪。",
+      "可拆、輕量的隔間可有助材料及改裝減廢，仍取決於工法與生命週期。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：RC 建築防蝕施工及保護層厚度",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38100"
+      },
+      {
+        "title": "內政部建研所：低蘊含碳建築與材料用量",
+        "url": "https://www.abri.gov.tw/cp.aspx?n=20130"
+      },
+      {
+        "title": "內政部建研所：RC 建築結構耐久性能診斷",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=140178"
+      }
+    ]
   },
   {
     "id": "104-construction-21",
@@ -2402,7 +2503,7 @@
     "id": "104-construction-35",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆與防水",
     "question": "有關外牆防雨,下列敘述何者最不適當?",
     "options": [
       "風雨試驗是用來查核帷幕牆版片本身,與版片間接合處防雨性能的實尺寸試驗",
@@ -2422,7 +2523,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2433,13 +2534,48 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水密性能分級與局部風雨暴露",
+    "explanationSummary": "官方採 B。高度大不必然讓所有部位都採同一個更高水密等級，應依實際風雨暴露與設計試驗條件判定。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "動態水密試驗模擬風挾雨，靜態試驗則施加指定壓差與淋水；試件包括牆板、接縫、附屬窗與排水構造。高度可影響風環境，但立面角隅、位置、地況、試驗標準與規格指定都會左右需求，不能以高度單一變數推定全部水密分級。考期前建研所整理 CNS 13974 時，靜態水密測試的指定壓差採正設計風壓的 20%，一般另有 300～720 Pa 範圍，規格另訂時從其規定。清水混凝土外牆的施工縫、防水收頭與裂縫寬度則是另一類問題。",
+    "optionExplanations": [
+      "實尺寸試驗可查板片組合與接縫，並可配合適用風壓流程。",
+      "為官方最不適當項；結論把高度、風雨暴露及性能級距視同直接單調。",
+      "接縫容易形成水路，可依工法使用適用填縫等細部，但不代表處處只靠打膠。",
+      "適當分布鋼筋有助裂縫控制，仍須符合配筋、厚度、養護與接縫等條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：實尺寸帷幕牆（靜態、動態）風雨試驗",
+        "url": "https://www.lab.abri.gov.tw/cp.aspx?n=20769"
+      },
+      {
+        "title": "內政部建研所：帷幕牆現場水密試驗方法",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38518"
+      },
+      {
+        "title": "考期前建研所研究：CNS 13974 試驗壓差",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC85ODIvMTQ0NzkyOTkwNzEucGRm#page=31"
+      }
+    ]
   },
   {
     "id": "104-construction-36",
@@ -5415,7 +5551,7 @@
     "id": "104-construction-77",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工估價",
     "question": "有關1:3 水泥砂漿粉光工程之工率,下列敘述何者正確?",
     "options": [
       "地坪最高,其次為牆面,平頂最低",
@@ -5435,7 +5571,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -5446,13 +5582,44 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工率作為每單位面積的需工量",
+    "explanationSummary": "官方採 B：平頂需工最多，其次牆面，地坪最少。此處「工率」要按估價的需工量解。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "國土署的工料估算舉例把同類粉刷按地坪、牆面、平頂排列為由少到多的需工量；平頂仰面施工及整平通常比較費工。若改把工率定義成每工日完成面積，方向正好相反。本題取單位工作量所耗人工，不是工班每天可施工面積，也不是所有工地固定數量。",
+    "optionExplanations": [
+      "像是在用每天可完成的面積比較，與本題需工量的定義方向相反。",
+      "單位量需工按平頂、牆、地坪遞減，與預算說明一致。",
+      "牆多於地坪可理解，但把平頂列最省與本題不合。",
+      "地坪與平頂所需施工姿勢不同，資料沒有把平頂和牆視為相同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 12,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署公共住宅相關教材：第四篇預算編列與泥水工率",
+        "url": "https://www.nlma.gov.tw/uploads/files/d788f1e1793c7b3631a67be37a4aec7c.pdf#page=249"
+      },
+      {
+        "title": "內政部建研所：建立建築工程工料分析基準制度",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yNS8xNDQ3OTI5NzYzMS5wZGY%3D#page=14"
+      }
+    ]
   },
   {
     "id": "104-construction-78",

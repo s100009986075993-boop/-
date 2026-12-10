@@ -1276,7 +1276,7 @@
     "id": "98-construction-19",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構平面初設",
     "question": "有關理想的鋼骨小梁配置,下列敘述何者錯誤?",
     "options": [
       "小梁走向平行長向跨度",
@@ -1296,7 +1296,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -1307,13 +1307,44 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "小梁經濟配置與側向支撐判斷",
+    "explanationSummary": "官方採 D：「小梁深過大梁的一半就必須加小斜撐」不是可普遍使用的判準。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "鋼構梁格初設可比較鋪面能跨的距離、梁與大梁重量、管線淨高和柱格。小梁的抗側移、壓翼緣的未支撐長度、翼緣束制、施工階段及接頭力流才能判斷是否須另設斜撐。深度和間距的經驗值只是預留空間，AISC 初估表亦按荷載、跨度與樓版系統分項。",
+    "optionExplanations": [
+      "方向是題設對經濟梁格的經驗說法，實案須先比較兩向的柱網和受力。",
+      "約 3 m 為可用的初估例，仍看樓版及荷載後決定。",
+      "用跨度與主梁深度做初估可理解，不能取代斷面檢核。",
+      "是否加斜撐看側向穩定與接合，不由兩支梁深度比單獨決定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC：鋼梁與大梁初估深度及適用條件",
+        "url": "https://www.aisc.org/architecture-center/resources/engineering-basics/preliminary-beam-girder-and-column-size-tables/"
+      },
+      {
+        "title": "AISC：鋼構細部構造考量",
+        "url": "https://www.aisc.org/architecture-center/resources/detailing-considerations/"
+      }
+    ]
   },
   {
     "id": "98-construction-20",

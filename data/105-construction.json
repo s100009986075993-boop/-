@@ -3768,7 +3768,7 @@
     "id": "105-construction-53",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆構造",
     "question": "國內建築物外牆面材較少留設龜裂誘發縫,形成不規則裂縫修補困難,一般留設龜裂誘發縫之原則為:",
     "options": [
       "距柱心2.5 m 之範圍內設置第一條,設置之面積以不大於25 m² 為原則",
@@ -3788,7 +3788,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3799,19 +3799,54 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "誘發縫位置及面層接縫協調",
+    "explanationSummary": "官方採 B：本題採第一道距柱心 1.5 m 內、分格面積原則不大於 25 m²。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "誘發縫不是把所有裂縫消滅，而是利用預定槽位讓乾縮和溫度變形優先出現在可處理的位置。設計要配合柱、開口、牆厚、配筋、接縫材料和氣水密，並同時考慮面層與結構體的縫位，不宜讓飾面用剛性材料跨過。1.5 m 及 25 m² 是官方鍵採的題用經驗組合，不是所有外牆的統一法定上限。",
+    "optionExplanations": [
+      "面積符合題用值，第一道距離 2.5 m 則不同。",
+      "同時符合官方題用的首縫 1.5 m 與 25 m²。",
+      "距離符合，但面積 36 m² 不是本題採計。",
+      "距離與面積都不是本題的組合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 8,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：結構體、粉刷層與面層接縫需協調",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xNDQ2LzE0NDc5Mjk5ODUxLnBkZg%3D%3D#page=52"
+      },
+      {
+        "title": "ACI 224R：混凝土牆體收縮與誘發槽",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/224R_01Ch3.pdf#page=9"
+      },
+      {
+        "title": "臺灣南海：業界誘發縫位置與分格例",
+        "url": "https://www.homemesh.com.tw/item/47430/3"
+      }
+    ]
   },
   {
     "id": "105-construction-54",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地下外牆防水",
     "question": "地下連續壁兼作地下室外牆使用時,其防水處理下列何者正確?",
     "options": [
       "圖示 A",
@@ -3831,7 +3866,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3842,7 +3877,7 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/105-54.webp",
@@ -3854,7 +3889,38 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下複壁的導排與排水收頭",
+    "explanationSummary": "官方採圖 A。重點是依原圖同時檢查內側防水層、複壁空腔、導水及集水位置，而不是只看有無畫排水管。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "既有連續壁兼作外牆時，地下水主要須在壁體、接縫與穿越部位處理；若設計有內側複壁空腔，也須把可收集的滲水導向有防水且可維修的排水溝或集水。圖 A 示壁側與基礎內側兩處防水、複壁空腔及斜向導管接到下部收水空間。四圖都有標示斜向導管；B／C 另畫靠空腔一側的內牆襯層，C 在下部凹槽上緣也畫防水，D 則改了內壁腳部位置。考選部未附可據以逐一排除的獨立理由；實務需用完整圖說確認管口、坡度、止水與連續性。",
+    "optionExplanations": [
+      "符合官方選圖；同時對照內防水、導管與下部出口。",
+      "為類似導排剖面，但線型和收邊與官方圖 A 不同；有管並不證明全套做法符合。",
+      "另畫一種空腔底與下部內防水轉接；不是本題官方細部。",
+      "外觀相近，下部管口與收邊仍須以圖面解析而非互換；非答案。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 8,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：地下室外牆室內側導水板及防水",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xODQ0LzE0NDc5MzAwNTExLnBkZg%3D%3D#page=157"
+      },
+      {
+        "title": "桃園市：深開挖地下室複壁防水及導水參考",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNjkvUmVsRmlsZS8xMDUwMS81NjQ2MzQv5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D#page=14"
+      }
+    ]
   },
   {
     "id": "105-construction-55",

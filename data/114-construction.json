@@ -79,7 +79,7 @@
     "id": "114-construction-02",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土防水",
     "question": "傳統止水帶(water-stop)是裝置於混凝土施工縫部位的線型防水材料,主要目的是減少漏水量。下列有關止水帶的敘述,何者最不恰當?",
     "options": [
       "止水帶通常沿著施工縫的走向裝設,施工縫與水壓的方向一般不會對止水帶的止水性能造成影響",
@@ -99,7 +99,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -110,13 +110,52 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "止水帶與施工縫、水壓、材料作用",
+    "explanationSummary": "考選部給 A。水頭、受壓側、施工縫位置相對止水帶的方向與構造會影響選型和性能。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "止水件應形成連續防水線，施工縫兩側有效埋置；止水帶型式、水壓、接縫變位、孤立的貫穿孔、接口品質與周邊混凝土蜂窩都會影響結果。例如某些具方向性的撕裂膜系統規定受水壓的一面，這不能類推成對稱 PVC 型材都有方向性。PVC 或金屬止水件不是達一個泛用壓力就必漏；膨脹型需足夠拘束及相容性；特定丁基材料之接著或端部密封應查產品試驗。按官方鍵辨最不恰當，不把其他三項的廣泛敘述當材料通則。",
+    "optionExplanations": [
+      "否定施工縫與水壓方向的影響，是本題最不恰當處。",
+      "較曲折的滲流路徑可理解，漏水起點和比例不能不考慮位移、缺陷及水頭判定。",
+      "膨脹產生接觸壓力要有拘束，性能按水壓測試和安裝條件。",
+      "不能由材料名稱推得和水泥的反應或普遍優於所有其他止水材料。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 1,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國陸軍工兵署工程手冊：擋水結構的施工縫及止水",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Users/182/86/2486/EM%201110-2-2502.pdf#page=320"
+      },
+      {
+        "title": "Sika：PVC 止水帶安裝與施工縫界面",
+        "url": "https://usa.sika.com/content/dam/dms/us01/k/PVC%20Waterstop%20Installation%20Guide.pdf#page=1"
+      },
+      {
+        "title": "Sika：親水性膨脹止水條的拘束與水頭條件",
+        "url": "https://usa.sika.com/en/construction/concrete/concrete-accessories/waterstop-systems/hydrophilic-swelling-waterstop/sika-hydrotite-cj.html"
+      },
+      {
+        "title": "CETCO 技術人員：有方向性水止材受壓側的例子",
+        "url": "https://www.constructionspecifier.com/understanding-waterstops-to-ensure-success-one-must-specify-for-performance-install-with-care/2/"
+      }
+    ]
   },
   {
     "id": "114-construction-03",

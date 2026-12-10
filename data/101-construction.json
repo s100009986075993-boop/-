@@ -2324,7 +2324,7 @@
     "id": "101-construction-33",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌體施工",
     "question": "下列有關空心磚之構造敘述,何者最不恰當?",
     "options": [
       "A 圖的施作適用於開口部",
@@ -2344,7 +2344,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2355,7 +2355,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-33.webp",
@@ -2367,7 +2367,42 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空心砌塊角部橫筋之伸展與砌孔灌填",
+    "explanationSummary": "官方給 B；考期規範表 6-6 的有鉤錨定確有 30d，故不能說 30d 本身錯。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "圖 A 為開口或端部補強，B 是轉角橫筋細部，C、D 的 a 為直向補強、b 為垂直接續填實位置。民國 96 年《磚構造設計及施工規範》§6.7.2、§6.7.5 表 6-6 規定有鉤錨定 30d、無鉤錨定 40d，搭接則分別 35d、45d。普通彎折不等於符合規範的鉤端錨定；僅憑圖不能確定它屬哪一種。保留題目鍵與條文之差異。",
+    "optionExplanations": [
+      "開口邊需要適當補強；圖 A 可作端部細部示意。",
+      "本題採 B；若圖確是符規的有鉤錨定，30d 有明文依據，不能一概否定。",
+      "圖 C 直縫位置成線，仍須按 a/b 標註辨識補強與填實。",
+      "圖 D 錯縫配置，a/b 對應的補強及灌填並未因錯縫而取消。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 6,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "考期《磚構造設計及施工規範》§6.7 與表6-6",
+        "url": "https://www.nlma.gov.tw/uploads/files/a1bcde54215ad0889507b3c5702e01a1.pdf#page=22"
+      },
+      {
+        "title": "國土署：砌磚工程施工要求",
+        "url": "https://www.nlma.gov.tw/uploads/files/321c9592a72ac9f03555f42daa323378.pdf#page=3"
+      },
+      {
+        "title": "CMHA：混凝土砌體鋼筋伸展、搭接及標準彎鉤",
+        "url": "https://www.cmha.org/resource/tek-12-06a/"
+      }
+    ]
   },
   {
     "id": "101-construction-34",
@@ -2595,7 +2630,7 @@
     "id": "101-construction-37",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造與材料",
     "question": "圖示有關木構件之取材,下列敘述何者錯誤?",
     "options": [
       "1為心材,可用於木地檻",
@@ -2615,7 +2650,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2626,7 +2661,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-37.webp",
@@ -2638,7 +2673,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "原木鋸切位置與立柱用材分級",
+    "explanationSummary": "考選部給 B；但題圖左側本身把 ② 標在立柱上。應保留正式鍵，並把讀圖不一致明白標出。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "原圖用右側年輪剖面示意原木取材，左側用①土台、②立柱、③大引連到使用位置；單看編號，②確實畫在立柱。是否適合作結構柱，工程上還須看樹種、結構等級、木理斜率、節疤、含水、翹曲及耐久處理。官方沒有附更細的命題理由，不應倒過來聲稱圖沒有將②指向柱。",
+    "optionExplanations": [
+      "圖把①標在土台，取自中心剖面；需區分樹心和涵蓋較大區域的心材。",
+      "正式錯誤選項，但與原圖標註有張力；適用性不能只靠②位置判定。",
+      "圖③指大引，平整度還靠乾燥、剖面與施工品質。",
+      "④⑤圖示為靠外取材；裝修材也需考慮外觀及形變。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA 美國林務署：《Wood Handbook》木材取材、組織與工程性能",
+        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+      }
+    ]
   },
   {
     "id": "101-construction-38",
@@ -3136,7 +3198,7 @@
     "id": "101-construction-45",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋頂防水",
     "question": "下列有關平屋頂之柏油油毛氈工法之敘述,何者最不適當?",
     "options": [
       "混凝土屋頂之排水坡度採用1/50",
@@ -3156,7 +3218,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -3167,13 +3229,44 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "傳統油毛氈鋪貼與保護層分縫",
+    "explanationSummary": "官方採 B。把防水保護層的分縫深度定成厚度一半，不是這個屋面工法可以一概採用的作法。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "油毛氈按坡向由低處往高處搭接，使上坡幅蓋在下坡幅上而不逆水；臺北民國 99 年版 07505 提到不少於 10 cm、由低往高及多層錯縫；桃園民國 106 年版另採至少 15 cm，實務依材種、圖說核對接縫寬度、女兒牆上翻與落水頭收邊。保護層的分格縫、收縮縫或伸縮縫功能不同，全斷的伸縮縫和部分深度的收縮槽並非互換；須按圖說處理，避免切傷下面防水層，並留施工養護。坡度與搭接尺寸也要按實際排水及本工程工法。",
+    "optionExplanations": [
+      "1/50 是題用的找坡例，實作還要查局部積水與出口標高。",
+      "把不同分縫功能皆套成半深，是本題最不適當。",
+      "府規對油毛氈亦有由低處往高處的搭接方向。",
+      "10 cm 有考期臺北規範的最低搭接量依據，其他規範、材種或接縫可有不同要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 8,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市施工規範 07505（民國99 年版）：油毛氈順坡搭接",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MDc1MDVf5bGL6aCC6Ziy5rC05bGkXzIwMjMwNTAzMTc0OTIzLlBERg%3D%3D&u=LzAwMS9VcGxvYWQvODM3L3JlbGZpbGUvNjIwNDAvODk3NTEwMS8yYjc1YjMxMi0yODU3LTRkMTItYjkwNi1iMmVjNjZiNzJhMzAucGRm#page=4"
+      },
+      {
+        "title": "桃園市施工規範 07505：女兒牆上翻、落水頭及防水收頭",
+        "url": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/7885a197-ee12-458c-b257-0afa4940b47c.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "101-construction-46",
@@ -3765,7 +3858,7 @@
     "id": "101-construction-54",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構施工",
     "question": "如圖之鋼構造柱梁接合部局部立面,甲、乙、丙、丁分別為需要銲接之部位。何種銲接順序可達較佳之施工性?",
     "options": [
       "丙→乙→丁→甲",
@@ -3785,7 +3878,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -3796,7 +3889,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-54.webp",
@@ -3808,7 +3901,38 @@
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁柱接合銲道順序及作業空間",
+    "explanationSummary": "官方採丙→乙→丁→甲；按圖換成右下、右上、左下、左上。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "原圖右側的下翼接合是丙、上翼是乙，左下丁、左上甲，因此答案 A 的順序先做圖示右側兩道再做左側兩道，兩側均由下到上。此題問圖示布置下的施工性；實案仍要有適用施工程序，銲道可及性、熱收縮、拘束與構架臨時穩定一併評估，不能推定一切現場必須右側先做。",
+    "optionExplanations": [
+      "兩側皆下翼先、上翼後，次序符合官方鍵。",
+      "右側改成上翼先，不符原題的採計次序。",
+      "左右都先上翼再下翼，與採計順序不同。",
+      "右側相同，左側改成上翼先。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 9,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：銲接順序、熱輸入與變形 §5.7",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/hif19088.pdf#page=151"
+      },
+      {
+        "title": "TWI：受拘束的接頭與變形控制",
+        "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/distortion-prevention-by-pre-setting-pre-bending-or-use-of-restraint-035"
+      }
+    ]
   },
   {
     "id": "101-construction-55",

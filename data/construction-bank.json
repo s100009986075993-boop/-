@@ -6928,7 +6928,7 @@
     "id": "98-construction-19",
     "year": 98,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構平面初設",
     "question": "有關理想的鋼骨小梁配置,下列敘述何者錯誤?",
     "options": [
       "小梁走向平行長向跨度",
@@ -6948,7 +6948,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -6959,13 +6959,44 @@
     "originalQuestionLabel": "98 年建築構造與施工｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "小梁經濟配置與側向支撐判斷",
+    "explanationSummary": "官方採 D：「小梁深過大梁的一半就必須加小斜撐」不是可普遍使用的判準。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "鋼構梁格初設可比較鋪面能跨的距離、梁與大梁重量、管線淨高和柱格。小梁的抗側移、壓翼緣的未支撐長度、翼緣束制、施工階段及接頭力流才能判斷是否須另設斜撐。深度和間距的經驗值只是預留空間，AISC 初估表亦按荷載、跨度與樓版系統分項。",
+    "optionExplanations": [
+      "方向是題設對經濟梁格的經驗說法，實案須先比較兩向的柱網和受力。",
+      "約 3 m 為可用的初估例，仍看樓版及荷載後決定。",
+      "用跨度與主梁深度做初估可理解，不能取代斷面檢核。",
+      "是否加斜撐看側向穩定與接合，不由兩支梁深度比單獨決定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築構造與施工原題",
+        "url": "assets/98-construction/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "AISC：鋼梁與大梁初估深度及適用條件",
+        "url": "https://www.aisc.org/architecture-center/resources/engineering-basics/preliminary-beam-girder-and-column-size-tables/"
+      },
+      {
+        "title": "AISC：鋼構細部構造考量",
+        "url": "https://www.aisc.org/architecture-center/resources/detailing-considerations/"
+      }
+    ]
   },
   {
     "id": "98-construction-20",
@@ -12779,7 +12810,7 @@
     "id": "99-construction-21",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土與鋼筋施工",
     "question": "某樓層柱淨高300 公分,下列有關柱主筋續接器位置,何者最佳?",
     "options": [
       "緊鄰樓版面",
@@ -12799,7 +12830,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -12810,13 +12841,44 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "柱端塑性鉸與續接器位置",
+    "explanationSummary": "官方採 D（距樓板面 75～150 cm），相當於柱淨高 300 cm 的 1/4 到 1/2 這一段。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "耐震構架柱端在往復側移時常承受較大的彎矩、應變和可能的塑鉸；題目在給定選項中偏好遠離梁柱接點並提供範圍的 D。75 或 150 cm 並不因此是一般續接器的法定界線。實務看設計系統、塑鉸區、續接性能等級、搭接或機械接頭的適用規定，及圖說對錯開或圍束的要求。",
+    "optionExplanations": [
+      "樓板面緊鄰接點，不是本題較佳的選擇。",
+      "十公分仍接近端部，避免端部的效果有限。",
+      "200 cm 已落入柱中段範圍的一部分，未必不能用；題目資料不足以用單點否決所有設計。",
+      "列出的 75～150 cm 是本題的官方較佳位置，不是所有柱件統一施工帶。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 3,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：鋼筋續接器規範研修及柱塑性鉸試驗",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38286"
+      },
+      {
+        "title": "國土署：《建築物混凝土結構設計規範》第十章與第25.5節",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130219-1.pdf#page=148"
+      }
+    ]
   },
   {
     "id": "99-construction-22",
@@ -14165,7 +14227,7 @@
     "id": "99-construction-41",
     "year": 99,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "土壤改良與基樁",
     "question": "有關地層與基礎工程,下列敘述何者錯誤?",
     "options": [
       "易液化之軟弱砂質地層改良上較黏性土質更適合於採用排水砂樁",
@@ -14185,7 +14247,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 99 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/99-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -14196,13 +14258,44 @@
     "originalQuestionLabel": "99 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "垂直排水、抗液化與樁孔清理",
+    "explanationSummary": "官方選 A；用於軟黏土固結的排水砂井，與用於砂土液化改善的加密或礫石排水，不等同一種判定。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "軟細粒土可設垂直排水以減短排水路徑，配合預壓加速固結。對易液化砂層，地震超額孔壓須看地層級配、排水效率、加密效果及施工條件；砂／礫石排水可能有用，但不能僅由「砂質較黏性適合排水砂樁」下結論。全套管樁施工則須清孔並保持特密管適當埋入混凝土以連續澆置。",
+    "optionExplanations": [
+      "為官方錯誤項；把兩種土的改良目的和不同排水、加密工法混成一項。",
+      "由內向外是避免部分擠土問題的施工安排之一，仍須依地層、鄰地與施工計畫。",
+      "孔底應清除沉積物、濕孔可用循環等核准法；不只一種吸抽工具。",
+      "管端需要持續埋入新拌混凝土；2 m 為題述近似，實作依工法規範與澆置紀錄。"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年建築構造與施工原題",
+        "url": "assets/99-construction/questions.pdf",
+        "page": 4,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-construction/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA《Ground Modification Methods》：粒料柱、砂樁及液化排水限制",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi16027.pdf#page=336"
+      },
+      {
+        "title": "經濟部水利署第02469章：全套管鑽掘樁清孔與特密管",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10374&sms=9191"
+      }
+    ]
   },
   {
     "id": "99-construction-42",
@@ -25092,7 +25185,7 @@
     "id": "101-construction-33",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "砌體施工",
     "question": "下列有關空心磚之構造敘述,何者最不恰當?",
     "options": [
       "A 圖的施作適用於開口部",
@@ -25112,7 +25205,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -25123,7 +25216,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-33.webp",
@@ -25135,7 +25228,42 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "空心砌塊角部橫筋之伸展與砌孔灌填",
+    "explanationSummary": "官方給 B；考期規範表 6-6 的有鉤錨定確有 30d，故不能說 30d 本身錯。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "圖 A 為開口或端部補強，B 是轉角橫筋細部，C、D 的 a 為直向補強、b 為垂直接續填實位置。民國 96 年《磚構造設計及施工規範》§6.7.2、§6.7.5 表 6-6 規定有鉤錨定 30d、無鉤錨定 40d，搭接則分別 35d、45d。普通彎折不等於符合規範的鉤端錨定；僅憑圖不能確定它屬哪一種。保留題目鍵與條文之差異。",
+    "optionExplanations": [
+      "開口邊需要適當補強；圖 A 可作端部細部示意。",
+      "本題採 B；若圖確是符規的有鉤錨定，30d 有明文依據，不能一概否定。",
+      "圖 C 直縫位置成線，仍須按 a/b 標註辨識補強與填實。",
+      "圖 D 錯縫配置，a/b 對應的補強及灌填並未因錯縫而取消。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 6,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "考期《磚構造設計及施工規範》§6.7 與表6-6",
+        "url": "https://www.nlma.gov.tw/uploads/files/a1bcde54215ad0889507b3c5702e01a1.pdf#page=22"
+      },
+      {
+        "title": "國土署：砌磚工程施工要求",
+        "url": "https://www.nlma.gov.tw/uploads/files/321c9592a72ac9f03555f42daa323378.pdf#page=3"
+      },
+      {
+        "title": "CMHA：混凝土砌體鋼筋伸展、搭接及標準彎鉤",
+        "url": "https://www.cmha.org/resource/tek-12-06a/"
+      }
+    ]
   },
   {
     "id": "101-construction-34",
@@ -25363,7 +25491,7 @@
     "id": "101-construction-37",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造與材料",
     "question": "圖示有關木構件之取材,下列敘述何者錯誤?",
     "options": [
       "1為心材,可用於木地檻",
@@ -25383,7 +25511,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -25394,7 +25522,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-37.webp",
@@ -25406,7 +25534,34 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "原木鋸切位置與立柱用材分級",
+    "explanationSummary": "考選部給 B；但題圖左側本身把 ② 標在立柱上。應保留正式鍵，並把讀圖不一致明白標出。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "原圖用右側年輪剖面示意原木取材，左側用①土台、②立柱、③大引連到使用位置；單看編號，②確實畫在立柱。是否適合作結構柱，工程上還須看樹種、結構等級、木理斜率、節疤、含水、翹曲及耐久處理。官方沒有附更細的命題理由，不應倒過來聲稱圖沒有將②指向柱。",
+    "optionExplanations": [
+      "圖把①標在土台，取自中心剖面；需區分樹心和涵蓋較大區域的心材。",
+      "正式錯誤選項，但與原圖標註有張力；適用性不能只靠②位置判定。",
+      "圖③指大引，平整度還靠乾燥、剖面與施工品質。",
+      "④⑤圖示為靠外取材；裝修材也需考慮外觀及形變。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 7,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USDA 美國林務署：《Wood Handbook》木材取材、組織與工程性能",
+        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+      }
+    ]
   },
   {
     "id": "101-construction-38",
@@ -25904,7 +26059,7 @@
     "id": "101-construction-45",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋頂防水",
     "question": "下列有關平屋頂之柏油油毛氈工法之敘述,何者最不適當?",
     "options": [
       "混凝土屋頂之排水坡度採用1/50",
@@ -25924,7 +26079,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -25935,13 +26090,44 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 45 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "傳統油毛氈鋪貼與保護層分縫",
+    "explanationSummary": "官方採 B。把防水保護層的分縫深度定成厚度一半，不是這個屋面工法可以一概採用的作法。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "油毛氈按坡向由低處往高處搭接，使上坡幅蓋在下坡幅上而不逆水；臺北民國 99 年版 07505 提到不少於 10 cm、由低往高及多層錯縫；桃園民國 106 年版另採至少 15 cm，實務依材種、圖說核對接縫寬度、女兒牆上翻與落水頭收邊。保護層的分格縫、收縮縫或伸縮縫功能不同，全斷的伸縮縫和部分深度的收縮槽並非互換；須按圖說處理，避免切傷下面防水層，並留施工養護。坡度與搭接尺寸也要按實際排水及本工程工法。",
+    "optionExplanations": [
+      "1/50 是題用的找坡例，實作還要查局部積水與出口標高。",
+      "把不同分縫功能皆套成半深，是本題最不適當。",
+      "府規對油毛氈亦有由低處往高處的搭接方向。",
+      "10 cm 有考期臺北規範的最低搭接量依據，其他規範、材種或接縫可有不同要求。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 8,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺北市施工規範 07505（民國99 年版）：油毛氈順坡搭接",
+        "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MDc1MDVf5bGL6aCC6Ziy5rC05bGkXzIwMjMwNTAzMTc0OTIzLlBERg%3D%3D&u=LzAwMS9VcGxvYWQvODM3L3JlbGZpbGUvNjIwNDAvODk3NTEwMS8yYjc1YjMxMi0yODU3LTRkMTItYjkwNi1iMmVjNjZiNzJhMzAucGRm#page=4"
+      },
+      {
+        "title": "桃園市施工規範 07505：女兒牆上翻、落水頭及防水收頭",
+        "url": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/7885a197-ee12-458c-b257-0afa4940b47c.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "101-construction-46",
@@ -26533,7 +26719,7 @@
     "id": "101-construction-54",
     "year": 101,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構施工",
     "question": "如圖之鋼構造柱梁接合部局部立面,甲、乙、丙、丁分別為需要銲接之部位。何種銲接順序可達較佳之施工性?",
     "options": [
       "丙→乙→丁→甲",
@@ -26553,7 +26739,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 101 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/101-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -26564,7 +26750,7 @@
     "originalQuestionLabel": "101 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/101-54.webp",
@@ -26576,7 +26762,38 @@
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "梁柱接合銲道順序及作業空間",
+    "explanationSummary": "官方採丙→乙→丁→甲；按圖換成右下、右上、左下、左上。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "原圖右側的下翼接合是丙、上翼是乙，左下丁、左上甲，因此答案 A 的順序先做圖示右側兩道再做左側兩道，兩側均由下到上。此題問圖示布置下的施工性；實案仍要有適用施工程序，銲道可及性、熱收縮、拘束與構架臨時穩定一併評估，不能推定一切現場必須右側先做。",
+    "optionExplanations": [
+      "兩側皆下翼先、上翼後，次序符合官方鍵。",
+      "右側改成上翼先，不符原題的採計次序。",
+      "左右都先上翼再下翼，與採計順序不同。",
+      "右側相同，左側改成上翼先。"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年建築構造與施工原題",
+        "url": "assets/101-construction/questions.pdf",
+        "page": 9,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：銲接順序、熱輸入與變形 §5.7",
+        "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/hif19088.pdf#page=151"
+      },
+      {
+        "title": "TWI：受拘束的接頭與變形控制",
+        "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/distortion-prevention-by-pre-setting-pre-bending-or-use-of-restraint-035"
+      }
+    ]
   },
   {
     "id": "101-construction-55",
@@ -29471,7 +29688,7 @@
     "id": "102-construction-16",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構防火",
     "question": "有關鋼骨構造防火被覆中,下列敘述何者最不適當?",
     "options": [
       "防火被覆漆有室外及室內型之分,主要的差別在於其中塗層的耐候性",
@@ -29491,7 +29708,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -29502,19 +29719,50 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 16 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐候、防火被覆及認可組合",
+    "explanationSummary": "官方採 A，但室外型特別要求耐候是合理事實；題目未限定系統，不足以從工程原理否定它。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "防火時效取決於測試認可構造的基材、底漆、防火塗層、面漆、膜厚、曝火條件及環境。國土署材料審核資料對部分較大翼板、腹板的噴覆有加網要求。鋼材受熱面的周長與截面積比越大，其他條件相同通常升溫越快。鋼承板是否另被覆則看它是永久模板、合成受力構件或列名樓版組合的一部分。",
+    "optionExplanations": [
+      "官方採 A；耐候說法本身有其道理，室外仍須檢查耐候，但還須核對底漆、面漆、材料及核准曝露等條件。",
+      "若只作模板且樓版組合已證明時效，可無另覆需要；不是所有鋼承板都豁免。",
+      "某些大型斷面噴覆設置固定網有條文或產品依據，應查具體系統。",
+      "有可比較的截面因子關係，但不能只比較截面積決定現場膜厚，還要核算實際受熱周長。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署：鋼梁噴覆、鋼絲網適用條件及防火材料審核",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/236"
+      },
+      {
+        "title": "AISC：鋼構防火與認可組合",
+        "url": "https://www.aisc.org/aisc/solutions-center/engineering-faqs/11-fire-protection/"
+      }
+    ]
   },
   {
     "id": "102-construction-17",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "預力混凝土",
     "question": "有關預力混凝土構造,下列敘述何者正確?",
     "options": [
       "先拉式預力混凝土構造需注意預埋套管填漿",
@@ -29534,7 +29782,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -29545,13 +29793,44 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 17 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "先拉、後拉與握裹力傳力路線",
+    "explanationSummary": "官方採 D，須限縮為後拉可應用於各類適合此工法的場鑄梁；不是任何梁都可任意改作後拉。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "先拉法先張拉鋼材，再澆混凝土，硬化後放鬆預力以黏結傳入構件。後拉法在混凝土達規定強度後張拉，由錨具傳力；有黏結系統注漿後亦有握裹與耐久作用，無黏結系統則不同。預力損失包含混凝土潛變與乾縮、鋼材鬆弛等，不能由單一字眼概括。題幹未限有／無黏結，B 某些讀法也可成立，保留官方鍵。",
+    "optionExplanations": [
+      "預埋套管填漿是常見有黏結後拉，不是一般先拉的主要流程。",
+      "對有黏結後拉確有意義，不能推成所有後拉都等靠握裹。",
+      "潛變確是長期考量，但不是唯一變形／損失來源，題目無足夠條件描述長度調整。",
+      "官方給分項；適用性仍取決於斷面、錨固空間、強度、施工順序等。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：後拉預力的錨具、套管與灌漿手冊",
+        "url": "https://www.fhwa.dot.gov/bridge/construction/pubs/hif13026.pdf#page=126"
+      },
+      {
+        "title": "國土署《建築物混凝土結構設計規範》含預力混凝土章節",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130219-1.pdf"
+      }
+    ]
   },
   {
     "id": "102-construction-18",
@@ -30037,7 +30316,7 @@
     "id": "102-construction-25",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築材料",
     "question": "在永續綠建築計畫中,二氧化碳減量為吾人努力目標,國內生產之下列建材在生產、運輸中,每平方公尺產生之二氧化碳排放量何者最少?",
     "options": [
       "1/2 B 磚牆",
@@ -30057,7 +30336,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -30068,19 +30347,54 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "每平方米建材的產運碳排比較",
+    "explanationSummary": "官方採 B：2 cm 實木地板。這 4 種建材的排序依題目資料邊界，不是產品市場的固定結果。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "先將各材料換到相同平方米單位，核對厚度、每平方米質量、相同階段的排放係數和運輸。以天然原木、燒製磚、板材與砂漿相比，乾燥、蒸煮、窯燒、膠結與物流的計入方式都會改變數字；木材生物碳要依方法另辨。題幹並未給出共同排放係數。考期附近建研所研究表的樣本，在生產含運輸的統計下，6 mm 矽酸鈣板為 1.33、實木地板為 9.08 kgCO₂/m²；樣本摘要未註明實木面材厚度，因此不能直接比成題述 2 cm 的同品。這支持數值依樣本與邊界而異，不改官方 B。",
+    "optionExplanations": [
+      "燒製及每平方米材料量要按實際厚度納入；不能只拿每公斤排放比較。",
+      "是原題所採的最低項，不是任何產區或加工方式一律最低。",
+      "薄度可降低單位面積用量，但仍有原料、製程與運輸，實際係數需查。",
+      "水泥砂漿須依配比、用量及指定邊界；不是依 2 cm 厚就能直接排序。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：建築裝修材料 CO₂ 排放量調查，生產含運輸樣本",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yMDcvMTQ0NzkyOTc3NDEucGRm#page=31"
+      },
+      {
+        "title": "內政部建研所：初級資材碳排資料庫（2022），資料年份及每平方米單位",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9451/328230/3c3b9481-37cc-42ec-90f6-29b04d65ae50.pdf#page=61"
+      },
+      {
+        "title": "內政部建研所：低碳（低蘊含碳）建築標示",
+        "url": "https://www.abri.gov.tw/cp.aspx?n=20130"
+      }
+    ]
   },
   {
     "id": "102-construction-26",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土施工",
     "question": "採用彎折筋的 RC 樓版,柱列帶中央段之上層配筋為 φ13@15,下層配筋為 φ13@30,則樓版中央下層相同方向的鋼筋量有多少?",
     "options": [
       "φ13@10",
@@ -30100,7 +30414,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -30111,13 +30425,44 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "彎折筋換層與樓版同向鋼筋量",
+    "explanationSummary": "官方採 φ13@15。應從彎折筋到跨中的位置算有效層位，不是抄用柱列帶原下層間距。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "同徑鋼筋的每單位寬用量與間距成反比。作為一個可得到官方答案的例子，若跨中原下層有一組 φ13@30，而下彎轉入的同向筋恰為另一組 φ13@30，合計等效 φ13@15。題幹未給完整的彎折圖、下彎比例或跨中原有布筋，這兩組筋不是能由題幹唯一推出的實配；實案依配筋圖逐支追蹤。",
+    "optionExplanations": [
+      "@10 比兩組 @30 的合計更密，與本題下層等效量不符。",
+      "@15 的每米根數等於兩組 @30，與本題官方答案相符。",
+      "只保留一組 @30，漏計彎到下層的同向筋。",
+      "@45 又比單組 @30 更少，與合併無關。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ACI：雙向鋼筋混凝土樓板的柱列帶與中間帶配置指引",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/421_3R-15_PREVIEW.pdf#page=4"
+      },
+      {
+        "title": "國土署：鋼筋混凝土的樓版設計與施工規範",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1130219-1.pdf"
+      }
+    ]
   },
   {
     "id": "102-construction-27",
@@ -31584,7 +31929,7 @@
     "id": "102-construction-47",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構施工",
     "question": "鋼構造建築物施工時,其構材接合以焊接及螺栓接合最為常用。試問在高強度螺栓安裝的一般規定中,下列敘述何者正確?",
     "options": [
       "高強度螺栓之預拉力須超過其降伏拉力",
@@ -31604,7 +31949,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -31615,13 +31960,48 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 47 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高強度螺栓預拉與施工驗證",
+    "explanationSummary": "官方採 A；考期臺灣鋼構施工規範 §5.3.1 解說確實以預拉超過降伏說明為何不可重複使用。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "考期臺灣《鋼構造建築物鋼結構施工規範》§5.3.1 的解說把預拉超過降伏用作不重複使用的理由；條文另有動力工具使用及場地受限的例外。施工驗收仍應依核准的螺栓牌號、直徑、最小預拉表與安裝驗證，而非要求把每顆螺栓的實測降伏力當獨立通用門檻。RCSC 表列值及轉角法解說也應按產品和方法理解。",
+    "optionExplanations": [
+      "有當年臺灣規範解說依據，為官方給分項；現場仍按適用預拉表與核准方法驗證。",
+      "不要用鎚擊作一般安裝，孔、螺栓及螺紋狀況須先符合要求。",
+      "刮除鏽蝕或傷痕不能證明組件可用；處理依產品和規範。",
+      "合適且經驗證的動力工具可以用，不能一概禁止。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "考期臺灣鋼結構施工規範 §5.3.1 及解說",
+        "url": "https://www.nlma.gov.tw/uploads/files/4b901fd54cf54492f2ba03f38e72c590.pdf#page=3"
+      },
+      {
+        "title": "RCSC：高強度螺栓接合規範 §8.2、表8.1及轉角法解說",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/standards/specifications-for-structural-joints-using-high-strength-bolts_august-1-2014.pdf#page=54"
+      },
+      {
+        "title": "FHWA：高強度螺栓預拉、安裝及設備問答",
+        "url": "https://www.fhwa.dot.gov/bridge/boltsqa.cfm"
+      }
+    ]
   },
   {
     "id": "102-construction-48",
@@ -34815,7 +35195,7 @@
     "id": "103-construction-13",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆石材",
     "question": "有關石材的敘述,下列何者錯誤?\n①蛇紋岩、大理石、板岩是變質岩。花崗石、安山岩是火成岩 \n②應儘量避免選擇抗壓強度小於15,000psi 之花崗石 \n③建築物外牆採用花崗石作為外飾,其最常使用的厚度為15~18mm \n④石材之暗裂係指裂縫寬度小於0.2mm,可以仿石材同色系環氧樹脂修補",
     "options": [
       "①④",
@@ -34835,7 +35215,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -34846,14 +35226,49 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 13 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "石材分類、抗壓、掛板厚度及暗裂",
+    "explanationSummary": "官方採 D（③④）。厚度及修補方式都須由外牆系統與材性安全確認，不能用單一經驗值。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "①為常見岩石分類；蛇紋岩是岩石名稱，勿和蛇紋石礦物混稱。②強度門檻須在指定材料規格裡核對。③外牆石板厚度要連同風載、板跨、固定方式、剩餘有效厚度及石材變異評估，15～18 mm 不可概稱最常用通則。④暗裂未必由表面裂寬可辨，不能僅憑小於 0.2 mm 與同色膠宣告安全；先識別是否可修補及是否涉及安全。",
+    "optionExplanations": [
+      "①按通常地質分類可接受；④的單一裂寬及修補主張有問題，所以不是這組。",
+      "③有問題，但②是本題未被列作錯誤的比較基準；其數值不能泛用於各工程。",
+      "①未被列錯，配對不合。",
+      "③④均將多因素的外牆安全簡化成一個尺寸或一種修補法，為官方組合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 2,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：外牆石材施工規範研擬與安全條件",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=39487"
+      },
+      {
+        "title": "內政部建研所：外牆乾式石材及物性試驗比較",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/2747/1521443099x19bc1.pdf#page=123"
+      },
+      {
+        "title": "經濟部地質調查及礦業管理中心：岩石分類",
+        "url": "https://www.gsmma.gov.tw/nss/p/I001k"
+      }
+    ]
   },
   {
     "id": "103-construction-14",
@@ -36231,7 +36646,7 @@
     "id": "103-construction-33",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土施工",
     "question": "有關普通型水泥(I 型)混凝土澆築24 小時後,下列敘述何者正確?",
     "options": [
       "強度可達28 天強度之10-35%,視水灰比而定,7 天後可達28 天強度45%以上",
@@ -36251,7 +36666,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -36262,13 +36677,44 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "普通水泥混凝土的齡期與強度",
+    "explanationSummary": "官方採 B（24 小時 10～30%、7 日 50%以上）。這是考題選擇的近似描述，非驗收標準。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "齡期百分比應由同配比、同養護條件的早齡期強度和 28 日強度相比；只知道水泥為 I 型，不足以給一個固定比率。水膠比、溫濕養護、摻料、粗細骨材和試體製作都會改變曲線。若要拆模或施力，應依工程核准的試驗及標準按實測判定，不可引用本題預估值當保證。",
+    "optionExplanations": [
+      "範圍 10～35% 與 45% 是不同經驗數值，非本題給分選擇。",
+      "正是官方採計的兩個比率，僅供考題比對。",
+      "24 小時 5～15% 與 7 日 45% 不是本題採計；低溫可能使個別試體更慢。",
+      "7 日值與官方選項近似，但 24 小時起始範圍不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 5,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "FHWA：早期混凝土強度發展、材料與養護條件",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/04122/05.cfm"
+      },
+      {
+        "title": "ACI 原始試驗：不同水泥、溫度及齡期的混凝土強度",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=2381&m=details"
+      }
+    ]
   },
   {
     "id": "103-construction-34",
@@ -38452,7 +38898,7 @@
     "id": "103-construction-64",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋面防水與排水",
     "question": "屋頂落水頭施作如用4 吋落水管,該管與女兒牆面之最小距離L(如圖示)為何?",
     "options": [
       "15cm",
@@ -38472,7 +38918,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-11.webp",
     "imageIsFullPage": true,
     "sourcePage": 11,
@@ -38483,7 +38929,7 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 64 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/103-64.webp",
@@ -38495,7 +38941,38 @@
       "method": "PDF character geometry",
       "page": 11,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "落水頭距女兒牆及防水施工空間",
+    "explanationSummary": "本題官方以選項 C（35 cm）計分，只對應原圖的 4 吋落水頭細部。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "沿原圖的水平尺寸線讀 L，起點在牆腳磚／飾面突緣的面線，終點在落水管中心。這不是拿 4 吋直接換成厘米，也不是用管徑乘一個固定倍數。落水頭離牆要能留出防水上翻、法蘭／收頭、局部凹槽、清理和洩水坡。桃園公有建築參考注意事項另舉以離牆線 30 cm 以上為原則；實務查圖說、防水系統及適用規定，不把 35 cm 變成所有屋頂的法定間距。",
+    "optionExplanations": [
+      "15 cm 不是該圖的考題指定值；不能只把管外徑加少量邊距。",
+      "25 cm 與本題指定值不同；需讀尺寸線而非猜接頭大小。",
+      "35 cm 為考選部答案，應和圖中的標註基準一起記。",
+      "20 cm 非官方值；屋面規則中的其他距離不可直接套來。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 11,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "桃園市：《公有建築物全生命週期防水工項參考注意事項》",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNjkvUmVsRmlsZS8xMDUwMS81NjQ2MzQv5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D#page=25"
+      },
+      {
+        "title": "NRCA：屋面坡度、排水與積水",
+        "url": "https://www.nrca.net/roofingguidelines/Library/Detail?id=xRQuF-qwRh4%3D"
+      }
+    ]
   },
   {
     "id": "103-construction-65",
@@ -40317,7 +40794,7 @@
     "id": "104-construction-10",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "天然石材",
     "question": "有關石材之敘述,下列何者錯誤?",
     "options": [
       "石材為良質之不燃材料,但花崗岩、大理石及石灰岩耐火性較差",
@@ -40337,7 +40814,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -40348,19 +40825,50 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 10 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "礦物組成、耐磨耗與耐火是不同性能",
+    "explanationSummary": "官方選 B，不能把安山岩、花崗岩和大理石的名稱直接排成所有岩樣的硬度與耐磨耗次序。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "硬度可指礦物表面抗刻劃，耐磨耗還與顆粒結合、孔隙、處理、礦物比例和試驗法有關。花崗岩常有石英及長石，大理石多以碳酸鹽為主，安山岩也有不同組成。礦物不易燃不表示高溫強度、熱裂及剝裂表現佳；石材選用應按品種及所需規格的試驗。",
+    "optionExplanations": [
+      "石材多屬不燃材料，高溫性能另看岩種、含水與細部，不能因不燃而直接判好。",
+      "把兩項不同性能綁在一條固定次序，為官方錯誤。",
+      "與較鬆軟多孔的樣品相比，一些緻密火成岩可能較耐久；不是名稱保證。",
+      "天然石材常抗壓高、對拉剪裂紋敏感，實際應看破壞面及測試。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USGS：天然規格石材應按材料種類、使用及尺寸選擇",
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/dimension-stone-statistics-and-information"
+      },
+      {
+        "title": "內政部建研所：外牆石材施工研究的物性比較",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/2747/1521443099x19bc1.pdf#page=123"
+      }
+    ]
   },
   {
     "id": "104-construction-11",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "天然石材",
     "question": "建築常用的天然石材,依其耐久性由長至短,其順序為何?",
     "options": [
       "石灰石→板石→大理石→花崗石",
@@ -40380,7 +40888,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -40391,13 +40899,48 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "耐久性比較與碳酸鹽飾面風化",
+    "explanationSummary": "官方採 B：花崗石、大理石、石灰石、板石。這是題目採計的排序，不是任何工地都適用的材料排名。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "耐久應先問害因：酸雨可溶蝕含方解石的大理石與石灰石；凍融敏感與孔隙、吸水相關，板石的劈理、品種和安裝方向也有影響。緻密花崗岩在常見外牆條件可能表現佳，實務設計須查試驗及曝露歷史，不能認定所有板石都比所有石灰石不耐用。",
+    "optionExplanations": [
+      "把花崗石置最末，不是此題採用比較。",
+      "符合正式答案；各石種仍有品質與曝露變異。",
+      "板石適用情形不少，但將其列第一、花崗石最後不符本題。",
+      "次序與本題官方比較不合，不能以這個表決定一個產品。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "USGS：大理石、石灰岩與酸性降水的反應",
+        "url": "https://www.usgs.gov/faqs/how-does-acid-precipitation-affect-marble-and-limestone-buildings"
+      },
+      {
+        "title": "內政部建研所外牆石材報告：實際品種材料物性",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/2747/1521443099x19bc1.pdf#page=123"
+      },
+      {
+        "title": "NPS：板岩屋面長期耐久實務",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-29-slate-roofs.pdf#page=1"
+      }
+    ]
   },
   {
     "id": "104-construction-12",
@@ -40989,7 +41532,7 @@
     "id": "104-construction-20",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與耐久",
     "question": "有關綠建築設計的敘述,下列何者錯誤?",
     "options": [
       "水電管路系統採用明管設計便於建築物的維修性,並有助於降低CO2 排放量",
@@ -41009,7 +41552,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -41020,13 +41563,48 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 20 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "保護層厚度、混凝土用量及更換週期",
+    "explanationSummary": "官方採 B。增加保護層不一定增加外包混凝土體積；即便增加，用料與整個壽命的碳排仍要分開評估。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "同外尺寸下的保護層變更涉及鋼筋位置、有效深度及碰撞，不等於混凝土幾何體積立即增加；若外尺寸加大，用料可能增加。保護層和混凝土品質也影響碳化、氯鹽侵入、鏽蝕及後續修繕。碳排評估要比較相同功能與壽命，不能把某項單次用量變動永遠等同於整體更差。",
+    "optionExplanations": [
+      "明管可增加可檢修性，降低拆修材料量的潛力仍看配置與實際維護。",
+      "把厚度、材料量與全生命週期碳排連成必然結論，是最不適當處。",
+      "吸水孔隙可有助局部貯水，但 30% 是題內材料條件，不能代表所有陶粒或完工地坪。",
+      "可拆、輕量的隔間可有助材料及改裝減廢，仍取決於工法與生命週期。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 3,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：RC 建築防蝕施工及保護層厚度",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38100"
+      },
+      {
+        "title": "內政部建研所：低蘊含碳建築與材料用量",
+        "url": "https://www.abri.gov.tw/cp.aspx?n=20130"
+      },
+      {
+        "title": "內政部建研所：RC 建築結構耐久性能診斷",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=140178"
+      }
+    ]
   },
   {
     "id": "104-construction-21",
@@ -42066,7 +42644,7 @@
     "id": "104-construction-35",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "帷幕牆與防水",
     "question": "有關外牆防雨,下列敘述何者最不適當?",
     "options": [
       "風雨試驗是用來查核帷幕牆版片本身,與版片間接合處防雨性能的實尺寸試驗",
@@ -42086,7 +42664,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -42097,13 +42675,48 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "水密性能分級與局部風雨暴露",
+    "explanationSummary": "官方採 B。高度大不必然讓所有部位都採同一個更高水密等級，應依實際風雨暴露與設計試驗條件判定。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "動態水密試驗模擬風挾雨，靜態試驗則施加指定壓差與淋水；試件包括牆板、接縫、附屬窗與排水構造。高度可影響風環境，但立面角隅、位置、地況、試驗標準與規格指定都會左右需求，不能以高度單一變數推定全部水密分級。考期前建研所整理 CNS 13974 時，靜態水密測試的指定壓差採正設計風壓的 20%，一般另有 300～720 Pa 範圍，規格另訂時從其規定。清水混凝土外牆的施工縫、防水收頭與裂縫寬度則是另一類問題。",
+    "optionExplanations": [
+      "實尺寸試驗可查板片組合與接縫，並可配合適用風壓流程。",
+      "為官方最不適當項；結論把高度、風雨暴露及性能級距視同直接單調。",
+      "接縫容易形成水路，可依工法使用適用填縫等細部，但不代表處處只靠打膠。",
+      "適當分布鋼筋有助裂縫控制，仍須符合配筋、厚度、養護與接縫等條件。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 6,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：實尺寸帷幕牆（靜態、動態）風雨試驗",
+        "url": "https://www.lab.abri.gov.tw/cp.aspx?n=20769"
+      },
+      {
+        "title": "內政部建研所：帷幕牆現場水密試驗方法",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=38518"
+      },
+      {
+        "title": "考期前建研所研究：CNS 13974 試驗壓差",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC85ODIvMTQ0NzkyOTkwNzEucGRm#page=31"
+      }
+    ]
   },
   {
     "id": "104-construction-36",
@@ -45079,7 +45692,7 @@
     "id": "104-construction-77",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工估價",
     "question": "有關1:3 水泥砂漿粉光工程之工率,下列敘述何者正確?",
     "options": [
       "地坪最高,其次為牆面,平頂最低",
@@ -45099,7 +45712,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -45110,13 +45723,44 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 77 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工率作為每單位面積的需工量",
+    "explanationSummary": "官方採 B：平頂需工最多，其次牆面，地坪最少。此處「工率」要按估價的需工量解。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "國土署的工料估算舉例把同類粉刷按地坪、牆面、平頂排列為由少到多的需工量；平頂仰面施工及整平通常比較費工。若改把工率定義成每工日完成面積，方向正好相反。本題取單位工作量所耗人工，不是工班每天可施工面積，也不是所有工地固定數量。",
+    "optionExplanations": [
+      "像是在用每天可完成的面積比較，與本題需工量的定義方向相反。",
+      "單位量需工按平頂、牆、地坪遞減，與預算說明一致。",
+      "牆多於地坪可理解，但把平頂列最省與本題不合。",
+      "地坪與平頂所需施工姿勢不同，資料沒有把平頂和牆視為相同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 12,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土署公共住宅相關教材：第四篇預算編列與泥水工率",
+        "url": "https://www.nlma.gov.tw/uploads/files/d788f1e1793c7b3631a67be37a4aec7c.pdf#page=249"
+      },
+      {
+        "title": "內政部建研所：建立建築工程工料分析基準制度",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8yNS8xNDQ3OTI5NzYzMS5wZGY%3D#page=14"
+      }
+    ]
   },
   {
     "id": "104-construction-78",
@@ -49107,7 +49751,7 @@
     "id": "105-construction-53",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "外牆構造",
     "question": "國內建築物外牆面材較少留設龜裂誘發縫,形成不規則裂縫修補困難,一般留設龜裂誘發縫之原則為:",
     "options": [
       "距柱心2.5 m 之範圍內設置第一條,設置之面積以不大於25 m² 為原則",
@@ -49127,7 +49771,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -49138,19 +49782,54 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 53 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "誘發縫位置及面層接縫協調",
+    "explanationSummary": "官方採 B：本題採第一道距柱心 1.5 m 內、分格面積原則不大於 25 m²。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "誘發縫不是把所有裂縫消滅，而是利用預定槽位讓乾縮和溫度變形優先出現在可處理的位置。設計要配合柱、開口、牆厚、配筋、接縫材料和氣水密，並同時考慮面層與結構體的縫位，不宜讓飾面用剛性材料跨過。1.5 m 及 25 m² 是官方鍵採的題用經驗組合，不是所有外牆的統一法定上限。",
+    "optionExplanations": [
+      "面積符合題用值，第一道距離 2.5 m 則不同。",
+      "同時符合官方題用的首縫 1.5 m 與 25 m²。",
+      "距離符合，但面積 36 m² 不是本題採計。",
+      "距離與面積都不是本題的組合。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 8,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：結構體、粉刷層與面層接縫需協調",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xNDQ2LzE0NDc5Mjk5ODUxLnBkZg%3D%3D#page=52"
+      },
+      {
+        "title": "ACI 224R：混凝土牆體收縮與誘發槽",
+        "url": "https://www.concrete.org/Portals/0/Files/PDF/224R_01Ch3.pdf#page=9"
+      },
+      {
+        "title": "臺灣南海：業界誘發縫位置與分格例",
+        "url": "https://www.homemesh.com.tw/item/47430/3"
+      }
+    ]
   },
   {
     "id": "105-construction-54",
     "year": 105,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "地下外牆防水",
     "question": "地下連續壁兼作地下室外牆使用時,其防水處理下列何者正確?",
     "options": [
       "圖示 A",
@@ -49170,7 +49849,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-construction/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -49181,7 +49860,7 @@
     "originalQuestionLabel": "105 年建築構造與施工｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/105-54.webp",
@@ -49193,7 +49872,38 @@
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下複壁的導排與排水收頭",
+    "explanationSummary": "官方採圖 A。重點是依原圖同時檢查內側防水層、複壁空腔、導水及集水位置，而不是只看有無畫排水管。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "既有連續壁兼作外牆時，地下水主要須在壁體、接縫與穿越部位處理；若設計有內側複壁空腔，也須把可收集的滲水導向有防水且可維修的排水溝或集水。圖 A 示壁側與基礎內側兩處防水、複壁空腔及斜向導管接到下部收水空間。四圖都有標示斜向導管；B／C 另畫靠空腔一側的內牆襯層，C 在下部凹槽上緣也畫防水，D 則改了內壁腳部位置。考選部未附可據以逐一排除的獨立理由；實務需用完整圖說確認管口、坡度、止水與連續性。",
+    "optionExplanations": [
+      "符合官方選圖；同時對照內防水、導管與下部出口。",
+      "為類似導排剖面，但線型和收邊與官方圖 A 不同；有管並不證明全套做法符合。",
+      "另畫一種空腔底與下部內防水轉接；不是本題官方細部。",
+      "外觀相近，下部管口與收邊仍須以圖面解析而非互換；非答案。"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築構造與施工原題",
+        "url": "assets/105-construction/questions.pdf",
+        "page": 8,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：地下室外牆室內側導水板及防水",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xODQ0LzE0NDc5MzAwNTExLnBkZg%3D%3D#page=157"
+      },
+      {
+        "title": "桃園市：深開挖地下室複壁防水及導水參考",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNjkvUmVsRmlsZS8xMDUwMS81NjQ2MzQv5YWs5pyJ5bu656%2BJ54mp57WQ5qeL6auU6Ziy5rC05bel6aCF5pa95bel5Y%2BD6ICD5rOo5oSP5LqL6aCFLnBkZg%3D%3D#page=14"
+      }
+    ]
   },
   {
     "id": "105-construction-55",
@@ -97280,7 +97990,7 @@
     "id": "114-construction-02",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土防水",
     "question": "傳統止水帶(water-stop)是裝置於混凝土施工縫部位的線型防水材料,主要目的是減少漏水量。下列有關止水帶的敘述,何者最不恰當?",
     "options": [
       "止水帶通常沿著施工縫的走向裝設,施工縫與水壓的方向一般不會對止水帶的止水性能造成影響",
@@ -97300,7 +98010,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -97311,13 +98021,52 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "止水帶與施工縫、水壓、材料作用",
+    "explanationSummary": "考選部給 A。水頭、受壓側、施工縫位置相對止水帶的方向與構造會影響選型和性能。",
+    "explanationBatch": "2026-12-07-134",
+    "solution": "止水件應形成連續防水線，施工縫兩側有效埋置；止水帶型式、水壓、接縫變位、孤立的貫穿孔、接口品質與周邊混凝土蜂窩都會影響結果。例如某些具方向性的撕裂膜系統規定受水壓的一面，這不能類推成對稱 PVC 型材都有方向性。PVC 或金屬止水件不是達一個泛用壓力就必漏；膨脹型需足夠拘束及相容性；特定丁基材料之接著或端部密封應查產品試驗。按官方鍵辨最不恰當，不把其他三項的廣泛敘述當材料通則。",
+    "optionExplanations": [
+      "否定施工縫與水壓方向的影響，是本題最不恰當處。",
+      "較曲折的滲流路徑可理解，漏水起點和比例不能不考慮位移、缺陷及水頭判定。",
+      "膨脹產生接觸壓力要有拘束，性能按水壓測試和安裝條件。",
+      "不能由材料名稱推得和水泥的反應或普遍優於所有其他止水材料。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 1,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國陸軍工兵署工程手冊：擋水結構的施工縫及止水",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Users/182/86/2486/EM%201110-2-2502.pdf#page=320"
+      },
+      {
+        "title": "Sika：PVC 止水帶安裝與施工縫界面",
+        "url": "https://usa.sika.com/content/dam/dms/us01/k/PVC%20Waterstop%20Installation%20Guide.pdf#page=1"
+      },
+      {
+        "title": "Sika：親水性膨脹止水條的拘束與水頭條件",
+        "url": "https://usa.sika.com/en/construction/concrete/concrete-accessories/waterstop-systems/hydrophilic-swelling-waterstop/sika-hydrotite-cj.html"
+      },
+      {
+        "title": "CETCO 技術人員：有方向性水止材受壓側的例子",
+        "url": "https://www.constructionspecifier.com/understanding-waterstops-to-ensure-success-one-must-specify-for-performance-install-with-care/2/"
+      }
+    ]
   },
   {
     "id": "114-construction-03",
