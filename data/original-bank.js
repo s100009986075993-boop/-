@@ -77297,5 +77297,1115 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-536",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 536,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外殼性能試驗",
+    "question": "外窗現場氣密試驗的範圍只含窗試體。題定作法在相同壓差下，先量到窗與箱體背景合計46 m³/h，另用核准隔絕法量得箱體背景10 m³/h；兩值可直接相減，窗投影面積3.0 m²。窗單位面積漏氣量是多少？",
+    "options": [
+      "12.0 m³/(h·m²)",
+      "15.3 m³/(h·m²)",
+      "18.7 m³/(h·m²)",
+      "3.3 m³/(h·m²)"
+    ],
+    "answer": 0,
+    "solution": "先扣除不屬於試體邊界的背景流量：46−10＝36 m³/h，再以試體3.0 m²正規化，得12.0 m³/(h·m²)。背景必須用題設同壓差及核准分離方法取得，不能將不明旁通任意列為扣除項。",
+    "explanation": "先扣除不屬於試體邊界的背景流量：46−10＝36 m³/h，再以試體3.0 m²正規化，得12.0 m³/(h·m²)。背景必須用題設同壓差及核准分離方法取得，不能將不明旁通任意列為扣除項。",
+    "optionExplanations": [
+      "正確：扣除適用背景後以正確試體面積除。",
+      "用總流量除面積，留有背景量。",
+      "把背景反加到總流量，結果不符邊界。",
+      "只是背景漏量的面積正規化。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E783：Field air leakage and extraneous leakage boundaries",
+        "url": "https://store.astm.org/standards/e783"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-537",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 537,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外殼性能試驗",
+    "question": "同一窗式樣裝在砌體開口。承包商的測試箱只封到窗框內緣，契約卻要求同時評估框與洞口周邊接合。報告沒有漏水。如何解讀？",
+    "options": [
+      "可直接證明整面外牆無滲漏",
+      "只證明所施加試驗邊界的結果，不可據以接受被排除的窗周連接",
+      "試驗結果等於幕牆所有轉角合格",
+      "畫面看到窗周膠，即代表它在箱內有承受同樣壓差"
+    ],
+    "answer": 1,
+    "solution": "現場試驗的有效結論與箱體密封位置、施水範圍和壓差邊界有關。如果箱體沒有把窗框外接合置於同一試驗邊界，窗本身通過並不證明牆窗接口已受查驗。依本案範圍應重新界定並完成接合試驗。",
+    "explanation": "現場試驗的有效結論與箱體密封位置、施水範圍和壓差邊界有關。如果箱體沒有把窗框外接合置於同一試驗邊界，窗本身通過並不證明牆窗接口已受查驗。依本案範圍應重新界定並完成接合試驗。",
+    "optionExplanations": [
+      "一窗的有限範圍不能代表全外牆。",
+      "正確：沿試驗箱邊界確認哪個界面實際被施測。",
+      "其他轉角構造未在題設試驗範圍。",
+      "肉眼可見不等於在相同試驗壓差與施水條件中。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1105：Field water penetration，uniform or cyclic static pressure",
+        "url": "https://store.astm.org/e1105-15r23.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-538",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 538,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外殼性能試驗",
+    "question": "專案分別指定試體需接受「均勻靜壓差」與「循環靜壓差」的施水試驗。施工方在同一峰值下，只完成持續穩定加壓的施水試驗，要拿報告同時銷兩項。何者適當？",
+    "options": [
+      "兩者等效，因峰值相同",
+      "只需把圖表的時間欄刪掉，就可當循環試驗",
+      "持續穩壓已證明該程序結果，但仍要依契約驗證有重複加卸壓歷程的另一項",
+      "實驗中靜壓一詞必然表示不可能有週期變化"
+    ],
+    "answer": 2,
+    "solution": "兩類程序差別是壓差施加歷程，不只是最高壓力。均勻程序近似維持指定壓差；循環程序有依規定交替的加壓與釋壓。當契約分列兩項，不可只憑峰值或更改報告欄名代替循環試驗。",
+    "explanation": "兩類程序差別是壓差施加歷程，不只是最高壓力。均勻程序近似維持指定壓差；循環程序有依規定交替的加壓與釋壓。當契約分列兩項，不可只憑峰值或更改報告欄名代替循環試驗。",
+    "optionExplanations": [
+      "相同峰值沒有證明壓差歷程相同。",
+      "刪資料不會創造實際測試歷程。",
+      "正確：保留均勻程序成果，補做不同的循環程序。",
+      "循環由按程序加卸靜壓差形成，沒有因名稱而被排除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1105：Field water penetration，uniform or cyclic static pressure",
+        "url": "https://store.astm.org/e1105-15r23.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-539",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 539,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外殼性能試驗",
+    "question": "檢驗計畫要求噴淋架涵蓋整組帷幕，但試驗開始前以各等面積分區收集器查驗：上部兩區水量達標，正對下方橫料接縫的第三區為零；平均水量仍因上區過量而符合。何者合理？",
+    "options": [
+      "把平均流量相同認定各分區試驗負荷相同",
+      "先以單支軟管灑滿缺水區，留原始試驗數據無須標記",
+      "只要加高室內負壓即可完全代替下區缺水",
+      "修正噴淋覆蓋失衡並依計畫重新驗證施水條件後再測"
+    ],
+    "answer": 3,
+    "solution": "總流量或平均值不會保證每一關鍵界面都實際受水。第三區為零意味着橫料接縫未遭到指定雨水條件，即使其他區過量也不能補足該處。先恢復合格施水分布，再在核准條件下驗證是正確做法。",
+    "explanation": "總流量或平均值不會保證每一關鍵界面都實際受水。第三區為零意味着橫料接縫未遭到指定雨水條件，即使其他區過量也不能補足該處。先恢復合格施水分布，再在核准條件下驗證是正確做法。",
+    "optionExplanations": [
+      "平均達標不能證明局部覆蓋。",
+      "非核准臨時補灑不能默默併入原測試。",
+      "壓差不是水，增加一項負荷不會建立另一項。",
+      "正確：補正試驗輸入條件而不是用異常結果通過。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1105：Field water penetration，uniform or cyclic static pressure",
+        "url": "https://store.astm.org/e1105-15r23.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-540",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 540,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "雨屏與帷幕界面",
+    "question": "物業診斷發現風向改變後雨屏轉角附近發生明顯空腔橫向氣流，現場與圖面相比拆掉了原定的立面空腔分隔，但外板縫仍開放、內層氣密經查正常。就原設計「壓力調節」功能，何者正確？",
+    "options": [
+      "分隔有助不同外壓區局部反應；取消後可能產生跨區壓差與非預期流動",
+      "外板後方所有空腔連起來才必然使每區與外壓相同",
+      "只要內氣密層正常，外板後分隔永遠無作用",
+      "把所有排水和通氣開口封住即可維持原設計"
+    ],
+    "answer": 0,
+    "solution": "壓力調節雨屏可透過空腔分區，使靠轉角等不同壓力區的空腔各回應鄰近外壓，而非被較遠位置支配。僅保留背層氣密而取消分區，不能再假定整體具有原先的壓力行為。",
+    "explanation": "壓力調節雨屏可透過空腔分區，使靠轉角等不同壓力區的空腔各回應鄰近外壓，而非被較遠位置支配。僅保留背層氣密而取消分區，不能再假定整體具有原先的壓力行為。",
+    "optionExplanations": [
+      "正確：連結轉角外壓差與空腔分隔功能。",
+      "跨多個外壓區連通不可能保證每區同時匹配各自壓力。",
+      "背層氣密和空腔分隔功能不同，不能互相代替。",
+      "全封會破壞排水或通氣，並非原設計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WBDG：Building Enclosure Design Principles，drained and pressure-equalized rainscreens",
+        "url": "https://legacy.wbdg.org/resources/building-enclosure-design-principles-and-strategies"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-541",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 541,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "雨屏與帷幕界面",
+    "question": "外牆滴水板突出長度和朝外坡度均符合詳圖；放樣卻把板底原設計的斷水槽用硬質修補料填平。試水時，小流量沿板底回爬到靠牆處。對症查驗重點是什麼？",
+    "options": [
+      "因為板面朝外有坡，板下回流可忽略",
+      "核對並恢復板底的滴水斷點，確認水離開牆側前能在指定位置滴落",
+      "在靠牆末端加設可吸水材料讓水進入牆中",
+      "只測板上坡度，不必看板底水路"
+    ],
+    "answer": 1,
+    "solution": "板上向外排水只是第一段路徑，水離開板上緣後仍可能受附著與表面張力影響沿板底向後流。明確的滴水斷點有助在核定位置截斷底面水路，故不能只驗板上坡度，還要以實際試水核對。",
+    "explanation": "板上向外排水只是第一段路徑，水離開板上緣後仍可能受附著與表面張力影響沿板底向後流。明確的滴水斷點有助在核定位置截斷底面水路，故不能只驗板上坡度，還要以實際試水核對。",
+    "optionExplanations": [
+      "題目已有板下回流證據，正好不是上表面坡度問題。",
+      "正確：恢復被填平的底部水路斷點，再檢查水滴離板的位置。",
+      "可吸水材不應把本欲導外的水重新牽到牆內。",
+      "只量上方不能驗證底面回水路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WBDG：Building Enclosure Design Principles，water shedding and drip detailing",
+        "url": "https://legacy.wbdg.org/resources/building-enclosure-design-principles-and-strategies"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-542",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 542,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "結構玻璃施工與驗收",
+    "question": "工廠雙劑型結構矽酮在換料後的展開樣試驗，出現規格明定不應出現的明顯白色條紋。密封膠桶均未逾期。何項是最有意義的下一步？",
+    "options": [
+      "先將樣品拍照存檔，正式打膠仍繼續",
+      "停止使用受影響批次，依製造商流程查混合設備及均勻性，通過再續作",
+      "以固化後膠外表變亮來取代混合確認",
+      "只更換玻璃，不處理供膠系統"
+    ],
+    "answer": 1,
+    "solution": "雙劑打膠系統的展開樣是藉顏色形態檢查基料與固化劑是否混合均勻，若標準色中有明顯異色條紋，可能是送料或混合不均。材料效期正常不能排除設備異常；須識別影響範圍，依核准程序修正後再供料。",
+    "explanation": "雙劑打膠系統的展開樣是藉顏色形態檢查基料與固化劑是否混合均勻，若標準色中有明顯異色條紋，可能是送料或混合不均。材料效期正常不能排除設備異常；須識別影響範圍，依核准程序修正後再供料。",
+    "optionExplanations": [
+      "拍照是紀錄，不足以放行有異常的膠。",
+      "正確：針對混合不均的證據暫停、追查並複驗。",
+      "膠面亮度不能證明膠體全斷面混合均勻。",
+      "玻璃更換不能修復已確認的混合異常。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dow Asia Structural Sealant Glazing Manual：Butterfly test and mix uniformity",
+        "url": "https://www.dow.com/documents/63/63-6132-01-structural-sealant-glazing-manual-asia.pdf#page=34"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-543",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 543,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "結構玻璃施工與驗收",
+    "question": "現場雙劑結構膠的混合均勻性及經核准的固化檢查均通過。施工人員據此主張不需任何對本案玻璃和已塗裝框料的黏著確認。哪項判斷合理？",
+    "options": [
+      "均勻性及固化只檢膠的部分品質，未證明特定基材界面的黏著",
+      "膠能固化就表示會黏在任何材質",
+      "只要膠顏色一致，基材表處便無關",
+      "黏著資料可用打膠機壓力紀錄代替"
+    ],
+    "answer": 0,
+    "solution": "混合好、膠本體有固化，和膠跟實際框材及玻璃能否可靠接合是不同問題。本案仍應按核准的基材、表面處理與品質方案驗證界面；不能把拌料試樣的表現直接替代結構接合的證據。",
+    "explanation": "混合好、膠本體有固化，和膠跟實際框材及玻璃能否可靠接合是不同問題。本案仍應按核准的基材、表面處理與品質方案驗證界面；不能把拌料試樣的表現直接替代結構接合的證據。",
+    "optionExplanations": [
+      "正確：正確區分膠體固化與基材黏著兩種查驗。",
+      "固化材料不會因此對所有表面都適用。",
+      "部分表面處理可能改變界面的黏著表現。",
+      "機台壓力不是基材界面黏著結果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dow Asia Structural Sealant Glazing Manual：Snap time and adhesion quality control",
+        "url": "https://www.dow.com/documents/63/63-6132-01-structural-sealant-glazing-manual-asia.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-544",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 544,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "結構玻璃施工與驗收",
+    "question": "授權按照製造商核准的抽驗程序拆查一片已養護的工廠結構玻璃樣板。玻璃可見面四周膠表面完整，但拆檢見到接縫深處有大段未填滿，左右端膠條則連續。何者適當？",
+    "options": [
+      "外緣外觀合格，記為全線接合合格",
+      "用另一片外觀照片替代內部接合評估",
+      "不得用表面外觀取代內部填充；依核准程序檢討影響範圍、傳力與補正",
+      "未填滿的空間代表自動具備原定有效黏著寬"
+    ],
+    "answer": 2,
+    "solution": "實際生產樣板的拆檢能發現打膠深度、接縫填滿及黏著等從外面看不到的問題。若指定的接合斷面缺膠，即使外表修飾平順仍可能使有效傳力中斷，應保留證據和鑑別批次，依核准流程評估及補正。",
+    "explanation": "實際生產樣板的拆檢能發現打膠深度、接縫填滿及黏著等從外面看不到的問題。若指定的接合斷面缺膠，即使外表修飾平順仍可能使有效傳力中斷，應保留證據和鑑別批次，依核准流程評估及補正。",
+    "optionExplanations": [
+      "外觀不能證明內部斷面連續。",
+      "另一片照片不能說明本片缺膠的範圍和原因。",
+      "正確：針對內部確實不符合所需填充的現況處理。",
+      "空缺不能傳遞指定的黏著力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dow Asia Structural Sealant Glazing Manual：Deglazing production unit inspection",
+        "url": "https://www.dow.com/documents/63/63-6132-01-structural-sealant-glazing-manual-asia.pdf#page=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-545",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 545,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "結構玻璃施工與驗收",
+    "question": "一座結構玻璃樣段，結構用膠已核准直接接觸指定墊片。移交前發現現場把墊片換成同厚度的另一種彈性材料，該材料確會接觸結構膠，無相容性證據。何者合理？",
+    "options": [
+      "外觀與厚度一樣就可證明相容",
+      "用未與結構膠接觸的玻璃標籤確認即可",
+      "擦去短期可見污跡就能代替確認",
+      "按核准程序核對接觸材料的相容性及對黏著、固化的影響，未確認前不任意替換"
+    ],
+    "answer": 3,
+    "solution": "墊片厚度只關係幾何，不等於相容性。接觸材料若有遷移成分或反應差異，可能影響矽酮外觀、固化或黏著，應基於實際材料組合及已核准證據判定，避免把不同產品視為同等。",
+    "explanation": "墊片厚度只關係幾何，不等於相容性。接觸材料若有遷移成分或反應差異，可能影響矽酮外觀、固化或黏著，應基於實際材料組合及已核准證據判定，避免把不同產品視為同等。",
+    "optionExplanations": [
+      "同厚不代表材質配方或接觸行為相同。",
+      "未接觸的標籤不能驗證實際接觸組合。",
+      "初期無污或擦過不證明相容性。",
+      "正確：先驗證接觸材料，涵蓋材料更改的真正風險。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dow Asia Structural Sealant Glazing Manual：Project-specific compatibility and adhesion",
+        "url": "https://www.dow.com/documents/63/63-6132-01-structural-sealant-glazing-manual-asia.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-546",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 546,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "結構玻璃施工與驗收",
+    "question": "對一條結構玻璃膠縫，題設簡化「平均名義拉應力＝垂直拉力／兩基材其中一面的有效黏著面積」。整段有效長2.0 m、連續有效黏著寬12 mm，對該膠縫均分的拉力2.4 kN，不計集中及其他傳力。平均值是多少？",
+    "options": [
+      "0.10 MPa",
+      "0.05 MPa",
+      "1.00 MPa",
+      "12 MPa"
+    ],
+    "answer": 0,
+    "solution": "受力的名義黏著面積按2000×12＝24,000 mm²取值，2.4 kN＝2400 N，除後為0.10 N/mm²即0.10 MPa。兩個接著界面共同傳遞同一作用，不可當兩條獨立平行接縫重複計面積。",
+    "explanation": "受力的名義黏著面積按2000×12＝24,000 mm²取值，2.4 kN＝2400 N，除後為0.10 N/mm²即0.10 MPa。兩個接著界面共同傳遞同一作用，不可當兩條獨立平行接縫重複計面積。",
+    "optionExplanations": [
+      "正確：以單側實際黏著面積計算，且單位正確。",
+      "把兩個接觸界面的面積相加，低估單界面應力。",
+      "長度、力或面積單位漏換一個十倍。",
+      "12是寬度毫米值，並非應力結果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dow Asia Structural Sealant Glazing Manual：Structural joint design and supports",
+        "url": "https://www.dow.com/documents/63/63-6132-01-structural-sealant-glazing-manual-asia.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-547",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 547,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "結構玻璃施工與驗收",
+    "question": "某片玻璃採經核准的構法由結構膠傳外向風力、底部永久托件承玻璃自重；現場見外側耐候膠已完整，工班想提前拆除暫固定件且順便不裝永久托件。題設未通過養護與接合放行。何者合理？",
+    "options": [
+      "外耐候膠完成即代表所有力可由它承擔",
+      "分別確認暫固定解除條件及永久承重托件，不能以耐候外膠代替兩者",
+      "只要當天無風即可永久省略托件",
+      "未達養護也可任意將暫固定荷載移到其他窗片"
+    ],
+    "answer": 1,
+    "solution": "耐候膠、結構膠與永久承重托件的任務不同。在結構膠尚未按核准程序證明可接手前，不應任意釋放暫固定；永久托件是這個指定系統的重力路徑，與風力黏著或外側防水無法互相代用。",
+    "explanation": "耐候膠、結構膠與永久承重托件的任務不同。在結構膠尚未按核准程序證明可接手前，不應任意釋放暫固定；永久托件是這個指定系統的重力路徑，與風力黏著或外側防水無法互相代用。",
+    "optionExplanations": [
+      "耐候膠的完成只關乎其核准用途，不能代為結構放行。",
+      "正確：分開施工階段的暫固定與設計上的永久支承。",
+      "無風不會消除玻璃自重及後續風荷載。",
+      "未設計的相鄰窗片未必有此支撐能力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Dow Asia Structural Sealant Glazing Manual：Structural joint design and supports",
+        "url": "https://www.dow.com/documents/63/63-6132-01-structural-sealant-glazing-manual-asia.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-548",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 548,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外殼隔熱與氣密",
+    "question": "一層纖維保溫毯設在架空樓地板下，頂側是地板底面。查驗發現許多保溫毯下垂，與設計要接觸的底板間形成連續空隙，空隙同時與未調候架空區相連。其標籤熱阻合格。何項合理？",
+    "options": [
+      "只要標籤熱阻對，安裝空隙沒有影響",
+      "空隙會依情況引入氣流繞道，應恢復保溫與氣密邊界的既定連續接合",
+      "把保溫材料壓縮得更薄便可不處理空隙",
+      "增加地板飾面樣板，能證明下方沒有旁通"
+    ],
+    "answer": 1,
+    "solution": "產品熱阻是材料或規定安裝條件下的量測值。若填充層下垂並讓氣流在保溫與底板間連通，可能形成繞道，使完成構造未達預期。應依核准方式支撐、填實及核對與氣密層位置的配合，而不是拿標籤取代現場檢查。",
+    "explanation": "產品熱阻是材料或規定安裝條件下的量測值。若填充層下垂並讓氣流在保溫與底板間連通，可能形成繞道，使完成構造未達預期。應依核准方式支撐、填實及核對與氣密層位置的配合，而不是拿標籤取代現場檢查。",
+    "optionExplanations": [
+      "標籤沒反映已發現的氣流旁通。",
+      "正確：針對脫離邊界與氣流繞道的原因。",
+      "過度壓縮未必維持原產品的性能，也不是排除旁通的可靠方法。",
+      "飾面樣板不會證明架空層傳熱路徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE BSESC：Insulating Floors over Unconditioned Space",
+        "url": "https://bsesc.energy.gov/energy-basics/insulating-floors-over-unconditioned-space"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-549",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 549,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外殼隔熱與氣密",
+    "question": "某連續外保溫外牆板以金屬托架固定。替代方案要求同樣支承效能並擬減少金屬熱橋。兩個方案的整片保溫材料厚度與產品熱阻相同。哪項比較最能區分改用托架後的實際熱效益？",
+    "options": [
+      "比較兩托架顏色深淺",
+      "比較外牆單塊材料標籤熱阻即可",
+      "評估包含托架材質、截面、間距及相對氣密層構造的整體傳熱，另驗證固件性能",
+      "只比較托架重量，越輕一定熱損越少"
+    ],
+    "answer": 2,
+    "solution": "連續保溫是否被高導熱材料穿越及其頻率，會影響整體傳熱；相同保溫本材熱阻不足以看出托架差異。需用有代表性的組件傳熱評估比較接點、區域及間距，同時確認承重、耐久等設計要求。",
+    "explanation": "連續保溫是否被高導熱材料穿越及其頻率，會影響整體傳熱；相同保溫本材熱阻不足以看出托架差異。需用有代表性的組件傳熱評估比較接點、區域及間距，同時確認承重、耐久等設計要求。",
+    "optionExplanations": [
+      "顏色可能影響表面日射，不是本題托架橋接差異的充分證據。",
+      "保溫層本材完全相同，無法代表熱橋差異。",
+      "正確：整體組件估法才含點狀或線狀金屬橋接。",
+      "重量不是導熱率、接觸幾何或間距的替代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE BSESC：Continuous Rigid Insulation on Exterior Walls",
+        "url": "https://bsesc.energy.gov/energy-basics/continuous-rigid-insulation-exterior-walls"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-550",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 550,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外殼隔熱與氣密",
+    "question": "一段寬幅氣密膜跨過外牆轉折中的凹槽，兩端已用核准產品黏封；查驗前仍無靠襯或受壓支承，樣板的風吹壓差會反覆作用此處。下列哪個應獨立確認？",
+    "options": [
+      "氣密膜本體與固定邊是否有足夠連續支承及耐受壓差，不只看有無黏膠",
+      "因膜輕所以不受壓差荷載",
+      "只驗透濕性，能取代支承及變形檢核",
+      "把正面的金屬飾板加厚，無須連接也能保證膜受支承"
+    ],
+    "answer": 0,
+    "solution": "氣密層除了將漏氣路徑接續，也必須承受兩側壓差並可靠傳給支承。跨越凹槽的膜段在反覆壓差可能鼓起、拉扯黏結邊或破損。從設計到施工都應核對支承、固定與接頭同屬的受力路徑。",
+    "explanation": "氣密層除了將漏氣路徑接續，也必須承受兩側壓差並可靠傳給支承。跨越凹槽的膜段在反覆壓差可能鼓起、拉扯黏結邊或破損。從設計到施工都應核對支承、固定與接頭同屬的受力路徑。",
+    "optionExplanations": [
+      "正確：把空氣密封與反覆壓差的承載條件一起核對。",
+      "壓差作用於面積，並不以膜重決定。",
+      "透濕率與承壓固定不同性質。",
+      "沒有實際承接膜的連接，飾板厚度不能證明這段受到支承。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "WBDG：Building Enclosure Design Principles，drained and pressure-equalized rainscreens",
+        "url": "https://legacy.wbdg.org/resources/building-enclosure-design-principles-and-strategies"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-551",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 551,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "雨屏與帷幕界面",
+    "question": "一面磚飾面雨屏依核准詳圖明定外葉後保持連續淨空腔。隱蔽前鏡檢見砂漿橫跨空腔黏在內背牆上；底部可見洩水孔仍未封堵。哪項合理？",
+    "options": [
+      "底部孔通暢即可容許所有上方砂漿橋接",
+      "只在砂漿表面刷顏色就可阻止跨壁帶水",
+      "檢查並依核准處理連通內外的砂漿橋，維持有效排水空腔",
+      "把空腔全部灌滿砂漿維持更均勻的排水"
+    ],
+    "answer": 2,
+    "solution": "底部出口打開不表示上方的排水空腔仍完整。砂漿殘留若跨越外葉與背牆，可能局部阻排或把水引向內側。查驗應在隱蔽前核對淨空與材料橋接，按核准方案改善，而不是只檢查洩水孔。",
+    "explanation": "底部出口打開不表示上方的排水空腔仍完整。砂漿殘留若跨越外葉與背牆，可能局部阻排或把水引向內側。查驗應在隱蔽前核對淨空與材料橋接，按核准方案改善，而不是只檢查洩水孔。",
+    "optionExplanations": [
+      "出口通暢仍無法阻止水經上部砂漿橋傳向內側。",
+      "改顏色不會消除實體橋接。",
+      "正確：同時保護空腔和水的指定排出路徑。",
+      "灌滿會取消此設計要求的淨空腔。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Building Science Corporation：BSI-086 Vitruvius Does Veneers，cavity drainage and mortar droppings",
+        "url": "https://buildingscience.com/sites/default/files/document/bsi086_vitruvius_does_veneers_c.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-552",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 552,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外殼隔熱與氣密",
+    "question": "坡地建物外牆與基腳交界，土方回填後會遮住外層的周邊絕熱板。現場固定點與保護層尚未按詳圖完成，拆掉臨時綁帶後回填料可能拉扯板材，造成接縫張開。何者合適？",
+    "options": [
+      "回填前依核准詳圖固定及保護外保溫，查驗板間及轉折連續性",
+      "先回填再假定土壓總會把層次壓回正確位置",
+      "固定不必做，因為驗收時看不到接縫",
+      "只抄材料厚度到竣工圖，無須檢驗回填界面"
+    ],
+    "answer": 0,
+    "solution": "板材性能與實際位置、連接及施工時保護分開看。回填載荷、石塊和摩擦可能使安裝狀態改變，回填後又難接近。應按圖先完成支承和保護並留存查驗，不能由隱藏過程替代驗證。",
+    "explanation": "板材性能與實際位置、連接及施工時保護分開看。回填載荷、石塊和摩擦可能使安裝狀態改變，回填後又難接近。應按圖先完成支承和保護並留存查驗，不能由隱藏過程替代驗證。",
+    "optionExplanations": [
+      "正確：在可檢查時做好固定、保護與接縫查核。",
+      "土壓可能拉移或損壞板材，不保證回到原位。",
+      "遮蔽是應提前查驗的理由，不代表可省略。",
+      "材料資料不能證明回填前的實物連接及施工保護。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL Building America Solution Center：Exterior insulation for foundation walls",
+        "url": "https://basc.pnnl.gov/resource-guides/exterior-insulation-existing-foundation-walls"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-553",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 553,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "雨屏與帷幕界面",
+    "question": "某覆面板的開放垂直接縫後，設計要求採可長期承受戶外曝露的背層材料。現場替換成另一款標示只能在覆蓋前短期曝光的防雨膜，產品其餘尺寸及施工方式相近。哪項最關鍵？",
+    "options": [
+      "只要背層在板後，開縫就不會讓它承受日照",
+      "比較允許的曝露時間、開縫寬度／比例及使用條件，不能把短期施工耐候當終身開縫適用",
+      "用深色膜就可取消所有曝露相容性檢查",
+      "一旦幕板裝好，保護膜一定與完全不透光構造等效"
+    ],
+    "answer": 1,
+    "solution": "開放縫可讓光線及天候持續到達背層，暴露程度與縫型、方位及材料條件有關。只被認可施工期短曝的產品，不等於能在永久開縫位置使用；應審查實際暴露及原廠核可，而非以外觀或尺寸代替。",
+    "explanation": "開放縫可讓光線及天候持續到達背層，暴露程度與縫型、方位及材料條件有關。只被認可施工期短曝的產品，不等於能在永久開縫位置使用；應審查實際暴露及原廠核可，而非以外觀或尺寸代替。",
+    "optionExplanations": [
+      "縫隙可讓輻射及雨氣到達背層。",
+      "正確：明確區別短期覆蓋前與永久開縫兩種曝露。",
+      "顏色不能證明聚合物耐久性能。",
+      "部分遮護不是完全隔絕天候。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SIGA Majvest 700 SOB：Example of manufacturer qualification for permanent open facades",
+        "url": "https://www.siga.swiss/global_en/products/majvest/majvest-700-sob"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-554",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 554,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外殼隔熱與氣密",
+    "question": "某氣密膜送驗的材料試片漏氣率數據很好。實牆系統尚有拼縫、接到其他材料處、貫穿開口，以及固定件。廠商想只用材料試片結果，就證明全套外牆氣密組件合格。何者合理？",
+    "options": [
+      "可，所有拼縫會自動具有膜材相同氣密性",
+      "氣密材料試片與組件不是同一試體，仍須按計畫驗證接合、貫穿與安裝條件下的組件性能",
+      "只要同一廠牌，其所有組合無須考慮搭接",
+      "用任一啞光表面替代試驗即可表示不透氣"
+    ],
+    "answer": 1,
+    "solution": "材料級測量只說明規定狀態下那片材料的透氣性，完整組件會加入多種漏氣和受力界面。組件檢核應以核准試體範圍包含代表性接合及貫穿；材料資料仍有效，但其證據不能擴張到未測的組合。",
+    "explanation": "材料級測量只說明規定狀態下那片材料的透氣性，完整組件會加入多種漏氣和受力界面。組件檢核應以核准試體範圍包含代表性接合及貫穿；材料資料仍有效，但其證據不能擴張到未測的組合。",
+    "optionExplanations": [
+      "拼縫處需另依核定接合細部形成氣密。",
+      "正確：精確分辨材料與組裝程序的查驗證據。",
+      "品牌相同不會讓所有接縫條件一致。",
+      "消光特性與可連續抵抗氣流無直接等價關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E2357：Determining air leakage of air barrier assemblies (compared with E2178 material tests)",
+        "url": "https://store.astm.org/standards/e2357"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-555",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 555,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "雨屏與帷幕界面",
+    "question": "外牆密封縫在同一處日曬後反覆出現局部鼓泡。檢查安裝紀錄，鼓泡均位於工班用尖工具戳破閉孔聚乙烯背襯棒後立即打膠的區段；同批膠的未戳破試樣未出現泡。下列何項優先查驗最合理？",
+    "options": [
+      "檢查閉孔背襯被刺破後逸氣造成的局部氣泡，並依核准工法檢討工具、背襯及打膠時序",
+      "既然膠屬同批，就直接判定所有區段的化學固化都失敗",
+      "判定是結構玻璃整片自重沒有托住，無須檢查接縫",
+      "在泡面塗防水漆即可證明下方空隙已消失"
+    ],
+    "answer": 0,
+    "solution": "刺破閉孔背襯棒後，局部逸氣或被困氣體的膨脹可在尚未成形的膠縫造成泡；同批未戳破處沒有相同現象，支持先追查安裝手法而非直接判定材料全批不良。確認實際原因後按相容產品的核准工法處理，不把某廠商的等待時間當作所有產品的通則。",
+    "explanation": "刺破閉孔背襯棒後，局部逸氣或被困氣體的膨脹可在尚未成形的膠縫造成泡；同批未戳破處沒有相同現象，支持先追查安裝手法而非直接判定材料全批不良。確認實際原因後按相容產品的核准工法處理，不把某廠商的等待時間當作所有產品的通則。",
+    "optionExplanations": [
+      "正確：對應刺破位置和鼓泡分布，查驗局部逸氣及程序。",
+      "同批對照指向施工差異，單憑批號不足以判全批失效。",
+      "題示缺陷與背襯施工有關，並未觀察到玻璃承重異常。",
+      "覆蓋表面不能證明泡體或其成因已消除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tremco｜背襯棒選用與閉孔材料刺破逸氣",
+        "url": "https://www.tremcosealants.com/resource/download/bulletin_backer_rod_selection_guide.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-556",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 556,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃與窗周查驗",
+    "question": "保固巡檢在一樘雙層中空玻璃發現白霧，室內外可接觸的兩個玻璃表面擦過後仍在；已檢視確認霧在原設計為密閉的兩玻璃之間。哪項判讀較有依據？",
+    "options": [
+      "應檢查中空玻璃單元的密封失效，不可只將它當室內表面結露處理",
+      "先提高室內相對濕度，以消除夾層霧",
+      "由室內清潔外露玻璃便能移除確定在腔內的霧",
+      "當成室外表面露水，無須查看單元"
+    ],
+    "answer": 0,
+    "solution": "霧的所在位置是重要診斷證據。室內或室外可擦的結露和密閉中空單元腔內凝結不同；題設已確定兩面清潔仍有夾層霧，因此應核對單元密封與製造商的查驗／更換程序，而非只調室內濕度。",
+    "explanation": "霧的所在位置是重要診斷證據。室內或室外可擦的結露和密閉中空單元腔內凝結不同；題設已確定兩面清潔仍有夾層霧，因此應核對單元密封與製造商的查驗／更換程序，而非只調室內濕度。",
+    "optionExplanations": [
+      "正確：依所在的密閉夾層位置辨識應查的構件。",
+      "增加室內濕度不能修好中空單元密封。",
+      "外表清潔接觸不到密閉腔。",
+      "題設已排除外露面的霧。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Pella Condensation Manual：Between sealed panes and insulating glass failure",
+        "url": "https://media.pella.com/professional/PERL/GenService/Maintenance/PellaCondensationManual.pdf#page=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-557",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 557,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃與窗周查驗",
+    "question": "試裝窗原可順暢啟閉，框與粗開口間後來被大量高膨脹發泡材料填塞；固化後側框向內明顯彎曲，獨立量測玻璃與五金未更換。哪項下一步最合理？",
+    "options": [
+      "先將窗扇強行關合以壓平框",
+      "只換較強五金，把窗框變形當正常",
+      "只要外露施工膠平順就可驗收",
+      "查填塞材料與框體變形，依核准低膨脹材料與安裝做法修復，再複驗啟閉和氣密"
+    ],
+    "answer": 3,
+    "solution": "框周氣密的填塞不能以膨脹力扭曲窗框。由裝前正常、裝後內彎且五金未變的證據，可優先追查材料和填塞工法；須維持接縫氣密又不把外力施給框，修復後查使用功能。",
+    "explanation": "框周氣密的填塞不能以膨脹力扭曲窗框。由裝前正常、裝後內彎且五金未變的證據，可優先追查材料和填塞工法；須維持接縫氣密又不把外力施給框，修復後查使用功能。",
+    "optionExplanations": [
+      "強關會掩蓋問題並可能損傷五金。",
+      "改五金不會恢復框體幾何。",
+      "飾面符合不能替代啟閉及量測結果。",
+      "正確：兼顧氣密施工與框幾何、操作的複驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE BSESC：Rough Opening Flashing and Air Sealing，low-expansion foam",
+        "url": "https://bsesc.energy.gov/energy-basics/rough-opening-flashing-air-sealing"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-558",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 558,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "外殼隔熱與氣密",
+    "question": "一片屋面指定兩層連續硬質保溫板，接縫按核准圖需錯開。現場厚度、材料及固定數皆符合，卻讓多排上下層直縫完全對齊，且現場可見有窄縫。最適當的檢核是什麼？",
+    "options": [
+      "只量疊合厚度，縫的貫通方向不影響實體",
+      "核對並按核准圖重排上下接縫，避免沿同一條線貫通保溫層",
+      "只要上面全覆防水，便可以代替兩層保溫接縫錯開",
+      "對齊有利形成垂直通風，可自動增加保溫熱阻"
+    ],
+    "answer": 1,
+    "solution": "雙層板錯開是減少接縫由內往外直接貫穿的構造措施。同樣材料與總厚度不能補償連成一路的空隙；依核准詳圖錯縫可減少熱繞道，且須另確認防水與固定等各層自己的功能。",
+    "explanation": "雙層板錯開是減少接縫由內往外直接貫穿的構造措施。同樣材料與總厚度不能補償連成一路的空隙；依核准詳圖錯縫可減少熱繞道，且須另確認防水與固定等各層自己的功能。",
+    "optionExplanations": [
+      "接縫位置和厚度均影響結果。",
+      "正確：直接復原題定錯縫，讓每層板覆住另一層縫。",
+      "防水層不是保溫板錯縫的替代。",
+      "無設計的縫隙可能增加熱傳，不能當成保溫。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PIMA：Polyiso roof-insulation installation with staggered joints",
+        "url": "https://www.polyiso.org/general/custom.asp?page=FAQs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-559",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 559,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃與窗周查驗",
+    "question": "框玻璃底部承重墊塊均按圖，面板調整側框後某一豎邊已與金屬框硬接觸。核准方案規定側緣須保留移動和公差所需間隙。為何即使自重有正確的底部支點，側緣仍不可先放行？",
+    "options": [
+      "底部承重合格後，側邊碰觸一定不影響玻璃",
+      "側緣與固定金屬硬碰只會提高構件抗震性",
+      "底部支點和側緣間隙負責不同功能，硬接觸可能在變位時形成局部邊緣壓力",
+      "用厚漆包覆接觸線即可等同設計淨空"
+    ],
+    "answer": 2,
+    "solution": "底部墊塊建立自重路徑，並不能為側緣保留製造、安裝與框件相對變形所需空間。側邊硬接觸在框或玻璃膨脹、位移時可形成未設計的局部作用；應核對圖面並依核准程序恢復間隙。",
+    "explanation": "底部墊塊建立自重路徑，並不能為側緣保留製造、安裝與框件相對變形所需空間。側邊硬接觸在框或玻璃膨脹、位移時可形成未設計的局部作用；應核對圖面並依核准程序恢復間隙。",
+    "optionExplanations": [
+      "底部有承重不代表側邊可承受不期望的擠壓。",
+      "硬碰造成未受控制的傳力，非抗震強化證據。",
+      "正確：明確區分重力支點與側向變位的容許空間。",
+      "厚漆仍不能提供實際容許相對移動的淨空。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Pilkington ATS-192 General Glazing Guidelines：Glass edge clearances and tolerances",
+        "url": "https://www.pilkington.com/-/media/pilkington/site-content/usa/window-manufacturers/technical-bulletins/ats192generalglazingguidelines2013102.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-560",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 560,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑽探與地層查核",
+    "question": "兩孔垂直鑽探皆以孔口為深度零點。甲孔口標高 106.20 m、黏土層頂深 8.40 m；乙孔口 103.90 m、同一指標層頂深 5.65 m。只比較層頂實測標高，哪項正確？",
+    "options": [
+      "甲高 2.75 m",
+      "乙高 0.45 m",
+      "甲高 0.45 m",
+      "兩孔層頂同高"
+    ],
+    "answer": 1,
+    "solution": "孔口標高扣除垂直深度：甲 106.20−8.40＝97.80 m；乙 103.90−5.65＝98.25 m。乙比甲高 0.45 m。只比深度差會把地面高程差混進判讀；這兩點只用於建立可比標高，不能由此保證整段地層連續。",
+    "explanation": "孔口標高扣除垂直深度：甲 106.20−8.40＝97.80 m；乙 103.90−5.65＝98.25 m。乙比甲高 0.45 m。只比深度差會把地面高程差混進判讀；這兩點只用於建立可比標高，不能由此保證整段地層連續。",
+    "optionExplanations": [
+      "2.75 m 是孔口以下的深度差，不是共同基準的層頂高差。",
+      "正確：乙的層頂 98.25 m，較甲 97.80 m 高 0.45 m。",
+      "算得差值大小對，但把高低方向顛倒。",
+      "換算後仍相差 0.45 m。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜鑽探紀錄與地下水觀測",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/04c.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-561",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 561,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑽探與地層查核",
+    "question": "同一岩心回次進尺 1.50 m，回收完整岩柱段長 0.42、0.28、0.18、0.07、0.04 m，其餘均未回收。題定 RQD 僅計長度超過 0.10 m 的完整段，不涉及人為斷點拼接。岩心回收率與 RQD 各約為何？",
+    "options": [
+      "回收率 66%，RQD 59%",
+      "回收率 59%，RQD 66%",
+      "兩者均為 89%",
+      "回收率 66%，RQD 89%"
+    ],
+    "answer": 0,
+    "solution": "回收長度加總 0.99 m，除以回次進尺得 66%。計 RQD 只取 0.42＋0.28＋0.18＝0.88 m，再除同一回次 1.50 m，等於 58.7% 約 59%。被回收不等於符合完整長段的門檻；兩指標分母均為回次進尺。",
+    "explanation": "回收長度加總 0.99 m，除以回次進尺得 66%。計 RQD 只取 0.42＋0.28＋0.18＝0.88 m，再除同一回次 1.50 m，等於 58.7% 約 59%。被回收不等於符合完整長段的門檻；兩指標分母均為回次進尺。",
+    "optionExplanations": [
+      "正確：兩個指標分子不同，分母同為 1.50 m。",
+      "把各子集合的分子互換，會反而讓 RQD 超過回收率。",
+      "89% 接近把完整長段除已回收長度的比，兩指標都不是這個定義。",
+      "RQD 須以進尺而非 0.99 m 回收長度為分母。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜鑽孔紀錄：岩心回收與 RQD",
+        "url": "https://highways.fhwa.dot.gov/sites/fhwa.dot.gov/files/FHWA-NHI-10-016_0.pdf#page=68"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-562",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 562,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑽探與地層查核",
+    "question": "某地下室地質鑽探用泥漿成孔。停鑽立即量到孔內液面在地面下 1.1 m，已隔離目標含水層的觀測設施經後續數次讀值才穩定在 3.2 m。若要整理開挖設計的地質資料，如何紀錄較合理？",
+    "options": [
+      "把兩個深度直接平均成 2.15 m 當唯一設計水位",
+      "以較早液面抄入地下水資料，刪除後續讀值",
+      "說明量測條件，保留兩組原始紀錄，以穩定觀測值代表該層該時段，另評估長期變化",
+      "直接計 2.1 m 為兩個地層界面的厚度"
+    ],
+    "answer": 2,
+    "solution": "完鑽時孔內液面可能受泥漿性質、孔內循環與未平衡影響。目標層的後續穩定水頭較能代表觀測時段，但仍不能當作全年最高或所有含水層的水位。保留時間、量測設備、隔離深度及觀測趨勢，讓開挖設計能區分施工觀察與可用水頭資料。",
+    "explanation": "完鑽時孔內液面可能受泥漿性質、孔內循環與未平衡影響。目標層的後續穩定水頭較能代表觀測時段，但仍不能當作全年最高或所有含水層的水位。保留時間、量測設備、隔離深度及觀測趨勢，讓開挖設計能區分施工觀察與可用水頭資料。",
+    "optionExplanations": [
+      "兩值不是可直接平均的重複量測，且設計水位須考量合理變化。",
+      "早期液面可能受成孔影響，不能為此抹掉後續穩定資料。",
+      "正確：須區分資料性質、保留紀錄，並檢查水頭的時間變動。",
+      "水位深度之差不是地層厚度，它是不同狀態下的量測差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜Geotechnical Site Characterization：短期水位與觀測",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi16072.pdf#page=420"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-563",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 563,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑽探與地層查核",
+    "question": "同一基地有上層滯水及較深承壓含水層，中間黏土層隔水。為評估外牆深處特定承壓層的水壓，顧問拒絕用把兩層都開孔連通的一支管代表。哪項理由最符合量測原理？",
+    "options": [
+      "初測水位的單位是 m，所以不論連通幾層都代表深層水壓",
+      "只要管徑夠細，上下含水層就不會在井內水力連通",
+      "隔水層被鑽穿後，兩含水層原有水頭必完全一樣",
+      "跨層連通井可能讀到混合或受串流影響的水頭，應讓感測區只代表目標層"
+    ],
+    "answer": 3,
+    "solution": "觀測深層水壓要知道取水或感測段與哪一個含水層相通。開孔同時跨多層並串通，水可在井內沿水頭差流動，讀值未必是任一層原本水頭。目標層監測應依地質專業安排隔離與感測位置，使讀值有明確的地層與深度意義。",
+    "explanation": "觀測深層水壓要知道取水或感測段與哪一個含水層相通。開孔同時跨多層並串通，水可在井內沿水頭差流動，讀值未必是任一層原本水頭。目標層監測應依地質專業安排隔離與感測位置，使讀值有明確的地層與深度意義。",
+    "optionExplanations": [
+      "單位一致不代表觀測的是同一層。",
+      "管徑不取代分層的適當隔離與封填。",
+      "兩層水頭本可不同，井內串流反而會改變或混合讀值。",
+      "正確：測點與目標層匹配，才能把水頭用於該位置的水壓判讀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜鑽探紀錄與地下水觀測",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/04c.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-564",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 564,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑽探與地層查核",
+    "question": "砂礫層做一筆標準貫入試驗，第一個 150 mm 為就位，接著走完第二段 150 mm，最後一段僅貫入 50 mm 就依適用停試規則結束。審查人員想把最後一段擊數乘三，硬湊 150 mm 以得一般 N 值。何者合理？",
+    "options": [
+      "按試驗記載實際擊數、最後貫入長度與停試情形，不自行線性補成標準 N 值",
+      "最後一段必可當成均質砂線性外推，無須加註",
+      "以第一段擊數取代不足的第三段，等於同一 N 定義",
+      "用鄰孔平均 N 取代原始紀錄，讓圖表連續"
+    ],
+    "answer": 0,
+    "solution": "標準原始 N 的加總建立在完成後兩段規定貫入長度的情形。若因停試未完成，應按方法報記該段實際擊數與貫入長度，並註明拒入或其他原因。砂礫或局部阻擋會使擊數與長度非線性，不能用乘三取代試驗資料。",
+    "explanation": "標準原始 N 的加總建立在完成後兩段規定貫入長度的情形。若因停試未完成，應按方法報記該段實際擊數與貫入長度，並註明拒入或其他原因。砂礫或局部阻擋會使擊數與長度非線性，不能用乘三取代試驗資料。",
+    "optionExplanations": [
+      "正確：保留實測紀錄及限制，讓設計人正確辨認試驗狀態。",
+      "資料不足以假設該段具有均勻且線性的貫入阻力。",
+      "就位段與計入 N 的測量段用途不同。",
+      "鄰孔可輔助解釋，不能取代本孔實測紀錄。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜現地標準貫入試驗與擊數",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/04b.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-565",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 565,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鑽探與地層查核",
+    "question": "鑽孔紀錄記錄砂層在 7.0–9.0 m。工地發現試坑同一絕對標高並非砂，而是黏土夾層，施工方希望先把紀錄視為打錯字繼續開挖。哪項查核順序最合理？",
+    "options": [
+      "先刪除試坑照片，讓紀錄彼此一致",
+      "以砂、黏土名稱之字數選較可信的一筆",
+      "核對位置、孔口與測量基準；若差異仍在，依現地條件保留夾層可能並由地質專業判讀",
+      "把兩處都直接記為砂黏各半，無須確認位置"
+    ],
+    "answer": 2,
+    "solution": "鑽孔記錄是點位與深度資料，不是每兩孔之間的保證。先排除圖號、孔位與高程系統差異，再將試坑觀測與原始鑽孔並列，查是否存在透鏡狀夾層、地層界面起伏或紀錄問題。這些不一致若影響基礎或開挖，應交由專業者決定是否需補充調查。",
+    "explanation": "鑽孔記錄是點位與深度資料，不是每兩孔之間的保證。先排除圖號、孔位與高程系統差異，再將試坑觀測與原始鑽孔並列，查是否存在透鏡狀夾層、地層界面起伏或紀錄問題。這些不一致若影響基礎或開挖，應交由專業者決定是否需補充調查。",
+    "optionExplanations": [
+      "刪除可追溯資料無法解釋差異。",
+      "文字長短不是地層品質的證據。",
+      "正確：先校核可比較性，再判讀是否真有空間變異。",
+      "混合成平均敘述會掩蓋有用的界面資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA｜鑽探紀錄與地下水觀測",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/04c.cfm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
