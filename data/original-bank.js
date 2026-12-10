@@ -177621,5 +177621,3773 @@ const originalBank = [
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1304",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1304,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁面覆材｜壁畫編序",
+    "question": "一款非循環圖樣的壁畫覆材由 A 至 H 八幅合成，門口需在 D 幅內裁洞。班組想把開洞損耗那段整幅捨棄，從 C 直接接 E。哪種做法才保留核准圖像？",
+    "options": [
+      "把左右相鄰幅平均拉伸遮住缺幅",
+      "保留 D 幅依立面定位，按洞口裁切，並試排洞口上下剩餘畫面",
+      "以 A 幅重複拼補 D 幅，因為它們同屬一套",
+      "把 E 幅翻面，代替 D 幅的洞口上下部分"
+    ],
+    "answer": 1,
+    "solution": "連幅壁畫依每段獨特的位置合成整體，並不像一般周期圖案可用同相位段落任意重複。門洞只是切去指定圖像的一部分，不會取消其上下仍可見的區域。應把所有幅按核准立面定位，試排核對完整影像與框邊收頭後再裁切。",
+    "explanation": "連幅壁畫依每段獨特的位置合成整體，並不像一般周期圖案可用同相位段落任意重複。門洞只是切去指定圖像的一部分，不會取消其上下仍可見的區域。應把所有幅按核准立面定位，試排核對完整影像與框邊收頭後再裁切。",
+    "optionExplanations": [
+      "拉伸會改變其餘圖像比例及邊界。",
+      "正確：保留原畫面座標並單獨處理洞口。",
+      "同一套不代表每段圖像可互換。",
+      "翻面不能得到原來 D 幅的對應畫面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wallcoverings Association：壁紙拼接、圖案及標準施作",
+        "url": "https://www.wallcoverings.org/page/StandardInstallation"
+      },
+      {
+        "title": "UFGS 09 72 00：壁面覆材材料、施工與現場品管",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2072%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1305",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1305,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁面覆材｜拼幅與陰陽角",
+    "question": "本案要求接縫不得落在外凸角的兩側各 30 mm 內。初排某條直縫位置距外凸角 18 mm，下一條常規縫離角 540 mm。應如何處理？",
+    "options": [
+      "施工後以油漆畫線，視覺上讓縫看似移位",
+      "按初排，因下一條常規縫夠遠",
+      "把角部尖線打磨掉就可以原排版",
+      "重新調整起幅或採用經核准的轉角細部，並檢查接縫都在禁設區之外"
+    ],
+    "answer": 3,
+    "solution": "規則是任一接縫離外凸角均不得少於三十毫米，初排十八毫米已侵入限制範圍，與下一縫的較大距離無關。應以共同起幅線重新安排，兼看其他開口、陰角和圖樣接續；若需不同轉角工法，先取得核准並以樣板確認。",
+    "explanation": "規則是任一接縫離外凸角均不得少於三十毫米，初排十八毫米已侵入限制範圍，與下一縫的較大距離無關。應以共同起幅線重新安排，兼看其他開口、陰角和圖樣接續；若需不同轉角工法，先取得核准並以樣板確認。",
+    "optionExplanations": [
+      "畫線不會改變實體接縫的位置。",
+      "不能用下一條離角較遠抵銷這條違反。",
+      "磨角不是允許的排版改正。",
+      "正確：同時處理實際縫位與整體排幅影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 09 72 00：壁面覆材材料、施工與現場品管",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2072%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1306",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1306,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁面覆材｜乾擦型功能",
+    "question": "會議室選擇可寫可擦的專用牆面覆材。正面色澤無缺陷，不過交接時發現樣板未使用本案要配發的筆及清潔材料測試。哪項補驗最好？",
+    "options": [
+      "只另驗覆材本體的寬度",
+      "按製品說明使用核准書寫與擦拭用品做代表性試寫、乾擦及目視殘影",
+      "以相同白色乳膠漆局部試塗取代功能檢查",
+      "以普通水寫一次，蒸發後無斑就通過"
+    ],
+    "answer": 1,
+    "solution": "乾擦面材的使用功能包含實際介質可書寫及依允許方法清除，不能從白色和外觀均勻直接證明。樣板應使用計畫供應且經核可的筆及清潔方式，觀察是否留影或造成表面不良，再把適用方式納入移交與維護資料。",
+    "explanation": "乾擦面材的使用功能包含實際介質可書寫及依允許方法清除，不能從白色和外觀均勻直接證明。樣板應使用計畫供應且經核可的筆及清潔方式，觀察是否留影或造成表面不良，再把適用方式納入移交與維護資料。",
+    "optionExplanations": [
+      "寬度查驗並不測擦除性能。",
+      "正確：用實際搭配物驗證功能與表面反應。",
+      "乳膠漆樣品不是同一套可寫可擦系統。",
+      "清水蒸發與筆跡清除機制不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 09 72 00：壁面覆材材料、施工與現場品管",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2072%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1307",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1307,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁面覆材｜透濕資料判讀",
+    "question": "翻修時比較兩款外觀相同的覆材，其中一款具透濕標示，兩者都用於本案乾燥內牆。有人將「可讓水氣擴散」直接解讀成「可擋洗滌水且能修復漏水」。何者正確？",
+    "options": [
+      "只量表面溫度就能證明防液態水",
+      "膜層名稱相近，代表兩類試驗必然等效",
+      "透濕率高便能自動止漏",
+      "透濕與液態水阻擋是不同性質，應各查證，已知漏水另處理來源"
+    ],
+    "answer": 3,
+    "solution": "透濕指水蒸氣通過材料的能力，不是液態水阻擋或接縫防水證明。換裝覆材也不會修好牆後既有漏水。應依規格分別審查相關性能資料，先排除漏水來源及達到核准基面狀態，再選產品完成原定裝飾與使用功能。",
+    "explanation": "透濕指水蒸氣通過材料的能力，不是液態水阻擋或接縫防水證明。換裝覆材也不會修好牆後既有漏水。應依規格分別審查相關性能資料，先排除漏水來源及達到核准基面狀態，再選產品完成原定裝飾與使用功能。",
+    "optionExplanations": [
+      "測溫不會測出液態水穿過覆材的表現。",
+      "名詞外觀類似不代表同一物理量。",
+      "高透濕不是自動修復滲漏的機理。",
+      "正確：區分水蒸氣與液態水，並把漏水源獨立處理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wallcoverings Association：壁面覆材特性與移交查驗",
+        "url": "https://www.wallcoverings.org/page/WallCharacteristics"
+      },
+      {
+        "title": "UFGS 09 72 00：壁面覆材材料、施工與現場品管",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2072%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1308",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1308,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁面覆材｜窗台短幅取料",
+    "question": "同批無對花壁布卷材裁完窗側長幅後，剩下長度各為 0.90、0.83、0.72 m 的三段。窗下還需兩幅，每幅含修邊必須有 0.78 m 的連續長度，且不許搭接拼長。如何取料最省並保留最長可用餘段？",
+    "options": [
+      "兩幅均由 0.90 m 一段切出",
+      "先用 0.72 m 作第一幅，再從 0.90 m 補其後縫",
+      "用 0.90 m 與 0.83 m 兩段，保留 0.72 m",
+      "將 0.72 m 接一塊 0.06 m 後與 0.83 m 搭配"
+    ],
+    "answer": 2,
+    "solution": "每個窗下短幅都需要至少零點七八公尺的連續料，三段中只有零點九零及零點八三各能獨立供一幅。第三段即使布色完全相同仍然不足，不能靠加接補長。兩幅取料後保留零點七二公尺餘段未被切動，可供後續合適尺寸。",
+    "explanation": "每個窗下短幅都需要至少零點七八公尺的連續料，三段中只有零點九零及零點八三各能獨立供一幅。第三段即使布色完全相同仍然不足，不能靠加接補長。兩幅取料後保留零點七二公尺餘段未被切動，可供後續合適尺寸。",
+    "optionExplanations": [
+      "零點九零公尺不足兩幅合計一點五六公尺。",
+      "不足長度且以後縫補片違規。",
+      "正確：兩段都能分別提供完整短幅。",
+      "拼長違反本案無搭接。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US Department of Veterans Affairs 09 72 31：織物覆材收邊與接縫",
+        "url": "https://www.wbdg.org/FFC/VA/VAASC/VA%2009%2072%2031.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1309",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1309,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁面覆材｜織物膠痕辨讀",
+    "question": "布質覆材樣品有核准背襯，首件試貼後正面局部出現深色不規則點，特別集中在加厚塗膠處。監工怎麼做較對？",
+    "options": [
+      "停下追加安裝，核對塗膠量、背襯及實體樣板，釐清是否透膠再定處置",
+      "以未核准稀釋液從正面擦到全乾",
+      "先認定布面自然紋理差異，不留異常",
+      "將其餘幅正面同樣點塗，讓視覺一致"
+    ],
+    "answer": 0,
+    "solution": "深色點與塗膠較厚位置相關，可先懷疑背襯或膠量影響，但尚不能直接判定全部為透膠。應比對核准樣板、膠材及廠商用量要求，保留未處理的試件供確認。從正面加藥或讓所有幅同樣污染都不是合格處理。",
+    "explanation": "深色點與塗膠較厚位置相關，可先懷疑背襯或膠量影響，但尚不能直接判定全部為透膠。應比對核准樣板、膠材及廠商用量要求，保留未處理的試件供確認。從正面加藥或讓所有幅同樣污染都不是合格處理。",
+    "optionExplanations": [
+      "正確：保留證據並查可能的接合界面原因。",
+      "不明溶劑可能破壞面料。",
+      "自然圖樣無法解釋與膠量的關聯。",
+      "增加污點不會恢復核准外觀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US Department of Veterans Affairs 09 72 31：織物覆材收邊與接縫",
+        "url": "https://www.wbdg.org/FFC/VA/VAASC/VA%2009%2072%2031.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1310",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1310,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁面覆材｜廣幅接縫切割",
+    "question": "本案指定某種薄布覆材的接縫應在桌上預修邊；現場希望改在完成的石膏板牆上直接用刀同切兩層。哪個風險最值得事先查核？",
+    "options": [
+      "刀具可能傷到底層紙面及接縫附著，且變更雙切須先取得核准",
+      "只有修邊刀柄不同，不影響任何工序",
+      "現場多一人扶住就不需遵守核准方式",
+      "接縫後面不外露，使用任何切法結果相同"
+    ],
+    "answer": 0,
+    "solution": "雙切有時適用，但牆上切割若切傷基底紙面，可能把原來的貼附面破壞，使接縫之後翹離或修繕時連底層剝落。應按送審的產品作法和本案指定方式施工，若要改用另一接縫方法，需先確認底層保護、樣板效果及核准。",
+    "explanation": "雙切有時適用，但牆上切割若切傷基底紙面，可能把原來的貼附面破壞，使接縫之後翹離或修繕時連底層剝落。應按送審的產品作法和本案指定方式施工，若要改用另一接縫方法，需先確認底層保護、樣板效果及核准。",
+    "optionExplanations": [
+      "正確：同時辨識物理風險及契約核准。",
+      "切割深度與接觸基面並非刀柄外觀。",
+      "增加人力不能取消工法限制。",
+      "底層受損即使看不見仍可能使接縫失效。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US Department of Veterans Affairs 09 72 31：織物覆材收邊與接縫",
+        "url": "https://www.wbdg.org/FFC/VA/VAASC/VA%2009%2072%2031.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1311",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1311,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁面覆材｜整面壓紋反光",
+    "question": "帶定向壓紋而無隨機花色的覆材，製造商指示不得把相鄰幅上下倒貼。收料試拼時紋理邊緣接得上，但在側光出現一深一淺。如何釐清？",
+    "options": [
+      "切掉兩邊相同寬度會自動校正光向",
+      "加大拼縫即可消除壓紋方向差",
+      "以同一側光檢視實體正反方向與背標，依製造商允許方向重排",
+      "只讀批號相同便可忽略方向"
+    ],
+    "answer": 2,
+    "solution": "即使兩幅邊緣接得上，壓紋在不同方向與側光互動仍可能產生不同亮暗。既然產品明定不得交替倒貼，應以共同光線辨識實物方向及背面標記，先恢復核准排向並復核外觀，不能以同批料或削邊代替方向管制。",
+    "explanation": "即使兩幅邊緣接得上，壓紋在不同方向與側光互動仍可能產生不同亮暗。既然產品明定不得交替倒貼，應以共同光線辨識實物方向及背面標記，先恢復核准排向並復核外觀，不能以同批料或削邊代替方向管制。",
+    "optionExplanations": [
+      "裁邊不能改變主體表面方向。",
+      "接縫變寬不會把壓紋轉回正向。",
+      "正確：控制側光和方向才能區分安裝與批差。",
+      "同批的材料也可以在倒貼時呈不同反射。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wallcoverings Association：壁紙拼接、圖案及標準施作",
+        "url": "https://www.wallcoverings.org/page/StandardInstallation"
+      },
+      {
+        "title": "UFGS 09 72 00：壁面覆材材料、施工與現場品管",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2072%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1312",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1312,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁面覆材｜基層封閉與底塗",
+    "question": "新石膏板已完成接縫處理，接縫料及紙面在首件吸收膠液的速度不同，所用覆材系統有指定封閉底劑。下一步宜如何安排？",
+    "options": [
+      "把接縫料粗磨到底層厚度不一，以提高黏性",
+      "用塗料顏色相同當成取代指定底劑的理由",
+      "只在紙面把膠量加倍，不問廠商",
+      "按核准說明統一處理吸收差異，再做代表性貼附試樣"
+    ],
+    "answer": 3,
+    "solution": "接縫料與紙面吸收速度不同，會改變膠材可調整時間及乾後黏著，外觀平整不表示吸收特性已均一。應按產品核准的底劑與施工條件完成整面處理，再用有代表性的樣板或試貼確認，而非任意增加膠量或磨壞基層。",
+    "explanation": "接縫料與紙面吸收速度不同，會改變膠材可調整時間及乾後黏著，外觀平整不表示吸收特性已均一。應按產品核准的底劑與施工條件完成整面處理，再用有代表性的樣板或試貼確認，而非任意增加膠量或磨壞基層。",
+    "optionExplanations": [
+      "過度打磨會傷紙面或降低平整度。",
+      "色號相同不能證明吸收率與膠材相容。",
+      "任意增膠可能出現透膠與乾燥不一致。",
+      "正確：處理吸收差異並確認系統附著。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wallcoverings Association：覆材接著前的基面處理",
+        "url": "https://www.wallcoverings.org/page/SurfacePrep"
+      },
+      {
+        "title": "UFGS 09 72 00：壁面覆材材料、施工與現場品管",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2072%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1313",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1313,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁面覆材｜亞光補片反射",
+    "question": "高使用區的淺色覆材需更換一小幅。備料同一色號但表面保護級別不同，樣品單獨觀看都接近白色，併排側光卻反射不同。應從哪方面處理？",
+    "options": [
+      "只查正面色卡，不必看接縫兩側",
+      "用普通拋光劑將亞光面打亮，不查產品限制",
+      "核對核准表層及光澤等級，在實際視距分辨備料是否可作局部換片",
+      "把視線移開接縫即算合格"
+    ],
+    "answer": 2,
+    "solution": "同一色號只能作為顏色辨識，保護層配方或光澤等級改變後，兩片併在一起仍可能因反射程度不同而可見。應用可溯源的現品與核准材料，在實際或指定光線及視距比對，並把換片界線與維護限制一併確認。",
+    "explanation": "同一色號只能作為顏色辨識，保護層配方或光澤等級改變後，兩片併在一起仍可能因反射程度不同而可見。應用可溯源的現品與核准材料，在實際或指定光線及視距比對，並把換片界線與維護限制一併確認。",
+    "optionExplanations": [
+      "色卡不能證明光澤匹配。",
+      "任意拋光會使表面狀態超出核准。",
+      "正確：同時核對原核准表面與最敏感的實際觀察條件。",
+      "改變視線不是補片品質的查驗辦法。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wallcoverings Association：壁面覆材特性與移交查驗",
+        "url": "https://www.wallcoverings.org/page/WallCharacteristics"
+      },
+      {
+        "title": "UFGS 09 72 00：壁面覆材材料、施工與現場品管",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2072%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1314",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1314,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁面覆材｜端部與踢腳工序",
+    "question": "本案圖面要求踢腳板壓住壁布下緣，牆布黏著驗收後才能遮蔽。兩個分包工種同天到場，怎樣才符合查驗工序？",
+    "options": [
+      "先鎖踢腳，再用壁布塞入下端",
+      "先裝踢腳後把未貼壁布的照片當作驗收",
+      "兩道工序無論何時做都等效",
+      "先完成壁布下緣並查驗，再裝核准踢腳"
+    ],
+    "answer": 3,
+    "solution": "題設接頭由踢腳板覆蓋壁布下緣，而基底黏著也應在覆蓋前確認。先完成壁布至指定線並留存底部查驗，後裝踢腳可同時提供外觀收口和保護。若顛倒程序，既難使材料在指定位置完整貼合，也無法驗證被遮住的品質。",
+    "explanation": "題設接頭由踢腳板覆蓋壁布下緣，而基底黏著也應在覆蓋前確認。先完成壁布至指定線並留存底部查驗，後裝踢腳可同時提供外觀收口和保護。若顛倒程序，既難使材料在指定位置完整貼合，也無法驗證被遮住的品質。",
+    "optionExplanations": [
+      "塞入不等於依規格完整黏著。",
+      "未施作照片不能證明完成面。",
+      "工序會影響接面及施工查驗。",
+      "正確：先保留可查驗性，再做預定覆蓋。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US Department of Veterans Affairs 09 72 31：織物覆材收邊與接縫",
+        "url": "https://www.wbdg.org/FFC/VA/VAASC/VA%2009%2072%2031.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1315",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1315,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁面覆材｜污染範圍隔離",
+    "question": "公共走廊成捲覆材尚未裝，搬運外紙箱遇清洗水，外箱潮濕但未確認內包。承商要把該卷混入待切材料。怎麼做最適當？",
+    "options": [
+      "擦乾箱面就可取消批次標示",
+      "先切成小段，切完再查潮濕",
+      "只要圖案相同即與其他卷混放",
+      "先分開並留存卷號，檢查內包與面材實際狀態後依核准程序放行"
+    ],
+    "answer": 3,
+    "solution": "外箱潮濕不等於內層必定損壞，但直接混入待料會失去污染範圍與卷號追蹤。先隔離、確認水有沒有穿過包裝，依材料檢查與核准方式處理，就能保護正常材料及避免加工後才發現同卷局部污漬或變形。",
+    "explanation": "外箱潮濕不等於內層必定損壞，但直接混入待料會失去污染範圍與卷號追蹤。先隔離、確認水有沒有穿過包裝，依材料檢查與核准方式處理，就能保護正常材料及避免加工後才發現同卷局部污漬或變形。",
+    "optionExplanations": [
+      "箱面擦乾不代表內層乾燥。",
+      "先裁會使損害來源與可用範圍更難追溯。",
+      "相同圖案無法證明受潮狀態相同。",
+      "正確：隔離、檢查及保留卷號可追查實際影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 09 72 00：壁面覆材材料、施工與現場品管",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2072%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1316",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1316,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁面覆材｜維護清潔分型",
+    "question": "服務櫃台背牆與相鄰一般牆面外觀相似。廠商文件限定前者可用指定清潔方式，後者只允許微濕擦拭。交付時最重要是哪一項？",
+    "options": [
+      "沿用走廊清潔法不用分產品",
+      "寫成同一種重清潔以方便工班",
+      "用位置與料號把核准清潔方式分別列入維護手冊及示意",
+      "把禁止事項從文件中刪去以免使用者混淆"
+    ],
+    "answer": 2,
+    "solution": "不同覆材表面或背襯就算長得相同，也可能對清潔液或作業強度有不同耐受性。交付應建立位置、料號和許可清潔方法的對照，讓維護可追溯；未核准的清潔方式不應因方便或鄰區用得到就移植到較脆弱的完成面。",
+    "explanation": "不同覆材表面或背襯就算長得相同，也可能對清潔液或作業強度有不同耐受性。交付應建立位置、料號和許可清潔方法的對照，讓維護可追溯；未核准的清潔方式不應因方便或鄰區用得到就移植到較脆弱的完成面。",
+    "optionExplanations": [
+      "不同產品不能因相鄰而共用未查證的作法。",
+      "同一種重作法可能傷害較敏感的表面。",
+      "正確：把材料限制直接對應到現場使用位置。",
+      "刪除限制會提高誤用機會。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wallcoverings Association：壁面覆材特性與移交查驗",
+        "url": "https://www.wallcoverings.org/page/WallCharacteristics"
+      },
+      {
+        "title": "UFGS 09 72 00：壁面覆材材料、施工與現場品管",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2072%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1317",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1317,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "壁面覆材｜計量面積與計價",
+    "question": "本案某牆面實掛矩形淨長 4.8 m、高 2.5 m；其中單一開口面積 1.20 m²。契約明定面積大於 1.00 m² 的開口須全數扣除，而且本題不另加損耗。此牆計價面積為何？",
+    "options": [
+      "11.80 m²",
+      "12.00 m²",
+      "10.80 m²",
+      "13.20 m²"
+    ],
+    "answer": 2,
+    "solution": "牆面毛面積由四點八乘二點五得到十二平方公尺。單一開口一點二零平方公尺，大於本案門檻，因此扣掉整個一點二零，不是只扣超過一點零的部分。計價面積為十點八零；採購是否要加切裁損耗是另一問題，不應混進題定計算。",
+    "explanation": "牆面毛面積由四點八乘二點五得到十二平方公尺。單一開口一點二零平方公尺，大於本案門檻，因此扣掉整個一點二零，不是只扣超過一點零的部分。計價面積為十點八零；採購是否要加切裁損耗是另一問題，不應混進題定計算。",
+    "optionExplanations": [
+      "只扣超過門檻的零點二，誤讀計價規則。",
+      "漏扣符合條件的開口。",
+      "正確：全數扣一點二後得到十點八。",
+      "把開口面積加到毛面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFGS 09 72 00：壁面覆材材料、施工與現場品管",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/09%2072%2000.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1318",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1318,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "亞麻油地材｜卷曲應力",
+    "question": "卷裝亞麻油地材現場預裁後，平放時端部仍明顯回捲，而地基查驗合格。所用產品文件指定可在套裁前反捲放鬆。何者適當？",
+    "options": [
+      "用美工刀在背襯加數道切線以降低回彈",
+      "依核准文件反捲並待卷曲應力放鬆再套裁，不以加膠硬壓取代",
+      "立刻多加一倍黏膠壓住變形",
+      "改由拖重櫃來壓接縫，其他程序可省略"
+    ],
+    "answer": 1,
+    "solution": "卷材長期依同一方向捲存，開卷端部可能仍帶殘餘彎曲，造成初始貼合不穩。題設產品允許反捲放鬆，應按其規定完成而後套裁與貼著。額外堆重或加膠不是等效的應力處置，切傷背襯更會改變成品構造。",
+    "explanation": "卷材長期依同一方向捲存，開卷端部可能仍帶殘餘彎曲，造成初始貼合不穩。題設產品允許反捲放鬆，應按其規定完成而後套裁與貼著。額外堆重或加膠不是等效的應力處置，切傷背襯更會改變成品構造。",
+    "optionExplanations": [
+      "割背會破壞原廠背襯。",
+      "正確：在裁切和安裝前依核准順序處理卷曲。",
+      "加膠不能證明卷曲已解除，也會改變膠層。",
+      "移動重家具不具可控的貼裝壓力，還可能傷面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo Marmoleum：卷材施作與基面、黏膠及接縫查驗",
+        "url": "https://www.forbo.com/media/document/c84cd67f-9820-4099-9780-ee8e83f13ff0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1319",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1319,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "亞麻油地材｜鋪貼膠轉移",
+    "question": "工班把地材試片放入已塗膠處輕壓，隨即依核准試貼方式掀一角檢查，發現底背只有少量離散膠點，地面仍有乾結齒紋。主要應核查何者？",
+    "options": [
+      "確認實際膠材開放時間、布膠及壓實形成的轉移是否符合該系統",
+      "在地材正面上蠟，以提高接合可靠度",
+      "只算施作面積，不必分析試貼",
+      "檢查裁切邊與踢腳顏色"
+    ],
+    "answer": 0,
+    "solution": "如果指定濕黏系統在地材底背只留下少量膠點，表示實際接觸及轉移不足，不能以地面已塗膠就視為黏著完成。應核對膠材開放時間、施工量、基面條件與壓實程序，建立合適的施工段落及供實際環境的查驗紀錄。",
+    "explanation": "如果指定濕黏系統在地材底背只留下少量膠點，表示實際接觸及轉移不足，不能以地面已塗膠就視為黏著完成。應核對膠材開放時間、施工量、基面條件與壓實程序，建立合適的施工段落及供實際環境的查驗紀錄。",
+    "optionExplanations": [
+      "正確：用直接的底背與現場工序證據查明不足。",
+      "上蠟在地材表面，不能恢復背面黏結。",
+      "面積只是數量，無法判斷接合品質。",
+      "外觀邊與顏色不顯示黏膠轉移。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo Marmoleum：卷材施作與基面、黏膠及接縫查驗",
+        "url": "https://www.forbo.com/media/document/c84cd67f-9820-4099-9780-ee8e83f13ff0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1320",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1320,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "亞麻油地材｜接縫形式選擇",
+    "question": "商品技術文件允許一般乾式清潔用途採密拼縫，也說濕式維護用途可採熱接縫。這一區專案核准細部已指定熱接縫，現場以「別區能密拼」要求省掉。何者對？",
+    "options": [
+      "只要顏色相同即可互換接法",
+      "看室外天氣乾燥即可用密拼",
+      "先取消熱接縫，等使用者遇到清潔問題再補作",
+      "按本區核准用途及細部施工，如須改接法另有相應審查"
+    ],
+    "answer": 3,
+    "solution": "同一產品的不同接縫形式可能都可使用，但要符合個別空間的維護和規格條件。當本區已核准熱接縫，就不能用鄰區可採密拼的事實直接取代。欲變更時要查原設計考量、指定黏著與接縫系統，再按程序核准。",
+    "explanation": "同一產品的不同接縫形式可能都可使用，但要符合個別空間的維護和規格條件。當本區已核准熱接縫，就不能用鄰區可採密拼的事實直接取代。欲變更時要查原設計考量、指定黏著與接縫系統，再按程序核准。",
+    "optionExplanations": [
+      "顏色不反映接縫型式與維護條件。",
+      "室外乾燥不能改變室內清潔需求。",
+      "把已知的交付規格推到完工後不妥。",
+      "正確：先遵守本區核准安裝與使用界面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo，Marmoleum 接縫與相容接合條",
+        "url": "https://www.forbo.com/flooring/en-us/installation-floor-care/marmoleum/prptjq"
+      },
+      {
+        "title": "Forbo，何時指定熱接縫與反差色",
+        "url": "https://www.forbo.com/flooring/en-gl/products/linoleum/marmoweld/to-weld-or-not-to-weld-linoleum/p73fbc"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1321",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1321,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "亞麻油地材｜首次清洗起算",
+    "question": "核准地材膠材要求鋪貼後至少滿五天整才能首次濕洗，走廊 A 區星期一 10:00 完工，B 區星期二 15:00 完工。清潔組想在星期六 16:00 一次完成。只依時間，如何排程？",
+    "options": [
+      "兩區都要等到星期日 15:00 才達五天",
+      "A 區星期六可，B 區最早星期日 15:00",
+      "B 區可先濕洗，A 區應延後",
+      "兩區都可於星期六 16:00 濕洗"
+    ],
+    "answer": 1,
+    "solution": "每區延後起算由自己的鋪貼完成時點開始，五天等於一百二十小時。A 從星期一十時至星期六十時已足，B 則由星期二十五時至星期日十五時才足。採分區點交能避免已完工較久的區位替新區提供不存在的膠材固化時間。",
+    "explanation": "每區延後起算由自己的鋪貼完成時點開始，五天等於一百二十小時。A 從星期一十時至星期六十時已足，B 則由星期二十五時至星期日十五時才足。採分區點交能避免已完工較久的區位替新區提供不存在的膠材固化時間。",
+    "optionExplanations": [
+      "A 週六十時已達所需時間。",
+      "正確：逐區依時點計算得到不同的首次濕洗時間。",
+      "完工較晚的 B 門檻較晚，不會先通過。",
+      "B 到週六十六時仍未滿五天。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo Marmoleum Decibel：初次清潔、黏著固化與輪載保護",
+        "url": "https://www.forbo.com/flooring/en-us/commercial-products/forbo-flooring-sound-solutions/marmoleum-decibel/marmoleum-decibel/bi3eav?dnr=359035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1322",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1322,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "亞麻油地材｜穿牆褶與空鼓",
+    "question": "卷材在窄門框腳旁的成品有薄薄翹起，走道中央已依規程壓輥；施工紀錄沒有角落使用合適小工具壓實。最先議定怎麼處理？",
+    "options": [
+      "先認定整體地基標高有問題",
+      "往翹處直接灌入未核准溶劑軟化",
+      "先查角落是否貼合、曾否達到指定膠轉移，依產品限度補救或更換",
+      "立即用油漆畫線讓翹曲不明顯"
+    ],
+    "answer": 2,
+    "solution": "大型壓輥可處理開闊平面，卻未必摸得到門框腳和狹角。局部翹曲需要保留實際位置，查清角落固定前後的黏著狀況及背面膠轉移，再依產品允許的範圍處理，不能由中央已壓實推定周邊每個角落都通過。",
+    "explanation": "大型壓輥可處理開闊平面，卻未必摸得到門框腳和狹角。局部翹曲需要保留實際位置，查清角落固定前後的黏著狀況及背面膠轉移，再依產品允許的範圍處理，不能由中央已壓實推定周邊每個角落都通過。",
+    "optionExplanations": [
+      "異常僅局部，不能無證據歸因整體標高。",
+      "溶劑可能傷地材且不屬核准工法。",
+      "正確：檢查大壓輥無法覆蓋的區域。",
+      "遮住外觀沒有恢復接合品質。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo Marmoleum：卷材施作與基面、黏膠及接縫查驗",
+        "url": "https://www.forbo.com/media/document/c84cd67f-9820-4099-9780-ee8e83f13ff0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1323",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1323,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "亞麻油地材｜暗處暫時色變",
+    "question": "同批亞麻油地材到貨後，先開封曬到室內日光的部分與留在原包裝的部分略有黃調差異。供應商提供該產品有暫時性氧化黃膜的資料。監造宜採哪項驗證？",
+    "options": [
+      "不同黃度即直接判為兩批異色",
+      "核對同批資料，按產品指引在一致光照條件觀察留樣及對照，不先判定永久色差",
+      "把展開在亮處的和未開封的在不同光位各拍一張，用照片決定",
+      "用強漂白劑測一塊，退色即驗收"
+    ],
+    "answer": 1,
+    "solution": "某些亞麻油地材製程會有受光後逐漸消退的暫時色調，未開封與先前已受光的材料不能直接當成永久色差的證據。應依廠商資料控制光照歷程與比對條件，保持批次及樣品紀錄；若標準觀察後仍不符合，仍應按規格處理。",
+    "explanation": "某些亞麻油地材製程會有受光後逐漸消退的暫時色調，未開封與先前已受光的材料不能直接當成永久色差的證據。應依廠商資料控制光照歷程與比對條件，保持批次及樣品紀錄；若標準觀察後仍不符合，仍應按規格處理。",
+    "optionExplanations": [
+      "先證明實際可比，而不是用初見變色判不同批。",
+      "正確：有控制條件的實物比對較能驗證是否暫時。",
+      "光位與光照歷程不一致會混入他因。",
+      "強漂白會創造新的材料變色。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo Marmoleum FAQ：暫時黃調、光照與表層維護",
+        "url": "https://www.forbo.com/flooring/en-au/faq/marmoleum-faq/pxx5um"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1324",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1324,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "亞麻油地材｜卷材有效寬",
+    "question": "兩卷片寬均為 2,000 mm，題設各卷兩邊均須裁掉 14 mm 的原廠邊，鋪完兩條可用幅對接不再另加搭接量，不計其他修邊。單跨要覆蓋寬度 3,950 mm，是否夠？",
+    "options": [
+      "夠，有效總寬 3,972 mm",
+      "夠，兩卷原始合計是 4,000 mm",
+      "不夠，有效總寬 3,944 mm，差 6 mm",
+      "不夠，有效總寬 3,922 mm，差 28 mm"
+    ],
+    "answer": 2,
+    "solution": "每一卷都要扣掉兩個邊，所以每幅有效寬為二千減二十八，即一千九百七十二毫米。兩卷合計三千九百四十四毫米，比題定跨寬三千九百五十小六。若要覆蓋完整，需協調供料寬或排縫，不應用未裁的工廠邊當成可用面。",
+    "explanation": "每一卷都要扣掉兩個邊，所以每幅有效寬為二千減二十八，即一千九百七十二毫米。兩卷合計三千九百四十四毫米，比題定跨寬三千九百五十小六。若要覆蓋完整，需協調供料寬或排縫，不應用未裁的工廠邊當成可用面。",
+    "optionExplanations": [
+      "只扣兩條邊，而共有四條。",
+      "原始寬包含本案要求去除的四條邊。",
+      "正確：逐幅扣兩邊，總寬仍短六毫米。",
+      "額外扣了非題設修邊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo Marmoleum：卷材施作與基面、黏膠及接縫查驗",
+        "url": "https://www.forbo.com/media/document/c84cd67f-9820-4099-9780-ee8e83f13ff0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1325",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1325,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "亞麻油地材｜接條材料辨識",
+    "question": "同案三種彈性地坪都有色號接近的接縫條，其中亞麻油地材文件指定與面材體系相容的專用條。若領料盒混放，安裝前如何查驗？",
+    "options": [
+      "只要在廢料上看不出熔化，三款都通用",
+      "條色只有一點差異，可隨機混用",
+      "停領未辨識材料，按產品型號、包裝與核准接縫細部確認相容後再用",
+      "用同色通用材料替代原規定，不必送審"
+    ],
+    "answer": 2,
+    "solution": "相近顏色容易讓不同產品系統的接條被誤混，但其成分、和基材的接合以及完成養護要求未必相同。應以供應包裝與批號、實際材料及核准細部恢復辨識，不明條材先隔離；外觀或簡短熔化觀察都不足以證明長期相容。",
+    "explanation": "相近顏色容易讓不同產品系統的接條被誤混，但其成分、和基材的接合以及完成養護要求未必相同。應以供應包裝與批號、實際材料及核准細部恢復辨識，不明條材先隔離；外觀或簡短熔化觀察都不足以證明長期相容。",
+    "optionExplanations": [
+      "偶然外觀相似不能確認接合耐久。",
+      "色調不表示材料體系相同。",
+      "正確：用產品及細部資料確認正確配套。",
+      "替代未提供相容性及核准。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo，Marmoleum 接縫與相容接合條",
+        "url": "https://www.forbo.com/flooring/en-us/installation-floor-care/marmoleum/prptjq"
+      },
+      {
+        "title": "Forbo，何時指定熱接縫與反差色",
+        "url": "https://www.forbo.com/flooring/en-gl/products/linoleum/marmoweld/to-weld-or-not-to-weld-linoleum/p73fbc"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1326",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1326,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "亞麻油地材｜接縫色條用途",
+    "question": "一款亞麻油地材的核准熱接縫條有同色與反差色兩個可用選項，建築圖要求反差色呈現特定導引線；其他接縫仍用同色。施工單寫全部同色。應如何處理？",
+    "options": [
+      "按圖確認反差線位置、與同色縫交會及核准條材，改正施工單後施工",
+      "把反差縫改成地面油漆線就能等效交付",
+      "只要接縫黏牢，顏色不用依核准圖",
+      "所有縫都使用反差色即能概括圖意"
+    ],
+    "answer": 0,
+    "solution": "題設兩種接縫條都可能符合材料系統，但反差條的位置另承擔指定的視覺導引。應以核准平面及地材詳圖確認哪些縫用反差色、哪些仍同色，再標在施工單與樣板；一律同色或改表面畫線都會改變驗收對象。",
+    "explanation": "題設兩種接縫條都可能符合材料系統，但反差條的位置另承擔指定的視覺導引。應以核准平面及地材詳圖確認哪些縫用反差色、哪些仍同色，再標在施工單與樣板；一律同色或改表面畫線都會改變驗收對象。",
+    "optionExplanations": [
+      "正確：把指定色條轉成可查核的施工定位。",
+      "另畫線不是同一材料、耐用性或核准構造。",
+      "接合功能不能替代位置和色彩約定。",
+      "全部反差可能形成與設計不符的視覺訊號。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo，Marmoleum 接縫與相容接合條",
+        "url": "https://www.forbo.com/flooring/en-us/installation-floor-care/marmoleum/prptjq"
+      },
+      {
+        "title": "Forbo，何時指定熱接縫與反差色",
+        "url": "https://www.forbo.com/flooring/en-gl/products/linoleum/marmoweld/to-weld-or-not-to-weld-linoleum/p73fbc"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1327",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1327,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "亞麻油地材｜模組方向與號碼",
+    "question": "某模組亞麻油地材文件對有線紋面材要求所有箭頭同向；師傅把同色方形片輪流轉九十度，以為可減少非刻意接縫。最適當試鋪判斷是？",
+    "options": [
+      "輪流轉九十度是所有亞麻油模組的規定",
+      "只要多滾壓就會消除由線紋方向導致的差異",
+      "按該型號指示恢復一致箭頭，用實際視角查試鋪，不套用別款棋盤交替示例",
+      "只查是否同色，與排向無關"
+    ],
+    "answer": 2,
+    "solution": "不同型式的方形模組可能有不同排向，文字指示應回到實際型號，而不是按材料大類一律使用交替排法。板片方向會改變線紋及光照下的外觀，先試鋪並查對背面箭頭與地坪整體視覺後再固定，才易維持核准排版。",
+    "explanation": "不同型式的方形模組可能有不同排向，文字指示應回到實際型號，而不是按材料大類一律使用交替排法。板片方向會改變線紋及光照下的外觀，先試鋪並查對背面箭頭與地坪整體視覺後再固定，才易維持核准排版。",
+    "optionExplanations": [
+      "不同系列可要求不同方式，不能概括。",
+      "壓輥改善接著，不會轉動已裁紋路。",
+      "正確：依本型號的指示及樣板檢驗。",
+      "光線作用和線紋方向仍會呈現差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo Marmoleum Modular：模組方片鋪貼方向與接著",
+        "url": "https://www.forbo.com/media/document/2163c534-8f28-4a60-b59d-db117d47d412"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1328",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1328,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "亞麻油地材｜製品厚度資料",
+    "question": "材料表只寫「亞麻油卷材 2.5 mm」，送審報告卻列總厚及磨耗表面不同欄位。如何把資料連到契約？",
+    "options": [
+      "只把數字較大者填入",
+      "釐清契約指定的是總厚或磨耗表面，按報告同名欄和相同型號查核",
+      "用材料重量替代兩種厚度資訊",
+      "兩欄相加後報作製品厚度"
+    ],
+    "answer": 1,
+    "solution": "總厚包含試法所定義的整體厚度，磨耗表面則是對應表面層的性能或尺寸項目；兩個名稱不是可直接相加或對調的同義資料。應先向設計釐清契約的厚度欄位及取樣對象，再以相同產品和同一量測定義的報告辦理查驗。",
+    "explanation": "總厚包含試法所定義的整體厚度，磨耗表面則是對應表面層的性能或尺寸項目；兩個名稱不是可直接相加或對調的同義資料。應先向設計釐清契約的厚度欄位及取樣對象，再以相同產品和同一量測定義的報告辦理查驗。",
+    "optionExplanations": [
+      "最大值未必對應契約監控的量。",
+      "正確：核對量的定義與產品才能直接比較。",
+      "重量受密度與大小影響，不等於厚度。",
+      "整體與層項相加可能重複計算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM F2034：卷式亞麻油地材產品性能",
+        "url": "https://store.astm.org/f2034-18r25.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1329",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1329,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "亞麻油地材｜直尺讀垂直壓痕",
+    "question": "產品報告對靜載移除後的殘餘壓痕以卸壓讀值減未載讀值作比較；題設讀值自表面向下為正，測點未載 0.12 mm，卸壓後同位置 0.29 mm。專案上限 0.15 mm。怎麼判定？",
+    "options": [
+      "不合格，殘餘壓痕 0.17 mm，超出 0.02 mm",
+      "合格，壓痕正好 0.15 mm",
+      "合格，壓痕為 0.12 mm",
+      "不合格，壓痕必為 0.29 mm"
+    ],
+    "answer": 0,
+    "solution": "同一基準下卸壓後向下讀值增加，應先扣除原本未載時的偏差。零點二九減零點一二得到零點一七毫米，與允收零點一五相差零點零二而未通過。把卸載後讀數直接當壓痕會連原有表面基準差算入，不能作為試驗值。",
+    "explanation": "同一基準下卸壓後向下讀值增加，應先扣除原本未載時的偏差。零點二九減零點一二得到零點一七毫米，與允收零點一五相差零點零二而未通過。把卸載後讀數直接當壓痕會連原有表面基準差算入，不能作為試驗值。",
+    "optionExplanations": [
+      "正確：讀值差與超限量都正確。",
+      "並未恰好等於上限。",
+      "未載讀值只是試前起點。",
+      "未扣同一測點的原讀數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM F1914：彈性地材短期與殘餘壓痕試法",
+        "url": "https://store.astm.org/f1914-18.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1330",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1330,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "亞麻油地材｜設備移交保護",
+    "question": "體育教室的卷材已驗收，展示設備要移入，但本案規定黏著未滿期不得直接施加集中輪載。工班有小輪推車及核准的保護和分散措施。哪個安排正確？",
+    "options": [
+      "由工人加快推行速度免除輪壓影響",
+      "在放行的區域按核准荷重與保護方式搬入，未達期區不穿越",
+      "只在推車輪圈貼膠帶就可不受集中載限制",
+      "地坪已目視驗收即可取消養護限制"
+    ],
+    "answer": 1,
+    "solution": "地坪外觀驗收與室內允許承受搬運荷重的時點是兩回事，膠材在指定固化前可能因集中輪載移動或受壓。應區分核准路線與臨時保護，並依規格控制未達期區的進入；輪圈貼膠帶或加速不會把集中輪載變成已核准的狀態。",
+    "explanation": "地坪外觀驗收與室內允許承受搬運荷重的時點是兩回事，膠材在指定固化前可能因集中輪載移動或受壓。應區分核准路線與臨時保護，並依規格控制未達期區的進入；輪圈貼膠帶或加速不會把集中輪載變成已核准的狀態。",
+    "optionExplanations": [
+      "跑快仍施加集中作用且可能造成動態負荷。",
+      "正確：同時查路線放行、黏膠時間及荷重保護。",
+      "膠帶沒有證明輪壓已分布至允許值。",
+      "目視合格不等於承載條件就緒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo Marmoleum Decibel：初次清潔、黏著固化與輪載保護",
+        "url": "https://www.forbo.com/flooring/en-us/commercial-products/forbo-flooring-sound-solutions/marmoleum-decibel/marmoleum-decibel/bi3eav?dnr=359035"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1331",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1331,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "亞麻油地材｜維護塗層報驗",
+    "question": "亞麻油地材已帶核准的工廠保護層，製品手冊列免另上初始蠟層。本案清潔分包計畫在交付前例行打蠟，未送審相容性。如何回應？",
+    "options": [
+      "工廠保護層不需查型號，任意依別區保養表操作",
+      "凡收到地材都應先上厚蠟再查說明",
+      "先按已核准的清潔維護制度，不加未核准塗層；擬變更時核對相容與使用性能",
+      "只要用清澈蠟材就等於工廠層"
+    ],
+    "answer": 2,
+    "solution": "工廠保護層已是核准地材系統的一部分，現場再塗蠟可能改變光澤、清潔維護方式、相容性及表面使用表現。既然本案說明並未要求初始打蠟，應依該型號的清潔制度點交，不能用習慣做法覆蓋產品條件。",
+    "explanation": "工廠保護層已是核准地材系統的一部分，現場再塗蠟可能改變光澤、清潔維護方式、相容性及表面使用表現。既然本案說明並未要求初始打蠟，應依該型號的清潔制度點交，不能用習慣做法覆蓋產品條件。",
+    "optionExplanations": [
+      "不同產品與保護層的維護制度未必一致。",
+      "應先查規格，厚蠟不是普遍要求。",
+      "正確：保留既定表面，任何新增塗層須有相容證據。",
+      "透明是外觀而非配套相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo Marmoleum FAQ：暫時黃調、光照與表層維護",
+        "url": "https://www.forbo.com/flooring/en-au/faq/marmoleum-faq/pxx5um"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1176",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1176,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "兩個相鄰工作區用同一段水式輻射冷卻板，控制器規定全板最冷處須比所服務各區中較高的露點高至少 1.5°C。兩區露點分別 15.2°C、17.0°C，板面三測點最低 18.0°C。在這條檢核下如何判定？",
+    "options": [
+      "裕度足夠，因 18.0 大於兩露點",
+      "取平均露點即可判定合格",
+      "須達到 19.5°C，因露點都要加兩次",
+      "未達控制門檻，最冷處須至少 18.5°C"
+    ],
+    "answer": 3,
+    "solution": "局部結露應以該冷卻面所在區域的水氣條件判斷。本題的共同控制門檻取較高露點 17.0 再加 1.5，得到 18.5°C；測到 18.0°C 雖然仍高於兩處露點，仍少了題設安全裕度。",
+    "explanation": "局部結露應以該冷卻面所在區域的水氣條件判斷。本題的共同控制門檻取較高露點 17.0 再加 1.5，得到 18.5°C；測到 18.0°C 雖然仍高於兩處露點，仍少了題設安全裕度。",
+    "optionExplanations": [
+      "不能忽略 1.5°C 裕度要求。",
+      "平均值會掩蓋最不利區。",
+      "題設只需加一次裕度。",
+      "正確：按較濕區露點加裕度，當下尚差 0.5°C。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Input Output Reference，Radiative Convective Units",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/input-output-reference/group-radiative-convective-units.html"
+      },
+      {
+        "title": "美國能源部，Energy Consumption Characteristics of Commercial Building HVAC Systems, Vol. III，Radiant Cooling",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/commercial_initiative/hvac_volume3_final_report.pdf#page=113"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1177",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1177,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "一輻射供冷模型設定操作溫度 24°C 時流量為零、28°C 時達最大 0.72 kg/s，中間按溫度線性調整。在 25.5°C 且無結露限制時，模型流量為何？",
+    "options": [
+      "0.36 kg/s",
+      "0.54 kg/s",
+      "0.18 kg/s",
+      "0.27 kg/s"
+    ],
+    "answer": 3,
+    "solution": "線性區間全長 4°C，控制溫度高於零流量點 1.5°C，流量比例為 1.5/4=0.375，乘上限 0.72 kg/s 得 0.27 kg/s。只適用題設的線性流量控制，並非板面輸出也等比例。",
+    "explanation": "線性區間全長 4°C，控制溫度高於零流量點 1.5°C，流量比例為 1.5/4=0.375，乘上限 0.72 kg/s 得 0.27 kg/s。只適用題設的線性流量控制，並非板面輸出也等比例。",
+    "optionExplanations": [
+      "0.36 對應中點 26°C。",
+      "0.54 對應 27°C，而非 25.5°C。",
+      "0.18 對應高出零流量點 1°C。",
+      "正確：以線性倍率 37.5% 乘最大流量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Input Output Reference，Radiative Convective Units",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/input-output-reference/group-radiative-convective-units.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1178",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1178,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "兩座相同輻射地板的水路於測試時，甲流量 0.35 kg/s，供回水溫差 4°C；乙 0.50 kg/s、溫差 3°C。取水比熱 4.18 kJ/(kg·K)。若比較由水路搬運的熱量，哪個結果正確？",
+    "options": [
+      "甲比乙多約 1.67 kW",
+      "乙比甲多約 4.18 kW",
+      "相同，因是相同的管材",
+      "乙比甲多約 0.42 kW"
+    ],
+    "answer": 3,
+    "solution": "水路輸送熱功率依質量流率乘比熱與供回水溫差。甲為 0.35×4×4.18=5.852 kW，乙為 0.50×3×4.18=6.27 kW，差 0.418 kW。不能單獨比較溫差或流量。",
+    "explanation": "水路輸送熱功率依質量流率乘比熱與供回水溫差。甲為 0.35×4×4.18=5.852 kW，乙為 0.50×3×4.18=6.27 kW，差 0.418 kW。不能單獨比較溫差或流量。",
+    "optionExplanations": [
+      "較大的單獨溫差不能決定總熱率。",
+      "4.18 是比熱的數值，不能直接當差額。",
+      "同管材不等於相同流率與溫差。",
+      "正確：兩個水路熱功率相減約 0.42 kW。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Engineering Reference，Radiant System Models",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/radiant-system-models.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1179",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1179,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "輻射供暖測試板的加熱平面與室內基準間初始總面熱阻為 0.20 m²·K/W。新覆蓋層增加 0.05 m²·K/W，其他散熱路徑忽略，兩端維持原溫差，且假定一維穩態。向室內熱通量變多少？",
+    "options": [
+      "原值的 125%",
+      "原值的 75%",
+      "原值的 80%",
+      "原值的 25%"
+    ],
+    "answer": 2,
+    "solution": "一維串聯熱阻相加，新總面熱阻為 0.25。熱通量 q=ΔT/R，在溫差固定時新舊比為 0.20/0.25=0.80，因此下降 20%。這是題設的單向穩態比較，不包括換層造成的蓄熱變化。",
+    "explanation": "一維串聯熱阻相加，新總面熱阻為 0.25。熱通量 q=ΔT/R，在溫差固定時新舊比為 0.20/0.25=0.80，因此下降 20%。這是題設的單向穩態比較，不包括換層造成的蓄熱變化。",
+    "optionExplanations": [
+      "125% 是熱阻的倍率而不是熱通量。",
+      "不能把熱阻增加百分比直接從原熱通量扣掉。",
+      "正確：熱阻增加 25%，熱通量變為原值八成。",
+      "覆層面熱阻與初始比不等於剩餘熱通量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Engineering Reference，Radiant System Models",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/radiant-system-models.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1180",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1180,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "同一塊埋管樓板停止供熱後，管路流量已測得 0，但室內側的正熱通量又維持了一段時間。忽略日照與其他熱源，哪個現象可解釋？",
+    "options": [
+      "樓板既存蓄熱仍可向室內釋出",
+      "因為混凝土的熱容量在閥關閉時變成零",
+      "流量為零就必定是熱流量計故障",
+      "停止供水後水一定逆流"
+    ],
+    "answer": 0,
+    "solution": "關閉水流只停止當下水路輸入，並不瞬間令樓板溫度等於室溫。較暖的樓板可持續釋放已蓄存的熱，直至溫差衰減；這也是模型不能只以閥門狀態表示瞬時熱功率的原因。",
+    "explanation": "關閉水流只停止當下水路輸入，並不瞬間令樓板溫度等於室溫。較暖的樓板可持續釋放已蓄存的熱，直至溫差衰減；這也是模型不能只以閥門狀態表示瞬時熱功率的原因。",
+    "optionExplanations": [
+      "正確：固體蓄熱可在切斷水路後釋出。",
+      "熱容量是材料與體積的性質，不因關閥消失。",
+      "零水流量與正室內熱通量可以同時發生。",
+      "沒有證據支持逆流，而且題設測到零。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Engineering Reference，Radiant System Models",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/radiant-system-models.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1181",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1181,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "用外氣量與輻射面分擔負荷的教室，午後濕度感測器顯示故障。室溫控器因室內偏熱持續要求冷卻。若題設失效模式以避免板面結露優先，哪個反應合乎設計前提？",
+    "options": [
+      "把感測異常改成固定顯示低濕以避免警報",
+      "按原指令無限制降冷水溫",
+      "以熱回收設備送風溫度直接代作室內露點",
+      "先依既定保護策略限制或停輻射供冷，並查濕度訊號"
+    ],
+    "answer": 3,
+    "solution": "乾球溫度偏熱不能證明露點足夠低；濕度訊號故障時失去結露判據。依預先定義的失效安全邏輯限制輻射供冷並驗證訊號，可避免系統在無法確認露點時繼續把表面壓低。",
+    "explanation": "乾球溫度偏熱不能證明露點足夠低；濕度訊號故障時失去結露判據。依預先定義的失效安全邏輯限制輻射供冷並驗證訊號，可避免系統在無法確認露點時繼續把表面壓低。",
+    "optionExplanations": [
+      "偽造低濕值繞過原先保護條件。",
+      "較低表面溫度使結露風險更高。",
+      "送風乾球不等於室內露點。",
+      "正確：先保護設備與空間，再檢查訊號來源。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Input Output Reference，Radiative Convective Units",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/input-output-reference/group-radiative-convective-units.html"
+      },
+      {
+        "title": "美國能源部，Energy Consumption Characteristics of Commercial Building HVAC Systems, Vol. III，Radiant Cooling",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/commercial_initiative/hvac_volume3_final_report.pdf#page=113"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1182",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1182,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "一房間短時測得輻射面房側吸熱 4.2 kW（含與室內空氣和表面的交換）；同時冷水回路吸熱只有 3.0 kW。其他面向不換熱。問此刻輻射面與其厚度範圍內的材料蓄熱率為何？",
+    "options": [
+      "放出 1.2 kW",
+      "穩態必為零",
+      "蓄入 7.2 kW",
+      "蓄入 1.2 kW"
+    ],
+    "answer": 3,
+    "solution": "從室內進入控制體的是 4.2 kW，被水路帶出去的是 3.0 kW，材料蓄熱率為熱流入減热流出，結果 +1.2 kW。題意是短時間截面，不可先假定兩端交換已達穩態。",
+    "explanation": "從室內進入控制體的是 4.2 kW，被水路帶出去的是 3.0 kW，材料蓄熱率為熱流入減热流出，結果 +1.2 kW。題意是短時間截面，不可先假定兩端交換已達穩態。",
+    "optionExplanations": [
+      "正號代表材料正在增加儲熱，不是放出。",
+      "這是瞬態量測，沒有給定穩態。",
+      "是單向輸入減輸出，不是相加。",
+      "正確：能量平衡得蓄熱率 +1.2 kW。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Engineering Reference，Radiant System Models",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/radiant-system-models.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1183",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1183,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "一間天花冷輻射工作室有高櫃遮擋部分人體與冷板之間的視線，但人員區平均空氣溫度持平。要合理解釋靠櫃一側與空曠處的熱感不同，先比較什麼？",
+    "options": [
+      "掛櫃門把的數量",
+      "兩處人體位置所見各表面溫度及輻射視角",
+      "以製冷管長直接替代兩位置的感受",
+      "全房乾球溫度相同即可排除差異"
+    ],
+    "answer": 1,
+    "solution": "空氣乾球只反映與空氣的顯熱環境之一。靠櫃與空曠處所見冷面和其他面所占比例不同，平均輻射溫度可能不同，進而改變操作溫度和熱感；仍要一併確認人體活動與氣流條件。",
+    "explanation": "空氣乾球只反映與空氣的顯熱環境之一。靠櫃與空曠處所見冷面和其他面所占比例不同，平均輻射溫度可能不同，進而改變操作溫度和熱感；仍要一併確認人體活動與氣流條件。",
+    "optionExplanations": [
+      "門把數量不是舒適輸入。",
+      "正確：視角與各表面溫度可說明局部輻射交換。",
+      "管長無法表示人與各表面的相對幾何。",
+      "同乾球不能排除輻射影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Engineering Reference，Occupant Thermal Comfort",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/occupant-thermal-comfort.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1184",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1184,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "三區輻射板的水路回水混在同一集管。流率分別 0.2、0.3、0.5 kg/s，回水分別為 18、20、22°C。假定同種水、無熱損且等比熱，混合回水溫度是多少？",
+    "options": [
+      "20.0°C",
+      "19.8°C",
+      "20.6°C",
+      "21.0°C"
+    ],
+    "answer": 2,
+    "solution": "對混合點作能量平衡，混合溫度是質量流量加權平均。合流為 1.0 kg/s，溫度項為 0.2×18+0.3×20+0.5×22=20.6。較熱水路流率較大，所以結果高於簡單平均。",
+    "explanation": "對混合點作能量平衡，混合溫度是質量流量加權平均。合流為 1.0 kg/s，溫度項為 0.2×18+0.3×20+0.5×22=20.6。較熱水路流率較大，所以結果高於簡單平均。",
+    "optionExplanations": [
+      "20 是把三個不同流率誤當成等重。",
+      "結果不能小於簡單平均，因較熱支路流率最大。",
+      "正確：按流量能量守恆為 20.6°C。",
+      "21.0 是沒有依全部給定量正確加權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Engineering Reference，Radiant System Models",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/radiant-system-models.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1185",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1185,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "兩條供暖水路並聯接在同一集管，題設可用相同壓差，並用 Δp=kq²。甲、乙等效 k 比為 1:4，若甲水路實測 0.30 L/s，在模型下，不動閥門時乙流率是多少？",
+    "options": [
+      "0.30 L/s",
+      "0.60 L/s",
+      "0.15 L/s",
+      "0.075 L/s"
+    ],
+    "answer": 2,
+    "solution": "並聯兩條支路承受相同集管端壓差，故 k甲q甲²=k乙q乙²。乙的阻力係數四倍，流率是甲的 1/√4=1/2，即 0.15 L/s；這與把水路當串聯或線性壓損不同。",
+    "explanation": "並聯兩條支路承受相同集管端壓差，故 k甲q甲²=k乙q乙²。乙的阻力係數四倍，流率是甲的 1/√4=1/2，即 0.15 L/s；這與把水路當串聯或線性壓損不同。",
+    "optionExplanations": [
+      "同壓差不代表異阻力支路有相同流率。",
+      "在相同壓差下高阻力支路不應流量較大。",
+      "正確：同壓差、平方壓損下，阻力四倍使流率減半。",
+      "把係數比直接作流率比才是 0.075。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部，Improving Pumping System Performance",
+        "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1186",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1186,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "輻射加熱板測試用表面熱通量積分。面積 12 m² 的區塊向室內供 40 W/m²，另 8 m² 的區塊供 25 W/m²，未啟用的 5 m² 讀零。在無其他面輸出假設下，供熱量是多少？",
+    "options": [
+      "650 W",
+      "800 W",
+      "680 W",
+      "1,000 W"
+    ],
+    "answer": 2,
+    "solution": "表面熱通量乘各自有效面積，再將有向熱率加總，為 12×40+8×25+5×0=680 W。這不能用單一測點或兩測值的等權平均乘總面積，因為面積及啟用狀態不同。",
+    "explanation": "表面熱通量乘各自有效面積，再將有向熱率加總，為 12×40+8×25+5×0=680 W。這不能用單一測點或兩測值的等權平均乘總面積，因為面積及啟用狀態不同。",
+    "optionExplanations": [
+      "先平均兩個通量再乘有效面積的算法不符合面積權重。",
+      "誤把 40 W/m² 用在全部有作用區。",
+      "正確：分區熱通量乘各自面積後相加為 680 W。",
+      "把最高通量套在所有板面但含未啟用區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Engineering Reference，Radiant System Models",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/radiant-system-models.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1187",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1187,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "兩個水力條件相同的埋管地板試樣，管線距成品面深度不同，且比較其餘構造相同的兩個試樣。完全從相同初溫啟動，同時以相同水溫、流量運轉。若評估前 15 分鐘房側表面升溫，何者合乎模型原理？",
+    "options": [
+      "不能只輸入管水溫，需保留管位、材料導熱與蓄熱",
+      "只需用當日最高室外溫比較",
+      "熱擴散立即使整個板厚等溫",
+      "只要總水管長相同，前 15 分鐘表面曲線必相同"
+    ],
+    "answer": 0,
+    "solution": "首次供熱由水管傳導到表面需要時間，管位深度、導熱性及熱容量會影響表面反應。題目是短時間啟動的非穩態條件，僅用相同水溫或管長，無法判定兩塊表面的早期升溫相同。",
+    "explanation": "首次供熱由水管傳導到表面需要時間，管位深度、導熱性及熱容量會影響表面反應。題目是短時間啟動的非穩態條件，僅用相同水溫或管長，無法判定兩塊表面的早期升溫相同。",
+    "optionExplanations": [
+      "正確：要模擬的是管到面的暫態傳熱路徑。",
+      "室外最高溫不能代表早期板內傳熱。",
+      "有溫度梯度與時間延遲，並非瞬間等溫。",
+      "幾何位置與熱性質仍可能不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Engineering Reference，Radiant System Models",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/radiant-system-models.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1188",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1188,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "冷卻板的板面溫度計貼在回水側，一直量到高於當地露點。圖面顯示冷水從板的另一端進入，而那端也靠近有潮濕外氣滲入的門。檢核結露疑慮時，優先增加什麼量測？",
+    "options": [
+      "改以整間房日平均乾球取代所有探頭",
+      "增加進水端局部板面溫度及鄰近空氣露點的同步紀錄",
+      "把氣溫探頭移到乾燥的遠處",
+      "只再裝一支回水溫度計"
+    ],
+    "answer": 1,
+    "solution": "代表性應跟著風險位置走。回水端單點未必代表最冷處，門旁露點也未必等於房間平均。要在可能同時冷且潮濕處量板面及鄰近露點，並比對同一時刻的差距。",
+    "explanation": "代表性應跟著風險位置走。回水端單點未必代表最冷處，門旁露點也未必等於房間平均。要在可能同時冷且潮濕處量板面及鄰近露點，並比對同一時刻的差距。",
+    "optionExplanations": [
+      "日平均會遮蔽局部短時風險。",
+      "正確：冷端與近旁空氣要同步量，比對真實裕度。",
+      "遠離高風險區域無法驗證局部情況。",
+      "相同位置的另一支探頭仍缺關鍵空間資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Input Output Reference，Radiative Convective Units",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/input-output-reference/group-radiative-convective-units.html"
+      },
+      {
+        "title": "美國能源部，Energy Consumption Characteristics of Commercial Building HVAC Systems, Vol. III，Radiant Cooling",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/commercial_initiative/hvac_volume3_final_report.pdf#page=113"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1189",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1189,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "大面積輻射樓板的水路停流後，分區辦公室仍在開會；專用外氣與除濕設備獨立供電，而且題設仍有既定的通風需求。若操作策略只停用輻射水路，哪個指令不該因而自動取消？",
+    "options": [
+      "判定系統水側已停止的狀態顯示",
+      "已停用之水路的末端冷卻要求",
+      "既定的新鮮外氣與濕度控制要求",
+      "已關閉的水閥的開度維持"
+    ],
+    "answer": 2,
+    "solution": "輻射端與空氣端負責不同功能；佔用仍在時，停輻射水流不能推論通風或濕度控制已無需求。依題給的獨立運轉策略，應維持必要外氣與除濕，其他供冷可按既定序列切換。",
+    "explanation": "輻射端與空氣端負責不同功能；佔用仍在時，停輻射水流不能推論通風或濕度控制已無需求。依題給的獨立運轉策略，應維持必要外氣與除濕，其他供冷可按既定序列切換。",
+    "optionExplanations": [
+      "水側狀態不是仍待滿足的空氣服務。",
+      "已停用水路的冷卻指令不是通風需求。",
+      "正確：水路停流不取消獨立的新鮮外氣與除濕。",
+      "已關閉的水閥不須為此恢復流量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Input Output Reference，Radiative Convective Units",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/input-output-reference/group-radiative-convective-units.html"
+      },
+      {
+        "title": "美國能源部，Energy Consumption Characteristics of Commercial Building HVAC Systems, Vol. III，Radiant Cooling",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/commercial_initiative/hvac_volume3_final_report.pdf#page=113"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1190",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1190,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "輻射地板模型房側與樓下側使用相同溫度基準。管所在平面相對兩側的驅動溫差均為 10°C，室內側面熱阻 0.25、樓下側 0.50 m²·K/W。穩態忽略側向熱流，進入室內側的熱率占兩側總量多少？",
+    "options": [
+      "約 80.0%",
+      "50.0%",
+      "約 66.7%",
+      "約 33.3%"
+    ],
+    "answer": 2,
+    "solution": "兩路並聯且驅動溫差同為 10°C，兩側熱通量各為 40 與 20 W/m²。同一投影面積可消掉，室內側分率 40/(40+20)=2/3。不可把兩路的熱阻當成先後串聯。",
+    "explanation": "兩路並聯且驅動溫差同為 10°C，兩側熱通量各為 40 與 20 W/m²。同一投影面積可消掉，室內側分率 40/(40+20)=2/3。不可把兩路的熱阻當成先後串聯。",
+    "optionExplanations": [
+      "題給的兩路熱阻不是四比一。",
+      "相同溫差不表示相同阻抗與熱通量。",
+      "正確：較低面熱阻的一側佔約三分之二。",
+      "33.3% 是樓下側份額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Engineering Reference，Radiant System Models",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/radiant-system-models.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1191",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1191,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "測試機房把一段輻射樓板當作階梯輸入系統。記錄上三分鐘內閥命令到全開、水流也上升，但表面溫度僅微變，室溫未追隨。想比較控制器與建築本體的延遲，應把記錄如何分組？",
+    "options": [
+      "分別保存命令、實測水流、表面溫度及室溫的同時間軸",
+      "只記完工當天的電表讀數",
+      "溫度與流量都換算為同一百分比後只看最大值",
+      "只按室內溫度高低排序，不保留時間"
+    ],
+    "answer": 0,
+    "solution": "命令到水流主要反映執行端，水流到表面與空間還含板熱容量與傳熱延遲。分開記錄且時間同步，才能比較各階段的響應，而不是以慢升溫直接判定閥沒有完成動作。",
+    "explanation": "命令到水流主要反映執行端，水流到表面與空間還含板熱容量與傳熱延遲。分開記錄且時間同步，才能比較各階段的響應，而不是以慢升溫直接判定閥沒有完成動作。",
+    "optionExplanations": [
+      "正確：同時間軸可定位延遲落在水力或熱反應。",
+      "日能耗不能分解分鐘級的動態。",
+      "峰值不含起始時間與上升的先後。",
+      "排序會打散事件先後。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Engineering Reference，Radiant System Models",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/radiant-system-models.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1192",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1192,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "某輻射冷卻控制規格以操作溫度作熱舒適需求、露點作板面保護。測試時在輻射環境較熱的區域，室溫指數超標，同區露點也超過保護允許範圍。這兩個訊號的取捨應如何判讀？",
+    "options": [
+      "保留冷卻需求的紀錄，但保護邏輯優先限制水式輻射輸出",
+      "舒適需求較高便自動解除防結露上限",
+      "以單一室外溫度同時取代兩個訊號",
+      "露點達門檻便把實際舒適需求變成零"
+    ],
+    "answer": 0,
+    "solution": "需求端顯示空間仍有待解決的熱問題；限制端則表示某種冷卻手段不宜照需求全開。應保留需求供其他設備或後續分析，同時讓露點保護覆寫該水路的輸出，兩訊號不能互相抵消。",
+    "explanation": "需求端顯示空間仍有待解決的熱問題；限制端則表示某種冷卻手段不宜照需求全開。應保留需求供其他設備或後續分析，同時讓露點保護覆寫該水路的輸出，兩訊號不能互相抵消。",
+    "optionExplanations": [
+      "正確：保護優先，但冷卻需求應保留。",
+      "取消結露保護與規格相反。",
+      "室外溫度不能替代當地露點或操作溫度。",
+      "需求仍存在，保護限制的是手段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Input Output Reference，Radiative Convective Units",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/input-output-reference/group-radiative-convective-units.html"
+      },
+      {
+        "title": "美國能源部，Energy Consumption Characteristics of Commercial Building HVAC Systems, Vol. III，Radiant Cooling",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/commercial_initiative/hvac_volume3_final_report.pdf#page=113"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1193",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1193,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "輻射供暖試驗的水泵壓差之中，管路和盤管在某工況合計消耗 50 kPa，平衡閥消耗 25 kPa。量測流率為 0.20 L/s，題設無其餘損失。僅問提供給水的水力功率，是多少？",
+    "options": [
+      "75 W",
+      "10 W",
+      "15 W",
+      "5 W"
+    ],
+    "answer": 2,
+    "solution": "總壓差 75 kPa 乘體積流率 0.00020 m³/s，水力功率為 15 W。這是流體獲得的功率，未計馬達或泵效率；不能當成直接從電表看到的輸入。",
+    "explanation": "總壓差 75 kPa 乘體積流率 0.00020 m³/s，水力功率為 15 W。這是流體獲得的功率，未計馬達或泵效率；不能當成直接從電表看到的輸入。",
+    "optionExplanations": [
+      "只取壓差的數值，未乘測得流量。",
+      "只乘管路與盤管壓差會得到 10 W。",
+      "正確：75,000 Pa×0.00020 m³/s=15 W。",
+      "只乘平衡閥壓差會得到 5 W。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國能源部，Improving Pumping System Performance",
+        "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1194",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1194,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "標示可冷可熱的同一塊水式輻射板，兩次熱量測試均以「供水溫度減回水溫度」為定義。冬季供 33°C、回 30°C；夏季供 16°C、回 19°C。兩次流量相同且水比熱不變，以水向板放熱為正，兩次結果為何？",
+    "options": [
+      "冬、夏同為負且等量",
+      "冬負夏正，夏季絕對值較大",
+      "冬正夏負，絕對值相等",
+      "冬、夏同為正且等量"
+    ],
+    "answer": 2,
+    "solution": "放熱給板時水溫下降，所以冬季溫差為 +3°C；夏季水由板吸熱，溫差為 −3°C。質量流率與比熱相同，兩者功率大小相同但方向相反，不應取絕對值後忽略符號。",
+    "explanation": "放熱給板時水溫下降，所以冬季溫差為 +3°C；夏季水由板吸熱，溫差為 −3°C。質量流率與比熱相同，兩者功率大小相同但方向相反，不應取絕對值後忽略符號。",
+    "optionExplanations": [
+      "冬季供水較暖，水向板放熱為正。",
+      "符號反轉且沒有夏季溫差較大的條件。",
+      "正確：兩個溫差一正一負且絕對值都為 3°C。",
+      "夏季回水較暖，水向板放熱為負。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Engineering Reference，Radiant System Models",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/engineering-reference/radiant-system-models.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1195",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1195,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水式輻射系統",
+    "question": "輻射冷板型錄按指定平均水溫與室內溫度差給額定每平方米顯熱能力。一房間換到較高冷水溫後仍維持原房間溫度，設計人把原額定值直接乘面積作新能力。何者合適？",
+    "options": [
+      "以相對濕度百分數直接乘原額定值",
+      "查新的工作溫差與同一安裝條件的性能曲線",
+      "相同面積即可保證原顯熱能力完全不變",
+      "新水溫較高必能提高每平方米冷卻能力"
+    ],
+    "answer": 1,
+    "solution": "額定能力與指定的溫差、流量和安裝條件配套。若冷卻介質較暖而室內溫度固定，驅動溫差通常較小，不能將原工況的額定值不加修正地套到新工況。應用同安裝條件下的資料重新判讀。",
+    "explanation": "額定能力與指定的溫差、流量和安裝條件配套。若冷卻介質較暖而室內溫度固定，驅動溫差通常較小，不能將原工況的額定值不加修正地套到新工況。應用同安裝條件下的資料重新判讀。",
+    "optionExplanations": [
+      "相對濕度不是把額定顯熱按比例改算的係數。",
+      "正確：按新的熱驅動條件查對性能。",
+      "面積不是控制單位面積能力的唯一因素。",
+      "較暖冷水並不保證較大冷卻能力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE EnergyPlus 25.1 Input Output Reference，Radiative Convective Units",
+        "url": "https://bigladdersoftware.com/epx/docs/25-1/input-output-reference/group-radiative-convective-units.html"
+      },
+      {
+        "title": "美國能源部，Energy Consumption Characteristics of Commercial Building HVAC Systems, Vol. III，Radiant Cooling",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/commercial_initiative/hvac_volume3_final_report.pdf#page=113"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1222",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1222,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "甲事業以取得溫泉水權供應溫泉水給乙事業；乙無取供權，僅自甲取得溫泉，經營觀光泡湯。只依《溫泉法》第 3 條，甲、乙的分類何者正確？",
+    "options": [
+      "甲乙均為使用事業，因最終目的都是遊憩",
+      "甲為溫泉取供事業，乙為溫泉使用事業",
+      "甲乙皆是取供事業，因兩方都接觸溫泉",
+      "甲為溫泉使用事業，乙為溫泉取供事業"
+    ],
+    "answer": 1,
+    "solution": "第 3 條區分取得權利以提供自己或他人使用，以及從前一類事業取得溫泉供特定用途。甲有溫泉水權並向外提供，屬取供事業；乙從甲取得並作觀光休閒用途，屬使用事業。",
+    "explanation": "第 3 條區分取得權利以提供自己或他人使用，以及從前一類事業取得溫泉供特定用途。甲有溫泉水權並向外提供，屬取供事業；乙從甲取得並作觀光休閒用途，屬使用事業。",
+    "optionExplanations": [
+      "終端遊憩性質不會抹掉上游甲的取供性質。",
+      "正確：權利來源和營業角色符合兩種法定定義。",
+      "接觸溫泉不會讓單純使用者取得取供資格。",
+      "將合法取得水權的供應者與買受使用者對調。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉法 第 3 條（民國 99 年 5 月 12 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110040&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1223",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1223,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "某人買下有天然溫泉的土地，認為地主身分已使泉水成為私人資源，可不辦溫泉水權登記。依《溫泉法》第 4 條，哪項判斷正確？",
+    "options": [
+      "土地所有權轉移時，溫泉的國家資源地位當然終止",
+      "溫泉是國家天然資源；申請溫泉水權登記仍須取得引水地點用地同意使用之證明",
+      "若用途不營利，土地買賣就能取代溫泉水權登記",
+      "溫泉水權只與販售場所地址有關，不必核對引水地點用地"
+    ],
+    "answer": 1,
+    "solution": "須分清土地所有權和溫泉水權的不同法律性質。第 4 條確認溫泉為國家天然資源，不受私有土地取得影響；申請溫泉水權登記另有核對引水地點用地同意使用證明的要求，非單憑購地即可免辦。",
+    "explanation": "須分清土地所有權和溫泉水權的不同法律性質。第 4 條確認溫泉為國家天然資源，不受私有土地取得影響；申請溫泉水權登記另有核對引水地點用地同意使用證明的要求，非單憑購地即可免辦。",
+    "optionExplanations": [
+      "資源性質不因地主更換即改變。",
+      "正確：兩種權利與引水地點證明的界線均正確。",
+      "本條不把非營利用途視為由買地取代水權的理由。",
+      "引水地點之用地證明正是本條所列。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉法 第 4 條（民國 99 年 5 月 12 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110040&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1224",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1224,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "一間事業擬新開發溫泉供自己及其他使用事業，案址從未開發；已規劃將來興建泡湯建物。只問《溫泉法》第 5 條第 1 項的開發許可申請，何者正確？",
+    "options": [
+      "建物設計定案即可開發，土地使用證明無關",
+      "只須由下游取水業者決議，無須向主管機關申請",
+      "新案可一律用現況報告書取代開發計畫",
+      "應檢附土地同意使用證明，擬具溫泉開發及使用計畫書，向地方主管機關申請"
+    ],
+    "answer": 3,
+    "solution": "第 5 條對取供事業新案的程序，是備具土地同意使用證明與溫泉開發及使用計畫書，送直轄市或縣市主管機關申請開發。現況報告書替代是針對本法施行前已開發者另定，不能套給新案。",
+    "explanation": "第 5 條對取供事業新案的程序，是備具土地同意使用證明與溫泉開發及使用計畫書，送直轄市或縣市主管機關申請開發。現況報告書替代是針對本法施行前已開發者另定，不能套給新案。",
+    "optionExplanations": [
+      "建物本身設計不等於溫泉開發許可書件。",
+      "下游契約安排無法替代向主管機關申請。",
+      "題目排除適用現況報告的既有開發情況。",
+      "正確：申請文件及機關均符合第 1 項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉法 第 5 條（民國 99 年 5 月 12 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110040&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1225",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1225,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "兩件溫泉案均有開發許可。甲自許可日起已過 13 個月從未興工；乙雖曾興工，但目前連續停工 11 個月。只比較《溫泉法》第 7 條第 1 項第 1 款的時點，哪一說法正確？",
+    "options": [
+      "甲符合該款，主管機關得廢止或限制；乙停工尚未滿一年",
+      "兩案均符合，無關是否已興工",
+      "兩案均不符合，須滿兩年才介入",
+      "乙符合，甲無須檢視其興工日期"
+    ],
+    "answer": 0,
+    "solution": "此款以未曾興工及興工後停工分別判斷：甲許可日起一年內仍未興工，13 個月已觸及；乙則應以停工期間本身判斷，11 個月不足一年。符合要件的效果是地方主管機關「得」廢止或限制。",
+    "explanation": "此款以未曾興工及興工後停工分別判斷：甲許可日起一年內仍未興工，13 個月已觸及；乙則應以停工期間本身判斷，11 個月不足一年。符合要件的效果是地方主管機關「得」廢止或限制。",
+    "optionExplanations": [
+      "正確：正確區別起點、期限及非自動之法律效果。",
+      "乙的停工期間尚未達法條條件。",
+      "這一款使用一年，不是兩年。",
+      "甲許可後何時興工正是判斷事實。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉法 第 7 條（民國 99 年 5 月 12 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110040&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1226",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1226,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "某非以溫泉開發為目的的普通開發案，主管機關已有充分資料認定其有顯著影響鄰近泉量之虞，但尚未發生損害。只依《溫泉法》第 8 條，何者正確？",
+    "options": [
+      "地方主管機關得會商該案目的事業機關，權衡後由目的事業主管機關為必要限制或禁止，並酌予補償",
+      "須等實際損害發生才能依法會商",
+      "條文僅管以溫泉開發為目的的案子",
+      "由溫泉使用業者單方停止工程並決定補償"
+    ],
+    "answer": 0,
+    "solution": "第 8 條規範的是其他目的的開發會顯著影響溫泉時的協調處理，可針對已有顯著影響之虞，無須等損害實現。地方與目的事業機關會商並權衡利益後，由目的事業機關作必要限制或禁止，法律並設酌予補償。",
+    "explanation": "第 8 條規範的是其他目的的開發會顯著影響溫泉時的協調處理，可針對已有顯著影響之虞，無須等損害實現。地方與目的事業機關會商並權衡利益後，由目的事業機關作必要限制或禁止，法律並設酌予補償。",
+    "optionExplanations": [
+      "正確：正確辨識適用對象、風險時點、處理機關與補償。",
+      "「之虞」已足供機關依法考量。",
+      "本條正是處理非以開發溫泉為目的的其他開發。",
+      "私人使用業者不能自行代替法定機關決定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉法 第 8 條（民國 99 年 5 月 12 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110040&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1227",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1227,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "某溫泉取供事業的溫泉開發許可已被地方主管機關依法廢止。業者擬讓有關設施保持原狀，理由是尚無他人申請使用。只依《溫泉法》第 9 條，何者正確？",
+    "options": [
+      "只要無其他使用者申請，即無後續義務",
+      "該事業應拆除有關設施，並恢復原狀或為適當措施",
+      "由下游溫泉使用事業一律接手拆除責任",
+      "必須等到許可廢止滿一年才發生拆除義務"
+    ],
+    "answer": 1,
+    "solution": "第 9 條列舉開發許可遭撤銷或廢止等情形，溫泉取供事業負拆除有關設施及回復原狀或採適當措施的責任。是否有人等待接手並非法定條件；一年期間是停止使用這個不同事由。",
+    "explanation": "第 9 條列舉開發許可遭撤銷或廢止等情形，溫泉取供事業負拆除有關設施及回復原狀或採適當措施的責任。是否有人等待接手並非法定條件；一年期間是停止使用這個不同事由。",
+    "optionExplanations": [
+      "無下游接手人不是免拆除事由。",
+      "正確：義務主體、觸發原因及後續處置均相符。",
+      "第 9 條指定的是該溫泉取供事業。",
+      "停止使用一年以上的條件不能移植到許可廢止。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉法 第 9 條（民國 99 年 5 月 12 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110040&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1228",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1228,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "縣政府已草擬溫泉區管理計畫，區域內有現有溫泉設施，部分土地尚須變更使用分區。依《溫泉法》第 13 條，哪一敘述正確？",
+    "options": [
+      "應會商、報中央觀光主管機關核定再公告，涉及土地變更仍需協調依相關法令辦理",
+      "只需先完成所有土地分區申請，就可免走溫泉區計畫程序",
+      "只要有既有業者，無須中央觀光主管機關核定",
+      "縣政府單方認定範圍即完成劃設，所有土地同時自動變更分區"
+    ],
+    "answer": 0,
+    "solution": "溫泉區劃設與土地變更不是同一行政行為。依第 13 條，地方擬定計畫及會商並勘定範圍，報中央觀光主管機關核定後公告；有土地變更需要時，仍應協調土地使用主管機關依相關法令辦理。",
+    "explanation": "溫泉區劃設與土地變更不是同一行政行為。依第 13 條，地方擬定計畫及會商並勘定範圍，報中央觀光主管機關核定後公告；有土地變更需要時，仍應協調土地使用主管機關依相關法令辦理。",
+    "optionExplanations": [
+      "正確：正確區分溫泉區劃設和土地變更兩條程序。",
+      "土地申請不能替代溫泉區計畫及法定報核。",
+      "現有開發地區只是優先考量，不是免核定事由。",
+      "地方認定未完成中央核定及公告，也不會自動變更地用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉法 第 13 條（民國 99 年 5 月 12 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110040&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1229",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1229,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "一家新設在原住民族地區的溫泉事業有 24 名員工，無《溫泉法》第 14 條第 4 項的既有業者例外。只依同條第 3 項，既定員工總數下至少應聘僱幾名原住民？",
+    "options": [
+      "10 名",
+      "3 名",
+      "2 名",
+      "不用聘僱，只有達 30 名員工才適用"
+    ],
+    "answer": 1,
+    "solution": "24 名員工已達十人以上的適用門檻，聘僱原住民比例應為十分之一以上。24×10%＝2.4 人，因聘僱人數以整人計，2 名僅有 8.33%，故最少需 3 名。",
+    "explanation": "24 名員工已達十人以上的適用門檻，聘僱原住民比例應為十分之一以上。24×10%＝2.4 人，因聘僱人數以整人計，2 名僅有 8.33%，故最少需 3 名。",
+    "optionExplanations": [
+      "10 名是誤把啟動門檻當成應聘僱人數。",
+      "正確：3÷24＝12.5%，是第一個滿足比例的整數。",
+      "2÷24 低於最低比例，不可捨去零數。",
+      "適用門檻是十人，不是三十人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉法 第 14 條（民國 99 年 5 月 12 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110040&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1230",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1230,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "有公共管線的溫泉區，縣政府依法通知舊有私設管線拆除；某舊管線設置者原已合法取得溫泉用途水權。只依《溫泉法》第 15 條，對其補償何者正確？",
+    "options": [
+      "依法拆除時，地方主管機關應酌予補償，標準由地方主管機關定",
+      "應由新用戶私下平均分攤拆除價值，地方無規定權",
+      "凡拆舊管線一律無任何補償，水權與否無關",
+      "地方主管機關須無條件給付全部原購入成本"
+    ],
+    "answer": 0,
+    "solution": "須看原管線是否屬第 15 條所述依法拆除，以及原設置者是否已合法取得溫泉用途水權。題目兩項均符合，地方主管機關應酌予補償；金額則按地方所定標準，並非直接以買價全額給付。",
+    "explanation": "須看原管線是否屬第 15 條所述依法拆除，以及原設置者是否已合法取得溫泉用途水權。題目兩項均符合，地方主管機關應酌予補償；金額則按地方所定標準，並非直接以買價全額給付。",
+    "optionExplanations": [
+      "正確：條文明列特定水權人及地方補償標準。",
+      "主管機關有訂標準及依條文補償的職責。",
+      "合法水權是第 2 項所列的重要條件。",
+      "「酌予補償」不是無條件全額原價。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉法 第 15 條（民國 99 年 5 月 12 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110040&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1231",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1231,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "依法營業的觀光溫泉使用事業從外部取供，自己沒有開發溫泉井。營運方認為只須讓供應商紀錄，本場所不用裝計量或定期申報。只依《溫泉法》第 19 條，哪一說法正確？",
+    "options": [
+      "使用事業也須裝計量設備，按季填相關資料並每半年報備查",
+      "使用事業只裝計量但不用做任何必要紀錄",
+      "兩種事業一律每季報主管機關備查，不分填具或報送",
+      "只有取供事業須裝計量，使用事業完全無義務"
+    ],
+    "answer": 0,
+    "solution": "第 19 條同時規範溫泉取供事業與使用事業，不以是否自己開發井為限。法規也區分兩個頻率：使用量、溫度及利用狀況等按季填具，再每半年送主管機關備查。",
+    "explanation": "第 19 條同時規範溫泉取供事業與使用事業，不以是否自己開發井為限。法規也區分兩個頻率：使用量、溫度及利用狀況等按季填具，再每半年送主管機關備查。",
+    "optionExplanations": [
+      "正確：主體、計量設備與兩種不同頻率均辨識正確。",
+      "計量是取得資料，另有定期填報義務。",
+      "按季填資料不等於每季對主管機關報備。",
+      "只看到取供端而漏掉使用事業。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉法 第 19 條（民國 99 年 5 月 12 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110040&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1232",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1232,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "縣政府收到溫泉開發申請後第 14 日，發現多項尚可補正的文件缺漏。申請人於通知期限內將資料一次補齊。依《溫泉開發許可辦法》第 9 條，地方機關應如何列缺及計算三個月審查期間？",
+    "options": [
+      "待初次審查三個月期滿才通知補正，並自通知當日起算",
+      "二十日內逐項列出並一次通知補正，通知補正案件自補正次日起算審查期間",
+      "可以直接口頭請補件，期間以最後承辦回信日計",
+      "每項缺漏都必須分成不同次通知，期間以初次送件日起算"
+    ],
+    "answer": 1,
+    "solution": "第 9 條在缺漏屬可補正時，要求收受書件後二十日內把各項缺漏一次列出通知。另條文明確重定經通知補正案件的三個月起點為補正次日，不能仍循未補正案件的最初受理方式。",
+    "explanation": "第 9 條在缺漏屬可補正時，要求收受書件後二十日內把各項缺漏一次列出通知。另條文明確重定經通知補正案件的三個月起點為補正次日，不能仍循未補正案件的最初受理方式。",
+    "optionExplanations": [
+      "期限內的通知不應等三個月期滿，且起算不是通知日。",
+      "正確：符合一次列缺及補正次日起算。",
+      "最後回信日不是這一條所定時點。",
+      "應逐項列出但一次通知，且起點應比對補正規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉開發許可辦法 第 9 條（民國 110 年 6 月 18 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110045&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1233",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1233,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "溫泉開發原期限二年，業者已在法定時點依規定兩次獲准展延 4 個月及 5 個月，未有其他法規的例外。就《溫泉開發許可辦法》第 11 條，能否再申請第三次 2 個月？",
+    "options": [
+      "不可以，已達兩次，即使兩次合計未滿 12 個月也不能再展延",
+      "可以，總展延未達 12 個月即可",
+      "不可以，因第二次只能延長 4 個月",
+      "可以，第三次未達單次 6 個月上限"
+    ],
+    "answer": 0,
+    "solution": "本條同時有兩個獨立的限制：展延最多兩次，且每次最多六個月。已有兩次有效展延，並不因每次未用滿六個月而產生第三次權利；期限逾越的效果再依本條另行判斷。",
+    "explanation": "本條同時有兩個獨立的限制：展延最多兩次，且每次最多六個月。已有兩次有效展延，並不因每次未用滿六個月而產生第三次權利；期限逾越的效果再依本條另行判斷。",
+    "optionExplanations": [
+      "正確：已滿兩次即不得依本條再辦第三次。",
+      "兩次的餘額不會變成第三次展延。",
+      "第二次五個月仍在六個月上限內。",
+      "只看單次上限而忽略總次數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉開發許可辦法 第 11 條（民國 110 年 6 月 18 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110045&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1234",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1234,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "溫泉開發施工中，業主只調整核准的儲槽配置，無取用設施結構體、井深、出水量或機械動力等其他變更。依《溫泉開發許可辦法》第 12 條，應如何送審？",
+    "options": [
+      "應加附變更計畫報地方主管機關核准；本條第 2 項的雙簽明定於第 1、2 款",
+      "只通知建物的營業使用人即可",
+      "一定須依第 2 項由水利技師及應用地質技師雙簽，因所有計畫變更皆然",
+      "只變更儲槽就完全不必向主管機關申報"
+    ],
+    "answer": 0,
+    "solution": "儲槽是第 12 條第 1 項第 4 款，屬需加附變更計畫的變更，不是施工可自行修改的小事。第 2 項明定雙技師簽證的是第 1、2 款，不能把該項限定擴張成所有儲槽變更的必要條件。",
+    "explanation": "儲槽是第 12 條第 1 項第 4 款，屬需加附變更計畫的變更，不是施工可自行修改的小事。第 2 項明定雙技師簽證的是第 1、2 款，不能把該項限定擴張成所有儲槽變更的必要條件。",
+    "optionExplanations": [
+      "正確：指出應辦變更核准，亦正確區別雙簽適用範圍。",
+      "通知使用人不會完成行政變更程序。",
+      "誤將第 1、2 款雙簽條件套到第 4 款。",
+      "本案屬列舉變更，仍須辦理核准。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉開發許可辦法 第 12 條（民國 110 年 6 月 18 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110045&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1235",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1235,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "合法泳浴設施旁的取供事業已依開發許可施作完工，並已附測量及成分等必要報告，但仍未取得溫泉水權狀。只問《溫泉開發許可辦法》第 13 條，地方主管機關可否此時直接發給開發完成證明？",
+    "options": [
+      "可以，只要溫泉使用事業已有營業許可即可",
+      "不可，未取得溫泉水權狀屬本條明列的不發給事由",
+      "可以，溫度量測和溫泉成分報告可代替水權狀",
+      "可以，建築工程完工即等同完成證明的全部條件"
+    ],
+    "answer": 1,
+    "solution": "第 13 條把工程完工後應報的資料與發給開發完成證明的限制分開，未取得溫泉水權狀是其中一項不發給事由。即使允許的施工內容及其他報告均完成，也不能用下游營業資格替代水權狀。",
+    "explanation": "第 13 條把工程完工後應報的資料與發給開發完成證明的限制分開，未取得溫泉水權狀是其中一項不發給事由。即使允許的施工內容及其他報告均完成，也不能用下游營業資格替代水權狀。",
+    "optionExplanations": [
+      "下游業者許可不能補足取供開發的水權要求。",
+      "正確：本案確實存在本條列舉的障礙。",
+      "報告與水權狀分屬不同法定文件。",
+      "工程進度不是判斷完成證明的唯一要件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉開發許可辦法 第 13 條（民國 110 年 6 月 18 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110045&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1236",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1236,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "取供事業原按只供自己營業的簡化書件程序領得經營許可，現在想將部分溫泉供給鄰近獨立業者。只依《溫泉取供事業申請經營許可辦法》第 3 條，下一步何者正確？",
+    "options": [
+      "原許可可直接涵蓋向他人供水，無須再申請",
+      "只要供給他人的水量低於自用量的一半即可免申請",
+      "應依第 1 項的申請書件重新申請經營許可，才能供給他人",
+      "有雙方供用契約就取代重新申請"
+    ],
+    "answer": 2,
+    "solution": "第 3 條的免附部分書件限於僅供自己營業的案件。依該簡化取得許可後，若要供給其他事業，原許可不能直接涵蓋，應依完整的第一項書件重新申請，核准後才能供給他人。",
+    "explanation": "第 3 條的免附部分書件限於僅供自己營業的案件。依該簡化取得許可後，若要供給其他事業，原許可不能直接涵蓋，應依完整的第一項書件重新申請，核准後才能供給他人。",
+    "optionExplanations": [
+      "使用範圍從自用變成對外，不屬原簡化許可。",
+      "法條區分是否供他人，不採題中的用量比例。",
+      "正確：條文明定必須依完整書件重新申請。",
+      "契約不能代替主管機關的許可。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉取供事業申請經營許可辦法 第 3 條（民國 96 年 2 月 15 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110027&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1237",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1237,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "取供事業獲准經營當時，溫泉水權剩餘 3 年 8 個月，沒有其他更短的法定期限。依《溫泉取供事業申請經營許可辦法》第 10 條，這次經營許可有效期間以多久為限？",
+    "options": [
+      "8 年 8 個月，將五年加水權剩餘期",
+      "3 年 8 個月，水權存續期間較短時，依較短者",
+      "1 年 4 個月，從五年中扣除水權期間",
+      "5 年，任何較短水權期限都不影響"
+    ],
+    "answer": 1,
+    "solution": "經營許可通常為五年，但本條明定溫泉水權或礦業權的存續期間較短時，以該權利的較短期限為準。比較 60 個月與 44 個月，許可不能逾後者，因此為 3 年 8 個月。",
+    "explanation": "經營許可通常為五年，但本條明定溫泉水權或礦業權的存續期間較短時，以該權利的較短期限為準。比較 60 個月與 44 個月，許可不能逾後者，因此為 3 年 8 個月。",
+    "optionExplanations": [
+      "兩個期限不是授予連續的額外有效期。",
+      "正確：兩個期限比較後採較短的 44 個月。",
+      "16 個月是差距，並非許可存續時間。",
+      "五年是通常值，不排除權利期間較短的限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉取供事業申請經營許可辦法 第 10 條（民國 96 年 2 月 15 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110027&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1238",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1238,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "獲開發許可的溫泉取供事業在取得開發完成證明前，擬以契約將許可讓與另一事業，並不涉及繼承。依《溫泉開發許可移轉作業辦法》第 3 條，哪一組申請人正確？",
+    "options": [
+      "由受讓人單獨申請即可",
+      "由讓與人單獨申請即可",
+      "由下游使用事業代表兩人申請",
+      "由讓與開發許可之取供事業及受讓人共同向原許可主管機關申請"
+    ],
+    "answer": 3,
+    "solution": "第 3 條按移轉原因分別指定申請人。本案是讓與，不是繼承，故由讓與原許可的溫泉取供事業及受讓人共同申請，受理者為原許可主管機關，不因受讓人所在位置而改案。",
+    "explanation": "第 3 條按移轉原因分別指定申請人。本案是讓與，不是繼承，故由讓與原許可的溫泉取供事業及受讓人共同申請，受理者為原許可主管機關，不因受讓人所在位置而改案。",
+    "optionExplanations": [
+      "受讓人不能代替另一方法定共同申請。",
+      "同理，讓與人也不能單獨申請。",
+      "使用端與本案許可雙方身分不同。",
+      "正確：符合移轉原因、申請人及機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉開發許可移轉作業辦法 第 3 條（民國 94 年 7 月 26 日發布，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110046&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1239",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1239,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "溫泉開發許可已依法完成移轉核准，移轉當時原許可剩 7 個月。只問《溫泉開發許可移轉作業辦法》第 6 條對移轉後許可期限的上限，何者正確？",
+    "options": [
+      "移轉後以新舊業者的施工計畫各給一份七個月，共十四個月",
+      "移轉後期限不得逾原許可剩餘的 7 個月",
+      "只要法人不同，原許可的剩餘期間不再相關",
+      "移轉即使原期限到期，一律重新給足二年"
+    ],
+    "answer": 1,
+    "solution": "移轉是把現有開發許可轉給新主體，不是重新算一件新開發許可。第 6 條明定移轉後期限不得超過原開發許可的剩餘期間，題目剩七個月，故不得藉移轉取得更長期限。",
+    "explanation": "移轉是把現有開發許可轉給新主體，不是重新算一件新開發許可。第 6 條明定移轉後期限不得超過原開發許可的剩餘期間，題目剩七個月，故不得藉移轉取得更長期限。",
+    "optionExplanations": [
+      "不能重複相加相同的一段剩餘期。",
+      "正確：七個月是本題依該條計算的上限。",
+      "移轉仍以原許可剩餘期為基準。",
+      "把移轉誤當重新核發開發許可。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉開發許可移轉作業辦法 第 6 條（民國 94 年 7 月 26 日發布，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0110046&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1240",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1240,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "民間旅館從合法溫泉取供事業取得水源，申請溫泉標章標識牌時，提出該供應商的供水證明，自身沒有溫泉水權狀。只問《溫泉標章申請使用辦法》第 7 條第 1 項第 3 款的水源書證，何者正確？",
+    "options": [
+      "只要有房屋權狀就可代替兩種水源證明",
+      "須同時提出申請人水權狀及供水證明",
+      "合法取供事業的供水證明是該款列舉的替代文件之一",
+      "營業執照附可泡湯字樣即可取代供水證明"
+    ],
+    "answer": 2,
+    "solution": "第 7 條第 1 項第 3 款針對溫泉來源的證明採擇一：溫泉水權狀或溫泉取供事業的供水證明。從合法取供業者取得泉水的旅館可依題設用後者，這不表示其他申請附件一併免附。",
+    "explanation": "第 7 條第 1 項第 3 款針對溫泉來源的證明採擇一：溫泉水權狀或溫泉取供事業的供水證明。從合法取供業者取得泉水的旅館可依題設用後者，這不表示其他申請附件一併免附。",
+    "optionExplanations": [
+      "房屋的權利證明不是水源取得書證。",
+      "本款用「或」，不要求兩件同時具備。",
+      "正確：供水證明與水權狀是兩個法定選項。",
+      "營業資格證明不取代溫泉來源證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉標章申請使用辦法 第 7 條（民國 113 年 5 月 2 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110029&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1241",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1241,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "泡湯場所改裝時擬把官方溫泉標章標識牌僅展示於服務台後方的員工區，營業入口只掛自製標誌。只依《溫泉標章申請使用辦法》第 9 條的標識牌位置要求，何者正確？",
+    "options": [
+      "可將標識完全撤下，僅於申請書列出發證編號",
+      "員工區只要有人負責保管就合格",
+      "官方標識牌要懸掛於營業處所入口明顯可見處，自製標誌不能替代",
+      "上網站刊登照片即可代替入口懸掛"
+    ],
+    "answer": 2,
+    "solution": "第 9 條不是只要求保留標識牌，而是要求觀光休閒遊憩的溫泉使用事業把標識牌掛在營業處所入口明顯可見之處。員工區保管、自製標誌或網路照片，都不是這一項入口展示義務。",
+    "explanation": "第 9 條不是只要求保留標識牌，而是要求觀光休閒遊憩的溫泉使用事業把標識牌掛在營業處所入口明顯可見之處。員工區保管、自製標誌或網路照片，都不是這一項入口展示義務。",
+    "optionExplanations": [
+      "發證編號在申請書中不能讓現場不掛標識。",
+      "保管與法定位置展示不同。",
+      "正確：同時選對官方標識及其位置。",
+      "網站刊登並非入口實體懸掛。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉標章申請使用辦法 第 9 條（民國 113 年 5 月 2 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110029&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1242",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1242,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "觀光泡湯業者的溫泉標章原合法取得，營運期間申請時所附之取供事業供水證明嗣後失效。只依《溫泉標章申請使用辦法》第 14 條，哪項正確？",
+    "options": [
+      "因證明失效，應當作原申請文件必然虛偽而撤銷",
+      "供水證明失效是地方政府應廢止標識牌使用權的情形",
+      "標識使用權只看有效期間，供水證明失效與之無關",
+      "地方機關最多只能勸導，不得變動其使用權"
+    ],
+    "answer": 1,
+    "solution": "判斷重點是原本合格的文件嗣後失效，不是原始申請不實。第 14 條但書列出供水證明失效為應廢止使用權的事由，地方政府沒有只以標識期限尚未屆滿為由保留其效力的空間。",
+    "explanation": "判斷重點是原本合格的文件嗣後失效，不是原始申請不實。第 14 條但書列出供水證明失效為應廢止使用權的事由，地方政府沒有只以標識期限尚未屆滿為由保留其效力的空間。",
+    "optionExplanations": [
+      "嗣後失效不能倒推原始申請虛偽。",
+      "正確：正確辨識法定事由、機關及廢止效果。",
+      "證明失效是明列的獨立廢止事由。",
+      "條文使用「應廢止」，不只是勸導。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉標章申請使用辦法 第 14 條（民國 113 年 5 月 2 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110029&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1243",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1243,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "縣府已完成全轄溫泉資源調查，擬定一個位於原住民族地區的溫泉區管理計畫。現附計畫圖 1:12,500，未另附輔導獎勵計畫。依《溫泉區管理計畫審核及管理辦法》第 3 條，哪項是合適的補正？",
+    "options": [
+      "只改成 1:10,000 即可，原住民族地區無須額外資料",
+      "計畫圖改至不小於 1:10,000，另附原住民族地區輔導及獎勵計畫",
+      "只附輔導獎勵計畫即可，1:12,500 已大於法定比例",
+      "只須新增一張 1:20,000 交通示意圖即可"
+    ],
+    "answer": 1,
+    "solution": "先比對計畫圖比例尺，一萬分之一是法定下限，1:12,500 的分數值更小，畫得較不詳細。再檢查特殊區位，計畫位在原住民族地區時應另外附上該地區的輔導及獎勵計畫。",
+    "explanation": "先比對計畫圖比例尺，一萬分之一是法定下限，1:12,500 的分數值更小，畫得較不詳細。再檢查特殊區位，計畫位在原住民族地區時應另外附上該地區的輔導及獎勵計畫。",
+    "optionExplanations": [
+      "漏掉條文明列的原住民族地區附件。",
+      "正確：比例尺及特定地區附加文件均須補正。",
+      "分母較大代表比例尺較小，而非較大。",
+      "1:20,000 更小，交通示意圖也非所需特定文件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉區管理計畫審核及管理辦法 第 3 條（民國 113 年 5 月 2 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110028&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1244",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1244,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "一個縣提出溫泉區計畫草案，設計團隊擬僅開說明會，並不公開展覽或處理外界書面意見。只依《溫泉區管理計畫審核及管理辦法》第 5 條，何項正確？",
+    "options": [
+      "說明會一場即可，公開展覽是核定後才有的事",
+      "草案應公開展覽 30 日並舉辦說明會，且將書面意見處理情形與計畫併報核定",
+      "公開展覽期間只能由有土地所有權的自然人提出意見",
+      "書面意見須由各團體自行送中央，地方不得併報"
+    ],
+    "answer": 1,
+    "solution": "第 5 條處理的是尚未核定的草案參與程序，展覽與說明會兩者均須辦理，並登報周知。公開展覽期間任何公民或團體得按規定書面提意見，地方應處理後把處理情形與計畫一起向交通部報核。",
+    "explanation": "第 5 條處理的是尚未核定的草案參與程序，展覽與說明會兩者均須辦理，並登報周知。公開展覽期間任何公民或團體得按規定書面提意見，地方應處理後把處理情形與計畫一起向交通部報核。",
+    "optionExplanations": [
+      "核定前就要展覽，說明會不能替代。",
+      "正確：正確包含 30 日、說明會及意見處理報核。",
+      "不限土地所有權人，團體也可依法提出。",
+      "地方正負有處理並併報核定的責任。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉區管理計畫審核及管理辦法 第 5 條（民國 113 年 5 月 2 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110028&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1245",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1245,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "溫泉區管理計畫已核定，新版公告排程設定為擬訂機關接到核定公文後第 55 日公告，但計畫圖說只公開展示 25 日。依《溫泉區管理計畫審核及管理辦法》第 11 條，何者正確？",
+    "options": [
+      "公告日合格，但公開展示須至少增加 5 日，且地點日期應登報周知",
+      "公告與展示相加 80 日，超過 60 日，故兩者須一起縮短",
+      "兩者皆合格，因公告和展示的期限都是 60 日",
+      "公告應縮到 30 日內，展示 25 日則可"
+    ],
+    "answer": 0,
+    "solution": "核定後有兩個獨立時程。自接到核定公文起六十日內公告，原擬第 55 日即可；公開展示本身不得少於三十日，25 日尚缺 5 日。另外，展示地點及日期仍應依條文登報周知。",
+    "explanation": "核定後有兩個獨立時程。自接到核定公文起六十日內公告，原擬第 55 日即可；公開展示本身不得少於三十日，25 日尚缺 5 日。另外，展示地點及日期仍應依條文登報周知。",
+    "optionExplanations": [
+      "正確：分辨兩個時程並補足展示天數。",
+      "不得把兩個不同類型的期程加總比較。",
+      "六十日是公告實施期限，不是展示最低期間。",
+      "公告期限不是三十日，展示反而不足。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉區管理計畫審核及管理辦法 第 11 條（民國 113 年 5 月 2 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110028&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1246",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1246,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "溫泉區管理計畫公告實施後僅第 2 年，題設已有重大災變，主管機關評估確有修訂必要。只依《溫泉區管理計畫審核及管理辦法》第 12 條，下列何者正確？",
+    "options": [
+      "雖原則每五年檢討且不得任意變更，重大災變可依辦法指定程序提前辦理必要修訂",
+      "全案只能廢棄，不得局部修訂",
+      "地方政府得不經任何程序，立即以內部函令變更區內計畫",
+      "只要五年檢討週期未到，任何原因都不得修訂"
+    ],
+    "answer": 0,
+    "solution": "第 12 條的一般檢討週期為五年，但對重大災變等特殊情形有例外。機關可按實際需要進行必要修訂或廢棄，仍須循第 5、6、11 條規定程序，不能將例外理解成無程序的即時變更。",
+    "explanation": "第 12 條的一般檢討週期為五年，但對重大災變等特殊情形有例外。機關可按實際需要進行必要修訂或廢棄，仍須循第 5、6、11 條規定程序，不能將例外理解成無程序的即時變更。",
+    "optionExplanations": [
+      "正確：兼顧通常週期、例外與程序要求。",
+      "條文明定必要修訂或廢棄，不限只能廢棄。",
+      "重大災變只放寬時點，不免除所指定程序。",
+      "把五年原則讀成毫無例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉區管理計畫審核及管理辦法 第 12 條（民國 113 年 5 月 2 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110028&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1247",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1247,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "同一溫泉區土地使用分區與用地變更案件，經確認同時涉及興辦事業、環境影響評估及水土保持計畫等審查。只問《溫泉區土地及建築物使用管理辦法》第 3 條所定各項審查的作業方式，何者正確？",
+    "options": [
+      "只要有溫泉區計畫，其他程序全部視為已通過",
+      "只能逐項縱向串接，由任一審查先完成才可啟動其他所有事項",
+      "由申請人自行選定一項審查代替其他程序即可",
+      "應採併行方式辦理，仍不能免除依法應完成的各別審查"
+    ],
+    "answer": 3,
+    "solution": "第 3 條第 2 項規定土地使用分區及用地變更牽涉興辦事業、環評或水保審查時應採併行方式。併行是程序協調安排，不是任一程序的准駁互相替代，仍須依各該法規履行。",
+    "explanation": "第 3 條第 2 項規定土地使用分區及用地變更牽涉興辦事業、環評或水保審查時應採併行方式。併行是程序協調安排，不是任一程序的准駁互相替代，仍須依各該法規履行。",
+    "optionExplanations": [
+      "有溫泉區計畫不表示個別審查都完成。",
+      "把法定併行誤當必然依序串接。",
+      "申請人不能任選一項當作所有審查。",
+      "正確：同時保留併行作業與各審查的獨立法定要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉區土地及建築物使用管理辦法 第 3 條（民國 94 年 9 月 26 日發布，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110030&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1248",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1248,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "某溫泉區的土地使用變更計畫已核對環境保護、溫泉資源、產業需求與管理計畫的發展總量，草案卻完全沒有景觀管制或都市設計事項。只依《溫泉區土地及建築物使用管理辦法》第 4 條，何者正確？",
+    "options": [
+      "變更土地使用計畫仍應訂定景觀管制或都市設計事項",
+      "只有完全新劃的溫泉區才能就景觀作規定",
+      "景觀須由個別旅館自行訂定，不能寫進土地計畫",
+      "只要發展總量合格，景觀部分可一律留白"
+    ],
+    "answer": 0,
+    "solution": "發展總量及分級土地使用管制是第 4 條第 1 項的規劃要求；同條第 2 項另要求該項變更土地使用計畫訂定景觀管制或都市設計事項。因此即使總量合格，也不能省略塑造地方特色的配置規範。",
+    "explanation": "發展總量及分級土地使用管制是第 4 條第 1 項的規劃要求；同條第 2 項另要求該項變更土地使用計畫訂定景觀管制或都市設計事項。因此即使總量合格，也不能省略塑造地方特色的配置規範。",
+    "optionExplanations": [
+      "正確：符合第 2 項的獨立規劃義務。",
+      "本條未把景觀規定限於全新溫泉區。",
+      "條例正要求把這些項目納入變更土地使用計畫。",
+      "總量合格不抵銷景觀或都市設計規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉區土地及建築物使用管理辦法 第 4 條（民國 94 年 9 月 26 日發布，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110030&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-1249",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 1249,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "溫泉設施與土地管理",
+    "question": "已公告溫泉區的一處建築基地，原受自建築線退縮設置人行步道的要求。提案人認為只憑位於溫泉區就可免退縮。只依《溫泉區土地及建築物使用管理辦法》第 6 條第 2 項，哪一判斷正確？",
+    "options": [
+      "由建築師自行選擇是否退縮，地方機關只接收圖說",
+      "基地列入溫泉區後，退縮義務自動消滅",
+      "地方政府須考量溫泉區特殊情形，就退縮距離或免退縮訂認定原則審查，並非當然免除",
+      "此類個案沒辦法檢討退縮條件，地方必須一律採同一距離"
+    ],
+    "answer": 2,
+    "solution": "本條對已有退縮限制的溫泉區基地提供地方審查依據。應由直轄市或縣市政府就區域特殊情形訂定退縮距離或免退縮的認定原則，再依法審查；溫泉區的位置或業者自身判斷都不能直接免除退縮。",
+    "explanation": "本條對已有退縮限制的溫泉區基地提供地方審查依據。應由直轄市或縣市政府就區域特殊情形訂定退縮距離或免退縮的認定原則，再依法審查；溫泉區的位置或業者自身判斷都不能直接免除退縮。",
+    "optionExplanations": [
+      "法定原則與審查權責在地方政府。",
+      "誤把可審查事項變成自動免除義務。",
+      "正確：正確保留個案審查及地方認定原則。",
+      "第 2 項即容許就距離或免退縮訂原則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "按各題引註的全國法規資料庫版本，僅考題演練，不代替個案認定。",
+    "explanationSources": [
+      {
+        "title": "溫泉區土地及建築物使用管理辦法 第 6 條（民國 94 年 9 月 26 日發布，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110030&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1043",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1043,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構玻璃板",
+    "question": "兩片同材玻璃各厚 6 mm，忽略夾層自身彎曲並忽略夾層厚度。題定比較兩個極端：甲兩片只共同面外撓曲、層間無剪力；乙兩片完全共同彎曲，等同 12 mm 單片。每片等寬且同彈性模數。乙／甲的理想彎曲勁度比？",
+    "options": [
+      "16",
+      "8",
+      "2",
+      "4"
+    ],
+    "answer": 3,
+    "solution": "同寬同材下彎曲勁度隨厚度三次方。甲是兩片各抵彎後的和，剛度與 2×6³ 成正比；乙等同 12 mm 單片，與 12³ 成正比，因此理想比值為 4。實際夾層需按時間、溫度與支承求有效作用，不能直接用完全共同的極端作通用值。",
+    "explanation": "同寬同材下彎曲勁度隨厚度三次方。甲是兩片各抵彎後的和，剛度與 2×6³ 成正比；乙等同 12 mm 單片，與 12³ 成正比，因此理想比值為 4。實際夾層需按時間、溫度與支承求有效作用，不能直接用完全共同的極端作通用值。",
+    "optionExplanations": [
+      "16 並非題定兩層厚度的三次方比較。",
+      "8 是與一片 6 mm 比，不是與兩片各自抵彎的和比。",
+      "2 並沒有計入層間完全作用提供的平行軸貢獻。",
+      "正確：12³／(2×6³)＝4，符合題定極端。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E3491-26《Determination of Laminated Glass Effective Thickness》",
+        "url": "https://store.astm.org/e3491-26.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1044",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1044,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構玻璃板",
+    "question": "同一套夾層玻璃用於外部遮棚，設計先前只由短時低溫試驗取得夾層剪切作用。另一工況有高溫長期持載，又沒有該條件的夾層資料。較合理的性能模型作法是？",
+    "options": [
+      "只確認兩片玻璃總重量相同，即可沿用勁度",
+      "把每片玻璃本體彈性模數一律改為零",
+      "用原短時低溫測值直接代表高溫長持載",
+      "以所問溫度與持載時間選用有證據的夾層剪切參數，再取適用有效厚度"
+    ],
+    "answer": 3,
+    "solution": "層間剪切使玻璃片能部分共同彎曲，黏彈夾層在不同溫度和作用時間下的剪切勁度可不同。高溫長時的行為不能由短時低溫直接確定；應以實際工況的材料參數與構造建立有效厚度，而非任意改玻璃本體模數。",
+    "explanation": "層間剪切使玻璃片能部分共同彎曲，黏彈夾層在不同溫度和作用時間下的剪切勁度可不同。高溫長時的行為不能由短時低溫直接確定；應以實際工況的材料參數與構造建立有效厚度，而非任意改玻璃本體模數。",
+    "optionExplanations": [
+      "相同總重量不能證明相同層間耦合。",
+      "變更對象是層間剪切模型，不是把玻璃本體變成沒有剛度。",
+      "試驗工況不同，不可把剪切參數無條件移植。",
+      "正確：依實際熱與時間條件取得適用參數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E3491-26《Determination of Laminated Glass Effective Thickness》",
+        "url": "https://store.astm.org/e3491-26.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1045",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1045,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構玻璃板",
+    "question": "一玻璃幕牆的計算要套用面板四邊連續支承模型。工地變更後同一片板改以四角金屬件固定，邊線在其他位置沒有承托。玻璃仍是矩形、材質厚度和面壓未改。何者合理？",
+    "options": [
+      "面積與風壓相同，邊界改變不會改變局部應力",
+      "改按點支承驗證板應力、孔邊／夾點局部受力及固定件，不直接延用四邊模型",
+      "四個點可視為整條邊線上無限多個點",
+      "矩形與四角固定即等價於四邊連續支承"
+    ],
+    "answer": 1,
+    "solution": "連續線支承沿整條邊提供反力，而離散點支承會將反力集中在固定件附近，板變形和孔邊應力也不同。原連續邊模型不能只因面板尺寸及風壓未變就沿用，應以真實點位和五金條件核實。",
+    "explanation": "連續線支承沿整條邊提供反力，而離散點支承會將反力集中在固定件附近，板變形和孔邊應力也不同。原連續邊模型不能只因面板尺寸及風壓未變就沿用，應以真實點位和五金條件核實。",
+    "optionExplanations": [
+      "夾點附近反力集中，會改變局部需求。",
+      "正確：按實體改後邊界分析全板與固定件局部。",
+      "有限個點不等成整條連續支承。",
+      "四個角點沒有提供線支承在兩角中間的約束。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Glass Association《Point Supported Glazing》",
+        "url": "https://www.glass.org/sites/default/files/2021-08/FB07-05_2019_Point_Supported_Glazing_0521.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1046",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1046,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構玻璃板",
+    "question": "既有點支玻璃試件用可轉動球鉸頭，現在擬換成夾持力較強且題定明顯限制轉角的平面固定帽。點的位置及豎向力標稱能力不變。以原試驗作新五金相容的判讀，何者正確？",
+    "options": [
+      "只要點位置不改，轉角拘束對玻璃完全沒有影響",
+      "固定帽更強就可令玻璃孔緣應力降低為零",
+      "球鉸頭未提供彎矩，所以原試件必不能提供任何垂直反力",
+      "不能只按位置及力額定沿用，限制轉角可能新增孔緣彎曲和接觸應力"
+    ],
+    "answer": 3,
+    "solution": "點式五金除了傳力，也定義玻璃在孔附近可否自由轉動。球鉸與限制轉角的固定帽在相同位置仍可能引起不同孔緣受力及局部彎曲，這不會由五金的單向力額定值反映，因此須用實際組合重評。",
+    "explanation": "點式五金除了傳力，也定義玻璃在孔附近可否自由轉動。球鉸與限制轉角的固定帽在相同位置仍可能引起不同孔緣受力及局部彎曲，這不會由五金的單向力額定值反映，因此須用實際組合重評。",
+    "optionExplanations": [
+      "位置相同不代表自由度與接觸條件相同。",
+      "固定更強可能提高約束需求，不會把應力自動消除。",
+      "不要求傳彎矩的鉸仍能傳它設計要承擔的力。",
+      "正確：原證據的轉角邊界與新五金不同，需重查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Glass Association《Point Supported Glazing》",
+        "url": "https://www.glass.org/sites/default/files/2021-08/FB07-05_2019_Point_Supported_Glazing_0521.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1047",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1047,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構玻璃板",
+    "question": "幕牆中空玻璃有兩片玻璃與密封腔。題設受短期均勻外部面壓，腔內氣體可隨兩片玻璃撓曲改變壓力，沒有機械實心隔層剪接。哪種理想化較恰當？",
+    "options": [
+      "內片必完全不受載，因外壓只施於外片",
+      "把兩片厚度相加當一片全複合厚玻璃",
+      "按腔內壓力與兩片變形相容求荷載分配，不能預定各半或當實心全複合",
+      "兩片任何尺寸和厚度都必各承一半"
+    ],
+    "answer": 2,
+    "solution": "外片彎曲會改變密封腔體體積與內壓，內片也可能因腔壓改變承壓。這種透過氣體的荷載分配受玻璃板勁度及腔體條件影響，不等於實心夾層傳面內剪力，也不意味兩片總能平均分配。",
+    "explanation": "外片彎曲會改變密封腔體體積與內壓，內片也可能因腔壓改變承壓。這種透過氣體的荷載分配受玻璃板勁度及腔體條件影響，不等於實心夾層傳面內剪力，也不意味兩片總能平均分配。",
+    "optionExplanations": [
+      "有密封腔壓的作用，可將部分需求傳到內片。",
+      "密封氣腔並不提供實心厚板的全合成剪力耦合。",
+      "正確：應以物理的腔壓及玻璃變形共同滿足平衡與相容。",
+      "分配受兩片性質及腔體條件影響，不能先認定各半。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1300-24《Determining Load Resistance of Glass in Buildings》",
+        "url": "https://store.astm.org/standards/e1300"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1048",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1048,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構玻璃板",
+    "question": "某中空玻璃簡化靜力模型給定：相對室內壓力為 0 kPa，外側壓力為＋1.8 kPa，穩定後密封腔表壓為＋0.7 kPa。忽略自重，僅求外片和內片各自向室內方向所受的壓差。",
+    "options": [
+      "1.1、0.7 kPa",
+      "1.8、0.7 kPa",
+      "0.7、1.1 kPa",
+      "2.5、0.7 kPa"
+    ],
+    "answer": 0,
+    "solution": "外片兩面分別接觸室外與密封腔，淨壓差為 1.8−0.7＝1.1 kPa；內片兩面是密封腔與室內，差為 0.7−0＝0.7 kPa。兩差相加回到室外至室內全壓差；這裡腔壓是已知輸入，不是以平均值自行假設。",
+    "explanation": "外片兩面分別接觸室外與密封腔，淨壓差為 1.8−0.7＝1.1 kPa；內片兩面是密封腔與室內，差為 0.7−0＝0.7 kPa。兩差相加回到室外至室內全壓差；這裡腔壓是已知輸入，不是以平均值自行假設。",
+    "optionExplanations": [
+      "正確：分別對兩片玻璃的兩側作壓力相減。",
+      "外片另一面存在腔壓，不能直接用外壓。",
+      "把內、外片的壓差互換。",
+      "外側和腔內同時為正，外片淨壓應作差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1300-24《Determining Load Resistance of Glass in Buildings》",
+        "url": "https://store.astm.org/standards/e1300"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1049",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1049,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構玻璃板",
+    "question": "一片夾層玻璃走道有三片玻璃，試驗計畫證明完好狀態可承目標荷載，但沒有檢查任一片破裂後的能力。題定這走道仍需有指定破裂後保有能力。哪項應另驗證？",
+    "options": [
+      "只檢查玻璃碎片有無黏住，免驗荷載",
+      "完整試驗合格就證明破壞後也合格",
+      "破裂後夾層、未破裂玻璃和外框／支承的殘餘荷載路徑",
+      "只從三片平均扣掉三分之一完整承載即視為充分證據"
+    ],
+    "answer": 2,
+    "solution": "破裂可使玻璃的拉彎能力與層間耦合突然改變，剩餘玻璃、夾層與支承的分攤不能只按片數比例。若須保持破裂後的功能，就應依適用的試驗或經核實的模型確認殘餘路徑，而不只要求碎片不掉落。",
+    "explanation": "破裂可使玻璃的拉彎能力與層間耦合突然改變，剩餘玻璃、夾層與支承的分攤不能只按片數比例。若須保持破裂後的功能，就應依適用的試驗或經核實的模型確認殘餘路徑，而不只要求碎片不掉落。",
+    "optionExplanations": [
+      "碎片滯留並不等於支承可以承載指定作用。",
+      "兩種狀態不同，完整試驗不能取代破裂後驗證。",
+      "正確：殘餘承載是完整板能力以外的一個問題。",
+      "破裂會改變勁度與力路徑，沒有線性片數比例保證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E2751/E2751M《Design and Performance of Supported Laminated Glass Walkways》",
+        "url": "https://store.astm.org/e2751_e2751m-17a.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1050",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1050,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構玻璃板",
+    "question": "一玻璃展廳外牆的平面板試驗採短時間均勻壓力；現需檢查整年窗邊持續偏壓與一處裝置局部接觸荷載。題定均壓試驗並未涵蓋這兩種載重。何者適當？",
+    "options": [
+      "過去通過的是短時壓力，所以任何更小的局部合力都保證安全",
+      "應分清荷載作用時間與空間分布，使用對應試驗或模型查局部與長時行為",
+      "兩者都只比合力大小，不必考慮分布與持時",
+      "把局部接觸力除全板面積，就自動有保守等效均壓"
+    ],
+    "answer": 1,
+    "solution": "玻璃對荷載施加區域與持續時間有不同敏感性。均壓試驗考的是指定空間分布及時間下的反應，不能直接涵蓋小面積接觸造成的應力集中，或夾層和玻璃長時作用，因此應確認兩種目標工況都在所用證據的適用範圍。",
+    "explanation": "玻璃對荷載施加區域與持續時間有不同敏感性。均壓試驗考的是指定空間分布及時間下的反應，不能直接涵蓋小面積接觸造成的應力集中，或夾層和玻璃長時作用，因此應確認兩種目標工況都在所用證據的適用範圍。",
+    "optionExplanations": [
+      "局部合力較小仍可有高局部應力。",
+      "正確：以真實工況選對證據，才能涵蓋特定機制。",
+      "合力數量忽略作用位置、區域與持續時間。",
+      "平均化可能抹掉真正最不利的局部受力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1300-24《Determining Load Resistance of Glass in Buildings》",
+        "url": "https://store.astm.org/standards/e1300"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1051",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1051,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "幕牆結構膠",
+    "question": "工地結構玻璃立面指定外露耐候膠和內側結構矽膠是兩條獨立封線。試作時把內側膠改成只證明防水與附著、未完成結構用途驗證的同色產品。題設無其他長期支撐，玻璃面外吸力原就經內側結構膠傳框。哪項判讀正確？",
+    "options": [
+      "改膠只會影響表面，力路徑不變即可免查材料",
+      "同色且防水，所以能取代原結構膠",
+      "須證明替代產品及細部能傳原指定荷載；耐候或防水資料不等於結構驗證",
+      "玻璃外吸力可自行由外膠接收，無須看其核准用途"
+    ],
+    "answer": 2,
+    "solution": "原內側膠帶是抵抗面外吸力的結構黏結路徑，和防止雨水滲透的功能不同。只具耐候或防水證明的材料不能直接認列同樣的設計能力，需核對結構級材料、接觸面、尺寸、應變相容及相符的品質驗證。",
+    "explanation": "原內側膠帶是抵抗面外吸力的結構黏結路徑，和防止雨水滲透的功能不同。只具耐候或防水證明的材料不能直接認列同樣的設計能力，需核對結構級材料、接觸面、尺寸、應變相容及相符的品質驗證。",
+    "optionExplanations": [
+      "改材料可改變黏結性能及持續荷載表現。",
+      "顏色、防水不證明在結構荷載下的傳力可靠性。",
+      "正確：依原力路徑查替換是否有相同的結構用途證據。",
+      "外膠若未設計傳力，不能自動接手內側膠功能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1401-23《Guide for Structural Sealant Glazing》",
+        "url": "https://store.astm.org/c1401-23.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1052",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1052,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "幕牆結構膠",
+    "question": "一塊玻璃面板的向外淨力按題設平均由兩條等長垂直結構膠線承擔，總吸力 14.4 kN。每條有效長 1.8 m，受拉的有效咬合寬 15 mm。只算各膠線的平均拉應力，約多少？",
+    "options": [
+      "0.533 MPa",
+      "4.000 MPa",
+      "0.267 MPa",
+      "0.133 MPa"
+    ],
+    "answer": 2,
+    "solution": "兩條相同且題定平均分攤，每條受 7.2 kN，黏結接觸面積為 1,800×15＝27,000 mm²。因此平均拉應力為 7,200／27,000約 0.267 MPa。實際黏結還須評估邊端、負載方向與適用強度，不由平均值單獨決定。",
+    "explanation": "兩條相同且題定平均分攤，每條受 7.2 kN，黏結接觸面積為 1,800×15＝27,000 mm²。因此平均拉應力為 7,200／27,000約 0.267 MPa。實際黏結還須評估邊端、負載方向與適用強度，不由平均值單獨決定。",
+    "optionExplanations": [
+      "把全部荷載都壓到一條膠線。",
+      "4.000可能是單條的線力 kN/m，並不是膠面應力。",
+      "正確：每條力除每條實際咬合面，得到約0.267 MPa。",
+      "把兩條的總面積與只有一條的半荷載相除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1401-23《Guide for Structural Sealant Glazing》",
+        "url": "https://store.astm.org/c1401-23.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1053",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1053,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "幕牆結構膠",
+    "question": "一結構黏結玻璃接頭有經核實的有效咬合寬 18 mm，膠層在兩黏結面之間的厚度為 8 mm。方案把膠層厚加到 12 mm，咬合寬和黏結長僅保持原值。只依題定幾何比較名義黏結面積。",
+    "options": [
+      "有效面積一定減少，因膠層變厚",
+      "名義面積未變；膠層厚會影響位移相容等，與平面咬合面積是兩個量",
+      "以厚度比認定面積增加50%",
+      "黏結面只依玻璃總厚度決定"
+    ],
+    "answer": 1,
+    "solution": "一側黏結界面的名義面積由咬合寬乘有效長度決定，而兩面之間橫跨的膠層厚度是另一個方向的尺寸。保持寬度和長度時名義面積不變；厚度改動可能改變變形容量或應變，仍要查構造、材料與相容。",
+    "explanation": "一側黏結界面的名義面積由咬合寬乘有效長度決定，而兩面之間橫跨的膠層厚度是另一個方向的尺寸。保持寬度和長度時名義面積不變；厚度改動可能改變變形容量或應變，仍要查構造、材料與相容。",
+    "optionExplanations": [
+      "加厚膠層並未改題中的面內兩維長度。",
+      "正確：清楚區分黏結面積與膠層間厚度。",
+      "把膠層厚度的倍數誤當接觸面的尺寸倍率。",
+      "玻璃厚度不是題給兩側咬合接觸的計算長度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1401-23《Guide for Structural Sealant Glazing》",
+        "url": "https://store.astm.org/c1401-23.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1054",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1054,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "幕牆結構膠",
+    "question": "同一結構矽膠在標準乾淨玻璃試片的拉伸黏結試驗合格。新立面改為膠直接黏在有機塗層，背後才是玻璃，最終工程需由玻璃經塗層、結構膠把吸力送進框。哪項合理？",
+    "options": [
+      "只看黏結膠本體的極限應力就足夠證明一切界面",
+      "玻璃材種不變，即可用乾淨玻璃的試驗作全部證據",
+      "仍應核對玻璃與塗層、塗層與結構膠及框材整個黏結鏈",
+      "塗層厚度很小，所以無法影響整體荷載路徑"
+    ],
+    "answer": 2,
+    "solution": "串聯黏結路徑可在任一黏結面或塗層自身先失效。改為膠黏在塗層後，現場已和試片的直接玻璃接觸不同；應依實物各面逐一核實材料相容性、黏著、表面處理與整體性能。",
+    "explanation": "串聯黏結路徑可在任一黏結面或塗層自身先失效。改為膠黏在塗層後，現場已和試片的直接玻璃接觸不同；應依實物各面逐一核實材料相容性、黏著、表面處理與整體性能。",
+    "optionExplanations": [
+      "膠本體驗證不等於界面黏著及塗層附著都驗證。",
+      "此試片沒有涵蓋新增的塗層界面。",
+      "正確：完整力路徑涵蓋塗層兩側及框材接合。",
+      "薄弱塗層即使薄仍可成為串聯瓶頸。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1401-23《Guide for Structural Sealant Glazing》",
+        "url": "https://store.astm.org/c1401-23.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1055",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1055,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "幕牆結構膠",
+    "question": "一仿造黏結立面的小試件兩側基材為剛體。題定結構膠層在施載下，兩基材相對位移具有面內剪移 1.2 mm 與法向拉開 0.48 mm；初始膠層厚度 8 mm。暫用均勻小變形近似，只問名義工程剪應變與法向拉應變。",
+    "options": [
+      "0%、21%",
+      "6%、15%",
+      "21%、0%",
+      "15%、6%"
+    ],
+    "answer": 3,
+    "solution": "剪移與張開是不同方向的變形模式，兩個名義應變都以原膠層厚度作分母。剪應變為1.2／8＝0.15，拉應變為0.48／8＝0.06。這只分解已知變形，不等於材料在複合作用下通過任何判準。",
+    "explanation": "剪移與張開是不同方向的變形模式，兩個名義應變都以原膠層厚度作分母。剪應變為1.2／8＝0.15，拉應變為0.48／8＝0.06。這只分解已知變形，不等於材料在複合作用下通過任何判準。",
+    "optionExplanations": [
+      "面內位移非零，剪應變不能置為零。",
+      "把面內剪移與法向張開分量的結果對調。",
+      "兩個正交的應變量不能相加成一個剪應變。",
+      "正確：剪應變15%、拉應變6%，按各方向分別計算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM C1401-23《Guide for Structural Sealant Glazing》",
+        "url": "https://store.astm.org/c1401-23.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1056",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1056,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構玻璃五金",
+    "question": "某小尺寸點支玻璃試件的受力模型已從量測確認，同一指定固定點在一個工況同時承擔相互垂直的面內剪力3 kN及面外力4 kN。題定僅問此固定點的合力大小與相對面外方向的夾角，不做五金容量查核。",
+    "options": [
+      "5 kN、約36.9°",
+      "4 kN、約45.0°",
+      "7 kN、約36.9°",
+      "5 kN、約53.1°"
+    ],
+    "answer": 0,
+    "solution": "兩個分量彼此垂直，合力量值依畢氏定理為√(3²＋4²)＝5 kN。角度從面外方向量起，正切是面內剪力除面外力，即3／4，得約36.9°。合力本身並不能取代各受力方向或受力交互作用的檢核。",
+    "explanation": "兩個分量彼此垂直，合力量值依畢氏定理為√(3²＋4²)＝5 kN。角度從面外方向量起，正切是面內剪力除面外力，即3／4，得約36.9°。合力本身並不能取代各受力方向或受力交互作用的檢核。",
+    "optionExplanations": [
+      "正確：量值與題定角度起算方向皆正確。",
+      "4 kN只是一個分量，且兩分量不相等。",
+      "把正交分量的絕對值直接相加，錯算合力。",
+      "53.1°是從面內而不是面外方向量起。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Glass Association《Point Supported Glazing》",
+        "url": "https://www.glass.org/sites/default/files/2021-08/FB07-05_2019_Point_Supported_Glazing_0521.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1057",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1057,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "玻璃幕牆試驗",
+    "question": "三種試驗計畫的目標分別為：均布靜壓下的最大撓度、反覆壓差作用的劣化、相鄰樓層變位造成玻璃破落。三工況並無題定相互等效關係。哪項最合理？",
+    "options": [
+      "面內層間位移可用均壓數值直接換算，不需試件幾何",
+      "只有水密性試驗即可同時直接證明三個結構性能",
+      "採對應工況與輸出量各自評估，不能由單次靜壓結果替代循環及面內側移的證據",
+      "只要單次均壓試驗達到最高峰值，三個目標都通過"
+    ],
+    "answer": 2,
+    "solution": "均布靜壓、反覆壓差與面內層間變位的邊界條件、耗損機制及觀測量不同。一般靜壓試驗能說明在其工況下的力與撓度，不能直接證明週期累積影響或牆框變形後玻璃的留置，因此應按三個目標分別驗證。",
+    "explanation": "均布靜壓、反覆壓差與面內層間變位的邊界條件、耗損機制及觀測量不同。一般靜壓試驗能說明在其工況下的力與撓度，不能直接證明週期累積影響或牆框變形後玻璃的留置，因此應按三個目標分別驗證。",
+    "optionExplanations": [
+      "壓力和側移屬不同荷載／位移輸入，無通用換算。",
+      "水密試驗未必提供任何所述結構性能的驗證。",
+      "正確：三種情境採相符的試驗與測量量。",
+      "最高靜壓仍未產生反覆荷載或面內側移機制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E330/E330M《Curtain Wall Structural Performance by Uniform Static Air Pressure Difference》",
+        "url": "https://store.astm.org/e0330_e0330m-14r21.html"
+      },
+      {
+        "title": "ASTM E1233/E1233M，幕牆反覆壓差試驗",
+        "url": "https://store.astm.org/e1233_e1233m-14r21.html"
+      },
+      {
+        "title": "FGIA《AAMA 501.6: Dynamic Drift Causing Glass Fallout》",
+        "url": "https://store.fgiaonline.org/AAMA-501.6-18/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1058",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1058,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "玻璃幕牆試驗",
+    "question": "幕牆壓力試驗腔內側在同一時刻保持＋1.25 kPa表壓，室外參考壓力因相鄰腔工作也升至＋0.30 kPa。室內至室外為正向，目標要完成向外 1.10 kPa。現有工況實際如何？",
+    "options": [
+      "向外1.25 kPa，超過0.15 kPa",
+      "向內0.95 kPa，試驗方向反了",
+      "向外1.55 kPa，超過0.45 kPa",
+      "向外0.95 kPa，尚少0.15 kPa"
+    ],
+    "answer": 3,
+    "solution": "試件面外荷載由兩面的瞬時同步壓差控制，並不是單側對大氣表壓。室內較高，方向向外，量值 1.25−0.30＝0.95 kPa；相對目標 1.10 kPa 尚少 0.15 kPa。這不涉及如何把現場風速換成指定試驗壓力。",
+    "explanation": "試件面外荷載由兩面的瞬時同步壓差控制，並不是單側對大氣表壓。室內較高，方向向外，量值 1.25−0.30＝0.95 kPa；相對目標 1.10 kPa 尚少 0.15 kPa。這不涉及如何把現場風速換成指定試驗壓力。",
+    "optionExplanations": [
+      "未扣除另一側的正表壓。",
+      "室內表壓比外側高，合力方向不是向內。",
+      "兩面均為正，方向相反的面壓需相減。",
+      "正確：有效壓差及與目標的差值都正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E330/E330M《Curtain Wall Structural Performance by Uniform Static Air Pressure Difference》",
+        "url": "https://store.astm.org/e0330_e0330m-14r21.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1059",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1059,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "玻璃幕牆試驗",
+    "question": "一幕牆框的上邊右移形成理想平行四邊形，底邊固定。試驗同時追蹤固定框內部兩條對角線長度，並假定初始為不變形矩形，移動主要為面內剪歪，軸向邊長變化忽略。在相同小變位下，兩條對角線會呈現何趨勢？",
+    "options": [
+      "兩條同時縮短完全相同",
+      "其中一條伸長，另一條縮短",
+      "兩條同時伸長完全相同",
+      "兩條都必永遠等長，因四條框邊都不伸長"
+    ],
+    "answer": 1,
+    "solution": "上邊向右移時，從左下接右上的對角線增加水平投影，長度會增加；從右下接左上的對角線則減少水平投影，會縮短。這種帶反號的對角線變化能辨識框的面內剪歪，不能因四條邊近似不伸長就把原矩形當成仍維持直角。",
+    "explanation": "上邊向右移時，從左下接右上的對角線增加水平投影，長度會增加；從右下接左上的對角線則減少水平投影，會縮短。這種帶反號的對角線變化能辨識框的面內剪歪，不能因四條邊近似不伸長就把原矩形當成仍維持直角。",
+    "optionExplanations": [
+      "左右對角線的水平投影一增一減。",
+      "正確：不同方向的對角線對面內側移有反向長度變化。",
+      "只改框的剪歪，不會使兩個初始對稱的對角線一階同號增加。",
+      "邊長近似相同的框仍可剪歪為平行四邊形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FGIA《AAMA 501.6: Dynamic Drift Causing Glass Fallout》",
+        "url": "https://store.fgiaonline.org/AAMA-501.6-18/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1060",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1060,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "玻璃幕牆試驗",
+    "question": "同一幕牆的主立柱在實際建物預定上下樓層皆有錨件，試驗室受試片卻增加兩道不在實際工程中的側向臨時撐，且試驗時沒有拆除。用它的撓度判定原實施方案是否通過，何者更妥當？",
+    "options": [
+      "因試件表面相同，暗藏的撐不會影響結構試驗",
+      "只要提高試驗壓力到規定數值，額外撐一定沒影響",
+      "額外臨時撐可改變邊界和撓度，組裝代表性要先確認，不能直接替原案背書",
+      "較小試驗撓度可直接視為原實施方案撓度的上限"
+    ],
+    "answer": 2,
+    "solution": "試驗結果代表的是實際試件的荷載與支承條件，而新增撐可能提高試件剛度、改變反力分配並降低撓度。若實施案沒有這兩道撐，受試組裝便未直接代表工程邊界，應確認等效依據或按實際支承另驗證。",
+    "explanation": "試驗結果代表的是實際試件的荷載與支承條件，而新增撐可能提高試件剛度、改變反力分配並降低撓度。若實施案沒有這兩道撐，受試組裝便未直接代表工程邊界，應確認等效依據或按實際支承另驗證。",
+    "optionExplanations": [
+      "看不到的支承同樣能傳力、限制位移。",
+      "壓力達標不會消除錯誤的邊界。",
+      "正確：先核對模型與實際試件的支承代表性。",
+      "更有拘束的撓度不能充當原案可確定的上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E330/E330M《Curtain Wall Structural Performance by Uniform Static Air Pressure Difference》",
+        "url": "https://store.astm.org/e0330_e0330m-14r21.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1061",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1061,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "玻璃幕牆試驗",
+    "question": "原試驗界定框上角水平側移為目標，且架體與框有一點力傳入。試驗室把位移計移到施力缸，因此讀值會合併缸、試驗架彈性變形與框自身的運動。若要以位移門檻判定玻璃是否脫落，何種作法較適當？",
+    "options": [
+      "裝更大的缸，便可讓其讀值恆等於框角位移",
+      "只看缸壓力與試驗電流，就可替代面內位移",
+      "在框上指定實體量測點，以獨立參考取得相對位移，再與脫落觀測同步",
+      "直接沿用力缸位移，因有力的位置一定是框角"
+    ],
+    "answer": 2,
+    "solution": "脫落門檻要對應窗框的實際面內側移。作動器行程可能被試驗架順應性、接頭間隙或其他設備變形消耗，與框角位移不等。量測框的指定實體點相對運動並同步記錄脫落，才能將事件對到正確輸入。",
+    "explanation": "脫落門檻要對應窗框的實際面內側移。作動器行程可能被試驗架順應性、接頭間隙或其他設備變形消耗，與框角位移不等。量測框的指定實體點相對運動並同步記錄脫落，才能將事件對到正確輸入。",
+    "optionExplanations": [
+      "設備尺寸變大不消除所有組裝變形或間隙。",
+      "力及電流不能唯一提供試件變形。",
+      "正確：以框本身與可靠參照量測，並和事件按時間連結。",
+      "施力點和實際量測自由度不能由力的位置直接畫等號。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FGIA《AAMA 501.6: Dynamic Drift Causing Glass Fallout》",
+        "url": "https://store.fgiaonline.org/AAMA-501.6-18/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1062",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1062,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "玻璃幕牆試驗",
+    "question": "某系列玻璃固定點測試先比較「玻璃首次出現裂紋」和「玻璃從框或五金脫落」兩個觀測事件。甲試件先裂但仍有夾層與邊框留置，乙尚無相同施載階段的脫落資料。若只問對兩指標的區分，何者正確？",
+    "options": [
+      "只做耐候膠目視即可任意換算兩種門檻",
+      "應分別報告首裂及脫落的輸入與持續能力，不可將兩事件直接互代",
+      "首裂一律等同全板立即脫落",
+      "只要沒有脫落，必證明玻璃從未破裂"
+    ],
+    "answer": 1,
+    "solution": "開裂是玻璃或局部接觸的損傷事件，脫落則涉及剩餘玻璃、夾層與支持構造能否繼續留置。能有先裂而暫不脫落的狀況，故兩事件各有觀測與輸入紀錄，不能只記其中一門檻而推定另一個，尤其題中資訊不全。",
+    "explanation": "開裂是玻璃或局部接觸的損傷事件，脫落則涉及剩餘玻璃、夾層與支持構造能否繼續留置。能有先裂而暫不脫落的狀況，故兩事件各有觀測與輸入紀錄，不能只記其中一門檻而推定另一個，尤其題中資訊不全。",
+    "optionExplanations": [
+      "外觀並非這兩個需求或能力的量測。",
+      "正確：分別紀錄事件、對應輸入和試件狀況。",
+      "題定甲正是首裂後尚留置的例子。",
+      "夾層等留置機制可維持已開裂面板不脫落。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FGIA《AAMA 501.6: Dynamic Drift Causing Glass Fallout》",
+        "url": "https://store.fgiaonline.org/AAMA-501.6-18/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1063",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1063,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "玻璃幕牆試驗",
+    "question": "一案依題定玻璃面板某項機率式計算取得「在所述均壓條件下相同製程的設計玻璃有一個預估破裂機率」。採購人員想把這個數值當成任何維修、刮傷、加工或支承狀況下的固定破損率。哪項理解正確？",
+    "options": [
+      "只要在短時均壓下機率低，所有熱環境或撞擊工況也都較低",
+      "破裂機率依所用模型與受力條件，不可移植到材料或邊界已變的玻璃",
+      "機率式給出每一片玻璃會在何時剛好破裂",
+      "把樣本製程改變不影響此數值"
+    ],
+    "answer": 1,
+    "solution": "玻璃荷載抵抗評估的破裂機率與荷載條件、尺寸、支承方式、玻璃型式和模型假設有關。換成不同傷痕、製程或持續時間，輸入已非同一統計情境，不可把原機率當成材料的固定常數，也不能預言個別樣品破裂時間。",
+    "explanation": "玻璃荷載抵抗評估的破裂機率與荷載條件、尺寸、支承方式、玻璃型式和模型假設有關。換成不同傷痕、製程或持續時間，輸入已非同一統計情境，不可把原機率當成材料的固定常數，也不能預言個別樣品破裂時間。",
+    "optionExplanations": [
+      "均布壓力試驗不足以概括熱應力或其他負載。",
+      "正確：應將結果限制在已明訂的模型及荷載範圍。",
+      "機率不是特定一片的確定性破裂時間。",
+      "強度及缺陷分布可能因製程變動而改變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASTM E1300-24《Determining Load Resistance of Glass in Buildings》",
+        "url": "https://store.astm.org/standards/e1300"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1064",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1064,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構玻璃五金",
+    "question": "點支玻璃的固定件與孔邊之間原有隔離襯套。某替代五金直徑近似但在現場調整後，題定一個角的金屬已直接接觸到玻璃孔邊；全板面外撓度仍符合計畫。何項判讀較佳？",
+    "options": [
+      "全板撓度合格就可消除孔邊直接接觸的風險",
+      "金屬碰到孔邊只影響氣密性",
+      "只要加緊螺栓就一定能降低玻璃局部應力",
+      "孔邊接觸狀態改變要查局部應力及安裝細部，不能用全板撓度單獨判定"
+    ],
+    "answer": 3,
+    "solution": "孔邊隔離及間隙會影響玻璃如何把力送到點支五金。直接硬接觸可在小區內引起接觸應力集中，即使全片撓度不大亦不代表該處安全，因此宜依實體五金及安裝狀態核對局部作用並確認原證據仍代表成品。",
+    "explanation": "孔邊隔離及間隙會影響玻璃如何把力送到點支五金。直接硬接觸可在小區內引起接觸應力集中，即使全片撓度不大亦不代表該處安全，因此宜依實體五金及安裝狀態核對局部作用並確認原證據仍代表成品。",
+    "optionExplanations": [
+      "全板撓度沒有辨識孔邊局部接觸壓力。",
+      "硬接觸會改變力學邊界，不只氣密。",
+      "加緊沒有必然卸除硬點接觸，可能反而提高局部需求。",
+      "正確：局部五金接觸模式已不同，應單獨查驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Glass Association《Point Supported Glazing》",
+        "url": "https://www.glass.org/sites/default/files/2021-08/FB07-05_2019_Point_Supported_Glazing_0521.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1065",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1065,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構玻璃五金",
+    "question": "玻璃隔屏以四個對稱固定點承傳面外合力 8.0 kN。題定原四點剛性相等、幾何完全對稱，且變更後一點不再承力，暫不給其餘三點的剛度及轉動約束。變更後是否可逕將每點需求算成8／3 kN？",
+    "options": [
+      "不可以；三點系統的反力總和一定會變成6 kN",
+      "可，剩幾個固定點就必由幾個等分",
+      "可，因原本四點是平均分擔",
+      "不可以；除合力還須驗力矩、點位、剛度和變形，不能由點數直接得分攤"
+    ],
+    "answer": 3,
+    "solution": "原先由對稱性支持等分，移除一個角點破壞了原對稱條件。總反力仍須平衡外力，但個別反力還要滿足力矩和平板／五金之間的變形相容；僅從三個點的數量不足以得出所有點都相等。",
+    "explanation": "原先由對稱性支持等分，移除一個角點破壞了原對稱條件。總反力仍須平衡外力，但個別反力還要滿足力矩和平板／五金之間的變形相容；僅從三個點的數量不足以得出所有點都相等。",
+    "optionExplanations": [
+      "只要維持靜力平衡，三點總力仍得平衡8 kN。",
+      "8／3只有在另有等分條件時才可能。",
+      "原對稱性喪失，不保證現在等分。",
+      "正確：需使用實際三點幾何、勁度與荷載共同求解。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "National Glass Association《Point Supported Glazing》",
+        "url": "https://www.glass.org/sites/default/files/2021-08/FB07-05_2019_Point_Supported_Glazing_0521.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-1066",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 1066,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構玻璃板",
+    "question": "題設中空玻璃完整密封、兩片板暫視為剛體，腔體無漏氣且體積不變。初始腔內絕對壓力100 kPa、溫度300 K，外界仍為100 kPa。腔體均勻升至315 K，按題定理想氣體關係估計，單片板承受多大的腔內外壓差？",
+    "options": [
+      "105 kPa，由腔內向外",
+      "15 kPa，由腔內向外",
+      "5 kPa，由外向腔內",
+      "5 kPa，由腔內向外"
+    ],
+    "answer": 3,
+    "solution": "密閉定容且氣體質量不變時，絕對壓力與絕對溫度成正比，故腔壓增為100×315／300＝105 kPa。與外界100 kPa相差5 kPa，方向為由腔內向外。真實玻璃可撓而使腔體變容，不能把本題剛片估值直接當成實物設計荷載。",
+    "explanation": "密閉定容且氣體質量不變時，絕對壓力與絕對溫度成正比，故腔壓增為100×315／300＝105 kPa。與外界100 kPa相差5 kPa，方向為由腔內向外。真實玻璃可撓而使腔體變容，不能把本題剛片估值直接當成實物設計荷載。",
+    "optionExplanations": [
+      "105 kPa是腔內絕對壓力，未扣外界壓力。",
+      "15是溫升的 K 數，不是壓差。",
+      "腔內壓力更高，方向不是向內。",
+      "正確：先求絕對壓力，再扣外界，方向由高壓至低壓。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-11",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NASA Glenn Research Center《Equation of State (Ideal Gas)》",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/equation-of-state-ideal-gas-2/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ];
