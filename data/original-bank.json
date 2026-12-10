@@ -99812,5 +99812,3709 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-677",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 677,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "給水管接合品質",
+    "question": "整修銅給水管後，接頭下游一小段出現集中溝蝕。拆檢發現截管留下朝內的環狀毛刺；水質與流速仍須調查。哪個工序能直接降低同類接合造成局部紊流的因素？",
+    "options": [
+      "增加接頭外表焊料，蓋住管件縫線",
+      "從外面重塗防腐漆，不處理管內",
+      "按接合工法去除內側切口毛刺並確認管端平順清潔",
+      "將接頭上游再縮管以提高通過速率"
+    ],
+    "answer": 2,
+    "solution": "切口向內凸出的毛刺改變水流斷面，可造成局部紊流與沖蝕條件。實際遇到腐蝕仍要核對水質及流速，不可由毛刺就斷定唯一肇因；但在準備工序中去除內毛刺，是直接處理已觀察到的突起。",
+    "explanation": "切口向內凸出的毛刺改變水流斷面，可造成局部紊流與沖蝕條件。實際遇到腐蝕仍要核對水質及流速，不可由毛刺就斷定唯一肇因；但在準備工序中去除內毛刺，是直接處理已觀察到的突起。",
+    "optionExplanations": [
+      "外面加焊料不能移除管內突起",
+      "外塗層不會平整水流路徑",
+      "正確：修圓切口能去掉有關的流動干擾因子",
+      "縮管不是去除毛刺且可能提高流速"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Copper Development Association｜Copper-Tube Corrosion",
+        "url": "https://www.copper.org/publications/pub_list/pdf/a4073.pdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-678",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 678,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "給水管接合品質",
+    "question": "練習一個題定採毛細軟銲的銅管接頭，試件剖面顯示一側毛細間隙有銲料，另一側仍空。外側卻有完整光亮銲料圈。如何判讀？",
+    "options": [
+      "外圈外觀不能證明整個毛細接合已填滿；應依剖面結果與核准製程檢討",
+      "只要外圈連續即代表內部無空腔",
+      "銲料圈越厚，管內全周必定越完整",
+      "只核管材標示牌即可代替接合查驗"
+    ],
+    "answer": 0,
+    "solution": "軟銲的目標是讓銲料進入銅管與管件之間的毛細間隙，外面形成的材料圈並不等於內部四周都已潤濕及充填。試件已有缺料剖面證據時，適當做法是依既定程序檢討潔淨、加熱或填料條件並驗證。",
+    "explanation": "軟銲的目標是讓銲料進入銅管與管件之間的毛細間隙，外面形成的材料圈並不等於內部四周都已潤濕及充填。試件已有缺料剖面證據時，適當做法是依既定程序檢討潔淨、加熱或填料條件並驗證。",
+    "optionExplanations": [
+      "正確：觀察到欠填本身就是比外圈更直接的事證",
+      "外部連續與內部完整並無必然等價",
+      "厚積可能只在外部，不能替內部填妥背書",
+      "材質追溯不能證明這個接頭施工成功"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Copper Development Association｜Soldering Procedure Specifications",
+        "url": "https://www.copper.org/applications/plumbing/techref/procedure/solder_proced_specs.pdf#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-679",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 679,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "塑膠管接合與驗收",
+    "question": "PVC壓力管接頭按核准產品和環境要求，至少須自最後一口完成起等待 90 分鐘才可開始整段水壓試驗。最後三處完成 08:25、09:10、09:35，所有接頭皆納入同次試驗且未重作。最早可何時開始？",
+    "options": [
+      "09:55",
+      "10:40",
+      "10:55",
+      "11:05"
+    ],
+    "answer": 3,
+    "solution": "整段水壓試驗施壓後，每一處接頭都須滿足個別等待時間。控制點是最後完成的09:35，順加90分鐘為11:05。較早完成接頭已達等待時間，無法替最後一處縮短固化，也不能從一般工序開始時刻起算。",
+    "explanation": "整段水壓試驗施壓後，每一處接頭都須滿足個別等待時間。控制點是最後完成的09:35，順加90分鐘為11:05。較早完成接頭已達等待時間，無法替最後一處縮短固化，也不能從一般工序開始時刻起算。",
+    "optionExplanations": [
+      "只將90分鐘加在最早完成的接頭",
+      "只從第二處完成時間起算",
+      "沒有完整等待最後一處的90分鐘",
+      "正確：此時最後完成接頭也已達題設最低等待時間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Charlotte Pipe｜6 Steps to Properly Solvent-Weld Plastic Pipe and Fittings",
+        "url": "https://www.charlottepipe.com/articles/solvent-welding-how-to-join-plastic-pipe-and-fittings-like-a-pro"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-680",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 680,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "塑膠管接合與驗收",
+    "question": "核准使用的壓力用途 PVC 管已具適當工作額定，現場另採用只列排水通氣用途（DWV）的三通。三通內徑可與管身接合。哪項審查合理？",
+    "options": [
+      "外觀與接合尺寸一致即可推定相同承壓性能",
+      "管與管件須各核其適用與額定；不能用管身額定證明 DWV 三通可承壓",
+      "只要接頭黏著面多塗膠，便可補足產品用途差異",
+      "用水壓試驗合格便永遠可忽略管件標示不是壓力用途"
+    ],
+    "answer": 1,
+    "solution": "系統額定不能只看管身。尺寸吻合說明可裝配，不代表三通壁形、材質或接合設計已取得壓力用途的證明；應依核准清單核對每個部件的適用工況，而不是以單次驗收或額外塗膠替代產品證明。",
+    "explanation": "系統額定不能只看管身。尺寸吻合說明可裝配，不代表三通壁形、材質或接合設計已取得壓力用途的證明；應依核准清單核對每個部件的適用工況，而不是以單次驗收或額外塗膠替代產品證明。",
+    "optionExplanations": [
+      "尺寸只解決配合，不解決用途",
+      "正確：每一承壓部件均要符合所受工作條件",
+      "施工加量不改變管件合格文件與額定",
+      "一場測試不能代替長期適用或規格要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Charlotte Pipe｜PVC Schedule 40 Pressure Pipe & Fittings",
+        "url": "https://www.charlottepipe.com/products/plastics/pvc-schedule-40-80-pipe-fittings-system/pvc-schedule-40-pipe-fittings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-681",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 681,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "塑膠管接合與驗收",
+    "question": "某批塑膠管溶劑接合的核准工序規定管端須到底並用預畫記號檢查。試作管因準備不當只入一部分，外緣雖有可見溶劑膠圈，深度記號卻未達位置；已固化。工班可如何判斷？",
+    "options": [
+      "一條外膠圈已證明全長接合作用有效",
+      "再在外緣刷膠，可當作補回接面長度",
+      "依核准的不符合處理重製接頭或另經審核，不以外圈取代插深驗證",
+      "用軟管夾在接頭外面抱緊即可不留紀錄"
+    ],
+    "answer": 2,
+    "solution": "溶劑接合仰賴管與插座在指定重疊範圍形成接面。外側膠圈可能因塗膠量或推出形成，無法證明裡面到位；已固化又有插深不符的證據時，應隔離並採核准處理，不能靠外表補刷把有效重疊延長。",
+    "explanation": "溶劑接合仰賴管與插座在指定重疊範圍形成接面。外側膠圈可能因塗膠量或推出形成，無法證明裡面到位；已固化又有插深不符的證據時，應隔離並採核准處理，不能靠外表補刷把有效重疊延長。",
+    "optionExplanations": [
+      "外緣有膠不證明實際插入深度",
+      "外補刷不改變已知內部幾何",
+      "正確：依題定控制特徵驗證並正確處理",
+      "外夾不是題定接合構造亦不能隱去紀錄"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Charlotte Pipe｜Tips for Cutting and Joining ABS, PVC, and CPVC Piping",
+        "url": "https://www.charlottepipe.com/articles/plastic-pipe-and-fittings-top-tips-to-cut-and-join"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-682",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 682,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "給水支路安裝",
+    "question": "PE-X支管採某核准的擴管式接法；分包另有同公稱尺寸的壓接環，主張可替換同尺寸擴管套環，且端面不漏水。何者合理？",
+    "options": [
+      "先核接頭、環及工具是否屬相容且核准的接合組件；不同接合體系不能因尺寸相同視為可混用",
+      "所有 PE-X 接頭的束緊機理完全相同",
+      "改用任一種銅套，因表面硬就更可靠",
+      "只要接頭第一天不漏便可永久忽略配套"
+    ],
+    "answer": 0,
+    "solution": "PE-X 可有不同接合體系，擴管回縮和環壓是不同的組合與幾何原理。公稱尺寸相同不是相容性驗證；若要變更，須核對連接件、管材、環與施工工具的核准配套，再決定是否按原程序更換。",
+    "explanation": "PE-X 可有不同接合體系，擴管回縮和環壓是不同的組合與幾何原理。公稱尺寸相同不是相容性驗證；若要變更，須核對連接件、管材、環與施工工具的核准配套，再決定是否按原程序更換。",
+    "optionExplanations": [
+      "正確：由整套接合系統相容性判定",
+      "不同系統施加接合力方式可能不同",
+      "硬度不能單獨判斷系統配合",
+      "短期無漏不證明符合適用條件及長期動作"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Plastic Pipe and Fittings Association｜Top FAQs About PEX，Methods of Connecting",
+        "url": "https://www.ppfahome.org/page/faq-pex"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-683",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 683,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "給水管支承與止推",
+    "question": "試驗規劃中，同尺寸直管的封端內徑截面積為 0.010 m²，設定管內靜水錶壓為 500 kPa。只計水壓造成、沿管軸作用的封端推力；忽略動量與外荷重。推力大小為何？",
+    "options": [
+      "0.5 kN",
+      "2.5 kN",
+      "10.0 kN",
+      "5.0 kN"
+    ],
+    "answer": 3,
+    "solution": "內壓作用在與管軸垂直的封端投影面上，所以推力等於表壓乘面積。500 kPa 即 500 kN/m²，乘0.010 m²得到5.0 kN，作用向外。本題只求理想壓力荷載，實際支撐仍要看核准的拘束、試驗程序及其他作用。",
+    "explanation": "內壓作用在與管軸垂直的封端投影面上，所以推力等於表壓乘面積。500 kPa 即 500 kN/m²，乘0.010 m²得到5.0 kN，作用向外。本題只求理想壓力荷載，實際支撐仍要看核准的拘束、試驗程序及其他作用。",
+    "optionExplanations": [
+      "截面面積或壓力單位少算一個十倍",
+      "此題壓力沒有只施於半面",
+      "不能把單一封端再乘兩個作用面",
+      "正確：壓力乘作用面積為5.0 kN"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DIPRA｜Thrust Restraint Design for Ductile Iron Pipe",
+        "url": "https://dipra.org/wp-content/uploads/2025/02/Thrust-Restraint-Design-for-Ductile-Iron-Pipe-English.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-684",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 684,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "給水管支承與止推",
+    "question": "想在不改材質、內徑與設計靜水壓的情況，將一支90°轉向彎頭改作45°轉向。題定只比較理想彎頭壓力推力的大小，不比較連續兩彎、固定架或空間位置。45°方案相對90°為何？",
+    "options": [
+      "約0.541倍",
+      "約0.707倍",
+      "約1.307倍",
+      "完全相同"
+    ],
+    "answer": 0,
+    "solution": "定壓和等內徑下，兩端的等大壓力力依不同方向合成，合力為2PA×sin(轉向角一半)。故新舊比為sin22.5°除以sin45°，約0.541。這只是單一等徑彎頭的靜水推力比，不可推成整個管段每處支撐力皆按同比縮放。",
+    "explanation": "定壓和等內徑下，兩端的等大壓力力依不同方向合成，合力為2PA×sin(轉向角一半)。故新舊比為sin22.5°除以sin45°，約0.541。這只是單一等徑彎頭的靜水推力比，不可推成整個管段每處支撐力皆按同比縮放。",
+    "optionExplanations": [
+      "正確：符合相同PA下兩個半角正弦的比",
+      "少考慮45°方案的半角22.5°",
+      "很可能誤將正弦取其他互補角或倒置",
+      "內壓及管徑相同，轉角仍影響向量合力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DIPRA｜Thrust Restraint Design for Ductile Iron Pipe",
+        "url": "https://dipra.org/wp-content/uploads/2025/02/Thrust-Restraint-Design-for-Ductile-Iron-Pipe-English.pdf#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-685",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 685,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "給水管支承與止推",
+    "question": "CPVC架空熱水幹管設計以轉折段吸收熱伸縮，導向支架保留管長方向行程。現場想在轉折附近追加夾死式固定點以消除肉眼可見的運轉變位。何者較合理？",
+    "options": [
+      "固定點越多，熱膨脹一定全部轉成安全的自由伸長",
+      "先核變更是否阻止原核准位移路徑並增加彎頭或接頭作用；不能僅因看得見變位就鎖死",
+      "任何塑管都不因升溫改變長度",
+      "只要彎頭公稱尺寸沒變，支承修改不影響接頭"
+    ],
+    "answer": 1,
+    "solution": "轉折段受控位移可能正是設計用以吸收熱伸縮的機制。新增固定點改變自由長度、變位形狀及反力，可能轉移到管件和錨點。應比對原核准的固定、導向與柔性段配置，再由適任者確認變更。",
+    "explanation": "轉折段受控位移可能正是設計用以吸收熱伸縮的機制。新增固定點改變自由長度、變位形狀及反力，可能轉移到管件和錨點。應比對原核准的固定、導向與柔性段配置，再由適任者確認變更。",
+    "optionExplanations": [
+      "固定限制自由伸長，並不會自動安全",
+      "正確：在工作溫差下驗證原伸縮路徑及新受力",
+      "塑膠管同樣具有熱膨脹",
+      "支承位置改變時荷載路徑也會改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PPFA｜CPVC Installation Handbook，Thermal Expansion",
+        "url": "https://www.ppfahome.org/resource/resmgr/pdf/ppfa_cpvc_installation_handb.pdf#page=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-686",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 686,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "給水管水壓查驗",
+    "question": "新PE壓力管水壓試驗的核准程序將初期管壁膨脹與正式驗收分為兩階段；工班在初期穩定期間就看到為維持試驗壓力有補水量，欲直接拿它套進正式驗收判定。何者合理？",
+    "options": [
+      "任何補水一律均等於地面某處外漏量",
+      "初期補水就證明正式驗收必合格",
+      "遵守規定階段和判據；初期材料變形可吸收補水，不能把它直接當正式漏水量",
+      "改任何材質的單一讀值規則即可得到同一結果"
+    ],
+    "answer": 2,
+    "solution": "PE管壁在初期受壓可能會逐步膨脹，管內可容體積隨時間改變，即便沒有漏點亦可能有補水需求。核准程序分階段就是把這種反應與正式判據區別；應確認溫度、排氣與時間後按適用程序解讀，不擅自換算。",
+    "explanation": "PE管壁在初期受壓可能會逐步膨脹，管內可容體積隨時間改變，即便沒有漏點亦可能有補水需求。核准程序分階段就是把這種反應與正式判據區別；應確認溫度、排氣與時間後按適用程序解讀，不擅自換算。",
+    "optionExplanations": [
+      "忽略管內容積可因材料變形而增大",
+      "有補水並不能證明接合一定合格",
+      "正確：能區分材料反應與正式試驗結果",
+      "不同材質的變形機理不必相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Plastics Pipe Institute｜Universal Hydrostatic Field Test Procedure，Guidance and Checklists",
+        "url": "https://plasticpipe.org/common/Uploaded%20files/Technical/PPI-TN-46.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-687",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 687,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "給水管水壓查驗",
+    "question": "以核准水壓法試驗一段設有上升後再下降的給水管。自低端進水，剛見低位排水口連續出水，最高處無任何已確認排氣記錄。下一步較合理？",
+    "options": [
+      "先按核准方法確認各局部高點及盲端已排氣，再進行正式試驗",
+      "低位流出清水就是全線無氣證明",
+      "提高試驗壓力把未知空氣永久壓消",
+      "最高點留氣可當作其他區的水壓測量工具"
+    ],
+    "answer": 0,
+    "solution": "氣體較易聚留在局部高點及不利流通的盲端，即使低處已看到連續水流也未必已排完。殘留可壓縮氣體能影響試驗反應及安全；應按核准程序逐一確認必要排氣位置，不以未核准的加壓替代排氣。",
+    "explanation": "氣體較易聚留在局部高點及不利流通的盲端，即使低處已看到連續水流也未必已排完。殘留可壓縮氣體能影響試驗反應及安全；應按核准程序逐一確認必要排氣位置，不以未核准的加壓替代排氣。",
+    "optionExplanations": [
+      "正確：掌握高點與盲端才可管理殘氣",
+      "低處出水只說明該路徑有水",
+      "壓縮不會排走封閉管內氣體",
+      "未知氣團不等於有校準的量測手段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Plastics Pipe Institute｜Universal Hydrostatic Field Test Procedure，Guidance and Checklists",
+        "url": "https://plasticpipe.org/common/Uploaded%20files/Technical/PPI-TN-46.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-688",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 688,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "熱水設備與管路配合",
+    "question": "一座新住家的儲水式熱水設備加裝了只能單向通過的防回流裝置。關閉所有用水端時，熱水器每次從冷升溫後近端壓力上升。排除調壓器故障前，何者是應優先核對的設計條件之一？",
+    "options": [
+      "安裝單向裝置後已沒有壓力途徑，不必再查",
+      "核對單向裝置下游是否按設計設有合格熱膨脹容納裝置，以及能否接通封閉水側",
+      "把安全洩壓口長期封住，否則無法量到真實壓力",
+      "將膨脹裝置移到無法與熱膨脹水連通的上游，功能不變"
+    ],
+    "answer": 1,
+    "solution": "單向裝置使升溫膨脹的水無法往上游回推。所有末端又關閉時，受限水體的壓力可能上升；應確認同一封閉區有核准的體積容納方案，並保留原安全洩壓功能。這不是用單一觀察排除所有其他壓力原因。",
+    "explanation": "單向裝置使升溫膨脹的水無法往上游回推。所有末端又關閉時，受限水體的壓力可能上升；應確認同一封閉區有核准的體積容納方案，並保留原安全洩壓功能。這不是用單一觀察排除所有其他壓力原因。",
+    "optionExplanations": [
+      "單向止回正可能形成封閉區",
+      "正確：膨脹容納須與被封閉水體有實際連通",
+      "堵塞安全洩壓會失去保護，非診斷方式",
+      "單向隔離的上游無法吸收下游膨脹水量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Watts｜Thermal Expansion in Potable Water Systems",
+        "url": "https://www.watts.com/resources/references-tools/thermal-expansion"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-689",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 689,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "坡屋面瓦材施工",
+    "question": "瀝青瓦屋簷採原廠起始條，工班把工廠預塗的黏著帶放在遠離屋簷外緣的一側。承包商說瓦片還有釘子，方向無關。何者適當？",
+    "options": [
+      "自由邊只靠自重，不需要啟用核准黏著帶",
+      "檢查指定方向及膠帶位置，按核准方式修正使首道瓦靠外緣獲得黏結",
+      "向上多排同樣的起始條即可補足簷線黏著缺口",
+      "只要釘數相同即可視同起始條方向正確"
+    ],
+    "answer": 1,
+    "solution": "起始條上的預設黏著帶是為了幫助固定第一排瓦的易掀邊緣，並非隨意放在任何一側的多餘材料。若帶子沒有位在指定接觸線，第一道瓦即使已釘牢也未必有預期的邊緣黏結；應依系統說明查驗方向。",
+    "explanation": "起始條上的預設黏著帶是為了幫助固定第一排瓦的易掀邊緣，並非隨意放在任何一側的多餘材料。若帶子沒有位在指定接觸線，第一道瓦即使已釘牢也未必有預期的邊緣黏結；應依系統說明查驗方向。",
+    "optionExplanations": [
+      "自重不能替代核准邊緣抗掀措施",
+      "正確：可恢復黏著帶與首道瓦自由邊的預定關係",
+      "疊在上方不會令簷邊重新黏妥",
+      "釘的數量與膠帶作用位置是不同條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "GAF｜Pro-Start Starter Strip Shingles",
+        "url": "https://www.gaf.com/en-us/roofing-materials/residential-roofing-materials/starter-strip-shingles/pro-start-starter-strip-shingles"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-690",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 690,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "坡屋面瓦材施工",
+    "question": "釘槍調整不當後，某坡屋面瀝青瓦樣段多支釘頭已切穿或深陷胎材。合規釘數已達到，釘距也正確。需要處理嗎？",
+    "options": [
+      "仍須修正釘入深度及依核准方式修復已損瓦片，釘數不能取代釘頭對瓦的有效夾持",
+      "只要釘尖穿入基板足夠深，不必看瓦是否被切破",
+      "將有缺陷的釘再往內打平即可恢復",
+      "多鋪一層未固定的瓦覆蓋，原有固定力自然恢復"
+    ],
+    "answer": 0,
+    "solution": "屋面用釘須同時在基板中有合適的有效固定，且釘頭正常夾持瓦片。過驅可能讓釘頭割穿被固定材料，減少荷載由瓦傳到釘的能力。數量與位置合適但穿破瓦材的樣段仍應依核准程序處理。",
+    "explanation": "屋面用釘須同時在基板中有合適的有效固定，且釘頭正常夾持瓦片。過驅可能讓釘頭割穿被固定材料，減少荷載由瓦傳到釘的能力。數量與位置合適但穿破瓦材的樣段仍應依核准程序處理。",
+    "optionExplanations": [
+      "正確：兼顧釘與木基板及釘頭與瓦片的兩個連結",
+      "基板咬合尚在不代表瓦沒從釘頭周圍破損",
+      "加深可能進一步損害瓦材",
+      "未固定覆蓋物不會恢復下層的夾持能力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Owens Corning｜How to Nail Roofing Shingles",
+        "url": "https://www.owenscorning.com/en-us/roofing/blog/how-to-nail-roofing-shingles"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-691",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 691,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "坡屋面瓦材施工",
+    "question": "某坡屋面的斜坡長4.20 m。忽略屋脊簷端另件，題定整個坡長以每道瀝青瓦最大外露長度145 mm依序覆蓋，且不能用分數道數。若按此模型至少要幾道？",
+    "options": [
+      "28道",
+      "29道",
+      "30道",
+      "35道"
+    ],
+    "answer": 1,
+    "solution": "要計的是每道沿坡覆蓋新增部分，不是單片包含搭接部分的全長。將4.20 m換成4,200 mm；4,200÷145約28.97。28道只覆4,060 mm，不夠；29道最大可覆4,205 mm，是最少整數道數。",
+    "explanation": "要計的是每道沿坡覆蓋新增部分，不是單片包含搭接部分的全長。將4.20 m換成4,200 mm；4,200÷145約28.97。28道只覆4,060 mm，不夠；29道最大可覆4,205 mm，是最少整數道數。",
+    "optionExplanations": [
+      "28道最多4,060 mm，不足",
+      "正確：29道可覆4,205 mm，符合題定上限",
+      "30道也足夠但不是最少",
+      "非由題定坡長與每道外露進距計得最少值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Owens Corning｜Duration Shingles Installation，Exposure and Closed-Cut Valley",
+        "url": "https://www.owenscorning.com/en-us/roofing/install-instructions/duration-series"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-692",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 692,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "坡屋面瓦材施工",
+    "question": "新瀝青瓦採核准的閉切谷做法，詳圖對中線兩側有專門的禁打釘區，非本題要判斷其數值。試作的上覆瓦邊近斜谷中線，工班擬在集中流水帶加釘固定。如何決定？",
+    "options": [
+      "容易集中流水就更應在谷底任意加釘",
+      "多刷外表塗料可令所有新增釘孔自動適法",
+      "應核對斜谷各構造的固定位置與避釘範圍，不把一般屋面釘法直接延伸到流水帶",
+      "只要試作一天無下雨即可驗收"
+    ],
+    "answer": 2,
+    "solution": "斜谷匯集兩面屋頂的水，系統的連接、切邊及固定位置有專用配置。將一般區的打釘方式延伸至禁釘區，可能在水流最集中的位置新增穿透點；應按核准的閉切谷佈置處理而非靠臨時補刷。",
+    "explanation": "斜谷匯集兩面屋頂的水，系統的連接、切邊及固定位置有專用配置。將一般區的打釘方式延伸至禁釘區，可能在水流最集中的位置新增穿透點；應按核准的閉切谷佈置處理而非靠臨時補刷。",
+    "optionExplanations": [
+      "流水集中反而使不當穿孔的後果更大",
+      "塗層不能任意替代核准構造",
+      "正確：依相同屋面系統的斜谷詳圖查核",
+      "沒有降雨不是排水細部符合的證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Owens Corning｜Duration Shingles Installation，Exposure and Closed-Cut Valley",
+        "url": "https://www.owenscorning.com/en-us/roofing/install-instructions/duration-series"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-693",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 693,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶瓦與混凝土瓦安裝",
+    "question": "坡屋面的陶瓦釘在水平掛瓦條上；核准系統設有瓦下排水面，指定掛瓦條下保留連通通道。驗收發現水平條連續緊貼於下層面且跨過水路，無其他下排措施。何者合理？",
+    "options": [
+      "修正掛瓦條下的通道連續性，確認偶發進到瓦下的水可順坡出去",
+      "因瓦面負責全部排水，瓦下通道可任意阻斷",
+      "把水平條刷成較深顏色即可導流",
+      "在瓦下最低點再加不透水擋條以阻止出水"
+    ],
+    "answer": 0,
+    "solution": "斜瓦主要把水往下排，但題定系統還假設瓦下能把偶入的水排掉。水平掛瓦條若橫跨且緊貼這個排水面，可能形成串聯阻隔、積水或延遲乾燥。需依核准構法恢復跨條排水能力，不只看瓦外表。",
+    "explanation": "斜瓦主要把水往下排，但題定系統還假設瓦下能把偶入的水排掉。水平掛瓦條若橫跨且緊貼這個排水面，可能形成串聯阻隔、積水或延遲乾燥。需依核准構法恢復跨條排水能力，不只看瓦外表。",
+    "optionExplanations": [
+      "正確：恢復完整的第二道順坡水路",
+      "忽略核准系統的瓦下管理功能",
+      "顏色不影響斷面是否連通",
+      "增設擋條會進一步切斷所需出口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tile Roofing Industry Alliance｜Concrete and Clay Roof Tile Installation，Battens and Drainage",
+        "url": "https://tileroofing.org/wp-content/uploads/TRI-Alliance-2024-Guide%E2%80%94IAPMO-082724-digital.pdf#page=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-694",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 694,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "陶瓦與混凝土瓦安裝",
+    "question": "混凝土瓦專案題定瓦長420 mm、相鄰上下排最小頭搭90 mm；簡化為同尺寸直順排，忽略簷口和屋脊特別構造。若量到沿坡掛瓦條距 335 mm，應如何判斷？",
+    "options": [
+      "頭搭95 mm，合格",
+      "頭搭90 mm，恰好合格",
+      "頭搭335 mm，遠超規定",
+      "頭搭85 mm，差5 mm"
+    ],
+    "answer": 3,
+    "solution": "每排沿坡推進量等於瓦長減去與上一排的長向重疊。給定掛瓦條距是實際進距，故頭搭420減335為85 mm，低於題設90 mm共5 mm。要滿足頭搭不小於90，其他條件不變時標準進距不可大於330 mm。",
+    "explanation": "每排沿坡推進量等於瓦長減去與上一排的長向重疊。給定掛瓦條距是實際進距，故頭搭420減335為85 mm，低於題設90 mm共5 mm。要滿足頭搭不小於90，其他條件不變時標準進距不可大於330 mm。",
+    "optionExplanations": [
+      "把重疊減法方向或長度取錯",
+      "335 mm進距並非得到90 mm",
+      "335 mm是排距而非頭搭",
+      "正確：85 mm並少於設計最低5 mm"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tile Roofing Industry Alliance｜Concrete and Clay Roof Tile，Definition of Headlap",
+        "url": "https://www.tileroofing.org/uploads/1/4/9/0/149044128/florida-high-wind-tile-installation-manual-6th-edition-092020.pdf#page=55"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-695",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 695,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "排水鑄鐵管安裝",
+    "question": "同一棟有標準型與加強型無承口鑄鐵管箍，各有不同的核准夾箍鎖緊值。工班用同一扭力設定鎖完所有管箍，外觀均緊貼。下列何者正確？",
+    "options": [
+      "外捲帶均平整，故可不核扭力",
+      "一律用兩者中較大的設定，可保證每種管箍都不受損",
+      "按各管箍型號和設備校驗資料查證其扭力與指定鎖法，不以外觀替代",
+      "用一般扳手再扳到不能動，即等於所有核准值"
+    ],
+    "answer": 2,
+    "solution": "無承口管箍的密封性能涉及橡膠墊與束帶的壓縮。型號不同，指定力矩及鎖法可能不同；過鬆或過緊都不能單由束帶看起來貼合排除。應追溯型號並用校準工具及核准程序確認，而非把所有件當同一設定。",
+    "explanation": "無承口管箍的密封性能涉及橡膠墊與束帶的壓縮。型號不同，指定力矩及鎖法可能不同；過鬆或過緊都不能單由束帶看起來貼合排除。應追溯型號並用校準工具及核准程序確認，而非把所有件當同一設定。",
+    "optionExplanations": [
+      "外觀不量出束帶的鎖緊程度",
+      "較高設定可能超過某些產品的允許條件",
+      "正確：實際型號與相應程序才是查驗控制量",
+      "徒手上緊程度不能當可追溯扭矩"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Charlotte Pipe｜3 Features of Standard No-Hub Couplings，Installation Torque",
+        "url": "https://www.charlottepipe.com/articles/cispi-310-a-guide-to-no-hub-cast-iron-connections"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-696",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 696,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "排水鑄鐵管安裝",
+    "question": "切換兩段無承口排水鑄鐵管之間的安裝安排：新夾箍能按規格連接管端；工班打算先撤除已核准的獨立立管支承，理由是接頭也自帶金屬束帶。如何判斷？",
+    "options": [
+      "接頭能密封和管段能承擔自重是兩項要求；應按設計保留或驗證新的獨立支承",
+      "束帶是金屬，必可取代所有立管支承",
+      "本段只有重力排放，自重不會沿立管累加到支點",
+      "加強型束帶會令每層管段的自動重力抵銷"
+    ],
+    "answer": 0,
+    "solution": "管箍把無承口管連接起來，但產品適用於排水接合不代表它同時提供樓層之間所需的重力支承。立管與管件的重量仍需經核准支承傳到建物；改動時需完整檢查反力承接及位移，不應只從金屬束帶外觀推斷。",
+    "explanation": "管箍把無承口管連接起來，但產品適用於排水接合不代表它同時提供樓層之間所需的重力支承。立管與管件的重量仍需經核准支承傳到建物；改動時需完整檢查反力承接及位移，不應只從金屬束帶外觀推斷。",
+    "optionExplanations": [
+      "正確：明確區分接合密封和承重路徑",
+      "金屬材料不等於這件產品有立管支承額定",
+      "重力流型態不會消除實物的自重",
+      "加強夾持不能抵銷向下作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Charlotte Pipe｜Cast Iron Technical Manual，Vertical Components and Riser Clamps",
+        "url": "https://www.charlottepipe.com/uploads/documents/technical/TM-CI.pdf#page=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-697",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 697,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "排水可維修施工",
+    "question": "清理口位於一處既有機房，軸向工具直線操作距離須達 450 mm，合約已有核准維修淨距。清理口蓋至未裝風管前的障礙邊原留 520 mm；風管保溫成品向這段空間再凸 95 mm。按題設簡化，此處完工後如何判斷？",
+    "options": [
+      "有615 mm，符合",
+      "還有520 mm，風管保溫不算障礙",
+      "有425 mm，少25 mm",
+      "有355 mm，少95 mm"
+    ],
+    "answer": 2,
+    "solution": "維修空間用清理口蓋至完工後最近障礙物之間的有效直線長度。520減95等於425 mm，比題設450 mm少25 mm。即使能把頭和手伸到蓋，也不代表有送入剛性操作工具的距離，須按完工斷面查核。",
+    "explanation": "維修空間用清理口蓋至完工後最近障礙物之間的有效直線長度。520減95等於425 mm，比題設450 mm少25 mm。即使能把頭和手伸到蓋，也不代表有送入剛性操作工具的距離，須按完工斷面查核。",
+    "optionExplanations": [
+      "把障礙凸出量加到可用空間",
+      "完工保溫是實際工具障礙",
+      "正確：425 mm且差25 mm為正確比較",
+      "不是以450直接扣風管凸出，原有淨距是520"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IAPMO｜Uniform Codes Spotlight，Cleanout Clearance",
+        "url": "https://forms.iapmo.org/email_marketing/codespotlight/2021/Mar25.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-698",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 698,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "供水衛生界面",
+    "question": "新設清洗水槽以核准的自由出流空氣間隙供水。出口底標高1.160 m，水槽可能溢出的邊緣標高1.120 m，正常水位1.080 m；本題只問有效垂直間隙，不討論適用的最低值。量值多少？",
+    "options": [
+      "80 mm",
+      "40 mm",
+      "120 mm",
+      "0 mm"
+    ],
+    "answer": 1,
+    "solution": "空氣間隙應量自供水出水口最低處，到承水器可能漫溢的邊緣；正常水面可能在阻塞或高入流時升高，不能當上限。依給定標高作差1.160減1.120等於0.040 m，也就是40 mm，實際門檻須按適用規範另核。",
+    "explanation": "空氣間隙應量自供水出水口最低處，到承水器可能漫溢的邊緣；正常水面可能在阻塞或高入流時升高，不能當上限。依給定標高作差1.160減1.120等於0.040 m，也就是40 mm，實際門檻須按適用規範另核。",
+    "optionExplanations": [
+      "誤以使用中正常水位作參考",
+      "正確：由供水出口底到溢流邊的垂直距離為40 mm",
+      "把不相干的標高清差相加",
+      "題給出口比溢流邊高，並非已接觸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. EPA｜Cross-Connection Control Manual，Air Gap and Flood-Level Rim",
+        "url": "https://19january2021snapshot.epa.gov/sites/static/files/2015-09/documents/epa816r03002_0.pdf#page=48"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-699",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 699,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "供水衛生界面",
+    "question": "一處非飲用水設備正壓可能高於附近給水壓力，設計要求防止回壓進給水系統。承包商提議採只有防背虹吸資格的裝置。何者最恰當？",
+    "options": [
+      "只要有「防逆流」字樣，即能涵蓋所有工作狀態",
+      "回壓及背虹吸在設計上永遠是同一種壓力變化",
+      "用多處快速關閉閥取代核准防回流，不必審查",
+      "按實際可能的回壓及題定危害選有相應用途的核准措施，不能拿偶可防虹吸作保證"
+    ],
+    "answer": 3,
+    "solution": "背虹吸通常由供水側壓力下降引起，回壓則可能是下游壓力高於供水側。只取得其中一種機制的適用證明，不能無條件使用於另一種邊界；方案應按實際壓力情境和保護要求檢核並依核准資料安裝。",
+    "explanation": "背虹吸通常由供水側壓力下降引起，回壓則可能是下游壓力高於供水側。只取得其中一種機制的適用證明，不能無條件使用於另一種邊界；方案應按實際壓力情境和保護要求檢核並依核准資料安裝。",
+    "optionExplanations": [
+      "一般名稱不能取代有效用途證明",
+      "兩種狀態的壓力差起因不同",
+      "快速關閉不必然等於核准逆流保護",
+      "正確：依實際回壓與危害選有相應保護的方案"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. EPA｜Cross-Connection Control Best Practices Guide",
+        "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=2000ZZB8.TXT"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-700",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 700,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "排水可維修施工",
+    "question": "水平重力排水支管完工後，起點與終點的高程符合指定平均落差，但中間剖面因吊點間下垂形成一段回升。試水可見回升前側停水。哪項較合理？",
+    "options": [
+      "只檢視首末兩點就足以確認全段可排水",
+      "加大同支路通氣量，讓管子當下自動變直",
+      "量查沿線標高與吊點，按核准工法消除局部逆坡，不能只用平均坡度",
+      "改用不同色吊架便能消除局部積水"
+    ],
+    "answer": 2,
+    "solution": "端點高程只決定全段的淨落差；管材變形或吊點位置偏差可造成中間凹低及後續逆坡。排水依局部管底形狀流動，逆坡前可能殘留水與沉積，故要逐段量查並修正支承與實際坡度。",
+    "explanation": "端點高程只決定全段的淨落差；管材變形或吊點位置偏差可造成中間凹低及後續逆坡。排水依局部管底形狀流動，逆坡前可能殘留水與沉積，故要逐段量查並修正支承與實際坡度。",
+    "optionExplanations": [
+      "平均端差不能排除管線中間逆坡",
+      "通氣無法直接調整管底標高",
+      "正確：直接處理幾何和支承條件後可複查",
+      "顏色不能改變受力或標高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IAPMO｜Uniform Codes Spotlight，Obstructions in Drainage and Venting Systems",
+        "url": "https://forms.iapmo.org/email_marketing/codespotlight/2022/July21.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-701",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 701,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬屋面安裝",
+    "question": "同一批直立鎖縫金屬屋面板放在平整平台檢視時平順，裝後在下方檁條線附近反覆見條紋狀板面波浪。接縫未見破裂，現象遇斜光更顯眼。哪項調查最能直接判斷這類變形？",
+    "options": [
+      "僅用一張斜光照片認定整批必不防水",
+      "先把所有板面塗深一階，便視同問題消失",
+      "把立縫封住不通風，以阻止波浪形成",
+      "比較安裝前後的板形、檁條共面與固定工序，另行查必要的防雨和功能"
+    ],
+    "answer": 3,
+    "solution": "金屬板平面波浪可能來自板料初應力，也可能受基面起伏、過度拘束或施工操作誘發。題目已有安裝前平順和安裝後沿支點線的線索，宜核對這些條件；可見波浪本身不能直接證明漏水，也不能反證功能全部合格。",
+    "explanation": "金屬板平面波浪可能來自板料初應力，也可能受基面起伏、過度拘束或施工操作誘發。題目已有安裝前平順和安裝後沿支點線的線索，宜核對這些條件；可見波浪本身不能直接證明漏水，也不能反證功能全部合格。",
+    "optionExplanations": [
+      "斜光可放大外觀，但未試水",
+      "改色只改變觀看，不查基面或拘束",
+      "立縫密封和屋面波浪成因不能互代",
+      "正確：能追查安裝變數，並分開評估外觀和機能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal Construction Association｜Oil Canning in Metal Roof and Metal Wall Systems",
+        "url": "https://www.metalconstruction.org/view/download.php/online-education/education-materials/other-educational-files/oil-canning-in-metal-roof-and-metal-wall-systems#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-702",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 702,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬屋面安裝",
+    "question": "一種立縫金屬屋面配套把密封材置於指定位置與用量。試作時工班為「更防水」加大膠量，收邊機通過後，現有立縫在扣件位置反覆鼓起。何者較合理？",
+    "options": [
+      "多加膠一定增加咬合強度，無須查驗",
+      "檢查密封材位置及用量；封閉咬合時過量材有可能擠壓成形，應回到核准試作程序",
+      "把波浪全部歸因於地震，無需比對施工",
+      "只加大機器夾力，完全不核膠量或扣件位置"
+    ],
+    "answer": 1,
+    "solution": "扣件位置的縫斷面空間可能較侷限。過量密封材在咬合被擠壓，會形成局部壓力並使縫口鼓脹，並非越多越好。應比較原廠規定的施用量、位置與試作斷面，再重驗鎖合與密封狀態。",
+    "explanation": "扣件位置的縫斷面空間可能較侷限。過量密封材在咬合被擠壓，會形成局部壓力並使縫口鼓脹，並非越多越好。應比較原廠規定的施用量、位置與試作斷面，再重驗鎖合與密封狀態。",
+    "optionExplanations": [
+      "增加用量可能妨礙斷面成形",
+      "正確：直接驗證受限縫道中的材料與成形條件",
+      "題設與施工變更時間相關，不能無證歸因他因",
+      "增力不會修正錯誤施料且可能傷縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal Construction Association｜Roof Seaming Best Practices Guide",
+        "url": "https://metalconstruction.org/index.php/online-education/roof-seaming-best-practices-guide---published-082015"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-703",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 703,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬屋面材料配套",
+    "question": "臨建坡屋面採外露式固定浪板，沿海專案已核准屋面基材、扣件覆層及彈性墊圈。供應商只提同螺紋尺寸的一般螺絲，未提出耐蝕或防水墊資料。選料何者較妥？",
+    "options": [
+      "以螺紋尺寸直接判定可替代",
+      "只要螺絲夠長，即使沒有密封墊也合格",
+      "應查扣件與金屬板接觸相容、暴露耐久及穿孔密封，並核原設計固定能力",
+      "將外露扣件改成任意同色室內木螺絲即可"
+    ],
+    "answer": 2,
+    "solution": "這類固定件同時要抵住設計作用，並在屋面穿孔提供耐候密封。沿海環境又增加材料腐蝕相容性要求；螺紋對得上只是一個幾何條件，不能代替覆層、墊圈與承載證明，故須按系統核准配套。",
+    "explanation": "這類固定件同時要抵住設計作用，並在屋面穿孔提供耐候密封。沿海環境又增加材料腐蝕相容性要求；螺紋對得上只是一個幾何條件，不能代替覆層、墊圈與承載證明，故須按系統核准配套。",
+    "optionExplanations": [
+      "尺寸不證明耐候或傳力",
+      "長度與穿孔密封是獨立要求",
+      "正確：涵蓋固定、耐蝕與水密三個不同功能",
+      "顏色及室內用途不足以代表室外服役"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Metal Construction Association｜Fastener Compatibility with Profiled Metal Roof and Wall Panels",
+        "url": "https://www.metalconstruction.org/index.php/online-education/fastener-compatibility-with-profiled-metal-roof-and-wall-panels"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-704",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 704,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬屋面材料配套",
+    "question": "新鋅屋面沒有與銅板直接相接；但上方銅包板的落水由槽口導向鋅板中段。為何有必要核對雨水路徑與材料配合？",
+    "options": [
+      "不接觸本體仍可能有銅材流出物到鋅面，應依相容性資料避免此下游逕流路徑",
+      "只有銅片直接用螺絲與鋅片相接才可能有任何影響",
+      "鋅材面積越大，銅材雨水必可增加其保護效果",
+      "改為同色面即可無條件引銅板逕流到鋅面"
+    ],
+    "answer": 0,
+    "solution": "屋面材料相容性不只要檢查兩片金屬是否碰面。由上游材料帶下的水及其溶出物會到達另一金屬表面，可能使鋅材局部劣化。本題應把銅板逕流水路納入檢查，安排獨立排放或其他核准材料與詳圖。",
+    "explanation": "屋面材料相容性不只要檢查兩片金屬是否碰面。由上游材料帶下的水及其溶出物會到達另一金屬表面，可能使鋅材局部劣化。本題應把銅板逕流水路納入檢查，安排獨立排放或其他核准材料與詳圖。",
+    "optionExplanations": [
+      "正確：考慮溶出物和上、下游位置",
+      "忽略上游材料經雨水輸送的路徑",
+      "面積大不能證明材料相容",
+      "色澤與化學接觸條件並無必然關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VMZINC｜Compatibility，Run-off and Metals",
+        "url": "https://tst.vmzinc.com/en-AU/Technical-support/General-technical-recommendations/Compatibility"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-705",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 705,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬屋面材料配套",
+    "question": "某鋅板屋面原指定背面覆有核准保護層的板材，因組合是不可假定背面充分通風的做法。供貨改提外表色紋相同但未有指定背覆層證明的品項。何者較合理？",
+    "options": [
+      "正面顏色相同就代表上下兩面保護條件相同",
+      "先以施工照片美觀度決定，背面永遠不用查",
+      "在未驗證前不視為等效；核對背面暫濕、養護與乾燥途徑及適用組合",
+      "將全部內外細部氣密封死以消除水氣，不須其他分析"
+    ],
+    "answer": 2,
+    "solution": "正面外觀相同並不證明背面塗層、適用基材或水氣條件相同。若原系統背面不靠充分通風，又經批准採相應產品，改料時應確認核准表面保護和潮氣控制條件，避免以色樣替代濕熱與耐久相容檢查。",
+    "explanation": "正面外觀相同並不證明背面塗層、適用基材或水氣條件相同。若原系統背面不靠充分通風，又經批准採相應產品，改料時應確認核准表面保護和潮氣控制條件，避免以色樣替代濕熱與耐久相容檢查。",
+    "optionExplanations": [
+      "看得到的外表不能證明另一側本體",
+      "背面潮濕及乾燥對鋅構造依舊重要",
+      "正確：以原組合的背面暴露條件對照候選材料",
+      "封死可能影響原乾燥策略，不可自行假定合理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VMZINC｜Roof & Wall Build-ups",
+        "url": "https://www.vmzinc.com/en-gb/technical-support/general-technical-recommendations/roof-and-wall-build-ups"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-706",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 706,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "金屬屋面材料配套",
+    "question": "某金屬屋面的防水屋脊飾件每件名義長2.00 m。核准估算模型為首件可用全長，其後每件與前件搭接0.15 m；屋脊22.00 m，不計損耗及端頭。最少要幾件？",
+    "options": [
+      "11件",
+      "12件",
+      "13件",
+      "15件"
+    ],
+    "answer": 1,
+    "solution": "首件貢獻2.00 m，後續每件有效增量為1.85 m。11件接成的長度為20.50 m，12件為22.35 m，剛超過要求；因此至少12件。不可用總長除名義單件長後忽略搭接，也不可把最前端另扣一次未發生的搭接。",
+    "explanation": "首件貢獻2.00 m，後續每件有效增量為1.85 m。11件接成的長度為20.50 m，12件為22.35 m，剛超過要求；因此至少12件。不可用總長除名義單件長後忽略搭接，也不可把最前端另扣一次未發生的搭接。",
+    "optionExplanations": [
+      "11件的實際增量不足22 m",
+      "正確：12件提供22.35 m，是達標最少件數",
+      "可達要求但多出一件而非最少",
+      "並非依題定搭接等差累積得到的最少值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MBCI｜Retro-R Metal Roofing Manual，Die-Formed Ridge Cap and Side Laps",
+        "url": "https://www.mbci.com/wp-content/uploads/Widen%20Assets/Manuals/RetroR-Manual.pdf#page=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-707",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 707,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋面維護通道",
+    "question": "新EPDM屋面原以分隔式保護步道墊供維修動線。設計指定墊與墊之間保留讓水通過的間隙。工班為讓腳感一致，把墊塊整排緊靠並把間隙填膠；維修路線將橫過原排水方向。何者合理？",
+    "options": [
+      "填得越密即可把步道墊兼作屋面排水坡",
+      "將所有間隙封死可確保原排水路徑不變",
+      "依核准間隔恢復水路，並確認維護動線仍由相容保護墊支援",
+      "用靠近入口的單一墊目視乾燥即可排除下游積水"
+    ],
+    "answer": 2,
+    "solution": "維修墊保護屋面膜免於反覆踩踏，並不是把流往落水口的水封死的構造。橫跨排水方向的滿貼帶可能變成阻水帶；應按核准方案保持跨越間隙並查實地高程與水路，使維護保護與屋面排水同時成立。",
+    "explanation": "維修墊保護屋面膜免於反覆踩踏，並不是把流往落水口的水封死的構造。橫跨排水方向的滿貼帶可能變成阻水帶；應按核准方案保持跨越間隙並查實地高程與水路，使維護保護與屋面排水同時成立。",
+    "optionExplanations": [
+      "填縫沒有形成屋面基材的設計坡度",
+      "密封間隙正會中斷跨帶通水",
+      "正確：兩項功能需同時滿足，不以其一取代另一",
+      "單點狀態不能推論水流跨越整條墊帶"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Elevate｜RubberGard QuickSeam Walkway Pads，Spacing for Drainage",
+        "url": "https://dev.holcimelevate.com/content/dam/elevateemea/documents/en/roofing/rubbergard-epdm/tis/quickseam-accessories/rg-lit-tis-en-2-quickseam-qs-walkway-pad.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-708",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 708,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋面落水口安裝",
+    "question": "某低坡屋面指定使用帶夾環的落水斗，使防水膜依核准細部壓封於斗座。拆開保護件發現夾環缺少，工班辯稱從膜上倒水，所有水都順斗排下且流量正常。何者是有關水密的較妥當認定？",
+    "options": [
+      "流量正常只證明有集中排水；應補驗膜與斗座的夾持封接及其設計構成",
+      "水流到斗內即代表接口必然同時水密",
+      "只要另有緊急溢流，主落水斗可無須膜封接",
+      "優先換成更大口徑，因為口徑足夠就不需要夾膜"
+    ],
+    "answer": 0,
+    "solution": "正常流入落水口屬表面排水功能，不保證膜末端與斗座間沒有繞流到防水層下。缺少題定壓封元件時，應依核准斗座細部核查環件、膜定位及配套密封，合規恢復後再驗，不以單次通水代替界面查驗。",
+    "explanation": "正常流入落水口屬表面排水功能，不保證膜末端與斗座間沒有繞流到防水層下。缺少題定壓封元件時，應依核准斗座細部核查環件、膜定位及配套密封，合規恢復後再驗，不以單次通水代替界面查驗。",
+    "optionExplanations": [
+      "正確：區分流通能力和防水接合兩種要求",
+      "水走主出口不排除少量水沿接口入膜下",
+      "緊急溢流的存在不處理主斗封接",
+      "直徑主要影響流通，不能替代壓封"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Carlisle SynTec｜Roof Pre-Inspection Guide，Compression Drain Ring and Water Cut-Off",
+        "url": "https://www.carlislesyntec.com/Resources/Media/Blog-Landing-Page/TecTopics/2026/06/23/Pre-Inspection-Guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-710",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 710,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "行人環境｜淨通行帶",
+    "question": "一段人行道在兩固定邊界間總寬 4.10 m。尖峰時固定花臺占靠路側 0.70 m，候車隊伍占靠店側 1.10 m，兩占用帶不重疊。題定需留連續淨走道 2.40 m。只檢核該段寬度，結論為何？",
+    "options": [
+      "剩 3.40 m，合格",
+      "剩 3.00 m，合格",
+      "剩 2.30 m，不足 0.10 m",
+      "剩 4.10 m，合格"
+    ],
+    "answer": 2,
+    "solution": "淨寬以行人實際可連續利用的帶狀空間計，已知兩占用帶互不重疊，應各扣除一次。總寬 4.10 減 0.70 和 1.10 得到 2.30 m，比題定門檻少 0.10 m；圖面紅線總寬不是使用中淨寬。",
+    "explanation": "淨寬以行人實際可連續利用的帶狀空間計，已知兩占用帶互不重疊，應各扣除一次。總寬 4.10 減 0.70 和 1.10 得到 2.30 m，比題定門檻少 0.10 m；圖面紅線總寬不是使用中淨寬。",
+    "optionExplanations": [
+      "漏扣候車帶",
+      "漏扣固定花臺",
+      "正確：按兩項非重疊占用核算，並比同一寬度門檻",
+      "未計實際占用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國無障礙委員會：公共通行帶、臨時替代路徑及設施技術指引",
+        "url": "https://www.access-board.gov/prowag/technical.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-711",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 711,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "行人環境｜過街兩階段",
+    "question": "一條兩向道路的行人過街需求高。設計擬配置實體中央庇護島，題設兩段在不同安全窗口過街，島內可安全等待且已有無障礙連通。這種設計主要改變何項？",
+    "options": [
+      "讓行人可分段面對不同方向的車流，不必每次等兩向同時有可用空檔",
+      "讓走道變成可任意穿越的封閉無車區",
+      "一定縮短跨全部路幅本身的步行距離",
+      "允許取消實體等候空間，僅用車道中央標線即可"
+    ],
+    "answer": 0,
+    "solution": "安全庇護區給過街者在兩股交通之間停等的機會，可分階段判讀、降低需一次處理兩向車流的負擔。實際總步行時間仍包含待候，不能因為分段就推定總路程或候時一定減少。",
+    "explanation": "安全庇護區給過街者在兩股交通之間停等的機會，可分階段判讀、降低需一次處理兩向車流的負擔。實際總步行時間仍包含待候，不能因為分段就推定總路程或候時一定減少。",
+    "optionExplanations": [
+      "正確：描述中央庇護島的分段過街作用",
+      "島內隔離與整條路無車是不同狀態",
+      "分段不必然改變總道路寬度",
+      "標線不是題設可站立等候的庇護設計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：都市道路中央行人庇護島",
+        "url": "https://highways.dot.gov/safety/proven-safety-countermeasures/medians-and-pedestrian-refuge-islands-urban-and-suburban-areas"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-712",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 712,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "行人環境｜有效過街時間",
+    "question": "某校門口的評估要讓一組測試速度 0.85 m/s 的慢行者，從緣石起點走完 17 m，且要另留題設 3 秒的末端緩衝。假設期間速度固定、不可中途等待，且起步時段另計，這階段最少需多久？",
+    "options": [
+      "17 s",
+      "20 s",
+      "23 s",
+      "25.5 s"
+    ],
+    "answer": 2,
+    "solution": "先以距離除題設速度求實際移動時間：17÷0.85＝20 秒，再加專案指定 3 秒末端緩衝，共 23 秒。這只是題設的驗證方法；實務仍應依完整號誌、道路及適用規範選擇。",
+    "explanation": "先以距離除題設速度求實際移動時間：17÷0.85＝20 秒，再加專案指定 3 秒末端緩衝，共 23 秒。這只是題設的驗證方法；實務仍應依完整號誌、道路及適用規範選擇。",
+    "optionExplanations": [
+      "直接把距離數字當成秒",
+      "只有步行時間，漏掉末端緩衝",
+      "正確：固定速度下的行走時間加指定保留時間",
+      "與該組速度和距離運算不一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：第十一版 MUTCD，行人行走及清空時相",
+        "url": "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/mutcd11thedition.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-713",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 713,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "行人環境｜緣石延伸的界線",
+    "question": "基地臨路設人行穿越，原先車道旁的停車帶讓駕駛較晚看見等候行人。街角允許研究緣石延伸，現已確認不能侵入自行車既有直行路徑或影響必要轉向。設計最應優先驗證為何？",
+    "options": [
+      "只把路口植物增高，無需查視線",
+      "以實體改造縮短暴露路段或改善互見，同時檢查自行車路徑、轉向與排水",
+      "只移動號誌箱，就可宣稱新增轉向空間",
+      "為使車看見行人，讓等候空間移進行車道"
+    ],
+    "answer": 1,
+    "solution": "緣石延伸可靠近車行邊界安排等候位置並減少部分穿越長度，但應以實際角落幾何檢核互見，以及是否侵擾自行車、必要轉向或排水。這不是把行人等候位置直接放到運行中的車道。",
+    "explanation": "緣石延伸可靠近車行邊界安排等候位置並減少部分穿越長度，但應以實際角落幾何檢核互見，以及是否侵擾自行車、必要轉向或排水。這不是把行人等候位置直接放到運行中的車道。",
+    "optionExplanations": [
+      "提高植栽可能遮擋視線",
+      "正確：檢核可見性、暴露長度與相關動線的施工後條件",
+      "移物本身不驗證路口轉向幾何",
+      "不符合安全等候與交通分流目的"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：行人過街設計的安全對策指引",
+        "url": "https://highways.dot.gov/safety/pedestrian-bicyclist/safety-tools/countermeasuresat-crossing-locations-pedestrian-safety"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-714",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 714,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "行人環境｜可見但不可通行",
+    "question": "街角視覺上用連續的不同顏色鋪面一路引導到公園，現場其中一段有一道高差階緣，未提供同路徑的連續無階通行。只憑色帶連續，可以視為無障礙通路已完成嗎？",
+    "options": [
+      "可以，長度不變就足夠",
+      "可以，只要用更飽和的顏色提醒高差",
+      "可以，行人終點相同就可不看途中的高差",
+      "不可以，應查物理連續性與高差處理，指引僅為補助"
+    ],
+    "answer": 3,
+    "solution": "路線視覺上容易辨認，不等於輪椅、推車或行走不便者能實際通過。可及路線須檢核連續、無阻礙和轉換高差的實體條件；鋪色與標誌可提供辨識，但無法替代對關鍵落差的處理。",
+    "explanation": "路線視覺上容易辨認，不等於輪椅、推車或行走不便者能實際通過。可及路線須檢核連續、無阻礙和轉換高差的實體條件；鋪色與標誌可提供辨識，但無法替代對關鍵落差的處理。",
+    "optionExplanations": [
+      "長度不是可達性的唯一判準",
+      "醒目可提示，不會讓階緣可通過",
+      "到達點相同不保證中間可連續",
+      "正確：分開驗證指引的可讀性及物理可通行性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國無障礙委員會：公共通行帶、臨時替代路徑及設施技術指引",
+        "url": "https://www.access-board.gov/prowag/technical.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-715",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 715,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "行人環境｜導引與危險提示",
+    "question": "無視覺依賴的過街輔助測試中，參與者沿著基地入口的長條導引材可以走到邊緣，卻無法分辨安全行走區與進入車道的轉換界面。規劃者應如何思考兩類資訊？",
+    "options": [
+      "一律把危險提示當成連續方向線，消除觸覺差別",
+      "方向線提供行進線索，危險邊緣須有可分辨的警示並依適用規範核實",
+      "只增加道路油漆色彩，不測非視覺使用者",
+      "把所有人行平面都鋪成同一警示觸感"
+    ],
+    "answer": 1,
+    "solution": "方向引導與到達危險邊界是不同訊息。單有可追隨的材料不保證使用者知道何時停下或重新判斷，應依適用規範安排可區辨的警示位置，並用實際行進和停等路徑驗證其辨識。",
+    "explanation": "方向引導與到達危險邊界是不同訊息。單有可追隨的材料不保證使用者知道何時停下或重新判斷，應依適用規範安排可區辨的警示位置，並用實際行進和停等路徑驗證其辨識。",
+    "optionExplanations": [
+      "把功能不同的線索做成無差別，易造成混淆",
+      "正確：先區分引導和危險提示，再依適用標準配置",
+      "純色彩不是非視覺使用者可獨立辨認的介面",
+      "全部同樣觸感會使警示失去對照"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國無障礙委員會：公共通行界面與可察覺警示指引",
+        "url": "https://www.access-board.gov/prowag/complete.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-716",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 716,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "行人環境｜臨時路徑等效",
+    "question": "施工期間要封閉站前主通路，指示牌擬改走較短的側巷。但側巷目前有一處階梯、沒有無階替代，也和工地車出入口交錯。原路線是連續可及的。最合理的交通維持做法是什麼？",
+    "options": [
+      "因替代線比較短，無須考慮高差或車道",
+      "只有大字版指示牌就能代替物理通行",
+      "先確認並布置連續可及的安全替代路線，將行人與工地車干擾妥適管理",
+      "取消原路線公告，讓行人自行探索"
+    ],
+    "answer": 2,
+    "solution": "封閉既有路徑時，替代線應保留原使用者可通行的關鍵能力，包括避免無替代的高差、可識別的方向以及對工地車交會的保護。路程較短不能作為忽略可及或安全條件的依據。",
+    "explanation": "封閉既有路徑時，替代線應保留原使用者可通行的關鍵能力，包括避免無替代的高差、可識別的方向以及對工地車交會的保護。路程較短不能作為忽略可及或安全條件的依據。",
+    "optionExplanations": [
+      "較短不等於實際可及或安全",
+      "指示牌不能改變階梯以及交錯風險",
+      "正確：保護既有使用者並合理安排施工期間通行",
+      "使用者需要及早知道可用的替代路線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國無障礙委員會：公共通行帶、臨時替代路徑及設施技術指引",
+        "url": "https://www.access-board.gov/prowag/technical.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-717",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 717,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "候車環境｜等候量與有效面積",
+    "question": "尖峰調查某站等候區有 24 人，題設規劃每人須有 0.75 m² 淨等候面積。平台總 27 m²，其中 5 m² 為不可占用的登車坡板操作區、3 m² 為固定設施，均不重疊；無其他限制。只以題定指標比較，何者正確？",
+    "options": [
+      "剩 19 m²，比需要多 1 m²",
+      "剩 27 m²，比需要多 9 m²",
+      "剩 16 m²，少 2 m²",
+      "需 32 m²，因把 24 除以 0.75"
+    ],
+    "answer": 0,
+    "solution": "淨等候面積由平台總面積扣 5 與 3，為 19 m²；等候需求是 24×0.75＝18 m²，所以本項多 1 m²。通行和登車操作區另有用途，不能拿它們填補候車空間的帳面數值。",
+    "explanation": "淨等候面積由平台總面積扣 5 與 3，為 19 m²；等候需求是 24×0.75＝18 m²，所以本項多 1 m²。通行和登車操作區另有用途，不能拿它們填補候車空間的帳面數值。",
+    "optionExplanations": [
+      "正確：用淨面積與同時峰值的需求比較",
+      "將不能占用的操作及設施區算進等候",
+      "額外重複扣面積，與題設不符",
+      "人數乘每人面積才得到所需面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NACTO 交通設計指引：候車隊列管理",
+        "url": "https://nacto.org/publication/transit-street-design-guide/station-stop-elements/passenger-queue-management/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-718",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 718,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "候車環境｜站牌與等待干擾",
+    "question": "新公車站廳將遮雨棚整個往人行主路線推移。晴天時有人站在旁邊；雨天候車者傾向集中棚下，短時間完全切斷不搭車的通行。若要保留遮雨設計，哪項改法較合理？",
+    "options": [
+      "保留一條連續通行帶，讓遮雨與等候位置另貼站台或調整配置，再以雨天尖峰觀測",
+      "只拿晴天無排隊照片作最終證明",
+      "把指引標線畫進等候人群中即視為已留空",
+      "要求候車者一律到車道排隊"
+    ],
+    "answer": 0,
+    "solution": "候車行為會受天候與乘車時序影響，晴天空間不堵不能證明雨天可用。應把等候需求與連續通行需求分區，涵蓋遮雨時的實際聚集位置，再以尖峰觀察核對可達動線是否被阻斷。",
+    "explanation": "候車行為會受天候與乘車時序影響，晴天空間不堵不能證明雨天可用。應把等候需求與連續通行需求分區，涵蓋遮雨時的實際聚集位置，再以尖峰觀察核對可達動線是否被阻斷。",
+    "optionExplanations": [
+      "正確：依實際排隊行為配置並保留通行",
+      "樣本時段未涵蓋已證實的問題",
+      "畫線不會憑空移除排隊占用",
+      "將候車者移到車流活動區會新增風險"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NACTO 交通設計指引：候車隊列管理",
+        "url": "https://nacto.org/publication/transit-street-design-guide/station-stop-elements/passenger-queue-management/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-719",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 719,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "候車環境｜自行車道與月台",
+    "question": "一處候車月台和人行道分居自行車道兩側。若要求公車可原位停靠、保持自行車動線，同時改善步行者到月台辨識及通過體驗，哪項設計方向最合適？",
+    "options": [
+      "取消月台連接，使步行者自行尋找空隙",
+      "在穿越自行車道的指定處設可辨識、看得見且可及的連接，合理管理讓行及候車區",
+      "把等候區設在自行車道中心",
+      "只增加公車站牌尺寸，不處理實際穿越"
+    ],
+    "answer": 1,
+    "solution": "月台雖能分離車輛停靠與自行車通行，乘客從人行道到月台仍有一段跨越。設計需管好這個介面，讓雙方有機會辨認對方、辨認過街位置，並讓候車區在自行車直行動線外保持可用。",
+    "explanation": "月台雖能分離車輛停靠與自行車通行，乘客從人行道到月台仍有一段跨越。設計需管好這個介面，讓雙方有機會辨認對方、辨認過街位置，並讓候車區在自行車直行動線外保持可用。",
+    "optionExplanations": [
+      "取消正式連接會增加隨機穿越",
+      "正確：保留三種動線並針對不可避免的交點設計",
+      "使等候者長時間占行車路徑",
+      "站牌並不能改善交點視距與通行品質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NACTO 交通設計指引：登車島和自行車道",
+        "url": "https://nacto.org/publication/urban-bikeway-design-guide/designing-bikeways-for-all-ages-and-abilities/transit-stops/boarding-islands/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-720",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 720,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "候車環境｜登車操作淨空",
+    "question": "站台地坪和公車前門踏面高差很小，但輪椅搭乘仍有困難。實測車身和站台存在水平縫，且車輛的活動渡板展開時會與座椅相撞。只問應優先復核的實體條件。",
+    "options": [
+      "只看立面圖的垂直高差接近零",
+      "只調整站名牌位置",
+      "同時核對水平間隙、渡板展開與上下車停等所需淨空",
+      "以月台色彩取代試搭和操作檢查"
+    ],
+    "answer": 2,
+    "solution": "靠近同一高度只是順利登車的一環，車輛定位、水平縫及渡板展開區都影響輪椅可否通過。應由實際會使用的車型、路緣與家具位置聯合驗證，不能只用平面或立面其中一個尺寸代替。",
+    "explanation": "靠近同一高度只是順利登車的一環，車輛定位、水平縫及渡板展開區都影響輪椅可否通過。應由實際會使用的車型、路緣與家具位置聯合驗證，不能只用平面或立面其中一個尺寸代替。",
+    "optionExplanations": [
+      "有同高也仍可能跨不過水平縫",
+      "未觸及題設的水平縫及渡板障礙",
+      "正確：直接評估從月台登車的連續操作條件",
+      "顏色可以提示，不能替代通行淨空"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NACTO 交通設計指引：月台高度與登車",
+        "url": "https://nacto.org/publication/transit-street-design-guide/stations-stops/stop-design-factors/platform-height/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-721",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 721,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "行人環境｜先行時相的機制",
+    "question": "一個有行人號誌的街角，事故調查不納入本問；設計僅考慮增加行人的先行時相，使行人比相鄰同向轉彎車更早開始進入穿越道。只問此措施的直接目標。",
+    "options": [
+      "要求所有駕駛在任何時間都停車不動",
+      "讓行人及早取得較明確的可見位置，降低一開始同步進入的衝突",
+      "縮短行人完成過街所需的物理距離",
+      "以先行時相取代必要的慢速行人清空檢核"
+    ],
+    "answer": 1,
+    "solution": "先行時相先讓行人進入穿越區，可使將要轉彎的駕駛更容易注意到已在行走的人。這不改變實體道路寬度，也不代表可以忽略一般行人清空時間、號誌配時與轉彎衝突的其他條件。",
+    "explanation": "先行時相先讓行人進入穿越區，可使將要轉彎的駕駛更容易注意到已在行走的人。這不改變實體道路寬度，也不代表可以忽略一般行人清空時間、號誌配時與轉彎衝突的其他條件。",
+    "optionExplanations": [
+      "不等於全面永久禁止車輛",
+      "正確：利用起步時序分開以改善早期互見",
+      "時相不能改變路幅幾何",
+      "行人完成過街的部分仍需另作適當查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：行人過街設計的安全對策指引",
+        "url": "https://highways.dot.gov/safety/pedestrian-bicyclist/safety-tools/countermeasuresat-crossing-locations-pedestrian-safety"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-722",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 722,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "行人環境｜路線距離的服務判讀",
+    "question": "住宅到車站入口的直線距離 220 m；既有路網因圍牆實際合法步行需 390 m。若開設一條經核准且可及的公共連接後，合法路線縮為 295 m，只問以舊步行距離作基準的縮短百分比。",
+    "options": [
+      "14.4%",
+      "24.4%",
+      "32.2%",
+      "43.2%"
+    ],
+    "answer": 1,
+    "solution": "用實際可行走的路網距離作基準：縮短 390−295＝95 m，除原 390 m 得 0.2436，約 24.4%。直線距離適合某些地圖表示，但題設不應以它替代實際步行初始距離。",
+    "explanation": "用實際可行走的路網距離作基準：縮短 390−295＝95 m，除原 390 m 得 0.2436，約 24.4%。直線距離適合某些地圖表示，但題設不應以它替代實際步行初始距離。",
+    "optionExplanations": [
+      "沒有依舊實際路線距離取分母",
+      "正確：用 95 m 除原可用的路網距離 390 m",
+      "使用了新的步行距離作基準",
+      "拿直線距離當分母，非題設的路網改善"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 FHWA：大眾運輸站周邊的安全行人路線",
+        "url": "https://highways.dot.gov/safety/pedestrian-bicyclist/pedestrian-safety-guide-transit-agencies/chapter-3-actions-increase"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-723",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 723,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市微氣候｜鋪面熱能指標",
+    "question": "正午兩個室外廣場使用相近的空氣溫度，在相同日射下材料甲地表實測 48°C、乙 39°C；測點高度的輻射環境、風速和遮蔭情況都尚未量。只依這一筆，哪項推論有效？",
+    "options": [
+      "甲使用者的體感必定比乙高 9°C",
+      "只能確認該時該地的地表溫度差，不能直接換算人體熱舒適差",
+      "乙的空氣溫度必比甲低 9°C",
+      "地表較低足以證明所有使用時段都有相同降溫"
+    ],
+    "answer": 1,
+    "solution": "地面溫度反映被量測材料表面的熱狀態，不是人所處高度的空氣溫度或平均輻射溫度。人體熱環境還受冷熱表面、直射反射、風與活動等影響。這筆量測可比較地表，不能直接給體感差值。",
+    "explanation": "地面溫度反映被量測材料表面的熱狀態，不是人所處高度的空氣溫度或平均輻射溫度。人體熱環境還受冷熱表面、直射反射、風與活動等影響。這筆量測可比較地表，不能直接給體感差值。",
+    "optionExplanations": [
+      "把地表溫差直接當人體感受尺度",
+      "正確：有效比較限定在相同測量時空與地表指標",
+      "題設空氣已相近，不支持這句",
+      "單一時間不能代表全天或不同季節"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：都市熱島與熱調節概念",
+        "url": "https://www.epa.gov/heatislands/what-are-heat-islands"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-724",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 724,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市微氣候｜冠幅覆疊估算",
+    "question": "小廣場評估兩棵樹的平面樹冠投影面積為 32 和 48 m²，其中 12 m² 是共同投影，全部在總評估面 200 m² 內。題設僅問此時的平面樹冠覆蓋率，不把樹冠投影視為全天陰影。",
+    "options": [
+      "34%",
+      "40%",
+      "46%",
+      "52%"
+    ],
+    "answer": 0,
+    "solution": "樹冠平面覆蓋按被覆地面的聯集面積計算，兩冠重疊只能算一次，所以為 32＋48−12＝68 m²。以同一評估地面 200 m² 作分母為 34%。這些資料不能單獨代表日照方向下的實際陰影。",
+    "explanation": "樹冠平面覆蓋按被覆地面的聯集面積計算，兩冠重疊只能算一次，所以為 32＋48−12＝68 m²。以同一評估地面 200 m² 作分母為 34%。這些資料不能單獨代表日照方向下的實際陰影。",
+    "optionExplanations": [
+      "正確：重疊扣一次，再用同一總評估面積",
+      "把同一覆蓋區計算了兩次",
+      "把重疊誤加在兩個冠幅上",
+      "不符合給定投影與總面積的比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：都市熱島與熱調節概念",
+        "url": "https://www.epa.gov/heatislands/what-are-heat-islands"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-725",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 725,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市微氣候｜日影與太陽高度",
+    "question": "平坦廣場上一根垂直標竿高 5.0 m。某時太陽高度角為 30°，忽略半影，避開方向問題，只問標竿地面影長。最接近何值？",
+    "options": [
+      "2.89 m",
+      "5.77 m",
+      "8.66 m",
+      "10.0 m"
+    ],
+    "answer": 2,
+    "solution": "在包含太陽方向的垂直剖面，光線與地平面的仰角是 30°，標竿高度除以影長等於 tan 30°。因此影長為 5÷tan 30°，約 8.66 m；高度角小於 45° 時影長也應大於竿高。",
+    "explanation": "在包含太陽方向的垂直剖面，光線與地平面的仰角是 30°，標竿高度除以影長等於 tan 30°。因此影長為 5÷tan 30°，約 8.66 m；高度角小於 45° 時影長也應大於竿高。",
+    "optionExplanations": [
+      "將高度乘正切，倒置了直角三角關係",
+      "近似以不適用的餘弦換算",
+      "正確：與已知角度和標竿高度皆相容",
+      "除以正弦會得到斜邊光路而非地面影長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 NOAA：太陽高度角與方位角",
+        "url": "https://gml.noaa.gov/grad/neubrew/SolarCalc.jsp"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-726",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 726,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市微氣候｜行進利用的曝曬",
+    "question": "兩條可及步行路線在特定中午、以相同速度測試。甲走 8 分鐘，其中 3 分鐘在直射日光；乙走 10 分鐘，其中 20% 時間在直射。只比較直射曝曬的分鐘，不評整體熱應力。",
+    "options": [
+      "兩條相同，因中午量測",
+      "乙為 2 分鐘，比甲少 1 分鐘",
+      "甲較短，所以一定少受 2 分鐘日曬",
+      "乙為 8 分鐘，比甲多 5 分鐘"
+    ],
+    "answer": 1,
+    "solution": "本題要的是直射時間，甲已知 3 分鐘，乙按 10×20%＝2 分鐘，所以乙少 1 分鐘。總路程或總行走時間仍可較長，且結果只對測試時刻成立，不能代替全天的人體熱舒適評估。",
+    "explanation": "本題要的是直射時間，甲已知 3 分鐘，乙按 10×20%＝2 分鐘，所以乙少 1 分鐘。總路程或總行走時間仍可較長，且結果只對測試時刻成立，不能代替全天的人體熱舒適評估。",
+    "optionExplanations": [
+      "同時測量不會讓不同路徑的陰影相同",
+      "正確：正確比較各路徑在直射中的分鐘數",
+      "總時間短不保證直射時間短",
+      "8 分鐘是乙不在直射中的時數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：都市熱島與熱調節概念",
+        "url": "https://www.epa.gov/heatislands/what-are-heat-islands"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-727",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 727,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市微氣候｜鋪面反射與行人",
+    "question": "一個無樹蔭的廣場改用較高太陽反射率的鋪面，正午測得地面溫度有所下降，但靠近白色牆面及鋪面的行人仍感到明顯日曬。若設計想評估是否對行人有效，下列何者最合理？",
+    "options": [
+      "只核對材料反射率，當作人體熱感的完整證據",
+      "移除所有風速量測，因地面溫度便是體感",
+      "補核行人高度的輻射與風環境，考慮陽光反射、遮蔭和長波影響",
+      "反射率越高必然對任何時段及位置都更舒適"
+    ],
+    "answer": 2,
+    "solution": "高反射率可能降低鋪面吸熱，但部位、時刻和周遭幾何也會改變反射光到達人體的比例。應綜合行人熱輻射、風、空氣溫度及遮蔭實測，不宜只用受照地面的較低表面溫度判定人更涼。",
+    "explanation": "高反射率可能降低鋪面吸熱，但部位、時刻和周遭幾何也會改變反射光到達人體的比例。應綜合行人熱輻射、風、空氣溫度及遮蔭實測，不宜只用受照地面的較低表面溫度判定人更涼。",
+    "optionExplanations": [
+      "材料屬性不能囊括行人的完整微氣候",
+      "地表不能取代人體周圍的輻射與空氣流動",
+      "正確：檢查可能改善與可能抵銷效果的不同機制",
+      "輻射環境對位置和時段敏感"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：熱島調適及降溫鋪面技術指南",
+        "url": "https://www.epa.gov/heatislands/guide-reducing-heat-islands"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-728",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 728,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市微氣候｜表面與大氣熱島",
+    "question": "研究小組有同一天兩張資料：衛星反演的各屋頂、樹冠與鋪面地表溫度；另有人行高度遮蔽下量到的近地面空氣溫度。可直接把兩張圖的色階差當成儀器矛盾嗎？",
+    "options": [
+      "可以，任何熱島測量都應得相同數值",
+      "可以，衛星資料應先換成道路車流統計",
+      "不能，兩者量的是不同物理量與取樣範圍，應分別標示並在對應條件比較",
+      "不能，因衛星資訊永遠無法提供景觀熱資料"
+    ],
+    "answer": 2,
+    "solution": "衛星反演的是地表或所見冠層表面的輻射溫度，地面遮蔽量測則反映特定高度的空氣。兩者可同時呈現熱島但空間與時間差異不矛盾，報告須清楚標註量測對象、尺度與時段。",
+    "explanation": "衛星反演的是地表或所見冠層表面的輻射溫度，地面遮蔽量測則反映特定高度的空氣。兩者可同時呈現熱島但空間與時間差異不矛盾，報告須清楚標註量測對象、尺度與時段。",
+    "optionExplanations": [
+      "量測對象不同，不必一致",
+      "車流不是兩張溫度圖的必要互換單位",
+      "正確：區分大氣與表面熱島的觀測對象",
+      "衛星資料仍可用於適用尺度的地表分析"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：區域熱島觀測與量測方法",
+        "url": "https://19january2017snapshot.epa.gov/heat-islands/measuring-heat-islands_.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-729",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 729,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市微氣候｜不同年限的樹蔭",
+    "question": "廣場日照模擬顯示移植後最初兩年新苗冠幅小，長成後可覆蓋主要等候區；業主卻打算直接用成熟冠幅數字保證開放第一年的夏午使用條件。哪種設計做法較可靠？",
+    "options": [
+      "把成熟模型時間標記作為開放當年實測結果",
+      "只數新種樹株數，不查冠幅或位置",
+      "認定樹冠尺寸第一年和第十年必相同",
+      "分別驗證開放及遠期的遮蔭，必要時先配置不妨礙動線的季節性過渡措施"
+    ],
+    "answer": 3,
+    "solution": "樹木尺寸隨時間與養護條件變化，成熟期遮蔭不能替代開放初期的空間機能。應以不同生長階段及目標時段檢視等候區，必要時安排臨時遮蔭或分段啟用，再依實際成長追蹤。",
+    "explanation": "樹木尺寸隨時間與養護條件變化，成熟期遮蔭不能替代開放初期的空間機能。應以不同生長階段及目標時段檢視等候區，必要時安排臨時遮蔭或分段啟用，再依實際成長追蹤。",
+    "optionExplanations": [
+      "模型假設的年齡與實際開放期不同",
+      "同株數可以有完全不同的冠幅與配置",
+      "題設已說冠幅有生長差異",
+      "正確：把氣候效益以可驗證的時間階段納入設計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：以樹木與植栽降低熱島",
+        "url": "https://www.epa.gov/heatislands/using-trees-and-vegetation-reduce-heat-islands"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-730",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 730,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市微氣候｜植物蒸散的水分條件",
+    "question": "同樣樹種、冠幅與遮蔭幾何的兩段步道，甲根區有可用水分，乙經較長時間乾旱並已實測葉片氣孔導度下降。只問相同外界條件下樹木的蒸散冷卻。",
+    "options": [
+      "乙蒸散冷卻必更強，因土越乾蒸發必越多",
+      "兩條路冠幅相同，所以蒸散量必完全相同",
+      "乙的蒸散冷卻可能下降；相同冠幅仍有遮蔭，不代表兩種降溫機制都一樣",
+      "只要沒有人工灌溉，任何樹木都不能遮蔭"
+    ],
+    "answer": 2,
+    "solution": "氣孔關閉或導度下降通常限制葉片水氣散出，乾旱下蒸散冷卻可能下降。遮蔭另一方面取決於樹冠與太陽幾何，仍可作用；兩者是不同的降溫途徑，不能只憑冠幅相同推定冷卻等效。",
+    "explanation": "氣孔關閉或導度下降通常限制葉片水氣散出，乾旱下蒸散冷卻可能下降。遮蔭另一方面取決於樹冠與太陽幾何，仍可作用；兩者是不同的降溫途徑，不能只憑冠幅相同推定冷卻等效。",
+    "optionExplanations": [
+      "水分受限與氣孔導度降低不支持更大的蒸散",
+      "冠幅相近無法推定生理蒸散等同",
+      "正確：根據量測線索區分蒸散與遮蔭",
+      "遮蔭不是人工灌溉本身的結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：以樹木與植栽降低熱島",
+        "url": "https://www.epa.gov/heatislands/using-trees-and-vegetation-reduce-heat-islands"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-731",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 731,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市微氣候｜午後風廊遮蔭",
+    "question": "兩方案的座位遮蔭類似。甲把一排無孔擋牆設在開放座位的主要迎風方向，乙以有通風開口的構造提供類似遮蔭。題設戶外主要午後風有助排除熱感，尚未分析高風速風險。何種比對合理？",
+    "options": [
+      "除了日影，還應在使用者高度檢查風場；兩案未必有同樣舒適表現",
+      "既然陰影相同，兩案風環境一定相同",
+      "用遮蔭率可直接作人體對流環境的量測",
+      "把擋風當作任何氣候下都能降溫"
+    ],
+    "answer": 0,
+    "solution": "完整視日影的比較若忽略通風阻力，可能錯過人的對流與散熱條件。應於實際坐站高度核對風路、風速及舒適性，並辨認季節條件，不能把同一遮蔭量等同同樣的戶外熱暴露。",
+    "explanation": "完整視日影的比較若忽略通風阻力，可能錯過人的對流與散熱條件。應於實際坐站高度核對風路、風速及舒適性，並辨認季節條件，不能把同一遮蔭量等同同樣的戶外熱暴露。",
+    "optionExplanations": [
+      "正確：保留同樣遮蔭之外的不同風場變數",
+      "遮蔭不決定風阻或近人風速",
+      "遮蔭描述光照，不是對流量測",
+      "冷熱時段、風速和環境條件會改變需求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：都市熱島與熱調節概念",
+        "url": "https://www.epa.gov/heatislands/what-are-heat-islands"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-732",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 732,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市微氣候｜對照點與時段",
+    "question": "新種植床完工後，團隊在晴熱天量人行區；舊景觀的資料卻取自去年的陰雨日。想反映樹蔭與鋪面方案對微氣候的影響，哪項驗證更可靠？",
+    "options": [
+      "直接相減，天候差越大越能看出方案優勢",
+      "改在同期相似氣象下設對照測點，使用一致高度及量測方法；如有前後資料則一併記錄",
+      "用站場設計說明取代實地量測",
+      "只公布較低的數值，不說明其時空條件"
+    ],
+    "answer": 1,
+    "solution": "日射、風、濕度與背景氣溫都可能造成大於設計本身的差值。改用同期配對且保留曝曬、量測高度與局部背景資訊，可較能區分設計改變和不同日的氣象波動，並保留條件以供重複查核。",
+    "explanation": "日射、風、濕度與背景氣溫都可能造成大於設計本身的差值。改用同期配對且保留曝曬、量測高度與局部背景資訊，可較能區分設計改變和不同日的氣象波動，並保留條件以供重複查核。",
+    "optionExplanations": [
+      "把天候差的干擾誤當設計效益",
+      "正確：設可比較的氣象、位置和方法後才估差值",
+      "說明未提供實際環境結果",
+      "選擇性報告不能重建量測比較基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：區域熱島觀測與量測方法",
+        "url": "https://19january2017snapshot.epa.gov/heat-islands/measuring-heat-islands_.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-733",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 733,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "都市微氣候｜冷卻策略的尺度",
+    "question": "市府想讓一條沒有遮蔭的等候帶在午後更舒適。甲案只做周邊兩棟建築屋頂覆蓋率提高，大樓屋頂不會遮到等候帶；乙案在排隊處建立連續實際遮蔭。只問降低等待者當地直射日光這一個目標。",
+    "options": [
+      "甲必較直接，因屋頂面積較大",
+      "兩案對行人直射一定等效，只看全區覆蓋數",
+      "乙較直接，因改變排隊位置日照，甲屋頂措施可能有別的尺度效益",
+      "均不能改變熱環境，因空氣溫度尚未量測"
+    ],
+    "answer": 2,
+    "solution": "策略的服務位置應與指標對準。屋頂綠化可能改變屋頂溫度、逕流或尺度更大的環境，但題設不替地面排隊者投影；在真正使用位置提供陰影，才直接減少該處行人的直射曝曬。",
+    "explanation": "策略的服務位置應與指標對準。屋頂綠化可能改變屋頂溫度、逕流或尺度更大的環境，但題設不替地面排隊者投影；在真正使用位置提供陰影，才直接減少該處行人的直射曝曬。",
+    "optionExplanations": [
+      "總面積不等於在人所在位置阻擋直射",
+      "忽略空間位置及日影幾何",
+      "正確：區分屋頂與使用者所在尺度的效益",
+      "直射能否被遮住可以先檢核不必等空氣溫度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "美國 EPA：以樹木與植栽降低熱島",
+        "url": "https://www.epa.gov/heatislands/using-trees-and-vegetation-reduce-heat-islands"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-636",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 636,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車場法｜都市計畫公共停車場的判定",
+    "question": "某基地依都市計畫法令劃為公共停車場用地，現已興闢供公眾停車；附近辦公樓另有建築法令要求的附設停車空間。依停車場法第 2 條，何者正確？",
+    "options": [
+      "前者是都市計畫停車場；後者屬建築物附設停車空間，兩者判定依據不同",
+      "兩者因可停車，都一定是都市計畫停車場",
+      "辦公樓附設停車空間只要有出入口，便成路邊停車場",
+      "屬公共停車場用地但尚未興闢亦當然等於已成都市計畫停車場"
+    ],
+    "answer": 0,
+    "solution": "第 2 條以都市計畫法令劃設的公共停車場用地、興闢完成且供公眾停車定義都市計畫停車場。建物附設空間則源於建築法令要求。是否位於道路路面又是區分路邊與路外的不同軸。",
+    "explanation": "第 2 條以都市計畫法令劃設的公共停車場用地、興闢完成且供公眾停車定義都市計畫停車場。建物附設空間則源於建築法令要求。是否位於道路路面又是區分路邊與路外的不同軸。",
+    "optionExplanations": [
+      "正確：正確識別兩類設施的成立依據。",
+      "可停車不代表都在都市計畫公共停車場用地。",
+      "路邊須利用道路部分路面。",
+      "定義尚要求已興闢供使用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜停車場法第 2 條（114 年 11 月 19 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-637",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 637,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車場法｜作業基金的來源與用途",
+    "question": "市府依法收取建築物附設停車空間代金，並規劃以停車場作業基金改良公有停車場設備。只依停車場法第 4 條與第 5 條之 1，何者正確？",
+    "options": [
+      "代金依法不得成為作業基金的來源",
+      "該代金列為得籌措基金的來源，設備擴充改良也屬列舉用途",
+      "基金只能收一般稅收，不得收停車費",
+      "只要取得代金即可任意移作無關用途"
+    ],
+    "answer": 1,
+    "solution": "第 4 條列建築法定附設停車空間代金為地方籌措基金的一項來源；第 5 條之 1 另列公有停車場設備擴充及改良為用途。查源與支用是兩組規範，來源合法不表示支出可任意。",
+    "explanation": "第 4 條列建築法定附設停車空間代金為地方籌措基金的一項來源；第 5 條之 1 另列公有停車場設備擴充及改良為用途。查源與支用是兩組規範，來源合法不表示支出可任意。",
+    "optionExplanations": [
+      "代金明列為來源。",
+      "正確：來源及用途皆有法定列舉。",
+      "路邊及公有路外公共停車費也屬列舉收入。",
+      "支用仍受基金目的和程序限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜停車場法第 4 條（114 年 11 月 19 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=4"
+      },
+      {
+        "title": "全國法規資料庫｜停車場法第 5 條之 1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=5-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-638",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 638,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車場法｜轉乘接駁的公共停車場用地",
+    "question": "某都市計畫公共停車場用地規劃成駕車轉乘公車的接駁點。只依停車場法第 8 條，何者正確？",
+    "options": [
+      "停車場用地不能供公共運輸與自用車轉換",
+      "只有道路用地才可依法接駁",
+      "停車場用地除停車外，也得供公共運輸及自用車輛間的運輸轉換",
+      "場內一有接駁，就無須遵守其他建築與交通規定"
+    ],
+    "answer": 2,
+    "solution": "第 8 條將立體多目標使用及公私運具轉換接駁列為都市計畫公共停車場用地的可使用方向。它不是無條件放寬所有建築、營運與交通介面審查。 以上僅核對題設所問的全國性門檻。",
+    "explanation": "第 8 條將立體多目標使用及公私運具轉換接駁列為都市計畫公共停車場用地的可使用方向。它不是無條件放寬所有建築、營運與交通介面審查。 以上僅核對題設所問的全國性門檻。",
+    "optionExplanations": [
+      "接駁明列為得作方向。",
+      "非限道路用地。",
+      "正確：正確指出接駁的法定使用可能性。",
+      "使用授權不等於免其他審查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜停車場法第 8 條（114 年 11 月 19 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-639",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 639,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車場法｜公眾開放及地方核准",
+    "question": "購物中心新建計畫欲增設停車空間，業主要求援引停車場法第 9 條放寬高度容積，但只供特定員工使用，且未由主管機關核准。只依本條，何者正確？",
+    "options": [
+      "交易中心屬法定用途，所以立即免高度容積",
+      "只要有額外車位就視同開放供公眾",
+      "可用內部管理章程替代地方政府核准",
+      "須視地區需求經地方主管機關核准，並開放供公眾使用，不是單憑建物類型取得放寬"
+    ],
+    "answer": 3,
+    "solution": "第 9 條對列舉建築物新建或改建有政策放寬途徑，但題設的購物中心只是類型符合。仍須依地區停車需求核准且附開放公眾條件，放寬如何計算由地方政府定之。",
+    "explanation": "第 9 條對列舉建築物新建或改建有政策放寬途徑，但題設的購物中心只是類型符合。仍須依地區停車需求核准且附開放公眾條件，放寬如何計算由地方政府定之。",
+    "optionExplanations": [
+      "建物類型不是唯一要件。",
+      "員工專用不等於開放公眾。",
+      "核准與內部管理文件法律作用不同。",
+      "正確：同時指出地方核准與公眾開放門檻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜停車場法第 9 條（114 年 11 月 19 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-640",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 640,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車場法｜法定空地不是這一條的空地",
+    "question": "某住宅基地地面上沒有建築物的一塊地，經核實仍是該建物法定空地。申請人想依停車場法第 11 條當空地規劃臨時路外停車場。本題只問該條『空地』資格，何者正確？",
+    "options": [
+      "不符合該條空地定義，因地面雖無物仍屬法定空地",
+      "物理上沒有屋頂，當然是法定可用空地",
+      "可憑承租合約消除原來法定空地性質",
+      "只要採平面式停車，就不必核對空地類別"
+    ],
+    "answer": 0,
+    "solution": "第 11 條末項把法定空地排除，再查地上物是否不存在或已依法拆除。圖上留白、現場未建或暫時稱為空地均不能抹消其法定空地屬性。 以上僅核對題設所問的全國性門檻。",
+    "explanation": "第 11 條末項把法定空地排除，再查地上物是否不存在或已依法拆除。圖上留白、現場未建或暫時稱為空地均不能抹消其法定空地屬性。 以上僅核對題設所問的全國性門檻。",
+    "optionExplanations": [
+      "正確：符合先排除法定空地的明文。",
+      "物理狀態與法律屬性不能混為一談。",
+      "承租權源不能自行改變核定建管屬性。",
+      "設置型態不同都不取代空地資格。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜停車場法第 11 條（114 年 11 月 19 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-641",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 641,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車場法｜住宅區臨時路外停車的但書",
+    "question": "住宅區一塊土地符合第 11 條空地定義，擬依條文取得臨時路外停車場核准。設計以核准後為由，想同時不遵守住宅區建蔽率、容積率與高度。何者正確？",
+    "options": [
+      "臨停核准後三項均可自動免除",
+      "住宅區仍應符合其建蔽率、容積率及建築高度規定",
+      "只需查容積率，建蔽和高度一律免",
+      "只需建蔽率，高度與容積都不限"
+    ],
+    "answer": 1,
+    "solution": "第 11 條通常在核定期間有土地使用分區管制的特別效果，但住宅區但書明文保留建蔽率、容積率與建築高度，三項都不能因臨時核准自動解除。",
+    "explanation": "第 11 條通常在核定期間有土地使用分區管制的特別效果，但住宅區但書明文保留建蔽率、容積率與建築高度，三項都不能因臨時核准自動解除。",
+    "optionExplanations": [
+      "忽略住宅區但書。",
+      "正確：三項保留都說對。",
+      "法定保留不限於容積率。",
+      "漏列容積率和高度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜停車場法第 11 條（114 年 11 月 19 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-642",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 642,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車場法｜路外新增後的路邊再評估",
+    "question": "車站周邊原有收費路邊格位，近期新增大量路外停車，尖峰又出現道路壅塞。只依停車場法第 12 條第 2 項，主管機關應如何處理原路邊格位？",
+    "options": [
+      "既已收費，永久不得變更",
+      "應無條件永遠增加格位",
+      "隨路外增設或道路交通狀況檢討廢止或限制尖峰停車，以維持道路功能",
+      "須先取得所有曾停車駕駛個別同意才可檢討"
+    ],
+    "answer": 2,
+    "solution": "第 12 條授權依交通狀況設路邊停車，但當替代路外供給增加或交通密集時，需重新檢討路邊格位及尖峰限制。停車供給仍要和道路通行功能一起衡量。",
+    "explanation": "第 12 條授權依交通狀況設路邊停車，但當替代路外供給增加或交通密集時，需重新檢討路邊格位及尖峰限制。停車供給仍要和道路通行功能一起衡量。",
+    "optionExplanations": [
+      "收費不是維持永久格位的理由。",
+      "可能應限制或廢止，不是一律增加。",
+      "正確：符合重新檢討的事由與目標。",
+      "無此全體駕駛同意要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜停車場法第 12 條（114 年 11 月 19 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-643",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 643,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車場法｜路邊停車公告的變更",
+    "question": "市府擬調整一批既有路邊停車格的收費時間及費率，主管說第 13 條只規定初設公告，不需對外公告變動內容。何者正確？",
+    "options": [
+      "既有格位的收費變動只能在路口口頭通知",
+      "只要維持位置不變，收費變更不用公告",
+      "費率是內部資料不得公告",
+      "初設、變更及廢止均適用公告；首次公告項目包含時間、方式及費率等"
+    ],
+    "answer": 3,
+    "solution": "第 13 條讓使用者在開放前知道位置、車種、收費時段、方式及費率等。條文最後明定變更與廢止亦同，不能因現場停車格的位置未動就省略公告。",
+    "explanation": "第 13 條讓使用者在開放前知道位置、車種、收費時段、方式及費率等。條文最後明定變更與廢止亦同，不能因現場停車格的位置未動就省略公告。",
+    "optionExplanations": [
+      "口頭不能取代法定公告。",
+      "費率時間變更仍是列舉公告事項。",
+      "費率明文應公告讓民眾知悉。",
+      "正確：兼顧法定時點、事項及變更義務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜停車場法第 13 條（114 年 11 月 19 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-644",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 644,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車場法｜租地民間興建期滿歸屬",
+    "question": "主管機關依停車場法第 16 條第 1 項第 2 款出租土地給民間投資興建經營公共停車場，使用年限已屆滿。只就該條的建築物與設施歸屬，何者正確？",
+    "options": [
+      "依法無償歸屬主管機關或公所，並由其辦理囑託移轉登記",
+      "民間因為自行出資得照舊永久持有該建物設施",
+      "機關再付市場價買回後才可移轉",
+      "期滿應由機關一律無償拆除建物不接管"
+    ],
+    "answer": 0,
+    "solution": "第 16 條對租地民間興建或合資的情形特別明定，使用年限屆滿後，建築物和設施無償歸主管機關、公所，依法囑託登記。這與公方完工後只租與民間經營的發包結構不同。",
+    "explanation": "第 16 條對租地民間興建或合資的情形特別明定，使用年限屆滿後，建築物和設施無償歸主管機關、公所，依法囑託登記。這與公方完工後只租與民間經營的發包結構不同。",
+    "optionExplanations": [
+      "正確：與租地興建期滿的法定歸屬一致。",
+      "自籌資金未改變期滿歸屬。",
+      "條文是無償歸屬，不以市價另買。",
+      "法定不是一律拆除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜停車場法第 16 條（114 年 11 月 19 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-645",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 645,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車場法｜附設停車不足的納入程序",
+    "question": "建築法令附設停車空間不敷某地實需，地方擬對新申請全面加碼，但沒有會同都市計畫主管機關，也未納入都市計畫。只依停車場法第 19 條，何者正確？",
+    "options": [
+      "各建案審查人隨口要求即可全區增加",
+      "應由地方主管機關會同都市計畫主管機關擬定增設標準及條件，納入都市計畫",
+      "只要停車供不應求，可直接要求所有既有建物拆除",
+      "應由民營停車場業者自行發通知制定上限"
+    ],
+    "answer": 1,
+    "solution": "第 19 條第一項不把增設當作無依據的個案口頭條件，而是地方主管機關會同都市計畫主管機關擬定增設標準及設置條件，納入都市計畫。既有建築增建或改用途則有第二項的另一途徑。",
+    "explanation": "第 19 條第一項不把增設當作無依據的個案口頭條件，而是地方主管機關會同都市計畫主管機關擬定增設標準及設置條件，納入都市計畫。既有建築增建或改用途則有第二項的另一途徑。",
+    "optionExplanations": [
+      "缺乏法定協作與計畫程序。",
+      "正確：符合機關分工、文件及納入載體。",
+      "條文不是停車不足就拆除所有建築。",
+      "民間業者不可自行制定都市計畫規範。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜停車場法第 19 條（114 年 11 月 19 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040033&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-646",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 646,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "交通影評｜超過門檻及或的判讀",
+    "question": "交通密集地區有第一類供公眾使用建築物，設 150 個小型車位，開發樓地板面積 24,010 m²。未採地方調整門檻。僅問準則第 2 條第 1 項數值，此案何者正確？",
+    "options": [
+      "因面積超過 24,000 m² 已符合量化條件，不必同時超過 150 位",
+      "兩個數字均須超過，故不符合",
+      "停車位 150 個已超過 150 個，所以與面積無關",
+      "面積必須達到 48,000 m² 才能適用第一類"
+    ],
+    "answer": 0,
+    "solution": "第一類適用車位數超過 150 或樓地板面積超過 24,000 m²，兩者取或。恰 150 位未超過，但 24,010 已超過面積門檻。符合數值不表示免去地方機關依法會商公告的程序。",
+    "explanation": "第一類適用車位數超過 150 或樓地板面積超過 24,000 m²，兩者取或。恰 150 位未超過，但 24,010 已超過面積門檻。符合數值不表示免去地方機關依法會商公告的程序。",
+    "optionExplanations": [
+      "正確：抓到超過與二條件擇一。",
+      "誤把或讀成且。",
+      "等於不等於超過。",
+      "48,000 不是第一類面積基準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜建築物交通影響評估準則第 2 條（109 年 6 月 16 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-647",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 647,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "交通影評｜混合用途的合併與基準",
+    "question": "同一建物包含第二類及第三類用途，無地方另定基準。只問準則第 2 條第 3 項，車位數或樓地板面積應如何處理？",
+    "options": [
+      "先拆成兩片，各片各自檢核，分開後未達即可略過",
+      "合併計算並適用較高之基準",
+      "因使用混合，基準選兩類平均",
+      "永遠只算主力用途，其他用途不入合計"
+    ],
+    "answer": 1,
+    "solution": "第 2 條第 3 項針對兩類以上用途明定合併計算並採較高基準，但容許地方依特性另行規定公告並報備。本題未有地方不同規定，故用全案車位數及樓地板面積。",
+    "explanation": "第 2 條第 3 項針對兩類以上用途明定合併計算並採較高基準，但容許地方依特性另行規定公告並報備。本題未有地方不同規定，故用全案車位數及樓地板面積。",
+    "optionExplanations": [
+      "拆分不是本項方法。",
+      "正確：與合併計算及採較高基準文義一致。",
+      "法條不是取平均。",
+      "其他用途也應計入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜建築物交通影響評估準則第 2 條（109 年 6 月 16 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-648",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 648,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "交通影評｜分期開發與前期已設量",
+    "question": "某開發第二期本身預計 90 車位，第一期已設 100 車位。申請人想以兩期分別不足門檻而不計前期。依準則第 2 條第 2 項，何者正確？",
+    "options": [
+      "第二期只許查自己規模，不能查前期",
+      "只有同一期兩本圖才要加計",
+      "第二期以後合併前各期已設的車位數或開發、變更使用面積，並在報告檢討前一期開發量",
+      "只需要算第一期，第二期數值不列入"
+    ],
+    "answer": 2,
+    "solution": "第 2 條以總量檢討，不因分區分期把實質影響切小。第二期及以後應加入前各期已設、已開發資料，並在報告另檢討前一期開發量；加總是歷次量與本期規模一同檢核。",
+    "explanation": "第 2 條以總量檢討，不因分區分期把實質影響切小。第二期及以後應加入前各期已設、已開發資料，並在報告另檢討前一期開發量；加總是歷次量與本期規模一同檢核。",
+    "optionExplanations": [
+      "不合合併前各期明文。",
+      "分期拆分同樣需合計。",
+      "正確：正確把面積、車位及前期檢討納入。",
+      "本期也必須加入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜建築物交通影響評估準則第 2 條（109 年 6 月 16 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-649",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 649,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "交通影評｜機車及大型車換算",
+    "question": "某案有 135 個小型車位、50 個機車位及 4 個大型車位。只依準則第 2 條換為小型車位當量，共多少？",
+    "options": [
+      "189",
+      "145",
+      "139",
+      "153"
+    ],
+    "answer": 3,
+    "solution": "每個機車位折 0.2 小型車位、每個大型車位折 2 小型車位。135＋50×0.2＋4×2＝153；只是本條評估門檻的換算用數字，未把場內實際車格改成別種車格。",
+    "explanation": "每個機車位折 0.2 小型車位、每個大型車位折 2 小型車位。135＋50×0.2＋4×2＝153；只是本條評估門檻的換算用數字，未把場內實際車格改成別種車格。",
+    "optionExplanations": [
+      "是直接加總格數，未用換算值。",
+      "漏掉 4 個大型車位折得的 8。",
+      "兩種車位換算皆未完整照規定。",
+      "正確：10＋8 加回 135 得 153。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜建築物交通影響評估準則第 2 條（109 年 6 月 16 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-650",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 650,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "交通影評｜自基地外圍量測的範圍",
+    "question": "基地為狹長形，地方尚未依法公告調整範圍。依建築物交通影響評估準則第 4 條，評估範圍的基準為何？",
+    "options": [
+      "由基地最外圍向外 500 m 的平行線所圍成區域",
+      "自基地中心畫半徑 500 m 的圓即可",
+      "以大型車出入口中心外推 300 m",
+      "由申請人任選距基地最近的三個街廓"
+    ],
+    "answer": 0,
+    "solution": "第 4 條所定起算標準是基地最外圍外推 500 m 平行線圍成的範圍，不是任選幾何中心。地方得基於交通特性依法公告為 300 m 並報備，題設排除。",
+    "explanation": "第 4 條所定起算標準是基地最外圍外推 500 m 平行線圍成的範圍，不是任選幾何中心。地方得基於交通特性依法公告為 300 m 並報備，題設排除。",
+    "optionExplanations": [
+      "正確：起點、距離及幾何方式均正確。",
+      "狹長基地以中心起算會漏掉外圍，且不是條文方法。",
+      "出入口不是該項起算基準，300 m 需依法公告適用。",
+      "圈選街廓不取代法定評估範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜建築物交通影響評估準則第 4 條（109 年 6 月 16 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-651",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 651,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "交通影評｜雙尖峰時段分別檢討",
+    "question": "既有道路背景尖峰是平日上午 8 時，但建築營運後自身的最大衍生交通量是晚上 7 時。地方沒有公告其他時段。只依準則第 6 條，哪一項適當？",
+    "options": [
+      "只看上午，因背景尖峰才有規範",
+      "分別評估背景尖峰與建物衍生最大交通時段",
+      "只看晚間，因新建案不用處理背景",
+      "兩時段相加後除以二作唯一時段"
+    ],
+    "answer": 1,
+    "solution": "第 6 條要求背景交通尖峰與新建物衍生最大交通量時段分別分析，因兩種壅塞來源不必同時。若只看其一或用平均值，可能遮蔽另一段的路口和出入口影響。",
+    "explanation": "第 6 條要求背景交通尖峰與新建物衍生最大交通量時段分別分析，因兩種壅塞來源不必同時。若只看其一或用平均值，可能遮蔽另一段的路口和出入口影響。",
+    "optionExplanations": [
+      "只保留背景尖峰漏掉建築物自身高峰。",
+      "正確：符合分開評估且能識別各自風險。",
+      "漏掉道路背景可能的最不利時段。",
+      "平均值不能替代兩種情境檢核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜建築物交通影響評估準則第 6 條（109 年 6 月 16 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-652",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 652,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "交通影評｜實測資料新鮮度與計畫延誤",
+    "question": "交通量現勘已超過兩年，且本案未能依評估報告既定年期完工。地方未另公告調整。只依準則第 6 條，何者正確？",
+    "options": [
+      "原資料可永遠沿用，完工期改變也不必再送審",
+      "只改封面的完工年欄位，不必改其他評估",
+      "交通量應採最近兩年內資料，且未依既定年期完工或實施應修正報告送審",
+      "是否補正只由原交通偵測廠商決定"
+    ],
+    "answer": 2,
+    "solution": "第 6 條要求參數和模式資料有來源且用最新資料，交通量另定最近兩年內。若未能按報告既定年期完工或實施，仍要修正報告送審，不能只改日期或續用舊流量。",
+    "explanation": "第 6 條要求參數和模式資料有來源且用最新資料，交通量另定最近兩年內。若未能按報告既定年期完工或實施，仍要修正報告送審，不能只改日期或續用舊流量。",
+    "optionExplanations": [
+      "兩年的資料限制與再送審責任均被忽略。",
+      "日期不是唯一必須調整的資訊。",
+      "正確：兩個獨立程序要求皆符合。",
+      "能否符合須依準則，不是廠商選擇。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜建築物交通影響評估準則第 6 條（109 年 6 月 16 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-653",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 653,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "交通影評｜從車格數延伸到衝突點",
+    "question": "建築院區完成交通影評報告，停車部分僅列停車位總數、沒有入口停等長度及車行與人行衝突點。依準則第 9 條，何者正確？",
+    "options": [
+      "只要車位總數足夠即完成此項分析",
+      "停等只能留給開幕營運後再看",
+      "只需列入刺激車流成長率，不用配置圖及衝突分析",
+      "應再說明內外動線、入口停等長度及計算、相關空間配置，並分析衝突點與需求"
+    ],
+    "answer": 3,
+    "solution": "第 9 條要求說明停車場動線、出入口、停等空間長度與計算、停車配置、臨停及人行道等，並做衝突點和需求分析。符合法定車位數只是其中之一，無法替代出入安全及人行檢討。",
+    "explanation": "第 9 條要求說明停車場動線、出入口、停等空間長度與計算、停車配置、臨停及人行道等，並做衝突點和需求分析。符合法定車位數只是其中之一，無法替代出入安全及人行檢討。",
+    "optionExplanations": [
+      "將動線評估限縮為配額。",
+      "規劃設計階段即須檢討停等。",
+      "成長率不是法定配置與衝突的替代。",
+      "正確：概括條文要求的輸出與分析。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜建築物交通影響評估準則第 9 條（109 年 6 月 16 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-654",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 654,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "交通影評｜第一類營運交通管理計畫",
+    "question": "某適用準則第 2 條第一項第一款的公共建築，樓地板面積恰 30,000 m²。完工後將營運。依第 11 條，何者正確？",
+    "options": [
+      "已達門檻，訂定營運期間交通管理計畫並經地方主管機關同意後實施",
+      "只有大於 30,000 m² 才需要，剛好免",
+      "有施工期間交通維持計畫就永遠不用營運管理計畫",
+      "營運管理只處理場內，不得提出外部改善"
+    ],
+    "answer": 0,
+    "solution": "第 11 條這裡採『達』三萬平方公尺，與第 2 條部分門檻用『超過』不同。達標的第一類建築應對營運期內外交通提出具體措施，地方同意後實施。",
+    "explanation": "第 11 條這裡採『達』三萬平方公尺，與第 2 條部分門檻用『超過』不同。達標的第一類建築應對營運期內外交通提出具體措施，地方同意後實施。",
+    "optionExplanations": [
+      "正確：達包含等於三萬，且程序符合。",
+      "將達誤讀為超過。",
+      "施工與營運措施產生的時序和目的不同。",
+      "法條要求內外部交通系統均研提措施。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜建築物交通影響評估準則第 11 條（109 年 6 月 16 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-655",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 655,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "交通影評｜都市設計審議中的併審",
+    "question": "某建築位於已實施都市設計的地區，已依法送建築物交通影響評估報告；機關想在都市設計審議時併審，是否有一般法源？",
+    "options": [
+      "交通影評依法完全不得併審",
+      "依第 12 條得由都市計畫委員會或都市設計審議委員會一併審查，但不是免審",
+      "併審後無須提出交通影響評估報告",
+      "由私人公會自行召集審議即可取代所有機關"
+    ],
+    "answer": 1,
+    "solution": "第 12 條原則由地方主管機關視需要遴聘學者、專家及相關代表審查；在已實施都市計畫或都市設計地區，得透過列舉委員會併審。併審是程序集中，不是省掉報告。",
+    "explanation": "第 12 條原則由地方主管機關視需要遴聘學者、專家及相關代表審查；在已實施都市計畫或都市設計地區，得透過列舉委員會併審。併審是程序集中，不是省掉報告。",
+    "optionExplanations": [
+      "忽視條文併審機制。",
+      "正確：與明文選擇及程序效果相符。",
+      "併審仍須評估報告。",
+      "私人民間公會不是該款法定委員會。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜建築物交通影響評估準則第 12 條（109 年 6 月 16 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-656",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 656,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臨時路外停車｜可拆遷主體與基礎例外",
+    "question": "民間擬依法申請臨時路外停車場，設計採現澆鋼筋混凝土上部主體，宣稱只要供停車不問是否可拆。僅依設置辦法第 2 條，何者正確？",
+    "options": [
+      "除基礎外，主體不應以鋼筋混凝土闢建，並應可隨時拆遷",
+      "只要車格數不多，主體構造不受規範",
+      "基礎與主體都絕對禁止有混凝土",
+      "只要申請人承諾捐贈，主體得免拆遷要求"
+    ],
+    "answer": 0,
+    "solution": "第 2 條以路面外、列舉之停車場型式及可拆遷為臨時場的特徵。主體非鋼筋混凝土，但基礎被明文排除在此結構限制之外，故不能解讀成全部混凝土都禁止。",
+    "explanation": "第 2 條以路面外、列舉之停車場型式及可拆遷為臨時場的特徵。主體非鋼筋混凝土，但基礎被明文排除在此結構限制之外，故不能解讀成全部混凝土都禁止。",
+    "optionExplanations": [
+      "正確：分清基礎與主體並保留可拆遷要求。",
+      "車格數無法取代主體與拆遷資格。",
+      "錯將基礎例外刪除。",
+      "捐贈不替代臨時可拆的定義。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜利用空地申請設置臨時路外停車場辦法第 2 條（111 年 8 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040034&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-657",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 657,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臨時路外停車｜實際路寬不計退縮",
+    "question": "小型車臨時路外停車基地臨接雙向道路，未含退縮的實際寬 5.8 m，另計基地退縮 0.6 m。沒有地方主管機關認定例外。只依第 4 條，何者正確？",
+    "options": [
+      "加計自家退縮後 6.4 m，已達一般要求",
+      "不能把退縮算入實際道路寬；5.8 m 未達一般的小型車 6 m 要求",
+      "所有車種一律只需 3.5 m",
+      "只需看出入口有多寬，不須檢討道路"
+    ],
+    "answer": 1,
+    "solution": "小型車一般臨接道路實際寬至少六公尺。條文又明指實際寬不含退縮且須聯通相應聯外道路；題設不具單行道或主管機關認定無礙行車安全的例外。 以上僅核對題設所問的全國性門檻。",
+    "explanation": "小型車一般臨接道路實際寬至少六公尺。條文又明指實際寬不含退縮且須聯通相應聯外道路；題設不具單行道或主管機關認定無礙行車安全的例外。 以上僅核對題設所問的全國性門檻。",
+    "optionExplanations": [
+      "基地退縮不是既有道路實際淨寬的一部分。",
+      "正確：用 5.8 m 直接和 6 m 比較正確。",
+      "3.5 m 非所有車種的一般門檻。",
+      "道路寬另有獨立條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜利用空地申請設置臨時路外停車場辦法第 4 條（111 年 8 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040034&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-658",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 658,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臨時路外停車｜六位以下的小場例外",
+    "question": "無建築物的平面式臨時停車場設恰好六個小型車位，臨路側無實體人行道，地方主管機關認定無礙行人安全。僅依第 5 條第 3 項，哪項不得以此但書免除？",
+    "options": [
+      "距順向交叉口五公尺規定",
+      "未設人行道時自建築線退縮規定",
+      "汽車出入口的無礙視線緩衝範圍檢核",
+      "出入口到車輛管制設施之停等空間"
+    ],
+    "answer": 2,
+    "solution": "第 5 條第 3 項符合小場條件時，能免同條第一項第一、第二、第四款。第三款視線緩衝沒有被列入免除；這是用途與人行條件下的特定豁免，不是所有出入口規則都免。",
+    "explanation": "第 5 條第 3 項符合小場條件時，能免同條第一項第一、第二、第四款。第三款視線緩衝沒有被列入免除；這是用途與人行條件下的特定豁免，不是所有出入口規則都免。",
+    "optionExplanations": [
+      "第一款納入可免清單。",
+      "第二款納入可免清單。",
+      "正確：第三款沒有納入但書。",
+      "第四款納入可免清單。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜利用空地申請設置臨時路外停車場辦法第 5 條（111 年 8 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040034&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-659",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 659,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臨時路外停車｜停等空間不占人行道",
+    "question": "大型車設置地面出入口，不屬設備或小場豁免。設計以 6 m×12 m 為停等矩形，但其中一段由既有公共人行道充當。只依第 5 條第 1 項第 4 款，何者正確？",
+    "options": [
+      "只要總矩形是 72 m²，即可把人行道全算入",
+      "大型車停等只需 6 m×6 m，是否占人行道不問",
+      "既有通路不受條例，任意留一塊即可",
+      "大型車至少規劃 6 m×12 m 停等空間，不得把人行道列入"
+    ],
+    "answer": 3,
+    "solution": "停等段是出入口到車輛管制設施間的等待空間。第 5 條一般要求大型車 6×12 m、小型車 6×6 m，並明定不含人行道，所以本案應改為在人行道以外滿足規格。",
+    "explanation": "停等段是出入口到車輛管制設施間的等待空間。第 5 條一般要求大型車 6×12 m、小型車 6×6 m，並明定不含人行道，所以本案應改為在人行道以外滿足規格。",
+    "optionExplanations": [
+      "漏掉不含人行道的明文。",
+      "把小型車尺度套到大型車。",
+      "仍須給足法定停等空間。",
+      "正確：符合類別尺寸及不侵占人行道的要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜利用空地申請設置臨時路外停車場辦法第 5 條（111 年 8 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040034&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-660",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 660,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臨時路外停車｜平面型小車道三項檢核",
+    "question": "一般平面式臨時路外停車場，不適用小場例外。設小型車位寬 2.60 m、長 5.30 m，雙向車道寬 5.20 m，曲線內側半徑 5.10 m。只依第 6 條，哪項應改善？",
+    "options": [
+      "雙車道寬不足 5.50 m；車位與內側半徑都已達規定",
+      "車位至少長 6.0 m，所以只需拉長車位",
+      "雙車道 5.20 m 足夠，唯內側半徑要達 6 m",
+      "停車位、雙車道及內側半徑全部達標"
+    ],
+    "answer": 0,
+    "solution": "第 6 條小型車車格至少 2.5×5.25 m，雙車道至少 5.5 m，內側曲線半徑至少 5 m。比較題設三組尺寸，唯一不合者是 5.20 m 雙車道，不該誤用單車道 3.5 m。",
+    "explanation": "第 6 條小型車車格至少 2.5×5.25 m，雙車道至少 5.5 m，內側曲線半徑至少 5 m。比較題設三組尺寸，唯一不合者是 5.20 m 雙車道，不該誤用單車道 3.5 m。",
+    "optionExplanations": [
+      "正確：各項比較及最低值都正確。",
+      "5.25 m 已是該款一般車位長度要求。",
+      "半徑已達 5 m，但雙車道不足。",
+      "單車道、雙車道不可用相同門檻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜利用空地申請設置臨時路外停車場辦法第 6 條（111 年 8 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040034&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-661",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 661,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臨時路外停車｜跨住宅區的量體計算",
+    "question": "某臨時路外停車場基地橫跨住宅與其他使用分區，設計者想把兩側樓地板面積等合併，採較寬鬆分區整體平均，重分配各側量體。只依設置辦法第 8 條，何者正確？",
+    "options": [
+      "可合計並用最寬鬆分區單一數值",
+      "應分別依住宅區與停車場用地規則計算建蔽率、容積率及高度，不得合計",
+      "只須分別計算高度，建蔽及容積得合計",
+      "臨時停車場不問分區，一律可暫停所有量體規定"
+    ],
+    "answer": 1,
+    "solution": "第 8 條第二項明定跨住宅區及其他分區時按住宅區與停車場用地分別計算三項量體指標，不得合計。不能因同份設置許可就把較鬆的容積或高度借給住宅區一側。",
+    "explanation": "第 8 條第二項明定跨住宅區及其他分區時按住宅區與停車場用地分別計算三項量體指標，不得合計。不能因同份設置許可就把較鬆的容積或高度借給住宅區一側。",
+    "optionExplanations": [
+      "與不得合計明文相反。",
+      "正確：正確說出計算地區及三項數值。",
+      "法條有三項都須分開的要求。",
+      "臨時許可仍有表列管制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜利用空地申請設置臨時路外停車場辦法第 8 條（111 年 8 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040034&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-662",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 662,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臨時路外停車｜無建築物場的文件特例",
+    "question": "土地地上權人依法申請無建築物的平面式臨時路外停車場。只依辦法第 9 條，哪一文件是本案明列可免附之項？",
+    "options": [
+      "土地權利證明",
+      "土地使用分區證明",
+      "建築線指示（定）圖",
+      "設置計畫及全套動線圖說"
+    ],
+    "answer": 2,
+    "solution": "第 9 條第一項第四款對無建築物的平面式臨時場免附建築線指示（定）圖；這是特定文件例外，不是免申請。權利和分區證明、設置計畫及依法應附的配置圖說仍需準備。",
+    "explanation": "第 9 條第一項第四款對無建築物的平面式臨時場免附建築線指示（定）圖；這是特定文件例外，不是免申請。權利和分區證明、設置計畫及依法應附的配置圖說仍需準備。",
+    "optionExplanations": [
+      "證明有合法權源仍是必備。",
+      "土地使用分區仍需檢核。",
+      "正確：為明文特別免附項目。",
+      "沒有對設置計畫的全面免附。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜利用空地申請設置臨時路外停車場辦法第 9 條（111 年 8 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040034&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-663",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 663,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臨時路外停車｜設置許可與建築許可時序",
+    "question": "一座有建築物的臨時路外停車場已取得設置許可，依法需再向主管建築機關申請臨時建築許可。承辦人擬等八個月才首次送件。只依第 11 條，何者正確？",
+    "options": [
+      "設置許可有效即無須另外申建築許可",
+      "只要在停車場開業前申請即可，沒有月份",
+      "八個月是期限，未超過前不受影響",
+      "申請人應於六個月內申請臨時建築許可，逾期未申請原設置許可亦失效"
+    ],
+    "answer": 3,
+    "solution": "第 11 條把所主管的設置許可與建管所主管的臨時建築許可串接：設置許可載明的申請人應在六個月內申請。逾限未申請等法定情形，原設置許可同時失效。",
+    "explanation": "第 11 條把所主管的設置許可與建管所主管的臨時建築許可串接：設置許可載明的申請人應在六個月內申請。逾限未申請等法定情形，原設置許可同時失效。",
+    "optionExplanations": [
+      "把兩張許可混成一張。",
+      "條文明定六個月，非自訂開業日。",
+      "八個月已過法定期限。",
+      "正確：時間、應申請事項及逾期效果正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題示現行法條，已按 2026-12-10 官方版本及適用範圍核對。",
+    "explanationSources": [
+      {
+        "title": "全國法規資料庫｜利用空地申請設置臨時路外停車場辦法第 11 條（111 年 8 月 11 日修正版本）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040034&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-622",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 622,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構振動量測",
+    "question": "樓板測試要保留 0 至 20 Hz 的振動。使用每秒 100 次的類比輸入取樣器，現場另有明顯高於 50 Hz 的設備振動，可能摺返至觀測頻帶。事前哪一項最能降低這種風險？",
+    "options": [
+      "取樣前配置符合觀測頻帶及衰減需求的類比抗混疊濾波",
+      "只把已取樣資料做 20 Hz 數位低通，不改前端",
+      "提高數位圖表的像素與小數位數",
+      "將每筆取樣時刻記錄到更多小數位，但保留原前端"
+    ],
+    "answer": 0,
+    "solution": "混疊是高頻訊號在取樣時轉成貌似較低頻成分的現象。一旦摺返頻率已落入重要頻帶，事後數位低通不能可靠辨識它原先來自何處。取樣前應保留目標頻帶、充分衰減會摺返的高頻，並按取樣率及濾波器過渡帶條件選擇前端。",
+    "explanation": "混疊是高頻訊號在取樣時轉成貌似較低頻成分的現象。一旦摺返頻率已落入重要頻帶，事後數位低通不能可靠辨識它原先來自何處。取樣前應保留目標頻帶、充分衰減會摺返的高頻，並按取樣率及濾波器過渡帶條件選擇前端。",
+    "optionExplanations": [
+      "正確：直接在數位化以前衰減干擾高頻",
+      "摺返已發生後未必能分離",
+      "顯示精度無法改變取樣內容",
+      "時間戳更細不能補足前端濾波"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《Characterization of Clocks and Oscillators》第 10 節：取樣與頻譜",
+        "url": "https://tf.nist.gov/phase/Properties/ten.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-623",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 623,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構振動量測",
+    "question": "同一取樣率下，以未補零的離散傅立葉轉換分析樓板定常記錄。題給頻率格距等於 1 除以記錄秒數。若只要求格距不超過 0.020 Hz，下列哪一段最短且符合？",
+    "options": [
+      "25 秒",
+      "50 秒",
+      "75 秒",
+      "100 秒"
+    ],
+    "answer": 1,
+    "solution": "頻率格距只依題設的觀察長度，以一除以記錄秒數計算。二十五秒的格距為零點零四赫茲，不符合要求；五十秒得到零點零二赫茲，已達題定邊界，其他較長時間也可符合但不是最短。此處格距條件不是保證能辨識任意接近的兩個真實振峰。",
+    "explanation": "頻率格距只依題設的觀察長度，以一除以記錄秒數計算。二十五秒的格距為零點零四赫茲，不符合要求；五十秒得到零點零二赫茲，已達題定邊界，其他較長時間也可符合但不是最短。此處格距條件不是保證能辨識任意接近的兩個真實振峰。",
+    "optionExplanations": [
+      "格距為零點零四赫茲仍太粗",
+      "正確：恰好等於題設允許的最大格距",
+      "雖符合但非最短",
+      "雖符合但時間更長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST《Characterization of Clocks and Oscillators》第 10 節：取樣與頻譜",
+        "url": "https://tf.nist.gov/phase/Properties/ten.htm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-624",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 624,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板與階梯振動",
+    "question": "一段 4 秒的樓板量測記錄，前 3 秒的均方根加速度為 0.040 m/s²，最後 1 秒為 0.100 m/s²，兩段已使用相同處理。若只算整段均方根加速度，約為何？",
+    "options": [
+      "0.040 m/s²",
+      "0.055 m/s²",
+      "0.061 m/s²",
+      "0.100 m/s²"
+    ],
+    "answer": 2,
+    "solution": "各分段的均方根要先平方，換回該段的平均平方加速度。依三秒與一秒作時間加權，整段平均平方為〔三乘零點零四的平方加零點一的平方〕除以四，再開根號約為零點零六一公尺每秒平方。直接平均已開根號的兩個值不是同一項統計。",
+    "explanation": "各分段的均方根要先平方，換回該段的平均平方加速度。依三秒與一秒作時間加權，整段平均平方為〔三乘零點零四的平方加零點一的平方〕除以四，再開根號約為零點零六一公尺每秒平方。直接平均已開根號的兩個值不是同一項統計。",
+    "optionExplanations": [
+      "漏掉最後一秒的加速度貢獻",
+      "直接平均均方根而非先平方",
+      "正確：先依時間合併平均平方再開根",
+      "只保留較高的一秒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Steel Construction Institute《Design of Floors for Vibration: A New Approach》P354",
+        "url": "https://www.steelconstruction.info/images/5/5a/SCI_P354.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-625",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 625,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板與階梯振動",
+    "question": "某舒適度方案在題中指定各測點的單一頻帶加權。甲、乙的未加權均方根分別為 0.070、0.040 m/s²，指定權重分別為 0.40、0.90。依「加權值等於未加權值乘權重」比較，何者正確？",
+    "options": [
+      "甲較高，因未加權值比較高",
+      "兩點同高，因使用相同儀器",
+      "乙較高，因將權重加到原加速度後較大",
+      "乙較高，加權後約為 0.036，甲約為 0.028 m/s²"
+    ],
+    "answer": 3,
+    "solution": "本題給的是頻帶加權後才比較的指標，應分別用測得的均方根乘上對應權重。甲為零點零七乘零點四，乙為零點零四乘零點九，結果分別為零點零二八與零點零三六。雖然甲的未加權加速度較高，依指定權重換算後排序反而改變。",
+    "explanation": "本題給的是頻帶加權後才比較的指標，應分別用測得的均方根乘上對應權重。甲為零點零七乘零點四，乙為零點零四乘零點九，結果分別為零點零二八與零點零三六。雖然甲的未加權加速度較高，依指定權重換算後排序反而改變。",
+    "optionExplanations": [
+      "漏用題設的頻帶權重",
+      "儀器一致不代表加權結果相同",
+      "加權需相乘而非直接相加",
+      "正確：兩個乘積和大小關係都正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Steel Construction Institute《Design of Floors for Vibration: A New Approach》P354",
+        "url": "https://www.steelconstruction.info/images/5/5a/SCI_P354.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-626",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 626,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構振動量測",
+    "question": "圖書館夾層在旁側設備以固定轉速運轉時，量測頻譜顯示一個很窄的峰。設備停機後該峰不再可見。若目的是區別設備強迫頻率與樓板自振頻率，下列何者較妥？",
+    "options": [
+      "記錄設備轉速與頻線關係，另以可量測輸入的受控激振識別樓板頻率",
+      "把運轉時最大頻線直接登記為第一自振頻率",
+      "把停機後消失的頻線當成樓板從此沒有自振模態",
+      "只迴避原測點並重測環境音量，不必記錄振動輸入"
+    ],
+    "answer": 0,
+    "solution": "設備運轉的窄頻線可來自週期性外力，即使不等於樓板自振頻率，也可能在回應中很明顯。停機能確認原刺激與頻線相關，但不能憑此辨識結構本身的模態。另取得可量測的激振輸入與回應，才能較有依據地查找結構的頻率特性。",
+    "explanation": "設備運轉的窄頻線可來自週期性外力，即使不等於樓板自振頻率，也可能在回應中很明顯。停機能確認原刺激與頻線相關，但不能憑此辨識結構本身的模態。另取得可量測的激振輸入與回應，才能較有依據地查找結構的頻率特性。",
+    "optionExplanations": [
+      "正確：分開測量外力頻率和結構頻率特性",
+      "最大頻線可能只是輸入頻率",
+      "停止激振不會使樓板的自然模態消失",
+      "環境音量不能代替結構的力與回應資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Steel Construction Institute《Design of Floors for Vibration: A New Approach》P354",
+        "url": "https://www.steelconstruction.info/images/5/5a/SCI_P354.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-627",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 627,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板與階梯振動",
+    "question": "樓梯測得一個自然頻率為 5.40 Hz。題設使用固定步頻 1.80 Hz 的週期荷載模型，第一至第四次諧波均不為零。只問哪個力分量頻率最貼近這個自然頻率，不判定振幅。",
+    "options": [
+      "第一諧波",
+      "第三諧波",
+      "第二諧波",
+      "第四諧波"
+    ],
+    "answer": 1,
+    "solution": "週期作用力可以分解成基本步頻及其整數倍諧波。此處一點八赫茲的三倍恰為五點四赫茲，故第三諧波的頻率最貼近樓梯的對應模態。實際反應大小仍與各分量力幅、阻尼及激振位置有關，不能只從頻率吻合就推定服務性已超標。",
+    "explanation": "週期作用力可以分解成基本步頻及其整數倍諧波。此處一點八赫茲的三倍恰為五點四赫茲，故第三諧波的頻率最貼近樓梯的對應模態。實際反應大小仍與各分量力幅、阻尼及激振位置有關，不能只從頻率吻合就推定服務性已超標。",
+    "optionExplanations": [
+      "第一諧波只有一點八赫茲",
+      "正確：第三諧波等於五點四赫茲",
+      "第二諧波為三點六赫茲",
+      "第四諧波為七點二赫茲"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC《Facts for Steel Buildings No. 5: Vibrations》",
+        "url": "https://www.aisc.org/globalassets/aisc/publications/facts-for-steel-buildings-5-vibrations.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-628",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 628,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構振動量測",
+    "question": "同一振動檢測，在相同頻率下分別做兩組已知幅值的激振。甲的加速度幅值為 0.120 m/s²，力幅值 200 N；乙為 0.090 m/s²，力幅值 100 N。若只比加速度對力的頻率響應幅值，哪一組較大？",
+    "options": [
+      "甲，因甲的加速度幅值較大",
+      "兩組相等，因在相同頻率下測試",
+      "乙，因乙的幅值比為 0.00090，甲為 0.00060 (m/s²)/N",
+      "資料不足，頻率響應的幅值一律需要相位才能計算"
+    ],
+    "answer": 2,
+    "solution": "要比較的是指定頻率下每單位激振力得到的加速度，不是單看加速度大小。甲要以零點一二除以兩百，乙以零點零九除以一百，乙對應的加速度對力之幅值較大。相位有助於描述複數頻率響應，但不影響本題利用已給幅值計算其大小。",
+    "explanation": "要比較的是指定頻率下每單位激振力得到的加速度，不是單看加速度大小。甲要以零點一二除以兩百，乙以零點零九除以一百，乙對應的加速度對力之幅值較大。相位有助於描述複數頻率響應，但不影響本題利用已給幅值計算其大小。",
+    "optionExplanations": [
+      "忽略兩次施加的力幅不同",
+      "頻率一致不代表反應除以力相等",
+      "正確：分別除以相應的力幅，結果正確",
+      "計算幅值比不以相位為必需"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Steel Construction Institute《Design of Floors for Vibration: A New Approach》P354",
+        "url": "https://www.steelconstruction.info/images/5/5a/SCI_P354.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-629",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 629,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "樓板與階梯振動",
+    "question": "同一時段比較兩種理想化加權加速度。甲整段的絕對值為 0.040 m/s²，乙四分之一時段為 0.080 m/s²、其餘近似零，因此兩者均方根相同。以振動劑量 VDV 定義為「絕對加速度四次方積分再開四次方根」，哪一個劑量較高？",
+    "options": [
+      "甲較高，因一直有振動",
+      "兩者同高，因均方根相同",
+      "甲較高，因甲的峰值比較低",
+      "乙較高，因加倍峰值即使只佔四分之一時間，四次方積分仍較大"
+    ],
+    "answer": 3,
+    "solution": "以甲的水準為一倍，乙在有振動的時段是兩倍。乙在四次方積分中每單位時間貢獻十六倍，乘上四分之一占比後，整段仍為甲的四倍。再開四次方根，乙的劑量是甲的約一點四一倍。均方根相同並不代表短時高幅的影響也完全相同。",
+    "explanation": "以甲的水準為一倍，乙在有振動的時段是兩倍。乙在四次方積分中每單位時間貢獻十六倍，乘上四分之一占比後，整段仍為甲的四倍。再開四次方根，乙的劑量是甲的約一點四一倍。均方根相同並不代表短時高幅的影響也完全相同。",
+    "optionExplanations": [
+      "只看持續時間會低估高幅時段",
+      "均方根和四次方累積不是同一量",
+      "較低峰值不是本題劑量較高的證據",
+      "正確：依四次方及占比計算方向正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Steel Construction Institute《Design of Floors for Vibration: A New Approach》P354",
+        "url": "https://www.steelconstruction.info/images/5/5a/SCI_P354.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-630",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 630,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木結構材料行為",
+    "question": "兩片均勻無拘束的同材木板，題設纖維飽和點為含水率 30%。甲由 40% 下降到 34%，乙由 24% 降到 18%。兩者水分下降同為六個百分點，只比橫向乾縮，何者較符合題設？",
+    "options": [
+      "乙較可能有明顯橫向乾縮，甲減少者主要是自由水",
+      "同一材料含水率下降相同，橫向乾縮必然完全相等",
+      "甲較可能乾縮，因原本含水率比較高",
+      "乙在飽和點以下必定不變，因為已沒有自由水"
+    ],
+    "answer": 0,
+    "solution": "題設的纖維飽和點可概略分隔主要流失自由水與細胞壁束縛水的狀態。甲的水分全程高於該點，理想化下尺寸變化較小；乙全程在該點以下，細胞壁含水減少使橫向乾縮較明顯。只看總含水率下降的百分點不能直接推估兩者的尺寸變化。",
+    "explanation": "題設的纖維飽和點可概略分隔主要流失自由水與細胞壁束縛水的狀態。甲的水分全程高於該點，理想化下尺寸變化較小；乙全程在該點以下，細胞壁含水減少使橫向乾縮較明顯。只看總含水率下降的百分點不能直接推估兩者的尺寸變化。",
+    "optionExplanations": [
+      "正確：正確區分自由水與細胞壁含水變化",
+      "百分點相同，改變的含水形式不同",
+      "初始含水率高不代表這一段乾縮大",
+      "失去細胞壁束縛水仍能造成乾縮"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory《Wood Handbook》第 4 章：木材水分與物理性質",
+        "url": "https://research.fs.usda.gov/download/treesearch/37428.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-631",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 631,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木結構材料行為",
+    "question": "兩塊相同木料做木構維護觀察，初始含水率均為 14%。甲、乙分別長期置於溫度相同但相對濕度持續不同的房間，乙房較潮濕；不直接淋水。何者最符合木材平衡含水率的概念？",
+    "options": [
+      "同批木料不論房間氣候都永遠維持 14%",
+      "乙在足夠長時間後通常趨近較高的平衡含水率",
+      "只有與液態水接觸才會改變木材含水率",
+      "只要最初稱重一致，使用中的尺寸必定永遠相同"
+    ],
+    "answer": 1,
+    "solution": "木材是吸濕性材料，即使沒有液態水接觸也會和空氣交換水分。在題設溫度相同且相對濕度長期穩定的近似下，較潮濕的空間通常對應較高的平衡含水率。構件不會立即到達新平衡，速度仍和截面、表面處理及環境條件有關。",
+    "explanation": "木材是吸濕性材料，即使沒有液態水接觸也會和空氣交換水分。在題設溫度相同且相對濕度長期穩定的近似下，較潮濕的空間通常對應較高的平衡含水率。構件不會立即到達新平衡，速度仍和截面、表面處理及環境條件有關。",
+    "optionExplanations": [
+      "初始含水率不是未來所有環境下的平衡值",
+      "正確：同溫時較高相對濕度通常提高平衡含水率",
+      "空氣中的水氣也能改變含水狀態",
+      "初始相同不保證未來尺寸不變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory《Wood Handbook》第 13 章：木材乾燥、含水與尺寸控制",
+        "url": "https://research.fs.usda.gov/treesearch/62261"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-632",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 632,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木結構材料行為",
+    "question": "兩根實木簡支試梁，正彎矩控制區的木節尺寸相近，甲木節位於底緣受拉側，乙木節在上緣受壓側。假設材種、截面及其他缺陷相當。關於彎曲強度的判讀何者較妥？",
+    "options": [
+      "木節只影響外觀，設計一律採無節試材強度",
+      "比較兩根梁的自重即可辨別節子風險",
+      "受拉側底緣的木節可能較不利，需依實際分等及設計資料判定",
+      "乙一定更弱，因彎曲構件的受壓側沒有木纖維"
+    ],
+    "answer": 2,
+    "solution": "木節及鄰近紋理偏斜會改變木纖維沿構件方向傳力的條件。簡支試梁在題設正彎矩控制區底緣受拉，底緣木節通常更需要注意，但實際設計仍應依構材分等、節子尺寸位置及適用資料，不直接把無節小試體的強度當成構材強度。",
+    "explanation": "木節及鄰近紋理偏斜會改變木纖維沿構件方向傳力的條件。簡支試梁在題設正彎矩控制區底緣受拉，底緣木節通常更需要注意，但實際設計仍應依構材分等、節子尺寸位置及適用資料，不直接把無節小試體的強度當成構材強度。",
+    "optionExplanations": [
+      "生長特徵可影響結構性能",
+      "自重不能反映控制截面紋理",
+      "正確：同時考慮受力位置及分等，判讀適當",
+      "受壓側並非沒有木纖維"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory《Wood Handbook》第 5 章：木材機械性質",
+        "url": "https://research.fs.usda.gov/treesearch/62244"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-633",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 633,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木結構材料行為",
+    "question": "室內實木構件靠窗的一面受潮後含水率升高，另一面留在乾燥環境。題設兩面橫紋方向有相同的自由濕脹係數，無外力，也忽略端部拘束。即使厚度平均含水率變化不大，為何仍可能出現彎翹？",
+    "options": [
+      "平均含水率很小，證明兩面必有完全相同的應變",
+      "彎翹只能由重力造成，和含水分布無關",
+      "同一材料的濕脹係數一樣，兩面自由應變必相同",
+      "厚度方向的含水變化不一，兩面自由濕脹不同，連續截面會以曲率調整"
+    ],
+    "answer": 3,
+    "solution": "同一濕脹係數不代表兩面自由應變相等，因為自由濕脹還取決於局部含水率的變化。截面的一面想伸長較多，另一面變化較小，連續木材不能讓兩面各自獨立變形，會透過曲率與內應力調整。厚度平均值可能掩蓋這個梯度。",
+    "explanation": "同一濕脹係數不代表兩面自由應變相等，因為自由濕脹還取決於局部含水率的變化。截面的一面想伸長較多，另一面變化較小，連續木材不能讓兩面各自獨立變形，會透過曲率與內應力調整。厚度平均值可能掩蓋這個梯度。",
+    "optionExplanations": [
+      "平均值不能證明分布一致",
+      "即使無外力也可能發生不均勻濕脹",
+      "相同係數乘上不同含水增量仍有差異",
+      "正確：能解釋不同自由應變如何造成彎翹"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory《Wood Handbook》第 13 章：木材乾燥、含水與尺寸控制",
+        "url": "https://research.fs.usda.gov/treesearch/62261"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-634",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 634,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木結構材料行為",
+    "question": "兩片同規格木樓板試體持續承受相同荷重，初始彈性撓度相近。甲維持穩定濕度，乙在有效範圍內反覆吸濕與乾燥。題目只問長期撓度評估，不指定增量公式。哪項合理？",
+    "options": [
+      "乙有可能因含水變動而累積較多長期變形，不宜只用初始撓度比較",
+      "只要兩片初始撓度相同，長期撓度必相同",
+      "荷重不變，所以兩片其後都不會繼續變形",
+      "只測沒有荷重時的單次濕脹，就可確定乙的全部長期變形"
+    ],
+    "answer": 0,
+    "solution": "木材在持續受力下會有時間相關的變形，使用期間反覆吸濕乾燥時，含水變化與受力也可能相互作用而增加累積撓度。題中的即時試驗只說明初期彈性反應相近，不能用來排除不同濕度歷程對長期變形的影響。",
+    "explanation": "木材在持續受力下會有時間相關的變形，使用期間反覆吸濕乾燥時，含水變化與受力也可能相互作用而增加累積撓度。題中的即時試驗只說明初期彈性反應相近，不能用來排除不同濕度歷程對長期變形的影響。",
+    "optionExplanations": [
+      "正確：辨認長時間荷載和含水歷程的耦合",
+      "初始彈性結果不能代表全部時間效應",
+      "恆載可伴隨徐變",
+      "無荷重的濕脹不能包含受力作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory《Wood Handbook》第 5 章：木材機械性質",
+        "url": "https://research.fs.usda.gov/treesearch/62244"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-635",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 635,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木結構材料行為",
+    "question": "實木板沿厚度方向的一面接近樹皮、另一面接近樹心，橫斷面上的年輪弧度明顯。均勻乾燥且無外加荷載後出現杯形翹曲。要用小變形的材料近似解釋，哪項最合適？",
+    "options": [
+      "把三個木材方向乾縮率均設相同，年輪方向可忽略",
+      "考慮年輪方向在板內改變，切向與徑向乾縮不同可使原平板失去平直",
+      "只採木紋縱向乾縮，因為年輪兩個方向在板幅中不重要",
+      "從含水率平均下降就能不經幾何資訊唯一預測杯形方向與大小"
+    ],
+    "answer": 1,
+    "solution": "木材的乾縮具有方向性，年輪切向與徑向的尺寸變化幅度並不相同。年輪弧度又會使局部材料方向相對板面逐處變化，不能只用一個全板同向變形來說明。兩方向乾縮與年輪幾何共同作用，可使原本平直的板材發生杯形翹曲。",
+    "explanation": "木材的乾縮具有方向性，年輪切向與徑向的尺寸變化幅度並不相同。年輪弧度又會使局部材料方向相對板面逐處變化，不能只用一個全板同向變形來說明。兩方向乾縮與年輪幾何共同作用，可使原本平直的板材發生杯形翹曲。",
+    "optionExplanations": [
+      "各向同性假設排除了題目的主要機制",
+      "正確：同時考慮局部材料軸和不等乾縮",
+      "縱向縮量無法單獨解釋板幅杯曲",
+      "平均水分不足以決定兩主方向的變形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory《Wood Handbook》第 4 章：木材水分與物理性質",
+        "url": "https://research.fs.usda.gov/download/treesearch/37428.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-636",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 636,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木結構耐久與服務性",
+    "question": "木構屋頂局部長期潮濕。採樣外觀尚無明顯截面缺失，但對照試樣顯示遭腐朽的一批韌性與破壞模式已改變。結構評估時何者合理？",
+    "options": [
+      "截面外觀近似完整，就直接採未劣化木材的強度",
+      "只靠表面有沒有變色決定每一根構件的剩餘彎曲強度",
+      "把受潮與腐朽視為不同證據，依勘查及試驗評估實際影響，不用外觀排除腐朽的力學後果",
+      "先把材面烘乾，確認含水下降即視為先前強度已完全復原"
+    ],
+    "answer": 2,
+    "solution": "腐朽會分解木材組成並使力學性質劣化。部分機械性質在外形尚未顯著流失時已可能變差，因此不能把量到的外觀截面直接等同完好截面。應依現場狀態及適當檢測評估剩餘性能，並區分乾燥後停止惡化與已損傷材料能否恢復。",
+    "explanation": "腐朽會分解木材組成並使力學性質劣化。部分機械性質在外形尚未顯著流失時已可能變差，因此不能把量到的外觀截面直接等同完好截面。應依現場狀態及適當檢測評估剩餘性能，並區分乾燥後停止惡化與已損傷材料能否恢復。",
+    "optionExplanations": [
+      "外形沒有明顯損失不代表材料完好",
+      "單一色差不能量化剩餘強度",
+      "正確：正確區分外觀、含水及力學性能證據",
+      "乾燥不能逆轉已發生的材質分解"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory《Strength Loss in Decayed Wood》",
+        "url": "https://research.fs.usda.gov/treesearch/45681"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-637",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 637,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木結構耐久與服務性",
+    "question": "戶外木構的材料文件只說完成壓力防腐處理。現場一塊經許可加工的板材露出較深的心材面，但沒有該處藥劑滲入證據。設計文件要求按使用環境確認保護。只問如何理解這個截面，而非現場塗藥操作。",
+    "options": [
+      "名稱有壓力處理，就可保證所有深度藥劑濃度均相同",
+      "可用表面顏色深淺精確換算心材保留量",
+      "心材與邊材的滲透必相同，材種也不會影響",
+      "不能只憑處理名稱推定深部符合，應核對材種、滲透與保留量的文件及題設要求"
+    ],
+    "answer": 3,
+    "solution": "壓力處理是工法名稱，不會自動保證所有部位達到相同的藥劑滲入與保留量。不同材種及心材、邊材的可處理性可能不同，加工露出深部時尤其需追回相應處理證據，與題示暴露條件及工程要求一起判定，不以表色代替資料。",
+    "explanation": "壓力處理是工法名稱，不會自動保證所有部位達到相同的藥劑滲入與保留量。不同材種及心材、邊材的可處理性可能不同，加工露出深部時尤其需追回相應處理證據，與題示暴露條件及工程要求一起判定，不以表色代替資料。",
+    "optionExplanations": [
+      "壓力方式不是均勻滲透證明",
+      "表面顏色不能量出深部保留量",
+      "材種與材區可有不同滲透性",
+      "正確：依證據及使用要求評估保護較妥"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USDA Forest Products Laboratory《Wood Handbook》第 15 章：木材防腐",
+        "url": "https://research.fs.usda.gov/treesearch/62259"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
