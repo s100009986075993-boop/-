@@ -144232,5 +144232,3705 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1043",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1043,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "修繕留用與移置重用區分",
+    "question": "校舍更新有 24 組完好的櫃體，設計先評估不移位、保留在原房間；另有一案把它們運到其他校舍再次安裝。下列記錄何者合理？",
+    "options": [
+      "分開記錄原位保留及移置重用，避免兩案同時計入為已出場回收料",
+      "兩情況都是送往再生處理廠的回收",
+      "原位保留也一定產出等重廢料",
+      "兩案都應把同一櫃體計入兩次，才反映減量價值"
+    ],
+    "answer": 0,
+    "solution": "保留原位保有既有構件，不必產生拆卸運輸；移置再用則有拆下、整備和再安裝的物流。兩種策略都可能節省新材料，但實際流向不同。報告應按專案的邊界和處理類別分開記錄，不能把未出場的櫃體列成外運回收，或把同一件同時計入兩項處理。",
+    "explanation": "保留原位保有既有構件，不必產生拆卸運輸；移置再用則有拆下、整備和再安裝的物流。兩種策略都可能節省新材料，但實際流向不同。報告應按專案的邊界和處理類別分開記錄，不能把未出場的櫃體列成外運回收，或把同一件同時計入兩項處理。",
+    "optionExplanations": [
+      "正確：如實反映兩種做法與資料邊界",
+      "兩者均未以題意進入再生處理",
+      "原位維持不代表成為廢料",
+      "同一件不得重複累加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA｜Best Practices for Reducing, Reusing, and Recycling Construction and Demolition Materials",
+        "url": "https://www.epa.gov/smm/best-practices-reducing-reusing-and-recycling-construction-and-demolition-materials"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1044",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1044,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "拆卸分選與接收廠規格",
+    "question": "已確認無有害污染的廢石膏板，回收商只收乾燥、未與濕砂漿混合的板料。施工場地有不透雨的獨立容器和露天的混料桶。怎麼安排最合乎該流向？",
+    "options": [
+      "集中倒入濕砂漿桶，期待回收廠日後分離",
+      "可進任一容器，因標示重量相同",
+      "按接收條件源頭分置、維持乾燥，並保留容器及流向標識",
+      "先通知運輸司機再混料，也可視為清潔板料"
+    ],
+    "answer": 2,
+    "solution": "能否進入某條回收路徑取決於接收端可處理的材料狀態，而不只看材料名稱。乾燥、分開置放能維持石膏板符合已確定的接收條件，另須標明容器用途與清運去向。若受濕砂漿污染，應重新依接收規則判定，不能將已混料仍登記為分選完成。",
+    "explanation": "能否進入某條回收路徑取決於接收端可處理的材料狀態，而不只看材料名稱。乾燥、分開置放能維持石膏板符合已確定的接收條件，另須標明容器用途與清運去向。若受濕砂漿污染，應重新依接收規則判定，不能將已混料仍登記為分選完成。",
+    "optionExplanations": [
+      "先混入不接受的材料，與接收條件相反",
+      "容器內容和防雨狀態與重量不同",
+      "正確：在工地即維持材料足以接收的狀態",
+      "口頭通知不能使已混合的材料恢復可接收性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA｜Sustainable Management of Construction and Demolition Materials",
+        "url": "https://www.epa.gov/smm/sustainable-management-construction-and-demolition-materials"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1045",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1045,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "拆卸再用的配套附件盤點",
+    "question": "一批可拆式展示台有面板、可調腳與專用固定扣。清冊只數面板，運至接收案後發現插扣配件停產。施工前哪項規劃有助避免？",
+    "options": [
+      "只保留面板總重量，便可推回所有配件數",
+      "以可復裝成套為盤點單位，記錄各配件規格、缺件和核准替代方案",
+      "把所有金屬扣件歸廢鐵，不用再檢查",
+      "用外觀相近的五金隨機裝配即可恢復原性能"
+    ],
+    "answer": 1,
+    "solution": "構件能否再次安裝，常取決於連接件、調整件和配套五金是否完整相容，不只是面板本身有無損壞。盤點宜以可完整復裝的單元為單位，將缺件和規格列出，在卸貨或設計放行之前確認能否取得核准替代。只數大件會高估實際可用組數。",
+    "explanation": "構件能否再次安裝，常取決於連接件、調整件和配套五金是否完整相容，不只是面板本身有無損壞。盤點宜以可完整復裝的單元為單位，將缺件和規格列出，在卸貨或設計放行之前確認能否取得核准替代。只數大件會高估實際可用組數。",
+    "optionExplanations": [
+      "重量無法唯一推回配件規格和數量",
+      "正確：從完整復裝所需的附件管理可用性",
+      "先處理掉配件將直接造成缺件",
+      "外形相近不保證尺寸或承載相容"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA｜Deconstruction Manuals for Construction and Demolition Projects",
+        "url": "https://www.epa.gov/smm/deconstruction-manuals-construction-and-demolition-cd-projects"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1046",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1046,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "既有可拆材料跨樓層運輸",
+    "question": "要移用的一批完整鋼櫃每件深 520 mm、寬 1,180 mm。本案規劃兩件以同方向並排固定在一個框架，左右各加 30 mm 保護層，中間需 40 mm，不允許階段中途拆開。運送路線最窄處淨寬 2,460 mm。只按寬度判斷何者合理？",
+    "options": [
+      "框寬 2,360 mm，尚餘 100 mm",
+      "框寬 2,420 mm，尚餘 40 mm",
+      "框寬 2,440 mm，尚餘 20 mm",
+      "框寬 2,460 mm，理論剛好無餘量，仍須查操作及容許差"
+    ],
+    "answer": 3,
+    "solution": "兩件淨寬加總為二千三百六十毫米，中間間隔四十毫米，兩側保護層合計六十毫米，外包寬度因此為二千四百六十毫米。固定位向下與通道同寬，不能只說通過；還需確認實際容差、轉向包絡與搬運操作允許的間隙。",
+    "explanation": "兩件淨寬加總為二千三百六十毫米，中間間隔四十毫米，兩側保護層合計六十毫米，外包寬度因此為二千四百六十毫米。固定位向下與通道同寬，不能只說通過；還需確認實際容差、轉向包絡與搬運操作允許的間隙。",
+    "optionExplanations": [
+      "只算櫃體，漏掉所有保護及中間間隔",
+      "加入兩側保護但沒有中間間隙",
+      "沒有合計所有指定外加厚度",
+      "正確：外包尺寸完整且對幾何餘量判讀合適"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA｜Deconstruction Manuals for Construction and Demolition Projects",
+        "url": "https://www.epa.gov/smm/deconstruction-manuals-construction-and-demolition-cd-projects"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1047",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1047,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "移用構件檢查的原位紀錄",
+    "question": "舊教室的可移用展示板拆下後，背面逐漸難以確認當初安裝高程以及有無另加墊片。承包商想只拍拆下後的整批堆放照。何者較合理？",
+    "options": [
+      "卸前記錄原位高程、背部可見的支承和拆下後配件，以構件編碼互相對照",
+      "只拍堆放照就能知道裝設時的所有條件",
+      "改用回收商出場重量當作安裝尺寸證據",
+      "每片板面似乎相同，無須區別任何原位狀態"
+    ],
+    "answer": 0,
+    "solution": "若重裝需知道原支承和墊片條件，應在原位尚可辨識時保留其標高、固定點與有助還原的細節，拆下後再以同一編號連結部件。整批堆放照片只能顯示收件外觀，無法重建每片背面支承或原位標高，趕工刪除前階段證據會降低復裝品質。",
+    "explanation": "若重裝需知道原支承和墊片條件，應在原位尚可辨識時保留其標高、固定點與有助還原的細節，拆下後再以同一編號連結部件。整批堆放照片只能顯示收件外觀，無法重建每片背面支承或原位標高，趕工刪除前階段證據會降低復裝品質。",
+    "optionExplanations": [
+      "正確：把原位與卸後兩種資料透過編碼連起來",
+      "堆置照片無法還原原先安裝和背部情況",
+      "重量不對應其幾何定位",
+      "正面相近不表示背部和支承一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA｜Deconstruction Manuals for Construction and Demolition Projects",
+        "url": "https://www.epa.gov/smm/deconstruction-manuals-construction-and-demolition-cd-projects"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1048",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1048,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "拆解與材料回收",
+    "question": "兩種舊木門已依相同標準檢查合格，分別為左開 14 樘及右開 16 樘。新案各需 15 樘，門扇與既有框必須沿原配對使用且不允許換向。如何判斷供料？",
+    "options": [
+      "總數 30 樘，所以一定全數可用",
+      "左開缺 1 樘，右開多 1 樘，不能用總數抵消",
+      "右開缺 1 樘，左開多 1 樘",
+      "因開向不同，兩批都不能使用"
+    ],
+    "answer": 1,
+    "solution": "合格還要比較供料類型與專案需求。題設固定開向並要求配對，因此左開可供十四樘，比十五樘少一樘；右開多出一樘仍不能移作左開需求。總量相等只代表件數，不代表各類規格的數量充足。",
+    "explanation": "合格還要比較供料類型與專案需求。題設固定開向並要求配對，因此左開可供十四樘，比十五樘少一樘；右開多出一樘仍不能移作左開需求。總量相等只代表件數，不代表各類規格的數量充足。",
+    "optionExplanations": [
+      "只比總件數，沒看相容條件",
+      "正確：依左右開各自配對即可看出缺口",
+      "把兩類數量比對的方向調反",
+      "同類合格材料仍可用，並非全部不適用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA｜Best Practices for Reducing, Reusing, and Recycling Construction and Demolition Materials",
+        "url": "https://www.epa.gov/smm/best-practices-reducing-reusing-and-recycling-construction-and-demolition-materials"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1049",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1049,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "移用材料的適用範圍與新用途",
+    "question": "拆下後查驗合格的一批室內木飾條，新案想移到長期半戶外暴露區。未有原材戶外耐候或固定方式的資料。何者適當？",
+    "options": [
+      "因是再利用材料，所以原適用限制可忽略",
+      "比較新場址的暴露及性能需求，必要時補證據或改用適用位置",
+      "只要表面補色，就已足以證明戶外使用性能",
+      "不必關心含水等條件，只看尺寸能否裝入"
+    ],
+    "answer": 1,
+    "solution": "再使用保留原材料價值的前提，是它在新用途仍能符合需要的性能，室內合格的外觀不能自動外推到反覆濕乾或日照的半戶外環境。應確認新暴露條件、支承固定、耐久與必要的維護計畫，資料不足時應限制用途或取得進一步證據。",
+    "explanation": "再使用保留原材料價值的前提，是它在新用途仍能符合需要的性能，室內合格的外觀不能自動外推到反覆濕乾或日照的半戶外環境。應確認新暴露條件、支承固定、耐久與必要的維護計畫，資料不足時應限制用途或取得進一步證據。",
+    "optionExplanations": [
+      "再使用並不撤銷新用途的性能需求",
+      "正確：依新使用工況重新判定適用性",
+      "補色不足以證明完整耐候能力",
+      "幾何相容只涵蓋部分驗收條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA｜Best Practices for Reducing, Reusing, and Recycling Construction and Demolition Materials",
+        "url": "https://www.epa.gov/smm/best-practices-reducing-reusing-and-recycling-construction-and-demolition-materials"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1050",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1050,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "移用建材的分批驗收順序",
+    "question": "同一批外觀相近的拆下石板送進整備場，其中數件來自已確認不再用的區域，其餘要留用。工班為省工把兩類堆成一疊再補寫標籤。哪項適當？",
+    "options": [
+      "混放後可由顏色推回來源",
+      "停車區近就用同一批次稱呼，不必標記",
+      "只要最後總數正確，就能說每塊狀態均已保留",
+      "分開留下待檢、可用及不再用的狀態，只有證據足夠才修改標示"
+    ],
+    "answer": 3,
+    "solution": "待判斷、可再用與不可再用是不同品質狀態。拆卸件若先混放，後續就難以證明某一片來自何區以及已接受哪些檢查。宜以清冊、標籤及實體放置方式保留這些差異，狀態變更要有可追溯的依據，不能只用混合後的總數替代逐批記錄。",
+    "explanation": "待判斷、可再用與不可再用是不同品質狀態。拆卸件若先混放，後續就難以證明某一片來自何區以及已接受哪些檢查。宜以清冊、標籤及實體放置方式保留這些差異，狀態變更要有可追溯的依據，不能只用混合後的總數替代逐批記錄。",
+    "optionExplanations": [
+      "表面顏色不足以辨認流向及品質狀態",
+      "暫置地點不會建立材料來源",
+      "總數合理仍可能把不再用料混入合格品",
+      "正確：保全實物區分與狀態追蹤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA｜Best Practices for Reducing, Reusing, and Recycling Construction and Demolition Materials",
+        "url": "https://www.epa.gov/smm/best-practices-reducing-reusing-and-recycling-construction-and-demolition-materials"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1051",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1051,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "再使用替代量與淨採購",
+    "question": "新案需 126 根完成驗收的短扶手。回收庫存有 80 根，其中 62 根可改配，另 8 根同品質須作備品且含在這 62 根內。只算邊界內的淨新購需求，應購多少？",
+    "options": [
+      "72 根",
+      "64 根",
+      "46 根",
+      "54 根"
+    ],
+    "answer": 0,
+    "solution": "庫存八十根不是都能用，查驗可改配數只有六十二根。從這個合格數保留八根備品後，有五十四根可投入工程；由總需求一百二十六扣除五十四，故新購七十二根。若用入庫總數直接抵扣，會漏掉不合格及備品占用的影響。",
+    "explanation": "庫存八十根不是都能用，查驗可改配數只有六十二根。從這個合格數保留八根備品後，有五十四根可投入工程；由總需求一百二十六扣除五十四，故新購七十二根。若用入庫總數直接抵扣，會漏掉不合格及備品占用的影響。",
+    "optionExplanations": [
+      "正確：先求可用工程量，再從總需求扣除",
+      "未在合格庫存中留下備品",
+      "把整批庫存視為本期可用",
+      "這是本期再用量，不是新購量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA｜Best Practices for Reducing, Reusing, and Recycling Construction and Demolition Materials",
+        "url": "https://www.epa.gov/smm/best-practices-reducing-reusing-and-recycling-construction-and-demolition-materials"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1052",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1052,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "減少外包裝的材料到貨介面",
+    "question": "新面板有可重複使用的配送框，供應商提議在工地把框全部裁碎後與一般廢木混收，工地主任想改用可循環周轉方案。哪項最能支援這個目標？",
+    "options": [
+      "直接刪掉所有運輸保護，免產生任何包材",
+      "等工程結束後才詢問有沒有空框可退",
+      "先建立配送框交接、回收時點、存放及損壞責任，維持必要的運輸保護",
+      "把框計入回收重量即可，無需安排退運"
+    ],
+    "answer": 2,
+    "solution": "可回用的包裝需要供應商與工地協調物流，並維持其可再次使用的狀態。預先約定交接編號、退運節點及暫置方式，可避免空框被切碎或與其他材料混流。同時還要保有對板材的安全保護，不能以減少包裝為由讓材料因受損而增加重購和廢料。",
+    "explanation": "可回用的包裝需要供應商與工地協調物流，並維持其可再次使用的狀態。預先約定交接編號、退運節點及暫置方式，可避免空框被切碎或與其他材料混流。同時還要保有對板材的安全保護，不能以減少包裝為由讓材料因受損而增加重購和廢料。",
+    "optionExplanations": [
+      "刪除合理保護反而可能造成更多材料損失",
+      "太晚協調可能已把框作一般廢料處理",
+      "正確：把比較可執行的回用條件放入工地作業",
+      "重量紀錄不會讓實物往返周轉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA｜Sustainable Management of Construction and Demolition Materials",
+        "url": "https://www.epa.gov/smm/sustainable-management-construction-and-demolition-materials"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1053",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1053,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "再利用供應的補貨與時間邊界",
+    "question": "室內改建需要 45 組可再用屏風，核准排程要求第三週開始安裝。出場清冊顯示 50 組可再用，第三週前只有 33 組已完成移交，其餘第六週交。無其他庫存，若不得延後安裝，哪項判斷正確？",
+    "options": [
+      "第六週前最終總數超過 45 組，無須協調",
+      "第三週能用的只有 33 組，須正式安排 12 組補足或核准分段方案",
+      "缺 17 組，因只看後到的數量",
+      "第三週開始即可把未交付的 17 組算進現場存量"
+    ],
+    "answer": 1,
+    "solution": "材料能否滿足施工要同時看合格數量與可用日期。出場清冊有五十組只表示最終可供應的量，不能把第六週才能交到工地的數量提前使用。第三週已交三十三組，若需一次開全區還缺十二組；須核准補貨來源或施工分段調整。",
+    "explanation": "材料能否滿足施工要同時看合格數量與可用日期。出場清冊有五十組只表示最終可供應的量，不能把第六週才能交到工地的數量提前使用。第三週已交三十三組，若需一次開全區還缺十二組；須核准補貨來源或施工分段調整。",
+    "optionExplanations": [
+      "最終供給充足不能消除時間差",
+      "正確：用規定日期的可用存量與需求比較",
+      "十七組是後到數，不是第三週對需求的缺口",
+      "未交付不能算現場有效庫存"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA｜Deconstruction Manuals for Construction and Demolition Projects",
+        "url": "https://www.epa.gov/smm/deconstruction-manuals-construction-and-demolition-cd-projects"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1054",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1054,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "再生處理質量與基準一致性",
+    "question": "工地要求貨車用同一座過磅設備稱淨回收材料。裝貨後毛重 15,120 kg；清空後，同車但多放上 160 kg 可重用空框時皮重為 8,360 kg。本題目標是算出原清運貨物的淨重，其他車況相同。何者正確？",
+    "options": [
+      "6,760 kg",
+      "6,600 kg",
+      "7,080 kg",
+      "6,920 kg"
+    ],
+    "answer": 3,
+    "solution": "第二次秤重多含一百六十公斤空框，不能直接當成第一次毛重的空車基準。先從八千三百六十扣除額外空框，得到對應的皮重八千二百公斤；再由毛重扣除，求得原貨物六千九百二十公斤。磅單的車況需能回查，避免把其他物品算入皮重。",
+    "explanation": "第二次秤重多含一百六十公斤空框，不能直接當成第一次毛重的空車基準。先從八千三百六十扣除額外空框，得到對應的皮重八千二百公斤；再由毛重扣除，求得原貨物六千九百二十公斤。磅單的車況需能回查，避免把其他物品算入皮重。",
+    "optionExplanations": [
+      "直接用不同車況的皮重相減",
+      "從已偏高的皮重又再減貨重，方向錯誤",
+      "對同一額外空框重複調整",
+      "正確：把兩次磅量換算為相同空車配置後正確相減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA｜Sustainable Management of Construction and Demolition Materials",
+        "url": "https://www.epa.gov/smm/sustainable-management-construction-and-demolition-materials"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1055",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1055,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "重用接收端拒收的替代追蹤",
+    "question": "承商發現原承諾接收二手固定傢俱的案場已拒收，現場尚有可用庫存。契約要求以實際再使用結果核帳。怎麼處理適當？",
+    "options": [
+      "更正預定與實際狀態，保留拒收紀錄，另經核准安排確定的新接收處",
+      "原來同意後即算達成，拒收不用回報",
+      "移入同公司倉庫即永久視為終端使用",
+      "把未走的原單據直接改成另一地名稱即可"
+    ],
+    "answer": 0,
+    "solution": "預定去向不是已執行成果。原接收端拒收使原計畫不能成立，應先把庫存仍未實際再利用的狀態說清楚，保留取消、轉運及任何後續接收證據。待有核准且確定的流向後，才依契約認列，不能用內部暫存或未使用的單據冒充完成。",
+    "explanation": "預定去向不是已執行成果。原接收端拒收使原計畫不能成立，應先把庫存仍未實際再利用的狀態說清楚，保留取消、轉運及任何後續接收證據。待有核准且確定的流向後，才依契約認列，不能用內部暫存或未使用的單據冒充完成。",
+    "optionExplanations": [
+      "正確：讓績效紀錄與實際材料流向一致",
+      "只簽過意向不能證明已接收使用",
+      "暫存是物流階段，不必然等於終端再用",
+      "改名無法形成真實交付與接收證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA｜Sustainable Management of Construction and Demolition Materials",
+        "url": "https://www.epa.gov/smm/sustainable-management-construction-and-demolition-materials"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1056",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1056,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "回收料採購與內容聲明邊界",
+    "question": "本案關心新鋪建材含有的再生量，供應商只提交工廠去年所有產品平均的再生成分比例，未確認這批所選型號。監造如何判讀？",
+    "options": [
+      "只要是同一工廠，全年度平均可直接當每一批精確比例",
+      "全廠平均不能代表指定型號或交貨批次，應依專案認列規則找符合範圍的可追溯證據",
+      "把全年度總產量作這批的再生量",
+      "有公司規模網站即可省略產品證明"
+    ],
+    "answer": 1,
+    "solution": "再生成分比例要對應它所宣稱的產品及計算邊界。工廠年度平均能說明整體情況，卻不必然代表此型號、工廠線別或這次交貨。應查專案允許的聲明、適用的型號與批次識別，保留範圍及數值來源，避免把廣域平均移成個別產品事實。",
+    "explanation": "再生成分比例要對應它所宣稱的產品及計算邊界。工廠年度平均能說明整體情況，卻不必然代表此型號、工廠線別或這次交貨。應查專案允許的聲明、適用的型號與批次識別，保留範圍及數值來源，避免把廣域平均移成個別產品事實。",
+    "optionExplanations": [
+      "全廠平均和特定批次是不同層級",
+      "正確：先核對資料適用範圍，再認列",
+      "總產量是另一種量，不能直接代入再生成分",
+      "公司網站本身並非產品或批次證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA｜Best Practices for Reducing, Reusing, and Recycling Construction and Demolition Materials",
+        "url": "https://www.epa.gov/smm/best-practices-reducing-reusing-and-recycling-construction-and-demolition-materials"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1057",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1057,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "原位可拆設計的未來介面",
+    "question": "新插入舊空間的展示家具要求未來可分段拆移、且保留原牆。方案甲把背面全面永久黏結，方案乙採核准可接近的可拆連接並記錄拆卸順序。就達成題定目標何者較妥？",
+    "options": [
+      "甲，因全面黏結最容易完整拆下",
+      "兩者相同，拆除方法只取決於工具大小",
+      "乙，因拆卸連接及順序有規劃，有助減少損壞與未知介面",
+      "兩者皆不可，所有接合必須永久固定才能使用"
+    ],
+    "answer": 2,
+    "solution": "可拆移設計強調在滿足使用性能的前提下，讓連接點可以接近、解除並保護既有基材。若採大面積永久黏結，拆卸時較難在介面分開且不傷原牆。採可拆接頭並留下順序資料能提高有秩序卸下及再裝的機會，但仍須驗證日常使用與安裝安全性。",
+    "explanation": "可拆移設計強調在滿足使用性能的前提下，讓連接點可以接近、解除並保護既有基材。若採大面積永久黏結，拆卸時較難在介面分開且不傷原牆。採可拆接頭並留下順序資料能提高有秩序卸下及再裝的機會，但仍須驗證日常使用與安裝安全性。",
+    "optionExplanations": [
+      "黏結面可能破壞家具或舊牆，方向正好相反",
+      "構造可接近性比工具尺寸更直接決定能否有序拆卸",
+      "正確：兼顧拆卸路徑及文件交接",
+      "可拆不等於不安全，需按功能驗證接合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "US EPA｜Deconstruction Manuals for Construction and Demolition Projects",
+        "url": "https://www.epa.gov/smm/deconstruction-manuals-construction-and-demolition-cd-projects"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1058",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1058,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓板邊緣封堵與牆體系統界線",
+    "question": "帷幕牆完工前，樓板邊緣留一條連續縫。本案核准圖要求採樓板周邊防火系統，承商卻出示同品牌穿牆圓管的封堵證明。何者較妥？",
+    "options": [
+      "確認樓板邊緣與實際外牆組合的適用周邊系統，不能以單管貫穿證明替代",
+      "品牌相同即可替代，不必對照試驗組合",
+      "只把縫填成一條直線即可證明周邊性能",
+      "帷幕不是承重牆，就可以忽略核准的樓板周邊細部"
+    ],
+    "answer": 0,
+    "solution": "樓板邊緣與帷幕之間的長縫，和圓管穿過牆面的開口在基層、幾何、構件移動與封堵配置上並不相同。證明應適用實際的帷幕與樓板周邊組合，不能只因產品或品牌一致，便將不同類型的試驗結果直接套用到這個區劃介面。",
+    "explanation": "樓板邊緣與帷幕之間的長縫，和圓管穿過牆面的開口在基層、幾何、構件移動與封堵配置上並不相同。證明應適用實際的帷幕與樓板周邊組合，不能只因產品或品牌一致，便將不同類型的試驗結果直接套用到這個區劃介面。",
+    "optionExplanations": [
+      "正確：按開口機制選擇適用的系統證據",
+      "品牌一致不能提供組合等效性",
+      "外觀平直不能證明熱作用下的功能",
+      "核准區劃要求不因外牆是否承重就消失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜Firestop and Joint Application Guide：貫穿處、接縫及樓板周邊防火系統",
+        "url": "https://www.ul.com/sites/default/files/2024-10/Firestop-and-Joint-application-guide-final-draft-4-29-24pm-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1059",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1059,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防火活動縫工作範圍",
+    "question": "題定某經核准接縫系統的可用縫寬為 18～35 mm，實際初裝 26 mm。其後最不利壓縮使縫減少 7 mm；最不利張開使縫增加 11 mm，兩者不是同時。哪個判斷正確？",
+    "options": [
+      "壓縮及張開均在範圍，因總變化不超過 20 mm",
+      "壓縮後 19 mm 不符，張開後 37 mm 符合",
+      "壓縮後 19 mm 符合，但張開後 37 mm 超上限",
+      "只看初裝 26 mm 合格，即可略過後續運動"
+    ],
+    "answer": 2,
+    "solution": "應從實際初裝的二十六毫米分別計算兩個工況，不應把正負極端當成同時發生。壓縮後為十九毫米，仍大於十八毫米下限；張開後變成三十七毫米，比三十五毫米上限大兩毫米。初裝尺寸落在範圍不表示後續可保持適用。",
+    "explanation": "應從實際初裝的二十六毫米分別計算兩個工況，不應把正負極端當成同時發生。壓縮後為十九毫米，仍大於十八毫米下限；張開後變成三十七毫米，比三十五毫米上限大兩毫米。初裝尺寸落在範圍不表示後續可保持適用。",
+    "optionExplanations": [
+      "把變化總量錯當允收範圍的絕對寬度",
+      "兩個方向的判定正好顛倒",
+      "正確：分別算極端後與對應限值比較正確",
+      "初裝合格不能代表帶變位的使用狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜Firestop and Joint Application Guide：貫穿處、接縫及樓板周邊防火系統",
+        "url": "https://www.ul.com/sites/default/files/2024-10/Firestop-and-Joint-application-guide-final-draft-4-29-24pm-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1060",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1060,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "貫穿開口相互距離的查驗",
+    "question": "同一牆面兩個封堵開口的中心距為 190 mm，兩孔直徑為 90 mm 及 70 mm。題定兩孔邊緣最小淨距至少 120 mm，不考慮公差。哪項正確？",
+    "options": [
+      "孔邊淨距 190 mm，合格",
+      "孔邊淨距 110 mm，短少 10 mm",
+      "孔邊淨距 30 mm，短少 90 mm",
+      "孔邊淨距 120 mm，恰好合格"
+    ],
+    "answer": 1,
+    "solution": "孔邊最短淨距需由中心距扣除各孔半徑。兩半徑為四十五與三十五毫米，合計八十毫米，由一百九十扣掉後剩一百一十毫米。它比題定一百二十毫米少十毫米，不能把中心距當成孔邊淨距，或用兩個完整直徑一起扣除。",
+    "explanation": "孔邊最短淨距需由中心距扣除各孔半徑。兩半徑為四十五與三十五毫米，合計八十毫米，由一百九十扣掉後剩一百一十毫米。它比題定一百二十毫米少十毫米，不能把中心距當成孔邊淨距，或用兩個完整直徑一起扣除。",
+    "optionExplanations": [
+      "中心距不是孔邊間實際分隔距離",
+      "正確：用兩半徑換算並核對限值正確",
+      "誤將兩個直徑直接同時扣掉",
+      "把允收限值當實測換算結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜Firestop and Joint Application Guide：貫穿處、接縫及樓板周邊防火系統",
+        "url": "https://www.ul.com/sites/default/files/2024-10/Firestop-and-Joint-application-guide-final-draft-4-29-24pm-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1061",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1061,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防火封堵的施工面配置",
+    "question": "某指定系統圖要求封堵配套在牆的兩面各有構造；現場一側做得平整，另一側先被家具遮住而無查驗證據。較妥的判斷是什麼？",
+    "options": [
+      "任一面外觀好，即可代表整個厚度都完成",
+      "外觀看不到就可改成一側施工",
+      "增加已完成這一面的用料就必能取代另一面",
+      "按核准構造查清雙側配置，不以單面外觀或自行加料代替"
+    ],
+    "answer": 3,
+    "solution": "有些核准系統的性能依賴兩側不同層次或表面的連續構造。僅一側照片不能證明被遮住的另一側已按照同一組合完成，也不能任意將另一側用量加到可見面。應辨識查驗的必要範圍、安排可安全取得的證據，欠證據的部位按程序處理。",
+    "explanation": "有些核准系統的性能依賴兩側不同層次或表面的連續構造。僅一側照片不能證明被遮住的另一側已按照同一組合完成，也不能任意將另一側用量加到可見面。應辨識查驗的必要範圍、安排可安全取得的證據，欠證據的部位按程序處理。",
+    "optionExplanations": [
+      "平面外觀未涵蓋實際厚度和另一面",
+      "不好觀察不代表構造要求可取消",
+      "加料不構成已認列的等效構造",
+      "正確：按照適用的雙側配置查證而非猜測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜Inspection Based Service Offerings：依認列系統施工查驗",
+        "url": "https://www.ul.com/services/inspection-based-service-offerings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1062",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1062,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "大開口內混合穿越物適用範圍",
+    "question": "已有核准的大開口原只讓金屬管群通過，現新增非同型的電纜束，且擬共用同一填塞區。工班只有兩份各自獨立、單類穿越物的合格資料。哪項適當？",
+    "options": [
+      "要有對應混合穿越配置的適用依據，不能拼接兩份獨立證明作同一開口的驗收",
+      "所有穿越物各自合格，放同一孔內自然可加總性能",
+      "只需計算兩份資料時效的平均值",
+      "把電纜束由照片遮住便能保留原查驗條件"
+    ],
+    "answer": 0,
+    "solution": "混合穿越的試驗組合會受到穿越物的材料、大小、間距及彼此交互作用影響。分別驗證過金屬管和電纜，並不代表把兩者放到同一個開口後仍維持原有條件。應對照完整配置，取得與實際混合使用相符的核准系統或正式工程評估。",
+    "explanation": "混合穿越的試驗組合會受到穿越物的材料、大小、間距及彼此交互作用影響。分別驗證過金屬管和電纜，並不代表把兩者放到同一個開口後仍維持原有條件。應對照完整配置，取得與實際混合使用相符的核准系統或正式工程評估。",
+    "optionExplanations": [
+      "正確：查核的對象是包含所有穿越物的完整開口",
+      "單獨結果不能相加成一個新的系統證明",
+      "時效平均沒有相關的認列意義",
+      "隱去實際穿越物會讓證據與現況不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜Firestop and Joint Application Guide：貫穿處、接縫及樓板周邊防火系統",
+        "url": "https://www.ul.com/sites/default/files/2024-10/Firestop-and-Joint-application-guide-final-draft-4-29-24pm-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1063",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1063,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "複合封堵的獨立支承",
+    "question": "穿樓板金屬管按核准系統指定在兩側設獨立支承。工班認為已填實的防火系統看起來堅固，拆除其中一側支架也不會有問題。哪項合理？",
+    "options": [
+      "封堵足夠硬即等於核准支座",
+      "在外面再塗厚一點就應有承載能力",
+      "保留核准的獨立支承，不能把填塞構造當作管線支架",
+      "只要管道未通水，支架可以按永久狀態省略"
+    ],
+    "answer": 2,
+    "solution": "一般防火封堵查核有其特定的試驗與安裝條件，不能從材料表面硬度推論它可以承受管線長期重量或運轉作用。題定系統要求兩側支承，就應以獨立路徑把荷載送至結構，避免變位被傳進填塞及破壞其原有邊界。",
+    "explanation": "一般防火封堵查核有其特定的試驗與安裝條件，不能從材料表面硬度推論它可以承受管線長期重量或運轉作用。題定系統要求兩側支承，就應以獨立路徑把荷載送至結構，避免變位被傳進填塞及破壞其原有邊界。",
+    "optionExplanations": [
+      "硬度外觀不足以確認設備支承能力",
+      "增加塗層不會形成已核准的承托",
+      "正確：維持試驗與設計認列所需支承配置",
+      "空管狀態不是正式長期使用工況"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜Firestop and Joint Application Guide：貫穿處、接縫及樓板周邊防火系統",
+        "url": "https://www.ul.com/sites/default/files/2024-10/Firestop-and-Joint-application-guide-final-draft-4-29-24pm-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1064",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1064,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防火封堵核准性能的多目標比對",
+    "question": "專案某走廊穿越封堵除了防火，也要求題定的漏煙性能指標達到規定。承商出示同一配置的防火資料，但未提供對應漏煙評等。何者合理？",
+    "options": [
+      "防火資料時間夠長即會自動符合任何煙密條件",
+      "依專案分別確認防火與漏煙證據，不能以一種性能替代另一個指標",
+      "只要能看不到透光便證明漏煙等級",
+      "氣味未傳過去就可正式放行所有指標"
+    ],
+    "answer": 1,
+    "solution": "防火與漏煙性能的檢查方法及認列指標可能不同，前者通過不能自動填補後者缺少的證據。題示對同一配置設定了兩種要求，應對照系統文件確認各自適用工況與數值；單看材料外觀或有無氣味不足以證明達到相應的煙密指標。",
+    "explanation": "防火與漏煙性能的檢查方法及認列指標可能不同，前者通過不能自動填補後者缺少的證據。題示對同一配置設定了兩種要求，應對照系統文件確認各自適用工況與數值；單看材料外觀或有無氣味不足以證明達到相應的煙密指標。",
+    "optionExplanations": [
+      "把防火時效誤當煙密性能的保證",
+      "正確：保留兩個指定性能各自的適用證據",
+      "不透光不能量化指定漏煙表現",
+      "嗅覺不是此項工程驗收方法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜Firestop and Joint Application Guide：貫穿處、接縫及樓板周邊防火系統",
+        "url": "https://www.ul.com/sites/default/files/2024-10/Firestop-and-Joint-application-guide-final-draft-4-29-24pm-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1065",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1065,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "空白開口保留與封堵配置",
+    "question": "機房牆一處核准要預留未使用的開口供後期規劃，現階段仍要求維持防火區劃。承商提出用「必須有指定管件穿越」的核准系統，但現場孔內沒有該管。何者合理？",
+    "options": [
+      "少了管件會提高性能，永遠可直接用原詳圖",
+      "封板後看不到孔即可算完工",
+      "管件不在比較範圍，只要同品牌填材到場即可",
+      "確認有適用無穿越物現況的核准封閉構造，不能擅自套用含管件的配置"
+    ],
+    "answer": 3,
+    "solution": "核准的封堵系統由開口、基層、填塞及可能存在的穿越物共同構成。原系統若限定有某類管件，移除該管就改變受熱、空間及構造條件，也無法直接判定更安全。應先確認本階段空開口的合規封閉方案，日後增設穿越物則依後續核准方案處理。",
+    "explanation": "核准的封堵系統由開口、基層、填塞及可能存在的穿越物共同構成。原系統若限定有某類管件，移除該管就改變受熱、空間及構造條件，也無法直接判定更安全。應先確認本階段空開口的合規封閉方案，日後增設穿越物則依後續核准方案處理。",
+    "optionExplanations": [
+      "少構件不是適用範圍自動擴張的依據",
+      "遮蔽無法提供防火性能",
+      "填材品牌不能代替完整配置",
+      "正確：對應「無穿越物」與後續變更兩個階段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜Firestop and Joint Application Guide：貫穿處、接縫及樓板周邊防火系統",
+        "url": "https://www.ul.com/sites/default/files/2024-10/Firestop-and-Joint-application-guide-final-draft-4-29-24pm-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1066",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1066,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防火封堵構造身分的圖現對照",
+    "question": "同層機房的兩個穿越點用一樣顏色的紅色材料，兩點卻核准不同的系統編號。封板前如何避免後續維修誤用另一個細部？",
+    "options": [
+      "把實際開口識別、適用系統編號及可辨認位置一一對照，而非按填料顏色分類",
+      "同色必為同系統，可省略第二套圖",
+      "查驗表只寫門牌，不必分開機房內每個開口",
+      "把兩套做法畫成同一張示意圖就等於已等效"
+    ],
+    "answer": 0,
+    "solution": "封堵材料的外觀顏色僅是特徵之一，不足以辨認不同開口的核准配套。每個必要查驗點應有可辨認位置、對應系統及必要施工證據，讓日後加線或維修能找到原構造限制。兩個編號不能只因外觀相似就用其中一份文件代表全部。",
+    "explanation": "封堵材料的外觀顏色僅是特徵之一，不足以辨認不同開口的核准配套。每個必要查驗點應有可辨認位置、對應系統及必要施工證據，讓日後加線或維修能找到原構造限制。兩個編號不能只因外觀相似就用其中一份文件代表全部。",
+    "optionExplanations": [
+      "正確：保持系統與實物的一對一追溯",
+      "顏色不能代表基層或開口適用範圍",
+      "同一機房可能有不只一種配置",
+      "共用畫法不能證明或改變兩套認列範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜Inspection Based Service Offerings：依認列系統施工查驗",
+        "url": "https://www.ul.com/services/inspection-based-service-offerings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1067",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1067,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "屋頂平面貫穿與牆面垂直貫穿",
+    "question": "某封堵配置曾在垂直牆面位置取得核准。工地擬用相同的穿越件與填材，將它搬到水平樓板孔中。只討論配置適用性，何者合理？",
+    "options": [
+      "牆與樓板的方向差不會影響任何試驗條件",
+      "填材顏色沒改就等同同一核准系統",
+      "確認相應的樓板構造與水平配置有適用依據，不能直接把牆面證明旋轉使用",
+      "把原示意圖轉九十度輸出即成有效核准圖"
+    ],
+    "answer": 2,
+    "solution": "穿越系統的認列會指定母體種類、安裝方向以及各構件如何保持位置。由牆面轉成樓板孔後，材料支承、重力方向與受熱邊界可不同。沿用同款材料和管件並不足以證明核准範圍涵蓋水平用途，應按對應樓板配置正式查證。",
+    "explanation": "穿越系統的認列會指定母體種類、安裝方向以及各構件如何保持位置。由牆面轉成樓板孔後，材料支承、重力方向與受熱邊界可不同。沿用同款材料和管件並不足以證明核准範圍涵蓋水平用途，應按對應樓板配置正式查證。",
+    "optionExplanations": [
+      "改向可改變支承或試驗邊界",
+      "顏色不是系統適用性的證據",
+      "正確：對實際方向及母體材料依核准條件查驗",
+      "轉動圖面不能替代認列或正式核准"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜Firestop and Joint Application Guide：貫穿處、接縫及樓板周邊防火系統",
+        "url": "https://www.ul.com/sites/default/files/2024-10/Firestop-and-Joint-application-guide-final-draft-4-29-24pm-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1068",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1068,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "防火封堵施工照片的尺規與位向",
+    "question": "查驗計畫要求拍攝封堵的有效深度與安裝方向。有照片可見材料靠近孔口，但鏡頭斜看、未放標尺，也沒說從哪一面拍。哪項補強最有效？",
+    "options": [
+      "把影像放大五倍即可讀取深度",
+      "保留原照，再補可辨位置與方向的有尺度量測或見證，證明題定構造量",
+      "辨識材料顏色後直接填上詳圖的深度",
+      "同棟另一開口若有尺度照片即可套用這一處"
+    ],
+    "answer": 1,
+    "solution": "斜角影像沒有尺寸基準，不能可靠讀出深度，更不能辨認它屬於哪一面配置。適當查驗應把有刻度的量測、可辨位向及開口識別與施工證據連結，或依計畫由適格人員見證。詳圖上的數值是目標，不能當作此處實測已經完成。",
+    "explanation": "斜角影像沒有尺寸基準，不能可靠讀出深度，更不能辨認它屬於哪一面配置。適當查驗應把有刻度的量測、可辨位向及開口識別與施工證據連結，或依計畫由適格人員見證。詳圖上的數值是目標，不能當作此處實測已經完成。",
+    "optionExplanations": [
+      "放大不會產生尺度或修復透視歪斜",
+      "正確：所補證據可用於位置、方向和尺寸的對照",
+      "目標尺寸不是觀察值",
+      "不同開口需要其自身可用紀錄或適用見證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜Inspection Based Service Offerings：依認列系統施工查驗",
+        "url": "https://www.ul.com/services/inspection-based-service-offerings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1069",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1069,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "濕區環境與封堵配套交付狀態",
+    "question": "某封堵系統具有本案需要的防火證明，擬用於清洗時可能長期接觸水的部位。計畫另要求該環境的適用性證據，承商只交標準防火試驗報告。何者適當？",
+    "options": [
+      "防火性能等同可長期耐任何水分與清潔條件",
+      "以把材料擦乾一次證明長期相容",
+      "改用同色表面塗層，即可視為所有環境規格都滿足",
+      "查明核准系統在實際暴露條件的適用性，另保留相應資料"
+    ],
+    "answer": 3,
+    "solution": "防火試驗重點是指定組合在特定曝火條件下的表現，並不當然驗證材料可在任何潮濕、清洗或其他環境下保持完整。題定還有環境適用要求，應核對產品與系統文件，確認該處實際曝露和維護條件均落在核准使用範圍內。",
+    "explanation": "防火試驗重點是指定組合在特定曝火條件下的表現，並不當然驗證材料可在任何潮濕、清洗或其他環境下保持完整。題定還有環境適用要求，應核對產品與系統文件，確認該處實際曝露和維護條件均落在核准使用範圍內。",
+    "optionExplanations": [
+      "防火試驗和長期環境相容是不同證據",
+      "一次乾燥不代表工作全期的曝露條件",
+      "塗層顏色不能證明防護等效",
+      "正確：另確認指定環境使用條件是相應的查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜Firestop and Joint Application Guide：貫穿處、接縫及樓板周邊防火系統",
+        "url": "https://www.ul.com/sites/default/files/2024-10/Firestop-and-Joint-application-guide-final-draft-4-29-24pm-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1070",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1070,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樑柱空腔防火阻隔與貫穿封堵",
+    "question": "輕隔牆某處做隱蔽空腔阻隔，另一處有管件完整穿越要求耐火的牆體。承商想用同一種木塊做兩處，理由是空腔阻隔細部原本核准有木材。何者適當？",
+    "options": [
+      "兩處只看外觀是否對齊，不用看設計目的",
+      "有木材出現在任何防火細部，即可廣泛套用於穿透耐火牆",
+      "貫穿點只要塞滿，就不需查有無適用的配套",
+      "分辨空腔阻隔與耐火構造的貫穿防火封堵，各用符合用途的核准做法"
+    ],
+    "answer": 3,
+    "solution": "限制隱蔽空腔火煙蔓延的構造，與恢復耐火區劃之貫穿處性能的封堵系統，查核目的與認列依據不同。某些材料可在一種核准構造中發揮作用，不代表把它拿去其他開口同樣有效。應先辨明牆體及開口功能，再按各自文件查證。",
+    "explanation": "限制隱蔽空腔火煙蔓延的構造，與恢復耐火區劃之貫穿處性能的封堵系統，查核目的與認列依據不同。某些材料可在一種核准構造中發揮作用，不代表把它拿去其他開口同樣有效。應先辨明牆體及開口功能，再按各自文件查證。",
+    "optionExplanations": [
+      "整齊度不能判定不同火蔓延路徑的控制能力",
+      "材料被個別允許不等於普遍適用",
+      "填滿僅顯示外觀，未證明指定性能",
+      "正確：以構造目標區分系統要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜Fireblocking 與 Firestopping 的使用界線",
+        "url": "https://www.ul.com/news/code-authority-qa-fireblocking"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1071",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1071,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "穿越件方向改變的配置證據",
+    "question": "穿越耐火牆的套件原設垂直穿越牆面；現地管路改斜穿，開口正面看似合適，但另一面偏離核准間隙配置。怎樣處理較妥？",
+    "options": [
+      "只要正面能看見足夠填料，就可推定另一面符合",
+      "採用兩面間隙的平均數即可代替最窄位置查驗",
+      "核對斜穿做法是否在適用範圍內及兩側實際幾何，欠缺證據時正式提報",
+      "把細部圖上的管路畫成斜線即可視為新增核准"
+    ],
+    "answer": 2,
+    "solution": "斜穿會改變開口沿厚度的相對位置，兩側靠近及遠離孔壁的程度也可能不同。單看一面或把量值平均，無法證明另一側同樣滿足配置條件。應由核准文件確認穿越方向能否變更，再以兩側實測與適用的認列限制比對，不宜自行改圖後放行。",
+    "explanation": "斜穿會改變開口沿厚度的相對位置，兩側靠近及遠離孔壁的程度也可能不同。單看一面或把量值平均，無法證明另一側同樣滿足配置條件。應由核准文件確認穿越方向能否變更，再以兩側實測與適用的認列限制比對，不宜自行改圖後放行。",
+    "optionExplanations": [
+      "一面狀態不能代表厚度方向全部狀況",
+      "平均值會掩蓋最不利位置",
+      "正確：同時評估斜穿的配置限制與實際兩側尺寸",
+      "畫法變更不是取得適用證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜Firestop and Joint Application Guide：貫穿處、接縫及樓板周邊防火系統",
+        "url": "https://www.ul.com/sites/default/files/2024-10/Firestop-and-Joint-application-guide-final-draft-4-29-24pm-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-1072",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 1072,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "管線測試後解除臨時穿越狀態",
+    "question": "設備試運需短暫穿越一道待封堵的區劃開口，現場已有經核准的施工階段臨時管理方案。承商說有方案就可將臨時狀態直接當成完工證據。哪項適當？",
+    "options": [
+      "有臨時方案等於永久構造已完成",
+      "分清施工階段管理與永久完成態，最後須依核准配置查驗封堵並留紀錄",
+      "工期快結束就可不用查試運後狀態",
+      "只要測試報告合格，穿越口狀態屬同一功能驗證"
+    ],
+    "answer": 1,
+    "solution": "臨時管理是用來控制施工過程中區劃尚未完整的狀態，並不替代需長期存在的防火構造。試運完成後應確認開口回到核准的正式配置、適用系統及查驗條件。設備測試可以證明設備功能，但不能證明另一工項的區劃構造已按規格完成。",
+    "explanation": "臨時管理是用來控制施工過程中區劃尚未完整的狀態，並不替代需長期存在的防火構造。試運完成後應確認開口回到核准的正式配置、適用系統及查驗條件。設備測試可以證明設備功能，但不能證明另一工項的區劃構造已按規格完成。",
+    "optionExplanations": [
+      "把不同施工階段錯當相同性能證據",
+      "正確：分別確認臨時控制與正式竣工條件",
+      "即將交付更需了解完成態是否符合",
+      "設備功能測試與封堵構造查驗範圍不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UL Solutions｜Inspection Based Service Offerings：依認列系統施工查驗",
+        "url": "https://www.ul.com/services/inspection-based-service-offerings"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-984",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 984,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風管聲學",
+    "question": "消音器規格同列「無氣流插入損失」及指定風向風速的「動態插入損失」，固定風量運轉的會議室音量預估應優先採何者？",
+    "options": [
+      "無氣流數據，因聲速快於風速",
+      "同風向、相應風速的動態分頻數據",
+      "各頻帶一律取較大值",
+      "把兩種插入損失相加"
+    ],
+    "answer": 1,
+    "solution": "動態插入損失是在指定有流條件量測的衰減，且同向與逆向的傳播數值可能不同。應選相符條件逐頻帶套用，並另列壓損和下游自生噪音，不可把不同工況的兩個衰減疊加。",
+    "explanation": "動態插入損失是在指定有流條件量測的衰減，且同向與逆向的傳播數值可能不同。應選相符條件逐頻帶套用，並另列壓損和下游自生噪音，不可把不同工況的兩個衰減疊加。",
+    "optionExplanations": [
+      "施工比較才可能用無氣流基準，與指定運轉工況不同",
+      "正確：匹配方向、流速與頻帶才與估算條件相符",
+      "挑較大衰減會高估可得到的改善",
+      "兩數屬替代測試條件，不是串聯元件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-985",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 985,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風管聲學",
+    "question": "在同一頻帶，消音器下游不計其他路徑時，殘留上游噪音 42 dB，元件自生噪音 42 dB。兩者不相干；若更高衰減讓前者可忽略，自生噪音不變，最多約能再降多少？",
+    "options": [
+      "0 dB",
+      "6 dB",
+      "42 dB",
+      "3 dB"
+    ],
+    "answer": 3,
+    "solution": "目前兩個獨立來源能量相等，相加使總量為 42＋10 log₁₀2，約 45 dB。只消除殘留的一路，最後仍由 42 dB 的自生聲限定；線性功率減半相當於約 3 dB。",
+    "explanation": "目前兩個獨立來源能量相等，相加使總量為 42＋10 log₁₀2，約 45 dB。只消除殘留的一路，最後仍由 42 dB 的自生聲限定；線性功率減半相當於約 3 dB。",
+    "optionExplanations": [
+      "消除一路仍會下降",
+      "6 dB 不是兩路等功率非相干疊加",
+      "42 dB 是最後剩下的水準而非可降的量",
+      "正確：用功率相加並保留自生聲底限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-986",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 986,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風管聲學",
+    "question": "為避免送風機聲音穿出穿越教室上方的風管壁，在教室下游的末端裝高衰減消音器，教室內仍有與風機同步的聲音。哪項判斷最符合路徑？",
+    "options": [
+      "聲音可能在消音器以前已從管壁輻射，應先檢查上游管壁與位置",
+      "只要出口衰減大，就可排除管壁輻射",
+      "加厚牆面吸音板便能把聲音送回管內",
+      "將末端消音器再往下游移動必然阻斷教室段"
+    ],
+    "answer": 0,
+    "solution": "管內傳到格柵與由管壁透出是兩條不同路徑。若噪音在穿越教室的上游管段就輻射至天花空間，再傳入室內，之後才經過的消音器無法回頭衰減已逸出的能量。",
+    "explanation": "管內傳到格柵與由管壁透出是兩條不同路徑。若噪音在穿越教室的上游管段就輻射至天花空間，再傳入室內，之後才經過的消音器無法回頭衰減已逸出的能量。",
+    "optionExplanations": [
+      "正確：先判斷逸出位置，再評估在其上游降噪或改善管壁",
+      "出口與管壁不是同一路徑",
+      "室內吸音不會逆轉管壁傳聲",
+      "下游移動不處理上游逸出"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-987",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 987,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風管聲學",
+    "question": "機房周圍的噪音先透過一段排風管壁進入管內，再沿管道從遠端開口輻射。第一段穿過管壁的方向稱為何者？",
+    "options": [
+      "端部反射",
+      "管壁向外透聲 breakout",
+      "管壁向內透聲 break-in",
+      "空間殘響"
+    ],
+    "answer": 2,
+    "solution": "此例的聲源在風管外，因此第一段的跨壁方向是管外進到管內，屬向內透聲；遠端開口放聲是後續路徑。區分方向可避免只在不影響入聲位置的外部受音點處理。",
+    "explanation": "此例的聲源在風管外，因此第一段的跨壁方向是管外進到管內，屬向內透聲；遠端開口放聲是後續路徑。區分方向可避免只在不影響入聲位置的外部受音點處理。",
+    "optionExplanations": [
+      "反射發生在阻抗變化處，不是題設跨壁方向",
+      "breakout 的方向與題設相反",
+      "正確：外部聲能進入風管，符合定義",
+      "殘響是空間多次反射形成的聲音延續"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-988",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 988,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風管聲學",
+    "question": "某設計把風機到第一個彎頭的空間全部用在消音器，彎頭直接貼其出口；風量相同時，審查實裝壓損宜怎麼做？",
+    "options": [
+      "認定型錄直管試驗的數字是現場上限",
+      "以彎頭縮短為由把型錄值除以二",
+      "只看消音器重量，越重風壓越大",
+      "評估不良出流的附加損失，必要時移位或改用適合該幾何的型式"
+    ],
+    "answer": 3,
+    "solution": "消音器型錄壓損通常在較理想的直管流況量測。出口立即轉彎可改變速度分布並妨礙壓力回復，實際配置需考慮系統效應，不能直接沿用型錄數值。",
+    "explanation": "消音器型錄壓損通常在較理想的直管流況量測。出口立即轉彎可改變速度分布並妨礙壓力回復，實際配置需考慮系統效應，不能直接沿用型錄數值。",
+    "optionExplanations": [
+      "直管條件不能用來保證現場上限",
+      "縮短空間並不代表減壓",
+      "重量不是流動損失參數",
+      "正確：以流況檢查附加損失，才貼近實裝"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-989",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 989,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風管聲學",
+    "question": "簡化模型中，分岔前截面積等於兩支截面積總和，忽略分岔反射，管內聲功率按截面積分配。兩支面積比 1：4，小支管剛分岔的聲功率級比大支管低多少？",
+    "options": [
+      "約 1 dB",
+      "約 6 dB",
+      "約 4 dB",
+      "約 12 dB"
+    ],
+    "answer": 1,
+    "solution": "兩支分到總功率的五分之一與五分之四，因此大支對小支功率比是四。聲功率級差用 10 log₁₀4，約 6.02 dB。常見錯誤是把功率比當成聲壓振幅比套公式。",
+    "explanation": "兩支分到總功率的五分之一與五分之四，因此大支對小支功率比是四。聲功率級差用 10 log₁₀4，約 6.02 dB。常見錯誤是把功率比當成聲壓振幅比套公式。",
+    "optionExplanations": [
+      "1 dB 約為大支對主流的單支衰減，不是兩支差",
+      "正確：兩支線性功率比四對一，聲級差約六",
+      "面積比的數字四不能直接當成分貝",
+      "12 dB 近似錯用 20 log₁₀4"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-990",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 990,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風管聲學",
+    "question": "某消音器型錄在指定流量的直管壓損為 36 Pa。題設採乘法估算，入口布置修正 1.1、出口布置修正 1.5。實裝等效壓損約為何？",
+    "options": [
+      "40 Pa",
+      "54 Pa",
+      "59 Pa",
+      "94 Pa"
+    ],
+    "answer": 2,
+    "solution": "兩個修正係數按題設與同一基礎值相乘，為 36×1.1×1.5＝59.4 Pa，取約 59 Pa。實案係數須按實際幾何與試驗條件查核，本題只測給定的估算方式。",
+    "explanation": "兩個修正係數按題設與同一基礎值相乘，為 36×1.1×1.5＝59.4 Pa，取約 59 Pa。實案係數須按實際幾何與試驗條件查核，本題只測給定的估算方式。",
+    "optionExplanations": [
+      "約 40 Pa 只計入口影響",
+      "54 Pa 只計出口影響",
+      "正確：依題設乘上兩個修正係數",
+      "94 Pa 是近似把兩係數相加後相乘"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-991",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 991,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風管聲學",
+    "question": "同一風口的某頻帶型錄室內聲壓級 34 dB，已扣除假設房間效應 10 dB；實際座位估算的房間效應為 7 dB。其餘不變，應預估為多少？",
+    "options": [
+      "27 dB",
+      "31 dB",
+      "37 dB",
+      "44 dB"
+    ],
+    "answer": 2,
+    "solution": "先撤銷型錄套用的房間效應以回到該頻帶的聲功率級，即 34＋10＝44 dB；再扣去實際房間的 7 dB。因此座位估算為 37 dB，實際房間修正比較小，所以預測應比型錄高。",
+    "explanation": "先撤銷型錄套用的房間效應以回到該頻帶的聲功率級，即 34＋10＝44 dB；再扣去實際房間的 7 dB。因此座位估算為 37 dB，實際房間修正比較小，所以預測應比型錄高。",
+    "optionExplanations": [
+      "直接再減 7 把房間效應扣了兩次",
+      "實際修正比型錄小，答案不會再低三",
+      "正確：應在 34 dB 上補回 3 dB",
+      "44 dB 尚未扣實際房間效應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-992",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 992,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備噪音",
+    "question": "同型錄有送風機的分頻聲功率級與廠商指定位置的聲壓級。設計方要比較兩種不同大小、吸音量和量測距離的機房，較穩妥的起算資料是什麼？",
+    "options": [
+      "指定位置的單一聲壓值，不調整",
+      "建築物牆面隔音量，不考慮設備",
+      "馬達外殼表面溫度",
+      "同運轉工況的分頻聲功率級，再分別套各房間路徑與受音位置"
+    ],
+    "answer": 3,
+    "solution": "聲功率級表達聲源的輸出，聲壓級則與距離、反射及吸音環境相關。比較不同機房時，先匹配機器工況與頻帶，再分別計入傳播條件，才能估計各自的受音值。",
+    "explanation": "聲功率級表達聲源的輸出，聲壓級則與距離、反射及吸音環境相關。比較不同機房時，先匹配機器工況與頻帶，再分別計入傳播條件，才能估計各自的受音值。",
+    "optionExplanations": [
+      "量測位置的聲壓級不能無條件移植",
+      "隔音量描述部分路徑，並未提供來源大小",
+      "外殼溫度不代表聲能",
+      "正確：以聲功率為起點可區分來源與環境"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-993",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 993,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風管聲學",
+    "question": "在同一條風管及風量條件下，設備選型用的甲消音器在 125 Hz 衰減 4 dB、500 Hz 衰減 16 dB；乙分別為 11 dB、8 dB。只考慮這兩帶，兩帶分別需要至少衰減 9、7 dB，何者符合？",
+    "options": [
+      "只有甲",
+      "只有乙",
+      "甲乙都符合",
+      "甲乙都不符合"
+    ],
+    "answer": 1,
+    "solution": "每個頻帶是個別門檻，不能用某帶的超額衰減補別帶不足。甲在 125 Hz 只有 4 dB 不合格；乙為 11 和 8 dB，分別大於各自需要的 9 和 7 dB。",
+    "explanation": "每個頻帶是個別門檻，不能用某帶的超額衰減補別帶不足。甲在 125 Hz 只有 4 dB 不合格；乙為 11 和 8 dB，分別大於各自需要的 9 和 7 dB。",
+    "optionExplanations": [
+      "甲的 125 Hz 不達門檻",
+      "正確：乙兩帶各自通過",
+      "甲有一帶不通過",
+      "乙通過，所以不是兩個都不合格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-994",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 994,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風管聲學",
+    "question": "消音器表列「吸收式」與「反應式」，狹窄頻帶的持續純音是主要困擾。哪項最能解釋為何可能評估調諧反應式元件？",
+    "options": [
+      "反應式藉腔體的聲學阻抗和共振反應，衰減可集中於特定頻段",
+      "反應式只靠大量軟質填料提高所有頻帶吸收",
+      "反應式壓力損失和自生噪音必定為零",
+      "反應式完全不須確認目標頻率"
+    ],
+    "answer": 0,
+    "solution": "反應式消音器利用調諧腔體與傳聲路徑的阻抗作用，對設計頻帶可能有效，但窄頻優勢不能推成整段頻譜都更好。仍要用目標頻帶、流況、壓損及自生聲選型。",
+    "explanation": "反應式消音器利用調諧腔體與傳聲路徑的阻抗作用，對設計頻帶可能有效，但窄頻優勢不能推成整段頻譜都更好。仍要用目標頻帶、流況、壓損及自生聲選型。",
+    "optionExplanations": [
+      "正確：調諧與阻抗作用解釋窄頻優勢",
+      "軟質吸聲材料為耗散式常見機制",
+      "有流工況仍需檢核壓損與自生聲",
+      "目標頻率是選型前提之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-995",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 995,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備噪音",
+    "question": "某末端風箱資料分別列「出口傳聲」與「箱體輻射」聲功率。設計打算把風箱從教室天花上移到隔壁走道天花，送風口仍在教室。計算模型最應保留什麼？",
+    "options": [
+      "只留出口路徑，風箱移出教室等同沒有箱體聲",
+      "只留箱體路徑，出口不再有聲",
+      "保留兩條路徑，分別更新管道與空間隔絕條件",
+      "兩種型錄聲功率級數字直接算術相加"
+    ],
+    "answer": 2,
+    "solution": "風箱可沿管內向教室風口傳聲，也可由箱體向天花空間放聲，經隔牆或其他通道進入教室。移位改變路徑而非消滅聲源，所以兩條路徑應獨立計算。",
+    "explanation": "風箱可沿管內向教室風口傳聲，也可由箱體向天花空間放聲，經隔牆或其他通道進入教室。移位改變路徑而非消滅聲源，所以兩條路徑應獨立計算。",
+    "optionExplanations": [
+      "移位後箱體仍可能透過吊頂與隔間傳聲",
+      "風口依然連接風箱和管路",
+      "正確：分開更新各來源、路徑及受音位置才合理",
+      "分貝不可算術相加，且先要估各自到受音點的份量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-996",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 996,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備噪音",
+    "question": "送風口噪音的排查中，走道支管節流風門幾乎關閉，同頻顫噪最靠近該風門。若只在主風機出口再加消音器，為何可能改善有限？",
+    "options": [
+      "風門屬下游新噪音源，其自生氣動聲未經上游新增消音器",
+      "布置順序與沿管傳聲無關",
+      "風門只會產生液壓聲",
+      "狹縫通過氣流必然完全無聲"
+    ],
+    "answer": 0,
+    "solution": "高壓差下的節流和急流可在風門本身產生噪音。新增元件位於來源上游，至送風口的下游路徑不一定經過它；應先查分配壓力、風門工作點與風量平衡。",
+    "explanation": "高壓差下的節流和急流可在風門本身產生噪音。新增元件位於來源上游，至送風口的下游路徑不一定經過它；應先查分配壓力、風門工作點與風量平衡。",
+    "optionExplanations": [
+      "正確：指出本案的發聲位置與控制元件順序",
+      "來源與受音點之間的元件才作用於這條路徑",
+      "這裡是氣流相關的空氣聲",
+      "狹縫高流速反而可產生氣動噪音"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-997",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 997,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備噪音",
+    "question": "一組風機每分鐘 750 轉、八片葉片。若辨識頻譜上的葉片通過頻率，一階峰約在何處？",
+    "options": [
+      "12.5 Hz",
+      "93.75 Hz",
+      "750 Hz",
+      "100 Hz"
+    ],
+    "answer": 3,
+    "solution": "轉速先由每分鐘換成每秒，750÷60＝12.5 Hz；每轉有八次葉片通過一個固定觀察位置，所以主要葉通頻率為 8×12.5＝100 Hz。12.5 Hz 仍可能是其他轉頻機制的分量。",
+    "explanation": "轉速先由每分鐘換成每秒，750÷60＝12.5 Hz；每轉有八次葉片通過一個固定觀察位置，所以主要葉通頻率為 8×12.5＝100 Hz。12.5 Hz 仍可能是其他轉頻機制的分量。",
+    "optionExplanations": [
+      "這是轉軸一圈一次的頻率",
+      "葉片數不能拿來除每分鐘轉數當赫茲",
+      "每分鐘轉數並非每秒週期數",
+      "正確：每秒轉數乘每轉葉片數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-998",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 998,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備噪音",
+    "question": "設備放置於樓板上，現況機組重量造成該支承樓板額外彈性撓度 2.0 mm；題設把設備垂直靜力等量分到四個並聯隔振支座，各壓縮 24 mm。以設備位置總等效剛度比較，四支座合計約為樓板剛度的多少？",
+    "options": [
+      "1/48",
+      "1/12",
+      "1/3",
+      "12 倍"
+    ],
+    "answer": 1,
+    "solution": "設備重量 W 對兩個串聯構件相同，樓板等效剛度 W/2.0，四支座合計為 W/24，不是分到四分之一後再忽略合計，因此支座合計與樓板之比為 2.0/24＝1/12。",
+    "explanation": "設備重量 W 對兩個串聯構件相同，樓板等效剛度 W/2.0，四支座合計為 W/24，不是分到四分之一後再忽略合計，因此支座合計與樓板之比為 2.0/24＝1/12。",
+    "optionExplanations": [
+      "把合計支座比例錯除以四",
+      "正確：同重量下以兩靜撓度反比計算",
+      "把比值反向地乘了四",
+      "把樓板對支座與支座對樓板搞反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-999",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 999,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備噪音",
+    "question": "同一小劇場須選擇兩台音量總值相近的空調末端。第一台有窄帶純音，第二台是平順的寬頻聲；若規格另限制突出的音調，應如何驗收？",
+    "options": [
+      "只要 A 加權總值相同就算兩台同樣符合",
+      "在空調停止後比較環境總聲級",
+      "只以 1,000 Hz 的測值代替全部頻率",
+      "對運轉時的狹窄頻譜峰做專門評估，不用總值代替音調判定"
+    ],
+    "answer": 3,
+    "solution": "窄帶音調是否突出，取決於峰值相對附近頻率背景的關係，而加權總量不能保留該差值。驗收須匹配實際運轉工況，使用有足夠解析度的頻譜與規格所列音調判據。",
+    "explanation": "窄帶音調是否突出，取決於峰值相對附近頻率背景的關係，而加權總量不能保留該差值。驗收須匹配實際運轉工況，使用有足夠解析度的頻譜與規格所列音調判據。",
+    "optionExplanations": [
+      "總量不代表音調突出度",
+      "關機資料只可作背景基準",
+      "不知道 1,000 Hz 是否涵蓋突出音調",
+      "正確：是在指定工況區分兩種頻譜的方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1000",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1000,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備噪音",
+    "question": "為釐清茶水間的冷卻泵聲音，先確保背景條件可比、運轉可安全切換。哪一種記錄最能提高對來源的判別力？",
+    "options": [
+      "在同一受音位置記錄泵開與關的頻譜，並同步標註工況",
+      "開機在泵旁、關機在走道另一端，再比較總值",
+      "每次用不同頻段，只記主觀音量",
+      "關泵同時關掉所有其他設備，直接歸因給泵"
+    ],
+    "answer": 0,
+    "solution": "要用差異識別設備，治具、位置、頻帶和其他來源應可比。單獨改變泵工況，同時記錄受音頻譜與時間，才能判斷哪些聲音分量隨泵出現或消失。",
+    "explanation": "要用差異識別設備，治具、位置、頻帶和其他來源應可比。單獨改變泵工況，同時記錄受音頻譜與時間，才能判斷哪些聲音分量隨泵出現或消失。",
+    "optionExplanations": [
+      "正確：固定受音條件並控制變因",
+      "位置變了同時改變傳播條件",
+      "無共同尺度不能做可信差異判斷",
+      "同步關閉其他來源不能單獨歸因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1001",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1001,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備噪音",
+    "question": "由於吊頂內的大風箱有輻射聲，提案把同音響特性的兩台風箱集中靠同一工作區。兩台該頻帶到座位的聲壓級分別 39 及 33 dB，且不相干。規格上限 40 dB，若只計這兩台，約還有多少本頻帶餘裕？",
+    "options": [
+      "幾乎沒有，合成約 40.0 dB",
+      "3 dB",
+      "7 dB",
+      "兩台合成約 72 dB，超出 32 dB"
+    ],
+    "answer": 0,
+    "solution": "合成為 39＋10 log₁₀(1＋10⁻⁰·⁶)，約 39.97 dB，幾乎已到上限。對有量測或預測不確定度的設計，這個結果不應被解讀為有實用安全餘裕。",
+    "explanation": "合成為 39＋10 log₁₀(1＋10⁻⁰·⁶)，約 39.97 dB，幾乎已到上限。對有量測或預測不確定度的設計，這個結果不應被解讀為有實用安全餘裕。",
+    "optionExplanations": [
+      "正確：合成後距上限僅約 0.03 dB",
+      "3 dB 不是這組不等聲級的餘裕",
+      "7 dB 只看了較低的一台",
+      "39 與 33 是對數級，不能直接相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1002",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1002,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備噪音",
+    "question": "兩台同重量設備可放在同樓層的不同區域；甲區系統分析顯示局部樓板第一頻率與機組的正常激振頻率幾乎相同，乙區相距甚遠。若因配管必須留在甲區，初步設計最應處理何者？",
+    "options": [
+      "只提高天花吸音量就能移開樓板頻率",
+      "只核對設備自重沒有超過靜載",
+      "重新檢查局部動態剛度與激振頻帶，考慮加勁或調整可運轉頻帶",
+      "樓板共振與設備頻率無關，不必再核查"
+    ],
+    "answer": 2,
+    "solution": "單靠靜載檢核無法排除動力放大。若設備正常激振和局部樓板模態太近，應以動態條件比較加勁、改傳力點或設備允許的轉速區段，並重新檢核噪振目標。",
+    "explanation": "單靠靜載檢核無法排除動力放大。若設備正常激振和局部樓板模態太近，應以動態條件比較加勁、改傳力點或設備允許的轉速區段，並重新檢核噪振目標。",
+    "optionExplanations": [
+      "吸音不改樓板動態剛度",
+      "重量合格不是動力合格的充分條件",
+      "正確：針對激振和樓板結構的頻率接近採取措施",
+      "頻率接近正是此案的問題"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1003",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1003,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備噪音",
+    "question": "屋頂設備靠近面向住戶的垂直反射牆。若比較兩個設備位置的室外噪音，計算未含反射的自由場值相同，下一步怎麼做？",
+    "options": [
+      "因自由場預測相同便忽略牆面",
+      "把牆面視為全吸音，不必查構造",
+      "評估牆面反射與受音方向，必要時用現地或模型比較",
+      "固定把設備聲功率減半"
+    ],
+    "answer": 2,
+    "solution": "自由場估算只代表指定的傳播假設。反射牆會增加或重新分布受音點的聲能，實際效應與距離、方向、材質及頻帶有關，應把牆納入兩個方案的路徑比較。",
+    "explanation": "自由場估算只代表指定的傳播假設。反射牆會增加或重新分布受音點的聲能，實際效應與距離、方向、材質及頻帶有關，應把牆納入兩個方案的路徑比較。",
+    "optionExplanations": [
+      "省略了兩個選址間可能不同的反射環境",
+      "未證明牆面全吸聲",
+      "正確：以實際位置與路徑處理反射影響",
+      "牆面反射不會讓設備本體輸出普遍減半"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1004",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1004,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備噪音",
+    "question": "單一機房對外設有大面積補氣百葉。把圍牆其餘構造全部加重後，室外噪音讀值幾乎不變，且聲像仍落在百葉附近。下一版優先處理什麼？",
+    "options": [
+      "在機房其他牆面加上更多結構重量",
+      "以百葉這條空氣傳聲主路徑為目標，並一併核對補氣所需壓損與風量",
+      "把百葉的結構重量當作唯一隔音指標",
+      "僅在室外讀值最小的位置重測以判定成功"
+    ],
+    "answer": 1,
+    "solution": "補氣開口可繞過實牆隔聲。若聲能集中從百葉輻射，應以維持通風為約束，評估帶有足夠聲衰減的進氣路徑、氣流噪音及新增阻力，並在相同條件回測受音點。",
+    "explanation": "補氣開口可繞過實牆隔聲。若聲能集中從百葉輻射，應以維持通風為約束，評估帶有足夠聲衰減的進氣路徑、氣流噪音及新增阻力，並在相同條件回測受音點。",
+    "optionExplanations": [
+      "實牆已改善，未優先處理這條開口路徑",
+      "正確：兼顧傳聲與補氣的擬定做法",
+      "重量不足以代表帶開口元件的衰減",
+      "移動測點會使效果比較失真"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-1005",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 1005,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備噪音",
+    "question": "機械設備兩個頻帶在隔音外罩施作前，同一受音點分別是 61、51 dB；完工後分別為 53、47 dB，其他來源均可忽略。整體未加權聲級改善最接近何者？",
+    "options": [
+      "4.0 dB",
+      "6.0 dB",
+      "7.4 dB",
+      "12.0 dB"
+    ],
+    "answer": 2,
+    "solution": "兩個頻帶應分別在線性能量域合成。施作前約 61＋10 log₁₀(1＋0.1)＝61.41 dB，施作後約 53＋10 log₁₀(1＋10⁻⁰·⁶)＝53.97 dB；差約 7.44 dB。",
+    "explanation": "兩個頻帶應分別在線性能量域合成。施作前約 61＋10 log₁₀(1＋0.1)＝61.41 dB，施作後約 53＋10 log₁₀(1＋10⁻⁰·⁶)＝53.97 dB；差約 7.44 dB。",
+    "optionExplanations": [
+      "這是較弱頻帶的單獨改善",
+      "直接平均 8 與 4 不代表整體能量差",
+      "正確：分別合成後相減，約 7.4 dB",
+      "不能相加兩帶的分貝改善"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook—HVAC Applications：Noise and Vibration Control",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch49/a23_ch49_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-972",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 972,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管處分",
+    "question": "主管建築機關先製作內部審查紀錄，記載擬駁回特定申請；嗣後另依法以正式決定駁回該案，該決定直接對申請人發生效果。只按《行政程序法》第92條，哪一個是本題行政處分？",
+    "options": [
+      "正式駁回決定，因針對公法上具體事件且對外直接生效",
+      "內部紀錄本身就是最終行政處分",
+      "兩者都屬一般抽象規範",
+      "主管機關的內部討論取代對外決定"
+    ],
+    "answer": 0,
+    "solution": "行政處分要在公法關係中就具體事件，以單方公權力行為對外直接發生法律效果。內部紀錄在題中只是機關形成意見的過程，正式駁回才直接否准特定申請，因此只有後者符合題問定義。",
+    "explanation": "行政處分要在公法關係中就具體事件，以單方公權力行為對外直接發生法律效果。內部紀錄在題中只是機關形成意見的過程，正式駁回才直接否准特定申請，因此只有後者符合題問定義。",
+    "optionExplanations": [
+      "正確：同時滿足具體事件及對外效力",
+      "內部紀錄沒有題給的直接對外效果",
+      "不是不特定案件的一般抽象規則",
+      "內部討論不能取代正式決定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第92條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=92"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-973",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 973,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管處分",
+    "question": "某建管許可屬無裁量權的行政處分；法律未明定可附增加公益捐款的附款，捐款也不屬許可的法定要件。只依《行政程序法》第93條第1項，何者正確？",
+    "options": [
+      "機關只要寫進附款便不受限制",
+      "不能依本項任意附加該捐款要求",
+      "捐款很低即可免查法律依據",
+      "附款有無裁量一律由申請人決定"
+    ],
+    "answer": 1,
+    "solution": "對無裁量權案件，附款須有法律明文，或以許可原有法定要件作為附款來確保履行。題設捐款兩者都不是，不能藉取得建管許可的機會另加條件；金額多少也不會補足權限。",
+    "explanation": "對無裁量權案件，附款須有法律明文，或以許可原有法定要件作為附款來確保履行。題設捐款兩者都不是，不能藉取得建管許可的機會另加條件；金額多少也不會補足權限。",
+    "optionExplanations": [
+      "書面記載不是附加權限",
+      "正確：題設未符合任一法定途徑",
+      "數額不改變附款合法性的條件",
+      "是否得加不是任由申請人決定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第93條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=93"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-974",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 974,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管處分",
+    "question": "行政機關確有裁量餘地，卻擬在一項建築相關許可加上與准許目的無關的宣傳活動義務。題設宣傳義務與其他法定權責不論。只依《行政程序法》第94條，何者適當？",
+    "options": [
+      "有裁量權即可要求任何行為",
+      "只要活動在同一縣市就必然合理",
+      "附款不得違反原處分目的，且應與目的有正當合理關聯",
+      "只要申請人接受就不必檢查關聯"
+    ],
+    "answer": 2,
+    "solution": "即使機關原則可以為附款，仍須查附款是否背離處分目的、是否能以正當合理關係連結該目的。題中的宣傳義務並無關聯，不能只憑機關有裁量權或相對人已接受而免除這一限制。",
+    "explanation": "即使機關原則可以為附款，仍須查附款是否背離處分目的、是否能以正當合理關係連結該目的。題中的宣傳義務並無關聯，不能只憑機關有裁量權或相對人已接受而免除這一限制。",
+    "optionExplanations": [
+      "混淆裁量空間與實質界限",
+      "行政區域相同不意味目的相關",
+      "正確：列出本條的兩層限制",
+      "同意不是無關要求的通行證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第94條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=94"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-975",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 975,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管處分",
+    "question": "一份依法不必採書面形式的建管行政處分已用言詞作成。有利害關係人提出正當理由，要求處分機關另作書面。只依《行政程序法》第95條第2項，何者正確？",
+    "options": [
+      "機關無論如何都能拒絕",
+      "只有中央機關得受理",
+      "非處分相對人一律不能要求",
+      "機關不得拒絕"
+    ],
+    "answer": 3,
+    "solution": "行政處分在無特定形式要求時得以言詞等方式作成，但第95條第2項另保留相對人及利害關係人的權利。只要具正當理由要求作成書面，處分機關不得拒絕，並非只有原被處分人可以要求。",
+    "explanation": "行政處分在無特定形式要求時得以言詞等方式作成，但第95條第2項另保留相對人及利害關係人的權利。只要具正當理由要求作成書面，處分機關不得拒絕，並非只有原被處分人可以要求。",
+    "optionExplanations": [
+      "正當理由成立時不得拒絕",
+      "不限中央處分機關",
+      "條文明列利害關係人也可以",
+      "正確：符合條文對書面請求的效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第95條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=95"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-976",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 976,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管處分",
+    "question": "某建管機關以書面作成不利處分，草稿已有主旨、事實、理由、法令依據及發文日期。只問《行政程序法》第96條第1項第6款，一般還應記載哪組資訊？",
+    "options": [
+      "表明行政處分意旨，並載明救濟方法、期間及受理機關",
+      "限期內的施工人力預估",
+      "新建工程費用與建材試驗表",
+      "將私人連絡方式當作唯一救濟指引"
+    ],
+    "answer": 0,
+    "solution": "第6款用意在讓受處分人能分辨公文是有法律效果的決定，並知悉不服時如何按時向正確機關請求救濟。主旨與實體理由已有，也不替代救濟方法、期間與受理機關等資訊。",
+    "explanation": "第6款用意在讓受處分人能分辨公文是有法律效果的決定，並知悉不服時如何按時向正確機關請求救濟。主旨與實體理由已有，也不替代救濟方法、期間與受理機關等資訊。",
+    "optionExplanations": [
+      "正確：完整列出該款資訊",
+      "不在此項救濟資訊中",
+      "工程數量或材料明細不是行政救濟欄",
+      "私下聯絡途徑不等於法定受理機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第96條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=96"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-977",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 977,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管處分",
+    "question": "地方機關的書面建管處分本週一完成簽署，本週三才依法送達相對人。無一般處分或其他法律另定的效力時點。只依《行政程序法》第110條第1項，何時對此相對人發生效力？",
+    "options": [
+      "週一主管機關內部決行時",
+      "週三依法送達時",
+      "須等下週機關會議紀錄公告時",
+      "處分一經起稿即生效"
+    ],
+    "answer": 1,
+    "solution": "書面行政處分對相對人發生效力的時點，是依處分內容依法送達相對人時。題設為個別書面處分，沒有替代效力規則；週一內部決行或更早的草擬，不等於週三才完成的送達。",
+    "explanation": "書面行政處分對相對人發生效力的時點，是依處分內容依法送達相對人時。題設為個別書面處分，沒有替代效力規則；週一內部決行或更早的草擬，不等於週三才完成的送達。",
+    "optionExplanations": [
+      "內部決行尚非對相對人送達",
+      "正確：書面處分於送達相對人時生效",
+      "非題設的法定送達時點",
+      "未成立或送達的草稿無此效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第110條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=110"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-978",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 978,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管處分",
+    "question": "一份政府對建築申請人的正式書面行政處分，在公文正反頁、落款及其他構成該處分的文字均不能得知處分機關。題設不涉其他救濟事實。只依《行政程序法》第111條第1款，效果為何？",
+    "options": [
+      "當然只是行政效率問題，效力不受影響",
+      "一律視為由受件人所在地縣府作成",
+      "屬法定無效事由",
+      "送達日後滿六個月即自行補正"
+    ],
+    "answer": 2,
+    "solution": "第111條把無法由書面處分識別機關列為明文無效類型。與單純漏列某個撰稿者或有處分機關但印刷不佳的情形不同，本題確定整份文件不能確認究竟是哪個機關作成。",
+    "explanation": "第111條把無法由書面處分識別機關列為明文無效類型。與單純漏列某個撰稿者或有處分機關但印刷不佳的情形不同，本題確定整份文件不能確認究竟是哪個機關作成。",
+    "optionExplanations": [
+      "不只是效率或編排問題",
+      "無按地址推定法定處分機關的規則",
+      "正確：符合明文列舉的無效類型",
+      "不能以時間經過自動填補機關身分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第111條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=111"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-979",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 979,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管證據與參與",
+    "question": "建管行政程序中，起造人提出有利的原始現勘照片；機關同時有一份不利勘查紀錄，承辦人想只整理不利卷證。依《行政程序法》第36條，何者正確？",
+    "options": [
+      "只查承辦人預先選定的一類資料",
+      "只查結果較不利的資料即可避免爭議",
+      "應依職權查明，對有利及不利事項一律注意",
+      "須全盤接受起造人主張，不能查其他資料"
+    ],
+    "answer": 2,
+    "solution": "機關依職權調查，不被任何一方的主張所限，也不能只選不利當事人的卷證。原始照片的時間、位置和勘查紀錄的對象是否一致都可核實，使最後判斷建立在兩方向資料。",
+    "explanation": "機關依職權調查，不被任何一方的主張所限，也不能只選不利當事人的卷證。原始照片的時間、位置和勘查紀錄的對象是否一致都可核實，使最後判斷建立在兩方向資料。",
+    "optionExplanations": [
+      "事前選取不能排除應查事項",
+      "不利資料不能排除有利資料",
+      "正確：反映職權調查及雙向注意義務",
+      "機關不受任何一方主張拘束"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第36條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=36"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-980",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 980,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管證據與參與",
+    "question": "建管爭議的行政程序中，機關依法安排現場勘驗。當事人的聯繫與送達資料均有效，沒有不能通知的障礙。只依《行政程序法》第42條第2項，何者適當？",
+    "options": [
+      "機關可以一律調查完才告知",
+      "通知當事人會使勘驗失效",
+      "只通知承辦人的上司即可",
+      "應通知當事人到場"
+    ],
+    "answer": 3,
+    "solution": "第42條准機關藉勘驗了解事實，而第2項要求通知當事人到場，不能通知才是例外。題設通知沒有障礙，不能把此案逕列例外；本題只問通知，並不是要求每位當事人實際出席。",
+    "explanation": "第42條准機關藉勘驗了解事實，而第2項要求通知當事人到場，不能通知才是例外。題設通知沒有障礙，不能把此案逕列例外；本題只問通知，並不是要求每位當事人實際出席。",
+    "optionExplanations": [
+      "題設沒有略過通知的法定例外",
+      "通知反而是明定程序",
+      "上司不是條文所稱當事人",
+      "正確：勘驗前依法給予參與機會"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第42條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=42"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-981",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 981,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管證據與參與",
+    "question": "建管程序仍在進行，已證實利害關係人為維護法律上利益而有閱卷必要，某頁卷證包含依法須保密的個人資料，也有可分開且無保密必要的其他記載。只問《行政程序法》第46條第3項，何者適當？",
+    "options": [
+      "保護有保密義務部分，但仍准閱無保密必要部分",
+      "一頁有任一機密就得對全卷拒絕",
+      "只要有法律上利益就要交出整卷私人資料",
+      "只可口述一句結論，永遠不可閱卷"
+    ],
+    "answer": 0,
+    "solution": "第46條允許在法律上利益必要範圍內申請閱覽等方式，同時保護法定隱私及秘密。第3項明定對第2項第2或3款資訊，其無保密必要部分仍應准閱，故可分部分判斷，不一概封閉。",
+    "explanation": "第46條允許在法律上利益必要範圍內申請閱覽等方式，同時保護法定隱私及秘密。第3項明定對第2項第2或3款資訊，其無保密必要部分仍應准閱，故可分部分判斷，不一概封閉。",
+    "optionExplanations": [
+      "正確：符合個資保護與分項閱覽的要求",
+      "可分離時不得以一段拒絕全卷",
+      "必要性無法解消法定保密",
+      "閱卷是法律列出的資訊取得方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第46條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=46"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-982",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 982,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管程序期間",
+    "question": "一項依法規提出的建築相關申請，法定期間最後一天週四寄出掛號，郵戳記載當日，隔週二才送達承辦機關。只問《行政程序法》第49條，申請日以哪時點為準？",
+    "options": [
+      "隔週二承辦人收到公文時",
+      "週四交郵當日的郵戳",
+      "郵務人員完成分送的週一",
+      "承辦機關排入審查會議時"
+    ],
+    "answer": 1,
+    "solution": "法律對依規定可掛號提出的申請，採交郵日的郵戳證明提出時點。題設已於末日完成掛號並有郵戳，以週四為準，郵件隨後的運送天數不是申請人逾期的計算基礎。",
+    "explanation": "法律對依規定可掛號提出的申請，採交郵日的郵戳證明提出時點。題設已於末日完成掛號並有郵戳，以週四為準，郵件隨後的運送天數不是申請人逾期的計算基礎。",
+    "optionExplanations": [
+      "誤以機關實收日期為準",
+      "正確：正確採交郵日郵戳",
+      "中途處理日期不是交郵證明",
+      "排案日期與申請提交時間不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第49條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=49"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-983",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 983,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管程序期間",
+    "question": "一項依法提出的建築許可申請，原法定申請期只有六日。因不能歸責於申請人的事由錯過，障礙已排除，題設遲誤未逾一年。依《行政程序法》第50條，復原申請期限與動作如何？",
+    "options": [
+      "仍一律十日內，但不用補行原申請",
+      "僅需單獨發一封說明信，法無期限",
+      "原因消滅後六日內申請回復原狀，並同時補行原應完成的行為",
+      "機關需要重新開放三十日給所有人"
+    ],
+    "answer": 2,
+    "solution": "回復原狀通常以不可歸責原因消滅後十日為限；原申請期間少於十日，則改採該相等天數，題為六日。程序上須同時補行期間內原應為的行政程序行為，不是只附理由。",
+    "explanation": "回復原狀通常以不可歸責原因消滅後十日為限；原申請期間少於十日，則改採該相等天數，題為六日。程序上須同時補行期間內原應為的行政程序行為，不是只附理由。",
+    "optionExplanations": [
+      "漏看短期法定時限且未補行",
+      "條文有期限及同時補行要求",
+      "正確：兩項條件均符合",
+      "這不是替所有人的期間重開制度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第50條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=50"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-984",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 984,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管程序期間",
+    "question": "某建管性質的申請已有公告處理期間 40 日，無其他例外。機關發現不夠，擬先延 18 日、之後再延 12 日。僅依《行政程序法》第51條第3、4項，何者正確？",
+    "options": [
+      "可以延兩次，因總共只多 30 日",
+      "只要內部登錄即可，不需通知",
+      "可延長到任意長度，因案件很複雜",
+      "只能延長一次，最多原 40 日，且原期間屆滿前須通知事由"
+    ],
+    "answer": 3,
+    "solution": "機關未能在公告期間處理完畢時，可於原處理期間的限度內延長，但只有一次機會。原本四十日並不表示延一次後剩餘天數可以分批重用；延長事由也要在原期間結束之前通知。",
+    "explanation": "機關未能在公告期間處理完畢時，可於原處理期間的限度內延長，但只有一次機會。原本四十日並不表示延一次後剩餘天數可以分批重用；延長事由也要在原期間結束之前通知。",
+    "optionExplanations": [
+      "把次數限制當總日數限制",
+      "遺漏向申請人通知的法定動作",
+      "延長有同原期間的上限",
+      "正確：準確描述次數、長度及時點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第51條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=51"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-985",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 985,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管證據與參與",
+    "question": "建管機關就具體案擬作成限制權利的處分，未曾依第39條通知陳述，亦未決定舉行聽證，且確認無任何免給機會的例外。只依《行政程序法》第102條，何者正確？",
+    "options": [
+      "應於作成前給予處分相對人陳述意見機會",
+      "只能在處分確定後讓其陳述",
+      "只須給設計同業公會陳述，無須相對人",
+      "一律要改成公開聽證，陳述意見不可能適用"
+    ],
+    "answer": 0,
+    "solution": "除先前依規通知陳述、決定舉行聽證或其他法規例外，對人民作限制或剝奪權利的行政處分前，應給相對人陳述機會。本題明示不具替代方式或例外，直接適用前置保障。",
+    "explanation": "除先前依規通知陳述、決定舉行聽證或其他法規例外，對人民作限制或剝奪權利的行政處分前，應給相對人陳述機會。本題明示不具替代方式或例外，直接適用前置保障。",
+    "optionExplanations": [
+      "正確：相對人及事前時點兩者符合",
+      "確定後難代替本條前置參與",
+      "公會不是本案處分相對人",
+      "法條不把每案都改為必須公開聽證"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第102條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=102"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-986",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 986,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管證據與參與",
+    "question": "處分相對人在建管機關指定期間內到場，以言詞陳述替代書面；機關作成紀錄讓他閱覽，他指出誤記的重要事實。依《行政程序法》第106條何者正確？",
+    "options": [
+      "言詞陳述沒有法源，紀錄均不處理",
+      "機關須按規定作紀錄，陳述人對紀錄有異議應更正",
+      "只允許陳述人自行銷毀機關紀錄",
+      "重要事實只能以建築師簽章申請查原始證據"
+    ],
+    "answer": 1,
+    "solution": "第106條允許相對人或利害關係人在指定期間內以言詞陳述。機關須做紀錄，朗讀或讓當事人確認，對紀錄有異議須更正；要保存陳述內容，不能把言詞方式當作沒有陳述。",
+    "explanation": "第106條允許相對人或利害關係人在指定期間內以言詞陳述。機關須做紀錄，朗讀或讓當事人確認，對紀錄有異議須更正；要保存陳述內容，不能把言詞方式當作沒有陳述。",
+    "optionExplanations": [
+      "條文明許以言詞替代書面",
+      "正確：包含作成紀錄及異議更正",
+      "法定更正不同於自行銷毀",
+      "未設建築師簽章為言詞陳述前提"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第106條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=106"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-987",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 987,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管證據與參與",
+    "question": "某開發許可案件依法召開正式聽證，行政機關已經完成聽證並依《行政程序法》第108條作成行政處分。申請人不服，僅論第109條的行政救濟程序。何者正確？",
+    "options": [
+      "一定要先完整經訴願，無任何例外",
+      "只可向機關再申請一次同名聽證",
+      "免除訴願及其先行程序，但不表示沒有其他依法可行的救濟",
+      "舉過聽證就永遠不能對處分救濟"
+    ],
+    "answer": 2,
+    "solution": "第109條的啟動門檻在於依第108條作成經聽證的處分，這和單純曾開公聽會不同。不服時免除訴願及其先行程序，並非排除所有行政救濟；其餘要件仍按實際救濟制度查核。",
+    "explanation": "第109條的啟動門檻在於依第108條作成經聽證的處分，這和單純曾開公聽會不同。不服時免除訴願及其先行程序，並非排除所有行政救濟；其餘要件仍按實際救濟制度查核。",
+    "optionExplanations": [
+      "忽略經法定聽證後的程序特則",
+      "再開聽證不是本條指定的唯一途徑",
+      "正確：正確說明免除範圍",
+      "混淆免除前置程序與失去救濟"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第109條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=109"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-988",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 988,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管處分",
+    "question": "一份不利建管處分缺少不得省略的理由，題設依法不屬第111條無效，已提訴願且程序尚未終結，其他條件具備。依《行政程序法》第114條，補正何者適當？",
+    "options": [
+      "理由一有瑕疵永遠不能補",
+      "等訴願程序終結後再第一次補記理由",
+      "不用補記，承辦人口頭自述已想過即可",
+      "在訴願程序終結以前補記必須記明的理由"
+    ],
+    "answer": 3,
+    "solution": "第114條把必須記明的理由事後補記列為可補正類型，前提是不因第111條無效。該類補正須在訴願程序終結前；題中已有訴願且未結束，仍可依法用正式方式補記。",
+    "explanation": "第114條把必須記明的理由事後補記列為可補正類型，前提是不因第111條無效。該類補正須在訴願程序終結前；題中已有訴願且未結束，仍可依法用正式方式補記。",
+    "optionExplanations": [
+      "與法定可補正事項相反",
+      "已過本項時間界線",
+      "內心想過不等於記明理由",
+      "正確：符合補正類型、要件及時間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第114條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=114"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-989",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 989,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管處分",
+    "question": "申請人對建築許可的重要事項提供不正確資料，且機關確實因此依該資料核發授益處分。申請人其後已有支出。只問《行政程序法》第119條第2款，何者正確？",
+    "options": [
+      "題設信賴不值得保護，已有支出不排除該款",
+      "只要已開始支出，任何先前錯誤已無關",
+      "只有假造整份建照才會不值得保護",
+      "機關必須忽略資料和處分之間的因果關係"
+    ],
+    "answer": 0,
+    "solution": "重要資料不正確，且因此致機關依該資料作成處分，是法定信賴不值得保護事由。之後因許可所作支出不會自動清除原事由。本題只問這項認定，不代表直接得出所有撤銷及賠償結果。",
+    "explanation": "重要資料不正確，且因此致機關依該資料作成處分，是法定信賴不值得保護事由。之後因許可所作支出不會自動清除原事由。本題只問這項認定，不代表直接得出所有撤銷及賠償結果。",
+    "optionExplanations": [
+      "正確：包含重要事項及因果兩項門檻",
+      "後續支出不消除先前重要資料問題",
+      "條文不限證照本身被假造",
+      "因果關係是該款構成要素"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "行政程序法 第119條（110 年 1 月 20 日修正，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=119"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-990",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 990,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程資訊",
+    "question": "市府已依法簽訂書面公共工程契約，題設不落入政府資訊限制公開或不予提供例外。只問《政府資訊公開法》第7條第1項第8款，何者正確？",
+    "options": [
+      "須等居民提行政訴訟才能公開",
+      "書面公共工程契約在應主動公開範圍",
+      "只能收到當事人訴願書再公開",
+      "私人承包商不同意即一律不能公開"
+    ],
+    "answer": 1,
+    "solution": "書面的公共工程及採購契約列在法律要求機關主動公開的資料之中，並以不存在第18條限制事由為前提。題設已排除該例外，無須等待個別居民先使用訴訟或申請程序才公開。",
+    "explanation": "書面的公共工程及採購契約列在法律要求機關主動公開的資料之中，並以不存在第18條限制事由為前提。題設已排除該例外，無須等待個別居民先使用訴訟或申請程序才公開。",
+    "optionExplanations": [
+      "不以起訴為公開先決條件",
+      "正確：直接符合主動公開項目",
+      "主動公開非以訴願為起點",
+      "題設沒有可排除法定公開的理由"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "政府資訊公開法 第7條（94 年 12 月 28 日公布，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0020026&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-991",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 991,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程資訊",
+    "question": "某建設案資訊由市府持有，申請人依法申請提供，題設無特別法更短期間；機關認定確有延長必要。只依《政府資訊公開法》第12條第1項，原期與延長的最長合計為何？",
+    "options": [
+      "原十日加十日，合計二十日",
+      "原三十日加三十日，合計六十日",
+      "原十五日加至多十五日，合計最多三十日",
+      "所有案件均可無上限延長"
+    ],
+    "answer": 2,
+    "solution": "申請提供資訊與申請更正資料的時限不同。第12條第1項規定提供申請原則十五日內決定，必要時得再延，延長不超過十五日，所以題定一般規則下以三十日為合計上限。",
+    "explanation": "申請提供資訊與申請更正資料的時限不同。第12條第1項規定提供申請原則十五日內決定，必要時得再延，延長不超過十五日，所以題定一般規則下以三十日為合計上限。",
+    "optionExplanations": [
+      "誤把第三方表示意見期間當處理期",
+      "這組數值是更正補充程序",
+      "正確：正確相加基本及可延長期限",
+      "條文已設明確上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "政府資訊公開法 第12條（94 年 12 月 28 日公布，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0020026&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-992",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 992,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程資訊",
+    "question": "某公園改善案的政府資訊已依法主動公開，在機關網站有可直接用的公開搜尋頁。居民仍以合法方式申請同一內容。只依《政府資訊公開法》第13條第2項，機關可如何？",
+    "options": [
+      "必須重新付費委製一份新報告",
+      "不能回覆申請，網站公布後人民失去權利",
+      "必須把網站先關閉再受理",
+      "可以清楚告知查詢方式代為提供"
+    ],
+    "answer": 3,
+    "solution": "第13條第2項允許對已依法律或指定方式主動公開的資訊，以告知查詢方法取代重複提供。應讓申請人能定位所求資料，而非用已公開四字拒不說明，也不必產出一份新的報告。",
+    "explanation": "第13條第2項允許對已依法律或指定方式主動公開的資訊，以告知查詢方法取代重複提供。應讓申請人能定位所求資料，而非用已公開四字拒不說明，也不必產出一份新的報告。",
+    "optionExplanations": [
+      "法律未要求重新創作資料",
+      "依規給查詢方式仍是在處理申請",
+      "關閉已公開來源背離本項目的",
+      "正確：符合可用查詢方式代提供的規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "政府資訊公開法 第13條（94 年 12 月 28 日公布，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0020026&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-993",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 993,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程資訊",
+    "question": "居民按《政府資訊公開法》申請一份公共工程的非限制資訊，但申請書未載件數；機關確認能補正。只依第11條，下一步為何？",
+    "options": [
+      "通知申請人七日內補正；逾期未補正得駁回",
+      "直接視為所有資料永久不公開",
+      "允許承辦人不問申請人擴大到所有契約",
+      "一定要安排聽證後才能發補正通知"
+    ],
+    "answer": 0,
+    "solution": "本條針對申請方式或要件不備，依能否補正區分程序。能補正時必須提供七日補正機會；若不能補正或期限到了仍未補正，才得駁回，不以申請方式瑕疵改變原資料的公開性。",
+    "explanation": "本條針對申請方式或要件不備，依能否補正區分程序。能補正時必須提供七日補正機會；若不能補正或期限到了仍未補正，才得駁回，不以申請方式瑕疵改變原資料的公開性。",
+    "optionExplanations": [
+      "正確：先給七日的補救機會",
+      "申請瑕疵不擴大資訊限制",
+      "擴大請求標的不是法定補正",
+      "通知補正不以聽證為前提"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "政府資訊公開法 第11條（94 年 12 月 28 日公布，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0020026&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-994",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 994,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程資訊",
+    "question": "某營造公司發現政府公開的已完成公共工程資訊把自己登載為另一家公司，已備足更正證明。只問《政府資訊公開法》第15條第1項，機關受理更正申請，必要時依法用滿可延長時間，處分期共至多多少？",
+    "options": [
+      "十五日",
+      "六十日",
+      "三十日且一律不能延長",
+      "無限期"
+    ],
+    "answer": 1,
+    "solution": "提供資料與更正自己資料屬不同申請類型。第15條第1項就更正或補充資訊，從受理算三十日內決定，必要延長亦以三十日為上限。故用滿延長時，期間合計六十日。",
+    "explanation": "提供資料與更正自己資料屬不同申請類型。第15條第1項就更正或補充資訊，從受理算三十日內決定，必要延長亦以三十日為上限。故用滿延長時，期間合計六十日。",
+    "optionExplanations": [
+      "套用其他資訊申請的原始處理期間",
+      "正確：原三十日加最長三十日",
+      "法律明定必要時得延長",
+      "課有原期和延長上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "政府資訊公開法 第15條（94 年 12 月 28 日公布，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0020026&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-995",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 995,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程資訊",
+    "question": "居民申請甲、乙兩份公共工程政府資訊；機關已依規核准甲，但確認乙依法應部分駁回。只看《政府資訊公開法》第16條第3項，對駁回部分應如何通知？",
+    "options": [
+      "只把甲寄出，依法可不說乙任何理由",
+      "以機關內議程表代替駁回通知",
+      "以書面記明理由並通知申請人",
+      "只有全部駁回才須通知，部分駁回可以不說"
+    ],
+    "answer": 2,
+    "solution": "本條的書面及理由義務同時適用全部駁回和部分駁回。機關核准一部分，不會免除對不能提供部分給出書面理由，申請人應可分辨哪些獲准、哪些未獲准及未獲准原因。",
+    "explanation": "本條的書面及理由義務同時適用全部駁回和部分駁回。機關核准一部分，不會免除對不能提供部分給出書面理由，申請人應可分辨哪些獲准、哪些未獲准及未獲准原因。",
+    "optionExplanations": [
+      "沉默不符合駁回告知義務",
+      "議程表不是具理由的通知",
+      "正確：滿足部分駁回的方式與內容",
+      "條文明列部分亦須說明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "政府資訊公開法 第16條（94 年 12 月 28 日公布，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0020026&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-996",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 996,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程資訊",
+    "question": "民眾把公共市場整建計畫的資訊提供申請寄給甲機關。甲機關未在職權內取得或作成該資料，但確知乙機關在職權內作成。只依《政府資訊公開法》第17條，甲下一步做什麼？",
+    "options": [
+      "依法予以銷毀文件且不通知",
+      "在無資料狀態下自己編製計畫書",
+      "只要告知自己沒有，不須轉送",
+      "說明自身未掌握情形，函轉乙並通知申請人"
+    ],
+    "answer": 3,
+    "solution": "第17條區分不掌握資料以及是否確知適當機關。本案甲確知乙是在職權內作成資訊的機關，故除了說明甲未取得或作成，還應正式函轉乙機關並告知申請人。",
+    "explanation": "第17條區分不掌握資料以及是否確知適當機關。本案甲確知乙是在職權內作成資訊的機關，故除了說明甲未取得或作成，還應正式函轉乙機關並告知申請人。",
+    "optionExplanations": [
+      "與說明、函轉及通知義務相反",
+      "法律沒有要求編造並不存在的資料",
+      "題設確知機關時仍須函轉",
+      "正確：正確包含三項程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "政府資訊公開法 第17條（94 年 12 月 28 日公布，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0020026&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-997",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 997,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程資訊",
+    "question": "市府持有一份公共工程投標期間製作的廠商資料，依法判定現在公開會侵害該廠商營業秘密及正當競爭利益。沒有公益或保護生命身體健康必要，且廠商不同意。只依《政府資訊公開法》第18條第1項第7款，對該秘密部分何者正確？",
+    "options": [
+      "應限制公開或不提供",
+      "只要屬工程資訊就不保護秘密",
+      "廠商未另外起訴就當作同意公開",
+      "把所有政府資料永久列為機密即可"
+    ],
+    "answer": 0,
+    "solution": "政府持有的工程文件仍可能含受保護的營業資訊。當公開會侵害廠商的營業利益，題設又排除了公益、生命身體健康及同意等例外時，依該款應限制公開或不予提供該部分。",
+    "explanation": "政府持有的工程文件仍可能含受保護的營業資訊。當公開會侵害廠商的營業利益，題設又排除了公益、生命身體健康及同意等例外時，依該款應限制公開或不予提供該部分。",
+    "optionExplanations": [
+      "正確：在有保護要件且無例外時直接適用",
+      "工程類別不排除法定保護",
+      "未起訴不是同意提供",
+      "適用限於有要件的部分與情形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "政府資訊公開法 第18條（94 年 12 月 28 日公布，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0020026&flno=18"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-998",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 998,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程資訊",
+    "question": "某工程資訊之前依法因當時事實而限制公開；其後機關已確認情事改變，原先拒絕的必要已不再，且不存在其他新限制事由。只依《政府資訊公開法》第19條，民眾此時重新申請，何者正確？",
+    "options": [
+      "首度拒絕後法定永久封存",
+      "機關應受理申請提供",
+      "只能由原先核准機密的上級自行重作，民眾不能申請",
+      "已不再限制仍須以公聽會表決才能受理"
+    ],
+    "answer": 1,
+    "solution": "政府資訊的限制不一定永久不變。第19條明定，如果因事實改變，原先限制公開或不提供的必要不再，政府機關就應受理新的提供申請。本案未引入新的法定限制，不應只用舊決定駁回。",
+    "explanation": "政府資訊的限制不一定永久不變。第19條明定，如果因事實改變，原先限制公開或不提供的必要不再，政府機關就應受理新的提供申請。本案未引入新的法定限制，不應只用舊決定駁回。",
+    "optionExplanations": [
+      "與情事變更後可重新申請相反",
+      "正確：符合原限制已無必要時的規則",
+      "法條允許就已變更的情事申請",
+      "受理無須加上公聽會門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "政府資訊公開法 第19條（94 年 12 月 28 日公布，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0020026&flno=19"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-999",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 999,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共工程資訊",
+    "question": "大學團隊為學術研究申請一份道路改修統計，依法可公開。承辦人正在評估檢索及複製費。只依《政府資訊公開法》第22條，何者正確？",
+    "options": [
+      "公益或學術申請一律全額收費，不許減免",
+      "學術目的依法保證每案完全免費",
+      "機關得依用途收費，學術研究或公益用途者得予減免",
+      "只能收文件所有權買賣價金"
+    ],
+    "answer": 2,
+    "solution": "機關可按資訊的用途收取檢索、審查與複製重製等成本。法條提供學術研究或公益用途減免的彈性，而不是宣告所有學術案件必然免繳。實際是否減免及金額要再查該機關收費規則。",
+    "explanation": "機關可按資訊的用途收取檢索、審查與複製重製等成本。法條提供學術研究或公益用途減免的彈性，而不是宣告所有學術案件必然免繳。實際是否減免及金額要再查該機關收費規則。",
+    "optionExplanations": [
+      "忽略法文明文准減免",
+      "得減免非一律免費",
+      "正確：吻合收費選項與用途例外",
+      "非取得文件所有權的買賣價金"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依全國法規資料庫 2026-12-10 查核版本；實際案件另須對照特別法及主管機關規定。",
+    "explanationSources": [
+      {
+        "title": "政府資訊公開法 第22條（94 年 12 月 28 日公布，全國法規資料庫）",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0020026&flno=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-846",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 846,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "構架二階穩定與穩定荷重",
+    "question": "單層側移的教學模型中，層高4 m、柱軸向壓力總計4800 kN、第一階抗側勁度3000 kN/m。依題給切線勁度k−P/h，持續水平力150 kN時，二階側移為何？",
+    "options": [
+      "50.0 mm",
+      "83.3 mm",
+      "35.7 mm",
+      "125.0 mm"
+    ],
+    "answer": 1,
+    "solution": "重力的幾何負勁度為4800/4＝1200 kN/m。因此有效側移勁度3000−1200＝1800 kN/m，側移150/1800＝0.0833 m。題目是求位移平衡，不是把已知側移代入計算二階彎矩。",
+    "explanation": "重力的幾何負勁度為4800/4＝1200 kN/m。因此有效側移勁度3000−1200＝1800 kN/m，側移150/1800＝0.0833 m。題目是求位移平衡，不是把已知側移代入計算二階彎矩。",
+    "optionExplanations": [
+      "用未扣幾何勁度的一階解",
+      "正確：使用有效剛度解二階平衡",
+      "錯把負剛度當正數增加",
+      "把幾何項當剩餘勁度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal：Leaning-column loads and stability",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/1209/1208/1208"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-847",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 847,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "構架二階穩定與穩定荷重",
+    "question": "同樓層有一座可抗側力的剛架，其他承重柱都是理想鉸接，只傳重力且靠跟隨樓板的剛架維持側向位置。僅剛架可提供一階抗側剛度。做層級二階穩定分析時，這些重力柱如何處理？",
+    "options": [
+      "沒有一階抗側貢獻仍要納入其重力產生的二階不利作用",
+      "不參與抗側力，軸重可永久忽略",
+      "把重力柱當作與剛架同樣的抗側力柱",
+      "將全部重力折成地盤彈簧的剛度"
+    ],
+    "answer": 0,
+    "solution": "這類重力柱會隨樓層側移，因此其豎向力在變形構形中會增加傾覆效應，雖然本身未提供可認列的一階抗側剛度。需把二階影響傳給真正穩定該樓層的剛架模型。",
+    "explanation": "這類重力柱會隨樓層側移，因此其豎向力在變形構形中會增加傾覆效應，雖然本身未提供可認列的一階抗側剛度。需把二階影響傳給真正穩定該樓層的剛架模型。",
+    "optionExplanations": [
+      "正確：抓到有重力不利作用而無一階抗側的差異",
+      "漏計整體二階效應",
+      "高估抗側支承能力",
+      "地盤彈簧不是等效重力不利作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal：Leaning-column loads and stability",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/1209/1208/1208"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-848",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 848,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "構架二階穩定與穩定荷重",
+    "question": "一層構架的偏鉛垂度依架設量測為樓板向東偏，支承柱均承重。若題定用小的假想水平力模擬這個初始缺陷，在同一線性化工況，且不要求實際法定係數，應採哪個方向反映重力放大？",
+    "options": [
+      "一定向西以抵消偏差",
+      "垂直向下不需水平分量",
+      "沿朝東偏移方向，模擬P使偏移同向增大的效果",
+      "只沿鉛垂線加大原重力"
+    ],
+    "answer": 2,
+    "solution": "初始柱線偏斜時，軸壓對偏斜構形有朝同方向放大側移的效果。在題定小變形替代法中，將假想力施在偏移方向，才能代表初始缺陷的不利作用；不是在模擬施工主動校正。",
+    "explanation": "初始柱線偏斜時，軸壓對偏斜構形有朝同方向放大側移的效果。在題定小變形替代法中，將假想力施在偏移方向，才能代表初始缺陷的不利作用；不是在模擬施工主動校正。",
+    "optionExplanations": [
+      "施反向代表補償，非不利初始缺陷",
+      "只加竪力未等效成側向擾動",
+      "正確：偏斜方向與假想力一致",
+      "只增加原豎向載重不指定此方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC Engineering Journal：Application of AISC Specification Requirements for Second-Order Analysis and Stability Design",
+        "url": "https://ej.aisc.org/index.php/engj/article/download/1209/1208/1208"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-849",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 849,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "構架二階穩定與穩定荷重",
+    "question": "線彈性比例載重的構架挫屈分析，全部外載都乘載重倍數。用參考荷載300 kN算得最低正特徵值4.0；把參考荷載改成同分布的600 kN後，結構剛度與理想邊界不變。新的倍數與物理臨界總力為何？",
+    "options": [
+      "4.0與2400 kN",
+      "8.0與4800 kN",
+      "1.0與600 kN",
+      "2.0與1200 kN"
+    ],
+    "answer": 3,
+    "solution": "特徵值是無因次乘數，乘當前參考荷載才是該分布的實際臨界力。原本4×300＝1200 kN；放大參考值而未改結構時，倍數相應減半至2，物理臨界值仍為1200 kN。",
+    "explanation": "特徵值是無因次乘數，乘當前參考荷載才是該分布的實際臨界力。原本4×300＝1200 kN；放大參考值而未改結構時，倍數相應減半至2，物理臨界值仍為1200 kN。",
+    "optionExplanations": [
+      "將特徵值誤當與參考值無關",
+      "把參考加倍和倍數都放大",
+      "錯認臨界力降半",
+      "正確：正確重標定荷重倍率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Stability of Elastic Structures, Rayleigh–Ritz Quotient",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/calendar/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-850",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 850,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "構架二階穩定與穩定荷重",
+    "question": "某構架在小擾動線性特徵屈曲模型中有兩個計算形狀相同的結果：第一組最大節點位移繪為1 mm；另一軟體同模態繪為12 mm，方向與相對形狀一致。這是否證明第二套在臨界荷載下會真實側移12 mm？",
+    "options": [
+      "不證明，線性特徵向量可以任意正規化",
+      "代表臨界力也必放大12倍",
+      "代表第一軟體漏計了11 mm永久變形",
+      "把兩位移平均才是正確值"
+    ],
+    "answer": 0,
+    "solution": "線性特徵值分析的特徵向量只表示相對擾動形狀，量值可按任意基準正規化；不含確定的缺陷幅度、非線性路徑與後挫屈載重，故不能把視覺尺度直接當成工程真位移。",
+    "explanation": "線性特徵值分析的特徵向量只表示相對擾動形狀，量值可按任意基準正規化；不含確定的缺陷幅度、非線性路徑與後挫屈載重，故不能把視覺尺度直接當成工程真位移。",
+    "optionExplanations": [
+      "正確：分辨特徵向量形狀和尺度",
+      "特徵值與形狀的正規化尺度不同",
+      "相差為圖示尺度，不是永久變形",
+      "平均兩個正規化尺度不會得到物理位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Stability of Elastic Structures, Rayleigh–Ritz Quotient",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/calendar/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-851",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 851,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "構架二階穩定與穩定荷重",
+    "question": "對理想兩端鉸支柱用能量法，題給臨界力估計P＝EI∫(v″)²dx/∫(v′)²dx。選用v＝A sin(nπx/L)的單一形狀，模式n=1與n=2的估算臨界力如何比較？",
+    "options": [
+      "n=2是n=1的2倍",
+      "兩者相同，因端點都為零",
+      "n=2是n=1的4倍",
+      "n=2是n=1的16倍"
+    ],
+    "answer": 2,
+    "solution": "二階導數平方給波數四次方，分母一階導數平方給波數平方，且兩者同積分長度權重。相除後挫屈荷重隨波數平方，模式由1變2得四倍，不只依兩端位移均為零。",
+    "explanation": "二階導數平方給波數四次方，分母一階導數平方給波數平方，且兩者同積分長度權重。相除後挫屈荷重隨波數平方，模式由1變2得四倍，不只依兩端位移均為零。",
+    "optionExplanations": [
+      "忽略波數平方",
+      "邊界相同仍可有不同挫屈波長",
+      "正確：n²相依，採2²",
+      "只有分子的波數四次方還未除分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Stability of Elastic Structures, Rayleigh–Ritz Quotient",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/calendar/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-852",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 852,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "構架二階穩定與穩定荷重",
+    "question": "結構師用同一理想線彈性受壓構件比較兩組符合必要邊界的Ritz位移空間。乙空間完整包含甲的所有變形形式，另加新形狀。以最小Rayleigh商估第一臨界力，何者必然？",
+    "options": [
+      "乙值一定更高",
+      "乙值不會比甲高，因原最優形狀仍可用",
+      "乙值一定變成零",
+      "無法判斷，因基底一變公式就失效"
+    ],
+    "answer": 1,
+    "solution": "第一臨界力在這種能量方法中取可容許形狀的最小商。加入額外自由形狀不移除原候選，因此在擴大的範圍取最小值時至多等於原值，也可能取得更低估計。",
+    "explanation": "第一臨界力在這種能量方法中取可容許形狀的最小商。加入額外自由形狀不移除原候選，因此在擴大的範圍取最小值時至多等於原值，也可能取得更低估計。",
+    "optionExplanations": [
+      "擴大最小化範圍不會迫使估值提高",
+      "正確：包含舊最優解即可得到不增關係",
+      "沒有說新增零能量機構",
+      "仍是同一物理泛函且有明確包含關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Stability of Elastic Structures, Rayleigh–Ritz Quotient",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/calendar/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-853",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 853,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁側撐及功能檢核",
+    "question": "臨時鋼梁一側有兩個離散側撐，初設支撐作用點都位於指定受壓翼。經裝修調整，第一個側撐移到腹板中高處且只拘束該高程的平移，沒有獨立抗扭路徑；第二個仍在翼板。要認列第一個支點強度前，應查哪項運動？",
+    "options": [
+      "受壓翼能否繞腹板拘束點側移，未必被拘束",
+      "只查腹板點不能上下位移",
+      "只查兩端梁長不變",
+      "只查該處混凝土表面顏色"
+    ],
+    "answer": 0,
+    "solution": "腹板某高程的側移即使被固定，整個截面仍可能繞該點轉動，使偏離該點的受壓翼產生側移。須驗證翼板側移與截面扭轉的實際組合，而不是把任意高度的側向支點直接認作等效。",
+    "explanation": "腹板某高程的側移即使被固定，整個截面仍可能繞該點轉動，使偏離該點的受壓翼產生側移。須驗證翼板側移與截面扭轉的實際組合，而不是把任意高度的側向支點直接認作等效。",
+    "optionExplanations": [
+      "正確：指出腹板固定點不一定約束翼或扭轉",
+      "只查垂直位移漏掉本題側擺",
+      "梁長未變不排除轉動",
+      "表面外觀不反映抗扭約束"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC：Effective Application of Lateral and Torsional Beam Bracing",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?globalid=NASCC-2024-N9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-854",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 854,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁側撐及功能檢核",
+    "question": "試驗量得一支梁上翼的側向靠接桿只能承壓，初設某組合會把翼板推向靠接桿，換號組合則會拉離而完全接觸不到。請問兩組合都可認列同樣受壓翼側向約束嗎？",
+    "options": [
+      "可，因梁仍是同一根",
+      "不可，靠接邊界須按工況是否接觸，必要時另有可抗另一向移動的支撐",
+      "可，因接頭只受力大小不看方向",
+      "只有推向靠接桿時也不能計任何支撐"
+    ],
+    "answer": 1,
+    "solution": "只能受壓的接觸支撐具有方向性，推向它可動員接觸剛度，但反向拉離即失去該路徑。核對穩定模型時要按每個工況的變形方向及可信接觸條件，不可一律雙向固定。",
+    "explanation": "只能受壓的接觸支撐具有方向性，推向它可動員接觸剛度，但反向拉離即失去該路徑。核對穩定模型時要按每個工況的變形方向及可信接觸條件，不可一律雙向固定。",
+    "optionExplanations": [
+      "同一根梁的工況可不同",
+      "正確：對實體支承採單向接觸",
+      "方向決定能否接觸傳力",
+      "在符合壓接條件下可以核對認列"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC：Effective Application of Lateral and Torsional Beam Bracing",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?globalid=NASCC-2024-N9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-855",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 855,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁側撐及功能檢核",
+    "question": "同一短梁有上下兩個小橡膠側撐，均接到固定支承，題給各水平勁度4 kN/mm，距截面轉動中心各150 mm，上下一正一負。截面只小角度扭轉且中心不平移。問等效扭轉勁度。",
+    "options": [
+      "90 kN·m/rad",
+      "120 kN·m/rad",
+      "180 kN·m/rad",
+      "360 kN·m/rad"
+    ],
+    "answer": 2,
+    "solution": "截面轉角θ使每個側撐位移大小為rθ，支撐力大小是krθ；其對中心的抗扭矩為kr²θ，兩者同向抵抗。把4 kN/mm換成4000 kN/m，每個為4000×0.15²＝90 kN·m/rad，共180。",
+    "explanation": "截面轉角θ使每個側撐位移大小為rθ，支撐力大小是krθ；其對中心的抗扭矩為kr²θ，兩者同向抵抗。把4 kN/mm換成4000 kN/m，每個為4000×0.15²＝90 kN·m/rad，共180。",
+    "optionExplanations": [
+      "只算一個側撐",
+      "遺漏r²或單位換算不符",
+      "正確：兩側反力對轉動中心的力矩相加",
+      "多計一倍側撐或臂距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC：Effective Application of Lateral and Torsional Beam Bracing",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?globalid=NASCC-2024-N9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-856",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 856,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "多室薄壁截面與扭轉",
+    "question": "封閉雙室箱形梁有一面共用壁。題給以相同順時針方向定義兩室常值環流q₁＝18 kN/m、q₂＝11 kN/m。問共用壁實際流量，以q₁沿壁方向為正。",
+    "options": [
+      "+7 kN/m",
+      "+29 kN/m",
+      "+18 kN/m",
+      "−7 kN/m"
+    ],
+    "answer": 0,
+    "solution": "雖然兩室都以同一環繞方向表示，但在兩室共用邊上，兩個環流實際沿壁方向相反。故實際剪流以指定正向為18−11＝7 kN/m，不能把不同室的環流直接相加。",
+    "explanation": "雖然兩室都以同一環繞方向表示，但在兩室共用邊上，兩個環流實際沿壁方向相反。故實際剪流以指定正向為18−11＝7 kN/m，不能把不同室的環流直接相加。",
+    "optionExplanations": [
+      "正確：按邊界方向做帶號相減",
+      "忽略兩環共用邊的相反方向",
+      "漏掉第二室的貢獻",
+      "大小對但使用相反正向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Thin-wall shear center, shear lag and multi-cell torsion",
+        "url": "https://www.ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-857",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 857,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "多室薄壁截面與扭轉",
+    "question": "某外伸箱梁有一條縱向公用壁，把兩室接成一體。工廠改造其中一室的外側板，使該室沿全長開一道無連接的縫，但另一室的外板與公用壁仍構成完整閉環。哪一種概念模型比較正確？",
+    "options": [
+      "雙室仍都用完整閉環公式",
+      "剩下一個封閉環及開口附肢，需重算，不可視為全截面都開口或都閉口",
+      "兩室必定都變成完全開口",
+      "保留雙室扭轉剛度，只改質量"
+    ],
+    "answer": 1,
+    "solution": "閉口薄壁扭轉的關鍵在剪流能否沿完整迴路傳遞。開縫顛覆其中一室的循環，但公用壁和另一室其餘邊仍封閉，因此不能沿用雙室相容式，也不應忽略剩下完整閉環的傳扭。",
+    "explanation": "閉口薄壁扭轉的關鍵在剪流能否沿完整迴路傳遞。開縫顛覆其中一室的循環，但公用壁和另一室其餘邊仍封閉，因此不能沿用雙室相容式，也不應忽略剩下完整閉環的傳扭。",
+    "optionExplanations": [
+      "忽略一室剪流路徑被切斷",
+      "正確：辨認保留的一個閉環並更新模型",
+      "誤將仍封閉的另一室也打開",
+      "改質量無法重建失去的閉環路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Thin-wall shear center, shear lag and multi-cell torsion",
+        "url": "https://www.ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-858",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 858,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "多室薄壁截面與扭轉",
+    "question": "兩室閉口箱形截面只受外加箱梁縱向扭矩。已寫扭矩平衡T＝2A₁q₁＋2A₂q₂。要再解兩室各自環流，接合完整無滑移時，還要使用什麼條件？",
+    "options": [
+      "兩室周長必然相等",
+      "兩室壁剪應力處處相等",
+      "兩室共享相同的單位長扭率",
+      "兩室環流不論幾何都相等"
+    ],
+    "answer": 2,
+    "solution": "多室閉箱要同時滿足扭矩平衡和變形相容。兩室連成同一截面，所以截面每單位長轉角須一致；分別用各室幾何、厚度及包含共壁的剪流寫扭率，補足確定環流所需的方程。",
+    "explanation": "多室閉箱要同時滿足扭矩平衡和變形相容。兩室連成同一截面，所以截面每單位長轉角須一致；分別用各室幾何、厚度及包含共壁的剪流寫扭率，補足確定環流所需的方程。",
+    "optionExplanations": [
+      "不具材料與幾何普遍性",
+      "壁厚差異會使剪應力不同",
+      "正確：正確使用扭轉相容",
+      "非對稱雙室不要求q₁=q₂"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Thin-wall shear center, shear lag and multi-cell torsion",
+        "url": "https://www.ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-859",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 859,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄壁截面與剪力中心",
+    "question": "一無斜切的均質開口薄壁截面，在圖面上僅對通過腹板中心的水平線具有鏡像對稱，無另外對稱。原結構分析想預先標註剪力中心位置。對此水平軸可合理推論何者？",
+    "options": [
+      "剪力中心必落在水平對稱軸上，但不一定在形心或材料內",
+      "剪力中心一定落在腹板內",
+      "剪力中心必在水平軸上方",
+      "剪力中心跟著梁端荷載強度移動"
+    ],
+    "answer": 0,
+    "solution": "截面和材料對水平軸鏡射相同時，不扭轉的特徵參考點也應具該對稱性，因此在對稱軸上。單一對稱只決定一個位置條件，並不能把剪力中心等同形心或限定在實體截面內。",
+    "explanation": "截面和材料對水平軸鏡射相同時，不扭轉的特徵參考點也應具該對稱性，因此在對稱軸上。單一對稱只決定一個位置條件，並不能把剪力中心等同形心或限定在實體截面內。",
+    "optionExplanations": [
+      "正確：只從對稱能得到在軸上的結論",
+      "單一對稱不限制在腹板",
+      "與鏡像對稱條件矛盾",
+      "線性截面特性不由當次力大小改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Thin-wall shear center, shear lag and multi-cell torsion",
+        "url": "https://www.ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-860",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 860,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄壁截面與剪力中心",
+    "question": "一段梁同時承受幾個豎向外力，最後把這些力化為合力與繞截面剪力中心的合偶矩。合力的作用線剛好經過剪力中心，但另外還有一個施加的縱軸力偶6 kN·m。就等效載重，該處外加扭矩是多少？",
+    "options": [
+      "0 kN·m",
+      "6 kN·m",
+      "3 kN·m",
+      "必須知道合力大小才能解"
+    ],
+    "answer": 1,
+    "solution": "合力通過剪力中心只使合力不產生附加縱軸扭矩，並不消除獨立存在的外加力偶。力偶是不依取矩點的作用量，因此在剪力中心表示的外加扭矩仍為6 kN·m。",
+    "explanation": "合力通過剪力中心只使合力不產生附加縱軸扭矩，並不消除獨立存在的外加力偶。力偶是不依取矩點的作用量，因此在剪力中心表示的外加扭矩仍為6 kN·m。",
+    "optionExplanations": [
+      "忽略不由合力產生的力偶",
+      "正確：保留外加扭轉力偶",
+      "沒有除二理由",
+      "合力力臂已為零，大小不影響本結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Thin-wall shear center, shear lag and multi-cell torsion",
+        "url": "https://www.ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-861",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 861,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄壁截面與剪力傳遞",
+    "question": "一根寬翼緣箱梁在靠近集中反力位置，分析顯示同一翼板上靠腹板處的縱向正應力較大，遠離腹板明顯較小；整支梁沒有側向挫屈。此現象主要稱作什麼？",
+    "options": [
+      "剛體扭轉",
+      "完全均勻純彎曲",
+      "均勻溫升",
+      "剪力滯後，翼板有限面內剪力傳遞使縱向應力沿寬不均"
+    ],
+    "answer": 3,
+    "solution": "靠腹板輸入的縱向受力需要經面內剪力往寬翼板其餘部分傳遞，有限的剪切勁度會使遠側應力不同。這種沿翼寬的正應力不均屬剪力滯後，和材料是否全部降伏或整梁有無挫屈不同。",
+    "explanation": "靠腹板輸入的縱向受力需要經面內剪力往寬翼板其餘部分傳遞，有限的剪切勁度會使遠側應力不同。這種沿翼寬的正應力不均屬剪力滯後，和材料是否全部降伏或整梁有無挫屈不同。",
+    "optionExplanations": [
+      "不是截面整體轉動判定",
+      "敘述剪滯造成沿寬的分布不均",
+      "題目是荷重傳入而非熱作用",
+      "正確：符合寬翼板應力逐步建立的機制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Thin-wall shear center, shear lag and multi-cell torsion",
+        "url": "https://www.ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-862",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 862,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "薄壁截面與剪力傳遞",
+    "question": "一長直梁由連續三段不同扭轉剛度組成，兩端承受等大反向扭矩24 kN·m，中間無外加扭矩，忽略翹曲。各段長度1、2、1 m，GJ分別為6000、12000、3000 kN·m²。全長兩端相對轉角多少？",
+    "options": [
+      "0.004 rad",
+      "0.012 rad",
+      "0.016 rad",
+      "0.024 rad"
+    ],
+    "answer": 2,
+    "solution": "跨中沒有扭矩載入，三段都傳同一扭矩24。逐段取TL/GJ，得到0.004、0.004、0.008 rad；三段轉角同號相加為0.016 rad，變形須按各段柔度計算。",
+    "explanation": "跨中沒有扭矩載入，三段都傳同一扭矩24。逐段取TL/GJ，得到0.004、0.004、0.008 rad；三段轉角同號相加為0.016 rad，變形須按各段柔度計算。",
+    "optionExplanations": [
+      "只算某一段",
+      "漏計一個0.004 rad",
+      "正確：正確逐段相加",
+      "把各段都用最小GJ將高估"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Thin-wall shear center, shear lag and multi-cell torsion",
+        "url": "https://www.ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-863",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 863,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "多室薄壁截面與扭轉",
+    "question": "兩件外形相似、均為單室閉口的薄壁箱梁，乙的截面中線形狀各方向是甲的2倍，但板厚、G與施加扭矩都相同。題給理想薄壁公式J＝4A²／∮(ds/t)。則乙的單位長扭率是甲的幾倍？",
+    "options": [
+      "1/2",
+      "1/4",
+      "1/8",
+      "1/16"
+    ],
+    "answer": 2,
+    "solution": "中線形狀各方向放大兩倍，所包面積A放大四倍，平方後放大十六倍。由於板厚固定，周線積分只放大兩倍，J因此放大八倍；固定扭矩和剪力模數時扭率是其倒數八分之一。",
+    "explanation": "中線形狀各方向放大兩倍，所包面積A放大四倍，平方後放大十六倍。由於板厚固定，周線積分只放大兩倍，J因此放大八倍；固定扭矩和剪力模數時扭率是其倒數八分之一。",
+    "optionExplanations": [
+      "只注意周長的尺度",
+      "只用面積縮放，忽略面積平方與周長",
+      "正確：J依題定幾何增八倍，扭率減為八分之一",
+      "遺漏分母線積分擴大兩倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OpenCourseWare：Torsion of Thin Closed Sections",
+        "url": "https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/pages/calendar/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-864",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 864,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁側撐及功能檢核",
+    "question": "四道同線受壓翼側撐的需求方向及量值皆已由同一工況求出。由外側往固定端依次輸入+15、+10、−5、+20 kN，集力桿連續且中間沒有對地支承，全部最終由固定端平衡。只問固定端所需反力大小。",
+    "options": [
+      "15 kN",
+      "30 kN",
+      "40 kN",
+      "50 kN"
+    ],
+    "answer": 2,
+    "solution": "取整道支撐集力系統為自由體，固定端須平衡所有同一工況中的帶號輸入力。15＋10−5＋20＝40 kN，反力方向相反；這只回答該工況，實際還要核對段內最大力和其他荷載組合。",
+    "explanation": "取整道支撐集力系統為自由體，固定端須平衡所有同一工況中的帶號輸入力。15＋10−5＋20＝40 kN，反力方向相反；這只回答該工況，實際還要核對段內最大力和其他荷載組合。",
+    "optionExplanations": [
+      "只採一個支點，不代表整根集力桿",
+      "漏算部分支撐輸入",
+      "正確：按固定端的整道荷載路徑代數合計",
+      "將反方向的五也改成正方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC：Effective Application of Lateral and Torsional Beam Bracing",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?globalid=NASCC-2024-N9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-865",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 865,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "梁側撐及功能檢核",
+    "question": "一處側撐按設計具足夠的彈性側向勁度，卻只驗了桿件本體，支撐端座和螺栓沒有驗算會承受的撐力。設計者說已有側移控制就不需要驗接點。何者合理？",
+    "options": [
+      "只要勁度夠，螺栓等便不用傳力",
+      "支撐穩定只看強度不看勁度",
+      "強度與剛度都要查，包含端座螺栓和回到穩定體系的力路",
+      "支撐端不承力，力全留在梁翼內"
+    ],
+    "answer": 2,
+    "solution": "側撐的功能一方面要求位移夠小能抑制不穩，另一方面要有足夠強度承受實際撐力。接頭和承接構件如果先失效，桿本體的高勁度無法保持有效，應逐段檢查完整路徑。",
+    "explanation": "側撐的功能一方面要求位移夠小能抑制不穩，另一方面要有足夠強度承受實際撐力。接頭和承接構件如果先失效，桿本體的高勁度無法保持有效，應逐段檢查完整路徑。",
+    "optionExplanations": [
+      "接頭是撐力傳遞介面",
+      "勁度也決定可否抑制位移",
+      "正確：兩條件與完整荷重路徑皆須成立",
+      "不可能把對地反力留在被撐梁自身"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AISC：Effective Application of Lateral and Torsional Beam Bracing",
+        "url": "https://learning.aisc.org/local/catalog/view/product.php?globalid=NASCC-2024-N9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
