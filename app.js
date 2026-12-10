@@ -32,13 +32,18 @@ function addDiagrams(root,q){const diagrams=q.diagrams?.length?q.diagrams:q.diag
 function feedback(root,q,answer){
  const section=element('section','','feedback');section.setAttribute('aria-label','作答結果與解析');
  const original=isOriginalQuestion(q);
- const heading=q.allAward||q.excludeFromAccuracy?'本題依更正公告給分':answer.correct?'答對了，留住這個觀念。':'把這一題，留給下一次的你。';
- section.append(element('h3',heading),element('p',`你的答案：${selectionText(q,answer.selected)}`,'your-answer'),element('p',`${original?'參考答案（AI 原創草稿，非官方）':q.answerSource?'官方答案／給分規則':'題庫參考答案'}：${answerText(q)}`,'answer-rule'));
+ const special=q.allAward||q.excludeFromAccuracy;
+ const heading=special?'本題依更正公告給分':answer.correct?'答對':'答錯';
+ section.dataset.result=special?'notice':answer.correct?'correct':'incorrect';
+ const resultTitle=element('h3',heading);resultTitle.setAttribute('role','status');
+ const comparison=element('div','','answer-comparison');
+ comparison.append(element('p',`你的答案：${selectionText(q,answer.selected)}`,'your-answer'),element('p',`${original?'參考答案（AI 原創草稿，非官方）':q.answerSource?'官方答案／給分規則':'題庫參考答案'}：${answerText(q)}`,'answer-rule'));
+ section.append(resultTitle,comparison);
  const inlineDraft=!original&&appendHistoricalExplanation(section,q);
  if(original)appendOriginalSolution(section,q);
  appendGptHelp(section,q,answer.selected,inlineDraft||original);appendQuestionNote(section,q);
  if(q.answerSource)section.append(safeLink('官方答案來源',q.answerSource,'source-link'));
- root.append(section);
+ root.insertBefore(section,root.querySelector(':scope > .provenance'));
 }
 function appendHistoricalExplanation(root,q){
  const text=typeof q.solution==='string'?q.solution.trim():'';
@@ -82,10 +87,15 @@ function appendHistoricalExplanation(root,q){
  root.append(panel);
  return true;
 }
-function finish(){window.clearPracticeSession?.();if(!roundSaved&&playMode==='adventure'&&answers.length===queue.length&&queue.length){adventureRounds++;roundSaved=true;try{localStorage.setItem('architect-adventure-rounds',JSON.stringify(adventureRounds));}catch{}}clearInterval(timer);timer=null;const root=$('quiz');root.replaceChildren();const card=element('section','','completion-card');card.append(element('p','TODAY’S STAY · 本次練習','eyebrow'),element('h2',exam?'模擬練習完成':'今天又累積了一點。'),element('p',`共 ${queue.length} 題，已答 ${answers.length} 題。`));const metrics=element('div','','completion-metrics');metrics.append(element('strong',`${answers.filter(a=>a.correct).length}`),element('span',answers.some(isOriginalAttempt)?'題答對（原創草稿判定）':'題依官方規則得分'));if(playMode==='duel'){const scores=[0,0];answers.forEach((a,i)=>{if(a.correct&&!a.allAward&&!a.excludeFromAccuracy)scores[i%2]++;});card.append(element('h3',scores[0]===scores[1]?'本回平手！':`玩家 ${scores[0]>scores[1]?'1':'2'} 獲勝！`),element('p',`玩家 1：${scores[0]} 分 · 玩家 2：${scores[1]} 分。同機輪流作答，每人題數相同；題目難度可能不同。`));}if(playMode==='adventure')card.append(element('p',`冒險完成！累計完成 ${adventureRounds} 回。回到選題可查看等級與成就。`));card.append(metrics,element('p',`其中一律給分 ${answers.filter(a=>a.allAward).length} 題。學習正確率排除一律給分及任一單選給分題。`,'muted'));if(exam){const reviews=element('div','','exam-reviews');for(const a of answers){const q=queue.find(q=>q.id===a.id);const review=element('details','','exam-review');review.append(element('summary',`${questionEdition(q)} · ${q.subject} · 第 ${questionNumber(q)} 題`),element('p',q.question,'question-stem'));addDiagrams(review,q);feedback(review,q,a);addProvenance(review,q);reviews.append(review);}card.append(reviews);}if(!exam){
+function displayReviewOrder(rows){
+ const isMistake=a=>!a.correct&&!a.allAward&&!a.excludeFromAccuracy;
+ return [...rows.filter(isMistake),...rows.filter(a=>!isMistake(a))];
+}
+function reviewLabel(a){return a.allAward||a.excludeFromAccuracy?'依公告給分':a.correct?'答對':'答錯';}
+function finish(){window.clearPracticeSession?.();if(!roundSaved&&playMode==='adventure'&&answers.length===queue.length&&queue.length){adventureRounds++;roundSaved=true;try{localStorage.setItem('architect-adventure-rounds',JSON.stringify(adventureRounds));}catch{}}clearInterval(timer);timer=null;const root=$('quiz');root.replaceChildren();const card=element('section','','completion-card');card.append(element('h2',exam?'模擬練習成績':'本回成績'));const metrics=element('div','','completion-metrics');metrics.append(element('strong',`${answers.filter(a=>a.correct).length} / ${queue.length}`),element('span',answers.some(isOriginalAttempt)?'答對題數（原創草稿判定）':'依官方規則得分題數'));if(playMode==='duel'){const scores=[0,0];answers.forEach((a,i)=>{if(a.correct&&!a.allAward&&!a.excludeFromAccuracy)scores[i%2]++;});card.append(element('h3',scores[0]===scores[1]?'本回平手！':`玩家 ${scores[0]>scores[1]?'1':'2'} 獲勝！`),element('p',`玩家 1：${scores[0]} 分 · 玩家 2：${scores[1]} 分。同機輪流作答，每人題數相同；題目難度可能不同。`));}if(playMode==='adventure')card.append(element('p',`冒險完成！累計完成 ${adventureRounds} 回。回到選題可查看等級與成就。`));card.insertBefore(metrics,card.children[1]??null);card.insertBefore(element('p',`共 ${queue.length} 題，已答 ${answers.length} 題。`,'muted'),card.children[2]??null);card.append(element('p',`其中一律給分 ${answers.filter(a=>a.allAward).length} 題。學習正確率排除一律給分及任一單選給分題。`,'muted'));if(exam){const reviews=element('div','','exam-reviews');for(const a of displayReviewOrder(answers)){const q=queue.find(q=>q.id===a.id);const review=element('details','','exam-review');review.dataset.result=a.allAward||a.excludeFromAccuracy?'notice':a.correct?'correct':'incorrect';review.append(element('summary',`${reviewLabel(a)} · ${questionEdition(q)} · ${q.subject} · 第 ${questionNumber(q)} 題`),element('p',q.question,'question-stem'));addDiagrams(review,q);feedback(review,q,a);addProvenance(review,q);reviews.append(review);}card.append(reviews);}if(!exam){
  const completed=[...answers],questions=new Map(queue.map(q=>[q.id,q]));
  const review=element('details','','round-review');review.append(element('summary',`逐題回顧與筆記（${completed.length} 題）`));let built=false;
- review.ontoggle=()=>{if(!review.open||built)return;built=true;for(const a of completed){const q=questions.get(a.id);const item=element('details','','round-review-item');item.append(element('summary',`${a.correct?'答對':'待加強'} · ${questionEdition(q)} · 第 ${questionNumber(q)} 題`),element('p',q.question,'question-stem'));addDiagrams(item,q);feedback(item,q,a);review.append(item);}};card.append(review);
+ review.ontoggle=()=>{if(!review.open||built)return;built=true;for(const a of displayReviewOrder(completed)){const q=questions.get(a.id);const item=element('details','','round-review-item');item.dataset.result=a.allAward||a.excludeFromAccuracy?'notice':a.correct?'correct':'incorrect';item.append(element('summary',`${reviewLabel(a)} · ${questionEdition(q)} · ${q.subject} · 第 ${questionNumber(q)} 題`),element('p',q.question,'question-stem'));addDiagrams(item,q);feedback(item,q,a);review.append(item);}};card.append(review);
  const wrong=completed.filter(a=>!a.correct&&!a.allAward&&!a.excludeFromAccuracy).map(a=>questions.get(a.id));
  if(wrong.length){const retry=element('button',`重練本回錯題（${wrong.length} 題）`,'retry-round');retry.onclick=()=>{queue=wrong;answers=[];index=0;exam=false;playMode='wrong';roundSaved=false;roundNotice='只練習剛才這一回的錯題。';show();window.savePracticeSession?.();$('quiz').scrollIntoView({block:'start'});};card.append(retry);}
 }const back=element('button','回到選題大廳','primary');back.onclick=endPractice;card.append(back);root.append(card);renderStats();}
@@ -93,7 +103,7 @@ function show(){
  if(index>=queue.length){finish();return;}
  const root=$('quiz'),q=queue[index];root.replaceChildren();document.body.classList.add('quiz-mode');
  const shell=element('article','','question-card');if(playMode==='adventure')appendBattle(shell);if(playMode==='duel')shell.append(element('p',`⚔ 同機 PK · 請交給玩家 ${index%2+1} 作答`,'duel-turn'));const progress=element('div','','quiz-progress');progress.setAttribute('role','progressbar');progress.setAttribute('aria-label','本回進度');progress.setAttribute('aria-valuemin','0');progress.setAttribute('aria-valuemax',String(queue.length));progress.setAttribute('aria-valuenow',String(index));const fill=element('span','');fill.style.width=`${index/queue.length*100}%`;progress.append(fill);shell.append(progress);
- const top=element('div','','question-topline'),brand=element('div','','question-brand');brand.append(element('span','築','brand-seal'),element('div','築考練習室','brand-name'));const meta=element('div','','question-meta');meta.append(element('span',`${index+1} / ${queue.length}`,'question-count'),element('span',isOriginalQuestion(q)?`原創模擬 · 第 ${questionNumber(q)} 題`:q.year?`${q.year} 年 · 第 ${questionNumber(q)} 題`:'示範練習'));top.append(brand,meta);shell.append(top,element('p',q.subject+' · '+q.chapter,'question-subject'));if(roundNotice)shell.append(element('p',roundNotice,'round-notice'));
+ const top=element('div','','question-topline'),brand=element('div','','question-brand');brand.append(element('span','築','brand-seal'),element('div','築考練習室','brand-name'));const meta=element('div','','question-meta');meta.append(element('span',`${index+1} / ${queue.length}`,'question-count'),element('span',isOriginalQuestion(q)?`原創模擬 · 第 ${questionNumber(q)} 題`:q.year?`${q.year} 年 · 第 ${questionNumber(q)} 題`:'示範練習'));top.append(brand,meta);shell.append(top,element('p','鍵盤：1–4 選答案，作答後 Enter 到下一題。','practice-key-hint'),element('p',q.subject+' · '+q.chapter,'question-subject'));if(roundNotice)shell.append(element('p',roundNotice,'round-notice'));
  if(exam)shell.append(element('p','','clock'));
  if(isOriginalQuestion(q))shell.append(element('p',`AI 原創模擬題 · ${q.difficulty} · 待專家覆核。非歷屆試題或官方答案，不代表正式考試難度。`,'original-notice'));
  shell.append(element('h3',q.question,'question-stem'));

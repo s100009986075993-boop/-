@@ -176,7 +176,7 @@
       const savedSource = firstQuestion && isOriginalQuestion(firstQuestion) ? "AI 原創（非官方）" : "考古／自訂題";
       return {
         action: "resume-button", label: "接續上次練習",
-        context: `${savedSource} · 已答 ${saved.answers.length} / ${saved.ids.length} 題`,
+        context: `${firstQuestion?.subject ? firstQuestion.subject + " · " : ""}${savedSource} · 已答 ${saved.answers.length} / ${saved.ids.length} 題`,
       };
     }
     const due = Number($("quick-due").dataset.dueCount) || 0;
@@ -357,7 +357,20 @@
         $("room-content").querySelector(".room-submit");
       context = $("room-clock")?.textContent || "多人房間";
     }
+    const mobileNext = !!target?.matches(".next-question") && matchMedia("(max-width: 700px)").matches && !editing;
+    if (primary?.classList.contains("is-docked-next") && (primary !== target || !mobileNext)) {
+      primary.classList.remove("is-docked-next");
+      primary.removeAttribute("aria-hidden");
+      primary.removeAttribute("tabindex");
+    }
+    if (mobileNext) {
+      if (document.activeElement === target) { dock.hidden = false; dockButton.focus({preventScroll:true}); }
+      target.classList.add("is-docked-next");
+      target.setAttribute("aria-hidden", "true");
+      target.tabIndex = -1;
+    }
     primary = target;
+    document.body.classList.toggle("folio-next-docked", mobileNext);
     document.body.classList.toggle("has-study-action", !!target);
     if (!target) {
       dock.hidden = true;
@@ -374,7 +387,7 @@
     const dailyVisible = !$("practice").hidden && !document.body.classList.contains("quiz-mode") &&
       daily.height > 0 && daily.top >= top && daily.bottom <= innerHeight - 76;
     dock.hidden =
-      editing || dailyVisible || (rect.top >= top && rect.bottom <= innerHeight - 76);
+      editing || (!mobileNext && (dailyVisible || (rect.top >= top && rect.bottom <= innerHeight - 76)));
   }
   function scheduleDock() {
     if (!pending) {

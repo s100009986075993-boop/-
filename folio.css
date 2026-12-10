@@ -1,0 +1,167 @@
+/* Quiet question-sheet layout. Keep the adventure and document readers intact. */
+:root {
+  --folio-ink:#262521;
+  --folio-muted:#59564e;
+  --folio-paper:#faf8f3;
+  --folio-accent:#603928;
+  --folio-divider:#cfc9bc;
+  --folio-correct:#285742;
+  --folio-incorrect:#8d2f2c;
+  --folio-dock:calc(80px + env(safe-area-inset-bottom,0px));
+}
+body {color:var(--folio-ink);background:var(--folio-paper)}
+.study-welcome .welcome-copy>p:last-child,
+.study-welcome .daily-practice-context,
+#practice .subject-shortcut strong,#practice .heading>span,
+#practice .review-tools summary,#practice .subject-catalog summary,
+#progress p,#progress .subject-row,#progress .saved-note,
+#quiz .question-stem,#quiz .option-text,#quiz .feedback p,
+#quiz .inline-explanation,#quiz .original-solution,
+#quiz .round-review summary,#quiz .exam-review summary {
+  font-size:17px;line-height:1.7;
+}
+.study-welcome h1 {font-size:clamp(30px,4.4vw,52px);margin-block:8px}
+.study-welcome .daily-practice {
+  background:none;border:0;border-top:1px solid var(--folio-divider);padding-top:8px;
+}
+.study-welcome:has(#daily-practice-action[data-action="resume-button"]) {
+  grid-template-columns:minmax(0,1fr) minmax(282px,1fr);
+}
+.study-welcome .daily-practice:has(#daily-practice-action[data-action="resume-button"]) {
+  grid-template-columns:minmax(0,1fr);border-top:0;
+}
+#daily-practice-action[data-action="resume-button"] {
+  order:-1;width:100%;max-width:none;min-height:56px;font-size:19px;padding:8px 16px;
+}
+.study-welcome .daily-practice:has(#daily-practice-action[data-action="resume-button"]) .daily-practice-label,
+.study-welcome .daily-practice:has(#daily-practice-action[data-action="resume-button"]) .daily-practice-context {color:var(--folio-muted)}
+#practice .subject-shortcut {min-height:72px;padding:8px 0}
+#practice .subject-shortcut strong {font-weight:680;line-height:1.45}
+#practice .shortcut-description {font-size:12px;line-height:1.55}
+#practice .shortcut-arrow {display:none}
+#practice .subject-shortcut {grid-template-columns:24px minmax(0,1fr)}
+#practice .heading h2,#progress h2 {margin:0 0 8px}
+#practice .resume-practice,#practice .practice-summary {
+  border:0;border-block:1px solid var(--folio-divider);border-radius:0;background:none;box-shadow:none;
+}
+#practice .resume-practice p,#practice .practice-summary {font-size:17px;line-height:1.7}
+#progress.panel {background:none;border:0;border-radius:0;box-shadow:none;padding:16px 0}
+#progress .review-desk,#progress .original-progress,#progress .full-backup,
+#progress .metrics article,#progress .saved-note {
+  background:none;box-shadow:none;border:0;border-radius:0;
+}
+#progress .review-desk,#progress .original-progress,#progress .full-backup,#progress .saved-note {
+  border-top:1px solid var(--folio-divider);padding:16px 0;margin:0 0 16px;
+}
+#progress .metrics {margin:0 0 16px;padding:0;border-bottom:1px solid var(--folio-divider)}
+#progress .metrics article {padding:8px 0;min-width:0}
+#progress .metrics article span {font-size:15px;line-height:1.55}
+#progress #breakdown {border-top:1px solid var(--folio-divider);margin:0 0 24px}
+#progress #breakdown .subject-row {padding:8px 0;gap:8px 16px}
+#progress .progress-scope {color:var(--folio-muted)}
+#quiz .question-card,#quiz .completion-card {
+  box-sizing:content-box;width:auto;max-inline-size:min(35ic,752px);
+  padding:0 16px 24px;margin:0 auto;background:none;border:0;border-radius:0;box-shadow:none;
+  font-size:20px;
+}
+#quiz .question-topline {padding:8px 0;margin-bottom:8px;border-color:var(--folio-divider)}
+#quiz .question-topline .brand-seal {display:none}
+#quiz .question-count,#quiz .question-subject,#quiz .question-brand {
+  font-size:14px;color:var(--folio-muted);line-height:1.6;
+}
+#quiz .question-stem {font-size:20px;font-weight:620;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 16px}
+#quiz .question-diagrams {margin:16px 0;max-inline-size:100%}
+#quiz .question-diagram,#quiz .diagram-image {max-inline-size:100%;margin-inline:auto}
+#quiz .diagram-image {display:block;height:auto;object-fit:contain}
+#quiz .question-options {display:grid;gap:8px}
+#quiz .option-row {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+#quiz .option-row:has(.exclude-option[hidden]) {grid-template-columns:minmax(0,1fr)}
+#quiz .question-options .option {
+  width:100%;min-height:56px;display:grid;grid-template-columns:24px minmax(0,1fr);
+  align-items:baseline;gap:0 8px;padding:8px 16px;border:1px solid var(--folio-divider);
+  border-radius:2px;background:none;box-shadow:none;text-align:left;
+}
+#quiz .question-options .option:hover:not(:disabled) {background:#eee9df}
+#quiz .question-options .option.selected:not(.correct):not(.incorrect) {border-color:var(--folio-accent);box-shadow:inset 0 0 0 1px var(--folio-accent)}
+#quiz .option-letter {padding:0;color:var(--folio-accent);font-size:16px}
+#quiz .option-text,#quiz .option-indicator {grid-column:2;overflow-wrap:anywhere}
+#quiz .option-indicator:empty {display:none}
+#quiz .option-indicator {font-size:14px;line-height:1.6;padding-top:4px}
+#quiz .question-options .option.correct {
+  background:#eef4ef;border-color:var(--folio-correct);box-shadow:none;
+}
+#quiz .question-options .option.incorrect {
+  background:#faf0ee;border-color:var(--folio-incorrect);box-shadow:none;
+}
+#quiz .option.correct .option-indicator {color:var(--folio-correct)}
+#quiz .option.incorrect .option-indicator {color:var(--folio-incorrect)}
+#quiz .option.incorrect .option-indicator::after {content:" · 答錯"}
+#quiz .exclude-option {min-height:44px;min-width:48px;padding:0 8px;align-content:center;border-radius:2px}
+#quiz .confidence-choice {margin:8px 0 16px;padding:8px 0;border:0}
+#quiz .confidence-choice legend {font-size:14px;color:var(--folio-muted)}
+#quiz .confidence-choice button {min-height:44px;border-radius:2px}
+#quiz .feedback {border:0;border-block-start:1px solid var(--folio-divider);margin:16px 0;padding:8px 0 0}
+#quiz .feedback h3 {font-size:20px;line-height:1.5;margin:0 0 8px;color:var(--folio-ink)}
+#quiz .feedback[data-result="correct"] h3 {color:var(--folio-correct)}
+#quiz .feedback[data-result="incorrect"] h3 {color:var(--folio-incorrect)}
+#quiz .answer-comparison {display:grid;gap:0 16px;margin:0 0 16px}
+#quiz .answer-comparison p {margin:0;padding:8px 0;border:0;border-bottom:1px solid var(--folio-divider);border-radius:0;background:none;color:var(--folio-ink)}
+#quiz .inline-explanation,#quiz .original-solution {padding:8px 0;margin:0 0 8px;background:none;border:0;border-block:1px solid var(--folio-divider);border-radius:0}
+#quiz .inline-explanation > summary,#quiz .original-solution > summary {min-height:44px;align-content:center}
+#quiz .feedback .explanation-sources p {font-size:17px;line-height:1.7}
+#quiz .completion-card h2 {margin:8px 0}
+#quiz .completion-metrics {
+  display:flex;align-items:baseline;flex-wrap:wrap;justify-content:flex-start;gap:8px 16px;
+  border:0;border-block:1px solid var(--folio-divider);padding:8px 0;margin:0 0 16px;background:none;box-shadow:none;
+}
+#quiz .completion-metrics strong {font-size:clamp(30px,8vw,48px);line-height:1.25;color:var(--folio-ink);font-variant-numeric:tabular-nums}
+#quiz .completion-metrics span {font-size:17px;line-height:1.7;color:var(--folio-muted)}
+#quiz .completion-card :is(.exam-review,.round-review,.round-review-item) {
+  border:0;border-top:1px solid var(--folio-divider);padding:8px 0;margin:8px 0;background:none;box-shadow:none;border-radius:0;
+}
+#quiz .completion-card :is(.exam-review,.round-review-item)[data-result="incorrect"] > summary {color:var(--folio-incorrect)}
+#quiz .completion-card :is(.exam-review,.round-review-item)[data-result="correct"] > summary {color:var(--folio-correct)}
+@media(max-width:700px) {
+  .study-welcome,.study-welcome:has(#daily-practice-action[data-action="resume-button"]) {grid-template-columns:minmax(0,1fr);gap:16px;padding:16px 0}
+  .study-welcome:has(#daily-practice-action[data-action="resume-button"]) .daily-practice {grid-row:1}
+  .study-welcome:has(#daily-practice-action[data-action="resume-button"]) .welcome-copy .eyebrow {display:none}
+  .study-welcome:has(#daily-practice-action[data-action="resume-button"]) .welcome-copy h1 {font-size:26px}
+  .study-welcome .daily-practice-context,#practice .heading>span {font-size:15px}
+  #practice .subject-shortcut strong {
+    font-size:17px;line-height:1.5;overflow-wrap:anywhere;
+  }
+  #quiz .question-card,#quiz .completion-card {font-size:17px;padding:0 8px 24px}
+  #quiz .question-stem {font-size:18px}
+  #quiz .question-options .option {padding-inline:8px}
+  #quiz .option-row {gap:8px}
+  #quiz .confidence-choice button {padding-inline:8px}
+  .folio-next-docked:not(.ux-editing) {padding-bottom:var(--folio-dock)}
+  .folio-next-docked:not(.ux-editing) #quiz {scroll-margin-bottom:var(--folio-dock)}
+  .folio-next-docked #study-actionbar {position:fixed;bottom:0;min-height:calc(64px + env(safe-area-inset-bottom,0px));background:var(--folio-paper);border-top:1px solid var(--folio-divider);box-shadow:none}
+  .folio-next-docked #study-action-button {min-height:48px;font-size:17px}
+  #quiz .next-question.is-docked-next {position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;padding:0!important;margin:0!important;border:0!important;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+}
+
+/* These details are still available, but no longer interrupt the reading order. */
+#quiz .question-options[data-answered="true"] .option-row {grid-template-columns:minmax(0,1fr)}
+#quiz .question-options[data-answered="true"] .exclude-option {display:none}
+#quiz .feedback .gpt-help,#quiz .feedback .gpt-help-optional,
+#quiz .question-note,#quiz .provenance {
+  border:0;border-top:1px solid var(--folio-divider);border-radius:0;
+  box-shadow:none;background:none;margin:16px 0 0;padding:8px 0;
+}
+#quiz .question-note summary,#quiz .provenance summary {
+  min-height:44px;align-content:center;color:var(--folio-ink);font-size:16px;
+}
+#quiz .feedback .gpt-help button,#quiz .feedback .gpt-help .gpt-launch,#quiz .lobby-button {
+  background:transparent;color:var(--folio-accent);border:1px solid var(--folio-divider);
+  box-shadow:none;border-radius:2px;min-height:44px;padding:8px;
+}
+#quiz .completion-card > button {box-shadow:none;border-radius:2px;min-height:44px}
+#quiz .retry-round {background:none;color:var(--folio-accent);border:1px solid var(--folio-divider)}
+#quiz .selection-hint,#quiz .elimination-tools .muted {color:var(--folio-muted)}
+#quiz .question-stem:focus-visible {outline:none}
+#quiz .practice-key-hint {display:none;margin:0 0 8px;color:var(--folio-muted);font-size:13px;line-height:1.6}
+@media (min-width:701px) and (hover:hover) and (pointer:fine) {
+  #quiz .practice-key-hint {display:block}
+}
