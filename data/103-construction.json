@@ -2771,7 +2771,7 @@
     "id": "103-construction-41",
     "year": 103,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "模板工程",
     "question": "混凝土澆灌時與模板側壓最無相關者為何?",
     "options": [
       "混凝土牆之高度",
@@ -2791,7 +2791,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 103 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/103-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2802,13 +2802,40 @@
     "originalQuestionLabel": "103 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "新拌側壓與溫度為何仍相關",
+    "explanationSummary": "官方採 C 作相對選擇；若採用考慮凝結的模板側壓設計，澆置溫度確實影響側壓。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "在把鮮混凝土理想化為靜止液體時，深度 z 處側壓 p＝γz，所以澆置液頭與單位容積重量直接決定靜水上限。一般模型以澆置速率及開始凝結的時間估算實際側壓；混凝土偏冷時凝結可能較慢，液態作用維持較久。官答 C 較適合視為比較哪個不是題設最直接的量，不能說溫度在 ACI 的模板側壓模型中完全無關。",
+    "optionExplanations": [
+      "A：牆高決定可能出現的最大液頭。",
+      "B：澆置越快，較多混凝土同時尚未凝結，側壓可接近靜水上限。",
+      "C：官方採該項作相對比較，但凝結型模板側壓公式可含溫度。",
+      "D：單位容積重量直接進入 γz。"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年建築構造與施工原題",
+        "url": "assets/103-construction/questions.pdf",
+        "page": 7,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "加州交通部｜混凝土施工手冊模板章，側壓的重量、澆置速率與溫度",
+        "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/rcm/sc-rcm-chpt03-a11y.pdf#page=18"
+      }
+    ]
   },
   {
     "id": "103-construction-42",

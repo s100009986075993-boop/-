@@ -4853,7 +4853,7 @@
     "id": "110-construction-69",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "補強、維護與品質檢查",
     "question": "一棟7 樓RC 公寓欲進行外柱鋼板補強,下列何種補強策略兼顧安全與經濟效益?",
     "options": [
       "圖示 A",
@@ -4873,7 +4873,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4884,7 +4884,7 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 69 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/110-69.webp",
@@ -4896,7 +4896,38 @@
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "RC外柱鋼板包覆的配置策略",
+    "explanationSummary": "本題選 C。圖中 C 對稱配置、底層普遍補強，並使柱列補強範圍由內向外逐級增加。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "從原圖看深色補強區，不是把每根柱全高包鋼才叫安全。C 兩側外緣柱處理範圍較高，向平面中央逐級縮減，底部柱列仍都有補強，兼顧外緣受側向作用與整體分布的考題意圖。實際不能僅由立面判定強度或經濟性，須核對既有柱損傷、剪力與變形需求、長期軸力及補強終止層的強度勁度變化，另查平面偏心、基礎與連接；鋼板包覆也不等於增加任意設計所需的整體側向強度。",
+    "optionExplanations": [
+      "A：全柱全高包覆材料量與施工量最大，但圖題沒有要求每柱每層同樣不足。",
+      "B：最長的兩組放中央柱，兩側外緣只補下部，配置方向與本題用意相反。",
+      "C：以由外至內逐級調整的方式保留較完整的外緣補強，以及對稱且普遍的底部處理。",
+      "D：雖然外緣也全高，但中間兩根補得比它兩旁的柱高，與 C 的逐級配置不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 9,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜耐震補強設計審查機制研究，補強勁度與強度配置",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC83MzEvMTQ0NzkyOTgzODEucGRm#page=74"
+      },
+      {
+        "title": "國土管理署｜耐震規範第8章，既有建物鋼板包覆補強",
+        "url": "https://www.nlma.gov.tw/uploads/files/27c2d4baa91f1f9c93d016e4a3c7aaa8.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "110-construction-70",

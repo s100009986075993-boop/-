@@ -398,7 +398,7 @@
     "id": "109-structure-07",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "關於建築用木材之敘述,下列何者錯誤?",
     "options": [
       "一般而言,木材於氣乾狀態下比濕潤狀態下,強度較大",
@@ -417,7 +417,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -428,13 +428,44 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "纖維方向強度與設計容許值",
+    "explanationSummary": "本題採 C。考期臺灣規範的常見製材等級，順紋容許拉應力不宜一概說大於容許壓應力。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "考期《木構造建築物設計及施工技術規範》第 4.3.1 節，普通針葉 IV 類長期順紋容許壓應力 60、拉應力 45 kgf/cm²，兩者按同一等級和載重條件比較。不要混淆小型無缺點試材的破壞強度和有節疤、斜紋等實尺寸材料的設計值。含水率、密度、等級及集成材層板配置也會改變結果。",
+    "optionExplanations": [
+      "A：通常同種材、低於纖維飽和點時，乾燥木材的多項強度較高；不是所有試樣與性質一律如此。",
+      "B：結構集成材可透過分等與配置改善設計值；不同組合仍須按等級查表，不能一概比所有實木高。",
+      "C：規範表所列常見順紋容許拉應力小於壓應力，題述不可一般化；無缺點小試材極限值則是另一指標。",
+      "D：同條件下比重較低通常伴隨某些強度降低，比重不是唯一判據。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜木構造設計施工規範第4.3、4.5節；表4.3-1",
+        "url": "https://www.nlma.gov.tw/uploads/files/c3069fb4ce95f330816455e1f10e5b11.pdf#page=4"
+      },
+      {
+        "title": "美國林產實驗室｜Wood Handbook 第5章，木材性質及缺點效應",
+        "url": "https://research.fs.usda.gov/treesearch/62244"
+      }
+    ]
   },
   {
     "id": "109-structure-08",

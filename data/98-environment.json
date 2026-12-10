@@ -683,7 +683,7 @@
     "id": "98-environment-11",
     "year": 98,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調節能與外殼",
     "question": "有關ENVLOAD 的敘述,下列何者錯誤?",
     "options": [
       "ENVLOAD 可以預測建築物的全年耗能量",
@@ -703,7 +703,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-environment/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -714,13 +714,44 @@
     "originalQuestionLabel": "98 年建築環境控制｜測驗第 11 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "ENVLOAD與冷暖房度時",
+    "explanationSummary": "官方錯誤項為 D。考期建研所公式允許依冷房或暖房度時及相應日射資料估算外殼耗能。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "ENVLOAD 是外殼耗能的年化指標，常以 Wh／(m²·年) 表達。模型會採外殼熱損失係數、室內發熱、氣候和日射輸入，依冷房或暖房使用相應的回歸係數與度時，所以「不能評估暖房」的說法過度絕對。但不能把初估的外殼／空調負荷當照明、插座、電梯等全棟實際用電；不同使用分區要按適用規範加權。",
+    "optionExplanations": [
+      "A：可估外殼相關的年化耗能，不等於不分用途預測整棟電費。",
+      "B：這是針對空調耗能的指標，不是無空調建築的通用舒適分數。",
+      "C：混合空調使用分區依各區規定及樓地板面積加權，不應把全部時段混成一種。",
+      "D：建研所考期公式明列暖房度時及暖房日射項，不能一概排除暖房估算。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築環境控制原題",
+        "url": "assets/98-environment/questions.pdf",
+        "page": 2,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜考期外殼耗能簡式、冷暖房度時",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xMjM2LzE0NDc5Mjk5NDUxLnBkZg%3D%3D#page=28"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編第314條分區加權",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=314"
+      }
+    ]
   },
   {
     "id": "98-environment-12",

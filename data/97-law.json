@@ -4377,7 +4377,7 @@
     "id": "97-law-62",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法與建築技術規則",
     "question": "以下敘述何者有誤?",
     "options": [
       "法定騎樓有頂蓋者,不必計入公定造價",
@@ -4397,7 +4397,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；解說區分考題版本與現行適用規定。",
     "image": "assets/97-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4407,13 +4407,52 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "法定騎樓的容積與工程造價不同",
+    "explanationSummary": "官方答案 A。法定騎樓不計容積，不能據此推論其面積免列工程造價。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "建築執照規費依《建築法》第 29 條以建築物的造價為基礎；內政部早期函釋也將不計樓地板面積與工程造價分開。是否及如何計價應依適用的地方核算規定，不能由免計容積直接得出免計造價。女兒牆高度及建築物最多層數則是設計施工編定義，各有適用範圍。",
+    "optionExplanations": [
+      "A：錯在把法定騎樓的面積豁免延伸為一律不計公定造價。",
+      "B：適用一般高度定義時，女兒牆在 1.5 m 以內的部分排除。",
+      "C：同一座建築物內各部位層數不同，以最多者為層數；若分成獨立建築物，不能只因同一宗基地就把全部作同一座。",
+      "D：按規定設置的法定騎樓可免計容積，不表示一般門廊或占用空間都同樣豁免。"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 7,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第29條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=29"
+      },
+      {
+        "title": "內政部營建署｜法定騎樓面積及工程造價函釋",
+        "url": "https://w3.cpami.gov.tw/law/document/build71.html"
+      },
+      {
+        "title": "內政部｜建築設計施工編第1條歷史圖例",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/c1120522-9.pdf#page=5"
+      },
+      {
+        "title": "全國法規資料庫｜建築設計施工編第162條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=162"
+      }
+    ]
   },
   {
     "id": "97-law-63",

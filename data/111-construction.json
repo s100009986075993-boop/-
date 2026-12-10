@@ -1573,7 +1573,7 @@
     "id": "111-construction-23",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材與鋼構施工",
     "question": "有關鋼構銲接完成後必須進行銲道的非破壞性檢驗,不包含下列那些?\n①超音波檢驗法 \n②全銲道拉伸試驗法 \n③目視檢驗法 \n④螢光檢驗法 \n⑤放射線檢驗法",
     "options": [
       "②③",
@@ -1593,7 +1593,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1604,14 +1604,49 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "銲道無損檢測與螢光法的分類",
+    "explanationSummary": "本題官方選 C、②④；②是破壞試驗，④單寫螢光並非本題採用的獨立檢驗類別，不能推論螢光液滲是破壞試驗。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "銲道可按工件、接頭種類、缺陷位置與檢驗規範選用目視、超音波、射線、液滲或磁粒等。全銲道拉伸以專用試片拉至破壞以評估力學性質，不是現場銲道的非破壞檢驗。④名稱沒有標明方法；若指螢光液滲或螢光磁粒，則是無損方法實施的一種，並非一律不得用。國土署對重要銲接接合依適用要求選用方法，題目用「必須」也不表示每道銲道都做同一套。",
+    "optionExplanations": [
+      "A：②不是無損，但③目視可檢查銲道外觀、形狀和可見缺陷。",
+      "B：①超音波和⑤射線都可用於檢查內部缺陷，須依適用條件選用。",
+      "C：②屬破壞性；④按考題寫法未指定獨立方法，不能與已命名的無損方法並列為必做，故官方選此組。",
+      "D：③是常規非破壞檢查，並不因④用語不精確而一起排除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜鋼結構監造手冊編訂，目視與含螢光劑液滲分類",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/279372/a7f673fe-1a35-4ae7-8032-e1aff2feca91.pdf#page=111"
+      },
+      {
+        "title": "標準檢驗局｜全銲道拉伸試片及 CNS 2111",
+        "url": "https://www.bsmi.gov.tw/wSite/sp?ctNode=2632&labCode=0241&level1Code=KA&xdUrl=%2FwSite%2FExamineService%2FlabInfoDetail.jsp%3Fcate%3DW"
+      },
+      {
+        "title": "國土管理署｜鋼結構施工規範第四章，重要銲接接合的檢驗",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/35001-4.pdf#page=74"
+      }
+    ]
   },
   {
     "id": "111-construction-24",
@@ -2111,7 +2146,7 @@
     "id": "111-construction-31",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築材料",
     "question": "有關隔熱塗料節能原理,下列敘述何者錯誤?",
     "options": [
       "隔熱塗料結構部分,分成底漆、隔熱漆及面漆",
@@ -2131,7 +2166,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -2142,13 +2177,44 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "隔熱塗料與太陽反射",
+    "explanationSummary": "深色或看起來光亮，不等於對整個太陽光譜的反射率高。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "考選部更正表第31題仍為D。一般深色顏料吸收較多太陽輻射；節能表面宜核對實測的太陽反射率及熱放射率，而不是用可見光澤代替光譜測試。特殊近紅外反射的深色顏料可以例外。C把低導熱組織與光學散射混寫，不能當成嚴格的熱傳定義。",
+    "optionExplanations": [
+      "底漆、機能中塗與面漆是可採用的多層系統，實際配套依產品。",
+      "施工完成後表面與塗膜可以涉及傳導、對流與輻射三種熱傳機制。",
+      "低導熱孔隙與組織會影響等效導熱率；散射、折射本身是輻射現象，不等同於固體內的傳導。",
+      "錯。傳統深色不保證高太陽反射率；光亮主要反映可見方向性外觀，不能替代實測。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 3,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "建研所《亞熱帶氣候建築塗料之節能效益試驗研究》",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=807&s=261635"
+      },
+      {
+        "title": "美國能源部《Guidelines for Selecting Cool Roofs》",
+        "url": "https://www.energy.gov/sites/default/files/2013/10/f3/coolroofguide.pdf#page=6"
+      }
+    ]
   },
   {
     "id": "111-construction-32",
@@ -2767,7 +2833,7 @@
     "id": "111-construction-41",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "補強、維護與品質檢查",
     "question": "有關隔震工法之敘述,下列何者錯誤?",
     "options": [
       "在設置隔震消能裝置時須將既有結構體上舉,因此其假設支承費用昂貴",
@@ -2787,7 +2853,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2798,13 +2864,44 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "隔震支承選用、層位與防火",
+    "explanationSummary": "本題選 C。積層橡膠支承並非較適合重量輕的建築；承壓、水平勁度、位移與整體週期須搭配評估。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "隔震橡膠可同時傳遞建築重量及允許設計水平位移，規格按上下部結構、柱軸力／面壓、勁度、位移能力及耐震分析選擇。若建築較輕，可能需要調整支承尺度或整體配置；選小直徑仍須確認位移餘裕。既有建物插入隔震器可採臨時支承轉移柱軸力，並可因空間改採中間層隔震。考期章節另要求使用型隔震層提高隔震系統防火時效。",
+    "optionExplanations": [
+      "A：既有建築需要安全承托、卸載或轉換原柱傳力，部分工法須上舉，不能據此說新建案均須上舉。",
+      "B：可視基地限制、上下部結構及變位要求，把隔震層配置在中低樓層。",
+      "C：重量輕不是橡膠支承天然優勢，還須核承壓及位移能力等，不能單靠重量選型。",
+      "D：隔震層若供使用，111年耐震章節要求隔震系統防火時效高於當層構材。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜隔震建築手冊研究，重量、面壓與位移能力",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC85OTAvMTQ0NzkyOTkwODEucGRm#page=47"
+      },
+      {
+        "title": "國土管理署｜111年耐震設計規範第九章，隔震層的防火時效",
+        "url": "https://www.nlma.gov.tw/uploads/files/a6dca7d73b02bfbf1a4bdc876ff6eb6d.pdf#page=20"
+      }
+    ]
   },
   {
     "id": "111-construction-42",
@@ -4060,7 +4157,7 @@
     "id": "111-construction-59",
     "year": 111,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土工程",
     "question": "在拌和混凝土當中加入冰水以降低凝結過程產生之大量水化熱,其作用為何?",
     "options": [
       "增加混凝土之強度",
@@ -4080,7 +4177,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4091,13 +4188,40 @@
     "originalQuestionLabel": "111 年建築構造與施工｜測驗第 59 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "低溫拌合的目的與副作用",
+    "explanationSummary": "官方選 C。考題抓防裂目的；降低溫度可能同時延緩水合，不能把這項副作用說成不存在。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "冰水取代部分題設拌合用水，主要降低澆置初溫及構件升溫後的峰值。結構混凝土施工規範說明其防裂機制是縮小從高溫降至穩定溫度的幅度，以減少受拘束的溫度變形。選項 C 名稱用「乾縮」，精確說應區分溫度裂縫與乾燥收縮；冰水不是養護、不由此保證少失水，也不任意增加拌合水量。",
+    "optionExplanations": [
+      "A：不能由使用冰水單獨推斷抗壓強度一定提高。",
+      "B：降低溫度可延緩水合並影響凝結，但不是題目主旨的防裂目標。",
+      "C：官方答案取減裂目的；真正受直接控制的是由溫度變化造成的裂縫風險。",
+      "D：說法太概括，無法辨識究竟由什麼機制及施工條件改善。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築構造與施工原題",
+        "url": "assets/111-construction/questions.pdf",
+        "page": 7,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部｜結構混凝土施工規範部分修正總說明，巨積混凝土預冷",
+        "url": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law2/1100809581.pdf#page=39"
+      }
+    ]
   },
   {
     "id": "111-construction-60",

@@ -2629,7 +2629,7 @@
     "id": "100-structure-38",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "大跨度室內集會場所,若以經費為最重要考量,則最可能採用下列何種系統?",
     "options": [
       "桁架系統",
@@ -2652,7 +2652,7 @@
     ],
     "allAward": false,
     "explanation": "第38題答A或C者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2663,13 +2663,40 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "大跨屋蓋：桁架與吊索的成本情境",
+    "explanationSummary": "官方 A 或 C 分別給分，不接受合併選項 AC。桁架、吊索都可能做出具有經濟性的大跨屋蓋。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "桁架憑足夠結構深度把主要跨中彎曲作用轉為弦桿軸力，是常見的大跨選項；構造成本受節點數、桿件製造與組裝吊裝影響。吊索主材只承受拉力，長跨可能省自重，但錨碇、邊構、抗風穩定與安裝不可省略。兩者用同一功能基準估算才有比較意義，題目未給跨度、場地及工料條件，沒有普遍最便宜者。",
+    "optionExplanations": [
+      "A：桁架通常可用較有效率的跨深比，是官方單獨計分之一。",
+      "B：常規梁柱系統若跨距大且不得設中柱，主梁可能因彎矩、撓度而需要更重或更深。",
+      "C：吊索減自重有利長跨，但須把錨碇、支承與穩定計入；官方單獨計分。",
+      "D：薄殼可藉膜力節材，但成形模板、邊界和施工可能支配成本，不是本題採認答案。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 8,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASCE｜大跨吊索與桁架案例比較研究",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29AE.1943-5568.0000154"
+      }
+    ]
   },
   {
     "id": "100-structure-39",
@@ -2739,7 +2766,7 @@
     "id": "100-structure-40",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統與張力膜",
     "question": "夏季在戶外採用充氣式氣囊作為展場結構時,若日夜溫差相當大、白天偶有陣風作用,為避免氣囊塌陷或變形,施作時可採取那些方法?\n①氣囊內應有充氣設備及減壓設備 \n②氣囊外部以繩索固定於地面或其他構造物 \n③於氣囊外部增加重量 \n④以壓力桿件包覆氣囊四周",
     "options": [
       "①②③",
@@ -2758,7 +2785,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2769,13 +2796,44 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "充氣展場的壓差、抗風錨固與外撐",
+    "explanationSummary": "官方選 C（①②④）：維持適當壓差、錨固抗風，必要時提供不傷及膜材的外部支承。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "氣囊靠膜內外壓差維持形狀，氣溫和漏氣會改變壓力，充氣及受控卸壓用來管理壓差；外部繫索把風吸力及側力傳到可受力錨點。考題選用的第四種方法是經設計的外部桿件支承或限制形變，並非直接將壓力桿或重量壓在膜上。壓載若用作經驗算的地面錨固與任意加外部重物是不同措施。",
+    "optionExplanations": [
+      "A：①②正確方向，但③直接外加重量未對應合宜的壓差或錨固控制。",
+      "B：含③，還漏掉應對冷熱和漏氣所需的①。",
+      "C：與題採認的壓差調節、抗風固定和約束形變一致。",
+      "D：含③且漏②，不能由一般外加重物替代有設計的繫索錨固。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 8,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "紐約市建築法 §3102｜充氣膜壓力控制、抗風錨固及有框膜結構",
+        "url": "https://www.nyc.gov/assets/buildings/local_laws/int_no_2261-A-2021.pdf#page=1762"
+      },
+      {
+        "title": "ICC｜2023 Florida Building Code 第31章充氣結構",
+        "url": "https://codes.iccsafe.org/content/FLBC2023P1/chapter-31-special-construction"
+      }
+    ]
   }
 ]

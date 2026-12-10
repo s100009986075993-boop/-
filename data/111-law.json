@@ -1683,7 +1683,7 @@
     "id": "111-law-24",
     "year": 111,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法與地方建管",
     "question": "依建築法及其相關規定,有關已授權得由直轄市、縣(市)政府依據地方情形自行訂定,但仍必須報經內政部核定後方能實施的項目內容,下列敘述何者錯誤?",
     "options": [
       "臨時性建築物之管理方式",
@@ -1703,7 +1703,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 111 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 111 年考題；解說區分考題版本與現行適用規定。",
     "image": "assets/111-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1714,13 +1714,48 @@
     "originalQuestionLabel": "111 年營建法規與實務｜測驗第 24 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "中央核定與都市計畫優先",
+    "explanationSummary": "官方選 D。停車通常先看有沒有都市計畫規定；總則編並非完全沒有授權地方另訂。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "《建築法》第 99、99-1 條處理臨時建築及都市計畫以外或偏遠地區的管理，第 101 條規定地方建築管理規則報內政部核定。總則編第 3-2 條列有效日照與停車空間等地方可另訂並報中央核定的事項，但就停車空間明訂都市計畫法令如已有規定，從其規定。考選部選 D，較合適的理解是不能說所有停車規定一律走題述方式；若依總則編的授權另訂，仍有核定程序。",
+    "optionExplanations": [
+      "A：臨時性建築物適用第 99 條及其所定的地方管理作法。",
+      "B：第 99-1 條明定偏遠等地區建築管理可簡化並報核。",
+      "C：有效日照是總則編第 3-2 條明列的地方可另定項目。",
+      "D：停車有都市計畫優先的但書；並非一概不得由地方另訂。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年營建法規與實務原題",
+        "url": "assets/111-law/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第99、99-1、101條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則總則編第3-2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070114&flno=3-2"
+      },
+      {
+        "title": "國土管理署｜建築設計施工編第59條都市計畫優先函釋",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/17114"
+      }
+    ]
   },
   {
     "id": "111-law-25",

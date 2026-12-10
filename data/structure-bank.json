@@ -4618,7 +4618,7 @@
     "id": "98-structure-31",
     "year": 98,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "耐震結構概念",
     "question": "有關結構設計之敘述,下列何者正確?",
     "options": [
       "RC 結構破壞點應安排在梁柱接頭上",
@@ -4637,7 +4637,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 98 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/98-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4648,13 +4648,44 @@
     "originalQuestionLabel": "98 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "超靜定與備援不是安全保證",
+    "explanationSummary": "官方採 B。多餘拘束可能提供重新分配路徑，但「次數越多越安全」不是可作工程判定的定律。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "超靜定代表平衡之外尚須相容條件，失去單一構件後能否重分配取決於路徑是否實際可用、構件有無足夠延性及承載能力。對 RC 耐震構架，常以容量設計避免梁柱接頭先脆性失效，低於平衡鋼筋比時通常先由受拉鋼筋降伏，較能提供變形。彈性模數高也不保證整體耐震表現。B 是有條件可成立的設計方向，而非安全排序。",
+    "optionExplanations": [
+      "A：不應刻意讓接頭成為脆弱破壞點，多採使梁端等適當部位先進入延性變形。",
+      "B：官方採此項；更恰當的說法是具備有效備援路徑及延性可能改善安全。",
+      "C：少於平衡配筋通常使拉筋先降伏，延性不會僅因偏低而必然更差，仍須符合最小配筋。",
+      "D：E 只反映彈性剛度性質之一，不能代替整體韌性、週期和傳力檢核。"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年建築結構原題",
+        "url": "assets/98-structure/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-structure/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "NIST｜鋼筋混凝土特殊抗彎矩構架耐震設計，接頭與容量保護",
+        "url": "https://www.nist.gov/publications/nehrp-seismic-design-technical-brief-no-1-seismic-design-reinforced-concrete-special"
+      },
+      {
+        "title": "NIST｜特殊抗彎矩構架容量設計與不同失效模式",
+        "url": "https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-40.pdf#page=11"
+      }
+    ]
   },
   {
     "id": "98-structure-32",
@@ -10623,7 +10654,7 @@
     "id": "100-structure-38",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統",
     "question": "大跨度室內集會場所,若以經費為最重要考量,則最可能採用下列何種系統?",
     "options": [
       "桁架系統",
@@ -10646,7 +10677,7 @@
     ],
     "allAward": false,
     "explanation": "第38題答A或C者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -10657,13 +10688,40 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 38 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "大跨屋蓋：桁架與吊索的成本情境",
+    "explanationSummary": "官方 A 或 C 分別給分，不接受合併選項 AC。桁架、吊索都可能做出具有經濟性的大跨屋蓋。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "桁架憑足夠結構深度把主要跨中彎曲作用轉為弦桿軸力，是常見的大跨選項；構造成本受節點數、桿件製造與組裝吊裝影響。吊索主材只承受拉力，長跨可能省自重，但錨碇、邊構、抗風穩定與安裝不可省略。兩者用同一功能基準估算才有比較意義，題目未給跨度、場地及工料條件，沒有普遍最便宜者。",
+    "optionExplanations": [
+      "A：桁架通常可用較有效率的跨深比，是官方單獨計分之一。",
+      "B：常規梁柱系統若跨距大且不得設中柱，主梁可能因彎矩、撓度而需要更重或更深。",
+      "C：吊索減自重有利長跨，但須把錨碇、支承與穩定計入；官方單獨計分。",
+      "D：薄殼可藉膜力節材，但成形模板、邊界和施工可能支配成本，不是本題採認答案。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 8,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASCE｜大跨吊索與桁架案例比較研究",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29AE.1943-5568.0000154"
+      }
+    ]
   },
   {
     "id": "100-structure-39",
@@ -10733,7 +10791,7 @@
     "id": "100-structure-40",
     "year": 100,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統與張力膜",
     "question": "夏季在戶外採用充氣式氣囊作為展場結構時,若日夜溫差相當大、白天偶有陣風作用,為避免氣囊塌陷或變形,施作時可採取那些方法?\n①氣囊內應有充氣設備及減壓設備 \n②氣囊外部以繩索固定於地面或其他構造物 \n③於氣囊外部增加重量 \n④以壓力桿件包覆氣囊四周",
     "options": [
       "①②③",
@@ -10752,7 +10810,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 100 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/100-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -10763,14 +10821,45 @@
     "originalQuestionLabel": "100 年建築結構｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "充氣展場的壓差、抗風錨固與外撐",
+    "explanationSummary": "官方選 C（①②④）：維持適當壓差、錨固抗風，必要時提供不傷及膜材的外部支承。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "氣囊靠膜內外壓差維持形狀，氣溫和漏氣會改變壓力，充氣及受控卸壓用來管理壓差；外部繫索把風吸力及側力傳到可受力錨點。考題選用的第四種方法是經設計的外部桿件支承或限制形變，並非直接將壓力桿或重量壓在膜上。壓載若用作經驗算的地面錨固與任意加外部重物是不同措施。",
+    "optionExplanations": [
+      "A：①②正確方向，但③直接外加重量未對應合宜的壓差或錨固控制。",
+      "B：含③，還漏掉應對冷熱和漏氣所需的①。",
+      "C：與題採認的壓差調節、抗風固定和約束形變一致。",
+      "D：含③且漏②，不能由一般外加重物替代有設計的繫索錨固。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年建築結構原題",
+        "url": "assets/100-structure/questions.pdf",
+        "page": 8,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "紐約市建築法 §3102｜充氣膜壓力控制、抗風錨固及有框膜結構",
+        "url": "https://www.nyc.gov/assets/buildings/local_laws/int_no_2261-A-2021.pdf#page=1762"
+      },
+      {
+        "title": "ICC｜2023 Florida Building Code 第31章充氣結構",
+        "url": "https://codes.iccsafe.org/content/FLBC2023P1/chapter-31-special-construction"
+      }
+    ]
   },
   {
     "id": "101-structure-01",
@@ -24725,7 +24814,7 @@
     "id": "106-structure-02",
     "year": 106,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構系統與案例",
     "question": "有關高雄世運主場館之建築設計,下列敘述何者錯誤?",
     "options": [
       "主場館頂部採用太陽能板構造達節能減碳指標",
@@ -24756,7 +24845,7 @@
     ],
     "allAward": true,
     "explanation": "第2題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -24767,13 +24856,48 @@
     "originalQuestionLabel": "106 年建築結構｜測驗第 2 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "世運主場館：上看台、鋼屋頂與開口",
+    "explanationSummary": "官方最終將此題列為一律給分，不以任何單一選項判錯。構造上可分辨 RC 看台支撐與上方鋼構屋頂。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "依承建方工程紀錄，上看台由曲面的鋼筋混凝土馬鞍構造支撐，屋頂則包括管狀鋼構及螺旋鋼管，外層整合太陽能模組。高雄市當年 工程說明另指出看台外側為開口型，使自然氣流可進入。題目原列的各說法應拆成上下部系統核對；考選部未在更正表說明一律給分的原因，不宜推測原因或據描述另設唯一答案。",
+    "optionExplanations": [
+      "A：屋面確有整合太陽能發電，可確認此設計特徵。",
+      "B：把看台本體一概稱作鋼結構不符合承建方所述的 RC 上看台支撐，應與外部鋼屋頂區分。",
+      "C：屋頂有鋼桁架及螺旋鋼管；考試描述可與正式工程文件的分項對照。",
+      "D：場館開口設計有利通風；本題一律給分，無須猜官方設定哪項是錯誤。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築結構原題",
+        "url": "assets/106-structure/questions.pdf",
+        "page": 2,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "互助營造｜高雄世運會主場館統包工程構造說明",
+        "url": "https://www.futsu.com.tw/representative_01_2009.html"
+      },
+      {
+        "title": "高雄市政府｜世運雙星：主場館設計與構造",
+        "url": "https://takao.kcg.gov.tw/article/1725"
+      },
+      {
+        "title": "高雄市政府｜伊東豊雄世運主場館開口及通風",
+        "url": "https://takao.kcg.gov.tw/article/1648"
+      }
+    ]
   },
   {
     "id": "106-structure-03",
@@ -33402,7 +33526,7 @@
     "id": "109-structure-07",
     "year": 109,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造",
     "question": "關於建築用木材之敘述,下列何者錯誤?",
     "options": [
       "一般而言,木材於氣乾狀態下比濕潤狀態下,強度較大",
@@ -33421,7 +33545,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 109 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/109-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -33432,13 +33556,44 @@
     "originalQuestionLabel": "109 年建築結構｜測驗第 7 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "纖維方向強度與設計容許值",
+    "explanationSummary": "本題採 C。考期臺灣規範的常見製材等級，順紋容許拉應力不宜一概說大於容許壓應力。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "考期《木構造建築物設計及施工技術規範》第 4.3.1 節，普通針葉 IV 類長期順紋容許壓應力 60、拉應力 45 kgf/cm²，兩者按同一等級和載重條件比較。不要混淆小型無缺點試材的破壞強度和有節疤、斜紋等實尺寸材料的設計值。含水率、密度、等級及集成材層板配置也會改變結果。",
+    "optionExplanations": [
+      "A：通常同種材、低於纖維飽和點時，乾燥木材的多項強度較高；不是所有試樣與性質一律如此。",
+      "B：結構集成材可透過分等與配置改善設計值；不同組合仍須按等級查表，不能一概比所有實木高。",
+      "C：規範表所列常見順紋容許拉應力小於壓應力，題述不可一般化；無缺點小試材極限值則是另一指標。",
+      "D：同條件下比重較低通常伴隨某些強度降低，比重不是唯一判據。"
+    ],
+    "explanationSources": [
+      {
+        "title": "109年建築結構原題",
+        "url": "assets/109-structure/questions.pdf",
+        "page": 2,
+        "version": "民國109年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/109-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土管理署｜木構造設計施工規範第4.3、4.5節；表4.3-1",
+        "url": "https://www.nlma.gov.tw/uploads/files/c3069fb4ce95f330816455e1f10e5b11.pdf#page=4"
+      },
+      {
+        "title": "美國林產實驗室｜Wood Handbook 第5章，木材性質及缺點效應",
+        "url": "https://research.fs.usda.gov/treesearch/62244"
+      }
+    ]
   },
   {
     "id": "109-structure-08",
@@ -39713,7 +39868,7 @@
     "id": "111-structure-19",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土結構",
     "question": "關於無梁版(flat slab)結構系統,下列敘述何者錯誤?",
     "options": [
       "無梁版與柱子交接處必須設置柱帽(柱冠)或剪力接頭",
@@ -39732,7 +39887,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -39743,13 +39898,44 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 19 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無梁板的地震變形與衝切",
+    "explanationSummary": "官方答案 B；無梁板不能用「僅略差」概括與耐震抗彎矩構架的性能差異。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "地震側移在板柱接頭產生不平衡彎矩；重力剪力與地震作用共同增加柱周衝切破壞風險。常見做法是由另設的耐震構架或剪力牆承擔側力，板柱接頭按變形相容及衝切檢核，不能只比樓板重量。題內 A 的「必須設柱帽或剪力接頭」亦不能一般化：何種增強措施，乃至是否需要，仍取決於板柱有無柱帽、計算需求與規範。",
+    "optionExplanations": [
+      "A：柱帽或剪力補強是典型防衝切手段，不是所有經檢核的平板一定要設柱帽。",
+      "B：抗彎矩構架有明確耐震延性與設計要求，不能以重量偏輕即認定等效或僅略差。",
+      "C：取消下凸梁可增加淨高、簡化模板；工期仍與工法有關。",
+      "D：柱位可較自由，但仍應驗算跨距、柱周衝切、荷載路徑與變形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 4,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ACI｜PRC-421.2，平板的耐震衝切補強",
+        "url": "https://www.concrete.org/store/productdetail.aspx?Format=PROTECTED_PDF&ItemID=421221&Language=English&Units=US_AND_METRIC"
+      },
+      {
+        "title": "ACI Foundation｜板柱接頭與地震反覆變形研究",
+        "url": "https://www.acifoundation.org/Portals/12/Files/PDFs/CRC_80.pdf#page=22"
+      }
+    ]
   },
   {
     "id": "111-structure-20",
@@ -48385,7 +48571,7 @@
     "id": "114-structure-25",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學：剛架",
     "question": "如圖所示剛構架,各構件 EI 值皆相等,基礎支承點 D 垂直下陷將使構件產生彎矩。若將其彎矩分布繪於張力側時,最有可能為下列何者?",
     "options": [
       "圖示 A",
@@ -48404,7 +48590,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -48415,7 +48601,7 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-25.webp",
@@ -48427,7 +48613,38 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "支承沉陷、側移假設與彎矩張力側",
+    "explanationSummary": "官方 A。它對應限制框架側移的常見判讀；只按圖示鉸支承採自由側移一階模型，沉陷可以是一階剛體轉動。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "令 A 不動、D 下沉 δ；若框架不能側移且柱軸變形可忽略，上下水平構件的弦線都向右下轉。用轉角位移法令各剛接節點端矩平衡；沒有沿桿橫載，彎矩沿桿線性變化。上下梁各為左端上側拉、右端下側拉，左柱上端外側拉、右柱上端內側拉，符合 A。若上部能自由側移，矩形可作角度約 δ／跨長的剛體轉動，在小位移一階假設下可沒有彎曲。原卷未交代側移約束，不能把 A 當作任意邊界的通解。",
+    "optionExplanations": [
+      "A：按不側移模型，兩梁受拉側從左上翻到右下，與圖吻合。",
+      "B：梁端受拉側翻轉方向和所算沉陷反應相反。",
+      "C：與受約束模型的端矩分布不符，例如上梁右端圖示趨近零，而剛接處一般仍有平衡端矩。",
+      "D：也把上梁其中一端彎矩畫成近零，且張力側方向與本題採用模型不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "印度理工學院孟買校區｜轉角位移法、沉陷與弦轉角",
+        "url": "https://www.civil.iitb.ac.in/~minamdar/ce317/Lectures/Slope-Deflection.pdf#page=38"
+      },
+      {
+        "title": "Temple University｜結構分析教材：轉角位移法",
+        "url": "https://temple.manifoldapp.org/read/structural-analysis/section/6d344a90-d3fe-4c7d-849a-80a3ce739be9"
+      }
+    ]
   },
   {
     "id": "114-structure-26",

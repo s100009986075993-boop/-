@@ -2259,7 +2259,7 @@
     "id": "107-law-32",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "某地上 12 層,地下 4 層之辦公大樓,其建築面積為 1000 平方公尺,地下各層之樓地板面積合計為 6000 平方公尺,其中地下一層為防空避難室兼停車空間,其餘地下各層為停車空間與不計入容積樓地板之機電空間。如本案於地下各層之汽車停車數量合計為 120 部,請試算地下層合計有多少平方公尺面積應計入容積樓地板面積?",
     "options": [
       "0",
@@ -2279,7 +2279,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；解說區分考題版本與現行適用規定。",
     "image": "assets/107-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2290,13 +2290,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "地下室容積與停車面積換算",
+    "explanationSummary": "考選部答案 C、200 m²。考題算法取防空避難 1,000 m²、停車 120×40＝4,800 m²。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "依考期《建築技術規則》建築設計施工編第 141 條，題示樓層數的公眾使用辦公樓，按 1,000 m² 建築面積檢討法定避難設備。第 60 條第 7 款，一般車位換算容積樓地板面積上限 40 m²；第 162 條有依法設置空間的免計規則。依考題合計免計量的取法：6,000−1,000−4,800＝200 m²。實際申報須依圖核算機電及兼用面積，不得把同一面積重複扣除；題目沒有交代個別配置、機電實際面積，不能原封不動用於實案。",
+    "optionExplanations": [
+      "A：不能因地下層名稱是停車或避難就直接假定全免。",
+      "B：扣除題目採用的兩個計算量後，算術剩 200，不是 100。",
+      "C：按可重現考選部答案的演算為 6,000−1,000−120×40＝200。",
+      "D：只扣法定避難或把停車上限換成其他數值，都不是本題的基準。"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜民國107年建築設計施工編第60、141、162條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20180614&lser=001#162"
+      },
+      {
+        "title": "內政部國土署｜防空避難、停車及機電免計容積分層檢討函",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/12412"
+      }
+    ]
   },
   {
     "id": "107-law-33",

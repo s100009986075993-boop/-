@@ -1635,7 +1635,7 @@
     "id": "110-environment-25",
     "year": 110,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築衛生設備",
     "question": "關於大便器的敘述,下列何者錯誤?",
     "options": [
       "採用沖水閥式大便器時,可連續沖水且不占水箱空間",
@@ -1655,7 +1655,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-environment/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1666,13 +1666,48 @@
     "originalQuestionLabel": "110 年建築環境控制｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "馬桶沖水原理與用水上下限",
+    "explanationSummary": "本題答案 C。虹吸與洗出是排污機制，不能單以機制判定虹吸式必定耗水較多。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "虹吸式利用排污彎管形成虹吸，洗出式主要靠沖洗水流推送污物；總用水量還與型號、沖水閥和試驗條件有關。沖水閥型無須等待水箱回補，但須符合器具流量、水壓、管徑，防止污水回流也仍須依逆流防止細節。水利署的普級雙段標章大號 6 L、小號 3 L 是每次沖水的上限；金級大號 4.8 L。",
+    "optionExplanations": [
+      "A：在供水能力足夠時，沖水閥式不靠水箱儲水，可連續沖水。",
+      "B：水量及供水壓力須配合閥具；防逆流另靠合規設計，不是單把水壓加高。",
+      "C：沖水量由實測與型號決定，不能將虹吸式概括成比洗出式耗水。",
+      "D：普級雙段沖水量的 6 L／3 L 是最高限值，原題「至少」勿理解成最低耗水。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築環境控制原題",
+        "url": "assets/110-environment/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-environment/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部水利署｜金級與普級馬桶測試條件及水量",
+        "url": "https://www.wra.gov.tw/epaper/Article_Detail.aspx?n=30173&s=5342&sms=9942"
+      },
+      {
+        "title": "經濟部水利署｜機關學校節約用水教材，雙段耗水上限",
+        "url": "https://www.wra.gov.tw/cp.aspx?n=18796"
+      },
+      {
+        "title": "TOTO｜廠商原始規格 CT705ELN(G)，虹吸噴射與配套沖水量",
+        "url": "https://pimmedia.winsupplyinc.com/pim/CUT/082017/TOTO-CHINA_CT705ELN-03_1008CT705ELN03_CUT.pdf#page=2"
+      }
+    ]
   },
   {
     "id": "110-environment-26",

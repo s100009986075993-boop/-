@@ -4232,7 +4232,7 @@
     "id": "106-construction-62",
     "year": 106,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "板材與圍護構造",
     "question": "有關PC 耐力板(polycarbonate plate)(聚碳酸酯板)的敍述,下列何者正確?\n①與玻璃相較,硬度高,不易刮傷,但容易老化 \n②常做成中空板,隔熱性佳 \n③透光性及透明性皆較玻璃為佳",
     "options": [
       "僅②③",
@@ -4252,7 +4252,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 106 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/106-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -4263,14 +4263,49 @@
     "originalQuestionLabel": "106 年建築構造與施工｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "PC耐衝擊不等於硬度或透明性",
+    "explanationSummary": "官方採 C（①②），但①把耐衝擊性與表面硬度混用，和一般無硬化鍍層的 PC 性質不完全相容。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "聚碳酸酯板的優點是質輕、抗衝擊，並可用多層中空構造提高隔熱性能。未經硬化處理的表面並不因為耐衝擊就比玻璃耐刮；透光率和清晰度也因厚度、色澤、層數及抗紫外線處理而異。官方採①②但若嚴格辨識，只有②可普遍支持；原選項沒有僅②。現場選材應比測試資料與產品規格。",
+    "optionExplanations": [
+      "A：②合理；③把所有聚碳酸酯一概判成更透明不合理。",
+      "B：③不成立，且①將耐衝擊混為耐刮。",
+      "C：是官方答案；②成立，①的表面硬度與耐刮不能照單全收。",
+      "D：③取決於產品，且①也不是一般未硬化 PC 的通則。"
+    ],
+    "explanationSources": [
+      {
+        "title": "106年建築構造與施工原題",
+        "url": "assets/106-construction/questions.pdf",
+        "page": 7,
+        "version": "民國106年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/106-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "帝人｜普通聚碳酸酯片材抗衝擊性與鉛筆硬度表",
+        "url": "https://www.teijin-resin.cn/products/pcs/standard_grades"
+      },
+      {
+        "title": "帝人｜耐刮表面須經開發特別處理",
+        "url": "https://www.teijin-resin.cn/technology/scratch_resistance"
+      },
+      {
+        "title": "Palram｜中空聚碳酸酯板的光學選項與隔熱性能",
+        "url": "https://www.palram.com/product/sunlite-polycarbonate-multi-wall/"
+      }
+    ]
   },
   {
     "id": "106-construction-63",

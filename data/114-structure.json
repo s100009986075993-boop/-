@@ -1724,7 +1724,7 @@
     "id": "114-structure-25",
     "year": 114,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構力學：剛架",
     "question": "如圖所示剛構架,各構件 EI 值皆相等,基礎支承點 D 垂直下陷將使構件產生彎矩。若將其彎矩分布繪於張力側時,最有可能為下列何者?",
     "options": [
       "圖示 A",
@@ -1743,7 +1743,7 @@
     ],
     "allAward": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1754,7 +1754,7 @@
     "originalQuestionLabel": "114 年建築結構｜測驗第 25 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/114-25.webp",
@@ -1766,7 +1766,38 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "支承沉陷、側移假設與彎矩張力側",
+    "explanationSummary": "官方 A。它對應限制框架側移的常見判讀；只按圖示鉸支承採自由側移一階模型，沉陷可以是一階剛體轉動。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "令 A 不動、D 下沉 δ；若框架不能側移且柱軸變形可忽略，上下水平構件的弦線都向右下轉。用轉角位移法令各剛接節點端矩平衡；沒有沿桿橫載，彎矩沿桿線性變化。上下梁各為左端上側拉、右端下側拉，左柱上端外側拉、右柱上端內側拉，符合 A。若上部能自由側移，矩形可作角度約 δ／跨長的剛體轉動，在小位移一階假設下可沒有彎曲。原卷未交代側移約束，不能把 A 當作任意邊界的通解。",
+    "optionExplanations": [
+      "A：按不側移模型，兩梁受拉側從左上翻到右下，與圖吻合。",
+      "B：梁端受拉側翻轉方向和所算沉陷反應相反。",
+      "C：與受約束模型的端矩分布不符，例如上梁右端圖示趨近零，而剛接處一般仍有平衡端矩。",
+      "D：也把上梁其中一端彎矩畫成近零，且張力側方向與本題採用模型不同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築結構原題",
+        "url": "assets/114-structure/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "印度理工學院孟買校區｜轉角位移法、沉陷與弦轉角",
+        "url": "https://www.civil.iitb.ac.in/~minamdar/ce317/Lectures/Slope-Deflection.pdf#page=38"
+      },
+      {
+        "title": "Temple University｜結構分析教材：轉角位移法",
+        "url": "https://temple.manifoldapp.org/read/structural-analysis/section/6d344a90-d3fe-4c7d-849a-80a3ce739be9"
+      }
+    ]
   },
   {
     "id": "114-structure-26",

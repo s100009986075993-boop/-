@@ -365,7 +365,7 @@
     "id": "100-law-06",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築與綠建材",
     "question": "若非特別製程或研發,下列何者不屬綠建材材料之構成?",
     "options": [
       "塑橡膠類再生品,並不含有行政院環境保護署公告毒性化學物質",
@@ -385,7 +385,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；解說區分考題版本與現行適用規定。",
     "image": "assets/100-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -396,13 +396,48 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "考期綠建材與天然石材新基準",
+    "explanationSummary": "官方答案是 D。一般天然石料不會因原料天然就自動取得綠建材資格；2024 年起另有天然石材評定項目。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "民國 100 年考題用原料條件及環境性能識別。再生塑橡膠、資源回收建材及隔熱建材可分別依適用類別申請，仍須符合通則、檢驗及認可，不能只因不含指定毒物而直接掛標章。一般開採花崗岩、大理石不是題目當年所指的既定綠建材。建研所 2024 年版手冊新增生態綠建材「天然石材」受理項目，意指今天符合其基準者可申請，並非所有天然石材都有資格。",
+    "optionExplanations": [
+      "A：符合製程來源及通則等條件的再生塑橡膠可朝再生建材評定。",
+      "B：隔熱產品須達試驗及通則，可按適用節能項目評定。",
+      "C：回收料是再生建材的一類可能原料，並非不需查含量及性能。",
+      "D：一般開採石料在原考題不直接列為綠建材，與後續新增認可路徑要區分。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 1,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜民國100年建築設計施工編綠建築章第322條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20110630&lser=001#322"
+      },
+      {
+        "title": "建築研究所｜2011年綠建材解說與評估手冊",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218756/41b4dda5-dcef-4740-add5-e7cd3a794d1c.pdf"
+      },
+      {
+        "title": "建築研究所｜2024年評估手冊新增天然石材",
+        "url": "https://www.abri.gov.tw/News_Content_Table.aspx?n=862&s=323741"
+      }
+    ]
   },
   {
     "id": "100-law-07",
@@ -1559,7 +1594,7 @@
     "id": "100-law-23",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法與建築管理",
     "question": "依建築法之相關規定,一幢十層樓之舊住宅大樓進行外牆立面翻新時,須申請的許可為何?",
     "options": [
       "建造執照(改建)",
@@ -1579,7 +1614,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；解說區分考題版本與現行適用規定。",
     "image": "assets/100-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1590,13 +1625,44 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "外牆變更與單純修繕",
+    "explanationSummary": "考選部答案 B。一般外牆變更與僅維護原狀的修繕不同，不是看到「翻新」就一律要辦變更使用。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "民國 100 年《建築物使用類組及變更使用辦法》第 8 條第 8 款列建築物外牆之變更。考題把立面翻新理解為使外牆與核准圖說有不合的變更，且未構成《建築法》第 9 條新建、增建、改建或修建，所以適用第 73 條第 2 項的變更使用執照。若只是清洗、原樣更換或符合地方一定規模以下免辦規定，不能只依樓高及「翻新」二字判定。",
+    "optionExplanations": [
+      "A：題設不必然屬建築法的改建；若真的構成第 9 條建造行為則應另檢討。",
+      "B：依題目對立面變更的理解，選變更使用執照。",
+      "C：題目是外牆變更，不是單獨施作法定雜項工作物。",
+      "D：不能把實質外牆變更與一般不改原狀的維護視為相同。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 3,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜民國100年建築物使用類組及變更使用辦法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070141&lnndate=20110901&lser=001#8"
+      },
+      {
+        "title": "內政部國土署｜建築法第73條執行說明",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/adminguidance/14797"
+      }
+    ]
   },
   {
     "id": "100-law-24",
@@ -2771,7 +2837,7 @@
     "id": "100-law-40",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市計畫與土地使用",
     "question": "下列何者不是文教區的土地使用項目?",
     "options": [
       "宗祠",
@@ -2791,7 +2857,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；解說區分考題版本與現行適用規定。",
     "image": "assets/100-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2802,13 +2868,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 40 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "臺灣省細則文教區法定項目",
+    "explanationSummary": "本題答案 A：宗祠並非《都市計畫法臺灣省施行細則》第 24 條明列的文教區主要使用。",
+    "explanationBatch": "2026-12-07-132",
+    "solution": "民國 100 年適用的第 24 條以藝術館、博物館、社教館、圖書館、科學館、紀念性建築物、學校、體育場所等為文教區主要用途；另有經縣市政府審核的其他相關設施。宗祠明列在第 25 條風景區使用清單，而不是第 24 條的典型項目。題目是辨認清單，實務仍應檢查個別都市計畫書及地方適用規定，不等於所有文教區都絕對禁止宗祠。",
+    "optionExplanations": [
+      "A：宗祠不在第 24 條典型清單，為本題正解。",
+      "B：第 24 條第 1 款列有社教館。",
+      "C：第 24 條第 1 款列有博物館。",
+      "D：第 24 條第 3 款列有體育場所。"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜民國99年公布的都市計畫法臺灣省施行細則第24、25條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070012&lnndate=20100201&lser=001#24"
+      }
+    ]
   },
   {
     "id": "100-law-41",
