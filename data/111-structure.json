@@ -2325,7 +2325,7 @@
     "id": "111-structure-35",
     "year": 111,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼結構",
     "question": "關於螺栓接合的相關敘述何者錯誤?",
     "options": [
       "承壓型接合允許接合母材間發生相對滑動",
@@ -2352,7 +2352,7 @@
     ],
     "allAward": false,
     "explanation": "第35題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 111 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/111-structure/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -2363,13 +2363,40 @@
     "originalQuestionLabel": "111 年建築結構｜測驗第 35 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "螺栓剪力面、摩阻及承壓極限",
+    "explanationSummary": "承壓型仍有螺紋可能位於剪力面；摩阻型也非免查孔壁承壓。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "承壓型接合能有相對滑移至螺栓桿承壓，設計時須分辨剪力面是否落在螺紋處。摩阻接合靠預拉力與接合面摩擦抗滑，但仍須依法檢核螺栓剪力與孔壁承壓等破壞，不能把使用抗滑驗算當作全部強度驗算。考選部接受 B、D 或 B與D。",
+    "optionExplanations": [
+      "承壓型可容許接合部滑動以使螺栓接觸孔壁，仍須滿足使用限制",
+      "設計可有包含螺紋及不包含螺紋兩種剪力面，不能一律排除",
+      "接合面摩擦是抗滑機制；不排斥另做極限破壞檢核",
+      "摩阻接合的抗滑條件不取代孔壁等承壓檢核"
+    ],
+    "explanationSources": [
+      {
+        "title": "111年建築結構原題",
+        "url": "assets/111-structure/questions.pdf",
+        "page": 8,
+        "version": "民國111年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/111-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜鋼結構容許應力設計法第10章表10.3-2及承壓條件",
+        "url": "https://www.nlma.gov.tw/uploads/files/929c321bf62f8ff02a47c4ade411ab58.pdf#page=17"
+      }
+    ]
   },
   {
     "id": "111-structure-36",

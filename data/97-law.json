@@ -1416,7 +1416,7 @@
     "id": "97-law-21",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築物無障礙設計規範規定,輪椅靜止時所需之淨空間尺寸為:",
     "options": [
       "76 公分×120 公分",
@@ -1436,7 +1436,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1446,13 +1446,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輪椅靜止尺寸與迴轉尺寸的區別",
+    "explanationSummary": "97年原規範附錄A102.1是76×120公分，不宜以新編尺寸回填舊考題。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "97年行政院公報公布的附錄1 A102.1，輪椅靜止參考淨尺寸採76×120公分。這是停在原地的矩形需求，不是單向通路，也不是轉向的直徑。後來版本可能將寬度調整，當年題應保留原法源；實際設計另依適用規範與設備使用空間檢查。",
+    "optionExplanations": [
+      "符合97年原規範附錄的寬度及深度",
+      "深度相同，但寬度不是公布之76公分",
+      "兩邊都不是97年靜止尺寸，勿用平台尺寸代替",
+      "兩邊都與指定附錄尺寸不同"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜97年無障礙設施設計規範附錄1 A102.1",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014068/ch02/type2/gov10/num1/Eg.pdf"
+      },
+      {
+        "title": "全國法規資料庫｜97年建築設計施工編第167條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20080313&lser=001#167"
+      }
+    ]
   },
   {
     "id": "97-law-22",
@@ -1527,7 +1558,7 @@
     "id": "97-law-23",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "供行動不便者單獨使用之停車位,其寬度應為多少?",
     "options": [
       "二五○公分",
@@ -1559,7 +1590,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第23題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1569,13 +1600,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單一無障礙汽車停車位含下車區",
+    "explanationSummary": "97年版第804.1點單一汽車位總寬至少350公分，含150公分下車區。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "97年7月施行的第804.1點規定單一無障礙汽車停車位至少600公分長、350公分寬，總寬包含150公分下車區。相鄰兩位共用下車區是第804.2點的另一種合計寬度，不能套用一位。題目列的四個總寬皆低於350，依考選部公告一律給分。",
+    "optionExplanations": [
+      "250公分不足單一無障礙車位總寬",
+      "280公分仍不足含下車區的總寬",
+      "300公分仍低於350公分門檻",
+      "330公分與門檻相差20公分，不取最接近值"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜97年無障礙設施設計規範第804.1、804.2點",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014068/ch02/type2/gov10/num1/Eg.pdf"
+      },
+      {
+        "title": "全國法規資料庫｜97年建築設計施工編第167條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20080313&lser=001#167"
+      }
+    ]
   },
   {
     "id": "97-law-24",

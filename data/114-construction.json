@@ -262,7 +262,7 @@
     "id": "114-construction-05",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建材標章",
     "question": "有關我國綠建材標章之「高性能節能綠建材」的材料評定基準之敘述,下列何者錯誤?",
     "options": [
       "熱傳導係數(k 值)用於建築用隔熱材料的評定;熱傳透率(U 值)則是用於外牆系統或構造的評定",
@@ -290,7 +290,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第5題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -301,13 +301,44 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "k 值、U 值、SRI 與遮蔽係數",
+    "explanationSummary": "更正接受 B、D 或 BD：SRI 不是單獨的反射率，Sc 的方向也被說反。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "114 年考試已適用 2024 年版手冊。k 是材料熱傳導係數，U 是整體構造熱傳透率。新版表 7-12 對節能塗料分列日光反射率 ≥70% 與 SRI ≥80；SRI 是綜合考量日光反射及表面熱輻射特性的太陽反射指數。Sc 偏低代表更多日射熱被阻擋、進入室內更少，D 的敘述把它說反。考選部正式接受 B、D 及 BD。",
+    "optionExplanations": [
+      "A 分清材料 k 與組合構造 U，符合手冊。",
+      "B SRI 不是日光反射率，且新版評定寫的是 ≥80 而不是 >80。",
+      "C 可見光反射關係到外部眩光風險，透射關係到可用自然採光。",
+      "D Sc 低即日射得熱小，不是阻擋得少。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 1,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：2024 年版綠建材手冊表 7-11、7-12",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9451/322471/45e7f463-8060-4dd5-bd9f-fa008b45c3bb.pdf#page=107"
+      },
+      {
+        "title": "內政部建研所公告：114 年 7 月 1 日起實施",
+        "url": "https://www.abri.gov.tw/News_Content.aspx?n=745&s=322471"
+      }
+    ]
   },
   {
     "id": "114-construction-06",
@@ -2767,7 +2798,7 @@
     "id": "114-construction-41",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "玻璃帷幕牆",
     "question": "有關玻璃外牆(glass facade)之圖示之相關敘述,何者錯誤?",
     "options": [
       "圖A:矽結構膠玻璃(SSG, Silicone Structural Glazing)架構工法,利用結構用膠將玻璃膠合於內支撐構件,可以省略外側的直櫺,是特別強調玻璃立面的金屬帷幕牆工法",
@@ -2812,7 +2843,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第41題答B或C或D或BC或BD或CD或BCD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -2823,7 +2854,7 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 41 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/114-41.webp",
@@ -2835,7 +2866,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "結構膠、點固定與玻璃肋圖示辨認",
+    "explanationSummary": "正式接受 B、C、D 單選及其各種合選；受力五金與單純耐候封縫要分開。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 41 題更正接受 B、C、D、BC、BD、CD、BCD。圖 A 顯示結構膠把玻璃荷重傳入支承構件，與只負責防水的耐候接縫不同。圖 B 的四臂爪件及螺栓為點固定受力件，不能說成依靠耐候材料把玻璃嵌到框內承重。圖 C、D 可辨識成單肋、雙肋及貫穿型玻璃立肋構造，但該剖面未表現圖 B 的機械點固定，不能僅從肋型斷定連接就是 DPG。",
+    "optionExplanations": [
+      "A 圖 A 結構膠和承托框架有明確連結，可不露外側壓條，仍有隱藏承托構件。",
+      "B 點固定藉機械式支承件傳力，耐候密封不能視作支承框。",
+      "C 單肋、雙肋是立肋組法，不能用有肋剖面直接判定一定是機械點支撐。",
+      "D 貫穿型同樣須看面玻璃到玻璃肋的連結詳圖，不能從剖面名稱逕稱 DPG。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "Dow 結構膠與機械點固定玻璃幕牆原廠手冊",
+        "url": "https://www.dow.com/documents/62/62-1/62-1112-01-americas-technical-manual.pdf#page=23"
+      }
+    ]
   },
   {
     "id": "114-construction-42",
@@ -3121,7 +3179,7 @@
     "id": "114-construction-46",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "基礎與地工施工",
     "question": "基礎工法中,有關預力混凝土樁(P.C 樁)與一般離心式鋼筋混凝土樁(R.C 樁)之比較,下列敘述何者錯誤?",
     "options": [
       "P.C 樁除具有R.C 樁之優點外,且無環列發生之現象",
@@ -3149,7 +3207,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第46題答A或D或AD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -3160,13 +3218,44 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 46 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "預力混凝土樁的裂損與接樁",
+    "explanationSummary": "考選部最終接受 A、D 或同選 AD；預力不能排除打樁裂損，PC 樁也有焊接式接樁工法。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "從樁體性能與接頭施工兩端判斷。施加預壓可抵銷部分使用或施工時的拉應力，但不能保證樁頭、樁身完全不裂，規範要求檢視搬運前有無裂紋，並分析打設時張、壓應力。水利署規範 3.2.8 明列 PC 樁的焊接施作與檢查；不能把焊接視為 RC 樁特有，或不問接頭形式和現場條件就斷言 RC 較易。原卷 A 印「環列」，若其用意在指環向裂損，也不成立「完全不會有」的保證；不擅改原字或臆測更正原因。",
+    "optionExplanations": [
+      "A：保留原卷「環列」；若指樁身環向裂損，預力有助抗裂但不是免裂保證。",
+      "B：預壓可延後張側混凝土開裂，實際抗彎容量仍應比較截面、配筋與有效預力。",
+      "C：預力有助抵抗部分打設時的拉應力，但抗打擊表現尚受樁墊、樁錘與土層影響。",
+      "D：PC 樁也可焊接接樁；施工容易程度取決於接頭細節、對位及焊接條件，不由 RC/PC 名稱決定。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 6,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "經濟部水利署｜第02457章預力混凝土基樁，1.6及3.2.8",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10546&sms=9191"
+      },
+      {
+        "title": "國土管理署｜建築物基礎構造設計規範，打入式基樁",
+        "url": "https://www.nlma.gov.tw/uploads/files/53651dae74223e6599e20838bb8c4f2a.pdf#page=145"
+      }
+    ]
   },
   {
     "id": "114-construction-47",
@@ -3312,7 +3401,7 @@
     "id": "114-construction-49",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "屋頂工程",
     "question": "下列各種屋頂的設備基礎防水收頭細部中,何者可能具有最佳的防水效果?",
     "options": [
       "圖示 A",
@@ -3336,7 +3425,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第49題答A或B者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -3347,7 +3436,7 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 49 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/114-49.webp",
@@ -3359,7 +3448,38 @@
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "設備基座防水層的連續性與保護",
+    "explanationSummary": "正式接受 A 或 B 個別作答；比較基座外側收頭與基座下方連續防水。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考選部第 49 題更正接受 A 或 B，未列 AB 合選。圖 A 屋面防水在基座周邊向上，另以頂部覆蓋式作法保護收頭；圖 B 把防水層畫為跨過基座下方的連續面。兩種設計都可能形成不易中斷的防水路徑，但前者須檢查頂部固定與搭接，後者須檢查基座連接是否穿透防水層及承載固定方式。示意圖並非氣候與荷載條件相同的性能試驗。",
+    "optionExplanations": [
+      "A 採屋面上翻與頂部保護，能減少水直接進入向上收頭。",
+      "B 基座下方維持完整防水面，須另外處理固定及防水材保護。",
+      "C 雖上翻包覆，頂部設備固定與轉角收頭未另畫出獨立防護。",
+      "D 有外罩不表示上部覆蓋、轉角與基座固定已使防水層連續；不能只憑罩住便判最佳。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 7,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市工程施工介面整合手冊：屋頂設備基座與防水層保護",
+        "url": "https://www.construction.taichung.gov.tw/media/438068/%E5%9C%9F%E5%BB%BA%E8%88%87%E6%A9%9F%E6%B0%B4%E9%9B%BB-%E7%A9%BA%E8%AA%BF-%E7%93%A6%E6%96%AF%E5%8F%8A%E9%9B%BB%E6%A2%AF%E7%AD%89%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E4%BB%8B%E9%9D%A2%E6%95%B4%E5%90%88.pdf#page=14"
+      },
+      {
+        "title": "桃園市第 07505 章屋頂防水層：突出面防水收頭",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=56ysMDc1MDXnq6Ag5bGL6aCC6Ziy5rC05bGkIFYxLjAgMjAxNzA2MDEucGRm&u=LzAwMS9VcGxvYWQvNjkvcmVsZmlsZS85OTQ2LzEwNTIvNzg4NWExOTctZWUxMi00NThjLWIyNTctMGFmYTQ5NDBiNDdjLnBkZg%3D%3D#page=4"
+      }
+    ]
   },
   {
     "id": "114-construction-50",
@@ -5052,8 +5172,8 @@
     "id": "114-construction-73",
     "year": 114,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
-    "question": "建築物之地下層開挖所造成之塌陷如圖所示,當該地屬於透水性良好的土壤,由於開挖時基地內的抽水降低水位,使得基地內外的水頭差而產生滲流現象,而後滲流水的壓力將開挖面內的土砂舉起產生堆積,並造成地面塌陷。此種現象稱為: 沉陷現象發生地下水位水平支撐止水性擋土牆開挖底層產生土壤堆積地盤水壓",
+    "chapter": "基礎工程",
+    "question": "建築物之地下層開挖所造成之塌陷如圖所示，當該地屬於透水性良好的土壤，由於開挖時基地內的抽水降低水位，使得基地內外的水頭差而產生滲流現象，而後滲流水的壓力將開挖面內的土砂舉起產生堆積，並造成地面塌陷。此種現象稱為：",
     "options": [
       "上舉",
       "隆起",
@@ -5080,7 +5200,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第73題答B或C或BC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-construction/page-12.webp",
     "imageIsFullPage": true,
     "sourcePage": 12,
@@ -5091,7 +5211,7 @@
     "originalQuestionLabel": "114 年建築構造與施工｜測驗第 73 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/114-73.webp",
@@ -5103,7 +5223,39 @@
       "method": "PDF character geometry",
       "page": 12,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "水頭差引起的開挖底面砂湧",
+    "explanationSummary": "更正接受 B、C 或 BC；題述透水砂土的上升滲流更精確稱為砂湧。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 73 題最終接受 B、C 或 BC。基礎構造設計規範第 8.8 節把透水地盤因抽水出現水頭差、向上滲流使砂土失去有效重量並湧出，稱為砂湧。原圖也畫有底面被水壓推舉的隆起外觀，但「隆起」可泛指形態，不能把砂湧和其他軟土底面隆起機制混為一談。管湧則須辨認滲流水逐步帶走土粒、形成通道的情形。",
+    "optionExplanations": [
+      "A 上舉常指承壓地下水向上推抬相對不透水的底層，與本題砂層中滲流湧砂的描述不同。",
+      "B 底面呈隆起，官方接受 B；狹義的大地工程底面隆起也可有其他機制。",
+      "C 砂質透水層向上滲流並帶起砂粒的具體名稱是砂湧，也是官方接受項。",
+      "D 管湧重在土粒逐步被侵蝕而形成通道，題述及圖不以管狀通道示意。"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築構造與施工原題",
+        "url": "assets/114-construction/questions.pdf",
+        "page": 12,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《建築物基礎構造設計規範》第 8.8 節",
+        "url": "https://www.nlma.gov.tw/uploads/files/eae780dc06eb6f461525004a032b5401.pdf#page=213"
+      },
+      {
+        "title": "國科會南科管理局開挖安全教材：底層隆起與上升滲流示意",
+        "url": "https://www.stsp.gov.tw/attached/EnvSecure/download/202504%E6%9C%AC%E5%B1%80114%E5%B9%B43%E6%9C%8828%E6%97%A5%E5%AE%A3%E5%B0%8E%E6%9C%83%E8%AA%B2%E7%A8%8B%E8%AC%9B%E7%BE%A9.pdf#page=135"
+      }
+    ]
   },
   {
     "id": "114-construction-74",

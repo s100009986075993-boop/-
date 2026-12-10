@@ -1639,7 +1639,7 @@
     "id": "102-construction-27",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "裝修施工",
     "question": "隔間牆骨架採用輕量C 型鋼,面貼矽酸鈣板之構造方式,下列敘述何者錯誤?",
     "options": [
       "與RC 柱之接合處須設兩根牆骨立柱",
@@ -1667,7 +1667,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第27題答A或B或AB者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1678,19 +1678,50 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輕隔間槽鐵、立柱與板縫",
+    "explanationSummary": "更正接受 A、B 或 AB；不能一律指定雙立柱或每支立柱用角鐵釘樓板。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 27 題正式更正接受 A、B 及 AB。輕鋼隔間的整體作法通常先固定上、下槽鐵，再立骨架並將板固定於骨架。接柱端的立柱數目、固定方式及必要補強應按隔間系統、耐火隔音報告和設計，並非每個 RC 柱邊都須雙立柱、每支立柱都要另用角鐵釘在樓板。異材接合處還須處理板縫變位，不能只求表面遮縫。",
+    "optionExplanations": [
+      "A 雙立柱是部分補強詳圖做法，不是一切接柱端的通則。",
+      "B 樓板通常由上下槽鐵完成固定介面，不能一律規定每支立柱另用角鐵。",
+      "C 一般直立板邊應有可釘著的骨架承托，接縫位置按系統圖。",
+      "D 板與 RC 異材交接應處理相對變位，可用相容彈性封縫，表面工序依系統。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：矽酸鈣板輕鋼架隔間基本組構",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xNDcxLzE0NDc5Mjk5ODYxLnBkZg%3D%3D#page=47"
+      },
+      {
+        "title": "臺中市政府室內裝修文件：輕鋼架與矽酸鈣板配置",
+        "url": "https://eservices.taichung.gov.tw/Common/CaseFormDownload?pkid=26010#page=133"
+      }
+    ]
   },
   {
     "id": "102-construction-28",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築防音",
     "question": "有關建築物防音構造,下列敘述何者錯誤?",
     "options": [
       "建築技術規則僅就住宅分界牆及旅館客房或病房分間牆要求防音構造",
@@ -1718,7 +1749,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第28題答A或B或AB者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1729,13 +1760,44 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "吸音天花與隔音分隔的差別",
+    "explanationSummary": "更正接受 A、B 或 AB；考試舊法有防音天花例外，並非只要吸音就可縮短隔牆。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "102 年適用設計施工編舊第 46 條。當時除住宅分界牆、旅館客房與病房外，也列寄宿舍臥室，並涵蓋這些空間與其他部分的分間牆。舊條文對天花板例外用的是「防音性能」，不是吸音；修法後的第 46 條之 2 已另要求牆壁自樓板建築至上層樓板或屋頂，不把舊例外沿用到今天。正式更正給 A、B 或 AB。",
+    "optionExplanations": [
+      "A 「僅就」漏掉寄宿舍臥室及與其他部分的分間牆。",
+      "B 吸音可降低室內反射，不能直接替代天花阻斷聲音的防音性能。",
+      "C 十公分是考試舊條文列舉一類牆體的條件，不能套用到現行或任何材料構造。",
+      "D 吸收與反射會影響聲音分配，隔音仍需看透射、孔洞與側向傳音，不能用吸音力單獨判斷。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 3,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部歷史條文：建築技術規則設計施工編舊第 46 條",
+        "url": "https://www.nlma.gov.tw/uploads/files/3ff6b74a98f6df6d0256c368e75d09f4.pdf#page=24"
+      },
+      {
+        "title": "全國法規資料庫：現行設計施工編第 46 條之 2",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=46-2"
+      }
+    ]
   },
   {
     "id": "102-construction-29",
@@ -2714,7 +2776,7 @@
     "id": "102-construction-44",
     "year": 102,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "預力混凝土",
     "question": "鋼筋混凝土梁預力先拉法之施工步驟為何?\n①澆置混凝土 \n②鋼鍵先施預力 \n③組合模板鋼筋隔板 \n④切斷預力鋼鍵",
     "options": [
       "③①②④",
@@ -2742,7 +2804,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第44題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2753,14 +2815,45 @@
     "originalQuestionLabel": "102 年建築構造與施工｜測驗第 44 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "manualTranscription": true
+    "manualTranscription": true,
+    "chapterDetail": "先拉法的張拉、澆置及預力傳遞",
+    "explanationSummary": "更正接受 B、D 或 BD；核心順序是張拉先於澆置，強度足夠才放張。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 44 題更正接受 B、D 或其合選。先拉法是在台座上使鋼腱受拉，再澆置混凝土；養護到規定的放張強度後才釋放鋼腱，藉握裹力把預壓力傳給混凝土。模板、鋼筋與隔板的組裝可依生產線設計和設備分階段進行，不是辨認先、後拉法的判斷基礎。",
+    "optionExplanations": [
+      "A 先澆置才張拉，不符合先拉法的核心條件。",
+      "B 先組裝再張拉、澆置與放張，符合題意，列在正式給分。",
+      "C 混凝土尚未澆置，先切斷鋼腱不可能傳遞預力。",
+      "D 先張拉再處理模板鋼筋隔板，仍保有先張拉、後澆置及放張順序，正式給分接受。"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築構造與施工原題",
+        "url": "assets/102-construction/questions.pdf",
+        "page": 4,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署《結構混凝土施工規範》第十四章：先拉法定義",
+        "url": "https://www.nlma.gov.tw/uploads/files/6c02dc0adf3728f94547388a74a9b791.pdf#page=119"
+      },
+      {
+        "title": "勞動部：營造安全衛生設施標準第 131 條之 2 理由",
+        "url": "https://laws.mol.gov.tw/flaw/FLAWDOC01.aspx?flno=131-2&id=FL015026"
+      }
+    ]
   },
   {
     "id": "102-construction-45",

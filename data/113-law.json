@@ -2364,7 +2364,7 @@
     "id": "113-law-33",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則建築設計施工編規定,新建或增建建築物高度超過 21 公尺部分,在冬至日所造成之日照陰影,應使鄰近之住宅區或商業區基地有1 小時以上之有效日照。下列敘述何者錯誤?",
     "options": [
       "新建基地內僅配置單幢建築物,且其投影於北向面寬不超過10 公尺者,得免檢討有效日照",
@@ -2392,7 +2392,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第33題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2403,13 +2403,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "有效日照的免檢討、個別檢討與陰影範圍",
+    "explanationSummary": "第39-1條的20公尺限制屬免檢討門檻，與兩幢個別檢討條件不可混用。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第39-1條第1項的退縮6 m且北向投影合計不超過20 m是免檢討條件。第2項規定，如各幢外牆距北界有6 m以上淨距，得個別檢討；另有兩組外緣角度與淨距組合。第3項把不計建築面積但會產生陰影的部分也納入。官方給 B、D 或 B與D；給分範圍不取代上述條文。",
+    "optionExplanations": [
+      "是第1項單幢及北向投影不超過10 m的例外",
+      "若確實每幢皆具6 m淨距，按第2項有個別檢討路徑；但不是當然免檢，官方仍列此項給分",
+      "若未達12.5度且沒有6 m北界淨距等其他獨立條件，採合併，不能只憑角度排除另一款",
+      "不計入建築面積而會投影的部分仍須納入"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築設計施工編第39-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=39-1"
+      },
+      {
+        "title": "國土管理署｜建築技術規則102後修正與第39-1條函釋",
+        "url": "https://www.nlma.gov.tw/uploads/files/80fe1682918d3448f08cba49f04d01fc.pdf#page=188"
+      }
+    ]
   },
   {
     "id": "113-law-34",

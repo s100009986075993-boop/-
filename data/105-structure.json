@@ -1889,7 +1889,7 @@
     "id": "105-structure-28",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "下圖兩組平面構架中,所有構件EI 皆相同,若a、b 點皆位於構件中點,則下列敘述何者正確?",
     "options": [
       "兩者皆為靜不定結構",
@@ -1916,7 +1916,7 @@
     ],
     "allAward": false,
     "explanation": "第28題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -1927,7 +1927,7 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 28 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/105-28.webp",
@@ -1939,7 +1939,34 @@
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "雙鉸斜桿與剛接構架的內力與變位",
+    "explanationSummary": "①斜桿是二力構件；以忽略軸變形的彈性分析比較位移。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "構架①的右斜桿兩端鉸且桿身無外載，所以 a 點只有軸力，剪力和彎矩均為零；構架②右端滾支不提供水平力，直柱 b 點有水平剪力 P。按圖以各桿 EI 相同、忽略軸變形進行線彈性分析，水平位移約為 δa＝0.134PL³/EI、δb＝0.0573PL³/EI。含顯著軸變形時須另外給 EA，不能只由 EI 外推。考選部接受 B、D 或 B與D。",
+    "optionExplanations": [
+      "①兩端外鉸並加內鉸可用分體靜力式求解；②有固定端及滾支，是一次超靜定",
+      "a 點為二力桿中點剪力零，b 柱身承擔 P，按大小比較較小",
+      "a 點彎矩零；b 點須按剛架分析，不以代數符號當絕對值大小",
+      "以題型慣用的忽略軸變形模型，a 的水平位移較大；實際剛度尚須看 EA"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 6,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "密西西比州立大學｜剛架與二力構件",
+        "url": "https://www.ae.msstate.edu/vlsm/truss/frames_and_machines/frames_and_machines.htm"
+      }
+    ]
   },
   {
     "id": "105-structure-29",
@@ -2096,7 +2123,7 @@
     "id": "105-structure-31",
     "year": 105,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼筋混凝土",
     "question": "依據我國混凝土結構設計規範,鋼筋混凝土構材相鄰主筋之淨間距,不得小於多少公分?",
     "options": [
       "1.5",
@@ -2123,7 +2150,7 @@
     ],
     "allAward": false,
     "explanation": "第31題答B或C或BC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 105 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/105-structure/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -2134,13 +2161,44 @@
     "originalQuestionLabel": "105 年建築結構｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼筋淨間距按構件與排筋方式不同",
+    "explanationSummary": "同層平行鋼筋常見最低2.5公分，受壓構材主筋下限常見4公分；仍須比較其他限制。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "題幹未指定梁柱與配筋方向，不能用單一固定值涵蓋所有構件。工程會施工參考手冊依相關混凝土設計條文，區分一般同層平行鋼筋2.5公分的絕對下限及受壓構材主筋4公分的絕對下限；鋼筋直徑與骨材尺寸可能控制更大值。實務應查同期正式設計規範及工程圖說，不能照下限免算。考選部接受B、C或B與C。",
+    "optionExplanations": [
+      "1.5是常見倍數寫法的一部分，不能直接當本題公分下限",
+      "2.5公分是一般同層平行鋼筋須檢討的絕對下限之一",
+      "4公分是受壓構材主筋配置的絕對下限之一",
+      "6公分可能符合特定圖說，並非兩典型條文的固定下限"
+    ],
+    "explanationSources": [
+      {
+        "title": "105年建築結構原題",
+        "url": "assets/105-structure/questions.pdf",
+        "page": 7,
+        "version": "民國105年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/105-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公共工程委員會｜結構混凝土參考手冊第2.5節與規範條名",
+        "url": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5LiD56ugLemLvOeti%2BOAgeaooeadv%2BOAgea3t%2BWHneWcn%2BaWveW3pV8xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8yZDA4YTA3YS0yM2M4LTQwNDUtYmVlZi1kMzQxNzdhZGVkNzUucGRm#page=35"
+      },
+      {
+        "title": "國土管理署｜混凝土結構設計規範修正沿革",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6874"
+      }
+    ]
   },
   {
     "id": "105-structure-32",

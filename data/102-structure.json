@@ -281,7 +281,7 @@
     "id": "102-structure-05",
     "year": 102,
     "subject": "建築結構",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "結構分析",
     "question": "圖示桁架系統之穩定與可定性質為何?",
     "options": [
       "不穩定",
@@ -304,7 +304,7 @@
     ],
     "allAward": false,
     "explanation": "第5題答C或D者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 102 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/102-structure/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -315,7 +315,7 @@
     "originalQuestionLabel": "102 年建築結構｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-structure/102-05.webp",
@@ -327,7 +327,34 @@
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "平面桁架內外超靜定及支承辨識",
+    "explanationSummary": "先讀鉸與滾輪，再以桿數、反力分量與節點數核算。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "圖示兩端若均讀為鉸支承，則有4個反力分量；不將無接點符號的斜桿交叉讀作接點時，8根桿、5節點，超靜定度為8＋4−2×5＝2，且各部分以三角構成。若將其中一端另解為一向滾支，模型會得1，不能把假設混在同一計算中。考選部接受 C 或 D 的單獨作答，未公告理由。",
+    "optionExplanations": [
+      "按圖形的三角形剛化配置，不是只因有交叉就有機構",
+      "以兩鉸或一鉸一滾的兩種模型，皆比獨立平衡式多",
+      "一端若依另一種支承解讀僅提供一分量，則得1；官方給分",
+      "兩端鉸、4反力分量時，代入得2；官方亦給分"
+    ],
+    "explanationSources": [
+      {
+        "title": "102年建築結構原題",
+        "url": "assets/102-structure/questions.pdf",
+        "page": 2,
+        "version": "民國102年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/102-structure/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "密西西比州立大學｜靜定及超靜定桁架計數與幾何條件",
+        "url": "https://www.ae.msstate.edu/vlsm/truss/statically_det_indet_trusses/statically_det_indet_trusses.htm"
+      }
+    ]
   },
   {
     "id": "102-structure-06",

@@ -3,7 +3,7 @@
     "id": "113-construction-01",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼材與鋼構施工",
     "question": "下列有關鋼材一般力學性能特性之描述何者錯誤?",
     "options": [
       "鋼材降伏強度愈高,伸長率趨於愈低",
@@ -23,7 +23,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -34,13 +34,44 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "降伏比、伸長率與厚向斷面縮率",
+    "explanationSummary": "本題選 C。厚度方向斷面縮率須由 Z 向拉伸試驗評估，不能從面內鋼材降伏強度高低直接推定。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "先把降伏強度 Fᵧ、降伏比 Fᵧ/Fᵤ、長向伸長率及厚度方向斷面縮率分開。最後一項沿鋼板厚度取樣並比較斷後最小截面與原截面，反映厚向延性、對層狀撕裂之評估。監造手冊對有厚向撕裂顧慮處列有具厚向延性保證的 SN-C 鋼板與 SM570M；標準檢驗也將 SN400C 及 SN490C 的厚向試驗獨列。A、B、D 是題目以「趨於」表述的典型比較，不是由一個 Fᵧ 值即可推出的材料定律。",
+    "optionExplanations": [
+      "A：某些同系列增強鋼種會犧牲部分拉伸伸長率；仍應比較鋼種、製程和板厚的試驗值。",
+      "B：若強度增加時 Fᵧ 升幅比 Fᵤ 大，則降伏比會升高；兩者不是因果必然，鋼種可另訂同一比值上限。",
+      "C：Z 向縮率是獨立驗證項目；低降伏強度不能保證更高的厚向斷面縮率。",
+      "D：在同類鋼中若降伏後到抗拉峰值仍有較大強度增量，常顯出較多應變硬化；實際仍須看應力應變曲線。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 1,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建築研究所｜鋼結構監造手冊之編訂研究：鋼料機械性質",
+        "url": "https://ws.moi.gov.tw/001/Upload/404/relfile/9489/279372/a7f673fe-1a35-4ae7-8032-e1aff2feca91.pdf#page=35"
+      },
+      {
+        "title": "經濟部標準檢驗局｜熱軋H型鋼實施檢驗說明，CNS 13812型式試驗",
+        "url": "https://kaohsiung.bsmi.gov.tw/wSite/public/Data/f1596616145481.pdf#page=24"
+      }
+    ]
   },
   {
     "id": "113-construction-02",
@@ -1511,7 +1542,7 @@
     "id": "113-construction-23",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "防火構造",
     "question": "關於鋼構造的防火工法,通常不包含下列何者?",
     "options": [
       "耐火磚",
@@ -1543,7 +1574,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第23題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1554,13 +1585,44 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "鋼構防火工法與認可組合",
+    "explanationSummary": "考選部最終一律給分；應辨別防火材料名稱、適用構件及完整認可工法。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "建築技術規則以構件與防火時效規範做法；材料名稱相近不代表可互換。鋼骨若採磚石、金屬網水泥砂漿等包覆，應按適用構件核對該款厚度、包覆方式等條件；其他系統須查相應的認可或試驗條件。題目問「通常不包含」，考選部最終一律給分；計分不能推論四項都符合規範，也不能當通用材料許可。",
+    "optionExplanations": [
+      "A：耐火磚與規範所列磚石包覆同類，但仍須核對實際構件、厚度及耐火時效。",
+      "B：一般滅火毯不能視為鋼構防火被覆，若為專用包覆系統則查適用範圍及認可。",
+      "C：8 公分只是厚度條件之一，不能省略相應金屬網、構件種類或規範要求的組成。",
+      "D：防火板可用於符合性能的包覆系統；板材名稱不能替代對接縫、固定和系統防火時效的確認。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 3,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜建築技術規則建築設計施工編第71條",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/6175"
+      },
+      {
+        "title": "國土管理署｜新材料新工法新設備及新技術認可公告",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/236"
+      }
+    ]
   },
   {
     "id": "113-construction-24",
@@ -1928,7 +1990,7 @@
     "id": "113-construction-29",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造施工",
     "question": "下列鋼結構體工法之描述何項錯誤?",
     "options": [
       "鋼構造採用純框架柱樑構造,柱子使用方形鋼管或圓形鋼管等",
@@ -1956,7 +2018,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第29題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1967,13 +2029,44 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "H 型鋼強弱軸與鋼構防火被覆",
+    "explanationSummary": "正式更正接受 B、D 或 BD；抗側構架配置不能只按柱主軸一概而定，防火被覆亦非摻石綿。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 29 題正式接受 B、D 或合選 BD。柱截面強弱軸有助於配置，但某軸採抗彎框架、鉸接或斜撐，須看整體傳力路徑、梁柱接合、構架勁度與耐震設計，不能當作一般施工定義。國土署指出民國 92 年起已刪除技術規則列舉石綿製品的防火條文，現代被覆應查認可及試驗資料，不採摻石綿作為一般工法。",
+    "optionExplanations": [
+      "A 方形及圓形鋼管可作鋼構抗彎框架的柱材，接頭須設計。",
+      "B 強軸、弱軸與側力系統並非固定搭配；正式給分接受此項。",
+      "C 鋼管可用於曲線造型且可用焊接接頭，但不是只能採單一工法。",
+      "D 含石綿的被覆是歷史危害，並非現行工程的一般工法。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：國內石綿建材禁限用及防火材料規範沿革",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/areasw/4891"
+      },
+      {
+        "title": "內政部國土署：鋼構造建築物設計規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/7176"
+      }
+    ]
   },
   {
     "id": "113-construction-30",
@@ -2049,7 +2142,7 @@
     "id": "113-construction-31",
     "year": 113,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "鋼構造施工",
     "question": "有關鋼板的屋頂構造,何項敘述錯誤?",
     "options": [
       "鋼構建築的樓層數和跨度較大時,風壓隨之變大,需注意屋頂材料之脫落",
@@ -2077,7 +2170,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第31題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 113 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/113-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2088,13 +2181,44 @@
     "originalQuestionLabel": "113 年建築構造與施工｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "金屬屋面板鋪設與屋架跨度",
+    "explanationSummary": "更正接受 B、D 或 BD；面板跨距與整座屋架的跨度不能混為一談。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 31 題官方接受 B、D 或合選。具有結構性能的成型金屬屋面板可以依特定系統以固定座或扣件安裝在桁條上，產業也有直接用於桁條的曲面屋面產品。浪板自身的允許跨距較短，也可由間距合適的桁條托住而應用於大跨建築；另須計入屋頂風吸、板緣固定、桁條承載與整體防水。",
+    "optionExplanations": [
+      "A 應依高度、風場、屋頂形狀及區域風壓檢核防掀；不能單以跨度判定風壓大小。",
+      "B 認可的成型屋面系統可安裝在桁條上，不能說無法直接鋪設。",
+      "C 有適用於曲面、大跨屋面的成型鋼板系統，仍受產品限制。",
+      "D 浪板只跨相鄰支承，屋架可跨更大的空間，不應用板材剛性排除整座大跨屋頂。"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年建築構造與施工原題",
+        "url": "assets/113-construction/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MBCI 原廠 Curved BattenLok 曲面成型鋼屋板施工手冊",
+        "url": "https://www.mbci.com/wp-content/uploads/Widen%20Assets/ManualsCurved-BattenLok-Manual_2021.pdf#page=5"
+      },
+      {
+        "title": "農業部臺南區農改場工程文件：成型金屬屋牆板",
+        "url": "https://www.tndais.gov.tw/upload/tndais/files/tender/805/j.pdf#page=122"
+      }
+    ]
   },
   {
     "id": "113-construction-32",

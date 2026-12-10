@@ -47934,7 +47934,7 @@
     "id": "114-environment-29",
     "year": 114,
     "subject": "建築環境控制",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "空調工程",
     "question": "關於建築物類型與其合理的空調容量(m²/USRT),下列何者最不合理?",
     "options": [
       "政府辦公大樓:26",
@@ -47954,7 +47954,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的答案表；觀念解析尚待核對。",
-    "regulation": "民國 114 年歷屆試題；當年適用規範與現行法規尚未核對。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/114-environment/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -47965,13 +47965,44 @@
     "originalQuestionLabel": "114 年建築環境控制｜測驗第 29 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "每冷凍噸服務面積與冷房負荷密度",
+    "explanationSummary": "面積／冷凍噸越小，等效每平方米配置的冷量越高，不能直接當所有案件的設備規格。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "把1 USRT換成3.517 kW，四個量級約135、271、293、352 W/m²。考選部答案 B：按題目所採一般概估，住宅內部人員、照明及新風服務密度較疏，把住宅配到接近密集集會空間的冷量密度不合此題常態排序。實際會依氣候、窗面與遮陽、換氣、設備、使用時段而變，不是住宅超過某冷量必定錯。",
+    "optionExplanations": [
+      "26 m²/USRT 約135 W/m²，是四者較低的冷量密度，可作題目所採辦公概估量級",
+      "13 約271 W/m²，題目把一般住宅配置得接近集會用途，官方列最不合理",
+      "12 約293 W/m²，集會排熱和新風可拉高負荷，仍非固定值",
+      "10 約352 W/m²，雖高但運動與觀眾使用會提高負荷，須實算"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年建築環境控制原題",
+        "url": "assets/114-environment/questions.pdf",
+        "page": 5,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-environment/answers-upload.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "美國能源部｜建築冷暖房選型應以負荷計算",
+        "url": "https://bsesc.energy.gov/energy-basics/hvac-proper-sizing-hvac-systems"
+      },
+      {
+        "title": "美國能源部｜住宅冷暖負荷計算及負荷來源",
+        "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/hvac_load_calc.pdf#page=13"
+      }
+    ]
   },
   {
     "id": "114-environment-30",

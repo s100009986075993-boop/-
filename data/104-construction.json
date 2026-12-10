@@ -3,7 +3,7 @@
     "id": "104-construction-01",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "混凝土材料",
     "question": "有關混凝土之潛變(creep),下列敘述何者錯誤?",
     "options": [
       "混凝土毛細孔隙越多則潛變量越大",
@@ -31,7 +31,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第1題答C或D或CD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -42,13 +42,44 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "潛變的加載齡期、歷時與骨材約束",
+    "explanationSummary": "正式接受 C、D 或 CD；初次加載齡期與持續載重時間不同。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 1 題最終答 C、D 或 CD 均給分。對相同材料與持載歷時，較晚初次加載的混凝土常有較低潛變；若比較已持載的同一試體，累積潛變隨時間增加，但增加速度可以下降。題目未界定「潛變率」與「載重齡期」的意義。增加剛性骨材體積通常減少膠漿在持載下的變形，不能一律解讀為增加潛變。",
+    "optionExplanations": [
+      "A 在配比、外界條件相當時，毛細孔隙多可和潛變較大相關，但不能單憑孔隙預測。",
+      "B 乾縮和潛變均受膠漿、濕度及構材尺寸影響，不是可互換的量。",
+      "C 晚初次加載和載重後經過多久不是同一件事；本項列入正式給分。",
+      "D 剛性骨材約束膠漿變形，增加骨材不代表潛變一定增加。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "National Cooperative Highway Research Program Report 496：潛變及加載齡期、骨材因素",
+        "url": "https://trb.org/publications/nchrp/nchrp_rpt_496.pdf#page=17"
+      },
+      {
+        "title": "國土署：建築物混凝土結構設計規範第 24 章使用性",
+        "url": "https://www.nlma.gov.tw/filesys/file/EMMA/a1120815.pdf#page=432"
+      }
+    ]
   },
   {
     "id": "104-construction-02",
@@ -237,7 +268,7 @@
     "id": "104-construction-05",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建材標章",
     "question": "下列有關「綠混凝土(green concrete)」的敘述,何者錯誤?",
     "options": [
       "綠混凝土是內政部核可之再生綠建材",
@@ -257,7 +288,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -268,13 +299,44 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "104 年綠混凝土的再生料與強度門檻",
+    "explanationSummary": "考試當時再生材料要求達總重量 50%，不能只達 30% 就當合格。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "104 年考試時仍適用《綠建材解說與評估手冊》2011 年版。該版表 6-1 將綠混凝土列為再生綠建材，使用再生料至少為總重量 50%，且另有抗壓強度大於 350 kgf/cm² 等要求，所以 C 的 30% 或任何單一原料比率都不足以判定取得標章。2015 年新版自 105 年 1 月 1 日生效；今天申請也不應沿用此歷史版門檻。",
+    "optionExplanations": [
+      "A 綠混凝土確列於該版再生綠建材項目，個別產品仍需通過審查。",
+      "B 高爐爐碴粉、飛灰及適用再生粒料為該版可使用的再生材料。",
+      "C 門檻為總重量 50% 而非 30%，且不能僅據摻配率認定。",
+      "D 該版品質基準另列抗壓強度大於 350 kgf/cm²。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部建研所：2011 年版綠建材解說與評估手冊表 6-1",
+        "url": "https://ws.moi.gov.tw/001/Upload/436/relfile/12414/218756/41b4dda5-dcef-4740-add5-e7cd3a794d1c.pdf#page=63"
+      },
+      {
+        "title": "內政部建研所：2015 年版基準自 105 年起生效",
+        "url": "https://www.abri.gov.tw/PeriodicalDetail.aspx?isShowAll=false&key=68&n=861&s=1705"
+      }
+    ]
   },
   {
     "id": "104-construction-06",
@@ -1386,7 +1448,7 @@
     "id": "104-construction-23",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造規範",
     "question": "下列關於木構造結構之規定,何者正確?",
     "options": [
       "結構用木材應採用乾燥木材,其平均含水率應在19%(含)以下",
@@ -1414,7 +1476,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第23題答A或C或AC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -1425,13 +1487,48 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "結構木料含水率與跨度五公尺木屋架",
+    "explanationSummary": "更正接受 A、C 或 AC；乾燥木料和桁架構造規定分別出自不同條文。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第 23 題最終給分為 A、C 或 AC。考試年適用的木構造技術規範第 4.2.3 節規定結構木材使用乾燥木材、平均含水率 19% 以下（含）；建築技術規則構造編第 203 條，跨度五公尺以上木屋架須為桁架，以使構材承受軸向力。木構造簷高例外針對非居住供公眾使用且經認可者，不是供居住建築。",
+    "optionExplanations": [
+      "A 19%（含）是第 4.2.3 節對結構用乾燥木材的要求。",
+      "B 題列三級名稱不能當作該規範全部木材種類、樹種與等級的統一分等。",
+      "C 5 m 以上木屋架採桁架是第 203 條的文字，軸力為其設計邏輯。",
+      "D 簷高例外將居住及非居住適用對象寫反。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：木構造建築物設計及施工技術規範沿革與第四章",
+        "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/960"
+      },
+      {
+        "title": "建築技術規則建築構造編第 203 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=203"
+      },
+      {
+        "title": "建築技術規則建築構造編第 171 條之 1",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070116&flno=171-1"
+      }
+    ]
   },
   {
     "id": "104-construction-24",
@@ -2080,13 +2177,13 @@
     "id": "104-construction-33",
     "year": 104,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "施工介面與品質管理",
     "question": "建築、結構、水電及空調圖說相互關係的檢核是建築實務經常的工作。下列圖面何者之結構與水電設備有所衝突?",
     "options": [
-      "1 2 A G G 50×75 2 人套房 2 人套房 b 35×60 G b G G B",
-      "1 2 A G G 50×75 b 35×60 G b G 4 人套房 4 人套房 G B",
-      "1 2 A G G 50×75 b 35×60 G b G 儲藏室 4 人套房 G B",
-      "1 2 A G G 50×75 4 人套房 4 人套房 b 35×60 G b G B G"
+      "圖示 A",
+      "圖示 B",
+      "圖示 C",
+      "圖示 D"
     ],
     "answer": 0,
     "acceptedAnswers": [
@@ -2112,7 +2209,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第33題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 104 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/104-construction/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -2123,7 +2220,7 @@
     "originalQuestionLabel": "104 年建築構造與施工｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/104-33.webp",
@@ -2135,7 +2232,35 @@
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "manualTranscription": true,
+    "chapterDetail": "機電與結構套圖",
+    "explanationSummary": "考選部最終公告一律給分；平面套圖只用來定位潛在衝突，不能用圖上重疊直接證明管梁已碰撞。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "先把同一軸線、比例與樓層的結構及設備圖對齊，分清 G50×75 大梁和 b35×60 小梁，再查實際管線方向、管徑與高程、排水坡度、梁底標高、套管孔位置及施工淨空。若路徑接近梁位，應用剖面或三維套圖確認，確須穿梁時依結構設計確認開孔方式，不得僅憑平面自行開孔。題圖未完整提供這些高程，最終採一律給分；不可推論命題委員會的原始理由。",
+    "optionExplanations": [
+      "A：靠 B 軸的衛浴群應查支管是否跨梁，以及需要多少坡度。",
+      "B：靠 A 軸的衛浴群應套梁底及管底標高，圖上靠近不等於碰撞。",
+      "C：單一衛浴仍須核對排水立管及支管路徑，房間少不代表沒有衝突。",
+      "D：雙衛浴共區應分別檢查支管交會、立管位置及梁下淨空，不能從平面排除。"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年建築構造與施工原題",
+        "url": "assets/104-construction/questions.pdf",
+        "page": 5,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "臺中市政府建設局｜土建與機水電、空調、瓦斯及電梯等工程施工介面整合",
+        "url": "https://www.construction.taichung.gov.tw/media/438068/%E5%9C%9F%E5%BB%BA%E8%88%87%E6%A9%9F%E6%B0%B4%E9%9B%BB-%E7%A9%BA%E8%AA%BF-%E7%93%A6%E6%96%AF%E5%8F%8A%E9%9B%BB%E6%A2%AF%E7%AD%89%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E4%BB%8B%E9%9D%A2%E6%95%B4%E5%90%88.pdf#page=4"
+      }
+    ]
   },
   {
     "id": "104-construction-34",

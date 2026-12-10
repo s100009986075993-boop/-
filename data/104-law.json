@@ -3,7 +3,7 @@
     "id": "104-law-01",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,無障礙建築物之相關規定與設計規範,下列何者正確?",
     "options": [
       "基地面積120 m² 之非公共建築物免設置無障礙設施",
@@ -35,7 +35,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第1題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -46,13 +46,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "小型非公共建築例外及辦公室無障礙設備",
+    "explanationSummary": "小基地是否有例外、地面通路是否仍需設置、以及廁所及直通樓梯是四種不同判斷。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期第167條讓部分小型非公共建築免套一般要求，但地面層仍應設無障礙通路；第167-3條辦公等衛生設備的常態是按樓層組與面積判斷，不是每層；第167-2條直通樓梯至少一座無障礙。當年無障礙樓梯一般級高不大於16 cm、級深至少26 cm。官方一律給分。",
+    "optionExplanations": [
+      "120 m² 可能落在非公共建築面積例外，但不能把地面層無障礙通路一併免除",
+      "依第167-3條按相關樓層及500 m²面積條件分組，不是看600就每層設一處",
+      "至少一座無障礙，不必由12層推論兩座皆需",
+      "一般級高不是20 cm；規範另有部分住宅樓梯之特別條件"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜104年考期第167至167-3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20141126&lser=001#167"
+      },
+      {
+        "title": "國土管理署｜104年版無障礙設施設計規範第3章",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf#page=20"
+      }
+    ]
   },
   {
     "id": "104-law-02",
@@ -276,7 +307,7 @@
     "id": "104-law-05",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,某住宅區之基地臨接12 m 與8 m 道路,其基地面積為2,000 m²,符合建築基地綜合設計規定,法定建蔽率為50%,法定容積率為200%,設計之沿街步道式開放空間之實際面積為400 m²,其中有頂蓋部分為100 m²,設計之廣場式開放空間之實際面積為600 m²,其中有頂蓋部分為100 m²,另外,設計之公共服務空間面積地面層為300 m²,二層為100 m²,其開放空間有效面積為多少m2?",
     "options": [
       "1,000",
@@ -308,7 +339,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第5題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -319,19 +350,46 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "綜合設計開放空間有效面積",
+    "explanationSummary": "實際面積先按步道、廣場、頂蓋折算，不能把公共服務樓地板直接加進來。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期第284條，若廣場臨接長度逾全周長八分之一、沒有需折減的高差，而且地面層非住宅，則步道＝300×1.5＋100×1.5×0.8＝570 m²，廣場＝500＋100×0.8＝580 m²，合計1,150 m²。住宅區不等於建築地面層必為住宅；若地面層確為住宅有頂蓋部分係數乘零，此情形算得950 m²。題幹未給臨接比例或高差，官方一律給分。",
+    "optionExplanations": [
+      "1,000是未折算的兩種開放空間實際面積相加",
+      "在廣場係數1、頂蓋折減0.8且無高差折減的明示假設下得到1,150",
+      "不是在該明示假設下按步道、廣場及頂蓋折算的結果",
+      "不能由直接加計公共服務樓地板面積推出此有效面積"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜104年建築設計施工編第283、284條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20141126&lser=001#284"
+      }
+    ]
   },
   {
     "id": "104-law-06",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "【前題條件】依建築技術規則規定,某住宅區之基地臨接12 m 與8 m 道路,其基地面積為2,000 m²,符合建築基地綜合設計規定,法定建蔽率為50%,法定容積率為200%,設計之沿街步道式開放空間之實際面積為400 m²,其中有頂蓋部分為100 m²,設計之廣場式開放空間之實際面積為600 m²,其中有頂蓋部分為100 m²,另外,設計之公共服務空間面積地面層為300 m²,二層為100 m²,其開放空間有效面積為多少m2?\n【本題】承上題,依規定本案增加之最大樓地板面積為多少 m²?",
     "options": [
       "1,120",
@@ -363,7 +421,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第6題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -374,13 +432,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "綜合設計樓地板增加量的兩個來源",
+    "explanationSummary": "先分開開放空間獎勵與公共服務空間獎勵，確認地方審查與增加條件。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "依第285、286條，增加量為 ΔFA₁＋ΔFA₂；前者是有效面積乘鼓勵係數，住宅區以200%×2/5＝0.8為例。若承前題以1,150 m²作為特定假設下的有效面積，ΔFA₁＝920 m²；若公共服務兩層共400 m²另經核定可全額作ΔFA₂，條件式合計1,320 m²。題幹未定前題假設、適用的都市計畫或服務空間可認計值，不能說此算例就是必然上限。官方一律給分。",
+    "optionExplanations": [
+      "在示範有效面積下，相當於另認200 m²，題目未交代此核定數",
+      "在示範有效面積下，相當於另認300 m²，不能無條件忽略二層",
+      "在明示兩項額外假設下是計算示例，不能當無條件上限",
+      "不是 920 加題示兩層合計400 的結果，尚需另有核定條件"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜104年建築設計施工編第285、286及290條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20141126&lser=001#285"
+      }
+    ]
   },
   {
     "id": "104-law-07",
@@ -2239,7 +2324,7 @@
     "id": "104-law-32",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,某位於商業區地上 18 層地下 4 層,樓高 81 m 之辦公大樓,其法定建蔽率為 50%,法定容積率為200%,下列何者錯誤?",
     "options": [
       "總樓地板面積與留設空地之比不得大於30%",
@@ -2267,7 +2352,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第32題答A或B或AB者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -2278,13 +2363,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高層建築留設空地、退縮、開挖及出入口",
+    "explanationSummary": "空地比為30倍不是30%；81公尺處按 √81／2 退縮4.5公尺。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期第228條商業區樓地板面積除以留設空地上限為30，並非30%。超過50 m的部分按第229條依各該高度平方根除2；最高點81 m得4.5 m，不是4 m。第230條代入建蔽率0.50可得地下各層面積上限0.75A，另有預審例外。第232條出入口緩衝空間至少6×12 m。官方接受A、B或兩者。",
+    "optionExplanations": [
+      "30是面積比的倍數，不是30%",
+      "81公尺高度處計為√81／2＝4.5公尺，並非全高度固定4",
+      "依第230條一般公式(1＋0.5)／2＝0.75，特殊需求另審",
+      "寬至少6公尺、長至少12公尺符合規定；若有頂蓋另查淨高"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜104年高層建築第227至232條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20141126&lser=001#228"
+      }
+    ]
   },
   {
     "id": "104-law-33",
@@ -5173,7 +5285,7 @@
     "id": "104-law-72",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關無障礙坡道之敘述,下列何者錯誤?",
     "options": [
       "無障礙坡道高低差大於20 cm 以上者,其坡道之坡度不得大於1/12",
@@ -5201,7 +5313,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第72題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -5212,13 +5324,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坡道坡度、扶手、護欄及防護緣",
+    "explanationSummary": "分清高於鄰地75公分的防墜護欄、超過20公分高低差的邊緣防護。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期第206.2.3點的一般坡度上限1:12，短高差另有例外。第206.4.2點要求達鄰地高差75公分時，未臨牆側護欄至少110公分，十層以上至少120公分。第206.4.1點的5公分防護緣或合規低位防護桿處理輪子滑出，不由一般護欄自動取代。官方接受B、D或兩者。",
+    "optionExplanations": [
+      "超過短高差例外範圍時依1:12一般上限",
+      "未敘明鄰地高差條件，亦漏十層以上的120公分門檻",
+      "高低差逾20公分時兩側設扶手，單道75、雙道65及85公分符合考期規範",
+      "護欄與輪椅防護緣保護目的不同，不能一概省去邊緣防護"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 7,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜104年無障礙規範第206.2–5點",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf#page=16"
+      },
+      {
+        "title": "全國法規資料庫｜104年建築設計施工編第167條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20141126&lser=001#167"
+      }
+    ]
   },
   {
     "id": "104-law-73",

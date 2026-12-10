@@ -1416,7 +1416,7 @@
     "id": "97-law-21",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築物無障礙設計規範規定,輪椅靜止時所需之淨空間尺寸為:",
     "options": [
       "76 公分×120 公分",
@@ -1436,7 +1436,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1446,13 +1446,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 21 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "輪椅靜止尺寸與迴轉尺寸的區別",
+    "explanationSummary": "97年原規範附錄A102.1是76×120公分，不宜以新編尺寸回填舊考題。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "97年行政院公報公布的附錄1 A102.1，輪椅靜止參考淨尺寸採76×120公分。這是停在原地的矩形需求，不是單向通路，也不是轉向的直徑。後來版本可能將寬度調整，當年題應保留原法源；實際設計另依適用規範與設備使用空間檢查。",
+    "optionExplanations": [
+      "符合97年原規範附錄的寬度及深度",
+      "深度相同，但寬度不是公布之76公分",
+      "兩邊都不是97年靜止尺寸，勿用平台尺寸代替",
+      "兩邊都與指定附錄尺寸不同"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜97年無障礙設施設計規範附錄1 A102.1",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014068/ch02/type2/gov10/num1/Eg.pdf"
+      },
+      {
+        "title": "全國法規資料庫｜97年建築設計施工編第167條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20080313&lser=001#167"
+      }
+    ]
   },
   {
     "id": "97-law-22",
@@ -1527,7 +1558,7 @@
     "id": "97-law-23",
     "year": 97,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "供行動不便者單獨使用之停車位,其寬度應為多少?",
     "options": [
       "二五○公分",
@@ -1559,7 +1590,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第23題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 97 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 97 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/97-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1569,13 +1600,44 @@
     "originalQuestionLabel": "97 年營建法規與實務｜測驗第 23 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "單一無障礙汽車停車位含下車區",
+    "explanationSummary": "97年版第804.1點單一汽車位總寬至少350公分，含150公分下車區。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "97年7月施行的第804.1點規定單一無障礙汽車停車位至少600公分長、350公分寬，總寬包含150公分下車區。相鄰兩位共用下車區是第804.2點的另一種合計寬度，不能套用一位。題目列的四個總寬皆低於350，依考選部公告一律給分。",
+    "optionExplanations": [
+      "250公分不足單一無障礙車位總寬",
+      "280公分仍不足含下車區的總寬",
+      "300公分仍低於350公分門檻",
+      "330公分與門檻相差20公分，不取最接近值"
+    ],
+    "explanationSources": [
+      {
+        "title": "97年營建法規與實務原題",
+        "url": "assets/97-law/questions.pdf",
+        "page": 3,
+        "version": "民國97年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/97-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜97年無障礙設施設計規範第804.1、804.2點",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014068/ch02/type2/gov10/num1/Eg.pdf"
+      },
+      {
+        "title": "全國法規資料庫｜97年建築設計施工編第167條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20080313&lser=001#167"
+      }
+    ]
   },
   {
     "id": "97-law-24",
@@ -8489,7 +8551,7 @@
     "id": "98-law-43",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "申請實施都市更新事業之人數與土地及建築物所有權比例之計算,包括下列何者?",
     "options": [
       "計畫內之公有土地及建築物",
@@ -8521,7 +8583,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第43題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-5.webp",
     "imageIsFullPage": true,
     "sourcePage": 5,
@@ -8531,13 +8593,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 43 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 5,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "同意比例的排除項與私有門檻",
+    "explanationSummary": "考期舊第12條的排除清單與第10、22條的私有同意門檻不能視為同一問題。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期第12條明列不計古蹟、政府代管及法院囑託查封等，未把公有土地寫在該條排除清單中。但第10、22條實際法定同意門檻以私有土地及私有合法建築物為基礎，不能由未列於第12條反推所有公產都計入私有比例。先分清事業參與和同意比例。考選部本題一律給分。",
+    "optionExplanations": [
+      "不在第12條排除清單，但仍非第10及22條所稱私有同意基礎",
+      "依法保存古蹟及聚落列於第12條第1款排除",
+      "查封、假扣押等列於第12條第4款排除",
+      "政府代管或地政機關列冊管理者列於第12條第3款排除"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 5,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜97年版都市更新條例第10、12、22條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070008&lnndate=20080116&lser=001#12"
+      }
+    ]
   },
   {
     "id": "98-law-44",
@@ -9800,7 +9889,7 @@
     "id": "98-law-62",
     "year": 98,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產保存法",
     "question": "有關文化資產保存法第二章古蹟、歷史建築及聚落之敘述,下列何者錯誤?",
     "options": [
       "政府機關辦理古蹟、歷史建築及聚落之修復或再利用有關之採購,應受政府採購法限制,但不得違反我國締結之條約及協定",
@@ -9824,7 +9913,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第62題答A或D者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 98 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 98 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/98-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -9834,13 +9923,40 @@
     "originalQuestionLabel": "98 年營建法規與實務｜測驗第 62 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "採購例外、開放參觀及古蹟遷移",
+    "explanationSummary": "以考期第25、27、32條及附則第103條分開查證，官方只接受A或D個別作答。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "當年的第25條要求按文化資產主管機關的辦法辦理，不受政府採購法限制，仍不得違反條約協定；第27條規定適度開放，第32條限制遷移拆除。D 所述會同訂定在當年確有法源，但位於附則第103條而非題幹指定第二章。考選部公告 A或D 各自給分，沒有列合選。",
+    "optionExplanations": [
+      "把修復採購寫成受政府採購法限制，與第25條相反；條約限制仍在",
+      "符合第27條對公有及接受補助私有個案的原則",
+      "符合第32條所列國防、重大建設及法定審議與核定例外",
+      "第103條附則有此舊制文字，但不屬第二章；不把現行主管機關回填舊題"
+    ],
+    "explanationSources": [
+      {
+        "title": "98年營建法規與實務原題",
+        "url": "assets/98-law/questions.pdf",
+        "page": 7,
+        "version": "民國98年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/98-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜94年版文化資產保存法第25、27、32、103條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=H0170001&lnndate=20050205&lser=001#25"
+      }
+    ]
   },
   {
     "id": "98-law-63",
@@ -11903,7 +12019,7 @@
     "id": "99-law-12",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "政府採購法",
     "question": "承包商無特殊理由逾期完工,依公共工程契約範本,被業主處以逾期罰款時,對監造建築師的服務費,下列敘述何者正確?",
     "options": [
       "依相同比率,扣罰建築師之服務費",
@@ -11927,7 +12043,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第12題答B或D者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -11937,13 +12053,40 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 12 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "工程逾期違約金與監造延長服務費",
+    "explanationSummary": "分清工程契約承商的違約金與技術服務契約的延長費用。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "承造廠商的逾期違約金依工程契約計，不會自動依同一費率轉扣另一份監造契約。假如延長的監造工作不可歸責於該監造服務廠商，且機關核可，技術服務計費辦法容許另加超期監造的相關費。是否已有履約遲延或監造疏失另看責任與契約。官方只接受B或D個別作答。",
+    "optionExplanations": [
+      "沒有以承造契約同一比率自動扣監造費的通則",
+      "兩份契約的費用與責任基礎不同，不能因承商有罰款即認監造受同一罰款",
+      "不能僅憑承商逾期即推定監造有可扣的責任或已作成約定",
+      "無可歸責監造方且機關核可時，可按超期必要工作議計"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 2,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜99年機關委託技術服務廠商評選及計費辦法第31條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=A0030077&lnndate=20100115&lser=001#31"
+      }
+    ]
   },
   {
     "id": "99-law-13",
@@ -14850,7 +14993,7 @@
     "id": "99-law-54",
     "year": 99,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築師法",
     "question": "某聯合建築師事務所,建築師甲簽訂設計監造契約,建築師乙負責簽證。如有違法情節並被交付懲戒時,下列敘述何者正確?",
     "options": [
       "簽約建築師甲應交付懲戒",
@@ -14870,7 +15013,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 99 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 99 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/99-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -14880,13 +15023,48 @@
     "originalQuestionLabel": "99 年營建法規與實務｜測驗第 54 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "聯合事務所簽約角色與專業簽證責任",
+    "explanationSummary": "懲戒針對承辦人的違反職務行為，非僅看契約簽名或合夥名冊。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "若本題違法情節是乙承辦並違法簽證的事項，移付懲戒對象是該簽證建築師。建築法第34條把部分技術項目交由建築師或專業技師簽證負責，建築師法第21條則按承辦行為負責。若甲另有實際承辦或監造違規，仍應按事實與法定要件另行判斷，不能解成甲一律無責。",
+    "optionExplanations": [
+      "只簽設計監造契約沒有當然證明甲涉入這次違規簽證",
+      "依題設作為違規簽證的承辦者，乙是懲戒對象",
+      "不因兩人同事務所即自動對兩人同時移付",
+      "合夥關係不等於每人都作出違法簽證"
+    ],
+    "explanationSources": [
+      {
+        "title": "99年營建法規與實務原題",
+        "url": "assets/99-law/questions.pdf",
+        "page": 6,
+        "version": "民國99年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/99-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築師法第21條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070112&flno=21"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第34條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=34"
+      },
+      {
+        "title": "新北市法規資料庫｜101年度訴字第330號，簽證責任與移送懲戒",
+        "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC02.aspx?RCODE2=B0000054&RNO=1&rtype=J2"
+      }
+    ]
   },
   {
     "id": "99-law-55",
@@ -19290,7 +19468,7 @@
     "id": "100-law-37",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關無障礙廁所盥洗室內之敘述,下列何者正確?",
     "options": [
       "應設置一處按鈕之緊急求助鈴",
@@ -19322,7 +19500,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第37題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -19333,13 +19511,48 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 37 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "無障礙廁所門、鏡子、回轉與求助鈴",
+    "explanationSummary": "考期門淨寬至少80公分；迴轉、求助鈴、鏡面不能套用門寬的數字。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "依100年考期適用的97年規範及12月修正，第504.2點的廁所門出入口淨寬至少80公分；一般迴轉直徑至少150公分，鏡面底端與地板的基準為不大於90公分或依規設傾斜鏡，緊急求助按鈕另有兩處可達的位置要求。考選部本題一律給分，不把四項當皆是規範。",
+    "optionExplanations": [
+      "要求兩處可及的求助按鈕，不能讀為一處",
+      "迴轉直徑不得小於150公分，不是120",
+      "80公分為考期橫拉門的最小出入口淨寬",
+      "90公分才是一般鏡面底緣高度上限，不是80"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 4,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜97年無障礙設施設計規範第504點",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014068/ch02/type2/gov10/num1/Eg.pdf"
+      },
+      {
+        "title": "澎湖縣政府｜97年12月修正規範及第504.2點",
+        "url": "https://www.penghu-land.gov.tw/warehouse/%7B2EAA00E6-470E-47F9-9DEE-8B2DD2112C85%7D/970809360.pdf"
+      },
+      {
+        "title": "全國法規資料庫｜100年建築設計施工編第167條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20110630&lser=001#167"
+      }
+    ]
   },
   {
     "id": "100-law-38",
@@ -21379,7 +21592,7 @@
     "id": "100-law-66",
     "year": 100,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "公共工程若因可歸責於業主之緣故,致使工程停工、建築執照過期,若要完成本工程,下列敘述何者正確?",
     "options": [
       "建築師可要求承造廠商繼續施工,直到申請使用執照時補辦相關程序",
@@ -21399,7 +21612,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 100 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 100 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/100-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -21410,13 +21623,40 @@
     "originalQuestionLabel": "100 年營建法規與實務｜測驗第 66 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "停工後確認建照效期再辦復工",
+    "explanationSummary": "工程契約與建照效期是兩件事；先由主管機關確認可展期或須重新申請。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第53條規定建築期限及展期，逾法定展期條件仍未完工時執照失效。題目B是四項中同時處理法規手續與履約變更的作法，但若題言過期已達法定失效，不能當然補辦一般展期，而應確認合法重新申請等途徑並取得有效許可。業主可歸責性另影響契約，不會延長主管機關執照。",
+    "optionExplanations": [
+      "不可無有效許可先續建而在使用執照階段再補",
+      "先確認可依法展期、否則辦妥有效許可，再依工程契約變更及復工，是題意",
+      "重新招標本身不恢復建照效力，也不能從題設直接推定可終止",
+      "工程契約指示權不能取代建築許可"
+    ],
+    "explanationSources": [
+      {
+        "title": "100年營建法規與實務原題",
+        "url": "assets/100-law/questions.pdf",
+        "page": 7,
+        "version": "民國100年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/100-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜100年建築法第25、53條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070109&lnndate=20110105&lser=001#53"
+      }
+    ]
   },
   {
     "id": "100-law-67",
@@ -24764,7 +25004,7 @@
     "id": "101-law-33",
     "year": 101,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "綠建築標章",
     "question": "有關公有建築物綠建築標章推動使用作業要點之敘述,下列何者錯誤?",
     "options": [
       "「綠建築標章」指取得使用執照建築物,經審查合於綠建築評估指標標準,報內政部核定取得之標章",
@@ -24796,7 +25036,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第33題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 101 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 101 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/101-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -24807,13 +25047,48 @@
     "originalQuestionLabel": "101 年營建法規與實務｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "101年標章、候選證書與級數",
+    "explanationSummary": "已完工標章和候選證書不同；101年制有五級且適用門檻含五千萬元整。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期內政部101年版申請認可要點第2點將綠建築評估分為合格、銅、銀、黃金、鑽石五級；標章與候選證書依建築進度及資格分別申請。第3點的公有新建門檻是工程總造價五千萬元以上，含恰等於五千萬元。考選部本題一律給分。",
+    "optionExplanations": [
+      "已取得使用執照是標章的一種情況；尚有認定合法房屋、完工特種建築物或社區等法定範圍",
+      "漏掉合格級；當時按規定是五級",
+      "候選證書仍須具規定身分與評定認可，不能只以有圖或未完工即認定",
+      "門檻是以上、包含等值，不能寫成嚴格大於；並非唯一適用類型"
+    ],
+    "explanationSources": [
+      {
+        "title": "101年營建法規與實務原題",
+        "url": "assets/101-law/questions.pdf",
+        "page": 4,
+        "version": "民國101年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/101-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "行政院公報｜101年版綠建築標章申請與分級認可第2、3點",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg018041/ch02/type2/gov10/num2/OEg.pdf"
+      },
+      {
+        "title": "臺中市政府｜101年公有建築物評定執行初版",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001320&media=print"
+      },
+      {
+        "title": "全國法規資料庫｜建築技術規則建築設計施工編綠建築基準",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20120511&lser=001#298"
+      }
+    ]
   },
   {
     "id": "101-law-34",
@@ -39150,7 +39425,7 @@
     "id": "103-law-72",
     "year": 103,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "文化資產保存法",
     "question": "依古蹟土地容積移轉辦法,有關古蹟土地與移轉容積之敘述,下列何者錯誤?",
     "options": [
       "送出基地可移出之容積,經內政部都市計畫委員會審議通過後,以移轉至同一都市主要計畫地區或區域計畫地區之同一直轄市、縣(市)內之其他任何一宗可建築土地建築使用為限",
@@ -39178,7 +39453,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第72題答A或D或AD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 103 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 103 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/103-law/page-8.webp",
     "imageIsFullPage": true,
     "sourcePage": 8,
@@ -39189,13 +39464,40 @@
     "originalQuestionLabel": "103 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 8,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "古蹟土地容積移轉範圍、審議與分次上限",
+    "explanationSummary": "普通移轉與跨主要計畫需審議有別，分次移入仍受法定上限。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期古蹟土地容積移轉辦法第5條的通常範圍是同一都市主要計畫地區，或區域計畫地區同一直轄市、縣市；經內政部都市計畫委員會審議，例外可移到同縣市其他主要計畫地區。第4條扣非古蹟已建容積；第9條准送出分次及接受分次，但接受仍受第7條上限。考選部接受A、D或兩者。",
+    "optionExplanations": [
+      "把第5條的一般地理限制與另需審議的例外寫成同一個必經程序",
+      "符合第4條要求扣掉非古蹟的既有建築容積",
+      "是第4及第9條的送出定義與得分次移出原則",
+      "第9條許分次接收，但明有第7條上限；官方列為給分項，不把它讀成無上限"
+    ],
+    "explanationSources": [
+      {
+        "title": "103年營建法規與實務原題",
+        "url": "assets/103-law/questions.pdf",
+        "page": 8,
+        "version": "民國103年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/103-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜103年考期適用古蹟土地容積移轉辦法第4至9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070029&lnndate=20120517&lser=001#4"
+      }
+    ]
   },
   {
     "id": "103-law-73",
@@ -39773,7 +40075,7 @@
     "id": "104-law-01",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,無障礙建築物之相關規定與設計規範,下列何者正確?",
     "options": [
       "基地面積120 m² 之非公共建築物免設置無障礙設施",
@@ -39805,7 +40107,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第1題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -39816,13 +40118,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 1 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "小型非公共建築例外及辦公室無障礙設備",
+    "explanationSummary": "小基地是否有例外、地面通路是否仍需設置、以及廁所及直通樓梯是四種不同判斷。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期第167條讓部分小型非公共建築免套一般要求，但地面層仍應設無障礙通路；第167-3條辦公等衛生設備的常態是按樓層組與面積判斷，不是每層；第167-2條直通樓梯至少一座無障礙。當年無障礙樓梯一般級高不大於16 cm、級深至少26 cm。官方一律給分。",
+    "optionExplanations": [
+      "120 m² 可能落在非公共建築面積例外，但不能把地面層無障礙通路一併免除",
+      "依第167-3條按相關樓層及500 m²面積條件分組，不是看600就每層設一處",
+      "至少一座無障礙，不必由12層推論兩座皆需",
+      "一般級高不是20 cm；規範另有部分住宅樓梯之特別條件"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜104年考期第167至167-3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20141126&lser=001#167"
+      },
+      {
+        "title": "國土管理署｜104年版無障礙設施設計規範第3章",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf#page=20"
+      }
+    ]
   },
   {
     "id": "104-law-02",
@@ -40046,7 +40379,7 @@
     "id": "104-law-05",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,某住宅區之基地臨接12 m 與8 m 道路,其基地面積為2,000 m²,符合建築基地綜合設計規定,法定建蔽率為50%,法定容積率為200%,設計之沿街步道式開放空間之實際面積為400 m²,其中有頂蓋部分為100 m²,設計之廣場式開放空間之實際面積為600 m²,其中有頂蓋部分為100 m²,另外,設計之公共服務空間面積地面層為300 m²,二層為100 m²,其開放空間有效面積為多少m2?",
     "options": [
       "1,000",
@@ -40078,7 +40411,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第5題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -40089,19 +40422,46 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 5 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "綜合設計開放空間有效面積",
+    "explanationSummary": "實際面積先按步道、廣場、頂蓋折算，不能把公共服務樓地板直接加進來。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期第284條，若廣場臨接長度逾全周長八分之一、沒有需折減的高差，而且地面層非住宅，則步道＝300×1.5＋100×1.5×0.8＝570 m²，廣場＝500＋100×0.8＝580 m²，合計1,150 m²。住宅區不等於建築地面層必為住宅；若地面層確為住宅有頂蓋部分係數乘零，此情形算得950 m²。題幹未給臨接比例或高差，官方一律給分。",
+    "optionExplanations": [
+      "1,000是未折算的兩種開放空間實際面積相加",
+      "在廣場係數1、頂蓋折減0.8且無高差折減的明示假設下得到1,150",
+      "不是在該明示假設下按步道、廣場及頂蓋折算的結果",
+      "不能由直接加計公共服務樓地板面積推出此有效面積"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜104年建築設計施工編第283、284條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20141126&lser=001#284"
+      }
+    ]
   },
   {
     "id": "104-law-06",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "【前題條件】依建築技術規則規定,某住宅區之基地臨接12 m 與8 m 道路,其基地面積為2,000 m²,符合建築基地綜合設計規定,法定建蔽率為50%,法定容積率為200%,設計之沿街步道式開放空間之實際面積為400 m²,其中有頂蓋部分為100 m²,設計之廣場式開放空間之實際面積為600 m²,其中有頂蓋部分為100 m²,另外,設計之公共服務空間面積地面層為300 m²,二層為100 m²,其開放空間有效面積為多少m2?\n【本題】承上題,依規定本案增加之最大樓地板面積為多少 m²?",
     "options": [
       "1,120",
@@ -40133,7 +40493,7 @@
     "allAward": true,
     "excludeFromAccuracy": true,
     "explanation": "第6題一律給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-1.webp",
     "imageIsFullPage": true,
     "sourcePage": 1,
@@ -40144,13 +40504,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 6 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 1,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "綜合設計樓地板增加量的兩個來源",
+    "explanationSummary": "先分開開放空間獎勵與公共服務空間獎勵，確認地方審查與增加條件。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "依第285、286條，增加量為 ΔFA₁＋ΔFA₂；前者是有效面積乘鼓勵係數，住宅區以200%×2/5＝0.8為例。若承前題以1,150 m²作為特定假設下的有效面積，ΔFA₁＝920 m²；若公共服務兩層共400 m²另經核定可全額作ΔFA₂，條件式合計1,320 m²。題幹未定前題假設、適用的都市計畫或服務空間可認計值，不能說此算例就是必然上限。官方一律給分。",
+    "optionExplanations": [
+      "在示範有效面積下，相當於另認200 m²，題目未交代此核定數",
+      "在示範有效面積下，相當於另認300 m²，不能無條件忽略二層",
+      "在明示兩項額外假設下是計算示例，不能當無條件上限",
+      "不是 920 加題示兩層合計400 的結果，尚需另有核定條件"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 1,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜104年建築設計施工編第285、286及290條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20141126&lser=001#285"
+      }
+    ]
   },
   {
     "id": "104-law-07",
@@ -42009,7 +42396,7 @@
     "id": "104-law-32",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則規定,某位於商業區地上 18 層地下 4 層,樓高 81 m 之辦公大樓,其法定建蔽率為 50%,法定容積率為200%,下列何者錯誤?",
     "options": [
       "總樓地板面積與留設空地之比不得大於30%",
@@ -42037,7 +42424,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第32題答A或B或AB者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -42048,13 +42435,40 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 32 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "高層建築留設空地、退縮、開挖及出入口",
+    "explanationSummary": "空地比為30倍不是30%；81公尺處按 √81／2 退縮4.5公尺。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期第228條商業區樓地板面積除以留設空地上限為30，並非30%。超過50 m的部分按第229條依各該高度平方根除2；最高點81 m得4.5 m，不是4 m。第230條代入建蔽率0.50可得地下各層面積上限0.75A，另有預審例外。第232條出入口緩衝空間至少6×12 m。官方接受A、B或兩者。",
+    "optionExplanations": [
+      "30是面積比的倍數，不是30%",
+      "81公尺高度處計為√81／2＝4.5公尺，並非全高度固定4",
+      "依第230條一般公式(1＋0.5)／2＝0.75，特殊需求另審",
+      "寬至少6公尺、長至少12公尺符合規定；若有頂蓋另查淨高"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 4,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜104年高層建築第227至232條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20141126&lser=001#228"
+      }
+    ]
   },
   {
     "id": "104-law-33",
@@ -44943,7 +45357,7 @@
     "id": "104-law-72",
     "year": 104,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "有關無障礙坡道之敘述,下列何者錯誤?",
     "options": [
       "無障礙坡道高低差大於20 cm 以上者,其坡道之坡度不得大於1/12",
@@ -44971,7 +45385,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第72題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 104 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 104 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/104-law/page-7.webp",
     "imageIsFullPage": true,
     "sourcePage": 7,
@@ -44982,13 +45396,44 @@
     "originalQuestionLabel": "104 年營建法規與實務｜測驗第 72 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 7,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "坡道坡度、扶手、護欄及防護緣",
+    "explanationSummary": "分清高於鄰地75公分的防墜護欄、超過20公分高低差的邊緣防護。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期第206.2.3點的一般坡度上限1:12，短高差另有例外。第206.4.2點要求達鄰地高差75公分時，未臨牆側護欄至少110公分，十層以上至少120公分。第206.4.1點的5公分防護緣或合規低位防護桿處理輪子滑出，不由一般護欄自動取代。官方接受B、D或兩者。",
+    "optionExplanations": [
+      "超過短高差例外範圍時依1:12一般上限",
+      "未敘明鄰地高差條件，亦漏十層以上的120公分門檻",
+      "高低差逾20公分時兩側設扶手，單道75、雙道65及85公分符合考期規範",
+      "護欄與輪椅防護緣保護目的不同，不能一概省去邊緣防護"
+    ],
+    "explanationSources": [
+      {
+        "title": "104年營建法規與實務原題",
+        "url": "assets/104-law/questions.pdf",
+        "page": 7,
+        "version": "民國104年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/104-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜104年無障礙規範第206.2–5點",
+        "url": "https://www.nlma.gov.tw/uploads/files/6b8ae9391a6cd16812104ea94bc59599.pdf#page=16"
+      },
+      {
+        "title": "全國法規資料庫｜104年建築設計施工編第167條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070115&lnndate=20141126&lser=001#167"
+      }
+    ]
   },
   {
     "id": "104-law-73",
@@ -59482,7 +59927,7 @@
     "id": "107-law-31",
     "year": 107,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "都市更新條例",
     "question": "位於依都市更新條例第 6 條規定劃定之更新地區且採重建方式辦理之更新單元,實施者於擬訂都市更新事業計畫及權利變換計畫經主管機關核定前,其應辦理之行政程序項目,下列何者正確?",
     "options": [
       "公聽會、公開展覽、審議、審議核復",
@@ -59502,7 +59947,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 107 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 107 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/107-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -59513,13 +59958,44 @@
     "originalQuestionLabel": "107 年營建法規與實務｜測驗第 31 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "核定前的公聽會、公開展覽、審議與聽證",
+    "explanationSummary": "公聽會供蒐集意見，公開聽證是核定前另一種正當程序，不互相取代。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "依107年考期舊條例第19、29條，事業計畫與權利變換涉及公開展覽、公聽會及審議；司法院釋字709號指出僅有公聽會等程序不足以替代公開聽證與核定理由。107年官方案例已有核定前聽證。題目是在辨認四個節點，不能拿審議結果核復取代聽證；現行應另查明文例外。",
+    "optionExplanations": [
+      "列審議核復未列聽證，漏掉核定前正當程序",
+      "四者各自具有功能，涵蓋題意所問行政程序",
+      "漏公開展覽，核復亦不替代公開展覽",
+      "漏公聽會，不能用核復補代"
+    ],
+    "explanationSources": [
+      {
+        "title": "107年營建法規與實務原題",
+        "url": "assets/107-law/questions.pdf",
+        "page": 4,
+        "version": "民國107年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/107-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜107年考期舊都市更新條例第19、29條",
+        "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0070008&lnndate=20100512&lser=001#19"
+      },
+      {
+        "title": "憲法法庭｜釋字第709號",
+        "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=100&id=310890&rn=-11593"
+      }
+    ]
   },
   {
     "id": "107-law-32",
@@ -64282,7 +64758,7 @@
     "id": "108-law-18",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築法",
     "question": "依建築法及其相關子法,有關免由建築師設計監造或營造業承造,及免申請建築執照等事宜,下列敘述何者錯誤?",
     "options": [
       "建築物及雜項工作物造價在一定金額以下或規模在一定標準以下者,得免由營造業承造",
@@ -64310,7 +64786,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第18題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-2.webp",
     "imageIsFullPage": true,
     "sourcePage": 2,
@@ -64321,13 +64797,44 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 18 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "免專業設計、免承造與免請照的界線",
+    "explanationSummary": "法第16條是免專業工作的授權，第25條原則仍須領照；農舍另查適用規則。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "小型建築或雜項工作物在第16條及地方標準下得免由建築師或營造業辦理，不等於免申請執照。第19條政府標準圖樣可免建築師設計與簽章。原有農舍45 m²以下平房的免照另見實施區域計畫地區建築管理辦法第7條，仍受區域、建蔽率及樓地板面積限制。官方接受 B、D 或 B與D。",
+    "optionExplanations": [
+      "符合第16條及地方自治標準者可免由營造業承建",
+      "建造執照原則不能由第16條直接免除",
+      "依法選用政府制訂標準圖樣申請時，可依第19條免建築師設計及簽章",
+      "只有明確落入第7條的適用範圍並滿足後半條件才可能免，不能推成全國所有農舍一律免照"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 2,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築法第16、19及25條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=16"
+      },
+      {
+        "title": "全國法規資料庫｜實施區域計畫地區建築管理辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070123&flno=7"
+      }
+    ]
   },
   {
     "id": "108-law-19",
@@ -67045,7 +67552,7 @@
     "id": "108-law-56",
     "year": 108,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "非都市土地使用",
     "question": "依非都市土地開發審議作業規範規定,有關非都市土地開發後基地內之透水面積,下列敘述何者正確?",
     "options": [
       "住宅社區開發後基地內之透水面積,山坡地不得小於扣除不可開發區及保育區面積後剩餘基地面積的60%,平地不得小於35%",
@@ -67127,7 +67634,7 @@
     "allAward": false,
     "excludeFromAccuracy": true,
     "explanation": "第56題答A或B或C或D或AB或AC或AD或BC或BD或CD或ABC或ABD或ACD或BCD或ABCD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 108 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 108 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/108-law/page-6.webp",
     "imageIsFullPage": true,
     "sourcePage": 6,
@@ -67138,13 +67645,48 @@
     "originalQuestionLabel": "108 年營建法規與實務｜測驗第 56 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 6,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "審議作業規範總編透水面積",
+    "explanationSummary": "總編一般山坡地基準為扣除後剩餘面積50%，平地為30%，特殊條件另列。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考期內政部彙整的作業規範總編第32點，一般山坡地透水面積以扣掉不可開發區及保育區後剩餘面積的50%為最低；平地一般30%。委員會認定無礙安全及特定地下水補注敏感區另按規定判斷，實際也須確認適用專編。考選部接受四個選項的任何非空組合，給分不等於四組比例均法定。",
+    "optionExplanations": [
+      "60%及35%並非第32點一般基準",
+      "40%及25%並非第32點一般基準，不能以設施類別自行套值",
+      "平地30%與總編相同；山坡地總編是50%，不是60%",
+      "50%及30%符合總編數值，但仍應先辨認特殊適用範圍與條件"
+    ],
+    "explanationSources": [
+      {
+        "title": "108年營建法規與實務原題",
+        "url": "assets/108-law/questions.pdf",
+        "page": 6,
+        "version": "民國108年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/108-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部｜108年法規彙編所載非都市土地開發審議作業規範總編第32點",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/%E5%AE%97%E6%95%99%E6%B3%95%E4%BB%A4%E5%BD%99%E7%B7%A8%E7%AC%AC6%E7%89%88%E5%85%A8_2.pdf#page=682"
+      },
+      {
+        "title": "國土管理署｜非都市土地開發審議作業規範",
+        "url": "https://www.nlma.gov.tw/ch/legislation/regsearch/10"
+      },
+      {
+        "title": "全國法規資料庫｜非都市土地使用管制規則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060013"
+      }
+    ]
   },
   {
     "id": "108-law-57",
@@ -94927,7 +95469,7 @@
     "id": "113-law-33",
     "year": 113,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則建築設計施工編規定,新建或增建建築物高度超過 21 公尺部分,在冬至日所造成之日照陰影,應使鄰近之住宅區或商業區基地有1 小時以上之有效日照。下列敘述何者錯誤?",
     "options": [
       "新建基地內僅配置單幢建築物,且其投影於北向面寬不超過10 公尺者,得免檢討有效日照",
@@ -94955,7 +95497,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第33題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 113 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 113 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/113-law/page-4.webp",
     "imageIsFullPage": true,
     "sourcePage": 4,
@@ -94966,13 +95508,44 @@
     "originalQuestionLabel": "113 年營建法規與實務｜測驗第 33 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "有效日照的免檢討、個別檢討與陰影範圍",
+    "explanationSummary": "第39-1條的20公尺限制屬免檢討門檻，與兩幢個別檢討條件不可混用。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第39-1條第1項的退縮6 m且北向投影合計不超過20 m是免檢討條件。第2項規定，如各幢外牆距北界有6 m以上淨距，得個別檢討；另有兩組外緣角度與淨距組合。第3項把不計建築面積但會產生陰影的部分也納入。官方給 B、D 或 B與D；給分範圍不取代上述條文。",
+    "optionExplanations": [
+      "是第1項單幢及北向投影不超過10 m的例外",
+      "若確實每幢皆具6 m淨距，按第2項有個別檢討路徑；但不是當然免檢，官方仍列此項給分",
+      "若未達12.5度且沒有6 m北界淨距等其他獨立條件，採合併，不能只憑角度排除另一款",
+      "不計入建築面積而會投影的部分仍須納入"
+    ],
+    "explanationSources": [
+      {
+        "title": "113年營建法規與實務原題",
+        "url": "assets/113-law/questions.pdf",
+        "page": 4,
+        "version": "民國113年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/113-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築設計施工編第39-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=39-1"
+      },
+      {
+        "title": "國土管理署｜建築技術規則102後修正與第39-1條函釋",
+        "url": "https://www.nlma.gov.tw/uploads/files/80fe1682918d3448f08cba49f04d01fc.pdf#page=188"
+      }
+    ]
   },
   {
     "id": "113-law-34",
@@ -100432,7 +101005,7 @@
     "id": "114-law-27",
     "year": 114,
     "subject": "營建法規與實務",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "建築技術規則",
     "question": "依建築技術規則有關基地內通路之規定,下列敘述何者錯誤?",
     "options": [
       "以基地內通路為進出道路之建築物,其總樓地板面積合計在 1000 平方公尺以上者,通路寬度為 6 公尺",
@@ -100460,7 +101033,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第27題答B或D或BD者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "僅供民國 114 年歷屆試題練習；答案依當年上傳答案表，非現行法規結論。條文、施行日及現行版本尚未核對。",
+    "regulation": "民國 114 年考題；詳解及來源區分考期與現行條文。",
     "image": "assets/114-law/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -100471,13 +101044,44 @@
     "originalQuestionLabel": "114 年營建法規與實務｜測驗第 27 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "基地內通路、私設通路與法定空地",
+    "explanationSummary": "大型案的6公尺、一般10至未滿20公尺長的3公尺，以及穿越深度15公尺是不同門檻。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "第163條第2項把一般10至未滿20 m的通路寬設3 m，服務合計樓地板面積達1,000 m²的案件則查6 m門檻。通路為連通建築線而穿越同基底建築物地面層，深度上限15 m。第163條的容積管制章與第2-1條私設通路可計入35 m範圍各有條件，不能互相取代。考選部接受 B、D 或 B與D。",
+    "optionExplanations": [
+      "以通路進出且服務的建築合計面積達門檻時查6 m",
+      "第163條本身有可計法定空地文字；若適用第2-1條私設通路則另有35 m範圍，仍保留官方給分",
+      "一般10至未滿20 m的通路查3 m，但先排除附加放寬或加寬條件",
+      "兩處相關條文的穿越深度均以15 m為上限，不是12 m"
+    ],
+    "explanationSources": [
+      {
+        "title": "114年營建法規與實務原題",
+        "url": "assets/114-law/questions.pdf",
+        "page": 3,
+        "version": "民國114年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/114-law/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "全國法規資料庫｜建築設計施工編第163條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=163"
+      },
+      {
+        "title": "全國法規資料庫｜建築設計施工編第2-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=2-1"
+      }
+    ]
   },
   {
     "id": "114-law-28",

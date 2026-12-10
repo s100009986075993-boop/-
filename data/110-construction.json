@@ -1735,7 +1735,7 @@
     "id": "110-construction-26",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "木構造設計",
     "question": "關於木質構造的特性,下列何者錯誤?",
     "options": [
       "木材無明顯之降伏點,伸縮量亦小,意謂較易發生脆性破壞",
@@ -1763,7 +1763,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "第26題答A或C或AC者均給分。答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-3.webp",
     "imageIsFullPage": true,
     "sourcePage": 3,
@@ -1774,13 +1774,44 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 26 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [],
     "nativeProvenance": {
       "method": "PDF character geometry",
       "page": 3,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "木材破壞伸長量與扣件接合韌性",
+    "explanationSummary": "正式接受 A、C 或 AC；不能把一般伸縮當成破壞伸長，或只靠低初期剛性來判斷韌性。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "考選部第 26 題更正接受 A、C 及 AC。木構造技術規範解說用的是木材「伸長量」小且破壞時吸能較少，不是把溫濕造成的「伸縮量」小當成脆裂原因。扣件接合若具適當初期剛性及降伏後持續變形吸能，才對韌性有貢獻；單純初期剛性低不能保證延性。構件變形和接合滑移都應納入整體位移。",
+    "optionExplanations": [
+      "A 題目寫伸縮量，應與規範解說的破壞伸長量區分；官方接受 A。",
+      "B 扣件接合可滑移或局部變形，並非所有接頭都是剛接。",
+      "C 初期剛性低不等於韌性高，還須有可控制的塑性變形與吸能。",
+      "D 木材變形和扣件接頭滑移都能影響構架總變形。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 3,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "內政部國土署：木構造建築物設計及施工技術規範第 1 章解說",
+        "url": "https://www.nlma.gov.tw/uploads/files/174fcfcd8177d017b18bb45ecd6a6b4e.pdf#page=1"
+      },
+      {
+        "title": "內政部建研所：木構造技術規範解說（木材特性及接合）",
+        "url": "https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxvYWQvT2xkRmlsZV9BYnJpX0dvdi9yZXNlYXJjaC8xNjY4LzE0NDc5MzAwMjcxLnBkZg%3D%3D#page=106"
+      }
+    ]
   },
   {
     "id": "110-construction-27",
@@ -4786,7 +4817,7 @@
     "id": "110-construction-70",
     "year": 110,
     "subject": "建築構造與施工",
-    "chapter": "未分類（待章節核對）",
+    "chapter": "景觀與環境施工",
     "question": "為降低交通道路建設時對自然環境及生物棲息地造成衝擊,採用下列四項規劃原則的優先順序應為何?",
     "options": [
       "迴避→最適化→最小化→補償",
@@ -4806,7 +4837,7 @@
     "allAward": false,
     "excludeFromAccuracy": false,
     "explanation": "答案依上傳的更正答案表；觀念解析尚待核對。",
-    "regulation": "民國 110 年歷屆試題；解析及涉及的施工規範、法規適用版本尚未核對，非現行工程實務指引。",
+    "regulation": "本解析為基本觀念或理想力學模型之整理，非官方解答；未引用特定法規條號，工程設計仍須依適用規範核對。",
     "image": "assets/110-construction/page-9.webp",
     "imageIsFullPage": true,
     "sourcePage": 9,
@@ -4817,7 +4848,7 @@
     "originalQuestionLabel": "110 年建築構造與施工｜測驗第 70 題",
     "textStatus": "native",
     "extractionIssues": [],
-    "explanationStatus": "pending",
+    "explanationStatus": "draft",
     "diagrams": [
       {
         "src": "assets/native-construction/110-70.webp",
@@ -4829,7 +4860,38 @@
       "method": "PDF character geometry",
       "page": 9,
       "review": "原文轉錄；公式與圖表請對照附圖"
-    }
+    },
+    "chapterDetail": "道路棲地衝擊的對策排序",
+    "explanationSummary": "本題選 C：迴避、最小化、補償、最適化。這是題目所用的生態道路四項策略，不同於公共工程生態檢核用語。",
+    "explanationBatch": "2026-12-07-130",
+    "solution": "市區道路生態綠廊道計畫整理荷蘭案例：先在選線時繞開敏感棲地；無法完全避開時，把道路造成的隔斷降到最小；對無法避免的棲地損失再就近提供相當生態功能；最後就道路兩側環境做棲地維護與最適化。公共工程生態檢核另常採「迴避、縮小、減輕、補償」，考試須讀題目採用哪組語彙，不可硬把兩種清單逐項等同。",
+    "optionExplanations": [
+      "A：優先迴避沒錯，但在降低實際阻隔前先做路旁最適化，混淆主次。",
+      "B：先縮小再迴避，會丟掉選線階段直接不穿越敏感區的機會。",
+      "C：和題目對應的案例次序一致，從源頭迴避到處理殘餘衝擊及改善沿線棲地。",
+      "D：把迴避放最後、在避免衝擊前先補償，顛倒規劃策略。"
+    ],
+    "explanationSources": [
+      {
+        "title": "110年建築構造與施工原題",
+        "url": "assets/110-construction/questions.pdf",
+        "page": 9,
+        "version": "民國110年試卷"
+      },
+      {
+        "title": "官方標準答案／更正表",
+        "url": "assets/110-construction/corrected-answers.pdf",
+        "version": "使用者上傳答案表"
+      },
+      {
+        "title": "國土管理署｜市區道路生態綠廊道整體建構計畫，荷蘭案例4-7",
+        "url": "https://myway.nlma.gov.tw/upload/sd/1503215520gqJiX.pdf#page=37"
+      },
+      {
+        "title": "林業及自然保育署｜工程生態友善執行策略與方法",
+        "url": "https://www.forest.gov.tw/0004714"
+      }
+    ]
   },
   {
     "id": "110-construction-71",
