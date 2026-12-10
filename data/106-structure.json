@@ -259,15 +259,15 @@
     },
     "manualTranscription": true,
     "memoryTip": "均布載重強度固定，水平力跟 L²／f 走。",
-    "chapterDetail": "三鉸拱反力",
-    "explanationSummary": "對稱跨中三鉸拱在均布載重強度 w 不變時，水平推力 H＝wL²/(8f)；加大跨度使 H 增大，等比放大跨度與拱高仍使 H 增大。",
+    "chapterDetail": "三鉸拱推力與幾何尺度",
+    "explanationSummary": "均佈載重強度不變時，H＝wL²/(8f)，故①③。",
     "explanationBatch": "2026-12-07",
-    "solution": "取拱頂鉸點的力矩，利用該處彎矩為零，水平力對鉸點的力臂為拱高 f。以相同荷載作用於簡支梁時的跨中彎矩 wL²/8 除以 f，即為 H。L、f 同乘 k 時，H 亦乘 k。",
+    "solution": "取對稱三鉸拱的半拱作自由體：兩端垂直反力各 wL/2，左半跨載重 wL/2 的合力在 L/4，對拱頂鉸取矩有 Hf＝(wL/2)(L/2)−(wL/2)(L/4)＝wL²/8。固定 w 與 f，跨距提高使 H 隨平方增加；固定 w 與 L，拱高提高則 H 反比下降。若 L 和 f 同乘 k，H 乘 k，並非維持不變。此處比較的是同一單位水平長度載重 w，不是固定總載重。",
     "optionExplanations": [
-      "①對，但增加 f 會減少 H，②錯。",
-      "①及③均正確，與推力公式相符。",
-      "②錯，雖③對也不是正確組合。",
-      "增加 f 降低 H；等比放大使 H 增大，兩句皆錯。"
+      "①對，但②把拱高的反比關係看反。",
+      "正確：跨度單獨增加或跨度與拱高同比放大，H 均增加。",
+      "③對，但②的增減方向錯。",
+      "②、④均與 H＝wL²/(8f) 相反。"
     ],
     "explanationSources": [
       {
@@ -280,6 +280,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/106-structure/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
       }
     ]
   },

@@ -76186,5 +76186,1115 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-500",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 500,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地地形與排水",
+    "question": "同一張地形圖的等高距是0.5 m。候選草坡甲、乙都沿最陡方向跨越相鄰兩條等高線，圖上換算兩線的水平距離分別為5 m、10 m。忽略坡面不規則，兩處坡度比較何者正確？",
+    "options": [
+      "甲約5%、乙約10%",
+      "甲約10%、乙約5%",
+      "兩處都是10%",
+      "兩處都是0.5%"
+    ],
+    "answer": 1,
+    "solution": "同一張圖有相同等高距，兩線之間的高差都為0.5 m。坡度百分比是高差除水平距離乘100，甲為0.5/5＝10%，乙為0.5/10＝5%。同等高距下線愈密，代表同樣高差在較短水平距內完成。",
+    "explanation": "同一張圖有相同等高距，兩線之間的高差都為0.5 m。坡度百分比是高差除水平距離乘100，甲為0.5/5＝10%，乙為0.5/10＝5%。同等高距下線愈密，代表同樣高差在較短水平距內完成。",
+    "optionExplanations": [
+      "坡度與等高線的水平間隔反比，選項對調。",
+      "正確：高差相同、水平距離不同，10%與5%正確。",
+      "只看同樣等高距而忽略了不同水平距離。",
+      "0.5 m為高差，不是坡度百分比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USGS Topographic Map Symbol Guide：Contours and slope",
+        "url": "https://www.usgs.gov/ngp-standards-and-specifications/100k-ondemand-topo-cartographic-specifications-map-symbol-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-501",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 501,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地地形與排水",
+    "question": "一段矩形露天步道的完成面擬採單一平面，以西北角標高40.000 m為基準，題設向東每走1 m下降0.020 m、向南每走1 m下降0.015 m。東南角距西北角向東4 m、向南6 m。預測東南角標高？",
+    "options": [
+      "39.830 m",
+      "39.910 m",
+      "39.920 m",
+      "40.170 m"
+    ],
+    "answer": 0,
+    "solution": "單一平面在兩個正交方向的標高變化可代數相加。向東四公尺下降0.080 m，向南六公尺下降0.090 m，比基準共低0.170 m。這是在兩軸各走指定分量後求標高，不用以斜向距離乘其中一個坡度。",
+    "explanation": "單一平面在兩個正交方向的標高變化可代數相加。向東四公尺下降0.080 m，向南六公尺下降0.090 m，比基準共低0.170 m。這是在兩軸各走指定分量後求標高，不用以斜向距離乘其中一個坡度。",
+    "optionExplanations": [
+      "正確：兩方向的下降量都計入，得39.830。",
+      "只計向南的0.090m下降。",
+      "只計向東的0.080m下降。",
+      "兩方向都下降，不能把總高差加回。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USGS Topographic Map Symbol Guide：Contours and slope",
+        "url": "https://www.usgs.gov/ngp-standards-and-specifications/100k-ondemand-topo-cartographic-specifications-map-symbol-guide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-502",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 502,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地地形與排水",
+    "question": "路緣排水串聯兩只進水口。上游到第一口的路面流量18 L/s，第一口實際捕捉11 L/s；兩口之間另有6 L/s加入路緣，無其他入／出流。第二口捕捉上來水的流量尚未試驗。進入第二口位置的接近流量是多少？",
+    "options": [
+      "6 L/s",
+      "7 L/s",
+      "13 L/s",
+      "24 L/s"
+    ],
+    "answer": 2,
+    "solution": "第一口的接近量並非全進格柵，18−11＝7 L/s通過它沿路緣往下。到第二口前再加入中段6 L/s，因此接近量為13 L/s。此值是第二口來水，不是第二口已實際收水，後者還要考慮該口攔截能力。",
+    "explanation": "第一口的接近量並非全進格柵，18−11＝7 L/s通過它沿路緣往下。到第二口前再加入中段6 L/s，因此接近量為13 L/s。此值是第二口來水，不是第二口已實際收水，後者還要考慮該口攔截能力。",
+    "optionExplanations": [
+      "只算中段新增，忽略第一口未捕捉的旁通量。",
+      "只算第一口旁通，漏掉中段入流。",
+      "正確：旁通與分段新增流量之和即接近量。",
+      "未扣第一口攔截，將已進管的流量重算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA Urban Drainage Design Manual HEC-22：Inlets and bypass",
+        "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf#page=148"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-503",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 503,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地地形與排水",
+    "question": "某景觀廣場的最低點只能向排水格柵匯水；坡上其他格柵被部分堵塞時，多出的路緣水會繼續流到這一低點。查驗只比較最低格柵在清潔時的額定流量。何項判讀合理？",
+    "options": [
+      "只看清潔格柵流量便能判斷場地無積水",
+      "格柵的排水適用性與低點、上游旁通及阻塞無關",
+      "把所有低點進水口等同坡面進水口，不必另找超量水的去路",
+      "還需檢查上游旁通、低點部分堵塞及超出能力時的安全溢流路徑"
+    ],
+    "answer": 3,
+    "solution": "坡段格柵沒捕捉到的水可沿原坡繼續往下；處於低窪的格柵若堵塞，多的水缺乏同樣的下游重力路徑，可能增加積水。可靠評估應兼顧來水流量、進水口可用狀態與格柵不足時的可控制溢流方向。",
+    "explanation": "坡段格柵沒捕捉到的水可沿原坡繼續往下；處於低窪的格柵若堵塞，多的水缺乏同樣的下游重力路徑，可能增加積水。可靠評估應兼顧來水流量、進水口可用狀態與格柵不足時的可控制溢流方向。",
+    "optionExplanations": [
+      "清潔額定值沒有涵蓋阻塞或上游旁通。",
+      "地形位置及維護狀態都可能影響。",
+      "坡上與低點的超量水去路不同，不能直接等同。",
+      "正確：同時追蹤來水、能力下降及超量水的去路。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA Urban Drainage Design Manual HEC-22：Inlets and bypass",
+        "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf#page=148"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-504",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 504,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地地形與排水",
+    "question": "某地下雨水管原按出水端自由出流作草算。暴雨時公設渠道水位卻高過管出口，管內水流可受下游控制。只就模型修正，何者較合理？",
+    "options": [
+      "保留自由出流邊界，只把管壁粗糙度加倍",
+      "加入下游水位歷時或合適水位條件，評估壅水和反向流等可能工況",
+      "高尾水只影響出水口顏色，不會影響上游",
+      "只要看平時乾季水位，就能涵蓋暴雨控制條件"
+    ],
+    "answer": 1,
+    "solution": "出口受淹時，下游水面可對出水形成背壓，改變有效水頭及上游水力坡線，情況足夠嚴重甚至可能倒流。應使用與暴雨工況匹配的尾水邊界；自由出流並非單改管粗糙度就能等效。",
+    "explanation": "出口受淹時，下游水面可對出水形成背壓，改變有效水頭及上游水力坡線，情況足夠嚴重甚至可能倒流。應使用與暴雨工況匹配的尾水邊界；自由出流並非單改管粗糙度就能等效。",
+    "optionExplanations": [
+      "管內摩擦和下游控制水位屬不同機制。",
+      "正確：用適合的下游水位邊界，才能檢查壅水及反流。",
+      "尾水是水力邊界條件，不僅與視覺有關。",
+      "乾季水位不代表暴雨時的下游高水位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. EPA Storm Water Management Model：Hydraulic routing and storage",
+        "url": "https://www.epa.gov/water-research/storm-water-management-model-swmm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-505",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 505,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地地形與排水",
+    "question": "簡化滯洪槽起初存水2 m³。接下來10分鐘，入流由0線性增至24 L/s，出流明定由同一時刻開始維持4 L/s，水量始終足夠，無入滲或溢流。10分鐘終了槽內有多少水？",
+    "options": [
+      "6.8 m³",
+      "7.2 m³",
+      "9.2 m³",
+      "14.0 m³"
+    ],
+    "answer": 0,
+    "solution": "線性變化的進流在600秒內的平均為12 L/s，故流入7200 L；同時恆定出流為4×600＝2400 L。原有2000 L，加進出流淨增4800 L，得到6800 L即6.8立方公尺。",
+    "explanation": "線性變化的進流在600秒內的平均為12 L/s，故流入7200 L；同時恆定出流為4×600＝2400 L。原有2000 L，加進出流淨增4800 L，得到6800 L即6.8立方公尺。",
+    "optionExplanations": [
+      "正確：正確納入期初水量及兩條流量歷時。",
+      "只是半三角形進流體積，未扣出流也未加期初。",
+      "把原存水加到總進流，沒有扣出流。",
+      "把最後24 L/s的數字當成整段固定進流。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. EPA Storm Water Management Model：Hydraulic routing and storage",
+        "url": "https://www.epa.gov/water-research/storm-water-management-model-swmm"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-506",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 506,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地地形與排水",
+    "question": "公園邊界的地籍線沿坡中段，雨中可見基地外的上坡草地跨入園區低處，且該段無截流或高坎。園區集水初估原先只剪取地籍線內面積。哪個修正最合理？",
+    "options": [
+      "依高程、排水分界及實際進水路徑確認外部集水區，不能只用地籍線",
+      "所有園區外的面積依法一定不會產生園內入流",
+      "只加大園區內草地逕流係數就能確定補足",
+      "任何地籍邊界皆等同地形分水線，不需查勘"
+    ],
+    "answer": 0,
+    "solution": "集水區的邊界由水是否沿坡面或構造流入指定控制點而定，不是土地權屬線。已觀察到上坡外水越界，應查坡面、分界高點與可能截流設施，依實際流向把相關外部貢獻納入，再評估接水與溢流出路。",
+    "explanation": "集水區的邊界由水是否沿坡面或構造流入指定控制點而定，不是土地權屬線。已觀察到上坡外水越界，應查坡面、分界高點與可能截流設施，依實際流向把相關外部貢獻納入，再評估接水與溢流出路。",
+    "optionExplanations": [
+      "正確：地形與連接狀況才是逕流貢獻的直接證據。",
+      "權屬區分不能阻擋實際存在的越界水流。",
+      "改單一逕流係數無法正確代表外部面積與抵達時間。",
+      "無高坎等條件下，地籍線可橫跨同一集水坡。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPA：Developing Your Stormwater Pollution Prevention Plan，上游外水與坡面流向",
+        "url": "https://www.epa.gov/sites/default/files/2015-10/documents/sw_swppp_guide.pdf#page=22"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-507",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 507,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地地形與排水",
+    "question": "景觀水池有永久水面。現查核兩條水位各自相對池底的總容積：正常永久池水位已有42 m³；允許上升到的設計高水位對應總容積70 m³。期初為正常水位，只問從正常至設計高水位間可增加的儲量。",
+    "options": [
+      "28 m³",
+      "42 m³",
+      "70 m³",
+      "112 m³"
+    ],
+    "answer": 0,
+    "solution": "兩個容積都以同一池底為基準。正常水位以下的42 m³已被永久池水占據，不能再當成空的暴雨調節容積；設計高水位以下總量扣除現有42 m³，得到額外28 m³。",
+    "explanation": "兩個容積都以同一池底為基準。正常水位以下的42 m³已被永久池水占據，不能再當成空的暴雨調節容積；設計高水位以下總量扣除現有42 m³，得到額外28 m³。",
+    "optionExplanations": [
+      "正確：高、低兩級庫容的差即本題可增加量。",
+      "42是已存在的永久水量。",
+      "70是最大總容積，包含永久池水。",
+      "兩筆是包含關係，不可當分開的容量加總。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Massachusetts Stormwater Handbook（EPA）：Wet ponds and additional dry storage",
+        "url": "https://www.epa.gov/sites/default/files/2014-12/documents/mawqs-stormwater-handbook-vol2.pdf#page=51"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-508",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 508,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地地形與排水",
+    "question": "兩個開渠試算段的濕面積同為0.60 m²，坡度、糙率均相同。甲的濕周1.20 m，乙的濕周1.80 m。題設採均勻流 Manning 式，流量與水力半徑 R 的2/3次方成正比。流量比甲／乙約多少？",
+    "options": [
+      "0.76",
+      "1.00",
+      "1.31",
+      "1.50"
+    ],
+    "answer": 2,
+    "solution": "水力半徑是過水面積除以濕周，甲為0.60/1.20＝0.50 m，乙為0.60/1.80＝0.333…m。兩者面積、糙率及坡度相同，流量比是(0.50/0.333…)^(2/3)＝1.31，不能因濕面積相同就視為流量相同。",
+    "explanation": "水力半徑是過水面積除以濕周，甲為0.60/1.20＝0.50 m，乙為0.60/1.80＝0.333…m。兩者面積、糙率及坡度相同，流量比是(0.50/0.333…)^(2/3)＝1.31，不能因濕面積相同就視為流量相同。",
+    "optionExplanations": [
+      "把甲乙流量比倒置。",
+      "漏掉濕周不同造成水力半徑差異。",
+      "正確：對水力半徑比1.5取2/3次方，約1.31。",
+      "這是水力半徑比，未經Manning指數換算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA HEC-22：Manning velocity and hydraulic radius",
+        "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf#page=61"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-509",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 509,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地地形與排水",
+    "question": "雨水花園的入滲試驗在挖槽前已合格，但施工中重車曾多次輾過開挖後作為入滲面的原土；觸及表面未見落葉堵塞，景觀工序尚未鋪上改良介質。何者適合用來確認功能？",
+    "options": [
+      "施工前已合格，之後不必查",
+      "只把出水端的格柵拍照，再引用原試驗",
+      "優先查驗因重車造成的入滲面密實與可能的入滲率下降，按設計要求修復／複驗",
+      "用更多泥漿灌滿表層孔隙，可提高下滲"
+    ],
+    "answer": 2,
+    "solution": "在施工擾動前測得的原土入滲能力不一定代表開挖及輾壓後的界面。車輛壓實可減少孔隙並削弱下滲，阻力也未必出在上部介質或出口。應在仍可改善時確認實際界面並驗證。",
+    "explanation": "在施工擾動前測得的原土入滲能力不一定代表開挖及輾壓後的界面。車輛壓實可減少孔隙並削弱下滲，阻力也未必出在上部介質或出口。應在仍可改善時確認實際界面並驗證。",
+    "optionExplanations": [
+      "忽略施工改變土壤結構。",
+      "格柵狀況不等於入滲面功能。",
+      "正確：追蹤施工變因，並在封閉前完成必要的修復和複驗。",
+      "填塞空隙會惡化而非一般性地改善入滲。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPA Bioretention Design Handbook：Protecting the subgrade and plant selection",
+        "url": "https://www.epa.gov/system/files/documents/2023-11/bioretentiondesignhandbook_plainnov2023.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-510",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 510,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地地形與排水",
+    "question": "水流在兩個很寬且直的草溝試算段皆視為均勻流。題給平均水流剪應力 τ≈γRS，γ相同、水力半徑均近似0.15 m。甲水面坡度0.010，乙0.025。若護面在相同條件下可承受的剪應力上限相同，只比較剪應力，乙是甲幾倍？",
+    "options": [
+      "0.4倍",
+      "1.0倍",
+      "1.6倍",
+      "2.5倍"
+    ],
+    "answer": 3,
+    "solution": "平均邊界剪應力依題定簡式與水力半徑、坡度成正比。兩段的水重度及水力半徑都相同，只剩坡度比0.025/0.010＝2.5。這是比較均勻流的平均施力，實務還需另看彎曲、局部沖刷與襯材可容許值。",
+    "explanation": "平均邊界剪應力依題定簡式與水力半徑、坡度成正比。兩段的水重度及水力半徑都相同，只剩坡度比0.025/0.010＝2.5。這是比較均勻流的平均施力，實務還需另看彎曲、局部沖刷與襯材可容許值。",
+    "optionExplanations": [
+      "0.4把甲乙順序倒置。",
+      "半徑相同不表示坡度相同。",
+      "使用流速的平方根近似並不是這裡的剪應力比。",
+      "正確：同水深近似下直接依坡度比得到2.5。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA Hydraulic Design Series 4：Channel lining and tractive force",
+        "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/08090/hds4_608.pdf#page=106"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-511",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 511,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "基地地形與排水",
+    "question": "雨水花園同一採光面分為低窪中心與較高內側坡。水位紀錄顯示暴雨後中心會短時間淹水，坡面排乾後在乾季反而較乾。想施作存活較穩定的植栽，哪種做法合理？",
+    "options": [
+      "高低處一律選只耐乾、不能短期淹水的同品種",
+      "依淹水深度、頻率和退水狀態分區，低處採耐受短期淹水且能渡過乾期的種類",
+      "低處只種需要永久積水的水生植物，不須看排乾",
+      "以花色決定所有種植分區，水文資料不用"
+    ],
+    "answer": 1,
+    "solution": "滯留植栽面不是永久水域，也不會每處具有相同含水情形。依量測到的淹水頻率及排乾時間，為低點選可承受間歇濕淹與乾期的植物，高區則選相應較乾條件；除了水文也可檢討當地生態及維護。",
+    "explanation": "滯留植栽面不是永久水域，也不會每處具有相同含水情形。依量測到的淹水頻率及排乾時間，為低點選可承受間歇濕淹與乾期的植物，高區則選相應較乾條件；除了水文也可檢討當地生態及維護。",
+    "optionExplanations": [
+      "低部短時淹水可能讓不耐濕的植物衰弱。",
+      "正確：分層匹配水文變化，不把所有地帶當作同樣濕度。",
+      "間歇積水仍可能經歷乾季，永久水生植物未必合適。",
+      "花色不是替代排水與土壤水分適應性的判準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPA Bioretention Design Handbook：Protecting the subgrade and plant selection",
+        "url": "https://www.epa.gov/system/files/documents/2023-11/bioretentiondesignhandbook_plainnov2023.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-512",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 512,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調量測與故障判讀",
+    "question": "矩形風管截面被分成兩個等面積區，試算以各區代表的皮托管動壓4 Pa、36 Pa代表該區。Σ面積0.50 m²、空氣密度1.0 kg/m³。用 v＝√(2Δp/ρ)，先求各區風速再算總風量。約為何？",
+    "options": [
+      "1.41 m³/s",
+      "2.83 m³/s",
+      "3.16 m³/s",
+      "5.66 m³/s"
+    ],
+    "answer": 1,
+    "solution": "兩區速度約為√8＝2.828及√72＝8.485 m/s，各乘0.25 m²後相加，得2.828 m³/s。動壓到速度是非線性平方根，不能先平均4和36，再把平均動壓換成風速；那樣的估法會偏高。",
+    "explanation": "兩區速度約為√8＝2.828及√72＝8.485 m/s，各乘0.25 m²後相加，得2.828 m³/s。動壓到速度是非線性平方根，不能先平均4和36，再把平均動壓換成風速；那樣的估法會偏高。",
+    "optionExplanations": [
+      "只得正確流量的一半，未累計兩區。",
+      "正確：逐區換算速度、各乘代表面積後相加。",
+      "先平均動壓才取平方根，得到的不是平均速度。",
+      "5.66是等面積平均速度，不是流量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "TSI Application Note 106：Pitot traverse and pressure-to-velocity conversion",
+        "url": "https://tsi.com/getmedia/4f2a0494-eec5-47b5-af17-f41652fad93b/TSI-106?ext=.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-513",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 513,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調量測與故障判讀",
+    "question": "冰水機房巡檢發現一台離心泵尚有運轉命令及壓差，但下游所有閥均確定關閉，且無可用旁通；獨立流量計讀數為零。若需保護設備，哪項判斷較合理？",
+    "options": [
+      "有壓差表示流量必不為零",
+      "視為閉出口零流量工況，由維護團隊依設備要求處理並檢查最小流量保護",
+      "只要馬達仍轉，讓設備長期維持此狀態最節能",
+      "先採零流量代表水泵正常送水交付"
+    ],
+    "answer": 1,
+    "solution": "離心泵可以在接近關閉揚程時維持兩端壓差而沒有水輸送。當出口封住且無旁通，持續運轉可能使內部液體升溫及損傷。應確認實際最小流量保護、控制互鎖和原廠要求，而非只讀壓差。",
+    "explanation": "離心泵可以在接近關閉揚程時維持兩端壓差而沒有水輸送。當出口封住且無旁通，持續運轉可能使內部液體升溫及損傷。應確認實際最小流量保護、控制互鎖和原廠要求，而非只讀壓差。",
+    "optionExplanations": [
+      "離心泵在閉出口可有壓差而沒有流量。",
+      "正確：正確辨識閉出口工況與對應的維護管控。",
+      "零流量不代表已無耗能或沒有熱損傷。",
+      "已知流量為零，不能據此宣告具備設計送水能力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE Fundamentals Handbook：Centrifugal Pumps，dead-head protection",
+        "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=109"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-514",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 514,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調量測與故障判讀",
+    "question": "某空調箱在純混風段以溫度估外氣分率。回風24°C、外氣8°C、充分混合後20°C，題設比熱可視為相同、無熱交換、無冷凝，且感測器已校核。外氣占總質量流約為多少？",
+    "options": [
+      "16%",
+      "20%",
+      "25%",
+      "75%"
+    ],
+    "answer": 2,
+    "solution": "設外氣分率 x，單純混合的能量平衡為20＝8x＋24(1−x)，解得x＝(24−20)/(24−8)＝0.25。此簡式倚賴代表性的混合溫度及無額外熱源，不能把風門命令百分比當作流量百分比。",
+    "explanation": "設外氣分率 x，單純混合的能量平衡為20＝8x＋24(1−x)，解得x＝(24−20)/(24−8)＝0.25。此簡式倚賴代表性的混合溫度及無額外熱源，不能把風門命令百分比當作流量百分比。",
+    "optionExplanations": [
+      "16是兩股進風的溫差數值，不是比例。",
+      "20是混風溫度，不能直接當百分比。",
+      "正確：以回風至混風的差除回風至外氣的差。",
+      "75%是回風分率，不是外氣分率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "DOE Pacific Northwest National Laboratory：Air-side economizer and outdoor-air fraction",
+        "url": "https://www.pnnl.gov/projects/building-re-tuning/large-buildings/guides"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-515",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 515,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調量測與故障判讀",
+    "question": "閉式水暖系統更換管段後，低處盤管仍有流量，但最高支路在已排除控制閥關閉及過濾器堵塞下流量時有時無、伴隨水聲。題設未安排手動調泵，較直接的應查機制為何？",
+    "options": [
+      "依運維程序檢查高點積氣和排氣裝置，再確認充填與流量",
+      "只延長使用時數，使積氣量必然自行消失",
+      "直接據低層正常認定所有支路供熱都正常",
+      "把現場新管繼續抬高，形成更多高點，免做檢查"
+    ],
+    "answer": 0,
+    "solution": "封閉系統施工或補水可能帶入空氣，氣體容易聚集在高點，形成氣袋而使部分支路流量不穩或受阻。低層支路正常並不排除高處積氣；宜由維護人員按設備程序核對排氣及重新量測。",
+    "explanation": "封閉系統施工或補水可能帶入空氣，氣體容易聚集在高點，形成氣袋而使部分支路流量不穩或受阻。低層支路正常並不排除高處積氣；宜由維護人員按設備程序核對排氣及重新量測。",
+    "optionExplanations": [
+      "正確：排查施工後高點積氣的合理機制。",
+      "啟用時間延長不是已驗證的排氣方式。",
+      "局部正常不能替沒有正常流量的支路作證。",
+      "不經評估新增高點可能增加氣袋位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Grundfos：Air vents for removing air from hydronic systems",
+        "url": "https://www.grundfos.com/solutions/learn/research-and-insights/air-vent"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-516",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 516,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調量測與故障判讀",
+    "question": "一台更換馬達後的空調風機顯示有運轉命令，外觀確有旋轉但量測風量顯著不足。濾網、風門、轉速大小均已另行確認正常。依原廠驗證程序，何項檢查最對症？",
+    "options": [
+      "由合格維護人員安全核對旋轉方向是否與機體標示相符",
+      "只確認控制畫面有開機指令就結案",
+      "把低風量歸為所有新馬達的磨合，不需確認",
+      "以在風管上新增開口取代核對風機"
+    ],
+    "answer": 0,
+    "solution": "運轉命令與轉速大小正常，都無法證明葉輪轉向符合設計。換馬達後若轉向反了，風機仍看似轉動，卻可能無法在設計工況提供所需流量或壓力。宜先依原廠安全流程核對，而不是改風管來掩蓋問題。",
+    "explanation": "運轉命令與轉速大小正常，都無法證明葉輪轉向符合設計。換馬達後若轉向反了，風機仍看似轉動，卻可能無法在設計工況提供所需流量或壓力。宜先依原廠安全流程核對，而不是改風管來掩蓋問題。",
+    "optionExplanations": [
+      "正確：注意換馬達後的安裝變因，並按原廠流程確認。",
+      "控制命令不能取代機械旋轉方向的實際驗證。",
+      "題設沒提供磨合免查的證據。",
+      "改風管會改變系統，卻不能判別轉向有無問題。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Greenheck：Fan Rotation Verification and Troubleshooting",
+        "url": "https://content.greenheck.com/public/DAMProd/Original/10001/462888MSCF_iom.pdf#page=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-517",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 517,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調量測與故障判讀",
+    "question": "某冷卻塔製造商以冷水溫度的逼近溫差作性能比較。一天塔出口因天氣改變由30°C升到32°C，但該塔進塔空氣濕球同步由25°C升到27°C。流量未換，不問負荷、能耗或是否達保證點，只比較兩個狀態的逼近值。何者正確？",
+    "options": [
+      "由5 K增到7 K",
+      "由3 K增到5 K",
+      "兩者均為5 K，僅從這兩個量不能宣告性能變差",
+      "兩者都為2 K，因出口水只差2°C"
+    ],
+    "answer": 2,
+    "solution": "冷卻水塔的逼近值比較同一時刻塔出水與進塔空氣濕球，而非把第二日水溫減第一日濕球。兩時刻分別30−25和32−27，都是5 K。出水變暖可能只是濕球基準變高，仍需另對齊流量、負荷與設計條件才能做更完整評估。",
+    "explanation": "冷卻水塔的逼近值比較同一時刻塔出水與進塔空氣濕球，而非把第二日水溫減第一日濕球。兩時刻分別30−25和32−27，都是5 K。出水變暖可能只是濕球基準變高，仍需另對齊流量、負荷與設計條件才能做更完整評估。",
+    "optionExplanations": [
+      "以第二天出水減錯第一天濕球，混用不同狀態。",
+      "數值與當時濕球的差異不符。",
+      "正確：兩個逼近值同為5 K，但不能因此推定所有性能都相同。",
+      "2 K是出口的時段間變化，不是任何一時段的逼近。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SPX Cooling Technologies：Cooling tower operation and entering wet-bulb temperature",
+        "url": "https://spxcooling.com/wp-content/uploads/sea_M06-1332A.pdf#page=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-518",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 518,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調量測與故障判讀",
+    "question": "風管差壓計送至 BAS 控制器，製造商以4–20 mA代表0–500 Pa。監測器的電流讀值從有效的4.0 mA突變為0.0 mA，現場尚未證明真實差壓變化。何者合理？",
+    "options": [
+      "把0 mA直接解讀為真實0 Pa",
+      "把0 mA當成滿量程500 Pa",
+      "0 mA低於設定有效量程，應查訊號迴路／供電等問題，不當成有效差壓",
+      "改把風壓門檻定成負數即可避免問題"
+    ],
+    "answer": 2,
+    "solution": "4–20 mA把物理量下限設定在有電流的4 mA，所以0 mA不等於量測下限，而可能是斷線或失電等不正常狀態。應保留評估為無效訊號並查迴路，不宜用此值回饋風機控制或得出實際差壓結論。",
+    "explanation": "4–20 mA把物理量下限設定在有電流的4 mA，所以0 mA不等於量測下限，而可能是斷線或失電等不正常狀態。應保留評估為無效訊號並查迴路，不宜用此值回饋風機控制或得出實際差壓結論。",
+    "optionExplanations": [
+      "真實零差壓應是本題量程的4 mA。",
+      "量程上限應對20 mA。",
+      "正確：區分有效零值與訊號中斷的零電流。",
+      "改控制門檻會掩蓋資料故障，而非恢復量測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NI：Advantages of the 4–20 mA range and live zero",
+        "url": "https://knowledge.ni.com/KnowledgeArticleDetails?id=kA00Z000000P8ZUSA0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-519",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 519,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調量測與故障判讀",
+    "question": "隔離樓宇冷凍水路的板式換熱器，兩側流量和入口溫度已確認與初驗相同，儀表亦已校核。現同一次試驗測得一側壓降顯著升高，且總交換熱量降低。哪個故障方向最能同時解釋兩項變化？",
+    "options": [
+      "檢查板道積垢或局部阻塞等同時影響阻力及換熱的情況",
+      "只因外氣溫不同，即可排除板道問題",
+      "壓降上升必證明換熱量增加",
+      "只須修改室內溫度設定點，不看換熱器資料"
+    ],
+    "answer": 0,
+    "solution": "流量相同時額外壓降表示換熱器內阻力增加，熱交換量下降則表示能傳的熱變少。沉積物既可能縮窄板道，也可能增加熱阻，能同時解釋量測；仍應依核准運維流程核對，而非直接判定每片板都積垢。",
+    "explanation": "流量相同時額外壓降表示換熱器內阻力增加，熱交換量下降則表示能傳的熱變少。沉積物既可能縮窄板道，也可能增加熱阻，能同時解釋量測；仍應依核准運維流程核對，而非直接判定每片板都積垢。",
+    "optionExplanations": [
+      "正確：共同追查流動通道及熱阻，可解釋兩項異常。",
+      "題設控制兩側入口與流量，外氣並非直接充分解釋。",
+      "壓損大不表示熱交換一定增強。",
+      "僅調設定值無法查明相同入口條件下設備劣化。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alfa Laval：Troubleshooting for plate heat exchangers",
+        "url": "https://www.alfalaval.com/service-and-support/product-services/plate-heat-exchanger-services/troubleshooting-for-plate-heat-exchangers/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-520",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 520,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調量測與故障判讀",
+    "question": "兩台相同泵並聯，各泵揚程 H＝32−2q²。系統需求 H＝8＋Q²，q為單台流量、Q為系統總流量，皆以L/s計，H為m。假設兩台在同一揚程均分流量，不考慮逆流。兩台都啟動時的新工作點總流量？",
+    "options": [
+      "2.83 L/s",
+      "4.00 L/s",
+      "5.66 L/s",
+      "8.00 L/s"
+    ],
+    "answer": 1,
+    "solution": "並聯時每台分擔 q＝Q/2，故組合曲線為H＝32−2(Q/2)²＝32−0.5Q²。與系統8＋Q²相交，得到1.5Q²＝24，正根Q＝4.00 L/s。單台工作點不能直接乘二，因系統揚程隨總流量提高。",
+    "explanation": "並聯時每台分擔 q＝Q/2，故組合曲線為H＝32−2(Q/2)²＝32−0.5Q²。與系統8＋Q²相交，得到1.5Q²＝24，正根Q＝4.00 L/s。單台工作點不能直接乘二，因系統揚程隨總流量提高。",
+    "optionExplanations": [
+      "2.83是以一台泵曲線與同一系統曲線相交。",
+      "正確：先在同揚程加流量，再找與系統的交點。",
+      "把單台原工作點直接乘二，忽略新的系統揚程。",
+      "把已求得的總流量重複加倍，與系統曲線不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Grundfos：Pump curves，parallel pumps and system characteristics",
+        "url": "https://www.grundfos.com/uk/learn/research-and-insights/pump-curves"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-521",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 521,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調量測與故障判讀",
+    "question": "閉式熱水暖房同一樓層的冷態壓力正常，但每逢水溫上升，系統壓力變動特別大；安全洩壓設備最近有動作紀錄，並已排除明顯感測故障。運維首先應針對哪一個功能查驗？",
+    "options": [
+      "黏上更大的壓力刻度，不查系統元件",
+      "只開大循環泵速度，認定熱膨脹可忽略",
+      "評估是否為膨脹槽被隔離、槽內氣側條件異常或有效容積不足，並查安全裝置狀態",
+      "持續旁路掉安全洩壓設備以維持運轉"
+    ],
+    "answer": 2,
+    "solution": "閉式水路受熱後水體膨脹，需要相通的膨脹容積來吸收增量。冷態看似正常但熱態壓力過度上升，可查膨脹槽的連通、氣側及容量；已有安全閥動作，應由合格維護人員處理而不應停用保護。",
+    "explanation": "閉式水路受熱後水體膨脹，需要相通的膨脹容積來吸收增量。冷態看似正常但熱態壓力過度上升，可查膨脹槽的連通、氣側及容量；已有安全閥動作，應由合格維護人員處理而不應停用保護。",
+    "optionExplanations": [
+      "改顯示刻度既不容納熱膨脹也不減少實際壓力。",
+      "循環泵不負責提供熱膨脹容積。",
+      "正確：先檢查熱膨脹的主要緩衝元件與保護狀況。",
+      "安全洩壓不應以日常控制不良作為停用理由。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Caleffi Idronics 10：Closed-loop hydronic expansion tanks",
+        "url": "https://www.caleffi.com/sites/default/files/media/external-file/Idronics_10_NA_Hydronics%20for%20wood-fired%20heat%20sources.pdf#page=47"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-522",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 522,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調量測與故障判讀",
+    "question": "巡檢用紅外溫槍量裸露亮銅管，旁邊有高溫設備；讀值隨量測角度明顯改變。同一點的合適貼附式接觸感測器驗證管面狀態相對穩定。何者最合理？",
+    "options": [
+      "從較高的一次紅外讀值直接推定管內流體已達此溫度",
+      "銅管表面必為理想黑體，所以紅外量測不受周圍影響",
+      "只要距離足夠近，所有紅外線的反射誤差必消失",
+      "應查放射率、反射與視場，並用合宜基準或已確認的表面方法重測"
+    ],
+    "answer": 3,
+    "solution": "低放射率亮金屬會反射環境紅外輻射；角度變化可能讓儀器接收到不同反射比例。既然接觸量測不支持管面真的改變，宜查儀器放射率、反射及測點尺寸／視場，必要時採可追溯的比較方法。",
+    "explanation": "低放射率亮金屬會反射環境紅外輻射；角度變化可能讓儀器接收到不同反射比例。既然接觸量測不支持管面真的改變，宜查儀器放射率、反射及測點尺寸／視場，必要時採可追溯的比較方法。",
+    "optionExplanations": [
+      "紅外讀值不是管內流體的直接證據，且讀值有角度異常。",
+      "亮銅不是理想黑體，周圍熱源可影響讀值。",
+      "縮距可能改善視場覆蓋，卻不會消除材料反射。",
+      "正確：具體對準可能成因並安排重測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fluke：Infrared temperature measurement，emissivity and reflections",
+        "url": "https://www.fluke.com/en-us/learn/blog/temperature/how-to-perform-electrical-inspections-safely-with-infrared-temperature-gun"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-523",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 523,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空調量測與故障判讀",
+    "question": "某冰水二次泵控制按末端供回管壓差調速，但兩支取壓管錯接到同一供水主管上的鄰近點，感測器本身與訊號都正常。以控制畫面所見低壓差，就要立即調高速度，何者合理？",
+    "options": [
+      "先核對取壓兩端是否跨越指定的供回系統及正確位置，再量測確認壓差，不以錯誤訊號增速",
+      "兩點都在供水管，故低值一定代表末端機組缺流",
+      "只要感測器校正有效，取壓位置不用驗證",
+      "把畫面名稱從「供回差壓」改成「泵速」即可"
+    ],
+    "answer": 0,
+    "solution": "差壓感測器讀到的是實際接入的兩點壓差。錯接至同一主管的鄰點，即使表本身準確，也無法代表末端供回壓差。應糾正安裝和量測位置，並對比獨立量測，才能把訊號當作調速依據。",
+    "explanation": "差壓感測器讀到的是實際接入的兩點壓差。錯接至同一主管的鄰點，即使表本身準確，也無法代表末端供回壓差。應糾正安裝和量測位置，並對比獨立量測，才能把訊號當作調速依據。",
+    "optionExplanations": [
+      "正確：先驗證被量的物理量是不是設計控制量。",
+      "同管兩點不足以判定設備支路的供回壓差。",
+      "校正只確認儀表如何讀取，不替代取點的正確性。",
+      "改標籤不能改變真實測點或控制風險。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-21569：Chilled-water differential pressure controls",
+        "url": "https://buildingretuning.pnnl.gov/documents/pnnl_21569.pdf#page=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-496",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 496,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "靜力平衡與量測",
+    "question": "一段鋼構連通橋以兩台同步千斤頂量測支承反力。油壓讀數各為 280、220 kN，但測試前同壓力校驗發現兩台均固定多顯示 10 kN。支點距 6 m，左端是 280 kN 的量測位置；扣除偏差後，橋重合力距左支點何處？",
+    "options": [
+      "2.52 m",
+      "2.63 m",
+      "2.64 m",
+      "3.38 m"
+    ],
+    "answer": 1,
+    "solution": "兩台分別扣掉 10 kN，真實反力左 270、右 210 kN，合計 480 kN。對左支點取矩，480x＝210×6，x＝2.625 m，四捨五入為 2.63 m。不能因兩台都有同一偏差就相消：求位置時分子是右支點反力，分母是兩台反力總和，兩者偏差不同。",
+    "explanation": "兩台分別扣掉 10 kN，真實反力左 270、右 210 kN，合計 480 kN。對左支點取矩，480x＝210×6，x＝2.625 m，四捨五入為 2.63 m。不能因兩台都有同一偏差就相消：求位置時分子是右支點反力，分母是兩台反力總和，兩者偏差不同。",
+    "optionExplanations": [
+      "把右端修正成 210 kN，但總重仍錯用 500 kN。",
+      "正確：右反力乘 6 再除修正後總重，得到 2.625 m。",
+      "把等量儀器偏差當作在商數中抵銷，並無此關係。",
+      "以左側反力取矩會得到距右支點，而非距左支點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW｜靜力平衡與力矩",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/2c646c234bc710b8f78d207d83e747b7_MIT8_01F16_chapter18.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-497",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 497,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "靜力平衡與量測",
+    "question": "樓梯鋼梁底的橡膠墊原圖配置兩片，荷載檢核時其中一片因高程差尚未接觸。若題設另一端為鉸支承，且右端兩片墊在同一軸向位置、只受垂直壓力，在橫向對稱條件下，兩片墊換成只一片接觸的主要影響是什麼？",
+    "options": [
+      "右端總反力消失",
+      "左端豎向反力增為兩倍",
+      "右端已接觸片分擔原先右端全部反力",
+      "左右支點反力一律重新平分全荷載"
+    ],
+    "answer": 2,
+    "solution": "在所討論的縱向平面，右支承的水平位置沒變且仍有效，兩端平衡解出的總反力不須因墊片數改變。在題設排除橫向效應的條件下，右端原靠兩片分擔的豎向反力全經已接觸片傳下；尚未接觸的那片不能分攤壓力。細部仍需另驗墊片承壓與局部變形。",
+    "explanation": "在所討論的縱向平面，右支承的水平位置沒變且仍有效，兩端平衡解出的總反力不須因墊片數改變。在題設排除橫向效應的條件下，右端原靠兩片分擔的豎向反力全經已接觸片傳下；尚未接觸的那片不能分攤壓力。細部仍需另驗墊片承壓與局部變形。",
+    "optionExplanations": [
+      "仍有一片有效接觸，故右側反力並未消失。",
+      "縱向反力由荷載力矩臂決定，不能把片數比套給左端。",
+      "正確：右端同一位置的合反力不變，傳力面積及分擔改變。",
+      "除非外載合力落跨中，平衡不要求左右支點各半。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW｜靜力平衡與力矩",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/2c646c234bc710b8f78d207d83e747b7_MIT8_01F16_chapter18.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-498",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 498,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料力學與監測",
+    "question": "鋼構觀景平台監測使用 600 mm 的外露鋼位移標距。跨距巡測時無使用載重，也可自由伸縮；早晚鋼件本身溫差為 25°C，線膨脹係數 12×10⁻⁶/°C。若讀到延長 0.18 mm，如何解讀最合理？",
+    "options": [
+      "可完全由自由熱伸長解釋，不能單據此判定受拉增載",
+      "已產生 0.18% 塑性伸長",
+      "應依 EαΔT 計新增拉應力，即使兩端能自由伸縮",
+      "溫度只影響強度，應把全部伸長當活載反應"
+    ],
+    "answer": 0,
+    "solution": "自由熱伸長等於 αLΔT＝12×10⁻⁶×600×25＝0.18 mm，正好相符。在題設的無外力、可自由變形情況，長度變化不等於材料受力；只有被限制的熱伸長才可能產生額外熱應力。量測解讀應先把溫度效應與荷載效應分開。",
+    "explanation": "自由熱伸長等於 αLΔT＝12×10⁻⁶×600×25＝0.18 mm，正好相符。在題設的無外力、可自由變形情況，長度變化不等於材料受力；只有被限制的熱伸長才可能產生額外熱應力。量測解讀應先把溫度效應與荷載效應分開。",
+    "optionExplanations": [
+      "正確：量測值與模型的自由熱伸長相等，沒有增載的獨立證據。",
+      "0.18 mm 是位移；除以 600 mm 得 0.03%，且此處是熱應變。",
+      "EαΔT 是完全限制時熱應力的量值，不適用本題的自由伸縮。",
+      "材料即使無載重也可隨溫度變動長度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW｜Mechanics & Materials I",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-499",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 499,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "材料力學與監測",
+    "question": "一條線彈性吊桿上黏兩枚沿桿軸的應變計，位於同一截面的相對兩側、與形心等距。做相同溫度的加載試驗，兩邊的機械應變增量為 +320 與 +80 με。若平截面成立，哪組解讀正確？",
+    "options": [
+      "中心 +120 με，彎曲貢獻兩側同為 +200 με",
+      "中心 +240 με，彎曲貢獻兩側為 ±80 με",
+      "中心 +400 με，彎曲貢獻兩側為 ±240 με",
+      "中心 +200 με，彎曲貢獻兩側為 ±120 με"
+    ],
+    "answer": 3,
+    "solution": "等距兩點的軸彎疊加，可寫成 ε₊＝ε₀＋εb、ε₋＝ε₀−εb。相加取平均得中心軸向應變 200 με；相減除以二得彎曲分量 120 με，因此兩側各是 +120、−120 με。在一定溫度下這兩支測點可分辨附加彎曲，不應只拿應變較大的一側直接推軸力。",
+    "explanation": "等距兩點的軸彎疊加，可寫成 ε₊＝ε₀＋εb、ε₋＝ε₀−εb。相加取平均得中心軸向應變 200 με；相減除以二得彎曲分量 120 με，因此兩側各是 +120、−120 με。在一定溫度下這兩支測點可分辨附加彎曲，不應只拿應變較大的一側直接推軸力。",
+    "optionExplanations": [
+      "120 是兩側彎曲分量的大小，不是中心平均。",
+      "240 是兩讀數的差，且此組回算不能得到原測值。",
+      "總和與差都須除以二；另兩側彎曲分量正負相反。",
+      "正確：平均 200、半差 120；回算為 320、80 με。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW｜Mechanics & Materials I",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-500",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 500,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "支承與變位相容",
+    "question": "一片單向折板簡化成等 EI 的簡支梁，原右支點因安裝標高需下調 6 mm，左支點不動，水平熱變形可自由。比較同一重力荷載時，求下調造成的附加梁截面曲率，何者正確？",
+    "options": [
+      "全跨增加相同的正曲率",
+      "單純支點下調貢獻斜直線的位移，不增加梁的曲率",
+      "梁中點位移絕對不變，因鉸會釋放彎矩",
+      "最大荷載彎矩改為固定端負矩"
+    ],
+    "answer": 1,
+    "solution": "在線彈性小位移的簡支模型中，兩端沒有彎矩拘束。以疊加看支點下調，支點差可由位移線 −6x/L mm 實現；它有均勻轉角但二階導數為零，所以不額外引起曲率與彎矩。總位移仍等於原荷載造成的撓曲再疊加這條傾斜線，跨中座標因而改變。",
+    "explanation": "在線彈性小位移的簡支模型中，兩端沒有彎矩拘束。以疊加看支點下調，支點差可由位移線 −6x/L mm 實現；它有均勻轉角但二階導數為零，所以不額外引起曲率與彎矩。總位移仍等於原荷載造成的撓曲再疊加這條傾斜線，跨中座標因而改變。",
+    "optionExplanations": [
+      "坡度恆定代表曲率為零，不等於有常數正曲率。",
+      "正確：斜線可符合兩端位移相容而不必彎曲。",
+      "跨中仍疊加約 3 mm 下移，僅以兩支點連線為基準的曲線形狀不變。",
+      "題設支承未改成固端，不會憑空產生固定端彎矩。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW｜Mechanics & Materials I",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-501",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 501,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "支承與變位相容",
+    "question": "兩個平行承重托架共托一剛性試件。短托架受壓彈簧勁度 20 kN/mm，另一支 40 kN/mm 的托架頂起初低 2 mm，試件由外部導向保持水平、不分擔垂直力。施加 100 kN，下沉量及第二托架反力為何？",
+    "options": [
+      "1.67 mm、66.7 kN",
+      "2.00 mm、0 kN",
+      "3.00 mm、40 kN",
+      "5.00 mm、120 kN"
+    ],
+    "answer": 2,
+    "solution": "初始只第一支受壓，先下沉 2 mm 且荷重達 40 kN 時第二支才接觸。之後剩餘 60 kN 由 60 kN/mm 的合勁度分擔，所以再下沉 1 mm；總下沉 3 mm，第二支只壓縮 1 mm，承擔 40 kN，第一支承擔 60 kN。這是單向接觸，不能在跨越間隙前先算兩支共同作用。",
+    "explanation": "初始只第一支受壓，先下沉 2 mm 且荷重達 40 kN 時第二支才接觸。之後剩餘 60 kN 由 60 kN/mm 的合勁度分擔，所以再下沉 1 mm；總下沉 3 mm，第二支只壓縮 1 mm，承擔 40 kN，第一支承擔 60 kN。這是單向接觸，不能在跨越間隙前先算兩支共同作用。",
+    "optionExplanations": [
+      "把起始有間隙的第二支當作從一開始就接觸。",
+      "此時只平衡 40 kN，還不能承受 100 kN。",
+      "正確：兩支反力 60 與 40 kN，合力 100 kN，且第二支確已接觸。",
+      "把第一支單獨受力的位移又配上第二支反力，總力超過題設。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-10",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MIT OCW｜Mechanics & Materials I",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]

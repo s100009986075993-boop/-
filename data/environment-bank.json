@@ -16455,12 +16455,12 @@
     },
     "memoryTip": "給U直接乘面積溫差；給k才先組熱阻。",
     "explanationBatch": "2026-11-02-08",
-    "solution": "穩態熱傳透量Q＝UAΔT，已給U＝1.3kcal/(m²·h·°C)、A＝100m²、溫差33－26＝7°C，所以Q＝1.3×100×7＝910kcal/h，選 A。牆厚已反映在U值中，不能再除一次0.15m；若題目給的是導熱率k而非熱傳透率U，才須另將厚度與各表面熱阻等納入。",
+    "solution": "把室外到室內設為正方向。在穩態、忽略其餘熱源時，熱流率 Q̇ = UA(T外 − T內) = 910 kcal/h，方向向內。U 已給定，所以 15 cm 不再另代；若給的是材料熱傳導係數 k，才要用 L/k 算該層熱阻，再與其他熱阻合併求 U。用單位驗算：(kcal/(m²·h·°C)) × m² × °C = kcal/h。如果只持續 1 h，該小時傳入的熱量是 910 kcal；不可混淆能量與功率。",
     "optionExplanations": [
-      "A 910為UAΔT計算結果。",
-      "B 1170不符7°C溫差。",
-      "C 1320不符題定U與面積。",
-      "D 1530亦非穩態式結果。"
+      "正確；給定 U、面積及 7°C 溫差即得 910 kcal/h。",
+      "1170 kcal/h 等於用 9°C 代入，但題示溫差為 7°C。",
+      "1320 kcal/h 對應約 10.15°C；題意未提供這個有效溫差。",
+      "1530 kcal/h 對應約 11.77°C；不能額外另加未給的熱源或溫差。"
     ],
     "explanationSources": [
       {
@@ -16473,8 +16473,14 @@
         "title": "官方標準答案／更正表",
         "url": "assets/103-environment/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook｜Heat, Air, and Moisture Control in Building Assemblies—Fundamentals",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_Ch25/f25_Ch25_si.aspx"
       }
-    ]
+    ],
+    "chapterDetail": "外牆穩態熱流與量綱",
+    "explanationSummary": "U 已包含牆體傳熱阻力；直接用 1.3 × 100 × (33 − 26) = 910 kcal/h。"
   },
   {
     "id": "103-environment-02",
@@ -17200,12 +17206,12 @@
     },
     "memoryTip": "點照度三件事：朝這裡多強、離多遠、斜多少。",
     "explanationBatch": "2026-11-02-08",
-    "solution": "點光源直射照度可用E＝Iθ cosθ/r²求得，需該方向光度Iθ、到受光點距離r，以及入射方向對受光面法線的夾角θ。光源的發散度並非此式獨立必要輸入，因此選 D。此為近似點光源且不另計反射光的情況，面光源、遮蔽與近場條件不能直接不加修正套用。",
+    "solution": "逐點算直射照度時，先看光源往該點的光度 I（cd），再以 r² 折減，最後乘上表面投影的 cosθ；θ 從水平受光面的法線（垂直線）量起，不是與桌面的角度。若只知垂直高度 h，就有 r = h/cosθ，因此可改寫成 E = I(θ)cos³θ/h²；不要把斜距公式的 r 直接換成 h。「發散度」可影響配光、因而改變該方向的 I，但既有方向光度，就不是獨立代入量。",
     "optionExplanations": [
-      "A 需知道照向該點的光度。",
-      "B 距離平方決定衰減。",
-      "C 入射角決定受光面的投影因子。",
-      "D 發散度非此點光源計算式的獨立必要量。"
+      "需要；同一燈具向不同方向的光度可能不同。",
+      "需要；入式的是光源至受光點的斜距 r，不是水平距離。",
+      "需要；餘弦項取受光面法線夾角，斜入射時使照度降低。",
+      "不需要；已有該方向光度，不須把光束發散度再當成獨立乘數。"
     ],
     "explanationSources": [
       {
@@ -17218,8 +17224,14 @@
         "title": "官方標準答案／更正表",
         "url": "assets/103-environment/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "IES Lighting Library｜Cosine Law",
+        "url": "https://ies.org/definitions/cosine-law/"
       }
-    ]
+    ],
+    "chapterDetail": "點光源直射照度與角度基準",
+    "explanationSummary": "直射照度 E = I(θ)cosθ/r²，所需的是朝該點的光度、斜距及與受光面法線的夾角。"
   },
   {
     "id": "103-environment-13",
@@ -18683,12 +18695,12 @@
     },
     "memoryTip": "先數燈管不是燈具，再乘兩個係數，最後除工作面面積。",
     "explanationBatch": "2026-11-02-08",
-    "solution": "平均照度E＝總光通量×照明率×維護率／面積。8具雙管共16支，總光通量16×2100＝33600lm；面積9×6＝54m²，故E＝33600×0.57×0.75/54＝266lx，最接近270lx，選 D。題目已給照明率，不須再用高度重算一遍；40W是功率，不可當流明直接代入。",
+    "solution": "平均照度法先把燈具換為光通量：8 × 2 × 2100 = 33,600 lm。照明率 0.57 與維護率 0.75 是兩個無因次折減，工作面有效光通量為 14,364 lm；除以面積 9 × 6 = 54 m²，得 266 lx。燈管 40 W 是功率，已知 lm 時不用再乘；天花至桌面的 2.70 m 在查照明率時可有用，但題目已給照明率，不再代入點光源的平方反比。這個結果是平均值，不代表每張桌子照度一樣。",
     "optionExplanations": [
-      "A 500lx不符維護與利用係數後的結果。",
-      "B 420lx仍高於計算值。",
-      "C 350lx不是最接近值。",
-      "D 約266lx，最接近270lx。"
+      "500 lx 需工作面有效光通量約 27,000 lm，超過兩項折減後的 14,364 lm。",
+      "420 lx 對應 22,680 lm，仍不符題給的光通量與兩項折減。",
+      "350 lx 接近只乘照明率、不計維護時的約 355 lx，不是維持平均照度。",
+      "正確；14,364 ÷ 54 = 266 lx，約 270 lx。"
     ],
     "explanationSources": [
       {
@@ -18701,8 +18713,22 @@
         "title": "官方標準答案／更正表",
         "url": "assets/103-environment/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "IES Lighting Library｜Lumen (or Flux) Method",
+        "url": "https://ies.org/definitions/lumen-or-flux-method/"
+      },
+      {
+        "title": "IES Lighting Library｜Coefficient of Utilization",
+        "url": "https://ies.org/definitions/coefficient-of-utilization-cu/"
+      },
+      {
+        "title": "IES Lighting Library｜Light Loss Factor",
+        "url": "https://ies.org/definitions/light-loss-factor-llf/"
       }
-    ]
+    ],
+    "chapterDetail": "燈具光通量與維持平均照度",
+    "explanationSummary": "8 具雙管共 16 支，計入照明率及維護率後平均約 266 lx，取 270 lx。"
   },
   {
     "id": "103-environment-35",
@@ -19856,12 +19882,12 @@
     },
     "memoryTip": "換氣次數用流量除體積；循環風量與室外新風量分清楚。",
     "explanationBatch": "2026-11-02-08",
-    "solution": "換氣次數ACH＝每小時外氣流量／空間體積。房間體積20×10×3＝600m³，6000m³/h除以600m³＝10h⁻¹，即每小時10次，選 B。這是理想混合下的名義換氣率，不表示每6分鐘所有空氣都被完整換成新空氣；若6000是循環送風而非外氣，還須另外辨識真正外氣量。",
+    "solution": "ACH = Q/V 是名義換氣率。面積 200 m² 還不是空間體積；乘淨高 3 m 得 600 m³。流量已用每小時表示，所以直接相除；若改用 100 m³/min，則 (100/600) × 60 = 10 h⁻¹。流量與體積等量的名義時距約 6 分鐘，但實房混合和短路會影響各處，不能解讀為每 6 分鐘所有舊空氣都完全排出。以無持續污染源且完全混合的新風稀釋模型，6 分鐘恰為一個名義換氣時間，原有示蹤物只降至 e⁻¹ ≈ 37%，並非零；若流量是含回風的總送風，也不能全部當作外氣。",
     "optionExplanations": [
-      "A 20次會需要12000m³/h。",
-      "B 6000/600＝10次/h。",
-      "C 100次多算十倍。",
-      "D 30次不符題定流量與體積。"
+      "20 次/h 在本室需 12,000 m³/h，是題給流量的兩倍。",
+      "正確；6,000 ÷ 600 = 10 h⁻¹。",
+      "100 是流量換為 m³/min 的數字，不是每小時換氣次數；還要除以體積並換算時間。",
+      "30 對應 6,000 ÷ 200，分母若只用了樓地板面積，量綱就不是 h⁻¹。"
     ],
     "explanationSources": [
       {
@@ -19874,8 +19900,14 @@
         "title": "官方標準答案／更正表",
         "url": "assets/104-environment/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "CDC/NIOSH｜Ventilation FAQs（換氣次數定義及換算）",
+        "url": "https://www.cdc.gov/niosh/ventilation/faq/index.html"
       }
-    ]
+    ],
+    "chapterDetail": "每小時換氣次數與流量單位",
+    "explanationSummary": "先把 20 × 10 × 3 算成 600 m³，再以 6,000 m³/h 除之，得到 10 h⁻¹。"
   },
   {
     "id": "104-environment-12",
@@ -20071,15 +20103,15 @@
       "page": 2,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "平均吸音率與等效吸音面積",
-    "explanationSummary": "平均吸音率是按面積加權的無單位比值，不以 dB 表示。",
+    "chapterDetail": "吸音係數、等效吸音面積與殘響",
+    "explanationSummary": "平均吸音率 = 總等效吸音面積 ÷ 總內表面積，無單位，並非 dB。",
     "explanationBatch": "2026-12-07-33",
-    "solution": "若第 i 種表面的面積為 Sᵢ、吸音率為 αᵢ，總等效吸音面積 A＝ΣαᵢSᵢ，平均吸音率＝A/ΣSᵢ。同一房間若容積及表面積維持不變，平均吸音率提高使 A 增加，依 Sabine 式 T₆₀≈0.161V/A，餘響時間縮短。",
+    "solution": "在同一頻帶，先以 A = Σ(Sᵢαᵢ) 算等效吸音面積（m² sabin），再算 ᾱ = A/ΣSᵢ。例：80 m² 的表面 α = 0.10，加 20 m² 的表面 α = 0.80，總等效吸音面積是 8 + 16 = 24 m² sabin，平均係數是 0.24 而非兩數算術平均 0.45。固定室容積與總表面積時，Sabine 近似 T₆₀ ≈ 0.161V/A，吸音提高則殘響縮短；dB 可用於描述衰減幅度，不是吸音係數單位。",
     "optionExplanations": [
-      "同一空間的平均吸音率提高，總吸音量變大，餘響通常縮短。",
-      "分貝用於聲級或聲級差；吸音率是吸收能量比例，沒有單位。",
-      "總等效吸音面積除以總表面積，就是面積加權的平均吸音率。",
-      "各表面面積先乘各自吸音率，再加總得到等效吸音面積。"
+      "正確；在固定同一室及頻帶、Sabine 近似適用時，A 增大會使 T₆₀ 下降。",
+      "錯誤，本題應選；吸音率是比例，不是對數表示的 dB。",
+      "正確；這正是表面積加權的定義，分母不是房間容積。",
+      "正確；先各自乘面積再加總，得到等效吸音面積。"
     ],
     "explanationSources": [
       {
@@ -20096,6 +20128,10 @@
       {
         "title": "蒙大拿州立大學聲學課程：總吸音量及 Sabine 式",
         "url": "https://wwwazure.montana.edu/rmaher/eele217_fl19/lectures/lecture_12a.html"
+      },
+      {
+        "title": "MIT OpenCourseWare｜Room Acoustics & Reverberation（Sabine 模型）",
+        "url": "https://live.ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/d315c75efb01cb76ca897958570bab87_MIT21M_380F16_ses18_note.pdf#page=4"
       }
     ]
   },
@@ -21351,15 +21387,15 @@
       "page": 4,
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
-    "chapterDetail": "光通量法計算燈具數",
-    "explanationSummary": "每盞有兩支燈管，扣除照明率與維護率後，每盞有效光通量為 1,400 lm，因此至少要 10 盞。",
+    "chapterDetail": "平均照度法反推燈具數",
+    "explanationSummary": "70 m² 要維持 200 lx，需工作面光通量 14,000 lm；每盞有效 1,400 lm，所以至少 10 盞。",
     "explanationBatch": "2026-12-07-33",
-    "solution": "以光通量法 N＝EA/(F×U×M)。工作面面積 A＝7×10＝70 m²，平均照度 E＝200 lx，因此須 14,000 lm 有效光通量。每盞毛光通量 F＝2×2,000＝4,000 lm，乘照明率 U＝0.50、維護率 M＝0.70，剩 1,400 lm；14,000÷1,400＝10 盞。題目已給照明率，無須再用高度另做扣減。",
+    "solution": "每盞兩支，各 2,000 lm，燈具額定總光通量 4,000 lm；乘維護率 0.70 及照明率 0.50，對工作面有效為 1,400 lm/盞。需求為 200 lx × 70 m² = 14,000 lm，故 N ≥ 10，恰好整除；若反推出 10.01，才應向上取 11。已知照明率就不另用 3 m 套點光源定律。此題是平均照度法，若設計要求逐點最低照度或均勻度，仍要另驗。",
     "optionExplanations": [
-      "10 盞剛好達到 200 lx，是最少盞數。",
-      "12 盞約為 240 lx，並非最少。",
-      "20 是最低需要的燈管數，每盞含兩支，不能答成 20 盞。",
-      "22 盞約為 440 lx，超過題目門檻且非最少。"
+      "正確；10 × 1,400 ÷ 70 = 200 lx，剛好達標。",
+      "12 盞約為 240 lx，雖達標但不是題問最少數。",
+      "20 盞約 400 lx；若忽略一盞有兩支、按單管推算，會把盞數誤加倍。",
+      "22 盞約 440 lx，並無題設條件要求另加到這個數量。"
     ],
     "explanationSources": [
       {
@@ -21376,6 +21412,18 @@
       {
         "title": "美國能源部：Advanced Lighting Guidelines・光通量法",
         "url": "https://digital.library.unt.edu/ark:/67531/metadc1275327/m2/1/high_res_d/10114968.pdf#page=28"
+      },
+      {
+        "title": "IES Lighting Library｜Lumen (or Flux) Method",
+        "url": "https://ies.org/definitions/lumen-or-flux-method/"
+      },
+      {
+        "title": "IES Lighting Library｜Coefficient of Utilization",
+        "url": "https://ies.org/definitions/coefficient-of-utilization-cu/"
+      },
+      {
+        "title": "IES Lighting Library｜Light Loss Factor",
+        "url": "https://ies.org/definitions/light-loss-factor-llf/"
       }
     ]
   },
@@ -21995,12 +22043,12 @@
     },
     "memoryTip": "平均U要按面積加權，窗通常已包含在外牆總面積內。",
     "explanationBatch": "2026-11-02-09",
-    "solution": "總外牆面積12m²包含窗2.4m²，實牆面積為9.6m²。面積加權平均U＝(1.3×9.6＋2.4×2.4)/12＝1.52W/(m²·K)，選 C。不可把實牆仍算12m²再加窗，也不能將兩種U直接取算術平均；這是忽略框材與接縫熱橋的簡化，真實整體性能仍需完整構造資料。",
+    "solution": "牆與窗是並聯的熱流路徑，在相同室內外溫差下，熱流率可相加：Q̇ = (1.3 × 9.6 + 2.4 × 2.4)ΔT = 18.24ΔT W。再以整幅立面 12 m² 還原為 U平均 = 18.24/12 = 1.52 W/(m²·K)。窗只佔 20%，所以答案應靠近實牆的 1.3。這不是牆體各材料依厚度相疊的串聯熱阻，也不包含日射得熱或未提供的接縫熱橋。",
     "optionExplanations": [
-      "A 1.72不符題定面積權重。",
-      "B 1.78非加權計算結果。",
-      "C 1.52符合80%實牆與20%窗。",
-      "D 1.62不符兩區面積比例。"
+      "1.72 高於 80% 實牆、20% 窗戶的面積加權；窗並無這麼大的權重。",
+      "1.78 同樣過高，不能把窗、牆視為接近等面積。",
+      "正確；0.80 × 1.3 + 0.20 × 2.4 = 1.52。",
+      "1.62 仍高於題示 20% 窗面積的結果；使用總面積時要先從牆面積扣窗洞。"
     ],
     "explanationSources": [
       {
@@ -22013,8 +22061,18 @@
         "title": "官方標準答案／更正表",
         "url": "assets/105-environment/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook｜Heat, Air, and Moisture Control in Building Assemblies—Fundamentals",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_Ch25/f25_Ch25_si.aspx"
+      },
+      {
+        "title": "ASHRAE Handbook｜Fenestration（面積加權熱傳透率）",
+        "url": "https://handbook.ashrae.org/Handbooks/F21/SI/f21_ch15/f21_ch15_si.aspx"
       }
-    ]
+    ],
+    "chapterDetail": "外牆與窗的面積加權 U 值",
+    "explanationSummary": "2.4 m² 窗已在 12 m² 立面內；淨實牆 9.6 m²，平均 1.52 W/(m²·K)。"
   },
   {
     "id": "105-environment-02",

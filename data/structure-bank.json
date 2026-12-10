@@ -7143,15 +7143,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "平面固定 3、鉸 2、輥 1，再扣平衡式 3。",
-    "chapterDetail": "靜不定度",
-    "explanationSummary": "平面固定端有三個反力分量，鉸支承有兩個，總共五個；扣除三個獨立整體平衡式，外靜不定度為 2。",
+    "chapterDetail": "平面梁外部靜不定度",
+    "explanationSummary": "固端 3 個反力，不能滑動的鉸端 2 個；5−3＝2。",
     "explanationBatch": "2026-12-07",
-    "solution": "固定端拘束兩向位移及轉動，鉸支承拘束兩向位移但可轉動。力的平衡不能單獨求出五個反力，還需要兩個位移相容條件；若是滑動支承而不是鉸，計數才不同。",
+    "solution": "畫整根梁的自由體圖：固接端有水平力、垂直力與端彎矩，鉸接端有水平與垂直力但沒有端彎矩。平面只有 ΣFx＝0、ΣFy＝0、ΣM＝0 三條獨立平衡式，所以外部靜不定度為 5−3＝2。可把鉸端兩個平移反力選為冗力，先移除成懸臂，再以鉸端水平與垂直位移均為零求解；若改成滾支，才只需一條相容條件。",
     "optionExplanations": [
-      "五個反力多於三個平衡式，不是靜定。",
-      "另一端改為輥支承時才為一次。",
-      "固定 3＋鉸 2−平衡式 3＝2。",
-      "兩端皆固定才會有六個反力、三次外靜不定。"
+      "五個反力無法只用三條平衡式求完。",
+      "這是固定端加只有一個反力的滾支時的結果，不能把鉸當滾支。",
+      "正確：固端三個、鉸端兩個，扣除三條平衡式。",
+      "把鉸端也算成有端彎矩的固端才會多算一階。"
     ],
     "explanationSources": [
       {
@@ -7164,6 +7164,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/99-structure/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
       }
     ]
   },
@@ -25177,15 +25181,15 @@
     },
     "manualTranscription": true,
     "memoryTip": "均布載重強度固定，水平力跟 L²／f 走。",
-    "chapterDetail": "三鉸拱反力",
-    "explanationSummary": "對稱跨中三鉸拱在均布載重強度 w 不變時，水平推力 H＝wL²/(8f)；加大跨度使 H 增大，等比放大跨度與拱高仍使 H 增大。",
+    "chapterDetail": "三鉸拱推力與幾何尺度",
+    "explanationSummary": "均佈載重強度不變時，H＝wL²/(8f)，故①③。",
     "explanationBatch": "2026-12-07",
-    "solution": "取拱頂鉸點的力矩，利用該處彎矩為零，水平力對鉸點的力臂為拱高 f。以相同荷載作用於簡支梁時的跨中彎矩 wL²/8 除以 f，即為 H。L、f 同乘 k 時，H 亦乘 k。",
+    "solution": "取對稱三鉸拱的半拱作自由體：兩端垂直反力各 wL/2，左半跨載重 wL/2 的合力在 L/4，對拱頂鉸取矩有 Hf＝(wL/2)(L/2)−(wL/2)(L/4)＝wL²/8。固定 w 與 f，跨距提高使 H 隨平方增加；固定 w 與 L，拱高提高則 H 反比下降。若 L 和 f 同乘 k，H 乘 k，並非維持不變。此處比較的是同一單位水平長度載重 w，不是固定總載重。",
     "optionExplanations": [
-      "①對，但增加 f 會減少 H，②錯。",
-      "①及③均正確，與推力公式相符。",
-      "②錯，雖③對也不是正確組合。",
-      "增加 f 降低 H；等比放大使 H 增大，兩句皆錯。"
+      "①對，但②把拱高的反比關係看反。",
+      "正確：跨度單獨增加或跨度與拱高同比放大，H 均增加。",
+      "③對，但②的增減方向錯。",
+      "②、④均與 H＝wL²/(8f) 相反。"
     ],
     "explanationSources": [
       {
@@ -25198,6 +25202,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/106-structure/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
       }
     ]
   },
@@ -28848,15 +28856,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "N、mm、MPa 是一套，MPa＝N/mm²。",
-    "chapterDetail": "軸向變形",
-    "explanationSummary": "統一成 N 和 mm：δ＝PL/(EA)＝120,000×3,000/(200,000×300)＝6 mm。",
+    "chapterDetail": "軸向拉伸的力與單位",
+    "explanationSummary": "先用 N、mm、MPa 同組單位，再代入 δ＝PL/(AE)，得 6 mm。",
     "explanationBatch": "2026-12-07",
-    "solution": "在等斷面、線彈性、均勻軸拉力下，ε＝σ/E＝P/(AE)，乘長度得伸長量。E＝200 GPa＝200,000 N/mm²，故數值為 6 mm，方向是伸長。",
+    "solution": "把 120 kN 改寫為 120,000 N、3 m 改寫為 3,000 mm、200 GPa 改寫為 200,000 N/mm²。平均正應力 P/A＝400 N/mm²；在題設的線彈性估算中，應變 400÷200,000＝0.002，乘原長 3,000 mm 得 6 mm。亦可全用 SI 算得 0.006 m。題目沒有給降伏資料，不另推定塑性變形；受拉所以是伸長。",
     "optionExplanations": [
-      "代入一致單位不等於 2 mm。",
-      "代入一致單位不等於 4 mm。",
-      "σ＝400 N/mm²，ε＝0.002，伸長 6 mm。",
-      "代入一致單位不等於 8 mm。"
+      "2 若來自應變 0.002，應變本身無因次，不是 mm。",
+      "4 反算為 0.001333 的應變，與 σ/E 不合。",
+      "正確：0.002×3,000 mm＝6 mm。",
+      "8 反算為 0.002667 的應變，高於題設的 σ/E。"
     ],
     "explanationSources": [
       {
@@ -28869,6 +28877,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/107-structure/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
       }
     ]
   },
@@ -29267,15 +29279,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "V/A 是平均剪應力，遇矩形要乘 1.5。",
-    "chapterDetail": "梁剪應力",
-    "explanationSummary": "正方形也是矩形；矩形橫剪應力在中立軸最大，τmax＝1.5 V/A。",
+    "chapterDetail": "矩形截面的橫向剪應力",
+    "explanationSummary": "平均是 V/A，正方形中心中立軸的最大值是 1.5V/A。",
     "explanationBatch": "2026-12-07",
-    "solution": "以 τ＝VQ/(Ib) 計算。中立軸處 Q＝(bh/2)(h/4)＝bh²/8，矩形 I＝bh³/12，故 τmax＝3V/(2bh)＝1.5 V/A。",
+    "solution": "正方形是矩形的特例。取寬 b、深 h，令 y 從中立軸量起。該水平線以上面積為 b(h/2−y)，其形心距中立軸 (h/2+y)/2，因此 Q＝b[(h/2)²−y²]/2。配上 I＝bh³/12，可得 τ(y)＝(3V/2A)[1−4y²/h²]。自由上下面 y＝±h/2 的剪應力為零，中心最大；把這條拋物線沿全截面積分仍回到合力 V。",
     "optionExplanations": [
-      "這是平均值，不是最大值。",
-      "中立軸最大剪應力確為 1.5V/A。",
-      "2.0 不符合上半斷面的靜矩計算。",
-      "2.5 不符合矩形的拋物線剪應力分布。"
+      "這是全截面的平均值，不是中央峰值。",
+      "正確：正方形的分布是矩形拋物線，最大為 3V/(2A)。",
+      "把應力分布當成從中央尖峰直線降到兩側，才會得到這個峰均比。",
+      "VQ/(Ib) 以正方形實際 Q、I 代入並沒有 2.5 的係數。"
     ],
     "explanationSources": [
       {
@@ -29288,6 +29300,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/107-structure/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
       }
     ]
   },
@@ -37061,15 +37077,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "長細柱先彈性挫屈，不是先降伏。",
-    "chapterDetail": "柱挫屈",
-    "explanationSummary": "長細比較大時，柱通常在材料仍近似彈性就挫屈；非彈性挫屈對應較短或較不細長的柱。",
+    "chapterDetail": "鋼柱長細比與彈性挫屈",
+    "explanationSummary": "高長細比先發生彈性挫屈，故把它說成非彈性的 D 錯。",
     "explanationBatch": "2026-12-07",
-    "solution": "Euler 彈性挫屈 Pcr＝π²EI/(KL)²，亦可寫成臨界應力 π²E/(KL/r)²，其中 r＝√(I/A)。長細比高時臨界應力下降，通常早於材料降伏。",
+    "solution": "把迴轉半徑寫成 r＝√(I/A)，在比較同類支承且 A 等其他條件固定時，Pcr＝π²EA/(KL/r)²。長細比愈大，達到幾何失穩所需的臨界應力愈低，可能仍在材料彈性域；較短粗者才可能先離開比例極限而屬非彈性挫屈，極短柱另可能以材料降伏為主。設計比較還要選可能失穩的軸與對應有效長度，不能只由 r 推比不同材料、面積與支承的柱。",
     "optionExplanations": [
-      "其餘條件相同，長細比提高使臨界應力或挫屈荷載降低。",
-      "在固定 A、L、E 的比較下，r 減少使 I 及 Pcr 降低。",
-      "r＝√(I/A)，由斷面幾何決定。",
-      "長細比高通常屬彈性挫屈，而非非彈性。"
+      "其餘條件相同時，長細比增加，臨界載重按平方反比降低。",
+      "其餘條件相同時，r 變小使長細比增加，臨界載重下降。",
+      "r 由選定截面軸的 I 與 A 決定，不由 E 決定。",
+      "本題應選：超過臨界長細比，理想分類是彈性而非非彈性挫屈。"
     ],
     "explanationSources": [
       {
@@ -37082,6 +37098,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/110-structure/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
       }
     ]
   },
@@ -37568,15 +37588,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "此題看彎曲應力，用 S，不是直接比 I。",
-    "chapterDetail": "彎曲與斷面模數",
-    "explanationSummary": "開裂由 σ＝M/S 控制；矩形 S＝bh²/6。寬度、跨度不變時深度加倍，開裂時能承受的均布載重變成 4 倍。",
+    "chapterDetail": "開裂彎矩與矩形斷面模數",
+    "explanationSummary": "以開裂邊緣應力為準，w 隨斷面模數 bh²/6 增大，答案 4 倍。",
     "explanationBatch": "2026-12-07",
-    "solution": "對同跨簡支梁，Mmax＝wL²/8，故固定開裂應力時 w 與 S 成正比。深度 h 加倍使 h² 變為 4h²；題目已排除梁自重造成的影響。",
+    "solution": "寬 b 不變，I＝bh³/12；梁深由 h 變成 2h 時，I 是 8 倍，但離中立軸最遠的距離 c＝h/2 也變成 2 倍。開裂前彈性應力 σmax＝M/(I/c)，因此在相同開裂應力與跨度下，Mcr 及 wcr 都隨 I/c＝bh²/6 成正比，結果 8÷2＝4 倍。若改問相同荷載下的彈性撓度才直接看 EI；本題也不必從可承均布載重扣梁自重。",
     "optionExplanations": [
-      "截面深度改變後，開裂彎矩不會相同。",
-      "2 倍只是深度的一次方。",
-      "S 與 h²成正比，深度兩倍得四倍。",
-      "8 倍是 I 的比值，不是開裂載重的比值。"
+      "不變的是題設的開裂應力，不是開裂載重。",
+      "梁深的影響是平方，不只和面積成正比。",
+      "正確：兩倍梁深使斷面模數及開裂均布載重為四倍。",
+      "八倍是 I 的倍率，尚須除以外纖維距離的兩倍。"
     ],
     "explanationSources": [
       {
@@ -37589,6 +37609,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/110-structure/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
       }
     ]
   },
@@ -37908,15 +37932,15 @@
       "review": "原文轉錄；公式與圖表請對照附圖"
     },
     "memoryTip": "同總力不等於同撓度，要分別用兩種載重的公式。",
-    "chapterDetail": "簡支梁撓度",
-    "explanationSummary": "跨中點載 P 與滿跨均布 w 造成的最大撓度分別為 PL³/(48EI) 與 5wL⁴/(384EI)；P＝wL，因此比值 8/5。",
+    "chapterDetail": "等合力載重的簡支梁撓度比較",
+    "explanationSummary": "同跨同 EI，集中荷載撓度除以均佈荷載撓度等於 8/5。",
     "explanationBatch": "2026-12-07",
-    "solution": "兩載重的合力均為 10 kN，但集中作用在跨中與分布於整跨的彎矩分布不同。將兩式相除先化簡為 8P/(5wL)，再以 P＝10 kN、wL＝2×5＝10 kN 代入。",
+    "solution": "兩種載重對稱，跨中是最大撓度處。集中載重的 δA＝PL³/(48EI)，全跨均布的 δB＝5wL⁴/(384EI)。相除得 (384/48)P/(5wL)＝8P/(5wL)，題給 P＝10 kN、wL＝2×5＝10 kN，因此 δA/δB＝8/5。合力與支承反力相同並不代表彎矩圖相同；靠跨中的集中力令跨中彎矩較大，結果應大於 1。",
     "optionExplanations": [
-      "代入 P＝wL 後，公式相除得 8/5。",
-      "4/3 不是這兩個跨中撓度係數之比。",
-      "1.5 不等於計算所得的 1.6。",
-      "集中載重跨中撓度較大，比值不會小於 1。"
+      "正確：兩種撓度公式相除後，P 和 wL 抵銷，得 8/5。",
+      "4/3 雖大於 1，卻不是 384÷(48×5)。",
+      "1.5 不是精確值；8/5 等於 1.6。",
+      "3/4 不但不足 1，也不是反向的 δB/δA（5/8）。"
     ],
     "explanationSources": [
       {
@@ -37929,6 +37953,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/110-structure/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
       }
     ]
   },
@@ -45751,15 +45779,15 @@
     },
     "manualTranscription": true,
     "memoryTip": "題目問 KL，不是所有提高 Pcr 的方式。",
-    "chapterDetail": "有效長度",
-    "explanationSummary": "柱中加側撐可縮短無支撐長度；增加端部束制可降低有效長度係數 K。只有這兩項改變 KL。",
+    "chapterDetail": "柱側撐、端拘束與有效長度",
+    "explanationSummary": "①縮短受側向拘束間距；②降低有效長度係數；③④不變更有效長度。",
     "explanationBatch": "2026-12-07",
-    "solution": "Euler 式 Pcr＝π²EI/(KL)² 也會受 E、I 影響，但本題不是問所有提高挫屈載重的方法，而是專問哪幾項藉降低有效長度來提高挫屈載重。",
+    "solution": "把 Euler 彈性挫屈式拆成 Pcr＝π²EI/Le²，Le＝KL。①如果中間側撐在所考慮的挫屈方向提供足夠剛度，可減少未支撐長度；②改善同一挫屈方向的柱端轉動拘束，可使 K 下降。③加大截面可增加 I，④較大的彈性係數會增加 E，兩項都可在其他條件相同時提高理想挫屈載重，但並非靠縮短 Le。實案仍須檢查另一主軸及接頭、側撐的實際拘束。",
     "optionExplanations": [
-      "①減少無側撐長度，②減小端部條件造成的 K。",
-      "③影響 I，不是改變有效長度。",
-      "把增加斷面也列入，混淆了分子與分母。",
-      "③與④都改變分子 EI，不是 KL。"
+      "正確：①、②直接作用在有效長度項。",
+      "③是改變截面慣性矩，且遺漏改變 K 的②。",
+      "③不符合題目限定的「降低有效長度」。",
+      "③、④分別作用在 I、E；題目不問所有增強方式。"
     ],
     "explanationSources": [
       {
@@ -45772,6 +45800,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/113-structure/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
       }
     ]
   },

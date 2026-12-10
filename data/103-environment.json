@@ -43,12 +43,12 @@
     },
     "memoryTip": "給U直接乘面積溫差；給k才先組熱阻。",
     "explanationBatch": "2026-11-02-08",
-    "solution": "穩態熱傳透量Q＝UAΔT，已給U＝1.3kcal/(m²·h·°C)、A＝100m²、溫差33－26＝7°C，所以Q＝1.3×100×7＝910kcal/h，選 A。牆厚已反映在U值中，不能再除一次0.15m；若題目給的是導熱率k而非熱傳透率U，才須另將厚度與各表面熱阻等納入。",
+    "solution": "把室外到室內設為正方向。在穩態、忽略其餘熱源時，熱流率 Q̇ = UA(T外 − T內) = 910 kcal/h，方向向內。U 已給定，所以 15 cm 不再另代；若給的是材料熱傳導係數 k，才要用 L/k 算該層熱阻，再與其他熱阻合併求 U。用單位驗算：(kcal/(m²·h·°C)) × m² × °C = kcal/h。如果只持續 1 h，該小時傳入的熱量是 910 kcal；不可混淆能量與功率。",
     "optionExplanations": [
-      "A 910為UAΔT計算結果。",
-      "B 1170不符7°C溫差。",
-      "C 1320不符題定U與面積。",
-      "D 1530亦非穩態式結果。"
+      "正確；給定 U、面積及 7°C 溫差即得 910 kcal/h。",
+      "1170 kcal/h 等於用 9°C 代入，但題示溫差為 7°C。",
+      "1320 kcal/h 對應約 10.15°C；題意未提供這個有效溫差。",
+      "1530 kcal/h 對應約 11.77°C；不能額外另加未給的熱源或溫差。"
     ],
     "explanationSources": [
       {
@@ -61,8 +61,14 @@
         "title": "官方標準答案／更正表",
         "url": "assets/103-environment/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "ASHRAE Handbook｜Heat, Air, and Moisture Control in Building Assemblies—Fundamentals",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/f25_Ch25/f25_Ch25_si.aspx"
       }
-    ]
+    ],
+    "chapterDetail": "外牆穩態熱流與量綱",
+    "explanationSummary": "U 已包含牆體傳熱阻力；直接用 1.3 × 100 × (33 − 26) = 910 kcal/h。"
   },
   {
     "id": "103-environment-02",
@@ -788,12 +794,12 @@
     },
     "memoryTip": "點照度三件事：朝這裡多強、離多遠、斜多少。",
     "explanationBatch": "2026-11-02-08",
-    "solution": "點光源直射照度可用E＝Iθ cosθ/r²求得，需該方向光度Iθ、到受光點距離r，以及入射方向對受光面法線的夾角θ。光源的發散度並非此式獨立必要輸入，因此選 D。此為近似點光源且不另計反射光的情況，面光源、遮蔽與近場條件不能直接不加修正套用。",
+    "solution": "逐點算直射照度時，先看光源往該點的光度 I（cd），再以 r² 折減，最後乘上表面投影的 cosθ；θ 從水平受光面的法線（垂直線）量起，不是與桌面的角度。若只知垂直高度 h，就有 r = h/cosθ，因此可改寫成 E = I(θ)cos³θ/h²；不要把斜距公式的 r 直接換成 h。「發散度」可影響配光、因而改變該方向的 I，但既有方向光度，就不是獨立代入量。",
     "optionExplanations": [
-      "A 需知道照向該點的光度。",
-      "B 距離平方決定衰減。",
-      "C 入射角決定受光面的投影因子。",
-      "D 發散度非此點光源計算式的獨立必要量。"
+      "需要；同一燈具向不同方向的光度可能不同。",
+      "需要；入式的是光源至受光點的斜距 r，不是水平距離。",
+      "需要；餘弦項取受光面法線夾角，斜入射時使照度降低。",
+      "不需要；已有該方向光度，不須把光束發散度再當成獨立乘數。"
     ],
     "explanationSources": [
       {
@@ -806,8 +812,14 @@
         "title": "官方標準答案／更正表",
         "url": "assets/103-environment/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "IES Lighting Library｜Cosine Law",
+        "url": "https://ies.org/definitions/cosine-law/"
       }
-    ]
+    ],
+    "chapterDetail": "點光源直射照度與角度基準",
+    "explanationSummary": "直射照度 E = I(θ)cosθ/r²，所需的是朝該點的光度、斜距及與受光面法線的夾角。"
   },
   {
     "id": "103-environment-13",
@@ -2271,12 +2283,12 @@
     },
     "memoryTip": "先數燈管不是燈具，再乘兩個係數，最後除工作面面積。",
     "explanationBatch": "2026-11-02-08",
-    "solution": "平均照度E＝總光通量×照明率×維護率／面積。8具雙管共16支，總光通量16×2100＝33600lm；面積9×6＝54m²，故E＝33600×0.57×0.75/54＝266lx，最接近270lx，選 D。題目已給照明率，不須再用高度重算一遍；40W是功率，不可當流明直接代入。",
+    "solution": "平均照度法先把燈具換為光通量：8 × 2 × 2100 = 33,600 lm。照明率 0.57 與維護率 0.75 是兩個無因次折減，工作面有效光通量為 14,364 lm；除以面積 9 × 6 = 54 m²，得 266 lx。燈管 40 W 是功率，已知 lm 時不用再乘；天花至桌面的 2.70 m 在查照明率時可有用，但題目已給照明率，不再代入點光源的平方反比。這個結果是平均值，不代表每張桌子照度一樣。",
     "optionExplanations": [
-      "A 500lx不符維護與利用係數後的結果。",
-      "B 420lx仍高於計算值。",
-      "C 350lx不是最接近值。",
-      "D 約266lx，最接近270lx。"
+      "500 lx 需工作面有效光通量約 27,000 lm，超過兩項折減後的 14,364 lm。",
+      "420 lx 對應 22,680 lm，仍不符題給的光通量與兩項折減。",
+      "350 lx 接近只乘照明率、不計維護時的約 355 lx，不是維持平均照度。",
+      "正確；14,364 ÷ 54 = 266 lx，約 270 lx。"
     ],
     "explanationSources": [
       {
@@ -2289,8 +2301,22 @@
         "title": "官方標準答案／更正表",
         "url": "assets/103-environment/answers-upload.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "IES Lighting Library｜Lumen (or Flux) Method",
+        "url": "https://ies.org/definitions/lumen-or-flux-method/"
+      },
+      {
+        "title": "IES Lighting Library｜Coefficient of Utilization",
+        "url": "https://ies.org/definitions/coefficient-of-utilization-cu/"
+      },
+      {
+        "title": "IES Lighting Library｜Light Loss Factor",
+        "url": "https://ies.org/definitions/light-loss-factor-llf/"
       }
-    ]
+    ],
+    "chapterDetail": "燈具光通量與維持平均照度",
+    "explanationSummary": "8 具雙管共 16 支，計入照明率及維護率後平均約 266 lx，取 270 lx。"
   },
   {
     "id": "103-environment-35",

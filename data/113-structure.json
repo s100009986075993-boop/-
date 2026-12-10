@@ -1307,15 +1307,15 @@
     },
     "manualTranscription": true,
     "memoryTip": "題目問 KL，不是所有提高 Pcr 的方式。",
-    "chapterDetail": "有效長度",
-    "explanationSummary": "柱中加側撐可縮短無支撐長度；增加端部束制可降低有效長度係數 K。只有這兩項改變 KL。",
+    "chapterDetail": "柱側撐、端拘束與有效長度",
+    "explanationSummary": "①縮短受側向拘束間距；②降低有效長度係數；③④不變更有效長度。",
     "explanationBatch": "2026-12-07",
-    "solution": "Euler 式 Pcr＝π²EI/(KL)² 也會受 E、I 影響，但本題不是問所有提高挫屈載重的方法，而是專問哪幾項藉降低有效長度來提高挫屈載重。",
+    "solution": "把 Euler 彈性挫屈式拆成 Pcr＝π²EI/Le²，Le＝KL。①如果中間側撐在所考慮的挫屈方向提供足夠剛度，可減少未支撐長度；②改善同一挫屈方向的柱端轉動拘束，可使 K 下降。③加大截面可增加 I，④較大的彈性係數會增加 E，兩項都可在其他條件相同時提高理想挫屈載重，但並非靠縮短 Le。實案仍須檢查另一主軸及接頭、側撐的實際拘束。",
     "optionExplanations": [
-      "①減少無側撐長度，②減小端部條件造成的 K。",
-      "③影響 I，不是改變有效長度。",
-      "把增加斷面也列入，混淆了分子與分母。",
-      "③與④都改變分子 EI，不是 KL。"
+      "正確：①、②直接作用在有效長度項。",
+      "③是改變截面慣性矩，且遺漏改變 K 的②。",
+      "③不符合題目限定的「降低有效長度」。",
+      "③、④分別作用在 I、E；題目不問所有增強方式。"
     ],
     "explanationSources": [
       {
@@ -1328,6 +1328,10 @@
         "title": "官方標準答案／更正表",
         "url": "assets/113-structure/corrected-answers.pdf",
         "version": "使用者上傳答案表"
+      },
+      {
+        "title": "MIT OpenCourseWare｜結構與材料力學講義",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
       }
     ]
   },
